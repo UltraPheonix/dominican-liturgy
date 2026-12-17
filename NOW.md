@@ -70,28 +70,30 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
-17 Dec: **Paschaltide saints done** (paschal24.py, 5 Apr-14 May 2027; 27 Apr held, § 5). **Lent done**: Ash Wednesday to the Wednesday of Holy Week
-(10 Feb-24 Mar 2027) live except 11 Feb (Our Lady's Common). Live 1954: 155 days.
-**How Lent is built:** saints of every rank in sancti24.py (`_auto`: F from the Common, BIG with parts of its own; `lent_homily`,
-`n1_cue` "Post Cineres Lectiones ...", `compline_quad`; `fps` = own hymns but the feria's psalms, § XII.6); Ash Wednesday = feria_sept(ash=);
-ferias and Sundays, Passion and Palm Sunday, Monday to Wednesday of Holy Week in season24.py. Page quotes: notes/pagequotes_lent.md.
-**The reader's slips (all days):** corrections in tools/office/b24/fix/reading.json (words, ctx) and slips24.py (PHRASES, TAILS), applied to every row by
-assemble24.Day.add and named in its citation. For every new day: look for slips (tools/check/word_diff24.py `days FILES`, `scan PAGES`), read
-the doubtful words on the page, add them.
-**NEW CHECK: `python3 tools/check/rubric_in_text.py FILES`** (must give 0): rubrics the book prints after a prayer had been read into the
-prayed text on live days ("Utrumque Completorium de Dominica.", "Duplex Deus, qui ..."), hymns lacked their last strophes (S. Pius V, S. Antoninus,
-Crown of Thorns, S. Peter Martyr, S. Francis), and SS. Peter and Paul and S. Laurence had the prayer of I Vespers all day: all corrected.
-**NEXT: (3) Our Lady's feasts** (in work: sancti24 fam 'BVM', pp. 1*-12*), then the Lord, the Angels, the Cross, the Dedication.
-Set up first (re-create on a new container): worktree from origin/main; /home/claude labels+b24pages+b1924 (tools/setup_session.sh);
-engine dump for 2027: `node tools/office/orank_dump.js 2027 > /tmp/h2d/engine2027.json` (rerun.py reads it; check the format).
-Order: (1) Paschaltide and (2) Lent done;
-(3) feasts of the Lord/Angels/Cross (14), Our Lady's Common p. 1* (6) and her Saturday Memoria by season (Officium B.M.V. in
-Sabbato pdf 2027-2028; 6), Advent saints (11); (4) the Memoriae still "in præparatione": Dominica (tempora24.sunday_units),
-octaves, Dedication, BVM feasts, plural Confessors (no Common set up: never use the single Confessor's); (5) Holy Week/Easter checks;
-(6) 1962 feasts, missing pages (1909 text), 31 Dec, 2, 3 Jan. Then the nightly laptop run (tools/build_all.sh, built_days.txt).
-Helper notes and all page quotes read on the images: tools/office/b24/notes/ (handoff_h2d, _f1b, _f1c, _s3, pagequotes.md).
+**The builders produce the whole year 17 Dec 2026 - 31 Dec 2027 except 13 days** (367 of 380 live; list: tools/office/b24/built_days.txt).
+**The 13 days left, each waits for Joseph (§ 5):** 27 Apr (B. Hosanna); 3-11 June (Sacred Heart and its octave, Purissimi Cordis, B. Diana);
+27 July (BB. Joseph and Melchior); 2 and 3 Sept (S. Pius X; 2 Sept waits for its Vespers).
+**Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,
+3 and 4 Feb; adventus24 = Advent before 17 Dec; tempora24 = Sundays and ferias after Pentecost; season24 = Lent, Holy Week, Easter octave;
+paschal24 = Low Sunday to the Ascension; pent24 = Ascension octave, Vigil and octave of Pentecost; souls24 = 2 Nov (and the Vespers of the Dead on 1 Nov);
+proper24, advent24 = 17 Dec - 1 Jan. Texts not in the 1924 scan: fix/t1909.json (1909 text of the missing pages), fix/t1962.json (1962 text), both marked in the citation.
+**The reader's slips:** tools/office/b24/fix/reading.json (words, ctx, split) and slips24.py (SIGNS, TAILS, PHRASES ...), applied to every row and named in its citation.
+Misprints of the book are corrected only in MISPRINTS (assemble24.py), each with its note and the page that shows the right form.
+**Checks for every build:** check54 (0 but EN-LATIN), tools/check/rubric_in_text.py, orank_rules54.js, two clean builds + one shuffled identical
+(PYTHONPATH=<shuf> B24_GLOB_SEED=n), live Latin diff; tools/check/coverage54.py A B FILES = printed texts of pages A-B that no built day uses;
+tools/check/entry_used.py = the same for one feast.
+**NEXT:** Joseph's answers for the 13 days; then the nightly laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO § 6);
+coverage54 over the whole Proper (pdf 1036-1900) to find printed texts no day uses.
+Helper notes and page quotes: tools/office/b24/notes/.
 
 ## 5. Open questions for Joseph
+- **The 13 days left (asked 17 Dec, 14:40):**
+  1. Sacred Heart and octave (3-11 June): the Ordo 1944 names antiphons ("Factum est cor meum", "Discite a me"), Compline "Salva nos" and lessons ("At certe",
+     "Quodsi ad utramque") of a supplement that we do not have; the 1962 Office is another text. May the Antiphonarium 1933 and the Matutinum 1936 be fetched from his Drive to look there?
+  2. Purissimi Cordis B.M.V. (Saturday after, 5 June): in the same supplement; was it still kept in 1954 beside 22 August?
+  3. B. Diana (9 June): pp. 1328-1329 missing; the 1909 legend has two lessons, the 1924 book three.
+  4. B. Hosanna (27 Apr) and BB. Joseph and Melchior (27 July): no lessons in our books.
+  5. S. Pius X (3 Sept; 2 Sept waits for its Vespers): the 1962 Breviary has one lesson; the 1954 Office needs three in the II Nocturn.
 - p. 51 prints "requiescámus in in pace" (printer's error; p. 388 has "in pace"): correct or keep?
 - Blesseds in a Common: "sanctæ N." -> "beátæ"?
 - Pretiosa "In princípio" fallback (p. 21) vs the feast's Gospel (p. 395).

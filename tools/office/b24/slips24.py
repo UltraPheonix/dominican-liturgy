@@ -161,7 +161,7 @@ Facultatis Facultátis 1313
 annua ánnua 1331
 invocant ínvocant 1341
 """.split('\n') if l.strip()]
-PHRASES = [('sanctitáti simágine', 'sanctitátis imágine'), ('F range esuriénti', 'Frange esuriénti'), ('In manus tuas Dómine Comméndo', 'In manus tuas Dómine * Comméndo'), ('Joseph, decus,\nCatque nostræ Certa spes', 'Joseph, decus, atque nostræ\nCerta spes'), ('Joseph decus,\natque nostræ Certa spes', 'Joseph decus, atque nostræ\nCerta spes'), ('E míssus e castro', 'Emíssus e castro'), ('quib bus', 'quibus'), ('nutú que pendébat', 'nutúque pendébat'), ('intercedéntibus beáti Domínico', 'intercedéntibus beátis Domínico'), ('Corónat Regem omnium', 'Corónat Regem ómnium'), ('mén tibus', 'méntibus'), ('men tibus', 'méntibus'), ('mens tibus', 'méntibus'), ('glóriæ induite eum', 'glóriæ índuit eum'), ('parsemper', 'par semper'), ('ECÉxit', 'porréxit'), ('Omniumsinguláriumgrátiárum', 'Omnium singulárium gratiárum'),
+PHRASES = [('cunctas illústrat. Ecclésias', 'cunctas illústrat Ecclésias'), ('virum péperitsine', 'virum péperit sine'), ('sanctitáti simágine', 'sanctitátis imágine'), ('F range esuriénti', 'Frange esuriénti'), ('In manus tuas Dómine Comméndo', 'In manus tuas Dómine * Comméndo'), ('Joseph, decus,\nCatque nostræ Certa spes', 'Joseph, decus, atque nostræ\nCerta spes'), ('Joseph decus,\natque nostræ Certa spes', 'Joseph decus, atque nostræ\nCerta spes'), ('E míssus e castro', 'Emíssus e castro'), ('quib bus', 'quibus'), ('nutú que pendébat', 'nutúque pendébat'), ('intercedéntibus beáti Domínico', 'intercedéntibus beátis Domínico'), ('Corónat Regem omnium', 'Corónat Regem ómnium'), ('mén tibus', 'méntibus'), ('men tibus', 'méntibus'), ('mens tibus', 'méntibus'), ('glóriæ induite eum', 'glóriæ índuit eum'), ('parsemper', 'par semper'), ('ECÉxit', 'porréxit'), ('Omniumsinguláriumgrátiárum', 'Omnium singulárium gratiárum'),
            ('de quanatus est', 'de qua natus est'), ('Domí nico', 'Domínico'), ('Inter céde', 'Intercéde'), ('discurr erunt', 'discurrérunt'),
            ('Oquam pulchra', 'O quam pulchra'), ('non creditis quia', 'non credis quia'), ('vobis, expedit vobis', 'vobis, éxpedit vobis'),
            ('rite probatis', 'rite probátis'), ('prælia Dómini præliári', 'prœlia Dómini prœliári'), ('stúdio Hierosólymam', 'stúdio Jerosólymam')]
@@ -170,6 +170,7 @@ WORDS += [[a, b.replace(' ', '~'), p] for a, (b, p) in _R['words'].items() if a 
 def _n(w):
     w = ''.join(c for c in unicodedata.normalize('NFD', w.lower()) if unicodedata.category(c) != 'Mn')
     return '' if re.fullmatch(r'[a-z]|rr|vv|ij|iij|iv|vj|vij|viij|ix|ant|lectio', w) else w       # the signs and headings between two pieces
+SPLIT = [(re.compile(r'(?<!\w)' + re.escape(_a) + r'(?!\w)'), _a, _b) for _a, _b, _pg in _R.get('split', [])]
 CTX = {}
 for _a, _b, _p, _x, _pg in _R['ctx']: CTX.setdefault(_a, []).append((_b, _n(_p), _n(_x)))
 TOK = re.compile(r'[^\W\d_]+')
@@ -187,6 +188,8 @@ def fix(la):
     la = la.replace('\ufffd', 'át')
     for a, b in PHRASES:
         if a in la: la = la.replace(a, b); out.append(('%s → %s' % (a, b)).replace('\n', ' / '))
+    for rx, a, b in SPLIT:          # a word the reader cut in two ("mór tui"), seen on the page
+        if a in la and rx.search(la): la = rx.sub(b, la); out.append('%s → %s' % (a, b))
     def f(m):
         w = m.group(0)
         if w in WD:
@@ -199,6 +202,42 @@ def fix(la):
     la = TOK.sub(f, la)
     return la, out
 
+# signs and line ends the reader left in the text, each seen on its page (17 Dec 2026): (pattern, text)
+SIGNS = [(re.compile(a), b) for a, b in (
+    (r'Dó-- minus', 'Dóminus'),                                                                  # Ps. 94, p. 56 (pdf 134): "quia ipse est Dó-|minus"
+    (r'-\\+(?=[a-zæœáéíóúýǽ])', ''), (r'(?<=,)\\+(?=\w)', ' '),                                  # a line end kept as a stroke: "do-|ctóre" (pdf 1216), "erumpéntibus,|ómnia" (pdf 1231)
+    (r'(?<=[a-zæœáéíóúýǽ])-\n(?=[a-zæœáéíóúýǽ])', ''),                                             # "beáto Domí-|nico" (p. 30, pdf 108)
+    (r'(rúgiens círcuit,|in omni|quibus(?=\njurávi in ira))\n(?=[a-zæœáéíóúýǽ])', r'\1 '),                # pdf 126-127, 509-510: one sentence
+    (r'(Ant\.</r> Memor esto congregatiónis tuæ, )Dó-(?=\n|$)', r'\1Dómine, quam possedísti ab inítio.'),      # pdf 228 | 229
+    (r'Et floré-, allelúia\.', 'Et florébit in ætérnum ante Dóminum, allelúia.'),                 # pdf 1358, two columns
+    (r'(<h>Preces</h>\nKyrie eléison\. Christe eléison\. Kyrie eléison\. Pater)$', r'\1 noster. Et ne nos. Dóminus vobíscum.'),      # pdf 158, two columns
+    (r'(Et ne nos\. Dóminus vobíscum\. Orémus\.?) Oratio (?:Feriæ|Dominicæ)\.', r'\1'),            # pdf 158-162: a rubric
+    (r'(^|\n)(?:<n>)?1 (Quando autem Frater solus dicit Completorium, dicat sic:)(?:</n>)?', r'\1<n>\2</n>'),      # pdf 127: the number of the note
+    (r'<n>T (Si sit alius, omisso super vos)', r'<n>\1'),                                         # pdf 129
+    (r'(?<=: )(?:\+|··) (?=[A-ZÆŒ])', '* '),                                                     # a broken asterisk: pdf 1111, 1124, 1178, 1199
+    (r'(?<=\w)·(?= )', ''), (r'(<r>Ant\.</r> )Ant\. ', r'\1'),                                   # a speck (pdf 786); "Ant." twice (pdf 2020-2023)
+    (r'(<r>℟\.</r> )(?:[ivx]+j?:|[ivx]+j?(?= [A-ZÆŒ][a-zæœáéíóú])) ', r'\1'),                      # "R. viij: Date ei" : the responsory's own number (pdf 521, 2022)
+    (r'(<r>Ant\.</r> )Invitatorium, ', r'\1'), (r'(decorávit),Ven', r'\1, Ven'),                  # pdf 134, 1486
+    (r'(<r>Ant\.</r> [^\n]*?) [XV]\'?\. [^\n]* Léctio sancti Evangélii secúndum \w+(?=\n|$)', r'\1'),            # the versicle and the next heading run into the antiphon (pdf 1111)
+    (r'<r>Cap\. S</r>', '<r>Cap. 8</r>'),                                                        # pdf 386: "Lectio j Cap. 8" (Romans 8)
+    (r'Cap\. c (?=Et respóndens Job)', 'Cap. 9 '),                                              # pdf 895: a broken 9 (the text is Job 9)
+    (r'(</r>\n)(Tract\. 51 in Joan\. 12-13; et Tract\. 117 in Joan\.? 19-21)\) ', r'\1<r>(\2)</r>\n'),      # pdf 2142: the source, printed without its first bracket
+    (r'<r>(Cap\. \d+(?: et \d+)?) ([A-ZÆŒ][^<]{80,})</r>', r'<r>\1</r>\n\2'),                       # pdf 567: the lesson read into its heading
+    (r'(<h>Capitulum</h>\n)<r></r>\n((?:[1-4] )?[A-Z][a-zæ]+\.? \d+) (?=[A-ZÆŒ])', r'\1<r>\2</r>\n'),      # "2 Cor. 6 Ecce nunc" (pdf 570)
+    )]
+BLESS = re.compile(r'(?<=\.) (?:Jube domne benedícere\. )?Benedictio [A-ZÆŒ][^\n]*R\. Amen\.[^\n]*')          # the blessing of the next lesson, which has its own place, read with the responsory
+CUE = re.compile(r'(\n<r>[℣℟]\.</r> [^\n]*?)(?<=[a-zæœáéíóúýǽ])\.? R\. ([A-ZÆŒ][^.\n]{2,45}\.)(?=\n|$)')             # Lent: "Glória... omitted, R. Ubi est Abel." : the responsory begun again (pdf 513 ff.)
+def signs(la):
+    """(text, what was mended)"""
+    out = []
+    for rx, b in SIGNS:
+        x = rx.sub(b, la)
+        if x != la: out.append('a sign or a line end: "%s"' % rx.search(la).group(0).replace('\n', ' / ')[:60]); la = x
+    if la.startswith('<h>Resp'):
+        x = BLESS.sub('', la); x = re.sub(r'(?<=\.) (?:Sermo|Homilía|Ex libro|Ex Tractátu|De Sermóne) (?:sancti|beáti) [^\n]*$', '', x); x = CUE.sub(lambda m: m.group(1) + '.\n<r>℟.</r> ' + m.group(2), x)
+        if x != la: la = x
+    return la, out
+
 # ---- rubrics the book prints at the end of a piece, read into the piece itself (17 Dec 2026). They are not part of the prayed text: left out of it
 # and named in the row's citation. Each opening below was met in a built day and read on its page; tools/check/rubric_in_text.py finds new ones
 # (the book prints its rubrics without accents).
@@ -206,6 +245,10 @@ _END = r'[^\n]*?(?=\n|$| Tu autem Dómine miserére nostri\.)'
 TAILS = [re.compile(x) for x in (
     r'(?:(?<=\n)|^)(?:Totum Duplex|Semiduplex|Duplex|Simplex) (?=[A-ZÆŒ])',                       # the rank read with the prayer ("Duplex Oratio")
     r' ?(?:¶ |— )?Ad Horas Psalmi de Dominica, ad Primam tamen' + _END,
+    r'\s*Hoc R\. ix\. Laudábilis pópulus, semel lecto, loco illius in sequentibus Dominicis dicatur:?',
+    r' Canticum Te Deum, pag\. 9\.?' + _END,
+    r'\s*Vel una ex Antiphonis pagina 238 positis' + _END,          # p. 232 (pdf 310): from 17 December
+    r'\s*Sic terminantur omnes Hymni usque ad Completorium sequentis diei inclusive\.?',
     r' (?:Ad Memoriam|Fit Memoria|Memoria) de (?:Cruce|B\.? Maria|beata Maria)' + _END,
     r' Responsoria i{1,3}j? Nocturni Dominicæ' + _END,
     r' Die \d{1,2} \(anno vero bissext' + _END,
@@ -217,8 +260,15 @@ TAILS = [re.compile(x) for x in (
     r' (?:Utrumque )?Completorium (?:aut )?de (?:Dominica|Feria)' + _END,
     r' Si Vigilia anticipetur Sabbato' + _END,
     r' AD PRETIOSA Evangelium' + _END, r' Non fiat aliqua Memoria\.(?=\n|$)',
-    r' In j Vesperis et Laudibus Memoria S' + _END,
-    r' ?Psalmus ?Laudáte púeri, cum ceteris' + _END,
+    r' In j Vesperis et Laudibus Memoria S' + _END, r' In Laudibus Memoria SS?\. ' + _END, r' Ante Septuagesimam addatur Allelúia\.',
+    r' ?Psalmus ?Laudáte púeri,? cum ceteris' + _END,
+    r' Non fiat aliqua Memoria\. Dóminus vobíscum' + _END, r' Non dicantur Preces\. Dóminus vobíscum' + _END,      # pdf 614: the versicles before and after the prayer, printed out in the Triduum's eve
+    r' In Vesperis Ant\. (?=Omnis, qui petit)' + _END,    # pdf 730
+    r' RR?\. de (?:I{1,3} Nocturno|Feria)' + _END, r' Vesperæ de sequenti sine' + _END, r' Ad Horas,? Ant(?:iphonæ|\.) et Psalmi de' + _END,
+    r' Psalmus Dixit(?: Dóminus)?\.?(?=\n|$)', r' Si die 30 Decembris fiat Officium' + _END, r'\s*RR\. ut in Officio Dominicæ secundum ordinem Feriarum' + _END, r'\n?Hæc Stropha Sit Trinitáti, dicitur tantum' + _END, r' Ad Horas,? Antiphonæ et Psalmi Feriæ' + _END, r' Oratio Præsta, quæsumus Dómine, sic nos ab épulis' + _END,
+    r' Et fit Memoria Dominicæ occurrentis' + _END, r' ?Omissa resumptione, statim' + _END, r' Dominicæ post Octavam Trinitatis usque ad Adventum' + _END,
+    r' Si fuerint plures Dominicæ post Octavam' + _END, r' Ultima verba hujus Antiphonæ' + _END,
+    r'(?<=R\. Amen\.) (?:Sermo|Homilía|Ex libro|Ex Tractátu|De Sermóne|Léctio) sancti [^\n]*(?=\n|$)',            # the heading of the next lesson, read with the blessing
     r' Ad Laudes Psalmi de Dominica' + _END, r' Ad Horas Antiphonæ et Psalmi de' + _END, r' Post tres Psalmos feriales additur' + _END,
     r' \((?:Ex bulla Canon|Ex Aurelio Prudentio)[^)\n]*\)\.?',
     r' \(Si in prima Dominica post Octavam' + _END,
@@ -226,13 +276,17 @@ TAILS = [re.compile(x) for x in (
     r' Postquam præcedens Historia' + _END,
     r' Quoties R\. iij vel vj' + _END,
     r' Hæc Oratio dicatur etiam ad Tertiam' + _END, r' Memoria de S\. Emerentiana Virgine et Martyre\.(?=\n|$)',
+    r' Vesperæ de sequenti, Memoria de præcedenti' + _END, r' Et fiat Memoria præcedentis et' + _END,
     r' Hæc Historia Peto Dómine, dicatur hodie' + _END,
+    r' Omnia,? ut in Communi \w+' + _END, r' Fiat Memoria de Octava Trinitatis' + _END, r' Conclusio brevis: Christum' + _END, r' Et fiat Memoria sequentis Festi' + _END, r' Ubi vero [Ff]estum S\. ' + _END,
     r'\n¶ Antiphonæ, tam per Annum' + _END, r'\n¶ Antiphona Allelúia, in hac' + _END,
     r'\nIn Adventu: Antiphona, etiam ad Tertiam' + _END, r'\nPer Annum et Tempore Paschali: Ant\. Allelúia' + _END)]
+KEEP = [re.compile(x) for x in (r' Finita Oratione \(et facta Memoria Dominicæ' + _END,)]          # rubrics the reader needs where they stand: shown in red (the Vespers of the Dead after those of All Saints, p. 1744)
 def rubrics(la):
     """(text without the rubrics read into it, those rubrics)"""
     cut = []
     def f(m): x = m.group(0).strip(); cut.append(x) if x not in cut else None; return ''
+    for rx in KEEP: la = rx.sub(lambda m: '\n<n>%s</n>' % m.group(0).strip(), la)
     for rx in TAILS: la = rx.sub(f, la)
     la = re.sub(r'(<h>Capitulum</h>\n)(?:<r></r>\n)?((?:[1-4] )?[A-Z][a-zæ]+\.? \d+(?: et \d+)?) (?=[A-ZÆŒ][a-zæœáéíóúǽ])', r'\1<r>\2</r>\n', la)      # "2 Cor. 6 Hortámur": the reference read with the chapter
     la = re.sub(r'\n<r>(Cap\. \d+)</r>\n(et \d+) (?=[A-ZÆŒ])', r'\n<r>\1 \2</r>\n', la)

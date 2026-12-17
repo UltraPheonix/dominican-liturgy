@@ -22,8 +22,7 @@ import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
-DATA = os.path.join(REPO, 'data', 'office', '2026', '12-24.json')
-EVE = os.path.join(HERE, 'dry', '2026', '12-24_vespers.json')
+YEARS = ('2026', '2027')          # the years whose evening file stands in dry/ (2027: 17 Dec 2026)
 HOURS = ('Vespera', 'Completorium')
 
 
@@ -44,6 +43,11 @@ def used(d):
 
 
 def main():
+    for y in YEARS:
+        if os.path.exists(os.path.join(HERE, 'dry', y, '12-24_vespers.json')): merge(os.path.join(REPO, 'data', 'office', y, '12-24.json'), os.path.join(HERE, 'dry', y, '12-24_vespers.json'))
+
+
+def merge(DATA, EVE):
     d = json.load(open(DATA, encoding='utf-8'))
     e = json.load(open(EVE, encoding='utf-8'))
     if set(e['h']) != set(HOURS): raise SystemExit('merge_eve: the evening file has the Hours %s, not %s' % (sorted(e['h']), HOURS))
@@ -51,7 +55,8 @@ def main():
         if h not in d['h']: raise SystemExit('merge_eve: %s has no %s to replace' % (DATA, h))
     before = used(d)
     # SHARED (f1b, 16 Dec 2026): a block of the evening whose citation (k) changed since data/ was last built (e.g. a note added to
-    # it) takes the new citation, provided no other Hour of the day uses it; its text (b) is never allowed to differ
+    # it) takes the new citation, and (17 Dec 2026) a block whose psalm moved in the psalter files ("§52.ec77c17bee", set after the
+    # block's id) takes the new text, provided no other Hour of the day uses it
     others = set()
     for h, rows in d['h'].items():
         if h not in HOURS: others.update(ids(rows))
@@ -60,7 +65,7 @@ def main():
         for i in ids(e['h'][h]):
             for f in ('b', 'k'):
                 if i not in e.get(f, {}): continue
-                if i in d.get(f, {}) and d[f][i] != e[f][i] and not (f == 'k' and i not in others):
+                if i in d.get(f, {}) and d[f][i] != e[f][i] and i in others:
                     raise SystemExit('merge_eve: block %s differs between the two files (%s)' % (i, f))
                 d.setdefault(f, {})[i] = e[f][i]
         if h in d.get('p', {}): del d['p'][h]

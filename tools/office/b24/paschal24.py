@@ -25,6 +25,7 @@ import sancti24 as Z
 import assemble24 as A
 import stream24 as S
 import src24
+Z.PASCH_UNIT = True
 P, add, cite, noted, SEC = Z.P, Z.add, Z.cite, Z.noted, Z.SEC
 D = datetime.date
 class NH(Exception): pass
@@ -102,6 +103,9 @@ def strophes(ph):
         bl = S.blocks(700, 700); q = A.first(bl, r'^Quæsumus,? Auctor'); g = A.first(bl, r'^Glória tibi Dómine,? Qui surrexísti')
         r = A.first(bl, r'^¶ Duæ prædictæ Strophæ')
         return [q['t'], re.sub(r'\s*Amen\.?$', '', g['t']) + ' Amen.'], [700], '"%s" (p. 622, pdf 700)' % r['t'].lstrip('¶ ')
+    if ph == 'pent':
+        import pent24; a, b, c, d = pent24.strophes()
+        return [a['t'], b['t'] + ' Amen.'], [a['pg'], d['pg']], '"%s %s" (pp. 681-682, pdf 759-760)' % (c['t'].lstrip('¶ '), d['t'])
     bl = S.blocks(734, 734); q = A.first(bl, r'^Tu esto nostrum gáudium'); g = A.first(bl, r'^Glória tibi Dómine,? Qui scandis')
     r = A.first(bl, r'^¶ Istæ duæ Strophæ Tu esto')
     if None in (q, g, r): raise SystemExit('the strophes of the Ascension not found (pdf 734)')
@@ -113,7 +117,7 @@ def hy_tp(hy, ph):
     p. 622, pdf 700)"""
     txt = '\n'.join(hy['l'])
     if not syll8(txt): return hy
-    for x in ('Quæsumus, Auctor', 'Quæsumus Auctor', 'Tu esto nostrum'):
+    for x in ('Quæsumus, Auctor', 'Quæsumus Auctor', 'Tu esto nostrum', 'Dudum sacráta'):
         if x in txt: return hy
     if BVMDOX[0] and DOXB.search(txt): txt = txt[:DOXB.search(txt).start()] + '\nDeo Patri sit glória'
     m = None
@@ -255,8 +259,8 @@ FEH = {0: r'^FERIA SECUNDA', 1: r'^FERIA TERTIA', 2: r'^FERIA QUARTA', 3: r'^FER
 FPG = {(1, 0): 703, (1, 1): 704, (1, 2): 705, (1, 3): 706, (1, 4): 707, (1, 5): 707, (2, 0): 710, (2, 1): 711, (2, 2): 712, (2, 3): 713, (2, 4): 713, (2, 5): 714,
        (3, 0): 716, (3, 1): 717, (3, 2): 718, (3, 3): 718, (3, 4): 719, (3, 5): 719, (4, 0): 723, (4, 1): 723, (4, 2): 724, (4, 3): 725, (4, 4): 725, (4, 5): 726,
        (5, 0): 729, (5, 1): 730, (5, 2): 732, (5, 4): 741, (5, 5): 742, (6, 0): 746, (6, 1): 747, (6, 2): 748, (6, 4): 750}
-SUNP = {2: (708, 710, r'^DOMINICA I$'), 3: (714, 716, r'^DOMINICA II$'), 4: (720, 723, r'^DOMINICA III$'), 5: (727, 729, r'^DOMINICA IV$')}
-SUNT = {2: 'Dominica I post Octavam Paschæ', 3: 'Dominica II post Octavam Paschæ', 4: 'Dominica III post Octavam Paschæ', 5: 'Dominica IV post Octavam Paschæ',
+SUNP = {1: (698, 702, r'^DOMINICA IN ALBIS'), 2: (708, 710, r'^DOMINICA I$'), 3: (714, 716, r'^DOMINICA II$'), 4: (720, 723, r'^DOMINICA III$'), 5: (727, 729, r'^DOMINICA IV$')}
+SUNT = {1: 'Dominica in Albis, Octava Paschæ', 2: 'Dominica I post Octavam Paschæ', 3: 'Dominica II post Octavam Paschæ', 4: 'Dominica III post Octavam Paschæ', 5: 'Dominica IV post Octavam Paschæ',
         6: 'Dominica infra Octavam Ascensionis'}
 _T = {}
 def feria_bl(w, wd):
@@ -301,12 +305,17 @@ def asc_j(w, wd, bl):
 def sunday_u(w):
     """the pieces of the Sunday: lessons, RR, antiphons, prayer"""
     bl = sunday_bl(w)
+    if w == 1:          # p. 621 (pdf 699): the second responsory ("Angelus Dómini locútus est") read "R. iij."
+        n_ = [k for k, b in enumerate(bl) if b['t'].startswith('R. iij. Angelus Dómini locútus est')]
+        if len(n_) == 1: bl = bl[:n_[0]] + [dict(bl[n_[0]], t=bl[n_[0]]['t'].replace('R. iij.', 'R. ij.', 1))] + bl[n_[0] + 1:]
     L = Z.nlessons(bl, 1); R = Z.nresps(bl, 1)
     if sorted(R) != [1, 2, 3]: raise SystemExit('Sunday of week %d: RR %s' % (w, sorted(R)))
     b = Z.piece_after(bl, r'^Ad Benedictus'); m = Z.piece_after(bl, r'^Ad Magnificat')
     return {'L': L, 'R': R, 'bened': b, 'magn': m, 'oratio': Z.piece_oratio(bl), 'bl': bl}
 def v1_sunday(w):
     """the Saturday's Vespers "AD VESPERAS" before a Sunday: the Magnificat antiphon and the prayer"""
+    if w == 1:          # Saturday in the week of Easter, pp. 619-620 (pdf 697-698)
+        s_ = Z.seg(697, 698, r'^AD VESPERAS', r'^AD COMPLETORIUM'); return Z.piece_after(s_, r'^Ad Magnificat'), Z.piece_oratio(s_)
     pg = FPG[(w - 1, 5)] if (w - 1, 5) in FPG else None
     if pg is None: nh('the I Vespers of the Sunday of week %d not set up' % w)
     bl = Z.blocks(pg, pg + 1); i = Z.find(bl, r'^SABBATO')
@@ -629,7 +638,7 @@ def big_x(key, title, date, late=False):
         if u.get('n1'): fp['noct'][0]['V'] = v_read([b for b in u['n1'] if '—' not in b['t']])
         for hk in ('tert', 'sext', 'non'):
             if fp['hours'].get(hk) and u.get(hk): fp['hours'][hk]['V'] = v_read([b for b in u[hk] if not re.search(r'^R\. .*Glória\b|Glória\. ', b['t'])])
-        if X['key'] == 'Asc':               # p. 660 (pdf 738): the reader set the chapter and the first strophes of the hymn after the prayer
+        if X['key'] == 'Asc' and Z.find(u['laud'], r'^Act\. I') > Z.find(u['laud'], r'^Oratio\b'):               # p. 660 (pdf 738): the reader set the chapter and the first strophes of the hymn after the prayer
             q = u['laud']; i = next(k for k, b in enumerate(q) if b['t'].startswith('Primum quidem sermónem')); c = next(k for k, b in enumerate(q) if re.match(r'^Act\. I', b['t']))
             fp['laud_cap'] = P(['<r>Act. 1</r>', re.sub(r'\s+', ' ', q[i]['t'])], [738], note='the reader\'s order of the columns set right (p. 660, pdf 738)')
             h1 = next(b for b in q if b['t'].startswith('Tu Christe nostrum')); h2 = next(k for k, b in enumerate(q) if b['t'].startswith('Hinc te precántes')); am = next(k for k in range(h2, len(q)) if re.search(r'Amen\.?$', q[k]['t'].strip()))
@@ -824,6 +833,23 @@ def vo_big(e, which, date, on=None):
     return VO
 
 # ------------------------------------------------------------------ the Season
+def low_sunday(date, e):
+    """the Sunday in Albis, the octave day of Easter (pp. 620-623, pdf 698-701)"""
+    import proper24 as PR, season24 as SE
+    O = dict(sunday_office(date, e)); bl = sunday_u(1)['bl']; SB = SE.easter_sunday_bl()
+    inv = A.first(bl, r'^Invitatorium Allelúia, Surréxit'); it = re.sub(r'\s*Hoc Invitatorium dicatur.*$', '', inv['t'])
+    O['inv'] = P([it], [inv['pg']], note='"%s" (p. 620, pdf 698)' % inv['t'][len(it):].strip())
+    # Matins: "Psalmi, Antiph. et Versiculus ut in die Paschæ, pag. 593"
+    cue = A.first(bl, r'^Psalmi, Antiph\. et Versiculus ut in die Paschæ')
+    k0 = Z.find(SB, r'^IN NOCTURNO'); kv = Z.find(SB, r'^V\. Resurréxit Dóminus', k0)
+    ants = [b for b in SB[k0:kv] if b['t'].startswith('Ant. ')]; nums = [re.match(r'^Psalmus (\d+|I)$', b['t']) for b in SB[k0:kv]]
+    keys = [PR.pkeys(1 if m.group(1) == 'I' else int(m.group(1))) for m in nums if m]
+    if len(ants) != 3 or len(keys) != 3: raise SystemExit('%s Matins: %d antiphons, %d psalms' % (date, len(ants), len(keys)))
+    O['noct'] = (keys, [P([A.ant_text(b['t'])], [b['pg']]) for b in ants], P([SB[kv]['t']], [SB[kv]['pg']])); O['noct_note'] = '"%s" (p. 620, pdf 698)' % cue['t']
+    a5 = Z.lauds_ants5(bl)
+    if not a5 or len(a5) != 5: raise SystemExit('%s Lauds: the five antiphons not read' % date)
+    O['ps'] = 'own'; O['laud_ants'] = a5; O['laud_note'] = '"AD LAUDES ET PER HORAS ANTIPHONÆ ... Psalmus Dóminus regnávit, cum ceteris, p. 11" (p. 621, pdf 699)'
+    return O
 def sunday_office(date, e):
     w = week(date); u = sunday_u(w)
     O = {'names': None, 'oratio': u['oratio'], 'noct': noct_tp(date), 'L': dict(enumerate(u['L'], 1)), 'R': u['R'], 'ps': 'feria', 'questions': []}
@@ -982,6 +1008,12 @@ TPA = {'v1': 'v1_magn', 'v2': 'v2_magn', 'laud': 'bened'}
 def mem_feast(m, date, hour, used):
     """one Memoria of a Saint; used: the antiphons and versicles already said at this Hour"""
     key = m.get('key'); ttl = m['title']
+    if ttl.startswith('Impressio SS. Stigmatum S. Cathar'):          # 1 April, her own Office (pp. 1193-1201, pdf 1271-1279), with the "T. P. Allelúia" printed there
+        bl = Z.seg(1271, 1279, r'^Die 1 Aprilis', r'^IN NOCTURNO$'); w_ = 'laud' if hour == 'laud' else 'v2' if date[5:] == '04-01' else 'v1'
+        i = Z.find(bl, {'laud': r'^AD LAUDES', 'v1': r'^AD I VESPERAS', 'v2': r'^AD II VESPERAS'}[w_]); s_ = bl[i:]
+        a = Z.piece_after(s_, r'^Ad Benedictus' if w_ == 'laud' else r'^Ad Magnificat'); v = Z.piece_after(s_, r'^V\. (?:Ora pro nobis|Adducéntur)'); o = Z.piece_oratio(bl)
+        a = dict(a, l=[Z.ant_of(a['l'][0])])
+        return mem(Z.full_title(ttl), al_ant(a), al_V(v), o, note='her own %s (1 April)' % {'laud': 'Lauds', 'v1': 'I Vespers', 'v2': 'II Vespers'}[w_])
     X = None
     if key:
         try: X = entry(key, ttl, date)
@@ -1040,6 +1072,12 @@ def printed_mem(ttl, date):
                 if w1 and w2 and (w1 & w2):
                     nm = None
                     return pm['oratio'], mem_names(ttl, pm['oratio']), '"%s" (%s)' % (pm['rub']['l'][0].rstrip('.'), cite(pm['rub']['pg'], False))
+    for lab in sorted(Z.lix()):          # kept on another day than in 1924: printed with the Saint it then fell with (S. Servatius, 13 May, p. 1290)
+        try: hm = Z.proper_head(parts(Z.unit_blocks(lab))['head'])['mems']
+        except (Z.NotHandled, SystemExit, KeyError, IndexError): continue
+        for pm in hm:
+            w1 = Z._words(Z.full_title(pm['title'])) - Z.QUAL
+            if w1 and w1 == Z._words(Z.full_title(ttl)) - Z.QUAL: return pm['oratio'], mem_names(ttl, pm['oratio']), '"%s" (%s)' % (pm['rub']['l'][0].rstrip('.'), cite(pm['rub']['pg'], False))
     return None
 def parts_mems(lab):
     out = []
@@ -1149,7 +1187,8 @@ def lauds(day, O, e):
     al = O['ante']
     add(day, H, '<h>Versus ante Laudes</h>\n' + '\n'.join(Z.vlines(Z.subst(re.sub(r'^Ante Laudes\.?\s*', '', al['l'][0]), nm))), al['pg'], note=al.get('note'))
     Z.opening(day, H, e)
-    if O['ps'] == 'feria':
+    if O.get('laud_sola'): psalms1(day, H, Z.sunday_laud_keys()[0], O['laud_sola']['l'][0], O['laud_sola']['pg'], note=O.get('laud_note'))
+    elif O['ps'] == 'feria':
         A._used.clear()
         if f == 'dom': keys = Z.sunday_laud_keys()[0]; a = tp_ant([b for b in SEC[('dom', 'mat')] if b['pg'] >= 87])
         else: sec = SEC[(f, 'laud1')]; keys = [k for k, _, _ in A.section_psalms(sec, 'pa')][:5]; a = tp_ant(sec) if f != 'f5' else P([AL3], [143, 220], note='Feria V: the line "Tempore Paschali" lost by the reader at p. 142 (pdf 220), by the rule of p. 65')
@@ -1218,6 +1257,7 @@ def prime_resp(date, O):
     b = A.first(S.blocks(700, 700), r'^R\. Jesu Christe Fili Dei vivi')
     if BVMDOX[0]: return re.sub(r'Qui surrexísti a mórtuis', 'Qui natus es de Vírgine María', b['t']), [1266, 700], '"ad eam in Responsorio V. Qui natus es de Vírgine María. — Tempore Paschali RR. Horarum dicuntur cum duplici Allelúia" (p. 1188, pdf 1266)'
     if ph == 'res': return b['t'], [700], PVERS['res'][1]
+    if ph == 'pent': x = A.first(S.blocks(766, 766), r'^R\. Jesu Christe'); return x['t'], [766], None
     bl = S.blocks(738, 739); r = A.first(bl, r'^R\. Jesu Christe'); x = A.first(bl, r'^¶ Hic Versus dicatur ad Primam quotidie')
     if x is None: raise SystemExit('Prime in Ascensiontide: the V. not read')
     if r is None:
@@ -1232,7 +1272,7 @@ def minor(day, O, e):
         Z.opening(day, H, e)
         hb = A.blocks_between(SEC[('dom', hk)], r'^(AD \w+ )?Hymnus$', r'(^|\s)Amen\.?$', incl_end=True)
         hl, hp = A.lines_of(hb[1:]); hl[0] = re.sub(r'^R ector\b', 'Rector', hl[0])
-        Z.hymn_add(day, H, hy_tp(P(hl, hp), phase(date)))
+        Z.hymn_add(day, H, O['hours'][hk].get('hymn') or hy_tp(P(hl, hp), phase(date)))
         if O['ps'] == 'feria':
             keys = Z.feria_hour(f, hk)[0] if f != 'dom' else Z.sunday_hour_keys(hk)
             a = tp_ant(SEC[('dom', hk)] if f == 'dom' else SEC[('f2', 'tert')])
@@ -1333,6 +1373,7 @@ def compline(day, e):
 # ------------------------------------------------------------------ the day
 BIGDAY = {}
 def office(date, e):
+    if days(date) == 7: return low_sunday(date, e)
     if not 8 <= days(date) <= 55: nh('outside the Paschaltide built here')
     if e['key'] == 'Pasc6': return asc_sunday(date, e)
     if e['key'] == 'Pasc2w' and e['cls'] != 'TD1': return joseph_oct(date, e)
@@ -1365,6 +1406,10 @@ def vesp_vo(date, e):
     nh('the I Vespers of %s' % (n['title'] or n['key']))
 def DAY(date, e):
     A._used.clear()
+    if 48 <= days(date) <= 55:
+        import pent24; BVMDOX[0] = False
+        if e['key'].startswith('Pent0') or e['key'] == 'Pasc6s': Z.TITLE[e['key']] = pent24.TITLES.get(days(date), e['title'])
+        return pent24.day(date, e)
     O = office(date, e); VO = vesp_vo(date, e)
     vm = memoriae(e['vesperae']['memoriae'], date, 'vesp', VO)
     day = A.Day(date, e)

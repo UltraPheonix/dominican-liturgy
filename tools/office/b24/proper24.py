@@ -99,7 +99,7 @@ def prow(keys, ant=None, apg=None, printed=(), nogloria=None, head=None):
     if head: h = head
     elif r0['head'].startswith('Canticum'): h = '<r>%s</r>' % r0['head'] + ('\n<r>%s</r>' % r0['ref'] if r0.get('ref') else '')
     else: h = '<r>Psalmus %d</r>' % r0['psalm']
-    if nogloria: gl, gp = ['<n>%s</n>' % nogloria[0]], [nogloria[1]]
+    if nogloria: gl, gp = [nogloria[0] if len(nogloria) > 2 else '<n>%s</n>' % nogloria[0]], [nogloria[1]]          # three members: a verse said in its place (the Dead)
     else: gl, gp = gloria()
     an = ['<r>Ant.</r> ' + ant] if ant else []
     la = an + [h] + ['§' + r['la'] for r in rs] + gl + an
@@ -853,7 +853,7 @@ def memoria_printed(bl, a, b, title):
     oi = idx(bl, r'^Oratio$', vi, b); ot, op, _ = cont(bl, oi + 1)
     return (title, ant_text(at), vt, ot, ap + [bl[vi]['pg'], bl[oi]['pg']] + op)
 
-MEM_T = {'Nativitate': 'de Nativitate Domini', 'S. Stephano': 'de S. Stephano', 'S. Joanne': 'de S. Joanne', 'SS. Innocentibus': 'de SS. Innocentibus'}
+MEM_T = {'Nativitate': 'de Nativitate Domini', 'S. Stephano': 'de S. Stephano', 'S. Joanne': 'de S. Joanne', 'SS. Innocentibus': 'de SS. Innocentibus', 'B. Maria V': 'de B. Maria V.'}
 def memoriae_list(bl, a, b):
     """every "Memoria de ...:" printed between blocks a and b, in order"""
     out = []
@@ -1036,17 +1036,23 @@ def build_thomas(date, e):
     hi = idx(BS, r'^Hymnus$', idx(BS, r'^AD MATUTINUM')); he = idx(BS, r'^Amen\.?$', hi)
     hl, hp = hymn_lines(BS[hi + 1:he + 1])
     day.add(H, '<h>Hymnus</h>\n' + '\n'.join(hl), hp, cite=S.cite(hp) + '; the Commune\'s hymn ("Hymnus Deus tuórum militum, ut in j Vesperis", p. 43*, pdf 1943) as printed with the strophe Glória tibi Dómine on St Stephen\'s day')
-    FM = A.section_psalms(SEC[('f3', 'mat')], 'pa')
-    if len(FM) != 9: raise SystemExit('Feria III Matins: %d psalms' % len(FM))
-    VV = FIXP['versus']['2']['v']
+    fw = ['f2', 'f3', 'f4', 'f5', 'f6', 'sab', 'dom'][datetime.date.fromisoformat(date).weekday()]          # the feria on which 29 December falls (2026: Feria III)
+    if fw == 'dom': raise SystemExit('29 December on a Sunday: not built')
+    FM = A.section_psalms(SEC[('f3', 'mat')], 'pa') if fw == 'f3' else None
+    if FM is not None and len(FM) != 9: raise SystemExit('Feria III Matins: %d psalms' % len(FM))
+    if FM is None:
+        import sancti24
+        FN_ = sancti24.feria_noct(fw); FM = [x for pss, _ in FN_ for x in pss]
+    VV = FIXP['versus']['2']['v'] if fw == 'f3' else [A.vr(v_['l'][0]) for _, v_ in FN_]
     for nn in range(3):
         for j in range(3):
             k, at, apg = FM[nn * 3 + j]
             la, en, pg = A.psalm_rows(k, at, apg)[:3]
             hd = '<h>In %s Nocturno</h>\n' % ['I', 'II', 'III'][nn] if j == 0 else ''
-            day.add(H, hd + la, pg, cite=S.cite(pg) + ('; Antiphons, Psalms and Versicles of Feria III (Psalter pp. 92-97, pdf 170-175)' + RUB if nn == 0 and j == 0 else ''), en=hd + en)
+            day.add(H, hd + la, pg, cite=S.cite(pg) + ('; Antiphons, Psalms and Versicles of Feria %s' % ('III (Psalter pp. 92-97, pdf 170-175)' if fw == 'f3' else dict(f2='II', f4='IV', f5='V', f6='VI', sab='VII (Sabbato)')[fw]) + RUB if nn == 0 and j == 0 else ''), en=hd + en)
         v = VV[nn]
-        day.add(H, '<r>℣.</r> %s\n<r>℟.</r> %s' % (v[0], v[1]), [], eye=True,
+        if fw != 'f3': day.add(H, '\n'.join(v), FN_[nn][1]['pg'])
+        else: day.add(H, '<r>℣.</r> %s\n<r>℟.</r> %s' % (v[0], v[1]), [], eye=True,
                 cite='Brev. S.O.P. 1924, Psalter, Feria III ad Matutinum (pdf 170-175), the versicle of the %s Nocturn "in Festis novem Lectionum", read by eye (fix/psalter.json)' % ['I', 'II', 'III'][nn])
         LS = lessons(bl, noct[nn] + 1, noct[nn + 1])
         if len(LS) != 3: raise SystemExit('%s nocturn %d: %d lessons' % (date, nn + 1, len(LS)))
@@ -1075,10 +1081,10 @@ def build_thomas(date, e):
     va = idx(bl, r'^Ante Laudes V\.', noct[2], noct[3] + 1)
     day.add(H, '<h>Versus ante Laudes</h>\n' + '\n'.join(vr(re.sub(r'^Ante Laudes\s*', '', bl[va]['t']))), [bl[va]['pg']])
     opening(day, H)
-    for n, (k, at, apg) in enumerate(A.section_psalms(SEC[('f3', 'laud1')], 'pa')):
+    for n, (k, at, apg) in enumerate(A.section_psalms(SEC[(fw, 'laud1')], 'pa')):
         la, en, pg = prow([k], at, apg)
         day.add(H, ('<h>Psalmi</h>\n' if n == 0 else '') + la, pg, en=(('<h>Psalms</h>\n' if n == 0 else '') + en),
-                cite=S.cite(pg) + ('; Feria III ad Laudes I (Psalter pp. 98-100, pdf 176-178); Rubr. gen. § XII n. 6 (p. [22]-[23])' + RUB if n == 0 else ''))
+                cite=S.cite(pg) + ('; Feria %s ad Laudes I%s; Rubr.' % (dict(f2='II', f3='III', f4='IV', f5='V', f6='VI', sab='VII (Sabbato)')[fw], ' (Psalter pp. 98-100, pdf 176-178)' if fw == 'f3' else '') + ' gen. § XII n. 6 (p. [22]-[23])' + RUB if n == 0 else ''))
     ct = cpiece(CUM, r'^Beátus vir, qui suffert', after=r'Volo Pater ut ubi')
     day.add(H, cap_text('Jac. I', ct), [], cite=ccite(1950))
     li = idx(BS, r'^AD LAUDES'); hi = idx(BS, r'^Hymnus$', li); he = idx(BS, r'^Amen\.?$', hi)
@@ -1098,7 +1104,7 @@ def build_thomas(date, e):
     day.k[day.h[H][-len(ms)][0]] += '; "%s" (p. %s, pdf %d)' % (lr['t'], S.pnum(lr['pg']), lr['pg'])
     conclusion(day, H)
     # ---------------- Prime, Terce, Sext, None (the feria's psalms; the Commune's chapters; the RR. with Allelúia as printed on St Stephen's day)
-    prime(day, None, None, feria='f3')
+    prime(day, None, None, feria=fw)
     st = {}
     for H, pat in (('Tertia', r'^AD TERTIAM'), ('Sexta', r'^AD SEXTAM'), ('Nona', r'^AD NONAM')):
         x = idx(BS, pat); ri = idx(BS, r'^R\.\s', x); rt, rp, k = cont(BS, ri); vi = idx(BS, r'^V\.\s', k)
@@ -1107,7 +1113,7 @@ def build_thomas(date, e):
             'Nona': ('Eccli. 4', cpiece(CUM, r'^Pro justítia agonizáre'), 1951)}
     for H in ('Tertia', 'Sexta', 'Nona'):
         cr = cpiece(CUM, {'Tertia': r'^R\. Glória et honóre \*', 'Sexta': r'^R\. Posuísti Dómine \*', 'Nona': r'^R\. Magna est glória ejus \*'}[H])
-        little_hour(day, H, None, None, (caps[H][0], caps[H][1], []), st[H][0], st[H][1], T_OR, feria='f3',
+        little_hour(day, H, None, None, (caps[H][0], caps[H][1], []), st[H][0], st[H][1], T_OR, feria=fw,
                     resp_cite='; the Commune\'s responsory (p. 51*, pdf 1951: "%s") said "cum Allelúia" in the solemn octaves (p. 267, pdf 345; Rubr. gen. § XXVI n. 2), in the form printed for it on St Stephen\'s day' % cr)
         ci = [i for i, r in enumerate(day.h[H]) if day.b[r[0]].startswith('<h>Capitulum')][-1]
         day.k[day.h[H][ci][0]] = ccite(caps[H][2])

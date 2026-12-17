@@ -109,7 +109,7 @@ def units():
             else: raise SystemExit('pdf %d: unit heading %r not understood' % (b['pg'], t))
             continue
         m = re.match(r'^(FERIA (?:SECUNDA|TERTIA|QUARTA|QUINTA|SEXTA)|SABBATO)\b', t)
-        if m and cur and b['pg'] < 958: U['fer'].setdefault((cur, m.group(1)), b['pg'])
+        if m and cur and (b['pg'] < 958 or b['pg'] == 958 and b['t'].strip() == 'SABBATO'): U['fer'].setdefault((cur, m.group(1)), b['pg'])
     for i, b in enumerate(S.blocks(462, 508)):
         m = re.match(r'^DOMINICA (I|SECUNDA|TERTIA|QUARTA|QUINTA)\b', b['t'].strip())
         if m and b['cat'].startswith('Sect'): U['epi'][['I', 'SECUNDA', 'TERTIA', 'QUARTA', 'QUINTA'].index(m.group(1)) + 1] = b['pg']
@@ -268,7 +268,7 @@ def ublocks():
                     wu = ('trin', n) if mo is None else (mo, n); cur = ('sun', wu)
             elif re.match(r'^ORATIONES$|^FESTA MOBILIA', t): cur = None
             elif b['pg'] < 958 and re.match(r'^SABBATO( ANTE DOMINICAM|$)', t) and (t != 'SABBATO' or nxt.startswith('ANTE DOMINICAM')): cur = ('vesp', wu)
-            elif b['pg'] < 958 and re.match(r'^(FERIA (SECUNDA|TERTIA|QUARTA|QUINTA|SEXTA)|SABBATO)\b', t):
+            elif (b['pg'] < 958 or b['pg'] == 958 and t == 'SABBATO') and re.match(r'^(FERIA (SECUNDA|TERTIA|QUARTA|QUINTA|SEXTA)|SABBATO)\b', t):          # the last week's Saturday stands on p. 880 (pdf 958), above the ORATIONES
                 cur = ('fer', wu, re.match(r'^(FERIA \w+|SABBATO)', t).group(1))
             elif b['pg'] < 958 and t == 'AD VESPERAS' and cur and cur[0] == 'fer' and cur[2] == 'SABBATO': cur = ('vesp', wu)
         if cur: out.setdefault(cur, []).append(b)
@@ -283,7 +283,7 @@ def epi_blocks(k):
     j = next(j for j in range(i + 1, len(B)) if re.match(r'^FERIA SECUNDA$', B[j]['t'].strip()))
     return B[i:j]
 
-LECT = re.compile(r'(?<![\wáéíóú])(Lectio\s+[ijvx]+)\b(\s*Cap\.\s*[\dIVXL]+\b\.?)?')
+LECT = re.compile(r'(?<![\wáéíóú])(Lectio\s+[ijvx]+)\b(\s*Cap\.?\s*[\dIVXL]+\b\.?)?')
 def normalize(bl):
     """blocks in which the reader ran a lesson's heading together with its title or its text ("Incipit liber tértius Regum Lectio j
     Cap. 1", pdf 852; "Lectio v Ideo ingrédiens ...", pdf 970) split into title | "Lectio N Cap. X" | text"""
@@ -340,7 +340,8 @@ def ix_alt(h):
     return s24().P([t], [x['pg'] for x in grp] + [B[ri]['pg']], note='"%s" (%s)' % (B[ri]['t'].lstrip('¶ ').strip(), IX_ALT[key][0]))
 
 # pages missing from the scan (RULES § 2: the 1909 text, marked "1924 page missing from the scan"; no code pulls it yet)
-GAPS = [(947, 948, 'pp. 868-869'), (1005, 1006, 'pp. 928-929'), (1011, 1012, 'pp. 936-937')]
+# (pp. 868-869: fix/t1909.json, 17 Dec 2026)
+GAPS = [(1005, 1006, 'pp. 928-929'), (1011, 1012, 'pp. 936-937')]
 def gap(bl, what):
     pgs = set(b['pg'] for b in bl)
     for a, b, pp in GAPS:
@@ -469,10 +470,10 @@ def athanasian(day):
     H = 'Prima'
     rows = day.h[H]
     # the psalm row that ends with the antiphon: the Symbol goes before that antiphon (split the row)
-    pi = [k for k, (li, ei) in enumerate(rows) if re.search(r'\n<r>Ant\.</r> Allelúia, confitémini[^\n]*$', day.b[li])]
+    pi = [k for k, (li, ei) in enumerate(rows) if re.search(r'\n<r>Ant\.</r> [^\n]*$', day.b[li]) and '<r>Psalmus 118' in day.b[li]]
     if len(pi) != 1: raise NotHandled('Prime: the closing antiphon found %d times' % len(pi))
     k = pi[0]; li, ei = rows[k]
-    la0 = day.b[li]; m = re.search(r'\n(<r>Ant\.</r> Allelúia, confitémini[^\n]*)$', la0)
+    la0 = day.b[li]; m = re.search(r'\n(<r>Ant\.</r> [^\n]*)$', la0)
     if not m: raise NotHandled('Prime: the antiphon does not end the row')
     en0 = day.b[ei]; me = re.search(r'\n([^\n]*)$', en0)
     cite0 = day.k.get(li, '')
@@ -508,6 +509,14 @@ def fer_lessons(d, wu):
     gap(bl, '%s of %s' % (fer, wu))
     return T.nlessons(bl, 1)
 
+# the vigils kept as ferias: "Officium fit de Feria, ut in Psalterio, præter Lectiones quæ dicuntur ut infra, cum Responsoriis tamen de Feria ... Ad Nocturnum vero in Feria
+# iv tres ultimæ Antiphonæ cum suis Psalmis et ad Laudes in qualibet Feria Antiphonæ omnes et Psalmi sumuntur de 2 loco; ad Primam additur quartus Psalmus, ut in Psalterio
+# notatur; dimittuntur prostrationes et Preces feriales in Nona" (S. Joannis Baptistæ, p. 1347, pdf 1423; the Assumption, p. 1509, pdf 1585); (first page, last page, heading, end, title)
+VIG = {'06-23': (1423, 1425, r'^IN VIGILIA S\. JOANNIS', r'^Die 24 Junii', 'In Vigilia S. Joannis Baptistæ'), '08-14': (1585, 1586, r'^Die 14 Augusti IN VIGILIA', r'^In Laudibus Memoria', 'In Vigilia Assumptionis B. M. V.')}
+def vigil(date):
+    T = s24(); a, b, st, en, tt = VIG[date[5:]]
+    bl = T.seg(a, b, st, en); r = next(x for x in bl if x['t'].startswith('Ad Nocturnum vero in Feria'))
+    return T.nlessons(bl, 1), r, tt
 def feria_day(date, e):
     """the Office of a feria per annum after the Octave of Trinity (adapted from H2's sancti24.feria_sept, the Septuagesima feria)"""
     T = s24(); A = T.A; SEC = T.SEC; P = T.P; add = T.add
@@ -517,7 +526,9 @@ def feria_day(date, e):
     wu, notes, hist = week_unit(s)
     if notes and notes[0][0] == 'sep_four': raise NotHandled('September of four Sundays: R sep_four (p. 829, pdf 909) for the ferias of week IV not handled yet')
     if notes and notes[0][0] == 'nov_four': wu = (11, wu[1])                 # week_unit already gives the unit to read (R nov_four)
-    L = fer_lessons(d, wu); RR = fer_rr(d)
+    vg = vigil(date) if e['cls'] == 'VIG' else None
+    L = vg[0] if vg else fer_lessons(d, wu); RR = fer_rr(d)
+    vn = '"%s" (%s)' % (vg[1]['t'], T.cite([vg[1]['pg']], False)) if vg else None
     su = sunday_units(s)                                                     # the preceding Sunday's Oratio (R fer_oratio)
     col = dict(su['oratio'], note='; '.join(x for x in (su['oratio'].get('note'), 'the Oratio of the preceding Sunday: "%s" (%s)' % (R['fer_oratio'][1], R['fer_oratio'][0])) if x))
     # Matins
@@ -535,7 +546,7 @@ def feria_day(date, e):
     add(day, H, '<h>Hymnus</h>\n' + '\n'.join(hl), [hb[0]['pg'], hy['pg']] + ([om['pg']] if om else []),
         note='"Expleto Psalmo, dicitur Hymnus pro Tempore" (p. 56, pdf 134): "%s" (%s)%s' % (hb[0]['t'].rstrip(':'), T.cite([hb[0]['pg']], False), ('; "%s" (%s)' % (om['t'], T.cite([om['pg']], False))) if om else ''))
     A._used.clear()
-    noct = T.feria_noct(f)
+    noct = T.feria_noct(f, 2 if vg and f == 'f4' else 1)
     rule = A.first(SEC[('f2', 'mat')], r'^In Officio autem trium Lectionum')
     n = 0
     for nn, (pss, V) in enumerate(noct):
@@ -567,8 +578,8 @@ def feria_day(date, e):
     if len(vt) > 2 or not re.search(r'\sR\. ', ' '.join(x['t'] for x in vt)): raise NotHandled('%s: the versicle before Lauds not read' % f)
     add(day, H, '<h>Versus ante Laudes</h>\n' + '\n'.join(T.vlines(re.sub(r'^Ante Laudes\.?\s*', '', ' '.join(x['t'] for x in vt)))), [va[0]['pg']] + [x['pg'] for x in vt], note='"%s" (%s)' % (va[0]['t'].rstrip(':'), T.cite([va[0]['pg']], False)))
     T.opening(day, H, e)
-    L1 = SEC[(f, 'laud1')]
-    r1 = A.first(L1, r'^In Feriis per Annum, extra Hebdomadas Septuagesimæ')
+    L1 = SEC[(f, 'laud2' if vg else 'laud1')]
+    r1 = vg[1] if vg else A.first(L1, r'^In Feriis per Annum, extra Hebdomadas Septuagesimæ')
     if r1 is None: raise NotHandled('%s: the rubric of Lauds I not found' % f)
     A._used.clear()
     lp = A.section_psalms(L1, 'pa'); ants = T.pa_ants(L1)
@@ -576,7 +587,7 @@ def feria_day(date, e):
     for n, ((k, _, _), a) in enumerate(zip(lp, ants)):
         la, en, pg, r = A.psalm_rows(k, a['l'][0], None)
         add(day, H, ('<h>Psalmi</h>\n' if n == 0 else '') + la, pg + a['pg'] + ([r1['pg']] if n == 0 else []), en=('<h>Psalms</h>\n' if n == 0 else '') + en,
-            note='; '.join(x for x in (('Lauds I: "%s" (%s)' % (r1['t'], T.cite([r1['pg']], False))) if n == 0 else None, a.get('note')) if x) or None)
+            note='; '.join(x for x in (('%s: "%s" (%s)' % ('Lauds of the second place' if vg else 'Lauds I', r1['t'], T.cite([r1['pg']], False))) if n == 0 else None, a.get('note')) if x) or None)
     L2 = T.fer_seg(('f2', 'laud2'), r'^AB OCTAVA EPIPHANIÆ AD SEPTUAGESIMAM ET AB OCTAVA TRINITATIS AD ADVENTUM', r'^A SEPTUAG')
     nt_ = '"%s" (%s)' % (L2[0]['t'].rstrip(':'), T.cite([L2[0]['pg']], False))
     if f != 'f2':
@@ -609,7 +620,16 @@ def feria_day(date, e):
     an = A.first(Pq, r'^Per Annum\W*\s*Ant')
     a = A.ant_text(an['t'])
     if len(pss) != 3: raise NotHandled('%s Prime: psalms %s' % (date, pss))
-    T.group_psalms(day, H, pss, a, an['pg'])           # Lauds I: no fourth psalm (that is said "Quando ad Laudes dictus fuerit Psalmus 50")
+    if vg:          # "ad Primam additur quartus Psalmus, ut in Psalterio notatur"
+        note4 = A.first(Pq, r'Quando ad Laudes dictus fuerit Psalmus 50'); fourth = T.ps_keys(int(re.search(r'subjungitur Psalmus (\d+)', note4['t']).group(1)))
+        if len(fourth) != 1: raise NotHandled('%s Prime: the fourth psalm' % date)
+        for n, k in enumerate(pss + list(fourth)):
+            la, en, pg, r = A.psalm_rows(k)
+            if n == 0: la, en = '<h>Psalmi</h>\n<r>Ant.</r> %s\n' % a + la, '<h>Psalms</h>\n' + A.english('<r>Ant.</r> ' + a)[0] + '\n' + en
+            if n == 3: la = '<n>%s</n>\n' % note4['t'].lstrip('¶ ') + la; en = '<n>%s</n>\n' % A.EN_PREP + en; pg = pg + [note4['pg']]
+            if n == 3: la += '\n<r>Ant.</r> ' + a; en += '\n' + A.english('<r>Ant.</r> ' + a)[0]
+            add(day, H, la, pg + [an['pg']], en=en, note=vn if n == 3 else None)
+    else: T.group_psalms(day, H, pss, a, an['pg'])           # Lauds I: no fourth psalm (that is said "Quando ad Laudes dictus fuerit Psalmus 50")
     D_ = SEC[('dom', 'prim')]
     cap = A.first(D_, r'^Capitulum Zach'); capt = D_[D_.index(cap) + 1]
     rub = A.first(D_, r'^¶ Ferialibus vero diebus')
@@ -670,10 +690,15 @@ def feria_day(date, e):
     if ve['of'] == 'cur': vespers_feria(day, e, f, col, date)
     else:
         VESP = T.vesp_of(date, e)
-        T.vespers(day, e, f, *VESP)
+        T.vespers_any(day, e, f, VESP)
     T.compline24(day, e, 'dom' if e['completorium']['psalms'] == 'dom' else f)
     T.en_final(day)
     return day
+
+def feria_col(date):
+    """the prayer of the ferias: the preceding Sunday's (R fer_oratio)"""
+    su = sunday_units(sunday_on_or_before(D.fromisoformat(date)))
+    return dict(su['oratio'], note='; '.join(x for x in (su['oratio'].get('note'), 'the Oratio of the preceding Sunday: "%s" (%s)' % (R['fer_oratio'][1], R['fer_oratio'][0])) if x))
 
 def vespers_feria(day, e, f, col, date):
     """the feria's own Vespers: the psalms of the feria; Capitulum Dóminus dírigat, Hymnus Lucis Creátor, V. Dirigátur and the Ant.
@@ -706,8 +731,8 @@ def vespers_feria(day, e, f, col, date):
     T.v_add(day, H, P([vb['t']], [vb['pg']], note=nt_))
     VB = SEC[(f, 'vesp')]
     hi = next(k for k, b in enumerate(VB) if re.match(r'^AB OCTAVA EPIPHANIÆ AD SEPTUAGESIMAM\s*:?\s*ET AB OCTAVA TRINITATIS', b['t']))
-    mi = next(k for k in range(hi, len(VB)) if VB[k]['t'].startswith('Ant. '))
-    T.cant_add(day, H, 'M', P([VB[mi]['t']], [VB[hi]['pg'], VB[mi]['pg']], note='"%s" (%s)' % (VB[hi]['t'], T.cite([VB[hi]['pg']], False))))
+    mi = next(k for k in range(hi, len(VB)) if re.match(r'^(Ad Magnificat )?Ant\. ', VB[k]['t']))          # Friday: "Ad Magnificat Ant. Depósuit" in one block (pdf 256)
+    T.cant_add(day, H, 'M', P([re.sub(r'^Ad Magnificat (?=Ant)', '', VB[mi]['t'])], [VB[hi]['pg'], VB[mi]['pg']], note='"%s" (%s)' % (VB[hi]['t'], T.cite([VB[hi]['pg']], False))))
     if e['preces']['vesperae']:
         V2 = SEC[('f2', 'vesp')]
         pi = next(k for k, b in enumerate(V2) if b['t'].startswith('MODUS DICENDI PRECES IN VESPERIS'))
@@ -740,7 +765,9 @@ def sunday_v1(sat):
     s = sd + datetime.timedelta(days=1)
     if s.weekday() != 6 or not (trin_sundays(s.year)[0] <= s < advent1(s.year)): raise NotHandled('%s: not the Saturday before a Sunday after the Octave of Trinity' % sd)
     wu, notes, hist = week_unit(s)
-    if notes: raise NotHandled('%s: %s: which Saturday Vespers the book gives is not settled here' % (sd, notes[0][1]))
+    # in a November of four Sundays the Vespers are those printed before the unit read ("DOMINICA III VEL II", "IV VEL III", "V VEL IV
+    # NOVEMBRIS", pp. 867, 869, 874; Ordo S.O.P. 1944, 11 Nov. "ant. Qui caelorum", 18 Nov. "ant. Sustinuimus"); in a September of
+    # four only lessons move (R sep_four)
     su = sunday_units(s)
     UB = ublocks()
     if wu == ('trin', 1):
@@ -784,6 +811,9 @@ def sunday_v1(sat):
 
 def DAY(date, e):
     d = D.fromisoformat(date)
+    if e['cls'] == 'VIG' and date[5:] in VIG:
+        s24().TITLE[e['key']] = VIG[date[5:]][4]
+        return feria_day(date, e)
     if e['kind'] == 'temporal' and e['cls'] == 'FER' and d.weekday() != 6:
         T = s24(); s = sunday_on_or_before(d)
         if not (trin_sundays(d.year)[0] <= s < advent1(d.year)): raise NotHandled('not a feria after the Octave of Trinity')
@@ -828,6 +858,7 @@ def build_main(argv):
         e = E[y][date]
         try:
             day = DAY(date, e)
+            T_ = s24(); T_.compl_of_vespers(day, date, e); T_.octave_marks(day, date, e); T_.en_final(day)          # the Compline of the following feast of Our Lady, or within an octave
         except (NotHandled, SystemExit, T.NotHandled) as ex:
             print('%s NOT BUILT: %s' % (date, ex)); bad += 1; continue
         p = write(day, to_data, outdir)

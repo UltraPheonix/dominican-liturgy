@@ -220,6 +220,10 @@
       // commemorated in the Mass only (Ordo 1944, 7 Dec.: "(Vigilia) S. Ambrosii ... m. fer. et diei oct. S. Andreae"; 31 Oct.:
       // "Vigil. ... Reliquiarum ... m. S. Quintini"); audit 16 Dec 2026
       if (c.kind === 'vigil' && (/^(TD1|TD2|TD|D|SD|S|SUN|SUN1|SUN2)$/.test(cel.cls) || (cel.cls === 'OCTD' && cel.grade !== 'trium'))) return;
+      // a vigil on a day within an octave: its Homily is read ("duæ priores erunt de Feria currenti vel de Homilia Feriæ currentis",
+      // § XXV.1, p. [29]), no Memoria (the order of § XXXIII.1, p. [43], knows only the Vigil of the Epiphany; Ordo 1944, 27 Oct.:
+      // "(Vigilia) De oct. Dedic. ... Lect. I et II Homil. Vigil. ... Lect. III de oct.", and no "m."); 17 Dec 2026
+      if (c.kind === 'vigil' && cel.cls === 'INOCT' && !/Epiph/.test(c.title || '')) return;
       var x = {kind: c.kind, key: c.key, title: c.title, rank: c.rank, grade: c.okind === 'octave' || c.okind === 'octday' || /^Octava /.test(c.title || '') ? gradeOf(c) : ''};
       if (c.okind === 'octday') x.kind = 'octday';
       x.order = orderOf(x);
@@ -419,6 +423,10 @@
   // Pentecost, Sundays within octaves and whole octaves of the Lord, the Friday after the octave of the Ascension; proper on the
   // Vigil of Christmas, the Triduum and All Souls; else of the feria
   function complinePsalms(d, cel) {
+    // the octaves of Easter and Pentecost: p. 599 (pdf 677): "Idem modus dicendi Completorium [Dicantur tres Psalmi de Dominica, p. 598] servetur
+    // usque ad Sabbatum subsequens exclusive"; the Saturday, p. 620 (pdf 698): "Psalmi de Dominica"; p. 682 (pdf 760): "Hodie et per totam
+    // Octavam dicuntur Psalmi de Dominica"
+    var fE = fromEaster(d); if (fE >= 0 && fE < 7 || fE >= 49 && fE < 56) return 'dom';
     if (/^(SUN|SUN1|SUN2)$/.test(cel.cls)) return 'dom';
     if (cel.cls === 'DEF' || /^(Dec24|Quad6[hfs])$/.test(cel.key || '')) return 'proper';
     var nine = /^(TD1|TD2|TD|D|SD|S|OCTD)$/.test(cel.cls) && cel.grade !== 'trium';
@@ -597,6 +605,9 @@
     // no Memoria of the Sunday in the Vespers of Christmas and three days, the Circumcision, the Holy Name, the Epiphany, the Holy
     // Family (Notanda 9, p. [52]: "nec etiam de Dominica concurrenti")
     if (noSunday(vcel, v.of === 'next' ? addDays(d, 1) : d)) v.memoriae = v.memoriae.filter(function (x) { return !(x.kind === 'sunday' || /^SUN/.test(x.cls || '')); });
+    // one octave has one Memoria at an Hour: before the octave day its I Vespers ("In primis Vesperis Octavae diei ... Antiphona ad
+    // Magnificat ... ex primis Vesperis Festi", § XXV.2, p. [29]; p. 1763, pdf 1839), not also a day within it; 17 Dec 2026
+    v.memoriae = v.memoriae.filter(function (x) { return !(x.kind === 'octave' && v.memoriae.some(function (y) { return (y.kind === 'sequentis' || y.kind === 'octday') && y !== x && y.key === x.key; })); });
     var pr = preces(d, cel, lauds, v.of);
     // no preces at None on the eve of a feast of nine lessons, save in Lent: "in Vigilia cujuslibet Festi novem Lectionum, nisi in
     // Quadragesima" (§ XLII.3, p. [47]; § XLI.1), the eve being the day whose Vespers are the feast's I Vespers (Ordo 1944, 5 and 19
@@ -612,7 +623,7 @@
       vesperae: v,
       preces: pr,
       // the Compline after the I Vespers of a Sunday is Saturday's (Ordo 1944, 9 Dec., 19 Aug.: "Compl. Sabb.")
-      completorium: {psalms: v.of === 'next' && /^SUN/.test(n.cel.cls) ? 'feria' : complinePsalms(v.of === 'next' ? addDays(d, 1) : d, vcel), teLucis: teLucis(vcel, d), of: v.of === 'next' ? 'next' : 'cur'},
+      completorium: {psalms: v.of === 'next' && /^SUN/.test(n.cel.cls) && fromEaster(d) !== 6 ? 'feria' : complinePsalms(v.of === 'next' ? addDays(d, 1) : d, vcel), teLucis: teLucis(vcel, d), of: v.of === 'next' ? 'next' : 'cur'},
       teLucis: teLucis(cel, d),
       teDeum: teDeum(cel, b.o.t),
       // § XXXIX.1 (p. [46]): the Athanasian Creed at Prime on Trinity Sunday and on the Sundays after the Epiphany and after

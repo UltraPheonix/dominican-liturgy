@@ -7,7 +7,7 @@ with Amen. Text in <n> (rubric), <r> (red) or <h> (title) is not looked at. Prin
 import collections, json, re, sys
 OK = (r'Post Antiphonam ad Nunc dimittis, si Preces', r'secreto Pater noster\. Deinde subjungatur alte', r'Secreto dicatur: Credo in Deum', r'Abraham génuit Isaac', r'Cetera ut in Hymno',  # Compline, Pretiosa, the Martyrology: texts the Psalter prints without accents
       r'Benedicámus Dómino, ut supra\.', r'Kalendas? \w+ Luna|senectute quievit|patris familias, dein Anachoretæ|mundi contemptu insignis', r'Occidens, Aquilo',
-      r'Quando autem Frater solus dicit Completorium', r'Cetera de (Psalterio|Feria)', r'Vírginem et Mártyrem')
+      r'Quando autem Frater solus dicit Completorium', r'Cetera de (Psalterio|Feria)', r'Vírginem et Mártyrem', r'Exiit sanguis et aqua', r'Angelo Ephesi', 'Angelus ergo, et virgo')
 RX = re.compile(r'(?:(?<=\n)|^)(?:Totum Duplex|Semiduplex|Duplex|Simplex) [A-ZÆ]|\bpag?\. ?\d|\bpagina \d|\but in (?:j|ij|primis) Vesp|\but supra\b|cum ceteris|¶|Super Psalmos|Capitulum [A-Z]|[\[\]{}|_\ufffd]|[\u0370-\u04ff\u0600-\u06ff\u3000-\u9fff]|\bCap\. |\b\d+ [A-Z][a-zæœáéíóú]+|Ad (?:Magnificat|Benedictus|Memoriam)\b|\bOratio [A-Z]|Deo grátias\. Tu autem|salvi éritis\. Tu autem')
 def long(w):
     s = re.sub('qu', 'q', w.lower()); s = re.sub('gu(?=[aeiou])', 'g', s); s = re.sub('[æœ]|au', 'a', s); s = re.sub(r'^[ij](?=[aeiou])', 'j', s)

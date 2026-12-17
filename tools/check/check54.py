@@ -61,6 +61,7 @@ PRIV_OCT = ('Epi', 'CorpusChristi', 'Asc')                                # octa
 BVM_FEAST = re.compile(r'(Purificatio|Annuntiatio|Visitatio|Assumptio|Nativitas|Conceptio|Præsentatio|Patrocinium|Expectatio|'
                        r'Maternitas|Septem Dolorum|Compassio|Cordis Immaculati|Immaculati Cordis|Rosarii|Desponsatio|Apparitio|Commemoratio)'
                        r'[^~]{0,40}(B\. ?M\.? ?V|Beatæ Mariæ|B\. Mariæ V|Mariæ Virg|Deiparæ)')
+BVM_BY_PAGE = {'S0805', 'S1007'}   # the Rosary: its nine Benedictions of Our Lady printed with it, pp. 1646-1651 (pdf 1722-1727); S. Mariæ ad Nives, p. 1477 (pdf 1553; image 17 Dec): "Omnia quæ hic notata non sunt (etiam Lectiones primi et tertii Nocturni) dicantur ut in Festis B. Mariæ V."
 EXCEPTED_TITLE = re.compile(r'\bDomini\b|Jesu\b|Christi\b|Crucis|Transfig|B(?:eatæ|\.) ?Mari(?:æ|a) V|Mariæ Virg|Deiparæ|'
                             r'Angel|Michaël|Gabri|Raphaël|Baptist|Joseph|Apostol|\bAp\.|Evangel|\bEv\.')
 HOURS = ('Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium')
@@ -104,9 +105,13 @@ class Ctx:
         self.dow, self.md = self.dt.isoweekday() % 7, date[5:]
         self.title = ' '.join(day.get('t', []))
         self.H = hours(day)
+        # 1 Nov.: the Vespers of the Dead follow those of All Saints (p. 1744, pdf 1820: "Et statim ... inchoëntur Vesperæ Defunctorum"): the rules are those of the first
+        v_ = next((i for i, x in enumerate(self.H.get('Vespera', [])) if '[Vesperæ Defunctorum]' in x), None)
+        if v_ is not None: self.H['Vespera'] = self.H['Vespera'][:v_]
         self.R = {h: [dict(key=r[0], la=plain2(day['b'].get(r[0], '')), lx=plain2(day['b'].get(r[0], ''), False),
                            en=plain2(day['b'].get(r[1], '')) if len(r) > 1 else '', raw=day['b'].get(r[0], ''))
                       for r in rows] for h, rows in day['h'].items()}
+        if v_ is not None: self.R['Vespera'] = self.R['Vespera'][:next(i for i, x in enumerate(self.R['Vespera']) if 'Vesperæ Defunctorum</h>' in x['raw'])]
         self.ember = bool(re.search(r'Quatuor Temporum|Q\. ?T\.', self.title)) or e.get('key') in ('Adv3w', 'Adv3f', 'Adv3s')
         self._en = None
     @property
@@ -174,6 +179,7 @@ def sunday_psalm_office(ctx, o):
     """offices that take the Sunday psalms at Lauds and the Hours (p. 13 and pp. 26-27; § XII.3): certain cases only"""
     if o['cls'] in ('TD1', 'TD2'): return True
     if o['key'] in ('Dec24', 'Jan5a', 'Pasc6s'): return True
+    if o['key'] == 'Pent2' and o['cls'].startswith('SUN') and any(m.get('key') == 'CorpusChristi' for m in (o.get('laudes') or {}).get('memoriae', [])): return True      # the Sunday within the octave of Corpus Christi (pdf 813-818): "Antiphonæ, Psalmi et V. ex primo Nocturno Festi", "Psalmi, Antiphonæ, Capitula, R. et V. et Oratio ut in Festo"
     if o['key'] == 'Pasc6': return True      # Dominica infra Octavam Ascensionis, p. 667 (pdf 745): "AD PRIMAM Omnia ut in Festo. Tres Psalmi Deus in nómine tuo, etc. pag. 27"; p. 26 (pdf 104): "in Dominicis ... infra Octavas ... Ascensionis"
     if (o.get('octaveOf') in PRIV_OCT or o['key'].startswith(('Pasc0', 'Pent0'))) and o['cls'] in ('INOCT', 'OCTD', 'SUN', 'SUN1', 'SUN2'): return True
     if o['cls'].startswith('SUN') and o['season'] == 'nat': return True       # Sunday within the octave of Christmas
@@ -181,6 +187,9 @@ def sunday_psalm_office(ctx, o):
 
 XII4_OWN = {   # § XII.4, p. [22] (pdf 42; image 16 Dec): own Matins antiphons are said "cum suis Psalmis"; each feast checked on its page
     'S0205': 'p. 1073 (pdf 1149; image 17 Dec): "Psalmi de Communi unius Virginis, pag. 100* et sequentibus"',
+    'S1015': 'p. 1700 (pdf 1776; image 17 Dec): "Psalmi de Communi unius Virginis, pag. 100* et sequentibus"',
+    'S1122': 'p. 1800 (pdf 1876; image 17 Dec): "Psalmi de Communi unius Virginis, pag. 100* et sequentibus"',
+    'S1206': 'p. 976 (pdf 1050; image 17 Dec): "Ant. Nobilíssimis síquidem ... Psalmi de Communi unius Confessoris, pag. 76*"',
     'S0121': 'p. 1027 (pdf 1103; image 16 Dec): "Psalmus Dómine Dóminus noster, cum ceteris de Communi unius Virginis et Martyris, pag. 100*"',
 }
 def expected_psalms(ctx, h):
@@ -213,6 +222,7 @@ def expected_psalms(ctx, h):
         sun = PRIME_FEAST if h == 'Prima' else PSALTER[h][0]
         if sunps: return [sun], True
         if sunday:
+            if h == 'Prima' and key == 'Pasc1': return [PRIME_FEAST], True          # Low Sunday, p. 622 (pdf 700): "AD PRIMAM ... Tres Psalmi Deus in nómine tuo, etc. pag. 27."
             if h == 'Prima': return [PRIME_SEPT if season in SEPT else PSALTER['Prima'][0]], True
             return [PSALTER[h][0]], True
         wk = list(PSALTER[h][dow])
@@ -298,6 +308,7 @@ def _(c, r, h, txt):
     has_ = bool(re.search(r'(?<!Non dicatur Canticum )Te Deum laud', txt)); return has_ == bool(c.e['teDeum']), 'engine Te Deum %s, text %s' % (c.e['teDeum'], has_)
 @sp('prime4')
 def _(c, r, h, txt):
+    if c.defunct(): return None          # p. 1749 (pdf 1825): "dicant Psalmos Deus in nómine tuo, etc. pag. 27", the three of every feast
     if not re.search(r'Psalmus 50\b', '\n'.join(c.H.get('Laudes', []))): return None
     n = len([x for x in c.H[h] if re.search(r'Psalmus \d+', x) and re.search(r'Gl[oó]ria Patri', x)])
     return n >= 4, '%d psalms at Prime (Psalm 50 was said at Lauds): the fourth psalm is only named in the note' % n
@@ -306,12 +317,17 @@ def _(c, r, h, txt):
     return O_ANT[c.md].lower() in txt.lower(), 'no antiphon %s...' % O_ANT[c.md]
 @sp('ant_repeat')
 def _(c, r, h, txt):
+    # Compline of the Triduum, one antiphon only, after the psalms and the canticle: p. 558 (pdf 636) "Finito Psalmo Ecce nunc, continuo sequitur Canticum Nunc dimíttis,
+    # deinde Ant. Christus factus est"; p. 591 (pdf 669) "deinde immediate Canticum Nunc dimíttis, cum Glória Patri. Ant. Allelúia, allelúia, allelúia, allelúia."
+    if h == 'Completorium' and re.match(r'^Quad6[hfs]$', c.e['key'] or ''): return None
+    # 2 November, p. 1749 (pdf 1825): "in fine tantum tertii Psalmi dicatur Ant. Réquiem ætérnam dona eis Dómine"
+    if c.defunct() and h in ('Prima', 'Tertia', 'Sexta', 'Nona'): return None
     rows = c.H[h]
     i0 = next((i for i, x in enumerate(rows) if x.lstrip().startswith('[Psalmi]')), None)
     if i0 is None: return None
     sg = []
     for x in rows[i0:]:
-        if sg and re.match(r'\s*(\[(Capitulum|Benedictio|Lectio|Responsorium)|℣\.)', x): break
+        if sg and re.match(r'\s*(\[(Capitulum|Benedictio|Lectio|Responsorium|Oratio|Memoria|Conclusio|Modus terminandi)|℣\.)', x): break          # Oratio ...: where no chapter is said (the week of Easter, the Triduum)
         sg.append(x)
     sg = re.sub(r'\s+', ' ', ' '.join(sg))
     ants = set(re.findall(r'Ant\. (.{8,30}?)[\s*]', sg))
@@ -325,12 +341,13 @@ def _(c, r, h, txt):
     if h == 'Vespera' and c.e['season'] in ('quad', 'pass'): return None   # p. 457 (pdf 535; image 16 Dec): "ad Vesperas autem dicantur propriæ per singulas Ferias notatæ"
     def coll(t):
         m = re.search(r'\[Oratio\]([\s\S]{0,120}?Or[eé]mus\.)?\s*([^\n]{12,60})', t)
-        return re.sub(r'\s+', ' ', m.group(2)).strip()[:25] if m else None
+        return re.sub(r'\s+', ' ', m.group(2)).strip()[:25].lower() if m else None
     c0 = coll('\n'.join(c.H.get('Laudes', []))); c1 = coll(txt)
-    return c0 is not None and c1 == c0, 'Lauds "%s" / here "%s"' % (c0, c1)
+    return c0 is not None and (c1 or '').lower() == c0.lower(), 'Lauds "%s" / here "%s"' % (c0, c1)
 @sp('compline_psalms')
 def _(c, r, h, txt):
-    want = COMPL[0] if c.e['completorium']['psalms'] == 'dom' else COMPL[c.dow]
+    # the Triduum: p. 558 (pdf 636): "Non dicitur Jube domne ... sed, præmisso Pater noster, dicuntur Psalmi de Dominica"; p. 576 (pdf 654): "dicant Psalmos de Dominica"
+    want = COMPL[0] if c.e['completorium']['psalms'] == 'dom' or re.match(r'^Quad6[hfs]$', c.e['key'] or '') else COMPL[c.dow]
     nums = [int(x) for x in re.findall(r'Psalmus (\d+)', txt)]
     return bool(nums) and nums[0] in want, 'psalms %s, want %s (%s)' % (nums[:4], want, c.e['completorium']['psalms'])
 @sp('compline_lent')
@@ -510,7 +527,7 @@ def _(c, r, h, txt):
     # a Sermon whose source is called a homily in brackets ("Sermo sancti Bernárdi Abbatis (Homilia 2 super Missus est)") is no Homily on the
     # Gospel: p. 943 (pdf 1017) "Benedictiones dicantur juxta ordinem Nocturnorum et Feriarum, vel si legenda sit Homilia, de III Nocturno"
     homily = lambda t: bool(re.search(r'Homil[ií]a|L[eé]ctio sancti Evang[eé]lii', re.sub(r'\(Homil[^)]*\)', '', t)))
-    bvm_sure = c.e['cls'] == 'BVM' or bool(BVM_FEAST.search(c.title))
+    bvm_sure = c.e['cls'] == 'BVM' or bool(BVM_FEAST.search(c.title)) or c.e['key'] in BVM_BY_PAGE
     bvm_maybe = bool(re.search(r'B\. ?M\. ?V|Mariæ V|Deiparæ|Mariæ Virg', c.title)) and not bvm_sure
     if bvm_maybe: return None                       # a Saint related to Our Lady (St Joachim, St Joseph ...) or her feast: look by eye
     bvm = bvm_sure
@@ -521,7 +538,9 @@ def _(c, r, h, txt):
         why = 'nine lessons (p. 390)'
     else:
         if bvm and c.e['cls'] == 'BVM':
-            want = ([EVANGELICA] if any(homily(x['lx']) for _, x in ls) else [BLESS_BVM[6]]) + BLESS_BVM[7:]; why = "Our Lady's Saturday: the last three (p. [56])"
+            # p. 131* (pdf 2031), seen on the image: the Saturday Office prints its own "Benedictio j. Oret voce pia pro nobis Virgo María ... iij. Ad societátem"; its Lectio iij of the month may be
+            # taken from a Father's homily (November: "Ex Homilía ..."), which is no homily on the Gospel of the day
+            want = ([EVANGELICA] if any(homily(x['lx']) for _, x in ls[:2]) else [BLESS_BVM[6]]) + BLESS_BVM[7:]; why = "Our Lady's Saturday: the last three (p. [56], p. 131*)"
         elif bvm and any(homily(x['lx']) for _, x in ls): want = [EVANGELICA] + BLESS_BVM[7:]; why = "a homily is read on a feast of Our Lady (p. [56], pdf 76, In Festis B. Mariæ V., III Nocturn; printed so on pp. 1189-1190, pdf 1267-1268)"
         elif any(homily(x['lx']) for _, x in ls): want = [EVANGELICA, BLESS[7], BLESS[8]]; why = 'a homily is read (p. 390)'
         else:
@@ -743,7 +762,7 @@ def _(c, r, h, txt):
         m = re.search(r'\[Oratio\]([\s\S]{0,120}?Or[eé]mus\.)?\s*([^\n]{12,60})', t)
         return re.sub(r'\s+', ' ', m.group(2)).strip()[:25] if m else None
     c0 = coll(c.text('Laudes')); c1 = coll(c.text(h))
-    return c0 is not None and c1 == c0, 'Lauds "%s" / here "%s"' % (c0, c1)
+    return c0 is not None and (c1 or '').lower() == c0.lower(), 'Lauds "%s" / here "%s"' % (c0, c1)
 
 # ---------------------------------------------------------------------------------------------------------------------
 def applies(r, c):

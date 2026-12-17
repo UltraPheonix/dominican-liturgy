@@ -224,6 +224,7 @@ def compline_lent(day, e, f, pas=False):
 
 def swap(day, H, r, la, c, en=None):
     """replace a row's Latin (and English) with a new text and citation (same place in the Hour)"""
+    la = A.slips24.fix(A.slips24.rubrics(A.slips24.signs(la)[0])[0])[0]          # the same corrections as Day.add
     del day.b[r[0]]; day.k.pop(r[0], None)
     li = A.hid(day.date + H + la); day.b[li] = la; day.k[li] = c
     if en is None: en = A.english(la)[0]
@@ -731,7 +732,7 @@ def vesp_next(day, date, e, f):
     V = Z.vesp_of(date, e)
     if V[0] == 'big': Z.vespers_big(day, e, V[1], V[2])
     elif V[0] == 'sun': Z.vespers_sunday(day, e, V[1], V[2])
-    else: Z.vespers(day, e, f, *V)
+    else: Z.vespers_any(day, e, f, V)
 
 # ------------------------------------------------------------------ Passion Sunday (pp. 511-516, pdf 589-594)
 PASS_SUN = (589, 595, r'^DOMINICA IN PASSIONE AD MATUTINUM', r'^FERIA SECUNDA')
@@ -939,7 +940,7 @@ def psalm_unit(bl, i):
         # is the one printed
         import difflib
         best = max(((difflib.SequenceMatcher(None, Z.plainl(vs[0])[:60], Z.plainl(r['verses'][0])[:60]).ratio(), r['psalm']) for k_, r in PS.items()
-                    if not k_.startswith('C:') and r.get('verses') and '#' not in k_), default=(0, None))
+                    if not k_.startswith('C:') and r.get('verses') and '#' not in k_ and r.get('psalm')), key=lambda x_: x_[0], default=(0, None))
         if best[0] < 0.9: raise SystemExit('psalm %r: first verse not found in the Psalter' % h)
         m = re.match(r'^(\d+)$', str(best[1])); h = 'Psalmus %d' % best[1]
     if m:
@@ -951,7 +952,7 @@ def psalm_unit(bl, i):
         keys = [ck]
     a = Z.plainl(' '.join(vs)); b = Z.plainl(' '.join(v for k in keys for v in PS[k]['verses']))
     import difflib
-    ratio = difflib.SequenceMatcher(None, a, b).ratio()
+    ratio = difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
     return keys, h, vs, j, ratio
 
 
@@ -1343,7 +1344,7 @@ def build_easter(date, e):
         t = b['t']
         if re.match(r'^(Deinde|Chorus|Respondeat|Postea|Quo finito)', t): L.append('<n>%s</n>' % t)
         else: L += [t] if 'R. Amen' not in t else [re.sub(r'\s*R\. Amen\.$', '', t), '<r>℟.</r> Amen.']
-    add(day, H, '<h>Confiteor</h>\n' + '\n'.join(L), [cf['pg']] + [b['pg'] for b in cb[1:]], note='the Confíteor and Misereátur as printed in the Psalter, pp. 32-33 (pdf 108-109)')
+    add(day, H, '<h>Confiteor</h>\n' + '\n'.join(L), [cf['pg']] + [b['pg'] for b in cb[1:]], note='the Confíteor and Misereátur as printed in the Psalter, pp. 30-31 (pdf 108-109)')
     oratio_add(day, H, {'oratio': noted(COL, 'printed again at Prime (p. 596, pdf 674)')})
     A.conclusion(day, H, terminandi=False)
     g = LES[0]
@@ -1404,6 +1405,16 @@ def easter_vespers(day, e, bl, mg_day, or_day, an, cue=None):
         oratio_add(day, H, {'oratio': P([vot['t']], [bl[vo]['pg'], vot['pg']])})
     # the Memoriae "hoc triduo" (p. 598, pdf 676, read on the page image 17 Dec 2026): of the Cross by R. Christus resúrgens, V. Dícite in
     # natiónibus, Oratio Deus, qui pro nobis; then of Our Lady by Ant. Regína cæli, V. Ora pro nobis, Oratio Grátiam tuam
+    import paschal24 as PA
+    fm = PA.memoriae([m for m in e['vesperae']['memoriae'] if m['kind'] not in ('cross', 'bvm', 'bvmSun', 'bvmPasch')], date, 'vesp')          # the feasts first: p. 606 (pdf 684) "Post Mem. seq. Festi impediti sequitur R. Christus resúrgens"
+    for m in fm: Z.memoria_add(day, H, m)
+    if e['key'] in EOCT_LATE:          # p. 609-610 (pdf 687-688); "Omittatur Memoria de B. Maria Virgine"
+        W = blocks(687, 688); i = find(W, r'^Ad Memoriam de Cruce Ant\. Christus resúrgens'); om = W[find(W, r'^Omittatur Memoria de B\. Maria', i)]
+        at = re.sub(r'\s*\(Omittatur Versus.*$', '', join_blocks(W[i:i + 2])); vb_ = W[find(W, r'^V\. Dícite in natiónibus', i)]; ob_ = W[find(W, r'^Oratio$', i) + 1]
+        Z.memoria_add(day, H, Z.mem('de Cruce', P([A.ant_text(at)], [687, 688]), P([vb_['t']], [vb_['pg']]), P([ob_['t']], [ob_['pg']]), note='"%s" (p. 610, pdf 688)' % om['t'] + ('' if e['key'] == 'Pasc0w' else '; "Postea fiat Memoria de Cruce, ut Feria quarta, p. 609"')))
+        bd2 = B(r'^Benedicámus Dómino, allelúia, allelúia\. R\. Deo grátias, allelúia, allelúia\. ¶ Et sic')
+        conclusion_alleluia(day, H, bd2, extra=[])
+        return
     ht_ = B(r'^¶ Hoc triduo terminata ad Vesperas Oratione')
     rc = B(r'^R\. Christus resúrgens'); vc = B(r'^V\. Dícite in natiónibus'); oc = bl[f_(r'^Oratio$', f_(r'^V\. Dícite in natiónibus')) + 1]
     add(day, H, '<h>Memoria de Cruce</h>\n<n>%s</n>\n' % ht_['t'].lstrip('¶ ') + '\n'.join(A.resp_lines(rc['t'])) + '\n' + '\n'.join(vlines(vc['t'])) + '\nOrémus.\n' + oc['t'],
@@ -1448,7 +1459,12 @@ def easter_compline(day, e, bl, an):
     la, en, pg, r = A.psalm_rows(nk, A.ant_text(na['t']), na['pg'])
     add(day, H, '<n>%s</n>\n<h>Canticum: Nunc dimittis</h>\n' % dn['t'] + la, pg + [dn['pg']], en='<n>%s</n>\n<h>Canticle: Nunc dimittis</h>\n' % A.EN_PREP + en, note=an)
     sn = B(r'^Spíritum nobis Dómine', kc)
-    add(day, H, '<h>Oratio</h>\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' + sn['t'], [sn['pg']], note='p. 598 (pdf 676), read on the page image: the one prayer of Compline "Spíritum nobis"')
+    if e['key'] in EOCT_LATE:          # p. 610 (pdf 688): "Post Antiphonam ad Nunc dimittis, subjungatur consueta Oratio Vísita, quæsumus, quod etiam fiat aliis sequentibus diebus"
+        cu = blocks(688, 688); cu = cu[find(cu, r'^Post Antiphonam ad Nunc dimittis, subjungatur consueta Oratio Vísita')]
+        vr_ = next(r for r in rows if 'Vísita, quæsumus' in tmp.b[r[0]]); t_ = tmp.b[vr_[0]]; t_ = t_[t_.index('Vísita, quæsumus'):]
+        t_ = re.sub(r'\s*Dóminus vobíscum\..*$', '', t_, flags=re.S)
+        add(day, H, '<h>Oratio</h>\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' + t_, [cu['pg'], 130], note='"%s"' % cu['t'])
+    else: add(day, H, '<h>Oratio</h>\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' + sn['t'], [sn['pg']], note='p. 598 (pdf 676), read on the page image: the one prayer of Compline "Spíritum nobis"')
     add(day, H, '<h>Conclusio</h>\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\n<r>℣.</r> Benedicámus Dómino.\n<r>℟.</r> Deo grátias.', [sn['pg']])
     db = B(r'^Data Benedictione, Ant\. Salve Regína'); im = B(r'^¶ Idem modus dicendi Completorium')
     add(day, H, '<n>%s</n>\n<n>%s</n>' % (db['t'], im['t'].lstrip('¶ ')), [db['pg'], im['pg']])
@@ -1462,12 +1478,22 @@ def easter_compline(day, e, bl, an):
         elif t.startswith('<r>℣.</r> Dignáre'):
             day.h[H].append(r); day.b[r[0]] = t; day.b[r[1]] = tmp.b[r[1]]; day.k[r[0]] = tmp.k.get(r[0], '')
 
-EOCT = {'Pasc0m': (677, 681, r'^FERIA SECUNDA Totum Duplex', r'^FERIA TERTIA'), 'Pasc0t': (681, 685, r'^FERIA TERTIA', r'^FERIA QUARTA')}
+EOCT = {'Pasc0m': (677, 681, r'^FERIA SECUNDA Totum Duplex', r'^FERIA TERTIA'), 'Pasc0t': (681, 685, r'^FERIA TERTIA', r'^FERIA QUARTA'),
+        'Pasc0w': (685, 688, r'^FERIA QUARTA$', r'^FERIA QUINTA$'), 'Pasc0h': (688, 691, r'^FERIA QUINTA$', r'^FERIA SEXTA$'), 'Pasc0f': (691, 694, r'^FERIA SEXTA$', r'^SABBATO$'),
+        'Pasc0s': (694, 698, r'^SABBATO$', r'^DOMINICA IN ALBIS')}
+EOCT_LATE = ('Pasc0w', 'Pasc0h', 'Pasc0f', 'Pasc0s')          # Wednesday to Saturday: what differs is printed on those days (pp. 609-620, pdf 687-698)
 def easter_sunday_bl():
     bl = blocks(670, 677)
     i0 = find(bl, r'^IN DIE SANCTO PASCHÆ'); i1 = find(bl, r'^FERIA SECUNDA', i0)
     return bl[i0:i1]
 
+def sat_haec(day, H, bl):
+    """Saturday in the week of Easter, p. 619 (pdf 697): "Hac die ad Primam, Tertiam, Sextam et Nonam, post Antiphonam super Psalmos, loco
+    Responsorii, dicatur semel: Allelúia. Deinde V. Hæc dies ... Post Versum non repetatur Allelúia." """
+    i = find(bl, r'^Hac die ad Primam, Tertiam, Sextam et Nonam'); s = join_blocks(bl[i + 1:i + 3])
+    m = re.match(r'^(Allelúia\.) Deinde V\. (Hæc dies, quam fecit Dóminus: exsultémus, et lætémur in ea\.) (Post Versum non repetatur Allelúia\.)$', s)
+    if not m: raise SystemExit('Easter Saturday: the Allelúia of the Hours not read: %r' % s[:160])
+    add(day, H, '<r>℟.</r> %s\n<r>℣.</r> %s' % (m.group(1), m.group(2)), [bl[i]['pg']], note='"%s ... %s"' % (bl[i]['t'], m.group(3)))
 def build_easter_oct(date, e):
     """Monday and Tuesday of the Easter octave (pp. 599-607, pdf 677-685): their own Matins, Lauds antiphon, Benedictus antiphon and
     prayer; Prime, Terce, Sext and None as printed on the Monday ("Hoc modo dicatur Prima per totam Hebdomadam"; "Sequentibus Hebdomadæ
@@ -1492,7 +1518,8 @@ def build_easter_oct(date, e):
     hr = B(SB, r'^¶ Hac die, et per totam Hebdomadam')
     add(day, H, '<n>%s</n>' % hr['t'].lstrip('¶ '), [hr['pg']], note='printed on Easter Sunday (p. 592, pdf 670) for the whole week')
     bl2 = [dict(x, t=re.sub(r'^IN NOCTURNO\s+', '', x['t'])) if x['t'].startswith('IN NOCTURNO Psalmus') else x for x in bl]
-    k0 = f_(bl2, r'^Psalmus \d'); kv = f_(bl2, r'^V\. (Resurréxit|Surréxit) Dóminus', k0)
+    bl2 = [dict(x, t=re.sub(r'^V (?=Surréxit|Resurréxit)', 'V. ', x['t'])) for x in bl2]
+    k0 = f_(bl2, r'^Psalmus (\d|II$)'); kv = f_(bl2, r'^V\. (Resurréxit|Surréxit) Dóminus', k0)
     items = printed_psalms(day, H, bl2, k0, kv, an)
     pss = [x for x in items if x[0] != 'ANT']; ants = [x[1] for x in items if x[0] == 'ANT']
     if len(pss) != 3 or len(ants) != 1: raise SystemExit('%s Matins: %d psalms, %d antiphons' % (date, len(pss), len(ants)))
@@ -1529,7 +1556,7 @@ def build_easter_oct(date, e):
     A.opening(day, H)
     ks = f_(bl, r'^Super Psalmos sola Ant\.')
     st = join_blocks([bl[ks]] + [x for x in bl[ks + 1:ks + 3] if x['t'][:1].islower()])
-    ms = re.match(r'^Super Psalmos sola Ant\. (.*?allelúia, allelúia\.) Psalmus Dóminus regnávit, cum ceteris, pa?g?\. (II|11)\.$', st)
+    ms = re.match(r'^Super Psalmos sola Ant\. (.*?allelúia, allelúia\.) Psalm[ou]s Dóminus regnávit, cum ceteris, pa?g?\. (II|11)\.$', st)
     if not ms: raise SystemExit('%s Lauds: the antiphon not read: %r' % (date, st[:160]))
     a = ms.group(1)
     for n, k in enumerate(PR24.LAUDS_I):
@@ -1542,10 +1569,12 @@ def build_easter_oct(date, e):
     mb = re.match(r'^(Dicta post Psalmos Ant\. Angelus, statim sequitur ad Benedictus tota) Ant\. (.*)$', btx) or re.match(r'^(Ad Benedictus) Ant\. (.*)$', btx)
     if not mb: raise SystemExit('%s Lauds: the Benedictus antiphon not read: %r' % (date, btx[:120]))
     la, en, pg, r = A.psalm_rows(Z.zach(), mb.group(2), None)
-    add(day, H, '<n>%s</n>\n<h>Canticum: Benedictus</h>\n' % mb.group(1) + la, pg + [bl[kb]['pg']], en='<n>%s</n>\n<h>Canticle: Benedictus</h>\n' % A.EN_PREP + en, note=an)
+    add(day, H, '<h>Canticum: Benedictus</h>\n' + la, pg + [bl[kb]['pg']], en='<h>Canticle: Benedictus</h>\n' + en, note=an)
     oi = f_(bl, r'^Oratio$', kb); orr = bl[oi + 1]
     COL = P([orr['t']], [bl[oi]['pg'], orr['pg']])
     oratio_add(day, H, {'oratio': COL})
+    import paschal24 as PA
+    for m in PA.memoriae(e['laudes']['memoriae'], date, 'laud'): Z.memoria_add(day, H, m)
     bd = B(SB, r'^Benedicámus Dómino, allelúia, allelúia\. R\. Deo grátias, allelúia, allelúia\. ¶ Et sic')
     conclusion_alleluia(day, H, bd, extra=[B(SB, r'^Ad ceteras autem Horas Benedicámus')])
     # ---------------- Prime, as printed on the Monday (p. 602, pdf 680)
@@ -1557,7 +1586,8 @@ def build_easter_oct(date, e):
     if not mpa: raise SystemExit('%s Prime: %r' % (date, pa['t'][:120]))
     named_psalms(day, H, list(Z.FESTAL_PRIME), {'t': 'Super Psalmos Ant. ' + mpa.group(1), 'pg': pa['pg']}, {'t': mpa.group(2), 'pg': pa['pg']}, None, an)
     fp = B(MB, r'^Finita post Psalmos Antiphona', kp); hd = B(MB, r'^R\. Hæc dies', kp)
-    add(day, H, '<n>%s</n>\n<r>℟.</r> %s' % (fp['t'], re.sub(r'^R\.\s*', '', hd['t'])), [fp['pg'], hd['pg']])
+    if e['key'] == 'Pasc0s': sat_haec(day, H, bl)
+    else: add(day, H, '<n>%s</n>\n<r>℟.</r> %s' % (fp['t'], re.sub(r'^R\.\s*', '', hd['t'])), [fp['pg'], hd['pg']])
     cf = B(MB, r'^Deinde dicatur Confíteor', kp)
     D = SEC[('dom', 'prim')]
     cb = A.blocks_between(D, r'^Deinde, nisi Preces dicendæ fuerint', r'^¶ Quando autem Frater solus')
@@ -1566,10 +1596,14 @@ def build_easter_oct(date, e):
         t = b['t']
         if re.match(r'^(Deinde|Chorus|Respondeat|Postea|Quo finito)', t): L.append('<n>%s</n>' % t)
         else: L += [t] if 'R. Amen' not in t else [re.sub(r'\s*R\. Amen\.$', '', t), '<r>℟.</r> Amen.']
-    add(day, H, '<h>Confiteor</h>\n' + '\n'.join(L), [cf['pg']] + [b['pg'] for b in cb[1:]], note='the Confíteor and Misereátur as printed in the Psalter, pp. 32-33 (pdf 108-109)')
+    add(day, H, '<h>Confiteor</h>\n' + '\n'.join(L), [cf['pg']] + [b['pg'] for b in cb[1:]], note='the Confíteor and Misereátur as printed in the Psalter, pp. 30-31 (pdf 108-109)')
     po = f_(MB, r'^Oratio$', kp); pot = MB[po + 1]
     hm = B(MB, r'^¶ Hoc modo dicatur Prima per totam Hebdomadam')
-    oratio_add(day, H, {'oratio': P([pot['t']], [MB[po]['pg'], pot['pg']], note='the prayer of Prime as printed on the Monday (p. 602, pdf 680); "%s" (p. 602, pdf 680)' % hm['t'].lstrip('¶ '))})
+    if e['key'] in EOCT_LATE:          # p. 609 (pdf 687): "Post Confíteor, et Misereátur, subjungatur consueta Oratio In hac hora, quod etiam fiat sequentibus aliis diebus"
+        cu = B(blocks(687, 687), r'^Post Confíteor, et Misereátur, subjungatur consueta Oratio In hac hora')
+        ob = A.blocks_between(D, r'^Orémus Oratio', r'^Dóminus vobíscum'); ol, op = A.lines_of(ob[1:])
+        add(day, H, '<h>Oratio</h>\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' + ' '.join(ol), op + [cu['pg']], note='"%s" (p. 609, pdf 687)' % cu['t'])
+    else: oratio_add(day, H, {'oratio': P([pot['t']], [MB[po]['pg'], pot['pg']], note='the prayer of Prime as printed on the Monday (p. 602, pdf 680); "%s" (p. 602, pdf 680)' % hm['t'].lstrip('¶ '))})
     A.conclusion(day, H, terminandi=False)
     g = LES[0]
     gi = next(k for k, l in enumerate(g['l']) if l.startswith('<r>Homil'))
@@ -1587,10 +1621,14 @@ def build_easter_oct(date, e):
         Z.group_psalms(day, H, keys, mh.group(1), ah['pg'], note='"%s" (%s); %s' % (mh.group(2), cite([ah['pg']], False), an))
         fp = MB[kh + 3]; hd = MB[kh + 4]
         if not hd['t'].startswith('R. Hæc dies'): raise SystemExit('%s %s: R. Hæc dies not found' % (date, H))
-        add(day, H, '<n>%s</n>\n<r>℟.</r> %s' % (fp['t'], re.sub(r'^R\.\s*', '', hd['t'])), [fp['pg'], hd['pg']])
+        if e['key'] == 'Pasc0s': sat_haec(day, H, bl)
+        else: add(day, H, '<n>%s</n>\n<r>℟.</r> %s' % (fp['t'], re.sub(r'^R\.\s*', '', hd['t'])), [fp['pg'], hd['pg']])
         ol = MB[kh + 5]
         oratio_add(day, H, {'oratio': noted(COL, '"%s" (%s)' % (ol['t'], cite([ol['pg']], False)) + ('' if e['key'] == 'Pasc0m' else '; "%s" (p. 603, pdf 681)' % sq['t'].lstrip('¶ ')[:200]))})
         A.conclusion(day, H)
+    if e['key'] == 'Pasc0s':          # Saturday: the Vespers printed there (p. 619, pdf 697) and the Compline of Paschaltide (p. 620, pdf 698)
+        PA.vespers(day, PA.vesp_vo(date, e), e, PA.memoriae(e['vesperae']['memoriae'], date, 'vesp')); PA.compline(day, e)
+        return day
     # ---------------- Vespers and Compline as on Easter Sunday
     kvv = f_(bl, r'^IN VESPERIS')
     mg = B(bl, r'^Ad Magnif(icat|\.) Ant\.', kvv)
@@ -1604,7 +1642,7 @@ def title(e, date):
     if e['key'] == '5aw': return 'Feria IV Cinerum'
     if e['key'] == 'Quad5' and e['cls'].startswith('SUN'): return 'Dominica in Passione'
     if re.match(r'^Quad[1-4]$', e['key']) and e['cls'].startswith('SUN'): return 'Dominica %s Quadragesimæ' % ['I', 'II', 'III', 'IV'][int(e['key'][4]) - 1]
-    if e['key'] in ('Pasc0m', 'Pasc0t'): return {'Pasc0m': 'Feria II infra Octavam Paschæ', 'Pasc0t': 'Feria III infra Octavam Paschæ'}[e['key']]
+    if e['key'] in EOCT: return {'Pasc0m': 'Feria II infra Octavam Paschæ', 'Pasc0t': 'Feria III infra Octavam Paschæ', 'Pasc0w': 'Feria IV infra Octavam Paschæ', 'Pasc0h': 'Feria V infra Octavam Paschæ', 'Pasc0f': 'Feria VI infra Octavam Paschæ', 'Pasc0s': 'Sabbatum infra Octavam Paschæ'}[e['key']]
     if e['key'] in ('Quad6h', 'Quad6f', 'Quad6s'): return {'Quad6h': 'Feria V in Cena Domini', 'Quad6f': 'Feria VI in Parasceve', 'Quad6s': 'Sabbato Sancto'}[e['key']]
     if e['key'] == 'Quad6' and e['cls'].startswith('SUN'): return 'Dominica in Ramis Palmarum'
     if e['key'].startswith('Quad') and e['cls'] in ('FERM', 'FERP'):

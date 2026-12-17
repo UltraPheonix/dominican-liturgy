@@ -9,13 +9,25 @@
 "Antiochíam",
 823
 ],
+"Apparitionem": [
+"Apparitiónem",
+1161
+],
 "Archiconfraternitáti": [
 "Archiconfraternitátis",
 1165
 ],
+"Atheniénium": [
+"Atheniénsium",
+1763
+],
 "Bonajúcta": [
 "Bonajúncta",
 1173
+],
+"Béhemon": [
+"Béhemoth",
+898
 ],
 "Catharina": [
 "Catharína",
@@ -25,6 +37,10 @@
 "Circumcíditur ítaque",
 397
 ],
+"Circúmpicit": [
+"Circúmspicit",
+897
+],
 "Conjúcta": [
 "Conjúncta",
 1176
@@ -33,9 +49,21 @@
 "oratióni",
 1178
 ],
+"Crex": [
+"rex",
+1102
+],
 "Cyrílum": [
 "Cyríllum",
 1157
+],
+"Cœnóbiórum": [
+"Cœnobiórum",
+1522
+],
+"Danusque": [
+"Dan usque",
+835
 ],
 "Deitáti": [
 "Deitátis",
@@ -45,21 +73,57 @@
 "Deitátis",
 553
 ],
+"Deríciet": [
+"Defíciet",
+975
+],
+"Deífæ": [
+"Deíficæ",
+1844
+],
 "Diffusa": [
 "Diffúsa",
 1102
+],
+"Dissolutionem": [
+"Dissolutiónem",
+1844
 ],
 "Divinitáti": [
 "Divinitátis",
 568
 ],
+"Domíncum": [
+"Domínicum",
+1547
+],
+"Domíniccum": [
+"Domínicum",
+1849
+],
+"Dosténdit": [
+"osténdit",
+1774
+],
 "Dánnua": [
 "ánnua",
 545
 ],
+"Dóminerex": [
+"Dómine rex",
+1885
+],
+"DóminumVeníte": [
+"Dóminum Veníte",
+1734
+],
 "Dómínico": [
 "Domínico",
 1184
+],
+"Dóniici": [
+"Domínici",
+1494
 ],
 "Eclésiæ": [
 "Ecclésiæ",
@@ -77,6 +141,10 @@
 "Evangelísta",
 1697
 ],
+"Evangelístárum": [
+"Evangelistárum",
+1652
+],
 "Evangélista": [
 "Evangelísta",
 359
@@ -93,9 +161,21 @@
 "Francíscus",
 1087
 ],
+"Gallææ": [
+"Galilææ",
+975
+],
+"Glóría": [
+"Glória",
+1518
+],
 "Hactenus": [
 "Háctenus",
 1111
+],
+"Humilitáts": [
+"Humilitátis",
+1829
 ],
 "Hécíæ": [
 "Helcíæ",
@@ -133,6 +213,18 @@
 "Jesus",
 1227
 ],
+"Jésus": [
+"Jesus",
+1846
+],
+"Lázarrum": [
+"Lázarum",
+1516
+],
+"Majóríto": [
+"Majoríto",
+1534
+],
 "Marcélii": [
 "Marcélli",
 1090
@@ -141,9 +233,29 @@
 "Melchísedech",
 528
 ],
+"Melchíssedech": [
+"Melchísedech",
+963
+],
+"Misiter": [
+"Misit",
+860
+],
+"Miséréor": [
+"Miseréor",
+966
+],
 "Multipicásti": [
 "Multiplicásti",
 334
+],
+"Mínímum": [
+"Mínimum",
+963
+],
+"Narnonénsi": [
+"Narbonénsi",
+1101
 ],
 "Narrationem": [
 "Narratiónem",
@@ -161,13 +273,37 @@
 "Nesciebátis",
 1019
 ],
+"Nicolão": [
+"Nicoláo",
+1499
+],
+"Nosocomiis": [
+"Nosocomíis",
+1568
+],
+"Nísibéno": [
+"Nisibéno",
+1417
+],
 "Ofícii": [
 "Offícii",
 1297
 ],
+"Ogloriósa": [
+"O gloriósa",
+1592
+],
+"Oquam": [
+"O quam",
+881
+],
 "Ordatiónes": [
 "Ordinatiónes",
 1101
+],
+"Pantri": [
+"Patri",
+2133
 ],
 "Pecáta": [
 "Peccáta",
@@ -181,9 +317,25 @@
 "Philippénses",
 470
 ],
+"Pontífícem": [
+"Pontíficem",
+1789
+],
+"Primogénitumásini": [
+"Primogénitum ásini",
+1141
+],
+"Prædcatórum": [
+"Prædicatórum",
+1210
+],
 "Prædicationórum": [
 "Prædicatórum",
 1208
+],
+"Pónifex": [
+"Póntifex",
+1647
 ],
 "Quosterra": [
 "Quos terra",
@@ -193,9 +345,33 @@
 "Quæ flere",
 585
 ],
+"Ravennásis": [
+"Ravennátis",
+1475
+],
+"Remíniscere": [
+"Reminíscere",
+338
+],
 "Reítaque": [
 "Re ítaque",
 1173
+],
+"Sacríficium": [
+"Sacrifícium",
+1195
+],
+"Salutaciónis": [
+"Salutatiónis",
+1725
+],
+"Sanctificans": [
+"Sanctíficans",
+459
+],
+"Sanetos": [
+"Sanctos",
+1810
 ],
 "Saraccenórum": [
 "Saracenórum",
@@ -213,6 +389,10 @@
 "Solemnitátis",
 1873
 ],
+"Supébia": [
+"Supérbia",
+953
+],
 "Sánguínis": [
 "Sánguinis",
 1230
@@ -221,17 +401,57 @@
 "Sánguine",
 1999
 ],
+"Sæpísime": [
+"Sæpíssime",
+1829
+],
+"Sócïis": [
+"Sóciis",
+1831
+],
+"Tarracónensem": [
+"Tarraconénsem",
+1118
+],
 "Tenátur": [
 "Tentátur",
 560
+],
+"Transfigurationíone": [
+"Transfiguratióne",
+1555
+],
+"Universitatis": [
+"Universitátis",
+1188
+],
+"Veni'elécta": [
+"Veni elécta",
+1632
+],
+"Vicétiæ": [
+"Vicéntiæ",
+1789
 ],
 "Videntes": [
 "Vidéntes",
 988
 ],
+"Visitationem": [
+"Visitatiónem",
+1472
+],
+"Vrigo": [
+"Virgo",
+1678
+],
 "Víginem": [
 "Vírginem",
 1176
+],
+"Víginum": [
+"Vírginum",
+2012
 ],
 "Zoróabel": [
 "Zoróbabel",
@@ -240,6 +460,10 @@
 "abjectionis": [
 "abjectiónis",
 1130
+],
+"ablátiis": [
+"ablátis",
+1869
 ],
 "abominationem": [
 "abominatiónem",
@@ -252,6 +476,10 @@
 "abominationibus": [
 "abominatiónibus",
 325
+],
+"absinére": [
+"abstinére",
+900
 ],
 "abundans": [
 "abúndans",
@@ -277,6 +505,14 @@
 "accípiant",
 477
 ],
+"accipienda": [
+"accipiénda",
+1551
+],
+"accésit": [
+"accéssit",
+1513
+],
 "acquisitiōnem": [
 "acquisitiónem",
 989
@@ -297,6 +533,10 @@
 "adalbértus",
 2153
 ],
+"addicta": [
+"addícta",
+1635
+],
 "addictam": [
 "addíctam",
 1511
@@ -308,6 +548,14 @@
 "addictus": [
 "addíctus",
 1385
+],
+"addiscénddæ": [
+"addiscéndæ",
+1477
+],
+"adducu": [
+"adhuc",
+1830
 ],
 "adduxisset": [
 "adduxísset",
@@ -341,9 +589,17 @@
 "adoléscens",
 844
 ],
+"afflicciónis": [
+"afflictiónis",
+1418
+],
 "affluens": [
 "áffluens",
 1205
+],
+"afligéndo": [
+"affligéndo",
+576
 ],
 "aflígimur": [
 "afflígimur",
@@ -356,6 +612,10 @@
 "agrédiar": [
 "aggrédiar",
 1110
+],
+"ajuventútemea": [
+"a juventúte mea",
+1633
 ],
 "alacritáti": [
 "alacritátis",
@@ -421,9 +681,17 @@
 "antiochíam",
 823
 ],
+"anxium": [
+"ánxium",
+1612
+],
 "apparitionem": [
 "apparitiónem",
 1161
+],
+"apparurunt": [
+"apparuérunt",
+1586
 ],
 "appendereréntur": [
 "appenderéntur",
@@ -433,9 +701,17 @@
 "applicátus",
 1113
 ],
+"appuérunt": [
+"apparuérunt",
+1470
+],
 "appélat": [
 "appéllat",
 1994
+],
+"aprehéndere": [
+"apprehéndere",
+595
 ],
 "apropinquásset": [
 "appropinquásset",
@@ -469,9 +745,17 @@
 "aspérrimo",
 1695
 ],
+"assignatis": [
+"assignátis",
+1501
+],
 "assistens": [
 "assístens",
 1467
+],
+"assisterent": [
+"assísterent",
+891
 ],
 "assumptionem": [
 "assumptiónem",
@@ -481,6 +765,22 @@
 "assúmptus",
 544
 ],
+"atronássime": [
+"atrocíssime",
+1488
+],
+"attractári": [
+"attrectári",
+1150
+],
+"attractáverit": [
+"attrectáverit",
+555
+],
+"attédite": [
+"atténdite",
+1430
+],
 "attúlit": [
 "áttulit",
 523
@@ -488,6 +788,10 @@
 "audiatis": [
 "audiátis",
 552
+],
+"auditor": [
+"audítor",
+1624
 ],
 "auferebáti": [
 "auferebátis",
@@ -501,6 +805,10 @@
 "baptísmate",
 444
 ],
+"baptímatis": [
+"baptísmatis",
+1813
+],
 "beatis": [
 "beátis",
 327
@@ -512,6 +820,10 @@
 "benedicentes": [
 "benedicéntes",
 1545
+],
+"benediciónem": [
+"benedictiónem",
+1474
 ],
 "benediciónibus": [
 "benedictiónibus",
@@ -549,6 +861,10 @@
 "bernárdum",
 1605
 ],
+"betæ": [
+"beátæ",
+1420
+],
 "beátsi": [
 "beátis",
 135
@@ -561,6 +877,14 @@
 "bibátis",
 980
 ],
+"bibéis": [
+"bibátis",
+1569
+],
+"bilocationis": [
+"bilocatiónis",
+1543
+],
 "bonitatis": [
 "bonitátis",
 1887
@@ -572,6 +896,14 @@
 "bonitātis": [
 "bonitátis",
 709
+],
+"béstis": [
+"béstiis",
+711
+],
+"calamitatis": [
+"calamitátis",
+1509
 ],
 "calamitáti": [
 "calamitátis",
@@ -592,6 +924,10 @@
 "candidum": [
 "cándidum",
 1064
+],
+"candidéntis": [
+"candéntis",
+1113
 ],
 "canonizaciónis": [
 "canonizatiónis",
@@ -617,6 +953,10 @@
 "caritátis",
 453
 ],
+"caritás": [
+"caritátis",
+1702
+],
 "caritásis": [
 "caritátis",
 353
@@ -637,9 +977,17 @@
 "castitátis",
 1151
 ],
+"castitáts": [
+"castitátis",
+1829
+],
 "castitātis": [
 "castitátis",
 1150
+],
+"castélum": [
+"castéllum",
+1590
 ],
 "cathedram": [
 "cáthedram",
@@ -652,6 +1000,14 @@
 "celebratis": [
 "celebrátis",
 1312
+],
+"celebrátes": [
+"celebrántes",
+1817
+],
+"cessasset": [
+"cessásset",
+909
 ],
 "chrímate": [
 "chrísmate",
@@ -689,6 +1045,10 @@
 "civitátis",
 971
 ],
+"cixit": [
+"cinxit",
+1804
+],
 "clamantem": [
 "clamántem",
 1198
@@ -697,6 +1057,10 @@
 "clarífica",
 732
 ],
+"clarificat": [
+"claríficat",
+1560
+],
 "claritatem": [
 "claritátem",
 530
@@ -704,6 +1068,10 @@
 "claritatis": [
 "claritátis",
 756
+],
+"claritáis": [
+"claritátis",
+2134
 ],
 "claritáts": [
 "claritátis",
@@ -716,6 +1084,10 @@
 "clemétia": [
 "cleméntia",
 1975
+],
+"cogebánttur": [
+"cogebántur",
+928
 ],
 "cogitaciónem": [
 "cogitatiónem",
@@ -765,9 +1137,33 @@
 "commíssis",
 1691
 ],
+"commovisset": [
+"commovísset",
+1080
+],
+"compasiónis": [
+"compassiónis",
+1681
+],
+"compelle": [
+"compélle",
+818
+],
+"complananda": [
+"complanánda",
+931
+],
+"compulisset": [
+"compulísset",
+1842
+],
 "compunctionem": [
 "compunctiónem",
 1695
+],
+"compúcta": [
+"compúncta",
+1519
 ],
 "concepto": [
 "concépto",
@@ -784,6 +1180,34 @@
 "concède": [
 "concéde",
 1707
+],
+"concéndere": [
+"conscéndere",
+1385
+],
+"condemnantes": [
+"condemnántes",
+1998
+],
+"condennáti": [
+"condemnáti",
+1475
+],
+"condescensiónerespéxit": [
+"condescensióne respéxit",
+1750
+],
+"condiónis": [
+"conditiónis",
+1711
+],
+"condíisse": [
+"condidísse",
+2138
+],
+"conemplári": [
+"contemplári",
+1469
 ],
 "confesióne": [
 "confessióne",
@@ -813,6 +1237,10 @@
 "conféssor",
 1054
 ],
+"confidétes": [
+"confidéntes",
+1837
+],
 "confirmasset": [
 "confirmásset",
 1134
@@ -825,6 +1253,10 @@
 "confiténtes",
 755
 ],
+"conflictus": [
+"conflíctus",
+1866
+],
 "confutáti": [
 "confutátis",
 1860
@@ -833,13 +1265,33 @@
 "conféssio",
 1444
 ],
+"congresiónes": [
+"congressiónes",
+927
+],
 "conjúctio": [
 "conjúnctio",
 1422
 ],
+"conjúctos": [
+"conjúnctos",
+1614
+],
+"conpícuum": [
+"conspícuum",
+1596
+],
 "consequi": [
 "cónsequi",
 1133
+],
+"consequimur": [
+"conséquimur",
+1907
+],
+"conservéis": [
+"conservátis",
+1800
 ],
 "consilia": [
 "consília",
@@ -869,6 +1321,10 @@
 "constitútus",
 850
 ],
+"constitúttus": [
+"constitútus",
+81
+],
 "consulendum": [
 "consuléndum",
 1687
@@ -881,6 +1337,14 @@
 "consummatiónis",
 1396
 ],
+"consummatis": [
+"consummátis",
+1502
+],
+"contemnatis": [
+"contemnátis",
+1717
+],
 "contemnentes": [
 "contemnéntes",
 1852
@@ -889,13 +1353,29 @@
 "contemplatióni",
 1700
 ],
+"contemplióne": [
+"contemplatióne",
+1884
+],
 "contradicetur": [
 "contradicétur",
 1007
 ],
+"contraánimam": [
+"contra ánimam",
+851
+],
+"contulisset": [
+"contulísset",
+1648
+],
 "conturbentur": [
 "conturbéntur",
 2050
+],
+"convenire": [
+"conveníre",
+1436
 ],
 "conversationem": [
 "conversatiónem",
@@ -912,6 +1392,10 @@
 "convésus": [
 "convérsus",
 1444
+],
+"convístæ": [
+"convíctæ",
+1860
 ],
 "corporis": [
 "córporis",
@@ -932,6 +1416,14 @@
 "coruscationes": [
 "coruscatiónes",
 720
+],
+"corónnæ": [
+"corónæ",
+1493
+],
+"creatis": [
+"creátis",
+1728
 ],
 "credentium": [
 "credéntium",
@@ -965,13 +1457,33 @@
 "creávit",
 1119
 ],
+"crédítam": [
+"créditam",
+1234
+],
+"créáto": [
+"creáto",
+1152
+],
 "cultárum": [
 "culpárum",
 596
 ],
+"cuncæ": [
+"cunctæ",
+2132
+],
+"cupidatátibus": [
+"cupiditátibus",
+906
+],
 "cupiditatis": [
 "cupiditátis",
 586
+],
+"cupiditáti": [
+"cupiditátis",
+1152
 ],
 "currendam": [
 "curréndam",
@@ -980,6 +1492,10 @@
 "currentes": [
 "curréntes",
 1633
+],
+"curus": [
+"currus",
+852
 ],
 "curámus": [
 "currámus",
@@ -1017,9 +1533,21 @@
 "cómmoda",
 729
 ],
+"cópore": [
+"córpore",
+504
+],
 "cóporis": [
 "córporis",
 338
+],
+"córigens": [
+"córrigens",
+1921
+],
+"cúruum": [
+"cúrruum",
+847
 ],
 "damnationis": [
 "damnatiónis",
@@ -1041,6 +1569,10 @@
 "defíciant",
 540
 ],
+"deficiatis": [
+"deficiátis",
+1525
+],
 "defixa": [
 "defíxa",
 1772
@@ -1049,13 +1581,25 @@
 "deficiéntem",
 1126
 ],
+"defécérunt": [
+"defecérunt",
+834
+],
 "defénensor": [
 "defénsor",
 610
 ],
+"defénson": [
+"defénsor",
+593
+],
 "defésor": [
 "defénsor",
 156
+],
+"defúcta": [
+"defúncta",
+1211
 ],
 "defúncctus": [
 "defúnctus",
@@ -1064,6 +1608,10 @@
 "delicias": [
 "delícias",
 1364
+],
+"delicitórum": [
+"delictórum",
+1858
 ],
 "delictum": [
 "delíctum",
@@ -1096,6 +1644,10 @@
 "dereliquisti": [
 "dereliquísti",
 644
+],
+"desgnántur": [
+"designántur",
+974
 ],
 "desidériø": [
 "desidério",
@@ -1157,9 +1709,21 @@
 "didicísset",
 1097
 ],
+"differétias": [
+"differéntias",
+2146
+],
 "difficile": [
 "diffícile",
 934
+],
+"difficiles": [
+"diffíciles",
+1487
+],
+"difficili": [
+"diffícili",
+1804
 ],
 "diffusa": [
 "diffúsa",
@@ -1184,6 +1748,10 @@
 "dignitātis": [
 "dignitátis",
 1484
+],
+"dignusque": [
+"dignúsque",
+1098
 ],
 "dignísimam": [
 "digníssimam",
@@ -1245,17 +1813,37 @@
 "disciplínam",
 1623
 ],
+"discreciónem": [
+"discretiónem",
+1671
+],
 "discreciónis": [
 "discretiónis",
 1786
+],
+"discuciabátur": [
+"discruciabátur",
+1549
 ],
 "discuti": [
 "discúti",
 583
 ],
+"discúrent": [
+"discúrrent",
+1154
+],
+"dispositionem": [
+"dispositiónem",
+1777
+],
 "distinctionem": [
 "distinctiónem",
 1444
+],
+"districtis": [
+"distríctis",
+927
 ],
 "ditioni": [
 "ditióni",
@@ -1288,6 +1876,14 @@
 "divino": [
 "divíno",
 622
+],
+"diviso": [
+"divíso",
+803
+],
+"divísérunt": [
+"divisérunt",
+862
 ],
 "dixerit": [
 "díxerit",
@@ -1329,13 +1925,33 @@
 "décidat",
 207
 ],
+"dígítum": [
+"dígitum",
+1356
+],
 "dílectíssimi": [
 "dilectíssimi",
 394
 ],
+"dílécti": [
+"dilécti",
+981
+],
+"díléctus": [
+"diléctus",
+1681
+],
+"dílúculo": [
+"dilúculo",
+863
+],
 "dómum": [
 "domum",
 535
+],
+"ecclesiastícísque": [
+"ecclesiasticísque",
+1573
 ],
 "eclésiam": [
 "ecclésiam",
@@ -1349,6 +1965,14 @@
 "edíctum",
 341
 ],
+"edidisset": [
+"edidísset",
+1584
+],
+"edátsis": [
+"edátis",
+1526
+],
 "effagitábat": [
 "efflagitábat",
 1133
@@ -1356,6 +1980,14 @@
 "effecisti": [
 "effecísti",
 1184
+],
+"eficáces": [
+"efficáces",
+562
+],
+"eféctus": [
+"efféctus",
+1152
 ],
 "egisset": [
 "egísset",
@@ -1365,6 +1997,18 @@
 "egréssa",
 551
 ],
+"ejectionem": [
+"ejectiónem",
+1132
+],
+"ejúque": [
+"ejúsque",
+1572
+],
+"ejúspque": [
+"ejúsque",
+1496
+],
 "electionem": [
 "electiónem",
 420
@@ -1373,9 +2017,25 @@
 "electiónis",
 1126
 ],
+"elemósynis": [
+"eleemósynis",
+811
+],
 "elevans": [
 "élevans",
 274
+],
+"emísa": [
+"emíssa",
+2146
+],
+"enarrare": [
+"enarráre",
+1860
+],
+"epíscopáli": [
+"episcopáli",
+1196
 ],
 "eratis": [
 "erátis",
@@ -1384,6 +2044,10 @@
 "erige": [
 "érige",
 1729
+],
+"erudiciónem": [
+"eruditiónem",
+1549
 ],
 "erudiciónis": [
 "eruditiónis",
@@ -1401,6 +2065,14 @@
 "spécies",
 431
 ],
+"esseratiónem": [
+"esse ratiónem",
+1119
+],
+"essétiæ": [
+"esséntiæ",
+2146
+],
 "eucharistia": [
 "eucharístia",
 1361
@@ -1413,9 +2085,25 @@
 "excelléntia",
 1411
 ],
+"excipiendisque": [
+"excipiendísque",
+1522
+],
 "excitātum": [
 "excitátum",
 1243
+],
+"excubans": [
+"éxcubans",
+1535
+],
+"excéluit": [
+"excélluit",
+1787
+],
+"excémplo": [
+"exémplo",
+1759
 ],
 "exempla": [
 "exémpla",
@@ -1465,13 +2153,25 @@
 "exhíbitum",
 580
 ],
+"exigédum": [
+"exigéndum",
+2142
+],
 "existatiónam": [
 "existimatiónem",
 1223
 ],
+"existimant": [
+"exístimant",
+960
+],
 "existimo": [
 "exístimo",
 1083
+],
+"existinguere": [
+"exstínguere",
+1581
 ],
 "existínctus": [
 "exstínctus",
@@ -1489,9 +2189,21 @@
 "exspectábant",
 449
 ],
+"expectántibus": [
+"exspectántibus",
+1999
+],
 "expedit": [
 "éxpedit",
 722
+],
+"expeditiores": [
+"expeditióres",
+1433
+],
+"expetam": [
+"éxpetam",
+1752
 ],
 "expetunt": [
 "éxpetunt",
@@ -1501,6 +2213,14 @@
 "exponéndum",
 551
 ],
+"expéctans": [
+"exspéctans",
+970
+],
+"expínde": [
+"exínde",
+1496
+],
 "exquisivi": [
 "exquisívi",
 104
@@ -1509,9 +2229,21 @@
 "exsaturátis",
 1224
 ],
+"exstíngit": [
+"exstínguit",
+544
+],
 "exsürgeret": [
 "exsúrgeret",
 1046
+],
+"extrúctum": [
+"exstrúctum",
+1589
+],
+"exéplis": [
+"exémplis",
+1596
 ],
 "faciatis": [
 "faciátis",
@@ -1525,17 +2257,37 @@
 "faciátis",
 496
 ],
+"faciátsis": [
+"faciátis",
+1557
+],
 "faciātis": [
 "faciátis",
 1558
+],
+"factibi": [
+"fac tibi",
+949
 ],
 "falleret": [
 "fálleret",
 79
 ],
+"famíliáres": [
+"familiáres",
+1151
+],
+"fatiscétes": [
+"fatiscéntes",
+1844
+],
 "fecisset": [
 "fecísset",
 976
+],
+"felicitatis": [
+"felicitátis",
+335
 ],
 "ferventius": [
 "fervéntius",
@@ -1545,13 +2297,33 @@
 "fervóre",
 1530
 ],
+"festinationióne": [
+"festinatióne",
+1471
+],
 "festivitatis": [
 "festivitátis",
 596
 ],
+"festivittátem": [
+"festivitátem",
+1817
+],
 "festivitātis": [
 "festivitátis",
 1434
+],
+"festínnant": [
+"festínant",
+870
+],
+"ficióne": [
+"fictióne",
+1776
+],
+"fidèles": [
+"fidéles",
+1411
 ],
 "filia": [
 "fília",
@@ -1569,6 +2341,10 @@
 "firmaméntum",
 510
 ],
+"firmaménttum": [
+"firmaméntum",
+253
+],
 "firmiter": [
 "fírmiter",
 1182
@@ -1580,6 +2356,14 @@
 "fornicans": [
 "fórnicans",
 942
+],
+"fortíssisimi": [
+"fortíssimi",
+1837
+],
+"fortísssimum": [
+"fortíssimum",
+963
 ],
 "fragántia": [
 "fragrántia",
@@ -1625,21 +2409,41 @@
 "fundaméntum",
 1192
 ],
+"fundális": [
+"fundátis",
+1568
+],
 "fuísent": [
 "fuíssent",
 1224
+],
+"fídem": [
+"fidem",
+1019
 ],
 "fíliae": [
 "fíliæ",
 911
 ],
+"fíris": [
+"fibris",
+1424
+],
 "fیدéles": [
 "fidéles",
 1238
 ],
+"gemas": [
+"gemmas",
+857
+],
 "gemis": [
 "gemmis",
 1213
+],
+"gemnis": [
+"gemmis",
+1921
 ],
 "generaciónibus": [
 "generatiónibus",
@@ -1677,9 +2481,29 @@
 "glóriæ",
 911
 ],
+"glóriámini": [
+"gloriámini",
+384
+],
 "gubernatione": [
 "gubernatióne",
 818
+],
+"gustatis": [
+"gustátis",
+816
+],
+"généris": [
+"géneris",
+1470
+],
+"gênibus": [
+"géntibus",
+1767
+],
+"gênitibus": [
+"géntibus",
+1801
 ],
 "gênium": [
 "géntium",
@@ -1721,6 +2545,10 @@
 "hereditátis",
 400
 ],
+"heredtátem": [
+"hereditátem",
+1856
+],
 "hominibus": [
 "homínibus",
 1049
@@ -1732,6 +2560,18 @@
 "honore": [
 "honóre",
 354
+],
+"honórári": [
+"honorári",
+1235
+],
+"hujúmodi": [
+"hujúsmodi",
+504
+],
+"humanitáis": [
+"humanitátis",
+1831
 ],
 "humanitáti": [
 "humanitátis",
@@ -1749,6 +2589,14 @@
 "humilitátis",
 601
 ],
+"humilitásis": [
+"humilitátis",
+1742
+],
+"humilitáts": [
+"humilitátis",
+1829
+],
 "humilitātis": [
 "humilitátis",
 1619
@@ -1757,13 +2605,29 @@
 "humiliásti",
 570
 ],
+"humilátus": [
+"humiliátus",
+806
+],
 "humitáti": [
 "humilitátis",
 1996
 ],
+"humliáverit": [
+"humiliáverit",
+1716
+],
 "humíliábitur": [
 "humiliábitur",
 334
+],
+"humílióre": [
+"humilióre",
+1295
+],
+"humílióri": [
+"humilióri",
+1701
 ],
 "humílávimus": [
 "humiliávimus",
@@ -1777,6 +2641,10 @@
 "habére",
 481
 ],
+"hæcusque": [
+"hæc usque",
+1701
+],
 "ignorantes": [
 "ignorántes",
 1695
@@ -1784,6 +2652,22 @@
 "ignoratis": [
 "ignorátis",
 381
+],
+"illicitum": [
+"illícitum",
+2143
+],
+"illustraciónibus": [
+"illustratiónibus",
+1535
+],
+"imaginationem": [
+"imaginatiónem",
+1726
+],
+"imimícos": [
+"inimícos",
+1166
 ],
 "imitacióne": [
 "imitatióne",
@@ -1817,6 +2701,14 @@
 "ímperat",
 1700
 ],
+"imperatóreme": [
+"imperatórem",
+1227
+],
+"imperrítis": [
+"imperítis",
+896
+],
 "impetrans": [
 "ímpetrans",
 417
@@ -1836,6 +2728,10 @@
 "impium": [
 "ímpium",
 297
+],
+"imposúisti": [
+"imposuísti",
+1982
 ],
 "imíci": [
 "inimíci",
@@ -1868,6 +2764,10 @@
 "indignaciónem": [
 "indignatiónem",
 603
+],
+"inditam": [
+"índitam",
+788
 ],
 "infelicitáti": [
 "infelicitátis",
@@ -1921,9 +2821,21 @@
 "iniquitátis",
 252
 ],
+"iniquitáts": [
+"iniquitátis",
+941
+],
 "iniquitātis": [
 "iniquitátis",
 104
+],
+"innímeros": [
+"innúmeros",
+1418
+],
+"inquinatis": [
+"inquinátis",
+1918
 ],
 "inquitátem": [
 "iniquitátem",
@@ -1933,9 +2845,17 @@
 "ínquiunt",
 660
 ],
+"insipientes": [
+"insipiéntes",
+1559
+],
 "instituciónem": [
 "institutiónem",
 1157
+],
+"instituciónis": [
+"institutiónis",
+812
 ],
 "institutioni": [
 "institutióni",
@@ -1961,13 +2881,29 @@
 "intentióne",
 1207
 ],
+"intercesióne": [
+"intercessióne",
+1544
+],
 "interficiat": [
 "interfíciat",
 84
 ],
+"intermisióne": [
+"intermissióne",
+981
+],
 "interrogātus": [
 "interrogátus",
 946
+],
+"intervenzione": [
+"interventióne",
+1719
+],
+"interésis": [
+"interéstis",
+1818
 ],
 "introducat": [
 "introdúcat",
@@ -1977,9 +2913,21 @@
 "introívit",
 1128
 ],
+"intéligant": [
+"intélligant",
+985
+],
+"intéligens": [
+"intélligens",
+1622
+],
 "inténτæ": [
 "inténtæ",
 829
+],
+"intérésse": [
+"interésse",
+1771
 ],
 "intíctum": [
 "intínctum",
@@ -2005,6 +2953,10 @@
 "invíctus",
 1109
 ],
+"invios": [
+"ínvios",
+1719
+],
 "invisibilia": [
 "invisibília",
 1623
@@ -2020,6 +2972,10 @@
 "jacutúram": [
 "jactúram",
 1223
+],
+"jacátum": [
+"jactátum",
+1773
 ],
 "jejunantes": [
 "jejunántes",
@@ -2065,6 +3021,10 @@
 "judicéntur",
 989
 ],
+"juramméntum": [
+"juraméntum",
+963
+],
 "justificationes": [
 "justificatiónes",
 103
@@ -2080,6 +3040,10 @@
 "justíttiam": [
 "justítiam",
 137
+],
+"jádvenæ": [
+"ádvenæ",
+1483
 ],
 "lamberti": [
 "lambérti",
@@ -2125,17 +3089,37 @@
 "lenitátis",
 496
 ],
+"liberalitáts": [
+"liberalitátis",
+1829
+],
 "liberandum": [
 "liberándum",
 86
+],
+"liberrávit": [
+"liberávit",
+1787
 ],
 "libertáti": [
 "libertátis",
 662
 ],
+"libertáts": [
+"libertátis",
+1829
+],
+"liberáverrit": [
+"liberáverit",
+1412
+],
 "lilium": [
 "lílium",
 1096
+],
+"linítejánuas": [
+"liníte jánuas",
+1460
 ],
 "longanimitáti": [
 "longanimitátis",
@@ -2152,6 +3136,18 @@
 "loquentur": [
 "loquéntur",
 1047
+],
+"lucrifiant": [
+"lucrifíant",
+1528
+],
+"lucrificicit": [
+"lucrifécit",
+1509
+],
+"lucrácere": [
+"lucrifácere",
+1542
 ],
 "lætatur": [
 "lætátur",
@@ -2213,9 +3209,21 @@
 "mandátis",
 103
 ],
+"mandátiis": [
+"mandátis",
+926
+],
 "manibus": [
 "mánibus",
 660
+],
+"mansisset": [
+"mansísset",
+1523
+],
+"marito": [
+"maríto",
+1429
 ],
 "meditationibus": [
 "meditatiónibus",
@@ -2224,6 +3232,10 @@
 "meminnérimus": [
 "meminérimus",
 1097
+],
+"memórriæ": [
+"memóriæ",
+1804
 ],
 "mendācio": [
 "mendácio",
@@ -2297,6 +3309,10 @@
 "mitigátis",
 586
 ],
+"modulatis": [
+"modulátis",
+1105
+],
 "momenta": [
 "moménta",
 999
@@ -2349,9 +3365,17 @@
 "mystérium",
 328
 ],
+"métibus": [
+"méntibus",
+1817
+],
 "mílium": [
 "míllium",
 1348
+],
+"múlierem": [
+"mulíerem",
+1167
 ],
 "múlieris": [
 "mulíeris",
@@ -2381,6 +3405,10 @@
 "negántes",
 755
 ],
+"negliggéntiis": [
+"negligéntiis",
+2146
+],
 "negligátiis": [
 "negligátis",
 573
@@ -2388,6 +3416,10 @@
 "negotiatio": [
 "negotiátio",
 1519
+],
+"nequiissimis": [
+"nequíssimis",
+1692
 ],
 "nequitia": [
 "nequítia",
@@ -2405,13 +3437,25 @@
 "nicoláo",
 1043
 ],
+"nimiam": [
+"nímiam",
+1613
+],
 "nitióres": [
 "nitidióres",
 1803
 ],
+"nobilísimis": [
+"nobilíssimis",
+1477
+],
 "nobiscum": [
 "nobíscum",
 703
+],
+"nobissic": [
+"nobis sic",
+1678
 ],
 "nominātur": [
 "nominátur",
@@ -2433,6 +3477,10 @@
 "novitátis",
 612
 ],
+"nulis": [
+"nullis",
+1481
+],
 "nullius": [
 "nullíus",
 1326
@@ -2449,25 +3497,61 @@
 "númerus",
 2158
 ],
+"numnus": [
+"nummus",
+1871
+],
+"nuncupatis": [
+"nuncupátis",
+1830
+],
 "nuntiante": [
 "nuntiánte",
 1874
+],
+"nímeri": [
+"númeri",
+1996
 ],
 "nímerum": [
 "númerum",
 1227
 ],
+"nóbilelem": [
+"nóbilem",
+1489
+],
 "nулum": [
 "nullum",
 1218
+],
+"obdiénter": [
+"obediénter",
+2137
+],
+"obediétia": [
+"obediéntia",
+1651
+],
+"obistere": [
+"obsístere",
+1974
 ],
 "observationes": [
 "observatiónes",
 582
 ],
+"ocasiónem": [
+"occasiónem",
+1635
+],
 "occidet": [
 "occídet",
 518
+],
+"occidisset": [
+"occidísset",
+977
 ],
 "occidáti": [
 "occidátis",
@@ -2481,6 +3565,10 @@
 "occúrrite",
 322
 ],
+"ocúrrit": [
+"occúrrit",
+1846
+],
 "ocúrsus": [
 "occúrsus",
 757
@@ -2488,6 +3576,10 @@
 "omnipotenti": [
 "omnipoténti",
 127
+],
+"omnípogtens": [
+"omnípotens",
+1383
 ],
 "operante": [
 "operánte",
@@ -2501,9 +3593,17 @@
 "opéribus",
 547
 ],
+"opitulante": [
+"opitulánte",
+1509
+],
 "oportet": [
 "opórtet",
 1450
+],
+"oportuisset": [
+"oportuísset",
+996
 ],
 "opprimuntur": [
 "opprimúntur",
@@ -2537,9 +3637,21 @@
 "oríginem",
 995
 ],
+"ostendátsi": [
+"ostendátis",
+1878
+],
 "ostensionóne": [
 "ostensióne",
 1079
+],
+"papertátem": [
+"paupertátem",
+871
+],
+"papris": [
+"patris",
+577
 ],
 "parentes": [
 "paréntes",
@@ -2553,17 +3665,37 @@
 "partícipem",
 546
 ],
+"pasebátur": [
+"pascebátur",
+1872
+],
+"pasiónis": [
+"passiónis",
+1560
+],
 "patientiæ": [
 "patiéntiæ",
 601
+],
+"patiétiam": [
+"patiéntiam",
+1490
 ],
 "patricia": [
 "patrícia",
 1510
 ],
+"pauertáte": [
+"paupertáte",
+1865
+],
 "paupertatis": [
 "paupertátis",
 1748
+],
+"paupertáis": [
+"paupertátis",
+1383
 ],
 "paupertātis": [
 "paupertátis",
@@ -2585,13 +3717,41 @@
 "peccátor",
 876
 ],
+"pedísti": [
+"petísti",
+1425
+],
 "peragrarunt": [
 "peragrárunt",
 2163
 ],
+"percúsit": [
+"percússit",
+1464
+],
+"percúsus": [
+"percússus",
+848
+],
+"perditioníne": [
+"perditióne",
+1102
+],
 "perditis": [
 "pérditis",
 1303
+],
+"perduxissent": [
+"perduxíssent",
+1888
+],
+"perduxisset": [
+"perduxísset",
+1599
+],
+"peregrinante": [
+"peregrinánte",
+1719
 ],
 "pereáti": [
 "pereátis",
@@ -2613,17 +3773,41 @@
 "perfectiónem",
 1135
 ],
+"perfectioníne": [
+"perfectióne",
+1789
+],
+"perforatis": [
+"perforátis",
+1640
+],
 "perfúcta": [
 "perfúncta",
 1105
+],
+"perméscerent": [
+"pertiméscerent",
+1086
 ],
 "persecuciónem": [
 "persecutiónem",
 1119
 ],
+"persecuciónes": [
+"persecutiónes",
+1842
+],
 "persequentibus": [
 "persequéntibus",
 113
+],
+"perturbantes": [
+"perturbántes",
+1573
+],
+"peticiónem": [
+"petitiónem",
+854
 ],
 "peticiónes": [
 "petitiónes",
@@ -2641,6 +3825,14 @@
 "pietátis",
 549
 ],
+"pietatisque": [
+"pietatísque",
+1472
+],
+"pietáts": [
+"pietátis",
+1423
+],
 "pietātis": [
 "pietátis",
 823
@@ -2652,6 +3844,10 @@
 "placuisset": [
 "placuísset",
 1232
+],
+"planttáta": [
+"plantáta",
+1638
 ],
 "ploravit": [
 "plorávit",
@@ -2689,6 +3885,10 @@
 "possessiónis",
 1237
 ],
+"possidétes": [
+"possidéntes",
+1837
+],
 "possimus": [
 "possímus",
 1533
@@ -2705,6 +3905,14 @@
 "potestátis",
 1097
 ],
+"potuisset": [
+"potuísset",
+851
+],
+"povit": [
+"fovit",
+1756
+],
 "praecéptum": [
 "præcéptum",
 1956
@@ -2712,6 +3920,10 @@
 "pravitáti": [
 "pravitátis",
 1417
+],
+"pretiónis": [
+"pretiósis",
+1419
 ],
 "principi": [
 "príncipi",
@@ -2737,6 +3949,10 @@
 "probitátis",
 1273
 ],
+"probátiis": [
+"probátis",
+1831
+],
 "procuracióni": [
 "procuratióni",
 995
@@ -2748,6 +3964,14 @@
 "proficiscens": [
 "proficíscens",
 1053
+],
+"prohírent": [
+"prohibérent",
+918
+],
+"promisisset": [
+"promisísset",
+908
 ],
 "promittuntur": [
 "promittúntur",
@@ -2769,13 +3993,29 @@
 "propitiatiónis",
 1835
 ],
+"proponeéretur": [
+"proponerétur",
+1544
+],
 "propriam": [
 "própriam",
 1532
 ],
+"propóssita": [
+"propósita",
+1489
+],
+"proseccútus": [
+"prosecútus",
+1787
+],
 "proseculáta": [
 "prosecúta",
 1174
+],
+"proseçúti": [
+"prosecúti",
+1202
 ],
 "protectione": [
 "protectióne",
@@ -2797,13 +4037,45 @@
 "prudéntibus",
 1199
 ],
+"præcipitur": [
+"præcípitur",
+1716
+],
+"præcínti": [
+"præcíncti",
+1817
+],
 "prædicationi": [
 "prædicatióni",
 1189
 ],
+"prædicationione": [
+"prædicatióne",
+1530
+],
 "prædicationóne": [
 "prædicatióne",
 557
+],
+"prædicióne": [
+"prædicatióne",
+1888
+],
+"prædixisse": [
+"prædixísse",
+721
+],
+"prædixisset": [
+"prædixísset",
+721
+],
+"prædícánda": [
+"prædicánda",
+2013
+],
+"prælii": [
+"prœlii",
+849
 ],
 "prænúnttians": [
 "prænúntians",
@@ -2813,9 +4085,17 @@
 "præoccupáti",
 542
 ],
+"præparamus": [
+"præparámus",
+1569
+],
 "præparátiis": [
 "præparátis",
 2002
+],
+"præscierat": [
+"præscíerat",
+1682
 ],
 "præsilis": [
 "præsulis",
@@ -2825,6 +4105,10 @@
 "præésse",
 1978
 ],
+"præéntia": [
+"præséntia",
+1560
+],
 "prórium": [
 "próprium",
 1695
@@ -2832,6 +4116,10 @@
 "próxmum": [
 "próximum",
 552
+],
+"pubertatis": [
+"pubertátis",
+952
 ],
 "publicítiam": [
 "pudicítiam",
@@ -2848,6 +4136,10 @@
 "puniendos": [
 "puniéndos",
 1495
+],
+"pupílis": [
+"pupíllis",
+1870
 ],
 "purgationis": [
 "purgatiónis",
@@ -2869,6 +4161,10 @@
 "puritátis",
 1707
 ],
+"puritáts": [
+"puritátis",
+1423
+],
 "puritātis": [
 "puritátis",
 1750
@@ -2880,6 +4176,10 @@
 "pávulis": [
 "párvulis",
 1199
+],
+"pénétrans": [
+"pénetrans",
+132
 ],
 "póside": [
 "pósside",
@@ -2897,13 +4197,29 @@
 "pósitos",
 1156
 ],
+"póssuit": [
+"pósuit",
+896
+],
+"pósumus": [
+"póssumus",
+968
+],
 "pœnitétiæ": [
 "pœniténtiæ",
 1199
 ],
+"pœnítentiális": [
+"pœnitentiális",
+1751
+],
 "quadraginta": [
 "quadragínta",
 371
+],
+"questiones": [
+"questiónes",
+1831
 ],
 "quærebatis": [
 "quærebátis",
@@ -2916,6 +4232,10 @@
 "quæsums": [
 "quæsumus",
 599
+],
+"raciónem": [
+"ratiónem",
+1799
 ],
 "raphaëlem": [
 "raphaélem",
@@ -2933,6 +4253,10 @@
 "ratiónis",
 962
 ],
+"rationum": [
+"ratiónum",
+1827
+],
 "recepērunt": [
 "recepérunt",
 989
@@ -2949,6 +4273,10 @@
 "recipiátis",
 540
 ],
+"recuperanda": [
+"recuperánda",
+1617
+],
 "reddidit": [
 "réddidit",
 1720
@@ -2960,6 +4288,10 @@
 "redénda": [
 "reddénda",
 1118
+],
+"redúxisse": [
+"reduxísse",
+1135
 ],
 "reformationóne": [
 "reformatióne",
@@ -2973,9 +4305,17 @@
 "regiónibus",
 1691
 ],
+"regnantes": [
+"regnántes",
+2143
+],
 "regulam": [
 "régulam",
 1435
+],
+"regíones": [
+"regiónes",
+1188
 ],
 "religiosisque": [
 "religiosísque",
@@ -2989,17 +4329,33 @@
 "relínquens",
 1691
 ],
+"reluctante": [
+"reluctánte",
+1831
+],
 "reluctantem": [
 "reluctántem",
 1196
+],
+"repararásti": [
+"reparásti",
+1663
 ],
 "repentino": [
 "repentíno",
 1265
 ],
+"reprobatis": [
+"reprobátis",
+1436
+],
 "repromisit": [
 "repromísit",
 1324
+],
+"requiéssent": [
+"requiéscent",
+1622
 ],
 "respice": [
 "réspice",
@@ -3025,6 +4381,14 @@
 "resurrectiónis",
 606
 ],
+"revelaciónem": [
+"revelatiónem",
+1702
+],
+"revelationínum": [
+"revelatiónum",
+1450
+],
 "sabbata": [
 "sábbata",
 619
@@ -3041,9 +4405,17 @@
 "sacrifícium",
 580
 ],
+"sacérdotále": [
+"sacerdotále",
+1192
+],
 "samaritānus": [
 "samaritánus",
 593
+],
+"sanctificaciónis": [
+"sanctificatiónis",
+999
 ],
 "sanctificans": [
 "sanctíficans",
@@ -3081,13 +4453,25 @@
 "sanctitátis",
 1061
 ],
+"sanctitáis": [
+"sanctitátis",
+1887
+],
 "sanctitáti": [
 "sanctitátis",
 1034
 ],
+"sanctitáts": [
+"sanctitátis",
+1829
+],
 "sanctitātis": [
 "sanctitátis",
 279
+],
+"sanctísssimum": [
+"sanctíssimum",
+815
 ],
 "sanguine": [
 "sánguine",
@@ -3121,6 +4505,10 @@
 "scándalum",
 217
 ],
+"sceptramunditémperas": [
+"sceptra mundi témperas",
+2144
+],
 "schismalítteris": [
 "schisma lítteris",
 1484
@@ -3141,6 +4529,10 @@
 "sciátis",
 1023
 ],
+"scióntes": [
+"sciéntes",
+981
+],
 "scripptúras": [
 "scriptúras",
 1159
@@ -3152,6 +4544,10 @@
 "securitáti": [
 "securitátis",
 1622
+],
+"sedisse": [
+"sedísse",
+1698
 ],
 "segundo": [
 "secúndo",
@@ -3177,6 +4573,10 @@
 "senténtia",
 1400
 ],
+"sentétiam": [
+"senténtiam",
+1151
+],
 "septuaginta": [
 "septuagínta",
 1135
@@ -3197,6 +4597,10 @@
 "sérviet",
 884
 ],
+"serviénus": [
+"serviémus",
+838
+],
 "sexaginta": [
 "sexagínta",
 1403
@@ -3212,6 +4616,10 @@
 "significationes": [
 "significatiónes",
 522
+],
+"significationis": [
+"significatiónis",
+1482
 ],
 "significet": [
 "signíficet",
@@ -3241,6 +4649,10 @@
 "singulári",
 2160
 ],
+"singulos": [
+"síngulos",
+1925
+],
 "sinistro": [
 "sinístro",
 1210
@@ -3269,6 +4681,18 @@
 "solemnitátis",
 228
 ],
+"soluciónem": [
+"solutiónem",
+1149
+],
+"solémini": [
+"solémni",
+1543
+],
+"soléminiis": [
+"solémniis",
+1633
+],
 "sortitus": [
 "sortítus",
 967
@@ -3276,6 +4700,14 @@
 "spectante": [
 "spectánte",
 1309
+],
+"spléndidius": [
+"splendídius",
+1484
+],
+"square": [
+"quare",
+851
 ],
 "sterilitatis": [
 "sterilitátis",
@@ -3301,6 +4733,10 @@
 "suavitátis",
 501
 ],
+"suavitális": [
+"suavitátis",
+2022
+],
 "suavitáti": [
 "suavitátis",
 1034
@@ -3308,6 +4744,10 @@
 "suavitātis": [
 "suavitátis",
 279
+],
+"subjectioníone": [
+"subjectióne",
+1528
 ],
 "subjúoctum": [
 "subjúnctum",
@@ -3317,13 +4757,29 @@
 "sublátis",
 1692
 ],
+"submísérunt": [
+"submisérunt",
+350
+],
 "substantia": [
 "substántia",
 1949
 ],
+"substituens": [
+"substítuens",
+1752
+],
 "subversio": [
 "subvérsio",
 971
+],
+"successa": [
+"succénsa",
+1518
+],
+"succépto": [
+"suscépto",
+1568
 ],
 "sucénsus": [
 "succénsus",
@@ -3348,6 +4804,10 @@
 "superbias": [
 "supérbias",
 621
+],
+"superléctilem": [
+"supelléctilem",
+1497
 ],
 "supernum": [
 "supérnum",
@@ -3397,6 +4857,14 @@
 "sábbata",
 908
 ],
+"sáculos": [
+"sácculos",
+1996
+],
+"ságuinem": [
+"sánguinem",
+794
+],
 "ságuinis": [
 "sánguinis",
 1611
@@ -3409,13 +4877,37 @@
 "sánguinem",
 518
 ],
+"sépelíssent": [
+"sepelíssent",
+844
+],
+"sìmul": [
+"simul",
+897
+],
+"sìne": [
+"sine",
+1983
+],
 "sínulas": [
 "síngulas",
 359
 ],
+"sínulis": [
+"síngulis",
+1572
+],
 "sòciis": [
 "sóciis",
 1087
+],
+"súffcis": [
+"súfficis",
+1685
+],
+"súficit": [
+"súfficit",
+2007
 ],
 "súplices": [
 "súpplices",
@@ -3433,13 +4925,29 @@
 "tempestátis",
 804
 ],
+"tendétes": [
+"tendéntes",
+1837
+],
 "teneáti": [
 "teneátis",
 1106
 ],
+"teneátsi": [
+"teneátis",
+2014
+],
+"tentaciónem": [
+"tentatiónem",
+1942
+],
 "tentantes": [
 "tentántes",
 1438
+],
+"teris": [
+"terris",
+1927
 ],
 "terroribus": [
 "terróribus",
@@ -3473,6 +4981,10 @@
 "tranquillitáte",
 1086
 ],
+"transféri": [
+"transférri",
+1842
+],
 "transiit": [
 "tránsiit",
 1989
@@ -3488,6 +5000,14 @@
 "translationis": [
 "translatiónis",
 1834
+],
+"transmigratis": [
+"transmigrátis",
+925
+],
+"transéúntes": [
+"transeúntes",
+253
 ],
 "tribuisti": [
 "tribuísti",
@@ -3513,17 +5033,41 @@
 "trinitáte",
 472
 ],
+"triúmphatóri": [
+"triumphatóri",
+605
+],
+"truncatis": [
+"truncátis",
+1814
+],
 "tránsiiit": [
 "tránsiit",
 1192
+],
+"tránsneas": [
+"tránseas",
+863
 ],
 "tríумphos": [
 "triúmphos",
 1238
 ],
+"tumétes": [
+"tuméntes",
+1844
+],
 "tèmporis": [
 "témporis",
 430
+],
+"témppore": [
+"témpore",
+1437
+],
+"ubérime": [
+"ubérrime",
+1625
 ],
 "undique": [
 "úndique",
@@ -3553,9 +5097,21 @@
 "univérsus",
 1279
 ],
+"universæ": [
+"univérsæ",
+1433
+],
 "univérsomundo": [
 "univérso mundo",
 1127
+],
+"unáimes": [
+"unánimes",
+1825
+],
+"utilitatis": [
+"utilitátis",
+1585
 ],
 "utiliter": [
 "utíliter",
@@ -3564,6 +5120,10 @@
 "valeamus": [
 "valeámus",
 1404
+],
+"valídúmque": [
+"validúmque",
+1485
 ],
 "varias": [
 "várias",
@@ -3580,6 +5140,10 @@
 "velamento": [
 "velaménto",
 1638
+],
+"venenatis": [
+"venenátis",
+1158
 ],
 "venerantes": [
 "venerántes",
@@ -3609,6 +5173,10 @@
 "veritátis",
 104
 ],
+"vestórum": [
+"vestrórum",
+951
+],
 "vetustátiis": [
 "vetustátis",
 612
@@ -3633,13 +5201,29 @@
 "vidísset",
 520
 ],
+"viduitáis": [
+"viduitátis",
+1871
+],
 "viduitáti": [
 "viduitátis",
 909
 ],
+"vidéam": [
+"vídeam",
+522
+],
+"vidéant": [
+"vídeant",
+1995
+],
 "vigiclándum": [
 "vigilándum",
 1215
+],
+"vigiliisque": [
+"vigiliísque",
+1584
 ],
 "viglándum": [
 "vigilándum",
@@ -3648,6 +5232,14 @@
 "vigílándum": [
 "vigilándum",
 1116
+],
+"villico": [
+"víllico",
+969
+],
+"villicum": [
+"víllicum",
+969
 ],
 "villicus": [
 "víllicus",
@@ -3676,6 +5268,10 @@
 "virginitatis": [
 "virginitátis",
 452
+],
+"virginitátistúdio": [
+"virginitátis stúdio",
+1520
 ],
 "virginitātis": [
 "virginitátis",
@@ -3729,6 +5325,10 @@
 "voluntátis",
 967
 ],
+"voluntáis": [
+"voluntátis",
+2134
+],
 "voluntātis": [
 "voluntátis",
 2173
@@ -3740,6 +5340,10 @@
 "votique": [
 "votíque",
 1399
+],
+"vénire": [
+"veníre",
+911
 ],
 "vícitema": [
 "víctimam",
@@ -3761,6 +5365,10 @@
 "Æternitátis",
 1858
 ],
+"Überem": [
+"Uberem",
+1212
+],
 "ádita": [
 "áddita",
 1612
@@ -3769,13 +5377,25 @@
 "áliquo",
 576
 ],
+"ápetant": [
+"áppetant",
+805
+],
 "áuferret": [
 "áuferet",
 328
 ],
+"älterum": [
+"álterum",
+1496
+],
 "æcuménico": [
 "œcuménico",
 1226
+],
+"ædificaciónem": [
+"ædificatiónem",
+1866
 ],
 "ægrotantem": [
 "ægrotántem",
@@ -3797,6 +5417,30 @@
 "ætátis",
 1103
 ],
+"ætáts": [
+"ætátis",
+1829
+],
+"æténum": [
+"ætérnum",
+1552
+],
+"ætérnitásis": [
+"ætérnitátis",
+1742
+],
+"çólligit": [
+"cólligit",
+1494
+],
+"édret": [
+"éderet",
+1779
+],
+"éexprimens": [
+"éxprimens",
+1646
+],
 "éficit": [
 "éfficit",
 1219
@@ -3805,17 +5449,57 @@
 "evéctus",
 1208
 ],
+"événiant": [
+"evéniant",
+876
+],
+"événiunt": [
+"evéniunt",
+876
+],
 "événtu": [
 "evéntu",
 1208
+],
+"ímperrat": [
+"ímperat",
+1151
+],
+"íntácta": [
+"intácta",
+1729
+],
+"íscio": [
+"ínscio",
+1416
+],
+"ísraëlítæ": [
+"Israëlítæ",
+1441
+],
+"òrganis": [
+"órganis",
+1879
 ],
 "ónnia": [
 "ómnia",
 1231
 ],
+"óoccupans": [
+"óccupans",
+931
+],
 "мessis": [
 "messis",
 1989
+],
+"humíliávit": [
+"humiliávit",
+400
+],
+"allélúia": [
+"allelúia",
+770
 ]
 },
 "ctx": [
@@ -6457,6 +8141,1565 @@
 "Cum",
 "non",
 534
+],
+[
+"Apostoli",
+"Apóstoli",
+"Pauli",
+"prædicatióne",
+1129
+],
+[
+"Crucifixum",
+"Crucifíxum",
+"ingréssus",
+"vidit",
+1184
+],
+[
+"Dominationes",
+"Dominatiónes",
+"non",
+"non",
+1907
+],
+[
+"Dominationes",
+"Dominatiónes",
+"et",
+"Principátus",
+1352
+],
+[
+"Dominici",
+"Domínici",
+"Felix",
+"plaude",
+1340
+],
+[
+"Generationem",
+"Generatiónem",
+"Prophétam",
+"ejus",
+375
+],
+[
+"Joannem",
+"Joánnem",
+"decollávi",
+"ipse",
+1444
+],
+[
+"Joannis",
+"Joánnis",
+"beáti",
+"Apóstoli",
+361
+],
+[
+"Litteris",
+"Lítteris",
+"dedit",
+"ac",
+1158
+],
+[
+"Mariæ",
+"Maríæ",
+"beátæ",
+"de",
+1137
+],
+[
+"Participem",
+"Partícipem",
+"",
+"me",
+546
+],
+[
+"Participem",
+"Partícipem",
+"Glória",
+"",
+546
+],
+[
+"Pontificem",
+"Pontíficem",
+"atque",
+"míttere",
+1228
+],
+[
+"Pontificum",
+"Pontíficum",
+"Romanórum",
+"electiónes",
+1422
+],
+[
+"Resurrectione",
+"Resurrectióne",
+"gloriósa",
+"tua",
+1002
+],
+[
+"Sagittæ",
+"Sagíttæ",
+"Psalmístam",
+"parvulórum",
+560
+],
+[
+"Septuaginta",
+"Septuagínta",
+"in",
+"legátur",
+371
+],
+[
+"Ignorantes",
+"Ignorántes",
+"trahébant",
+"rudésque",
+1695
+],
+[
+"Trinitas",
+"Trínitas",
+"Deitáte",
+"In",
+79
+],
+[
+"antequam",
+"ántequam",
+"qua",
+"géntibus",
+449
+],
+[
+"astrictis",
+"astríctis",
+"jurejurándo",
+"univérsos",
+381
+],
+[
+"audiat",
+"áudiat",
+"te",
+"constitútus",
+850
+],
+[
+"benedictionis",
+"benedictiónis",
+"Pontíficem",
+"tuæ",
+1483
+],
+[
+"Benedictum",
+"Benedíctum",
+"beátum",
+"Pontíficem",
+1483
+],
+[
+"benedictus",
+"benedíctus",
+"ómnia",
+"Deus",
+924
+],
+[
+"candidæ",
+"cándidæ",
+"spécie",
+"colúmbæ",
+1415
+],
+[
+"cogitationum",
+"cogitatiónum",
+"quia",
+"suárum",
+522
+],
+[
+"considera",
+"consídera",
+"et",
+"quóniam",
+611
+],
+[
+"cæcitatis",
+"cæcitátis",
+"injúriam",
+"avértit",
+1973
+],
+[
+"dicite",
+"dícite",
+"confortámini",
+"Ecce",
+81
+],
+[
+"dimissis",
+"dimíssis",
+"duplícibus",
+"Lætánter",
+1751
+],
+[
+"divinæ",
+"divínæ",
+"antídotum",
+"reconciliatiónis",
+1257
+],
+[
+"filiæ",
+"fíliæ",
+"montem",
+"Sion",
+83
+],
+[
+"infixæ",
+"infíxæ",
+"tuæ",
+"sunt",
+1754
+],
+[
+"invicem",
+"ínvicem",
+"diligátis",
+"sicut",
+1941
+],
+[
+"justitiam",
+"justítiam",
+"júdicas",
+"Glória",
+82
+],
+[
+"justitiam",
+"justítiam",
+"júdicas",
+"",
+82
+],
+[
+"opiniones",
+"opiniónes",
+"philosophíæ",
+"hic",
+1097
+],
+[
+"orationum",
+"oratiónum",
+"præviis",
+"stúdiis",
+1754
+],
+[
+"ordinationi",
+"ordinatióni",
+"Dei",
+"resístit",
+441
+],
+[
+"ordinationibus",
+"ordinatiónibus",
+"Ecclesiárum",
+"occupáto",
+1097
+],
+[
+"prædicatione",
+"prædicatióne",
+"Dei",
+"informávit",
+1422
+],
+[
+"prædicationem",
+"prædicatiónem",
+"in",
+"discípulos",
+1997
+],
+[
+"principia",
+"princípia",
+"cápiunt",
+"æternitátis",
+368
+],
+[
+"principium",
+"princípium",
+"omne",
+"génitus",
+1907
+],
+[
+"probatis",
+"probátis",
+"ac",
+"ab",
+1655
+],
+[
+"præcipuum",
+"præcípuum",
+"esse",
+"cui",
+591
+],
+[
+"sagittæ",
+"sagíttæ",
+"sicut",
+"infíxa",
+464
+],
+[
+"unitatis",
+"unitátis",
+"et",
+"conciliatórem",
+1421
+],
+[
+"vineam",
+"víneam",
+"excoléndam",
+"suam",
+513
+],
+[
+"vivificans",
+"vivíficans",
+"et",
+"Occídit",
+1125
+],
+[
+"ædificationem",
+"ædificatiónem",
+"quod",
+"ex",
+1288
+],
+[
+"æmulatione",
+"æmulatióne",
+"Dei",
+"despóndi",
+2009
+],
+[
+"magnificat",
+"magníficat",
+"sic",
+"sed",
+1755
+],
+[
+"inclyta",
+"ínclyta",
+"vita",
+"",
+1907
+],
+[
+"philosophiæ",
+"philosophíæ",
+"enim",
+"culmen",
+1512
+],
+[
+"secundum",
+"secúndum",
+"unusquísque",
+"fídei",
+1988
+],
+[
+"secundum",
+"secúndum",
+"grátia",
+"mensúram",
+1988
+],
+[
+"simplicem",
+"símplicem",
+"culmen",
+"esse",
+1512
+],
+[
+"vicerit",
+"vícerit",
+"Immolátus",
+"De",
+79
+],
+[
+"viderat",
+"víderat",
+"quem",
+"Móyses",
+421
+],
+[
+"tu",
+"tui",
+"ortus",
+"Deo",
+436
+],
+[
+"fero",
+"ferro",
+"ímpio",
+"præcidéndum",
+382
+],
+[
+"próprio",
+"próprie",
+"ídeo",
+"signantérque",
+556
+],
+[
+"puta",
+"putas",
+"Quis",
+"major",
+1352
+],
+[
+"præliis",
+"prœliis",
+"in",
+"et",
+920
+],
+[
+"festivitáti",
+"festivitátis",
+"ventúræ",
+"splendor",
+425
+],
+[
+"perfectionémque",
+"perfectiónem absolutionémque",
+"quæ",
+"compléctitur",
+450
+],
+[
+"iisdem",
+"iísdem",
+"sub",
+"tegébat",
+1305
+],
+[
+"Príncipibus",
+"Princípibus",
+"potestátem",
+"sacerdótum",
+1124
+],
+[
+"prælio",
+"prœlio",
+"de",
+"et",
+834
+],
+[
+"lego",
+"lege",
+"in",
+"Dómini",
+1486
+],
+[
+"negotiæ",
+"negótia",
+"gravíssima",
+"Deo",
+1510
+],
+[
+"tertia",
+"tértium",
+"sapphírus",
+"chalcedónius",
+1840
+],
+[
+"puta",
+"putas",
+"quam",
+"non",
+1858
+],
+[
+"tum",
+"tuum",
+"Confessórem",
+"plena",
+1861
+],
+[
+"Vírgo",
+"Virgo",
+"immaculáta",
+"júgiter",
+1165
+],
+[
+"páuper",
+"páupere",
+"transvértas",
+"Animam",
+884
+],
+[
+"púros",
+"púeros",
+"vísere",
+"christiána",
+1477
+],
+[
+"quísum",
+"qui sum",
+"ipsi",
+"Dóminus",
+1802
+],
+[
+"vídeo",
+"vídeam",
+"et",
+"quanta",
+1736
+],
+[
+"venerabilem",
+"venerábilem",
+"præter",
+"Jordánum",
+1383
+],
+[
+"créator",
+"creátor",
+"quod",
+"ómnium",
+974
+],
+[
+"illius",
+"illíus",
+"puéllæ",
+"nomen",
+1164
+],
+[
+"Martyris",
+"Mártyris",
+"et",
+"tuæ",
+1153
+],
+[
+"induit",
+"índuit",
+"jucunditátis",
+"eum",
+1949
+],
+[
+"Joannem",
+"Joánnem",
+"beátum",
+"Confessórem",
+1572
+],
+[
+"Joannem",
+"Joánnem",
+"sanctum",
+"Confessórem",
+1572
+],
+[
+"confessione",
+"confessióne",
+"sua",
+"cognóvimus",
+1527
+],
+[
+"Benedictus",
+"Benedíctus",
+"dicens",
+"Dóminus",
+1431
+],
+[
+"Maledictus",
+"Maledíctus",
+"est",
+"omnis",
+1666
+],
+[
+"Joannis",
+"Joánnis",
+"sublímis",
+"sánctitas",
+1692
+],
+[
+"officia",
+"offícia",
+"pietátis",
+"tum",
+1761
+],
+[
+"igitur",
+"ígitur",
+"Nullus",
+"córporum",
+1774
+],
+[
+"Sanctitatis",
+"Sanctitátis",
+"coégit",
+"inde",
+1788
+],
+[
+"Joanne",
+"Joánne",
+"major",
+"Baptísta",
+1814
+],
+[
+"propriis",
+"própriis",
+"Sacraménta",
+"mánibus",
+1829
+],
+[
+"populo",
+"pópulo",
+"adhuc",
+"tuo",
+1845
+],
+[
+"Assumptionem",
+"Assumptiónem",
+"tuam",
+"Quia",
+1592
+],
+[
+"Benedicta",
+"Benedícta",
+"",
+"sit",
+792
+],
+[
+"Benedicta",
+"Benedícta",
+"Amen",
+"sit",
+792
+],
+[
+"Bernardum",
+"Bernárdum",
+"beátum",
+"minístrum",
+1605
+],
+[
+"Caritatis",
+"Caritátis",
+"nómine",
+"puellárum",
+1509
+],
+[
+"Contemnentes",
+"Contemnéntes",
+"ætérnum",
+"aulam",
+1852
+],
+[
+"Crescente",
+"Crescénte",
+"delectabátur",
+"ætáte",
+1863
+],
+[
+"Joannam",
+"Joánnam",
+"beátam",
+"Francíscam",
+1607
+],
+[
+"Joannes",
+"Joánnes",
+"erat",
+"Qui",
+1837
+],
+[
+"Magistri",
+"Magístri",
+"id",
+"Albérti",
+1865
+],
+[
+"Magistro",
+"Magístro",
+"divíno",
+"álias",
+2138
+],
+[
+"Nativitas",
+"Natívitas",
+"",
+"tua",
+1654
+],
+[
+"Nativitas",
+"Natívitas",
+"Amen",
+"tua",
+1654
+],
+[
+"Pontifex",
+"Póntifex",
+"Nonus",
+"Máximus",
+1701
+],
+[
+"Martyris",
+"Mártyris",
+"Marcélli",
+"tui",
+1645
+],
+[
+"Alexandro",
+"Alexándro",
+"Decémbris",
+"imperatóre",
+1879
+],
+[
+"Pontificem",
+"Pontíficem",
+"Románum",
+"Missam",
+1842
+],
+[
+"Pontificibus",
+"Pontifícibus",
+"Summis",
+"magnópere",
+1619
+],
+[
+"Pontificum",
+"Pontíficum",
+"atque",
+"Cornélii",
+1686
+],
+[
+"Sanctificavit",
+"Sanctificávit",
+"",
+"Dóminus",
+1913
+],
+[
+"Sanctificavit",
+"Sanctificávit",
+"Amen",
+"Dóminus",
+1913
+],
+[
+"Theologiæ",
+"Theologíæ",
+"et",
+"grádibus",
+1535
+],
+[
+"adoramus",
+"adorámus",
+"Crucem",
+"Dómine",
+1670
+],
+[
+"adoramus",
+"adorámus",
+"tuam",
+"Dómine",
+1670
+],
+[
+"altera",
+"áltera",
+"ejus",
+"et",
+1555
+],
+[
+"amica",
+"amíca",
+"Surge",
+"mea",
+1169
+],
+[
+"aperte",
+"apérte",
+"volúminis",
+"declárat",
+1784
+],
+[
+"aspicere",
+"aspícere",
+"formam",
+"figúram",
+815
+],
+[
+"benedictionis",
+"benedictiónis",
+"suæ",
+"auxílium",
+1662
+],
+[
+"commissum",
+"commíssum",
+"Damiáno",
+"fuísset",
+1799
+],
+[
+"familia",
+"família",
+"Valesiórum",
+"ortus",
+1872
+],
+[
+"fuisse",
+"fuísse",
+"Deo",
+"donátum",
+1573
+],
+[
+"impossibile",
+"impossíbile",
+"quibus",
+"est",
+963
+],
+[
+"incrementum",
+"increméntum",
+"fídei",
+"beátum",
+1572
+],
+[
+"invicem",
+"ínvicem",
+"sibi",
+"utriúsque",
+1560
+],
+[
+"justitiæ",
+"justítiæ",
+"via",
+"errántes",
+1692
+],
+[
+"lætificet",
+"lætíficet",
+"vinum",
+"cor",
+817
+],
+[
+"lætitia",
+"lætítia",
+"gemináta",
+"hodiérnæ",
+1434
+],
+[
+"glorificat",
+"gloríficat",
+"illíus",
+"contubérnium",
+1777
+],
+[
+"imperans",
+"ímperans",
+"inférno",
+"seu",
+1726
+],
+[
+"inferiorem",
+"inferiórem",
+"ad",
+"ut",
+1472
+],
+[
+"intelligitur",
+"intellígitur",
+"Salvátor",
+"quod",
+505
+],
+[
+"millia",
+"míllia",
+"eórum",
+"míllium",
+1718
+],
+[
+"morientes",
+"moriéntes",
+"præsértim",
+"quibus",
+1830
+],
+[
+"nuntio",
+"núntio",
+"audíto",
+"quod",
+834
+],
+[
+"oblatis",
+"oblátis",
+"sibi",
+"constantíssime",
+1543
+],
+[
+"observantiæ",
+"observántiæ",
+"reguláris",
+"decus",
+1522
+],
+[
+"percipite",
+"percípite",
+"mei",
+"regnum",
+1974
+],
+[
+"pervenire",
+"perveníre",
+"sempitérna",
+"mereámur",
+1502
+],
+[
+"philosophiæ",
+"philosophíæ",
+"Ticíni",
+"Patávii",
+1477
+],
+[
+"plerisque",
+"plerísque",
+"suo",
+"Salvátor",
+505
+],
+[
+"plumbatis",
+"plumbátis",
+"primum",
+"cæsa",
+1584
+],
+[
+"produce",
+"duce",
+"te",
+"sic",
+958
+],
+[
+"proficiscitur",
+"proficíscitur",
+"Romuáldum",
+"quo",
+1496
+],
+[
+"præcipue",
+"præcípue",
+"adolescéntulos",
+"páuperes",
+1619
+],
+[
+"præcipuo",
+"præcípuo",
+"charísmata",
+"humilitátis",
+1521
+],
+[
+"præparatis",
+"præparátis",
+"condiméntis",
+"sed",
+1419
+],
+[
+"purificationis",
+"purificatiónis",
+"dies",
+"suæ",
+1142
+],
+[
+"quomodo",
+"quómodo",
+"ínquies",
+"incípiens",
+1152
+],
+[
+"quotidie",
+"quotídie",
+"frequéntia",
+"illustráre",
+1704
+],
+[
+"scientiæ",
+"sciéntiæ",
+"illuminatiónem",
+"claritátis",
+1565
+],
+[
+"secundum",
+"secúndum",
+"Jordánum",
+"Ordinis",
+1383
+],
+[
+"significant",
+"signíficant",
+"dicunt",
+"se",
+974
+],
+[
+"sufficeret",
+"suffíceret",
+"enarrare",
+"quot",
+1860
+],
+[
+"superior",
+"supérior",
+"quia",
+"venit",
+1472
+],
+[
+"sæpissime",
+"sæpíssime",
+"ei",
+"pro",
+1830
+],
+[
+"victitans",
+"víctitans",
+"cítrini",
+"Tu",
+1635
+],
+[
+"viderat",
+"víderat",
+"jam",
+"afféctum",
+1921
+],
+[
+"viderit",
+"víderit",
+"nómina",
+"Intérea",
+1436
+],
+[
+"voluntatem",
+"voluntátem",
+"qui",
+"Patris",
+1494
+],
+[
+"corroborat",
+"corróborat",
+"senténtiam",
+"Non",
+1152
+],
+[
+"mittitur",
+"míttitur",
+"vinctus",
+"Cumque",
+1138
+],
+[
+"præcipua",
+"præcípua",
+"quíndecim",
+"Redemptiónis",
+1725
+],
+[
+"descendant",
+"descéndant",
+"non",
+"tóllere",
+999
+],
+[
+"sanctimoniales",
+"sanctimoniáles",
+"Ordinis",
+"regulári",
+1864
+],
+[
+"Trinitas",
+"Trínitas",
+"sancta",
+"Par",
+783
+],
+[
+"sanctificationi",
+"sanctificatióni",
+"insídias",
+"et",
+917
+],
+[
+"recrudescente",
+"recrudescénte",
+"demum",
+"quod",
+1646
+],
+[
+"tentatis",
+"tentátis",
+"quid",
+"Deum",
+821
+],
+[
+"clamare",
+"clamáre",
+"cessasset",
+"ad",
+909
+],
+[
+"indicant",
+"índicant",
+"scripta",
+"Græci",
+1784
+],
+[
+"Raymundo",
+"Raymúndo",
+"beáto",
+"de",
+1702
+],
+[
+"fieri",
+"fíeri",
+"confórmes",
+"imáginis",
+1849
+],
+[
+"dilectionis",
+"dilectiónis",
+"pulchræ",
+"et",
+1724
+],
+[
+"mirábilia",
+"mirabília",
+"facit",
+"solus",
+785
+],
+[
+"Díligite",
+"Dilígite",
+"vobis",
+"inimícos",
+1497
+],
+[
+"dignitás",
+"dignitátis",
+"excelléntia",
+"Sed",
+1560
+],
+[
+"honórifice",
+"honorífice",
+"Segóbiæ",
+"cólitur",
+1885
+],
+[
+"serat",
+"erat",
+"qui",
+"ante",
+820
+],
+[
+"salutátes",
+"salutántes",
+"et",
+"et",
+974
+],
+[
+"crescent",
+"crescant",
+"veniénte",
+"Próspera",
+1718
+],
+[
+"fíebant",
+"fiébant",
+"quæ",
+"in",
+918
+],
+[
+"prædícatio",
+"prædicátio",
+"cælórum",
+"Evangélii",
+504
+],
+[
+"ætáti",
+"ætátis",
+"Dénique",
+"anno",
+1536
+],
+[
+"Trinitáti",
+"Trinitátis",
+"sanctíssimæ",
+"anno",
+1543
+],
+[
+"priorum",
+"propriorum",
+"Hymnorum",
+"de",
+1722
+],
+[
+"Homília",
+"Homilía",
+"réliqua",
+"sancti",
+971
+],
+[
+"priusquam",
+"priúsquam",
+"Angelo",
+"in",
+405
+]
+],
+"split": [
+[
+"mór tui",
+"mórtui",
+392
+],
+[
+"mór tuis",
+"mórtuis",
+512
+],
+[
+"defén sor",
+"defénsor",
+603
+],
+[
+"frigó ribus",
+"frigóribus",
+2022
+],
+[
+"ligá di",
+"ligándi",
+1442
+],
+[
+"O bsérva",
+"Obsérva",
+352
+],
+[
+"O lívæ",
+"Olívæ",
+1445
+],
+[
+"Q uí",
+"Qui",
+989
+],
+[
+"pós sidet",
+"póssidet",
+1415
+],
+[
+"évén tus",
+"evéntus",
+1313
+],
+[
+"h - bébant",
+"habébant",
+1319
+],
+[
+"scien tiis",
+"scientiis",
+1195
+],
+[
+"De relícta",
+"Derelícta",
+329
+],
+[
+"in números",
+"innúmeros",
+1174
+],
+[
+"qui dem",
+"quidem",
+1319
+],
+[
+"advén tus",
+"advéntus",
+998
+],
+[
+"Qui cúmque",
+"Quicúmque",
+1493
+],
+[
+"in dícit",
+"indícit",
+906
+],
+[
+"Au gústus",
+"Augústus",
+1437
+],
+[
+"I mménsa",
+"Imménsa",
+802
+],
+[
+"c nvértit",
+"convértit",
+1720
+],
+[
+"quóni niam",
+"quóniam",
+1876
+],
+[
+"æter 1-táte",
+"æternitáte",
+1637
+],
+[
+"Æ térni",
+"Ætérni",
+1519
+],
+[
+"adju vábant",
+"adjuvábant",
+852
+],
+[
+"au íta",
+"audíta",
+1761
+],
+[
+"D'- minum",
+"Dóminum",
+1663
+],
+[
+"pérfruen's",
+"pérfruens",
+1778
+],
+[
+"n - stri",
+"nostri",
+2137
+],
+[
+"Veni te",
+"Veníte",
+793
+],
+[
+"insigni to",
+"insigníto",
+1873
+],
+[
+"vídeo ent",
+"vídeant",
+2146
+],
+[
+"intr'nsecus",
+"intrínsecus",
+1588
+],
+[
+"Veni'elécta",
+"Veni elécta",
+1630
+],
+[
+"Christi'nis",
+"Christiánis",
+1260
+],
+[
+"pr'aemium",
+"præmium",
+1552
+],
+[
+"pέρsequi",
+"pérsequi",
+1691
 ]
 ]
 }

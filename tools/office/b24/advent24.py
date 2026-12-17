@@ -894,7 +894,8 @@ def build_vigil(date, e):
     add(day, H, '<h>Hymnus</h>\n' + '\n'.join(hl), hp)
     rub = first(T, r'^Antiphonæ et Psalmi feriales')
     A._used.clear()
-    pss = A.section_psalms(sec[('f5', 'mat')], 'pa')
+    fw = ['f2', 'f3', 'f4', 'f5', 'f6', 'sab', 'dom'][datetime.date.fromisoformat(date).weekday()]
+    pss = [x for x in A.section_psalms(sec[(fw, 'mat')], 'pa') if not x[0].startswith('94:')]
     if len(pss) != 9: raise SystemExit('%s: %d psalms' % (date, len(pss)))
     psalms(day, H, [(k, a, [apg], 'machine') for k, a, apg in pss], note='p. 249 (pdf 327): "%s"; § XII.7 (p. [23]): the nine psalms "sine interruptione ... cum suis novem Antiphonis"' % rub['t'])
     vb = first(T, r'^V\. Hódie sciétis')

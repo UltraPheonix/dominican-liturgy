@@ -46,7 +46,16 @@ MISPRINTS = [('requiescámus in in pace', 'requiescámus in pace',
               'p. 388 (pdf 466): "ut vigilémus cum Christo, et requiescámus in pace"'),
              ('ut u pra dicatur', 'ut supra dicatur',
               'p. 51 (pdf 129) prints "Data Benedictione ut  u-pra dicatur" (the s not printed); the right form two lines above on '
-              'the same page: "Benedicámus Dómino, ut supra"')]
+              'the same page: "Benedicámus Dómino, ut supra"'),
+             # 17 Dec 2026, each wrong form and each page of the right form seen on the images
+             ('Infírma nostris córporis', 'Infírma nostri córporis', 'p. 270 (pdf 348) prints "nostris"; the same hymn has "Infírma nostri córporis" on pdf 331, 389 and 766'),
+             ('Qui autem dircérnit', 'Qui autem discérnit', 'p. 365 (pdf 443) prints "dircérnit"'),
+             ('Non solve vinclis', 'Nos solve vinclis', 'p. 50* (pdf 1950) prints "Non"; the same hymn has "Nos solve vinclis" on pdf 354, 1580 and 2129'),
+             ('coram Dómine, qui fecit nos', 'coram Dómino, qui fecit nos', 'pdf 509 prints "Dómine"; the same psalm has "coram Dómino" on pdf 78 and 134'),
+             ('et ornávit eum. V. Stolam glóriæ', 'et ornávit eum.\n<r>℟.</r> Stolam glóriæ', 'p. 87* (pdf 1987) prints "V." twice; the second is the response (R.), as on p. 93* and at Lauds'),
+             ('munda me Dómine. V. Et ab aliénis', 'munda me Dómine.\n<r>℟.</r> Et ab aliénis', 'p. 454 (pdf 532) prints "V." twice; pdf 117, 161, 515, 523 and 536 print "R. Et ab aliénis parce servo tuo"'),
+             ('Vrigo', 'Virgo', 'pdf 1678 prints "Vrigo"; the same blessing has "Virgo" on pdf 1588 and 1651'),
+             ('plorátus et ulutátus', 'plorátus et ululátus', 'p. 293 (pdf 371) prints "ulutátus"')]
 def misprints(t):
     """the text with the book's misprints corrected, and the notes"""
     notes = []
@@ -272,8 +281,9 @@ class Day:
         fixed = []; read_ = la
         for a, b in SLIPS:
             if a in la: la = la.replace(a, b); fixed.append('%s → %s' % (a.strip(), b.strip()))
+        la, sg = slips24.signs(la)
         la, cut = slips24.rubrics(la)                              # the rubrics printed after a piece are not its text
-        la, fx = slips24.fix(la); fixed += fx                      # whole words corrected against the page
+        la, fx = slips24.fix(la); fixed += sg + fx                      # whole words corrected against the page
         la, mis = misprints(la)
         if missing:
             self.n['missing'] += 1
@@ -384,13 +394,19 @@ def advent_unit(date):
 
 def tempora_feria(week, f):
     """the Proper of Time's blocks for this feria: from its heading to the next feria's"""
-    rng = {3: (310, 316), 4: (323, 326)}[week]
+    rng = {1: (293, 297), 2: (301, 306), 3: (310, 316), 4: (323, 326)}[week]          # weeks I, II: 17 Dec 2026, for the Vigil of S. Andrew
     bl = S.blocks(*rng)
     names = {'f2': 'FERIA SECUNDA', 'f3': 'FERIA TERTIA', 'f4': 'FERIA QUARTA', 'f5': 'FERIA QUINTA', 'f6': 'FERIA SEXTA', 'sab': 'SABBATO'}
     i = next((k for k, b in enumerate(bl) if b['t'].upper().startswith(names[f]) and b['cat'] == 'Section-header'), None)
     if i is None: return []
     j = next((k for k in range(i + 1, len(bl)) if bl[k]['cat'] == 'Section-header' and re.match(r'^(FERIA|SABBATO|DOMINICA|IN VIGILIA)', bl[k]['t'].upper())), len(bl))
     return bl[i:j]
+
+def vigil_andrew():
+    """the Homily of the Vigil (pdf 1035-1036), its lessons without the rubric printed between them"""
+    import sancti24
+    bl = sancti24.blocks(1035, 1036); i = next(k for k, b in enumerate(bl) if b['t'] == 'IN NOCTURNO'); j = next(k for k, b in enumerate(bl) if b['t'].startswith('In Laudibus Memoria S. Saturnini'))
+    return [b for b in bl[i:j] if not b['t'].startswith('RR. de Feria')]
 
 def opening(day, hour, credo=False):
     """Pater noster and (at Matins and Prime) Credo said secretly, then V. Deus in adjutorium (p. 73, pdf 151; p. 1, pdf 77)"""
@@ -437,7 +453,7 @@ def conclusion(day, hour, terminandi=True):
 
 def collect_of_week(week):
     """the Sunday's prayer, said on the ferias of its week ("Oratio Dominicæ", pp. 77, 87)"""
-    rng = {3: (306, 310), 4: (319, 323)}[week]
+    rng = {1: (292, 292), 2: (301, 301), 3: (306, 310), 4: (319, 323)}[week]
     bl = S.blocks(*rng)
     i = next(k for k, b in enumerate(bl) if b['t'] == 'Oratio' or b['t'].startswith('Oratio '))
     b = bl[i + 1] if bl[i]['t'] == 'Oratio' else bl[i]
@@ -447,6 +463,7 @@ def advent_minor(hour_key):
     """the Advent part of an Hour in the Psalter's Feria II (antiphon, chapter, short responsory, versicle, preces)"""
     sec = psec24.sections()
     src = {'prim': ('f2', 'prim', 0), 'tert': ('f2', 'tert', 0), 'sext': ('f2', 'sext', 0), 'non': ('f2', 'sext', 1)}[hour_key]
+    if hour_key == 'non' and ('f2', 'non') in sec: src = ('f2', 'non', 0)          # proper24 has split Monday's None off Sext
     bl = sec[(src[0], src[1])]
     idx = [k for k, b in enumerate(bl) if re.match(r'^A DOMINICA I ADVENTUS', b['t'])]
     i = idx[src[2]]
@@ -578,7 +595,7 @@ def build_feria_advent(date, e):
     hb = blocks_between(sec[('f2', 'mat')], r'^PER ADVENTUM', r'Amen\.$', incl_end=True)
     hl, hp = lines_of([b for b in hb[1:] if b['t'] != 'Hymnus'])
     day.add(H, '<h>Hymnus</h>\n' + '\n'.join(hl), hp)
-    pss = section_psalms(sec[(f, 'mat')], 'adv')
+    pss = [x for x in section_psalms(sec[(f, 'mat')], 'adv') if not x[0].startswith('94:')]
     if f == 'f4':
         day.question(H, 'psalms', 'Feria IV: "sumptis quidem in Feria IV tribus ultimis Antiphonis et Psalmis de 2 loco" — the second place is not yet read', RUB293)
     for n, (k, a, apg) in enumerate(pss):
@@ -591,11 +608,15 @@ def build_feria_advent(date, e):
     day.question(H, 'Benedictiones', 'Q9: which Benedictions are given before the three lessons of a ferial Office?', 'Brev. S.O.P. 1924, p. 390 (pdf 468); p. [56] (pdf 76)',
                  status='settled', ruling='From the book, p. 390 (pdf 468), read on the page image: "Quando autem dicuntur tantum tres Lectiones tunc etiam dicendæ sunt tantum tres Benedictiones juxta ordinem Nocturnorum. Tres namque primæ dicentur Feria ij et Feria v, tres secundæ Feria iij et Feria vj, ultimæ vero tres Feria iv et Sabbato, quando in eo de Beata Maria Virgine non fit Officium." and "Quotiescumque autem in aliqua Feria aut in Officio trium Lectionum legitur Homilia, vel pars ejus, toties dicendæ sunt Benedictiones tertii Nocturni, scilicet Evangélica léctio, cum duabus sequentibus". The earlier ruling (16 Dec 2026: "in every Office of three lessons the benedictions of the III Nocturn") was wrong and is withdrawn.')
     ember = e['key'] in ('Adv3w', 'Adv3f', 'Adv3s')
-    LES = feria_lessons(T)
+    vig = e['key'] == 'S1129v'          # the Vigil of S. Andrew, p. 961 (pdf 1035-1036): "Officium fit de Feria ut in Psalterio, præter Lectiones quæ dicuntur de Homilia Vigiliæ ut infra, cum RR. tamen Feriæ currentis"
+    LES = feria_lessons(vigil_andrew() if vig else T)
     if len(LES) != 3: raise SystemExit('%s: %d lessons found' % (date, len(LES)))
     if ember:
         RS = responsories(T)                                   # the Ember day's own, printed with its lessons
         rnum = ['j', 'ij', 'iij']; rcite = None
+    elif week < 3:
+        import adventus24
+        RS = {n: (x['l'][0], x['pg']) for n, x in zip(['j', 'ij', 'iij'], adventus24.scripture(date)[1])}; rnum = ['j', 'ij', 'iij']; rcite = None
     else:
         # § IX n. 1 (p. [20]-[21]): Mon/Thu the first three of the Sunday's, Tue/Fri the middle three, Wed/Sat the last three
         RS = responsories(S.blocks(*{3: (306, 310), 4: (319, 323)}[week]))
@@ -628,10 +649,10 @@ def build_feria_advent(date, e):
     # ---------------- Lauds
     H = 'Laudes'
     va = blocks_between(sec[(f, 'vante')], r'(^|ANTE LAUDES )IN ADVENTU', r'^(AB |A DOMINICA|DOMINICIS)')
-    vb = first(va, r'^Ante Laudes')
-    day.add(H, '<h>Versus ante Laudes</h>\n' + '\n'.join(vr(re.sub(r'^Ante Laudes\s*', '', vb['t']))), [vb['pg']])
+    vb = first(va, r'^Ant(e|\.) Laudes')
+    day.add(H, '<h>Versus ante Laudes</h>\n' + '\n'.join(vr(re.sub(r'^X\.', 'V.', re.sub(r'^Ant(e|\.) Laudes\s*', '', vb['t'])))), [vb['pg']])
     opening(day, H)
-    pl = section_psalms(sec[(f, 'laud2')], 'adv')
+    pl = [x for x in section_psalms(sec[(f, 'laud2')], 'adv') if 'zachariae' not in x[0]]
     # proper antiphons, 17-23 December (p. 239, pdf 317): on the six ferias before the Vigil, at Lauds only, over the usual psalms
     pa = blocks_between(S.blocks(317, 318), r'^' + FERIA_LA[f] + r'$', r'^(FERIA|SABBATO|IN DIE)')
     ants = []
@@ -639,6 +660,7 @@ def build_feria_advent(date, e):
         if re.match(r'^\d\. ', b['t']): ants.append(dict(b))
         elif ants and b['cat'] == 'Text' and not re.match(r'^(Antiphonæ|¶)', b['t']):
             ants[-1]['t'] = ants[-1]['t'][:-1] + b['t'] if re.search(r'\w-$', ants[-1]['t']) else ants[-1]['t'] + ' ' + b['t']
+    if int(date[8:]) < 17 or date[5:7] != '12': ants = [{'t': a0, 'pg': apg0} for k, a0, apg0 in pl]          # "usque ad diem 16 Decembris inclusive sub suis Antiphonis ut in Psalterio" (p. 215, pdf 293)
     if len(ants) != 5 or len(pl) != 5: raise SystemExit('%s Lauds: %d antiphons, %d psalms' % (date, len(ants), len(pl)))
     for n, ((k, a0, apg0), ab) in enumerate(zip(pl, ants)):
         la, en, pg, r = psalm_rows(k, re.sub(r'^\d\. ', '', ab['t']), ab['pg'])
@@ -726,7 +748,8 @@ def build_feria_advent(date, e):
     HYM = {'tert': ('f2', 'tert'), 'sext': ('f5', 'sext'), 'non': ('f5', 'non')}
     for H, hk in (('Tertia', 'tert'), ('Sexta', 'sext'), ('Nona', 'non')):
         opening(day, H)
-        Q = sec[(f, hk)]
+        import sancti24 as Z24
+        Q = Z24.sec_hour(f, hk)
         hb = blocks_between(Q, r'^(AD \w+ )?Hymnus$', r'(^|\s)Amen\.?$', incl_end=True)
         if hb:     # the hymn ends at its Amen, and never runs into the psalms (pdf 227: "Amen" read without its full stop)
             cut = next((k for k, b in enumerate(hb) if k and (ps_heading(b['t'], b['cat']) or re.match(r'^Psalmus \d', b['t']))), None)
@@ -762,6 +785,10 @@ def build_feria_advent(date, e):
         conclusion(day, H)
     # ---------------- Vespers
     H = 'Vespera'
+    if e['vesperae']['of'] == 'next' and f != 'sab':          # the I Vespers of a feast (S. Andrew)
+        import sancti24 as Z24
+        Z24.vespers_any(day, e, f, Z24.vesp_of(date, e)); Z24.compline24(day, e, 'dom' if e['completorium']['psalms'] == 'dom' else f)
+        return day
     if e['vesperae']['of'] == 'next':
         vesp_sunday1(day, sec, e)
     else:
@@ -924,7 +951,8 @@ def memoria(day, H, m, hour):
         day.add(H, la, cite='Brev. S.O.P. 1924, p. 1003 (pdf 1077): "S. Dominici Sylensis Abbatis, Duplex", Oratio; Commune unius Abbatis p. 97* ("Omnia ... ut in Communi unius Confessoris Pontificis"), Commune unius Confessoris Pontificis, I Vesperis, p. 75* (pdf 1975): V. and Ad Magnificat Ant. (N. = Domínice)' + mach)
         day.question(H, 'Memoria S. Dominici', 'The Memoria of St Dominic of Silos at I Vespers: the antiphon "Conféssor Dómini N." (p. 75*) with N. given as "Domínice" (the vocative of the name printed in the Proper, p. 1003). Confirm.', 'Brev. S.O.P. 1924, pp. 75*, 1003 (pdf 1975, 1077)')
     else:
-        day.missing(H, 'Memoria: ' + (m.get('title') or m['kind']), 'not yet built from the 1924 pages')
+        import sancti24 as Z24          # (17 Dec 2026) the Memoriae as the Saints' builder reads them
+        for x in Z24.mem_list([m], day.date, 'laud' if hour == 'laudes' else 'vesp'): Z24.memoria_add(day, H, x)
 
 def compline(day, sec, e, f, bvm=None, sept=False):
     """bvm (SHARED, advent helper 16 Dec 2026): on Our Lady's feasts "AD UTRUMQUE COMPLETOR." (In Festis B. Mariæ V., p. 1*,
@@ -1108,7 +1136,7 @@ def main():
         if y not in E: E[y] = engine(y)
         e = E[y][date]
         d = datetime.date.fromisoformat(date)
-        if e['kind'] == 'temporal' and e['season'] == 'adv' and e['cls'] == 'FERM' and 17 <= d.day <= 23 and d.month == 12:
+        if e['kind'] == 'temporal' and e['season'] == 'adv' and (e['cls'] == 'FERM' or e['key'] == 'S1129v') or e['key'] == 'S1129v':
             day = build_feria_advent(date, e)
         elif d.month == 12 and 20 <= d.day <= 24 and advent24.handles(date, e):       # SHARED (advent helper): advent24.py
             day = advent24.build(date, e)

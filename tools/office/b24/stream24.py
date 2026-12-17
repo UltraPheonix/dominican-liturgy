@@ -13,7 +13,7 @@ the Rubricae generales (pdf <= 72) carry bracketed numbers and are cited by thei
 import json, os, re
 import src24
 PAGES = os.environ.get('B24PAGES', '/home/claude/b24pages/breviarium_1924')
-DUP = {89, 90}
+DUP = {89, 90, 767, 768, 769}          # 767: p. 689 under a pasted leaf (its text: fix/t1909.json "766.5"); 768, 769: the same leaf scanned again
 
 def book(pg):
     if pg == 77: return 1           # p. 1, "PSALTERIUM DAVID" (advent helper 16 Dec 2026: opening() cited "pdf 77")
@@ -23,7 +23,7 @@ def book(pg):
     if 768 <= pg <= 947: return pg - 80
     if 948 <= pg <= 1005: return pg - 78
     if 1006 <= pg <= 1011: return pg - 76
-    if 1012 <= pg <= 1035: return pg - 74
+    if 1012 <= pg <= 1087: return pg - 74           # pdf 1036-1087: every running head read (38 pages, 17 Dec 2026)
     if pg >= 91: return pg - 78          # pdf 91-767 (running heads); pdf 1036 on: NOT verified (the Saints: sancti24.book)
     return None
 
@@ -38,19 +38,21 @@ def pnum(pg):
     if v and pg >= 1898: return v          # starred pages of the Commons (pdf 1902 = p. 2*)
     return str(book(pg))
 
-def geometric(bl):
+def geometric(bl, split=None):
     """the page's blocks in reading order by their place on the page: the reader's own order is sometimes wrong where a
     column ends in a heading (pdf 250: the Sext hymn of the left column read after the right column). Two columns: the page
     is cut into bands at any block that spans both columns; in each band the left column, then the right, top to bottom."""
     body = [b for b in bl if b.get('category') not in ('Page-header', 'Picture', 'Page-footer')]
     if not body: return bl
     lo = min(b['bbox'][0] for b in body); W = max(b['bbox'][2] for b in body) - lo     # scans differ in scale
-    xr = [b['bbox'][0] for b in body if b.get('category') == 'Text' and b['bbox'][0] > lo + 0.4 * W]
+    xr = [b['bbox'][0] for b in body if b.get('category') == 'Text' and b['bbox'][0] > lo + 0.4 * W and len(b.get('text', '').strip()) > 2] or \
+        [b['bbox'][0] for b in body if b.get('category') == 'Text' and b['bbox'][0] > lo + 0.4 * W]          # (a stain read as "I" between the columns is not the right column: pdf 1541)
     if not xr: return sorted(bl, key=lambda b: b['bbox'][1])
-    split = min(xr) - 10                                           # where the right column begins
+    split = split or min(xr) - 10                                  # where the right column begins
     # a block over both columns, or a heading centred on the gutter ("APPENDIX", pdf 285)
     full = lambda b: (b['bbox'][0] < split - 0.15 * W and b['bbox'][2] > split + 0.04 * W) or \
-        (b.get('category') == 'Section-header' and abs((b['bbox'][0] + b['bbox'][2]) / 2 - split) < 0.12 * W)
+        (b.get('category') == 'Section-header' and abs((b['bbox'][0] + b['bbox'][2]) / 2 - split) < 0.12 * W
+         and b['bbox'][0] < split + 0.01 * W and b['bbox'][2] > split)   # ("Duplex" at the left of the right column is not one: pdf 1476, 1800)
     out = []; band = []
     def flush():
         L = sorted([b for b in band if b['bbox'][0] < split], key=lambda b: b['bbox'][1])
@@ -98,18 +100,35 @@ def page(pg):
             if b.get('category') in ('Page-header', 'Picture', 'Page-footer', 'Table') or not b.get('text', '').strip(): continue      # Table: the library's stamp (pdf 111)
             used = []
             t = src24.apply_eye(dropcap(src24.clean(b['text'])), pg, pg, used)
+            t = re.sub(r'^(#+ *)?FERÍA\b', r'\1FERIA', t)          # "FERÍA QUARTA" (p. 800, pdf 880)
+            t = re.sub(r'\. -- (?=[A-ZÆŒ])', '. — ', t)      # the dash of a repeated half of a responsory (pdf 479)
             out.append({'pg': pg, 'cat': b['category'], 't': t, 'x': b['bbox'][0], 'eye': used})
     _RAW[pg] = out
     return out
 
 def blocks(a, b):
     out = []
-    for pg in range(a, b + 1): out.extend(page(pg))
+    for pg in range(a, b + 1):
+        out.extend(page(pg))
+        for v, x in T09.items():          # a page missing from the scan: the 1909 text (Joseph's ruling), under its own number for cite()
+            if x['after'] == pg < b: out.extend({'pg': float(v), 'cat': c, 't': t, 'x': 0, 'eye': None} for c, t in x['blocks'])
     return out
+
+# fix/t1909.json: {"947.5": {"after": 947, "cite": ..., "blocks": [[category, text]]}} : the text of pages missing from the 1924 scan, from the Breviary of 1909
+T09 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 't1909.json'), encoding='utf-8'))
+
+# fix/t1962.json: the Offices of 1954 that the book of 1924 does not have, from the 1962 Breviary (Joseph's ruling), read on its page images
+T62 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 't1962.json'), encoding='utf-8'))
+for _k, _x in T62.items(): T09[_x['key']] = {'after': None, 'cite': _x['cite'], 'blocks': [], 'own': True}
 
 def cite(pages, machine=True):
     pages = sorted(set(p for p in pages if p))
     if not pages: return ''
+    own = [T09[str(p)]['cite'] for p in pages if T09.get(str(p), {}).get('own')]          # texts of the 1962 Breviary: their own source
+    pages = [p for p in pages if not T09.get(str(p), {}).get('own')]
+    if own: return '; '.join(([cite(pages, machine)] if pages else []) + own)
+    v9 = [T09[str(p)]['cite'] for p in pages if str(p) in T09]; pages = [p for p in pages if str(p) not in T09]
+    if v9: return '; '.join(([cite(pages, False)] if pages else []) + v9) if pages else 'Brev. S.O.P. 1924, ' + '; '.join(v9)
     def one(r):
         a, b = r
         bp = book(a), book(b)
