@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Duet's English into the finished days: python3 tools/office/en_in.py 1954|1909 [OLD_en24.json]   (a second run changes nothing)
+Only the English column is touched: a line "English in preparation" takes the English filed in tools/office/b24/en24.json for the same Latin
+line; a line whose filed English was changed since OLD takes the new one. What is still without English is written, one entry for each
+distinct line, the commonest first, to tools/office/en_todo.json: the work list for the next pull request."""
+import collections, glob, hashlib, json, os, re, sys
+R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); sys.path.insert(0, R + '/tools/office/b24')
+import finish24 as F
+hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]; PREP = F.PREP
+PRE = re.compile(r'^(?:⟦\w*⟧)*(?:<n>(?=.)|<h>(?=.)|<r>[^<]*</r> (?=.)|<r>(?=.))?')
+def key(la):
+    b = re.sub(r'⟦\w*⟧', '', la); kind = 'h' if b.startswith('<h>') else 'n' if b.startswith('<n>') else 'r' if re.match(r'^<r>[^<]*</r>$', b) else 't'
+    if kind == 't': b = re.sub(r'^<r>[^<]*</r> ?', '', b)
+    return kind, re.sub(r'\s+', ' ', re.sub(r'<br> ?', ' ', re.sub(r'\s*⟨\w+⟩|</?[nhrc]>', '', b))).strip()
+def dress(la, en):
+    """the marks of the Latin line round the English"""
+    f = re.match(r'^(?:⟦\w*⟧)*', la).group(0); b = la[len(f):]; n = re.search(r' ⟨\w+⟩(?=</n>$)', b); n = n.group(0) if n else ''
+    for t in 'hn':
+        if b.startswith('<%s>' % t): return '%s<%s>%s%s</%s>' % (f, t, en, n, t)
+    if re.match(r'^<r>[^<]*</r>$', b): return f + '<r>%s</r>' % en
+    m = re.match(r'^<r>[^<]*</r> ', b); return f + (m.group(0) if m else '') + en
+def main():
+    rite = '1909' if '1909' in sys.argv else '1954'; base = R + '/data/office' + ('1909' if rite == '1909' else ''); cp = base + '/common.json'
+    old = json.load(open(sys.argv[2], encoding='utf-8'))['lines'] if len(sys.argv) > 2 else {}; F.en24('x'); NEW = F.E24
+    chg = {old[k]['en']: NEW[k]['en'] for k in old if k in NEW and old[k]['en'] != NEW[k]['en']}; C = json.load(open(cp, encoding='utf-8')) if rite == '1909' else {}
+    new = dict(C); n = c = 0; left = {}; N = collections.Counter(); files = sorted(glob.glob(base + '/20??/*.json')); EDGE = re.compile(r'^((?:⟦\w*⟧)*(?:<[nhr]>(?:(?:[℣℟]|Ant)\.</r> )?)?)(.*?)(</[nhr]>)?$')
+    for f in files:
+        d = json.load(open(f, encoding='utf-8')); B = d.get('b') or {}; ch = False
+        if rite == '1954' and not d.get('fin'): continue
+        for h, rows in d['h'].items():
+            for r in rows:
+                if len(r) < 2 or not r[1]: continue
+                la, en = B.get(r[0]) or C.get(r[0], ''), B.get(r[1]) or C.get(r[1], ''); A, E = la.split('\n'), en.split('\n')
+                if len(A) != len(E): continue
+                G = list(E)
+                for i, (x, y) in enumerate(zip(A, E)):
+                    if PREP in y:
+                        e = F.en24(re.sub(r' ⟨\w+⟩', '', x))
+                        if e: G[i] = F.put_star(x, dress(x, re.sub(r'^<r>(?:[℣℟]|Ant)\.</r> ', '', e))); n += 1
+                    elif chg:
+                        m = EDGE.match(y)
+                        if m and m.group(2) in chg: G[i] = m.group(1) + chg[m.group(2)] + (m.group(3) or ''); c += G[i] != y
+                if any(PREP in y for y in G) and any('℟.' in x for x in A): G = [e for _, e in F.en_resp(list(zip(A, G)))]
+                for x, y in zip(A, G):
+                    if PREP in y:
+                        k = key(x); N[k] += 1
+                        if k not in left or f < left[k][0]: left[k] = (f, h)
+                if G != E: t = '\n'.join(G); j = hid('en' + t); r[1] = j; (new if rite == '1909' else B)[j] = t; ch = True
+        if ch:
+            if rite == '1954': use = {x for rows in d['h'].values() for r in rows for x in r if x}; d['b'] = {k: v for k, v in B.items() if k in use}
+            json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    if rite == '1909':
+        use = {'_fin'}
+        for f in files:
+            for rows in json.load(open(f, encoding='utf-8'))['h'].values(): use |= {x for r in rows for x in r if x}
+        json.dump({k: v for k, v in new.items() if k in use}, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    p = R + '/tools/office/en_todo.json'; T = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+    T[rite] = [{'kind': k[0], 'la': k[1], 'n': N[k], 'first': left[k][0][-15:-5].replace('/', '-') if left[k][0][-15:-11].isdigit() else left[k][0][-10:-5], 'hour': left[k][1]} for k in sorted(N, key=lambda k: (-N[k], k))]
+    json.dump(T, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print('en_in %s: %d lines filled, %d changed; still without English: %d distinct lines, %d places' % (rite, n, c, len(N), sum(N.values())))
+if __name__ == '__main__': main()

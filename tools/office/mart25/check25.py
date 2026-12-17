@@ -46,4 +46,4 @@ for k, e in D.items():
 json.dump(out, open('/tmp/m25/days2.json', 'w'), ensure_ascii=False, indent=0); json.dump(eye, open('/tmp/m25/eye.json', 'w'), ensure_ascii=False)
 print('signs', fixed.pop('signs', 0), 'letters', sum(fixed.values()), 'to read by eye', len(eye)); print(list(fixed)[:80])
 print(sorted((v['share'], k) for k, v in out.items())[:25])
-import random; random.seed(2); print(random.sample(eye, 50))
+

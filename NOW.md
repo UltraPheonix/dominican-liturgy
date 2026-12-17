@@ -75,6 +75,8 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
 **Finishing pass (v541):** the builders write the day as the book sets it out; then tools/office/b24/finish24.py data/office writes everything in full, sets the options (flags at the
 start of a line: c choir, a alone, s priest, l not, f full rubrics, n no other Hour follows) and marks the file fin:1 (a second run changes nothing). check54 and the Latin diff run on the days
 BEFORE finishing; tools/check/qc_office.py [1954|1909] after it (must show only missing English). 1909: after tools/b09/build.py run psalter09.py /tmp/w09 --write and finish09.py.
+**English from Duet:** PRs change only tools/office/b24/en24.json (each PR holds the ones before it); copy the newest, then tools/office/en_in.py 1954 and 1909, ennum.py, push.
+**1954 Martyrology (in hand):** text of all 365 days in tools/office/mart25/mart1925.json (the book of 1925; its blotted lines from the 1890 one); next: put it into Prime before the Pretiosa.
 **Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,
 3 and 4 Feb; adventus24 = Advent before 17 Dec; tempora24 = Sundays and ferias after Pentecost; season24 = Lent, Holy Week, Easter octave;
 paschal24 = Low Sunday to the Ascension; pent24 = Ascension octave, Vigil and octave of Pentecost; souls24 = 2 Nov (and the Vespers of the Dead on 1 Nov);

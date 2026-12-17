@@ -1103,6 +1103,7 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
 /* the Office: a line that is all rubric, as a direction on the Mass page (.o-rub) */
 #office .o-l.rubl, #office .o-l.rubl .o-la, #office .o-l.rubl .o-en, #office .o-l.rubl .r.vn { font-style: italic; font-size: 15px; line-height: 1.4; color: var(--rubric); }
 #office .o-l.rubl { margin: 7px 0 5px; }
+#office .o-lp.rubl.no-en { display: block; }   /* a rubric stands once, in English, across both columns (17 Dec 2026) */
 #office .o-l.rubl .o-en, #office .o-l.rubl .o-en .r.vn { color: var(--muted); }
 /* the Office: the number of a rubric of bearing (Full rubrics), tapped to open its paragraph of the Cæremoniale (js/office.js openCaer) */
 .rx-n { font: inherit; font-style: normal; font-size: .85em; color: var(--rubric); opacity: .6; background: none; border: 0; padding: 4px 6px; margin: -4px 0; cursor: pointer; }

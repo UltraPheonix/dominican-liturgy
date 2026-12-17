@@ -371,6 +371,13 @@
     return {head: head, lines: lines};
   }
 
+  // Joseph, 17 Dec 2026: "All rubrics should be in english", as on the Mass page: a line that is all rubric stands in English in the
+  // Latin column too, once, with no second line under it; a rubric that has no English yet stays in Latin
+  function rubEn(la, en) {
+    if (la.lines.length === en.lines.length) la.lines = la.lines.map(function (l, i) { return /^<n>(?!\d+:\d+)[^<]*<\/n>$/.test(l.trim()) && /^<n>/.test(en.lines[i].trim()) && hasEn(l, en.lines[i]) ? en.lines[i] : l; });
+    return la;
+  }
+
   // a psalm's Glória Patri (with its mediant *): printed as two more verses of the psalm, not as ℣. / ℟. (Joseph, 11 Dec 2026:
   // the psalms looked cluttered); a responsory's Glória Patri has no * and keeps its ℣.
   // (17 Dec 2026, Joseph: "the glory be on all the psalms should be indented like the psalms": with or without its sign, in both Offices)
@@ -809,7 +816,7 @@
   function drawRow(row, day, ps) {
     ps = ps || {};
     curDay = day;
-    var la = cell(row[0], day), en = cell(row[1], day), lang = state.lang, html = '';
+    var en = cell(row[1], day), la = rubEn(cell(row[0], day), en), lang = state.lang, html = '';
     var same = en.lines.join('\n') === la.lines.join('\n');
     if (!la.lines.length && /⟦/.test(blockText(row[0], day))) return '';   // every line of it is for another way of praying
     if (la.head || en.head) {
@@ -1151,7 +1158,7 @@
         toneCtx = o.chant ? makeToneCtx(day, hour) : null;   // (the tunes chosen by day at Compline; the recited tones only where js/tones.js is loaded)
         var t = titleOf(day, hour).split(' ~ ');
         var rows = rowsOf(day, hour).map(function (row) {
-          var la = cell(row[0], day), en = cell(row[1], day);
+          var en = cell(row[1], day), la = rubEn(cell(row[0], day), en);
           // in print the strophes of a hymn are given verse by verse
           if (la.lines.length === en.lines.length && la.lines.some(function (x) { return /<br>/.test(x); })) {
             var L2 = [], E2 = [];
@@ -1174,6 +1181,6 @@
   }
   function plainLine(l) { return fmt(l.replace(/ ⟨(\d+)\w*⟩/g, ' (Cær. O.P. n. $1)')).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
 
-  window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell, hour: hourData, HOURS: HOURS, plain: plainLine};
+  window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell, rubEn: rubEn, hour: hourData, HOURS: HOURS, plain: plainLine};
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

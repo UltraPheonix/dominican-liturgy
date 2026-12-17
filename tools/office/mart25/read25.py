@@ -84,11 +84,23 @@ def lined(n, side, rows, W, scale):
 def main():
     days = {}; cur = None; order = []
     for n in range(17, 192):
-        W = tess(n); 
-        for n, side, rows in columns(n):
+        W = tess(n); cols = columns(n)
+        for n, side, rows in cols:
+            # a short line (often the last of a paragraph) that Vision left out: Tesseract's line at that place
+            TL = {}
+            for w in W: TL.setdefault(w[5], []).append(w)
+            big = [r for r in rows if len(r['t']) > 45]
+            if big:
+                lo, hi = min(r['x'] for r in big), max(r['r'] for r in big)
+                for L_ in TL.values():
+                    L_.sort(); x0 = L_[0][0] * 220 / 300; y0 = sum(w[1] + w[3] / 2 for w in L_) / len(L_) * 220 / 300; t = ' '.join(w[4] for w in L_)
+                    if not lo - 15 < x0 < hi or not rows[0]['y'] < y0 < rows[-1]['y'] + 60 or any(abs(r['y'] - y0) < 17 for r in rows): continue
+                    if sum(LEX[re.sub(r'\W', '', w[4]).lower()] > 0 and len(w[4]) > 2 for w in L_) < 1: continue
+                    rows.append({'y': y0, 'p': [], 't': t, 'x': x0, 'r': (L_[-1][0] + L_[-1][2]) * 220 / 300, 'tess': 1})
+                rows.sort(key=lambda r: r['y'])
             for r in lined(n, side, rows, W, 300 / 220):
                 t = r['t']
-                if DATE.search(t) or DATE.search(r['t2']): cur = {'date_line': t, 'd2': r['t2'], 'lines': [], 'pages': [], 'at': (n, side)}; order.append(cur); continue
+                if DATE.search(t) or DATE.search(r['t2']): cur = {'date_line': t, 'y': r['y'], 'd2': r['t2'], 'lines': [], 'pages': [], 'at': (n, side)}; order.append(cur); continue
                 if cur is None or r is None: continue
                 cur['lines'].append((n, side, r)); 
                 if (n, 'LR'[side]) not in cur['pages']: cur['pages'].append((n, 'LR'[side]))
