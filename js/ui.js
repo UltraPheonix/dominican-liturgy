@@ -4,8 +4,11 @@
    'en'   : English only where there is a translation */
 (function () {
   var KEY = 'enMode';
+  // the propers page (index.html?p) opens in Latin and English; a choice made there lasts the visit and leaves the site's setting alone
+  var PROP = /[?&]p\b/.test(location.search) && /(^|\/)(index\.html)?$/.test(location.pathname);
   function get() {
     try {
+      if (PROP) { var pv = sessionStorage.getItem('enModeP'); if (pv === 'tap' || pv === 'both' || pv === 'en') return pv; return localStorage.getItem(KEY) === 'en' ? 'en' : 'both'; }
       var v = localStorage.getItem(KEY);
       if (v === 'both' || v === 'en') return v;   // three settings (Joseph, 3 Dec 2026): all Latin / English under each line / all English
     } catch (e) {}
@@ -19,7 +22,7 @@
   window.OPLang = {
     get: get,
     set: function (m) {
-      try { localStorage.setItem(KEY, m); } catch (e) {}
+      try { if (PROP) sessionStorage.setItem('enModeP', m); else localStorage.setItem(KEY, m); } catch (e) {}
       apply(m);
       document.dispatchEvent(new CustomEvent('oplang', {detail: m}));
     },
@@ -1024,7 +1027,7 @@
   // the prayers and the page about the site
   // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
   // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
-  var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
+  var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
     ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
     ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about|status)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
