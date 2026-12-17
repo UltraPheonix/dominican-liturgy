@@ -557,8 +557,8 @@
     d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawHours(); });
     setInterval(drawHours, 60000);
     // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
-    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic14691'],
-      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic7076'], ['processions.html', 'Processions', 'aic16231']];
+    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic81782'],
+      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic14691'], ['processions.html', 'Processions', 'aic16231']];
     var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
     var brow = el('div', {class: 'ph-brow'});
     BOOKS.forEach(function (b) {
@@ -836,14 +836,14 @@
   // ---- the library's books on a phone: each opens on a cover, its picture matched to the book, the title over it
   (function () {
     var COV = {'psalms.html': ['aic71543', 'The psalms, sung'], 'prayers.html': ['aic14691', 'For the priest'], 'processions.html': ['aic16231', 'Processionarium O.P.'],
-      'rubrics.html': ['aic81782', 'Missale O.P.'], 'caeremoniale.html': ['aic45507', 'Of the Order, 1869'], 'breviary-rubrics.html': ['aic55565', 'Breviarium O.P.'],
-      'about.html': ['aic16434', 'Dominican Rite'], 'status.html': ['aic7076', 'Dominican Rite']};
+      'rubrics.html': ['aic81782', 'Missale O.P.'], 'caeremoniale.html': ['aic45507', 'Of the Order, 1869', 'center 4%'], 'breviary-rubrics.html': ['aic55565', 'Breviarium O.P.'],
+      'about.html': ['aic16434', 'Dominican Rite'], 'status.html': ['aic7076', 'Dominican Rite', 'center 34%']};
     var c = COV[path]; if (!c || !matchMedia('(max-width: 767px)').matches) return;
     function build() {
       if (d.querySelector('.ph-bcov h1')) return true;
       var old = d.querySelector('.ph-bcov'); if (old) old.remove();
       var h = [].filter.call(d.querySelectorAll('.content h1, main h1'), function (x) { return !x.closest('.top'); })[0]; if (!h) return false;
-      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.jpg)'}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
+      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.jpg)' + (c[2] ? ';--pos:' + c[2] : '')}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
       h.parentNode.insertBefore(cov, h); cov.appendChild(h);
       d.body.classList.add('ph-libbook');
       return true;
@@ -883,6 +883,10 @@
       aic95393: ['The Annunciation, from a choir book', 'Italian, 15th century']};
     // [test on the day, picture, why it goes with the day]
     var RULES = [
+      [function (t, x) { return t.getMonth() === 11 && t.getDate() === 24; }, 'aic14448', 'The Vigil of the Nativity.'],
+      [function (t, x) { return /Thomas,? (the )?Apostle/i.test(x.en || ''); }, 'aic3852', 'Saint Thomas the Apostle: the Gospel is the risen Lord showing him his wounds.'],
+      [function (t, x) { return t.getMonth() === 11 && t.getDate() >= 17 && /Ember Saturday|4th Sunday|Fourth Sunday/i.test(x.en || ''); }, 'aic71543',
+        'The Gospel is John the Baptist, the voice in the wilderness that the prophet Isaiah foretold.'],
       [function (t, x) { return t.getMonth() === 11 && t.getDate() >= 17 && t.getDate() <= 24; }, 'aic45447',
         'From 17 December the O antiphons are sung at Vespers, and this week’s Gospels are the Annunciation and the Visitation.'],
       [function (t, x) { return /^Adv/.test(x.key || ''); }, 'aic71543', 'Advent: the prophets foretell his coming.'],
@@ -942,13 +946,13 @@
     function ymd(t) { return t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate(); }
     function pick(t) {
       var P = window.ProprOP, x, i, mem = {}, real = !!(P && P.dayInfo);
-      try { mem = JSON.parse(localStorage.getItem('thPick') || '{}') || {}; } catch (e) {}
+      try { mem = JSON.parse(localStorage.getItem('thPick2') || '{}') || {}; } catch (e) {}
       try { x = real ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); real = false; }
       if (!real && mem[ymd(t)] != null && RULES[mem[ymd(t)]]) return [RULES[mem[ymd(t)]], {key: 'm' + mem[ymd(t)]}];
       for (i = 0; i < RULES.length - 1; i++) { try { if (RULES[i][0](t, x)) break; } catch (e) {} }
       if (real && mem[ymd(t)] !== i) {
         mem[ymd(t)] = i; var ks = Object.keys(mem); if (ks.length > 40) ks.slice(0, ks.length - 40).forEach(function (k) { delete mem[k]; });
-        try { localStorage.setItem('thPick', JSON.stringify(mem)); } catch (e) {}
+        try { localStorage.setItem('thPick2', JSON.stringify(mem)); } catch (e) {}
       }
       return [RULES[i], x];
     }

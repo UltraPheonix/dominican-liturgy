@@ -2680,7 +2680,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media screen and (max-width: 767px) {
   html body.ph-libbook .ph-bcov { --art: none; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; margin: 6px 0 18px; padding: 18px 20px; box-sizing: border-box;
     border-radius: 22px; color: #fff; overflow: hidden;
-    background: linear-gradient(180deg, rgba(18, 9, 4, .12) 0%, rgba(18, 9, 4, .38) 42%, rgba(18, 9, 4, .9) 100%), var(--art) center 30% / cover no-repeat, #3a2a20;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .12) 0%, rgba(18, 9, 4, .38) 42%, rgba(18, 9, 4, .9) 100%), var(--art) var(--pos, center 30%) / cover no-repeat, #3a2a20;
     box-shadow: 0 14px 30px rgba(40, 20, 5, .18); }
   html body.ph-libbook .ph-bcov-k { display: block; margin: 0 0 6px; font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
   html body.ph-libbook .ph-bcov h1 { margin: 0 !important; padding: 0 !important; color: #fff !important; font: 500 32px/1.08 var(--serif) !important; letter-spacing: 0 !important;
@@ -3041,10 +3041,10 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
    at its foot, so there is no line anywhere, at rest or when the page scrolls under it. */
 @media screen and (max-width: 767px) {
   html.th-day body.ph-app:not(.ph-themed)::before { display: none !important; }
-  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top {
+  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index):not(.ph-holyweek):not(.ph-holyweek-set) .top {
     isolation: isolate; border-bottom: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
     background: linear-gradient(180deg, var(--paper) 0%, var(--paper) 58%, color-mix(in srgb, var(--paper) 72%, transparent) 80%, color-mix(in srgb, var(--paper) 0%, transparent) 100%) !important; }
-  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top::before { content: ""; position: absolute; z-index: -1; inset: 0;
+  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index):not(.ph-holyweek):not(.ph-holyweek-set) .top::before { content: ""; position: absolute; z-index: -1; inset: 0;
     pointer-events: none; background: var(--th-art) center 30% / cover no-repeat; opacity: .3; filter: saturate(1.1);
     -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .6) 45%, transparent 92%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .6) 45%, transparent 92%); }
   html.th-day[data-theme="dark"] body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top::before { opacity: .42; }
