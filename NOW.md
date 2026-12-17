@@ -156,3 +156,7 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   leave the held list, 94 held). All earlier English (Dec-Oct, second pass) applied to the 155 live days: 10,182 lines.
   check54 nothing new, EN-LATIN 35 -> 7; orank 0; builds identical x3. Replaces pull requests 14, 15, 16, 18, 19.
   Left: 1,032 different lines (about 900 of them February and March, mostly Lent), next pull requests.
+- 17 Dec, outside Lent: the 53 lines the corrections changed. 46 translated (19 collects from the 1959 Missal, 15
+  Scripture lessons from Douay-Rheims, the rest AI), 45 day files, 145 lines; 4 more held (5 Apr 'te duc', 25 Apr
+  'h - bébant', 29 Jun 'O lívæ', 10 Aug 'existinguere'), 98 held. check54 nothing new; orank 0; builds identical x3.
+  Left: Lent, 891 lines.
