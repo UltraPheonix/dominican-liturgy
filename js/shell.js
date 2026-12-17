@@ -806,6 +806,32 @@
     build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
   })();
 
+  // ---- the Daily Ordo on a phone: each day a card, its date as a badge in the day's colour, the Mass's notes as chips
+  if (path === 'ordo.html') (function () {
+    var list = d.getElementById('odList'); if (!list) return;
+    var now = new Date(), WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    function deco() {
+      [].forEach.call(list.querySelectorAll('article.od-d'), function (a) {
+        if (a.querySelector('.ph-odd')) return;
+        var dt = a.querySelector('.od-dt'), m = dt && /^(\w+)\s+(\d+)\s+(\w+)/.exec(dt.textContent.trim()); if (!m) return;
+        var dot = a.querySelector('.od-dot'), col = (dot && dot.style.background) || '#9c1b26';
+        var badge = el('div', {class: 'ph-odd', 'aria-hidden': 'true', style: '--lc:' + col}, [
+          el('span', {class: 'ph-odd-w', text: m[1].slice(0, 3)}), el('span', {class: 'ph-odd-n', text: m[2]}), el('span', {class: 'ph-odd-m', text: m[3].slice(0, 3)})]);
+        a.insertBefore(badge, a.firstChild);
+        var body = el('div', {class: 'ph-odb'}); while (badge.nextSibling) body.appendChild(badge.nextSibling); a.appendChild(body);
+        if (+m[2] === now.getDate() && m[1].slice(0, 3) === WD[now.getDay()]) a.classList.add('ph-today');
+        // the notes of each line, one chip each, beside the line as written (shown in its place on a phone only)
+        [].forEach.call(a.querySelectorAll('.od-l .od-v'), function (v) {
+          var parts = v.textContent.split(' · '); if (parts.length < 2) return;
+          var ch = el('span', {class: 'ph-chips', 'aria-hidden': 'true'});
+          parts.forEach(function (t) { ch.appendChild(el('span', {class: 'ph-chip' + (/^no /.test(t) ? ' off' : ''), text: t})); });
+          v.parentNode.appendChild(ch); v.classList.add('ph-has-chips');
+        });
+      });
+    }
+    deco(); new MutationObserver(deco).observe(list, {childList: true});
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');

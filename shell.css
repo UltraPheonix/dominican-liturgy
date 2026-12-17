@@ -2584,3 +2584,43 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-holyweek-set .hws-intro { margin: 0 calc(50% - 50vw) 22px !important; }
   html body.ph-holyweek-set .hws-open { margin: 10px 0 0 !important; border: 0 !important; min-height: 0 !important; }
 }
+
+/* ==== the Daily Ordo on a phone: a card for each day, its date as a badge in the day's colour ==== */
+.ph-odd, .ph-chips { display: none; }
+.ph-odb { display: contents; }
+@media screen and (max-width: 767px) {
+  html body.ph-ordo .od-head h1 { display: none; }
+  html body.ph-ordo .od-sub { font: 15px/1.3 var(--ui); font-style: normal; margin: 0 2px; }
+  html body.ph-ordo .od-bar { gap: 8px; margin: 14px 0 16px; }
+  html body.ph-ordo .od-b, html body.ph-ordo .od-seg button { font: 500 14px/1 var(--ui); min-height: 38px; border: 0; background: var(--soft); border-radius: 999px; padding: 0 14px; }
+  html body.ph-ordo #odDate { font: 500 14px/1 var(--ui); min-height: 38px; border: 0; border-radius: 999px; background: var(--soft); padding: 0 12px; color: var(--ink); flex: 1 1 120px; min-width: 0; }
+  html body.ph-ordo .od-seg { padding: 3px; border-radius: 999px; background: var(--soft); }
+  html body.ph-ordo .od-seg button { border-radius: 999px !important; border: 0 !important; background: transparent; min-height: 32px; }
+  html body.ph-ordo .od-seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(60, 40, 20, .18); }
+  html body.ph-ordo .od-print { background: #9c1b26 !important; color: #fff !important; }
+  html body.ph-ordo .od-d { display: grid; grid-template-columns: 54px minmax(0, 1fr); column-gap: 14px; align-items: start; margin: 0 0 12px; padding: 16px 16px 14px 14px;
+    border: 0; border-radius: 20px; background: var(--card); box-shadow: 0 6px 18px rgba(60, 40, 20, .07); }
+  html body.ph-ordo .od-d.ph-today { box-shadow: 0 0 0 2px #9c1b26, 0 10px 24px rgba(156, 27, 38, .16); }
+  html body.ph-ordo .ph-odb { display: block; min-width: 0; }
+  html body.ph-ordo .ph-odd { --lc: #9c1b26; display: flex; flex-direction: column; align-items: center; padding: 8px 0 9px; border-radius: 14px; text-align: center;
+    background: color-mix(in srgb, var(--lc) 14%, var(--card)); box-shadow: inset 4px 0 0 var(--lc); }
+  html body.ph-ordo .ph-odd-w, html body.ph-ordo .ph-odd-m { font: 700 10.5px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-ordo .ph-odd-n { font: 500 26px/1.05 var(--serif); color: var(--ink); margin: 2px 0 1px; }
+  html body.ph-ordo .od-d.ph-today .ph-odd { background: #9c1b26; box-shadow: none; }
+  html body.ph-ordo .od-d.ph-today .ph-odd * { color: #fff; }
+  html body.ph-ordo .od-dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  html body.ph-ordo .od-t { font: 500 20px/1.2 var(--serif); }
+  html body.ph-ordo .od-en { font-size: 15.5px; }
+  html body.ph-ordo .od-rk { font: 13px/1.3 var(--ui); margin-top: 6px; }
+  html body.ph-ordo .od-l { margin-top: 10px; }
+  html body.ph-ordo .od-l li { display: block; padding: 0 0 8px; }
+  html body.ph-ordo .od-k { display: block; margin: 0 0 5px; font: 700 10.5px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-ordo .od-v { font-size: 16px; }
+  html body.ph-ordo .od-v.ph-has-chips { display: none; }
+  html body.ph-ordo .ph-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  html body.ph-ordo .ph-chip { padding: 6px 10px; border-radius: 999px; background: color-mix(in srgb, #9c1b26 10%, var(--card)); color: var(--ink); font: 500 13px/1.1 var(--ui); }
+  html body.ph-ordo .ph-chip.off { background: var(--soft); color: var(--muted); }
+  html body.ph-ordo .od-go { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 0; font-size: 0; }
+  html body.ph-ordo .od-go a { font: 600 13px/1 var(--ui); padding: 8px 12px; border-radius: 999px; background: var(--soft); color: var(--rubric); }
+  html body.ph-ordo .od-foot { font: 13px/1.45 var(--ui); }
+}
