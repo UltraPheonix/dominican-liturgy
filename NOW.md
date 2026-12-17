@@ -129,15 +129,30 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
 - 17 Dec (v524): tools/office/b24/en24.json, keys t|/n|/h|/r| + normalised Latin (<c> marks out); each line: en, src,
   kind "published" or "AI" (and "AI (from Douay-Rheims)" where the Breviary changes Scripture), n, first day, pass2 date.
   english() in assemble24.py: day's own former file, then en24.json, then orig/. Live days filled by script line by line
-  (only lines with no English); Latin checked unchanged; check54 EN-LATIN 72 -> 32; orank 0.
+  (only lines with no English); Latin checked unchanged.
 - Joseph's answers (17 Dec): published/human English as printed (the Missal's "You" stays); AI uses thee/thy; Scripture
-  references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)".
-- Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines (v524); December, 17-31 Dec
-  (729 lines first used then, 2,075 places; v526): check54 EN-LATIN 32 -> 9 (the 9 are reading headings used later).
-  Next: January 2027, then on by month.
-- December: 35 more lines left in preparation because the Latin looks wrong (each with its day in en24.json "wrong",
-  e.g. 25 Dec "Multipicásti", "peccátsis", "Héróde"; 28 Dec "incipiénτis"); 3 more unsure. The Missal's S1228 collect
-  reads "vite" (for vitiórum), kept as printed.
-- Left in preparation (Latin looks wrong; for the eye check): p. 51 "T Si sit alius" (stray T); p. 52 O lumen "veritáti,
-  castitáti, beáti"; pp. 48-49 "1 Quando autem Frater" (stray 1); p. 56 "Dó-- minus"; pp. 9-10 "herditáti". Unsure: p. 81*
-  "Et impetrátam". All listed in en24.json under "wrong" and "unsure".
+  references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)". From 17 Dec 07:54 ("From now on put
+  the English in a PR") the English goes in pull requests, not to main.
+- Done: the daily lines (v524); December (v526). On v527 (the reader's slips corrected): the English of 89 lines refiled
+  under the corrected Latin (entries carry "refiled_from"); 111 lines held for slips now corrected, 79 of them translated
+  (batch fix1); December to March complete. The earlier pull requests 10, 11, 13 were built before v527 and are replaced.
+  116 live days, 3,800 places filled; check54 EN-LATIN 9 -> 1; orank 0; builds identical x3.
+  Paschaltide (5 Apr-14 May, pull request on top of the above): 992 more lines (batches pas0-pas13; Douay-Rheims,
+  1959 Missal, AI marked), 3,582 places; check54 nothing new; orank 0; builds identical x3. December to 14 May complete
+  except held lines.
+  June-August (pull request on top of Paschaltide): 286 more lines (batches jja1-jja4), 537 places; check54 nothing
+  new; orank 0; builds identical x3.
+  September-October (pull request on top of June-August): 293 more lines (batches so1-so5), 405 places; check54 nothing
+  new; orank 0; builds identical x3.
+  Second pass (pull request on top of September-October): every AI line checked by script for Latin left in the
+  English, missing or extra "But thou, O Lord", asterisks, numbers and Roman dates; 3 wordings made consistent
+  ("Here beginneth" x2, "Tractate"), marked pass2 in en24.json, refiled in 3 places. apply.py --old refiles changed
+  English. Stack rebuilt on main 6f7a466 (v531-v535). Open: the long-tail eye check of AI lessons and hymns.
+- Left in preparation because the Latin looks wrong: 145 lines (65 Dec-Mar, 49 Paschaltide, 17 June-August, 14 Sept-Oct), each with its day and the
+  slip in en24.json "wrong" (e.g. 14 Jan "Prote" for "Pro te", 20 Jan "Mitatóres", 22 and 24 Jan rubrics run into the
+  prayer). 6 unsure (en24.json "unsure"). The Missal's S1228 collect reads "vite" (for vitiórum), kept as printed.
+- 17 Dec, rebuilt on main v536 (Lent 10 Feb-24 Mar added; rubrics cut from texts; 289 Psalter slips corrected): en24
+  refiled under the corrected Latin (refile.py now also applies slips24.rubrics; 51 held lines now read correctly and
+  leave the held list, 94 held). All earlier English (Dec-Oct, second pass) applied to the 155 live days: 10,182 lines.
+  check54 nothing new, EN-LATIN 35 -> 7; orank 0; builds identical x3. Replaces pull requests 14, 15, 16, 18, 19.
+  Left: 1,032 different lines (about 900 of them February and March, mostly Lent), next pull requests.
