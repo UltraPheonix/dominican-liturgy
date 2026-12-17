@@ -26,6 +26,8 @@ If two files disagree, the newer dated decision of Joseph wins; then this file.
   "1924 page missing from the scan".
 - Chant: always typeset (GABC), never scans; GregoBase Dominican scores first, then the 1862 Antiphonarium via the chant reader.
 - Machine text goes live now, marked (Joseph, 12-13 Dec); it is eye-checked afterwards.
+- Joseph, 17 Dec: the Paschaltide Common's pages 126*-127*, missing from the 1924 scan, are taken from the 1909 Breviary's Paschal
+  Common, marked as 1909 text; the 1924 rules that survive on pp. 125* and 128* still govern.
 - Joseph, 16 Dec: "Things can go live then fully checked." Days go live once they pass the pre-push gate (§ 3), still
   marked "not yet checked". When the whole year is live (the 16 Dec plan, steps 1-4), a weekly scheduled task on Wednesday
   night runs all five steps of § 3 on the coming week's days (Sunday-Saturday), pushes the page-backed corrections, marks

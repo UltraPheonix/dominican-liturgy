@@ -75,8 +75,9 @@ parvum, p. 143*); Saturday I Vespers of the Sundays after Pentecost (tempora24.s
 octaves; the Sunday's Memoria (sunday_mem); Memoria from a feast's own Office (auto_mem_own); saints in Lent (lent_homily,
 lent_feria_mem; blocked next by: no Scripture for the I Nocturn in Lent, transferred Blesseds, ranks). PASCHALTIDE: the Paschal
 Common's core, pp. 126*-127*, is MISSING from the scan (pdf 2025 = 125*, 2026 = 128*); the 1909 Paschal Commons (labels_1909_v2_commune
-*_tempore_paschali) are much longer and laid out differently, so they cannot simply stand in: ask Joseph (photograph pp. 126*-127* in
-Rome, or rule to use the 1909 or 1962 Paschal Common). Remaining INCOMPLETE days (30) each lack a different Memoria (octaves: their
+*_tempore_paschali) are much longer and laid out differently, so they cannot simply stand in: JOSEPH'S RULING (17 Dec 2026, 07:40): use the 1909 Paschal Common
+(labels_1909_v2_commune *_tempore_paschali) for pp. 126*-127*, marked "1924 pages 126*-127* missing from the scan: text of the 1909 Breviary";
+keep every 1924 rule that survives (p. 125*, pdf 2025; p. 128*, pdf 2026). NEXT STEP: Paschaltide saints (28 days) with this ruling. Remaining INCOMPLETE days (30) each lack a different Memoria (octaves: their
 antiphons are not stated in the general rubrics; plural Confessors; transferred Blesseds; names); see year/status.json.
 Live 1954 (v503-v510): 17-30 Dec, 1 Jan, 4-31 Jan, and 31 days Feb-Oct 2027 = 77 days. Every live day passes check54 (English
 deferred), PAGE-CITE, rule probes, browser check; rebuild rule: two passes from clean (English fills in on the 2nd; Latin identical).
