@@ -973,8 +973,9 @@
       draw();
     });
     // readings and psalms in English (enMarks): the switch, and its line saying it works with Language: Latin
-    var re = $('#rdEn'), reNote = $('#rdEnNote');
+    var re = $('#rdEn');
     var reMark = function () {
+      var reNote = $('#rdEnNote');   // (js/pages.js moves the note into the switch row of the sheet)
       if (re) re.checked = state.rdEn;
       if (reNote) reNote.textContent = (window.OPLang ? OPLang.get() : 'tap') === 'tap' ? 'Antiphons, hymns, prayers and the Ordinary stay in Latin. Tap a line for its Latin.'
         : 'Works when the language is Latin. Antiphons, hymns, prayers and the Ordinary stay in Latin.';
