@@ -854,8 +854,11 @@
   // sure the art goes with the thing"). On a phone, the picture is chosen from what the day is: its feast, the Gospel of its Mass,
   // or (where the site has no painting of that) its season; the whole page then takes its colours from the picture. Each picture
   // is a public-domain work already on the site (art/pd/CREDITS.md); PAL holds each one's main colour, worked out from the image.
-  if (path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches) (function () {
-    var P = window.ProprOP; if (!P || !P.dayInfo) return;
+  // (Joseph, 17 Dec 2026: "build the entire website around that theme, every window, settings bar, everything", the computer too):
+  // every page takes the day's picture and colours (body.th-day); Today on a phone also opens on the picture (body.ph-themed).
+  // A booklet set for print (?b=) stays on paper.
+  if (!/[?&]b=/.test(location.search)) (function () {
+    var TODAY = path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches;
     var PAL = {aic105719: '#b9906d', aic11056: '#aaa892', aic14448: '#beb5a6', aic14691: '#7a5e36', aic16231: '#b58b50', aic16434: '#806949',
       aic184371: '#8d5d43', aic19559: '#a9a590', aic25770: '#917240', aic3675: '#c1bda2', aic3852: '#bbb89f', aic4214: '#bab09f',
       aic45447: '#968f76', aic45507: '#a89981', aic45517: '#c1a785', aic55565: '#cea77c', aic68: '#b5af9b', aic6993: '#b8af8e',
@@ -893,9 +896,40 @@
       if (dd) { s = dd / (1 - Math.abs(2 * l - 1)); h = mx === r ? ((g - b) / dd) % 6 : mx === g ? (b - r) / dd + 2 : (r - g) / dd + 4; h = (h * 60 + 360) % 360; }
       return [h, s];
     }
+    // where a page has no calendar of its own (the books, Settings), the day is worked out from the date alone: Easter, and the
+    // seasons and the few feasts that have their own picture (the pages that have the calendar ask it, and those are the same days)
+    function easter(y) {
+      var a = y % 19, b = Math.floor(y / 100), c = y % 100, dd = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+        h = (19 * a + b - dd - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+        n = h + l - 7 * m + 114;
+      return new Date(y, Math.floor(n / 31) - 1, n % 31 + 1);
+    }
+    function guess(t) {
+      var y = t.getFullYear(), mo = t.getMonth() + 1, da = t.getDate(), md = mo * 100 + da;
+      var DAY = 864e5, e = Math.round((t - easter(y)) / DAY);
+      var FIX = {1225: 'The Nativity of the Lord', 1227: 'Saint John, Apostle and Evangelist', 325: 'The Annunciation', 804: 'Our Holy Father Dominic',
+        429: 'Saint Peter Martyr', 815: 'The Assumption of the Blessed Virgin Mary', 1208: 'The Immaculate Conception', 1007: 'The Most Holy Rosary'};
+      var adv = new Date(y, 10, 27); adv.setDate(27 + (7 - adv.getDay()) % 7);
+      var key = '';
+      if (md >= 1225 || md <= 113) key = 'Nat';
+      else if (t >= adv) key = 'Adv';
+      else if (e === -3) key = 'Quad6h'; else if (e === -2) key = 'Quad6f'; else if (e === -1) key = 'Quad6s';
+      else if (e >= -14 && e < 0) key = 'Quad5';
+      else if (e >= -46 && e < -14) key = 'Quad1';
+      else if (e >= -63 && e < -46) key = 'Septuag';
+      else if (e >= 0 && e < 49) key = 'Pasc';
+      else if (e === 49) key = 'Pent0';
+      else if (e === 60) return {key: 'Pent1', en: 'Corpus Christi'};
+      else if (e > 49) key = 'Pent' + Math.ceil((e - 49) / 7);
+      else key = 'Epi1';
+      var en = FIX[md] || (key === 'Septuag' ? 'Septuagesima' : '');
+      if (en && /^Quad[56]/.test(key) && md === 325) en = '';
+      return {key: key, en: en};
+    }
     var body = d.body, done = '';
     function pick(t) {
-      var x; try { x = P.dayInfo(t) || {}; } catch (e) { x = {}; }
+      var P = window.ProprOP, x;
+      try { x = P && P.dayInfo ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); }
       for (var i = 0; i < RULES.length; i++) { try { if (RULES[i][0](t, x)) return [RULES[i], x]; } catch (e) {} }
       return [RULES[RULES.length - 1], x];
     }
@@ -913,13 +947,22 @@
     function theme() {
       var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
       var pr = pick(t), r = pr[0], x = pr[1];
-      week();
-      if (done === r[1] + x.key && d.querySelector('.ph-thcap')) return;
+      if (TODAY) week();
+      if (done === r[1] + x.key && (!TODAY || d.querySelector('.ph-thcap'))) return;
       var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
       var sat = Math.min(.55, Math.max(.32, s * 2.6));
-      body.style.setProperty('--th-art', 'url("art/pd/' + r[1] + '.jpg")');
-      body.style.setProperty('--th-h', String(h));
-      body.style.setProperty('--th-s', Math.round(sat * 100) + '%');
+      var root = d.documentElement.style;
+      root.setProperty('--th-art', 'url("art/pd/' + r[1] + '.jpg")');
+      root.setProperty('--th-thumb', 'url("art/pd/thumb/' + r[1] + '.jpg")');
+      root.setProperty('--th-h', String(h));
+      root.setProperty('--th-s', Math.round(sat * 100) + '%');
+      body.classList.add('th-day');
+      d.documentElement.classList.add('th-day');
+      bar(h);
+      // the day's picture, named, wherever a page has room for it (the menu, Settings, the side of a computer's page)
+      Array.prototype.forEach.call(d.querySelectorAll('.th-name'), function (n) { var w = WHO[r[1]] || ['', '']; n.textContent = w[0] + (w[1] ? ' · ' + w[1] : ''); });
+      figs(r);
+      if (!TODAY) { done = r[1] + x.key; return; }
       body.classList.add('ph-themed');
       var cap = d.querySelector('.ph-thcap');
       if (!cap) {
@@ -930,10 +973,37 @@
       done = r[1] + x.key;
       var w = WHO[r[1]] || ['', ''];
       cap.querySelector('b').textContent = w[0]; cap.querySelector('.ph-thby').textContent = w[1]; cap.querySelector('.ph-thwhy').textContent = r[2];
-      var m = d.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', 'hsl(' + h + ' 22% 9%)');
+    }
+    // the day's picture, named: at the foot of the computer's rail, and at the head of Settings with why it is the day's
+    function figs(r) {
+      var w = WHO[r[1]] || ['', ''];
+      var tools = d.querySelector('body.shell .top-tools'), f = d.querySelector('.th-rail');
+      if (tools && !f) {
+        f = el('figure', {class: 'th-rail hide-print'}, [el('span', {class: 'th-railpic', 'aria-hidden': 'true'}),
+          el('figcaption', {}, [el('span', {class: 'th-k', text: 'Today’s picture'}), el('b'), el('span', {class: 'th-by'})])]);
+        tools.insertBefore(f, tools.firstChild);
+      }
+      if (f) { f.querySelector('b').textContent = w[0]; f.querySelector('.th-by').textContent = w[1]; f.title = r[2]; }
+      var page = path === 'settings.html' && d.getElementById('settings'), g = d.querySelector('.th-set');
+      if (page && !g) {
+        g = el('figure', {class: 'th-set hide-print'}, [el('span', {class: 'th-setpic', 'aria-hidden': 'true'}),
+          el('figcaption', {}, [el('span', {class: 'th-k', text: 'Today’s picture'}), el('b'), el('span', {class: 'th-by'}), el('span', {class: 'th-why'})])]);
+        var lede = page.querySelector('.set-lede');
+        if (lede) lede.parentNode.insertBefore(g, lede.nextSibling); else page.insertBefore(g, page.firstChild);
+      }
+      if (g) { g.querySelector('b').textContent = w[0]; g.querySelector('.th-by').textContent = w[1]; g.querySelector('.th-why').textContent = r[2]; }
+    }
+    // the browser's own bar takes the colour of the site's top bar: the painted night on Today's phone page, else the day's tint
+    var curH = 0;
+    function bar(h) {
+      curH = h;
+      var m = d.querySelector('meta[name="theme-color"]'), dark = d.documentElement.getAttribute('data-theme') === 'dark';
+      if (m) m.setAttribute('content', TODAY || dark ? 'hsl(' + h + ' 22% 9%)' : 'hsl(' + h + ' 28% 90%)');
     }
     theme();
-    new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); else week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
+    try { new MutationObserver(function () { if (curH) setTimeout(function () { bar(curH); }, 0); }).observe(d.documentElement, {attributes: true, attributeFilter: ['data-theme']}); } catch (e) {}
+    if (TODAY) new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); else week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
+    else if (!window.ProprOP) d.addEventListener('DOMContentLoaded', function () { done = ''; theme(); });
     setInterval(theme, 60000);
   })();
 

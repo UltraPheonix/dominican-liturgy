@@ -2829,3 +2829,118 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today.ph-themed .td-day::after { -webkit-mask: linear-gradient(180deg, #000 70%, transparent 100%) !important; mask: linear-gradient(180deg, #000 70%, transparent 100%) !important; }
   html body.ph-app.pg-today.ph-themed .ph-day { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .5) 220px, hsl(var(--th-h) 20% 9% / .62) 100%) !important; }
 }
+
+/* ==== the whole site on the day's picture (Joe, 17 Dec 2026: "build the entire website around that theme, every window,
+   settings bar, everything", the computer too). js/shell.js picks the day's painting and puts its hue and strength on <html>
+   (--th-h, --th-s) with the picture itself (--th-art, --th-thumb). By day the paper takes the painting's tint and the page opens
+   under the painting; by night (the device's own setting, as before) the page is the painted night of Today. The red of the
+   rubrics stays red: it belongs to the text. On screen only: printing keeps white paper. ==== */
+@media screen {
+  html.th-day {
+    --th-acc: hsl(var(--th-h) var(--th-s) 34%); --th-on: #fff;
+    --paper: hsl(var(--th-h) 30% 95.5%); --card: hsl(var(--th-h) 34% 98.5%); --pop: hsl(var(--th-h) 34% 98.5%); --soft: hsl(var(--th-h) 24% 91%);
+    --line: hsl(var(--th-h) 18% 83%); --muted: hsl(var(--th-h) 10% 38%);
+    --bar: hsl(var(--th-h) 28% 92%); --bar-line: hsl(var(--th-h) 18% 82%); --bar-muted: hsl(var(--th-h) 10% 40%);
+    background: var(--paper);
+  }
+  html.th-day[data-theme="dark"] {
+    --th-acc: hsl(var(--th-h) var(--th-s) 66%); --th-on: hsl(var(--th-h) 30% 9%);
+    --paper: hsl(var(--th-h) 20% 8%); --card: hsl(var(--th-h) 17% 12%); --pop: hsl(var(--th-h) 16% 15%); --soft: hsl(var(--th-h) 15% 15%);
+    --ink: hsl(var(--th-h) 30% 90%); --muted: hsl(var(--th-h) 13% 67%); --line: hsl(var(--th-h) 12% 21%);
+    --bar: hsl(var(--th-h) 20% 9%); --bar-ink: hsl(var(--th-h) 30% 90%); --bar-muted: hsl(var(--th-h) 13% 64%); --bar-line: hsl(var(--th-h) 12% 19%);
+    --cappa-line: hsl(var(--th-h) 12% 24%);
+  }
+  /* the page opens under the painting: a band at the top, fading into the paper, and the painting's light over the rest */
+  html.th-day body:not(.ph-themed)::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: min(520px, 70vh);
+    pointer-events: none; background: var(--th-art) center 30% / cover no-repeat; opacity: .34; filter: saturate(1.15);
+    -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); }
+  html.th-day[data-theme="dark"] body:not(.ph-themed)::before { opacity: .5; }
+  html.th-day body:not(.ph-themed)::after { content: ""; position: fixed; z-index: -2; inset: -60px; pointer-events: none;
+    background: var(--th-thumb) center / cover no-repeat; opacity: .16; filter: blur(48px) saturate(1.3); }
+  html.th-day[data-theme="dark"] body:not(.ph-themed)::after { opacity: .3; }
+  html.th-day body { position: relative; isolation: isolate; min-height: 100vh; }
+  html.th-day body .content, html.th-day body .content > .inner { background: transparent; }
+  /* the top bar and the tab bar: the painting's tint, frosted where the bar holds nothing fixed */
+  html.th-day body .top { background: hsl(var(--th-h) 30% 95% / .86); border-bottom-color: hsl(var(--th-h) 18% 80% / .6); }
+  html.th-day[data-theme="dark"] body .top { background: hsl(var(--th-h) 20% 8% / .86); border-bottom-color: hsl(var(--th-h) 14% 22% / .6); }
+  html.th-day body .top .brand { color: var(--th-acc); }
+  html.th-day body .top .nav a[aria-current="page"] { border-bottom-color: var(--th-acc); }
+}
+@media screen {
+  html.th-day body:not(.ph-themed)::before { opacity: .42; }
+  html.th-day[data-theme="dark"] body:not(.ph-themed)::before { opacity: .55; }
+  /* Today's picture, named (js/shell.js) */
+  .th-rail { display: none; }
+  .th-k { display: block; font: 600 10.5px/1.2 var(--ui, var(--serif)); letter-spacing: .1em; text-transform: uppercase; color: var(--th-acc); }
+  .th-set { display: grid; grid-template-columns: 92px 1fr; gap: 16px; align-items: center; margin: 18px 0 22px; padding: 14px; border-radius: 18px;
+    background: var(--card); box-shadow: 0 0 0 1px var(--line), 0 10px 30px hsl(var(--th-h) 30% 20% / .08); }
+  .th-setpic { width: 92px; height: 118px; border-radius: 12px; background: var(--th-art) center 30% / cover no-repeat; box-shadow: 0 6px 18px rgba(0, 0, 0, .2); }
+  .th-set figcaption { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .th-set b { font: 500 21px/1.2 var(--serif); color: var(--ink); }
+  .th-set .th-by { font: 13.5px/1.35 var(--ui, var(--serif)); color: var(--muted); }
+  .th-set .th-why { font: italic 16px/1.4 var(--serif); color: var(--ink); margin-top: 4px; }
+}
+/* the computer's rail: the painted night, whatever the hour, with the day's picture at its foot */
+@media screen and (min-width: 768px) {
+  html.th-day body.shell .top { --bar: hsl(var(--th-h) 22% 9%); --bar-ink: hsl(var(--th-h) 30% 93%); --bar-muted: hsl(var(--th-h) 14% 72%);
+    --bar-line: rgba(255, 255, 255, .12); --cappa-line: rgba(255, 255, 255, .16); background: hsl(var(--th-h) 22% 8%); border-right: 0; isolation: isolate;
+    color-scheme: dark; box-shadow: 1px 0 0 rgba(0, 0, 0, .25), 6px 0 30px hsl(var(--th-h) 30% 10% / .12); }
+  html.th-day body.shell .top::before { content: ""; position: fixed; z-index: -1; top: 0; left: 0; bottom: 0; width: 196px; pointer-events: none;
+    background: linear-gradient(180deg, hsl(var(--th-h) 22% 8% / .55) 0%, hsl(var(--th-h) 22% 8% / .72) 40%, hsl(var(--th-h) 22% 8% / .94) 75%),
+      var(--th-art) center 30% / cover no-repeat; transition: width .24s cubic-bezier(.2, .8, .2, 1); }
+  html.th-day.rail-closed body.shell .top::before { width: 56px; }
+  html.th-day body.shell .top .brand { color: hsl(var(--th-h) calc(var(--th-s) + 10%) 76%); }
+  html.th-day body.shell .nav a[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, .09); box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 66%); }
+  html.th-day body.shell .nav a:hover { background: rgba(255, 255, 255, .06); }
+  html.th-day body.shell .srch-btn, html.th-day body.shell .top-tools > button { background: rgba(255, 255, 255, .06); }
+  html.th-day body.shell .th-rail { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; margin: 0 0 6px; padding: 8px;
+    border-radius: 12px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+  html.th-day.rail-closed body.shell .th-rail { display: none; }
+  .th-railpic { width: 40px; height: 52px; border-radius: 6px; background: var(--th-thumb) center 30% / cover no-repeat; }
+  .th-rail figcaption { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .th-rail .th-k { color: hsl(var(--th-h) var(--th-s) 70%); font-size: 9.5px; }
+  .th-rail b { font: 600 15px/1.15 var(--serif); color: var(--bar-ink); }
+  .th-rail .th-by { font: italic 13px/1.25 var(--ui, var(--serif)); color: var(--bar-muted); }
+}
+/* Settings on a phone: the install card on the day's picture, not on red */
+@media screen and (max-width: 767px) {
+  html.th-day body.ph-settings .ph-appgrp .app-card { background: linear-gradient(180deg, hsl(var(--th-h) 22% 8% / .35), hsl(var(--th-h) 22% 8% / .86) 70%),
+    var(--th-art) center 25% / cover no-repeat; box-shadow: 0 16px 34px hsl(var(--th-h) 30% 10% / .3); }
+  html.th-day body.ph-settings .ph-appgrp .app-btn.app-install { color: hsl(var(--th-h) 30% 18%); }
+  .th-set { grid-template-columns: 78px 1fr; gap: 14px; }
+  .th-setpic { width: 78px; height: 100px; }
+}
+@media screen and (max-width: 767px) {
+  html.th-day body.ph-settings .ph-appgrp .app-card { background: radial-gradient(120% 90% at 50% 0%, hsl(var(--th-h) 30% 26%) 0%, hsl(var(--th-h) 26% 14%) 55%, hsl(var(--th-h) 24% 8%) 100%); }
+}
+/* Today on a computer: the day opens on its painting, as it does on a phone, with Now and Next on glass beside it */
+@media screen and (min-width: 768px) {
+  html.th-day body.pg-today .td-top { position: relative; isolation: isolate; overflow: hidden; box-sizing: border-box; min-height: 360px;
+    padding: 40px 36px 34px; border-radius: 26px; align-items: end; color-scheme: dark;
+    --ink: hsl(var(--th-h) 30% 94%); --muted: hsl(var(--th-h) 16% 78%); --line: rgba(255, 255, 255, .14);
+    background: linear-gradient(90deg, hsl(var(--th-h) 24% 7% / .9) 0%, hsl(var(--th-h) 24% 7% / .55) 50%, hsl(var(--th-h) 24% 7% / .3) 100%),
+      linear-gradient(0deg, hsl(var(--th-h) 24% 7% / .75), transparent 60%), var(--th-art) center 28% / cover no-repeat;
+    box-shadow: 0 24px 60px hsl(var(--th-h) 30% 12% / .28); animation: thIn .9s ease-out both; }
+  html.th-day body.pg-today .td-top .td-date { color: hsl(var(--th-h) var(--th-s) 72%); }
+  html.th-day body.pg-today .td-top .td-title { color: #fff; font-size: 52px; text-shadow: 0 2px 22px rgba(0, 0, 0, .45); }
+  html.th-day body.pg-today .td-top .td-rank, html.th-day body.pg-today .td-top .td-rank a { color: var(--muted); }
+  html.th-day body.pg-today .td-top .td-next { background: hsl(var(--th-h) 20% 10% / .55); -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    backdrop-filter: blur(18px) saturate(1.2); border-color: rgba(255, 255, 255, .14); box-shadow: none; }
+  html.th-day body.pg-today .td-top .td-nk { color: hsl(var(--th-h) var(--th-s) 72%); }
+  html.th-day body.pg-today .td-top .td-nn:hover { color: #fff; }
+  html.th-day body.pg-today .td-top .td-date, html.th-day body.pg-today .td-top .td-title, html.th-day body.pg-today .td-top .td-rank { animation: thRise2 .8s cubic-bezier(.2, .8, .2, 1) both; }
+  html.th-day body.pg-today .td-top .td-title { animation-delay: .08s; }
+  html.th-day body.pg-today .td-top .td-rank { animation-delay: .16s; }
+  html.th-day body.pg-today .td-tiles a, html.th-day body.pg-today .td-tile { transition: transform .18s ease, box-shadow .18s ease; }
+}
+@media (prefers-reduced-motion: reduce) { html.th-day body.pg-today .td-top, html.th-day body.pg-today .td-top * { animation: none !important; } }
+@keyframes thIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes thRise2 { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* the side panels (the Mass's Settings, search on a computer) open under the day's painting too */
+@media screen {
+  html.th-day body.shell .sheet { background: linear-gradient(180deg, transparent 0, var(--paper) 230px),
+    linear-gradient(180deg, hsl(var(--th-h) 24% 8% / .2), hsl(var(--th-h) 24% 8% / .2)), var(--th-art) center 30% / 100% auto no-repeat, var(--paper); }
+  html.th-day:not([data-theme="dark"]) body.shell .sheet { background: linear-gradient(180deg, hsl(var(--th-h) 30% 95.5% / .55) 0, var(--paper) 230px),
+    var(--th-art) center 30% / 100% auto no-repeat, var(--paper); }
+  html.th-day body.shell .sheet .sheet-head { background: transparent; }
+}
