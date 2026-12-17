@@ -3328,3 +3328,188 @@ html body .tour-row .tour-skip[hidden] { display: none; }
   html body.ph-app.pg-today.ph-themed .ph-pray-i { color: hsl(var(--th-h) var(--th-s) 74%); opacity: 1; }
   html body.ph-app.pg-today.ph-themed .ph-pray::after { background: hsl(var(--th-h) var(--th-s) 70%); color: #1d160c; }
 }
+/* Laptop clean-up (Joe, 17 Dec 2026: "i like the general design lanuage but the implemtation is terrible ... make the UI less messy").
+   One calm frame on every page: a plain dark rail, plain paper behind the text, the day's painting only in Today's hero,
+   one centred reading column, and Booklets as settings beside the preview. */
+@media screen and (min-width: 1000px) {
+  /* the rail: one plain dark surface, no painting behind the links */
+  html body.shell .top::before { background: linear-gradient(180deg, #1f1b15 0%, #17140f 100%) !important; opacity: 1 !important; }
+  html body.shell .top::after { display: none !important; }
+  html body.shell .top { box-shadow: inset -1px 0 0 rgba(255, 255, 255, .06); }
+  html body.shell .th-rail { background: rgba(255, 255, 255, .04) !important; border: 1px solid rgba(255, 255, 255, .08) !important; }
+  html body.shell .th-rail figcaption b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13.5px; line-height: 1.25; }
+  /* plain paper behind every page; the painting stays in Today's hero only */
+  html body.shell::before, html body.shell::after { display: none !important; }
+  /* one centred reading column for the text pages */
+  html body.shell:not(.pg-today):not(.builder) .content > .inner { max-width: 840px; margin-left: auto !important; margin-right: auto !important; }
+  html body.shell:not(.pg-today):not(.builder) .content > .inner > main { max-width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+  html body.shell .lib-nav { max-width: 100%; }
+}
+@media screen and (min-width: 1000px) {
+  /* Booklets: the choices in a panel on the left, the preview beside it, Print always in reach under the choices */
+  html body.shell.builder #bld.bv { display: grid; grid-template-columns: 320px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 28px;
+    max-width: 1220px; margin: 0 auto; padding: 24px 28px 32px; box-sizing: border-box; }
+  html body.shell.builder #bld.bv .bv-head { grid-column: 1; grid-row: 1; align-self: start; position: sticky; top: 24px; z-index: 2;
+    padding: 18px; border-radius: 20px; background: var(--card, #fcfbf8); border: 1px solid var(--line); box-shadow: 0 8px 28px rgba(40, 28, 12, .07); }
+  html body.shell.builder #bld.bv .bv-main { grid-column: 2; grid-row: 1 / span 2; min-width: 0; margin: 0 !important; }
+  html body.shell.builder #bld.bv .bv-foot { grid-column: 1; grid-row: 2; align-self: end; position: sticky !important; bottom: 24px; top: auto;
+    margin: 16px 0 0 !important; padding: 14px !important; width: auto !important; left: auto !important; right: auto !important;
+    display: flex; flex-direction: column-reverse; align-items: stretch; gap: 10px; border-radius: 20px; background: var(--card, #fcfbf8);
+    border: 1px solid var(--line); box-shadow: 0 8px 28px rgba(40, 28, 12, .07); }
+  html body.shell.builder #bld.bv .bv-foot .bv-go { width: 100%; min-height: 46px; border-radius: 14px; }
+  html body.shell.builder #bld.bv .bv-line { display: flex; flex-wrap: wrap; gap: 2px 8px; margin: 0; padding: 0 4px; }
+  /* the date: ‹ date › on one row, Today and Sunday under it */
+  html body.shell.builder #bld.bv .bv-day { flex-wrap: wrap; gap: 6px; }
+  html body.shell.builder #bld.bv .bv-step { flex: none; width: 40px; height: 40px; }
+  html body.shell.builder #bld.bv .bv-dayw { flex: 1 1 140px; min-width: 0; height: 40px; }
+  html body.shell.builder #bld.bv .bv-chip { flex: 1 1 calc(50% - 3px); height: 36px; }
+  html body.shell.builder #bld.bv .bv-dayline { margin: 14px 2px 8px; }
+  html body.shell.builder #bld.bv .bv-sel { width: 100%; }
+  /* which booklet: a list, one line each, Options under it */
+  html body.shell.builder #bld.bv .bv-row { flex-direction: column; align-items: stretch; gap: 10px; margin-top: 14px; }
+  html body.shell.builder #bld.bv .bv-books { flex-direction: column; align-items: stretch; gap: 2px; padding: 4px; border-radius: 14px; }
+  html body.shell.builder #bld.bv .bv-books .bld-tab { width: 100%; text-align: left; justify-content: flex-start; padding: 0 14px; border-radius: 10px; }
+  html body.shell.builder #bld.bv .bv-opt { width: 100%; justify-content: center; }
+}
+@media screen and (min-width: 1000px) {
+  /* Today: the three rows of ways in as one family of separate cards */
+  html body.shell.pg-today .td-dst { gap: 12px; border: 0; border-radius: 0; overflow: visible; background: none; }
+  html body.shell.pg-today .td-ds { border: 1px solid var(--line) !important; border-radius: 16px; background: var(--card, var(--paper));
+    box-shadow: 0 1px 2px rgba(60, 40, 20, .05); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  html body.shell.pg-today .td-ds:hover { background: var(--card, var(--paper)); transform: translateY(-2px); border-color: transparent !important; box-shadow: 0 10px 26px rgba(40, 25, 10, .12); }
+}
+/* Laptop Today, second pass (Joe, 17 Dec 2026: "as amazing as the phone"): the day's painting fills the page,
+   the rest sits on dark glass in the day's colour, with the phone's week and book cards */
+@media screen and (min-width: 1000px) {
+  html.th-day body.shell.pg-today { color-scheme: dark;
+    --paper: hsl(var(--th-h) 22% 7%); --card: rgba(255, 255, 255, .045); --pop: hsl(var(--th-h) 20% 12%); --soft: rgba(255, 255, 255, .06);
+    --ink: hsl(var(--th-h) 30% 94%); --muted: hsl(var(--th-h) 14% 72%); --line: rgba(255, 255, 255, .1);
+    --rubric: hsl(var(--th-h) var(--th-s) 66%); --th-acc: hsl(var(--th-h) var(--th-s) 62%); --th-on: hsl(var(--th-h) 30% 9%);
+    background: hsl(var(--th-h) 22% 7%) !important; color: var(--ink); }
+  html.th-day body.shell.pg-today .content { position: relative; isolation: isolate; background: transparent !important; }
+  html.th-day body.shell.pg-today .content::before { content: ""; position: fixed; z-index: -2; left: 196px; right: 0; top: 0; height: 100vh; pointer-events: none;
+    background: var(--th-art) center 24% / cover no-repeat; opacity: .78;
+    -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .85) 38%, rgba(0, 0, 0, .25) 72%, transparent 100%);
+    mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .85) 38%, rgba(0, 0, 0, .25) 72%, transparent 100%); }
+  html.th-day body.shell.pg-today .content::after { content: ""; position: fixed; z-index: -1; left: 196px; right: 0; top: 0; height: 100vh; pointer-events: none;
+    background: linear-gradient(90deg, hsl(var(--th-h) 24% 6% / .78) 0%, hsl(var(--th-h) 24% 6% / .3) 55%, hsl(var(--th-h) 24% 6% / .1) 100%),
+      linear-gradient(0deg, hsl(var(--th-h) 22% 7%) 0%, hsl(var(--th-h) 22% 7% / .55) 40%, transparent 75%); }
+  html.th-day body.shell.pg-today main.inner.td { max-width: 1080px; }
+
+  /* the hero: no box, the painting is the page */
+  html.th-day body.shell.pg-today .td-top { background: none !important; box-shadow: none !important; border-radius: 0 !important; overflow: visible;
+    min-height: min(56vh, 520px); padding: 0 4px 36px !important; grid-template-columns: minmax(0, 1fr) 340px; }
+  html.th-day body.shell.pg-today .td-top .td-title { font-size: 68px; line-height: 1.02; letter-spacing: -.005em; }
+  html.th-day body.shell.pg-today .td-top .td-date { color: var(--th-acc); letter-spacing: .14em; }
+  html.th-day body.shell.pg-today .td-top .td-next { background: hsl(var(--th-h) 22% 9% / .5) !important; border: 1px solid hsl(var(--th-h) var(--th-s) 62% / .28) !important;
+    border-radius: 20px; box-shadow: 0 18px 50px rgba(0, 0, 0, .35); padding: 6px 18px; }
+
+  /* headings: the phone's short gold rule above a serif title */
+  html.th-day body.shell.pg-today .td-dh { margin: 40px 2px 16px; position: relative; padding-top: 16px; }
+  html.th-day body.shell.pg-today .td-dh::before, html.th-day body.shell.pg-today .ph-h::before { content: ""; position: absolute; left: 0; top: 0; width: 34px; height: 3px; border-radius: 2px; background: var(--th-acc); }
+  html.th-day body.shell.pg-today .td-dh h2 { font: 500 30px/1.1 var(--serif); color: var(--ink); }
+  html.th-day body.shell.pg-today .td-dh span { font-family: var(--serif); font-style: italic; font-size: 16px; }
+  html.th-day body.shell.pg-today .td-dh a { color: var(--th-acc); }
+  html.th-day body.shell.pg-today .td-desk > .td-dh:first-child { margin-top: 8px; }
+
+  /* the ways in: dark glass with a gold-edged icon */
+  html.th-day body.shell.pg-today .td-ds, html.th-day body.shell.pg-today .td-db { background: rgba(255, 255, 255, .045) !important; border: 1px solid rgba(255, 255, 255, .09) !important;
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: none; color: var(--ink); }
+  html.th-day body.shell.pg-today .td-ds:hover, html.th-day body.shell.pg-today .td-db:hover { background: rgba(255, 255, 255, .08) !important;
+    border-color: hsl(var(--th-h) var(--th-s) 62% / .45) !important; box-shadow: 0 14px 34px rgba(0, 0, 0, .35); }
+  html.th-day body.shell.pg-today .td-ds .td-ic, html.th-day body.shell.pg-today .td-db .td-ic { background: hsl(var(--th-h) var(--th-s) 62% / .1) !important;
+    border: 1px solid hsl(var(--th-h) var(--th-s) 62% / .3) !important; color: var(--th-acc) !important; }
+  html.th-day body.shell.pg-today .td-ds b, html.th-day body.shell.pg-today .td-db b { font: 500 19px/1.2 var(--serif); letter-spacing: .005em; }
+  html.th-day body.shell.pg-today .td-ds > span:last-child, html.th-day body.shell.pg-today .td-db > span:last-child { font-family: var(--serif); font-style: italic; font-size: 14.5px; }
+
+  /* the phone's week and books, as painted cards */
+  html.th-day body.shell.pg-today main.inner.td { display: flex; flex-direction: column; }
+  html.th-day body.shell.pg-today .td-top { order: 0; } html.th-day body.shell.pg-today .td-desk { order: 1; }
+  html.th-day body.shell.pg-today .ph-week { order: 2; } html.th-day body.shell.pg-today .ph-books { order: 3; }
+  html.th-day body.shell.pg-today .td-ask { order: 4; } html.th-day body.shell.pg-today .td-support { order: 5; }
+  html.th-day body.shell.pg-today .ph-foot, html.th-day body.shell.pg-today .td-cal { order: 6; }
+  html.th-day body.shell.pg-today .ph-week, html.th-day body.shell.pg-today .ph-books { display: block !important; margin: 0; }
+  html.th-day body.shell.pg-today .ph-week > .ph-h, html.th-day body.shell.pg-today .ph-books > .ph-h { display: block !important; }
+  html.th-day body.shell.pg-today .ph-h { position: relative; margin: 44px 2px 16px; padding-top: 16px; font: 500 30px/1.1 var(--serif); color: var(--ink); }
+  html.th-day body.shell.pg-today .ph-wrow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; overflow: visible; }
+  html.th-day body.shell.pg-today .ph-wd { position: relative; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px;
+    min-height: 190px; padding: 14px; border-radius: 18px; text-decoration: none; color: #fff; background: hsl(var(--wd-h, var(--th-h)) 20% 10%);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); transition: transform .2s ease, box-shadow .2s ease; }
+  html.th-day body.shell.pg-today .ph-wd::before { content: ""; position: absolute; inset: 0; z-index: -1; transition: transform .6s ease;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .05) 0%, hsl(var(--wd-h, var(--th-h)) 25% 8% / .5) 35%, hsl(var(--wd-h, var(--th-h)) 25% 7% / .94) 82%), var(--wd-art, none) center 25% / cover no-repeat; }
+  html.th-day body.shell.pg-today .ph-wd:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px hsl(var(--th-h) var(--th-s) 62% / .5), 0 16px 34px rgba(0, 0, 0, .45); }
+  html.th-day body.shell.pg-today .ph-wd:hover::before { transform: scale(1.05); }
+  html.th-day body.shell.pg-today .ph-wd.on { box-shadow: inset 0 0 0 2px var(--th-acc), 0 10px 28px rgba(0, 0, 0, .4); }
+  html.th-day body.shell.pg-today .ph-wd > * { text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+  html.th-day body.shell.pg-today .ph-wdn { font: 600 11px/1 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .75); }
+  html.th-day body.shell.pg-today .ph-wd.on .ph-wdn { color: var(--th-acc); }
+  html.th-day body.shell.pg-today .ph-wdd { font: 600 34px/1.05 var(--ui); }
+  html.th-day body.shell.pg-today .ph-wd .ph-dot { width: 9px; height: 9px; border-radius: 50%; margin: 4px 0 6px; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .7); }
+  html.th-day body.shell.pg-today .ph-wdt { font: 16px/1.2 var(--serif); color: rgba(255, 255, 255, .92); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  html.th-day body.shell.pg-today .ph-brow { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; overflow: visible; }
+  html.th-day body.shell.pg-today .ph-book { position: relative; display: block; height: 210px; border-radius: 18px; overflow: hidden; text-decoration: none;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 8px 22px rgba(0, 0, 0, .35); transition: transform .2s ease, box-shadow .2s ease; }
+  html.th-day body.shell.pg-today .ph-book img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: none; transition: transform .6s ease; }
+  html.th-day body.shell.pg-today .ph-book::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 10, 5, 0) 35%, rgba(20, 10, 5, .82) 100%); }
+  html.th-day body.shell.pg-today .ph-book:hover { transform: translateY(-3px); box-shadow: inset 0 0 0 1px hsl(var(--th-h) var(--th-s) 62% / .5), 0 16px 34px rgba(0, 0, 0, .45); }
+  html.th-day body.shell.pg-today .ph-book:hover img { transform: scale(1.05); }
+  html.th-day body.shell.pg-today .ph-bt { position: absolute; z-index: 1; left: 14px; right: 14px; bottom: 12px; font: 500 18px/1.15 var(--serif); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+
+  /* the ask box and the foot */
+  html.th-day body.shell.pg-today .td-ask { margin-top: 48px; }
+  html.th-day body.shell.pg-today .td-box { background: rgba(255, 255, 255, .06) !important; border-color: rgba(255, 255, 255, .12) !important; color: var(--ink);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  html.th-day body.shell.pg-today .td-support { border-color: var(--line) !important; }
+}
+@media screen and (min-width: 1000px) and (max-width: 1239px) {
+  html.th-day body.shell.pg-today .ph-wrow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  html.th-day body.shell.pg-today .td-top .td-title { font-size: 56px; }
+}
+@media screen and (min-width: 1000px) and (prefers-reduced-motion: reduce) {
+  html.th-day body.shell.pg-today .ph-wd, html.th-day body.shell.pg-today .ph-book, html.th-day body.shell.pg-today .ph-wd::before, html.th-day body.shell.pg-today .ph-book img { transition: none; }
+}
+/* Laptop, second pass: the sidebar takes the day's colour, and every other page opens under the day's painting */
+@media screen and (min-width: 1000px) {
+  html.th-day body.shell .top::before { background: linear-gradient(180deg, hsl(var(--th-h) 22% 11%) 0%, hsl(var(--th-h) 22% 7%) 100%) !important; opacity: 1 !important; }
+  html.th-day body.shell .top { box-shadow: inset -1px 0 0 hsl(var(--th-h) var(--th-s) 62% / .14); }
+  html.th-day body.shell .top .brand { color: hsl(var(--th-h) var(--th-s) 70%) !important; }
+  html.th-day body.shell .top .nav a { color: hsl(var(--th-h) 14% 74%) !important; border-radius: 10px; transition: background .15s ease, color .15s ease; }
+  html.th-day body.shell .top .nav a:hover { color: #fff !important; background: rgba(255, 255, 255, .05); }
+  html.th-day body.shell .top .nav a[aria-current="page"] { color: #fff !important; background: hsl(var(--th-h) var(--th-s) 62% / .12) !important;
+    box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 62%) !important; }
+  html.th-day body.shell .top .nav .nav-mark { background: hsl(var(--th-h) var(--th-s) 62%) !important; opacity: 0 !important; }
+  html.th-day body.shell .top .nav a[aria-current="page"] svg { color: hsl(var(--th-h) var(--th-s) 66%) !important; }
+  html.th-day body.shell .th-rail { border-color: hsl(var(--th-h) var(--th-s) 62% / .22) !important; }
+  html.th-day body.shell .th-rail figcaption small, html.th-day body.shell .th-rail figcaption > :first-child { color: hsl(var(--th-h) var(--th-s) 66%); }
+
+  /* the reading pages: a painted band at the top, fading into the page */
+  html.th-day body.shell:not(.pg-today):not(.builder) .content { position: relative; isolation: isolate; }
+  html.th-day body.shell:not(.pg-today):not(.builder) .content::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: 340px; pointer-events: none;
+    background: var(--th-art) center 30% / cover no-repeat; opacity: .42;
+    -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .7) 45%, transparent 100%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .7) 45%, transparent 100%); }
+  html.th-day body.shell:not(.pg-today):not(.builder) .content::after { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: 340px; pointer-events: none;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--paper) 18%, transparent) 0%, transparent 30%, var(--paper) 100%); }
+  html.th-day[data-theme="dark"] body.shell:not(.pg-today):not(.builder) .content::before { opacity: .55; }
+  /* the headers over it sit on a little glass so the text stays clear */
+  html.th-day body.shell .daybar .dpick, html.th-day body.shell .daybar button, html.th-day body.shell .lib-nav { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  html.th-day body.shell .hours { background: color-mix(in srgb, var(--card) 78%, transparent) !important; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border: 1px solid var(--line); }
+  html.th-day body.shell .hours a[aria-current], html.th-day body.shell .hours .on, html.th-day body.shell .hours button.on { box-shadow: inset 0 -2px 0 hsl(var(--th-h) var(--th-s) 55%); }
+  html.th-day body.shell .day-t h1, html.th-day body.shell .day-t .day-title, html.th-day body.shell main.lib-page h1 { text-shadow: 0 1px 18px color-mix(in srgb, var(--paper) 80%, transparent); }
+
+  /* Booklets: the day's painting, far behind, so the page sits in the same world */
+  html.th-day body.builder { background: hsl(var(--th-h) 18% 8%) !important; }
+  html.th-day body.builder { isolation: isolate; }
+  html.th-day body.builder:not(#_)::before { content: "" !important; display: block !important; position: fixed !important; z-index: -1 !important; left: 196px !important; right: 0 !important; top: 0 !important; bottom: 0 !important;
+    width: auto !important; height: auto !important; opacity: 1 !important; pointer-events: none; -webkit-mask: none !important; mask: none !important;
+    background: linear-gradient(0deg, hsl(var(--th-h) 20% 7% / .82), hsl(var(--th-h) 20% 7% / .38)), var(--th-art) center 30% / cover no-repeat !important; filter: saturate(1.1) !important; animation: none !important; }
+  html.th-day body.builder .bv-head, html.th-day body.builder .bv-foot { color-scheme: dark;
+    --ink: hsl(var(--th-h) 30% 94%); --muted: hsl(var(--th-h) 14% 72%); --line: rgba(255, 255, 255, .12); --soft: rgba(255, 255, 255, .06); --card: rgba(255, 255, 255, .05);
+    background: hsl(var(--th-h) 22% 10% / .62) !important; border: 1px solid hsl(var(--th-h) var(--th-s) 62% / .22) !important; color: var(--ink);
+    -webkit-backdrop-filter: blur(18px) saturate(1.2); backdrop-filter: blur(18px) saturate(1.2); box-shadow: 0 18px 50px rgba(0, 0, 0, .35) !important; }
+  html.th-day body.builder .bv-head select, html.th-day body.builder .bv-head input, html.th-day body.builder .bv-head button { color: var(--ink); }
+  html.th-day body.builder .bv-books { background: rgba(255, 255, 255, .05) !important; }
+  html.th-day body.builder .bv-books .bld-tab.on, html.th-day body.builder .bv-books .bld-tab[aria-selected="true"] {
+    background: hsl(var(--th-h) var(--th-s) 62% / .18) !important; color: #fff !important; box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 62%); }
+  html.th-day body.builder .bv-main iframe { box-shadow: 0 24px 70px rgba(0, 0, 0, .55); border-radius: 4px; }
+}

@@ -919,6 +919,8 @@
   // A booklet set for print (?b=) stays on paper.
   if (!/[?&]b=/.test(location.search)) (function () {
     var TODAY = path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches;
+    // Today on a laptop shows the week as painted cards too (Joe, 17 Dec 2026: "as amazing as the phone")
+    var DESK = path === 'today.html' && window.matchMedia && matchMedia('(min-width: 1000px)').matches;
     // (Joseph, 17 Dec 2026: "Just push the phone version"): the day's painting and colours go live on a phone only;
     // a computer or tablet keeps the site's own look until he says otherwise
     var PH = window.matchMedia ? matchMedia('(max-width: 767px)') : null, meta0 = d.querySelector('meta[name="theme-color"]');
@@ -1029,7 +1031,7 @@
     function theme() {
       var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
       var pr = pick(t), r = pr[0], x = pr[1];
-      if (TODAY) week();
+      if (TODAY || DESK) week();
       if (done === r[1] + x.key && (!TODAY || d.querySelector('.ph-thcap'))) return;
       var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
       var sat = Math.min(.55, Math.max(.32, s * 2.6));
@@ -1086,6 +1088,7 @@
     try { new MutationObserver(function () { if (curH) setTimeout(function () { bar(curH); }, 0); }).observe(d.documentElement, {attributes: true, attributeFilter: ['data-theme']}); } catch (e) {}
     if (TODAY) new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); else week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
     else if (!window.ProprOP) d.addEventListener('DOMContentLoaded', function () { done = ''; theme(); });
+    if (DESK) try { new MutationObserver(function () { if (d.querySelector('.ph-wd:not([data-th])')) week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true}); } catch (e) {}
     setInterval(theme, 60000);
     if (PH) { var onPh = function () { done = ''; theme(); }; if (PH.addEventListener) PH.addEventListener('change', onPh); else if (PH.addListener) PH.addListener(onPh); }
   })();
