@@ -142,7 +142,9 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   1959 Missal, AI marked), 3,582 places; check54 nothing new; orank 0; builds identical x3. December to 14 May complete
   except held lines.
   June-August (pull request on top of Paschaltide): 286 more lines (batches jja1-jja4), 537 places; check54 nothing
-  new; orank 0; builds identical x3. Next: September-October (live, 307 lines), then the second pass.
-- Left in preparation because the Latin looks wrong: 131 lines (65 Dec-Mar, 49 Paschaltide, 17 June-August), each with its day and the
+  new; orank 0; builds identical x3.
+  September-October (pull request on top of June-August): 293 more lines (batches so1-so5), 405 places; check54 nothing
+  new; orank 0; builds identical x3. Next: the second pass over every AI line.
+- Left in preparation because the Latin looks wrong: 145 lines (65 Dec-Mar, 49 Paschaltide, 17 June-August, 14 Sept-Oct), each with its day and the
   slip in en24.json "wrong" (e.g. 14 Jan "Prote" for "Pro te", 20 Jan "Mitatóres", 22 and 24 Jan rubrics run into the
   prayer). 6 unsure (en24.json "unsure"). The Missal's S1228 collect reads "vite" (for vitiórum), kept as printed.
