@@ -921,17 +921,25 @@
       else if (e === 49) key = 'Pent0';
       else if (e === 60) return {key: 'Pent1', en: 'Corpus Christi'};
       else if (e > 49) key = 'Pent' + Math.ceil((e - 49) / 7);
-      else key = 'Epi1';
+      else key = 'Post';
       var en = FIX[md] || (key === 'Septuag' ? 'Septuagesima' : '');
       if (en && /^Quad[56]/.test(key) && md === 325) en = '';
       return {key: key, en: en};
     }
     var body = d.body, done = '';
+    // a page with the calendar keeps its choice for the day, so a page without one shows the same picture
+    function ymd(t) { return t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate(); }
     function pick(t) {
-      var P = window.ProprOP, x;
-      try { x = P && P.dayInfo ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); }
-      for (var i = 0; i < RULES.length; i++) { try { if (RULES[i][0](t, x)) return [RULES[i], x]; } catch (e) {} }
-      return [RULES[RULES.length - 1], x];
+      var P = window.ProprOP, x, i, mem = {}, real = !!(P && P.dayInfo);
+      try { mem = JSON.parse(localStorage.getItem('thPick') || '{}') || {}; } catch (e) {}
+      try { x = real ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); real = false; }
+      if (!real && mem[ymd(t)] != null && RULES[mem[ymd(t)]]) return [RULES[mem[ymd(t)]], {key: 'm' + mem[ymd(t)]}];
+      for (i = 0; i < RULES.length - 1; i++) { try { if (RULES[i][0](t, x)) break; } catch (e) {} }
+      if (real && mem[ymd(t)] !== i) {
+        mem[ymd(t)] = i; var ks = Object.keys(mem); if (ks.length > 40) ks.slice(0, ks.length - 40).forEach(function (k) { delete mem[k]; });
+        try { localStorage.setItem('thPick', JSON.stringify(mem)); } catch (e) {}
+      }
+      return [RULES[i], x];
     }
     // each day of the week on its own picture
     function week() {
