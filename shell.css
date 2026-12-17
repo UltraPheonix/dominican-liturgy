@@ -2944,3 +2944,8 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
     var(--th-art) center 30% / 100% auto no-repeat, var(--paper); }
   html.th-day body.shell .sheet .sheet-head { background: transparent; }
 }
+/* a tablet: the painted opening is one column, the day above Now and Next */
+@media screen and (min-width: 768px) and (max-width: 1099px) {
+  html.th-day body.pg-today .td-top { grid-template-columns: minmax(0, 1fr); gap: 22px; min-height: 0; padding: 120px 30px 28px; }
+  html.th-day body.pg-today .td-top .td-title { font-size: 46px; }
+}
