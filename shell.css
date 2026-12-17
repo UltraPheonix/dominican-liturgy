@@ -3164,3 +3164,68 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.pg-today .td-desk { margin-top: 0; }
   body.pg-today .td-dpr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Phone controls, one family (Joe, 17 Dec: "refine the phone UI a bit too, it looks a bit strange, especially the buttons").
+   Every phone control is a 36px capsule; the date stepper is one capsule; facts are text, actions are pills. */
+@media screen and (max-width: 767px) {
+  /* the date stepper: ‹ date › read as one capsule */
+  body.ph-app .daybar { gap: 0 !important; }
+  body.ph-app .daybar .day-step { width: 36px !important; height: 36px !important; margin: 0 !important; padding: 0 0 2px !important; border-radius: 999px 0 0 999px !important; font: 400 23px/1 var(--ui) !important; display: inline-flex !important; align-items: center; justify-content: center; }
+  body.ph-app .daybar .day-step ~ .day-step { border-radius: 0 999px 999px 0 !important; }
+  body.ph-app .daybar .day-d, body.ph-app .daybar .hw-dlab { height: 36px !important; box-sizing: border-box; display: inline-flex !important; align-items: center; line-height: 1 !important; border-radius: 0 !important; margin: 0 !important; padding: 0 6px !important; background: var(--ph-step-bg, var(--soft)) !important; }
+  body.ph-app .daybar .day-step { background: var(--ph-step-bg, var(--soft)) !important; }
+  body.ph-app .daybar .tm-chip { margin-left: auto !important; }
+  html.th-day body.ph-app .daybar { --ph-step-bg: rgba(20, 10, 4, .32); }
+  html.th-day body.ph-app.pg-office .daybar { --ph-step-bg: rgba(16, 10, 30, .26); }
+  /* chips and menus: full capsules, same height */
+  body.ph-app .tm-chip { border-radius: 999px !important; height: 36px; padding: 0 14px !important; }
+  /* segmented switches: capsule track, capsule thumb */
+  body.ph-app .bld-seg, body.ph-app .lbx-seg, body.ph-app .od-seg, body.ph-app .seg.pl-lang { border-radius: 999px !important; padding: 3px !important; border: 0 !important; background: var(--soft) !important; gap: 0 !important; }
+  body.ph-app .bld-seg > *, body.ph-app .lbx-seg > *, body.ph-app .od-seg > *, body.ph-app .seg.pl-lang > button { border-radius: 999px !important; border: 0 !important; min-height: 32px; box-shadow: none; }
+  body.ph-app .bld-seg > .on, body.ph-app .lbx-seg > .on, body.ph-app .od-seg > .on, body.ph-app .seg.pl-lang > button.on,
+  body.ph-app .bld-seg > [aria-pressed=true], body.ph-app .od-seg > [aria-pressed=true] { background: var(--paper, #fff) !important; box-shadow: 0 1px 3px rgba(0, 0, 0, .12) !important; }
+  body.ph-app .bld-seg.bld-seg-grid { border-radius: 18px !important; }
+  body.ph-app .bld-seg.bld-seg-grid > * { border-radius: 14px !important; }
+  /* the language switch on a book's cover: frosted, white text */
+  body.ph-app .ph-bcov .seg.pl-lang { background: rgba(0, 0, 0, .22) !important; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  body.ph-app .ph-bcov .seg.pl-lang > button { color: rgba(255, 255, 255, .86) !important; text-shadow: none; }
+  body.ph-app .ph-bcov .seg.pl-lang > button.on { background: rgba(255, 255, 255, .94) !important; color: #2a1a12 !important; }
+  /* Daily Ordo: one row of 36px controls; Print is quiet; facts as text, the three ways in as outline pills */
+  body.ph-app .od-bar .od-b, body.ph-app .od-bar input { height: 36px !important; box-sizing: border-box; }
+  body.ph-app .od-bar .od-print { background: transparent !important; color: var(--red, #9c1b26) !important; box-shadow: inset 0 0 0 1.5px currentColor !important; }
+  body.ph-app .od .ph-chips { display: block !important; font: 500 13px/1.5 var(--ui); color: var(--mut, #6b6657); }
+  body.ph-app .od .ph-chip { display: inline !important; padding: 0 !important; background: none !important; border-radius: 0 !important; font: inherit !important; color: inherit !important; }
+  body.ph-app .od .ph-chip + .ph-chip::before { content: ' · '; }
+  body.ph-app .od .od-go { background: none !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; display: flex !important; flex-wrap: wrap; gap: 8px; height: auto !important; }
+  body.ph-app .od .od-go a { background: transparent !important; box-shadow: inset 0 0 0 1px rgba(156, 27, 38, .35) !important; border: 0 !important; border-radius: 999px !important; height: 32px; display: inline-flex !important; align-items: center; padding: 0 14px !important; margin: 0 !important; font: 600 13.5px/1 var(--ui) !important; }
+  /* Booklets: the same one-piece date stepper */
+  body.ph-app .bv-day { gap: 0 !important; align-items: center; }
+  body.ph-app .bv-day .bv-step, body.ph-app .bv-day .bv-dayw { height: 42px !important; min-height: 0 !important; margin: 0 !important; box-sizing: border-box; background: var(--card, #fcfcfa) !important; border: 0 !important; box-shadow: none !important; }
+  body.ph-app .bv-day .bv-step { width: 44px !important; padding: 0 0 2px !important; border-radius: 999px 0 0 999px !important; font: 400 24px/1 var(--ui) !important; display: inline-flex !important; align-items: center; justify-content: center; color: var(--ink) !important; }
+  body.ph-app .bv-day .bv-step ~ .bv-step { border-radius: 0 999px 999px 0 !important; }
+  body.ph-app .bv-day .bv-dayw { flex: 1; border-radius: 0 !important; display: flex !important; align-items: center; justify-content: center; }
+}
+@media screen and (max-width: 767px) {
+  /* Daily Ordo: the same one-piece date stepper, then the view switch and Print */
+  body.ph-app .od-bar { column-gap: 0 !important; row-gap: 10px !important; }
+  body.ph-app .od-bar > .od-b:first-child, body.ph-app .od-bar > input, body.ph-app .od-bar > input + .od-b { margin: 0 !important; background: var(--card, #fcfcfa) !important; border: 0 !important; box-shadow: none !important; height: 42px !important; }
+  body.ph-app .od-bar > .od-b:first-child { border-radius: 999px 0 0 999px !important; width: 44px !important; font: 400 24px/1 var(--ui) !important; padding: 0 0 2px !important; }
+  body.ph-app .od-bar > input { border-radius: 0 !important; }
+  body.ph-app .od-bar > input + .od-b { border-radius: 0 999px 999px 0 !important; width: 44px !important; font: 400 24px/1 var(--ui) !important; padding: 0 0 2px !important; }
+  body.ph-app .od-bar > .od-seg { margin-right: 8px !important; }
+  body.ph-app .od .od-go { gap: 6px !important; }
+  body.ph-app .od .od-go a { padding: 0 12px !important; }
+}
+@media screen and (max-width: 767px) {
+  body.ph-app .od .od-go a { padding: 0 9.5px !important; font-size: 13px !important; height: 30px; }
+  html.dark body.ph-app .od-bar .od-print, html[data-theme=dark] body.ph-app .od-bar .od-print { color: #e9868c !important; }
+  html.dark body.ph-app .od .ph-chips, html[data-theme=dark] body.ph-app .od .ph-chips { color: rgba(255, 255, 255, .66); }
+}
+@media screen and (max-width: 767px) {
+  body.ph-app .od .od-go { flex-wrap: nowrap !important; }
+  body.ph-app .od .od-go a { flex: 1 1 0 !important; justify-content: center; padding: 0 6px !important; white-space: nowrap; }
+}
+@media screen and (max-width: 767px) {
+  /* a stepper end with no day beyond it keeps its shape; only the arrow fades */
+  body.ph-app .daybar .day-step:disabled, body.ph-app .bv-day .bv-step:disabled, body.ph-app .od-bar .od-b:disabled { opacity: 1 !important; visibility: visible !important; color: rgba(127, 127, 127, .45) !important; }
+}
