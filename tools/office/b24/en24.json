@@ -3470,11 +3470,12 @@
 },
 "r|incipit epistola prima beati ioannis apostoli": {
 "batch": "dec7.py",
-"en": "Here begins the first Epistle of blessed John the Apostle",
+"en": "Here beginneth the first Epistle of blessed John the Apostle",
 "first": "2026-12-27",
 "kind": "AI",
 "la": "<r>Incipit Epístola prima beáti Joánnis Apóstoli</r>",
 "n": 1,
+"pass2": "wording made consistent",
 "src": "AI translation"
 },
 "r|incipit epistola prima beati pauli apostoli ad corinthios": {
@@ -3551,11 +3552,12 @@
 },
 "r|incipiunt cantica canticorum": {
 "batch": "dec4.py",
-"en": "Here begins the Canticle of Canticles",
+"en": "Here beginneth the Canticle of Canticles",
 "first": "2026-12-22",
 "kind": "AI",
 "la": "<r>Incípiunt Cántica Canticórum</r>",
 "n": 1,
+"pass2": "wording made consistent",
 "src": "AI translation"
 },
 "r|initium sancti evangelii secundum matthaeum": {
@@ -4219,11 +4221,12 @@
 },
 "r|tract in ioan circa med": {
 "batch": "mar1.py",
-"en": "(Tract 31 on John, towards the middle)",
+"en": "(Tractate 31 on John, towards the middle)",
 "first": "2027-03-15",
 "kind": "AI",
 "la": "<r>(Tract. 31 in Joan. circa Med.)</r>",
 "n": 1,
+"pass2": "wording made consistent",
 "src": "AI translation"
 },
 "r|tract in ioan post init": {

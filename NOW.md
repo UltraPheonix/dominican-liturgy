@@ -144,7 +144,11 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   June-August (pull request on top of Paschaltide): 286 more lines (batches jja1-jja4), 537 places; check54 nothing
   new; orank 0; builds identical x3.
   September-October (pull request on top of June-August): 293 more lines (batches so1-so5), 405 places; check54 nothing
-  new; orank 0; builds identical x3. Next: the second pass over every AI line.
+  new; orank 0; builds identical x3.
+  Second pass (pull request on top of September-October): every AI line checked by script for Latin left in the
+  English, missing or extra "But thou, O Lord", asterisks, numbers and Roman dates; 3 wordings made consistent
+  ("Here beginneth" x2, "Tractate"), marked pass2 in en24.json, refiled in 3 places. apply.py --old refiles changed
+  English. Stack rebuilt on main 6f7a466 (v531-v535). Open: the long-tail eye check of AI lessons and hymns.
 - Left in preparation because the Latin looks wrong: 145 lines (65 Dec-Mar, 49 Paschaltide, 17 June-August, 14 Sept-Oct), each with its day and the
   slip in en24.json "wrong" (e.g. 14 Jan "Prote" for "Pro te", 20 Jan "Mitatóres", 22 and 24 Jan rubrics run into the
   prayer). 6 unsure (en24.json "unsure"). The Missal's S1228 collect reads "vite" (for vitiórum), kept as printed.
