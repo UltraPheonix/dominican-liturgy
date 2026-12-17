@@ -850,6 +850,78 @@
     build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
   })();
 
+  // ---- Today themed by the day's own picture (Joe, 17 Dec 2026: "theme the entire today page with artwork for each day ... make
+  // sure the art goes with the thing"). On a phone, the picture is chosen from what the day is: its feast, the Gospel of its Mass,
+  // or (where the site has no painting of that) its season; the whole page then takes its colours from the picture. Each picture
+  // is a public-domain work already on the site (art/pd/CREDITS.md); PAL holds each one's main colour, worked out from the image.
+  if (path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches) (function () {
+    var P = window.ProprOP; if (!P || !P.dayInfo) return;
+    var PAL = {aic105719: '#b9906d', aic11056: '#aaa892', aic14448: '#beb5a6', aic14691: '#7a5e36', aic16231: '#b58b50', aic16434: '#806949',
+      aic184371: '#8d5d43', aic19559: '#a9a590', aic25770: '#917240', aic3675: '#c1bda2', aic3852: '#bbb89f', aic4214: '#bab09f',
+      aic45447: '#968f76', aic45507: '#a89981', aic45517: '#c1a785', aic55565: '#cea77c', aic68: '#b5af9b', aic6993: '#b8af8e',
+      aic7076: '#c8b385', aic71543: '#a45d1e', aic81258: '#b6ab98', aic81782: '#6c5637', aic95393: '#895936'};
+    var WHO = {aic45447: ['The Annunciation', 'Federico Barocci'], aic71543: ['A prophet, from a Gradual', 'Silvestro dei Gherarducci'],
+      aic184371: ['The Nativity', 'Fra Bartolommeo, O.P.'], aic11056: ['Calvary', 'Albrecht Dürer'], aic105719: ['Man of Sorrows', 'Woodcut, 1465/70'],
+      aic81782: ['The Last Supper', 'after Raphael'], aic25770: ['The Crucifixion', 'Francescuccio Ghissi'], aic19559: ['The Lamentation', 'Albrecht Dürer'],
+      aic3852: ['Christ blessing', 'Martin Schongauer'], aic16434: ['Virgin and Child with Saints Dominic and Hyacinth', 'Giovanni Battista Tiepolo'],
+      aic6993: ['The Vision of Saint Dominic', 'attributed to Luca Giordano'], aic3675: ['Saint Peter Martyr', 'metal cut, c. 1450'],
+      aic68: ['Saint John the Evangelist', 'Paolo Farinati'], aic4214: ['The Prophet Moses', 'Baccio Baldini'], aic14691: ['A bishop at Mass', 'Master Honoré'],
+      aic95393: ['The Annunciation, from a choir book', 'Italian, 15th century']};
+    // [test on the day, picture, why it goes with the day]
+    var RULES = [
+      [function (t, x) { return t.getMonth() === 11 && t.getDate() >= 17 && t.getDate() <= 24; }, 'aic45447',
+        'From 17 December the O antiphons are sung at Vespers, and this week’s Gospels are the Annunciation and the Visitation.'],
+      [function (t, x) { return /^Adv/.test(x.key || ''); }, 'aic71543', 'Advent: the prophets foretell his coming.'],
+      [function (t, x) { return /Nativ|Christmas/i.test(x.en || ''); }, 'aic184371', 'The Nativity of the Lord.'],
+      [function (t, x) { return /John.*Evangelist/i.test(x.en || ''); }, 'aic68', 'Saint John, Apostle and Evangelist.'],
+      [function (t, x) { return /Dominic/i.test(x.en || ''); }, 'aic6993', 'Our holy father Dominic.'],
+      [function (t, x) { return /Peter Martyr/i.test(x.en || ''); }, 'aic3675', 'Saint Peter Martyr.'],
+      [function (t, x) { return /Annunciation/i.test(x.en || ''); }, 'aic45447', 'The Annunciation of the Lord.'],
+      [function (t, x) { return /Blessed Virgin|Our Lady|Rosary|Assumption|Immaculate/i.test(x.en || ''); }, 'aic16434', 'A feast of Our Lady.'],
+      [function (t, x) { return /Corpus Christi/i.test(x.en || '') || x.key === 'Quad6h'; }, 'aic81782', 'The Lord’s Supper.'],
+      [function (t, x) { return x.key === 'Quad6f'; }, 'aic25770', 'Good Friday: the Crucifixion.'],
+      [function (t, x) { return x.key === 'Quad6s'; }, 'aic19559', 'Holy Saturday: the Lord in the tomb.'],
+      [function (t, x) { return /^Quad[56]/.test(x.key || ''); }, 'aic105719', 'Passiontide.'],
+      [function (t, x) { return /^Quad/.test(x.key || '') || /Lent|Ash Wednesday|Septuagesima|Sexagesima|Quinquagesima/i.test(x.en || ''); }, 'aic11056', 'Lent: the road to Calvary.'],
+      [function (t, x) { return /^(Pasc|Asc)/.test(x.key || '') || x.key === 'Pent0'; }, 'aic3852', 'Eastertide: the risen Christ.'],
+      [function (t, x) { return /^Pent\d/.test(x.key || ''); }, 'aic3852', 'The time after Pentecost: Christ teaching and blessing.'],
+      [function (t, x) { return /^(Nat|Epi)/.test(x.key || ''); }, 'aic184371', 'Christmastide.'],
+      [function () { return true; }, 'aic14691', 'The Mass of the day.']];
+    function hsl(hex) {
+      var r = parseInt(hex.slice(1, 3), 16) / 255, g = parseInt(hex.slice(3, 5), 16) / 255, b = parseInt(hex.slice(5, 7), 16) / 255;
+      var mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, h = 0, s = 0, dd = mx - mn;
+      if (dd) { s = dd / (1 - Math.abs(2 * l - 1)); h = mx === r ? ((g - b) / dd) % 6 : mx === g ? (b - r) / dd + 2 : (r - g) / dd + 4; h = (h * 60 + 360) % 360; }
+      return [h, s];
+    }
+    var body = d.body, done = '';
+    function theme() {
+      var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate()), x;
+      try { x = P.dayInfo(t) || {}; } catch (e) { x = {}; }
+      var r = RULES[RULES.length - 1];
+      for (var i = 0; i < RULES.length; i++) { try { if (RULES[i][0](t, x)) { r = RULES[i]; break; } } catch (e) {} }
+      if (done === r[1] + x.key && d.querySelector('.ph-thcap')) return;
+      var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
+      var sat = Math.min(.55, Math.max(.32, s * 2.6));
+      body.style.setProperty('--th-art', 'url("art/pd/' + r[1] + '.jpg")');
+      body.style.setProperty('--th-h', String(h));
+      body.style.setProperty('--th-s', Math.round(sat * 100) + '%');
+      body.classList.add('ph-themed');
+      var cap = d.querySelector('.ph-thcap');
+      if (!cap) {
+        cap = el('figure', {class: 'ph-thcap hide-print'}, [el('span', {class: 'ph-thpic', 'aria-hidden': 'true'}),
+          el('figcaption', {}, [el('b'), el('span', {class: 'ph-thby'}), el('span', {class: 'ph-thwhy'})])]);
+        var wk = d.querySelector('.ph-week'); if (wk && wk.parentNode) wk.parentNode.insertBefore(cap, wk); else return;
+      }
+      done = r[1] + x.key;
+      var w = WHO[r[1]] || ['', ''];
+      cap.querySelector('b').textContent = w[0]; cap.querySelector('.ph-thby').textContent = w[1]; cap.querySelector('.ph-thwhy').textContent = r[2];
+      var m = d.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', 'hsl(' + h + ' 22% 9%)');
+    }
+    theme();
+    new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
+    setInterval(theme, 60000);
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');
