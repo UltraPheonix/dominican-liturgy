@@ -3036,3 +3036,19 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-office .ph-ohero[data-h="Matutinum"]    { --sx: 64%; --sy: 25%; }
 }
 @media (max-width: 767px) and (prefers-reduced-motion: reduce) { html body.ph-office .ph-ohero { transition: background .6s; } }
+/* The top of every other page on a phone (Joe, 17 Dec 2026: "Blur line ... look at the top here, it looks kinda really sloppy"):
+   no frosted band with hard edges. The day's painting sits in the bar itself and fades into the paper, and the bar fades
+   at its foot, so there is no line anywhere, at rest or when the page scrolls under it. */
+@media screen and (max-width: 767px) {
+  html.th-day body.ph-app:not(.ph-themed)::before { display: none !important; }
+  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top {
+    isolation: isolate; border-bottom: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    background: linear-gradient(180deg, var(--paper) 0%, var(--paper) 58%, color-mix(in srgb, var(--paper) 72%, transparent) 80%, color-mix(in srgb, var(--paper) 0%, transparent) 100%) !important; }
+  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top::before { content: ""; position: absolute; z-index: -1; inset: 0;
+    pointer-events: none; background: var(--th-art) center 30% / cover no-repeat; opacity: .3; filter: saturate(1.1);
+    -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .6) 45%, transparent 92%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .6) 45%, transparent 92%); }
+  html.th-day[data-theme="dark"] body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top::before { opacity: .42; }
+}
+@media screen and (max-width: 767px) {
+  html.th-day body.ph-app.ph-booklet .bv-head { background: transparent !important; }
+}
