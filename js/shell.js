@@ -1337,7 +1337,21 @@
     var mh = d.getElementById('mhead'); if (!mh) return;
     var a = d.createElement('a'); a.id = 'phWhole'; a.className = 'ph-whole hide-print'; a.textContent = 'The whole Mass'; a.href = 'index.html';
     a.addEventListener('click', function () { a.href = 'index.html#' + location.hash.slice(1).split('&').filter(function (b) { return !/^ordo=/.test(b); }).join('&'); });
-    mh.appendChild(a);
+    var row = d.createElement('div'); row.className = 'ph-prow hide-print';
+    var seg = d.createElement('div'); seg.className = 'ph-pseg'; seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Read or chant');
+    var cur = function () { try { return sessionStorage.getItem('propMode') === 'chant' ? 'chant' : 'read'; } catch (e) { return 'read'; } };
+    [['read', 'Read'], ['chant', 'Chant']].forEach(function (x) {
+      var b = d.createElement('button'); b.type = 'button'; b.setAttribute('role', 'radio'); b.setAttribute('data-v', x[0]); b.textContent = x[1];
+      b.setAttribute('aria-checked', String(cur() === x[0]));
+      b.addEventListener('click', function () {
+        if (cur() === x[0]) return;
+        try { sessionStorage.setItem('propMode', x[0]); } catch (e) {}
+        [].forEach.call(seg.children, function (c) { c.setAttribute('aria-checked', String(c.getAttribute('data-v') === x[0])); });
+        if (window.ProprOP && ProprOP.redraw) ProprOP.redraw();
+      });
+      seg.appendChild(b);
+    });
+    row.appendChild(seg); row.appendChild(a); mh.appendChild(row);
   }
   function chipLabel() {
     if (PROPP) { propLink(); chip.querySelector('.tm-l').textContent = 'Propers'; return; }

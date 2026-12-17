@@ -2885,6 +2885,8 @@
   // the day's propers to read, in Latin and English, opened by the Propers button on a phone (index.html?p; Joe, 17 Dec 2026:
   // "it should take you to a nice page where the propers are in Latin and English"): read as in the pews, the propers only
   function propView() { return /[?&]p\b/.test(location.search) && !/booklet\.html/.test(location.pathname); }
+  // ... read (the Latin with its translation) or chant (the propers in notes), the switch at the top of that page (Joe, 17 Dec 2026)
+  function propRead() { try { return sessionStorage.getItem('propMode') !== 'chant'; } catch (e) { return true; } }
   function pewsView() { try { return (propView() || localStorage.getItem('role') === 'pews') && !/booklet\.html/.test(location.pathname) && !studyNow(); } catch (e) { return false; } }
   // what the priest or deacon sings is shown in notes only to those who sing it: in the pews the words and the people's own
   // responses as text (Joseph, 4 Dec 2026: "Pews at a Sung/Solemn Mass get no chant for what the priest or deacon sings ... They
@@ -4128,7 +4130,7 @@
       // the priest at a sung or solemn Mass reads the propers at the altar while the choir sings them (Joseph, 3 Dec 2026,
       // 23:1x: "the priest at a solemn mass doesn't need the chanted propers"; Modus II.1: "In a clear and audible voice he
       // begins the Introit"): the text, without the notes; Study shows the chant
-      if ((state.ordo === 'low' || propView() || (pewsView() && isSung()) || (priestView() && isSung())) && !state.edit) {   // and on the propers page (index.html?p)   // at Low Mass the priest reads the proper: the text only, without the notes (and in the pews, the choir's propers as text)
+      if ((propView() ? propRead() : (state.ordo === 'low' || (pewsView() && isSung()) || (priestView() && isSung()))) && !state.edit) {   // on the propers page (index.html?p): as its Read or Chant switch says   // at Low Mass the priest reads the proper: the text only, without the notes (and in the pews, the choir's propers as text)
         chantBox.innerHTML = ''; chantBox.className = 'said'; mode.textContent = '';
         var tx = gabcText(seasonalGabc(shown(), part)).replace(/^(\S)(\S*)/, function (a, f, r) { return f + r.toLowerCase(); })
           .replace(/Ant\.\s*([A-ZÁÉÍÓÚÆŒ]+)\s*$/, function (a, w) { return 'Ant. ' + w.charAt(0) + w.slice(1).toLowerCase(); });

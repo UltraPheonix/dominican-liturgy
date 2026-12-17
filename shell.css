@@ -3253,3 +3253,14 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-propers .ph-whole::after { content: "›"; font-size: 19px; line-height: 1; opacity: .75; margin-top: -1px; }
 }
 @media screen and (min-width: 768px) { .ph-whole { display: none; } }
+@media screen and (max-width: 767px) {
+  /* the propers page's Read / Chant switch, beside the link to the whole Mass */
+  html body.ph-propers .ph-prow { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 14px 0 0; }
+  html body.ph-propers .ph-prow .ph-whole { margin: 0; }
+  html body.ph-propers .ph-pseg { display: inline-flex; height: 36px; padding: 3px; border-radius: 999px; background: rgba(20, 10, 4, .34);
+    border: 1px solid rgba(255, 255, 255, .26); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  html body.ph-propers .ph-pseg button { border: 0; margin: 0; padding: 0 16px; border-radius: 999px; background: transparent; color: rgba(255, 255, 255, .85);
+    font: 600 14px/1 var(--ui); cursor: pointer; }
+  html body.ph-propers .ph-pseg button[aria-checked=true] { background: #fff; color: #2a1a10; }
+}
+@media screen and (min-width: 768px) { .ph-prow { display: none; } }
