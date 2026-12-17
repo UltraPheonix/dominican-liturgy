@@ -143,3 +143,8 @@ Helper notes and page quotes: tools/office/b24/notes/.
 - Left in preparation (Latin looks wrong; for the eye check): p. 51 "T Si sit alius" (stray T); p. 52 O lumen "veritáti,
   castitáti, beáti"; pp. 48-49 "1 Quando autem Frater" (stray 1); p. 56 "Dó-- minus"; pp. 9-10 "herditáti". Unsure: p. 81*
   "Et impetrátam". All listed in en24.json under "wrong" and "unsure".
+- 17 Dec, on main v538 (the whole 1924 year, 367 b24a days): en24.json (4,824 lines, all of Dec to Mar and the
+  earlier pull requests 21-24) filled into the day files by script: 4,718 lines in 326 files, Latin unchanged.
+  EN-LATIN 45 -> 8; orank 0; builds identical x3. Pull requests 21-24 superseded by this one.
+  Left: 4,735 different Latin lines (10,674 in the day files) on the new days, about 186 of them corrected forms of
+  lines already translated. Next: month by month from today, each in its own pull request.
