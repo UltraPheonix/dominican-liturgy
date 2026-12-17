@@ -140,6 +140,39 @@
   tiles.appendChild(tile('ordo', 'Daily Ordo', 'the day in short, to print', 'ordo.html#' + iso(today)));
   tiles.appendChild(tile('book', 'Booklets', 'to print for this Mass', 'booklet.html#' + (X.key || '') + '&d=' + iso(today)));
 
+  // ---- on a computer, Today is a desk for study and printing (Joseph, 17 Dec 2026: "keeping it mainly research focused not
+  // really prayer focused ... It should be more research and booklet focused"): this Mass's booklets, each opening on its own
+  // tab of the Booklets page, then the day's books for study. A phone keeps the four tiles.
+  (function () {
+    var bk = 'booklet.html#' + (X.key || '') + '&d=' + iso(today) + '&view=';
+    var B = [['choir', 'Choir Book', 'the chants, in square notation'], ['priest', 'Priest’s Missal', 'the Order of Mass with the propers'],
+      ['cong', 'People’s Booklet', 'Latin and English, with the postures'], ['read', 'Readings', 'the lessons set to their tones'],
+      ['sheet', 'Propers Sheet', 'one page: the day’s propers'], ['office', 'Office Booklet', 'an Hour of the day, to sing']];
+    var S = [['ordo', 'Daily Ordo', 'the day in short', 'ordo.html#' + iso(today)],
+      ['mass', 'The Mass', 'the texts and chants', hwKey ? 'holyweek.html#' + X.key : massHref(today)],
+      ['hour', 'The Office', 'the Hours of the day', 'office.html#' + hr + '&d=' + iso(today)],
+      ['rub', 'Chant library', 'every chant, with its days', 'library.html'],
+      ['rub', 'Rubrics', 'the Missal’s rubrics', 'rubrics.html'],
+      ['rub', 'Cæremoniale', 'the Order’s ceremonial, 1869', 'caeremoniale.html']];
+    var desk = el('section', {class: 'td-desk hide-print', 'aria-label': 'Booklets and study'});
+    var h = function (t, sub, href, more) { return el('div', {class: 'td-dh'}, [el('h2', {text: t}), el('span', {text: sub}), href ? el('a', {href: href, text: more}) : null]); };
+    var g1 = el('div', {class: 'td-dbk'});
+    B.forEach(function (b) {
+      var a = el('a', {class: 'td-db', href: bk + b[0]}, [el('span', {class: 'td-ic'}), el('b', {text: b[1]}), el('span', {text: b[2]})]);
+      a.firstChild.innerHTML = SVG.book; g1.appendChild(a);
+    });
+    var g2 = el('div', {class: 'td-dst'});
+    S.forEach(function (x) {
+      var a = el('a', {class: 'td-ds', href: x[3]}, [el('span', {class: 'td-ic'}), el('b', {text: x[1]}), el('span', {text: x[2]})]);
+      a.firstChild.innerHTML = SVG[x[0]]; g2.appendChild(a);
+    });
+    desk.appendChild(h('Booklets for this Mass', X.en || X.la || '', bk + 'choir', 'Open Booklets ›'));
+    desk.appendChild(g1);
+    desk.appendChild(h('Study the day', '', 'library.html', 'The Library ›'));
+    desk.appendChild(g2);
+    tiles.parentNode.insertBefore(desk, tiles.nextSibling);
+  })();
+
   // ---- next up (Joseph, 4 Dec 2026: "Next-up card on Today"): the Hour now and the one after it, and the next Mass (today's
   // until one in the afternoon, then tomorrow's), each with its page; the booklets of that Mass
   var ORDER = ['Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium'];

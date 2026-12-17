@@ -3053,3 +3053,80 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media screen and (max-width: 767px) {
   html.th-day body.ph-app.ph-booklet .bv-head { background: transparent !important; }
 }
+
+/* ---- a computer: a desk for study and printing (Joseph, 17 Dec 2026: "integrate the new design language there, while keeping
+   it mainly research focused not really prayer focused. But still make it look nice ... more research and booklet focused").
+   The day's painting stays in the rail and at the head of Today; every page of reading sits on clean paper; the controls take
+   the phone's plain lettering and rounded shapes; Booklets and the Library come first. */
+.td-desk { display: none; }
+@media screen and (min-width: 768px) {
+  body.shell { --ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif; }
+  /* reading on paper: the painting leaves the page behind the text (it stays in the rail, and on Today's head) */
+  html.th-day body.shell:not(.pg-today)::before { opacity: 0 !important; }
+  html.th-day body.shell .sheet { background: var(--paper) !important; }
+  /* the rail: plain lettering, Booklets and the Library first */
+  body.shell .nav a { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 500; }
+  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="booklet"] { order: 2; } body.shell .nav a[href^="library"] { order: 3; }
+  body.shell .nav a[href^="index"] { order: 4; } body.shell .nav a[href^="office"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
+  body.shell .nav a[href^="index"] { margin-top: 12px; }
+  body.shell .top-tools .srch-btn, body.shell .top-tools > button { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 13px; }
+  /* tabs and chips: one rounded, plain-lettered control everywhere */
+  body.shell .lib-nav { gap: 4px; border-bottom: 0; padding: 4px; margin: 0 0 26px; background: var(--soft, rgba(0,0,0,.04)); border-radius: 12px; width: max-content; max-width: 100%; }
+  body.shell .lib-nav a { font: 500 13px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; padding: 8px 12px; border: 0 !important; border-radius: 9px; color: var(--muted); }
+  body.shell .lib-nav a:hover { color: var(--ink); }
+  body.shell .lib-nav a[aria-current="page"] { color: var(--ink); background: var(--card, var(--paper)); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  body.shell .bv-books { gap: 4px; padding: 4px; background: var(--soft, rgba(0,0,0,.04)); border-radius: 12px; }
+  body.shell .bv-books .bld-tab { font: 500 13px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; padding: 9px 14px; border: 0; border-radius: 9px; background: transparent; color: var(--muted); }
+  body.shell .bv-books .bld-tab[aria-selected="true"] { color: var(--ink); background: var(--card, var(--paper)); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  body.shell .bv-opt, body.shell .bv-chip, body.shell .bv-dayw, body.shell .bv-sel { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 13px; border-radius: 10px; }
+  body.shell .bv-go { font: 600 14px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; border-radius: 12px; }
+
+  /* Today on a computer: the painting's head, then this Mass's booklets, then the day's books for study */
+  body.pg-today .td-tiles { display: none; }
+  body.pg-today .td-desk { display: block; margin: 6px 0 30px; }
+  .td-dh { display: flex; align-items: baseline; gap: 12px; margin: 28px 2px 12px; }
+  .td-dh h2 { margin: 0; font: 600 20px/1.2 var(--serif); color: var(--ink); }
+  .td-dh span { flex: 1; min-width: 0; font: 13px/1.3 var(--ui); color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .td-dh a { font: 500 13px/1 var(--ui); color: var(--rubric); text-decoration: none; white-space: nowrap; }
+  .td-dh a:hover { text-decoration: underline; }
+  .td-dbk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .td-db, .td-ds { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; align-items: center; text-decoration: none; color: var(--ink); }
+  .td-db { padding: 15px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--card, var(--paper));
+    box-shadow: 0 1px 2px rgba(60, 40, 20, .05); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .td-db:hover { transform: translateY(-2px); border-color: transparent; box-shadow: 0 10px 26px rgba(40, 25, 10, .12); }
+  .td-db .td-ic, .td-ds .td-ic { grid-row: span 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px;
+    color: var(--rubric); background: hsl(var(--th-h, 355) 45% 50% / .1); }
+  .td-ds .td-ic { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+  .td-db .td-ic svg, .td-ds .td-ic svg { width: 20px; height: 20px; }
+  .td-db b, .td-ds b { font: 600 15px/1.25 var(--ui); }
+  .td-db > span:last-child, .td-ds > span:last-child { font: 12.5px/1.35 var(--ui); color: var(--muted); }
+  .td-dst { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--card, var(--paper)); }
+  .td-ds { padding: 14px 16px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .15s ease; }
+  .td-ds:nth-child(3n) { border-right: 0; } .td-ds:nth-last-child(-n+3) { border-bottom: 0; }
+  .td-ds:hover { background: var(--soft, rgba(0, 0, 0, .03)); }
+  .td-ds:hover .td-ic { color: var(--rubric); border-color: currentColor; }
+}
+@media screen and (min-width: 768px) and (max-width: 1099px) { .td-dbk, .td-dst { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .td-ds:nth-child(3n) { border-right: 1px solid var(--line); } .td-ds:nth-child(2n) { border-right: 0; } .td-ds:nth-last-child(-n+3) { border-bottom: 1px solid var(--line); } .td-ds:nth-last-child(-n+2) { border-bottom: 0; } }
+@media screen and (min-width: 768px) {
+  html.th-day body.shell:not(.pg-today)::after { opacity: 0 !important; }
+  /* each book of the Library opens on its cover: a wide band of its picture, the title over it */
+  html body.ph-libbook .ph-bcov { --art: none; display: flex; flex-direction: column; justify-content: flex-end; min-height: 190px; margin: 4px 0 22px; padding: 22px 28px; box-sizing: border-box;
+    border-radius: 20px; color: #fff; overflow: hidden;
+    background: linear-gradient(90deg, rgba(18, 9, 4, .88) 0%, rgba(18, 9, 4, .55) 45%, rgba(18, 9, 4, .12) 100%), var(--art) var(--pos, center 30%) / cover no-repeat, #3a2a20;
+    box-shadow: 0 14px 34px rgba(40, 20, 5, .14); }
+  html body.ph-libbook .ph-bcov-k { display: block; margin: 0 0 8px; font: 600 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .78); }
+  html body.ph-libbook .ph-bcov h1 { margin: 0 !important; padding: 0 !important; color: #fff !important; font: 500 40px/1.08 var(--serif) !important; letter-spacing: 0 !important;
+    text-transform: none !important; font-variant: normal !important; text-shadow: 0 2px 14px rgba(0, 0, 0, .35); border: 0 !important; }
+  html body.ph-libbook .ph-bcov h1 * { color: inherit !important; }
+  /* choices and switches in plain lettering, as on the phone */
+  body.shell .content .seg button, body.shell .content .lbx-seg button, body.shell .content .lbx-tab {
+    font-family: var(--ui) !important; font-size: 13px !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
+  body.shell .content .seg.pl-lang { border-radius: 10px; overflow: hidden; }
+  body.shell .content .lbx-fl { font: 600 11px/1 var(--ui) !important; letter-spacing: .08em !important; text-transform: uppercase !important; font-variant: normal !important; color: var(--muted); }
+}
+@media screen and (min-width: 768px) {
+  html body.ph-libbook .ph-bcov .seg.pl-lang { border-color: rgba(255, 255, 255, .3); background: rgba(0, 0, 0, .18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  html body.ph-libbook .ph-bcov .seg.pl-lang button { color: rgba(255, 255, 255, .82) !important; border-color: rgba(255, 255, 255, .25); text-shadow: none; }
+  html body.ph-libbook .ph-bcov .seg.pl-lang button.on { background: rgba(255, 255, 255, .92); color: #2a1a12 !important; }
+}
