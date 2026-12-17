@@ -735,6 +735,38 @@
     build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
   })();
 
+  // ---- the chant library on a phone: the season's chants first, as a picture, then the kinds, then the year as cards
+  if (path === 'library.html') (function () {
+    function easter(y) {   // the Gregorian computus
+      var a = y % 19, b = Math.floor(y / 100), c = y % 100, dd = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+        h = (19 * a + b - dd - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 114);
+      return new Date(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, ((h + l - 7 * m + 114) % 31) + 1);
+    }
+    function season(t) {
+      var y = t.getFullYear(), day = 864e5, E = easter(y), xmas = new Date(y, 11, 25);
+      var adv = new Date(xmas - ((xmas.getDay() || 7) + 21) * day);   // the fourth Sunday before Christmas
+      if (t >= adv && t < xmas) return 'Advent';
+      if (t >= xmas || t < new Date(+E - 46 * day)) return 'Christmas';
+      if (t < E) return 'Lent';
+      if (t < new Date(+E + 56 * day)) return 'Easter';
+      return 'After Pentecost';
+    }
+    var ART = {Advent: 'aic45447', Christmas: 'aic184371', Lent: 'aic11056', Easter: 'aic3852', 'After Pentecost': 'aic71543'};
+    function build() {
+      var home = d.querySelector('main.lbx .lbx-homev'), cards = home && home.querySelector('.lbx-cards');
+      if (!cards || home.querySelector('.ph-lseas')) return;
+      var name = season(new Date()), yb = [].filter.call(home.querySelectorAll('.lbx-yb'), function (b) { return b.textContent.trim() === name; })[0];
+      if (!yb) return;
+      var hero = el('button', {type: 'button', class: 'ph-lseas', style: '--tile:url(art/pd/thumb/' + ART[name] + '.jpg)'}, [
+        el('span', {class: 'ph-lseas-k', text: 'In season'}), el('span', {class: 'ph-lseas-t', text: 'Chants for ' + (name === 'After Pentecost' ? 'the time after Pentecost' : name)}),
+        el('span', {class: 'ph-lseas-go', text: 'Open'})]);
+      hero.addEventListener('click', function () { yb.click(); });
+      home.insertBefore(hero, cards);
+      home.insertBefore(el('h2', {class: 'lbx-h2 ph-lbrowse', text: 'Browse'}), cards);
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');

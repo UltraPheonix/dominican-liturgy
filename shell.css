@@ -2478,3 +2478,31 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-booklet .ph-bkpv { margin: 4px 20px 10px; }
   html body.ph-booklet #bld.bv .bv-frame { margin: 0 12px; border-radius: 18px; overflow: hidden; background: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
 }
+
+/* ==== the chant library on a phone: the season first, the year as picture cards ==== */
+.ph-lseas, .ph-lbrowse { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-library .ph-lseas { --tile: none; position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 4px; width: 100%;
+    min-height: 250px; margin: 4px 0 6px; padding: 20px; border: 0; border-radius: 24px; text-align: left; cursor: pointer; color: #fff; font: inherit; overflow: hidden;
+    background: linear-gradient(180deg, rgba(20, 10, 4, 0) 30%, rgba(20, 10, 4, .82) 100%), var(--tile) center 30% / cover no-repeat, #3a2a20;
+    box-shadow: 0 14px 30px rgba(40, 20, 5, .2); transition: transform .15s; }
+  html body.ph-library .ph-lseas:active { transform: scale(.985); }
+  html body.ph-library .ph-lseas-k { font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .85); }
+  html body.ph-library .ph-lseas-t { font: 500 30px/1.08 var(--serif); text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-library .ph-lseas-go { margin-top: 10px; padding: 9px 18px; border-radius: 999px; background: #fff; color: #9c1b26; font: 600 14px/1 var(--ui); }
+  html body.ph-library .ph-lbrowse { display: block; }
+  html body.ph-library main.lbx .lbx-year .lbx-yl { display: flex !important; flex-wrap: nowrap !important; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 10px;
+    scroll-snap-type: x mandatory; scroll-padding: 0 18px; scrollbar-width: none; }
+  html body.ph-library main.lbx .lbx-year .lbx-yl::-webkit-scrollbar { display: none; }
+  html body.ph-library main.lbx .lbx-year .lbx-yb { --tile: none; flex: none; width: 136px; height: 176px; display: flex; align-items: flex-end; padding: 12px !important; border: 0 !important;
+    border-radius: 18px !important; scroll-snap-align: start; text-align: left; color: #fff !important; font: 500 18px/1.1 var(--serif) !important; letter-spacing: 0 !important;
+    background: linear-gradient(180deg, rgba(20, 10, 4, 0) 40%, rgba(20, 10, 4, .85) 100%), var(--tile) center 30% / cover no-repeat, #3a2a20 !important;
+    box-shadow: 0 8px 20px rgba(40, 20, 5, .16); text-shadow: 0 1px 8px rgba(0, 0, 0, .4); }
+  html body.ph-library main.lbx .lbx-yb:nth-child(1) { --tile: url(art/pd/thumb/aic45447.jpg); }    /* Advent: the Annunciation */
+  html body.ph-library main.lbx .lbx-yb:nth-child(2) { --tile: url(art/pd/thumb/aic184371.jpg); }   /* Christmas: the Nativity */
+  html body.ph-library main.lbx .lbx-yb:nth-child(3) { --tile: url(art/pd/thumb/aic11056.jpg); }    /* Lent: Calvary */
+  html body.ph-library main.lbx .lbx-yb:nth-child(4) { --tile: url(art/pd/thumb/aic3852.jpg); }     /* Easter: Christ blessing */
+  html body.ph-library main.lbx .lbx-yb:nth-child(5) { --tile: url(art/pd/thumb/aic71543.jpg); }    /* after Pentecost: a leaf of a Gradual */
+  html body.ph-library main.lbx .lbx-yb:nth-child(6) { --tile: url(art/pd/thumb/aic3675.jpg); }     /* Saints: St Peter Martyr */
+  html body.ph-library main.lbx .lbx-yb:nth-child(7) { --tile: url(art/pd/thumb/aic68.jpg); }       /* Commons: St John the Evangelist */
+}
