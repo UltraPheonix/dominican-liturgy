@@ -1118,7 +1118,7 @@
   var ROLES = [['priest', 'Priest', 'The whole Mass with its rubrics'], ['choir', 'Choir', 'The sung propers, in order'],
     ['pews', 'In the pews', 'Sing the Ordinary and responses; read the rest'], ['friar', 'Friar', 'The Mass with the friars’ rubrics']];
   var roleSeg = el('div', {class: 'sh-roles', role: 'radiogroup', 'aria-label': 'I am'});
-  ROLES.forEach(function (r) { roleSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': r[0]}, [el('b', {text: r[1]}), el('small', {text: r[2]})])); });
+  ROLES.forEach(function (r) { roleSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': r[0], title: r[2], text: r[0] === 'pews' ? 'Pews' : r[1]})); });
   // This Mass is (the site's own buttons; the page's form control stays hidden behind them)
   var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
   var formSeg = el('div', {class: 'seg', role: 'radiogroup', 'aria-label': 'This Mass is'});
@@ -1172,18 +1172,29 @@
   var chkOrd = el('input', {type: 'checkbox', 'aria-label': 'Show the Ordinary'});
   chkOrd.checked = load('pewsOrd') !== 'off';
   chkOrd.addEventListener('change', function () { store('pewsOrd', chkOrd.checked ? '' : 'off'); redraw(); });
-  var ordRow = sw('Show the Ordinary', 'The Order of Mass and the Kyrie, Gloria, Credo, Sanctus, Agnus Dei; off: the Proper only', chkOrd);
+  // a choice between two plain words, bound to a checkbox (Joe, 17 Dec 2026: "do not have random abstractions")
+  function pairRow(label, input, off, on) {
+    var seg = el('div', {class: 'seg seg-two seg-pair', role: 'radiogroup', 'aria-label': label});
+    [[0, off], [1, on]].forEach(function (x) { seg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': String(x[0]), text: x[1]})); });
+    function sync() { seg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', (b.getAttribute('data-v') === '1') === input.checked ? 'true' : 'false'); }); }
+    seg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var want = b.getAttribute('data-v') === '1';
+      if (input.checked !== want) { input.checked = want; input.dispatchEvent(new Event('change', {bubbles: true})); } sync(); });
+    input.addEventListener('change', sync); [0, 300, 1200].forEach(function (t) { setTimeout(sync, t); });
+    input.hidden = true; var r = el('div', {class: 'row row-flat row-pair'}, [el('div', {class: 'rl', text: label}), seg, input]); r._sync = sync;
+    return r;
+  }
+  var ordRow = pairRow('Ordinary of the Mass', chkOrd, 'Hidden', 'Shown');
   ordRow.hidden = load('role') !== 'pews';
   // Practice in the panel too: on a phone the row of buttons under the title is gone, so the panel holds all three
   // (Joseph, 16 Dec 2026: the phone "should not have options, it should look basic")
   var chkPrac = el('input', {type: 'checkbox', id: 'chkPractice'});
   chkPrac.addEventListener('change', function () { practice(chkPrac.checked); });
-  var pracRow = sw('Practice mode', 'Large type, only the Mass on the screen, and the screen kept on', chkPrac);
+  var pracRow = pairRow('Practice (large type, screen kept on)', chkPrac, 'Off', 'On');
   pracRow.classList.add('sh-prac');
   // on a phone the sentence becomes a settings list, one row to a choice, each row opening the same native picker
   // (Joe, 17 Dec 2026: the Mass settings window "looks sloppy, please clean it up, make it look very professional")
   var phSent = null;
-  if (window.matchMedia && matchMedia('(max-width: 767px)').matches) {
+  if (false) {
     var ROLE = {'': 'Choose', priest: 'Priest', choir: 'Choir', pews: 'In the pews', friar: 'Friar in choir'};
     phSent = el('div', {class: 'ph-sent'});
     [['I am', selRole], ['Mass', selForm], ['Reading', selLang], ['Calendar', selCal]].forEach(function (r) {
@@ -1195,9 +1206,16 @@
       phSent.appendChild(row);
     });
   }
-  body.appendChild(el('section', {class: 'grp grp-sent' + (phSent ? ' ph-sent-on' : '')}, [phSent || sentence, formHint, ordRow, pracRow]));
-  var hiddenCtl = el('div', {hidden: ''}, [roleSeg, formSeg, segLang, segCal, calHint].filter(Boolean));
-  body.appendChild(hiddenCtl);
+  // Settings as plain rows (Joe, 17 Dec 2026: the options menus "really don't make sense ... simplify the options menus
+  // while still retaining all of the functionality"): who you are, the Mass, the language and the calendar as buttons that
+  // show every choice at once, in place of the sentence of pickers (the pickers stay, unseen, and follow the buttons)
+  function flatRow(label, kids) { return el('div', {class: 'row row-flat'}, [el('div', {class: 'rl', text: label})].concat(kids.filter(Boolean))); }
+  [segLang, segCal, calHint].forEach(function (x) { if (x) { x.hidden = false; x.removeAttribute('hidden'); } });
+  if (segCal) segCal.classList.add('seg-two');
+  if (calHint) calHint.hidden = true;
+  body.appendChild(el('section', {class: 'grp grp-plain grp-one'}, [el('div', {class: 'gp-card'}, [
+    flatRow('I am', [roleSeg]), flatRow('Mass', [formSeg]), segLang ? flatRow('Language', [segLang]) : null,
+    segCal ? flatRow('Calendar', [segCal]) : null, ordRow, pracRow].filter(Boolean))]));
   function syncSentence() {
     selRole.value = getRole() || '';
     var f = shownForm(); if (f) selForm.value = f;
@@ -1255,7 +1273,7 @@
     roleSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === r ? 'true' : 'false'); });
     formSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === f ? 'true' : 'false'); });
     formHint.textContent = HINT[r] || 'Choose who you are to see your part of the Mass.';
-    ordRow.hidden = r !== 'pews'; chkOrd.checked = load('pewsOrd') !== 'off';
+    ordRow.hidden = r !== 'pews'; chkOrd.checked = load('pewsOrd') !== 'off'; if (ordRow._sync) ordRow._sync();
     syncSentence();
     chipLabel(); refreshVals();
   }
@@ -1354,7 +1372,7 @@
     var lb = segLang && segLang.querySelector('[aria-checked="true"]'), lv = lb ? lb.getAttribute('data-v') : (window.OPLang ? OPLang.get() : 'tap');
     whoLang.set(lv || 'tap');
     var al = d.body.classList.contains('practice'); altarB.setAttribute('aria-pressed', al); altarB.classList.toggle('on', al);
-    chkPrac.checked = al;
+    chkPrac.checked = al; if (pracRow._sync) pracRow._sync();
   }
   // practice mode (Joseph, 4 Dec 2026: "call it practice mode"): the type larger, the contrast higher, and the screen kept
   // awake while the page is open

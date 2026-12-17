@@ -3521,3 +3521,55 @@ html body .tour-row .tour-skip[hidden] { display: none; }
 #office .o-srcs dl > div { display: grid; grid-template-columns: minmax(7em, 13em) 1fr; gap: 4px 16px; padding: 6px 0; border-top: 1px solid var(--line); }
 #office .o-srcs dt { color: var(--ink); } #office .o-srcs dd { margin: 0; line-height: 1.45; }
 @media (max-width: 600px) { #office .o-srcs dl > div { grid-template-columns: 1fr; } }
+/* Settings as plain rows (Joe, 17 Dec 2026: the options menus "really don't make sense"; js/pages.js .grp-plain):
+   each section one card, its rows divided by a hairline; the Breviary buttons in the same track as the language */
+body.shell .sheet .grp-plain .gp-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+body.shell .sheet .grp-plain .gp-card > .row-flat, body.shell .sheet .grp-plain .gp-card > .row-sw { background: none; border: 0; border-radius: 0; box-shadow: none; margin: 0; padding: 14px 16px; }
+body.shell .sheet .grp-plain .gp-card > * + * { border-top: 1px solid var(--line); }
+body.shell .sheet .grp-plain .gp-card > .row-sw { column-gap: 14px; }
+body.shell .sheet .grp-plain .gp-card > .row-flat > .rl { font-size: 16px; }
+body.shell .sheet .seg-two button { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 8px 6px; }
+body.shell .sheet .seg-two button b { font-weight: 600; font-size: 16px; letter-spacing: .02em; }
+body.shell .sheet .seg-two button small { font-size: 12px; color: var(--muted); }
+body.shell .sheet .grp-plain .gp-card > * + .row-sw, body.shell .sheet .grp-plain .gp-card > * + .row-flat { border-top: 1px solid var(--line); }
+body.shell .sheet .grp-plain .gp-card > [hidden] { display: none !important; }
+/* the two-line buttons (Breviary, Calendar, Rite): one look, the selected one raised in the track like the language */
+body.shell #sheet .gp-card .seg-two { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: color-mix(in srgb, var(--ink) 6%, transparent); }
+body.shell #sheet .gp-card .seg-two button { border: 0 !important; border-radius: 9px; background: none !important; color: var(--ink) !important; box-shadow: none; font-family: inherit; }
+body.shell #sheet .gp-card .seg-two button b { font-family: inherit; font-variant: normal; }
+body.shell #sheet .gp-card .seg-two button small { font-family: inherit; opacity: 1; color: var(--muted); }
+body.shell #sheet .gp-card .seg-two button[aria-checked="true"] { background: var(--card) !important; color: var(--ink) !important; box-shadow: 0 1px 3px rgba(0,0,0,.14), 0 0 0 .5px rgba(0,0,0,.04); }
+body.shell #sheet .gp-card .seg-two button small, body.shell #sheet .gp-card .seg-two button[aria-checked="true"] small { color: var(--muted) !important; opacity: 1; }
+html[data-theme="dark"] body.shell #sheet .gp-card .seg-two button[aria-checked="true"] { background: color-mix(in srgb, var(--ink) 16%, var(--card)) !important; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) body.shell #sheet .gp-card .seg-two button[aria-checked="true"] { background: color-mix(in srgb, var(--ink) 16%, var(--card)) !important; } }
+/* the title of Settings stays solid over the list as it scrolls */
+body.shell .sheet .sheet-head { background-color: inherit; }
+body.shell #sheet .sheet-head { background-color: inherit !important; }
+body.shell #sheet .gp-card .seg-two button, body.shell #sheet .gp-card .seg-two button b, body.shell #sheet .gp-card .seg-two button small { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif !important; letter-spacing: 0 !important; font-variant: normal !important; }
+body.shell #sheet .gp-card .seg-two button b { font-weight: 600 !important; font-size: 16px !important; }
+/* "I am": the same raised choice in a track as the other buttons, in the same type */
+body.shell #sheet .gp-card .sh-roles { gap: 3px; padding: 3px; border-radius: 12px; background: color-mix(in srgb, var(--ink) 6%, transparent); }
+body.shell #sheet .gp-card .sh-roles button { border: 0 !important; border-radius: 10px; background: none !important; color: var(--ink) !important; box-shadow: none; min-height: 0; padding: 10px 12px; }
+body.shell #sheet .gp-card .sh-roles button b, body.shell #sheet .gp-card .sh-roles button small { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif !important; letter-spacing: 0 !important; font-variant: normal !important; text-transform: none !important; }
+body.shell #sheet .gp-card .sh-roles button b { font-weight: 600 !important; font-size: 16px !important; }
+body.shell #sheet .gp-card .sh-roles button small { color: var(--muted) !important; font-size: 12.5px !important; opacity: 1 !important; }
+body.shell #sheet .gp-card .sh-roles button[aria-checked="true"] { background: var(--card) !important; box-shadow: 0 1px 3px rgba(0,0,0,.14), 0 0 0 .5px rgba(0,0,0,.04); }
+html[data-theme="dark"] body.shell #sheet .gp-card .sh-roles button[aria-checked="true"] { background: color-mix(in srgb, var(--ink) 16%, var(--card)) !important; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) body.shell #sheet .gp-card .sh-roles button[aria-checked="true"] { background: color-mix(in srgb, var(--ink) 16%, var(--card)) !important; } }
+/* every choice in the settings cards in one plain type, on computers too */
+body.shell #sheet .gp-card .seg button, body.shell #sheet .gp-card .seg button b, body.shell #sheet .gp-card .seg button small { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif !important; font-variant: normal !important; text-transform: none !important; letter-spacing: 0 !important; }
+/* plain settings (Joe, 17 Dec 2026: "do not have random abstractions"): one card, no headings, roles as plain words */
+body.shell #sheet .grp-one { margin-top: 6px; }
+body.shell #sheet .grp-one > h3:empty, body.shell #sheet .grp > h3:empty { display: none; }
+body.shell #sheet .gp-card .sh-roles { display: flex !important; grid-template-columns: none !important; }
+body.shell #sheet .gp-card .sh-roles button { flex: 1 1 0; text-align: center; padding: 9px 4px !important; font-weight: 500 !important; font-size: 15.5px !important; }
+body.shell #sheet .gp-card .sh-roles button[aria-checked="true"] { font-weight: 600 !important; }
+body.shell #sheet .gp-card .seg small, body.shell #sheet .gp-card .sh-hint { display: none !important; }
+body.shell #sheet .gp-card .seg-pair button, body.shell #sheet .gp-card #segBrev button, body.shell #sheet .gp-card #segCal button { padding: 9px 6px !important; font-size: 15.5px !important; font-weight: 500 !important; }
+body.shell #sheet .gp-card .seg-two button b { font-size: 15.5px !important; font-weight: 500 !important; }
+body.shell #sheet .gp-card .seg-pair button[aria-checked="true"], body.shell #sheet .gp-card .seg-two button[aria-checked="true"] b { font-weight: 600 !important; }
+body.shell #sheet .gp-card .row-flat .rl { font-size: 15px; color: var(--muted); margin-bottom: 7px; }
+body.shell #sheet .gp-card .row-flat { padding: 12px 16px !important; }
+body.shell #sheet .gp-card .sh-roles button { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif !important; font-variant: normal !important; text-transform: none !important; letter-spacing: 0 !important; color: var(--ink) !important; }
+body.shell #sheet #segCal small, body.shell #sheet .gp-card .sh-roles small { display: none !important; }
+body.shell #sheet #segCal button { min-height: 0 !important; }
