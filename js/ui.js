@@ -150,43 +150,24 @@
   // part, as chosen in the welcome or the Mass's "I am" (localStorage 'role'): {r: {priest, choir, pews, friar}}
   function myRole() { try { return localStorage.getItem('role') || ''; } catch (e) { return ''; } }
   function enTap() { try { var m = localStorage.getItem('enMode') || 'tap'; return m === 'tap'; } catch (e) { return true; } }
+  // shorter (Joe, 17 Dec 2026: "make it shorter but still informative, and easily skippable"): one or two stops a page, about
+  // ten in all; Skip tour is on every card, and Escape leaves it too
   var TPAGES = [
     {id: 'today', name: 'Today', url: function () { return 'today.html'; }, test: /today\.html$/, steps: [
-      [null, 'The tour', 'Five short stops: Today, the Mass, the Office, Booklets and the library. Some steps ask you to try a thing for yourself; Next always moves on, and you can leave at any time.', {r: {priest: 'Made for you as a priest: the whole Mass with its rubrics, Practice to prepare, and the priest’s missal to print.', choir: 'Made for you in the choir: the sung propers in order with their chant, and the choir book to print.', pews: 'Made for you in the pews: the Ordinary and the responses to sing, in their notes, and the rest to read in Latin and English.', friar: 'Made for you as a friar: the Mass with the friars’ rubrics, and every Hour of the Office.'}}],
-      ['.td-day', 'Today at a glance', 'The day’s feast, its liturgical colour and its rank, as the calendar you follow keeps it. The page changes at midnight, so it is always set for today.'],
-      ['.td-box', 'Ask anything', 'Type as you would say it: a day (“next Sunday”), an Hour (“Vespers tonight”), a feast, a chant, a saint or a rubric. The answers come as you type, and a tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}],
-      ['.td-next', 'Now and next', 'The Hour for this time of day, the one after it, and today’s Mass. Each opens already set for today, with nothing to look up first.'],
-      ['.ph-now', 'The Hour now', 'On a phone, the Hour for this time of day comes first, with its button. Under it the whole day runs in order, every Hour and the Mass, and then the week.'],
-      ['.td-tiles', 'Where to go', 'The Mass of the day, the Office, the Daily Ordo (the day or the week in short, to print) and the booklets to print. The menu has the rest: Holy Week and the library.'],
-      ['.us-btn, .tb-set', 'Settings', 'Settings for the whole site: text size, animations, and “Download everything” to use the site with no connection.']]},
+      [null, 'A quick tour', 'A few short stops: Today, the Mass, the Office, Booklets and the library. Next moves on; Skip tour leaves at any time.', {r: {priest: 'Made for you as a priest: the whole Mass with its rubrics, Practice to prepare, and the priest’s missal to print.', choir: 'Made for you in the choir: the sung propers in order with their chant, and the choir book to print.', pews: 'Made for you in the pews: the Ordinary and the responses to sing, in their notes, and the rest to read in Latin and English.', friar: 'Made for you as a friar: the Mass with the friars’ rubrics, and every Hour of the Office.'}}],
+      ['.ph-now, .td-next', 'Now and next', 'The Hour for this time of day comes first, with its button, and the day’s Mass under it. Each opens already set for today.'],
+      ['.td-box', 'Ask anything', 'Type as you would say it: “next Sunday”, “Vespers tonight”, a feast, a chant or a saint. A tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}]]},
     {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
-      ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric of the day’s Mass, in Latin and English, with its chant in notes.'],
-      ['.daybar', 'Change the day', '‹ and › go a day back or forward; tap the date to pick any day of the year.', {tap: '.day-step', at: '#nextDay', hint: 'Try it: tap › for tomorrow', ok: 'That’s tomorrow’s Mass. ‹ brings you back.'}],
-      ['.who', 'Your part and your language', 'Tap “I am” and choose Priest, Choir, In the pews or Friar: the page shows what that person needs and leaves out the rest, and Study shows everything. “Reading” chooses Latin, the two side by side, or English.', {r: {priest: 'You chose Priest: the whole Mass with its rubrics.', choir: 'You chose Choir: the sung propers, in order.', pews: 'You chose In the pews: the Ordinary and the responses to sing, and the rest to read.', friar: 'You chose Friar: the Mass with the friars’ rubrics.'}}],
-      ['.who-altar', 'Practise', 'Practice hides everything but the Mass itself, in larger type, and keeps the screen awake. “Exit practice” in the corner brings you back.', {r: {priest: 'A quiet way to go through the Mass before you celebrate it.'}}],
-      ['#jump', 'Jump to a part', 'Every part of the Mass, in order. The bar stays at the top as you scroll and marks the part you are reading.', {tap: '#jump a', at: '#jump a:nth-of-type(2)', hint: 'Try it: tap a part', ok: 'Straight there.'}],
-      ['#mass .part .chant', 'Read a chant’s English', 'With Reading set to Latin, tap a passage to show its English underneath, and tap it again to hide it.', {when: enTap, r: {pews: 'In the pews, the people’s answers keep their notes, so that you can sing them; what the priest sings is shown as words.'}}],
-      ['#mass details.rx, #mass .o-rub', 'Open a rubric', 'The red lines are the Missal’s directions. Tap one to read the whole rule, with the book and page it comes from.'],
-      ['.tm-chip', 'This Mass’s settings', 'Top right: Low, Sung, Solemn or Conventual; another Mass of the day (a votive, a requiem); who is present; the Kyriale and Credo; your province and house.'],
-      ['#usBtn', 'Settings for the whole site', 'The gear is on every page: who you are, language, text size, the calendar, night and animations, the app and offline, and this tour again.']]},
+      ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric, in Latin and English, with its chant. ‹ and › change the day; tap the date for any day.'],
+      ['.who, .tm-chip', 'Your part', 'Choose Priest, Choir, In the pews or Friar, and the page shows what that person needs. Low, Sung or Solemn, the language and the rest are here too.', {r: {priest: 'You chose Priest: the whole Mass with its rubrics.', choir: 'You chose Choir: the sung propers, in order.', pews: 'You chose In the pews: the Ordinary and the responses to sing, and the rest to read.', friar: 'You chose Friar: the Mass with the friars’ rubrics.'}}]]},
     {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
-      ['.hours', 'Choose an Hour', 'Matins, Lauds, Prime, Terce, Sext, None, Vespers and Compline. The page opens at the Hour for this time of day; tap another to pray it instead.', {r: {friar: 'Every Hour from the Dominican breviary, in its 1954 or 1909 form (in the Office’s settings).'}, tap: '#hours button', at: '#hours [data-h="Vespera"]', hint: 'Try it: tap Vespers', ok: 'Vespers, ready to pray.'}],
-      ['.day-title', 'The Office of the day', 'The feast and its rank, from the Dominican breviary. The arrows above change the day, as on the Mass.'],
-      ['#office', 'Pray it', 'The hymns, psalms and antiphons in order, with their chant and the psalm tones, and the English whenever you want it.'],
-      ['.tm-chip', 'The Office’s settings', 'Top right: the breviary (1954 or 1909), Latin or English, the chant in notes, and the officiant’s parts.']]},
+      ['.hours, .ph-ochips', 'Pray the Office', 'Every Hour from Matins to Compline, with its chant and the psalm tones. It opens at the Hour for this time of day.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
-      ['.bld-date', 'Pick the day', 'Choose the day, then the Mass if there is more than one.'],
-      ['.bld-books', 'Four booklets for each Mass', 'The choir book, the priest’s missal, the people’s booklet and the chanted readings. Tap a name to see it, or Print / PDF to print or save it. A ✓ shows when every page fits.', {r: {choir: 'Yours is the Choir Book: the chants in square notation, the propers, the Ordinary and the responses.', priest: 'Yours is the Priest’s Missal: the Order of Mass with the propers and the rubrics in red.', pews: 'Yours is the People’s Booklet: the whole Mass in Latin and English.'}}],
-      ['.bld-pall', 'Print them all', 'One tap prints every booklet, one after another.'],
-      ['.bld-frame', 'See it before you print', 'The pages exactly as they will print. The options beside it (design, paper, rubrics, the Canon) change it as you choose.']]},
+      ['.bld-books, .ph-bkg, .bld-date', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
     {id: 'lib', name: 'The library', url: function () { return 'library.html'; }, test: /library\.html$/, steps: [
-      ['.lib-nav', 'Everything to look up', 'The chants, the psalm tones, the rubrics of the Missal, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
-      ['.lbx-q', 'Find a chant', 'Type a few words of a chant, a day or a saint, in Latin or English.', {demo: ['Puer natus', 'Puer natus est nobis · Introit']}],
-      ['.lbx-groups', 'Narrow it down', 'Mass propers, the Ordinary, hymns or the Office; then the time of year, the mode and the book.', {tap: '.lbx-g', at: '.lbx-g:nth-of-type(4)', hint: 'Try it: tap Hymns', ok: 'Only the hymns now.'}],
-      ['.lbx-item', 'Open a chant', 'Its score, its English, the days it is sung, and a button to print it.', {late: 1}],
-      ['.srch-btn', 'Search from any page', 'The magnifying glass at the top (or ⌘K, Ctrl K) searches the whole site in English or Latin, and forgives a typo.'],
-      ['.report-btn', 'Report a mistake', '“Report an error” at the foot of every page writes to us about anything wrong in a text, a chant, a rubric or the calendar.'],
-      [null, 'That’s the tour', 'You can take it again, or change your starting choices, any time in Settings. May it serve your prayer.']]}];
+      ['.lib-nav', 'Everything to look up', 'The chants, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
+      ['.srch-btn', 'Search from any page', 'The magnifying glass at the top searches the whole site, in English or Latin.'],
+      [null, 'That’s the tour', 'Take it again any time from Settings. May it serve your prayer.']]}];
   function tState() { try { return JSON.parse(sessionStorage.getItem('tour') || 'null'); } catch (e) { return null; } }
   function tSave(o) { try { if (o) sessionStorage.setItem('tour', JSON.stringify(o)); else sessionStorage.removeItem('tour'); } catch (e) {} }
   function pageIdx() { var p = location.pathname; for (var i = 0; i < TPAGES.length; i++) if (TPAGES[i].test.test(p)) return i; return -1; }
@@ -206,6 +187,8 @@
       var P = TPAGES[pi];
       var vis = function (sel) { if (!sel) return null; var els = document.querySelectorAll(sel); for (var i = 0; i < els.length; i++) { var r = els[i].getBoundingClientRect(); if (r.width > 4 && r.height > 4 && getComputedStyle(els[i]).visibility !== 'hidden') return els[i]; } return null; };
       var steps = P.steps.filter(function (t) { return (!t[0] || vis(t[0]) || (t[3] && t[3].late)) && !(t[3] && t[3].when && !t[3].when()); });
+      // a page whose parts aren't on this screen still gets its stop, as a card in the middle, never a step back
+      if (!steps.length) steps = P.steps.filter(function (t) { return !(t[3] && t[3].when && !t[3].when()); }).slice(0, 1).map(function (t) { return [null, t[1], t[2], t[3]]; });
       var total = TPAGES.length;
       var hero = '<svg class="tour-hero" viewBox="0 0 240 64" aria-hidden="true">' + [14, 24, 34, 44].map(function (y, k) { return '<line x1="8" x2="232" y1="' + y + '" y2="' + y + '" style="animation-delay:' + (k * 90) + 'ms"/>'; }).join('') +
         '<path class="tc" d="M14 18h6v4h-3v14h3v4h-6z" style="animation-delay:380ms"/>' +
@@ -214,7 +197,7 @@
       root.innerHTML = '<div class="tour-spot"></div><span class="tour-tap" aria-hidden="true"></span><div class="tour-card" aria-live="polite"><div class="tour-in">' + hero + '<p class="tour-n"></p><h2></h2><p class="tour-t"></p><p class="tour-you"></p>' +
         '<div class="tour-demo" aria-hidden="true"><div class="tour-demo-box"><svg width="15" height="15" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="tour-demo-q"></span><i class="tour-caret"></i></div><div class="tour-demo-res"><span class="tour-demo-a">→</span><span class="tour-demo-r"></span></div></div>' +
         '<p class="tour-try"><span class="tour-try-i" aria-hidden="true"></span><span class="tour-try-t"></span></p>' +
-        '<div class="tour-pages"></div><div class="tour-dots"></div><div class="tour-row"><button type="button" class="tour-skip">End tour</button><span></span><button type="button" class="tour-back">Back</button><button type="button" class="tour-next">Next</button></div></div></div>';
+        '<div class="tour-pages"></div><div class="tour-dots"></div><div class="tour-row"><button type="button" class="tour-skip">Skip tour</button><span></span><button type="button" class="tour-back">Back</button><button type="button" class="tour-next">Next</button></div></div></div>';
       document.body.appendChild(root);
       // where in the site: the pages of the tour, this one marked
       var pg = root.querySelector('.tour-pages');
@@ -385,6 +368,7 @@
         Array.prototype.forEach.call(root.querySelectorAll('.tour-dots i'), function (d0, k) { d0.classList.toggle('on', k === i); d0.classList.toggle('past', k < i); });
         root.querySelector('.tour-back').hidden = i === 0 && pi === 0;
         var last1 = i === steps.length - 1;
+        root.querySelector('.tour-skip').hidden = last1 && pi === total - 1;
         nextB.textContent = last1 ? (pi < total - 1 ? 'Next: ' + TPAGES[pi + 1].name + ' ›' : 'Finish') : (i === 0 && pi === 0 ? 'Start the tour' : 'Next');
         nextB.classList.remove('quiet');
         // a search shown in the card; a thing to try on the page

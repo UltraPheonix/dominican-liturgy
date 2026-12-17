@@ -3264,3 +3264,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-propers .ph-pseg button[aria-checked=true] { background: #fff; color: #2a1a10; }
 }
 @media screen and (min-width: 768px) { .ph-prow { display: none; } }
+/* the tour's Skip, plain to see on every card (Joe, 17 Dec 2026: "easily skippable") */
+html body .tour-row .tour-skip { padding: 7px 14px; font: 600 14px/1 var(--ui); font-style: normal; color: var(--ink); border: 1px solid var(--line); background: transparent; }
+html body .tour-row .tour-skip[hidden] { display: none; }
