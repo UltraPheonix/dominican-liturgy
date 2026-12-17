@@ -369,6 +369,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       books print with each invitatory; both Offices; tools/omr/mat36 — done 17 Dec 2026, v549.
 - [x] 22 hymn texts linked to melodies the site already had (the strophe in one paragraph had no key): tools/chant/hylink.py — done 17 Dec 2026, v550.
 - [x] Duet's English, PRs 45, 47, 48, 49 (1,887 lines) in both Offices — done 17 Dec 2026, v550.
+- [x] One language choice for the Office, four plain lines (Latin; Latin with psalms and readings in English; Latin and English; English) in place of two
+      switches — done 17 Dec 2026, v551. Duet's PRs 51 (numbers), 52, 53 (940 lines) — v551.
 - [ ] Gloria Patri of the prolix responsories (Matutinum 1936 pp. 18-19).
 - [ ] Matins melodies with no notes yet (both Offices together): 79 invitatories, some 470 antiphons, 630 responsories, 70 hymns: to be read from the
       Antiphonarium of 1862 and the Matutinum of 1936 with the new reader, each line checked against the custos at its end.

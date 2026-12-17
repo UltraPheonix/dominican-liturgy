@@ -23,7 +23,7 @@ def main():
     rite = '1909' if '1909' in sys.argv else '1954'; base = R + '/data/office' + ('1909' if rite == '1909' else ''); cp = base + '/common.json'
     old = json.load(open(sys.argv[2], encoding='utf-8'))['lines'] if len(sys.argv) > 2 else {}; F.en24('x'); NEW = F.E24
     chg = {old[k]['en']: NEW[k]['en'] for k in old if k in NEW and old[k]['en'] != NEW[k]['en']}; C = json.load(open(cp, encoding='utf-8')) if rite == '1909' else {}
-    new = dict(C); n = c = 0; left = {}; N = collections.Counter(); files = sorted(glob.glob(base + '/20??/*.json')); EDGE = re.compile(r'^((?:⟦\w*⟧)*(?:<[nhr]>(?:(?:[℣℟]|Ant)\.</r> )?)?)(.*?)(</[nhr]>)?$')
+    new = dict(C); n = c = r_ = 0; nl = set(); left = {}; N = collections.Counter(); files = sorted(glob.glob(base + '/20??/*.json')); EDGE = re.compile(r'^((?:⟦\w*⟧)*(?:<[nhr]>(?:(?:[℣℟]|Ant)\.</r> )?)?)(.*?)(</[nhr]>)?$')
     for f in files:
         d = json.load(open(f, encoding='utf-8')); B = d.get('b') or {}; ch = False
         if rite == '1954' and not d.get('fin'): continue
@@ -37,6 +37,12 @@ def main():
                     if PREP in y:
                         e = F.en24(re.sub(r' ⟨\w+⟩', '', x))
                         if e: G[i] = F.put_star(x, dress(x, re.sub(r'^<r>(?:[℣℟]|Ant)\.</r> ', '', e))); n += 1
+                        elif re.search(r'\d', x) and F.en24(re.sub(r' ⟨\w+⟩', '', x), False): nl.add(key(x))
+                    elif re.search(r'\d', x) and F.en24(re.sub(r' ⟨\w+⟩', '', x)) != F.en24(re.sub(r' ⟨\w+⟩', '', x), False) and \
+                            y == F.put_star(x, dress(x, re.sub(r'^<r>(?:[℣℟]|Ant)\.</r> ', '', F.en24(re.sub(r' ⟨\w+⟩', '', x), False)))):
+                        # filled before the numbers were carried (finish24.renumber): the same English with this line's own numbers
+                        e = F.en24(re.sub(r' ⟨\w+⟩', '', x)); r_ += 1                    # none if its numbers cannot be carried: back on the work list
+                        G[i] = F.put_star(x, dress(x, re.sub(r'^<r>(?:[℣℟]|Ant)\.</r> ', '', e))) if e else dress(x, PREP)
                     elif chg:
                         m = EDGE.match(y)
                         if m and m.group(2) in chg: G[i] = m.group(1) + chg[m.group(2)] + (m.group(3) or ''); c += G[i] != y
@@ -62,5 +68,6 @@ def main():
     p = R + '/tools/office/en_todo.json'; T = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
     T[rite] = [{'kind': k[0], 'la': k[1], 'n': N[k], 'first': left[k][0][-15:-5].replace('/', '-') if left[k][0][-15:-11].isdigit() else left[k][0][-10:-5], 'hour': left[k][1]} for k in sorted(N, key=lambda k: (-N[k], k))]
     json.dump(T, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    print('en_in %s: %d lines filled, %d changed; still without English: %d distinct lines, %d places' % (rite, n, c, len(N), sum(N.values())))
+    print('en_in %s: %d lines filled, %d changed, %d corrected for their numbers; still without English: %d distinct lines, %d places' % (rite, n, c, r_, len(N), sum(N.values())))
+    if nl: print('  %d of them have English filed under Latin with other numbers, which cannot be carried over: they need English of their own' % len(nl))
 if __name__ == '__main__': main()

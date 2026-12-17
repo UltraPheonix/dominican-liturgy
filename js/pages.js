@@ -299,8 +299,24 @@
     // psalms in notes, the next Hour and the full rubrics had been left out of the sentence.
         if (segLang) { segLang.hidden = false; segLang.removeAttribute('hidden'); }
     var rdNote = d.getElementById('rdEnNote');
-    var rdRow = pair('Readings and psalms', d.getElementById('rdEn'), 'Latin', 'English');
     if (rdNote) { rdNote.hidden = true; }
+    // one choice for the language (Joseph, 17 Dec 2026: the Latin and English views "get confusing quick, with Latin and English and
+    // English psalms options"): four plain lines instead of two switches that worked on each other. The page's own language
+    // buttons and the checkbox "Readings and psalms in English" stay behind them.
+    var rdBox = d.getElementById('rdEn'), lang4 = el('div', {class: 'lang4', role: 'radiogroup', 'aria-label': 'Language'});
+    [['tap', 'Latin', 'Tap a line to see its English'], ['read', 'Latin, with psalms and readings in English', 'Antiphons, hymns and prayers stay in Latin'],
+     ['both', 'Latin and English', 'Both, line by line'], ['en', 'English', 'Everything in English']].forEach(function (x) {
+      var b = el('button', {type: 'button', role: 'radio', 'data-v': x[0], 'aria-checked': 'false'}), t = el('span', {class: 'l4-t'}), n = el('span', {class: 'l4-n'});
+      t.textContent = x[1]; n.textContent = x[2]; b.appendChild(t); b.appendChild(n); lang4.appendChild(b);
+      b.addEventListener('click', function () {
+        var want = x[0] === 'read';
+        if (rdBox && rdBox.checked !== want && (want || x[0] === 'tap')) { rdBox.checked = want; rdBox.dispatchEvent(new Event('change')); }
+        var sb = segLang && segLang.querySelector('[data-v="' + (want ? 'tap' : x[0]) + '"]');
+        if (sb) sb.click(); else if (window.OPLang) OPLang.set(want ? 'tap' : x[0]);
+        setTimeout(syncOSent, 30);
+      });
+    });
+    var keepLang = el('div', {hidden: ''}); if (segLang) keepLang.appendChild(segLang); if (rdBox) keepLang.appendChild(rdBox.closest('label') || rdBox);
     var chantRow = pair('Chant', chant, 'Off', 'On');
     var hyRow = pair('Hymn in notes', d.getElementById('allHy'), 'First verse', 'Every verse');
     var psRow = pair('Psalms in notes', d.getElementById('allPs'), 'First verse', 'Every verse');
@@ -314,15 +330,16 @@
     var frRow = oRub ? flat('Rubrics', [oRub]) : null;
     function syncOSent() {
       var r09 = riteSel && riteSel.value === '1909', lang = segVal(segLang, 'tap'), ch = !!(chant && chant.checked);
-      if (rdRow) rdRow.style.display = lang === 'tap' ? '' : 'none';   // (the row's display:grid in shell.css outranks the hidden attribute)
+      var now = lang === 'tap' && rdBox && rdBox.checked ? 'read' : lang;
+      Array.prototype.forEach.call(lang4.children, function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === now ? 'true' : 'false'); });
       [hyRow, psRow].forEach(function (x) { if (x) x.style.display = ch ? '' : 'none'; });
       syncBrev();
     }
     var body = el('div', {class: 'tm-body'}, [
       el('section', {class: 'grp grp-plain grp-one'}, [el('div', {class: 'gp-card'}, [
         flat('Breviary', [brevSeg]),
-        segLang ? flat('Language', [segLang]) : null,
-        rdRow, chantRow, hyRow, psRow, prRow, alRow, nxRow, frRow].filter(Boolean))]),
+        segLang ? flat('Language', [lang4, keepLang]) : null,
+        chantRow, hyRow, psRow, prRow, alRow, nxRow, frRow].filter(Boolean))]),
       group('', [
         row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
     ].filter(Boolean));
