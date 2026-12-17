@@ -2244,7 +2244,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   /* the day: a timeline */
   .ph-dhead { display: flex; align-items: baseline; justify-content: space-between; margin: 26px 2px 6px; }
   html body.ph-app .ph-dhead .ph-h { margin: 0; }
-  html body.ph-app .ph-ordo { font: 500 15px/1 var(--ui); color: var(--rubric); text-decoration: none; padding: 10px 0 10px 12px; }
+  html body.ph-app a.ph-ordo { font: 500 15px/1 var(--ui); color: var(--rubric); text-decoration: none; padding: 10px 0 10px 12px; }
   .ph-tl { list-style: none; margin: 0; padding: 0; }
   .ph-ti { position: relative; display: grid; grid-template-columns: 26px 1fr; }
   .ph-ti::before { content: ""; position: absolute; left: 12px; top: 0; bottom: 0; width: 2px; background: var(--line); }
@@ -2436,7 +2436,8 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 }
 
 /* ==== Booklets on a phone (js/shell.js): a calendar leaf, the Mass as a row, the books as cards ==== */
-.ph-bkday, .ph-bkg, .ph-bkh { display: none; }
+.ph-bkg, .ph-bkh, .ph-leaf { display: none; }
+.ph-bkday { display: contents; }
 @media screen and (max-width: 767px) {
   html body.ph-booklet #bld.bv .bv-head { padding: 2px 18px 18px; }
   html body.ph-booklet #bld.bv .bv-day { gap: 8px; }
@@ -2757,7 +2758,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 
 /* phone-only pieces kept out of larger screens (built by js/shell.js; each is shown inside the phone's own rules) */
 @media not screen and (max-width: 767px) {
-  .ph-day, .ph-week, .ph-bkmass-k, .ph-cap, .ph-cont, .ph-toc, .ph-toc-scrim, .ph-oday, .ph-ohero, .ph-osky, .ph-h, .ph-dhead, .ph-ordo, .ph-thcap { display: none !important; }
+  .ph-day, .ph-week, .ph-bkmass-k, .ph-cap, .ph-cont, .ph-toc, .ph-toc-scrim, .ph-oday, .ph-ohero, .ph-osky, .ph-h, .ph-dhead, a.ph-ordo, .ph-thcap { display: none !important; }
   .ph-bkmass { display: contents; }
 }
 
@@ -2795,3 +2796,36 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-themed .ph-book { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 8px 22px rgba(0, 0, 0, .35) !important; }
 }
 @media (prefers-reduced-motion: reduce) { html body.ph-themed .td-day::before { animation: none !important; } }
+
+/* Today, seamless (Joe, 17 Dec 2026: "get rid of that dragging bar ... make it more seamless and beautiful when you open"): no
+   sheet edge or handle; the painting fades into the page and the Hour sits on it. On opening, the painting settles and the
+   words rise in, one after another. A phone's alone. */
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today.ph-themed .ph-day { margin-top: -96px !important; padding-top: 0 !important; border-radius: 0 !important;
+    background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .55) 120px, hsl(var(--th-h) 20% 9% / .62) 100%) !important;
+    -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-shadow: none !important; }
+  html body.ph-app.pg-today.ph-themed .ph-day::before { display: none !important; }
+  html body.ph-app.pg-today.ph-themed .td-day { padding-bottom: 120px !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, .04) 36%,
+    hsl(var(--th-h) 20% 8% / .62) 58%, hsl(var(--th-h) 20% 8% / .9) 80%, hsl(var(--th-h) 20% 8% / .55) 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-now { padding-top: 0; }
+  html body.ph-app.pg-today.ph-themed .ph-now-k::before { content: ""; display: block; width: 26px; height: 2px; margin: 0 6px 0 0; border-radius: 1px; background: var(--th-acc); }
+  /* the opening */
+  @keyframes thSettle { from { opacity: 0; transform: scale(1.16); } to { opacity: 1; transform: scale(1.02); } }
+  @keyframes thRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  html body.ph-app.pg-today.ph-themed .td-day::before { animation: thSettle 1.6s cubic-bezier(.2, .7, .2, 1) both, thDrift 38s ease-in-out 1.6s infinite alternate; }
+  html body.ph-app.pg-today.ph-themed .td-date { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .45s both; }
+  html body.ph-app.pg-today.ph-themed .td-title { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .55s both; }
+  html body.ph-app.pg-today.ph-themed #tdEn { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .65s both; }
+  html body.ph-app.pg-today.ph-themed .td-rank { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .75s both; }
+  html body.ph-app.pg-today.ph-themed .ph-now { animation: thRise .9s cubic-bezier(.2, .8, .2, 1) .9s both; }
+  html body.ph-app.pg-today.ph-themed .ph-pray { animation: thRise .9s cubic-bezier(.2, .8, .2, 1) 1.02s both; }
+}
+@media (prefers-reduced-motion: reduce) { html body.ph-themed .td-date, html body.ph-themed .td-title, html body.ph-themed #tdEn, html body.ph-themed .td-rank,
+  html body.ph-themed .ph-now, html body.ph-themed .ph-pray { animation: none !important; } }
+@media screen and (max-width: 767px) {
+  /* no edge where the painting ends: it fades into its own blurred light below */
+  html body.ph-app.pg-today.ph-themed .td-day::before { -webkit-mask: linear-gradient(180deg, #000 62%, transparent 100%) !important; mask: linear-gradient(180deg, #000 62%, transparent 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::after { -webkit-mask: linear-gradient(180deg, #000 70%, transparent 100%) !important; mask: linear-gradient(180deg, #000 70%, transparent 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-day { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .5) 220px, hsl(var(--th-h) 20% 9% / .62) 100%) !important; }
+}
