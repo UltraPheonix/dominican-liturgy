@@ -3229,3 +3229,27 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   /* a stepper end with no day beyond it keeps its shape; only the arrow fades */
   body.ph-app .daybar .day-step:disabled, body.ph-app .bv-day .bv-step:disabled, body.ph-app .od-bar .od-b:disabled { opacity: 1 !important; visibility: visible !important; color: rgba(127, 127, 127, .45) !important; }
 }
+@media screen and (max-width: 767px) {
+  /* the way to the day's Mass under the Hour on Today (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing"):
+     a quiet second button under Pray, the day's Mass named on it */
+  html body.ph-app .ph-mass { display: flex; align-items: center; gap: 10px; margin: 10px 0 0; min-height: 50px; padding: 0 16px; border-radius: 16px;
+    border: 1px solid color-mix(in srgb, currentColor 22%, transparent); background: color-mix(in srgb, var(--paper, #fff) 55%, transparent);
+    color: var(--ink); text-decoration: none; font: 600 16px/1.15 var(--ui); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  html body.ph-app .ph-mass::after { content: "›"; margin-left: auto; font-size: 22px; line-height: 1; opacity: .6; }
+  html body.ph-app .ph-mass-i { display: inline-flex; color: #9c1b26; flex: none; }
+  html[data-theme=dark] body.ph-app .ph-mass-i { color: #e9868c; }
+  html body.ph-app .ph-mass-l { flex: none; }
+  html body.ph-app .ph-mass-n { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: italic 400 16px/1.2 var(--serif, serif); opacity: .75; }
+  html body.ph-app.ph-themed .ph-mass { border-color: rgba(255, 255, 255, .28); background: rgba(20, 10, 4, .28); color: #fff; }
+  html body.ph-app.ph-themed .ph-mass-i { color: hsl(var(--th-h) var(--th-s) 72%); }
+  .ph-mass:active { transform: scale(.98); }
+}
+@media screen and (max-width: 767px) {
+  /* the propers page (index.html?p): Latin and English, no Ordinary; the Kyriale line is not for it */
+  body.ph-propers #mhead .rubric-line { display: none !important; }
+  html body.ph-propers .ph-whole { display: inline-flex; align-self: flex-start; width: max-content; align-items: center; gap: 8px; margin: 14px 0 0; height: 36px; padding: 0 16px; border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .3); background: rgba(20, 10, 4, .3); color: #fff; text-decoration: none; font: 600 14px/1 var(--ui);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  html body.ph-propers .ph-whole::after { content: "›"; font-size: 19px; line-height: 1; opacity: .75; margin-top: -1px; }
+}
+@media screen and (min-width: 768px) { .ph-whole { display: none; } }

@@ -634,6 +634,11 @@
         el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
         el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
         el('a', {class: 'ph-pray', href: href(hn)}, ['Pray ' + HN[hn][1]])]);
+      // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
+      if (x.key || x.la || x.en) {
+        var mI = el('span', {class: 'ph-mass-i', 'aria-hidden': 'true'}); mI.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/></svg>';
+        now.appendChild(el('a', {class: 'ph-mass hide-print', href: massHref(t, x)}, [mI, el('span', {class: 'ph-mass-l', text: 'The Mass'}), el('span', {class: 'ph-mass-n', lang: 'la', text: x.la || x.en || ''})]));
+      }
       dayEl.appendChild(now);
       // where you left off, in the last half day (js/ui.js keeps it)
       try {
@@ -1323,7 +1328,19 @@
   sheet.addEventListener('change', function () { setTimeout(whoSync, 150); });
   setTimeout(whoSync, 300);
   // the chip says who and which Mass: "In the pews · Sung", "Choir · Missa II"
+  // the propers page (index.html?p, opened by Today's Propers button on a phone; Joe, 17 Dec 2026): the chip says so, and
+  // one link under the title opens the whole Mass of the same day
+  var PROPP = /[?&]p\b/.test(location.search);
+  if (PROPP) d.body.classList.add('ph-propers');
+  function propLink() {
+    if (!PROPP || d.getElementById('phWhole')) return;
+    var mh = d.getElementById('mhead'); if (!mh) return;
+    var a = d.createElement('a'); a.id = 'phWhole'; a.className = 'ph-whole hide-print'; a.textContent = 'The whole Mass'; a.href = 'index.html';
+    a.addEventListener('click', function () { a.href = 'index.html#' + location.hash.slice(1).split('&').filter(function (b) { return !/^ordo=/.test(b); }).join('&'); });
+    mh.appendChild(a);
+  }
   function chipLabel() {
+    if (PROPP) { propLink(); chip.querySelector('.tm-l').textContent = 'Propers'; return; }
     var r = getRole(), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
     var f = curForm(), fn = (FORMS.filter(function (x) { return x[0] === f; })[0] || [])[1];
     var rl = d.querySelector('#mhead .rubric-line'), ky = rl ? (/Missa [IVX]+/.exec(rl.textContent) || [''])[0] : '';
