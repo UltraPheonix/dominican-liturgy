@@ -938,7 +938,7 @@
 "by": "",
 "cls": "S",
 "st": "NOT BUILT",
-"why": "sancti: Vespers of the following day (Pent7) not built yet"
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Invitatorium</h> <r>Ant.</r> Confess\u00f3rum Regem ador\u00e9mus: ): 3rd declension: the nominative"
 },
 "2027-07-04": {
 "by": "tempora",
@@ -979,10 +979,11 @@
 "why": "sancti: responsory not understood: 'R. Exs\u00faltent justi * In consp\u00e9ctu Dei. Exs\u00faltent. V Et delect\u00e9ntur in l\u00e6t\u00edtia. In consp\u00e9ctu Dei. Gl\u00f3ria. Exs\u00falte"
 },
 "2027-07-10": {
-"by": "",
+"by": "sancti",
 "cls": "S",
-"st": "NOT BUILT",
-"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-10.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
 },
 "2027-07-11": {
 "by": "tempora",
@@ -1024,10 +1025,11 @@
 "why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1502-1504 (la"
 },
 "2027-07-17": {
-"by": "",
+"by": "sancti",
 "cls": "SD",
-"st": "NOT BUILT",
-"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-17.json",
+"st": "CLEAN",
+"why": ""
 },
 "2027-07-18": {
 "by": "tempora",
@@ -1068,17 +1070,18 @@
 "why": "sancti: Memoria of Our Lady on Saturday at vesp not built for this season"
 },
 "2027-07-24": {
-"by": "",
+"by": "sancti",
 "cls": "SD",
-"st": "NOT BUILT",
-"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-24.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
 },
 "2027-07-25": {
 "by": "sancti",
 "cls": "TD2",
 "file": "/tmp/wt-j/tools/office/b24/dry/2027/07-25.json",
 "st": "INCOMPLETE",
-"why": "8 in pr\u00e6paratione"
+"why": "4 in pr\u00e6paratione"
 },
 "2027-07-26": {
 "by": "",
@@ -1157,10 +1160,11 @@
 "why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1554-1568 (la"
 },
 "2027-08-07": {
-"by": "",
+"by": "sancti",
 "cls": "D",
-"st": "NOT BUILT",
-"why": "sancti: Vespers of the following day (Pent12) not built yet"
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-07.json",
+"st": "INCOMPLETE",
+"why": "10 in pr\u00e6paratione"
 },
 "2027-08-08": {
 "by": "tempora",
@@ -1179,8 +1183,8 @@
 "by": "sancti",
 "cls": "TD2",
 "file": "/tmp/wt-j/tools/office/b24/dry/2027/08-10.json",
-"st": "INCOMPLETE",
-"why": "2 in pr\u00e6paratione"
+"st": "CLEAN",
+"why": ""
 },
 "2027-08-11": {
 "by": "",
@@ -1294,14 +1298,14 @@
 "cls": "TD2",
 "file": "/tmp/wt-j/tools/office/b24/dry/2027/08-28.json",
 "st": "INCOMPLETE",
-"why": "4 in pr\u00e6paratione"
+"why": "2 in pr\u00e6paratione"
 },
 "2027-08-29": {
 "by": "tempora",
 "cls": "t:SUN",
 "file": "/tmp/yr/tout/dry/2027/08-29.json",
 "st": "INCOMPLETE",
-"why": "8 in pr\u00e6paratione"
+"why": "4 in pr\u00e6paratione"
 },
 "2027-08-30": {
 "by": "",
@@ -1335,10 +1339,11 @@
 "why": "sancti: not handled: no label of the Proper of the Saints found for S0903 (S. Pii X Pap\u00e6 et Conf.)"
 },
 "2027-09-04": {
-"by": "",
+"by": "sancti",
 "cls": "SD",
-"st": "NOT BUILT",
-"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/09-04.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
 },
 "2027-09-05": {
 "by": "tempora",
@@ -1425,7 +1430,7 @@
 "by": "",
 "cls": "D",
 "st": "NOT BUILT",
-"why": "sancti: Vespers of the following day (Pent18) not built yet"
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Invitatorium</h> <r>Ant.</r> Confess\u00f3rum Regem ador\u00e9mus: ): the name is printed with diffe"
 },
 "2027-09-19": {
 "by": "tempora",
@@ -1609,8 +1614,8 @@
 "by": "tempora",
 "cls": "t:SUN",
 "file": "/tmp/yr/tout/dry/2027/10-17.json",
-"st": "INCOMPLETE",
-"why": "2 in pr\u00e6paratione"
+"st": "CLEAN",
+"why": ""
 },
 "2027-10-18": {
 "by": "",
@@ -1644,17 +1649,18 @@
 "why": "sancti: not handled: no label of the Proper of the Saints found for Dedicatio (In Ecclesiis consecratis: Dedicatio propri\u00e6 Ecclesi\u00e6)"
 },
 "2027-10-23": {
-"by": "",
+"by": "sancti",
 "cls": "SD",
-"st": "NOT BUILT",
-"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-23.json",
+"st": "INCOMPLETE",
+"why": "6 in pr\u00e6paratione"
 },
 "2027-10-24": {
 "by": "tempora",
 "cls": "t:SUN",
 "file": "/tmp/yr/tout/dry/2027/10-24.json",
 "st": "INCOMPLETE",
-"why": "8 in pr\u00e6paratione"
+"why": "6 in pr\u00e6paratione"
 },
 "2027-10-25": {
 "by": "",
@@ -1692,7 +1698,7 @@
 "by": "",
 "cls": "SD",
 "st": "NOT BUILT",
-"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+"why": "sancti: Vespers of the following day (D. N. Jesu Christi Regis) not built yet"
 },
 "2027-10-31": {
 "by": "",
@@ -1722,8 +1728,8 @@
 "by": "sancti",
 "cls": "D",
 "file": "/tmp/wt-j/tools/office/b24/dry/2027/11-04.json",
-"st": "FAILING",
-"why": "RBR-ALLELUIA-NON,RBR-ALLELUIA-PRI,RBR-ALLELUIA-SEX,RBR-ALLELUIA-TER"
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
 },
 "2027-11-05": {
 "by": "",
@@ -1819,7 +1825,7 @@
 "by": "",
 "cls": "D",
 "st": "NOT BUILT",
-"why": "sancti: Vespers of the following day (Pent24) not built yet"
+"why": "sancti: I Vespers of the following Sunday: November of four Sundays: the lessons of Sunday and week V are read in week IV (R nov_four): which Saturd"
 },
 "2027-11-21": {
 "by": "tempora",

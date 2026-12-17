@@ -69,7 +69,15 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   results/eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days. 7 known corrections: mt/key_fixed.json.
   Then the 13,469 unchecked words on results/eyesheets/*.
 
-## 4. Next steps (17 Dec 02:20; RESUME HERE in a FRESH chat: this one is too long to be cheap)
+## 4. Next steps (17 Dec 07:30; RESUME HERE in a FRESH chat: this one is too long to be cheap)
+17 Dec morning (v511-v512): live 80 days. Added in sancti24: Our Lady's Saturday Memoria after the Purification (Officium
+parvum, p. 143*); Saturday I Vespers of the Sundays after Pentecost (tempora24.sunday_v1); § XXVI.2 Alleluia in solemn
+octaves; the Sunday's Memoria (sunday_mem); Memoria from a feast's own Office (auto_mem_own); saints in Lent (lent_homily,
+lent_feria_mem; blocked next by: no Scripture for the I Nocturn in Lent, transferred Blesseds, ranks). PASCHALTIDE: the Paschal
+Common's core, pp. 126*-127*, is MISSING from the scan (pdf 2025 = 125*, 2026 = 128*); the 1909 Paschal Commons (labels_1909_v2_commune
+*_tempore_paschali) are much longer and laid out differently, so they cannot simply stand in: ask Joseph (photograph pp. 126*-127* in
+Rome, or rule to use the 1909 or 1962 Paschal Common). Remaining INCOMPLETE days (30) each lack a different Memoria (octaves: their
+antiphons are not stated in the general rubrics; plural Confessors; transferred Blesseds; names); see year/status.json.
 Live 1954 (v503-v510): 17-30 Dec, 1 Jan, 4-31 Jan, and 31 days Feb-Oct 2027 = 77 days. Every live day passes check54 (English
 deferred), PAGE-CITE, rule probes, browser check; rebuild rule: two passes from clean (English fills in on the 2nd; Latin identical).
 Builders (all on main, tools/office/b24): assemble24, proper24, sancti24 (saints + Lent code), tempora24 (`build DATES --out DIR`),
