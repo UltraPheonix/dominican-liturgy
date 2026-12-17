@@ -3267,3 +3267,64 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 /* the tour's Skip, plain to see on every card (Joe, 17 Dec 2026: "easily skippable") */
 html body .tour-row .tour-skip { padding: 7px 14px; font: 600 14px/1 var(--ui); font-style: normal; color: var(--ink); border: 1px solid var(--line); background: transparent; }
 html body .tour-row .tour-skip[hidden] { display: none; }
+/* the Magnificat antiphon of the day on Today (phones): from 17 December the O antiphon, with a large O */
+@media screen and (max-width: 767px) {
+  .ph-ves { display: block; position: relative; margin: 26px 0 0; padding: 20px 20px 20px; border-radius: 20px; text-decoration: none;
+    background: linear-gradient(160deg, hsl(var(--th-h, 40) var(--th-s, 30%) 30% / .22), hsl(var(--th-h, 40) var(--th-s, 30%) 12% / .10) 70%), var(--card);
+    box-shadow: inset 0 0 0 1px hsl(var(--th-h, 40) var(--th-s, 30%) 60% / .22); color: var(--ink); overflow: hidden; }
+  .ph-ves-k { margin: 0 0 10px; font: 600 11.5px/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--th-acc, var(--rubric)); }
+  .ph-ves-la { margin: 0; font: 400 20px/1.42 var(--serif); color: var(--ink); text-wrap: pretty; }
+  .ph-ves-i { float: left; font: 400 62px/.84 var(--serif); margin: 6px 10px 0 -2px; color: var(--th-acc, var(--rubric)); }
+  .ph-ves.o .ph-ves-i { font-size: 78px; margin-top: 4px; }
+  .ph-ves-en { clear: both; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid hsl(var(--th-h, 40) var(--th-s, 30%) 60% / .18);
+    font: italic 400 15.5px/1.45 var(--serif); color: var(--soft); }
+  .ph-ves::after { content: '›'; position: absolute; right: 18px; top: 14px; font: 400 22px/1 var(--serif); color: var(--th-acc, var(--rubric)); opacity: .8; }
+}
+@media screen and (max-width: 767px) {
+  /* one darker layer from the day down to the foot of the page, so no edge shows when the page scrolls over the painting */
+  html body.ph-app.pg-today.ph-themed main.ph-dkh { position: relative; isolation: isolate; }
+  html body.ph-app.pg-today.ph-themed main.ph-dkh::before { content: ""; position: absolute; z-index: -1; pointer-events: none;
+    top: var(--ph-dk, 0); left: var(--ph-dk-l, 0); width: var(--ph-dk-w, 100%); bottom: -40px;
+    background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .5) 220px, hsl(var(--th-h) 20% 9% / .62) 480px, hsl(var(--th-h) 20% 9% / .62) 100%); }
+  html body.ph-app.pg-today.ph-themed main.ph-dkh .ph-day { background: none !important; }
+  html body.ph-app.pg-today.ph-themed .ph-ves-en { color: hsl(var(--th-h) 14% 70%); }
+}
+@media screen and (max-width: 767px) {
+  /* Pray and The Mass as a matched pair: icon, words, arrow (Joe, 17 Dec: "the pray sext button looks a little weird") */
+  html body.ph-app .ph-pray { justify-content: flex-start; gap: 12px; padding: 0 10px 0 18px; min-height: 56px; border-radius: 18px; font-size: 17.5px; }
+  html body.ph-app .ph-pray-i { display: inline-flex; flex: none; opacity: .9; }
+  html body.ph-app .ph-pray-l { flex: 1; min-width: 0; }
+  html body.ph-app .ph-pray::after { content: "›"; display: grid; place-items: center; flex: none; width: 36px; height: 36px; margin: 0; border-radius: 50%;
+    font-size: 22px; line-height: 1; padding-bottom: 2px; box-sizing: border-box; opacity: 1; background: rgba(255, 255, 255, .18); }
+  html body.ph-app.pg-today.ph-themed .ph-pray { background: linear-gradient(180deg, hsl(var(--th-h) var(--th-s) 74%) 0, hsl(var(--th-h) var(--th-s) 60%) 100%) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 10px 26px hsl(var(--th-h) var(--th-s) 30% / .45) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-pray::after { background: rgba(40, 20, 0, .14); }
+  html body.ph-app .ph-mass { min-height: 56px; border-radius: 18px; padding: 0 10px 0 18px; gap: 12px; }
+  html body.ph-app .ph-mass-i { width: 18px; justify-content: center; }
+  html body.ph-app .ph-mass::after { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; padding-bottom: 2px; box-sizing: border-box;
+    font-size: 22px; opacity: 1; background: rgba(255, 255, 255, .08); }
+  html body.ph-app .ph-mass-n { flex: 1; }
+}
+@media screen and (max-width: 767px) {
+  /* booklet bottom bar: summary on one line above a full-width button, so nothing is squeezed into three lines */
+  html body.ph-app #bld.bv .bv-foot { flex-direction: column-reverse; align-items: stretch; gap: 8px; padding: 10px 10px 10px; }
+  html body.ph-app #bld.bv .bv-line { display: flex; align-items: baseline; gap: 8px; min-width: 0; padding: 0 6px; white-space: nowrap; }
+  html body.ph-app #bld.bv .bv-sum { min-width: 0; overflow: hidden; text-overflow: ellipsis; opacity: .75; }
+  html body.ph-app #bld.bv .bv-go { width: 100%; border-radius: 14px; }
+}
+@media screen and (max-width: 767px) {
+  html body.ph-app #bld.bv .bv-line { flex-direction: row !important; }
+  html body.ph-app #bld.bv .bv-line > span { display: inline !important; width: auto !important; }
+  html body.ph-app #bld.bv .bv-status { flex: none; }
+  html body.ph-app #bld.bv .bv-sum::before { content: "·"; margin-right: 8px; opacity: .6; }
+}
+@media screen and (max-width: 767px) {
+  /* Pray: dark glass with a fine gold rule, not a flat gold slab (Joe, 17 Dec: "it looks kinda cartoony") */
+  html body.ph-app.pg-today.ph-themed .ph-pray {
+    background: linear-gradient(180deg, rgba(255, 248, 230, .13), rgba(255, 248, 230, .05)) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2);
+    color: #fbf6ea !important; font-weight: 600;
+    box-shadow: inset 0 0 0 1px hsl(var(--th-h) var(--th-s) 70% / .7), inset 0 1px 0 rgba(255, 255, 255, .18), 0 12px 30px rgba(0, 0, 0, .35) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-pray-i { color: hsl(var(--th-h) var(--th-s) 74%); opacity: 1; }
+  html body.ph-app.pg-today.ph-themed .ph-pray::after { background: hsl(var(--th-h) var(--th-s) 70%); color: #1d160c; }
+}

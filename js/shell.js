@@ -618,6 +618,35 @@
       return n;
     }
     var dayEl = el('section', {class: 'ph-day hide-print', 'aria-label': 'The day'});
+    // the antiphon at the Magnificat, as the Office of the day prints it (data/office, Latin and English as on the Office page):
+    // from 17 December the O antiphons, so the evening's great antiphon is on the page before Vespers comes
+    var vesMemo = {};
+    function vesAnt(t, tomorrow) {
+      var k = iso(t), y = k.slice(0, 4), md = k.slice(5);
+      var put = function (v) {
+        var old = dayEl.querySelector('.ph-ves'); if (old) old.remove();
+        if (!v) return;
+        var la = v[0].replace(/\s*\*\s*/g, ' '), en = v[1].replace(/\s*\*\s*/g, ' ');
+        var O = /^O\s/.test(la), first = la.charAt(0), rest = la.slice(1);
+        var card = el('a', {class: 'ph-ves' + (O ? ' o' : ''), href: 'office.html#Vespera&d=' + k}, [
+          el('p', {class: 'ph-ves-k', text: (tomorrow ? 'Tomorrow at Vespers' : 'At Vespers tonight') + ' · Magnificat'}),
+          el('p', {class: 'ph-ves-la', lang: 'la'}, [el('span', {class: 'ph-ves-i', text: first}), rest]),
+          en ? el('p', {class: 'ph-ves-en', text: en}) : null]);
+        var tl = dayEl.querySelector('.ph-tl'); if (tl) tl.parentNode.insertBefore(card, tl.nextSibling); else dayEl.appendChild(card);
+      };
+      if (k in vesMemo) { put(vesMemo[k]); return; }
+      fetch('data/office/' + y + '/' + md + '.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        var v = null;
+        ((j && j.h && j.h.Vespera) || []).some(function (pr) {
+          var L = (j.b[pr[0]] || ''), E = (j.b[pr[1]] || '');
+          if (!/^<h>Canticum: Magnificat/.test(L)) return false;
+          var ml = /<r>Ant\.<\/r>\s*([^\n<]+)/.exec(L), me = /<r>Ant\.<\/r>\s*([^\n<]+)/.exec(E);
+          if (ml) v = [ml[1].trim(), me ? me[1].trim() : ''];
+          return true;
+        });
+        vesMemo[k] = v; put(v);
+      }, function () { vesMemo[k] = null; });
+    }
     var weekEl = el('section', {class: 'ph-week hide-print', 'aria-label': 'This week'});
     var drawnDay = '';
     function drawDay() {
@@ -628,12 +657,20 @@
       var x = info(t), mpast = n.getHours() >= 13;
       dayEl.textContent = ''; weekEl.textContent = '';
       // the Hour now, large, with the way in
+      // sun for the day Hours, moon for the night Hours
+      var prayIcon = function (h) {
+        var i = el('span', {class: 'ph-pray-i', 'aria-hidden': 'true'});
+        i.innerHTML = /Vesp|Compl|Matut/.test(h)
+          ? '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8z"/></svg>'
+          : '<svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4l1.6 1.6M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>';
+        return i;
+      };
       var href = function (i, tt) { return 'office.html#' + HN[i][0] + '&d=' + iso(tt || t); };
       var now = el('div', {class: 'ph-now'}, [
         el('p', {class: 'ph-now-k'}, [el('span', {class: 'ph-live', 'aria-hidden': 'true'}), 'Now · ' + HN[hn][2]]),
         el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
         el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
-        el('a', {class: 'ph-pray', href: href(hn)}, ['Pray ' + HN[hn][1]])]);
+        el('a', {class: 'ph-pray', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
       // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
       if (x.key || x.la || x.en) {
         var mI = el('span', {class: 'ph-mass-i', 'aria-hidden': 'true'}); mI.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/></svg>';
@@ -659,9 +696,10 @@
       }
       HN.forEach(function (h, i) {
         item(i < hn ? 'past' : i === hn ? 'now' : 'later', h[2], h[1], LA[i], href(i));
-        if (i === 3) item('mass' + (mpast ? ' past' : ''), 'Mass', x.en || x.la || 'The Mass', x.en && x.la && x.en !== x.la ? x.la : (x.rank || ''), massHref(t, x), dotEl(x.color));
+        if (i === 3) { var mn = shortName(t, x) || x.la || 'The Mass'; item('mass' + (mpast ? ' past' : ''), 'Mass', mn, x.la && x.la !== mn ? x.la : (x.rank || ''), massHref(t, x), dotEl(x.color)); }
       });
       dayEl.appendChild(ol);
+      vesAnt(hn >= 7 ? plus(t, 1) : t, hn >= 7);
       // the week: seven days from today, each to its Mass
       weekEl.appendChild(el('h2', {class: 'ph-h', text: 'This week'}));
       var wr = el('div', {class: 'ph-wrow'});
@@ -678,6 +716,19 @@
     if (day) { day.parentNode.insertBefore(dayEl, day.nextSibling); }
     main.insertBefore(weekEl, hrs);
     drawDay();
+    // the day's darker light runs from the top of the day to the foot of the page as one layer (Joe, 17 Dec 2026: "There's still a
+    // small line on iPhone"): it used to stop where the day section ended, and the week and the books sat on the lighter painting
+    var dkHost = dayEl.closest('main') || main;
+    function dk() {
+      if (!dkHost || !dayEl.isConnected) return;
+      var r = dkHost.getBoundingClientRect(), q = dayEl.getBoundingClientRect();
+      dkHost.style.setProperty('--ph-dk', Math.round(q.top - r.top) + 'px');
+      dkHost.style.setProperty('--ph-dk-l', Math.round(q.left - r.left) + 'px');
+      dkHost.style.setProperty('--ph-dk-w', Math.round(q.width) + 'px');
+      dkHost.classList.add('ph-dkh');
+    }
+    dk(); window.addEventListener('resize', dk); window.addEventListener('load', dk);
+    if (window.ResizeObserver) { var dkRo = new ResizeObserver(dk); dkRo.observe(dkHost); }
     d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawDay(); });
     setInterval(drawDay, 60000);
   })();
