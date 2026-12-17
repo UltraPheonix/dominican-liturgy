@@ -1,4 +1,4 @@
-# usage: rerun.py DATES... | --all-status STATUS[,STATUS]  -> dry build (sancti, tempora, season) + check54 + præparatione; updates /tmp/yr/status.json
+# usage: rerun.py DATES... | --all-status STATUS[,STATUS]  -> dry build (sancti, tempora, paschal, season) + check54 + præparatione; updates /tmp/yr/status.json
 import json,subprocess,sys,os,glob,collections
 W='/tmp/wt-j'; B=W+'/tools/office/b24'; os.makedirs('/tmp/yr/tout',exist_ok=True)
 E={d['date']:d for d in json.load(open('/tmp/h2d/engine2027.json'))}
@@ -13,6 +13,7 @@ for date in dates:
     e=E[date]; cls=e['cls'] if e['kind'] in('feast','tfeast') else 't:'+e['cls']; got=None; reasons=[]
     for name,cmd,dry in [('sancti',[sys.executable,B+'/sancti24.py',date],B+'/dry/%s/%s.json'),
                          ('tempora',[sys.executable,B+'/tempora24.py','build',date,'--out','/tmp/yr/tout'],'/tmp/yr/tout/dry/%s/%s.json'),
+                         ('paschal',[sys.executable,B+'/paschal24.py',date],B+'/dry/%s/%s.json'),
                          ('season',[sys.executable,B+'/season24.py',date],B+'/dry/%s/%s.json')]:
         f=dry%(date[:4],date[5:])
         if os.path.exists(f): os.remove(f)

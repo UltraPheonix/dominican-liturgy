@@ -174,6 +174,7 @@ def sunday_psalm_office(ctx, o):
     """offices that take the Sunday psalms at Lauds and the Hours (p. 13 and pp. 26-27; § XII.3): certain cases only"""
     if o['cls'] in ('TD1', 'TD2'): return True
     if o['key'] in ('Dec24', 'Jan5a', 'Pasc6s'): return True
+    if o['key'] == 'Pasc6': return True      # Dominica infra Octavam Ascensionis, p. 667 (pdf 745): "AD PRIMAM Omnia ut in Festo. Tres Psalmi Deus in nómine tuo, etc. pag. 27"; p. 26 (pdf 104): "in Dominicis ... infra Octavas ... Ascensionis"
     if (o.get('octaveOf') in PRIV_OCT or o['key'].startswith(('Pasc0', 'Pent0'))) and o['cls'] in ('INOCT', 'OCTD', 'SUN', 'SUN1', 'SUN2'): return True
     if o['cls'].startswith('SUN') and o['season'] == 'nat': return True       # Sunday within the octave of Christmas
     return False
@@ -460,6 +461,7 @@ def _(c, r, h, txt):
         ea = easter(c.dt.year); n = (c.dt - ea).days
         if 7 <= n <= 38 and not (n == 38 and h in ('Vespera', 'Completorium')): want = 'Qui surrexísti a mórtuis'   # Low Sunday .. None before the I Vespers of the Ascension
     if o.get('key') == 'Epi1' and h != 'Vespera': want = 'Jesu, tuis obédiens'   # Holy Family: the "nisi aliter notetur" of p. 347; p. 368 (pdf 446): "Sic terminantur Hymni ad Completorium et per Horas" (image, 16 Dec)
+    if want and want.startswith('Qui surrexísti') and (o.get('key') == 'S0325' or re.search('Annuntiatio', c.title)) and h != 'Vespera': want = 'Qui natus es de Vírgine'   # the Annunciation, p. 1188 (pdf 1266, image 17 Dec 2026): "Prædictæ duæ ultimæ Strophæ María Mater grátiæ, et Glória tibi Dómine, Qui natus es, dicantur in fine omnium Hymnorum ejusdem metri, præmissa tamen Tempore Paschali Stropha Quæsumus, Auctor ómnium"
     if not want: return None
     bad = []
     for x in c.R[h]:
@@ -493,7 +495,9 @@ def _(c, r, h, txt):
     bl = [re.sub(r'^\s*\[Benedictio\]\s*(Jube domne benedícere\.)?\s*', '', x['lx']).strip() for _, x in bless_rows(c)]
     ls = lessons(c)
     if not bl or len(bl) != len(ls): return None
-    homily = lambda t: bool(re.search(r'Homil[ií]a|L[eé]ctio sancti Evang[eé]lii', t))
+    # a Sermon whose source is called a homily in brackets ("Sermo sancti Bernárdi Abbatis (Homilia 2 super Missus est)") is no Homily on the
+    # Gospel: p. 943 (pdf 1017) "Benedictiones dicantur juxta ordinem Nocturnorum et Feriarum, vel si legenda sit Homilia, de III Nocturno"
+    homily = lambda t: bool(re.search(r'Homil[ií]a|L[eé]ctio sancti Evang[eé]lii', re.sub(r'\(Homil[^)]*\)', '', t)))
     bvm_sure = c.e['cls'] == 'BVM' or bool(BVM_FEAST.search(c.title))
     bvm_maybe = bool(re.search(r'B\. ?M\. ?V|Mariæ V|Deiparæ|Mariæ Virg', c.title)) and not bvm_sure
     if bvm_maybe: return None                       # a Saint related to Our Lady (St Joachim, St Joseph ...) or her feast: look by eye
@@ -506,6 +510,7 @@ def _(c, r, h, txt):
     else:
         if bvm and c.e['cls'] == 'BVM':
             want = ([EVANGELICA] if any(homily(x['lx']) for _, x in ls) else [BLESS_BVM[6]]) + BLESS_BVM[7:]; why = "Our Lady's Saturday: the last three (p. [56])"
+        elif bvm and any(homily(x['lx']) for _, x in ls): want = [EVANGELICA] + BLESS_BVM[7:]; why = "a homily is read on a feast of Our Lady (p. [56], pdf 76, In Festis B. Mariæ V., III Nocturn; printed so on pp. 1189-1190, pdf 1267-1268)"
         elif any(homily(x['lx']) for _, x in ls): want = [EVANGELICA, BLESS[7], BLESS[8]]; why = 'a homily is read (p. 390)'
         else:
             k = {1: 0, 4: 0, 2: 3, 5: 3, 3: 6, 6: 6, 0: 0}[c.dow]; want = BLESS[k:k + 3]

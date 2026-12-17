@@ -21,7 +21,7 @@ import json, os, re, sys, glob, hashlib, subprocess, shutil, difflib, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 DATA = os.path.join(REPO, 'data', 'office')
-import src24, stream24 as S, psec24
+import src24, stream24 as S, psec24, slips24
 from psalter24 import heading as ps_heading
 
 PS = json.load(open(os.path.join(HERE, 'psalms24.json'), encoding='utf-8'))
@@ -131,8 +131,15 @@ def en24(kind, body):
         m = re.match(r'^<c>(.)</c>', body)
         if m and en[:1].isalpha(): en = '<c>%s</c>%s' % (en[0], en[1:])
     return en
-def english(la):
-    """the English block for a Latin block, line by line"""
+def english(la, read=None):
+    """the English block for a Latin block, line by line; read: the same block as the reader had it, before its slips were corrected
+    (slips24): the English may be filed under that reading"""
+    if read is not None and read != la and read.count('\n') == la.count('\n'):
+        a, b, c = english(la); x, y, z = english(read)
+        if b == y and EN_PREP not in a: return a, b, c
+        out = []; hits = 0
+        for n, (p, q) in enumerate(zip(a.split('\n'), x.split('\n'))): out.append(q if EN_PREP in p and EN_PREP not in q else p)
+        return '\n'.join(out), max(b, y), c
     global _EN
     if _EN is None: _EN = en_index()
     own = {}
@@ -262,15 +269,16 @@ class Day:
             # semper. Deo grátias." (read on the page image, 16 Dec 2026): every chapter is answered, printed or not
             la = re.sub(r'\s*R\. Deo grátias\.(\s*¶ Sicque ad omnia Capitula respondetur semper[:.,]? Deo grátias\.)?\s*$', '', la)
             if 'Deo grátias' not in la: la += '\n<r>℟.</r> Deo grátias.'; capnote = True
-        fixed = []
+        fixed = []; read_ = la
         for a, b in SLIPS:
             if a in la: la = la.replace(a, b); fixed.append('%s → %s' % (a.strip(), b.strip()))
+        la, fx = slips24.fix(la); fixed += fx                      # whole words corrected against the page
         la, mis = misprints(la)
         if missing:
             self.n['missing'] += 1
         else:
             self.n['eye' if eye else 'machine'] += 1
-        if en is None: en = english(la)[0]
+        if en is None: en = english(la, read_)[0]
         if EN_GUARD: en = en_guard(la, en)                         # SHARED (f1b): never Latin in the English column (deferred)
         li, ei = hid(self.date + hour + la), hid(self.date + hour + 'en' + en)
         self.b[li] = la; self.b[ei] = en

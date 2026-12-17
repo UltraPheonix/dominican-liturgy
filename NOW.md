@@ -69,28 +69,22 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   results/eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days. 7 known corrections: mt/key_fixed.json.
   Then the 13,469 unchecked words on results/eyesheets/*.
 
-## 4. Next steps (17 Dec 07:30; RESUME HERE in a FRESH chat: this one is too long to be cheap)
-17 Dec morning (v511-v512): live 80 days. Added in sancti24: Our Lady's Saturday Memoria after the Purification (Officium
-parvum, p. 143*); Saturday I Vespers of the Sundays after Pentecost (tempora24.sunday_v1); § XXVI.2 Alleluia in solemn
-octaves; the Sunday's Memoria (sunday_mem); Memoria from a feast's own Office (auto_mem_own); saints in Lent (lent_homily,
-lent_feria_mem; blocked next by: no Scripture for the I Nocturn in Lent, transferred Blesseds, ranks). PASCHALTIDE: the Paschal
-Common's core, pp. 126*-127*, is MISSING from the scan (pdf 2025 = 125*, 2026 = 128*); the 1909 Paschal Commons (labels_1909_v2_commune
-*_tempore_paschali) are much longer and laid out differently, so they cannot simply stand in: JOSEPH'S RULING (17 Dec 2026, 07:40): use the 1909 Paschal Common
-(labels_1909_v2_commune *_tempore_paschali) for pp. 126*-127*, marked "1924 pages 126*-127* missing from the scan: text of the 1909 Breviary";
-keep every 1924 rule that survives (p. 125*, pdf 2025; p. 128*, pdf 2026). NEXT STEP: Paschaltide saints (28 days) with this ruling. Remaining INCOMPLETE days (30) each lack a different Memoria (octaves: their
-antiphons are not stated in the general rubrics; plural Confessors; transferred Blesseds; names); see year/status.json.
-Live 1954 (v503-v510): 17-30 Dec, 1 Jan, 4-31 Jan, and 31 days Feb-Oct 2027 = 77 days. Every live day passes check54 (English
-deferred), PAGE-CITE, rule probes, browser check; rebuild rule: two passes from clean (English fills in on the 2nd; Latin identical).
-Builders (all on main, tools/office/b24): assemble24, proper24, sancti24 (saints + Lent code), tempora24 (`build DATES --out DIR`),
-season24 (Lent ferias; Triduum/Easter octave built but FAILING checks: ANT-REPEAT, COMPL-PSALMS, LAUDS/VESP-CAP, hymns: review on the
-pages whether the checker or the builder is wrong).
-Whole-year trial: tools/office/b24/year/rerun.py (--months 2027-02,... | --all-status INCOMPLETE | DATES) -> year/status.json
-(17 Dec: ~61 CLEAN, ~26 INCOMPLETE (a Memoria "in præparatione"), ~9 FAILING, ~268 NOT BUILT; reasons in status.json "why").
+## 4. Next steps (17 Dec 2026, RESUME HERE)
+17 Dec, 08:40: **Paschaltide saints done**: tools/office/b24/paschal24.py builds every day from the Monday after Low Sunday to the Friday before
+Pentecost's Vigil (ferias, Sundays, saints, greater feasts, St Joseph's octave, Ascension and octave, Memoriae). 5 Apr-14 May 2027 live
+except 27 Apr (B. Hosanna's proper lessons ij-iij are in none of our books: § 5). Live 1954: 116 days.
+**The reader's slips (all days):** the machine reading lost the s of "-átis" all over the book ("doctor veritáti" on 77 live days) and had
+some 400 other slips on live days. Found by tools/check/word_diff24.py (the two readings compared), doubtful words read on the page; the
+corrections are in tools/office/b24/fix/reading.json and slips24.py, applied to every row by assemble24.Day.add and named in its
+citation. For every new day: run `word_diff24.py days FILES` and `scan PAGES`, look at the page, add to fix/reading.json.
+The former day files that give the English are now in orig/ for every live day (26 were missing).
+**NEXT: (2) Lent saints.** season24 builds Lent ferias only when Vespers are of the feria; sancti24 only D/SD of the Common. Plan: lent24.py
+on the pattern of paschal24.py (one office() + one vespers-of() for feria, Sunday, saint, greater feast), Septuagesima to the Saturday
+before Palm Sunday. Blocks: no Scripture for the I Nocturn in Lent; labels missing for transferred Blesseds (S0214, S0111b, S0215, S0819b,
+S0303b); engine titles not matching the labels (02-12, 02-19, 03-01); TD/TD2/TD1/S in Lent; own homilies (03-12); Passiontide.
 Set up first (re-create on a new container): worktree from origin/main; /home/claude labels+b24pages+b1924 (tools/setup_session.sh);
 engine dump for 2027: `node tools/office/orank_dump.js 2027 > /tmp/h2d/engine2027.json` (rerun.py reads it; check the format).
-Order (largest blocks first): (1) Paschaltide Commons, pdf 2025-2027 (28 feasts; rules printed there: Apostles/TD I-II full Office
-from the Paschal Common; others "tres Psalmi ... cum una sola Antiphona"; Memoria antiphons Fíliæ Jerúsalem / Lux perpétua /
-In civitáte); (2) Lent saints: I Nocturn lessons in Lent ("no Scripture for DATE"), transferred Blesseds with no label (S0214, S0111b,
+Order: (1) done; (2) Lent saints: I Nocturn lessons in Lent ("no Scripture for DATE"), transferred Blesseds with no label (S0214, S0111b,
 S0215, S0819b, S0303b), engine titles not matching labels (02-12, 02-19, 03-01), TD/TD1/TD2 in Lent, Ash week, Passiontide;
 (3) feasts of the Lord/Angels/Cross (14), Our Lady's Common p. 1* (6) and her Saturday Memoria by season (Officium B.M.V. in
 Sabbato pdf 2027-2028; 6), Advent saints (11); (4) the Memoriae still "in præparatione": Dominica (tempora24.sunday_units),
@@ -104,6 +98,9 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
 - Pretiosa "In princípio" fallback (p. 21) vs the feast's Gospel (p. 395).
 - Do Scripture references ("Cap. 2", "Eccli. 45") count as Latin in the English column?
 - Antiphon doubling on lesser days (§ XIX), when H2's research is in.
+- B. Hosanna de Catharo (27 Apr): the Ordo 1944 has "Lect. 2-a et 3-a propr."; she is not in the 1924 nor the 1962 Breviary. Does Joseph have the
+  lessons (a supplement after 1934)? Her prayer is from the Missal of 1939, p. 420.
+- St Joseph's octave day prints "R. iij Festi" after lessons ij and iij: kept as printed.
 
 ## 6. Places
 - Laptop (Mac M4 Max), ~/Desktop/overnight: pdfs/ (all books: breviarium_1924, breviarium_1962 pars prior/altera,

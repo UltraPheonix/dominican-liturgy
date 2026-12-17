@@ -29,7 +29,7 @@ pass() {
   : > "$1"; : > "$1.fail"
   while IFS="$(printf '\t')" read b args; do
     if [ "$b" = merge_eve ]; then python3 $B/merge_eve.py >> "$1" 2>&1; rc=$?
-    else python3 $B/$b.py $args --data >> "$1" 2>&1; rc=$?; fi
+    else [ "$b" = tempora24 ] && args="build $args"; python3 $B/$b.py $args --data >> "$1" 2>&1; rc=$?; fi
     [ $rc -ne 0 ] && echo "$b $args: exit $rc" >> "$1.fail"
   done < "$T/runs"
   grep -i "no builder" "$1" | sed 's/^/no builder: /' >> "$1.fail"
