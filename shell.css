@@ -3513,3 +3513,11 @@ html body .tour-row .tour-skip[hidden] { display: none; }
     background: hsl(var(--th-h) var(--th-s) 62% / .18) !important; color: #fff !important; box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 62%); }
   html.th-day body.builder .bv-main iframe { box-shadow: 0 24px 70px rgba(0, 0, 0, .55); border-radius: 4px; }
 }
+
+/* the Office, quality run of 17 Dec 2026: the pages of the book in one list at the foot of the Hour (js/office.js sources()) */
+#office .o-srcs { margin: 6px 0 26px; font-size: .78em; color: var(--muted); }
+#office .o-srcs > summary { cursor: pointer; padding: 6px 0; }
+#office .o-srcs dl { margin: 6px 0 0; }
+#office .o-srcs dl > div { display: grid; grid-template-columns: minmax(7em, 13em) 1fr; gap: 4px 16px; padding: 6px 0; border-top: 1px solid var(--line); }
+#office .o-srcs dt { color: var(--ink); } #office .o-srcs dd { margin: 0; line-height: 1.45; }
+@media (max-width: 600px) { #office .o-srcs dl > div { grid-template-columns: 1fr; } }

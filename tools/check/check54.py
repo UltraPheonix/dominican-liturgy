@@ -61,7 +61,7 @@ PRIV_OCT = ('Epi', 'CorpusChristi', 'Asc')                                # octa
 BVM_FEAST = re.compile(r'(Purificatio|Annuntiatio|Visitatio|Assumptio|Nativitas|Conceptio|Præsentatio|Patrocinium|Expectatio|'
                        r'Maternitas|Septem Dolorum|Compassio|Cordis Immaculati|Immaculati Cordis|Rosarii|Desponsatio|Apparitio|Commemoratio)'
                        r'[^~]{0,40}(B\. ?M\.? ?V|Beatæ Mariæ|B\. Mariæ V|Mariæ Virg|Deiparæ)')
-BVM_BY_PAGE = {'S0805', 'S1007'}   # the Rosary: its nine Benedictions of Our Lady printed with it, pp. 1646-1651 (pdf 1722-1727); S. Mariæ ad Nives, p. 1477 (pdf 1553; image 17 Dec): "Omnia quæ hic notata non sunt (etiam Lectiones primi et tertii Nocturni) dicantur ut in Festis B. Mariæ V."
+BVM_BY_PAGE = {'S0805', 'S1007', 'PurCordisBMV'}   # (Purissimi Cordis: its nine Benedictions "Alma Virgo vírginum ..." printed with it, Brev. S.O.P. 1909, vol. 2, pp. 390-393, scan 472-475) the Rosary: its nine Benedictions of Our Lady printed with it, pp. 1646-1651 (pdf 1722-1727); S. Mariæ ad Nives, p. 1477 (pdf 1553; image 17 Dec): "Omnia quæ hic notata non sunt (etiam Lectiones primi et tertii Nocturni) dicantur ut in Festis B. Mariæ V."
 EXCEPTED_TITLE = re.compile(r'\bDomini\b|Jesu\b|Christi\b|Crucis|Transfig|B(?:eatæ|\.) ?Mari(?:æ|a) V|Mariæ Virg|Deiparæ|'
                             r'Angel|Michaël|Gabri|Raphaël|Baptist|Joseph|Apostol|\bAp\.|Evangel|\bEv\.')
 HOURS = ('Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium')
@@ -179,6 +179,7 @@ def sunday_psalm_office(ctx, o):
     """offices that take the Sunday psalms at Lauds and the Hours (p. 13 and pp. 26-27; § XII.3): certain cases only"""
     if o['cls'] in ('TD1', 'TD2'): return True
     if o['key'] in ('Dec24', 'Jan5a', 'Pasc6s'): return True
+    if o['cls'].startswith('SUN') and any(m.get('key') == 'SCJ' and m.get('kind') == 'octave' for m in (o.get('laudes') or {}).get('memoriae', [])): return True      # the Sunday within the octave of the Sacred Heart: "Omnia dicuntur ut in festo, præter sequentia" (Antiphonarium S.O.P. 1933, supplement of 1948, p. 12**, pdf 1221); Ordo S.O.P. 1944, 18 June: "Omnia ut in festo SS. Cordis Jesu ... In Prima Ps. Deus in nomine. Ad Horas omnia ut in festo"
     if o['key'] == 'Pent2' and o['cls'].startswith('SUN') and any(m.get('key') == 'CorpusChristi' for m in (o.get('laudes') or {}).get('memoriae', [])): return True      # the Sunday within the octave of Corpus Christi (pdf 813-818): "Antiphonæ, Psalmi et V. ex primo Nocturno Festi", "Psalmi, Antiphonæ, Capitula, R. et V. et Oratio ut in Festo"
     if o['key'] == 'Pasc6': return True      # Dominica infra Octavam Ascensionis, p. 667 (pdf 745): "AD PRIMAM Omnia ut in Festo. Tres Psalmi Deus in nómine tuo, etc. pag. 27"; p. 26 (pdf 104): "in Dominicis ... infra Octavas ... Ascensionis"
     if (o.get('octaveOf') in PRIV_OCT or o['key'].startswith(('Pasc0', 'Pent0'))) and o['cls'] in ('INOCT', 'OCTD', 'SUN', 'SUN1', 'SUN2'): return True

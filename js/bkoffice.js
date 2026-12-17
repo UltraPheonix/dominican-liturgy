@@ -60,7 +60,7 @@
   }
   function split(l) {
     var m = MARK.exec(l.trim()), mk = m ? m[1] : '';
-    var body = l.trim().replace(MARK, '').replace(/^<n>\d+:\d+[a-z]?<\/n>\s*/, '');
+    var body = l.replace(/\u2060/g, '').trim().replace(MARK, '').replace(/^<n>\d+:\d+[a-z]?<\/n>\s*/, '');
     return {mk: mk, t: plain(body)};
   }
 
@@ -133,7 +133,7 @@
   // psalms in their tone (Joseph, 5 Dec 2026: "Make sure the chant tones are in there for the psalms, use the psalm tool
   // which we have"): the tone and ending of the antiphon before them (js/psalm.js, as js/office.js drawPsalms and
   // psalms.html); the first verse in notes, the others pointed for the tone (accents bold, preparatory syllables italic)
-  function isVerse(l) { return /^<n>\d+:\d+[a-z]?<\/n>/.test(l.trim()) || /^<r>[℣℟]\.<\/r>\s*(Glória Patri|Sicut erat|Glory be|As it was)/.test(l.trim()); }
+  function isVerse(l) { return /^\s*\u2060/.test(l) || /^(?:Glória Patri|Sicut erat|Glory be|As it was)[^\n]* \* /.test(l.trim()) || /^<n>\d+:\d+[a-z]?<\/n>/.test(l.trim()) || /^<r>[℣℟]\.<\/r>\s*(Glória Patri|Sicut erat|Glory be|As it was)/.test(l.trim()); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   // A few antiphon sources run on into a sample of their psalm, written as one run-together
   // syllable and a "[flex]" example. The psalm is set from its tone below, so the chant

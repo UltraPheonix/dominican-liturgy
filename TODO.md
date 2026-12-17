@@ -228,10 +228,13 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] The whole 1954 text set beside the 1909 and 1962 Breviaries, the Vulgate and the Antiphonary of 1933 (tools/check/witness54.py) and proofread by
       a helper: some 700 words, 49 responsories (their star or verse), the octave Memoriae on the new days, the Evangelists' Common, Ash Wednesday
       evening, Assumption Compline and others corrected, each on its page; Duet's English (PR 25-31) taken in — done 17 Dec 2026, v539.
-- [ ] The 13 days left (NOW.md § 4-5): 3-4 June can be built (supplement of 1948); the others wait for Joseph's answers: 27 Apr, 5-11 June, 27 July, 2-3 Sept 2027.
-- [ ] **Joseph 17 Dec, 17:18: quality control run of both Offices, "like the mass in terms of quality and consistency".** Nothing abbreviated (cues,
-      conclusions, Glória written out); antiphons in full; rubrics where they apply and no stray ones; options (priest / no priest, alone / choir, Paschaltide)
-      the same in every Hour; Latin and English line by line alike; Glória Patri indented like the psalm verses; the look the same everywhere.
+- [x] The last 13 days (27 Apr, 3-11 June, 27 July, 2-3 Sept 2027), by Joseph's answers of 17 Dec, 17:40 (RULINGS.md) — done 17 Dec 2026, v541.
+- [x] **Quality control run of both Offices (Joseph 17 Dec, 17:18: "like the mass in terms of quality and consistency")**: responsories, Glória Patri, conclusions of
+      prayers, Preces, Confíteor, Pretiosa written out in full; antiphons in full before and after; hymns in strophes; rubrics only where they apply, the rest under
+      "Full rubrics"; options (priest or deacon / not, choir / alone, another Hour follows) the same in every Hour of both Offices; Latin and English line for line; Glória
+      Patri set like the psalm verses; citations folded at the end of the Hour; 85 misprints and lost stars of the Psalter, 17 psalm parts without their English, ~1,090 verses
+      of the 1909 psalms set from the 1909 book; English of 190 headings. tools/office/b24/finish24.py, hymn24.py, tools/b09/finish09.py, psalter09.py; check:
+      tools/check/qc_office.py — done 17 Dec 2026, v541.
 - [ ] **Joseph 16 Dec, 23:12: weekly full check.** When steps 1-4 of the 16 Dec plan are done (Dec-Jan fixed and pushed;
       saints builder for the whole year; build_all + whole-year build on the laptop; Sundays and ferias per annum), create a
       scheduled task, Wednesday night (Europe/Rome), that runs all five steps of RULES.md § 3 on the coming Sunday-Saturday,
@@ -336,7 +339,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Re-run fix_initials.py for the chant drafts now that volume 2 is read.
 - [ ] Check the chant reader's 1,917 chants not in GregoBase (Chants_not_in_GregoBase_t1/t2.pdf on the laptop).
 - [ ] Laptop reading of the 1862 Antiphonarium: t1 nearly done (14 Dec), t2 next (918 pages).
-- [ ] Nocturnale S.O.P. (Drive) for the ordinary Matins chant.
+- [x] Nocturnale S.O.P. (Drive) for the ordinary Matins chant: 447 pieces read from its fonts, 290 texts of Matins have it (commons, Sundays of Advent, the weekly psalter old and new) — done 17 Dec 2026, v541.
+- [x] Notes for what is sung on a tone: chapters, lessons, blessings, Preces, Pretiosa, prayers; Prime's responsory with each verse; every strophe / every verse in notes (Settings) — done 17 Dec 2026, v541.
+- [ ] Veníte in notes (Matutinum 1936 pp. 3-17); Gloria Patri of the responsories (pp. 18-19).
 - [ ] Matins chant last; English last.
 
 ## 8. Mass

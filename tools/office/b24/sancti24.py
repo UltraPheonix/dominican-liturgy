@@ -1450,6 +1450,12 @@ def hymn_of(key, where):
     return noted(C['v1_hymn'], FAMNOTE[fam])
 
 def tempora_I(date, f):
+    L, R = tempora_I0(date, f)
+    if after_easter(date) in SCJF and (eng(date) or {}).get('octaveOf') is None and (eng(date) or {}).get('inSolemnOctave'):
+        nn = scj_nth(date); OF = oct_feast('SCJ', date[:4])[2]
+        R = [noted(OF['resp'][3 * nn + j + 1], 'within the octave of the Sacred Heart: "Lect. I Noct. de Script. curr. cum RR. SS. Cordis" in the order of the ferias (Ordo S.O.P. 1944, 20 and 22 June); § XII.5 (p. [22], pdf 42)') for j in range(3)]
+    return L, R
+def tempora_I0(date, f):
     """(three lessons, three responsories, note) of the Scripture of the occurring feria (§ XII.5, p. [22]: "In omnibus novem
     Lectionum Officiis in I Nocturno dicuntur semper Lectiones de Scriptura occurrenti juxta Rubricas, adhibitis Responsoriis
     quæ singulis Feriis assignantur")"""
@@ -1583,8 +1589,11 @@ def feast_office(date, e, key):
         for n in range(3):
             O['lessons'][n + 1] = noted(L1[n], ('by "%s" (%s)' % (rub, cite([u['head'][0]['pg']], False))) if rub else 'Scripture of the occurring feria by § XII.5 (p. [22])')
             O['resp'][n + 1] = R1[n]
-    L2 = nlessons(u['n2'], 4)
-    R2p = nresps(u['n2'], 4)
+    if 'n2' not in u and 'cite' in S.T62.get(key.split('@')[0], {}):          # BB. Joseph and Melchior: no lessons in our books
+        L2 = [noted(C['L'][n], COMLES % fn) for n in (4, 5, 6)]; R2p = {}
+    else:
+        L2 = nlessons(u['n2'], 4)
+        R2p = nresps(u['n2'], 4)
     for n in range(3):
         O['lessons'][n + 4] = L2[n]
         O['resp'][n + 4] = R2p.get(n + 4) or noted(C['R'][n + 4], fn)
@@ -1973,6 +1982,7 @@ def DAY1(date, e):
         fe, kk, OF = oct_feast('CorpusChristi', date[:4]); cc_sunday(kk, date); e2 = dict(e, key='CCdom')
         O = big_office(date, e2, 'CCdom'); day = build(date, e2, O, vesp_of(date, e2)); TITLE['CCdom'] = 'Dominica infra Octavam Corporis Christi'
         return finish(day, date, e2, O)
+    if is_octoff(e) and e['octaveOf'] == 'SCJ' or e['kind'] == 'temporal' and after_easter(date) == 70: return scj_day(date, e)
     if e['cls'] == 'BVM': return saturday_day(date, e)
     if k in ('Adv1', 'Adv2', 'Adv3', 'Adv4') and e['kind'] == 'temporal' and e['cls'].startswith('SUN'):
         import adventus24 as AZ; return AZ.sunday(date, e)
@@ -2168,6 +2178,11 @@ def metre8(txt):
     return bool(n) and sum(1 for x in n if x == 8) >= 0.4 * len(n) and sum(1 for x in n if x == 7) < 0.3 * len(n)
 def octave_marks(day, date, e):
     import season24 as SZ
+    if 68 <= after_easter(date) <= 75 and (e.get('inSolemnOctave') or e.get('octaveOf') == 'SCJ') and not BIG.get(e['key'], {}).get('bvm'):
+        for r in list(day.h['Prima']):
+            la = day.b[r[0]]
+            if la.startswith('<h>Responsorium breve</h>') and 'Qui sedes ad d' in la:
+                SZ.swap(day, 'Prima', r, re.sub(r'Qui sedes ad d[eé]xteram Patris', 'Qui Corde fundis grátiam', la), day.k[r[0]] + '; "In Prima V. propr. per totam oct." (Ordo S.O.P. 1944, 16 June)')
     nx = eng(next_date(date)) if e['vesperae']['of'] == 'next' else e
     sunday = lambda x: str(x.get('cls') or '').startswith('SUN')
     # the Sunday within the octave of Corpus Christi too: "Prædicta Stropha ... dicatur per totam Octavam Corporis Christi ad omnes Hymnos ejusdem metri",
@@ -2987,6 +3002,12 @@ def vespers_big(day, e, VO, mems):
 
 # ------------------------------------------------------------------ Memoriae of 17-31 Jan not in MEMS/F
 _ENG = {}
+NNBIG = {'S0903': 'not the day of his death: "die vicésima mensis augústi ... ad cæléstem pátriam evolávit" (his lesson)'}          # Iste Conféssor begins otherwise "si ... non sit natalis ipsius" (p. 75*, pdf 1975)
+_vo_big0 = vo_big
+def vo_big(key, which):
+    VO = _vo_big0(key, which); k = key.split('@')[0]
+    if k in NNBIG and VO.get('hymn') and VO['hymn']['l'][0].startswith('Iste Conf'): VO = dict(VO, hymn=noted(CM('CP')['C']['v1_hymn_nn'], NNBIG[k]))
+    return VO
 def eng(date):
     y = int(date[:4])
     if y not in _ENG: _ENG[y] = A.engine(y)
@@ -3012,7 +3033,7 @@ FIXT = [('beáti Polcárpi Mártyris', 'beáti Polycárpi Mártyris')]
 
 def mem_extra(m, date, hour):
     md = date[5:]; t = m['title']; k = m.get('key')
-    if k in BIG:
+    if k in BIG_OWN or k in BIG and BIG[k]['md'] == md and hour != 'laud' and m['kind'] == 'praecedentis':          # as F_OWN: not the feasts _auto() adds during a run, but the day's own (always added with its day)
         spec = BIG[k]; u, h, fp = big_fp(k)
         if hour == 'laud': a, V, w = fp['bened'], fp['laud_V'], 'Lauds'
         elif spec['md'] == md: a, V, w = fp['v2']['magn'], fp['v2']['V'] or fp['v1']['V'], 'II Vespers'
@@ -3061,6 +3082,9 @@ def vesp_of(date, e):
         fe, kk, OF = oct_feast('CorpusChristi', date[:4]); VO = dict(vo_big(kk, 'v2')); VO.pop('resp', None)
         if z['cls'] == 'INOCT': q = oct_mem({'key': 'CorpusChristi', 'kind': 'octave'}, z['date'], 'vesp')['done']; VO.update(magn=q['ant'], V=q['V'], oratio=q['oratio'])
         else: VO['magn'] = noted(vo_big(kk, 'v1')['magn'], 'the octave day (p. 744, pdf 822): the antiphon of the I Vespers of the Feast')
+        return ('big', VO, mems)
+    if is_octoff(z) and z['octaveOf'] == 'SCJ':          # "omnia ut in festo"; the octave day: "in I Vesperis non dicitur R."; Ordo 1944, 19 June: "Vesp. (Ps. et ant. de SS. Corde)"
+        fe, kk, OF = oct_feast('SCJ', date[:4]); VO = dict(vo_big(kk, 'v1' if z['cls'] == 'OCTD' and ve['of'] == 'next' else 'v2')); VO.pop('resp', None); VO['magn'] = noted(VO['magn'], SCJOCT if z['cls'] == 'INOCT' else '"In die Octava SSmi Cordis omnia fiant ut in festo, nisi quod in I Vesperis non dicitur R." (%s)' % SCJAM)
         return ('big', VO, mems)
     if is_octoff(z): return vespers_spec(date, e)
     if ve['of'] == 'cur':
@@ -3889,6 +3913,8 @@ def _cues_apart(bl):
     misprint for "j", whose page is named)"""
     out = []
     for b in bl:
+        mo = re.match(r'^((?:Totum Duplex|Duplex|Semiduplex|Simplex) Oratio)\s+(Deus, qui nos beáti Jacóbi.*)$', b['t'], re.S)          # 5 June (pdf 1403): the rank, the heading and the prayer read as one line
+        if mo: out += [dict(b, t=mo.group(1), cat='Section-header'), dict(b, t=mo.group(2))]; continue
         if b['t'].startswith('Reliqua: '): continue          # "Capitulum, Hymnus et V. de Comm. Virg. et Mart." (S. Luciæ, pp. 995-997): what the Common gives in any case
         m = re.match(r'^(Super Psalmos Ant\. [^,.]+), (Capitulum [^,.]+), et (Hymnus [^,.]+), ut in (V|j)\. Vesperis Festi, (pag\. \d+)\.?$', re.sub(r'\s+', ' ', b['t']))
         out += [dict(b, t='%s, ut in j Vesperis Festi, %s.' % (x, m.group(5))) for x in m.groups()[:3]] if m else [b]
@@ -3944,6 +3970,9 @@ def _unit_blocks(lab):
         return bl[:i] + [dict(bl[i + 1], t='Lectio iij Cap. 4')] + bl[i + 2:]
     if lab == 'ChristusRex': return _norm_rex(seg(*PAGEUNIT[lab][:4]))
     if lab in PAGEUNIT: return seg(*PAGEUNIT[lab][:4])
+    if lab == '06-09':          # BB. Dianæ, Cæciliæ et Amatæ: pp. 1328-1329 are missing from the scan; from the fourth lesson on, the 1909 text (fix/t1909.json)
+        bl = page(1405); i = next(k for k, x in enumerate(bl) if re.match(r'^Die 9 Junii|^BB?\. DIAN', x['t'])); j = next(k for k, x in enumerate(bl) if k > i and x['t'] == 'Lectio iv')
+        return bl[i:j] + [{'pg': 1405.5, 'cat': c, 't': t, 'x': 0, 'eye': None} for c, t in S.T09['1405.5']['blocks']]
     d = lix()[lab]; a, b = d['pages']
     first = d['blocks'][0][2].strip()
     m = re.match(r'^Die\s+(\S+)\s+(\w+)', first)
@@ -4126,6 +4155,7 @@ def _auto(key, e):
     if names:
         nq = ('Matutinum', 'N.', QNAME_AUTO % (', '.join(seenw), ', '.join('%s %s' % (c, names[c]) for c in ('nom', 'gen', 'dat', 'acc', 'voc'))),
               'Brev. S.O.P. 1924, Proper %s' % cite([pg[0]], False).replace('Brev. S.O.P. 1924, ', ''), {'status': 'settled', 'ruling': RUL_N})
+    if S.T62.get(lab, {}).get('names'): names = S.T62[lab]['names']
     a, b = pg
     kk = key + '@' + e['date'] if key in F or key in BIG else key    # a January table's entry (S0201: for its Memoria), or the same feast on another day, is left as it is
     if e['cls'] == '3L': return auto3(key, e, lab, bl, u, h, tf, names, nq, title, pg, where)
@@ -4133,9 +4163,10 @@ def _auto(key, e):
     if e['cls'] in ('D', 'SD', 'S') and not own_ants and 'v1' not in u:
         if tf not in FFAM: nh('the title names no Common set up for an Office from the Common (%s; %s)' % (tf, where))
         if 'oratio' not in h: nh('no Oratio read at the head of the entry (%s)' % where)
-        if not ('n2' in u and len([x for x in u['n2'] if re.match(r'^Lectio', x['t'])]) == 3): nh('the II Nocturn does not print three lessons (%s)' % where)
+        if lab not in S.T62 and not ('n2' in u and len([x for x in u['n2'] if re.match(r'^Lectio', x['t'])]) == 3): nh('the II Nocturn does not print three lessons (%s)' % where)
         which, part = iii_of(bl, tf)
         if which is None and 'n3' in u and len([x for x in u['n3'] if re.match(r'^(\(.*\)\s*)?(Lectio|I ectio)\s+[ijvxIVXl1]+\b', x['t'])]) == 3: which, part = 'own', None
+        if which is None and lab in S.T62 and tf == 'PM': which, part = iii_of([{'pg': 1965, 't': 'Homilia in Evangelium Cum audiéritis prælia, de Communi plurimorum Martyrum, pag. 66*.'}], tf)          # the Common's own Homily (BB. Joseph and Melchior)
         if which is None: nh('no "Homilia in Evangelium ..." for the III Nocturn (%s)' % where)
         FEAST_DATE[kk] = e['date'][5:]
         F[kk] = dict(u=(a, b, None, None), bl=bl, fam=FFAM[tf], simplex=e['cls'] == 'S', III='own' if which == 'own' else (which, part), natalis=None, title=title, names=names, auto=lab)
@@ -4177,11 +4208,23 @@ def auto_ok(e):
     if in_jan(e) or e['kind'] not in ('feast', 'tfeast') or k in SIMPLE or k in SUNU or k in M62KEYS or k in POST1924: return False
     return auto(k, e)[0] in ('F', 'BIG')
 
+COMLES = 'the proper lessons are not in our books: those of the Common in their place (Joseph\'s ruling, 17 Dec 2026); %s'
+def lessons62(key, O):
+    """S. Pius X: the 1962 Breviary prints one lesson of his life; it stands first in the II Nocturn, the two others are the first two of the Common's Sermon"""
+    x = S.T62.get(key.split('@')[0], {})
+    if not x.get('life'): return O
+    C = CM('CP')['C']; n_ = COMLES % 'Commune unius Confessoris Pontificis (pp. 75*-87*)'; O['lessons'] = dict(O['lessons'])
+    O['lessons'][4] = P([x['life']], [float(x['key'])], note='"Lectio iii" of the 1962 Breviary, the only lesson of his life in our books')
+    O['lessons'][5] = noted(C['L'][4], n_); O['lessons'][6] = noted(C['L'][5], n_)
+    O['pretiosa'] = P(x['pretiosa'], [float(x['key'])])
+    if O['hymn_mat']['l'][0].startswith('Iste Conf'): O['hymn_mat'] = noted(C['v1_hymn_nn'], NNBIG['S0903'])
+    return O
 def auto_day(date, e):
     kind, _, kk = AUTO[(e['key'], e['date'])]
     e = dict(e, key=kk)
     O = (three_office(date, e, kk) if F[kk].get('three') else feast_office(date, e, kk)) if kind == 'F' else big_office(date, e, kk)
     O['questions'] = [q for q in O.get('questions', []) if q[1] != 'N.'] + AUTO_Q.get(kk, [])
+    O = lessons62(e['key'], O)
     day = build(date, e, O, vesp_of(date, e))
     left = [la for rows in day.h.values() for r in rows for la in [day.b.get(r[0], '')] if NRX.search(la)]
     if left: raise SystemExit('%s: not handled: "N." of the Common left unfilled (%s): %s' % (date, left[0][:60].replace('\n', ' '), NAMEWHY.get((date and e['key'].split('@')[0], date), 'no name')))
@@ -4195,7 +4238,7 @@ def auto_mem(m, date, hour):
     """the Memoria of a feast the January tables do not hold, from its label: its own Oratio (the head of its entry), the Common
     its title names (CP, MP, VM, NVM, PM, by FFAM) for the antiphon and versicle, the name as names_of() reads it; None (left
     "in præparatione") when any of these cannot be read"""
-    k = m.get('key')
+    k = m.get('key'); FM = dict(FFAM, AP='AP', EV='EV')
     if not k or in_jan({'date': date}) or m.get('kind') not in ('feast', 'praecedentis', 'sequentis'): return None
     if (eng(date) or {}).get('season') == 'pasch': return None        # the Commons "Tempore Paschali" (pp. 125*-128*) are not set up
     try:
@@ -4213,19 +4256,19 @@ def auto_mem(m, date, hour):
             ks = set(k_ for k_, s_ in com_refs(' '.join(b['t'] for b in bl))) - {None, 'PASCH', 'BVM'}
             if len(ks) == 1: tf = ks.pop()
         if 'oratio' not in h: h = dict(h, oratio=piece_oratio(parts(bl).get('v1', [])))
-        if not h.get('oratio') or FFAM.get(tf) not in FAM: return None
+        if not h.get('oratio') or FM.get(tf) not in FAM: return None
         try: names, seenw = (None, []) if tf == 'PM' else names_of(bl, lab)
         except NotHandled: names, seenw = None, []          # no name read: good where the Common's antiphon and V. print no "N." (memoria_add stops if one is left)
     except (NotHandled, SystemExit): return None
     hr = 'laud' if hour == 'laud' else ('v1' if m['kind'] == 'sequentis' else 'v2')
     note = {'sequentis': 'de sequenti', 'praecedentis': 'de præcedenti'}.get(m['kind'])
     if names: note = (note + '; ' if note else '') + 'N.: %s (forms printed in the entry: %s; ruling of 17 Dec 2026)' % (', '.join(names[c] for c in ('nom', 'gen', 'dat', 'acc', 'voc')), ', '.join(seenw))
-    if names is None and any(re.search(r'\bN\.', z['l'][0]) for z in fam_piece(FFAM[tf], hr)): return None          # the Common's "N." with no name: the entry's own pieces, if any (auto_mem_own)
-    res = {'title': full_title(m['title']), 'fam': FFAM[tf], 'hour': hr, 'oratio': h['oratio'], 'names': names, 'note': note}
+    if names is None and any(re.search(r'\bN\.', z['l'][0]) for z in fam_piece(FM[tf], hr)): return None          # the Common's "N." with no name: the entry's own pieces, if any (auto_mem_own)
+    res = {'title': full_title(m['title']), 'fam': FM[tf], 'hour': hr, 'oratio': h['oratio'], 'names': names, 'note': note}
     em = entry_mem(bl, hr, _words(full_title(m['title']))) if hour != 'laud' else None
     hv = head_v(parts(bl)) if hour != 'laud' else None
     if em or hv:
-        a_, v_ = fam_piece(FFAM[tf], hr)
+        a_, v_ = fam_piece(FM[tf], hr)
         res['own'] = (em[0] if em else a_, (em[1] if em else None) or hv or v_)
     return res
 
@@ -4519,9 +4562,14 @@ def mem_printed_whole(m, date, hour):
     if v is None: raise SystemExit('%s: no versicle for the Memoria %s' % (date, title))
     b2, j = _oct_line(*O_); ro = run_on(b2, j)
     ro = ro[:next((n for n, b in enumerate(ro) if n and re.match(r'^(Ad Mem|Compl|PER OCT|AD |IN |Die \d|In (Laud|j Vesp|utrisque)|¶? ?Ad Horas)', b['t'])), len(ro))]
-    return {'done': mem(title, ant, P([v['t']], [v['pg']]), P([join_blocks(ro)], [b['pg'] for b in ro]), note='printed whole with the day\'s Office')}
+    ot_ = re.sub(r'\s+Deinde fiat Memoria de .{0,40}:$', '', join_blocks(ro))          # the rubric after the prayer, read into its block (30 June, p. 1374)
+    return {'done': mem(title, ant, P([v['t']], [v['pg']]), P([ot_], [b['pg'] for b in ro]), note='printed whole with the day\'s Office')}
 def oct_mem(m, date, hour):
     k = m.get('key'); octday = m.get('kind') == 'octday'
+    if k == 'SCJ':          # "Memoria Octavæ cum Ant. Facta sunt, et V. Hauriétis, ut in festo"; "cum Ant. Ad Jesum autem, et V. Tóllite jugum, ut in festo" (Antiphonarium, supplement of 1948, p. 12**)
+        u = parts(unit_blocks('SCJ')); q = u['laud' if hour == 'laud' else 'v2']; i = find(q, r'^Ad (Benedictus|Magnificat) Ant')
+        v = next(b for b in reversed(q[:i]) if re.match(r'^V\. ', b['t'])); a = re.sub(r'^Ad \w+ Ant\.', 'Ant.', q[i]['t'])
+        return {'done': mem('diei Octavæ SS. Cordis Jesu' if octday else 'de Octava SS. Cordis Jesu', P([a], [q[i]['pg']]), P([v['t']], [v['pg']]), piece_oratio(u['laud']), note=SCJAM)}
     if k not in OCTM or m.get('kind') not in ('octave', 'octday', 'sequentis', 'praecedentis'): return None
     title, L_, V_, O_ = OCTM[k]
     note = None
@@ -4595,6 +4643,7 @@ def auto3(key, e, lab, bl, u, h, tf, names, nq, title, pg, where):
     if 'oratio' not in h: nh('no Oratio read at the head of the entry (%s)' % where)
     i = next((k for k, x in enumerate(bl) if re.match(r'^(\(.*\)\s*)?(Lectio|I ectio)\s+iij\b', x['t'])), None)
     if i is None: nh('the feast\'s Lectio iij not found (%s)' % where)
+    if S.T62.get(lab, {}).get('names'): names = S.T62[lab]['names']
     a, b = pg
     kk = key + '@' + e['date'] if key in F or key in BIG else key
     F[kk] = dict(u=(a, b, None, None), bl=bl, fam=fam, three=True, III=None, natalis=None, title=title, names=names, auto=lab)
@@ -4689,9 +4738,57 @@ DEDRBR = {   # the short responsories without Allelúia: the 1924 Breviary print
     'tert': ('R. Domum tuam Dómine, * Decet sanctitúdo. Domum. V. In longitúdinem diérum. Decet. Glória. Domum.', 15, 542), 'sext': ('R. Hæc est domus Dómini * Fírmiter ædificáta. Hæc est. V. Bene fundáta est supra firmam petram. Fírmiter. Glória. Hæc est.', 16, 543),
     'non': ('R. Beáti qui hábitant * In domo tua Dómine. Beáti. V. In sǽcula sæculórum laudábunt te. In domo. Glória. Beáti.', 16, 543)}
 def is_octoff(e):
-    if e and e['cls'] in ('INOCT', 'OCTD') and e.get('octaveOf') in MOVOCT: return after_easter(e['date']) in (TRINF if e['octaveOf'] == 'Pent1' else list(CCF) + [67])
+    if e and e['cls'] in ('INOCT', 'OCTD') and e.get('octaveOf') in MOVOCT: return after_easter(e['date']) in {'Pent1': TRINF, 'CorpusChristi': list(CCF) + [67], 'SCJ': SCJF + (75,)}[e['octaveOf']]
     return bool(e) and e['cls'] in ('INOCT', 'OCTD') and e.get('octaveOf') in OCTFEAST and (e['cls'] == 'OCTD' and e['octaveOf'] in OCTDAY or e['cls'] == 'INOCT' and e['date'][5:] in OCTIII.get(e['octaveOf'], {}))
-MOVOCT = {'Pent1': 56, 'CorpusChristi': 60}          # days after Easter
+MOVOCT = {'Pent1': 56, 'CorpusChristi': 60, 'SCJ': 68}          # days after Easter
+# ---- the Octave of the Sacred Heart (Claude, 17 Dec 2026). The 1924 book does not have it. The rules: Antiphonarium S.O.P. 1933, supplement of 1948, p. 12**
+# (pdf 1221, read on the page image), and the Ordo S.O.P. 1944, 16-23 June (tools/ordo44), both Dominican. The proper lessons of the octave stood in a supplement to
+# the Breviary that we do not have: Joseph's ruling (17 Dec 2026): the Feast's lessons are repeated, with a note.
+SCJAM = 'Antiphonarium S.O.P. 1933, supplement of 1948, p. 12** (pdf 1221), read on the page image (17 Dec 2026)'
+SCJOCT = '"Per Octavam SSmi Cordis, si de Octava faciendum est Officium, omnia ut in festo, servato modo Octavæ" (%s)' % SCJAM
+SCJORDO = 'Ordo S.O.P. 1944, 19-23 June: "super 9 Ps. festi unica ant. ...; V. et Benedict. ex I Noct.; Lect. I et II de Script. curr.; Lect. III propr. cum RR. I Noct. festi; Dic. Te Deum; Ad Laudes (Ps. festivi) super omnes Ps. sola 1-a ant.; In Pret. Ev. festi"'
+SCJDOM = '"Dominica infra Oct. SSmi Cordis Jesu: Omnia dicuntur ut in festo, præter sequentia" (%s)' % SCJAM
+SCJREP = 'the proper lessons of the octave stood in a supplement to the Breviary that we do not have: the lessons of the Feast repeated (Joseph\'s ruling, 17 Dec 2026)'
+SCJF = (69, 71, 72, 73, 74)          # the ferias within the octave: Saturday, Monday to Thursday; the octave day is the 75th day
+def scj_nth(date):
+    return {'f2': 0, 'f5': 0, 'f3': 1, 'f6': 1, 'f4': 2, 'sab': 2}[wd(date)]
+def scj_sunday(kk, date):
+    import tempora24 as TZ
+    u_ = TZ.sunday_units(datetime.date.fromisoformat(date))
+    BIG['SCJdom'] = dict(BIG[kk], md=date[5:], title='Dominica infra Octavam SS. Cordis Jesu'); u, h, fp = big_fp('SCJdom'); o = u_['oratio']
+    fp['bened'] = noted(u_['bened'], '"Ad Bened. Ant. Quis ex vobis homo" (%s)' % SCJAM); fp['oratio'] = o; fp['ora'] = {'v1': o, 'laud': o, 'v2': o}
+    fp['laud_V'] = P(['V. Memóriam fecit mirabílium suórum miserátor Dóminus. R. Escam dedit timéntibus se.'], [], note=SCJAM + ': "In Laudibus post Hymnum dicatur"')
+    fp['v2'] = dict(fp['v2'], magn=noted(u_['magn'], '"Ad Magn. Ant. Quæ múlier" (%s)' % SCJAM), oratio=o, V=P(['V. Ego dixi: Dómine, miserére mei. R. Sana ánimam meam quia peccávi tibi.'], [], note=SCJAM + ': "In II Vesperis post Hymnum dicatur"'))
+    return u_
+def scj_day(date, e):
+    fe, kk, OF = oct_feast('SCJ', date[:4]); f = wd(date)
+    if e['kind'] == 'temporal':          # the Sunday: Ordo 1944, 18 June: "Lect. I et III Noct. de Dom.; II Noct. propr.; RR. trium Noct. de festo"; "In Pret. Ev. Dom."; "In Prima Ps. Deus in nomine"
+        u_ = scj_sunday(kk, date); e2 = dict(e, key='SCJdom'); O = big_office(date, e2, 'SCJdom'); od = 'Ordo S.O.P. 1944, 18 June: "Lect. I et III Noct. de Dom.; II Noct. propr.; RR. trium Noct. de festo SS. Cordis"'
+        O['lessons'] = {n: (noted(u_['L'][n], SCJDOM + '; ' + od) if n not in (4, 5, 6) else noted(OF['lessons'][n], SCJDOM + '; ' + od + '; ' + SCJREP)) for n in range(1, 10)}
+        O['pretiosa'] = None; O['mem_laud'] = mem_list(e['laudes']['memoriae'], date, 'laud')
+        TITLE['SCJdom'] = TITLE[e['key']] = 'Dominica infra Octavam SS. Cordis Jesu'
+        day = finish(build(date, e2, O, vesp_of(date, e2)), date, e2, O)
+        import tempora24 as TZ; TZ.pretiosa_note(day, u_)
+        return day
+    e2 = dict(e, key=kk)
+    if e['cls'] == 'OCTD':          # Ordo 1944, 23 June: "Ps. festivi. Omnia ut in festo. Lect. I Noct. de Script. curr. cum RR. I Noct. de festo; II Noct. propr. ...; in III Noct. Homil. et RR. festi"
+        O = big_office(date, e2, kk); od = '"In die Octava SSmi Cordis omnia fiant ut in festo, nisi quod in I Vesperis non dicitur R." (%s); Ordo S.O.P. 1944, 23 June: "Lect. I Noct. de Script. curr. cum RR. I Noct. de festo; II Noct. propr. cum RR. II Noct. de festo; in III Noct. Homil. et RR. festi"' % SCJAM
+        L1, _r = tempora_I(date, f); O['lessons'] = dict(O['lessons'])
+        for j in range(3): O['lessons'][j + 1] = noted(L1[j], od if j == 0 else None); O['lessons'][j + 4] = noted(O['lessons'][j + 4], od + '; ' + SCJREP)
+        O['mem_laud'] = mem_list(e['laudes']['memoriae'], date, 'laud')
+    else: O = octave_office(date, e)
+    return finish(build(date, e2, O, vesp_of(date, e)), date, e2, O)
+def scj_office(date, e, O, OF):
+    """a day within the octave of the Sacred Heart: one Nocturn of the Feast's nine psalms under one antiphon"""
+    nn = scj_nth(date); rub = SCJOCT + '; ' + SCJORDO; L1, _r = tempora_I(date, wd(date)); fs = OF['noct']
+    allp = [x for pss, _ in fs for x in pss]; a = fs[nn][0][0]          # 1944: Monday "Factum est cor meum", the first antiphon of the I Nocturn (as the 1909 Breviary prints that Office, vol. 2, scan 458); the V. and Blessings of the same Nocturn
+    O['ccnoct'] = ([x[0]['keys'] if isinstance(x[0], dict) else x[0] for x in allp], a[1], a[2], rub, noted(fs[nn][1], rub))
+    L3 = OF['lessons'][{69: 7, 71: 8, 72: 9, 73: 8, 74: 9}[after_easter(date)]]          # "Tertia Lectio erit de vita Sancti aut de aliquo Sermone Sanctorum" (§ XXV.2, p. [29], pdf 49): S. Bonaventure
+    O['three'] = dict(L=[L1[0], L1[1], noted(L3, '"Tertia Lectio erit de vita Sancti aut de aliquo Sermone Sanctorum" (§ XXV.2, p. [29], pdf 49); ' + SCJREP)], R=[noted(OF['resp'][3 * nn + j + 1], rub) for j in range(3)], rule=rub, tedeum=rub)
+    a1 = OF['laud_items'][0]; O['laud_items'] = OF['laud_items']; O['laud_one'] = (a1[1], a1[2]); O['laud_note'] = rub
+    for x in ('prime_psalms', 'hour_psalms', 'hours', 'laud_cap', 'laud_hymn', 'laud_V', 'bened', 'ante_laudes', 'pretiosa'): O[x] = OF[x]
+    O['prime_note'] = O['hour_note'] = rub; O['mem_laud'] = mem_list(e['laudes']['memoriae'], date, 'laud'); O['prime_allel'] = True
+    return O
 def oct_fd(k, year):
     import season24 as SZ
     return (SZ.easter(int(year)) + datetime.timedelta(days=MOVOCT[k])).isoformat() if k in MOVOCT else '%s-%s' % (year, OCTFEAST[k])
@@ -4766,12 +4863,13 @@ def octave_office(date, e):
             sg = seg(*TRINF[after_easter(date)]); i_ = next(j for j, b in enumerate(sg) if re.search(r'Quando de Octava agitur', b['t'])); L3 = lessons(sg[i_ + 1:])['iij']
             iv_ = next((b for b in seg(793, 794, r'^PER OCT\. SS\. TRINITATIS', r'^FERIA SECUNDA') if b['t'].startswith('Invitatorium')), None)
             if iv_: O['inv'] = P([iv_['t']], [iv_['pg']])
-        elif k == 'CorpusChristi': L3 = L1[2]
+        elif k in ('CorpusChristi', 'SCJ'): L3 = L1[2]
         else: L3 = lessons(seg(*OCTIII[k][date[5:]]))['iij']
         n3 = {'f2': 3, 'f5': 3, 'f3': 6, 'f6': 6, 'f4': 9, 'sab': 9}[f]
         O['three'] = dict(L=[L1[0], L1[1], noted(L3, 'the lesson printed for this day within the octave')], R=[R1[0], R1[1], noted(OF['resp'][n3], 'R. %s of the Feast by the order of the ferias: %s' % (ROMN[n3], rub))],
                           rule=rub + '; § XII.7 (p. [23]): "Psalmi cum suis Antiphonis et tertio Versiculo de Feria occurrenti"', tedeum=rub + ': "Canticum Te Deum quotidie dicitur"')
         if k == 'CorpusChristi': return cc_office(date, e, O, OF, L1, R1)
+        if k == 'SCJ': return scj_office(date, e, O, OF)
         O['laud_note'] = O['prime_note'] = O['hour_note'] = 'psalms and antiphons of the feria: "Antiphonæ et Psalmi ad omnes Horas et V. Nocturni de Feria currenti" (the octave\'s rubric); ' + rub
     else:
         u, h, fp = oct_own(k)
@@ -4891,5 +4989,6 @@ def saturday_day(date, e):
 
 
 F_OWN = frozenset(F)
+BIG_OWN = frozenset(BIG)
 if __name__ == '__main__':
     main(sys.argv[1:])

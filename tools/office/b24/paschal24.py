@@ -416,7 +416,7 @@ def entry(key, title, date):
     ck = (key, title)
     if key in XTRA and ck not in ENT:
         t_, f_, o_, n_ = XTRA[key]; o = P([o_], [], note=n_)
-        ENT[ck] = {'lab': None, 'bl': [], 'u': {}, 'h': {'oratio': o}, 'fam': f_, 'title': t_, 'oratio': o, 'pg': [], 'key': key, 'names': None, 'Vall': None}
+        ENT[ck] = {'lab': None, 'bl': [], 'u': {}, 'h': {'oratio': o}, 'fam': f_, 'title': t_, 'oratio': o, 'pg': [], 'key': key, 'names': dict(nom='Hosánna', gen='Hosánnæ', dat='Hosánnæ', acc='Hosánnam', voc='Hosánna'), 'Vall': None}
     if key in BLX: ck = (key, '')
     if ck in ENT: return ENT[ck]
     if key in BLX:
@@ -455,7 +455,11 @@ def split_star(L):
 def saint_lessons(X):
     """{2: ..., 3: ...} (or {3: ...}) by what the entry prints for Paschaltide, and its own responsories"""
     u = X['u']; bl = X['bl']
-    if X['key'] in XTRA: nh('the proper lessons ij and iij of %s (Ordo 1944: "Lect. 2-a et 3-a propr.") are in none of our books' % X['title'])
+    if X['key'] in XTRA:          # Joseph's ruling (17 Dec 2026): until the proper lessons are found, those of the Common, with a note
+        C_ = Z.CM(X['fam'])['C']; n_ = ('the proper lessons ij and iij of %s (Ordo S.O.P. 1944, 27 April: "Lect. 2-a et 3-a propr.") are in none of our books: the Sermon of the Common of a Virgin not a '
+                                        'Martyr (pp. 112*-115*) in their place (Joseph\'s ruling, 17 Dec 2026)' % X['title'])
+        X['lrub'] = None
+        return {2: noted(C_['L'][4], n_), 3: noted(C_['L'][5], n_)}, {}
     rub = next((b for b in bl if re.match(r'^TEMPORE PASCHALI,? Lecti', b['t'])), None)
     n2 = u.get('n2'); R = {}
     if rub is None and n2 is None:

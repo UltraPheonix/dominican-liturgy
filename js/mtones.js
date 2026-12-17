@@ -505,7 +505,7 @@
         if (o.pointing === 'book' && back > 0 && !q) { g += m.p === ';' ? flexL(m.t) + ' (,) ' : medL(m.t) + ' (;) '; return; }
         if (back === 0) {
           if (q) g += questL(m.t) + (lastV ? ' (::)' : ' (:) ');
-          else if (lastV) g += semiL(m.t) + ' (::)';
+          else if (lastV) g += (o.end === 'term' ? termL(m.t) : semiL(m.t)) + ' (::)';      // end 'term': the Tu autem or more of the lesson follows
           else g += termL(m.t) + ' (:) ';
         } else if (q) g += flexL(m.t) + ' (,) ';                        // in a question only the flex (n. 9)
         else if (back % 2 === 1) g += medL(m.t) + ' (;) ';

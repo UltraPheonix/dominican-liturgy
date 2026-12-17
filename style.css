@@ -160,6 +160,7 @@ button { cursor: pointer; }
 .o-note { color: var(--muted); font-size: .8em; font-style: italic; margin: -2px 0 8px; }
 .o-tone { color: var(--rubric, #b3121f); font-style: italic; font-size: .85em; margin-left: .6em; opacity: .85; }
 .o-tone-b { display: block; margin: 8px 0 0; }
+.o-vn { color: var(--rubric, #b3121f); font-size: .72em; line-height: 1; margin: 12px 0 -20px; opacity: .85; }
 .o-pointed b { font-weight: inherit; color: var(--rubric, #b3121f); }
 .o-pointed i { font-style: italic; }
 .o-tr { color: var(--muted); font-style: italic; margin: 0 0 14px; }

@@ -70,11 +70,11 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
-**The builders produce the whole year 17 Dec 2026 - 31 Dec 2027 except 13 days** (367 of 380 live; list: tools/office/b24/built_days.txt).
-**The 13 days left:** 27 Apr (B. Hosanna); 3-11 June (Sacred Heart and its octave, Purissimi Cordis, B. Diana); 27 July (BB. Joseph and Melchior);
-2 and 3 Sept (S. Pius X; 2 Sept waits for its Vespers). **Found 17 Dec:** the Antiphonarium 1933 on the laptop has the supplement of May 1948
-(pdf 1209-1221): the whole Sacred Heart Office and its octave, the same as the 1962 text already in fix/t1962.json (SCJ). So 3 June builds
-(sancti24, 0 missing) and 4 June lacks only the Memoria of Purissimi Cordis. Still for Joseph: § 5.
+**The builders produce the whole year 17 Dec 2026 - 31 Dec 2027: all 380 days are built, finished and live** (list: tools/office/b24/built_days.txt). The last 13 (27 Apr; 3-11 June;
+27 July; 2-3 Sept.) follow Joseph's answers (RULINGS.md, 17 Dec, 17:40); the Sacred Heart's octave: Antiphonarium 1933, supplement of 1948, p. 12** (pdf 1221) and the Ordo 1944.
+**Finishing pass (v541):** the builders write the day as the book sets it out; then tools/office/b24/finish24.py data/office writes everything in full, sets the options (flags at the
+start of a line: c choir, a alone, s priest, l not, f full rubrics, n no other Hour follows) and marks the file fin:1 (a second run changes nothing). check54 and the Latin diff run on the days
+BEFORE finishing; tools/check/qc_office.py [1954|1909] after it (must show only missing English). 1909: after tools/b09/build.py run psalter09.py /tmp/w09 --write and finish09.py.
 **Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,
 3 and 4 Feb; adventus24 = Advent before 17 Dec; tempora24 = Sundays and ferias after Pentecost; season24 = Lent, Holy Week, Easter octave;
 paschal24 = Low Sunday to the Ascension; pent24 = Ascension octave, Vigil and octave of Pentecost; souls24 = 2 Nov (and the Vespers of the Dead on 1 Nov);
@@ -90,25 +90,22 @@ change of the texts, --ties to see ties whose text changed. score_text.json = Gr
 (a note is shown); "7239~Simon" = a score with "N.", the name set under it. The notes of the GregoBase scores are NOT compared with the printed books yet.
 **1909:** the laptop's reading of both volumes (breviarium_1909_v1/v2, labels_1909_*) has the missing pieces; tools/b09/read09/ + fill09.py (started) fill the gaps
 in the day files after build.py.
-**NEXT:** 3-4 June; the 1909 gaps (fill09.py); the notes of the 1933 scores against the scan; Matins chant; Joseph's answers; the nightly laptop run
-(tools/build_all.sh, built_days.txt) and the weekly full check (TODO § 6).
+**Chant tones (js/tones.js, js/mtones.js):** chapter, prayers (solemn at Lauds and Vespers, simple elsewhere), versicles, blessings, lessons, Martyrology, Preces, Pretiosa: Regulae 1965 pp. 30-43
+(= Processionarium 1913 pp. 402-430, Completorium 1949, Matutinum 1936 p. 20). The Confiteor and the last blessing of Compline are "sine cantu" (C49 p. 21, Caer. n. 644); Pater and Credo are silent.
+**Responsories:** a score is drawn with its verse only when the verse is the day's (entry[7] in office.json; key + "_" + 24 letters of the verse for another verse; "ID!R" = without the verse);
+an antiphon's melody is never put under a responsory. Prime's short responsory with every verse: Antiphonarium 1933 pp. 38-40 (op/AP38-*, AP39-*). **Invitatories** have their own keys ("iv...").
+**Nocturnale O.P. (Sandhofe 2004; Joseph's Drive):** tools/chant/nocturnale/noct.py reads the four PDFs' notes from their fonts, build.py -> nocturnale.json, fit.py puts our words under its notes
+(differences: adapted.json). It agrees with the 1933 and 1936 books note for note where both have a piece (cmpgb.py).
+**NEXT:** rubrics of posture (Cæremoniale nn. 632-682, 736-806) in both Offices, Basic / Full; the Cæremoniale's articles on the Office on caeremoniale.html; the tones of Veníte (Matutinum 1936 pp. 3-17) and Gloria Patri
+of responsories (pp. 18-19); the other Matins melodies (Matutinum 1936; 1862 by the chant reader); 25 lines of Duet's wrong-Latin list; the 1909 gaps (fill09.py); the notes of the 1933 scores against the scan; the nightly
+laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO § 6).
 Helper notes and page quotes: tools/office/b24/notes/.
 
 ## 5. Open questions for Joseph
-- **The 13 days left (asked 17 Dec, 14:40):**
-  1. Sacred Heart and octave (3-11 June): the Ordo 1944 names antiphons ("Factum est cor meum", "Discite a me"), Compline "Salva nos" and lessons ("At certe",
-     "Quodsi ad utramque") of a supplement that we do not have; the 1962 Office is another text. May the Antiphonarium 1933 and the Matutinum 1936 be fetched from his Drive to look there?
-  2. Purissimi Cordis B.M.V. (Saturday after, 5 June): in the same supplement; was it still kept in 1954 beside 22 August?
-  3. B. Diana (9 June): pp. 1328-1329 missing; the 1909 legend has two lessons, the 1924 book three.
-  4. B. Hosanna (27 Apr) and BB. Joseph and Melchior (27 July): no lessons in our books.
-  5. S. Pius X (3 Sept; 2 Sept waits for its Vespers): the 1962 Breviary has one lesson; the 1954 Office needs three in the II Nocturn.
-- p. 51 prints "requiescámus in in pace" (printer's error; p. 388 has "in pace"): correct or keep?
 - Blesseds in a Common: "sanctæ N." -> "beátæ"?
 - Pretiosa "In princípio" fallback (p. 21) vs the feast's Gospel (p. 395).
 - Do Scripture references ("Cap. 2", "Eccli. 45") count as Latin in the English column?
 - Antiphon doubling on lesser days (§ XIX), when H2's research is in.
-- B. Hosanna de Catharo (27 Apr): the Ordo 1944 has "Lect. 2-a et 3-a propr."; she is not in the 1924 nor the 1962 Breviary. Does Joseph have the
-  lessons (a supplement after 1934)? Her prayer is from the Missal of 1939, p. 420.
 - St Joseph's octave day prints "R. iij Festi" after lessons ij and iij: kept as printed.
 
 ## 6. Places

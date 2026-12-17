@@ -215,7 +215,7 @@
   function readEnOn() { var m = /[?&]rdl=(en|la)\b/.exec(location.search); if (m) return m[1] === 'en'; return SET ? false : !!(A.readEn && A.readEn()); }
   function J(t) {
     return String(t || '').replace(/\b([Ii])(?=[aeouáéóúæ])/g, function (m, c) { return c === 'I' ? 'J' : 'j'; })
-      .replace(/(q?)([aeouáéóúæ])i(?=[aeouáéóú])/g, function (m, q, v) { return q && /[uú]/.test(v) ? m : q + v + 'j'; }).replace(/\b(ad|con|in|sub|ab|ob)i(?=[uú])/gi, '$1j')   // (not after qu: quia, quiétam)
+      .replace(/([Qq]?)([aeouáéóúæ])i(?=[aeouáéóú])/g, function (m, q, v) { return q && /[uú]/.test(v) ? m : q + v + 'j'; }).replace(/\b(ad|con|in|sub|ab|ob)i(?=[uú])/gi, '$1j')   // (not after qu: quia, quiétam)
       .replace(/allelúja/g, 'allelúia').replace(/Allelúja/g, 'Allelúia');
   }
   function splitN(t, n) {
@@ -1795,7 +1795,7 @@
     }).then(function () {
       if (!OFFICE || BOOK === 'read') return null;
       var load = function (src) { return new Promise(function (ok, no) { var sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = function () { no(new Error(src + ' could not be loaded')); }; document.head.appendChild(sc); }); };
-      return (window.OfficeOP && OfficeOP.hour ? Promise.resolve() : load('js/chant.js').then(function () { return window.OPTones ? 0 : load('js/tones.js'); }).then(function () { return load('js/office.js'); })).then(function () { return window.OPBookOffice ? 0 : load('js/bkoffice.js'); })
+      return (window.OfficeOP && OfficeOP.hour ? Promise.resolve() : load('js/chant.js').then(function () { return window.OPMassTones ? 0 : load('js/mtones.js'); }).then(function () { return window.OPTones ? 0 : load('js/tones.js'); }).then(function () { return load('js/office.js'); })).then(function () { return window.OPBookOffice ? 0 : load('js/bkoffice.js'); })
         .then(function () { return OPBookOffice.load(OFFICE, iso(S.date), OH, BOOK); }).then(function (o) { OFF = o; });
     }).then(function () {
       var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: function (s) { section(s); curCols = s === 'two' && !BIG ? 2 : 1; }, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};

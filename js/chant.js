@@ -33,15 +33,16 @@
     if (!m) return gabc;
     var j = gabc.indexOf('(::)', m.index);
     var k = j < 0 ? -1 : (/\w\(/.test(gabc.slice(m.index + m[0].length, j)) ? j : gabc.indexOf('(::)', j + 4));
-    if (k < 0) return gabc.slice(0, m.index) + '(::)';
-    return gabc.slice(0, m.index) + '(::)' + gabc.slice(k + 4);
+    var a = gabc.slice(0, m.index), e = /::\)\s*$/.test(a) ? '' : '(::)';      // (the bar may stand with the last note: "(d ::)")
+    if (k < 0) return a + e;
+    return a + e + gabc.slice(k + 4);
   }
 
   function prepare(gabc, keepTP) {
     if (!keepTP) gabc = stripTP(gabc);
     // the Roman books print the psalm ending (E u o u a e) after the antiphon: the psalm tone is shown with the psalm itself
     gabc = gabc.replace(/\s*E\([^)]*\)\s*u\([^)]*\)\s*o\([^)]*\)\s*u\([^)]*\)\s*a\([^)]*\)\s*e\.?\([^)]*\)(\s*\([:;,]*\))?/g, '');
-    return gabc
+    return gabc.replace(/([A-Za-zÀ-ÿǽǼ])-\(/g, '$1(').replace(/(?:\(::\)\s*){2,}/g, '(::) ')      // (the hyphens are drawn where they are needed)
       .replace(/<v>\\'y<\/v>/g, 'ý').replace(/<v>\\'Y<\/v>/g, 'Ý').replace(/<v>([A-Za-z])<\/v>/g, '$1')
       .replace(/<v>\\emph\{([^}]*)\}<\/v>/g, '<i>$1</i>')
       .replace(/<i>\{([^}]*)\}<\/i>/g, '<i>$1</i>')
@@ -355,11 +356,79 @@
       Array.prototype.forEach.call(document.querySelectorAll('svg[data-pw]'), function (svg) { svg.style.width = ''; svg.removeAttribute('data-pw'); });
     });
   }
-  // a score of the Office by its ID. "7239~Vincénti" = the score in which the Antiphonary prints "N.", with the Saint's name set under the notes of "N."
+  // a score of the Office by its ID. "7239~Vincénti" = the score in which the Antiphonary prints "N.", with the Saint's name set
+  // under the notes of "N."; "ID!R" = a responsory without its verse, "ID!g" = without its Glória Patri, "ID!2" = the second
+  // half of an invitatory, from the star (the parts js/office.js asks for)
+  function part(g, w) {
+    var m;
+    if (w === 'R') { m = /<sp>V\/?<\/sp>\.?|℣\.?|<i>=<\/i>/.exec(g); return m ? g.slice(0, m.index) : g; }
+    if (w === 'g') {
+      m = /(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\(::\))?\s*Gl[óo]\(/.exec(g);
+      return m ? g.slice(0, m.index) + '(::)' : g;
+    }
+    g = g.replace(/\s*(?:<i>\s*Ps\.?\s*<\/i>\.?)?\s*Ve\s*\([^)]*\)\s*n[ií]\([^)]*\)te\.?\([^)]*\)(?:\s*\([^)]*\))*\s*$/, '');      // the first word of Veníte, after an invitatory
+    if (w.charAt(0) === '2') {                                  // "2.31": from the 32nd letter of the text
+      var n = +w.slice(2), c = /\([cf]b?[1-4]\)/.exec(g), from = c ? c.index + c[0].length : 0, j = from, k = 0, tag = false, par = false, ws = from;
+      for (; j < g.length && k < n; j++) {
+        var ch = g.charAt(j);
+        if (ch === '<') tag = true; else if (ch === '>') tag = false; else if (ch === '(') par = true; else if (ch === ')') par = false;
+        else if (!tag && !par) k += key(ch).length;
+      }
+      j = g.indexOf(')', j) + 1;
+      return (c ? c[0] : '') + g.slice(j).replace(/^(?:\s|\*|\((?:::|:|;|,)?\d?\)|<sp>\*<\/sp>)+/, '');
+    }
+    return g;
+  }
   function score(id, get) {
-    var p = String(id).split('~');
-    return get('data/chant/op/' + p[0] + '.gabc').then(function (g) { return p[1] ? g.replace(/<i>\s*N\.?\s*<\/i>\.?/g, p[1]) : g; });
+    var q = String(id).split('!'), p = q[0].split('~');
+    return get('data/chant/op/' + p[0] + '.gabc').then(function (g) {
+      if (p[1]) g = g.replace(/<i>\s*N\.?\s*<\/i>\.?/g, p[1]);
+      return q[1] ? part(g, q[1]) : g;
+    });
   }
 
-  window.OPChant = {score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
+  // ---------- the strophes of a hymn
+  // strophe(g, first, text): the notes of the first strophe (g, whose words are `first`) under the words of another one. Each line
+  // must have as many sung syllables as the same line of the first, a vowel (or vowel + m) before a vowel being left out as in
+  // the books (it is then printed small); otherwise null: nothing is stretched or squeezed.
+  function strophe(g, first, text) {
+    var P = window.OPPsalm, VW = /[aeiouyæœáéíóúýǽ]/i, clef = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0];
+    var lines = function (t) { return String(t).split(/<br>\s*/).map(function (l) { return l.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); }).filter(Boolean); };
+    var syl = function (l) { return P.analyse(l).map(function (s) { return {t: s.t, last: s.last, el: false}; }); };
+    var elide = function (a, n) {                                   // n vowels to leave out
+      for (var i = 0; i < a.length - 1 && n > 0; i++)
+        if (a[i].last && /[aeiouyæœáéíóúýǽ]m?$/i.test(a[i].t) && /^h?[aeiouyæœáéíóúýǽ]/i.test(a[i + 1].t)) { a[i].el = true; n--; }
+      return n === 0;
+    };
+    // the notes: one group for each sung syllable, with the bar after it
+    var body = g.slice(g.indexOf(clef) + clef.length), N = [], T = [], m, re = /([^()]*)\(([^()]*)\)/g;
+    while ((m = re.exec(body))) {
+      var tx = m[1].replace(/<i>[^<]*<\/i>/g, '').replace(/<[^>]+>/g, '').replace(/[*†]/g, '').trim();
+      if (/^(::|:|;|,|')?\d?$/.test(m[2].trim()) || /^[zZ]/.test(m[2].trim())) { if (N.length && m[2].trim() && !/^[zZ]/.test(m[2].trim())) N[N.length - 1].bar = '(' + m[2].trim() + ')'; continue; }
+      if (/^[cf]b?[1-4]$/.test(m[2].trim())) { if (N.length) N[N.length - 1].bar = (N[N.length - 1].bar || '') + '(' + m[2].trim() + ')'; clef = clef; continue; }
+      if (tx) { N.push({n: m[2]}); T.push(tx); } else if (N.length) N[N.length - 1].n += '/' + m[2];
+    }
+    var amen = null;
+    for (var z = T.length - 1; z > 0; z--) if (/^A$/i.test(T[z - 1]) && /^men/i.test(T[z])) { amen = N.slice(z - 1, z + 1); N = N.slice(0, z - 1); break; }
+    if (/^Amen\.?$/.test(lines(text).join(' '))) return amen ? clef + ' A(' + amen[0].n + ')men.(' + amen[1].n + ') (::)' : null;
+    var F = lines(first).map(syl), L = lines(text).map(syl), tot = F.reduce(function (a, b) { return a + b.length; }, 0);
+    if (N.length > tot && N.length % tot) N = N.slice(0, tot);      // what follows the strophe (a second one, with its own words)
+    if (F.length !== L.length) return null;
+    // the elisions of the first strophe
+    for (var i = 0; i < F.length && tot > N.length; i++) { for (var q = 0; q < 4 && tot > N.length; q++) { var f2 = F[i].filter(function (s) { return s.el; }).length; F[i].forEach(function (s) { s.el = false; }); if (elide(F[i], f2 + 1)) tot--; else { F[i].forEach(function (s) { s.el = false; }); elide(F[i], f2); break; } } }
+    if (tot !== N.length) return null;
+    var out = clef + ' ', k = 0;
+    for (i = 0; i < L.length; i++) {
+      var need = F[i].filter(function (s) { return !s.el; }).length;
+      if (L[i].length < need || L[i].length > need && !elide(L[i], L[i].length - need)) return null;
+      var pre = '';
+      L[i].forEach(function (s) {
+        if (s.el) { var v = /^(.*?)([aeiouyæœáéíóúýǽ]m?)$/i.exec(s.t); pre += v ? v[1] + '<i>' + v[2] + '</i> ' : s.t + ' '; return; }
+        out += pre + s.t + '(' + N[k].n + ')' + (s.last ? ' ' : '') + (N[k].bar ? N[k].bar + ' ' : ''); pre = ''; k++;
+      });
+    }
+    return out.replace(/\s+/g, ' ').replace(/(\((?:::|:|;|,)\d?\))?\s*$/, ' (::)');
+  }
+
+  window.OPChant = {strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
 })();

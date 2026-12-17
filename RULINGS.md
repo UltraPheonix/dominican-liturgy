@@ -119,3 +119,15 @@
 - Climacus: print the virga on its first note wherever the book prints it.
 - St Pius X in the 1939 calendar: the same rank as St Pius V in the 1939 calendar.
 - Holy Week QC: check Easter Sunday the same way as the seven days.
+
+## 17 Dec 2026, 17:18 (Joseph): quality control of the Office
+- "Instead of abbreviations, things should be written out in full ... the antiphon should be repeated ... there shouldn't be just a bunch of random rubrics everywhere ...
+  consistency with the priest, no priest ... both in the English and in the Latin"; "the glory be on all the psalms should be indented like the psalms".
+  This replaces the ruling of 16 Dec 2026 that responsories show the book's cues and the Preces "ut supra": the text is written out, the book's own short form stays in the citation.
+
+## 17 Dec 2026, 17:40 (Joseph): the last 13 days of the 1954 Office
+- B. Hosanna (27 Apr), BB. Joseph and Melchior (27 July), S. Pius X (3 Sept): what our books print for the feast, the missing lessons from the Common of Saints, with a note; to be
+  changed when the proper lessons are found.
+- Purissimi Cordis B.M.V. (Saturday after the Sacred Heart) is kept, beside 22 August.
+- Within the octave of the Sacred Heart the Feast's lessons are repeated, with a note.
+- Obvious misprints of the 1924 book are corrected with a note, where the 1909 or 1962 Breviary or the Vulgate prints the right word.

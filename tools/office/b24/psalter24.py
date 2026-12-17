@@ -301,7 +301,7 @@ def write_shards():
             la = [lab(n) + v for n, v in zip(r['nums'], r['verses'])]
             en = [lab(n) + e for n, e in zip(r['nums'], r['en'])]
         h = hashlib.blake2b(('b24|' + k + '|' + '\n'.join(la)).encode('utf-8'), digest_size=8).hexdigest()[:10]
-        r['la'] = '%02d.%s' % (sh, h); r['en_id'] = '%02d.%se' % (sh, h[:9])
+        r['la'] = '%02d.%s' % (sh, h); r['en_id'] = '%02d.%se' % (sh, h if h[9] == 'e' else h[:9])      # (never the Latin's own id)
         out.setdefault('%02d' % sh, {})[r['la']] = '\n'.join(la)
         out['%02d' % sh][r['en_id']] = '\n'.join(en)
     d = os.path.join(REPO, 'data', 'office', 'psalter')
