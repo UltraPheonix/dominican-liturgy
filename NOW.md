@@ -160,3 +160,7 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   Scripture lessons from Douay-Rheims, the rest AI), 45 day files, 145 lines; 4 more held (5 Apr 'te duc', 25 Apr
   'h - bébant', 29 Jun 'O lívæ', 10 Aug 'existinguere'), 98 held. check54 nothing new; orank 0; builds identical x3.
   Left: Lent, 891 lines.
+- 17 Dec, Lent 10–28 Feb: 424 of 436 lines translated (28 collects from the 1959 Missal, 15 Scripture lessons from
+  Douay-Rheims, the rest AI), 33 day files, 901 lines; 12 held for suspect Latin (110 held in all, 7 unsure). Three
+  rubrics at Prime and None put fully into English, so EN-LATIN went from 7 to 4. orank 0; builds identical x3.
+  Left: Lent in March, 455 lines.
