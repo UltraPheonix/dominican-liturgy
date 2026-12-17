@@ -138,7 +138,9 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   under the corrected Latin (entries carry "refiled_from"); 111 lines held for slips now corrected, 79 of them translated
   (batch fix1); December to March complete. The earlier pull requests 10, 11, 13 were built before v527 and are replaced.
   116 live days, 3,800 places filled; check54 EN-LATIN 9 -> 1; orank 0; builds identical x3.
-  Next: the new Paschaltide days (5 Apr-14 May), then June on, by month.
-- Left in preparation because the Latin looks wrong: 65 lines (Dec 10, Jan 45, Feb 4, Mar 6), each with its day and the
+  Paschaltide (5 Apr-14 May, pull request on top of the above): 992 more lines (batches pas0-pas13; Douay-Rheims,
+  1959 Missal, AI marked), 3,582 places; check54 nothing new; orank 0; builds identical x3. December to 14 May complete
+  except held lines. Next: June to October (live, about 980 lines left), by month.
+- Left in preparation because the Latin looks wrong: 114 lines (65 Dec-Mar, 49 Paschaltide), each with its day and the
   slip in en24.json "wrong" (e.g. 14 Jan "Prote" for "Pro te", 20 Jan "Mitatóres", 22 and 24 Jan rubrics run into the
   prayer). 6 unsure (en24.json "unsure"). The Missal's S1228 collect reads "vite" (for vitiórum), kept as printed.
