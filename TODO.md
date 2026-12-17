@@ -349,6 +349,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] English headings with the wrong number (every 1909 psalm said "Psalm 61", homilies and chapters in 1954): tools/office/ennum.py — done 17 Dec 2026, v543.
 - [x] Duet's English of PRs 32-42 (5,408 lines) taken in: 9,657 lines of 1954 and 7,040 of 1909 filled — done 17 Dec 2026, v545. Still without English: 1954 952 lines, 1909 4,159
       (tools/office/en_todo.json; tools/office/en_in.py puts a PR in and writes the list again). The gaps of the 1909 Latin: tools/b09/gaps1909.json (gaps09.py).
+- [x] Who says what, in both Offices (Joseph, 17 Dec: "the prelate, what about if a priest is [hebdomadarian] ... make sure ALL the rubrics are included"): the Confíteor with the book's
+      rubrics and "the Prelate, or in his absence the Hebdomadarian" (Cæremoniale nn. 643-644); who begins each Hour, the psalms, hymns, canticles, Te Deum, chapter, Fidélium and
+      blessing; the friar alone; "Laus tibi" from Septuagesima. Every rubric of the built 1924 text compared with the finished one — done 17 Dec 2026, v547.
 - [x] 1954 Martyrology at Prime, all 380 days, from the Martyrologium O.P. 1925: the next day's entry, the moon, the movable feasts (pp. xxi-xxiii), Christmas with its
       prostration, the Annunciation moved with its feast (Cæremoniale n. 1633); blotted lines from the 1890 book, named at the foot of the Hour. tools/office/martyr54.py (text:
       mart25/mart1925.json) — done 17 Dec 2026, v546. Left out, because this copy is erased there and no other Dominican book gives the text: the announcements of the Solemnity of St Joseph

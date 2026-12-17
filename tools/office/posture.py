@@ -22,6 +22,23 @@ def easter(y):
 FER = re.compile(r'^(?:In )?(?:Feria|Sabbat|Vigilia|Quatuor)'); NOT = re.compile(r'infra (?:Octavam|Hebdomadam) (?:Pasch|Pentec)|Cena|Parasceve|Sabbato Sancto|Vigilia Epiph')    # Vigil of the Epiphany: "Omit. Preces et Prostr." (Ordo 1944, 5 Jan.)
 def is_feria(t): return bool(FER.match(t)) and not NOT.search(t)
 KY = re.compile(r'K[yý]rie,? el[eé]ison')
+# who says the Confíteor (Joseph, 17 Dec 2026: "the prelate, what about if a priest is [hebdomadarian]"): the rubrics of the book, with the Cæremoniale's
+# "Prelatus, vel eo absente Hebdomadarius" (nn. 643-644); each stands before its own words. The bare labels of v541 are taken away
+LAB = [('Prælatus, vel eo absente Hebdomadarius, inclinatus cum ceteris, sine cantu: ', 'The Prelate, or in his absence the Hebdomadarian, bowed with the rest, without chant:', r'^Confíteor Deo .*vobis,? [Ff]ratres'),
+       ('Chorus autem dicat: ', 'The Choir says:', r'^Misereátur tui'), ('Respondeat Prælatus, vel Hebdomadarius: ', 'The Prelate, or the Hebdomadarian, answers:', r'^Amen\.?$'),
+       ('Postea Chorus replicet: ', 'Then the Choir in turn:', r'^Confíteor Deo .*tibi,? Pater'), ('Quo finito, Prælatus, vel Hebdomadarius, dicat Absolutionem: ', 'When this is finished, the Prelate, or the Hebdomadarian, says the Absolution:', r'^Misereátur vestri')]
+BARE = re.compile(r'^⟦c⟧<n>(?:Prælatus|Chorus):</n>$')
+SOLUS = ('⟦af⟧<n>Quando autem Frater solus dicit %s, dicat sic:</n>', '⟦af⟧<n>When a Friar says %s alone, let him say:</n>')
+def confit(L, hour):
+    P = [plain(a) for a, _ in L]
+    if not any(re.match(LAB[0][2], x) for x in P): return L
+    L = [x for x in L if not BARE.match(x[0]) and not re.match(r'^⟦af⟧<n>(?:¶ )?Quando autem Frater solus', x[0])]; out = []; n = 0
+    for x in L:
+        t = plain(x[0])
+        if n < len(LAB) and re.match(LAB[n][2], t): out.append(N(LAB[n][0].rstrip(), LAB[n][1], '644')); n += 1
+        elif re.match(r'^Confíteor Deo', t) and x[0].startswith('⟦a'): out.append((SOLUS[0] % ('Completorium' if hour == 'Completorium' else 'Primam, vel Completorium'), SOLUS[1] % ('Compline' if hour == 'Completorium' else 'Prime, or Compline')))
+        out.append(x)
+    return out
 def prostrate(date, hour, day, nxt, text):
     """the Office of this Hour is of the feria, and the prostrations are made; text(hour): the Latin of an Hour"""
     t = (day.get('t') or [''])[0]
@@ -70,6 +87,10 @@ def day_(date, hour, cells, pr, rite):
     out = []; psalms = lesson = memo = collect = vers = False; allt = [plain(a) for L in cells for a, _ in L]; gp = any(re.match(r'(?:℣\. )?Glória Patri', x) for x in allt); dead = any(re.match(r'(?:℣\. )?Réquiem ætérnam dona eis', x) for x in allt) and not gp
     for c, L in enumerate(cells):
         if not (L and L[0][0] == '<h>Martyrologium</h>'): L = [x for x in L if not OWN.match(x[0]) and not OLD.match(x[0])]      # (the Martyrology's own: martyr54.py)
+        if hour in ('Prima', 'Completorium'): L = confit(L, hour)
+        if rite == '1954' and not any('A Septuagesima' in a for a, _ in L):                                # the book's rubric (Brev. 1924, p. 1), in full where it applies
+            j = next((k for k, (a, _) in enumerate(L) if plain(a).startswith('Laus tibi Dómine')), None)
+            if j is not None: L = L[:j] + [('⟦f⟧<n>A Septuagesima vero usque ad Feriam quintam in Cena Domini exclusive, omisso Allelúia, dicitur:</n>', '⟦f⟧<n>But from Septuagesima until Holy Thursday exclusive, Alleluia is omitted and there is said:</n>')] + L[j:]
         if not L: out.append(L); continue
         h = re.match(r'^(?:⟦\w*⟧)?<h>([^<]*)</h>', L[0][0]); head = h.group(1) if h else ''; P = [plain(a) for a, _ in L]; M = []
         top = 1 if h else 0; add = {}
@@ -80,15 +101,19 @@ def day_(date, hour, cells, pr, rite):
             k = first(r'^Pater noster\b.*secreto')
             if hour == 'Completorium':
                 j = first(r'^℣\. Jube')
+                if j is not None: at(j, 'Versicularius dicit Jube domne, et Hebdomadarius, versus ad chorum, benedictionem; Lectionem brevem legit Versicularius.', 'The versicularian says Jube domne, and the Hebdomadarian, turned to the choir, the blessing; the versicularian reads the short lesson.', '643', 'cf')
+                i_ = first(r'^℣\. Adjutórium')
+                if i_ is not None: at(i_, 'Adjutórium dicit Prælatus, vel eo absente Hebdomadarius.', 'The Prelate, or in his absence the Hebdomadarian, says Adjutórium.', '643', 'cf')
                 if j is not None: at(j, 'Stant omnes versi ad invicem, detecto capite; ad benedictionem inclinant usque ad genua.', 'All stand facing each other, heads uncovered; at the blessing they bow to the knees.', '643')
                 if k is not None and first(r'^℣\. Adjutórium') is not None: at(k, bow[0] + ', et sic manent ad Confíteor.', bow[1] + ', and remain so for the Confíteor.', '644')
                 j = first(r'^℣\. Convérte')
-                if j is not None: at(j, 'Surgunt, versi ad altare.', 'All rise, facing the altar.', '645')
+                if j is not None: at(j, 'Surgunt, versi ad altare.', 'All rise, facing the altar.', '645'); at(j, 'Hebdomadarius inchoat Convérte nos, et deinde Deus in adjutórium.', 'The Hebdomadarian begins Convérte nos, and then Deus in adjutórium.', '645', 'cf')
             elif k is not None: at(k, bow[0] + ', detecto capite.', bow[1] + ', heads uncovered.', '642')
             j = first(r'^℣\. Dómine,? lábia'); rise = 'Surgunt' if k is not None else 'Stant', 'All rise' if k is not None else 'All stand'
             if j is not None: at(j, rise[0] + ', versi ad altare; ad Dómine lábia pollice signant os signo crucis.', rise[1] + ', facing the altar; at Dómine lábia they sign the mouth with the thumb.', '646')
             j2 = first(r'^℣\. Deus,? ?✠? ?in adjutórium')
             if j2 is not None:
+                if hour != 'Completorium': at(j if j is not None else j2, ('Hebdomadarius dicit Dómine lábia et Deus in adjutórium' if j is not None else 'Deus in adjutórium inchoat Hebdomadarius') + '; Chorus respondet.', ('The Hebdomadarian says Dómine lábia and Deus in adjutórium' if j is not None else 'The Hebdomadarian begins Deus in adjutórium') + '; the Choir answers.', '646' if j is not None else '642b', 'cf')
                 g = ('prosternunt se', 'they prostrate') if pr else ('profunde inclinant', 'they bow profoundly')
                 at(j2, ('Signant se signo crucis' if j is not None or hour in ('Completorium',) else rise[0] + ', versi ad altare, et signant se signo crucis') + '; ad Glória Patri %s; ad Sicut erat surgunt, chorus contra chorum, et tegunt caput.' % g[0],
                    ('All sign themselves with the cross' if j is not None or hour in ('Completorium',) else rise[1] + ', facing the altar, and sign themselves with the cross') + '; at Glória Patri %s; at Sicut erat they rise, choir facing choir, and cover the head.' % g[1], '642b')
@@ -110,11 +135,13 @@ def day_(date, hour, cells, pr, rite):
         if re.match(r'^(Magnificat|Benedictus|Nunc dimittis|Canticum: (Magnificat|Benedictus|Nunc dimittis))', head) or ps is not None and re.search(r'^Canticum (?:B\. Mariæ|beátæ Maríæ|Zachar|Sime[oó]n)', P[ps]):
             k = ps if ps is not None else top
             at(k, 'Stant omnes detecto capite, et sic manent usque ad finem Horæ.', 'All stand with heads uncovered, and remain so to the end of the Hour.', '655')
+            if hour in ('Laudes', 'Vespera'): at(k, 'Canticum inchoant in Duplicibus et supra duo Cantores, alias unus; et dicitur alternatim.', 'On Duplex feasts and above two cantors begin the canticle, otherwise one; and it is said alternately.', '654', 'cf')
         elif ps is not None and head != 'Commemoratio Defunctorum' and not head.startswith(('Commemoratio', 'Salve', 'Ad Pretiosa')):
             if not psalms and not dead:
                 psalms = True
                 at(ant if ant is not None and ant < ps else ps, 'Ad antiphonam stant, cooperto capite. Dum psalmus dicitur, stat chorus qui Horam inchoavit et alter sedet; deinde vicissim.' + (' Ad Glória Patri surgunt omnes et inclinant usque ad genua.' if gp else ''),
                    'All stand for the antiphon, heads covered. While a psalm is said, the choir that began the Hour stands and the other sits; then in turn.' + (' At Glória Patri all rise and bow to the knees.' if gp else ''), '652')
+                at(ant if ant is not None and ant < ps else ps, 'Primum psalmum inchoat unus Cantor; versus dicuntur alternatim.', 'One cantor begins the first psalm; the verses are said alternately by the two choirs.', '651', 'cf')
                 at(ant if ant is not None and ant < ps else ps, 'Antiphonæ ab utroque choro simul cantantur.', 'The antiphons are sung by both choirs together.', '656', 'cf')
             for n_, w in ((112, 'Sit nomen Dómini benedíctum'), (110, 'Sanctum et terríbile nomen ejus')):
                 j = first(r'^Psalmus %d\b' % n_)
@@ -151,7 +178,8 @@ def day_(date, hour, cells, pr, rite):
             j = first(r'^℣\. (?!Glória|Dómine,? exáudi|Dóminus vob|Adjutórium|Convérte|Deus,? in adjut|Et ne nos)', after or 0) if not h or after is not None else None
             if j is not None and j + 1 < len(P) and P[j + 1].startswith('℟.'):
                 vers = True; at(j, 'Versiculum in Duplicibus et Totis Duplicibus dicunt duo, in medio chori; alias Versicularius, in loco suo.', 'On Duplex and Totum Duplex feasts two say the versicle, in the middle of the choir; otherwise the versicularian, in his place.', '664', 'cf')
-        if re.match(r'^Te Deum', head) or re.match(r'^Hymnus Te Deum', head): at(top, 'Stant, chorus contra chorum; ad versum Te ergo quǽsumus genua flectunt.', 'All stand, choir facing choir; at the verse Te ergo quǽsumus they kneel.', '770')
+        if re.match(r'^Te Deum', head) or re.match(r'^Hymnus Te Deum', head): at(top, 'In Duplicibus et supra inchoant duo Cantores, alias unus; et dicitur alternatim.', 'On Duplex feasts and above two cantors begin it, otherwise one; and it is said alternately.', '654', 'cf'); at(top, 'Stant, chorus contra chorum; ad versum Te ergo quǽsumus genua flectunt.', 'All stand, choir facing choir; at the verse Te ergo quǽsumus they kneel.', '770')
+        if re.match(r'^Capitulum', head): at(top, 'Capitulum legit Hebdomadarius, stans versus ad altare; Chorus respondet Deo grátias.', 'The Hebdomadarian reads the chapter, standing, facing the altar; the Choir answers Deo grátias.', '666', 'cf')
         if re.match(r'^Capitulum', head): at(top, 'Stant versi ad invicem, et deinceps non sedent usque ad finem Horæ.' if not (hour in ('Tertia', 'Sexta', 'Nona', 'Completorium', 'Vespera') and prolix) else 'Stant versi ad invicem.', 'All stand facing each other, and do not sit again until the end of the Hour.' if not (hour in ('Tertia', 'Sexta', 'Nona', 'Completorium', 'Vespera') and prolix) else 'All stand facing each other.', '666')
         if (head.startswith('Preces') or head == 'Oratio') and any(KY.search(x) for x in P) and gp:
             j = first(r'^Pater noster\b.*secreto'); k = first(r'K[yý]rie'); w = '672' if hour == 'Completorium' else '673' if hour == 'Prima' else '674'
@@ -167,7 +195,9 @@ def day_(date, hour, cells, pr, rite):
             memo = True; at(top, 'Ad memorias stant, detecto capite; ad conclusionem ultimæ orationis, si nomen Jesu in ea exprimitur, ' + ('prosternunt se.' if pr else 'profunde inclinant.'), 'At the Memoriæ all stand, heads uncovered; at the conclusion of the last prayer, if the name of Jesus is said in it, they ' + ('prostrate.' if pr else 'bow profoundly.'), '667b')
         if (head == 'Conclusio' or head.startswith('Salve')) and gp:
             j = first(r'^Benedictio\. Benedíctio Dei')
-            if j is not None: at(j, 'Inclinant usque ad genua et signant se.', 'All bow to the knees and sign themselves.', '669b')
+            if j is not None: at(j, 'Benedictionem dat Prælatus, vel Hebdomadarius; omnes inclinant usque ad genua et signant se.', 'The Prelate, or the Hebdomadarian, gives the blessing; all bow to the knees and sign themselves.', '669b')
+            j = first(r'^℣\. Fidélium')
+            if j is not None: at(j, 'Fidélium dicit Prælatus, vel Hebdomadarius, graviter et distincte.', 'The Prelate, or the Hebdomadarian, says Fidélium, gravely and distinctly.', '669', 'cf')
             j = first(r'^Pater noster\b.*secreto', first(r'^℣\. Fidélium') or 0)
             if j is not None and first(r'^℣\. Fidélium') is not None:
                 at(j, bow[0] + '.', bow[1] + '.', '669b', 'cn')
