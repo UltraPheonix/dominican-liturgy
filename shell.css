@@ -2971,11 +2971,12 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 }
 /* Today, refined (Joe, 17 Dec 2026: "I don't like how there's a defined line on the today page between the blur and not"):
    the painting's own block no longer carries a dark backing of its own, so the sharp painting fades straight into the same
-   painting, blurred, behind the page; the fade is longer and eased, with no step where the block ends. A phone's alone. */
+   painting, blurred, behind the page; the fade is longer and eased, with no step where the block ends. A phone's alone.
+   The painting drifts and grows by up to 14%, so its fade is clear by 81% of the block: the lower edge never shows (17 Dec 2026). */
 @media screen and (max-width: 767px) {
   html body.ph-app.pg-today.ph-themed .td-day { background: transparent !important; }
-  html body.ph-app.pg-today.ph-themed .td-day::before { -webkit-mask: linear-gradient(180deg, #000 0, #000 42%, rgba(0,0,0,.82) 58%, rgba(0,0,0,.5) 74%, rgba(0,0,0,.2) 88%, transparent 100%) !important;
-    mask: linear-gradient(180deg, #000 0, #000 42%, rgba(0,0,0,.82) 58%, rgba(0,0,0,.5) 74%, rgba(0,0,0,.2) 88%, transparent 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::before { -webkit-mask: linear-gradient(180deg, #000 0, #000 36%, rgba(0,0,0,.8) 50%, rgba(0,0,0,.5) 62%, rgba(0,0,0,.22) 71%, rgba(0,0,0,.06) 77%, transparent 81%) !important;
+    mask: linear-gradient(180deg, #000 0, #000 36%, rgba(0,0,0,.8) 50%, rgba(0,0,0,.5) 62%, rgba(0,0,0,.22) 71%, rgba(0,0,0,.06) 77%, transparent 81%) !important; }
   html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, rgba(0,0,0,.36) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,.03) 34%,
       hsl(var(--th-h) 20% 8% / .34) 50%, hsl(var(--th-h) 20% 8% / .46) 66%, hsl(var(--th-h) 20% 8% / .3) 82%, hsl(var(--th-h) 20% 8% / .1) 93%, hsl(var(--th-h) 20% 8% / 0) 100%) !important;
     -webkit-mask: none !important; mask: none !important; }
