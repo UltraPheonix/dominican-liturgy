@@ -159,7 +159,7 @@ def main():
                 if len(A) == len(E):
                     for k, (a, e) in enumerate(zip(A, E)):
                         if ALL.match(plain(a)) or (A[0].startswith('<h>Responsori') and k > 1 and a.startswith('<r>℟')): continue     # (the parts repeated take their English from their own responsory)
-                        if e.strip() and PREP not in e and not a.startswith('§') and plain(a) != plain(e): EN.setdefault((F_kind(a), plain(a)), re.sub(r'^⟦\w*⟧', '', e))
+                        if e.strip() and PREP not in e and not a.startswith('§') and plain(a) != plain(e): EN.setdefault((F_kind(a), plain(a) + DG(a)), re.sub(r'^⟦\w*⟧', '', e))
     N = {'_fin': 1}; st = collections.Counter(); seen = {}; done = {}
     for f in sorted(glob.glob(base + '/20*/*.json')):
         D = json.load(open(f, encoding='utf-8')); B = D.get('b') or {}
@@ -196,8 +196,8 @@ def main():
                     Q = []
                     for a, e in M:
                         fl = re.match(r'^(⟦\w*⟧)?', a).group(0); b = a[len(fl):]; g = re.sub(r'^⟦\w*⟧', '', e)
-                        if b.strip() and not b.startswith('§') and (not g.strip() or PREP in g or (F_kind(b), plain(b)) in EN):
-                            x = EN.get((F_kind(b), plain(b)))
+                        if b.strip() and not b.startswith('§') and (not g.strip() or PREP in g or (F_kind(b), plain(b) + DG(b)) in EN):
+                            x = EN.get((F_kind(b), plain(b) + DG(b)))
                             m = re.match(r'^<([rh])>([^<]*)</\1>$', b)
                             if not x and m and not re.match(r'^[℣℟]', m.group(2)):
                                 t = F.ref_en(m.group(2).rstrip('.').replace('1. ', '1 ').replace('2. ', '2 ')); x = t and '<%s>%s</%s>' % (m.group(1), t, m.group(1))
@@ -230,6 +230,7 @@ def main():
     print('finish09: %d pieces (before: %d); %s; %d notes' % (len(N) - 1, len(C), dict(st), len(W)))
     if verb:
         for w, n in W.most_common(80): print('  ', n, *w)
+DG = lambda s: "".join(" " + x for x in re.findall(r"\d+", s))       # the numbers are part of the key: "Psalmus 4" is not "Psalmus 61" (17 Dec 2026)
 ALL = re.compile(r'^(?:alleluia ?)+$')
 def F_kind(l):
     l = re.sub(r'^⟦\w*⟧', '', l)

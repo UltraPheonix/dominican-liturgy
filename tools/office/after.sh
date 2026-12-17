@@ -1,0 +1,6 @@
+#!/bin/bash
+# after finish24.py (1954) or finish09.py (1909): the corrections settled on the page images, the numbers of the English, the rubrics of bearing.
+# Every step may be run again: a second run changes nothing.   tools/office/after.sh 1954|1909
+set -e; cd "$(dirname "$0")/../.."
+[ "$1" = 1954 ] && python3 tools/office/fix24.py
+python3 tools/office/ennum.py "$1"; python3 tools/office/posture.py "$1"

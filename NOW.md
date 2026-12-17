@@ -96,7 +96,7 @@ in the day files after build.py.
 an antiphon's melody is never put under a responsory. Prime's short responsory with every verse: Antiphonarium 1933 pp. 38-40 (op/AP38-*, AP39-*). **Invitatories** have their own keys ("iv...").
 **Nocturnale O.P. (Sandhofe 2004; Joseph's Drive):** tools/chant/nocturnale/noct.py reads the four PDFs' notes from their fonts, build.py -> nocturnale.json, fit.py puts our words under its notes
 (differences: adapted.json). It agrees with the 1933 and 1936 books note for note where both have a piece (cmpgb.py).
-**Bearing in choir (v542):** after finish24.py / finish09.py run `python3 tools/office/posture.py 1954` and `1909` (a second run changes nothing). Its lines are ⟦c⟧ (choir), ⟦cf⟧ (Full), and end ⟨n⟩, the paragraph of the Cæremoniale. Prostrations follow the ferial Preces (Brev. 1924 § XLI; 1909 § XXXVIII.6). build_rubrics.py writes an old head: restore rubrics.html and the head of caeremoniale.html after it.
+**Bearing in choir (v542):** after finish24.py / finish09.py run `tools/office/after.sh 1954` or `1909` (fix24, ennum, posture; a second run changes nothing). Its lines are ⟦c⟧ (choir), ⟦cf⟧ (Full), and end ⟨n⟩, the paragraph of the Cæremoniale. Prostrations follow the ferial Preces (Brev. 1924 § XLI; 1909 § XXXVIII.6). build_rubrics.py writes an old head: restore rubrics.html and the head of caeremoniale.html after it.
 **NEXT:** the tones of Veníte (Matutinum 1936 pp. 3-17) and Gloria Patri
 of responsories (pp. 18-19); the other Matins melodies (Matutinum 1936; 1862 by the chant reader); 25 lines of Duet's wrong-Latin list; the 1909 gaps (fill09.py); the notes of the 1933 scores against the scan; the nightly
 laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO § 6).

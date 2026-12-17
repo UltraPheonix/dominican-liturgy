@@ -345,6 +345,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Cæremoniale, Pars II cap. II art. I "De ordine et habitu servando in celebratione divini Officii" (nn. 632-682) on caeremoniale.html — done 17 Dec 2026, v542.
 - [x] 1909: the Pater noster before the lessons of each Nocturn (pp. 294-295), missing on 360 days — done 17 Dec 2026, v542.
 - [x] The switches Rubrics, Hymns and psalms, Another Hour, in choir / alone (1954) reachable in the Office's Settings (js/pages.js had dropped them) — done 17 Dec 2026, v542.
+- [x] Duet's list of suspect Latin, the last 25: 9 corrected on the page images (tools/office/fix24.py), the rest printed so in the books — done 17 Dec 2026, v543.
+- [x] English headings with the wrong number (every 1909 psalm said "Psalm 61", homilies and chapters in 1954): tools/office/ennum.py — done 17 Dec 2026, v543.
+- [ ] 1954 Martyrology at Prime from the Martyrologium O.P. 1925: read by two readers (tools/office/mart25), 365 days found; the slips pasted in this copy to be read by eye, then the moon and the movable feasts (pp. xxi-xxiii).
+- [ ] 1909 Martyrology: 2 December and a few other days badly read (tools/b09/fix/mart1890_c.json): read again on the scan.
 - [ ] The bearing at the Office of the Dead (All Souls), from its own place in the Cæremoniale.
 - [ ] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv).
 - [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor and readers (nn. 867 ff., 895 ff.).
