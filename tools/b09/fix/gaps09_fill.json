@@ -1702,5 +1702,1229 @@
   "pdf": 940,
   "checked": "unchecked",
   "note": "Hymnus Doctor egrégie., ut in j. Vesperis: the I Vespers hymn printed on p. 854 (v1 pdf 940), from the machine reading. It agrees word for word with the eye-checked printing of 30 June (v2 p. 556) except 'modo per' (no comma on 854, as machine-read); drop capitals D and S and the accent of 'ínstrue' restored. Check on the image."
+ },
+ "2026-11-21|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℣.</r> Intercéde pro nobis ad Dóminum Deum nostrum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 1079) prints the same B. M. V. responsory with Allelúia."
+ },
+ "2026-11-21|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℣.</r> Dei Génitrix intercéde pro nobis.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 1079) prints the same B. M. V. responsory with Allelúia."
+ },
+ "2026-11-21|Nona|5|7": {
+  "la": "<r>℟.br.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℣.</r> In delíciis tuis sancta Dei Génitrix.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 1079) prints the same B. M. V. responsory with Allelúia."
+ },
+ "2026-11-25|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.\n<r>℟.</r> Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.\n<r>℣.</r> Proptérea benedíxit te Deus in ætérnum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2026-11-25|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℣.</r> Inténde, próspere procéde, et regna.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2026-11-25|Nona|5|7": {
+  "la": "<r>℟.br.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℣.</r> Deus in médio ejus, non commovébitur.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2026-11-28|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Diffúsa est grátia * In lábiis tuis.\n<r>℟.</r> Diffúsa est grátia * In lábiis tuis.\n<r>℣.</r> Proptérea benedíxit te Deus in ætérnum.\n<r>℟.</r> In lábiis tuis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Diffúsa est grátia * In lábiis tuis.",
+  "vol": 1,
+  "page": "86*-98*",
+  "pdf": 1392,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune unius Virginis Martyris (eye-checked, v1 pdf 1392-1404 (book p. 86*-98*)): the day's page (v2 pdf 1096) says \"Ad Laudes et Horas. Omnia ut in Festo, servato modo diei infra Octavam Simplicem\", so the feast's responsory without the added Allelúia."
+ },
+ "2026-11-28|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Spécie tua * Et pulchritúdine tua.\n<r>℟.</r> Spécie tua * Et pulchritúdine tua.\n<r>℣.</r> Inténde, próspere procéde, et regna.\n<r>℟.</r> Et pulchritúdine tua.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Spécie tua * Et pulchritúdine tua.",
+  "vol": 1,
+  "page": "86*-98*",
+  "pdf": 1392,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune unius Virginis Martyris (eye-checked, v1 pdf 1392-1404 (book p. 86*-98*)): the day's page (v2 pdf 1096) says \"Ad Laudes et Horas. Omnia ut in Festo, servato modo diei infra Octavam Simplicem\", so the feast's responsory without the added Allelúia."
+ },
+ "2026-11-28|Nona|5|7": {
+  "la": "<r>℟.br.</r> Adjuvábit eam Deus * Vultu suo.\n<r>℟.</r> Adjuvábit eam Deus * Vultu suo.\n<r>℣.</r> Deus in médio ejus, non commovébitur.\n<r>℟.</r> Vultu suo.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Adjuvábit eam Deus * Vultu suo.",
+  "vol": 1,
+  "page": "86*-98*",
+  "pdf": 1392,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune unius Virginis Martyris (eye-checked, v1 pdf 1392-1404 (book p. 86*-98*)): the day's page (v2 pdf 1096) says \"Ad Laudes et Horas. Omnia ut in Festo, servato modo diei infra Octavam Simplicem\", so the feast's responsory without the added Allelúia."
+ },
+ "2026-11-30|Tertia|5|7": {
+  "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1026",
+  "pdf": 1108,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2026-11-30|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1026",
+  "pdf": 1108,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2026-11-30|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1026",
+  "pdf": 1108,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-02-11|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℣.</r> Intercéde pro nobis ad Dóminum Deum nostrum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v1 pdf 989) prints the same B. M. V. responsory."
+ },
+ "2027-02-11|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℣.</r> Dei Génitrix intercéde pro nobis.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v1 pdf 989) prints the same B. M. V. responsory."
+ },
+ "2027-02-11|Nona|5|7": {
+  "la": "<r>℟.br.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℣.</r> In delíciis tuis sancta Dei Génitrix.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v1 pdf 989) prints the same B. M. V. responsory."
+ },
+ "2027-03-07|Tertia|5|7": {
+  "la": "<r>℟.br.</r> Amávit eum Dóminus, * Et ornávit eum.\n<r>℟.</r> Amávit eum Dóminus, * Et ornávit eum.\n<r>℣.</r> Stolam glóriæ índuit eum.\n<r>℟.</r> Et ornávit eum.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Amávit eum Dóminus, * Et ornávit eum.",
+  "vol": 1,
+  "page": "67*-79*",
+  "pdf": 1373,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune unius Confessoris Pontificis (eye-checked, v1 pdf 1373-1385 (book p. 67*-79*)): the day's Office sends the Capitula, responsories and versicles to the Commune unius Confessoris."
+ },
+ "2027-03-07|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Justum dedúxit Dóminus * Per vias rectas.\n<r>℟.</r> Justum dedúxit Dóminus * Per vias rectas.\n<r>℣.</r> Et osténdit illi regnum Dei.\n<r>℟.</r> Per vias rectas.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Justum dedúxit Dóminus * Per vias rectas.",
+  "vol": 1,
+  "page": "67*-79*",
+  "pdf": 1373,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune unius Confessoris Pontificis (eye-checked, v1 pdf 1373-1385 (book p. 67*-79*)): the day's Office sends the Capitula, responsories and versicles to the Commune unius Confessoris."
+ },
+ "2027-03-07|Nona|5|7": {
+  "la": "<r>℟.br.</r> Justus ut palma florébit * In domo Dómini.\n<r>℟.</r> Justus ut palma florébit * In domo Dómini.\n<r>℣.</r> Sicut cedrus Líbani multiplicábitur.\n<r>℟.</r> In domo Dómini.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Justus ut palma florébit * In domo Dómini.",
+  "vol": 1,
+  "page": "67*-79*",
+  "pdf": 1373,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune unius Confessoris Pontificis (eye-checked, v1 pdf 1373-1385 (book p. 67*-79*)): the day's Office sends the Capitula, responsories and versicles to the Commune unius Confessoris."
+ },
+ "2027-05-24|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℣.</r> Intercéde pro nobis ad Dóminum Deum nostrum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 572) prints the same B. M. V. responsory."
+ },
+ "2027-05-24|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℣.</r> Dei Génitrix intercéde pro nobis.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 572) prints the same B. M. V. responsory."
+ },
+ "2027-05-24|Nona|5|7": {
+  "la": "<r>℟.br.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℣.</r> In delíciis tuis sancta Dei Génitrix.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 572) prints the same B. M. V. responsory."
+ },
+ "2027-06-29|Tertia|5|7": {
+  "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "54",
+  "pdf": 636,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-06-29|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "54",
+  "pdf": 636,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-06-29|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "54",
+  "pdf": 636,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-06-30|Tertia|5|5": {
+  "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 643,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-06-30|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 643,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-06-30|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 643,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-07-04|Tertia|5|7": {
+  "la": "<r>℟.br.</r> In omnem terram * Exívit sonus eórum.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Exívit sonus eórum.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.",
+  "vol": 1,
+  "page": "26*-35*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune unius vel plurium Apostolorum (eye-checked, v1 pdf 1332-1341 (book p. 26*-35*)): the day's page (v2 pdf 658) says \"Ad Tertiam, Sextam et Nonam. Omnia de Communi Apostolorum, pag. 35*\"."
+ },
+ "2027-07-04|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes * Super omnem terram.\n<r>℟.</r> Constítues eos príncipes * Super omnem terram.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Super omnem terram.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes * Super omnem terram.",
+  "vol": 1,
+  "page": "26*-35*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune unius vel plurium Apostolorum (eye-checked, v1 pdf 1332-1341 (book p. 26*-35*)): the day's page (v2 pdf 658) says \"Ad Tertiam, Sextam et Nonam. Omnia de Communi Apostolorum, pag. 35*\"."
+ },
+ "2027-07-04|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt * Amíci tui Deus.\n<r>℟.</r> Nimis honoráti sunt * Amíci tui Deus.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Amíci tui Deus.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt * Amíci tui Deus.",
+  "vol": 1,
+  "page": "26*-35*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune unius vel plurium Apostolorum (eye-checked, v1 pdf 1332-1341 (book p. 26*-35*)): the day's page (v2 pdf 658) says \"Ad Tertiam, Sextam et Nonam. Omnia de Communi Apostolorum, pag. 35*\"."
+ },
+ "2027-07-06|Tertia|5|5": {
+  "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "584",
+  "pdf": 666,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-07-06|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "584",
+  "pdf": 666,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-07-06|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "584",
+  "pdf": 666,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-07-09|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Lætámini in Dómino, et exsultáte justi, * Allelúia, allelúia.\n<r>℟.</r> Lætámini in Dómino, et exsultáte justi, * Allelúia, allelúia.\n<r>℣.</r> Et gloriámini omnes recti corde.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Lætámini in Dómino, et exsultáte justi, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "2",
+  "pdf": 675,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 675); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-07-09|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Exsúltent justi in conspéctu Dei, * Allelúia, allelúia.\n<r>℟.</r> Exsúltent justi in conspéctu Dei, * Allelúia, allelúia.\n<r>℣.</r> Et delecténtur in lætítia.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Exsúltent justi in conspéctu Dei, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "2",
+  "pdf": 675,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 675); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-07-09|Nona|5|7": {
+  "la": "<r>℟.br.</r> Justi autem in perpétuum vivent, * Allelúia, allelúia.\n<r>℟.</r> Justi autem in perpétuum vivent, * Allelúia, allelúia.\n<r>℣.</r> Et apud Dóminum est merces eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Justi autem in perpétuum vivent, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "594",
+  "pdf": 676,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 676); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-08-01|Tertia|5|7": {
+  "la": "<r>℟.br.</r> In omnem terram * Exívit sonus eórum.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Exívit sonus eórum.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.",
+  "vol": 1,
+  "page": "26*-35*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune unius vel plurium Apostolorum (eye-checked, v1 pdf 1332-1341 (book p. 26*-35*)): the day's own page (v2 pdf 721-722) prints the same responsories, without Allelúia."
+ },
+ "2027-08-01|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes * Super omnem terram.\n<r>℟.</r> Constítues eos príncipes * Super omnem terram.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Super omnem terram.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes * Super omnem terram.",
+  "vol": 1,
+  "page": "26*-35*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune unius vel plurium Apostolorum (eye-checked, v1 pdf 1332-1341 (book p. 26*-35*)): the day's own page (v2 pdf 721-722) prints the same responsories, without Allelúia."
+ },
+ "2027-08-01|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt * Amíci tui Deus.\n<r>℟.</r> Nimis honoráti sunt * Amíci tui Deus.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Amíci tui Deus.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt * Amíci tui Deus.",
+  "vol": 1,
+  "page": "26*-35*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune unius vel plurium Apostolorum (eye-checked, v1 pdf 1332-1341 (book p. 26*-35*)): the day's own page (v2 pdf 721-722) prints the same responsories, without Allelúia."
+ },
+ "2027-08-03|Tertia|5|7": {
+  "la": "<r>℟.br.</r> Glória et honóre * Coronásti eum Dómine.\n<r>℟.</r> Glória et honóre * Coronásti eum Dómine.\n<r>℣.</r> Et constituísti eum super ópera mánuum tuárum.\n<r>℟.</r> Coronásti eum Dómine.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Glória et honóre * Coronásti eum Dómine.",
+  "vol": 1,
+  "page": "38*-48*",
+  "pdf": 1344,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune unius Martyris Pontificis (eye-checked, v1 pdf 1344-1354 (book p. 38*-48*)): the day's own page (v2 pdf 724) prints the same responsory."
+ },
+ "2027-08-03|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Posuísti Dómine * Super caput ejus.\n<r>℟.</r> Posuísti Dómine * Super caput ejus.\n<r>℣.</r> Corónam de lápide pretióso.\n<r>℟.</r> Super caput ejus.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Posuísti Dómine * Super caput ejus.",
+  "vol": 1,
+  "page": "38*-48*",
+  "pdf": 1344,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune unius Martyris Pontificis (eye-checked, v1 pdf 1344-1354 (book p. 38*-48*)): the day's own page (v2 pdf 724) prints the same responsory."
+ },
+ "2027-08-03|Nona|5|7": {
+  "la": "<r>℟.br.</r> Magna est glória ejus * In salutári tuo.\n<r>℟.</r> Magna est glória ejus * In salutári tuo.\n<r>℣.</r> Glóriam et magnum decórem impónes super eum.\n<r>℟.</r> In salutári tuo.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Magna est glória ejus * In salutári tuo.",
+  "vol": 1,
+  "page": "38*-48*",
+  "pdf": 1344,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune unius Martyris Pontificis (eye-checked, v1 pdf 1344-1354 (book p. 38*-48*)): the day's own page (v2 pdf 724) prints the same responsory."
+ },
+ "2027-09-08|Tertia|5|7": {
+  "la": "<r>℟.br.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℣.</r> Intercéde pro nobis ad Dóminum Deum nostrum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 854) prints the same B. M. V. responsory."
+ },
+ "2027-09-08|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℣.</r> Dei Génitrix intercéde pro nobis.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 854) prints the same B. M. V. responsory."
+ },
+ "2027-09-08|Nona|5|7": {
+  "la": "<r>℟.br.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℣.</r> In delíciis tuis sancta Dei Génitrix.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 854) prints the same B. M. V. responsory."
+ },
+ "2027-11-21|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℣.</r> Intercéde pro nobis ad Dóminum Deum nostrum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Tertia from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 1079) prints the same B. M. V. responsory with Allelúia."
+ },
+ "2027-11-21|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.\n<r>℣.</r> Dei Génitrix intercéde pro nobis.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Post partum Virgo invioláta permansísti, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Sexta from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 1079) prints the same B. M. V. responsory with Allelúia."
+ },
+ "2027-11-21|Nona|5|7": {
+  "la": "<r>℟.br.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.\n<r>℣.</r> In delíciis tuis sancta Dei Génitrix.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Speciósa facta es, et suávis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1*-11*",
+  "pdf": 1115,
+  "checked": "image",
+  "note": "Short responsory at Nona from the Commune in Festis B. Mariæ Virginis (eye-checked, v2 pdf 1115-1125 (book p. 1*-11*)): the day's own page (v2 pdf 1079) prints the same B. M. V. responsory with Allelúia."
+ },
+ "2027-11-25|Tertia|5|5": {
+  "la": "<r>℟.br.</r> Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.\n<r>℟.</r> Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.\n<r>℣.</r> Proptérea benedíxit te Deus in ætérnum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-11-25|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℣.</r> Inténde, próspere procéde, et regna.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-11-25|Nona|5|7": {
+  "la": "<r>℟.br.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℣.</r> Deus in médio ejus, non commovébitur.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-11-30|Tertia|5|7": {
+  "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1026",
+  "pdf": 1108,
+  "checked": "unchecked",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-11-30|Sexta|5|7": {
+  "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1026",
+  "pdf": 1108,
+  "checked": "unchecked",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-11-30|Nona|5|7": {
+  "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
+  "vol": 2,
+  "page": "1026",
+  "pdf": 1108,
+  "checked": "unchecked",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+ },
+ "2027-10-04|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-04|Vespera|12|4": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-05|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-05|Vespera|12|4": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-06|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-06|Vespera|12|4": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-07|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-07|Vespera|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-08|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-08|Vespera|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-09|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-09|Vespera|12|4": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-10|Laudes|11|5": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2027-10-10|Vespera|12|4": {
+  "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "871-872",
+  "pdf": 953,
+  "checked": "image",
+  "note": "Oration of the Octave of the Holy Rosary, read from the page image where the book prints it for the Octave memorial (S. Birgitta, v2 pdf 953-954, book pp. 871-872; it prints \"Deus cujus\" with no comma). Conclusion written out as the builder writes \"Per eúmdem\"."
+ },
+ "2026-11-14|Vespera|12|4": {
+  "la": "Orémus.\nPræsta, quæsumus omnípotens Deus: ut semper rationabília meditántes, quæ tibi sunt plácita et dictis exsequámur et factis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-15 (XXIII of 24 post Octavam Trinitatis this year): its prayer, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-15|Laudes|11|2": {
+  "la": "<r>Ant.</r> Símile est regnum cælórum grano sinápis: quod mínimum est ómnibus semínibus: cum autem créverit, majus est ómnibus oléribus.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-15 (XXIII of 24 post Octavam Trinitatis this year): its Benedictus antiphon, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-15|Laudes|11|5": {
+  "la": "Orémus.\nPræsta, quæsumus omnípotens Deus: ut semper rationabília meditántes, quæ tibi sunt plácita et dictis exsequámur et factis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-15 (XXIII of 24 post Octavam Trinitatis this year): its prayer, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-15|Vespera|12|1": {
+  "la": "<r>Ant.</r> Símile est regnum cælórum ferménto, quod accéptum múlier abscóndit in farínæ satis tribus, donec fermentátum est totum.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-15 (XXIII of 24 post Octavam Trinitatis this year): its Magnificat antiphon (II Vespers), from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-15|Vespera|12|4": {
+  "la": "Orémus.\nPræsta, quæsumus omnípotens Deus: ut semper rationabília meditántes, quæ tibi sunt plácita et dictis exsequámur et factis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-15 (XXIII of 24 post Octavam Trinitatis this year): its prayer, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-21|Vespera|12|4": {
+  "la": "Orémus.\nExcita, quæsumus Dómine, tuórum fidélium voluntátes: ut divíni óperis fructum propénsius exsequéntes, pietátis tuæ remédia majóra percípiant. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-22 (XXIV and last of 24 post Octavam Trinitatis this year): its prayer, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-22|Laudes|11|2": {
+  "la": "<r>Ant.</r> Cum vidéritis abominatiónem desolatiónis, quæ dicta est a Daniéle prophéta, stantem in loco sancto, qui legit intélligat.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-22 (XXIV and last of 24 post Octavam Trinitatis this year): its Benedictus antiphon, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-22|Laudes|11|5": {
+  "la": "Orémus.\nExcita, quæsumus Dómine, tuórum fidélium voluntátes: ut divíni óperis fructum propénsius exsequéntes, pietátis tuæ remédia majóra percípiant. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-22 (XXIV and last of 24 post Octavam Trinitatis this year): its prayer, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-22|Vespera|12|1": {
+  "la": "<r>Ant.</r> Amen dico vobis quia non præteríbit generátio hæc donec ómnia fiant. Cælum et terra transíbunt, verba autem mea non transíbunt, dicit Dóminus.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-22 (XXIV and last of 24 post Octavam Trinitatis this year): its Magnificat antiphon (II Vespers), from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-22|Vespera|12|4": {
+  "la": "Orémus.\nExcita, quæsumus Dómine, tuórum fidélium voluntátes: ut divíni óperis fructum propénsius exsequéntes, pietátis tuæ remédia majóra percípiant. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2026-11-22 (XXIV and last of 24 post Octavam Trinitatis this year): its prayer, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-06|Vespera|13|4": {
+  "la": "Orémus.\nFamíliam tuam, quæsumus Dómine, contínua pietáte custódi: ut quæ in sola spe grátiæ cæléstis innítitur, tua semper protectióne muniátur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "364-365",
+  "pdf": 446,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-07 (XXIII of 25 post Octavam Trinitatis this year): its prayer, from the IV Sunday after the Octave of the Epiphany, resumed, v2 pdf 446, book p. 364-365, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-07|Laudes|12|1": {
+  "la": "<r>Ant.</r> Dómimine, nonne bonum semen seminásti in agro tuo? Unde ergo habet zizánia? Et ait illis: Hoc fecit inímicus homo.",
+  "vol": 2,
+  "page": "364-365",
+  "pdf": 446,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-07 (XXIII of 25 post Octavam Trinitatis this year): its Benedictus antiphon, from the IV Sunday after the Octave of the Epiphany, resumed, v2 pdf 446, book p. 364-365, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-07|Laudes|12|4": {
+  "la": "Orémus.\nFamíliam tuam, quæsumus Dómine, contínua pietáte custódi: ut quæ in sola spe grátiæ cæléstis innítitur, tua semper protectióne muniátur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "364-365",
+  "pdf": 446,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-07 (XXIII of 25 post Octavam Trinitatis this year): its prayer, from the IV Sunday after the Octave of the Epiphany, resumed, v2 pdf 446, book p. 364-365, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-07|Vespera|13|1": {
+  "la": "<r>Ant.</r> Collígite primum zizánia, et alligáte ea in fascículos ad comburéndum: tríticum autem congregáte in hórreum meum, dicit Dóminus.",
+  "vol": 2,
+  "page": "364-365",
+  "pdf": 446,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-07 (XXIII of 25 post Octavam Trinitatis this year): its Magnificat antiphon (II Vespers), from the IV Sunday after the Octave of the Epiphany, resumed, v2 pdf 446, book p. 364-365, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-07|Vespera|13|4": {
+  "la": "Orémus.\nFamíliam tuam, quæsumus Dómine, contínua pietáte custódi: ut quæ in sola spe grátiæ cæléstis innítitur, tua semper protectióne muniátur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "364-365",
+  "pdf": 446,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-07 (XXIII of 25 post Octavam Trinitatis this year): its prayer, from the IV Sunday after the Octave of the Epiphany, resumed, v2 pdf 446, book p. 364-365, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-13|Vespera|11|5": {
+  "la": "Orémus.\nPræsta, quæsumus omnípotens Deus: ut semper rationabília meditántes, quæ tibi sunt plácita et dictis exsequámur et factis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-14 (XXIV of 25 post Octavam Trinitatis this year): its prayer, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-14|Laudes|11|2": {
+  "la": "<r>Ant.</r> Símile est regnum cælórum grano sinápis: quod mínimum est ómnibus semínibus: cum autem créverit, majus est ómnibus oléribus.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-14 (XXIV of 25 post Octavam Trinitatis this year): its Benedictus antiphon, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-14|Laudes|11|5": {
+  "la": "Orémus.\nPræsta, quæsumus omnípotens Deus: ut semper rationabília meditántes, quæ tibi sunt plácita et dictis exsequámur et factis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-14 (XXIV of 25 post Octavam Trinitatis this year): its prayer, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-14|Vespera|12|1": {
+  "la": "<r>Ant.</r> Símile est regnum cælórum ferménto, quod accéptum múlier abscóndit in farínæ satis tribus, donec fermentátum est totum.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-14 (XXIV of 25 post Octavam Trinitatis this year): its Magnificat antiphon (II Vespers), from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-14|Vespera|12|4": {
+  "la": "Orémus.\nPræsta, quæsumus omnípotens Deus: ut semper rationabília meditántes, quæ tibi sunt plácita et dictis exsequámur et factis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "365-367",
+  "pdf": 447,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-14 (XXIV of 25 post Octavam Trinitatis this year): its prayer, from the V Sunday after the Octave of the Epiphany, resumed, v2 pdf 447, book p. 365-367, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-20|Vespera|12|4": {
+  "la": "Orémus.\nExcita, quæsumus Dómine, tuórum fidélium voluntátes: ut divíni óperis fructum propénsius exsequéntes, pietátis tuæ remédia majóra percípiant. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-21 (XXV and last of 25 post Octavam Trinitatis this year): its prayer, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-21|Laudes|11|2": {
+  "la": "<r>Ant.</r> Cum vidéritis abominatiónem desolatiónis, quæ dicta est a Daniéle prophéta, stantem in loco sancto, qui legit intélligat.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-21 (XXV and last of 25 post Octavam Trinitatis this year): its Benedictus antiphon, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-21|Laudes|11|5": {
+  "la": "Orémus.\nExcita, quæsumus Dómine, tuórum fidélium voluntátes: ut divíni óperis fructum propénsius exsequéntes, pietátis tuæ remédia majóra percípiant. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-21 (XXV and last of 25 post Octavam Trinitatis this year): its prayer, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-21|Vespera|12|1": {
+  "la": "<r>Ant.</r> Amen dico vobis quia non præteríbit generátio hæc donec ómnia fiant. Cælum et terra transíbunt, verba autem mea non transíbunt, dicit Dóminus.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-21 (XXV and last of 25 post Octavam Trinitatis this year): its Magnificat antiphon (II Vespers), from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2027-11-21|Vespera|12|4": {
+  "la": "Orémus.\nExcita, quæsumus Dómine, tuórum fidélium voluntátes: ut divíni óperis fructum propénsius exsequéntes, pietátis tuæ remédia majóra percípiant. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "359-360",
+  "pdf": 441,
+  "checked": "image",
+  "note": "Memorial of the Sunday 2027-11-21 (XXV and last of 25 post Octavam Trinitatis this year): its prayer, from Dominica XXII. et ultima post Octavam Trinitatis, v2 pdf 441, book p. 359-360, eye-checked. Which Sunday is set by the rubric on p. 358 (v2 pdf 440): when there are more than 22 Sundays, the spare Sundays after the Octave of the Epiphany are resumed after the 21st, and the 22nd et ultima comes last."
+ },
+ "2026-11-21|Tertia|5|3": {
+  "la": "<r>Eccli. 24.</r>\nEgo quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "5",
+  "pdf": 1079,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 1079) says \"Ad Tertiam. Capitulum Ego quasi vitis., ut in Laudibus\"."
+ },
+ "2026-11-25|Tertia|5|3": {
+  "la": "<r>Eccli. 51.</r>\nConfitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 1095) says \"Ad Tertiam. Capitulum Confitébor tibi., ut in Laudibus\"."
+ },
+ "2026-11-28|Tertia|5|3": {
+  "la": "<r>Eccli. 51.</r>\nConfitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "4",
+  "pdf": 1096,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 1096) says \"Ad Laudes et Horas. Omnia ut in Festo\", and the feast's Tertia takes the Lauds chapter."
+ },
+ "2026-12-18|Tertia|5|3": {
+  "la": "<r>Isa. 7.</r>\nEcce Virgo concípiet, et páriet fílium, et vocábitur nomen ejus Emmánuel. Butyrum et mel cómedet, ut sciat reprobáre malum, et elígere bonum.\n<r>℟.</r> Deo grátias.",
+  "vol": 1,
+  "page": "",
+  "pdf": 827,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v1 pdf 827) says \"Ad Tertiam. Capitulum Ecce Virgo concípiet., ut in Laudibus\"."
+ },
+ "2027-02-11|Tertia|5|3": {
+  "la": "<r>Eccli. 24.</r>\nEgo quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis.\n<r>℟.</r> Deo grátias.",
+  "vol": 1,
+  "page": "",
+  "pdf": 989,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v1 pdf 989) says \"Ad Tertiam. Capitulum Ego quasi vitis., ut in Laudibus\"."
+ },
+ "2027-02-17|Tertia|5|3": {
+  "la": "<r>Hebr. 11.</r>\nSancti per fidem vicérunt regna, operáti sunt justítiam, adépti sunt repromissiónes, in Christo Jesu Dómino nostro.\n<r>℟.</r> Deo grátias.",
+  "vol": 1,
+  "page": "",
+  "pdf": 1007,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v1 pdf 1007) says \"Ad Tertiam. Capitulum Sancti per fidem., ut in Laudibus\"."
+ },
+ "2027-05-24|Tertia|5|3": {
+  "la": "<r>Eccli. 24.</r>\nAb inítio, et ante sæcula creáta sum, et usque ad futúrum sæculum non désinam, et in habitatióne sancta coram ipso ministrávi.\n<r>℟.</r> Deo grátias.",
+  "vol": 1,
+  "page": "1180",
+  "pdf": 1266,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v1 pdf 1266) prints the Tertia chapter in full, the same as the Lauds chapter."
+ },
+ "2027-06-30|Tertia|5|3": {
+  "la": "<r>Philipp. 1.</r>\nMagnificábitur Christus in córpore meo, sive per vitam, sive per mortem. Mihi enim vívere Christus est, et mori lucrum.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "",
+  "pdf": 643,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 643) says \"Ad Tertiam. Capitulum Magnificábitur Christus., ut in Laudibus\"."
+ },
+ "2027-07-06|Tertia|5|3": {
+  "la": "<r>Ephes. 2.</r>\nJam non estis hóspites, et ádvenæ: sed estis cives sanctórum, et doméstici Dei: superædificáti super fundaméntum Apostolórum, et Prophetárum, ipso summo angulári lápide Christo Jesu.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "584",
+  "pdf": 666,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 666) says \"Ad Tertiam. Capitulum Jam non estis hóspites., ut in Laudibus\"."
+ },
+ "2027-07-09|Tertia|5|3": {
+  "la": "<r>Apoc. 12.</r>\nSancti vicérunt propter sánguinem Agni, et propter verbum testimónii sui: et non dilexérunt ánimas suas usque ad mortem.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "2",
+  "pdf": 675,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 675) says \"Ad Tertiam. Capitulum Sancti vicérunt., ut in Laudibus\"."
+ },
+ "2027-11-21|Tertia|5|3": {
+  "la": "<r>Eccli. 24.</r>\nEgo quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "5",
+  "pdf": 1079,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 1079) says \"Ad Tertiam. Capitulum Ego quasi vitis., ut in Laudibus\"."
+ },
+ "2027-11-25|Tertia|5|3": {
+  "la": "<r>Eccli. 51.</r>\nConfitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne.\n<r>℟.</r> Deo grátias.",
+  "vol": 2,
+  "page": "",
+  "pdf": 1095,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v2 pdf 1095) says \"Ad Tertiam. Capitulum Confitébor tibi., ut in Laudibus\"."
+ },
+ "2027-12-18|Tertia|5|3": {
+  "la": "<r>Isa. 7.</r>\nEcce Virgo concípiet, et páriet fílium, et vocábitur nomen ejus Emmánuel. Butyrum et mel cómedet, ut sciat reprobáre malum, et elígere bonum.\n<r>℟.</r> Deo grátias.",
+  "vol": 1,
+  "page": "",
+  "pdf": 827,
+  "checked": "image",
+  "note": "Chapter at Tertia copied from the day's Lauds chapter as built: the day's page (v1 pdf 827) says \"Ad Tertiam. Capitulum Ecce Virgo concípiet., ut in Laudibus\"."
+ },
+ "2026-11-30|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Andrew: the hymn Exsúltet cælum is printed at I Vespers (v2 pdf 1103) and Matins takes it \"ut in j. Vesperis\" (pdf 1104); its text is the Common's, p. 26*."
+ },
+ "2026-12-20|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Thomas: \"Omnia de Communi Apostolorum, pag. 26*, præter hic posita\" (v1 pdf 830)."
+ },
+ "2026-12-21|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Thomas: \"Omnia de Communi Apostolorum, pag. 26*, præter hic posita\" (v1 pdf 830)."
+ },
+ "2027-01-24|Vespera|7|3": {
+  "la": "Doctor egrégie Paule mores ínstrue,<br> Et mente polum nos transférre sátage:<br> Donec perféctum largiátur plénius,<br> Evacuáto quod ex parte gérimus.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas atque jubilátio,<br> In unitáte, cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
+  "vol": 1,
+  "page": "854",
+  "pdf": 940,
+  "checked": "unchecked",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: Conversion of S. Paul: the hymn Doctor egrégie is printed at I Vespers (v1 pdf 940) and II Vespers takes it again (pdf 945)."
+ },
+ "2027-01-25|Vespera|7|3": {
+  "la": "Doctor egrégie Paule mores ínstrue,<br> Et mente polum nos transférre sátage:<br> Donec perféctum largiátur plénius,<br> Evacuáto quod ex parte gérimus.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas atque jubilátio,<br> In unitáte, cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
+  "vol": 1,
+  "page": "854",
+  "pdf": 940,
+  "checked": "unchecked",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: Conversion of S. Paul: the hymn Doctor egrégie is printed at I Vespers (v1 pdf 940) and II Vespers takes it again (pdf 945)."
+ },
+ "2027-02-21|Vespera|8|3": {
+  "la": "Jam bone Pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo cláudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
+  "vol": 1,
+  "page": "",
+  "pdf": 1017,
+  "checked": "unchecked",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: Chair of S. Peter at Antioch: \"Hymnus Jam bone pastor., ut infra ad Matutinum\" at I Vespers (v1 pdf 1017)."
+ },
+ "2027-02-23|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-02-24|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-06-10|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-06-11|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-07-06|Vespera|7|3": {
+  "la": "Aurea luce et decóre róseo,<br> Lux lucis, omne perfudísti sæculum,<br> Décorans cælos ínclyto martyrio<br> Hac sacra die, quæ dat reis véniam.\n\nJanitor cæli, Doctor orbis páriter,<br> Júdices sæcli, vera mundi lúmina,<br> Per crucem alter, alter ense triúmphans,<br> Vitæ senátum laureáti póssident.\n\nOlivæ binæ pietátis únicæ,<br> Fide devótos, spe robústos máxime,<br> Fonte replétos caritátis géminæ,<br> Post mortem carnis impetráte vívere.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte, cui manet impérium,<br> Ex tunc, et modo, per ætérna sæcula.\nAmen.",
+  "vol": 2,
+  "page": "579",
+  "pdf": 661,
+  "checked": "image",
+  "note": "Vespers hymn: Octave of SS. Peter and Paul: II Vespers \"Capitulum Jam non estis hóspites. et Hymnus Aurea luce. ut in j. Vesperis, pag. 579\" (v2 pdf 666); text from the eye-checked I Vespers, pdf 661."
+ },
+ "2027-07-10|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-07-25|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-08-01|Vespera|7|3": {
+  "la": "Jam bone pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo cláudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte, cui manet impérium,<br> Ex tunc, et modo, per ætérna sæcula\nAmen.",
+  "vol": 2,
+  "page": "635",
+  "pdf": 717,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Peter's Chains: II Vespers \"Capitulum Petrus quidem. et Hymnus Jam bone pastor., ut in j. Vesperis, pag. 635\" (v2 pdf 722)."
+ },
+ "2027-08-23|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-08-24|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-09-20|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-09-21|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-10-17|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "36*",
+  "pdf": 1342,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Luke: Vespers of the Commune Evangelistæ, p. 36*."
+ },
+ "2027-10-18|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "36*",
+  "pdf": 1342,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Luke: Vespers of the Commune Evangelistæ, p. 36*."
+ },
+ "2027-10-27|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-10-28|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: the day's Vespers are of the Commune Apostolorum (the chapter Jam non estis and versicle are built from it)."
+ },
+ "2027-11-30|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Andrew: the hymn Exsúltet cælum is printed at I Vespers (v2 pdf 1103) and Matins takes it \"ut in j. Vesperis\" (pdf 1104); its text is the Common's, p. 26*."
+ },
+ "2027-12-20|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Thomas: \"Omnia de Communi Apostolorum, pag. 26*, præter hic posita\" (v1 pdf 830)."
+ },
+ "2027-12-21|Vespera|7|3": {
+  "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
+  "vol": 1,
+  "page": "26*",
+  "pdf": 1332,
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: S. Thomas: \"Omnia de Communi Apostolorum, pag. 26*, præter hic posita\" (v1 pdf 830)."
+ },
+ "2027-05-24|Laudes|10|8": {
+  "la": "Omnipotens et miséricors Deus, qui, ad defensiónem pópuli christiáni, in beatíssima Vírgine María perpétuum auxílium mirabíliter constituísti: concéde propítius ut tali præsídio muníti certántes in vita, victóriam de hoste malígno cónsequi valeámus in morte. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "486-493",
+  "pdf": 568,
+  "checked": "image",
+  "note": "Oration: B. M. V. Auxilium Christianorum: the oration printed at I Vespers and Lauds (v2 pdf 568-575, eye-checked). Conclusion written out as the builder writes it."
+ },
+ "2027-05-24|Vespera|10|8": {
+  "la": "Omnipotens et miséricors Deus, qui, ad defensiónem pópuli christiáni, in beatíssima Vírgine María perpétuum auxílium mirabíliter constituísti: concéde propítius ut tali præsídio muníti certántes in vita, victóriam de hoste malígno cónsequi valeámus in morte. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "486-493",
+  "pdf": 568,
+  "checked": "image",
+  "note": "Oration: B. M. V. Auxilium Christianorum: the oration printed at I Vespers and Lauds (v2 pdf 568-575, eye-checked). Conclusion written out as the builder writes it."
+ },
+ "2027-05-24|Tertia|7|8": {
+  "la": "Omnipotens et miséricors Deus, qui, ad defensiónem pópuli christiáni, in beatíssima Vírgine María perpétuum auxílium mirabíliter constituísti: concéde propítius ut tali præsídio muníti certántes in vita, victóriam de hoste malígno cónsequi valeámus in morte. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "486-493",
+  "pdf": 568,
+  "checked": "image",
+  "note": "Oration: B. M. V. Auxilium Christianorum: the oration printed at I Vespers and Lauds (v2 pdf 568-575, eye-checked). Conclusion written out as the builder writes it."
+ },
+ "2027-05-24|Sexta|7|8": {
+  "la": "Omnipotens et miséricors Deus, qui, ad defensiónem pópuli christiáni, in beatíssima Vírgine María perpétuum auxílium mirabíliter constituísti: concéde propítius ut tali præsídio muníti certántes in vita, victóriam de hoste malígno cónsequi valeámus in morte. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "486-493",
+  "pdf": 568,
+  "checked": "image",
+  "note": "Oration: B. M. V. Auxilium Christianorum: the oration printed at I Vespers and Lauds (v2 pdf 568-575, eye-checked). Conclusion written out as the builder writes it."
+ },
+ "2027-05-24|Nona|7|8": {
+  "la": "Omnipotens et miséricors Deus, qui, ad defensiónem pópuli christiáni, in beatíssima Vírgine María perpétuum auxílium mirabíliter constituísti: concéde propítius ut tali præsídio muníti certántes in vita, victóriam de hoste malígno cónsequi valeámus in morte. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "486-493",
+  "pdf": 568,
+  "checked": "image",
+  "note": "Oration: B. M. V. Auxilium Christianorum: the oration printed at I Vespers and Lauds (v2 pdf 568-575, eye-checked). Conclusion written out as the builder writes it."
+ },
+ "2027-06-14|Vespera|10|8": {
+  "la": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "510",
+  "pdf": 592,
+  "checked": "image",
+  "note": "Oration: I Vespers of the Translation of S. Peter Martyr (Magnificat O Petre Martyr): the page prints the oration Præsta, quæsumus (v2 pdf 592, again at Lauds pdf 597); text as eye-checked for the Octave of S. Peter Martyr (pdf 504). Conclusion written out as the builder writes it."
+ },
+ "2027-06-15|Laudes|10|8": {
+  "la": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "510",
+  "pdf": 592,
+  "checked": "image",
+  "note": "Oration: Translation of S. Peter Martyr: the page prints the oration Præsta, quæsumus (v2 pdf 592, again at Lauds pdf 597); text as eye-checked for the Octave of S. Peter Martyr (pdf 504). Conclusion written out as the builder writes it."
+ },
+ "2027-06-15|Vespera|10|8": {
+  "la": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "510",
+  "pdf": 592,
+  "checked": "image",
+  "note": "Oration: Translation of S. Peter Martyr: the page prints the oration Præsta, quæsumus (v2 pdf 592, again at Lauds pdf 597); text as eye-checked for the Octave of S. Peter Martyr (pdf 504). Conclusion written out as the builder writes it."
+ },
+ "2027-06-15|Tertia|9|8": {
+  "la": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "510",
+  "pdf": 592,
+  "checked": "image",
+  "note": "Oration: Translation of S. Peter Martyr: the page prints the oration Præsta, quæsumus (v2 pdf 592, again at Lauds pdf 597); text as eye-checked for the Octave of S. Peter Martyr (pdf 504). Conclusion written out as the builder writes it."
+ },
+ "2027-06-15|Sexta|9|8": {
+  "la": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "510",
+  "pdf": 592,
+  "checked": "image",
+  "note": "Oration: Translation of S. Peter Martyr: the page prints the oration Præsta, quæsumus (v2 pdf 592, again at Lauds pdf 597); text as eye-checked for the Octave of S. Peter Martyr (pdf 504). Conclusion written out as the builder writes it."
+ },
+ "2027-06-15|Nona|9|8": {
+  "la": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "510",
+  "pdf": 592,
+  "checked": "image",
+  "note": "Oration: Translation of S. Peter Martyr: the page prints the oration Præsta, quæsumus (v2 pdf 592, again at Lauds pdf 597); text as eye-checked for the Octave of S. Peter Martyr (pdf 504). Conclusion written out as the builder writes it."
+ },
+ "2027-09-03|Vespera|11|8": {
+  "la": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "733",
+  "pdf": 815,
+  "checked": "image",
+  "note": "Oration: I Vespers of the Octave of S. Augustine (Magnificat Conféssor Dómini Augustíne): \"Oratio ut in j. Vesperis Festi, pag. 728\" (v2 pdf 832); the feast's oration, eye-checked on pdf 815. Conclusion written out as the builder writes it."
+ },
+ "2027-09-04|Laudes|10|8": {
+  "la": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "733",
+  "pdf": 815,
+  "checked": "image",
+  "note": "Oration: Octave of S. Augustine: the Octave takes the feast's oration (\"ut in j. Vesperis Festi, pag. 728\", v2 pdf 832); eye-checked on pdf 815. Conclusion written out as the builder writes it."
+ },
+ "2027-09-04|Vespera|10|8": {
+  "la": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "733",
+  "pdf": 815,
+  "checked": "image",
+  "note": "Oration: Octave of S. Augustine: the Octave takes the feast's oration (\"ut in j. Vesperis Festi, pag. 728\", v2 pdf 832); eye-checked on pdf 815. Conclusion written out as the builder writes it."
+ },
+ "2027-09-04|Tertia|8|8": {
+  "la": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "733",
+  "pdf": 815,
+  "checked": "image",
+  "note": "Oration: Octave of S. Augustine: the Octave takes the feast's oration (\"ut in j. Vesperis Festi, pag. 728\", v2 pdf 832); eye-checked on pdf 815. Conclusion written out as the builder writes it."
+ },
+ "2027-09-04|Sexta|8|8": {
+  "la": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "733",
+  "pdf": 815,
+  "checked": "image",
+  "note": "Oration: Octave of S. Augustine: the Octave takes the feast's oration (\"ut in j. Vesperis Festi, pag. 728\", v2 pdf 832); eye-checked on pdf 815. Conclusion written out as the builder writes it."
+ },
+ "2027-09-04|Nona|8|8": {
+  "la": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "733",
+  "pdf": 815,
+  "checked": "image",
+  "note": "Oration: Octave of S. Augustine: the Octave takes the feast's oration (\"ut in j. Vesperis Festi, pag. 728\", v2 pdf 832); eye-checked on pdf 815. Conclusion written out as the builder writes it."
+ },
+ "2027-10-11|Laudes|10|8": {
+  "la": "Deus, qui Ecclésiam tuam, beáti Patris nostri Francísci méritis, fetu novæ prolis amplíficas: tríbue nobis ex ejus imitatióne terréna despícere, et cæléstium donórum semper participatióne gaudére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "854-863",
+  "pdf": 936,
+  "checked": "image",
+  "note": "Oration: Octave of S. Francis: what the Octave page does not print is as on the feast (v2 pdf 945-948); the feast's oration, eye-checked (pdf 936-945). Conclusion written out as the builder writes it."
+ },
+ "2027-10-11|Vespera|10|8": {
+  "la": "Deus, qui Ecclésiam tuam, beáti Patris nostri Francísci méritis, fetu novæ prolis amplíficas: tríbue nobis ex ejus imitatióne terréna despícere, et cæléstium donórum semper participatióne gaudére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "854-863",
+  "pdf": 936,
+  "checked": "image",
+  "note": "Oration: Octave of S. Francis: what the Octave page does not print is as on the feast (v2 pdf 945-948); the feast's oration, eye-checked (pdf 936-945). Conclusion written out as the builder writes it."
+ },
+ "2027-10-11|Tertia|8|8": {
+  "la": "Deus, qui Ecclésiam tuam, beáti Patris nostri Francísci méritis, fetu novæ prolis amplíficas: tríbue nobis ex ejus imitatióne terréna despícere, et cæléstium donórum semper participatióne gaudére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "854-863",
+  "pdf": 936,
+  "checked": "image",
+  "note": "Oration: Octave of S. Francis: what the Octave page does not print is as on the feast (v2 pdf 945-948); the feast's oration, eye-checked (pdf 936-945). Conclusion written out as the builder writes it."
+ },
+ "2027-10-11|Sexta|8|8": {
+  "la": "Deus, qui Ecclésiam tuam, beáti Patris nostri Francísci méritis, fetu novæ prolis amplíficas: tríbue nobis ex ejus imitatióne terréna despícere, et cæléstium donórum semper participatióne gaudére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "854-863",
+  "pdf": 936,
+  "checked": "image",
+  "note": "Oration: Octave of S. Francis: what the Octave page does not print is as on the feast (v2 pdf 945-948); the feast's oration, eye-checked (pdf 936-945). Conclusion written out as the builder writes it."
+ },
+ "2027-10-11|Nona|8|8": {
+  "la": "Deus, qui Ecclésiam tuam, beáti Patris nostri Francísci méritis, fetu novæ prolis amplíficas: tríbue nobis ex ejus imitatióne terréna despícere, et cæléstium donórum semper participatióne gaudére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+  "vol": 2,
+  "page": "854-863",
+  "pdf": 936,
+  "checked": "image",
+  "note": "Oration: Octave of S. Francis: what the Octave page does not print is as on the feast (v2 pdf 945-948); the feast's oration, eye-checked (pdf 936-945). Conclusion written out as the builder writes it."
  }
 }
