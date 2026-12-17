@@ -272,6 +272,7 @@ class Day:
         fixed = []; read_ = la
         for a, b in SLIPS:
             if a in la: la = la.replace(a, b); fixed.append('%s → %s' % (a.strip(), b.strip()))
+        la, cut = slips24.rubrics(la)                              # the rubrics printed after a piece are not its text
         la, fx = slips24.fix(la); fixed += fx                      # whole words corrected against the page
         la, mis = misprints(la)
         if missing:
@@ -286,6 +287,7 @@ class Day:
         if capnote: c += '; "℟. Deo grátias" by the rubric p. 17 (pdf 95): "Sicque ad omnia Capitula respondetur semper"'
         if fixed: c += ' (the reader\'s slip%s corrected: %s)' % ('s' if len(fixed) > 1 else '', '; '.join(fixed))
         c += misprint_note(mis)
+        if cut: c += '; printed there but not part of the text: ' + '; '.join('"%s"' % (x if len(x) < 160 else x[:150] + '...') for x in cut)
         if missing: c = (c + ' — ' if c else '') + PREP
         if c: self.k[li] = c
         self.h.setdefault(hour, []).append([li, ei])

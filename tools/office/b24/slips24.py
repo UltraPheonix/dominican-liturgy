@@ -161,7 +161,7 @@ Facultatis Facultátis 1313
 annua ánnua 1331
 invocant ínvocant 1341
 """.split('\n') if l.strip()]
-PHRASES = [('intercedéntibus beáti Domínico', 'intercedéntibus beátis Domínico'), ('Corónat Regem omnium', 'Corónat Regem ómnium'), ('mén tibus', 'méntibus'), ('men tibus', 'méntibus'), ('mens tibus', 'méntibus'), ('glóriæ induite eum', 'glóriæ índuit eum'), ('parsemper', 'par semper'), ('ECÉxit', 'porréxit'), ('Omniumsinguláriumgrátiárum', 'Omnium singulárium gratiárum'),
+PHRASES = [('sanctitáti simágine', 'sanctitátis imágine'), ('F range esuriénti', 'Frange esuriénti'), ('In manus tuas Dómine Comméndo', 'In manus tuas Dómine * Comméndo'), ('Joseph, decus,\nCatque nostræ Certa spes', 'Joseph, decus, atque nostræ\nCerta spes'), ('Joseph decus,\natque nostræ Certa spes', 'Joseph decus, atque nostræ\nCerta spes'), ('E míssus e castro', 'Emíssus e castro'), ('quib bus', 'quibus'), ('nutú que pendébat', 'nutúque pendébat'), ('intercedéntibus beáti Domínico', 'intercedéntibus beátis Domínico'), ('Corónat Regem omnium', 'Corónat Regem ómnium'), ('mén tibus', 'méntibus'), ('men tibus', 'méntibus'), ('mens tibus', 'méntibus'), ('glóriæ induite eum', 'glóriæ índuit eum'), ('parsemper', 'par semper'), ('ECÉxit', 'porréxit'), ('Omniumsinguláriumgrátiárum', 'Omnium singulárium gratiárum'),
            ('de quanatus est', 'de qua natus est'), ('Domí nico', 'Domínico'), ('Inter céde', 'Intercéde'), ('discurr erunt', 'discurrérunt'),
            ('Oquam pulchra', 'O quam pulchra'), ('non creditis quia', 'non credis quia'), ('vobis, expedit vobis', 'vobis, éxpedit vobis'),
            ('rite probatis', 'rite probátis'), ('prælia Dómini præliári', 'prœlia Dómini prœliári'), ('stúdio Hierosólymam', 'stúdio Jerosólymam')]
@@ -183,8 +183,10 @@ ACC = re.compile('[áéíóúýǽÁÉÍÓÚ]')
 def fix(la):
     """(text, corrections). A word read without its accent is corrected only beside accented text: the rubrics print no accents"""
     out = []
+    for x in re.findall(r'\w*\ufffd\w*', la): out.append('%s → %s' % (x, x.replace('\ufffd', 'át')))        # a sign the reader left unread, six times in the book, always "át" (pdf 478, 508, 906, 966, 1278, 614: read on the page images)
+    la = la.replace('\ufffd', 'át')
     for a, b in PHRASES:
-        if a in la: la = la.replace(a, b); out.append('%s → %s' % (a, b))
+        if a in la: la = la.replace(a, b); out.append(('%s → %s' % (a, b)).replace('\n', ' / '))
     def f(m):
         w = m.group(0)
         if w in WD:
@@ -196,3 +198,44 @@ def fix(la):
         return w
     la = TOK.sub(f, la)
     return la, out
+
+# ---- rubrics the book prints at the end of a piece, read into the piece itself (17 Dec 2026). They are not part of the prayed text: left out of it
+# and named in the row's citation. Each opening below was met in a built day and read on its page; tools/check/rubric_in_text.py finds new ones
+# (the book prints its rubrics without accents).
+_END = r'[^\n]*?(?=\n|$| Tu autem Dómine miserére nostri\.)'
+TAILS = [re.compile(x) for x in (
+    r'(?:(?<=\n)|^)(?:Totum Duplex|Semiduplex|Duplex|Simplex) (?=[A-ZÆŒ])',                       # the rank read with the prayer ("Duplex Oratio")
+    r' ?(?:¶ |— )?Ad Horas Psalmi de Dominica, ad Primam tamen' + _END,
+    r' (?:Ad Memoriam|Fit Memoria|Memoria) de (?:Cruce|B\.? Maria|beata Maria)' + _END,
+    r' Responsoria i{1,3}j? Nocturni Dominicæ' + _END,
+    r' Die \d{1,2} \(anno vero bissext' + _END,
+    r' Quando hæc Oratio dicitur ad Memoriam' + _END,
+    r' Hodie qui non intersunt Choro' + _END,
+    r' Cetera de Comm\. unius' + _END,
+    r' TEMPORE PASCHALI, ad ' + _END,
+    r' POST TRINITATEM omnia fiant' + _END,
+    r' (?:Utrumque )?Completorium (?:aut )?de (?:Dominica|Feria)' + _END,
+    r' Si Vigilia anticipetur Sabbato' + _END,
+    r' AD PRETIOSA Evangelium' + _END, r' Non fiat aliqua Memoria\.(?=\n|$)',
+    r' In j Vesperis et Laudibus Memoria S' + _END,
+    r' ?Psalmus ?Laudáte púeri, cum ceteris' + _END,
+    r' Ad Laudes Psalmi de Dominica' + _END, r' Ad Horas Antiphonæ et Psalmi de' + _END, r' Post tres Psalmos feriales additur' + _END,
+    r' \((?:Ex bulla Canon|Ex Aurelio Prudentio)[^)\n]*\)\.?',
+    r' \(Si in prima Dominica post Octavam' + _END,
+    r' Si Dominicæ post Octavam Trinitatis' + _END,
+    r' Postquam præcedens Historia' + _END,
+    r' Quoties R\. iij vel vj' + _END,
+    r' Hæc Oratio dicatur etiam ad Tertiam' + _END, r' Memoria de S\. Emerentiana Virgine et Martyre\.(?=\n|$)',
+    r' Hæc Historia Peto Dómine, dicatur hodie' + _END,
+    r'\n¶ Antiphonæ, tam per Annum' + _END, r'\n¶ Antiphona Allelúia, in hac' + _END,
+    r'\nIn Adventu: Antiphona, etiam ad Tertiam' + _END, r'\nPer Annum et Tempore Paschali: Ant\. Allelúia' + _END)]
+def rubrics(la):
+    """(text without the rubrics read into it, those rubrics)"""
+    cut = []
+    def f(m): x = m.group(0).strip(); cut.append(x) if x not in cut else None; return ''
+    for rx in TAILS: la = rx.sub(f, la)
+    la = re.sub(r'(<h>Capitulum</h>\n)(?:<r></r>\n)?((?:[1-4] )?[A-Z][a-zæ]+\.? \d+(?: et \d+)?) (?=[A-ZÆŒ][a-zæœáéíóúǽ])', r'\1<r>\2</r>\n', la)      # "2 Cor. 6 Hortámur": the reference read with the chapter
+    la = re.sub(r'\n<r>(Cap\. \d+)</r>\n(et \d+) (?=[A-ZÆŒ])', r'\n<r>\1 \2</r>\n', la)
+    if cut: la = re.sub(r'(Tu autem(?: Dómine)?(?: miserére nostri)?\.) Tu autem Dómine miserére nostri\.', 'Tu autem Dómine miserére nostri.', la)
+    la = re.sub(r'\n(Cap\. (?:\d+|[IVXL]+)(?: et \d+)?) (?=[A-ZÆŒ][a-zæœáéíóú])', r'\n<r>\1</r>\n', la)      # "Lectio j Cap. 3 | Et ait Dóminus": the chapter's number is a title
+    return la, cut

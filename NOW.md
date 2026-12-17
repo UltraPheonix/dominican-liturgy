@@ -70,22 +70,21 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
-17 Dec, 08:40: **Paschaltide saints done**: tools/office/b24/paschal24.py builds every day from the Monday after Low Sunday to the Friday before
-Pentecost's Vigil (ferias, Sundays, saints, greater feasts, St Joseph's octave, Ascension and octave, Memoriae). 5 Apr-14 May 2027 live
-except 27 Apr (B. Hosanna's proper lessons ij-iij are in none of our books: § 5). Live 1954: 116 days.
-**The reader's slips (all days):** the machine reading lost the s of "-átis" all over the book ("doctor veritáti" on 77 live days) and had
-some 400 other slips on live days. Found by tools/check/word_diff24.py (the two readings compared), doubtful words read on the page; the
-corrections are in tools/office/b24/fix/reading.json and slips24.py, applied to every row by assemble24.Day.add and named in its
-citation. For every new day: run `word_diff24.py days FILES` and `scan PAGES`, look at the page, add to fix/reading.json.
-The former day files that give the English are now in orig/ for every live day (26 were missing).
-**NEXT: (2) Lent saints.** season24 builds Lent ferias only when Vespers are of the feria; sancti24 only D/SD of the Common. Plan: lent24.py
-on the pattern of paschal24.py (one office() + one vespers-of() for feria, Sunday, saint, greater feast), Septuagesima to the Saturday
-before Palm Sunday. Blocks: no Scripture for the I Nocturn in Lent; labels missing for transferred Blesseds (S0214, S0111b, S0215, S0819b,
-S0303b); engine titles not matching the labels (02-12, 02-19, 03-01); TD/TD2/TD1/S in Lent; own homilies (03-12); Passiontide.
+17 Dec: **Paschaltide saints done** (paschal24.py, 5 Apr-14 May 2027; 27 Apr held, § 5). **Lent done**: Ash Wednesday to the Wednesday of Holy Week
+(10 Feb-24 Mar 2027) live except 11 Feb (Our Lady's Common). Live 1954: 155 days.
+**How Lent is built:** saints of every rank in sancti24.py (`_auto`: F from the Common, BIG with parts of its own; `lent_homily`,
+`n1_cue` "Post Cineres Lectiones ...", `compline_quad`; `fps` = own hymns but the feria's psalms, § XII.6); Ash Wednesday = feria_sept(ash=);
+ferias and Sundays, Passion and Palm Sunday, Monday to Wednesday of Holy Week in season24.py. Page quotes: notes/pagequotes_lent.md.
+**The reader's slips (all days):** corrections in tools/office/b24/fix/reading.json (words, ctx) and slips24.py (PHRASES, TAILS), applied to every row by
+assemble24.Day.add and named in its citation. For every new day: look for slips (tools/check/word_diff24.py `days FILES`, `scan PAGES`), read
+the doubtful words on the page, add them.
+**NEW CHECK: `python3 tools/check/rubric_in_text.py FILES`** (must give 0): rubrics the book prints after a prayer had been read into the
+prayed text on live days ("Utrumque Completorium de Dominica.", "Duplex Deus, qui ..."), hymns lacked their last strophes (S. Pius V, S. Antoninus,
+Crown of Thorns, S. Peter Martyr, S. Francis), and SS. Peter and Paul and S. Laurence had the prayer of I Vespers all day: all corrected.
+**NEXT: (3) Our Lady's feasts** (in work: sancti24 fam 'BVM', pp. 1*-12*), then the Lord, the Angels, the Cross, the Dedication.
 Set up first (re-create on a new container): worktree from origin/main; /home/claude labels+b24pages+b1924 (tools/setup_session.sh);
 engine dump for 2027: `node tools/office/orank_dump.js 2027 > /tmp/h2d/engine2027.json` (rerun.py reads it; check the format).
-Order: (1) done; (2) Lent saints: I Nocturn lessons in Lent ("no Scripture for DATE"), transferred Blesseds with no label (S0214, S0111b,
-S0215, S0819b, S0303b), engine titles not matching labels (02-12, 02-19, 03-01), TD/TD1/TD2 in Lent, Ash week, Passiontide;
+Order: (1) Paschaltide and (2) Lent done;
 (3) feasts of the Lord/Angels/Cross (14), Our Lady's Common p. 1* (6) and her Saturday Memoria by season (Officium B.M.V. in
 Sabbato pdf 2027-2028; 6), Advent saints (11); (4) the Memoriae still "in præparatione": Dominica (tempora24.sunday_units),
 octaves, Dedication, BVM feasts, plural Confessors (no Common set up: never use the single Confessor's); (5) Holy Week/Easter checks;

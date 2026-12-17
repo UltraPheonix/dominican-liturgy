@@ -333,6 +333,18 @@ def _(c, r, h, txt):
     want = COMPL[0] if c.e['completorium']['psalms'] == 'dom' else COMPL[c.dow]
     nums = [int(x) for x in re.findall(r'Psalmus (\d+)', txt)]
     return bool(nums) and nums[0] in want, 'psalms %s, want %s (%s)' % (nums[:4], want, c.e['completorium']['psalms'])
+@sp('compline_lent')
+def _(c, r, h, txt):
+    n = (easter(c.dt.year) - c.dt).days
+    if not 4 <= n <= 43: return None
+    of = c.en if c.e['vesperae']['of'] == 'next' and c.en else c.e
+    bad = []
+    if not re.search(r'Christe,? qui lux es', txt) or 'Te lucis' in txt: bad.append('hymn')
+    want = 'O Rex glori' if n <= 15 else 'M[eé]dia vita' if n <= 29 else 'Ev[ií]gila'
+    if not re.search(want, txt) and not re.search(r'Mari[aæ]', of.get('title') or ''): bad.append('Ant. ' + want)
+    pace = n > 15 and (c.dt.weekday() in (5, 6) or of.get('cls') in ('D', 'TD', 'TD1', 'TD2', 'OCTD'))
+    if pace != bool(re.search(r'Responsorium breve\][^\[]{0,40}In pace in id', txt)): bad.append('R. In pace' if pace else 'R. In manus')
+    return not bad, 'Lent Compline: ' + ', '.join(bad)
 @sp('memoriae')
 def _(c, r, h, txt):
     part = 'vesperae' if h == 'Vespera' else 'laudes'

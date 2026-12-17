@@ -582,7 +582,8 @@ def season_select(bl, ph):
     for b in bl:
         t = b['t'].strip()
         t = re.sub(r'^(X|℣)\.? (?=[A-Z])', 'V. ', t); t = re.sub(r'^V (?=[A-Z][a-zæ])', 'V. ', t); t = re.sub(r'^AD 1 VESPERAS', 'AD I VESPERAS', t)
-        m = re.match(r'^¶? ?Tempore (Resurrectionis|Ascensionis):?\s*(.*)$', t, re.S)
+        if re.match(r'^¶ Ultima Stropha utroque Tempore', t): cur = None; continue         # SS. Corona Spinea (pp. 1236, 1239): the last strophe said in either time
+        m = re.match(r'^¶? ?(?:Penultima Stropha )?Tempore (Resurrectionis|Ascensionis)(?! et ):?\.?\s*(.*)$', t, re.S)
         if m:
             cur = 'res' if m.group(1)[0] == 'R' else 'asc'; t = m.group(2).strip()
             if not t: continue
@@ -597,7 +598,6 @@ def season_select(bl, ph):
             out.append(dict(b, t=x, cat='Section-header' if x == 'AD PRETIOSA' else b['cat']))
     return out
 BIGS = {}
-DUAE = r'^¶? ?Duæ ultimæ Strophæ Tempore Resurrectionis'
 NOMS = {}
 def big_x(key, title, date, late=False):
     """the pieces the Proper prints for a greater feast, in sancti24's fp form, those missing from the detection found by hand rules"""
@@ -611,7 +611,6 @@ def big_x(key, title, date, late=False):
         X['cue'] = '"%s" (%s)' % (rt['t'].rstrip(' :'), cite([rt['pg']], False))
     def fp_of(blocks_):
         b2 = season_select(blocks_, ph)
-        b2 = [b for b in b2 if not re.match(DUAE, b['t'])]
         u = parts(b2)
         if 'v1' not in u and any(re.search(r'^Super Psalmos (de Dominica )?Ant', b['t']) for b in u['head']): u['v1'] = u['head']
         h = {}
@@ -622,7 +621,11 @@ def big_x(key, title, date, late=False):
             r1 = rr_read(u['v1'], r'^R\. (?=[A-ZÁÉÍÓÚÆ])'); fp['v1']['resp'] = next((x for x in r1 if re.search(r'\sV\.\s', x['l'][0])), None)
             vb = [b for b in u['v1'] if not (re.match(r'^V\. ', b['t']) and '—' in b['t'])]; fp['v1']['V'] = v_read(vb)
         if u.get('laud'): fp['laud_V'] = v_read(u['laud'])
-        if u.get('v2'): fp['v2']['V'] = v_read(u['v2'])
+        if u.get('v2'):
+            fp['v2']['V'] = v_read(u['v2']); c_ = fp['v2']['cap']; m_ = re.search(r'\bV\. ([^,]*)', c_['l'][0]) if c_ is not None and c_.get('cue') else None
+            if m_ and fp['v2']['V'] is not None and not Z.plainl(fp['v2']['V']['l'][0][3:]).startswith(Z.plainl(m_.group(1))[:12]):      # the V. named with the chapter "ut in j Vesperis"; the next one printed is a Memoria's
+                if fp['v1']['V'] is None or not Z.plainl(fp['v1']['V']['l'][0][3:]).startswith(Z.plainl(m_.group(1))[:12]): raise SystemExit('II Vespers: the V. %r not found' % m_.group(1))
+                fp['v2']['V'] = fp['v1']['V']
         if u.get('n1'): fp['noct'][0]['V'] = v_read([b for b in u['n1'] if '—' not in b['t']])
         for hk in ('tert', 'sext', 'non'):
             if fp['hours'].get(hk) and u.get(hk): fp['hours'][hk]['V'] = v_read([b for b in u[hk] if not re.search(r'^R\. .*Glória\b|Glória\. ', b['t'])])

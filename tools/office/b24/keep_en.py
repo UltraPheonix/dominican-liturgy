@@ -22,7 +22,7 @@ def main(a):
             for x in rows:
                 if len(x) < 2: continue
                 la, en = o['b'].get(x[0], ''), o['b'].get(x[1], '')
-                for t in {la, slips24.fix(la)[0]}:
+                for t in {la, slips24.fix(la)[0], slips24.fix(slips24.rubrics(la)[0])[0]}:
                     L, E = t.split('\n'), en.split('\n')
                     if len(L) == len(E):
                         for l, e in zip(L, E):

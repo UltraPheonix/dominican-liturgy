@@ -643,7 +643,7 @@ def feria_day(date, e):
         an = A.first(T.sec_hour(f, hk), r'^Per Annum\W*\s*Ant')
         T.group_psalms(day, H, [k for k, _, _ in hp_], A.ant_text(an['t']), an['pg'])
         key, nth = HS[hk]
-        Q = SEC[key]
+        Q = SEC[key] + (SEC.get(('f2', 'non'), []) if key == ('f2', 'sext') else [])          # proper24, when imported, splits None off in SEC itself
         # the heading at Sext, pdf 158, reads "AB OCTAVA EPIPHANIÆ AD CINERES :" in the machine text; the page image shows
         # "AB OCTAVA EPIPHANIÆ AD CINERES: ET AB OCTAVA TRINITATIS AD ADVENTUM:" (f1c, 17 Dec 2026)
         idx = [k for k, b in enumerate(Q) if re.match(r'^AB OCTAVA EPIPHANIÆ AD CINERES\s?:\s*ET AB OCTAVA TRINITATIS AD ADVENTUM', b['t'])

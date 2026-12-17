@@ -1,0 +1,11 @@
+# Page quotes for Lent (read on the page images or the reading of the 1924 Breviary, 17 Dec 2026)
+- p. [20] (pdf 40) § VIII.1: "In Totis Duplicibus communibus et infra ... quæ incidunt in Ferias majores propriam Homiliam habentes, semper dicenda erit Homilia Feriæ cum suis Responsoriis ferialibus ... nisi præfata Festa propriam Homiliam aut propria Responsoria habeant".
+- p. [22] (pdf 42) § XII.3-6: who has the Sunday's psalms; "Quod si aliquod ex Festis prædictis proprias ... habeat Antiphonas ... eas cum suis Psalmis ... retineat"; the Duplex without antiphons of its own: psalms of the feria.
+- p. [47]-[48] (pdf 67-68) § XLII.1, 5: Preces "cum de Feria agitur"; none with the Memoria of a Duplex; Prime and Compline only with a Semiduplex or less.
+- p. 438 (pdf 516): from Septuagesima Lauds "de 2 loco"; "Feria IV etiam tres ultimi ad Matutinum, dicuntur de 2 loco".
+- pp. 455-459 (pdf 533-537) Ash Wednesday; p. 457: "Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam ...; ad Vesperas autem dicantur propriæ"; p. 458: the seven penitential psalms after None (in choir); Preces at None to the Wednesday of Holy Week; p. 459: "Ordo hujus Feriæ servetur usque ad Vesperas proximi Sabbati exclusive" (so no Memoria of the feria at Saturday Vespers); "Si Vesperæ de Feria non fuerint, fiet de ea Memoria per Ant. Thesaurizáte".
+- pp. 52-53 (pdf 130-131), p. 463 (pdf 541): Compline in Lent (check54 rule COMPL-LENT).
+- p. 390 (pdf 468): the lessons end with Tu autem "nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus" (Jeremiah in Passiontide).
+- pp. 529-536 (pdf 607-614) Monday to Wednesday of Holy Week; p. 536: Vespers of Wednesday "Non dicantur Preces ... Non fiat aliqua Memoria", Compline without Salve Regina.
+- pp. 1160-1161 (pdf 1238-1239) S. Joseph: "Ad Horas Psalmi de Dominica, ad Primam tamen ut in Festis".
+- pp. 936-937 missing from the scan (Lauds of the Compassion of Our Lady): the antiphon of her Memoria from the 1909 Breviary (vol. I, p. 673), the same on p. 336 of the 1962 Breviary (image).

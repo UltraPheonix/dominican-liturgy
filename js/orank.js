@@ -379,7 +379,9 @@
   // ---------------------------------------------------------------- preces (§ XLII, pp. [47]-[48])
   function preces(d, cel, mems, vespOf) {
     var f = fromEaster(d), pasch = f >= 0 && f < 56, sat = d.getDay() === 6, out = {laudes: false, horae: false, nona: false, vesperae: false, prima: false, completorium: false, cite: '§ XLII (pp. [47]-[48])'};
-    var feria = /^(FER|FERM|VIG)$/.test(cel.cls);
+    // Ash Wednesday and Monday to Wednesday of Holy Week (major privileged ferias) too: Brev. 1924 p. 457-459 (pdf 535-537), the
+    // Kyrie printed at Lauds, the Hours and Vespers of Ash Wednesday; p. 458: "usque ad Feriam iv ante Cenam Domini inclusive"
+    var feria = /^(FER|FERM|VIG)$/.test(cel.cls) || (cel.cls === 'FERP' && /^(5aw|Quad6[mtw])$/.test(cel.key || ''));
     // § XLII.5: all the preces cease on ferias with a Memoria of a Totum Duplex communis or Duplex; with a Memoria of a
     // Semiduplex, Simplex or feast of three lessons, at Prime and Compline only
     var memD = mems.some(function (x) { return x.order === 4 || x.order === 5; }), memS = mems.some(function (x) { return x.order === 6 || x.order === 7 || x.order === 14; });
@@ -512,6 +514,10 @@
     // feria is commemorated on its own day); 20 Dec 2026 gave the Sunday and the feria, both "O Clavis" and "Excita"; advent
     // helper 16 Dec 2026
     if (v.of === 'next' && d.getDay() === 0) vm = vm.filter(function (x) { return x.kind !== 'feria'; });
+    // in Lent the feria ends before the Vespers of Saturday: on a Saturday whose feast keeps its II Vespers, the Memoria is that of the
+    // following Sunday, not of the feria as well (Brev. 1924 p. 459, pdf 537, Ash Wednesday: "Ordo hujus Feriæ servetur usque ad
+    // Vesperas proximi Sabbati exclusive"; the Vespers printed after each Saturday are those of the Sunday); 13 Feb 2027 gave both
+    if (v.of === 'cur' && d.getDay() === 6 && /^(quad|pass)$/.test(b.o.t.season)) vm = vm.filter(function (x) { return x.kind !== 'feria'; });
     // the Memoriae of three lessons (§ XXIX.6, p. [37]: "in I Vesperis et Laudibus"), of the feasts "solius Memoriae" (§ XIV.1,
     // p. [24]: "in primis Vesperis et in Laudibus") and of the octave days "solius Memoriae" (§ XXIII.1, p. [28]: they end "per
     // Memoriam in Laudibus diei Octavae") are not made in the II Vespers (Ordo 1944, 14 Jan.: St Felix at Lauds, not at the
