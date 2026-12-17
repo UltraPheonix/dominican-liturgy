@@ -372,8 +372,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] One language choice for the Office, four plain lines (Latin; Latin with psalms and readings in English; Latin and English; English) in place of two
       switches — done 17 Dec 2026, v551. Duet's PRs 51 (numbers), 52, 53 (940 lines) — v551.
 - [ ] Gloria Patri of the prolix responsories (Matutinum 1936 pp. 18-19).
-- [ ] Matins melodies with no notes yet (both Offices together): 79 invitatories, some 470 antiphons, 630 responsories, 70 hymns: to be read from the
-      Antiphonarium of 1862 and the Matutinum of 1936 with the new reader, each line checked against the custos at its end.
+- [x] 783 Matins melodies read from the Antiphonarium of 1862 by the chant reader (tools/omr/ant62), in both Offices — done 18 Dec 2026, v552.
+- [ ] Melodies still missing: 1954: 222 responsories, 162 antiphons at Matins, 34 invitatories, 44 hymns; 1909: 184, 105, 26, 30 (texts that differ from the book, or not in it).
 - [ ] Matins chant last; English last.
 
 ## 8. Mass
