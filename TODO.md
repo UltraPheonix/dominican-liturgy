@@ -56,6 +56,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       Apostolorum, Kalendarium p. [16] "Vigilia" only); a vigil on Sunday goes to Saturday (§ II.3, § XXXVII.2), in 2026 the Ember
       Saturday 19 Dec; the 1944 Ordo shows nothing. Nothing to add: CONFIRMED by Joseph 16 Dec 19:38 ("Yes, leave them out"). Q8: the three Ordo lines
       were misread or local (checked by eye): no change.
+- [x] 17 Dec 2026 (propria-v524): English for the 1954 days, step 1 (the daily lines). tools/office/b24/en24.json (site English
+      eye-checked, Douay-Rheims, 1959 Missal, AI marked); english() reads it after the day's own former file; 25,813 lines of the
+      77 live b24a days filled by script (Latin unchanged). Next: the rest month by month from 17 Dec (see NOW § 8).
 - [ ] english(): make the English look-up deterministic (sorted, the day's own orig/ file first); today it follows the disk's
       glob order, so a fresh clone or the laptop could give other English for ~19 lines. Also: where no English exists, never put
       the Latin in the English column (01-30 Matins "Spécie tua").

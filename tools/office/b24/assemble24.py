@@ -113,6 +113,24 @@ def en_index():
 _EN = None
 _EN_OWN = {}
 EN_DAY = None                                                 # the date whose former file is read first (set by Day())
+# SHARED (en24, 17 Dec 2026): tools/office/b24/en24.json holds the English of the 1924 Latin lines that had none: the site's own
+# English for the identical Latin, published translations (Douay-Rheims, the 1959 St Dominic Missal) and AI translations, each
+# marked with its source and "published" or "AI". Read after the day's own former file, before the rest of orig/. Keys:
+# "t|", "n|" (rubric), "h|" (heading) or "r|" (a label line alone) + the normalised Latin with <c> marks taken out.
+EN24 = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'en24.json')
+_E24 = None
+def en24(kind, body):
+    """the en24.json English for one Latin line (its <r> label taken off), or None"""
+    global _E24
+    if _E24 is None:
+        _E24 = json.load(open(EN24, encoding='utf-8'))['lines'] if os.path.exists(EN24) else {}
+    e = _E24.get(kind + '|' + plainl(re.sub(r'</?c>', '', body)))
+    if e is None: return None
+    en = e['en']
+    if kind == 't':
+        m = re.match(r'^<c>(.)</c>', body)
+        if m and en[:1].isalpha(): en = '<c>%s</c>%s' % (en[0], en[1:])
+    return en
 def english(la):
     """the English block for a Latin block, line by line"""
     global _EN
@@ -127,13 +145,20 @@ def english(la):
         m = re.match(r'^(<r>[^<]*</r> ?)?(.*)$', l)
         pre, body = m.group(1) or '', m.group(2)
         if re.match(r'^<h>', body):
-            out.append(body); continue                  # a heading: en_guard() gives its English or EN_PREP
-        if not plainl(body): out.append(l); continue    # a label line (<r>...</r> only): en_guard() as well
+            e = en24('h', body)
+            out.append('<h>%s</h>' % e if e is not None else body); continue    # otherwise en_guard() gives its English or EN_PREP
+        if not plainl(body):
+            e = en24('r', l) if pre else None
+            out.append('<r>%s</r>' % e if e is not None else l); continue       # a label line (<r>...</r> only)
         need += 1
         k = plainl(body)
-        e = own.get(k, _EN.get(k))
-        if re.match(r'^<n>', body): out.append(pre + '<n>%s</n>' % EN_PREP)
-        elif e is not None: out.append(pre + e); hits += 1
+        e = own.get(k)
+        if re.match(r'^<n>', body):
+            e = en24('n', body)
+            out.append(pre + '<n>%s</n>' % (e if e is not None else EN_PREP)); continue
+        if e is None: e = en24('t', body)
+        if e is None: e = _EN.get(k)
+        if e is not None: out.append(pre + e); hits += 1
         else: out.append(pre + EN_NONE)
     return '\n'.join(out), hits, need
 

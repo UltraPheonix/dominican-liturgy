@@ -128,3 +128,15 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
 - Never: scans or page images on GitHub; pip install on the laptop; bypass Screen Time; delete on the Mac (move to
   _to_delete/); stop processes you did not start (pkill bracket trick); git reset --hard in the main clone; delete remote
   branches; downloads without Joseph's OK; .tgz files sent to Joseph.
+
+## 8. English for the 1954 days (en24 thread; only this thread edits this section)
+- 17 Dec (v524): tools/office/b24/en24.json, keys t|/n|/h|/r| + normalised Latin (<c> marks out); each line: en, src,
+  kind "published" or "AI" (and "AI (from Douay-Rheims)" where the Breviary changes Scripture), n, first day, pass2 date.
+  english() in assemble24.py: day's own former file, then en24.json, then orig/. Live days filled by script line by line
+  (only lines with no English); Latin checked unchanged; check54 EN-LATIN 72 -> 32; orank 0.
+- Joseph's answers (17 Dec): published/human English as printed (the Missal's "You" stays); AI uses thee/thy; Scripture
+  references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)".
+- Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines. Next: every other line by date from 17 Dec.
+- Left in preparation (Latin looks wrong; for the eye check): p. 51 "T Si sit alius" (stray T); p. 52 O lumen "veritáti,
+  castitáti, beáti"; pp. 48-49 "1 Quando autem Frater" (stray 1); p. 56 "Dó-- minus"; pp. 9-10 "herditáti". Unsure: p. 81*
+  "Et impetrátam". All listed in en24.json under "wrong" and "unsure".
