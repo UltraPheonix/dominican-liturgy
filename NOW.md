@@ -164,3 +164,7 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   Douay-Rheims, the rest AI), 33 day files, 901 lines; 12 held for suspect Latin (110 held in all, 7 unsure). Three
   rubrics at Prime and None put fully into English, so EN-LATIN went from 7 to 4. orank 0; builds identical x3.
   Left: Lent in March, 455 lines.
+- 17 Dec, Lent 1-24 Mar: 432 of 455 lines translated (37 collects from the 1959 Missal, 38 Scripture lessons from
+  Douay-Rheims, 29 of them adapted and marked AI, the rest AI), 29 day files, 714 lines; 23 held for suspect Latin
+  (133 held in all, 7 unsure). check54 unchanged (EN-LATIN 4); orank 0; builds identical x3.
+  Left: nothing on the live b24a days; new days get English as they go live.
