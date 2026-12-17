@@ -950,6 +950,11 @@ def build(date, e, O, VESP):
     """O: the Office of the day (Matins to None); VESP: (psalms, Office from the chapter, memoriae)"""
     f = wd(date)
     day = A.Day(date, e)
+    if e.get('inSolemnOctave') and e['cls'] in ('D', 'SD', 'S') and e['season'] not in SEPT and not O.get('prime_allel'):
+        # (Claude, 17 Dec 2026) § XXVI.2 (p. [30], pdf 50): "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum
+        # Alleluia; quod etiam servetur in Festis Duplicibus, et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus"
+        nt = '§ XXVI.2 (p. [30], pdf 50): "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia; quod etiam servetur in Festis Duplicibus ... infra Octavas Solemnes occurrentibus"'
+        O = dict(O, prime_allel=True, hours={hk: (dict(h, rbr=ber_piece(h['rbr'], nt)) if 'Allelúia' not in h['rbr']['l'][0] else h) for hk, h in O['hours'].items()})
     matins(day, O, e)
     lauds(day, O, e, f)
     prime(day, O, e, f)
@@ -1468,6 +1473,7 @@ def mem_list(ms, date, hour):
     for m in ms:
         if m['kind'] in ('bvm',):
             if hour == 'laud' and '01-14' <= date[5:] <= '02-02': items.append({'done': bvm_parvum_nat()}); continue
+            if hour == 'laud' and '02-03' <= date[5:] and (eng(date) or {}).get('season') not in ('adv',): items.append({'done': bvm_parvum_annum((eng(date) or {}).get('season') == 'pasch')}); continue
             raise SystemExit('%s: Memoria of Our Lady on Saturday at %s not built for this season' % (date, hour))
         if m['kind'] == 'bvmSun':
             items.append({'done': bvm_sun() if hour == 'laud' else bvm_sun_v()}); continue
@@ -1537,6 +1543,23 @@ def bvm_parvum_nat():
     v3 = A.first(bl, r'^V\. Elégit eam Deus\. R\. Et habitáre eam facit\.'); v5 = A.first(bl, r'^V\. Elégit eam Deus, et præelégit eam\.')
     return dict(eye=True, **mem('de S. Maria', P([ant_of(a['t'])], [a['pg']]), P([v5['t']], [v3['pg'], v5['pg']]), P([o['t']], [o['pg'], hd['pg']]),
                note='read on the page image (p. 146*, 17 Dec 2026): the antiphon, the prayer and the heading "A j Vesperis Nativit. Dom. usque ad ij Vesp. Purificat. inclusive"; Joseph\'s ruling (16 Dec 2026): the Officium parvum B. M. V. in place of the Saturday Office\'s Lauds, pp. 132*-133*, missing from the scan (the V. as read by the advent helper, shared memoria())'))
+
+def bvm_parvum_annum(pasch=False):
+    """(Claude, 17 Dec 2026) the Saturday Memoria of Our Lady at Lauds after the Purification, by the same ruling as
+    bvm_parvum_nat (Joseph, 16 Dec 2026: the Officium parvum B. M. V. in place of the Saturday Office's Lauds, pp. 132*-133*,
+    missing from the scan). Its Lauds, p. 143* (pdf 2041, read on the page image 17 Dec): "Ad Benedictus Ant. O gloriósa Dei
+    Génitrix ... Oratio Concéde nos fámulos, ut supra, pag. 140*" (the prayer in full p. 140*, pdf 2038); in Paschaltide
+    p. 146* (pdf 2044): "Ad Benedictus iisdem duobus Temp. Ant. Beáta Dei génitrix ... Oratio Concéde nos fámulos, ut supra";
+    the V. of its Lauds "V. Elégit eam Deus. R. Et habitáre eam facit.", written out as at Sext (p. 145*), as bvm_parvum_nat"""
+    bl = blocks(2038, 2044)
+    a = A.first(bl, r'^Ad Benedictus iisdem duobus Temp\. Ant\. Beáta Dei génitrix' if pasch else r'^Ad Benedictus Ant\. O gloriósa Dei Génitrix')
+    o = A.first(bl, r'^Concéde nos fámulos tuos, quæsumus Dómine Deus')
+    v3 = A.first(bl, r'^V\. Elégit eam Deus\. R\. Et habitáre eam facit\.'); v5 = A.first(bl, r'^V\. Elégit eam Deus, et præelégit eam\.')
+    if None in (a, o, v3, v5): raise SystemExit('Officium parvum B. M. V.: a piece of its Lauds not found (pdf 2038-2044)')
+    at = ant_of(a['t'].replace('iisdem duobus Temp. ', ''))
+    return dict(eye=True, **mem('de S. Maria', P([at], [a['pg']]), P([v5['t']], [v3['pg'], v5['pg']]), P([o['t']], [o['pg'], 2041]),
+               note=('p. 146* (pdf 2044), Paschaltide' if pasch else 'p. 143* (pdf 2041), read on the page image 17 Dec 2026') +
+                    ': the Officium parvum B. M. V. in place of the Saturday Office\'s Lauds, pp. 132*-133*, missing from the scan (Joseph\'s ruling, 16 Dec 2026)'))
 
 def agnes2(hour):
     """S. Agnes secundo: printed with B. Maria Mancini, 28 Jan. (pp. 1057-1058, pdf 1133-1134)"""
@@ -1635,8 +1658,13 @@ def vespers_spec(date, e):
             nk = (AUTO.get((nx['key'], nx['date'])) or (None, None, None))[-1] if nx else None
             if nk and nk in F: nx = dict(nx, key=nk)
             if nx and nx['key'] in F and F[nx['key']].get('three'): raise SystemExit('%s: I Vespers of a feast of three lessons (§ XV.1, § III): not set up' % date)
-            if not (nx and nx['key'] in F and F[nx['key']].get('auto')): raise SystemExit('%s: Vespers of the following day (%s) not built yet' % (date, (nx or {}).get('title') or (nx or {}).get('key')))
-            VO = vo_feast(nx['key'], 'v1')
+            if nx and str(nx['key']).startswith('Pent') and nx.get('kind') == 'temporal' and not (nx['key'] in F and F[nx['key']].get('auto')):
+                import tempora24 as TZ      # (Claude, 17 Dec 2026) I Vespers of a Sunday after the Octave of Trinity (f1c: p. 205, pdf 283; p. 789, pdf 869)
+                try: psal, VO = TZ.sunday_v1(date)
+                except TZ.NotHandled as x: raise SystemExit('%s: I Vespers of the following Sunday: %s' % (date, x))
+            else:
+                if not (nx and nx['key'] in F and F[nx['key']].get('auto')): raise SystemExit('%s: Vespers of the following day (%s) not built yet' % (date, (nx or {}).get('title') or (nx or {}).get('key')))
+                VO = vo_feast(nx['key'], 'v1')
         if ve['how'] == 'capitulo':
             VO['divide'] = 'Vespers of the following Office from the chapter (the psalms are those of the feria either way); the engine (js/orank.js), %s; § XII.9 (p. [23]): "Festa Duplicia, in paritate nobilitatis ... in concomitantia dividunt Vesperas a Capitulo"' % ve.get('cite', '')
     mems = mem_list(ve['memoriae'], date, 'vesp')

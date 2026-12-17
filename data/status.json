@@ -1,13 +1,13 @@
 {
  "o54_days": {
-  "b24a": 74,
-  "b24": 44,
+  "b24a": 75,
+  "b24": 43,
   "old": 308,
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 9581,
-  "eye": 725
+  "machine": 9718,
+  "eye": 732
  },
  "o54_audit": {
   "rows": 87,
@@ -42,8 +42,8 @@
   }
  },
  "o54_questions": {
-  "settled": 175,
-  "open": 23
+  "settled": 177,
+  "open": 24
  },
  "o09_parts": {
   "rows": 39729,
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 515,
- "updated": "2026-12-17T00:51Z"
+ "version": 516,
+ "updated": "2026-12-17T05:27Z"
 }
