@@ -136,7 +136,12 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   (only lines with no English); Latin checked unchanged; check54 EN-LATIN 72 -> 32; orank 0.
 - Joseph's answers (17 Dec): published/human English as printed (the Missal's "You" stays); AI uses thee/thy; Scripture
   references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)".
-- Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines. Next: every other line by date from 17 Dec.
+- Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines (v524); December, 17-31 Dec
+  (729 lines first used then, 2,075 places; v526): check54 EN-LATIN 32 -> 9 (the 9 are reading headings used later).
+  Next: January 2027, then on by month.
+- December: 35 more lines left in preparation because the Latin looks wrong (each with its day in en24.json "wrong",
+  e.g. 25 Dec "Multipicásti", "peccátsis", "Héróde"; 28 Dec "incipiénτis"); 3 more unsure. The Missal's S1228 collect
+  reads "vite" (for vitiórum), kept as printed.
 - Left in preparation (Latin looks wrong; for the eye check): p. 51 "T Si sit alius" (stray T); p. 52 O lumen "veritáti,
   castitáti, beáti"; pp. 48-49 "1 Quando autem Frater" (stray 1); p. 56 "Dó-- minus"; pp. 9-10 "herditáti". Unsure: p. 81*
   "Et impetrátam". All listed in en24.json under "wrong" and "unsure".
