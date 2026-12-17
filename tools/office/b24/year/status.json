@@ -1,0 +1,2072 @@
+{
+"2027-02-01": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Purificatio B. Mari\u00e6 V.) not built yet"
+},
+"2027-02-02": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of Our Lady or named for her: \"In Festis B. Mari\u00e6 V.\" (p. 1*) is not set up (pdf 1139-1146 (label 02-02))"
+},
+"2027-02-03": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi unius Martyris pro Festis trium Lectionum p; Communi secundum ordinem Feria"
+},
+"2027-02-04": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 04-30 (\"Die 30 Aprilis S. CATHARIN\u00c6 SENENSIS VIRGINIS ORDI\") is not this feast's own entry (Translatio S. Catharinae "
+},
+"2027-02-05": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/02-05.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-02-06": {
+"by": "",
+"cls": "t:BVM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Officium B. Mariae V. in Sabbato (Officium B. Mari\u00e6 V. in Sabbato)"
+},
+"2027-02-07": {
+"by": "",
+"cls": "t:SUN2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for 5a (Dominica major II classis)"
+},
+"2027-02-08": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/02-08.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-02-09": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/02-09.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-02-10": {
+"by": "",
+"cls": "t:FERP",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for 5aw (Feria major privilegiata)"
+},
+"2027-02-11": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: rank Totum Duplex (only Doubles and Semidoubles from the Common are set up for Lent)"
+},
+"2027-02-12": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 02-12 (\"Die 12 Februarii SS. SEPTEM CONFESSORUM ORD. SERVO\") is not this feast's own entry (SS. Septem Fundatorum Ord"
+},
+"2027-02-13": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: rank Totum Duplex II classis (only Doubles and Semidoubles from the Common are set up for Lent)"
+},
+"2027-02-14": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad1 (Dominica major I classis)"
+},
+"2027-02-15": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0214 (B. Jordani Saxonis Conf. O. P.)"
+},
+"2027-02-16": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0111b (B. Bernardi Scammacca Conf. O. P.)"
+},
+"2027-02-17": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: no Scripture for 2027-02-17"
+},
+"2027-02-18": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad1h (Feria major)"
+},
+"2027-02-19": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 02-19 (\"Die 19 Februarii B. ALVARI CONF. ORD. PR\u00c6D. Semidu\") is not this feast's own entry (B. Alvari Cordubensis Con"
+},
+"2027-02-20": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad1s (Feria major)"
+},
+"2027-02-21": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad2 (Dominica major I classis)"
+},
+"2027-02-22": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: rank Totum Duplex (only Doubles and Semidoubles from the Common are set up for Lent)"
+},
+"2027-02-23": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: no Scripture for 2027-02-23"
+},
+"2027-02-24": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: rank Totum Duplex II classis (only Doubles and Semidoubles from the Common are set up for Lent)"
+},
+"2027-02-25": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: no Scripture for 2027-02-25"
+},
+"2027-02-26": {
+"by": "season",
+"cls": "t:FERM",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/02-26.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-02-27": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad2s (Feria major)"
+},
+"2027-02-28": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad3 (Dominica major I classis)"
+},
+"2027-03-01": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 03-01 (\"Die 1 Martii B. CHRISTOPHORI CONF. ORD. PR\u00c6D. Semi\") is not this feast's own entry (B. Christophori a Mediola"
+},
+"2027-03-02": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0215 (B. Henrici Susonis Conf. O. P.)"
+},
+"2027-03-03": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad3w (Feria major)"
+},
+"2027-03-04": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: rank Simplex (only Doubles and Semidoubles from the Common are set up for Lent)"
+},
+"2027-03-05": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad3f (Feria major)"
+},
+"2027-03-06": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0819b (B. Jordani a Pisis Conf. O. P.)"
+},
+"2027-03-07": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad4 (Dominica major I classis)"
+},
+"2027-03-08": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: rank Totum Duplex I classis (only Doubles and Semidoubles from the Common are set up for Lent)"
+},
+"2027-03-09": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: no Scripture for 2027-03-09"
+},
+"2027-03-10": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0303b (B. Petri de Jeremia Conf. O. P.)"
+},
+"2027-03-11": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad4h (Feria major)"
+},
+"2027-03-12": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Lent: a feast with its own Homily or responsories (\u00a7 VIII.1 keeps them): not set up (pdf 1226-1228 (label 03-12))"
+},
+"2027-03-13": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad4s (Feria major)"
+},
+"2027-03-14": {
+"by": "season",
+"cls": "t:SUN1",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-14.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-03-15": {
+"by": "season",
+"cls": "t:FERM",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-15.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-03-16": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad5t (Feria major)"
+},
+"2027-03-17": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Passiontide: the feria is commemorated and its Homily read: not built yet"
+},
+"2027-03-18": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Passiontide: the feria is commemorated and its Homily read: not built yet"
+},
+"2027-03-19": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Passiontide: the feria is commemorated and its Homily read: not built yet"
+},
+"2027-03-20": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: in Passiontide: the feria is commemorated and its Homily read: not built yet"
+},
+"2027-03-21": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad6 (Dominica major I classis)"
+},
+"2027-03-22": {
+"by": "",
+"cls": "t:FERP",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad6m (Feria major privilegiata)"
+},
+"2027-03-23": {
+"by": "",
+"cls": "t:FERP",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad6t (Feria major privilegiata)"
+},
+"2027-03-24": {
+"by": "",
+"cls": "t:FERP",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Quad6w (Feria major privilegiata)"
+},
+"2027-03-25": {
+"by": "season",
+"cls": "t:FERP",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-25.json",
+"st": "FAILING",
+"why": "ANT-REPEAT,COMPL-PSALMS"
+},
+"2027-03-26": {
+"by": "season",
+"cls": "t:FERP",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-26.json",
+"st": "FAILING",
+"why": "ANT-REPEAT,COMPL-PSALMS"
+},
+"2027-03-27": {
+"by": "season",
+"cls": "t:FERP",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-27.json",
+"st": "FAILING",
+"why": "ANT-REPEAT,COMPL-PSALMS"
+},
+"2027-03-28": {
+"by": "season",
+"cls": "t:TD1",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-28.json",
+"st": "FAILING",
+"why": "ANT-REPEAT,LAUDS-CAP,MAT-HYMN,PAGE-CITE,VESP-CAP,VESP-HYMN"
+},
+"2027-03-29": {
+"by": "season",
+"cls": "t:INOCT",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-29.json",
+"st": "FAILING",
+"why": "ANT-REPEAT,COMPL-PSALMS,LAUDS-CAP,LAUDS-HYMN,MAT-HYMN,PAGE-CITE,VESP-CAP,VESP-HYMN"
+},
+"2027-03-30": {
+"by": "season",
+"cls": "t:INOCT",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/03-30.json",
+"st": "FAILING",
+"why": "ANT-REPEAT,COMPL-PSALMS,LAUDS-CAP,LAUDS-HYMN,MAT-HYMN,PAGE-CITE,VESP-CAP,VESP-HYMN"
+},
+"2027-03-31": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc0w (Infra Octavam (solemnissima))"
+},
+"2027-04-01": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc0h (Infra Octavam (solemnissima))"
+},
+"2027-04-02": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc0f (Infra Octavam (solemnissima))"
+},
+"2027-04-03": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc0s (Infra Octavam (solemnissima))"
+},
+"2027-04-04": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc1 (Dominica major I classis)"
+},
+"2027-04-05": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-06": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-07": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc1 (Feria)"
+},
+"2027-04-08": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc1 (Feria)"
+},
+"2027-04-09": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-10": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-11": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc2 (Dominica minor)"
+},
+"2027-04-12": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc2 (Feria)"
+},
+"2027-04-13": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-14": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-15": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Solemnitas S. Joseph (Infra Octavam (solemnis))"
+},
+"2027-04-16": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Solemnitas S. Joseph (Infra Octavam (solemnis))"
+},
+"2027-04-17": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-18": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc3 (Dominica minor)"
+},
+"2027-04-19": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Solemnitas S. Joseph (Infra Octavam (solemnis))"
+},
+"2027-04-20": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-21": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dies octava: Solemnitas S. Joseph (Dies Octava (solemnis))"
+},
+"2027-04-22": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-23": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-24": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-25": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-26": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-27": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-28": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-29": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-04-30": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-01": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-02": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc5 (Dominica minor)"
+},
+"2027-05-03": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-04": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-05": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-06": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-07": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-08": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-09": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc6 (Dominica minor)"
+},
+"2027-05-10": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-11": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-12": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-13": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dies octava: Ascensio Domini (Dies Octava (solemnis))"
+},
+"2027-05-14": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Paschaltide: the Commons \"Tempore Paschali\" (pp. 125*-128*) are not set up"
+},
+"2027-05-15": {
+"by": "",
+"cls": "t:VIG",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pasc6s (Vigilia privilegiata)"
+},
+"2027-05-16": {
+"by": "",
+"cls": "t:TD1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dominica Pentecostes (Totum Duplex I classis)"
+},
+"2027-05-17": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent0m (Infra Octavam (solemnissima))"
+},
+"2027-05-18": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent0t (Infra Octavam (solemnissima))"
+},
+"2027-05-19": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent0w (Infra Octavam (solemnissima))"
+},
+"2027-05-20": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent0h (Infra Octavam (solemnissima))"
+},
+"2027-05-21": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent0f (Infra Octavam (solemnissima))"
+},
+"2027-05-22": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent0s (Infra Octavam (solemnissima))"
+},
+"2027-05-23": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for Pent1 (Festum SS. Trinitatis)"
+},
+"2027-05-24": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi Conf (pdf 1378-1383 (label 05-24))"
+},
+"2027-05-25": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Trinitas (Infra Octavam (solemnis))"
+},
+"2027-05-26": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: no Scripture for 2027-05-26"
+},
+"2027-05-27": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for CorpusChristi (Festum SS. Corporis Christi)"
+},
+"2027-05-28": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Corpus Christi (Infra Octavam (solemnissima))"
+},
+"2027-05-29": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Corpus Christi (Infra Octavam (solemnissima))"
+},
+"2027-05-30": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent2 (Dominica minor)"
+},
+"2027-05-31": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Corpus Christi (Infra Octavam (solemnissima))"
+},
+"2027-06-01": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Corpus Christi (Infra Octavam (solemnissima))"
+},
+"2027-06-02": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Corpus Christi (Infra Octavam (solemnissima))"
+},
+"2027-06-03": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dies octava: SS. Corpus Christi (Dies Octava (solemnissima))"
+},
+"2027-06-04": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for SCJ (Festum SS. Cordis Jesu)"
+},
+"2027-06-05": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for PurCordisBMV (Purissimi Cordis B. Mariae V.)"
+},
+"2027-06-06": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/06-06.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-06-07": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Cor Jesu (Infra Octavam (solemnis))"
+},
+"2027-06-08": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Cor Jesu (Infra Octavam (solemnis))"
+},
+"2027-06-09": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the II Nocturn does not print three lessons (pdf 1405-1406 (label 06-09))"
+},
+"2027-06-10": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Dies octava: SS. Cor Jesu) not built yet"
+},
+"2027-06-11": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dies octava: SS. Cor Jesu (Dies Octava (solemnis))"
+},
+"2027-06-12": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title's quality (AP) and the Commons the entry names (CNP) disagree (pdf 1411-1412 (label 06-12))"
+},
+"2027-06-13": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/06-13.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-14": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/06-14.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-15": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of three lessons whose Vespers are not of the following day (engine: none): not set up"
+},
+"2027-06-16": {
+"by": "tempora",
+"cls": "t:FER",
+"file": "/tmp/yr/tout/dry/2027/06-16.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-17": {
+"by": "tempora",
+"cls": "t:FER",
+"file": "/tmp/yr/tout/dry/2027/06-17.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-18": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Invitatorium</h> <r>Ant.</r> Confess\u00f3rum Regem ador\u00e9mus: ): the genitive \"EPHR\u00c6M\" of the t"
+},
+"2027-06-19": {
+"by": "",
+"cls": "t:BVM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Officium B. Mariae V. in Sabbato (Officium B. Mari\u00e6 V. in Sabbato)"
+},
+"2027-06-20": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/06-20.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-06-21": {
+"by": "tempora",
+"cls": "t:FER",
+"file": "/tmp/yr/tout/dry/2027/06-21.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-22": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/06-22.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-23": {
+"by": "",
+"cls": "t:VIG",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Vigilia S. Joannis Baptist\u00e6 (Vigilia)"
+},
+"2027-06-24": {
+"by": "sancti",
+"cls": "TD1",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/06-24.json",
+"st": "FAILING",
+"why": "BLESS-ORDER,LESSON-HOMILY"
+},
+"2027-06-25": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Nativitas S. Joannis Baptist\u00e6 (Infra Octavam (simplex))"
+},
+"2027-06-26": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Capitulum: the cue 'Capitulum' does not name 'sancti per fidem vicerunt regna operati sunt iustitiam adept'"
+},
+"2027-06-27": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/06-27.json",
+"st": "INCOMPLETE",
+"why": "6 in pr\u00e6paratione"
+},
+"2027-06-28": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0703 (S. Iren\u00e6i Ep. et Mart.)"
+},
+"2027-06-29": {
+"by": "sancti",
+"cls": "TD1",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/06-29.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-06-30": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Pretiosissimi Sanguinis D. N. J. C.) not built yet"
+},
+"2027-07-01": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1453-1468 (la"
+},
+"2027-07-02": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi unius Virginis p (pdf 1468-1474 (label 07-02))"
+},
+"2027-07-03": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Pent7) not built yet"
+},
+"2027-07-04": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/07-04.json",
+"st": "INCOMPLETE",
+"why": "6 in pr\u00e6paratione"
+},
+"2027-07-05": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title's quality (CNP) and the Commons the entry names (AP) disagree (pdf 1476-1479 (label 07-05))"
+},
+"2027-07-06": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Octava SS. Petri et Pauli Apostolorum (Dies Octava (solemnis))"
+},
+"2027-07-07": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-07.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-07-08": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent7 (Feria)"
+},
+"2027-07-09": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: responsory not understood: 'R. Exs\u00faltent justi * In consp\u00e9ctu Dei. Exs\u00faltent. V Et delect\u00e9ntur in l\u00e6t\u00edtia. In consp\u00e9ctu Dei. Gl\u00f3ria. Exs\u00falte"
+},
+"2027-07-10": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+},
+"2027-07-11": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/07-11.json",
+"st": "INCOMPLETE",
+"why": "6 in pr\u00e6paratione"
+},
+"2027-07-12": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Invitatorium</h> <r>Ant.</r> Confess\u00f3rum Regem ador\u00e9mus: ): the name is printed with diffe"
+},
+"2027-07-13": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-13.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-07-14": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-14.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-07-15": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Commemoratio B. Mari\u00e6 V. de Monte Carmelo) not built yet"
+},
+"2027-07-16": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1502-1504 (la"
+},
+"2027-07-17": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+},
+"2027-07-18": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/07-18.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-07-19": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title's quality (AP) and the Commons the entry names (CNP) disagree (pdf 1508-1510 (label 07-19))"
+},
+"2027-07-20": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-20.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-07-21": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of three lessons of the Common VNM: its three-lesson section is not set up (pdf 1513-1513 (label 07-21))"
+},
+"2027-07-22": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: Hymnus: the cue 'Hymnus Lauda matter Eccl\u00e9sia' does not name 'lauda mater ecclesia lauda christi clementiam qui septem pur'"
+},
+"2027-07-23": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at vesp not built for this season"
+},
+"2027-07-24": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+},
+"2027-07-25": {
+"by": "sancti",
+"cls": "TD2",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-25.json",
+"st": "INCOMPLETE",
+"why": "8 in pr\u00e6paratione"
+},
+"2027-07-26": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of Our Lady or named for her: \"In Festis B. Mari\u00e6 V.\" (p. 1*) is not set up (pdf 1527-1529 (label 07-26))"
+},
+"2027-07-27": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0727 (BB. Josephi, Melchioris Episcoporum O. P. et Sociorum MM.)"
+},
+"2027-07-28": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-28.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-07-29": {
+"by": "sancti",
+"cls": "S",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/07-29.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-07-30": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. Ignatii Conf.) not built yet"
+},
+"2027-07-31": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the II Nocturn does not print three lessons (pdf 1534-1536 (label 07-31))"
+},
+"2027-08-01": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/08-01.json",
+"st": "INCOMPLETE",
+"why": "8 in pr\u00e6paratione"
+},
+"2027-08-02": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-02.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-08-03": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. P. N. Dominici Conf.) not built yet"
+},
+"2027-08-04": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi ut supra (pdf 1546-1553 (label 08-04))"
+},
+"2027-08-05": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1553-1554 (la"
+},
+"2027-08-06": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1554-1568 (la"
+},
+"2027-08-07": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Pent12) not built yet"
+},
+"2027-08-08": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/08-08.json",
+"st": "INCOMPLETE",
+"why": "12 in pr\u00e6paratione"
+},
+"2027-08-09": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0811b (B. Joannis de Salerno Conf. O. P.)"
+},
+"2027-08-10": {
+"by": "sancti",
+"cls": "TD2",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-10.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-08-11": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Octava S. P. N. Dominici (Dies Octava (solemnis))"
+},
+"2027-08-12": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-12.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-08-13": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of three lessons whose Vespers are not of the following day (engine: none): not set up"
+},
+"2027-08-14": {
+"by": "",
+"cls": "t:VIG",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Vigilia Assumptionis (Vigilia)"
+},
+"2027-08-15": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of Our Lady or named for her: \"In Festis B. Mari\u00e6 V.\" (p. 1*) is not set up (pdf 1586-1594 (label 08-15))"
+},
+"2027-08-16": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of Our Lady or named for her: \"In Festis B. Mari\u00e6 V.\" (p. 1*) is not set up (pdf 1594-1595 (label 08-16))"
+},
+"2027-08-17": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: V.: the cue 'V. Ora pro nobis' does not name 'gestans in manibus statuam virginis undas sub pedibus firmav'"
+},
+"2027-08-18": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 08-18 (\"Die 18 Augusti B. AIMONIS CONF. ORD. PR\u00c6D. Semidup\") is not this feast's own entry (B. Aimonis Taparelli Conf"
+},
+"2027-08-19": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0503b (B. \u00c6mili\u00e6 Bicchieri Virg. O. P.)"
+},
+"2027-08-20": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. Joann\u00e6 Francisc\u00e6 Fremiot de Chantal Vid.) not built yet"
+},
+"2027-08-21": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1607-1608 (la"
+},
+"2027-08-22": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 08-22 (\"Die 22 Augusti IN OCTAVA ASSUMPTIONIS B. MARI\u00c6 VIR\") is not this feast's own entry (Immaculati Cordis B. Mari"
+},
+"2027-08-23": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-23.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-08-24": {
+"by": "sancti",
+"cls": "TD2",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-24.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-08-25": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 08-25 (\"Die 25 Augusti S. LUDOVICI REGIS CONFESSORIS Duple\") is not this feast's own entry (S. Ludovici Galli\u00e6 Regis "
+},
+"2027-08-26": {
+"by": "tempora",
+"cls": "t:FER",
+"file": "/tmp/yr/tout/dry/2027/08-26.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-08-27": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-27.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-08-28": {
+"by": "sancti",
+"cls": "TD2",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-28.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-08-29": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/08-29.json",
+"st": "INCOMPLETE",
+"why": "8 in pr\u00e6paratione"
+},
+"2027-08-30": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: Capitulum: the cue 'Capitulum ut in Laudibus. R. Diff\u00fasa est gr\u00e1tia.' does not name 'hanc amavi et exquisivi a iuventute mea et quaesivi spo"
+},
+"2027-08-31": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/08-31.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-01": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi unius Confessoris pag (pdf 1641-1641 (label 09-01))"
+},
+"2027-09-02": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. Pii X Pap\u00e6 et Conf.) not built yet"
+},
+"2027-09-03": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S0903 (S. Pii X Pap\u00e6 et Conf.)"
+},
+"2027-09-04": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+},
+"2027-09-05": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/09-05.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-06": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no \"Homilia in Evangelium ...\" for the III Nocturn (pdf 1647-1649 (label 09-06))"
+},
+"2027-09-07": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent16 (Feria)"
+},
+"2027-09-08": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of Our Lady or named for her: \"In Festis B. Mari\u00e6 V.\" (p. 1*) is not set up (pdf 1649-1654 (label 09-08))"
+},
+"2027-09-09": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi unius Martyris, pag. 33* (pdf 1654-1655 (label 09-09))"
+},
+"2027-09-10": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/09-10.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-11": {
+"by": "",
+"cls": "t:BVM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Officium B. Mariae V. in Sabbato (Officium B. Mari\u00e6 V. in Sabbato)"
+},
+"2027-09-12": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/09-12.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-09-13": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent17 (Feria)"
+},
+"2027-09-14": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1663-1673 (la"
+},
+"2027-09-15": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a feast of Our Lady or named for her: \"In Festis B. Mari\u00e6 V.\" (p. 1*) is not set up (pdf 1674-1686 (label 09-15))"
+},
+"2027-09-16": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Impressio sacrorum Stigmatum S. Francisci Conf.) not built yet"
+},
+"2027-09-17": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 09-17 (\"Die 17 Septembris SACRORUM STIGMATUM S. FRANCISCI \") is not this feast's own entry (Impressio sacrorum Stigma"
+},
+"2027-09-18": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Pent18) not built yet"
+},
+"2027-09-19": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/09-19.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-20": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/09-20.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-21": {
+"by": "sancti",
+"cls": "TD2",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/09-21.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-22": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: nocturn at pdf 908: 2 lessons"
+},
+"2027-09-23": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (B. Mari\u00e6 V. de Mercede) not built yet"
+},
+"2027-09-24": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1701-1703 (la"
+},
+"2027-09-25": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1703-1704 (la"
+},
+"2027-09-26": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/09-26.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-27": {
+"by": "sancti",
+"cls": "S",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/09-27.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-09-28": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. Michaelis Archangeli) not built yet"
+},
+"2027-09-29": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1708-1719 (la"
+},
+"2027-09-30": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 09-30 (\"Die 30 Septembris S. HIERONYMI PRESBYTERI CONF. ET\") is not this feast's own entry (S. Hieronymi Presb., Conf"
+},
+"2027-10-01": {
+"by": "",
+"cls": "3L",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi unius Confessoris secundum ordinem Feriarum (pdf 1733-1733 (label 10-01))"
+},
+"2027-10-02": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1733-1744 (la"
+},
+"2027-10-03": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S1007 (SS. Rosarii B. Mariae V.)"
+},
+"2027-10-04": {
+"by": "sancti",
+"cls": "TD1",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-04.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-10-05": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Responsorium</h> <r>\u211f.</r> Sancte N. Christi Conf\u00e9ssor au): no name"
+},
+"2027-10-06": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Invitatorium</h> <r>Ant.</r> Confess\u00f3rum Regem ador\u00e9mus: ): 3rd declension: the nominative"
+},
+"2027-10-07": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S1010b (B. Matth\u00e6i Carrerii Conf. O. P.)"
+},
+"2027-10-08": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (SS. Dionysii Ep. et Sociorum MM.) not built yet"
+},
+"2027-10-09": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi plurimornm Martyrum (pdf 1762-1763 (label 10-09))"
+},
+"2027-10-10": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S1009 (S. Ludovici Bertrandi Conf. O. P.)"
+},
+"2027-10-11": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-11.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-10-12": {
+"by": "tempora",
+"cls": "t:FER",
+"file": "/tmp/yr/tout/dry/2027/10-12.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-10-13": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-13.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-10-14": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. Teresi\u00e6 Virg.) not built yet"
+},
+"2027-10-15": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-15.json",
+"st": "FAILING",
+"why": "MAT-PSALMS"
+},
+"2027-10-16": {
+"by": "",
+"cls": "t:BVM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Officium B. Mariae V. in Sabbato (Officium B. Mari\u00e6 V. in Sabbato)"
+},
+"2027-10-17": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/10-17.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-10-18": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: lesson 7 not found"
+},
+"2027-10-19": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-19.json",
+"st": "CLEAN",
+"why": ""
+},
+"2027-10-20": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Pent22 (Feria)"
+},
+"2027-10-21": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (In Ecclesiis consecratis: Dedicatio propri\u00e6 Ecclesi\u00e6) not built yet"
+},
+"2027-10-22": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for Dedicatio (In Ecclesiis consecratis: Dedicatio propri\u00e6 Ecclesi\u00e6)"
+},
+"2027-10-23": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+},
+"2027-10-24": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/10-24.json",
+"st": "INCOMPLETE",
+"why": "8 in pr\u00e6paratione"
+},
+"2027-10-25": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for In Ecclesiis consecratis: Dedicatio propri\u00e6 Ecclesi\u00e6 (Infra Octavam (simplex))"
+},
+"2027-10-26": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-26.json",
+"st": "INCOMPLETE",
+"why": "4 in pr\u00e6paratione"
+},
+"2027-10-27": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for In Ecclesiis consecratis: Dedicatio propri\u00e6 Ecclesi\u00e6 (Infra Octavam (simplex))"
+},
+"2027-10-28": {
+"by": "sancti",
+"cls": "TD2",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/10-28.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-10-29": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Octava Dedicationis propri\u00e6 Ecclesi\u00e6 (Dies Octava (simplex))"
+},
+"2027-10-30": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: Memoria of Our Lady on Saturday at laud not built for this season"
+},
+"2027-10-31": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for ChristusRex (D. N. Jesu Christi Regis)"
+},
+"2027-11-01": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1807-1820 (la"
+},
+"2027-11-02": {
+"by": "",
+"cls": "DEF",
+"st": "NOT BUILT",
+"why": "sancti: not handled: rank Commemoratio Omnium Fidelium Defunctorum: not set up (Offices of three lessons and Simplex not yet)"
+},
+"2027-11-03": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Invitatorium</h> <r>Ant.</r> Confess\u00f3rum Regem ador\u00e9mus: ): 3rd declension: the nominative"
+},
+"2027-11-04": {
+"by": "sancti",
+"cls": "D",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/11-04.json",
+"st": "FAILING",
+"why": "RBR-ALLELUIA-NON,RBR-ALLELUIA-PRI,RBR-ALLELUIA-SEX,RBR-ALLELUIA-TER"
+},
+"2027-11-05": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (BB. Hieronymi, Valentini, Francisci, Hyacinthi et Sociorum MM. O. P.) not built yet"
+},
+"2027-11-06": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the Homily \"Videns Jesus turbas\" (Communi plurimorum Martyrum, pag. 72*) is found in 0 parts of the Common"
+},
+"2027-11-07": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Epi5r (Dominica minor)"
+},
+"2027-11-08": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Octava Omnium Sanctorum (Dies Octava (solemnis))"
+},
+"2027-11-09": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1840-1842 (la"
+},
+"2027-11-10": {
+"by": "",
+"cls": "t:FER",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Epi5r (Feria)"
+},
+"2027-11-11": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: V.: the cue 'V. Justus germin\u00e1bit' does not name 'x iustus germinabit sicut lilium r et florebit in aeternum a'"
+},
+"2027-11-12": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1849-1859 (la"
+},
+"2027-11-13": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 03-07 (\"Die 7 Martii S. THOM\u00c6 DE AQUINO CONFESSORIS ET ECC\") is not this feast's own entry (Patrocinium S. Thom\u00e6 Aq. "
+},
+"2027-11-14": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Epi6r (Dominica minor)"
+},
+"2027-11-15": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S1115 (S. Alberti Magni Ep., Conf. et Eccl. Doct. O. P.)"
+},
+"2027-11-16": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: no label of the Proper of the Saints found for S1116b (B. Luci\u00e6 a Narnia Virg. O. P.)"
+},
+"2027-11-17": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Dedicatio Basilicarum SS. Petri et Pauli Apostolorum) not built yet"
+},
+"2027-11-18": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the label 11-18 (\"Die 18 Novembris IN DEDICAT. BASILICARUM SS. PETRI\") is not this feast's own entry (Dedicatio Basilicarum SS."
+},
+"2027-11-19": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: the title names no Saint's quality and no single Common (a feast of the Lord, of the Angels ...): not set up (pdf 1870-1871 (la"
+},
+"2027-11-20": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (Pent24) not built yet"
+},
+"2027-11-21": {
+"by": "tempora",
+"cls": "t:SUN",
+"file": "/tmp/yr/tout/dry/2027/11-21.json",
+"st": "INCOMPLETE",
+"why": "6 in pr\u00e6paratione"
+},
+"2027-11-22": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi Virginis et Martyris pag (pdf 1876-1880 (label 11-22))"
+},
+"2027-11-23": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: \"N.\" of the Common left unfilled (<h>Versus ante Laudes</h> <r>\u2123.</r> Ora pro nobis be\u00e1te N. <): the name is printed with diffe"
+},
+"2027-11-24": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: Vespers of the following day (S. Catharin\u00e6 Virg. et Mart.) not built yet"
+},
+"2027-11-25": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: a Common the entry names is not recognised: Communi uni 1s Virg (pdf 1885-1890 (label 11-25))"
+},
+"2027-11-26": {
+"by": "sancti",
+"cls": "SD",
+"file": "/tmp/wt-j/tools/office/b24/dry/2027/11-26.json",
+"st": "INCOMPLETE",
+"why": "2 in pr\u00e6paratione"
+},
+"2027-11-27": {
+"by": "",
+"cls": "t:BVM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Officium B. Mariae V. in Sabbato (Officium B. Mari\u00e6 V. in Sabbato)"
+},
+"2027-11-28": {
+"by": "",
+"cls": "t:SUN1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Adv1 (Dominica major I classis)"
+},
+"2027-11-29": {
+"by": "",
+"cls": "t:VIG",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Vigilia S. Andre\u00e6 (Vigilia)"
+},
+"2027-11-30": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-01": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-02": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-03": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-04": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-05": {
+"by": "",
+"cls": "t:SUN2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Adv2 (Dominica major II classis)"
+},
+"2027-12-06": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-07": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-08": {
+"by": "",
+"cls": "TD1",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-09": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Conceptio Immaculata B. Mari\u00e6 V. (Infra Octavam (solemnis))"
+},
+"2027-12-10": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Conceptio Immaculata B. Mari\u00e6 V. (Infra Octavam (solemnis))"
+},
+"2027-12-11": {
+"by": "",
+"cls": "S",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-12": {
+"by": "",
+"cls": "t:SUN2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Adv3 (Dominica major II classis)"
+},
+"2027-12-13": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-14": {
+"by": "",
+"cls": "t:INOCT",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Conceptio Immaculata B. Mari\u00e6 V. (Infra Octavam (solemnis))"
+},
+"2027-12-15": {
+"by": "",
+"cls": "t:OCTD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Octava Concept. Immaculat\u00e6 B. M. V. (Dies Octava (solemnis))"
+},
+"2027-12-16": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: not handled: Advent: Prime V. \"Qui venturus es in mundum\" (p. 214) and the Advent feria's commemoration are not set up for the Saints"
+},
+"2027-12-17": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Adv3f (Feria major)"
+},
+"2027-12-18": {
+"by": "",
+"cls": "t:FERM",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Adv3s (Feria major)"
+},
+"2027-12-19": {
+"by": "",
+"cls": "t:SUN2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Adv4 (Dominica major II classis)"
+},
+"2027-12-20": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for S. Dominici Sylensis Abb. (Duplex)"
+},
+"2027-12-21": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for S. Thom\u00e6 Apostoli (Totum Duplex II classis)"
+},
+"2027-12-22": {
+"by": "",
+"cls": "TD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Patrocinium B. Mari\u00e6 V. (Totum Duplex)"
+},
+"2027-12-23": {
+"by": "",
+"cls": "SD",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for B. Margarit\u00e6 de Sabaudia Vid. O. P. (Semiduplex)"
+},
+"2027-12-24": {
+"by": "",
+"cls": "t:VIG",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dec24 (Vigilia privilegiata)"
+},
+"2027-12-25": {
+"by": "",
+"cls": "t:TD1",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Nativitas Domini (Totum Duplex I classis)"
+},
+"2027-12-26": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for S. Stephani Protomartyris (Totum Duplex II classis)"
+},
+"2027-12-27": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for S. Joannis Ap. et Evang. (Totum Duplex II classis)"
+},
+"2027-12-28": {
+"by": "",
+"cls": "TD2",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for SS. Innocentium MM. (Totum Duplex II classis)"
+},
+"2027-12-29": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for S. Thom\u00e6 Ep. et Mart. (Duplex)"
+},
+"2027-12-30": {
+"by": "",
+"cls": "t:SUN",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for Dominica infra Octavam Nativitatis (Dominica minor)"
+},
+"2027-12-31": {
+"by": "",
+"cls": "D",
+"st": "NOT BUILT",
+"why": "sancti: no builder yet for S. Silvestri I Pap\u00e6 et Conf. (Duplex)"
+}
+}

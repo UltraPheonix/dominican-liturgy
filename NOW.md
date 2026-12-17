@@ -69,18 +69,25 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   results/eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days. 7 known corrections: mt/key_fixed.json.
   Then the 13,469 unchecked words on results/eyesheets/*.
 
-## 4. Next steps (17 Dec 00:45; Joseph: no helpers, Claude alone until the whole year can be built, then stop)
-State: live 1954 = 17-30 Dec, 1 Jan, 4-31 Jan (v503-v508). Integration worktree /tmp/wt-j (= origin/main + checker S0205).
-All builders merged on main: assemble24 (17-24 Dec), proper24 (25 Dec-13 Jan), sancti24 (H2d phase 3: saints, label-driven),
-tempora24 (F1b/F1c: Sundays/ferias after Pentecost; `tempora24.py build DATES [--out DIR]`), season24 (S3: Lent ferias).
-Full rebuild of the live days: /tmp/pass_j.sh (run twice: English fills in on the 2nd pass; Latin identical).
-Whole-year trial: /tmp/yr/yearrun.py YYYY-MM... (sancti -> tempora -> season, dry, check54; "in præparatione" = incomplete).
-Helper notes (read for the details of each builder's gaps): /tmp/handoff_h2d.md (saints: Commons, ranks, Lent feasts),
-/tmp/handoff_f1c.md (after Pentecost: I Vespers of next feast, November rule, Advent), /tmp/handoff_s3.md (Lent..Pentecost).
-Order: (1) saints' Commons and ranks (most days); (2) I Vespers of the next feast for ferias/Sundays; (3) Lent..Pentecost
-kinds; (4) Advent before 17 Dec, Ember days, vigils, octaves, BVM Saturdays; (5) 1962 feasts, missing pages (1909 text);
-(6) 31 Dec, 2, 3 Jan. Then whole-year build nightly on the laptop (tools/build_all.sh from /tmp/c_keep, not yet pushed).
-Known: page citations are checked (PAGE-CITE, tools/check/data/pagehead1924.json); reader drops the s of "-tátis".
+## 4. Next steps (17 Dec 02:20; RESUME HERE in a FRESH chat: this one is too long to be cheap)
+Live 1954 (v503-v510): 17-30 Dec, 1 Jan, 4-31 Jan, and 31 days Feb-Oct 2027 = 77 days. Every live day passes check54 (English
+deferred), PAGE-CITE, rule probes, browser check; rebuild rule: two passes from clean (English fills in on the 2nd; Latin identical).
+Builders (all on main, tools/office/b24): assemble24, proper24, sancti24 (saints + Lent code), tempora24 (`build DATES --out DIR`),
+season24 (Lent ferias; Triduum/Easter octave built but FAILING checks: ANT-REPEAT, COMPL-PSALMS, LAUDS/VESP-CAP, hymns: review on the
+pages whether the checker or the builder is wrong).
+Whole-year trial: tools/office/b24/year/rerun.py (--months 2027-02,... | --all-status INCOMPLETE | DATES) -> year/status.json
+(17 Dec: ~61 CLEAN, ~26 INCOMPLETE (a Memoria "in præparatione"), ~9 FAILING, ~268 NOT BUILT; reasons in status.json "why").
+Set up first (re-create on a new container): worktree from origin/main; /home/claude labels+b24pages+b1924 (tools/setup_session.sh);
+engine dump for 2027: `node tools/office/orank_dump.js 2027 > /tmp/h2d/engine2027.json` (rerun.py reads it; check the format).
+Order (largest blocks first): (1) Paschaltide Commons, pdf 2025-2027 (28 feasts; rules printed there: Apostles/TD I-II full Office
+from the Paschal Common; others "tres Psalmi ... cum una sola Antiphona"; Memoria antiphons Fíliæ Jerúsalem / Lux perpétua /
+In civitáte); (2) Lent saints: I Nocturn lessons in Lent ("no Scripture for DATE"), transferred Blesseds with no label (S0214, S0111b,
+S0215, S0819b, S0303b), engine titles not matching labels (02-12, 02-19, 03-01), TD/TD1/TD2 in Lent, Ash week, Passiontide;
+(3) feasts of the Lord/Angels/Cross (14), Our Lady's Common p. 1* (6) and her Saturday Memoria by season (Officium B.M.V. in
+Sabbato pdf 2027-2028; 6), Advent saints (11); (4) the Memoriae still "in præparatione": Dominica (tempora24.sunday_units),
+octaves, Dedication, BVM feasts, plural Confessors (no Common set up: never use the single Confessor's); (5) Holy Week/Easter checks;
+(6) 1962 feasts, missing pages (1909 text), 31 Dec, 2, 3 Jan. Then the nightly laptop run (tools/build_all.sh, built_days.txt).
+Helper notes with details: /tmp/handoff_h2d.md, _f1c.md, _s3.md (copies in the laptop backup if the container is gone).
 
 ## 5. Open questions for Joseph
 - p. 51 prints "requiescámus in in pace" (printer's error; p. 388 has "in pace"): correct or keep?
