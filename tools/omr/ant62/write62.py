@@ -8,7 +8,7 @@ def cue(g):
     if not w: return ''
     x=re.sub(r'\((?:::|:|;|,)\)','',w[1]); x=re.sub(r'[.,:;!?]+(?=\([^()]*\)$)','',x); k=x.rfind('('); return ' *(::) '+x[:k]+'.'+x[k:]+' (::)'
 for k,r in R.items():
-    if not r['good'] or (k in t and r['kind']!='re'): continue
+    if not r['good'] or (k in t and r['kind']!='re' and not str(t[k][0]).startswith('J')): continue
     b=r['best']; g=b['g']; g=re.sub(r'\s*\((?:::|:|;)\)\s*$','',g).strip()+' (::)'
     if r['kind']=='re' and r['part']=='all' and '*(' in g and '<sp>V/' in g: g=g[:-5]+cue(g)
     if not re.match(r'^\([cf]b?\d\) ',g) or re.search(r'\([^)]*[n-wz?][^)]*\)',re.sub(r'\([cf]b?\d\)|<[^>]*>','',g)): print('BAD',k[:40],g[:80]); continue
@@ -19,7 +19,7 @@ for k,r in R.items():
         v=r['txt'].split('℣'); vk=KJ(v[1]) if len(v)>1 else ''
         e=[i,b['mode'],0,1,'',0,0,vk if r['part']=='all' else '']
         if r['part']=='all' and vk: t[k+'_'+vk[:24]]=e
-        t.setdefault(k,e)
+        t[k]=e if str(t.get(k,['J'])[0]).startswith('J') else t[k]
     else: t[k]=[i,b['mode'],0]
     n+=1; st+=r['kind']=='re' and '*()' in g
 s=json.dumps(m,ensure_ascii=False,separators=(',',':')); open(p,'w').write(s+('\n' if raw.endswith('\n') else '')); json.dump(sorted(set(new)),open('/tmp/r3/newids.json','w')); print(st,'with the star at no bar;',n,'pieces',len(set(new)),'files')

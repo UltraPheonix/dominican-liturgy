@@ -33,6 +33,7 @@ def custos(Bk,rows):
     bad=0;n=0
     for a,b in zip(rows,rows[1:]):
         x,y=Bk.rows[a],Bk.rows[b]
+        if x.get('eye'): n+=1; continue
         if not x['custos'] and x['bars'] and x['x1']-x['bars'][-1][0]<45 and x['bars'][-1][1]>2.5: continue
         if not x['custos'] or not y['H']: bad+=1; continue
         st=lambda r,q:q-(r['clef'][1]-1)*2+(0 if r['clef'][0]=='c' else 4); n+=1; bad+=st(x,x['custos'][0])!=st(y,min(y['H'],key=lambda h:h['x'])['r'])

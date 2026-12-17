@@ -75,6 +75,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
 **Finishing pass (v541):** the builders write the day as the book sets it out; then tools/office/b24/finish24.py data/office writes everything in full, sets the options (flags at the
 start of a line: c choir, a alone, s priest, l not, f full rubrics, n no other Hour follows) and marks the file fin:1 (a second run changes nothing). check54 and the Latin diff run on the days
 BEFORE finishing; tools/check/qc_office.py [1954|1909] after it (must show only missing English). 1909: after tools/b09/build.py run psalter09.py /tmp/w09 --write and finish09.py.
+**Chant of Matins (v549-v553):** Psalm 94 in notes (Matutinum 1936); 783 + 80 Matins melodies read from the Antiphonarium O.P. 1862 (tools/omr/ant62: model on the laptop, line ends checked custos against the next line's first note; 53 line ends read by eye, tools/omr/ant62/eye.json; staves cut in two by a hole in the lines joined again). Still missing: see TODO § 6. 1909 Paschal-time Matins of feasts with a full Office (27 days, Rubr. gen. § X n. 2): NEXT.
 **English from Duet:** PRs change only tools/office/b24/en24.json (each PR holds the ones before it); copy the newest, then tools/office/en_in.py 1954 and 1909, ennum.py, push.
 **1954 Martyrology:** live (v546): tools/office/martyr54.py (run by after.sh 1954) from tools/office/mart25/mart1925.json.
 **Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,

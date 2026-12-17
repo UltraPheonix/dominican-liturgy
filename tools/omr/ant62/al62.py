@@ -9,6 +9,7 @@ class Book:
     def __init__(s,t):
         s.rows=[]
         for f in sorted(glob.glob(OUT+'/r%d_*.json'%t)): s.rows+=json.load(open(f))
+        s.rows=s.join(s.rows)
         for r in s.rows:                                               # a head at the very end of the staff is the custos
             cx=r['clef'][2]+12 if r['clef'] else r['x0']
             H=r['H']=sorted([h for h in r['H'] if h['x']>cx and h['x']>r['x0']+8 and h['x']<r['x1']],key=lambda h:h['x'])
@@ -24,11 +25,53 @@ class Book:
         s.S=''.join(s.S); s.ix=collections.defaultdict(list)
         for i in range(len(s.S)-6): s.ix[s.S[i:i+7]].append(i)
         s.clefs()
+    def join(s,R):
+        """one printed staff that was cut in two (a hole in the lines) is one row again"""
+        out=[]; s.joined=[]
+        for r in R:
+            p=out[-1] if out else None; oc=(r.get('old') or {}).get('clef')
+            if p and p['at'][:2]==r['at'][:2] and abs(p['y']-r['y'])<25 and 0<r['x0']-p['x1']<=100 and not(oc and oc[0] in 'cf') and not(r['clef'] and r['clef'][0] in 'cf' and r['clef'][2]>=r['x0']-20):
+                if r['x0']-p['x1']>72: p['hole']=1
+                m=(p['x1']-12+r['x0'])/2 if r['x0']-p['x1']<=72 else p['x1']+24
+                lim=r['x0']-48 if r['x0']-p['x1']>72 else m
+                a=[h for h in p['H'] if h['x']<m]; b=[h for h in r['H'] if h['x']>=lim and not any(abs(h['x']-q['x'])<14 for q in a)]
+                b+= [h for h in p['H'] if h['x']>=m and not any(abs(h['x']-q['x'])<14 for q in b)]
+                p['H']=sorted(a+b,key=lambda h:h['x']); p['bars']=sorted(p['bars']+[q for q in r['bars'] if not any(abs(q[0]-z[0])<14 for z in p['bars'])]); p['flats']+=[f for f in r['flats'] if not any(abs(f[0]-z[0])<14 for z in p['flats'])]; p['nat']=p.get('nat',[])+r.get('nat',[])
+                lx=max([x for c,x in p['L']],default=0); p['L']+=[q for q in r['L'] if q[1]>lx+6]; p['custos']=r['custos']; p['x1']=r['x1']; p['same']=p.get('same') and r.get('same'); p['end']=r['at']
+                if p.get('old') and r.get('old'): p['old']=dict(p['old'],custos=r['old'].get('custos'))
+                s.joined.append((p['at'],r['at'])); continue
+            out.append(r)
+        return out
     def clefs(s):
         """a clef read in doubt is settled by the custos of the line before"""
-        R=s.rows
+        R=s.rows; s.mended=collections.Counter()
+        for r in R:
+            if r['clef']: r['clef'][1]=int(round(r['clef'][1]))
+        if os.environ.get('EDGE','1')=='1':
+            import edge
+            EY=json.load(open('/tmp/omr36/eye.json')) if os.path.exists('/tmp/omr36/eye.json') else {}; by={tuple(r['at']):r for r in R}; ok=set()
+            for k,e in EY.items():                                         # line ends read by eye from the page
+                p=by.get(tuple(map(int,k.split('.'))))
+                if not p: continue
+                r=R[R.index(p)+1]
+                if 'lastc' in e: p['H'].append({'x':p['x1']-30,'x1':p['x1']-6,'r':p['custos'][0] if e['lastc'] is True else e['lastc'],'k':e.get('k','s'),'e':.4})
+                if 'cu' in e: p['custos']=None if e['cu'] is None else [e['cu'],0]
+                if e.get('drop'): r['H']=sorted(r['H'],key=lambda h:h['x'])[1:]
+                if 'first' in e: x=min(h['x'] for h in r['H']); r['H'].insert(0,{'x':x-30,'x1':x-6,'r':e['first'],'k':'s','e':.4})
+                if 'pc' in e: p['clef']=[e['pc'][0],int(e['pc'][1]),p['x0']]
+                if 'rc' in e: r['clef']=[e['rc'][0],int(e['rc'][1]),r['x0']]
+                ok.add(tuple(r['at'])); p['eye']=1
+            s.ok=ok
+            for p,r in zip(R,R[1:]):
+                if not(p['clef'] and r['clef'] and p['clef'][0] in 'cf' and r['clef'][0] in 'cf' and r['H']) or r['at'][1]-p['at'][1]>1: continue
+                if tuple(r['at']) in ok or p['custos'] and edge.st(p,p['custos'][0])==edge.st(r,r['H'][0]['r']): continue
+                try: m=edge.mend(p,r)
+                except (KeyError,FileNotFoundError): m='nostrip'
+                s.mended[m]+=1
+                if m and m!='nostrip': r['mend']=m
         for i,r in enumerate(R):
             c=r['clef']
+            if os.environ.get('EDGE','1')=='1' and tuple(r['at']) in s.ok: continue
             if c: c[1]=int(round(c[1]))
             p=R[i-1] if i else None
             if p and p['custos'] and p['clef'] and r['H']:
