@@ -459,7 +459,10 @@
     gear.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.4L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.7h4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
     var bar = el('span', {class: 'ph-cap-p', 'aria-hidden': 'true'});
     cap.appendChild(btn); cap.appendChild(gear); cap.appendChild(bar); d.body.appendChild(cap);
-    gear.addEventListener('click', function () { var b = d.querySelector('.top .us-btn'); if (b) b.click(); });
+    // the Office's own settings (the "Office 1954" chip: breviary, language, chant, English readings); the whole site's if none
+    // (Joe, 17 Dec 2026: "Change the gear")
+    gear.setAttribute('aria-label', 'Office settings');
+    gear.addEventListener('click', function () { var b = d.querySelector('.pg-chip[aria-controls="sheet"]') || d.querySelector('.top .us-btn'); if (b) b.click(); });
     function heads() { return Array.prototype.filter.call(d.querySelectorAll('h3.o-h'), function (h) { return h.offsetParent; }); }
     function hname(h) { var en = h.querySelector('.o-h-en'); return (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim() || (en ? en.textContent : ''); }
     var cur = null;
