@@ -80,6 +80,8 @@ BEFORE finishing; tools/check/qc_office.py [1954|1909] after it (must show only 
 (build a few days with B9_FROM/B9_TO/B9_OUT, finish with F9_BASE, merge, then fill09.py, en_in.py 1909, after.sh 1909): 26-31 Dec (fix/tempora_nat3.json), the Corpus Christi octave (ccoct9), the Ascension octave day (pent46);
 Ascensiontide Compline. After fill09.py check common.json: it drops entries other days still use (restore them from HEAD). The trial build of Paschal days needed the 1954 hymn index to see
 the blocks rewritten in v542 (fixed in v565). Left: TODO § 1 ("Whole Offices still in præparatione").
+Data-only patches of that night (not yet made by the builder; check them after the next whole-year build): 13 May 2027 Prime, the Pretiosa Gospel Mark 16 with its rubric, and the rubric on the Sunday homily at Lectio j;
+the "(Festa et Memoriæ Sanctorum infra Octavam ... in præparatione)" title of 28, 29, 31 May, 1, 2 June; 28 Dec Compline rubric (In manus tuas); the rubric note at Lectio j of 23 Dec 2026; 7-14 May Compline (the builder now gives the same).
 **English from Duet:** PRs change only tools/office/b24/en24.json (each PR holds the ones before it); copy the newest, then tools/office/en_in.py 1954 and 1909, ennum.py, push.
 **1954 Martyrology:** live (v546): tools/office/martyr54.py (run by after.sh 1954) from tools/office/mart25/mart1925.json.
 **Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,
