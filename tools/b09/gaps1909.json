@@ -418,61 +418,6 @@
 "after": "Tu autem, Dómine, miserére nostri."
 },
 {
-"date": "2026-12-26",
-"day": "S. Stéphani Protomártyris ~ Totum Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2026-12-27",
-"day": "S. Joánnis Apóstoli et Evangelístæ ~ Totum Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2026-12-28",
-"day": "SS. Innocéntium MM ~ Simplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2026-12-29",
-"day": "S. Thomæ Ep. et Mart ~ Totum Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2026-12-31",
-"day": "S. Silvéstri Papæ et Conf ~ Simplex",
-"hour": "Prima",
-"row": 11,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
 "date": "2027-01-01",
 "day": "In Circumcisione Domini ~ Totum duplex",
 "hour": "Matutinum",
@@ -5533,94 +5478,6 @@
 "after": ""
 },
 {
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Matutinum",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Laudes",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Prima",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Tertia",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Sexta",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Nona",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Vespera",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-05-13",
-"day": "Ab Ascensione ad Octavam Corporis Christi ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Completorium",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
 "date": "2027-05-14",
 "day": "B. Ægídii Conf. O.P. ~ Duplex",
 "hour": "Vespera",
@@ -5894,17 +5751,6 @@
 "heading": "Responsorium iij",
 "before": "Responsorium iij",
 "after": "Te Deum"
-},
-{
-"date": "2027-05-30",
-"day": "Dominica infra Oct. Corp. Christi ~ Proprium de Tempore",
-"hour": "Prima",
-"row": 13,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
 },
 {
 "date": "2027-06-04",
@@ -7392,50 +7238,6 @@
 "after": "Tu autem, Dómine, miserére nostri."
 },
 {
-"date": "2027-12-26",
-"day": "S. Stéphani Protomártyris ~ Totum Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2027-12-27",
-"day": "S. Joánnis Apóstoli et Evangelístæ ~ Totum Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2027-12-28",
-"day": "SS. Innocéntium MM ~ Simplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2027-12-29",
-"day": "S. Thomæ Ep. et Mart ~ Totum Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
 "date": "2027-12-31",
 "day": "S. Silvéstri Papæ et Conf ~ Simplex",
 "hour": "Prima",
@@ -7445,16 +7247,5 @@
 "heading": "Martyrologium",
 "before": "Kaléndis Januárii : Luna quarta.",
 "after": "Ad Pretiosa"
-},
-{
-"date": "2027-12-31",
-"day": "S. Silvéstri Papæ et Conf ~ Simplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
 }
 ]
