@@ -2070,6 +2070,48 @@ def key9(d):
     if s == 'pasch': return 'pasch%d-%d' % (n, w)
     return None
 OCTEP9 = ('nat-0107', 'nat-0108', 'nat-0109', 'nat-0110', 'nat-0111', 'nat-0112')
+CCOCT9 = ('pent61', 'pent62', 'pent63', 'pent64', 'pent65', 'pent66', 'pent67')
+CCDAY9 = {'pent61': 'Prima', 'pent62': 'Secunda', 'pent64': 'Tertia', 'pent65': 'Quarta', 'pent66': 'Quinta'}
+CCBSET9 = {'pent61': 1, 'pent62': 2, 'pent64': 0, 'pent65': 1, 'pent66': 2}     # 'Benedictio ... cum duabus reliquis de secundo/tertio/primo Nocturno'
+def ccoct9(k, e):
+    """a day of the Corpus Christi octave: 'PER OCTAVAM CORPORIS CHRISTI. Quando infra Octavam Corporis Christi de ipsa agitur, hoc
+    modo fiat Officium, nisi Dominica fuerit' (pent61, v2 pdf 270-271); the Sunday (pdf 274-278) and the Octave day (pdf 281-284)
+    with 'Antiphonæ, Psalmi et ℣. ex primo (secundo, tertio) Nocturno Festi' and Lauds, Hours, Vespers 'ut in Festo'"""
+    F = json.loads(json.dumps(VT9['pent60'])); B = json.loads(json.dumps(VT9['pent61'])); e = json.loads(json.dumps(e or {}))
+    M = e.get('mat') or {}
+    for a_, b_ in (('gospel_7', 'gospel7'), ('homily_head_7', 'homily7')):
+        if a_ in M: M[b_] = M.pop(a_)
+    base = {h: F[h] for h in ('prime', 'terce', 'sext', 'none', 'compl', 'al') if h in F}
+    if M.get('ante_laudes_vr'): base['al'] = M['ante_laudes_vr']
+    if k in ('pent63', 'pent67'):
+        base['laud'] = F['laud']; base['v2'] = {x: y for x, y in F['v2'].items() if x != 'commem'}
+        base['mat'] = {x: F['mat'][x] for x in ('invit', 'hymn', 'npsalms', 'nants', 'nvr') if x in F['mat']}
+        base['oratio'] = F['oratio']
+        if k == 'pent63':      # 'AD VESPERAS. Psalmi, Antiphona super Psalmos, Capitulum et Hymnus ut in ij. Vesperis Festi'; ℣. and Magnificat its own
+            vs = e.get('vesp') or {}
+            e['v2'] = _merge9(e.get('v2') or {}, {x: vs[x] for x in ('vr', 'magn') if vs.get(x)})
+            e['_hours_oratio'] = F['oratio']    # 'AD TERTIAM, SEXTAM ET NONAM. Antiphonæ, Capitula, ℟℟., ℣℣. et Oratio ut in Festo'
+        e.pop('laud_rubric', None)
+        lr = e.get('laud') or {}
+        if isinstance(lr, dict): lr.pop('rubric', None)
+    else:
+        base['laud'] = B['laud']; base['oratio'] = B['oratio']
+        base['v2'] = _merge9({x: y for x, y in F['v2'].items() if x not in ('commem', 'magn', 'vr')}, B['v2'])
+        if k == 'pent66':      # the Octave day's I Vespers: 'Psalmi, Antiphona super Psalmos, Capitulum et Hymnus ut in secundis Vesperis Festi' with its ℣. and Magnificat (pdf 281)
+            V8 = VT9['pent67'].get('v1') or {}
+            base['v2'] = _merge9(base['v2'], {x: V8[x] for x in ('vr', 'magn') if V8.get(x)}); base['v2']['oratio'] = VT9['pent67'].get('oratio') or F['v2'].get('oratio')
+        for x in ('invit', 'hymn'): M.pop(x, None)     # 'Invitatorium Christum Regem adorémus. et Hymnus Sacris solémniis. ut in Festo'
+        base['mat'] = {'invit': F['mat']['invit'], 'hymn': F['mat']['hymn'], 'npsalms': F['mat']['npsalms'],
+                       'nants': [B['per_octavam_nants']['%s die infra Octavam' % CCDAY9[k]]], 'bset': CCBSET9[k]}
+        # '¶ Feria sexta infra Octavam Corporis Christi in Laudibus et Vesperis, Sabbato autem in Laudibus tantum, fiat Memoria de Octava SS. Trinitatis.'
+        base['commem'] = [c for c in B.get('commem') or [] if k == 'pent61' or (k == 'pent62' and 'Laud' in c.get('title', ''))]
+        lo = next((c.get('oratio') for c in base['commem'] if 'Laud' in c.get('title', '')), None)
+        for c in base['commem']:
+            if c.get('oratio_ref') and not c.get('oratio') and lo: c['oratio'] = lo      # 'Oratio Omnípotens sempitérne Deus., ut supra ad Memoriam ... in Laudibus.'
+        e.pop('commem', None)
+    e = _merge9(base, e); e['mat'] = _merge9(base['mat'], M)
+    e['_ccoct'] = True
+    return e
 def ent9(d):
     """the day's entry of the files, with what its printed rubrics take from another entry ('ut in Festo', 'ut per Octavam')"""
     k = key9(d); e = VT9.get(k)
@@ -2086,6 +2128,8 @@ def ent9(d):
         if any('sola Aña. Factus est repénte' in r_ for r_ in e.get('rubrics') or []) and not g9(e, 'mat', 'nants'):    # Monday: 'Super Psalmos sola Aña. Factus est repénte ...'
             n1 = g9(VT9['pent49'], 'mat', 'nants')
             if isinstance(n1, list) and n1 and n1[0].startswith('Factus est repénte'): e['mat']['nants'] = [n1[0]]
+    if k in CCOCT9 and k in VT9:     # Corpus Christi octave, v2 pdf 270-284
+        e = ccoct9(k, e)
     if k and re.fullmatch(r'tri[1-6]', k) and k in VT9:     # Easter week: 'Hours as on Monday', Vespers and Compline as on Easter day
         b = {'prime': VT9['tri1'].get('prime'), 'terce': VT9['tri1'].get('terce'), 'sext': VT9['tri1'].get('sext'), 'none': VT9['tri1'].get('none')}
         b = json.loads(json.dumps(b)); _pop(b.get('prime'), 'oratio')
@@ -2297,7 +2341,7 @@ def matins9(d, s, kk, e):
         iv = M_.get('invit'); iv = res9(iv, 'ant', (kk, 'nat-0101')) if iv and isref9(iv) else iv
         rows.append(lat9(invit_row(iv, 9)))
         rows.append(hyrow9(hy9t(M_.get('hymn'), abbr_from=v1hy)))
-    three = kk in NOC_PS9 or kk in ('pent56', 'pent60', 'pt0-5')
+    three = kk in NOC_PS9 or kk in ('pent56', 'pent60', 'pt0-5', 'pent63', 'pent67')
     if three:
         nps = NOC_PS9.get(kk) or noct_psalms9(M_.get('npsalms')) or [[None] * 3] * 3
         na = M_.get('nants'); nv = M_.get('nvr')
@@ -2324,7 +2368,7 @@ def matins9(d, s, kk, e):
     nv = M_.get('nvr'); v = nv[0] if isinstance(nv, list) and nv else None
     if M_.get('nvr_by_feria') or g9(VT9.get('nat-octep'), 'mat', 'nvr_by_feria') and kk in OCTEP9:
         v = feria_pick9(M_.get('nvr_by_feria') or {}, d) or v
-    bset = None
+    bset = M_.get('bset')
     if kk == 'nat-1224':
         groups, ants, _ = P['FER_MAT'][str(w)]; rows += psalm_rows(groups, ants, head)
     elif kk in ('nat-1230', 'nat-0105') or kk in OCTEP9:
@@ -2350,7 +2394,7 @@ def proper9(d):
     if kk == 'nat-0111' and inv_date9(d.year).day == 10: return None      # B. Gundisalvi transferred here (rubric in nat-0110)
     if kk == 'pt0-5' and any(RV.get(c['rank'] or '', 0) >= 3 for c in ECAL.get(d, [])): return None    # precedence with a Duplex feast of the day: not decided here
     ok = kk in NATSS9 or kk in ('nat-1224', 'nat-1225', 'nat-1230', 'nat-0101', 'nat-0105', 'nat-0106', 'nat-inv', 'nat-0113', 'pent39', 'pent49', 'pent56', 'pent60', 'pt0-5') \
-        or kk in OCTEP9 or (kk and re.fullmatch(r'pent5[0-5]', kk) and kk in VT9)
+        or kk in CCOCT9 or kk in OCTEP9 or (kk and re.fullmatch(r'pent5[0-5]', kk) and kk in VT9)
     if not ok: return None
     e = ent9(d)
     if not e: return None
@@ -2366,7 +2410,8 @@ def proper9(d):
     la = little_ants9(e); src = e; laudcap = g9(e, 'laud', 'cap')
     if kk in OCTEP9: src = _merge9({h: VT9['nat-0106'].get(h) for h in ('terce', 'sext', 'none')}, {'prime': e.get('prime')}); la = dict(little_ants9(VT9['nat-0106']), Prima=g9(e, 'prime', 'ant'))
     if kk == 'nat-1230': src = _merge9({h: VT9['nat-1230-dom'].get(h) for h in ('terce', 'sext', 'none')}, {'prime': e.get('prime') or {}}); la = dict(little_ants9(VT9['nat-1230-dom']), Prima=g9(e, 'laud', 'ant'))
-    orat = e.get('oratio') or g9(e, 'laud', 'oratio')
+    if kk in CCOCT9: la = little_ants9(VT9['pent60']); laudcap = g9(VT9['pent60'], 'laud', 'cap')     # 'AD HORAS. Omnia dicantur ut in Festo' (pent61, pent63, pent67)
+    orat = e.get('_hours_oratio') or e.get('oratio') or g9(e, 'laud', 'oratio')
     pal = alle9(d)
     H['Prima'] = prime9(d, ss, src, la.get('Prima'), quicumque=((w == 0 and kk not in NATSS9) or kk == 'pent56'), dox=dox, alle=pal)
     for h in ('Tertia', 'Sexta', 'Nona'):
@@ -2434,7 +2479,7 @@ def vespers_compl9(d, ss, kk, e, w):
         V = vesp2_9(d, ss, e, kk, [[p_] for p_ in ps], single=single, alle=alle, comms=vc, cap_from=e.get('v1') if kk == 'pent56' else None)
     if V is None: V = vespers(d, ss if ss != 'nat' else 'adv', w)
     # Compline
-    if kk == 'pent60': C = compl9(d, 'pt', w, e.get('compl'), inpace=True)
+    if kk == 'pent60' or kk in CCOCT9: C = compl9(d, 'pt', w, e.get('compl'), inpace=True)     # '¶ Eodem modo dicatur Completorium per totam Octavam' (pent60)
     elif kk in ('pent56', 'pt0-5'): C = compline(d, 'pt', w)
     elif kk == 'pent39': C = compl9(d, 'pasch', w, e.get('compl'), inpace=True)
     elif kk == 'pent49' or (kk and re.fullmatch(r'pent5[0-4]', kk)): C = compl9(d, 'pasch', w, VT9['pent49'].get('compl'), inpace=True, nopsalm90=True)

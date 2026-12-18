@@ -1464,10 +1464,8 @@
      ]
     }
    },
-   "note": "pdf 273-274 print for this day only the Matins versicle, the Benediction rubric, the three lessons with their responsories, and the rubrics for the Trinity memoria and for Vespers (kept in 'rubrics'). Everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Et, Pervénit, Sciant in small capitals, written with the accents the book prints elsewhere ('Pervénit' as in 'pervenísset'). As printed: 'Cyprii' and 'mystice' without accent; 'ínstruit' with an accent; 'váriae' with a and e apart (not æ); Resp. iij 'Participámus' with a capital P.",
-   "not_ok": [
-    "Lectio iij 'et, scándalum facit': there is a small mark like a comma after 'et'; written with the comma. Needs a look at the printed page."
-   ]
+   "note": "pdf 273-274 print for this day only the Matins versicle, the Benediction rubric, the three lessons with their responsories, and the rubrics for the Trinity memoria and for Vespers (kept in 'rubrics'). Everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Et, Pervénit, Sciant in small capitals, written with the accents the book prints elsewhere ('Pervénit' as in 'pervenísset'). As printed: 'Cyprii' and 'mystice' without accent; 'ínstruit' with an accent; 'váriae' with a and e apart (not æ); Resp. iij 'Participámus' with a capital P. Lectio iij 'videátur, et, scándalum facit': the comma after 'et' is on the page image (v2 pdf 273); kept as printed (18 Dec 2026).",
+   "not_ok": []
   },
   "pent64": {
    "pages": "v2 pdf 278-279 (book p. 196-197)",
@@ -1528,10 +1526,8 @@
      ]
     }
    },
-   "note": "pdf 278-279 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Erant, Et, Unicuíque in small capitals; 'Unicuíque' written with the accent the book prints elsewhere ('unicuíque'). As printed: Lectio j 'Spiritus sanctus' without accent (Lectio ij has 'Spíritu'); Resp. iij 'Usque' with a capital U.",
-   "not_ok": [
-    "Lectio iij 'ad hanc mensam': the n of 'mensam' is broken in the print (shows as two dots); written 'mensam'. Needs a look at the printed page."
-   ]
+   "note": "pdf 278-279 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Erant, Et, Unicuíque in small capitals; 'Unicuíque' written with the accent the book prints elsewhere ('unicuíque'). As printed: Lectio j 'Spiritus sanctus' without accent (Lectio ij has 'Spíritu'); Resp. iij 'Usque' with a capital U. Lectio iij 'ad hanc mensam': on the page image (v2 pdf 278) the n of 'mensam' is broken type (two dots), the letter n; written 'mensam' (18 Dec 2026).",
+   "not_ok": []
   },
   "pent65": {
    "pages": "v2 pdf 279-280 (book p. 197-198)",
@@ -1687,7 +1683,7 @@
     "lessons": {
      "1": "Post hæc revértar, et reædificábo tabernáculum David, quod décidit: et díruta ejus reædificábo, et érigam illud: ut requírant céteri hóminum Dóminum, et omnes gentes, super quas invocátum est nomen meum, dicit Dóminus fáciens hæc. Notum a sæculo est Dómino opus suum. Propter quod ego júdico non inquietáre eos, qui ex géntibus convertúntur ad Deum, sed scríbere ad eos ut abstíneant se a contaminatiónibus simulacrórum, et fornicatióne, et suffocátis, et sánguine.",
      "2": "Móyses enim a tempóribus antíquis habet in síngulis civitátibus qui eum prædicent in synagógis, ubi per omne sábbatum légitur. Tunc plácuit Apóstolis, et senióribus cum omni Ecclésia, elígere viros ex eis, et míttere Antióchiam cum Paulo, et Bárnaba, Judam, qui cognominabátur Bársabas, et Silam viros primos in frátribus, scribéntes per manus eórum: Apóstoli et senióres fratres, his, qui sunt Antióchiæ, et Syriæ, et Cilíciæ frátribus ex Géntibus, salútem. Quóniam audívimus quia quidam ex nobis exeúntes, turbavérunt vos verbis, everténtes ánimas vestras, quibus non mandávimus: plácuit nobis colléctis in unum, elígere viros, et míttere ad vos cum caríssimis nostris Bárnaba, et Paulo, homínibus, qui tradidérunt ánimas suas pro nómine Dómini nostri Jesu Christi.",
-     "3": "Misimus ergo Judam, et Silam, qui et ipsi vobis verbis réferent éadem. Visum est enim Spirítui sancto, et nobis nihil ultra impónere vobis óneris quam hæc necessária: ut abstineátis vos ab immolátis simulacrórum, et sánguine, et suffocáto, et fornicatióne, a quibus custodiéntes vos, bene agétis. Valéte. Illi ergo dimíssi, descendérunt Antióchiam: et congregáta multitúdine tradidérunt epístolam.",
+     "3": "Mísimus ergo Judam, et Silam, qui et ipsi vobis verbis réferent éadem. Visum est enim Spirítui sancto, et nobis nihil ultra impónere vobis óneris quam hæc necessária: ut abstineátis vos ab immolátis simulacrórum, et sánguine, et suffocáto, et fornicatióne, a quibus custodiéntes vos, bene agétis. Valéte. Illi ergo dimíssi, descendérunt Antióchiam: et congregáta multitúdine tradidérunt epístolam.",
      "4": "Expónens nobis Apóstolus Paulus hunc panem, Unus panis, inquit, unum corpus multi sumus. O sacraméntum pietátis, o signum unitátis, o vínculum caritátis! Qui vult vívere, habet ubi vivat, habet unde vivat: accédat, credat, incorporétur, ut vivificétur. Non abhórreat a compáge membrórum, non sit putre membrum, quod resecári mereátur: non sit distórtum, de quo erubescátur: sit pulchrum, sit aptum, sit sanum: hæreat córpori, vivat Deo de Deo. Nunc labóret in terra, ut póstea regnet in cælo.",
      "5": "Hunc ítaque cibum, et potum, societátem vult intélligi córporis, et membrórum suórum, quod est sancta Ecclésia in prædestinátis, et vocátis, et justificátis, et glorificátis sanctis, et fidélibus ejus: quorum primum jam factum est, id est, prædestinátio: secúndum, et tértium, et factum est, et fit, et fiet, id est, vocátio, et justificátio: quartum vero nunc in spe est, in re autem futúrum est, id est, glorificátio.",
      "6": "Hujus rei Sacraméntum, id est, unitátis córporis et sánguinis Christi, alícubi quotídie, alícubi certis intervállis diérum, in Domínica mensa præparátur, et de mensa Domínica súmitur; quibúsdam ad vitam, quibúsdam ad exítium. Res vero ipsa, cujus et Sacraméntum est, omni hómini ad vitam, nulli ad exítium, quicúmque ejus párticeps fúerit.",
@@ -1805,10 +1801,8 @@
      "Bibi vinum meum cum lacte meo, allelúia."
     ]
    },
-   "note": "pdf 281-284 print the whole Office of the Octave day: I Vespers (only the versicle and Magnificat antiphon proper, the rest from II Vespers of the Feast), the Invitatory, and nine lessons with their responsories; Lauds, Hours and II Vespers as on the Feast. The oration is the one printed after the Magnificat antiphon (same as pent61). Drop-cap words Post, Móyses, Misimus, Expónens, Hunc, Hujus, Non, Quantum, Quam in small capitals; 'Móyses' and 'Expónens' written with the accents the book prints elsewhere; 'Misimus' written without an accent (see not_ok). As printed: Resp. iij ends 'comédit et bibit.' with a full stop before the star (pent64 has a comma); 'Usque' with a capital U; Lectio vij head 'Léctio sancti Evangélii' with an accent on the first word; homily head 'Homilia' without accent; Lectio viij and ix 'spiritáliter'; Resp. ix 'Participámus' with a capital P; Ante Laudes ℣. 'alleluia' without accent but ℟. 'allelúia' with one. Small dots before Lectio ix and near the page edges are specks and are left out.",
-   "not_ok": [
-    "Lectio iij first word: the drop cap 'MISIMUS' is in small capitals, so no accent can be seen. Written 'Misimus'. The only other place in the volume (v2 pdf 976, outside the pages I have) reads 'Mísimus' in the OCR, which I could not check on the image. Needs a decision."
-   ],
+   "note": "pdf 281-284 print the whole Office of the Octave day: I Vespers (only the versicle and Magnificat antiphon proper, the rest from II Vespers of the Feast), the Invitatory, and nine lessons with their responsories; Lauds, Hours and II Vespers as on the Feast. The oration is the one printed after the Magnificat antiphon (same as pent61). Drop-cap words Post, Móyses, Misimus, Expónens, Hunc, Hujus, Non, Quantum, Quam in small capitals; 'Móyses' and 'Expónens' written with the accents the book prints elsewhere; 'Misimus' written without an accent (see not_ok). As printed: Resp. iij ends 'comédit et bibit.' with a full stop before the star (pent64 has a comma); 'Usque' with a capital U; Lectio vij head 'Léctio sancti Evangélii' with an accent on the first word; homily head 'Homilia' without accent; Lectio viij and ix 'spiritáliter'; Resp. ix 'Participámus' with a capital P; Ante Laudes ℣. 'alleluia' without accent but ℟. 'allelúia' with one. Small dots before Lectio ix and near the page edges are specks and are left out. Lectio iij: the drop cap 'MISIMUS' (small capitals, no accent visible) written 'Mísimus' as the same volume prints the word at v2 pdf 976 (image read, 18 Dec 2026).",
+   "not_ok": [],
    "laud_rubric": "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo, servato modo Octavæ diei Solemnissimæ."
   },
   "pent40": {
