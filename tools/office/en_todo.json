@@ -22643,7 +22643,7 @@
 {
 "kind": "t",
 "la": "Et álibi : aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.",
-"n": 353,
+"n": 351,
 "first": "2026-11-01",
 "hour": "Prima"
 },
@@ -27332,6 +27332,13 @@
 },
 {
 "kind": "t",
+"la": "Ora pro nobis beáte Athanási, allelúia.",
+"n": 1,
+"first": "2027-05-02",
+"hour": "Laudes"
+},
+{
+"kind": "t",
 "la": "Ora pro nobis beáte Camílle.",
 "n": 1,
 "first": "2027-07-24",
@@ -27356,6 +27363,13 @@
 "la": "Ora pro nobis beáte Emygdi.",
 "n": 1,
 "first": "2027-08-14",
+"hour": "Laudes"
+},
+{
+"kind": "t",
+"la": "Ora pro nobis beáte Gregóri, allelúia.",
+"n": 1,
+"first": "2027-05-09",
 "hour": "Laudes"
 },
 {

@@ -2862,6 +2862,11 @@ except FileNotFoundError: pass
 # machine reading (propers1909.json), which had filed other feasts' antiphons under them, is no sign of pieces of their own.
 LB9 = json.load(open(os.path.join(HERE, 'labels1909.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'labels1909.json')) else {}
 PLAIN9 = LB9.get('plain') or {}
+# the page prints no antiphons, hymns or chapters of its own (read on the images, 18 Dec 2026), though the labels found some there:
+# everything but the prayer and the lessons from the Common (Rubr. gen. § X), in Paschaltide the Paschal Common
+for _t, _pg in (('S. Athanásii Ep. Conf. et Eccl. Doct.', 'v1 pdf 1214-1215; v2 pdf 518-519'), ('S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct.', 'v1 pdf 1237; v2 pdf 535-536'),
+                ('S. Scholásticæ Virg.', 'v1 pdf 982-983')):
+    PLAIN9.setdefault(_t, {'pages': _pg, 'printed': ['Oratio', 'Lectiones']})
 # labels1909.json 'commons': a Common not yet read by eye (the Dedication, vol. 1 p. 12*-26*), read by machine on both printings of
 # it (vol. 1 and vol. 2) and kept piece by piece only where the two readings agree word for word (or one of them is confirmed by a line
 # read by eye) and no word bears an accent never found so in the texts read by eye. Every Office that uses one of its pieces says so.

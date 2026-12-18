@@ -46,8 +46,8 @@
   "open": 108
  },
  "o09_parts": {
-  "rows": 50089,
-  "placeholder": 596,
+  "rows": 50103,
+  "placeholder": 562,
   "days": 426,
   "days_with_placeholder": 105
  },
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 567,
- "updated": "2026-12-18T01:31Z"
+ "version": 568,
+ "updated": "2026-12-18T01:36Z"
 }
