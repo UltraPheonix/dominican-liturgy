@@ -752,6 +752,22 @@
   "BB. Domínici et Gregórii Confessórum O.P.": {
    "keep": true,
    "cite": "v1 p. 1108, pdf 1194: 'Tres Psalmi et tres Antiphonæ ut in primo Nocturno de Communi unius Confessoris extra Tempus Paschale, pag. 68*. addito singulis Antiphonis Alleluia.' (Duet, gaps09_questions)"
+  },
+  "Octava S. Agnétis Virg. O.P.": {
+   "lessons": [
+    "F1",
+    "F2",
+    6
+   ],
+   "cite": "Joseph, 18 Dec 2026: in Paschal time lessons j-ij of the occurring Scripture, lesson iij her own lesson vj (vol. 2 p. 404: 'Lectio vj. (Ex Brevi Clementis viij.)')."
+  },
+  "Apparítio S. Michaélis Archángeli": {
+   "lessons": [
+    1,
+    2,
+    4
+   ],
+   "cite": "Joseph, 18 Dec 2026: in Paschal time lessons j-ij from the feast's I Nocturn (Daniel 7, Ezechiel 28), lesson iij the Apparition's own lesson iv."
   }
  }
 }

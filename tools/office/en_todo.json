@@ -1698,6 +1698,13 @@
 },
 {
 "kind": "t",
+"la": "Audívi vocem de cælo veniéntem: Venite omnes vírgines sapientíssimæ, * Oleum recóndite in vasis vestris, dum sponsus advénerit, allelúia.",
+"n": 4,
+"first": "2027-04-13",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Beneplácitum est Dómino in pópulo suo: et exaltábit mansuétos in salútem.",
 "n": 4,
 "first": "2027-06-04",
@@ -1915,6 +1922,13 @@
 },
 {
 "kind": "t",
+"la": "Oleum recóndite in vasis vestris, dum sponsus advénerit, allelúia.",
+"n": 4,
+"first": "2027-04-13",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Pater mi, si non potest hic calix transíre nisi bibam illum, fiat volúntas tua.",
 "n": 4,
 "first": "2027-01-26",
@@ -2083,13 +2097,6 @@
 },
 {
 "kind": "t",
-"la": "Audívi vocem de cælo veniéntem: Venite omnes vírgines sapientíssimæ, * Oleum recóndite in vasis vestris, dum sponsus advénerit, allelúia.",
-"n": 3,
-"first": "2027-04-13",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Christus diléxit nos, et lavit nos * In Sánguine suo.",
 "n": 3,
 "first": "2027-03-12",
@@ -2220,13 +2227,6 @@
 "n": 3,
 "first": "2027-02-19",
 "hour": "Vespera"
-},
-{
-"kind": "t",
-"la": "Oleum recóndite in vasis vestris, dum sponsus advénerit, allelúia.",
-"n": 3,
-"first": "2027-04-13",
-"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -3987,6 +3987,13 @@
 },
 {
 "kind": "r",
+"la": "De Epístola beáti Jacóbi Apóstoli. Cap. 3.",
+"n": 1,
+"first": "2027-04-27",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "De Epístola beáti Pauli Apóstoli ad Colossénses. Cap. 2.",
 "n": 1,
 "first": "2027-05-03",
@@ -4410,6 +4417,13 @@
 "la": "Agnetis de Monte Politiáno, Ordinis sancti Domínici, Vírginis integérrimæ nativitátem faces divinitus accénsæ in cubículo matris illustrárunt. Claustrále institútum ampléxa est nono ætátis anno: et quintumdécimum necdum egréssa, Summi Pontíficis jussu, moniálibus invíta præfícitur. Ejus léctulus nuda humus, cervícal saxum fuit: et quíndecim annos in pane et aqua jejunávit. Sæpe inter orándum, nec major annis quatuórdecim, a terra cúbito tollebátur; ejúsque pállium roris cándidi guttis, quæ crucis effigiem síngulæ referébant, respergebátur: ac locus, ubi génua fixisset, súbito pulchérrimis flóribus ornabátur. A sacra Deípara Jesum forma lacténtis orans excépit: eúmque aliquándiu sinu compléxa, párvulam crucem ténui filo nexam ab ejúsdem collo detráxit.",
 "n": 1,
 "first": "2027-04-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Alternántes concrepándo Melos damus vócibus. Collaudamus venerántes Omnes cæli mílites,",
+"n": 1,
+"first": "2027-05-08",
 "hour": "Matutinum"
 },
 {
@@ -5009,6 +5023,13 @@
 },
 {
 "kind": "t",
+"la": "Cum in gravíssimum morbum incidísset Agnes, ad bálnea Clanciáni propínqui óppidi dedúcta, vix aquas illas est ingréssa, cum cælésti quodam rore concréto et instar nivis cándido fuére contéctæ, cujus partículæ síngulæ crucis figúram exprimébant: ac nova quoque tunc aquæ vena scatúriens morbos omnes curáre cœpit. Verum ipsa, quæ jam ad cæléstes núptias a Sponso evocabátur, ad cœnóbium revérsa, ingravescénte morbo, soróres deplorántes tantæ matris jactúram, consoláta, cum eas ad concórdiam, et votórum observántiam esset hortáta, et óculis in cælum sublátis, spíritum Dómino commendásset, vitam hanc míseram et cadúcam, cum beáta illa et ætérna commutávit. Cujus corpus, miram odóris suavitátem efflans, ad se viséndum omnes invitávit; ac summis mánibus et pédibus pretiósum liquórem emíttens, vestes étiam ipsas madefécit: et usque in præséntem diem multis et magnis miráculis illustrátur.",
+"n": 1,
+"first": "2027-04-27",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Cum magna Christus Petro communicásset, orbis terrárum curam demandásset, martyrium prædixísset, et majórem erga eum dilectiónem testátus esset; cum vellet Petrus Joánnem sócium et collégam, inquit: Hic autem quid? Numquid eámdem viam aggrediétur? Et quemádmodum in cena interrogáre non ausus, Joánnem suffécit, ita nunc vicem reddit, arbitrátus eum velle, sed non audére de se sciscitári.",
 "n": 1,
 "first": "2027-01-03",
@@ -5299,6 +5320,13 @@
 "la": "Ecce enim ego creo cælos novos, et terram novam: et non erunt in memória prióra, et non ascéndent super cor. Sed gaudébitis et exsultábitis usque in sempitérnum in his, quæ ego creo: quia ecce ego creo Jerúsalem exsultatiónem, et pópulum ejus gáudium. Et exsultábo in Jerúsalem, et gaudébo in pópulo meo: et non audiétur in eo ultra vox fletus et vox clamóris. Non erit ibi ámplius infans diérum, et senex qui non ímpleat dies suos: quóniam puer centum annórum moriétur, et peccátor centum annórum maledíctus erit.",
 "n": 1,
 "first": "2026-12-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Ecce et naves, cum magnæ sint, et a ventis válidis minéntur, circumferúntur a módico gubernáculo ubi ímpetus dirigéntis volúerit. Ita et lingua módicum quidem membrum est, et magna exáltat. Ecce quantus ignis quam magnam silvam incéndit! Et lingua ignis est, univérsitas iniquitátis.",
+"n": 1,
+"first": "2027-04-27",
 "hour": "Matutinum"
 },
 {
@@ -5947,6 +5975,13 @@
 },
 {
 "kind": "t",
+"la": "Gelasio Primo Pontífice Máximo, in Apúlia in vértice Gargáni montis, ad cujus radíces íncolunt Sipontíni, Archángeli Michaélis fuit illústris apparítio. Factum est enim, ut ex grégibus armentórum Gargáni, cujúsdam taurus longe discéderet: quem diu conquisítum, in áditu spelúncæ hæréntem invenérunt. Cum vero quidam ex illis, ut taurum confígeret, sagíttam emisísset, retórta sagítta in ipsum récidit sagittárium.",
+"n": 1,
+"first": "2027-05-08",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Generationem ejus quis enarrábit? quia abscíssus est de terra vivéntium: propter scelus pópuli mei percússi eum.",
 "n": 1,
 "first": "2027-02-20",
@@ -5971,6 +6006,13 @@
 "la": "Glória Patri, et Fílio, et Spirítui Sancto. Pacificans.",
 "n": 1,
 "first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Glóriam Christo canámus, Glóriam Paráclito: Qui trinus et unus Deus Exstat ante sæcula.",
+"n": 1,
+"first": "2027-05-08",
 "hour": "Matutinum"
 },
 {
@@ -7221,6 +7263,13 @@
 },
 {
 "kind": "t",
+"la": "Nolite plures magístri fieri fratres mei, sciéntes quóniam majus judícium súmitis. In multis enim offéndimus omnes. Si quis in verbo non offéndit, hic perféctus est vir, potest étiam freno circumdúcere totum corpus. Si autem equis frena in ora míttimus ad consentiéndum nobis, et omne corpus illórum circumférimus.",
+"n": 1,
+"first": "2027-04-27",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Nolíte dilígere mundum, neque ea, quæ in mundo sunt. Si quis díligit mundum, non est cáritas Patris in eo: quóniam omne, quod est in mundo, concupiscéntia carnis est, et concupiscéntia oculórum, et supérbia vitæ: quæ non est ex Patre, sed ex mundo est. Et mundus transit, et concupiscéntia ejus. Qui autem facit voluntátem Dei, manet in ætérnum.",
 "n": 1,
 "first": "2027-01-03",
@@ -7596,6 +7645,13 @@
 "n": 1,
 "first": "2027-03-17",
 "hour": "Prima"
+},
+{
+"kind": "t",
+"la": "Paradíso redde tuo Nos sola cleméntia. Gloriam Patri melódis Personémus vócibus:",
+"n": 1,
+"first": "2027-05-08",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -8229,6 +8285,13 @@
 },
 {
 "kind": "t",
+"la": "Quo custóde, procul pelle Rex Christe piíssime Omne nefas inimíci: Mundo corde et córpore",
+"n": 1,
+"first": "2027-05-08",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Quo non opórtet ígitur esse puriórem, tali fruéntem sacrifício? Quo solári rádio non splendidiórem manum, carnem hanc dividéntem? os, quod igne spiritáli replétur; linguam, quæ treméndo nimis sánguine rubéscit? Cógita quali sis insignítus honóre, quali mensa fruáris. Quod ángeli vidéntes horréscunt, neque líbere audent intuéri propter emicántem inde splendórem, hoc nos páscimur, huic nos unímur, et facti sumus unum Christi corpus, et una caro. Quis loquétur poténtias Dómini, audítas fáciet omnes laudes ejus? Quis pastor oves próprio pascit cruóre?",
 "n": 1,
 "first": "2027-05-30",
@@ -8621,6 +8684,13 @@
 },
 {
 "kind": "t",
+"la": "Sed præcípue Primátem Cæléstis exércitus Michaélem, in virtúte Conteréntem Zábulum.",
+"n": 1,
+"first": "2027-05-08",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Sed quid, putas, mandávit de te? Ut custódiant te. Quantam tibi debet hoc verbum inférre reveréntiam, afférre devotiónem, conférre fidúciam! Reveréntiam pro præséntia, devotiónem pro benevoléntia, fidúciam pro custódia. Caute ámbula, ut vidélicet cui adsunt Angeli, sicut eis mandátum est, in ómnibus viis tuis. In quovis diversório, in quovis ángulo, Angelo tuo reveréntiam habe. Tu ne áudeas illo præsénte, quod vidénte me non audéres. An præséntem esse dúbitas, quem non vides? Si fidem cónsulas, ea tibi angélicam probat præséntiam non deésse.",
 "n": 1,
 "first": "2027-10-02",
@@ -8946,6 +9016,13 @@
 "la": "Terram quoque Christi sánguine in Passióne fuso cruentátam divínitus accépit, ac frustum pelvis, ubi ipse infántulus Jesus a Vírgine Matre fuit ablútus. Sed et sancti Apóstoli Petrus et Paulus partículis suárum véstium eámdem pro magno múnere donárunt. Sæpius eídem Angelus Eucharístiam sua manu porréxit. Virtútibus et miráculis illústris, ac pretiósa virginitátis coróna redimíta, migrávit in cælum, anno Salútis millésimo trecentésimo décimo séptimo. Cum sancta Catharína Senénsis (quæ a Deo præmónita jam ántea fúerat, parem se glóriam cum sancta Agnéte in cælis habitúram) ejus corpus íntegrum atque incorrúptum in sepúlcro servátum invíseret, ac ejus pedes deosculári vellet, Agnes álterum pedem éxtulit ad os usque Catharínæ. Quæ cum álio étiam témpore revérsa, se ad caput Agnétis demisísset, manna instar nivis toto illo loco plúere cœpit. Dénique ipsam beátam Vírginem Agnétem miráculis claram Benedictus Décimus tértius Ordinis Prædicatórum sanctárum Vírginum número adscrípsit.",
 "n": 1,
 "first": "2027-04-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Tibi Christe splendor Patris, Vita, virtus córdium, In conspéctu Angelórum Votis, voce psállimus:",
+"n": 1,
+"first": "2027-05-08",
 "hour": "Matutinum"
 },
 {

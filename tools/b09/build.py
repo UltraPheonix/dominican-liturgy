@@ -3363,8 +3363,8 @@ def pasch_lesson9(d, spec, FL, NM):
     """one lesson by the feast's printed rule: 'C1' the Common's first lesson; 'F1' the first lesson of the occurring feria; 'n' the feast's
     lesson n; {'join': [4, 5, 6], 'split': words, 'part': 1|2} lessons read as one and divided where the page sets * ('bipartitæ per *')"""
     if spec == 'C1': return (NM.get('lessons') or {}).get('1'), re.sub(r'^IN I\. NOCTURNO\.\s*', '', (NM.get('lesson_heads') or {}).get('1') or '') or None
-    if spec == 'F1':
-        m = (ent9(d) or {}).get('mat') or {}; return (m.get('lessons') or {}).get('1'), (m.get('lesson_heads') or {}).get('1')
+    if spec in ('F1', 'F2'):
+        n_ = spec[1]; m = (ent9(d) or {}).get('mat') or {}; return (m.get('lessons') or {}).get(n_), (m.get('lesson_heads') or {}).get(n_)
     if isinstance(spec, dict):
         t = ' '.join(FL.get(str(n)) or '\0' for n in spec['join'])
         if '\0' in t or spec['split'] not in t: return None, None
