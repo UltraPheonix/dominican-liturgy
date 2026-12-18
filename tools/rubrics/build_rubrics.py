@@ -114,7 +114,7 @@ for P in load(ORDER_AFTER):
 # the Caeremoniale O.P. 1869 (tools/caer/text/*.txt, tools/rubrics/caer.py); the book spells ae/oe as ligatures
 import caer
 _inc3 = set(INC2) | {x.replace('ae', 'æ').replace('oe', 'œ') for x in INC2} | {'Kyrie, eleison', 'Kyrie eleison', 'Gloria in excelsis', 'Asperges me', 'Ite, Missa est', 'Ite Missa est'}
-INC3_RE = re.compile('(?<![\\w>])(' + '|'.join(re.escape(x) for x in sorted(_inc3, key=len, reverse=True)) + ')(?![\\w<])')
+INC3_RE = re.compile('(?<![\\w>])(' + '|'.join(re.escape(x) for x in sorted(_inc3, key=len, reverse=True)) + ')(?![\\w<])(?!\\s+[Vv]esperis)')  # not 'In primis Vesperis' (first Vespers), only the Canon's In primis
 _ct, _cb = caer.html_parts(mark, INC3_RE, RUBTEXT)
 toc += _ct; body += _cb
 body.append(caer.SOURCES)
@@ -224,6 +224,7 @@ def row(c):
     return '<li><a class="rb-row" href="#%s">%s%s</a></li>' % (c['id'], title_html(c), CHEV)
 
 CAPUT = {   # the Cæremoniale's parts and chapters, as its own table of contents gives them (tools/caer/toc.md)
+    'p1-c1': ('Pars I · Caput I', 'Part I, Chapter I', 'De ordine Officii recitandi', 'Of the order of reciting the Office'),
     'p1-c2': ('Pars I · Caput II', 'Part I, Chapter II', 'De ordine Missæ celebrandæ', 'Of the order of the Mass to be celebrated'),
     'p2-c1': ('Pars II · Caput I', 'Part II, Chapter I', 'De rebus requisitis ad cultum divinum', 'Of the things required for divine worship'),
     'p2-c2': ('Pars II · Caput II', 'Part II, Chapter II', 'De Cæremoniis quæ communiter ab omnibus aut pluribus fiunt, tam in Officio quam in Missa', 'Of the ceremonies done by all or by many, in the Office and at Mass'),
@@ -497,11 +498,16 @@ TEMPLATE = '''<!DOCTYPE html>
 </body>
 </html>
 '''
-for book in ('rub', 'caer'):
+def main():
+  for book in ('rub', 'caer'):
     p, N = page(book)
     open(os.path.join(ROOT, BOOK[book]['file']), 'w', encoding='utf8').write(p)
     print(BOOK[book]['file'], len(p), N, 'chapters')
-import json
-open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
+  import json
+  open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
     '/* The rubrics of the Missale O.P. (1939) in English, by paragraph (ids as in rubrics.html), as HTML with the prayers in bold; built by tools/rubrics/build_rubrics.py.\n'
     '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + json.dumps(RUBTEXT, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+# tools/office/rubrics/brevrub_page.py imports this file for the page's frame (TEMPLATE, CSS) without writing these pages
+if __name__ == '__main__':
+    main()

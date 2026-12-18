@@ -1,0 +1,134 @@
+# Caeremoniale O.P. 1869, Pars I, Caput I, Art. I: De variis divisionibus Officiorum, pp. 3-9 (read on the page images of caer1869.pdf, pdf 21-27, 18 Dec 2026).
+# Format: see tools/rubrics/caer.py.
+
+## p1-c1-a1 | Caput I. De ordine Officii recitandi. Articulus I. De variis divisionibus Officiorum | Chapter I. Of the order of reciting the Office. Article I. Of the various divisions of the Offices
+
+### p1-c1-a1-s1 | §. I. De Anno et ejus partibus | §. I. Of the Year and its parts
+
+[1 | 3]
+1. « Annus menses habet duodecim, hebdomadas duas et quinquaginta, et diem unum : dies vero {4}trecentos sexaginta quinque, et fere sex horas : tanto enim temporis intervallo sol zodiacum perlustrat. Quater autem sex horæ singulis quaternis annis diem constituunt : hinc ille annus intercalaris Bissextus, seu Bissextilis dicitur. » (Brev.)
+1. « The year has twelve months, fifty-two weeks and one day: and three hundred and sixty-five days and about six hours: for in that space of time the sun passes through the zodiac. And four times six hours make a day every four years: hence that intercalary year is called the Bissextus, or Bissextile year. » (From the Breviary.)
+
+[2 | 4]
+2. Ut autem error, qui ex defectu integritatis sex horarum in tali modo computandi proveniret, vitaretur, Gregorius Papa XIII statuit « quod in quadrigentis quibusque annis primi quique tres centesimi sine bissexto transigerentur, quartus vero quisque centesimus esset bissextilis : ita ut annus 1700, 1800, et 1900 bissextiles non sint sed communes, anno vero 2000 more consueto dies bissextus intercaletur, Februario dies 29 continente; idemque ordo intermittendi intercalandique bissextum in quadringentis quibusque annis perpetuo conservaretur. » (Ibid.)
+2. But so that the error which would arise in such a way of reckoning from the six hours not being whole might be avoided, Pope Gregory XIII decreed « that in every four hundred years each of the first three hundredth years should pass without a bissextile day, but each fourth hundredth year should be bissextile: so that the years 1700, 1800 and 1900 are not bissextile but common, while in the year 2000 the bissextile day is inserted in the usual way, February having 29 days; and that the same order of leaving out and inserting the bissextile day should be kept for ever in every four hundred years. » (Ibid.)
+
+[3 | 4]
+3. Numerus dierum cujusque mensis talis est : Januarius habet dies 31, Februarius 28, in anno vero bissextili 29; Martius 31; Aprilis 30; Majus 31; Junius 30; Julius 31; Augustus 31; September 30; October 31; November 30, et December 31.
+3. The number of days of each month is this: January has 31 days, February 28, but in a bissextile year 29; March 31; April 30; May 31; June 30; July 31; August 31; September 30; October 31; November 30, and December 31.
+
+[4 | 4]
+4. In quolibet autem mense distinguuntur varia tempora, scilicet : Calendæ, quæ in diem primam cujusque mensis incidunt; Nonæ, quæ in mensibus Januario, Februario, Aprili, Junio, Augusto, Septembri, Novembri, Decembri, in diem quintam incidunt, in cæteris vero mensibus in diem septimam; Idus, quæ in octavam diem post Nonas in unoquoque mense incidunt. In hujusmodi distinctione temporum, dies computantur sive ante Calendas mensis sequentis, sive ante Nonas, vel Idus mensis currentis, eo ordine quo veniunt. ¶ De Lunæ computatione, epactis, Numeris aureis, indictione, etc. videatur in Capite Breviarii vel Martyrologii.
+4. In every month various times are distinguished, namely: the Calends, which fall on the first day of each month; the Nones, which fall on the fifth day in the months of January, February, April, June, August, September, November and December, but on the seventh day in the other months; the Ides, which fall on the eighth day after the Nones in every month. In this distinction of times, the days are counted either before the Calends of the following month, or before the Nones or the Ides of the current month, in the order in which they come. ¶ On the reckoning of the Moon, the epacts, the Golden Numbers, the indiction, etc., see the beginning of the Breviary or of the Martyrology.
+
+### p1-c1-a1-s2 | §. II. De Diversitate Officiorum | §. II. Of the diversity of the Offices
+
+[5 | 5]
+5. Officia sunt vel de Tempore, vel de Sanctis, vel de Vigilia, vel de Octava, vel Votiva, vel Defunctorum.
+5. Offices are either of the Season, or of the Saints, or of a Vigil, or of an Octave, or Votive, or of the Dead.
+
+[6 | 5]
+6. Officia de Tempore dicuntur ea quæ fiunt de principalibus Religionis nostræ Mysteriis, aut de die occurrenti qua tali, videlicet : de Dominica, de Feriis II, III, IV, V, VI. et Sabbato.
+6. Offices of the Season are those which are said of the chief Mysteries of our Religion, or of the occurring day as such, namely: of the Sunday, of the Ferias II, III, IV, V, VI, and of Saturday.
+
+[7 | 5]
+7. Officia de Sanctis nuncupantur ea, quæ in Natali vel Commemoratione, vel Translatione, vel in honorem alicujus Sancti, aut Mysterii, aut rei sacræ celebrantur.
+7. Offices of the Saints are those which are celebrated on the birthday, or the Commemoration, or the Translation, or in honour of some Saint, or Mystery, or sacred thing.
+
+[8 | 5]
+8. Vigiliæ fiunt die quæ præcedit immediate quædam Festa solemniora sive de Tempore, sive de Sanctis.
+8. Vigils are kept on the day immediately before certain more solemn Feasts, whether of the Season or of the Saints.
+
+[9 | 5]
+9. Octavæ celebrantur per dies septem immediate sequentes aliqua Festa, sive de Tempore, sive de Sanctis : ultima eorum dies Octava nuncupatur, intermediæ vero dies infra Octavam.
+9. Octaves are celebrated through the seven days immediately following certain Feasts, whether of the Season or of the Saints: the last of these days is called the Octave Day, and the days between, days within the Octave.
+
+[10 | 5]
+10. Votiva infra hebdomadam certis diebus in Ordine ex devotione fiunt.
+10. Votive Offices are said in the Order out of devotion on certain days in the week.
+
+[11 | 5]
+11. Officium quotidianum B. M. Virginis, et Officium Defunctorum Officio diei statutis diebus adduntur, prout in propriis locis dicetur.
+11. The daily Office of the B. Virgin Mary and the Office of the Dead are added to the Office of the day on the appointed days, as will be said in their proper places.
+
+### p1-c1-a1-s3 | §. III. De ritu et dignitate eorumdem Officiorum | §. III. Of the rite and dignity of the same Offices
+
+[12 | 5]
+12 Ratione ritus aut dignitatis, Festa tam de Tempore quam de Sanctis distinguuntur in Ordine nostro in Festa Tota Duplicia, Duplicia, Simplicia, Trium Lectionum, et solius Memoriæ. Ritus autem cujusque Festi notatur in Calendario.
+12. By reason of rite or dignity, Feasts both of the Season and of the Saints are distinguished in our Order into Feasts Totum Duplex, Duplex, Simplex, of Three Lessons, and of a Memoria only. The rite of each Feast is marked in the Calendar.
+
+[13 | 5]
+13. « Dies Dominica Festis Duplicibus æquipolleat, et ita per annum cum solemnitate Festi Duplicis ab omnibus celebretur : ita tamen ut dicta solemnitas a Matutinis tantummodo incipiat. » (Brev. III). Feriæ autem et Vigiliæ sub ritu trium Lectionum fiant.
+13. « Sunday shall be equal to Duplex Feasts, and so through the year it shall be celebrated by all with the solemnity of a Duplex Feast: yet so that the said solemnity begins only at Matins. » (From the Breviary, III.) Ferias and Vigils are kept under the rite of three Lessons.
+
+[14 | 6]
+14. « Ut quædam uniformitas statuatur inter ritum Romani Breviarii et Ordinis Prædicatorum, sequens habeatur regula : Festum apud nos Simplex æquivalet Festo Semiduplici; Festum Duplex Festo Duplici minori; Festum Totum Duplex ordinarium Festo Duplici Majori; Festum Totum Duplex cum quacumque Octava, excepta Solemnissima, Festo Duplici secundæ classis; ac tandem Festum Totum Duplex cum Octava Solemnissima Festo Duplici primæ classis.
+14. « So that a certain uniformity may be set between the rite of the Roman Breviary and that of the Order of Preachers, the following rule is to be held: with us a Simplex Feast is equal to a Semiduplex Feast; a Duplex Feast to a Duplex minor Feast; an ordinary Totum Duplex Feast to a Duplex Major Feast; a Totum Duplex Feast with any Octave except a Most Solemn one, to a Duplex Feast of the second class; and lastly a Totum Duplex Feast with a Most Solemn Octave, to a Duplex Feast of the first class.
+
+[15 | 6]
+15. « Verum ad Duplex secundæ classis reducuntur Circumcisio D. N. J. C., et omnia Festa B. M. Virginis (excepta Purificatione, de qua infra) etiamsi sine Octava celebrentur. Excipiuntur tamen Festa Purissimi Cordis et S. Nominis Mariæ, B. M. Virginis de Monte Carmelo, et de Mercede, quæ tamquam Duplicia Majora haberi debent. Item Duplicibus secundæ classis æquiparantur Festa duodecim Apostolorum, Exaltationis S. Crucis, et SS. Innocentium Martyrum, necnon Feriæ II. et III. post Pascha et Pentecosten.
+15. « But to the Duplex of the second class are brought the Circumcision of our Lord Jesus Christ and all the Feasts of the B. Virgin Mary (except the Purification, of which below), even if they are celebrated without an Octave. Excepted, however, are the Feasts of the Most Pure Heart and of the Holy Name of Mary, of the B. Virgin Mary of Mount Carmel, and of Ransom, which are to be held as Duplex Major. Likewise the Feasts of the twelve Apostles, of the Exaltation of the Holy Cross, and of the Holy Innocents, Martyrs, and also the Monday and Tuesday after Easter and Pentecost are made equal to Duplex Feasts of the second class.
+
+[16 | 6]
+16. « Pariter ad Duplex primæ classis referuntur Festa Epiphaniæ et Ascensionis D. N. J. C., SS. Trinitatis, Purificationis, Assumptionis et Rosarii B. M. Virginis, Nativitatis S. Joannis Baptistæ, SS. Apostolorum Petri et Pauli, B. Dominici Patris Nostri, S. Francisci Assisiensis, Omnium Sanctorum, Patroni principalis de præcepto, S. Tituli principalis et Dedicationis Ecclesiæ nostræ (S. R. C. 7. Sept. 1850).
+16. « Likewise to the Duplex of the first class are referred the Feasts of the Epiphany and of the Ascension of our Lord Jesus Christ, of the Most Holy Trinity, of the Purification, the Assumption and the Rosary of the B. Virgin Mary, of the Nativity of St. John the Baptist, of the Holy Apostles Peter and Paul, of Blessed Dominic our Father, of St. Francis of Assisi, of All Saints, of the principal Patron of obligation, of the principal Titular Saint, and of the Dedication of our church (S. R. C., 7 Sept. 1850).
+
+[17 | 6]
+17. Octavæ dividuntur in Solemnissimas, Solemnes, Simplices, Trium Lectionum, et solius Memoriæ.
+17. Octaves are divided into Most Solemn, Solemn, Simplex, of Three Lessons, and of a Memoria only.
+
+[18 | 6]
+18. Octavæ Solemnissimæ sunt quatuor, videlicet : « Nativitatis Domini, Paschatis, Pentecostes, et SS. Corporis Christi.
+18. The Most Solemn Octaves are four, namely: « of the Nativity of the Lord, of Easter, of Pentecost, and of the Most Holy Body of Christ.
+
+[19 | 6]
+19. « Octavæ Solemnes sunt : Ascensionis Domini, et SS. Trinitatis, Immac. Conceptionis, Annuntiationis, {7}Assumptionis, et SS. Rosarii B. M. V., S. Thomæ Aquinatis, S. Catharinæ Senensis, SS. Apostolorum Petri et Pauli, B. P. N. Dominici, S. Augustini, S. Francisci Assisiensis, Omnium Sanctorum.
+19. « The Solemn Octaves are: of the Ascension of the Lord, and of the Most Holy Trinity, of the Immaculate Conception, of the Annunciation, of the Assumption, and of the Most Holy Rosary of the B. Virgin Mary, of St. Thomas Aquinas, of St. Catherine of Siena, of the Holy Apostles Peter and Paul, of Blessed Dominic our Father, of St. Augustine, of St. Francis of Assisi, of All Saints.
+
+[20 | 7]
+20. « Octavæ Simplices sunt : Epiphaniæ Domini, Dedicationis Ecclesiæ nostræ, Nativitatis et Visitationis B. M. V., necnon S. Joseph Sponsi B. M. V., S. Joannis Baptistæ, S. Laurentii Martyris, S. Michaelis Archangeli, S. Martini Episc. et Confessoris, S. Mariæ Magdalenæ, et S. Catharinæ V. et Mart.; similiter singulorum aliorum SS. Ordinis nostri qui solemni Canonisationis ritu fastis Ecclesiæ adscripti sunt, videlicet : Petri, Joannis et Soc. Martyrum, Pii Papæ V. Antonini, Vincentii, Hyacinthi, Raymundi, Ludovici Confessorum; Catharinæ de Ricciis, Agnetis de Monte Politiano, et Rosæ Limanæ Virginum.
+20. « The Simplex Octaves are: of the Epiphany of the Lord, of the Dedication of our church, of the Nativity and the Visitation of the B. Virgin Mary, and also of St. Joseph, Spouse of the B. Virgin Mary, of St. John the Baptist, of St. Lawrence, Martyr, of St. Michael the Archangel, of St. Martin, Bishop and Confessor, of St. Mary Magdalen, and of St. Catherine, Virgin and Martyr; likewise of each of the other Saints of our Order who have been entered in the Church's calendar by the solemn rite of Canonisation, namely: Peter, John and Companions, Martyrs, Pius V, Pope, Antoninus, Vincent, Hyacinth, Raymond, Louis, Confessors; Catherine de' Ricci, Agnes of Montepulciano, and Rose of Lima, Virgins.
+
+[21 | 7]
+21. « Octavæ Trium Lectionum sunt : SS. Stephani Protomartyris, S. Joannis Apost. et Evangelistæ, SS. Innocentium Martyrum. Octavæ de sola Memoria sunt : S. Andreæ Apostoli, et S. Vincentii Martyris (Brev. XVIII).
+21. « The Octaves of Three Lessons are: of St. Stephen the Protomartyr, of St. John, Apostle and Evangelist, of the Holy Innocents, Martyrs. The Octaves of a Memoria only are: of St. Andrew the Apostle, and of St. Vincent, Martyr (From the Breviary, XVIII.)
+
+### p1-c1-a1-s4 | §. IV. De Horis Canonicis, seu diversis partibus Officii | §. IV. Of the Canonical Hours, or the various parts of the Office
+
+[22 | 7]
+22. Septem sunt Horæ canonicæ, videlicet : Matutinum cum Laudibus et Pretiosa, Prima, Tertia, Sexta, Nona, Vesperæ et Completorium, quæ singulis diebus dici debent.
+22. There are seven canonical Hours, namely: Matins with Lauds and Pretiosa, Prime, Terce, Sext, None, Vespers and Compline, which must be said every day.
+
+[23 | 7]
+23. Officia supranotata habent saltem Matutinum, trium vel novem Lectionum, Laudes et Pretiosa, Primam, Tertiam, Sextam et Nonam; Vesperæ pertinent ad Officium vel præsentis diei, vel sequentis, vel utriusque; Completorium vero illius est Officii, qui habuit saltem ultimam partem in Vesperis.
+23. The Offices noted above have at least Matins, of three or of nine Lessons, Lauds and Pretiosa, Prime, Terce, Sext and None; Vespers belong to the Office either of the present day, or of the following, or of both; but Compline belongs to that Office which had at least the last part of Vespers.
+
+[24 | 7]
+24. Dies Dominicæ et Festa Simplicia et supra, necnon dies Octavæ Simplices et supra habent extra Tem{8}pus Paschale novem Lectiones in Matutinis; Tempore vero Paschali, tres tantum.
+24. Sundays and Feasts Simplex and above, and also Octave Days Simplex and above, have nine Lessons at Matins outside Paschaltide; but in Paschaltide, three only.
+
+[25 | 8]
+25. Dies Profesti seu Feriales, Vigiliæ quæcumque, Festa Votiva et Trium Lectionum, dies infra Octavas quascumque tres tantum Lectiones habent in Matutinis quovis tempore.
+25. Ordinary or Ferial days, all Vigils, Votive Feasts and Feasts of Three Lessons, and days within any Octave have three Lessons only at Matins at every season.
+
+[26 | 8]
+26. Quoad Vesperas, extra casum concomitantiæ, de quo infra, Festa Tota Duplicia primis Vesperis integris (cum Responsorio) et secundis integris gaudent; Festa Duplicia habent primas Vesperas ab Antiphona (cum Responsorio); secundas vero integras; Festa Simplicia, necnon dies Octavæ Simplices et supra, primas habent a Capitulo (sine ℟.), et secundas integras; Dies Dominica habet in Sabbato præcedenti Vesperas a Capitulo (aliquando cum ℟.) sed Vesperas integras proprio die; Festa Votiva et Trium Lectionum de primis habent a Capitulo, de secundis nihil; e contrario dies infra Octavas et Feriæ quæcumque nihil de primis habent et totum de secundis. (Ex Brev. passim.)
+26. As for Vespers, apart from the case of concomitance, of which below, Feasts Totum Duplex have whole first Vespers (with the Responsory) and whole second Vespers; Duplex Feasts have first Vespers from the Antiphon (with the Responsory), but second Vespers whole; Simplex Feasts, and also Octave Days Simplex and above, have first Vespers from the Chapter (without ℟.), and second Vespers whole; Sunday has Vespers from the Chapter on the Saturday before (sometimes with ℟.), but whole Vespers on its own day; Votive Feasts and Feasts of Three Lessons have first Vespers from the Chapter, and nothing of second Vespers; on the other hand, days within Octaves and all Ferias have nothing of first Vespers and the whole of second Vespers. (From the Breviary, passim.)
+
+### p1-c1-a1-s5 | §. V. De Psalterio, Proprio et Communi | §. V. Of the Psalter, the Proper and the Common
+
+[27 | 8]
+27. Diversæ partes Officii ex multiplici fonte, scilicet, ex Psalterio, ex Proprio et Communi desumuntur. Psalterium, a quo incipit Breviarium, Psalmos per ordinem continet qui in pluribus Officiis, maxime de Tempore, dicuntur cum suis Antiphonis.
+27. The various parts of the Office are taken from more than one source, namely from the Psalter, from the Proper and from the Common. The Psalter, with which the Breviary begins, contains in order the Psalms which are said with their Antiphons in most Offices, above all those of the Season.
+
+[28 | 8]
+28. Proprium (quod pro Officiis de Tempore habetur in priori media parte Breviarii, et pro Officio de Sanctis in altera media parte ponitur) ea continet quæ dicuntur in tali Officio in particulari, non autem in cæteris.
+28. The Proper (which for the Offices of the Season is found in the first half of the Breviary, and for the Office of the Saints is placed in the other half) contains those things which are said in a particular Office, and not in the others.
+
+[29 | 8]
+29. In Communi autem inveniuntur per ordinem ea quæ communiter recitantur in Officiis Sanctorum ejusdem qualitatis, videlicet : Apostolorum et Evangelistarum; unius Martyris, Pontificis vel non Pontificis; Plurimorum Martyrum; Unius Confessoris sive Ponti{9}ficis, sive Doctoris, sive non Pontificis, sive Abbatis; denique unius Virginis et Martyris, Virginis non Martyris, Martyris non Virginis, et nec Martyris nec Virginis. Prædicta autem Communia varia sunt Tempore Paschali. Unde advertenda sunt ea quæ notantur in Officiis propria, ut non desumantur ex Communi nisi ea quæ in Proprio desunt.
+29. In the Common are found in order the things which are said in common in the Offices of Saints of the same kind, namely: of Apostles and Evangelists; of one Martyr, Bishop or not a Bishop; of many Martyrs; of one Confessor, whether Bishop, or Doctor, or not a Bishop, or Abbot; and lastly of one Virgin and Martyr, of a Virgin not a Martyr, of a Martyr not a Virgin, and of one neither Martyr nor Virgin. These Commons differ in Paschaltide. Hence attention must be paid to what is marked as proper in the Offices, so that nothing is taken from the Common except what is lacking in the Proper.
+
+[30 | 9]
+30. In diebus Octavis et infra Octavas, omnia quæ ad eorum Officium pertinent desumuntur regulariter ex Festo de cujus Octava fit Officium, sive in Proprio, sive in Communi, præterquam ea quæ notantur propria diei Octavæ vel diei infra Octavam de qua agitur.
+30. On Octave Days and within Octaves, everything that belongs to their Office is as a rule taken from the Feast whose Octave is being kept, whether from the Proper or from the Common, except those things which are marked as proper to the Octave Day or to the day within the Octave in question.

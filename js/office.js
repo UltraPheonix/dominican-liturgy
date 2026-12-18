@@ -826,10 +826,19 @@
 
   // the pages of the book each piece of the Hour stands on, in one quiet list at the foot of the Hour
   var srcs = [];
+  // a citation of the general rubrics of the Breviary ("§ XII.6", "§ XII n. 3", "§ VI, num. 2", "§ xxiij. 1") opens that paragraph
+  // in the Library's Rubrics of the Breviary (breviary-rubrics.html, tools/office/rubrics/brevrub_page.py); the words stay as they are
+  function rubLinks(h, ed) {
+    return h.replace(/§\s?([XVILxvijl]+)\b(?:(?:\s?n\.|,?\s?num\.)\s?(\d+)|\.\s?(\d+))?/g, function (m, r, a, b) {
+      var sec = r.toUpperCase().replace(/J/g, 'I'), n = a || b;
+      if (!/^[IVXL]+$/.test(sec)) return m;
+      return '<a class="o-rubl" style="color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px" href="breviary-rubrics.html#' + ed + '-' + sec + (n ? '-' + n : '') + '">' + m + '</a>';
+    });
+  }
   function sources() {
     if (!srcs.length) return '';
     return '<details class="o-srcs hide-print"><summary>Pages of the book, and what was corrected</summary><dl>' + srcs.map(function (x) {
-      return '<div><dt>' + esc(plain(x[0]).slice(0, 60)) + '</dt><dd>' + esc(x[1].replace(/ — machine reading, not yet checked against the book/g, '')) + '</dd></div>';
+      return '<div><dt>' + esc(plain(x[0]).slice(0, 60)) + '</dt><dd>' + rubLinks(esc(x[1].replace(/ — machine reading, not yet checked against the book/g, '')), '1924') + '</dd></div>';
     }).join('') + '</dl></details>';
   }
   function drawRow(row, day, ps) {
@@ -946,7 +955,7 @@
         var hour = state.hour, h = HOURS.filter(function (x) { return x[0] === hour; })[0];
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
-        $('#dayRank').textContent = t[1] || '';
+        if (state.rite === '1909' && /§/.test(t[1] || '')) $('#dayRank').innerHTML = rubLinks(esc(t[1]), '1909'); else $('#dayRank').textContent = t[1] || '';
         // the 1954 Office: the pre-1955 rank (js/orank.js); where the day's text still keeps another Office (the data were built on
         // the 1962 calendar), say so above the Hour
         var rk = ork(), note = '';
