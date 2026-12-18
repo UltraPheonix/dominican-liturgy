@@ -2711,233 +2711,289 @@
 },
 {
 "id": "XXI",
-"title": "De Officio B. Virgi in",
+"title": "De Officio B. Virginis in Sabbato",
+"title_en": "On the Office of the Blessed Virgin on Saturday",
 "paras": [
 {
 "n": "1",
 "la": "Omnibus Sabbatis totius anni, præterquam in Quadragesima, et jejuniis Quatuor Temporum, et infra Octavas, et in Octavis, tam de Tempore, quam de Sanctis, de quibus Octavis fit totum Officium; et in Festis Simplicibus et supra; et in Vigiliis quæ habent Missas proprias; et quando Historia, vel Homilia dominicalis legi non posset alio die, nisi in Sabbato: fiat Officium de B. Virgine Maria.",
-"page": "[27]"
+"en": "On all Saturdays of the whole year the Office is of the Blessed Virgin Mary, except in Lent, on the fasts of the Ember Days, within Octaves and on octave days, whether of the Season or of the Saints, of which Octaves the whole Office is said; on Simple feasts and above; on Vigils that have their own Masses; and when a Historia or the Sunday Homily could not be read on any other day but Saturday.",
+"page": "[27]",
+"pdf": 47,
+"checked": "image",
+"note": "Section title: the type is damaged on p. [27], which shows \"De Offici B. Virgi in\"; it is completed as the Office of St. Mary on Saturday that the section describes (§ XII n. 7)."
 },
 {
 "n": "2",
 "la": "Hoc Officium celebratur, sicut § XII, num. 7 notatum est. In Matutinis dicitur Canticum *Te Deum* extra Septuagesimam, infra tamen eam loco Cantici præfati repetitur ultimum Responsorium usque ad Versum exclusive: et similiter Tempore Paschali in Vesperis et Laudibus dicitur *Benedicamus Domino* cum duplici *Alleluia*. Officium terminatur in Nona.",
-"page": "[27]"
+"en": "This Office is celebrated as was noted in § XII n. 7. At Matins the Canticle *Te Deum* is said outside Septuagesima; within it, however, in place of that Canticle the last Responsory is repeated up to the Versicle exclusive. And likewise in Paschaltide, at Vespers and Lauds, the *Benedicamus Domino* is said with a double *Alleluia*. The Office ends at None.",
+"page": "[27]",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Quando propter impedimentum aliquod ex assignatis, prædictum Officium intermittitur, facienda est Memoria de ipso; præterquam in Festis Duplicibus et supra, infra Octavas Solemnissimas et Solemnes ac in diebus Octavis earum, et a secunda die Januarii usque ad diem Octavam Epiphaniæ inclusive et in die Animarum.",
-"page": "[27]"
+"en": "When this Office is left out because of one of the impediments given, a Memoria is to be made of it; except on Double feasts and above, within Most Solemn and Solemn Octaves and on their octave days, from the second of January up to the octave day of the Epiphany inclusive, and on All Souls' Day.",
+"page": "[27]",
+"pdf": 47,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XXII",
 "title": "De Divisione Octavarum",
+"title_en": "On the kinds of Octaves",
 "paras": [
 {
 "n": "1",
 "la": "Octavæ Festorum, aliæ sunt Solemnissimæ; aliæ Solemnes; aliæ Simplices; aliæ trium Lectionum; aliæ cum sola Memoria.",
+"en": "Of the Octaves of feasts, some are Most Solemn, some Solemn, some Simple, some of three Lessons, and some with a Memoria only.",
 "page": "[28]",
-"en": "Of the Octaves of Feasts, some are Most Solemn, some Solemn, some Simple, some of Three Lessons, and some with a Commemoration only.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image",
+"note": "Section title: the type of \"Octavarum\" is damaged on p. [28]."
 },
 {
 "n": "2",
 "la": "Octavæ Solemnissimæ sunt quatuor, videlicet: Nativitatis Domini, Paschatis, Pentecostes, et Corporis Christi.",
+"en": "The Most Solemn Octaves are four, namely: of the Nativity of the Lord, of Easter, of Pentecost, and of Corpus Christi.",
 "page": "[28]",
-"en": "There are four Most Solemn Octaves, namely: of the Nativity of the Lord, of Easter, of Pentecost, and of Corpus Christi.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Octavæ Solemnes sunt: Ascensionis et Trinitatis; Immaculatæ Conceptionis, Assumptionis, et SS. Rosarii Beatæ Virginis; Solemnitatis S. Joseph Sponsi B. M. V.; SS. Apostolorum Petri et Pauli; Beati Dominici Patris Nostri; Omnium Sanctorum.",
+"en": "The Solemn Octaves are: of the Ascension and of the Trinity; of the Immaculate Conception, of the Assumption and of the Most Holy Rosary of the Blessed Virgin; of the Solemnity of St. Joseph, Spouse of the Blessed Virgin Mary; of the Holy Apostles Peter and Paul; of our Blessed Father Dominic; of All Saints.",
 "page": "[28]",
-"en": "Solemn Octaves are: of the Ascension and of Trinity Sunday; of the Immaculate Conception, Assumption, and Most Holy Rosary of the Blessed Virgin; of the Solemnity of St. Joseph, Spouse of the Blessed Virgin Mary; of the Holy Apostles Peter and Paul; of our Holy Father Dominic; and of All Saints.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 },
 {
 "n": "4",
-"la": "Octavæ Simplices sunt: Epiphaniæ, Dedicationis Ecclesiæ, Nativitatis S. Joannis Baptistae.",
+"la": "Octavæ Simplices sunt: Epiphaniæ, Dedicationis Ecclesiæ, Nativitatis S. Joannis Baptistæ.",
+"en": "The Simple Octaves are: of the Epiphany, of the Dedication of a Church, and of the Nativity of St. John the Baptist.",
 "page": "[28]",
-"en": "Simple Octaves are: of the Epiphany, of the Dedication of a Church, and of the Nativity of St. John the Baptist.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Octavæ trium Lectionum sunt: Sanctorum Stephani Protomartyris, Joannis Evangelistæ et Innocentium.",
+"en": "The Octaves of three Lessons are: of St. Stephen the Protomartyr, of St. John the Evangelist and of the Holy Innocents.",
 "page": "[28]",
-"en": "Octaves of three Lessons are: of Saints Stephen the Protomartyr, John the Evangelist, and the Holy Innocents.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 },
 {
 "n": "6",
 "la": "Octavæ de sola Memoria sunt: S. Andreæ Apostoli, S. Laurentii M., Nativitatis B. M. V., S. Augustini Ep. Conf. et E. D. et S. Martini Ep. et Conf.",
+"en": "The Octaves of a Memoria only are: of St. Andrew the Apostle, St. Lawrence, Martyr, the Nativity of the Blessed Virgin Mary, St. Augustine, Bishop, Confessor and Doctor of the Church, and St. Martin, Bishop and Confessor.",
 "page": "[28]",
-"en": "Octaves of a Commemoration only are: of St. Andrew the Apostle, St. Lawrence the Martyr, the Nativity of the Blessed Virgin Mary, St. Augustine Bishop, Confessor, and Doctor of the Church, and St. Martin Bishop and Confessor.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 },
 {
 "n": "7",
-"la": "Quarum Octavarum nonnullæ in ritu Romano dicuntur privilegiatæ, quia quibusdam privilegiis gaudent, ut v. g. in eis cessat oratio imperata. Cetera earum privilegia in nostris Rubricis inveniuntur. Ut facilius cognoscantur, in Kalendario eis addidimus signum (priv.). Sunt sequentes: Nativitatis Domini, Epiphaniæ, Paschatis, Ascensionis, Pentecostes et Corporis Christi (et in Urbe SS. Apostolorum Petri et Pauli).",
+"la": "Quarum Octavarum nonnullæ in ritu Romano dicuntur privilegiatæ, quia quibusdam privilegiis gaudent, ut v. g. in eis cessat oratio imperata. Cetera earum privilegia in nostris Rubricis inveniuntur. Ut facilius cognoscantur, in Kalendario eis addidimus signum (*priv.*). Sunt sequentes: Nativitatis Domini, Epiphaniæ, Paschatis, Ascensionis, Pentecostes et Corporis Christi (et in Urbe SS. Apostolorum Petri et Pauli).",
+"en": "Some of these Octaves are called privileged in the Roman rite, because they enjoy certain privileges: for example, the commanded prayer ceases within them. Their other privileges are found in our Rubrics. So that they may be recognized more easily, we have added the sign (*priv.*) to them in the Calendar. They are the following: of the Nativity of the Lord, of the Epiphany, of Easter, of the Ascension, of Pentecost and of Corpus Christi (and in Rome, of the Holy Apostles Peter and Paul).",
 "page": "[28]",
-"en": "Several of these Octaves are called privileged in the Roman rite because they enjoy certain privileges, such as that the Oratio imperata ceases during them. Their remaining privileges are found in our Rubrics. So that they may be more easily recognized, we have added the sign (priv.) to them in the Calendar. They are the following: of the Nativity of the Lord, Epiphany, Easter, Ascension, Pentecost, and Corpus Christi (and in the City of Rome, of the Holy Apostles Peter and Paul).",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 },
 {
 "n": "8",
-"la": "De Octavis, quæ non sunt in Breviario Romano, nihil sit a die 17 Decembris ad Vigiliam Nativitatis Domini, et a Feria IV Cinerum ad Dominicam in Albis, et a Vigilia Pentecostes ad Festum SS. Trinitatis, semper inclusive. Viget hæc prohibitio a Matutino prioris termini usque ad Nonam posterioris inclusive.",
-"page": "[28]"
+"la": "De Octavis, quæ non sunt in Breviario Romano, nihil fit a die 17 Decembris ad Vigiliam Nativitatis Domini, et a Feria IV Cinerum ad Dominicam in Albis, et a Vigilia Pentecostes ad Festum SS. Trinitatis, semper inclusive. Viget hæc prohibitio a Matutino prioris termini usque ad Nonam posterioris inclusive.",
+"en": "Of the Octaves that are not in the Roman Breviary nothing is done from the 17th of December to the Vigil of the Nativity of the Lord, from Ash Wednesday to Low Sunday, and from the Vigil of Pentecost to the feast of the Most Holy Trinity, always inclusive. This prohibition holds from Matins of the first limit up to None of the second, inclusive.",
+"page": "[28]",
+"pdf": 48,
+"checked": "image"
 }
 ],
-"title_read": "De Divisione Octavar",
-"title_en": "On the Division of Octaves"
+"checked": "image"
 },
 {
 "id": "XXIII",
 "title": "De Octavis cum sola Memoria",
+"title_en": "On Octaves with a Memoria only",
 "paras": [
 {
 "n": "1",
-"la": "Octavæ de sola Memoria dicuntur, quia in eis non sit aliud Officium quam sola Memoria in Vesperis et Laudibus diei Octavæ. Hujusmodi autem Octavæ terminantur per Memoriam in Laudibus diei Octavæ.",
+"la": "Octavæ de sola Memoria dicuntur, quia in eis non fit aliud Officium quam sola Memoria in Vesperis et Laudibus diei Octavæ. Hujusmodi autem Octavæ terminantur per Memoriam in Laudibus diei Octavæ.",
+"en": "They are called Octaves of a Memoria only because no other Office is said in them than a Memoria alone at Vespers and Lauds of the octave day. Such Octaves end with the Memoria at Lauds of the octave day.",
 "page": "[28]",
-"en": "They are called Octaves of a Commemoration only because in them no other Office is made than a sole Commemoration at Vespers and Lauds of the Octave day. Such Octaves terminate with the Commemoration at Lauds of the Octave day.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image",
+"note": "Section title: the type of \"Memoria\" is damaged on p. [28]."
 },
 {
 "n": "2",
-"la": "Ipsius diei Octavæ semper sit Memoria, etiam in Festo Duplici, et supra, præterquam in diebus, in quibus non possunt celebrari Festa solius Memoriæ.",
+"la": "Ipsius diei Octavæ semper fiat Memoria, etiam in Festo Duplici, et supra, præterquam in diebus, in quibus non possunt celebrari Festa solius Memoriæ.",
+"en": "A Memoria of the octave day itself is always made, even on a Double feast and above, except on the days on which feasts of a Memoria only cannot be celebrated.",
 "page": "[28]",
-"en": "A Commemoration of the Octave day itself is always made, even on a Duplex Feast and higher ranks, except on days on which Feasts of a Commemoration only cannot be celebrated.",
-"en_src": "ai"
+"pdf": 48,
+"checked": "image"
 }
 ],
-"title_en": "On Octaves with a Commemoration Only"
+"checked": "image"
 },
 {
 "id": "XXIV",
 "title": "De Octavis trium Lectionum",
+"title_en": "On Octaves of three Lessons",
 "paras": [
 {
 "n": "1",
 "la": "Octavæ trium Lectionum vocantur, quoniam in die Octava celebrantur tamquam Festum trium Lectionum: infra Octavas vero solam habent Memoriam in Vesperis et in Laudibus. Earum Officium in die Octava durat per totum diem. Si fuerit Festum Simplex et supra, habent Memoriam tantum in utrisque Vesperis et in Laudibus, cum exceptionibus pro Festo 3 Lectionum, § XV, num. 4 et 5 statutis. Si vero alio die venerint, dicentur Preces in Prima et Completorio. Semper tamen Responsoria Horarum cum *Alleluia*, et Canticum *Te Deum* dicantur.",
+"en": "They are called Octaves of three Lessons because on the octave day they are celebrated as a feast of three Lessons, while within the Octaves they have only a Memoria at Vespers and at Lauds. Their Office on the octave day lasts the whole day. If it is a Simple feast or above, they have only a Memoria at both Vespers and at Lauds, with the exceptions laid down for a feast of three Lessons in § XV nn. 4 and 5. If they fall on another day, the Preces are said at Prime and Compline. But the Responsories of the Hours are always said with *Alleluia*, and the Canticle *Te Deum*.",
 "page": "[29]",
-"en": "They are called Octaves of three Lessons because on the Octave day they are celebrated like a Feast of three Lessons; within the Octaves, however, they have only a Commemoration at Vespers and at Lauds. Their Office on the Octave day lasts throughout the entire day. If a Simple Feast or higher rank occurs, they have a Commemoration only at both Vespers and at Lauds, with the exceptions established for a Feast of three Lessons in § XV, numbers 4 and 5. If, however, they fall on another day, the Preces are said at Prime and Compline. Nevertheless, the Responsories of the Hours are always said with Alleluia, and the Canticle Te Deum is always said.",
-"en_src": "ai"
+"pdf": 49,
+"checked": "image",
+"note": "Section title: the type is damaged on p. [29], which shows \"De ct vis triu\"."
 },
 {
 "n": "2",
 "la": "Earum dies Octavæ celebrantur, sicut de Festo 3 Lectionum § XII num. 7 notatum est.",
+"en": "Their octave days are celebrated as was noted of a feast of three Lessons in § XII n. 7.",
 "page": "[29]",
-"en": "Their Octave days are celebrated as noted for a Feast of three Lessons in § XII, no. 7.",
-"en_src": "ai"
+"pdf": 49,
+"checked": "image"
 }
 ],
-"title_read": "De Octavis triunum",
-"title_en": "On Octaves of Three Lessons"
+"checked": "image"
 },
 {
 "id": "XXV",
 "title": "De Octavis Simplicibus",
+"title_en": "On Simple Octaves",
 "paras": [
 {
 "n": "",
 "la": "Octavæ Simplices celebrentur modo sequenti:",
-"page": "[29]"
+"en": "Simple Octaves are celebrated in the following way:",
+"page": "[29]",
+"pdf": 49,
+"checked": "image",
+"note": "Section title: the type is damaged on p. [29], which shows \"De Octav Simpl\"."
 },
 {
 "n": "1",
-"la": "In diebus infra Octavam dicatur Officium, sicut § XII num. 7 de Festo 3 Lectionum notatum est. Trium Lectionum dicendarum duæ priores erunt de Feria currenti vel de Homilia Feriæ currentis (ut in diebus Rogationum et Quatuor Temporum Adventus et Septembris) cum suis semper Responsoriis ferialibus. Tertia Lectio erit de vita Sancti aut de aliquo Sermone Sanctorum cum III vel VI aut IX Responsorio Festi juxta ordinem Feriarum. Canticum *Te Deum* quotidie dicitur præterquam infra Septuagesimam, et tunc loco ejus repetitur ultimum Responsorium usque ad Versum exclusive. Ad Primam et Completorum dicuntur Preces.",
+"la": "In diebus infra Octavam dicatur Officium, sicut § XII num. 7 de Festo 3 Lectionum notatum est. Trium Lectionum dicendarum duæ priores erunt de Feria currenti vel de Homilia Feriæ currentis (ut in diebus Rogationum et Quatuor Temporum Adventus et Septembris) cum suis semper Responsoriis ferialibus. Tertia Lectio erit de vita Sancti aut de aliquo Sermone Sanctorum cum III vel VI aut IX Responsorio Festi juxta ordinem Feriarum. Canticum *Te Deum* quotidie dicitur præterquam infra Septuagesimam, et tunc loco ejus repetitur ultimum Responsorium usque ad Versum exclusive. Ad Primam et Completorium dicuntur Preces.",
+"en": "On the days within the Octave the Office is said as was noted of a feast of three Lessons in § XII n. 7. Of the three Lessons to be said, the first two are of the current Feria or of the Homily of the current Feria (as on the Rogation days and the Ember Days of Advent and September), always with their ferial Responsories. The third Lesson is from the life of the Saint or from some sermon of the Saints, with the III, VI or IX Responsory of the feast according to the order of the Ferias. The Canticle *Te Deum* is said daily, except within Septuagesima, and then in its place the last Responsory is repeated up to the Versicle exclusive. At Prime and Compline the Preces are said.",
 "page": "[29]",
-"en": "On days within the Octave, the Office is said as noted in § XII, no. 7 for a Feast of three Lessons. Of the three Lessons to be said, the first two shall be of the current Feria or of the Homily of the current Feria (as on Rogation Days and the Ember Days of Advent and September), always with their ferial Responsories. The third Lesson shall be from the life of the Saint or from some Sermon of the Saints, with the third, sixth, or ninth Responsory of the Feast according to the order of Ferias. The Canticle Te Deum is said daily except within Septuagesima, when in its place the last Responsory is repeated up to the Versicle exclusive. At Prime and Compline the Preces are said.",
-"en_src": "ai"
+"pdf": 49,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "In primis Vesperis Octavæ diei, quæ a Capitulo sine Responsorio incipiunt, Officium fiet sicut in aliis ejusdem Octavæ diebus, excepta Antiphona ad *Magnificat*, quæ sumetur ex primis Vesperis Festi, nisi sit alia specialiter posita: et similiter fiat pro secundis Vesperis. In Laudibus ad *Benedictus* Antiphona Festi. Reliqua omnia sicut § XII num. 6 pro Festis novem Lectionum notatum est.",
-"page": "[29]"
+"en": "At first Vespers of the octave day, which begin at the Chapter without a Responsory, the Office is done as on the other days of the same Octave, except the Antiphon at the *Magnificat*, which is taken from first Vespers of the feast, unless another is specially given; and the same is done for second Vespers. At Lauds, at the *Benedictus*, the Antiphon of the feast. Everything else as was noted for feasts of nine Lessons in § XII n. 6.",
+"page": "[29]",
+"pdf": 49,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Tempore Paschali, infra omnes Octavas, et in Octava die dicuntur tantum tres Psalmi in Matutinis, cum tribus Lectionibus ac Responsoriis: addito *Alleluia* in fine Antiphonarum, Versiculorum, et Responsoriorum, sicut in aliis Festis Paschalibus De cetero serventur omnia, quæ § XII num. 10 dicta sunt.",
-"page": "[29]"
+"en": "In Paschaltide, within all Octaves and on the octave day, only three Psalms are said at Matins, with three Lessons and Responsories, and *Alleluia* is added at the end of the Antiphons, Versicles and Responsories, as on other Paschal feasts. In other respects everything said in § XII n. 10 is observed.",
+"page": "[29]",
+"pdf": 49,
+"checked": "image"
 },
 {
 "n": "4",
-"la": "In Dominicis diebus et Festis Simplecibus et supra, quæ eveniunt infra has Octavas et in die Octava, de Octavis tantum fiet Memoria in Vesperis et Laudibus. Excipitur dies Octava Epiphaniæ, in qua nullum Festum debet celebrari; et si hæc dies Octava in Dominicam inciderit, Festum S. Familiæ Jesu, Mariæ et Joseph die 12 Januarii eo anno celebrabitur. Item dies infra Octavam Epiphaniæ excludunt alia Festa, quæ non sint I classis. De die Octava Simplici non privilegiata occurrente in Festo I classis fit Memoria in Laudibus tantum, quæ tamen Memoria dimittitur in Festis primariis Domini I classis Ecclesiæ universalis. Memoria vero diei infra Octavam omittitur in utrisque Vesperis et Laudibus Festi I et II classis. (Vide etiam § XXII, num. 8).",
-"page": "[29]"
+"la": "In Dominicis diebus et Festis Simplicibus et supra, quæ eveniunt infra has Octavas et in die Octava, de Octavis tantum fit Memoria in Vesperis et Laudibus. Excipitur dies Octava Epiphaniæ, in qua nullum Festum debet celebrari; et si hæc dies Octava in Dominicam inciderit, Festum S. Familiæ {[30]} Jesu, Mariæ et Joseph die 12 Januarii eo anno celebrabitur. Item dies infra Octavam Epiphaniæ excludunt alia Festa, quæ non sint I classis. De die Octava Simplici non privilegiata occurrente in Festo I classis fit Memoria in Laudibus tantum, quæ tamen Memoria dimittitur in Festis primariis Domini I classis Ecclesiæ universalis. Memoria vero diei infra Octavam omittitur in utrisque Vesperis et Laudibus Festi I et II classis. (Vide etiam § XXII, num. 8).",
+"en": "On Sundays and on Simple feasts and above that fall within these Octaves and on the octave day, only a Memoria of the Octaves is made at Vespers and Lauds. The exception is the octave day of the Epiphany, on which no feast is to be celebrated; and if this octave day falls on a Sunday, the feast of the Holy Family of Jesus, Mary and Joseph is celebrated that year on the 12th of January. Likewise the days within the Octave of the Epiphany exclude other feasts that are not of the first class. Of a Simple octave day that is not privileged, occurring on a feast of the first class, a Memoria is made at Lauds only; this Memoria, however, is left out on the primary feasts of the Lord of the first class of the universal Church. The Memoria of a day within the Octave is left out at both Vespers and at Lauds of a feast of the first or second class. (See also § XXII n. 8.)",
+"page": "[29]",
+"pdf": 49,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Similiter hujusmodi Octavarum Simplicium fiet Memoria, si evenerint infra Octavas Solemnes. Si tamen infra has dies Octava Simplex evenerit, fiat Officium de die Octava Simplici; nisi evenerit infra Octavam Ascensionis; nam tunc non fit Officium de die Octava Simplici alicujus Sancti, sed de ea fit sola Memoria.",
-"page": "[30]"
+"en": "Likewise a Memoria is made of such Simple Octaves if they fall within Solemn Octaves. But if a Simple octave day falls within these, the Office is of the Simple octave day, unless it falls within the Octave of the Ascension; for then the Office is not of the Simple octave day of a Saint, but only a Memoria is made of it.",
+"page": "[30]",
+"pdf": 50,
+"checked": "image"
 }
 ],
-"title_read": "De Octavis Simplex",
-"title_en": "On Simple Octaves [1924 SXXV x0 (p. [29])  Octavæ Simplices celebrentur modo sequenti:"
+"checked": "image"
 },
 {
 "id": "XXVI",
 "title": "De Octavis Solemnibus",
+"title_en": "On Solemn Octaves",
 "paras": [
 {
 "n": "1",
 "la": "Officium tam infra Octavas Solemnes, quam in ipsa die Octava per omnia fiat sicut de Octavis Simplicibus supra notatum est, exceptis et additis aliquibus paulo post dicendis.",
+"en": "The Office, both within Solemn Octaves and on the octave day itself, is done in every respect as was noted above of Simple Octaves, with some exceptions and additions to be given shortly.",
 "page": "[30]",
-"en": "The Office, both within Solemn Octaves and on the Octave day itself, is performed in all respects as noted above for Simple Octaves, with certain exceptions and additions to be stated shortly.",
-"en_src": "ai"
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "In his Octavis non dicuntur Preces in Prima et Completorio. Canticum *Te Deum* semper dicitur, etiam infra Septuagesimam. Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum *Alleluia*; quod etiam servetur in Festis Duplicibus, et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus: quia omnia Festa ita induunt conditiones harum Octavarum, ut cum eadem solemnitate debeant celebrari.",
+"en": "In these Octaves the Preces are not said at Prime and Compline. The Canticle *Te Deum* is always said, even within Septuagesima. The Responsories of the Hours are said daily (outside Septuagesima) with *Alleluia*; this is observed also on Double feasts, and on Simple Octaves or feasts that occur within Solemn Octaves, because all feasts so take on the character of these Octaves that they must be celebrated with the same solemnity.",
 "page": "[30]",
-"en": "In these Octaves, the Preces are not said at Prime and Compline. The Canticle Te Deum is always said, even within Septuagesima. The Responsories of the Hours are said daily (outside Septuagesima) with Alleluia; which is also observed on Duplex Feasts, and on Simple Octaves or Simple Feasts occurring within Solemn Octaves, because all Feasts so take on the character of these Octaves that they must be celebrated with the same solemnity.",
-"en_src": "ai"
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Infra has Octavas solemnes fiat Memoria de Festis trium Lectionum, et de Festo habente solam Memoriam, exceptis Octavis Ascensionis et Trinitatis, ut supra de singulis dictum est. Similiter fiat Memoria de Octavis Simplicibus, itemque de die Octava de sola Memoria, ut etiam de singulis dictum est. Festa Tota Duplicia communia, et infra, quæ eveniunt in die Octava Solemni, commemorantur.",
+"en": "Within these Solemn Octaves a Memoria is made of feasts of three Lessons, and of a feast that has only a Memoria, except in the Octaves of the Ascension and of the Trinity, as was said above of each. Likewise a Memoria is made of Simple Octaves, and also of an octave day of a Memoria only, as was also said of each. Common Totum Duplex feasts and those below them that fall on a Solemn octave day are commemorated.",
 "page": "[30]",
-"en": "Within these Solemn Octaves, a Commemoration is made of Feasts of three Lessons and of a Feast having a Commemoration only, except during the Octaves of the Ascension and Trinity, as was stated above for each. Likewise, a Commemoration is made of Simple Octaves, and also of an Octave day of a Commemoration only, as was also stated for each. Common Totum Duplex Feasts and lower ranks which fall on a Solemn Octave day are commemorated.",
-"en_src": "ai"
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "",
 "la": "Quid agendum sit de die Octava Simplici infra Octavas Solemnes incidente dicitur § XXV, num. 5.",
+"en": "What is to be done about a Simple octave day falling within Solemn Octaves is said in § XXV n. 5.",
 "page": "[30]",
-"en": "What is to be done regarding a Simple Octave day falling within Solemn Octaves is stated in § XXV, no. 5.",
-"en_src": "ai"
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "4",
 "la": "Quæcumque Octava Solemnis occurrens in Adventu (cum Dominicis diebus debet fieri Officium de Dominica) in Missa, et in illa parte Officii quæ est de Dominica, incipiendo a Vesperis Sabbati præcedentis, consideretur tamquam Octava Simplex, et fiat de ea Memoria tantum.",
+"en": "Any Solemn Octave occurring in Advent (since on Sundays the Office must be of the Sunday) is treated as a Simple Octave in the Mass and in that part of the Office which is of the Sunday, beginning from Vespers of the preceding Saturday, and only a Memoria is made of it.",
 "page": "[30]",
-"en": "Any Solemn Octave occurring in Advent (when on Sundays the Office must be celebrated of the Sunday), in the Mass and in that part of the Office which is of the Sunday, beginning from Vespers of the preceding Saturday, is considered like a Simple Octave, and only a Commemoration of it is made.",
-"en_src": "ai"
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Memoria diei Octavæ et diei infra Octavam Solemnem, quæ non est privilegiata, omittitur sicut de Octavis Simplicibus § præcedenti num. 4 dictum est.",
+"en": "The Memoria of the octave day, and of a day within a Solemn Octave that is not privileged, is left out as was said of Simple Octaves in the preceding §, n. 4.",
 "page": "[30]",
-"en": "The Commemoration of an Octave day and of a day within a Solemn Octave which is not privileged is omitted just as was stated for Simple Octaves in the preceding section, no. 4.",
-"en_src": "ai"
+"pdf": 50,
+"checked": "image"
 }
 ],
-"title_en": "On Solemn Octaves"
+"checked": "image"
 },
 {
 "id": "XXVII",
 "title": "De Octavis Solemnissimis",
+"title_en": "On Most Solemn Octaves",
 "paras": [
 {
 "n": "",
 "la": "Infra Octavas Solemnissimas, vel in ipsis Octavis, omnia fiant, sicut de Octavis Solemnibus dictum est § præcedenti; excepto, quod non fit de aliquo Sancto Officium, nisi infra Octavam Nativitatis Domini, et nisi quando infra Octavam Corporis Christi occurrerit Totum Duplex I classis, vel etiam in ipsa die Octava Corporis Christi occurrerit Festum S. Joannis Baptistæ, vel SS. Apostolorum Petri et Pauli; quia tunc de ipsis Sanctis fit Officium, ac etiam Memoria de ipsorum Octavis. Similiter Feria sexta ejusdem Octavæ Corporis Christi fit semper Memoria de Octava Sanctissimæ Trinitatis in Laudibus et Vesperis: Sabbato vero in Laudibus tantum. Etiam fit Memoria in utrisque Vesperis et in Laudibus de Festis Totis Duplicibus communibus, Duplicibus, Semiduplicibus et Simplicibus incidentibus in singulos dies harum Octavarum, qui non sint I classis. Feria III vero Paschæ et Pentecostes in II Vesperis fieri debet Memoria sequentis Festi impediti. Dies infra Octavam Nativitatis autem non excludunt prædictorum Festorum celebrationem, ut supra dictum est. Quæ omnia fusius dicentur § XXIX et § XXXII.",
+"en": "Within Most Solemn Octaves, or on their octave days, everything is done as was said of Solemn Octaves in the preceding §; except that the Office is not said of any Saint, unless within the Octave of the Nativity of the Lord, and unless a Totum Duplex of the first class occurs within the Octave of Corpus Christi, or the feast of St. John the Baptist or of the Holy Apostles Peter and Paul occurs on the octave day of Corpus Christi itself; for then the Office is of those Saints, with a Memoria also of their Octaves. Likewise on the Friday of the same Octave of Corpus Christi a Memoria is always made of the Octave of the Most Holy Trinity at Lauds and Vespers, but on the Saturday at Lauds only. A Memoria is also made at both Vespers and at Lauds of common Totum Duplex, Double, Semidouble and Simple feasts that fall on the single days of these Octaves and are not of the first class. On the Tuesday of Easter and of Pentecost, a Memoria of the following impeded feast must be made at second Vespers. The days within the Octave of the Nativity, however, do not exclude the celebration of these feasts, as was said above. All of this will be said more fully in § XXIX and § XXXII.",
 "page": "[31]",
-"en": "Within Most Solemn Octaves, or on the Octave days themselves, let everything be done as was stated for Solemn Octaves in the preceding section, except that no Office is celebrated of any Saint unless within the Octave of the Nativity of the Lord, or when within the Octave of Corpus Christi there occurs a Totum Duplex of the First Class, or even on the Octave day itself of Corpus Christi there occurs the Feast of St. John the Baptist or of the Holy Apostles Peter and Paul; for then the Office is celebrated of those Saints, and also a Commemoration of their Octaves. Likewise, on the Friday of the same Octave of Corpus Christi, a Commemoration is always made of the Octave of the Most Holy Trinity at Lauds and Vespers, and on Saturday at Lauds only. Also, a Commemoration is made at both Vespers and at Lauds of common Totum Duplex, Duplex, Semiduplex, and Simple Feasts falling on individual days of these Octaves which are not of the First Class. On Easter Tuesday and Whit Tuesday, however, at Second Vespers a Commemoration must be made of the following impeded Feast. Days within the Octave of the Nativity, moreover, do not exclude the celebration of the aforesaid Feasts, as was stated above. All of these matters will be treated more fully in § XXIX and § XXXII.",
-"en_src": "ai"
+"pdf": 51,
+"checked": "image",
+"note": "Section title: the type is damaged on p. [31], which shows \"De Octavi Solemni ssimis\"."
 }
 ],
-"title_read": "De Octavi Solemnissimis",
-"title_en": "On Most Solemn Octaves"
+"checked": "image"
 },
 {
 "id": "XXVIII",

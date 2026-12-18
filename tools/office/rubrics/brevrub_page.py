@@ -143,7 +143,10 @@ def ids(ed, sec):
             last, extra = p['n'], 0; out.append('%s-%s-%s' % (ed, sec['id'], last))
         else:   # the book prints no "1." on a section's first paragraph (it opens with a large initial), but cites it as n. 1: so #1909-X-1; then 1b, 1c ...; after n. 2: 2b, 2c ...
             extra += 1
-            if last == '0': last, extra = '1', 0      # the first unnumbered paragraph is n. 1 itself
+            if last == '0' and not any(q.get('n') == '1' for q in sec['paras']):
+                last, extra = '1', 0      # the first unnumbered paragraph is n. 1 itself
+            elif last == '0':             # an opening line before a printed n. 1 (1924 § XXV): #1924-XXV-0
+                out.append('%s-%s-0' % (ed, sec['id'])); extra = 0; continue
             suf = chr(ord('a') + extra) if extra else ''      # 1, 1b, 1c; 2b, 2c
             out.append('%s-%s-%s%s' % (ed, sec['id'], last, suf))
     # the machine reading repeats a number here and there (a section run into the next): those get -r2, -r3 until checked
@@ -185,6 +188,7 @@ def pair(ed, sec, p, pid):
     # "2b": an unnumbered paragraph after n. 2, given its own id; the book prints no number on it, so none is shown
     if num and not num.isdigit(): num = ''
     cn = num or (re.sub(r'^.*-(\d+)$', r'\1', pid) if re.search(r'-\d+$', pid) else '')
+    if cn == '0': cn = ''          # an opening line before n. 1 (#1924-XXV-0) is cited by its section alone
     cite = ('Rubr. gen. %s, %s%s, p. %s' % (ed, SEC(sec), (' n. ' + cn) if cn else '', p.get('page') or '?') if sec['id'] != 'MOD'
             else 'Breviarium %s, Modus terminandi Orationes, p. %s' % (ed, p.get('page') or '?'))
     if p.get('table'):
