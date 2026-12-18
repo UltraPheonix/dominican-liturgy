@@ -70,6 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v604: 1954 2026-11-14 (NOM3 Joánnes), 11-16 (_feria_de split, pdf 950), 11-21 (_rnum_lower 'R. IV.') built; 1909 key9: Prima..Quarta die infra Oct. Epiph. counted not dated (2027-01-12 = Quarta die); Martyrology 31 Mar 'sepultúsque' supplied with note: 1909 Martyrology complete.
 - v602: Library, Breviary rubrics 1924 complete: §§ XXVIII-XLIII, Tabellæ (TAB), Notanda (NOT), Modus (MOD) as tools/office/rubrics/text/1924-*.txt from rubricae_generales_1924.json, English by Claude; brevrub_page.py takes NOT/TAB and renders a <table> paragraph.
 - v601: 1954 2026-11-13, 12-05, 12-06, 12-09, 12-10, 12-12, 12-13, 12-14, 12-15 rebuilt from 1924; left: 11-08, 11-10 (Epi5r), 11-14 (N.), 11-16 (FERIA SECUNDA pdf 950-952), 11-21 (lessons run into responsories), 11-22, 11-27 (Pent24), 11-28 (Vigil S. Andreæ), 12-16 (Ember day with a feast).
 - v600: 1954 Iste Conféssor on 45 non-natalis days (natalis24.json, p. 75*) + All Souls 2026-11-02 and Advent I 2026-11-29 rebuilt from 1924; 18 old Nov-Dec 2026 days left.

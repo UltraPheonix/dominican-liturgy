@@ -1,13 +1,13 @@
 {
  "o54_days": {
-  "b24a": 417,
-  "b24": 3,
-  "old": 6,
+  "b24a": 420,
+  "b24": 1,
+  "old": 5,
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 42877,
-  "eye": 1510,
+  "machine": 43203,
+  "eye": 1517,
   "missing": 2
  },
  "o54_audit": {
@@ -21,21 +21,21 @@
  "o54_probe_failures": 0,
  "o54_ordo": {
   "days": 426,
-  "agree": 347,
+  "agree": 350,
   "disagree": {
-   "vesp_mem": 24,
+   "vesp_mem": 23,
    "lauds_mem": 21,
    "compline": 3,
    "rank": 36,
    "vespers": 7,
-   "tedeum": 4,
-   "preces": 4
+   "preces": 4,
+   "tedeum": 1
   },
   "compared": {
    "rank": 267,
    "vespers": 157,
    "compline": 74,
-   "vesp_mem": 106,
+   "vesp_mem": 108,
    "lauds_mem": 96,
    "preces": 49,
    "tedeum": 56,
@@ -43,14 +43,14 @@
   }
  },
  "o54_questions": {
-  "settled": 673,
-  "open": 84
+  "settled": 677,
+  "open": 85
  },
  "o09_parts": {
-  "rows": 51305,
-  "placeholder": 145,
+  "rows": 51304,
+  "placeholder": 138,
   "days": 426,
-  "days_with_placeholder": 61
+  "days_with_placeholder": 60
  },
  "o09_audit": {
   "ok": 51,
@@ -165,7 +165,7 @@
   },
   "o09_read_exact": 94,
   "o09_martyrology_days_missing": {
-   "days": 1,
+   "days": 0,
    "of": 426,
    "date": "2026-12-18"
   },
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 603,
- "updated": "2026-12-18T10:38Z"
+ "version": 604,
+ "updated": "2026-12-18T10:59Z"
 }

@@ -3,12 +3,10 @@
   "03-31": {
    "pages": "pdf 44; IA copy pdf 80-81 (book pp. 65-66)",
    "date_line": "Prídie Kaléndas Aprílis",
-   "text": "Thecuæ in Palæstína : sancti Amos Prophétæ. Quem Amasías * sacérdos Bethel frequénter plagis afflíxit ; et filius ejus * vecte per témpora transfixit : qui póstea semivívus in pátriam devéctus, ibídem exspirávit, sepul[...]sque est cum pátribus suis. In Africa : sanctórum mártyrum Theóduli, Anésii, Felícis, Cornéliæ, et sociórum. In Pérside : sancti Bénjamin Diáconi. Qui cum Dei verbum non desísteret prædicáre, sub Isdegérde rege únguibus arundínibus acútis confixus, et spinósa sude per alvum transmíssa : martyrium consummávit. Romæ : sanctæ Balbínæ vírginis, filiæ beáti Quiríni mártyris. Quæ a sancto Alexándro Papa baptizáta, post devíctum hujus sæculi cursum : sepelítur via Appia juxta patrem suum.",
+   "text": "Thecuæ in Palæstína : sancti Amos Prophétæ. Quem Amasías * sacérdos Bethel frequénter plagis afflíxit ; et filius ejus * vecte per témpora transfixit : qui póstea semivívus in pátriam devéctus, ibídem exspirávit, sepultúsque est cum pátribus suis. In Africa : sanctórum mártyrum Theóduli, Anésii, Felícis, Cornéliæ, et sociórum. In Pérside : sancti Bénjamin Diáconi. Qui cum Dei verbum non desísteret prædicáre, sub Isdegérde rege únguibus arundínibus acútis confixus, et spinósa sude per alvum transmíssa : martyrium consummávit. Romæ : sanctæ Balbínæ vírginis, filiæ beáti Quiríni mártyris. Quæ a sancto Alexándro Papa baptizáta, post devíctum hujus sæculi cursum : sepelítur via Appia juxta patrem suum.",
    "side_notes": [],
-   "note": "'Thecuæ' drop capital T + small capitals. Printed side-notes: '* Hujus meminit Amos 7. 10.' and '* Ozias.' Eye-read on the clean Internet Archive copy (martyrologiumsa00domigoog); its left edge is cut, so the line openings come from this copy's reading ('et', 'semi-').",
-   "not_ok": [
-    "'sepul-[tú]sque': the start of the line is cut on the IA scan and lost in this copy's reading; the letters 'tú' (and the accent) not seen"
-   ]
+   "note": "'Thecuæ' drop capital T + small capitals. Printed side-notes: '* Hujus meminit Amos 7. 10.' and '* Ozias.' Eye-read on the clean Internet Archive copy (martyrologiumsa00domigoog); its left edge is cut, so the line openings come from this copy's reading ('et', 'semi-'). 'sepul-[tú]sque': the line's start is cut on both copies; 'sepultúsque' supplied as this book prints the word elsewhere ('sepultúsque est ad Præsépe Dómini', 30 Sept.).",
+   "not_ok": []
   },
   "04-01": {
    "pages": "pdf 43",

@@ -2084,6 +2084,13 @@ def key9(d):
             e6 = datetime.date(d.year, 1, 6)
             inv = e6 + datetime.timedelta(days=3) if e6.weekday() == 6 else e6 + datetime.timedelta(days=(6 - e6.weekday()) % 7)
             if d == inv: return 'nat-inv'
+            # the days "de Octava" are counted, not dated: Prima ... Quarta die infra Octavam (v1 pdf 347-355) are the first to fourth
+            # days on which the Octave is kept; the Inventio (the Sunday) and B. Gundisalvus (10 Jan., or "in Feriam ij. proxime
+            # sequentem" when the Inventio is on the 10th, pdf 355) take the other two
+            gon = datetime.date(d.year, 1, 10)
+            if gon == inv: gon = inv + datetime.timedelta(days=1)
+            n_ = 1 + sum(1 for k_ in range((d - datetime.date(d.year, 1, 7)).days) if datetime.date(d.year, 1, 7 + k_) not in (inv, gon))
+            if d != gon and 1 <= n_ <= 4: return 'nat-01%02d' % (6 + n_)
         return 'nat-' + md
     if s == 'tri': return 'tri%d' % k
     if s == 'adv': return 'adv%d-%d' % (n, w)

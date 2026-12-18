@@ -1482,9 +1482,9 @@
 "ordo_words": "— m. Nativ. "
 },
 "tedeum": {
-"engine": true,
+"engine": false,
 "ordo1944": false,
-"agree": false,
+"agree": true,
 "ordo_words": "Omitt. Te Deum"
 }
 },
@@ -1584,11 +1584,11 @@
 {
 "date": "2027-01-03",
 "office": "SS. Nominis Jesu",
-"cls": "TD1",
-"rank": "Totum Duplex I classis",
+"cls": "TD2",
+"rank": "Totum Duplex II classis",
 "checks": {
 "rank": {
-"engine": "TD1",
+"engine": "TD2",
 "ordo1944": "SD",
 "agree": false,
 "ordo_words": "(vacat) SS. N om inis J e s u . Tot. Alb. Dupl i. cl —Offic. fest.—m. B. Stephanae de Q. V. 0. N. (S"
@@ -3605,7 +3605,7 @@
 "ordo_words": "Vesp. seq. (Ps. de Sabb. sub unica ant. Allel. (ter); reliq. ut in Brev.). — In Compl, (Ps. Dom.) ant. Allel. "
 },
 "vesp_mem": {
-"engine": 1,
+"engine": 2,
 "ordo1944": 0,
 "agree": false,
 "ordo_words": "Vesp. seq. (Ps. de Sabb. sub unica ant. Allel. (ter); reliq. ut in Brev.). — In Compl, (Ps. Dom.) ant. Allel. "
@@ -4408,9 +4408,9 @@
 "ordo_words": "Vesp. seq. (Ps. Lauda anima mea., Orat. Vig.), nulla mem. — Compl. Dom. cum conci, hymni et ant. ad Nunc dimit"
 },
 "tedeum": {
-"engine": false,
+"engine": true,
 "ordo1944": true,
-"agree": false,
+"agree": true,
 "ordo_words": "Dic. Te Deum"
 },
 "compline": {
@@ -4452,12 +4452,18 @@
 "ordo1944": "cur",
 "agree": true,
 "ordo_words": "Vesp. de oct. NOTA.—In omnibus Conventibus et Domibus absque exceptione, legentur publice Litte­ rae Rmi. Mag*"
+},
+"vesp_mem": {
+"engine": 0,
+"ordo1944": 0,
+"agree": true,
+"ordo_words": "Vesp. de oct. NOTA.—In omnibus Conventibus et Domibus absque exceptione, legentur publice Litte­ rae Rmi. Mag*"
 }
 },
 "match1944": "1944-05-29",
 "context": {
 "same_next": true,
-"same_commemorations": false
+"same_commemorations": true
 }
 },
 {
@@ -4477,12 +4483,18 @@
 "ordo1944": "cur",
 "agree": true,
 "ordo_words": "Vesp. (de oct.), m. B. M. V. Omn. Grat. Mediatricis (Tot. Dupl. imped.) ttm."
+},
+"vesp_mem": {
+"engine": 1,
+"ordo1944": 1,
+"agree": true,
+"ordo_words": "Vesp. (de oct.), m. B. M. V. Omn. Grat. Mediatricis (Tot. Dupl. imped.) ttm."
 }
 },
 "match1944": "1944-05-30",
 "context": {
 "same_next": true,
-"same_commemorations": false
+"same_commemorations": true
 }
 },
 {
@@ -4619,7 +4631,7 @@
 "match1944": "1944-06-07",
 "context": {
 "same_next": false,
-"same_commemorations": false
+"same_commemorations": true
 }
 },
 {
@@ -5979,9 +5991,9 @@
 "ordo_words": "VF. (de festo), m. seq. '28 Fer. 6. B. A n to n ii ab E ccl. С. O. N. Alb. Semid. — Ps. fer. — m. SS. Nazarii "
 },
 "vesp_mem": {
-"engine": 2,
+"engine": 1,
 "ordo1944": 1,
-"agree": false,
+"agree": true,
 "ordo_words": "VF. (de festo), m. seq. '28 Fer. 6. B. A n to n ii ab E ccl. С. O. N. Alb. Semid. — Ps. fer. — m. SS. Nazarii "
 },
 "lauds_mem": {
@@ -9813,9 +9825,9 @@
 "ordo_words": "— m. Nativ. "
 },
 "tedeum": {
-"engine": true,
+"engine": false,
 "ordo1944": false,
-"agree": false,
+"agree": true,
 "ordo_words": "Omitt. Te Deum"
 }
 },

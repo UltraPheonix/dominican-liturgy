@@ -109,7 +109,13 @@ def page(pg):
 def blocks(a, b):
     out = []
     for pg in range(a, b + 1): out.extend(page(pg))
-    return out
+    return [x for b_ in out for x in _feria_de(b_)]
+
+def _feria_de(b):
+    """the machine reading sets a feria's heading and its lessons' book on one line ("FERIA SECUNDA De Osée Prophéta", pdf 950;
+    "FERIA TERTIA De Isaía Prophéta", pdf 311): two lines, as printed"""
+    m = re.match(r'^((?:FERIA (?:SECUNDA|TERTIA|QUARTA|QUINTA|SEXTA)|SABBATO)) (De [A-ZÆŒ]\S+ Proph\S+)$', b['t'])
+    return [dict(b, t=m.group(1)), dict(b, t=m.group(2), cat='Text')] if m else [b]
 
 def cite(pages, machine=True):
     pages = sorted(set(p for p in pages if p))
@@ -3954,7 +3960,11 @@ def _cues_apart(bl):
         m = re.match(r'^(Super Psalmos Ant\. [^,.]+), (Capitulum [^,.]+), et (Hymnus [^,.]+), ut in (V|j)\. Vesperis Festi, (pag\. \d+)\.?$', re.sub(r'\s+', ' ', b['t']))
         out += [dict(b, t='%s, ut in j Vesperis Festi, %s.' % (x, m.group(5))) for x in m.groups()[:3]] if m else [b]
     return out
-def unit_blocks(lab, alt=False): return _alts(_cues_apart(_unit_blocks(lab)), alt)
+def unit_blocks(lab, alt=False): return _alts(_cues_apart(_rnum_lower(_unit_blocks(lab))), alt)
+def _rnum_lower(bl):
+    """the machine reading's capital numerals of a responsory ("R. IV.", "R. Vj.", 21 Nov., pdf 1875) as the book prints them, "R. iv.":
+    otherwise the lesson before it runs on into the responsory and its blessing"""
+    return [dict(b, t=re.sub(r'^R\. ?([IVXivxj]+)\.(?=\s)', lambda m: 'R. ' + m.group(1).lower() + '.', b['t'])) if re.match(r'^R\. ?[IVX][IVXj]*\.\s', b['t']) else b for b in bl]
 
 ALTFEAST = {'S0430@02-04': ('04-01', 'Tr0204'), 'S0524': ('08-04', 'Tr0524'), 'S1109': ('Dedicatio', '11-09'), 'S1118': ('Dedicatio', '11-18'), 'S0925': ('08-04', '09-25'), 'S0307@11-13': ('03-07', '11-13', 'Patr3')}          # the feast "ut in Festo præcipuo ... pro Commemoratione / pro Patrocinio" (p. 1627, pdf 1703; p. 1784, pdf 1860)
 def merge_unit(main, own, *more):
@@ -4040,7 +4050,7 @@ def _unit_blocks(lab):
 
 def _plain_tok(t): return src24.plain(t)
 INDECL = {'ioachim': ('Jóachim', 1594), 'ephraem': ('Ephræm', 1418), 'elisabeth': ('Elísabeth', 1870)}
-NOM3 = {'leonis': ('Leo', 1159), 'brunonis': ('Bruno', 1758), 'simonis': ('Simon', 1826), 'clementis': ('Clemens', 1881), 'felicis': ('Felix', 1872), 'aimonis': ('Aimo', 1603)}
+NOM3 = {'leonis': ('Leo', 1159), 'brunonis': ('Bruno', 1758), 'simonis': ('Simon', 1826), 'clementis': ('Clemens', 1881), 'felicis': ('Felix', 1872), 'aimonis': ('Aimo', 1603), 'ioannis': ('Joánnes', 300)}
 def names_of(bl, lab):
     """the Saint's name in the five cases (Lead's ruling of 17 Dec 2026, RUL_N), from the genitive of the title and the forms
     the entry prints: 2nd declension in -us / -ius, 1st in -a, 3rd in -es/-is only; every attested form must have the same
