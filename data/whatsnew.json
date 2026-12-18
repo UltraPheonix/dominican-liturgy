@@ -1,39 +1,31 @@
 {
- "id": "2026-12-06",
+ "id": "2026-12-13",
  "title": "What’s new",
- "week": "The week of 7 December 2026",
+ "week": "The week of 14 December 2026",
  "items": [
   {
-   "t": "Play any chant aloud",
-   "d": "A round Play button by each chant opens a small player: organ, flute or plain tone, slow or fast, in the key you choose. Each note is lit as it sounds."
+   "t": "The 1954 Office from its own Breviary",
+   "d": "417 of the 426 days now come word for word from the Dominican Breviary of 1924, each piece citing its page, among them All Souls, the Sundays of Advent and the octave of the Immaculate Conception."
   },
   {
-   "t": "Holy Week in one book",
-   "d": "Palm Sunday to Easter Compline in a single printed book, with a picture for each day, every Hour and rite, and whole hymns. Choose the rite, the Office and the Hours."
+   "t": "The 1909 Office nearly whole",
+   "d": "The Friday feasts of the Passion, St Joseph’s Patronage, St Michael, the Rosary, the Sacred Heart and All Souls are built from the 1909 Breviary, and the Martyrology of 1890 is read at Prime."
   },
   {
-   "t": "A simpler home page and the Daily Ordo",
-   "d": "Today shows the day with four large buttons. The new Daily Ordo gives a day or a week in brief: feast, colour, Gloria, Credo, commemorations, ready to print."
+   "t": "The rubrics of the Breviary",
+   "d": "The general rubrics of both Breviaries, 1909 and 1924, are in the Library, every section read from the page, in Latin and English, with the two tables of occurrence and concurrence."
   },
   {
-   "t": "Singing from the pews",
-   "d": "At a Sung or Solemn Mass, the pews view and the people’s booklet give the people’s chant and responses in notes, with English beneath; the priest’s parts as words."
+   "t": "Rubrics one tap away",
+   "d": "In the Office, a rubric cited by its § opens that very paragraph of the rubrics."
   },
   {
-   "t": "A calmer Chant library",
-   "d": "Opens on cards for each kind of chant, with one row of filters. Search puts the best match first and knows English feast names. Every chant now has its English."
+   "t": "The Cæremoniale for the Office",
+   "d": "The articles of the Cæremoniale of 1869 on the Office in choir are in the Library, in Latin and English."
   },
   {
-   "t": "Rubrics and the Cæremoniale",
-   "d": "Each on its own page, one chapter at a time, in Latin, English or both. With full rubrics, the priest’s directions now stand just before the words they govern."
-  },
-  {
-   "t": "Our Lady on Advent Saturdays",
-   "d": "The Saturday Mass of Our Lady takes its own Advent form, Rorate, and from Christmas its own prayers. The 1960 calendar offers it as an option."
-  },
-  {
-   "t": "Smoother all round",
-   "d": "Faster pages, a warmer dark mode, one Settings panel for the whole site, and a welcome with a hands-on tour. The reading tones were checked against the Processionarium."
+   "t": "More of the Office in chant",
+   "d": "More antiphons and responsories with their notes from the Antiphonary of 1862, each checked by eye against the page."
   }
  ]
 }
