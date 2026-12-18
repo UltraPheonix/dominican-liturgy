@@ -13,6 +13,579 @@
     3
    ],
    "cite": "v1 pdf 1155-1160 (book pp. 1069-1074), read by eye (s_marapr2.json); 'Psalmus Beátus vir, qui non ábiit. cum duobus ceteris ut in primo Nocturno de Communi unius Confessoris, pag. 68*.'"
+  },
+  "S. Agnétis de Monte Politiáno Virg. O.P.": {
+   "cite": "v1 pdf 1178-1180 (book pp. 1092-1094)",
+   "invit": "Agnum sponsum Vírginum, qui Vírginem sibi desponsávit Agnétem, * Veníte adorémus, allelúia.",
+   "ants": [
+    "Senílem gerens ánimum, novénnis fugit sæculum: vestígia premens Domínici, virtúte fulsit multíplici, allelúia.",
+    "Ut vita Jesu manifestarétur in carne sua, mortificatiónem ejus júgiter Agnes in se circúmtulit, allelúia.",
+    "Collem purgat luxúriæ, et dicat pudicítiæ: sedem déstruit dæmonis, templum cónstruit Vírginis, allelúia."
+   ],
+   "psalms": [
+    8,
+    18,
+    23
+   ],
+   "vr": [
+    "Diffúsa est grátia in lábiis tuis, allelúia.",
+    "Proptérea benedíxit te Deus in ætérnum, allelúia."
+   ],
+   "lessons": {
+    "1": "Et vidi: et ecce Agnus stabat supra montem Sion, et cum eo centum quadraginta quátuor míllia habéntes nomen ejus, et nomen Patris ejus scriptum in fróntibus suis. Et nemo póterat dícere cánticum, nisi illa centum quadraginta quátuor míllia, qui empti sunt de terra. Hi sunt, qui cum muliéribus non sunt coinquináti: vírgines enim sunt. Hi sequúntur Agnum quocúmque íerit.",
+    "2": "Agnetis de Monte Politiáno, Ordinis sancti Domínici, Vírginis integérrimæ nativitátem faces divinitus accénsæ in cubículo matris illustrárunt. Claustrále institútum ampléxa est nono ætátis anno: et quintumdécimum necdum egréssa, Summi Pontíficis jussu, moniálibus invíta præfícitur. Ejus léctulus nuda humus, cervícal saxum fuit: et quíndecim annos in pane et aqua jejunávit. Sæpe inter orándum, nec major annis quatuórdecim, a terra cúbito tollebátur; ejúsque pállium roris cándidi guttis, quæ crucis effigiem síngulæ referébant, respergebátur: ac locus, ubi génua fixisset, súbito pulchérrimis flóribus ornabátur. A sacra Deípara Jesum forma lacténtis orans excépit: eúmque aliquándiu sinu compléxa, párvulam crucem ténui filo nexam ab ejúsdem collo detráxit.",
+    "3": "Terram quoque Christi sánguine in Passióne fuso cruentátam divínitus accépit, ac frustum pelvis, ubi ipse infántulus Jesus a Vírgine Matre fuit ablútus. Sed et sancti Apóstoli Petrus et Paulus partículis suárum véstium eámdem pro magno múnere donárunt. Sæpius eídem Angelus Eucharístiam sua manu porréxit. Virtútibus et miráculis illústris, ac pretiósa virginitátis coróna redimíta, migrávit in cælum, anno Salútis millésimo trecentésimo décimo séptimo. Cum sancta Catharína Senénsis (quæ a Deo præmónita jam ántea fúerat, parem se glóriam cum sancta Agnéte in cælis habitúram) ejus corpus íntegrum atque incorrúptum in sepúlcro servátum invíseret, ac ejus pedes deosculári vellet, Agnes álterum pedem éxtulit ad os usque Catharínæ. Quæ cum álio étiam témpore revérsa, se ad caput Agnétis demisísset, manna instar nivis toto illo loco plúere cœpit. Dénique ipsam beátam Vírginem Agnétem miráculis claram Benedictus Décimus tértius Ordinis Prædicatórum sanctárum Vírginum número adscrípsit."
+   },
+   "lesson_heads": {
+    "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 14.",
+    "2": "(Ex beato Raymundo Capuano, et utroque Brevi Clementis VIII. anno 1594. 1. Octobris, et anno 1601. 23. Februarii emanato.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Agnes devóta Dei fámula precabátur in conspéctu Dómini die ac nocte,",
+     "Corpúsque suum jejúniis affligébat assídue, allelúia.",
+     [
+      "Angelus autem Dómini Panem Angelórum ministrábat ei."
+     ],
+     [
+      "Corpúsque.",
+      false
+     ]
+    ],
+    "2": [
+     "Dum preces fundit Altíssimo, corpus a terra in sublíme tóllitur, et spectánte pópulo,",
+     "Rore cæli amíctus perfúnditur, allelúia.",
+     [
+      "Oránti dat terra flores, dant cæli manna et rores."
+     ],
+     [
+      "Rore cæli.",
+      false
+     ]
+    ],
+    "3": [
+     "Vírginem castam Agnétem benedícit Dóminus, Mater Virgo mulcet allóquio:",
+     "Honórant Apóstoli, minístrant Angeli, Allelúia.",
+     [
+      "Speciósum forma præ fíliis hóminum in sinum Mater depónit Fílium."
+     ],
+     [
+      "Honórant.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Petri Mártyris O.P.": {
+   "cite": "v1 pdf 1200-1202 (book pp. 1114-1116)",
+   "invit": "Cæléstis exércitus Regem adorémus: * Et pro palma Mílitis ejus jubilémus, allelúia.",
+   "ants": [
+    "De fumo lumen óritur, et rosæ flos de séntibus: Doctor et Martyr náscitur Petrus de infidélibus, allelúia.",
+    "Prædicatórum Ordinis mílitans in ácie, nunc conjúnctus est ágmini cæléstis milítiæ, allelúia.",
+    "Mens fuit angélica, lingua fructuósa, vita apostólica, mors quam pretiósa! Allelúia."
+   ],
+   "psalms": [
+    1,
+    2,
+    3
+   ],
+   "vr": [
+    "Glória et honóre coronásti eum Dómine, allelúia.",
+    "Et constituísti eum super ópera mánuum tuárum, allelúia."
+   ],
+   "lessons": {
+    "1": "Tu autem assecútus es meam doctrínam, institutiónem, propósitum, fidem, longanimitátem, dilectiónem, patiéntiam, persecutiónes, passiónes. Quália mihi facta sunt Antiochíæ, Icónii, et Lystris: quales persecutiónes sustínui, et ex ómnibus erípuit me Dóminus. Et omnes, qui pie volunt vívere in Christo Jesu, persecutiónem patiéntur. Mali autem hómines, et seductóres profícient in pejus, errántes, et in errórem mitténtes. Tu vero pérmane in iis, quæ didicísti, et crédita sunt tibi: sciens a quo didíceris. Et quia ab infántia sacras lítteras nosti, quæ te possunt instrúere ad salútem, per fidem, quæ est in Christo Jesu.",
+    "2": "Petrus, Verónæ paréntibus Manichæórum hæresi inféctis natus, ab ipsa pene infántia contra hæreses pugnávit. Puer annórum septem, cum scholas frequentáret, aliquándo a pátruo hærético interrogátus quid tandem in iis didicisset, christiánæ fídei Symbolum se didicisse respóndit: neque ullis unquam patris patruíve blandítiis aut minis a fídei constántia dimovéri pótuit. Adoléscens Bonóniam studiórum causa venit: ubi a Spíritu sancto ad sublimióris vitæ formam vocátus, Ordinis Prædicatórum institútum suscépit. Magno virtútum splendóre in Religióne elúxit: corpus et ánimum ab omni impuritáte ita custodívit, ut nullíus mortíferi peccáti labe se inquinátum unquam sénserit. Carnem jejúniis et vigíliis macerábat, mentem divínis contemplatiónibus exercébat: virginitátis decus inviolátum perpétuo conservávit.",
+    "3": "In salúte animárum procuránda assídue versabátur: peculiáris grátiæ dono hæréticos ácriter confutábat. Tantam in concionándo vim hábuit, ut innumerábilis hóminum multitúdo ad eum audiéndum conflúeret, multíque ad pœniténtiam converteréntur. Tanto fídei ardóre incénsus erat, ut pro ea mortem subíre optáret, eámque a Deo grátiam eníxe precarétur. Itaque hærétici necem, quam is paulo ante concionándo prædíxerat, illi intulérunt. Nam cum sanctæ Inquisitiónis munus géreret, illum, Como Mediolánum redeúntem, ímpius sicárius semel atque íterum in cápite gládio vulnerávit: jamque pene mórtuus Symbolum fidei, quam infans viríli fortitúdine conféssus fúerat, in ipso suprémo spíritu pronuntiávit: iterúmque látera mucróne transverberátus, ad martyrii palmam migrávit in cælum, anno Salútis millésimo ducentésimo quinquagésimo secúndo: quem multis illústrem miráculis Innocéntius Quartus anno sequénti sanctórum Mártyrum número adscrípsit."
+   },
+   "lesson_heads": {
+    "1": "De Epístola secúnda beáti Pauli Apóstoli ad Timótheum. Lectio j. Cap. 3.",
+    "2": "(Ex bulla Canonizationis, et probatis Auctoribus, ac Romano Breviario.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "O Petre, sidus áureum, summi vas honóris, candórem servans níveum dono Creatóris,",
+     "Decus habes virgíneum in supérnis choris, allelúia.",
+     [
+      "Tu spéculum mundítiæ, tu custos innocéntiæ, tu sancti flos pudóris."
+     ],
+     [
+      "Decus habes virgíneum.",
+      false
+     ]
+    ],
+    "2": [
+     "Prædicátor férvidus, fídei zelátor, círcuit intrépidus hæresum damnátor: vitiórum rigidus semper expugnátor,",
+     "Veritátis lúcidus doctor et amátor, allelúia.",
+     [
+      "Verbo, vita prædicat, signis crebris émicat legis æmulátor."
+     ],
+     [
+      "Veritátis lúcidus.",
+      false
+     ]
+    ],
+    "3": [
+     "Dum Samsónis vulpes quærit, ab iníquis cæditur: caput sacrum lictor ferit, justi sanguis fúnditur:",
+     "Sic triúmphi palmam gerit, dum pro fide móritur, Allelúia.",
+     [
+      "Stat invíctus pugil fortis: constans profert hora mortis fidem, pro qua pátitur."
+     ],
+     [
+      "Sic triúmphi.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Catharínæ Senénsis Virg. O.P.": {
+   "cite": "v1 pdf 1205-1207 (book pp. 1119-1121)",
+   "invit": "Christum Regem regum súpplices adorémus: * Qui immortáli glória Vírginem Senénsem dotávit Catharínam, allelúia.",
+   "ants": [
+    "Admirábilem Dei nostri cleméntiam contemplári máxima Catharínæ constántia nos semper effíciet, allelúia.",
+    "Misericórdia summa erga egénos atque ægrótos summópere affécta, ipsórum ærúmnas deflére hæc Virgo solébat, allelúia.",
+    "Christiános quidem tanta caritáte prosequebátur, ut eórum amóre incénsa diu noctúque flagráret, allelúia."
+   ],
+   "psalms": [
+    8,
+    18,
+    23
+   ],
+   "vr": [
+    "Diffúsa est grátia in lábiis tuis, allelúia.",
+    "Proptérea benedíxit te Deus in ætérnum, allelúia."
+   ],
+   "lessons": {
+    "1": "Mihi autem absit gloriári, nisi in Cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo. In Christo enim Jesu neque circumcísio áliquid valet, neque præpútium, sed nova creatúra. Et quicúmque hanc régulam secúti fúerint, pax super illos, et misericórdia, et super Israel Dei. De cétero nemo mihi moléstus sit: ego enim stígmata Dómini Jesu in córpore meo porto. Grátia Dómini nostri Jesu Christi, cum spíritu vestro, fratres. Amen.",
+    "2": "Catharina Virgo Senénsis, piis orta paréntibus, beáti Domínici hábitum, quem Soróres de Pœniténtia gestant, impetrávit. Summa ejus fuit abstinéntia, et admirábilis vitæ austéritas. Invénta est aliquándo a die Cinerum usque ad Ascensiónem Dómini jejúnium perduxisse, sola Eucharístiæ communióne conténta. Luctabátur quam frequentíssime cum dæmónibus, multísque illórum moléstiis vexabátur. Æstuábat fébribus, nec aliórum morbórum cruciátu carébat. Magnum et sanctum erat Catharínæ nomen, et úndique ad eam ægróti et malígnis vexáti spirítibus deducebántur. Languóribus et fébribus in Christi nómine imperábat, et dæmones cogébat ab obséssis abíre corpóribus. Cum Pisis immorarétur, die Domínico, refécta cibo cælésti, et in éxtasim rapta, vidit Dóminum crucifíxum magno cum lúmine adveniéntem, et ex ejus vúlnerum cicatrícibus quinque rádios ad quinque loca sui córporis descendéntes. Ideóque mystérium advértens, Dóminum precáta ne cicatríces apparérent, contínuo rádii colórem sanguíneum mutavérunt in spléndidum, et in forma puræ lucis pervenérunt ad manus, pedes et cor ejus. Ac tantus erat dolor, quem sensibíliter patiebátur, ut nisi Deus minuísset, brevi se créderet moritúram.",
+    "3": "Hanc ítaque grátiam amantíssimus Dóminus nova grátia cumulávit, ut sentíret dolórem illápsa vi vúlnerum, et cruénta signa non apparérent. Quod ita contigísse cum Dei Fámula confessário suo beáto Raymúndo retulísset, ut óculis étiam repræsentarétur, rádios in imagínibus beátæ Catharínæ, ad dicta quinque loca pertingéntes pia fidélium cura pictis colóribus expréssit. Doctrina ejus infúsa, non acquisíta fuit. Sacrárum litterárum professóribus, difficíllimas de Divinitáte quæstiónes proponéntibus, respóndit. Nemo ad eam accéssit, qui non mélior abíerit. Multa exstínxit ódia, et mortáles sedávit inimicítias. Pro pace Florentinórum, qui cum Ecclésia dissidébant, et interdícto ecclesiástico suppósiti erant, Aveniónem ad Gregórium Undécimum Pontíficem Máximum profécta est: cui étiam votum ejus de peténda Urbe, soli Deo notum, se divínitus cognovísse monstrávit. Deliberavítque Póntifex, ea étiam suadénte, ad Sedem suam Románam personáliter accédere: quod et fecit. Eídem Gregório et Urbáno Sexto ejus successóri acceptíssima fuit, ádeo ut legatiónibus eórum fungerétur. Dénique post innúmera virtútum insígnia, dono prophetíæ et plúribus clara miráculis, anno ætátis suæ tértio circiter et trigésimo, migrávit ad Sponsum. Quam Pius Secúndus Póntifex Máximus sacrárum Vírginum número adscrípsit."
+   },
+   "lesson_heads": {
+    "1": "De Epístola beáti Pauli Apóstoli ad Gálatas. Lectio j. Cap. 6.",
+    "2": "(Ex Romano Breviario.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Nihil huic Vírgini sátius, nihílque dígnius in rerum natúra visum est quam Jesu Christi præcépta",
+     "Et vitam ætérnam ómnibus persuadére, allelúia.",
+     [
+      "Dedit enim semper óperam revocáre pérditos."
+     ],
+     [
+      "Et vitam.",
+      false
+     ]
+    ],
+    "2": [
+     "Sapiéntia atque doctrína hæc Virgo reférta, códices nonnúllos cóndidit edidítque:",
+     "Ut veram vivéndi ratiónem ómnibus osténderet, allelúia.",
+     [
+      "His illa humánas fragilésque res spérnere suádet."
+     ],
+     [
+      "Ut veram vivéndi rationem.",
+      false
+     ]
+    ],
+    "3": [
+     "Vitam Catharínæ innocentíssimam mirácula illa notíssimam effíciunt,",
+     "Quæ vivens, atque vita functa líquido osténdit, Allelúia.",
+     [
+      "Curávit ægrótos, vitam mórtuis restítuit, et id genus multa fecit."
+     ],
+     [
+      "Quæ vivens.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Pii Quinti Papæ et Conf. O.P.": {
+   "cite": "v1 pdf 1222-1224 (book pp. 1136-1138)",
+   "invit": "Christum in Pio fámulo rite collaudémus: * Pium in Christo Dómino pie celebrémus, allelúia.",
+   "ants": [
+    "Fidem zelans in cáthedra ætérnæ Sapiéntiæ, forti contrívit déxtera cáthedram pestiléntiæ, allelúia.",
+    "Spe loricátus prævalet, cum fremuérunt gentes: fregit in virga férrea meditántes inánia Christúmque persequéntes, allelúia.",
+    "Pii cáritas orántis dum præstat auxília, pópuli me circumdántis non timébo míllia."
+   ],
+   "psalms": [
+    1,
+    2,
+    3
+   ],
+   "vr": [
+    "Amávit eum Dóminus, et ornávit eum, allelúia.",
+    "Stolam glóriæ índuit eum, allelúia."
+   ],
+   "lessons": {
+    "1": "Ecce Sacérdos magnus, qui in vita sua suffúlsit domum, et in diébus suis corroborávit templum. In diébus ipsius emanavérunt pútei aquárum, et quasi mare adimpléti sunt supra modum. Qui curávit gentem suam, et liberávit eam a perditióne. Qui præváluit amplificáre civitátem, qui adéptus est glóriam in conversatióne gentis: et ingréssum domus, et átrii amplificávit. Quasi cypréssus in altitúdinem se extóllens, in accipiéndo ipsum stolam glóriæ, et vestíri eum in consummatiónem virtútis. In ascénsu altáris sancti, glóriam dedit sanctitátis amíctum. Et circa illum coróna fratrum: quasi plantátio cedri in monte Líbano, sic circa illum stetérunt quasi rami palmæ.",
+    "2": "Pius in óppido Insúbriæ, quod Boscum vocant, natus, sed e Bonónia oriúndus ex nóbili Ghisleriórum família, cum quatuórdecim esset annórum, Ordinem Prædicatórum ingréssus est. Erat in eo admirábilis patiéntia, profúnda humílitas, summa vitæ austéritas, contínuum oratiónis stúdium et reguláris observántiæ ac divíni honóris ardentíssimus zelus. Philosophíæ vero ac theologíæ incúmbens, ádeo in iis excélluit, ut illas docéndi munus magna cum laude per multos annos exercúerit. Sacras conciónes plúribus in locis cum ingénti auditórum fructu hábuit. Inquisitóris officium inviolábili ánimi fortitúdine diu sustínuit: multásque civitátes, non sine vitæ discrimine, ab hæresi tunc grassánte immúnes servávit. A Paulo Quarto, cui ob exímias virtútes caríssimus erat, ad Nepesínum et Sutrínum Episcopátum promótus, et post biénnium inter Románæ Ecclésiæ Presbyteros Cardináles adscríptus fuit. Tum ad Ecclésiam Montis Regális in Subalpínis a Pio Quarto translátus, cum plures in eam abúsus irrepsísse cognovisset, totam diœcésim lustrávit: rebúsque compósitis Romam revérsus, gravíssimis expediéndis negótiis applicátus, quod justum erat apostólica libertáte et constántia decernébat.",
+    "3": "Mórtuo autem Pio, præter ómnium exspectatiónem eléctus Póntifex, nihil in vitæ ratióne, excépto exterióri hábitu, immutávit. Fuit in eo religiónis propagándæ perpétuum stúdium, in ecclesiástica disciplina restituénda indeféssus labor, in exstirpándis erróribus assídua vigilántia, in sublevándis egéntium necessitátibus indefíciens beneficéntia, in Sedis Apostólicæ júribus vindicándis robur invíctum. Selímum Turcárum tyránnum, multis elátum victóriis, ingénti comparáta classe, ad Echínadas ínsulas non tam armis quam fusis ad Deum précibus devícit. Quam victóriam ea ipsa hora, qua obténta fuit, Deo revelánte cognóvit suísque familiáribus indicávit. Dum vero novam in ipsos Turcas expeditiónem molirétur, in gravem morbum íncidit: et acerbíssimis dolóribus patientíssime tolerátis, ad extréma devéniens, cum Sacraménta de more suscepísset, ánimam Deo placidíssime réddidit, anno millésimo quingentésimo septuagésimo secúndo, ætátis suæ sexagésimo octávo: cum sedísset annos sex, menses tres, dies vigínti quátuor. Corpus ejus in Basílica sanctæ Maríæ ad Præsépe summa fidélium veneratióne cólitur, multis a Deo ejus intercessióne patrátis miráculis. Quibus rite probátis, a Cleménte Undécimo Pontífice Máximo Sanctórum número adscríptus est."
+   },
+   "lesson_heads": {
+    "1": "De libro Ecclesiástici. Lectio j. Cap. 50.",
+    "2": "(Ex Romano Breviario.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Ad ceram Agni cándidi a Pio benedícti, captant salútem lánguidi, resíliunt pyróboli,",
+     "Sclopos evádunt icti, allelúia.",
+     [
+      "Dat farínis increménta, sedat ígnium torménta, tranquillántur mária."
+     ],
+     [
+      "Sclopos evádunt icti, allelúia.",
+      false
+     ]
+    ],
+    "2": [
+     "Priscos agónes Mártyrum osténtans Romanórum, ingens edit miráculum",
+     "In turba populórum, allelúia.",
+     [
+      "Oratóri christiáno dans e campo Vaticáno cruentátos púlveres."
+     ],
+     [
+      "In turba populórum, allelúia.",
+      false
+     ]
+    ],
+    "3": [
+     "Christi plantas osculári fixas Cruci géstiit: sed pro vita sui cari pedes ista rétrahit:",
+     "Tóxico imbútis dari óscula prohíbuit, Allelúia.",
+     [
+      "Absit mihi gloriári, absit óscula venári, nisi in Cruce Dómini."
+     ],
+     [
+      "Tóxico imbútis dari.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Antoníni Ep. Conf. O.P.": {
+   "cite": "v1 pdf 1239-1241 (book pp. 1153-1155)",
+   "invit": "Adorémus Sacerdótem magnum Christum, * In solemnitáte sancti Præsulis Antoníni, allelúia.",
+   "ants": [
+    "Beátus Antonínus a puerítia in Prædicatórum Ordine plantátus, fructum póstea sanctitátis et doctrínæ dedit, allelúia.",
+    "Dum non posset a se projícere jugum præsulátus, prædicávit præcéptum Dómini, constitútus in monte sancto ejus, allelúia.",
+    "Non dormívit neque soporátus est, cum Dóminus ad sacerdótium"
+   ],
+   "psalms": [
+    1,
+    2,
+    3
+   ],
+   "vr": [
+    "Amávit eum Dóminus et ornávit eum, allelúia.",
+    "Stolam glóriæ índuit eum, allelúia."
+   ],
+   "lessons": {
+    "1": "Quando procedébam ad portam civitátis, et in platéa parábant cáthedram mihi: vidébant me júvenes, et abscondebántur: et senes assurgéntes stabant. Príncipes cessábant loqui, et dígitum superponébant ori suo. Vocem suam cohibébant duces, et lingua eórum gútturi suo adhærébat. Auris áudiens beatificábat me, et óculus videns testimónium reddébat mihi: eo quod liberássem páuperem vociferántem, et pupíllum, cui non esset adjútor. Benedíctio peritúri super me veniébat, et cor víduæ consolátus sum.",
+    "2": "Antoninus, Floréntiæ honéstis paréntibus natus, ab ipsa jam puerítia egrégium futúræ sanctitátis spécimen exhíbuit. Annum agens sextumdécimum, Religiónem Prædicatórum ampléxus, cœpit exinde máximis clarére virtútibus. Otio perpétuum bellum indíxit. Post noctúrnum brevem somnum, primus matutínis précibus áderat: quibus persolútis, réliquum tempus noctis oratiónibus, aut certe lectióni et scriptióni librórum tribuébat. Et si quando importúnior fessis membris somnus obréperet, ad parietem páululum declináto cápite, ac tantísper discússo somno, mox sacras vigílias avídius repetébat. Disciplínæ reguláris severíssimus observátor, carnes, nisi in gravi ægritúdine, nunquam edit. Humi aut in nudo tabuláto cubábat: cilício semper usus, et intérdum zona férrea ad vivam cutem incínctus, virginitátem integérrime semper cóluit. In explicándis consíliis tantæ dexteritátis fuit, ut commúni elógio Antonínus Consiliórum dicerétur.",
+    "3": "Adeo autem in eo humílitas enítuit, ut étiam cœnóbiis ac provínciis præféctus, abjectíssima monastérii offícia demissíssime obíret. Ab Eugénio Quarto Florentínus Archiepíscopus renuntiátus, ægérrime tandem, nec nisi Apostólicis minis perterrefáctus, ut Episcopátum accíperet acquiévit. In eo múnere vix dici potest quantum prudéntia, pietáte, caritáte, mansuetúdine et sacerdotáli zelo excellúerit. Illud mirándum, tantum ingénio valuísse, ut omnes ferme sciéntias per se, nullo adhíbito præceptóre, absolutíssime didícerit. Tandem post multos labóres, multis étiam éditis insígnis doctrínæ libris, sacra Eucharístia et Unctióne percépta, compléxus Crucifíxi imáginem, mortem lætus aspéxit, sexto Nonas Maii, anno millésimo quadringentésimo quinquagésimo nono. Miráculis vivens et post mortem conspícuus, Sanctórum número adscríptus est ab Hadriáno Sexto, anno Dómini millésimo quingentésimo vigésimo tértio."
+   },
+   "lesson_heads": {
+    "1": "De libro Job. Lectio j. Cap. 29.",
+    "2": "(Ex Bulla Canonizationis.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Justítia indútus sum: et vestívi me, sicut vestiménto, et diadémate judício:",
+     "Pater eram páuperum: óculus fui cæco et pes claudo, allelúia.",
+     [
+      "Dispérsit, dedit paupéribus: justítia ejus manet in sæculum sæculi."
+     ],
+     [
+      "Pater eram páuperum.",
+      false
+     ]
+    ],
+    "2": [
+     "O virum mirábilem, quem tanta signórum potestáte Dóminus decorávit,",
+     "Ut étiam unigénitum patris ad vitam revocáverit! Allelúia.",
+     [
+      "Erat enim magnus in ópere et sermóne, et rerum mirabílium patrátor."
+     ],
+     [
+      "Ut étiam unigénitum patris ad vitam revocáverit, allelúia.",
+      false
+     ]
+    ],
+    "3": [
+     "Vir Dei Antonínus, cum bonum certámen certásset, cursum consummásset, fidem servásset, in agóne mortis pósitus lætánter dixit:",
+     "Servíre Deo regnáre est, Allelúia.",
+     [
+      "De réliquo repósita est mihi coróna justítiæ."
+     ],
+     [
+      "Servíre Deo regnáre est, Allelúia.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "Invéntio sanctæ Crucis": {
+   "cite": "v1 pdf 1216-1218 (book pp. 1130-1132)",
+   "invit": "Allelúia: * Salve sancta Crux, salve, allelúia.",
+   "ants": "Adorámus te, Christe, et benedícimus tibi: quia per Crucem tuam redemísti mundum, allelúia.",
+   "psalms": [
+    8,
+    20,
+    23
+   ],
+   "vr": [
+    "Hoc signum Crucis erit in cælo, allelúia.",
+    "Cum Dóminus ad judicándum vénerit, allelúia."
+   ],
+   "lessons": {
+    "1": "In Christo inhábitat omnis plenitúdo Divinitátis corporáliter: et estis in illo repléti, qui est caput omnis principátus, et potestátis: in quo et circumcisi estis circumcisióne non manufácta in exspoliatióne córporis carnis, sed in circumcisióne Christi: consepúlti ei in baptísmo, in quo et resurrexístis per fidem operatiónis Dei, qui suscitávit illum a mórtuis. Et vos cum mórtui essétis in delíctis, et præpútio carnis vestræ, convivificávit cum illo, donans vobis ómnia delícta: delens quod advérsus nos erat chirógraphum decréti, quod erat contrárium nobis, et ipsum tulit de médio, affígens illud cruci: et exspólians principátus, et potestátes tradúxit confidénter, palam triúmphans illos in semetípso.",
+    "2": "Helena Constantíni imperatóris mater, in somnis admónita, conquiréndæ Dominicæ Crucis stúdio Jerosólymam venit: ubi marmóream Véneris státuam, in Crucis loco a Géntibus collocátam ad tolléndam Christi Dómini Passiónis memóriam, post centum círciter octoginta annos everténdam curávit. Itaque loco Crucis purgáto, alte defóssæ tres cruces érutæ sunt, repertúsque seórsum ab illis Crucis Domínicæ títulus: qui cum ex tribus, cui affixus fuisset, non apparéret, eam dubitatiónem sústulit miráculum. Nam recens hóminis cadáver affértur, jacénti una et áltera de crúcibus admovétur: sed eárum ligna mors sprevit. Adhibétur Crux Domínica, et statim homo surréxit vivus.",
+    "3": "Helena ígitur, salutári Cruce invénta, magnificentíssimam ibi exstrúxit ecclésiam, in qua partem Crucis relíquit thecis argénteis inclúsam: partem Constantíno filio détulit, quæ Romæ repósita fuit in ecclésia sanctæ Crucis in Jerúsalem. Clavos étiam áttulit filio, quibus sanctíssimum Jesu Christi corpus fixum fúerat. Céterum insígne illud in ligno vivíficæ Crucis miráculum divínitus fíeri sólitum, ut quamvis ex eo plures partículæ scinderéntur, nullam inde diminutiónem jacturámve sentíret, beátus Cyríllus Jerosolymitánus et sanctus Paulínus Nolánus Epíscopi mérito admirántur."
+   },
+   "lesson_heads": {
+    "1": "De Epístola beáti Pauli Apóstoli ad Colossénses. Lectio j. Cap. 2.",
+    "2": "(Ex S. Ambrosio, S. Paulino, Severo Sulpicio et aliis, ac ex Rom. Brev.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Dulce lignum, dulces clavos, dulce pondus sustínuit,",
+     "Quæ digna fuit portáre prétium hujus sæculi, allelúia.",
+     [
+      "Hoc signum Crucis erit in cælo, cum Dóminus ad judicándum vénerit."
+     ],
+     [
+      "Quæ digna fuit.",
+      false
+     ]
+    ],
+    "2": [
+     "Ecce Crucem Dómini: fúgite partes advérsæ: vicit Leo de tribu Juda,",
+     "Radix David, allelúia.",
+     [
+      "Crux benedícta, in qua triumphávit Rex Angelórum."
+     ],
+     [
+      "Radix David, allelúia.",
+      false
+     ]
+    ],
+    "3": [
+     "Per tuam Crucem salva nos Christe Redémptor, qui mortem nostram moriéndo destruxísti,",
+     "Et vitam resurgéndo reparásti, Allelúia.",
+     [
+      "Miserére nostri Jesu benígne, qui passus es cleménter pro nobis."
+     ],
+     [
+      "Et vitam resurgéndo reparásti, Allelúia.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "SS. Philíppi et Jacóbi Apostolórum": {
+   "cite": "v1 pdf 1212-1214 (book pp. 1126-1128)",
+   "invit": "Exsúltent in Dómino Sancti, * Allelúia.",
+   "lessons": {
+    "1": "Habéntes autem eúmdem spíritum fídei, sicut scriptum est: Crédidi, propter quod locútus sum: et nos crédimus, propter quod et lóquimur: sciéntes quóniam qui suscitávit Jesum, et nos cum Jesu suscitábit, et constítuet vobíscum. Omnia enim propter vos: ut grátia abúndans, per multos in gratiárum actióne, abúndet in glóriam Dei. Propter quod non defícimus: sed licet is, qui foris est, noster homo corrumpátur: tamen is, qui intus est, renovátur de die in diem.",
+    "2": "Philippus Bethsáidæ natus, unus ex duódecim Apóstolis, cujus non semel sacra Evangélia meminérunt, accépto Spíritu sancto, cum ei Scythia ad prædicándum Evangélium obtigísset, omnem fere illam gentem ad christiánam fidem convértit. Postrémo cum Hierápolim Phrygiæ venísset, pro Christi nómine cruci affíxus lapidibúsque óbrutus est Kaléndis Maii. Ejus corpus ibídem a Christiánis sepúltum, póstea Romam delátum, in Basílica duódecim Apostolórum una cum córpore beáti Jacóbi cónditum est.",
+    "3": "Jacobus, frater Dómini, cognoménto Justus, ab ineúnte ætáte vinum et síceram non bibit, carne abstínuit, nunquam tonsus est, nec unguénto nec bálneo usus. Cui étiam assidúitas orándi ita callum génibus obdúxerat, ut, durítie, caméli pellem imitarétur. Ab Apóstolis post Ascensiónem Dómini Jerosolymórum Epíscopus ordinátus, cum plures annos illi Ecclésiæ sanctíssime præfuísset, Christum Dei Fílium constantíssime prædicans, lapídibus primum appetítus, mox in altíssimum templi locum addúctus, inde præcipitátur. Qui cum confráctis crúribus adhuc semivívus, tendens in cælum manus, díceret, Dómine ignósce illis, quia nésciunt quid fáciunt: fullónis fuste gráviter in cápite percússus, ánimam Deo réddidit, séptimo Nerónis anno."
+   },
+   "lesson_heads": {
+    "1": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Lectio j. Cap. 4.",
+    "2": "(Ex antiq. Auct. et Rom. Brev.) Lectio ij.",
+    "3": "(Ex S. Hegesippo, S. Hieron. et aliis, ac Rom. Brev.) Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Virtúte magna reddébant Apóstoli",
+     "Testimónium Resurrectiónis Jesu Christi Dómini nostri, allelúia, allelúia.",
+     [
+      "Repléti quidem Spíritu sancto loquebántur cum fidúcia verbum Dei."
+     ],
+     [
+      "Testimónium Resurrectiónis.",
+      false
+     ]
+    ],
+    "2": [
+     "Isti sunt agni novélli, qui annuntiavérunt, allelúia: modo venérunt ad fontes:",
+     "Repléti sunt claritáte, allelúia, allelúia.",
+     [
+      "In conspéctu Agni amícti stolis albis, et palmæ in mánibus eórum."
+     ],
+     [
+      "Repléti sunt.",
+      false
+     ]
+    ],
+    "3": [
+     "Tanto témpore vobíscum sum: et non cognovístis me!",
+     "Philíppe, qui videt me videt et Patrem, allelúia: non credis quia ego in Patre, et Pater in me est? Allelúia, allelúia.",
+     [
+      "Dómine osténde nobis Patrem, et súfficit nobis."
+     ],
+     [
+      "Philíppe.",
+      "Allelúia, allelúia."
+     ]
+    ]
+   },
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Athanásii Ep. Conf. et Eccl. Doct.": {
+   "cite": "v1 pdf 1214-1215 (book pp. 1128-1129)",
+   "lessons": {
+    "1": "Ecce sacérdos magnus, qui in vita sua suffúlsit domum, et in diébus suis corroborávit templum. Templi étiam altitúdo ab ipso fundáta est, duplex ædificátio et excélsi paríetes templi. In diébus ipsius emanavérunt pútei aquárum, et quasi mare adimpléti sunt supra modum. Qui curávit gentem suam, et liberávit eam a perditióne. Qui præváluit amplificáre civitátem, qui adéptus est glóriam in conversatióne gentis: et ingréssum domus, et átrii amplificávit. Quasi stella matutína in médio nébulæ, et quasi luna plena in diébus suis lucet. Et quasi sol refúlgens, sic ille effúlsit in templo Dei.",
+    "2": "Athanasius Alexandrínus, cathólicæ religiónis propugnátor acérrimus, ab Alexándro Epíscopo Alexandríno, cui póstea succéssit, Diáconus factus, eum secútus est ad Nicænum concílium: ubi cum Arii impietátem repressísset, tantum ódium Arianórum in se concitávit, ut ex eo témpore ei insídias molíri nunquam destíterint. In exsílium subínde actus, apud Tréveros mansit. Grávibus deínceps ac diutúrnis, sub Constántio imperatóre Arianórum fautóre, tempestátibus jactátus, et incredíbiles calamitátes perpéssus, magnam orbis terræ partem peragrávit: ac sæpe a sua Ecclésia ejéctus, sæpe étiam in eámdem restitútus est. Sed Ariánis illi semper inféstis, summum vitæ discrímen fúgiens, in sicca cistérna quinque ferme annis ad óbitum usque Constántii delítuit.",
+    "3": "Sub Juliáno primum ad Ecclésiam revérsus, ac non multo post ab eódem quæsítus ad mortem, divína ope evásit. Exstíncto Juliáno, cum Alexandríæ ália esset exórta tempéstas, quátuor menses in patérno sepúlcro se cóndidit. Tandem, postquam Alexandrínam Ecclésiam, inter máximos rerum túrbines, quadragínta et sex annis sanctíssime gubernásset, Alexandríæ in léctulo sub Valénte imperatóre móriens, de prostráta impietáte claríssimis eréctis trophæis, labórum corónas perceptúrus conscéndit in cælum, in vita et in morte magnis nobilitátus miráculis, ingeniíque ac admirándæ doctrínæ multis post se relíctis immortálibus monuméntis. Innúmeræ plane sunt laudes, quibus eum sancti Patres celebrárunt."
+   },
+   "lesson_heads": {
+    "1": "De libro Ecclesiástici. Lectio j. Cap. 50.",
+    "2": "(Ex ipsius scriptis, et ex sancto Gregorio Nanzianz., antiq. ecclesiast. Histor. atque ex Rom. Brev.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {},
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct.": {
+   "cite": "v1 pdf 1237 (book p. 1151)",
+   "lessons": {
+    "1": "Ecce sacérdos magnus, qui in vita sua suffúlsit domum, et in diébus suis corroborávit templum. Templi étiam altitúdo ab ipso fundáta est, duplex ædificátio et excélsi paríetes templi. In diébus ipsíus emanavérunt pútei aquárum, et quasi mare adimpléti sunt supra modum. Qui curávit gentem suam, et liberávit eam a perditióne. Qui præváluit amplificáre civitátem, qui adéptus est glóriam in conversatióne gentis: et ingréssum domus et átrii amplificávit. Quasi stella matutína in médio nébulæ, et quasi luna plena in diébus suis lucet. Et quasi sol refúlgens, sic ille effúlsit in templo Dei.",
+    "2": "Gregorius nóbilis Cáppadox, ex singulári divinárum litterárum sciéntia Theólogi cognómen consecútus, Naziánzi natus, Athénis in omni disciplinárum génere una cum sancto Basilío erudítus, cum eódem sacris lítteris in cœnóbio se per áliquot annos exércuit. Domum revérsus, primum Sasimórum Epíscopus creátus est: deinde Nazianzénam Ecclésiam ad breve tempus administrávit. Ad Ecclésiam Constantinopolitánam regéndam accersítus, eam civitátem, hæresum purgátam erróribus, ad cathólicam fidem tradúxit.",
+    "3": "Sed cum, exardescénte invídia, propter eum inter Epíscopos magna esset exórta seditio, sponte cessit Episcopátu, ac Naziánzum revérsus est: cui Ecclésiæ cum Eulálium præficiéndum curásset, totum se ad contemplatiónem et scriptiónem divinárum rerum cóntulit. Scripsit autem multa, et solúta oratióne et cármine, mirábili pietáte et eloquéntia. Consubstantialitátis Fílii fuit acérrimus propugnátor. Illibátam a puerítia virginitátem ad óbitum usque servávit. Demum sénio et labóribus fractus, imperatóre Theodósio, ad cæléstem vitam evolávit: splendidíssimum sciéntiæ et doctrínæ jubar semper hábitus."
+   },
+   "lesson_heads": {
+    "1": "De libro Ecclesiástici. Lectio j. Cap. 50.",
+    "2": "(Ex ejus scriptis, ex Gregorio Presbyt. aliisque antiquis Auctor. et Rom. Brev.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {},
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Mónicæ Vid.": {
+   "cite": "v1 pdf 1221 (book p. 1135)",
+   "lessons": {
+    "2": "Monica sancti Augustini dupliciter mater, quia eum et mundo et cælo péperit, marito mórtuo, quem senectúte conféctum Jesu Christo conciliávit, castam et opéribus misericórdiæ exércitam viduitátem agébat. In assíduis vero ad Deum oratiónibus pro fílio, qui in Manichæórum sectam incíderat, lácrimas effundébat. Quem étiam Mediolánum secúta est, ubi ipsum frequénter hortabátur ut ad Episcopum Ambrósium se conférret. Quod cum ille fecisset, ejus et públicis conciónibus et privátis collóquiis cathólicæ fídei veritátem edóctus, ab eódem baptizátus est.",
+    "3": "Mox in Africam redeúntes, cum ad Ostia Tiberína constitissent, íncidit in febrem. Quo in morbo cum eam quodam die ánima defecísset, ut se collégit: Ubi, inquit, eram? Et astántes íntuens: Pónite hic matrem vestram: tantum vos rogo ut ad altáre Dómini meminéritis mei. Nono autem die beáta Múlier ánimam Deo réddidit. Ejus corpus ibi in ecclésia sanctæ Aureæ sepúltum est: quod póstea, Martíno Quinto Summo Pontífice, Romam translátum, in ecclésia sancti Augustíni honorífice cónditum est."
+   },
+   "lesson_heads": {
+    "2": "Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {},
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "S. Stanislái Ep. Mart.": {
+   "cite": "v1 pdf 1243 (book p. 1157)",
+   "lessons": {
+    "2": "Stanislaus Polónus, apud Cracóviam nóbili génere natus, ac paréntibus, qui per triginta annos stériles fúerant, divínitus datus, vitæ monásticæ desidério amplum patrimónium paupéribus distríbuit. Sed Dei providéntia primum Canónicus, deínde Epíscopus Cracoviénsis elígitur; quo in múnere ómnium pastorálium virtútum laude et præcípue misericórdia in páuperes enítuit. Cum Bolesláum regem ob libídinem árguens offendisset, in judícium coram eo vocátur, tamquam pagum occupáret, quem Ecclésiæ suæ nómine coémerat. Quod cum neque tábulis probáre posset, et testes veritátem dícere timérent, spondet Epíscopus se Petrum pagi venditórem, qui triénnio ántea obíerat, intra dies tres in judícium adductúrum. Conditióne cum risu accépta, Vir Dei toto tríduo jejúniis et oratióni incúmbit.",
+    "3": "Ipso sponsiónis die, post oblátum Missæ sacrifícium, Petrum e sepúlcro súrgere jubet: qui statim redivívus, Epíscopum ad régium tribúnal eúntem séquitur; ibíque rege et céteris stupóre attónitis, de agro a se véndito et prétio rite sibi ab Epíscopo persolúto testimónium dicit: atque íterum in Dómino obdormívit. At Bolesláum, frustra sæpe admónitum, Stanisláus tandem a fidélium communióne rémovet. Ille iracúndia furens, Sacerdótem Dei, hóstiam immaculátam ad altáre offeréntem, sua manu obtrúncat. Corpus membrátim concísum et per agros projéctum Canónici Cracoviénses, noctúrni de cælo splendóris indício, cólligunt, et suis locis apte membra dispónunt: quæ súbito ita inter se copuláta sunt, ut nulla vúlnerum vestígia exstárent. Multis deínde miráculis Virum Dei coruscántem, Innocéntius Quartus in sanctórum Mártyrum númerum rétulit."
+   },
+   "lesson_heads": {
+    "2": "(Ex Rom. Breviario.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {},
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "B. Joánnæ de Lusitánia Virg. O.P.": {
+   "cite": "v1 pdf 1244-1245 (book pp. 1158-1159)",
+   "lessons": {
+    "2": "Joanna, Alphónsi Quinti Lusitániæ regis fília, tanta divíni amóris flamma prævénta fuit, ut ab ipsa puerítia rerum caducárum pertæsa, solo cæléstis Pátriæ desidério flagráret. Erga Domínicæ Passiónis mystérium mirífice affécta, vix áliquid de illo loqui vel audíre sine lácrimis póterat. Cumque in ejúsdem meditatióne fere semper defíxa viderétur, Majóris tamen Hebdómadæ dies omnésque sextas Férias, solo pane et aqua conténta, in oratiónibus et vigíliis devotíssime transigébat. Mira fuit in páuperes pietáte et liberalitáte: bis in die per fidéles adminístros de illis diligentíssime inquírens. Adolescéntiam ingréssa, ut in Dei láudibus et caritátis offíciis magis se rédderet expeditam, carnem suam contínua ferme abstinéntia et cruéntis flagellatiónibus afflígere cœpit. Nonnísi duro léctulo ad brevem somnum utebátur: ac pretiósis véstibus ásperum tegens cilícium, láneam étiam et rudem intérulam, ne quidem in ferventióribus calóribus, depónere consuévit. Hanc insólitam ádeo in régia Vírgine vivéndi ratiónem non modo Joánna prudénti dissimulatióne celáre conabátur, ut secúrius retinéret, sed étiam Deus ipse, aucto in dies insígnis formæ decóre, comprobáre visus est.",
+    "3": "Quod oratióni supérerat tempus, áliis pietátis impendébat offíciis: et animárum zelo flagrans, non modo Soróres omnes verbo et exémplo ad perfectiónem accéndere satagébat, sed éxteris quoque prodésse non déstitit, assíduas ad Deum preces ac voluntários ófferens córporis cruciátus pro peccatórum conversióne. Africanórum captivórum plúrimos, adhíbitis verbi Dei minístris, Ecclésiæ aggregávit; quorum ipsa non paucos ímbuit christiánæ fídei præcéptis. Vitæ dénique asperitáte corporísque afflictiónibus confécta, diutúrnum ac molestíssimum morbum in contemplatióne Domínicæ Passiónis invicta patiéntia tólerans, suscéptis devotíssime Sacraméntis, innocéntem ánimam Deo réddidit, quarto Idus Maii, anno Salútis millésimo quadringentésimo nonagésimo, ætátis vero suæ trigésimo nono. Ejus sanctitátis opinio longe latéque diffúsa, miraculórum étiam fama statim post óbitum claréscere cœpit. Tandem Innocéntius Duodécimus, ut in toto Portugálliæ regno ac univérso Prædicatórum Ordine possit de beáta Joánna anniversária ejus dormitiónis die Offícium recitári ac Missa celebrári de Commúni Vírginum indúlsit."
+   },
+   "lesson_heads": {
+    "2": "Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {},
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "B. Ægídii Conf. O.P.": {
+   "cite": "v1 pdf 1247 (book p. 1161)",
+   "lessons": {
+    "2": "Ægidius Vaozélae Visénsis diœcésis óppidi in Lusitánia claris paréntibus natus, primis a puerítia litterárum stúdiis imbútus, ad philosophíam et medicínam totum se cóntulit, neque exíguam in iis sibi nóminis famam comparávit. Nova subínde arcána rerum sciéndi cupidíssimus, ad Parisiénsem académiam proféctus est: ubi effréni licéntia vitæ abréptus, in omne sese vítium et voluptátem effúdit. Dum vero própriæ salútis ímmemor, in ætérnam perníciem plane cæcus agerétur et præceps, tanto divínæ grátiæ lúmine collustrátus est, ut repénte in virum álterum sit commutátus. Véterem ítaque hóminem statim éxuens cum áctibus suis, re doméstica in familiáres et páuperes distribúta, Prædicatórum Ordinem ampléxus est.",
+    "3": "Divinæ contemplatiónis stúdio æternorúmque desidério ita afficiebátur, ut nihil jam in votis habéret ardéntius quam dissólvi et esse cum Christo. Miríficas et diutúrnas in oratióne éxtases patiebátur, córpore aliquándo e terra subláto: ac vel solo audíto nómine Jesu ineffábili suavitáte perfúsus, sénsibus excidébat. Supérnis visiónibus, prophetíæ dono, miraculórum frequéntia late conspícuus, adhuc vivens exímiæ cláruit fama sanctitátis. Revelátum sibi divínitus mortis diem exsultabúndus prospéxit, ac levi morbo tentátus, Sacraméntis Ecclésiæ summa religióne percéptis, in cilício sterni vóluit: mærentésque Fratres verbis suavíssimis allocútus, octogenário major placidíssime excéssit, anno Salútis millésimo ducentésimo sexagésimo quinto. Ejus corpus, suavíssime olens multísque statim miráculis clarum, Lusitanórum cultum nunquam intermíssum obtínuit. Quem Benedictus Décimus quartus rite probávit, ejúsque Officium et Missam in Ecclésia Lisbonénsi ac Visénsi et Prædicatórum Ordine celebrári concéssit."
+   },
+   "lesson_heads": {
+    "2": "Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {},
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
+  },
+  "Octava S. Catharínæ Senénsis O.P.": {
+   "cite": "v1 pdf 1228-1229 (book pp. 1142-1143)",
+   "vr": [
+    "Diffúsa est grátia in lábiis tuis, allelúia.",
+    "Proptérea benedixit te Deus in ætérnum, allelúia."
+   ],
+   "lessons": {
+    "2": "Sex annos nata beáta Catharína Senénsis, ut Dómino servíret, erémum concupívit; et urbe egréssa, in cavérna loco solitário delítuit: quamvis, jubénte Spíritu páululum demoráta, domum redíerit. Angélicam Salutatiónem edócta, quóties patérnæ domus scalam ascéndit, tóties per síngulos gradus, flexo genículo, beatíssimam Virginem Matrem Dómini salutávit. Et anno currénte ætátis suæ séptimo, virginitátem suam consecrávit Christo: quem sua in majestáte sedéntem mirábili visióne contempláta est, et arcána cæléstis aulæ vidit, quæ non potest effári lingua mortális. Mundánas delícias a se omnes abdicávit. Oratióni totam se dedit. Corpúsculum suum vigíliis, jejúniis ac verbéribus afflíxit: coæquáles puéllas ut idem fácerent edócuit et suásit. Pubes effécta, scissis crínibus, mortále connúbium recusávit. Ancilláre offícium in patérna domo exércuit: nihil magis cúpiens quam vilis apud hómines et abjécta vidéri. Paupéribus Christi larga manu, permitténte patre suo, subvénit. Ægrotántibus summa diligéntia ministrávit: incarcerátos et oppréssos, quibus váluit modis, consoláta est: nullum ab ea verbum non religiósum, non sanctum éxcidit.",
+    "3": "Summa hujus Vírginis abstinéntia fuit, et admirábilis vitæ austéritas. Nam cum vini et cárnium usum prorsus abjecísset, nec pulmentáriis ullis uterétur, ad extrémum eo dedúcta est, ut nec legúmina éderet, nec pane vescerétur, nisi cælésti, quem verus Christiánus in Sacraménto sumit altáris. Per annos círciter octo, mínimo herbárum succo, earúmque parum reténto, et Communióne sacra, sustentáta est. Ad Communiónem altáris, quæ illi fere quotidiána fuit, quasi ad cæléstes núptias invitáta esset, summa cum alacritáte proficiscebátur. Cilício sub veste utebátur. Lectum sibi ex tábulis confécerat, atque in eo jacens brevíssimum capiébat somnum: raro enim ultra duas horas intérdiu noctúque dormiébat. Réliquum omne tempus vigilándo, orándo, prædicándo, ópera misericórdiæ agéndo consúmpsit. Spissis córdulis carnem suam macerávit. Dolóre cápitis pene assídue torquebátur. Fuit in ea Spíritus prophetíæ, et multa prædíxit ántequam fierent, et occultíssima revelávit. Rapiebátur sæpe a Spíritu, et in áere suspénsa divínis contemplatiónibus pascebátur: ádeo extra se acta, ut expúncta, percússaque nihil omníno sentíret: idque frequénter ei contingébat, dum diviníssima reficerétur Eucharístia."
+   },
+   "lesson_heads": {
+    "2": "(Ex Bulla Canonizationis.) Lectio ij.",
+    "3": "Lectio iij."
+   },
+   "resp": {
+    "1": [
+     "Nihil huic Vírgini sátius, nihilque dígnius in rerum natúra visum est quam Jesu Christi præcépta",
+     "Et vitam ætérnam ómnibus persuadére, allelúia.",
+     [
+      "Dedit enim semper óperam revocáre perdítos."
+     ],
+     [
+      "Et vitam ætérnam ómnibus persuadére, allelúia.",
+      false
+     ]
+    ],
+    "2": [
+     "Sapiéntia atque doctrína hæc Virgo reférta códices nonnúllos cóndidit edidítque:",
+     "Ut veram vivéndi ratiónem ómnibus osténderet, allelúia.",
+     [
+      "His illa humánas fragilésque res spérnere suádet."
+     ],
+     [
+      "Ut veram vivéndi rationem.",
+      false
+     ]
+    ],
+    "3": [
+     "Vitam Catharínæ innocentíssimam mirácula illa notíssimam effíciunt,",
+     "Quæ vivens atque vita functa líquido osténdit, Allelúia.",
+     [
+      "Curávit ægrótos, vitam mórtuis restítuit, et id genus multa fecit."
+     ],
+     [
+      "Quæ vivens.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "ants": [
+    "Admirábilem Dei nostri cleméntiam contemplári máxima Catharínæ constántia nos semper effíciet, allelúia.",
+    "Misericórdia summa erga egénos atque ægrótos summópere affécta, ipsórum ærúmnas deflére hæc Virgo solébat, allelúia.",
+    "Christiános quidem tanta caritáte prosequebátur, ut eórum amóre incénsa diu noctúque flagráret, allelúia."
+   ],
+   "psalms": [
+    8,
+    18,
+    23
+   ],
+   "read": "Read from the page images: the words and stops as the page has them; letters and accents checked on the page where the machine reading and the eye-read text of the other printing differ (/tmp/p9, 18 Dec 2026)."
   }
  },
  "rules": {
@@ -127,6 +700,46 @@
     }
    ],
    "cite": "v1 pdf 1178 (book p. 1092): 'TEMPORE PASCHALI, Lectio prima Mulíerem fortem., Lectio secunda et Lectio tertia erunt tres Lectiones secundi Nocturni bipartitæ per *.'"
+  },
+  "S. Mónicæ Vid.": {
+   "lessons": [
+    "F1",
+    null,
+    null
+   ],
+   "cite": "v1 pdf 1221 (book p. 1135) prints lessons ij and iij only; lesson j of the feria: Rubr. gen. § X n. 8 (vol. 1 p. xlij, pdf 46): 'In festis, in quibus leguntur tantum tres Lectiones; prima et secunda, aut saltem prima, erunt de sacra Scriptura, similiter vel propriæ, vel Feriæ currentis, vel ex Communi'"
+  },
+  "Octava S. Catharínæ Senénsis O.P.": {
+   "lessons": [
+    "F1",
+    null,
+    null
+   ],
+   "cite": "v1 pdf 1228 (book p. 1142): 'Si Homilia Dominicalis legenda non fuerit, prima Lectio erit de Scriptura Feriæ (si tamen Feria Lectionibus de Scriptura caruerit, prima Lectio erit Mihi autem. ut in Festo, pag. 1120); Lectio secunda Sex annos nata. et Lectio tertia Summa hujus Vírginis. infra positæ cum tribus Responsoriis hic notatis.'"
+  },
+  "S. Stanislái Ep. Mart.": {
+   "lessons": [
+    "F1",
+    null,
+    null
+   ],
+   "cite": "v1 pdf 1243 (book p. 1157): 'Si hoc festum in aliqua Dominica, aut in Feria secunda Rogationum aut in Vigilia Ascensionis celebrari contigerit, dicatur prima Lectio de Communi unius Martyris Pontificis A Miléto., pag. 40*.' (in 2027 a Tuesday in the octave of the Ascension); Rubr. gen. § X n. 8 (vol. 1 p. xlij, pdf 46): 'In festis, in quibus leguntur tantum tres Lectiones; prima et secunda, aut saltem prima, erunt de sacra Scriptura, similiter vel propriæ, vel Feriæ currentis, vel ex Communi'"
+  },
+  "B. Joánnæ de Lusitánia Virg. O.P.": {
+   "lessons": [
+    "C1",
+    null,
+    null
+   ],
+   "cite": "v1 pdf 1244 (book p. 1158): 'Lectio j. De virgínibus. de Communi unius Virginis non Martyris, pag. 98*.'"
+  },
+  "B. Ægídii Conf. O.P.": {
+   "lessons": [
+    "C1",
+    null,
+    null
+   ],
+   "cite": "v1 pdf 1247 (book p. 1161): 'Lectio j. Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'"
   }
  }
 }

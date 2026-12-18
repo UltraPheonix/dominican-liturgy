@@ -104,6 +104,14 @@ def main():
             if la == en: j = i
             B[i] = la; B[j] = en; R2.append([i, j])
         old = len(M); D['h']['Matutinum'] = M[:j0] + R2 + M[j1 + 1:]
+        PF = (b.PASCH9.get('forms') or {}).get(re.sub(r'\s*\(translatum\)', '', FX['fe']['title']))
+        if PF and (PF.get('invit') or PF.get('from')):      # the invitatory of the Paschal form
+            iv = next((i for i, (la, _) in enumerate(T) if re.match(r'^(?:⟦\w*⟧)?<h>Invitatorium', la)), None)
+            M2 = D['h']['Matutinum']; jv = next((i for i, r in enumerate(M2) if re.match(r'^(?:⟦\w*⟧)?<h>Invitatorium', get(r[0]))), None)
+            if iv is not None and jv is not None:
+                (la, en), = finish_rows([T[iv]], 'Matutinum', EN); i, j = F.hid(la), F.hid('en' + en)
+                if la == en: j = i
+                B[i] = la; B[j] = en; M2[jv] = [i, j]
         # the invitatory: the Paschal form printed with the feast (pasch09 'forms'), if the day shows another
         n += 1; print(d, FX['fe']['title'][:40], 'Matins rows %d -> %d' % (old, len(D['h']['Matutinum'])))
         if '-v' in sys.argv:
