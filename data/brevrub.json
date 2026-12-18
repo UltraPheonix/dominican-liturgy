@@ -391,284 +391,434 @@
 {
 "id": "XI",
 "title": "De diversitate festivitatum",
+"title_en": "On the different kinds of feasts",
 "paras": [
 {
 "n": "",
 "la": "FESTA celebranda, alia habent solam Memoriam; alia dicuntur trium Lectionum; alia Simplicia; alia Duplicia; alia Tota Duplicia; alia tandem dicuntur Votiva, seu quæ celebrantur per Hebdomadam in toto Ordine.",
-"page": "xlij"
+"en": "Of the feasts to be celebrated, some have a Memoria only; some are called feasts of three Lessons; some Simplex; some Duplex; some Totum Duplex; and lastly some are called Votive, that is, those that are celebrated during the week throughout the whole Order.",
+"page": "xlij",
+"pdf": 46,
+"checked": "image"
 },
 {
 "n": "2",
-"la": "Ut quædam uniformitas statuatur inter Ritum Breviarii Romani et Ordinis Prædicatorum, S. R. C. sub die 7. Septembris 1850. declaravit, quod festum apud nos Simplex æquivalet festo Semiduplici; festum Duplex. festo Duplici minori; festum Totum Duplex ordinarium, festo Duplici majori; festum Totum Duplex cum quacumque Octava, excepta Solemnissima, festo Duplici secundæ classis; ac tandem festum Totum Duplex cum Octava Solemnissima, festo Duplici primæ classis. Verum ad Duplex secundæ classis reducuntur festum Circumcisionis D. N. J. C. et omnia festa B. M. Virginis (præter Purificationem de qua infra) etiamsi sine Octava celebrentur : excipiuntur tamen festa B. Mariæ tit. Auxilium Christianorum, Nominis Mariæ, purissimi Cordis B. M. V., B. M. Virginis de Monte Carmelo, et de Mercede, quæ tamquam Duplicia majora haberi debent.",
-"page": "xlij"
+"la": "Ut quædam uniformitas statuatur inter Ritum Breviarii Romani et Ordinis Prædicatorum, S. R. C. sub die 7. Septembris 1850. declaravit, quod festum apud nos Simplex æquivalet festo Semiduplici; festum Duplex, festo Duplici minori; festum Totum Duplex ordinarium, festo Duplici majori; festum Totum Duplex cum quacumque Octava, excepta Solemnissima, festo Duplici secundæ classis; ac tandem festum Totum Duplex cum Octava Solemnissima, festo Duplici primæ classis. Verum ad Duplex secundæ classis reducuntur festum Circumcisionis D. N. J. C. et omnia festa B. M. Virginis (præter Purificationem de qua infra) etiamsi sine Octava celebrentur : excipiuntur tamen festa B. Mariæ tit. Auxilium Christianorum, Nominis Mariæ, purissimi Cordis B. M. V., B. M. Virginis de Monte Carmelo, et de Mercede, quæ tamquam Duplicia majora haberi debent.",
+"en": "So that some uniformity might be established between the Rite of the Roman Breviary and that of the Order of Preachers, the Sacred Congregation of Rites declared on 7 September 1850 that a Simplex feast with us is equivalent to a Semiduplex feast; a Duplex feast, to a lesser Duplex; an ordinary Totum Duplex feast, to a greater Duplex; a Totum Duplex feast with any Octave other than a Most Solemn one, to a Duplex of the second class; and lastly a Totum Duplex feast with a Most Solemn Octave, to a Duplex of the first class. But to the Duplex of the second class are brought the feast of the Circumcision of our Lord Jesus Christ and all the feasts of the Blessed Virgin Mary (except the Purification, of which below), even if they are celebrated without an Octave; excepted, however, are the feasts of Blessed Mary under the title Help of Christians, of the Name of Mary, of the most pure Heart of the Blessed Virgin Mary, of the Blessed Virgin Mary of Mount Carmel, and of Mercy, which are to be held as greater Duplexes.",
+"page": "xlij",
+"pdf": 46,
+"checked": "image"
 },
 {
-"n": "",
-"la": "Item Duplicibus secundæ classis æquiparantur festa duodecim Apostolorum, SS. Innocentium Martyrum, Patrocinii S. Joseph, S. Annæ et S. Joachim Parentum B. M. V., atque Exaltationis S. Crucis, necnon Feria secunda et tertia post Pascha Resurrectionis et Pentecosten. Pariter ad Duplicia primæ classis referuntur festa Epiphaniæ, Ascensionis Domini, SS. Trinitatis, SS. Cordis Jesu; Conceptionis immaculatæ, Purificationis, Annuntiationis, Assumptionis et Rosarii B. V. Mariæ, Nativitatis S. Joannis Baptistæ, S. Joseph Sponsi B. M. V. SS. Apostolorum Petri et Pauli, S. Dominici P. N., S. Francisci Assis., S. Thomæ Aquinatis, Omnium Sanctorum, Patroni principalis de præcepto. Tituli principalis et Dedicationis Ecclesiæ nostræ.",
-"page": "xliij"
+"n": "2b",
+"la": "Item Duplicibus secundæ classis æquiparantur festa duodecim Apostolorum, SS. Innocentium Martyrum, Patrocinii S. Joseph, S. Annæ et S. Joachim Parentum B. M. V., atque Exaltationis S. Crucis, necnon Feria secunda et tertia post Pascha Resurrectionis et Pentecosten. Pariter ad Duplicia primæ classis referuntur festa Epiphaniæ, Ascensionis Domini, SS. Trinitatis, SS. Cordis Jesu; Conceptionis immaculatæ, Purificationis, Annuntiationis, Assumptionis et Rosarii B. V. Mariæ, Nativitatis S. Joannis Baptistæ, S. Joseph Sponsi B. M. V. SS. Apostolorum Petri et Pauli, S. Dominici P. N., S. Francisci Assis., S. Thomæ Aquinatis, Omnium Sanctorum, Patroni principalis de præcepto, Tituli principalis et Dedicationis Ecclesiæ nostræ.",
+"en": "Likewise made equal to Duplexes of the second class are the feasts of the twelve Apostles, of the Holy Innocents, Martyrs, of the Patronage of St. Joseph, of St. Anne and St. Joachim, Parents of the Blessed Virgin Mary, and of the Exaltation of the Holy Cross, and also the Monday and Tuesday after the Easter of the Resurrection and after Pentecost. In the same way, to the Duplexes of the first class belong the feasts of the Epiphany, of the Ascension of the Lord, of the Most Holy Trinity, of the Most Sacred Heart of Jesus; of the Immaculate Conception, the Purification, the Annunciation, the Assumption and the Rosary of the Blessed Virgin Mary, of the Nativity of St. John the Baptist, of St. Joseph, Spouse of the Blessed Virgin Mary, of the Holy Apostles Peter and Paul, of St. Dominic our Father, of St. Francis of Assisi, of St. Thomas Aquinas, of All Saints, of the principal Patron of obligation, and of the principal Title and the Dedication of our church.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XII",
 "title": "De festo habente solam Memoriam",
+"title_en": "On a feast that has a Memoria only",
 "paras": [
 {
 "n": "",
 "la": "FESTUM tunc dicitur solam Memoriam habere, cum per Antiphonam, Versiculum, et Orationem celebratur, vel in Laudibus tantum ut aliqua; vel in primis Vesperis, et in Laudibus, ut alia plura, præsertim ea, quæ sub ritu trium Lectionum celebrari solebant, de quibus in perpetuum impeditum est Officium. Omnia tamen hujusmodi festa in peculiaribus suis locis notantur in corpore Breviarii.",
-"page": "xliij"
+"en": "A feast is said to have a Memoria only when it is celebrated by an Antiphon, a Versicle and a Prayer, either at Lauds only, as some are; or at First Vespers and at Lauds, as many others are, especially those that used to be celebrated with the rite of three Lessons and whose Office is perpetually impeded. All such feasts, however, are noted in their own particular places in the body of the Breviary.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "Omittuntur hæc festa habentia solam Memoriam, si evenerint in illis diebus, in quibus celebrari non possunt festa trium Lectionum, neque de his potest Memoria fieri.",
-"page": "xliij"
+"en": "These feasts that have a Memoria only are left out if they fall on those days on which feasts of three Lessons cannot be celebrated and no Memoria can be made of them.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Si festum aliquod habeat Memoriam Sancti annexam, illudque transferri contingat, transferatur simul et Memoria.",
-"page": "xliij"
+"en": "If a feast has the Memoria of a Saint joined to it, and the feast happens to be transferred, the Memoria is transferred with it.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XIII",
 "title": "De festo trium Lectionum",
+"title_en": "On a feast of three Lessons",
 "paras": [
 {
 "n": "",
-"la": "FESTUM trium Lectionum ita celebratur. In primis Vesperis (si eas impeditas non habuerit) dicantur Psalmi de Feria cum suis Antiphonis. Officium autem festi a Capitulo incipiet, et terminabitur in Nona sequentis diei. In Completo-rio, et in Prima dicantur Preces feriales.",
-"page": "xliij"
+"la": "FESTUM trium Lectionum ita celebratur. In primis Vesperis (si eas impeditas non habuerit) dicantur Psalmi de Feria cum suis Antiphonis. Officium autem festi a Capitulo incipiet, et terminabitur in Nona sequentis diei. In Completorio, et in Prima dicantur Preces feriales.",
+"en": "A feast of three Lessons is celebrated thus. At First Vespers (if they are not impeded) the Psalms of the Feria are said with their Antiphons. The Office of the feast begins at the Chapter and ends at None of the following day. At Compline and at Prime the ferial Preces are said.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "In Matutinis habebit Invitatorium, Hymnum, et novem Psalmos (extra tempus Paschale). Antiphonam unam super eos, Versiculum, et tres Lectiones, quarum secunda et tertia, vel saltem tertia, erunt de Historia Sanctorum : et tria Responsoria secundum ordinem Feriarum de suo Communi; exceptis festis sanctarum Virginum non Martyrum, in quibus semper dicuntur tria ultima Responsoria.",
-"page": "xliij"
+"en": "At Matins it has the Invitatory, the Hymn and nine Psalms (outside Paschaltide); one Antiphon over them, the Versicle and three Lessons, of which the second and third, or at least the third, are from the Life of the Saint; and three Responsories from its Common, according to the order of the Ferias; except on the feasts of holy Virgins not Martyrs, on which the last three Responsories are always said.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Tempore Paschali tres tantum Psalmi dicantur : Responsoria, Antiphonæ, et Versiculi cum ALLELUIA. Ad BENEDICAMUS DOMINO. tam in Vesperis, quam in Laudibus, addatur unum tantum ALLELUIA.",
-"page": "xliij"
+"en": "In Paschaltide only three Psalms are said; the Responsories, Antiphons and Versicles with Alleluia. At Benedicamus Domino, both at Vespers and at Lauds, only one Alleluia is added.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "4",
 "la": "Canticum TE DEUM. semper omittatur. In Laudibus prima tantum Antiphona Laudum super Psalmos dicatur; Capitulum autem, Hymnus, Versiculus, et post Canticum BENEDICTUS. Antiphona, et Oratio, sicut in aliis festis Sanctorum. Officium quotidianum beatæ Virginis semper dicatur.",
-"page": "xliij"
+"en": "The canticle Te Deum is always left out. At Lauds only the first Antiphon of Lauds is said over the Psalms; but the Chapter, Hymn and Versicle, and after the canticle Benedictus the Antiphon and the Prayer, are as on other feasts of the Saints. The daily Office of the Blessed Virgin is always said.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Quando festum trium Lectionum celebrandum fuerit Feria secunda (et in Dominica fuit de ea Officium recitatum) aut post festum Simplex, aut diem Octavam Simplicem; in primis Vesperis habebit tantum Memoriam. Si vero post festum Duplex, et supra, aut post diem Octavam Solemnissimam, aut Solemnem; nulla de illo fiet Memoria in primis Vesperis.",
-"page": "xliij"
+"en": "When a feast of three Lessons is to be celebrated on a Monday (and on the Sunday the Office was said of the Sunday), or after a Simplex feast, or after a Simplex Octave day, it has only a Memoria at First Vespers. But if it comes after a Duplex feast or above, or after a Most Solemn or Solemn Octave day, no Memoria is made of it at First Vespers.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "6",
-"la": "De festo trium Lectionum fiet Memoria in Vesperis, et in Laudibus, quando in Feria quarta Cinerum, et deinceps usque ad Cenam Domini exclusive, aut in Vigilia Pentecostes evenerit. Si vero inciderit in Dominicam, aut in Feriam. in qua est legenda Historia, aut Homilia dominicalis, aut in diebus Rogationum, fiet tunc Memoria illius, quando transferri non potest. Idem observabitur infra Octavas Simplices, et in jejuniis Quatuor Temporum Septembris. Idem et in Feriis tertiis, cum de B. Dominico; et in quintis, cum de SS. Sacramento; et Sabbatis, cum de B. Virgine agendum est. In Feriis autem quartis, vel aliis, in quibus potest agi de Sancto Ordinis, quid faciendum sit de festo trium Lectionum in illis Feriis incidente, dicetur infra § XVII. num. 4. 5. et 7.",
-"page": "xliij"
+"la": "De festo trium Lectionum fiet Memoria in Vesperis, et in Laudibus, quando in Feria quarta Cinerum, et deinceps usque ad Cenam Domini exclusive, aut in Vigilia Pentecostes evenerit. Si vero inciderit in Dominicam, aut in Feriam, in qua est legenda Historia, aut Homilia dominicalis, aut in diebus Rogationum, fiet tunc Memoria illius, quando transferri non potest. Idem observabitur infra Octavas Simplices, et in jejuniis Quatuor Temporum Septembris. Idem et in Feriis tertiis, cum de B. Dominico; {xliv} et in quintis, cum de SS. Sacramento; et Sabbatis, cum de B. Virgine agendum est. In Feriis autem quartis, vel aliis, in quibus potest agi de Sancto Ordinis, quid faciendum sit de festo trium Lectionum in illis Feriis incidente, dicetur infra § XVII. num. 4. 5. et 7.",
+"en": "A Memoria of a feast of three Lessons is made at Vespers and at Lauds when it falls on Ash Wednesday and thereafter until Maundy Thursday exclusive, or on the Vigil of Pentecost. But if it falls on a Sunday, or on a Feria on which the Sunday History or Homily is to be read, or on the Rogation days, a Memoria is then made of it when it cannot be transferred. The same is observed within Simplex Octaves and on the Ember days of September. The same also on Tuesdays, when the Office is of Blessed Dominic; on Thursdays, when it is of the Most Blessed Sacrament; and on Saturdays, when it is of the Blessed Virgin. What is to be done about a feast of three Lessons that falls on Wednesdays, or on other Ferias on which the Office may be of a Saint of the Order, will be said below, § XVII nn. 4, 5 and 7.",
+"page": "xliij",
+"pdf": 47,
+"checked": "image"
 },
 {
 "n": "7",
 "la": "Omittitur festum trium Lectionum, et ejus Memoria, quando transferri non potest, si evenerit in Cena Domini, et deinceps usque ad Dominicam in Albis inclusive, aut in diebus Ascensionis, Pentecostes, Trinitatis, et Corporis Christi, usque ad eorum Octavas inclusive.",
-"page": "XLIV"
+"en": "A feast of three Lessons, and its Memoria, is left out when it cannot be transferred, if it falls on Maundy Thursday and thereafter until Low Sunday inclusive, or on the days of the Ascension, Pentecost, Trinity and Corpus Christi, up to and including their Octaves.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "8",
-"la": "Si contingat festum Duplex, et supra, propter eorum multitudinem tunc temporis occurrentem, transferri, aut ex approbata consuetudine Provinciarum, aut locorum celebrari in die festi trium Lectionum, quod transferri non potest; fiat de festo trium Lectionum Memoria in primis Vesperis, et Laudibus. Idem intelligitur de hujusmodi festo incidente in Octavas Solemnes: exceptis Octavis Solemnibus Ascensionis et Trinitatis, in quibus Memoria de festo trium Lectionum omittitur, ut num. præcedenti dictum est. Immo si contingat aliquo anno ita impediri festa trium Lectionum, ut propter supervenientes majores festivitates, nec propriis diebus celebrari, nec ulterius transferri possint; fiat de ipsis Memoria in primis Vesperis, et Laudibus festi, etiam Totius Duplicis, quod celebrabitur illa die, quæ festo trium Lectionum debebatur, nisi festivitates supervenientes sint ex supra exceptis, in quibus nec Memoria fit de festo trium Lectionum.",
-"page": "XLIV"
+"la": "Si contingat festum Duplex, et supra, propter eorum multitudinem tunc temporis occurrentem, transferri, aut ex approbata consuetudine Provinciarum, aut locorum celebrari in die festi trium Lectionum, quod transferri non potest; fiat de festo trium Lectionum Memoria in primis Vesperis, et Laudibus. Idem intelligitur de hujusmodi festo incidente in Octavas Solemnes : exceptis Octavis Solemnibus Ascensionis et Trinitatis, in quibus Memoria de festo trium Lectionum omittitur, ut num. præcedenti dictum est. Immo si contingat aliquo anno ita impediri festa trium Lectionum, ut propter supervenientes majores festivitates, nec propriis diebus celebrari, nec ulterius transferri possint; fiat de ipsis Memoria in primis Vesperis, et Laudibus festi, etiam Totius Duplicis, quod celebrabitur illa die, quæ festo trium Lectionum debebatur, nisi festivitates supervenientes sint ex supra exceptis, in quibus nec Memoria fit de festo trium Lectionum.",
+"en": "If it happens that a Duplex feast or above, because of the number of them falling at that time, is transferred, or by the approved custom of Provinces or places is celebrated, on the day of a feast of three Lessons that cannot be transferred, a Memoria of the feast of three Lessons is made at First Vespers and at Lauds. The same is understood of such a feast falling within Solemn Octaves, except the Solemn Octaves of the Ascension and of Trinity, in which the Memoria of a feast of three Lessons is left out, as was said in the preceding number. Indeed, if in some year feasts of three Lessons happen to be so impeded by greater feasts coming upon them that they can neither be celebrated on their own days nor be transferred further, a Memoria is made of them at First Vespers and at Lauds of the feast, even a Totum Duplex, that is celebrated on the day that was owed to the feast of three Lessons; unless the feasts coming upon them are among those excepted above, on which not even a Memoria is made of a feast of three Lessons.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "9",
-"la": "Si in Feria sexta, quæ pro dicenda Homilia dominicali primo loco assignatur supra § VI. num. 2. evenerit festum trium Lectionum, impedita intelligatur pro dicenda Homilia, et fiat de festo: si tamen Feria secunda, vel quarta, postea assignata, huiusmodi impedimentum non habuerit. Quod ad Feriam tertiam, vel quintam, vel Sabbatum nequit extendi; quia in istis Feriis nunquam potest de festis trium Lectionum fieri Officium; sed hæc cedunt Officiis votivis destinatis pro dictis Feriis: possunt tamen celebrari in Feria secunda, vel quarta, ut infra § XVII. fusius declarabitur.",
-"page": "XLIV"
+"la": "Si in Feria sexta, quæ pro dicenda Homilia dominicali primo loco assignatur supra § VI. num. 2. evenerit festum trium Lectionum, impedita intelligatur pro dicenda Homilia, et fiat de festo : si tamen Feria secunda, vel quarta, postea assignata, huiusmodi impedimentum non habuerit. Quod ad Feriam tertiam, vel quintam, vel Sabbatum nequit extendi; quia in istis Feriis nunquam potest de festis trium Lectionum fieri Officium; sed hæc cedunt Officiis votivis destinatis pro dictis Feriis : possunt tamen celebrari in Feria secunda, vel quarta, ut infra § XVII. fusius declarabitur.",
+"en": "If a feast of three Lessons falls on the Friday, which is assigned in the first place for saying the Sunday Homily (above, § VI n. 2), that Friday is understood to be impeded for saying the Homily, and the Office is of the feast; provided, however, that the Monday or Wednesday assigned after it has no such impediment. This cannot be extended to Tuesday, Thursday or Saturday, because on those Ferias the Office can never be of feasts of three Lessons; these give way to the Votive Offices appointed for those Ferias. They may, however, be celebrated on a Monday or Wednesday, as will be explained more fully below, § XVII.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "10",
 "la": "Festum trium Lectionum transferri potest per quidecim dies, a die ipsius exclusive. Et hujusmodi festa transferantur secundum ordinem, quo venerunt.",
-"page": "XLIV"
+"en": "A feast of three Lessons may be transferred within fifteen days, counting from its own day exclusive. And such feasts are transferred in the order in which they came.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XIV",
 "title": "De festo Simplici",
+"title_en": "On a Simplex feast",
 "paras": [
 {
 "n": "",
-"la": "OFFICIUM festi Simplicis, nisi a majori festo præcedenti impediatur, a Capitulo in primis Vesperis inchoetur: Psalmi autem cum suis Antiphonis erunt de Feria currente; vel si infra aliquas Octavas celebretur, Psalmi et Antiphona erunt de Octava.",
-"page": "XLIV"
+"la": "OFFICIUM festi Simplicis, nisi a majori festo præcedenti impediatur, a Capitulo in primis Vesperis inchoetur : Psalmi autem cum suis Antiphonis erunt de Feria currente; vel si infra aliquas Octavas celebretur, Psalmi et Antiphona erunt de Octava.",
+"en": "The Office of a Simplex feast, unless it is impeded by a greater feast before it, begins at the Chapter at First Vespers; the Psalms with their Antiphons are of the current Feria; or if it is celebrated within some Octave, the Psalms and the Antiphon are of the Octave.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "In Matutinis, Invitatorium, Hymnus, tria Nocturna (extra tempus Paschale), et in quolibet eorum tres Psalmi cum tribus Antiphonis, Versiculo, tribus Lectionibus, et totidem Responsoriis dicantur, quæ omnia, vel ex propriis locis, vel ex Communi desumenda sunt. Canticum TE DEUM. semper dicatur, nisi a Septuagesima usque ad Dominicam in Ramis Palmarum; et tunc loco ejus, nonum Responsorium repetatur usque ad Versum exclusive.",
-"page": "XLIV"
+"en": "At Matins are said the Invitatory, the Hymn and three Nocturns (outside Paschaltide), and in each of them three Psalms with three Antiphons, the Versicle, three Lessons and as many Responsories, all of which are to be taken either from their proper places or from the Common. The canticle Te Deum is always said, except from Septuagesima until Palm Sunday; and then in its place the ninth Responsory is repeated up to the Verse exclusive.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "3",
-"la": "Tempore Paschali dicuntur tantum tres Psalmi, et una Antiphona super eos; Versiculus, tres Lectiones, et tria Responsoria: cetera vero, ut in Communi illius temporis notatum fuerit. Antiphonæ, Responsoria, et Versiculi cum ALLELUIA. dicantur. Ad BENEDICAMUS DOMINO. addatur duplex ALLELUIA.",
-"page": "XLIV"
+"la": "Tempore Paschali dicuntur tantum tres Psalmi, et una Antiphona super eos; Versiculus, tres Lectiones, et tria Responsoria : cetera vero, ut in Communi illius temporis notatum fuerit. Antiphonæ, Responsoria, et Versiculi cum ALLELUIA. dicantur. Ad BENEDICAMUS DOMINO. addatur duplex ALLELUIA.",
+"en": "In Paschaltide only three Psalms are said, with one Antiphon over them; the Versicle, three Lessons and three Responsories; the rest as is noted in the Common for that season. The Antiphons, Responsories and Versicles are said with Alleluia. At Benedicamus Domino a double Alleluia is added.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "4",
-"la": "In Laudibus dicuntur quinque Antiphonæ, singulæ ad singulos Psalmos. In Prima et in Completorio utriusque diei, dicuntur Preces. In secundis Vesperis sola prima Antiphona Laudum dicitur super Psalmos, qui semper de Communi petantur; præterquam in festis Sanctorum infra Octavas Nativitatis Domini, ubi quinque Psalmi et Antiphonæ erunt de Nativitate. Semper dicatur Officium quotidianum beatæ Virginis, nisi celebretur infra Octavas Solemnes, et supra.",
-"page": "XLIV"
+"la": "In Laudibus dicuntur quinque Antiphonæ, singulæ ad singulos Psalmos. In Prima et in Completorio utriusque diei, dicuntur Preces. In secundis Vesperis sola prima Antiphona Laudum dicitur super Psalmos, qui semper de Communi petantur; præterquam in festis Sanctorum infra Octavas Nativitatis Domini, ubi quinque Psalmi et Antiphonæ erunt de Nativitate. Semper {xlv} dicatur Officium quotidianum beatæ Virginis, nisi celebretur infra Octavas Solemnes, et supra.",
+"en": "At Lauds five Antiphons are said, one to each Psalm. At Prime and at Compline of both days the Preces are said. At Second Vespers only the first Antiphon of Lauds is said over the Psalms, which are always taken from the Common; except on feasts of Saints within the Octave of the Nativity of the Lord, where the five Psalms and Antiphons are of the Nativity. The daily Office of the Blessed Virgin is always said, unless the feast is celebrated within Solemn Octaves or above.",
+"page": "xliv",
+"pdf": 50,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Festa Simplicia occurrentia in Dominica in Ramis Palmarum, et deinceps usque ad Feriam quartam immediate sequentem, si non possint transferri, ut regulariter contingit, illo anno solam habebunt Memoriam in utrisque Vesperis, et in Laudibus: Feria vero quarta, solum in primis Vesperis, et Laudibus.",
-"page": "xlv"
+"en": "Simplex feasts falling on Palm Sunday and thereafter until the Wednesday immediately following, if they cannot be transferred, as usually happens, have only a Memoria that year at both Vespers and at Lauds; but on the Wednesday, only at First Vespers and at Lauds.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 },
 {
 "n": "6",
 "la": "Festum Simplex transferri potest per quindecim dies, a die ipsius exclusive, etiam infra Octavam Solemnem, excepta Dominica, ut dicetur § XXII. num. 9.",
-"page": "xlv"
+"en": "A Simplex feast may be transferred within fifteen days, counting from its own day exclusive, even within a Solemn Octave, but not to a Sunday, as will be said in § XXII n. 9.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XV",
 "title": "De festo Duplici",
+"title_en": "On a Duplex feast",
 "paras": [
 {
 "n": "",
 "la": "FESTUM Duplex in primis Vesperis, nisi a majori festo præcedenti impediatur, habebit Antiphonam propriam, vel ex Communi desumptam, super quinque Psalmos (qui erunt de Feria currente, vel de festo præcedenti, vel de Octava, si infra eam celebretur) et post Capitulum, Responsorium cum Versu, et GLORIA PATRI. etiamsi veniat post Dominicam in Passione. Dimittuntur Preces in Completorio, et in Prima; et Officium quotidianum beatæ Virginis. Canticum TE DEUM semper dicitur. In reliquis servetur ordo festi Simplicis.",
-"page": "xlv"
+"en": "At First Vespers a Duplex feast, unless it is impeded by a greater feast before it, has its own Antiphon, or one taken from the Common, over the five Psalms (which are of the current Feria, or of the preceding feast, or of the Octave if it is celebrated within one); and after the Chapter, the Responsory with its Verse and Gloria Patri, even if it comes after Passion Sunday. The Preces at Compline and at Prime are left out, and so is the daily Office of the Blessed Virgin. The canticle Te Deum is always said. In everything else the order of a Simplex feast is kept.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "Si in Dominica occurrerit, dicitur semper in Prima Symbolum S. Athanasii QUICUMQUE VULT SALVUS ESSE.",
-"page": "xlv"
+"en": "If it falls on a Sunday, the Creed of St. Athanasius, Quicumque vult salvus esse, is always said at Prime.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 }
 ],
-"title_en": "On a Simple Feast"
+"checked": "image"
 },
 {
 "id": "XVI",
 "title": "De festo toto Duplici",
+"title_en": "On a Totum Duplex feast",
 "paras": [
 {
 "n": "",
-"la": "IN festo toto Duplici, sive de Tempore (etiam in Circumcisione Domini) sive de Sanctis, ad primas Vesperas dicuntur hi Psalmi: LAUDATE PUERI; LAUDATE DOMINUM OMNES; LAUDA ANIMA MEA; LAUDATE DOMINUM QUONIAM; LAUDA JERUSALEM; ut notatur in Psalterio pag. 145. præterquam in festis Commemorationis Dominicæ Passionis, Quinque Vulnerum D. N. J. C. et Compassionis beatæ Mariæ Virginis, et præterquam in Sabbato sancto, et in Vigilia Pentecostes. Una sola Antiphona dicitur super Psalmos: excipitur Vigilia Nativitatis Domini, in qua erunt quinque Antiphonæ. Post Capitulum dicatur Responsorium, etc. ut dictum est in festo Duplici Tit. præcedenti, num. 1. Item Antiphona integra dicitur ante et post Cantica MAGNIFICAT et BENEDICTUS.",
-"page": "xlv"
+"la": "IN festo toto Duplici, sive de Tempore (etiam in Circumcisione Domini) sive de Sanctis, ad primas Vesperas dicuntur hi Psalmi : LAUDATE PUERI; LAUDATE DOMINUM OMNES; LAUDA ANIMA MEA; LAUDATE DOMINUM QUONIAM; LAUDA JERUSALEM; ut notatur in Psalterio pag. 145. præterquam in festis Commemorationis Dominicæ Passionis, Quinque Vulnerum D. N. J. C. et Compassionis beatæ Mariæ Virginis, et præterquam in Sabbato sancto, et in Vigilia Pentecostes. Una sola Antiphona dicitur super Psalmos : excipitur Vigilia Nativitatis Domini, in qua erunt quinque Antiphonæ. Post Capitulum dicatur Responsorium, etc. ut dictum est in festo Duplici Tit. præcedenti, num. 1. Item Antiphona integra dicitur ante et post Cantica MAGNIFICAT et BENEDICTUS.",
+"en": "On a Totum Duplex feast, whether of the Season (even on the Circumcision of the Lord) or of the Saints, these Psalms are said at First Vespers: Laudate pueri; Laudate Dominum omnes; Lauda anima mea; Laudate Dominum quoniam; Lauda Jerusalem; as noted in the Psalter, p. 145; except on the feasts of the Commemoration of the Passion of the Lord, of the Five Wounds of our Lord Jesus Christ and of the Compassion of the Blessed Virgin Mary, and except on Holy Saturday and on the Vigil of Pentecost. Only one Antiphon is said over the Psalms, except on the Vigil of the Nativity of the Lord, on which there are five Antiphons. After the Chapter the Responsory is said, etc., as was said for a Duplex feast in the preceding Title, n. 1. Likewise the whole Antiphon is said before and after the canticles Magnificat and Benedictus.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 },
 {
 "n": "2",
-"la": "Si in die Dominica de eo fiat Officium, in Prima dimittitur Symbolum S. Athanasii: excepto festo SS. Trinitatis, in quo dicitur. Responsoria Horarum, etiam extra tempus Paschale, dicuntur cum duplici ALLELUIA, præterquam a Septuagesima usque ad Pascha. In secundis Vesperis sola prima Antiphona Laudum super Psalmos dicitur, excepto festo Nativitatis Domini, et sequentibus, juxta quod ibi notatur.",
-"page": "xlv"
+"la": "Si in die Dominica de eo fiat Officium, in Prima dimittitur Symbolum S. Athanasii : excepto festo SS. Trinitatis, in quo dicitur. Responsoria Horarum, etiam extra tempus Paschale, dicuntur cum duplici ALLELUIA, præterquam a Septuagesima usque ad Pascha. In secundis Vesperis sola prima Antiphona Laudum super Psalmos dicitur, excepto festo Nativitatis Domini, et sequentibus, juxta quod ibi notatur.",
+"en": "If its Office is said on a Sunday, the Creed of St. Athanasius is left out at Prime, except on the feast of the Most Holy Trinity, on which it is said. The Responsories of the Hours, even outside Paschaltide, are said with a double Alleluia, except from Septuagesima until Easter. At Second Vespers only the first Antiphon of Lauds is said over the Psalms, except on the feast of the Nativity of the Lord and the days that follow, as is noted there.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 }
 ],
-"title_en": "On a Semiduplex Feast [1909 SXVI x0 (p. [23])  In ipso omnia fiant, sicut in Festo Simplici supra notatum est, præterquam quod in primis Vesperis post Capitulum dicendum est Responsorium cum Versu et Gloria Patri."
+"checked": "image"
 },
 {
 "id": "XVII",
 "title": "De festis Votivis, vel quæ celebrantur per Hebdomadam",
+"title_en": "On Votive feasts, or those celebrated during the week",
 "paras": [
 {
 "n": "",
-"la": "OMNIBUS Sabbatis totius anni, præterquam in Quadragesima. et jejuniis Quatuor Temporum, et infra Octavas, et in Octavis, tam de Tempore, quam de Sanctis, de quibus Octavis fit totum Officium; et in festis Simplicibus, et supra; et in Vigiliis quæ habent Missas proprias; et quando Historia, vel Homilia dominicalis legi non posset alio die, nisi in Sabbato: fiat Officium de B. Virgine Maria. Et tunc tam in choro, quam extra, tenentur fratres dicere ante Matutinum quindecim Psalmos graduales modo et ordine suo loco notatis.",
-"page": "xlv"
+"la": "OMNIBUS Sabbatis totius anni, præterquam in Quadragesima, et jejuniis Quatuor Temporum, et infra Octavas, et in Octavis, tam de Tempore, quam de Sanctis, de quibus Octavis fit totum Officium; et in festis Simplicibus, et supra; et in Vigiliis quæ habent Missas proprias; et quando Historia, vel Homilia dominicalis legi non posset alio die, nisi in Sabbato : fiat Officium de B. Virgine Maria. Et tunc tam in choro, quam extra, tenentur fratres dicere ante Matutinum quindecim Psalmos graduales modo et ordine suo loco notatis.",
+"en": "On all Saturdays of the whole year, except in Lent and on the Ember days, within Octaves and on Octave days, whether of the Season or of the Saints, of which Octaves the whole Office is said, on Simplex feasts and above, on Vigils that have their own Masses, and when the Sunday History or Homily could not be read on any other day but the Saturday, the Office is of the Blessed Virgin Mary. And then, both in choir and outside it, the Friars are bound to say the fifteen Gradual Psalms before Matins, in the manner and order noted in their place.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 },
 {
 "n": "2",
-"la": "In omnibus tertiis Feriis per totum annum, præterquam in Feria tertia proxime Vigiliam Nativitatis Domini antecedente, et deinceps usque ad diem Octavam Epiphaniæ inclusive; et in Quadragesima usque ad Octavam Paschæ inclusive; in tertia Rogationum, et deinceps usque ad Octavam Corporis Christi inclusive; et infra Octavas omnes, et in Octavis, de quibus fit totum Officium; et in omnibus festis Simplicibus, et supra; et in Vigiliis, quæ habent proprium Officium, vel Missam; et quando Homilia vel Historia dominicalis juxta Rubricas illo die est recitanda: fiat Officium de B. P. N. Dominico.",
-"page": "xlv"
+"la": "In omnibus tertiis Feriis per totum annum, præterquam in Feria tertia proxime Vigiliam Nativitatis Domini antecedente, et deinceps usque ad diem Octavam Epiphaniæ inclusive; et in Quadragesima usque ad Octavam Paschæ inclusive; in tertia Rogationum, et deinceps usque ad Octavam Corporis Christi inclusive; et infra Octavas omnes, et in Octavis, de quibus fit totum Officium; et in omnibus festis Simplicibus, {xlvj} et supra; et in Vigiliis, quæ habent proprium Officium, vel Missam; et quando Homilia vel Historia dominicalis juxta Rubricas illo die est recitanda : fiat Officium de B. P. N. Dominico.",
+"en": "On all Tuesdays through the whole year, except the Tuesday immediately before the Vigil of the Nativity of the Lord and thereafter until the Octave day of the Epiphany inclusive; in Lent until the Octave of Easter inclusive; on the Rogation Tuesday and thereafter until the Octave of Corpus Christi inclusive; within all Octaves and on Octave days, of which the whole Office is said; on all Simplex feasts and above; on Vigils that have their own Office or Mass; and when the Sunday Homily or History is to be said on that day according to the Rubrics, the Office is of Blessed Dominic our Father.",
+"page": "xlv",
+"pdf": 51,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "In omnibus quintis Feriis per totum annum, exceptis temporibus, quæ supra num. præcedenti pro Officio de Beato Dominico in Feria tertia excepta sunt, fiat Officium de Corpore Christi.",
-"page": "xlvj"
+"en": "On all Thursdays through the whole year, except the times that were excepted in the preceding number for the Office of Blessed Dominic on Tuesday, the Office is of Corpus Christi.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "4",
-"la": "In omnibus Conventibus, ubi viget studium artium, simul et theologiæ, (dummodo tali die ex consuetudine vel privilegio non celebretur Officium de alio Sancto Ordinis nostri) singulis quartis Feriis fiat Officium de S. Thoma Aquinate: exceptis temporibus supra expressis, in quibus non fit Sabbato Officium de beata Maria, et in Feria tertia de beato Dominico. Excipitur etiam casus, quando in eadem Feria quarta occurrit festum Sancti trium Lectionum, quod infra quindecim dies non posset transferri: quia in eo casu fiet de festo trium Lectionum cum Memoria sancti Thomæ. Festa vero trium Lectionum, quæ suo die celebrari non possunt, non sunt transferenda in Feriam quartam; ita ut propter hoc impediatur fieri in illa Officium de S. Thoma.",
-"page": "xlvj"
+"la": "In omnibus Conventibus, ubi viget studium artium, simul et theologiæ, (dummodo tali die ex consuetudine vel privilegio non celebretur Officium de alio Sancto Ordinis nostri) singulis quartis Feriis fiat Officium de S. Thoma Aquinate : exceptis temporibus supra expressis, in quibus non fit Sabbato Officium de beata Maria, et in Feria tertia de beato Dominico. Excipitur etiam casus, quando in eadem Feria quarta occurrit festum Sancti trium Lectionum, quod infra quindecim dies non posset transferri : quia in eo casu fiet de festo trium Lectionum cum Memoria sancti Thomæ. Festa vero trium Lectionum, quæ suo die celebrari non possunt, non sunt transferenda in Feriam quartam; ita ut propter hoc impediatur fieri in illa Officium de S. Thoma.",
+"en": "In all Convents where studies in arts and in theology together flourish (provided that on that day the Office of another Saint of our Order is not celebrated by custom or privilege), on every Wednesday the Office is of St. Thomas Aquinas; except at the times stated above, in which the Office is not of Blessed Mary on Saturday, nor of Blessed Dominic on Tuesday. Excepted also is the case when a feast of a Saint of three Lessons falls on that Wednesday and could not be transferred within fifteen days: for in that case the Office is of the feast of three Lessons with a Memoria of St. Thomas. But feasts of three Lessons that cannot be celebrated on their own day are not to be transferred to a Wednesday so as to prevent the Office of St. Thomas on it.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "5",
-"la": "Ex consuetudine antiqua et approbata aliquarum Provinciarum, vel Conventuum, in illis fit Feria quarta, vel in alia Feria, Officium de aliquo Sancto Ordinis nostri: quæ consuetudo servanda est; exceptis temporibus supra expressis numero præcedenti pro Officio de S. Thoma in Feria quarta. Dum autem Feria quarta in hujusmodi Conventibus celebrari contingerit de alio Sancto Ordinis, fiat Memoria de S. Thoma, si in illis vigeat studium artium, simul et theologiæ.",
-"page": "xlvj"
+"la": "Ex consuetudine antiqua et approbata aliquarum Provinciarum, vel Conventuum, in illis fit Feria quarta, vel in alia Feria, Officium de aliquo Sancto Ordinis nostri : quæ consuetudo servanda est; exceptis temporibus supra expressis numero præcedenti pro Officio de S. Thoma in Feria quarta. Dum autem Feria quarta in hujusmodi Conventibus celebrari contingerit de alio Sancto Ordinis, fiat Memoria de S. Thoma, si in illis vigeat studium artium, simul et theologiæ.",
+"en": "By the ancient and approved custom of some Provinces or Convents, the Office of some Saint of our Order is said in them on Wednesday or on another Feria; this custom is to be kept, except at the times stated in the preceding number for the Office of St. Thomas on Wednesday. And when in such Convents the Office on Wednesday happens to be of another Saint of the Order, a Memoria is made of St. Thomas, if studies in arts and in theology together flourish in them.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "6",
 "la": "Quando propter impedimentum aliquod ex assignatis, prædicta Officia beatæ Mariæ in Sabbato, beati Dominici in Feria tertia, Corporis Christi in Feria quinta, et B. Thomæ, vel alterius Sancti Ordinis in Feria quarta intermittuntur, facienda est Memoria de ipsis, ut dicetur infra, § XXXII, num. 7.",
-"page": "xlvj"
+"en": "When, because of one of the impediments assigned, the aforesaid Offices of Blessed Mary on Saturday, of Blessed Dominic on Tuesday, of Corpus Christi on Thursday, and of Blessed Thomas or another Saint of the Order on Wednesday are not said, a Memoria is to be made of them, as will be said below, § XXXII n. 7.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "7",
-"la": "Ex speciali concessione Clementis Papæ X. sub die 19. Septembris 1674. recitari potest in toto Ordine Officium de S. Vincentio Ferrerio sub ritu trium Lectionum semel in mense, hoc est, prima Feria secunda, non impedita tamen alio simili festo trium Lectionum ejusdem Ordinis; et impeditis omnibus prædictis secundis Feriis illius mensis, tunc recitari poterit prima Feria sexta ejusdem mensis. pariter non impedita, ut supra. Hujusmodi autem Feriæ secundæ vel sextæ non dicuntur impeditæ, quia in ipsas sit transferendum aliquod festum trium Lectionum, quod suo proprio die celebrari non potuit: sicut supra num. 4. pro Officio de S. Thoma in Feria quarta dictum est. Quod si in nulla Feria secunda vel sexta mensis possit de S. Vincentio Officium fieri; nec de ipso Memoria aliqua est facienda in tali mense.",
-"page": "xlvj"
+"la": "Ex speciali concessione Clementis Papæ X. sub die 19. Septembris 1674. recitari potest in toto Ordine Officium de S. Vincentio Ferrerio sub ritu trium Lectionum semel in mense, hoc est, prima Feria secunda, non impedita tamen alio simili festo trium Lectionum ejusdem Ordinis; et impeditis omnibus prædictis secundis Feriis illius mensis, tunc recitari poterit prima Feria sexta ejusdem mensis. pariter non impedita, ut supra. Hujusmodi autem Feriæ secundæ vel sextæ non dicuntur impeditæ, quia in ipsas sit transferendum aliquod festum trium Lectionum, quod suo proprio die celebrari non potuit : sicut supra num. 4. pro Officio de S. Thoma in Feria quarta dictum est. Quod si in nulla Feria secunda vel sexta mensis possit de S. Vincentio Officium fieri; nec de ipso Memoria aliqua est facienda in tali mense.",
+"en": "By a special grant of Pope Clement X, dated 19 September 1674, the Office of St. Vincent Ferrer may be said throughout the Order with the rite of three Lessons once a month, that is, on the first Monday, provided it is not impeded by another such feast of three Lessons of the same Order; and if all the Mondays of that month are impeded, it may then be said on the first Friday of the same month, likewise not impeded, as above. Such Mondays or Fridays are not called impeded because some feast of three Lessons that could not be celebrated on its own day is to be transferred to them, as was said above in n. 4 for the Office of St. Thomas on Wednesday. But if the Office of St. Vincent cannot be said on any Monday or Friday of the month, no Memoria at all is to be made of him in that month.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "8",
-"la": "Officia hujusmodi votiva terminantur in Nona. In Matutinis dicitur Canticum TE DEUM. extra Septuagesimam; infra tamen eam loco Cantici præfati repetitur ultimum Responsorium usque ad Versum exclusive: et similiter tempore Paschali in Vesperis et Laudibus dicitur BENEDICAMUS DOMINO. cum duplici ALLELUIA.",
-"page": "xlvj"
+"la": "Officia hujusmodi votiva terminantur in Nona. In Matutinis dicitur Canticum TE DEUM. extra Septuagesimam; infra tamen eam loco Cantici præfati repetitur ultimum Responsorium usque ad Versum exclusive : et similiter tempore Paschali in Vesperis et Laudibus dicitur BENEDICAMUS DOMINO. cum duplici ALLELUIA.",
+"en": "Such Votive Offices end at None. At Matins the canticle Te Deum is said outside Septuagesima; within it, however, in place of that canticle the last Responsory is repeated up to the Verse exclusive; and likewise in Paschaltide Benedicamus Domino is said at Vespers and at Lauds with a double Alleluia.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XVIII",
 "title": "De divisione Octavarum",
+"title_en": "On the division of Octaves",
 "paras": [
 {
 "n": "",
 "la": "OCTAVÆ festorum, aliæ sunt Solemnissimæ; aliæ Solemnes; aliæ Simplices; aliæ trium Lectionum; aliæ cum sola Memoria.",
-"page": "xlvj"
+"en": "Of the Octaves of feasts, some are Most Solemn; some Solemn; some Simplex; some of three Lessons; some with a Memoria only.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "2",
-"la": "Octavæ Solemnissimæ sunt quatuor, videlicet: Nativitatis Domini, Paschatis, Pentecostes, et Corporis Christi.",
-"page": "xlvj"
+"la": "Octavæ Solemnissimæ sunt quatuor, videlicet : Nativitatis Domini, Paschatis, Pentecostes, et Corporis Christi.",
+"en": "The Most Solemn Octaves are four, namely: of the Nativity of the Lord, of Easter, of Pentecost and of Corpus Christi.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "3",
-"la": "Octavæ Solemnes sunt: Ascensionis, Trinitatis; immaculatæ Conceptionis, Annuntiationis, Assumptionis, et SS. Rosarii beatæ Virginis; S. Joseph Sponsi B. M. V., SS. Apostolorum Petri et Pauli, beati Dominici Patris nostri, Omnium Sanctorum, sancti Augustini, S. Thomæ Aquinatis, S. Francisci de Assisio et S. Catharinæ Senensis.",
-"page": "xlvj"
+"la": "Octavæ Solemnes sunt : Ascensionis, Trinitatis; immaculatæ Conceptionis, Annuntiationis, Assumptionis, et SS. Rosarii beatæ Virginis; S. Joseph Sponsi B. M. V., SS. Apostolorum Petri et Pauli, beati Dominici Patris nostri, Omnium Sanctorum, sancti Augustini, S. Thomæ Aquinatis, S. Francisci de Assisio et S. Catharinæ Senensis.",
+"en": "The Solemn Octaves are: of the Ascension, of Trinity; of the Immaculate Conception, the Annunciation, the Assumption and the Most Holy Rosary of the Blessed Virgin; of St. Joseph, Spouse of the Blessed Virgin Mary, of the Holy Apostles Peter and Paul, of Blessed Dominic our Father, of All Saints, of St. Augustine, of St. Thomas Aquinas, of St. Francis of Assisi and of St. Catherine of Siena.",
+"page": "xlvj",
+"pdf": 52,
+"checked": "image"
 },
 {
 "n": "4",
 "la": "Octavæ Simplices sunt : Epiphaniæ, Dedicationis Ecclesiæ, Nativitatis et Visitationis Beatæ Mariæ; necnon SS. Joannis Baptistæ, Laurentii Martyris, Martini Confessoris, Michaëlis Archangeli, S. Mariæ Magdalenæ, et S. Catharinæ Virginis et Martyris. Similiter, ex variis concessionibus Apostolicis, omnium et singulorum Sanctorum Ordinis nostri, qui solemni canonizationis ritu fastis Ecclesiæ adscripti sunt, videlicet : Petri Martyris. Joannis et soc. MM. Gorcom., Pii Papæ et Confessoris, Antonini, Vincentii, Hyacinthi, Raymundi, Ludovici Confessorum, Catharinæ de Ricciis, Agnetis a Monte Politiano. et Rosæ Limanæ Virginum.",
-"page": "xlvij"
+"en": "The Simplex Octaves are: of the Epiphany, of the Dedication of a church, of the Nativity and of the Visitation of Blessed Mary; and also of St. John the Baptist, of Lawrence, Martyr, of Martin, Confessor, of Michael the Archangel, of St. Mary Magdalen and of St. Catherine, Virgin and Martyr. Likewise, by various Apostolic grants, the Octaves of each and every Saint of our Order who has been entered in the calendar of the Church by the solemn rite of canonization, namely: of Peter Martyr; of John and companions, Martyrs of Gorcum; of Pius, Pope and Confessor; of Antoninus, Vincent, Hyacinth, Raymond and Louis, Confessors; and of Catherine de' Ricci, Agnes of Montepulciano and Rose of Lima, Virgins.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Octavæ trium Lectionum sunt : Sanctorum Stephani Protomartyris, Joannis Evangelistæ, et Innocentium.",
-"page": "xlvij"
+"en": "The Octaves of three Lessons are those of St. Stephen the Protomartyr, of St. John the Evangelist and of the Holy Innocents.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 },
 {
 "n": "6",
 "la": "Octavæ de sola Memoria sunt : Sanctorum Andreæ Apostoli, et Vincentii Martyris.",
-"page": "xlvij"
+"en": "The Octaves with a Memoria only are those of St. Andrew the Apostle and of St. Vincent the Martyr.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 },
 {
 "n": "7",
 "la": "Abstinendum tamen omnino est a celebratione Octavarum, tam Dedicationis Ecclesiæ Matricis, quam et Patroni loci, aut Titularis Ecclesiæ : nisi super hoc speciale decretum Sedis Apostolicæ vel sacræ Rituum Congregationis habeatur, et per Capitulum Generale sic constitutum fuerit.",
-"page": "xlvij"
+"en": "But the celebration of Octaves is to be entirely refrained from, both of the Dedication of the Mother Church and of the Patron of the place or the Titular of the church, unless there is a special decree of the Apostolic See or of the Sacred Congregation of Rites on this, and the General Chapter has so ordained.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XIX",
 "title": "De Octavis cum sola Memoria",
+"title_en": "On Octaves with a Memoria only",
 "paras": [
 {
 "n": "",
 "la": "OCTAVÆ de sola Memoria dicuntur quia in eis non fit aliud Officium quam sola Memoria in Vesperis et Laudibus. Hujusmodi autem Octavæ terminantur per Memoriam in Laudibus diei Octavæ.",
-"page": "xlvij"
+"en": "Octaves are called \"with a Memoria only\" because in them no other Office is said than a Memoria alone at Vespers and at Lauds. Such Octaves end with the Memoria at Lauds of the Octave day.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "Dimittitur hæc Memoria, si in diebus infra Octavam occurrant festa Duplicia, et supra, aut Octavæ Solemnes, et supra. Ipsius autem diei Octavæ semper fiat Memoria, etiam in festo Duplici, et supra, præterquam in utrisque Vesperis et Laudibus Pentecostes, et Corporis Christi, usque ad eorum Octavas; et in utrisque Vesperis, et Laudibus festorum, in quibus nec Octavarum Simplicium fit Memoria, ut sunt festa Ascensionis, et Assumptionis B. Virginis, prout dicitur infra § XXI. num. 6.",
-"page": "xlvij"
+"en": "This Memoria is left out if Duplex feasts or above, or Solemn Octaves or above, fall on the days within the Octave. But a Memoria is always made of the Octave day itself, even on a Duplex feast or above; except at both Vespers and at Lauds of Pentecost and of Corpus Christi, until their Octaves; and at both Vespers and at Lauds of the feasts on which no Memoria is made even of Simplex Octaves, such as the feasts of the Ascension and of the Assumption of the Blessed Virgin, as is said below, § XXI n. 6.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XX",
 "title": "De Octavis trium Lectionum",
+"title_en": "On Octaves of three Lessons",
 "paras": [
 {
 "n": "",
 "la": "OCTAVÆ trium Lectionum vocantur, quoniam in die Octava celebrantur tamquam festum trium Lectionum : infra Octavas vero solam babent Memoriam in Vesperis et in Laudibus. Earum Officium in die Octava durat per totum diem. Si fuerit Dominica, in Matutinis habent novem Lectiones : si vero alio die venerint, dicentur Preces in Prima et Completorio. Semper tamen Responsoria Horarum cum ALLELUIA, et Canticum TE DEUM. dicantur. Reliqua omnia in propriis locis notantur.",
-"page": "xlvij"
+"en": "They are called Octaves of three Lessons because on the Octave day they are celebrated as a feast of three Lessons, while within the Octaves they have only a Memoria at Vespers and at Lauds. Their Office on the Octave day lasts the whole day. If it is a Sunday, they have nine Lessons at Matins; but if they fall on another day, the Preces are said at Prime and Compline. Yet the Responsories of the Hours are always said with Alleluia, and the canticle Te Deum. Everything else is noted in its own places.",
+"page": "xlvij",
+"pdf": 53,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "XXI",
