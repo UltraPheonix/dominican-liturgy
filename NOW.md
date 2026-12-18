@@ -120,6 +120,7 @@ Helper notes and page quotes: tools/office/b24/notes/.
 - 1909: names put for N. in a Common: "Thomas" (29 Dec), "Silvéster" (as printed on his pages) and the dative "Silvéstro" (invitatory, 31 Dec): right?
 - 1909: Corpus Christi octave antiphons: five printed "juxta ordinem et numerum dierum", taken as Fri, Sat, Mon, Tue, Wed (the Sunday has its own Office). Right?
 - 1909: Ascension octave day 2027: the Sunday homily (9 May, St Gregory Nazianzen) — was it read? The page's rubric is shown; the lessons and the Pretiosa Gospel (Mark 16) are those for "not read in the Nocturn".
+- PRs 43-73 (Duet's English and gap fills) are all taken in (v545-v570): may I close them?
 - 1909: "Iesu nostra redémptio" (the live Compline hymn of Paschaltide) is spelled with I, from the chant text; the 1909 page spells Jesu. Change to Jesu?
 
 ## 6. Places
