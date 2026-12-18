@@ -106,17 +106,33 @@ def load_text(path):
 def merged():
     d = json.load(open(JSON, encoding='utf-8'))
     for f in sorted(glob.glob(os.path.join(TEXT, '*.txt'))):
-        ed, sec = re.match(r'(\d{4})-([IVXL]+)\.txt$', os.path.basename(f)).groups()
+        ed, sec = re.match(r'(\d{4})-([IVXL]+|MOD)\.txt$', os.path.basename(f)).groups()
         sid, la, en, paras, machine = load_text(f)
         assert sid == sec, f
         secs = d[ed]['sections']
-        k = next(i for i, s in enumerate(secs) if s['id'] == sec)
-        secs[k] = {'id': sec, 'title': la, 'title_en': en, 'paras': paras}
-        if not machine: secs[k]['checked'] = 'image'
+        new = {'id': sec, 'title': la, 'title_en': en, 'paras': paras}
+        if not machine: new['checked'] = 'image'
+        k = next((i for i, s in enumerate(secs) if s['id'] == sec), None)
+        if k is None:   # a section the machine reading ran into another one (1909 § XXV into § XXIV), or the closing Modus: put it in the book's order
+            k = next((i for i, s in enumerate(secs) if RANK(s['id']) > RANK(sec)), len(secs))
+            secs.insert(k, new)
+        else:
+            secs[k] = new
     d['_note'] = ('Sections marked "checked": "image" were read on the page images and carry a full English translation '
                   '(tools/office/rubrics/text/*.txt); the rest is the machine reading of the Breviaries (laptop, dots.mocr), not yet '
                   'checked against the books, with AI English where there is any. Built by tools/office/rubrics/brevrub_page.py.')
     return d
+
+ROM = dict(I=1, V=5, X=10, L=50)
+def RANK(sid):
+    if sid == 'MOD': return 999
+    n = 0
+    for a, b in zip(sid, sid[1:] + ' '):
+        n += -ROM[a] if b != ' ' and ROM[b] > ROM[a] else ROM[a]
+    return n
+
+def SEC(s):   # the section's label as printed: "§ X"; the closing Modus terminandi Orationes has none
+    return '' if s['id'] == 'MOD' else '§ ' + s['id']
 
 def ids(ed, sec):
     """the paragraphs' ids: #1909-X-2; one with no number #1909-X-0 (before the first) or #1909-X-2b, -2c (after n. 2)"""
@@ -163,8 +179,11 @@ def table_html(t):
 
 def pair(ed, sec, p, pid):
     num = p.get('n')
+    # "2b": an unnumbered paragraph after n. 2, given its own id; the book prints no number on it, so none is shown
+    if num and not num.isdigit(): num = ''
     cn = num or (re.sub(r'^.*-(\d+)$', r'\1', pid) if re.search(r'-\d+$', pid) else '')
-    cite = 'Rubr. gen. %s, § %s%s, p. %s' % (ed, sec['id'], (' n. ' + cn) if cn else '', p.get('page') or '?')
+    cite = ('Rubr. gen. %s, %s%s, p. %s' % (ed, SEC(sec), (' n. ' + cn) if cn else '', p.get('page') or '?') if sec['id'] != 'MOD'
+            else 'Breviarium %s, Modus terminandi Orationes, p. %s' % (ed, p.get('page') or '?'))
     if p.get('table'):
         return ('<div class="rb-pair br-wide" id="%s"><div class="rb-la" lang="la">%s</div><p class="rb-en" lang="en"><span class="br-prep">The table as machine-read; English in preparation.</span>'
                 '<span class="caer-cite"><a href="#%s">%s</a></span></p></div>' % (pid, table_html(p['la']), pid, E(cite)))
@@ -175,6 +194,8 @@ def pair(ed, sec, p, pid):
     else:
         en = '<span class="br-prep">English in preparation.</span>'
     la, en = xref(la, ed), xref(en, ed)
+    if sec['id'] == 'MOD':   # here the book sets the conclusions in plain type, and parts of them would match the bold incipits: none bold
+        la, en = [re.sub(r'<b class="rb-inc">(.*?)</b>', r'\1', x) for x in (la, en)]
     note = ('<span class="br-note">%s</span>' % E(p['note'])) if p.get('note') else ''
     return ('<div class="rb-pair" id="%s"><p class="rb-la" lang="la">%s</p><p class="rb-en" lang="en">%s%s<span class="caer-cite"><a href="#%s">%s</a></span></p></div>'
             % (pid, la, en, note, pid, E(cite)))
@@ -183,19 +204,19 @@ def chapter(ed, secs, i, other_first):
     sec = secs[i]; N = len(secs); cid = '%s-%s' % (ed, sec['id'])
     chk = sec.get('checked') == 'image'
     tla = sec.get('title') or ''; ten = sec.get('title_en') or ''
-    title = ('<span class="rb-n">§ %s</span><span class="rb-tt"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></span>'
-             % (sec['id'], E(tla), E(ten) if ten else '<span class="br-prep">English in preparation</span>'))
+    title = ('<span class="rb-n">%s</span><span class="rb-tt"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></span>'
+             % (SEC(sec), E(tla), E(ten) if ten else '<span class="br-prep">English in preparation</span>'))
     src = '%s, %s' % (ED[ed]['book'], pages(sec))
     state = ('' if chk else ' · <span class="br-mr">machine reading, not yet checked against the book</span>')
     head = ('<header class="rb-chh"><p class="rb-kick"><span class="rb-kick-t">%s</span><span class="rb-cnt">%d of %d</span></p>'
             '<h2 class="rb-cht" id="%s">%s</h2><p class="br-srcl">%s%s</p></header>'
-            % (BR.k2('Rubricæ generales %s · § %s' % (ed, sec['id']), 'General rubrics, %s · § %s' % (ED[ed]['short'], sec['id'])), i + 1, N, cid, title, E(src), state))
+            % (BR.k2('Rubricæ generales %s · %s' % (ed, SEC(sec) or 'Modus terminandi'), 'General rubrics, %s · %s' % (ED[ed]['short'], SEC(sec) or 'Ending the Prayers')), i + 1, N, cid, title, E(src), state))
     pids = ids(ed, sec)
     body = '<section class="rb-sec">' + ''.join(pair(ed, sec, p, pid) for p, pid in zip(sec['paras'], pids)) + '</section>'
     body = BR.with_size(body)
     def pn(cls, s, arrow):
-        return ('<a class="%s" href="#%s-%s"><span class="rb-pn-k">%s</span><span class="rb-h-la">§ %s %s</span><span class="rb-h-en">§ %s %s</span></a>'
-                % (cls, ed, s['id'], arrow, s['id'], E(s.get('title') or ''), s['id'], E(s.get('title_en') or s.get('title') or '')))
+        return ('<a class="%s" href="#%s-%s"><span class="rb-pn-k">%s</span><span class="rb-h-la">%s %s</span><span class="rb-h-en">%s %s</span></a>'
+                % (cls, ed, s['id'], arrow, SEC(s), E(s.get('title') or ''), SEC(s), E(s.get('title_en') or s.get('title') or '')))
     prev = pn('prev', secs[i - 1], '‹ Previous') if i else '<span class="rb-pn-none"></span>'
     nxt = pn('next', secs[i + 1], 'Next ›') if i + 1 < N else '<span class="rb-pn-none"></span>'
     nav = '<nav class="rb-pn hide-print" aria-label="Sections">%s%s<a class="rb-pn-c" href="#contents">All chapters</a></nav>' % (prev, nxt)
@@ -204,7 +225,7 @@ def chapter(ed, secs, i, other_first):
 def row(ed, s):
     t = E(s.get('title_en') or '')
     return ('<li><a class="rb-row" href="#%s-%s"><span class="rb-n">%s</span><span class="rb-tt"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></span>%s</a></li>'
-            % (ed, s['id'], s['id'], E(s.get('title') or ''), t or '<span class="br-prep">English in preparation</span>', BR.CHEV))
+            % (ed, s['id'], SEC(s)[2:], E(s.get('title') or ''), t or '<span class="br-prep">English in preparation</span>', BR.CHEV))
 
 CSS = '''
     /* the Breviary's rubrics (tools/office/rubrics/brevrub_page.py): the choice of Breviary, the sections' numbers */
@@ -262,8 +283,10 @@ def page(d):
     for ed in ('1909', '1924'):
         secs = d[ed]['sections']
         chk = sum(1 for s in secs if s.get('checked') == 'image')
-        state = ('All %d sections read on the page images.' % len(secs)) if chk == len(secs) else (
-            '%d of %d sections read on the page images so far; the rest is a machine reading, not yet checked against the book.' % (chk, len(secs)))
+        nsec = sum(1 for s in secs if s['id'] != 'MOD')
+        state = (('All %d sections read on the page images%s.' % (nsec, ', with the closing Modus terminandi Orationes' if nsec < len(secs) else ''))
+                 if chk == len(secs) else (
+            '%d of %d sections read on the page images so far; the rest is a machine reading, not yet checked against the book.' % (chk, len(secs))))
         lists.append('<div class="br-edl" data-ed="%s"><p class="rb-src">%s %s</p><ol class="rb-list">%s</ol></div>'
                      % (ed, ED[ed]['word'], state, ''.join(row(ed, s) for s in secs)))
         for i in range(len(secs)):
