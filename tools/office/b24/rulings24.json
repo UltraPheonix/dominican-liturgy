@@ -1,0 +1,50 @@
+{
+ "_doc": "Rulings on the builders' recurring questions, by close reading of the Breviarium S.O.P. 1924 (18 Dec 2026). A question whose slot and opening words match is recorded as settled with this ruling (assemble24.Day.question).",
+ "rulings": [
+  {
+   "slot": "Memoria S. Dominici",
+   "starts": "The Memoria of St Dominic of Silos at I Vespers",
+   "ruling": "Settled 18 Dec 2026: 'Domínice' is the vocative that 'Conféssor Dómini N.' requires, of the name as the Proper prints it (p. 1003); as with the names for N. already confirmed by Joseph for 1909."
+  },
+  {
+   "slot": "Antiphona",
+   "starts": "Sunday Prime \"per annum\"",
+   "ruling": "Settled 18 Dec 2026: the ruling of 16 Dec stands (antiphons in full before and after). 'Ant. Allelúia.' before the psalms (p. 22) is the book's cue of the antiphon printed whole on p. 30; § XIX.1 speaks only of the antiphons of Magnificat and Benedictus."
+  },
+  {
+   "slot": "Antiphonæ",
+   "starts": "In the Triduum the book prints each antiphon only after its psalm",
+   "ruling": "Settled 18 Dec 2026: by the ruling of 16 Dec, in full before and after; the book prints each antiphon once, nothing in it is left out."
+  },
+  {
+   "slot": "S. Margarita (1962)",
+   "starts": "S. Margaret of Hungary",
+   "ruling": "Settled 18 Dec 2026: as built, by Joseph's ruling (her texts from 1962; rubrics, psalms and Hours of 1924; the rest from the Common the 1962 page names). The 1962 lesson iii (her life) stands as lesson iii of the I Nocturn, where the 1962 page puts it."
+  },
+  {
+   "slot": "Benedicamus Domino",
+   "starts": "The Saturday before Septuagesima",
+   "ruling": "Settled 18 Dec 2026: the double Allelúia is added. The rubric (p. 431) closes the Saturday's Vespers whatever Office they are of: 'Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum' marks the last Allelúia of the season, and Compline that night already has 'Laus tibi Dómine'."
+  },
+  {
+   "slot": "Christus factus est",
+   "starts": "Lauds of the Triduum",
+   "ruling": "Settled 18 Dec 2026: shown as the book prints it (pp. 552-553, 574): the sung words stand inside the rubric that says who sings them, and the rubric cannot be split without rewording it (RULES: text follows the printed page)."
+  },
+  {
+   "slot": "Responsorium ij",
+   "starts": "The octave day of S. Joseph prints",
+   "ruling": "Settled 18 Dec 2026: an obvious misprint (RULES: corrected with a note): after the second lesson the second responsory of the feast, by the order of the lessons; p. 945 prints 'R. iij Festi' twice."
+  },
+  {
+   "slot": "Hymnus",
+   "starts": "Within the octave the book puts its strophes",
+   "ruling": "Settled 18 Dec 2026: right. The octave's strophe goes 'in fine' of every hymn of that metre; Ætérna Christi múnera has no doxology to replace, so the strophe is added after 'Te nunc Redémptor'."
+  },
+  {
+   "slot": "Lectio vij",
+   "starts": "The book prints \"Cap. -\"",
+   "ruling": "Settled 18 Dec 2026: kept as printed (RULES: text follows the printed page)."
+  }
+ ]
+}

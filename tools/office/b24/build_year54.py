@@ -3,6 +3,7 @@
 
     python3 tools/office/b24/build_year54.py 2027            (the whole year)
     python3 tools/office/b24/build_year54.py 2027-01-14 2027-01-31   (a range)
+    python3 tools/office/b24/build_year54.py 2027-02-08 2027-07-14 2027-11-04   (three or more: those dates)
     add --dry to write only tools/office/b24/dry/
 
 Builders: sancti24.py (Proper of the Saints and Commons, sancti24.builds(e)), proper24.py (Christmas and Epiphany, 24 Dec -
@@ -28,6 +29,7 @@ def dates_of(args):
     ds = [a for a in args if re.match(r'^\d{4}(-\d\d-\d\d)?$', a)]
     if len(ds) == 1 and len(ds[0]) == 4:
         y = int(ds[0]); a, b = datetime.date(y, 1, 1), datetime.date(y, 12, 31)
+    elif len(ds) > 2: return sorted(ds)          # a list of single dates
     elif len(ds) == 2:
         a, b = datetime.date.fromisoformat(ds[0]), datetime.date.fromisoformat(ds[1])
     else: raise SystemExit(__doc__)

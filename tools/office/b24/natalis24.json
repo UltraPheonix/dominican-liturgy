@@ -1,0 +1,395 @@
+{
+ "_doc": "Iste Conféssor (Brev. S.O.P. 1924 p. 75*, pdf 1975): \"Si in aliquo die celebretur Officium alicujus Confessoris, et non sit natalis ipsius, præfatus Hymnus ita inchoetur\". Natalis = the day the Martyrology of the Order (1925) announces his death; not natalis where its entry on the feast day names another day of death (or a festivitas / translation). Close reading, 18 Dec 2026.",
+ "days": {
+  "01-16": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 01-16: announced on this day (\"Amaránthi in Lusitánia beáti Gundisálvi Confessóris Ordini Prædicatórum: qui plenus spírit\")",
+   "q": 94
+  },
+  "02-08": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 02-08: \"qui Ordinis sanctíssimæ Trinitátis redemptiónis captivórum fuit Institútor, et sextodécimo Kaléndas Januárii obdormívit in Dómino.\"",
+   "q": 127
+  },
+  "02-09": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 02-09: \"cujus dies natális quinto Kaléndas Februárii recensétur.\"",
+   "q": 130
+  },
+  "02-15": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 15 Feb.: \"Beáti Jordáni festívitas.\" (a feast day, not his natalis)",
+   "q": 137
+  },
+  "02-16": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 02-16: announced on this day (\"Cátanæ, in Sicília, beáti Bernárdi Confessóris Ordinis Prædicatórum ex patrícia família de\")",
+   "q": 140
+  },
+  "02-17": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 02-17: announced on this day (\"Lutétiæ Parisiórum beáti Regináldi Confessóris\")",
+   "q": 143
+  },
+  "02-19": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 02-19: announced on this day (\"Córdubæ, in Hispánia, beáti Alvári Confessóris Ordinis Prædicatórum, convéntus Scalæ cæli \")",
+   "q": 146
+  },
+  "02-23": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 02-23: \"qui evolávit in cælum prídie hujus diéi.\"",
+   "q": 151
+  },
+  "02-25": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 02-25: announced on this day (\"In Picéno beáti Constántii de Fabriáno Ordinis Prædicatórum, austeritáte vitæ, jugísque or\")",
+   "q": 155
+  },
+  "03-01": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-01: announced on this day (\"Tábiæ beáti Christóphori de Medioláno Confessóris Ordinis Prædicatórum, illíus convéntus e\")",
+   "q": 158
+  },
+  "03-02": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 2 Mar.: \"Obiit octávo Kaléndas Februárii, sed ejus festívitas hódie celebrátur.\"",
+   "q": 161
+  },
+  "03-04": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-04: announced on this day (\"Vilnæ, in Lithuánia, beáti Casimíri Confessóris, e Casimíro Rege progéniti\")",
+   "q": 164
+  },
+  "03-06": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-06: announced on this day (\"Pisis beáti Jordáni Confessóris Ordinis nostri, doctrína, prædicatióne, virtútibus, et mir\")",
+   "q": 167
+  },
+  "03-10": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-10: announced on this day (\"Panórmi, in Sicília, beáti Petri de Jeremía Confessóris Ordinis Prædicatórum\")",
+   "q": 175
+  },
+  "03-12": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-12: announced on this day (\"Romæ sancti Gregórii Primi, Papæ, Confessóris et Ecclésiæ Doctóris exímii\")",
+   "q": 178
+  },
+  "03-17": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-17: announced on this day (\"Apud civitátem Dunum, in Hibérnia, natális sancti Patrícii, Epíscopi et Confessóris\")",
+   "q": 181
+  },
+  "03-18": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-18: announced on this day (\"Hierosólymis sancti Cyrílli Epíscopi, Confessóris et Ecclésiæ Doctóris\")",
+   "q": 184
+  },
+  "03-20": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 03-20: announced on this day (\"Deus, in Túscia, beáti Ambrósii, Ordinis Prædicatórum, sanctitáte, prædicatióne, et mirácu\")",
+   "q": 188
+  },
+  "06-10": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 06-10: announced on this day (\"Sidæ natális beáti Joánnis Domínici Archiepíscopi Ragusíni, et sanctæ Románæ Ecclésiæ Card\")",
+   "q": 259
+  },
+  "09-02": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 09-02: \"qui décimo octávo Kaléndas Septémbris obdormívit in Dómino.\"",
+   "q": 265
+  },
+  "06-14": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 06-14: \"qui Kaléndis Januárii obdormívit in Dómino, sed hac die potíssimum cólitur, qua Cæsariénsis in Cappadócia Epíscopus ordinátus est.\"",
+   "q": 271
+  },
+  "06-22": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 06-22: announced on this day (\"Romæ beáti Innocéntii Papæ Quinti, ántea Fratris Petri de Tarantásia Ordinis Prædicatórum,\")",
+   "q": 274
+  },
+  "07-07": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-07: announced on this day (\"Perúsiæ Beáti Benedícti Papæ Undécimi, Tarvisíni, ex Ordine Prædicatórum, Confessóris\")",
+   "q": 278
+  },
+  "07-13": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-13: announced on this day (\"Génuæ beáti Jacóbi Ordinis Prædicatórum, Archiepíscopi Genuénsis, qui doctrína, prædicatió\")",
+   "q": 281
+  },
+  "07-14": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 07-14: \"qui sequénti die migrávit ad Dóminum.\"",
+   "q": 284
+  },
+  "07-17": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-17: announced on this day (\"Wratisláviæ beáti Ceslái Confessóris Ordinis sancti Patris Domínici, a quo Romæ hábitum Re\")",
+   "q": 287
+  },
+  "07-20": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 07-20: \"qui sexto Idus Februárii obdormívit in Dómino.\"",
+   "q": 290
+  },
+  "08-23": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 08-23: announced on this day (\"Mevániæ, in Umbria, natális beáti Jacóbi Confessóris, Ordinis Prædicatórum\")",
+   "q": 297
+  },
+  "08-31": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 08-31: \"cujus die: natális séptimo Kaléndas Septémbris recólitur.\"",
+   "q": 300
+  },
+  "09-10": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-10: announced on this day (\"Tolentíni, in Picéno, deposítio sancti Nicolái Confessóris, ex Ordine Eremitárum sancti Au\")",
+   "q": 303
+  },
+  "09-20": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-20: announced on this day (\"Córdubæ, in regno Wandalíciæ Hispaniárum, beáti Francísci de Possádas Ordinis Prædicatórum\")",
+   "q": 306
+  },
+  "10-11": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-11: announced on this day (\"Bonóniæ beáti Jacóbi Alemánni láici Ordinis Prædicatórum\")",
+   "q": 313
+  },
+  "10-19": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 10-19: \"qui migrávit in cælum prídie hujus diéi.\"",
+   "q": 318
+  },
+  "05-26": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 05-26: announced on this day (\"Romæ sancti Philíppi Nérii, Presbýteri et Confessóris\")",
+   "q": 331
+  },
+  "06-12": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 06-12: announced on this day (\"Salútiis, in Pedemóntio, natális beáti Stéphani Bandélli Confessóris Ordinis nostri, qui v\")",
+   "q": 343
+  },
+  "06-18": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 06-18: announced on this day (\"Edéssæ, in Mesopotámia, sancti Ephræm, Diáconi Edesséni et Confessóris\")",
+   "q": 347
+  },
+  "07-03": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925: Leo II is announced on 3 July (index, \"Leo Papa Secundus, Romæ. 3 Julii\"; entry on the page of 3 July, p. 161-162)",
+   "q": 360
+  },
+  "07-05": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-05: announced on this day (\"Cremónæ, in Insúbria, sancti Antónii-Maríæ Zaccaría Confessóris, qui Clericórum Regulárium\")",
+   "q": 363
+  },
+  "07-12": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-12: announced on this day (\"In monastério Passimiáno, prope Floréntiam, sancti Joánnis Gualbérti Abbátis, qui fuit Ins\")",
+   "q": 369
+  },
+  "07-15": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 07-15: \"Sancti Henríci Primi, Imperatóris Romanórum et Confessóris: cujus dies natális tértio Idus mensis hujus recensétur.\"",
+   "q": 372
+  },
+  "07-19": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 07-19: \"qui in Dómino obdormívit quinto Kaléndas Octóbris.\"",
+   "q": 376
+  },
+  "07-24": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-24: announced on this day (\"In Pedemóntio beáti Augustíni de Bugélla Confessóris Ordinis nostri\")",
+   "q": 385
+  },
+  "07-28": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-28: announced on this day (\"In óppido Sancti Germáni, diœcésis Vercellénsis, beáti Antónii ab Ecclésia Ordinis Prædica\")",
+   "q": 391
+  },
+  "07-30": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-30: announced on this day (\"Calarógæ in Hispánia, beáti Mannis sancti Patris Domínici germáni fratris\")",
+   "q": 396
+  },
+  "07-31": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 07-31: announced on this day (\"Romæ natális sancti Ignátii, Presbýteri et Confessóris\")",
+   "q": 399
+  },
+  "08-02": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 2 Aug.: \"qui requiévit in Dómino prídie hujus diéi\"",
+   "q": 402
+  },
+  "08-03": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 08-03: announced on this day (\"Lucériæ beáti Augustíni Epíscopi et Confessóris, Ordinis sancti Patris Domínici, qui humil\")",
+   "q": 405
+  },
+  "08-07": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 08-07: announced on this day (\"Neápoli, in Campánia, sancti Cajetáni Thienǽi Confessóris, Clericórum Regulárium Fundatóri\")",
+   "q": 412
+  },
+  "08-09": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 08-09: announced on this day (\"Floréntiæ beáti Joánnis de Salérno Confessóris Ordinis nostri\")",
+   "q": 415
+  },
+  "08-18": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 18 Aug.: \"ad cæléstia regna evéctus est in ipsa solemnitáte assúmptæ in cælum\" (15 Aug.)",
+   "q": 425
+  },
+  "08-20": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 08-20: announced on this day (\"In território Lingoniénsi deposítio sancti Bernárdi, primi Clarævallénsis Abbátis, vita, d\")",
+   "q": 430
+  },
+  "08-25": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 08-25: announced on this day (\"Apud Cartháginem sancti Ludovíci Noni, Regis Francórum et Confessóris, vitæ sanctitáte ac \")",
+   "q": 434
+  },
+  "08-27": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 08-27: \"qui Ordinis Clericórum Regulárium Páuperum Matris Dei Scholárum Piárum éxstitit Fundátor, atque octávo Kaléndas Septémbris obdormívit in Dómino.\"",
+   "q": 437
+  },
+  "09-01": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-01: announced on this day (\"In província Narbonénsi sancti Ægídii, Abbátis et Confessóris\")",
+   "q": 444
+  },
+  "09-06": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-06: announced on this day (\"In óppido Bosquéti, Valentinénsis diœcésis in Gállia meridionáli, beáti Bertrándi de Garrí\")",
+   "q": 449
+  },
+  "09-18": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-18: announced on this day (\"Ibis, in América Meridionáli, beáti Joánnis Massías Hispáni\")",
+   "q": 461
+  },
+  "09-23": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-23: announced on this day (\"Pisáuri beáti Marci Mutinénsis Confessóris Ordinis nostri, vitæ sanctitáte conspícui\")",
+   "q": 465
+  },
+  "09-28": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 09-28: announced on this day (\"Pistóri, in Hetrúria, beáti Lauréntii a Ripafrácta Confessóris ut.\")",
+   "q": 471
+  },
+  "10-01": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 10-01: \"qui Idibus Januárii obdormívit in Dómino, sed hac die, ob Translatiónem córporis ejus, potíssimum cólitur.\"",
+   "q": 477
+  },
+  "10-05": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-05: announced on this day (\"Nurimbérgæ, in Germánia, beáti Raymúndi a Cápua\")",
+   "q": 483
+  },
+  "10-06": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-06: announced on this day (\"IIn monastério Turris, diœcésis Squillacénsis, in Calábria, sancti Brunónis Confessóris, q\")",
+   "q": 486
+  },
+  "10-07": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-07: announced on this day (\"Viglévani in Insúbria beáti Matthǽi Carrérii Mantuáni, Confessóris Ordinis Prædicatórum.\")",
+   "q": 489
+  },
+  "10-21": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-21: announced on this day (\"Cortónæ beáti Petri Capútii a Tiférno Confessóris Ordinis nostri\")",
+   "q": 504
+  },
+  "10-23": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-23: announced on this day (\"Vincéntiæ beáti Bartholomǽi de Bregántia Epíscopi et Confessóris, Ordinis sancti Patris Do\")",
+   "q": 508
+  },
+  "10-26": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 10-26: announced on this day (\"Régii Lépidi beáti Damiáni Furchérii a Finário\")",
+   "q": 512
+  },
+  "11-03": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 11-03: announced on this day (\"In óppido Sancti Archángeli, prope Ariminum, beáti Simónis Confessóris Ordinis Prædicatóru\")",
+   "q": 724
+  },
+  "11-04": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 11-04: \"qui migrávit in cælum prídie hujus diéi.\"",
+   "q": 727
+  },
+  "11-05": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 11-05: announced on this day (\"Limæ, in América Meridionáli, beáti Martíni Porres, Tertiárii Ordinis Prædicatórum\")",
+   "q": 730
+  },
+  "11-17": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 11-17: announced on this day (\"Neocæsaréæ, in Ponto, natális sancti Gregórii, Epíscopi et Confessóris, doctrína et sancti\")",
+   "q": 744
+  },
+  "11-20": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 11-20: \"qui Ordinis sanctíssimæ Trinitátis redemptiónis captivórum éxstitit Fundátor ac prídie Nonas Novémbris obdormívit in Dómino.\"",
+   "q": 549
+  },
+  "11-24": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 11-24: \"cujus dies natális décimo nono Kaléndas Januárii recensétur.\"",
+   "q": 556
+  },
+  "11-26": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 11-26: announced on this day (\"Mántuæ beáti Jacóbi de Benefáctis Epíscopi et Confessóris Ordinis Prædicatórum: qui, ob bo\")",
+   "q": 561
+  },
+  "12-01": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 12-01: announced on this day (\"Apud Montem Pessulánum, in Gállia Narbonénsi, natális beáti Joánnis Vercellénsis, sexti Ma\")",
+   "q": 678
+  },
+  "12-04": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 12-04: \"cujus memória quarto Nonas hujus mensis recensétur.\"",
+   "q": 685
+  },
+  "12-07": {
+   "natalis": false,
+   "note": "Martyrologium O.P. 1925, 12-07: \"qui prídie Nonas Aprílis obdormívit in Dómino, sed hac die potíssimum cólitur, qua Mediolanénsem Ecclésiam gubernándam suscépit.\"",
+   "q": 692
+  },
+  "12-11": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 12-11: announced on this day (\"Romæ sancti Dámasi Primi, Papæ et Confessóris\")",
+   "q": 698
+  },
+  "12-16": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 12-16: announced on this day (\"Génuæ beáti Sebastiáni Mággii Confessóris Ordinis nostri\")",
+   "q": 707
+  },
+  "12-20": {
+   "natalis": true,
+   "note": "Martyrologium O.P. 1925, 12-20: announced on this day (\"In Hispánia deposítio sancti Domínici de Sylos Abbátis, ex sancti Benedícti Ordine, mirácu\")",
+   "q": 712
+  }
+ }
+}

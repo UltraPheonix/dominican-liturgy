@@ -333,6 +333,8 @@ def gloria():
     return [x['t'] for x in b], [x['pg'] for x in b]
 
 # ------------------------------------------------------------------ the day being built
+RULINGS24 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rulings24.json'), encoding='utf-8'))['rulings']
+
 class Day:
     def __init__(self, date, e):
         global EN_DAY
@@ -377,6 +379,8 @@ class Day:
         if c: self.k[li] = c
         self.h.setdefault(hour, []).append([li, ei])
     def question(self, hour, slot, text, page, **kw):
+        for r_ in RULINGS24:      # questions settled by close reading (rulings24.json)
+            if 'status' not in kw and r_['slot'] == slot and text.startswith(r_['starts']): kw = dict(kw, status='settled', ruling=r_['ruling'])
         self.q.append(dict({'date': self.date, 'hour': hour, 'slot': slot, 'question': text, 'page': page}, **kw))
     def missing(self, hour, head, why, page=''):
         self.add(hour, '<h>%s</h>\n<n>%s: %s</n>' % (head, PREP, why), missing=True, cite=page)

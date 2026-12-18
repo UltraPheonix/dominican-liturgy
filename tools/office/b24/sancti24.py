@@ -1272,6 +1272,7 @@ def main(argv):
         if y not in E: E[y] = A.engine(y)
         e = E[y][date]
         day = DAY(date, e)
+        iste_hours(day, date, e)
         p = write(day, to_data)
         x = A.xcheck(day)
         xc = [r for r in xc if r.get('date') != date] + x
@@ -1435,13 +1436,41 @@ def homily_ref(u):
 FEAST_DATE = {'S0119b': '01-19', 'S0114': '01-14', 'S0115': '01-15', 'S0116b': '01-16', 'S0117': '01-17', 'S0120': '01-20', 'S0127': '01-27',
               'S0128': '01-28', 'S0129': '01-29', 'S0130b': '01-30', 'S0201': '02-01'}
 
+NAT24 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'natalis24.json'), encoding='utf-8'))['days']
+def iste_hours(day, date, e=None):
+    """p. 75* (pdf 1975): 'Si in aliquo die celebretur Officium alicujus Confessoris, et non sit natalis ipsius, præfatus Hymnus ita
+    inchoetur' - the whole Office, so Vespers as Matins: where Matins have the changed beginning (natalis24.json), Vespers take the same"""
+    r_ = NAT24.get(date[5:])
+    nn = next((x for x in day.h.get('Matutinum', []) if day.b.get(x[0], '').startswith('<h>Hymnus</h>\nIste Conféssor Dómini sacrátus\nSóbrius')), None)
+    nx = (datetime.date.fromisoformat(date) + datetime.timedelta(days=1)).isoformat()[5:]
+    if e and e.get('vesperae', {}).get('of') == 'next' and NAT24.get(nx) and not NAT24[nx]['natalis']:     # I Vespers of the next day's Confessor
+        for x in day.h.get('Vespera', []):
+            t_ = day.b.get(x[0], '')
+            if t_.startswith('<h>Hymnus</h>\nIste Conféssor Dómini sacrátus, Festa plebs'):
+                la = t_.replace('Iste Conféssor Dómini sacrátus, Festa plebs cujus célebrat per orbem,\nHódie lætus méruit secréta Scándere cæli.\nQui pius, prudens, húmilis, pudícus,\n', 'Iste Conféssor Dómini sacrátus\n', 1)
+                shared = sum(1 for h_ in day.h for y in day.h[h_] if y[0] == x[0]) > 1
+                if la != t_ and not shared:
+                    day.b[x[0]] = la
+                    day.k[x[0]] = (day.k.get(x[0], '') + '; ' if day.k.get(x[0]) else '') + 'p. 75*: "et non sit natalis ipsius" (I Vespers of the next day; ' + NAT24[nx]['note'] + ')'
+        return
+    if not r_ or r_['natalis'] or not nn: return
+    for h in day.h:
+        for x in day.h[h]:
+            if day.b.get(x[0], '').startswith('<h>Hymnus</h>\nIste Conféssor Dómini sacrátus, Festa plebs') and x is not nn:
+                x[0] = nn[0]
+                if len(x) > 1 and len(nn) > 1: x[1] = nn[1]
+
 def iste(key, C, where):
     """the hymn Iste Conféssor: on a day that is not the Saint's natalis its first stanza is changed (p. 75*)"""
     f = F[key]
+    md_ = FEAST_DATE.get(key) or (key[1:3] + '-' + key[3:5] if re.match(r'^S\d{4}', key) else None)
+    if f.get('natalis') is None and md_:     # settled from the Martyrology of the Order, 1925 (natalis24.json)
+        r_ = NAT24.get(md_)
+        if r_: f = dict(f, natalis=r_['natalis'], natnote=r_['note'])
     if f.get('natalis') is False:
         return noted(C['v1_hymn_nn'], 'not the day of his death: ' + f['natnote'])
     if f.get('natalis') is True:
-        return noted(C['v1_hymn'], 'the day of his death')
+        return noted(C['v1_hymn'], 'the day of his death' + (': ' + f['natnote'] if f.get('natnote') else ''))
     return dict(noted(C['v1_hymn'], 'Iste Conféssor as printed: whether this is the day of his death (p. 75*: "et non sit natalis ipsius") is not stated in his lessons'), q=True)
 
 def hymn_of(key, where):
@@ -2337,6 +2366,12 @@ def finish(day, date, e, O):
             SZ.swap(day, 'Matutinum', row, '<h>Responsorium %s</h>\n' % hn + '\n'.join(PZ.resp_lines(rt)), S.cite(rp) + '; R. %s of the Sunday within the Octave: "RR. ut in Officio Dominicæ secundum ordinem Feriarum, pag. 296 et seq." (p. 308, pdf 386); Rubr. gen. § IX n. 1 (pp. [20]-[21]): Monday and Thursday the first three, Tuesday and Friday the middle three, Wednesday and Saturday the last three' % n)
     nx = eng(next_date(date))
     if nx and nx['key'] == '7a' and nx['cls'].startswith('SUN') and e['vesperae']['of'] == 'cur':
+        for r_ in day.h.get('Vespera', []):      # the ruling (rulings24.json): the farewell of the Allelúia closes these Vespers whatever their Office
+            t_ = day.b[r_[0]]
+            if 'Benedicámus Dómino.' in t_ and 'Deo grátias.' in t_ and 'allelúia, allelúia' not in t_:
+                day.b[r_[0]] = t_.replace('Benedicámus Dómino.', 'Benedicámus Dómino, allelúia, allelúia.', 1).replace('Deo grátias.', 'Deo grátias, allelúia, allelúia.', 1)
+                day.k[r_[0]] = (day.k.get(r_[0]) + '; ' if day.k.get(r_[0]) else '') + 'Brev. S.O.P. 1924, p. 431 (pdf 509): "Benedicámus Dómino, allelúia, allelúia. R. Deo grátias, allelúia, allelúia. ¶ Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum"'
+                break
         day.question('Vespera', 'Benedicamus Domino', 'The Saturday before Septuagesima: the Proper of the Time prints at the end of the Saturday\'s Vespers (p. 431, pdf 509) "Benedicámus Dómino, allelúia, allelúia. R. Deo grátias, allelúia, allelúia. ¶ Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum". This year the Vespers are of the feast (the engine: of the day, with the Memoria of the Sunday); built with the usual Benedicámus Dómino, and Compline from then on with "Laus tibi Dómine". Should the double Allelúia be added to Benedicámus Dómino at these Vespers?', 'Brev. S.O.P. 1924, pp. 430-431 (pdf 508-509)')
     if e['season'] in SEPT or (nx and nx['key'] == '7a' and nx['cls'].startswith('SUN')): compline_sept(day, date)
     compline_quad(day, date, e)
