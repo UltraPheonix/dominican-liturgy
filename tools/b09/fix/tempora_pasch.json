@@ -2261,7 +2261,54 @@
      "1": "Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 14."
     },
     "gospel1": "In illo témpore: Dixit Jesus discípulis suis: Si dilígitis me: mandáta mea serváte. Et ego rogábo Patrem, et álium Paráclitum dabit vobis. Et réliqua.",
-    "homily1": "Homilía sancti Augustíni Episcopi. (Tract. 74. in Joann.)"
+    "homily1": "Homilía sancti Augustíni Episcopi. (Tract. 74. in Joann.)",
+    "psalms": [
+     "Psalmus 96.",
+     "Psalmus 97.",
+     "Psalmus 102."
+    ],
+    "lessons": {
+     "1": "Hic est in Trinitáte Spíritus sanctus: quem Patri et Fílio consubstantiálem et coætérnum fides cathólica confitétur. Ipse est, de quo dicit Apóstolus: Cáritas Dei diffúsa est in córdibus nostris per Spíritum sanctum, qui datus est nobis. Quómodo ergo Dóminus dicit, Si diligitis me, mandáta mea serváte, et ego rogábo Patrem, et álium Paráclitum dabit vobis: cum hoc dicat de Spíritu sancto, quem nisi habeámus, nec Deum diligere póssumus, nec ejus mandáta serváre? Quómodo diligémus, ut eum accipiámus, quem nisi habeámus, diligere non valémus? Aut quómodo mandáta servábimus, ut eum accipiámus, quem nisi habeámus, mandáta serváre non póssumus?",
+     "2": "An forte præcédit in nobis cáritas, qua diligámus Christum, ut diligéndo Christum, ejúsque mandáta faciéndo, mereámur accípere Spíritum sanctum, ut cáritas, non Christi, quæ jam præcésserat, sed Dei Patris, diffundátur in córdibus nostris? Pervérsa est ista senténtia. Qui enim se Fílium Dei diligere credit, et Patrem non díligit, profécto nec Fílium díligit, sed quod sibi ipse confínxit. Deínde Apostólica vox est: Nemo dicit, Dóminus Jesus, nisi in Spíritu sancto. Et quis Dóminum Jesum, nisi qui eum díligit, dicit: si eo modo dicit, quo Apóstolus intélligi vóluit?",
+     "3": "Jam ítaque Apóstoli dicébant: Dóminus Jesus. Et si eo modo dicébant, ut non ficte dicerent, ore confiténtes, corde et factis negántes: prorsus, si veráciter hoc dicébant, procul dúbio diligébant. Quómodo ígitur diligébant, nisi in Spíritu sancto? Restat ergo ut intelligámus Spíritum sanctum habére qui díligit: et habéndo meréri ut plus hábeat, et plus habéndo plus diligat. Jam ítaque habébant Spíritum discípuli, quem Dóminus promittébat, sine quo eum Dóminum non dicébant: nec tamen eum adhuc habébant, sicut eum Dóminus promittébat."
+    },
+    "resp": {
+     "1": [
+      "Exaltáre Dómine, allelúia,",
+      "In virtúte tua, allelúia.",
+      [
+       "Cantábimus et psallémus."
+      ],
+      [
+       "In virtúte tua, allelúia.",
+       false
+      ]
+     ],
+     "2": [
+      "Ponis nubem ascénsum tuum Dómine,",
+      "Qui ámbulas super pennas ventórum, allelúia.",
+      [
+       "Confessiónem, et decórem induísti: amictus lúmine sicut vestiménto."
+      ],
+      [
+       "Qui ámbulas super pennas ventórum, allelúia.",
+       false
+      ]
+     ],
+     "3": [
+      "Non turbétur cor vestrum: ego vado ad Patrem: et dum assúmptus fúero a vobis, mittam vobis, allelúia, Spíritum veritátis,",
+      "Et gaudébit cor vestrum, Allelúia.",
+      [
+       "Ego rogábo Patrem, et álium Paráclitum dabit vobis."
+      ],
+      [
+       "Et gaudébit cor vestrum, Allelúia.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "machine_note": "Ex lectióne machinæ, nondum cum libro collátæ: Lectiones et Responsoria (Brev. S.O.P. 1909 vol. 1, pdf p. 643-645).",
+    "no_tedeum": true
    },
    "oratio": "Præsta, quæsumus omnípotens Deus: ut claritátis tuæ super nos splendor effúlgeat; et lux tuæ lucis corda eórum, qui per grátiam tuam renáti sunt, sancti Spíritus illustratióne confírmet. Per Dóminum... in unitáte ejúsdem.",
    "laud": {
@@ -2360,10 +2407,8 @@
      "oratio": "Concéde nos fámulos tuos, quæsumus Dómine Deus, perpétua mentis et córporis salúte gaudére: et gloriósa beátæ Maríæ semper Vírginis intercessióne a præsénti liberári tristítia, et ætérna pérfrui lætítia. Per."
     }
    ],
-   "not_ok": [
-    "mat.lessons 1-3 and resp (pass 2 not done, v1 pdf 642-643)"
-   ],
-   "note": "The I Vespers of the Vigil's evening are the I Vespers of Pentecost (key pent49)."
+   "not_ok": [],
+   "note": "The I Vespers of the Vigil's evening are the I Vespers of Pentecost (key pent49). Lessons j-iij and their responsories: machine reading (v1 pdf 643-645), marked on the page (18 Dec 2026)."
   },
   "pent50": {
    "pages": "v1 pdf 657-659 (book p. 571-573)",

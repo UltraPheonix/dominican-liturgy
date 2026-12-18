@@ -897,6 +897,9 @@ def hard_proper(d):
     """days whose proper Office excludes every feast: Christmas to the Epiphany octave, Holy Thursday to Low Saturday,
     Ascension Day, Pentecost and its octave, Corpus Christi"""
     s = season(d)[0]
+    # nat-0110 (vol. 1): 'Si Inventio Domini in die x. Januarii evenerit, festum B. Gundisalvi transferetur in Feriam ij. proxime sequentem,
+    # et carebit j. Vesperis': that Monday (11 Jan 2027) keeps his Office within the octave
+    if s == 'nat' and d.month == 1 and d.day == 11 and inv_date9(d.year).day == 10: return False
     if s in ('nat', 'tri'): return True
     if s == 'pent':
         k = (d - easter(d.year)).days
@@ -974,6 +977,12 @@ def effective_calendar():
             ents.insert(0, pending.pop(0))
             b_ = re.sub(r'\s*\(translatum\)', '', ents[0]['title'])
             if b_ in OCTBASE9 and ents[0]['rank'] == 'Totum Duplex': OCTSHIFT9[(d.year, b_)] = d      # § XXIV n. 10: octaves9, octday_shift9
+        # nat-0110 (vol. 1): 'Si Inventio Domini in die x. Januarii evenerit, festum B. Gundisalvi transferetur in Feriam ij. proxime
+        # sequentem, et carebit j. Vesperis, de quibus fiet sola Memoria in ij. Vesperis Inventionis Domini'
+        if s == 'nat' and d.month == 1 and d.day in (10, 11) and inv_date9(d.year).day == 10:
+            g_ = [c for c in CAL.get('01-10', []) if c['title'].startswith('B. Gundisálvi')]
+            ents = [c for c in ents if not c['title'].startswith('B. Gundisálvi')]
+            if d.day == 11 and g_: ents.insert(0, dict(g_[0], title=g_[0]['title'] + ' (translatum)'))
         ents = octday_shift9(d, ents)
         ents = vot_entries9(d, oct_entries9(d, ents))     # the days within Octaves (§ XVIII-XXII) and the weekday votive Offices (§ XVII)
         if d >= FROM: ECAL[d] = ents
@@ -2433,7 +2442,8 @@ def matins9(d, s, kk, e):
         rows += ps_rows9([[p_] for p_ in nps], ants, head, single=a1 if not ants else None) if (ants or a1) else ps_rows9([[p_] for p_ in nps], [None, False, False], head)
     rows.append(P9(vr9(v) if v else ph9('Versus')))
     rows += mat_lessons9(d, M_, [1, 2, 3], bset=bset)
-    if not (kk == 'nat-1224'): rows.append(tedeum9())
+    if M_.get('machine_note'): rows.insert(2, note_row(M_['machine_note'], 'The lessons and responsories are a machine reading of the 1909 Breviary, not yet checked against the book.'))
+    if not (kk == 'nat-1224' or M_.get('no_tedeum')): rows.append(tedeum9())     # pent48 (vol. 1 pdf 645): 'Non dicatur Te Deum. nec repetatur iij. R.'
     return rows
 def proper9(d):
     """the whole Office of a day of the Proper of Time that is wholly proper, from the files; None if they have no entry for it"""
@@ -2442,7 +2452,7 @@ def proper9(d):
     if kk and re.fullmatch(r'tri[0-6]', kk) and kk in VT9: return easter9(d, kk, ent9(d))
     if kk == 'nat-0111' and inv_date9(d.year).day == 10: return None      # B. Gundisalvi transferred here (rubric in nat-0110)
     if kk == 'pt0-5' and any(RV.get(c['rank'] or '', 0) >= 3 for c in ECAL.get(d, [])): return None    # precedence with a Duplex feast of the day: not decided here
-    ok = kk in NATSS9 or kk in ('nat-1224', 'nat-1225', 'nat-1230', 'nat-0101', 'nat-0105', 'nat-0106', 'nat-inv', 'nat-0113', 'pent39', 'pent49', 'pent56', 'pent60', 'pt0-5') \
+    ok = kk in NATSS9 or kk in ('nat-1224', 'nat-1225', 'nat-1230', 'nat-0101', 'nat-0105', 'nat-0106', 'nat-inv', 'nat-0113', 'pent39', 'pent48', 'pent49', 'pent56', 'pent60', 'pt0-5') \
         or kk in CCOCT9 or kk == 'pent46' or kk in OCTEP9 or (kk and re.fullmatch(r'pent5[0-5]', kk) and kk in VT9) or (kk in NATOCT9 and kk in VT9)
     if not ok: return None
     e = ent9(d)
@@ -2500,6 +2510,11 @@ def vespers_compl9(d, ss, kk, e, w):
     V2 = e.get('v2') or {}
     E_ = easter(d.year); k = (d - E_).days; alle = alle9(d) and kk not in ('pent56', 'pent60')
     vc = list(sec_comms9(V2.get('commem'), d, inv_date9(d.year))) + comm_for9(e, 'v2', d)
+    if kk == 'nat-inv' and d.day == 10:     # nat-0110: B. Gundisalvi 'carebit j. Vesperis, de quibus fiet sola Memoria in ij. Vesperis Inventionis Domini'
+        g_ = [c for c in ECAL.get(d + datetime.timedelta(days=1), []) if c['title'].startswith('B. Gundisálvi')]
+        G_ = PFIX.get('B. Gundisálvi Conf. O.P.') or {}
+        if g_ and G_.get('v1.magn') and G_.get('oratio'):     # his I Vespers (vol. 1 p. 805-806): Ad Magnificat Aña., 'V. Ora pro nobis beáte Gundisálve. R. Ut digni efficiámur promissiónibus Christi.', Oratio
+            vc = vc + [{'title': g_[0]['title'], 'ant': G_['v1.magn'], 'vr': ['Ora pro nobis beáte Gundisálve.', 'Ut digni efficiámur promissiónibus Christi.'], 'oratio': G_['oratio']}]
     if kk == 'nat-1225':
         V = vesp2_9(d, ss, e, kk, [[109], [110], [111], [129], [131]], ants=V2.get('ants'), alle=False, comms=vc, cap_from=e.get('v1'))
     elif kk in NATSS9 and kk != 'nat-1231':     # (31 Dec, Simplex: 'no II Vespers'; I Vespers of the Circumcision) 'AD II. VESPERAS. Psalmi et Antiphonæ de Nativitate, pag. 214.' (v1 pdf 840, 846)
@@ -3346,6 +3361,9 @@ def pasch_noct9(d, s, w, E):
             t, h = pasch_lesson9(d, spec, FL, NM)
             if t: L[str(i)] = t
             if h: H[str(i)] = h
+    if R_ and R_.get('resp'):      # the feast's responsories chosen like its lessons (Apparition of St Michael: Joseph, 18 Dec 2026, 'Follow the lessons')
+        FR = (E.get('mat') or {}).get('resp') or {}
+        RS = {str(i): FR.get(str(n)) for i, n in enumerate(R_['resp'], 1) if FR.get(str(n))}
     if not RS:
         tr = TC.get('resp') or {}
         if E.get('_feast_resp_own'): tr = {}
@@ -3608,7 +3626,7 @@ def off9(x):
     s, wk, n, prop = season(x); w = (x.weekday() + 1) % 7
     r = {'kind': 'other'}
     if animarum9(x): pass
-    elif not hard_proper(x) and not (prop and s in ('nat', 'tri')):
+    elif not hard_proper(x) and not (prop and s in ('nat', 'tri') and not (s == 'nat' and x.month == 1 and x.day == 11)):     # B. Gundisalvi on 11 Jan (hard_proper)
         F = feast_day(x)
         if F: r = {'kind': 'feast', 'cls': CLS9.get(F['fe']['rank'], 0), 'lvl': xlevel9(F['fe']['title']), 'F': F, 'oct': F.get('oct')}
         elif not prop and not feastwins9(x): r = {'kind': 'sun' if w == 0 else 'fer'}
@@ -3641,6 +3659,8 @@ def vpair9(d):
     # § XIV n. 1 (pdf 50): 'Officium festi Simplicis, nisi a majori festo præcedenti impediatur, a Capitulo in primis Vesperis inchoetur :
     # Psalmi autem cum suis Antiphonis erunt de Feria currente; vel si infra aliquas Octavas celebretur, Psalmi et Antiphonæ erunt de Octava'
     elif OA and kb == 'feast' and not OB and B['cls'] == 2 and not B['F']['fe']['title'].startswith('Octava '): r = 'split'
+    # B. Gundisalvi within the Epiphany octave (vol. 1 p. 812: 'AD II. VESPERAS ... Memoria de Octava Epiphaniæ'): his II Vespers, the next day being of the octave
+    elif ka == 'feast' and kb == 'other' and key9(dn) in OCTEP9 and (PFIX.get(re.sub(r'\s*\(translatum\)', '', A['F']['fe']['title'])) or {}).get('commem'): r = 'v2'
     elif 'other' in (ka, kb): r = None
     elif ka == 'fer': r = 'v1' if kb == 'feast' else None
     elif ka == 'sun':
@@ -3738,7 +3758,8 @@ def vesp_plan9(d, s, w, FX, H):
         nx = [dict(TX['fe'], _d=dn, _v1=True)] if TX and not (TX['fe']['rank'] == 'Tres Lectiones' and FX['fe']['rank'] in ('Duplex', 'Totum Duplex')) else []
         hi, lo = hi_lo9(nx + oth)
         sm = sunmem9(dn, 'v1') if sunB else (sunmem9(d, 'v2') if sunA else [])
-        H['Vespera'] = fvesp9(d, office_season(d, s), w, EX9(d, FX), 2, comm_eye9(hi, 'Vespera') + sm + feriamem9(d, 'v2') + comm_eye9(lo, 'Vespera'))
+        ownm_ = (PFIX.get(re.sub(r'\s*\(translatum\)', '', FX['fe']['title'])) or {}).get('commem')
+        H['Vespera'] = fvesp9(d, office_season(d, s), w, EX9(d, FX), 2, [comm9(c) for c in comm_for9({'commem': ownm_}, 'v2', d)] + comm_eye9(hi, 'Vespera') + sm + feriamem9(d, 'v2') + comm_eye9(lo, 'Vespera'))
     elif r == 'split':
         if FX:
             hi, lo = hi_lo9([dict(FX['fe'], _d=d)] + oth)
@@ -4595,7 +4616,7 @@ def main():
         rank = 'Psalterium et Proprium de Tempore (Sanctorale in præparatione)'
         cal = ECAL.get(d, [])
         if cal and prop and not hard_proper(d) and RV.get(cal[0]['rank'] or '', 0) >= 1:
-            ss = 'pasch' if (d - easter(d.year)).days < 49 else 'pt'
+            ss = 'nat' if s == 'nat' else ('pasch' if (d - easter(d.year)).days < 49 else 'pt')
             H = {'Matutinum': matins(d, ss, w), 'Laudes': lauds(d, ss, w), 'Vespera': vespers(d, ss, w), 'Completorium': compline(d, ss, w)}
             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = little(d, ss, w, h)
             prop = False; t = ''
@@ -4607,7 +4628,8 @@ def main():
             E9 = EX9(d, FX)      # the Common and the feast's own pieces read by eye
             H['Matutinum'] = omat9(d, fs, w, E9, FX) if FX.get('oct') else fmat9(d, fs, w, E9)
             hi_, lo_ = hi_lo9(others(d, fe['title']))     # § XXXII n. 1-2, § XXXIII: Duplex Memoriae, then the Sunday's or the feria's, then the lesser
-            H['Laudes'] = flauds9(d, fs, E9, comm_eye9(hi_, 'Laudes') + (sunmem9(d, 'laud') if w == 0 else []) + feriamem9(d, 'laud') + comm_eye9(lo_, 'Laudes'))
+            ownm_ = (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('commem')     # Memoriae the feast's page prints (B. Gundisalvi, vol. 1 pp. 805-812: 'Memoria de Octava Epiphaniæ')
+            H['Laudes'] = flauds9(d, fs, E9, [comm9(c) for c in comm_for9({'commem': ownm_}, 'laud', d)] + comm_eye9(hi_, 'Laudes') + (sunmem9(d, 'laud') if w == 0 else []) + feriamem9(d, 'laud') + comm_eye9(lo_, 'Laudes'))
             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = flittle9(d, fs, E9, h)
             H['Completorium'] = compline(d, fs, w) if not (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('hymn_dox') else compl9(d, fs, w, {}, inpace=w in (0, 6) and fs != 'pass', dox=dox9(d))
             if (o or {}).get('machine') or (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('machine'):   # (Joseph, 12 Dec 2026: "Live now, marked"); fix/s_machine09.json

@@ -822,5 +822,45 @@
    "II Vespers: 'Psalmus Dixit Dóminus. cum ceteris, ut in Communi unius Virginis, pag. 96*. Capitulum Pone me. ut supra in Laudibus. Hymnus Ave maris stella., pag. 1*.'"
   ],
   "note": "Matins (v2 pdf 471-475) read 18 Dec 2026 by the page reader against the Mac Vision reader, differences read on the page image. The page reader drops the final s of '-tátis' on pp. 391-393 (caritátis, veritátis, potestátis, pietátis, majestátis, humilitátis, divinitátis, mandátis): the Mac Vision reading and the page show -tátis. The hymns (Ave maris stella, Quem terra, O gloriósa Dómina) are those of the Feasts of Our Lady the page sends to (pag. 1*, 2*, 10*); their last strophe 'María Mater grátiæ' with 'Glória tibi Dómine, Qui natus es de Vírgine' (Compline rubric, p. 389: 'Prædictæ Strophæ dicantur ad omnes Hymnos ejusdem metri')."
+ },
+ "B. Gundisálvi Conf. O.P.": {
+  "commem": [
+   {
+    "title": "Memoria de Octava Epiphaniæ (j. Vesperis)",
+    "ant": "Vidéntes stellam Magi gavísi sunt gáudio magno: et intrántes domum obtulérunt Dómino aurum, thus et myrrham.",
+    "vr": [
+     "Reges Tharsis et ínsulæ múnera ófferent.",
+     "Reges Arabum et Saba dona addúcent."
+    ],
+    "oratio": "Deus, qui hodiérna die Unigénitum tuum Géntibus stella duce revelásti: concéde propítius ut qui jam te ex fide cognóvimus, usque ad contemplándam spéciem tuæ celsitúdinis perducámur. Per eúmdem."
+   },
+   {
+    "title": "Memoria de Octava Epiphaniæ in Laudibus",
+    "ant": "Descéndit Spíritus sanctus corporáli spécie sicut colúmba in ipsum, et vox de cælo facta est: Hic est Fílius meus diléctus, allelúia.",
+    "vr": [
+     "Adoráte Dóminum.",
+     "In aula sancta ejus."
+    ],
+    "oratio": "Deus, qui hodiérna die Unigénitum tuum Géntibus stella duce revelásti: concéde propítius ut qui jam te ex fide cognóvimus, usque ad contemplándam spéciem tuæ celsitúdinis perducámur. Per eúmdem."
+   },
+   {
+    "title": "Memoria de Octava Epiphaniæ in Vesperis",
+    "ant": "Vidéntes stellam Magi gavísi sunt gáudio magno: et intrántes domum obtulérunt Dómino aurum, thus et myrrham.",
+    "vr": [
+     "Reges Tharsis et ínsulæ múnera ófferent.",
+     "Reges Arabum et Saba dona addúcent."
+    ],
+    "oratio": "Deus, qui hodiérna die Unigénitum tuum Géntibus stella duce revelásti: concéde propítius ut qui jam te ex fide cognóvimus, usque ad contemplándam spéciem tuæ celsitúdinis perducámur. Per eúmdem."
+   }
+  ],
+  "compl": {
+   "ant": "Lux de luce apparuísti Christe, cui Magi múnera ófferunt, allelúia, allelúia, allelúia.",
+   "nunc_ant": "Allelúia, Omnes de Saba vénient, allelúia: aurum et thus deferéntes, allelúia, allelúia."
+  },
+  "hymn_dox": [
+   "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ],
+  "omit_bvm": true,
+  "note": "vol. 1 pdf 891-898 (book pp. 805-812), the Memoriae, Compline and strophe as the page prints them (texts as read by eye in the Epiphany octave, fix/tempora_nat.json): 'Memoria de Octava Epiphaniæ: Aña. Vidéntes stellam ... V. Reges Tharsis ... Oratio Deus, qui hodiérna die' (I and II Vespers), 'Aña. Descéndit Spíritus sanctus ... V. Adoráte Dóminum. R. In aula sancta ejus.' (Lauds); 'Omittitur Memoria de B. Maria Virgine in utrisque Vespris et Laudibus. AD UTRUMQUE COMPLETORIUM. Super Psalmos Aña. Lux de luce ... In fine Hymni dicatur hæc Stropha: Gloria tibi Dómine, Qui apparuísti hódie ... Prædicta Stropha concludantur etiam Hymni ad Primam, Tertiam, Sextam et Nonam. Ad Nunc dimittis Aña. Allelúia, Omnes de Saba vénient.'"
  }
 }
