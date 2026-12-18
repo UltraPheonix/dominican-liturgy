@@ -3127,7 +3127,13 @@ def eye_common9(cn, tp):
                 if isinstance(y.get(k), str): y[k] = alla9(y[k])
             if isinstance(y.get('ants'), list): y['ants'] = [alla9(a) for a in y['ants']]
             if isinstance(y.get('vr'), list): y['vr'] = [alla9(v) for v in y['vr']]
-            if 'resp' in y: y['resp'] = None        # the short responsory's Paschal form is not printed here
+            if 'resp' in y:
+                r_ = y.get('resp')
+                if sec in ('terce', 'sext', 'none') and isinstance(r_, list) and len(r_) >= 5 and all(isinstance(x_, str) for x_ in r_[:5]):
+                    # 'addito suis locis Allelúia' (the Paschal Commons of a Virgin, vol. 1 p. 125*): in the places the Paschal Commons
+                    # print it (Apostles, Martyrs, Confessors, pp. 113*-124*: 'X, * Allelúia, allelúia. ℣. Y. * Allelúia. Glória. X.')
+                    y['resp'] = [re.sub(r'[.:;,]*$', ',', (r_[0].rstrip(' ,') + ' ' + r_[1][:1].lower() + r_[1][1:]).strip(), count=1), 'Allelúia, allelúia.', r_[2], 'Allelúia.', r_[4]]
+                else: y['resp'] = None        # the short responsory's Paschal form is not printed here
             if x.get('hymn'): y['hymn'] = x['hymn']
             E[sec] = y
         else: E[sec] = x

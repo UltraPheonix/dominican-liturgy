@@ -70,6 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v592: 1909 short responsories of Terce/Sext/None in Paschal time built 'addito suis locis Allelúia' (vol. 1 p. 125*; pattern pp. 113*-124*) on 9 days; placeholders 199 -> 172.
 **The builders produce the whole year 17 Dec 2026 - 31 Dec 2027: all 380 days are built, finished and live** (list: tools/office/b24/built_days.txt). The last 13 (27 Apr; 3-11 June;
 27 July; 2-3 Sept.) follow Joseph's answers (RULINGS.md, 17 Dec, 17:40); the Sacred Heart's octave: Antiphonarium 1933, supplement of 1948, p. 12** (pdf 1221) and the Ordo 1944.
 **Finishing pass (v541):** the builders write the day as the book sets it out; then tools/office/b24/finish24.py data/office writes everything in full, sets the options (flags at the

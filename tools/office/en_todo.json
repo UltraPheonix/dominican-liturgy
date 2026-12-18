@@ -1355,6 +1355,27 @@
 },
 {
 "kind": "t",
+"la": "Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.",
+"n": 36,
+"first": "2026-11-25",
+"hour": "Nona"
+},
+{
+"kind": "t",
+"la": "Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.",
+"n": 36,
+"first": "2026-11-25",
+"hour": "Tertia"
+},
+{
+"kind": "t",
+"la": "Spécie tua et pulchritúdine tua, * Allelúia, allelúia.",
+"n": 36,
+"first": "2026-11-25",
+"hour": "Sexta"
+},
+{
+"kind": "t",
 "la": "Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in gáudium dómini tui.",
 "n": 24,
 "first": "2026-11-15",
@@ -1506,27 +1527,6 @@
 "n": 10,
 "first": "2026-11-23",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.",
-"n": 9,
-"first": "2026-11-25",
-"hour": "Nona"
-},
-{
-"kind": "t",
-"la": "Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.",
-"n": 9,
-"first": "2026-11-25",
-"hour": "Tertia"
-},
-{
-"kind": "t",
-"la": "Spécie tua et pulchritúdine tua, * Allelúia, allelúia.",
-"n": 9,
-"first": "2026-11-25",
-"hour": "Sexta"
 },
 {
 "kind": "t",
