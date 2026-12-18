@@ -178,6 +178,17 @@ def la_html(t):
     pg = lambda m: ' <span class="caer-pg">%s</span> ' % (('p.\u202f' + m.group(1)) if m.group(1).startswith('[') else '[p.\u202f%s]' % m.group(1))   # a narrow no-break space: a justified line doesn't stretch it
     return re.sub(r'\s*\{([^}]+)\}\s*', pg, mark(t)).strip()
 
+def lst(h):
+    # a printed list (1924 § XXVIII): "lead ¦ ^Heading^ ¦ item ¦ item"; the heading in small capitals, each item on its own line
+    if '¦' not in h: return h
+    out = []
+    for i, x in enumerate(h.split('¦')):
+        x = x.strip()
+        if x.startswith('^') and x.endswith('^'): out.append('<span class="br-lh">%s</span>' % x[1:-1])
+        elif i == 0: out.append(x)
+        elif x: out.append('<span class="br-li">%s</span>' % x)
+    return ''.join(out)
+
 def table_html(t):
     # the machine reading's table (1924 § XLII): its cells only, no attributes
     t = re.sub(r'<(/?)(table|tbody|thead|tr|td|th)\b[^>]*>', r'<\1\2>', t)
@@ -200,7 +211,19 @@ def pair(ed, sec, p, pid):
         if p.get('en_src') == 'ai' and not p.get('checked'): en += ' <span class="br-ai">(AI)</span>'
     else:
         en = '<span class="br-prep">English in preparation.</span>'
-    la, en = xref(la, ed), xref(en, ed)
+    if '¦' in la and la.count('¦') == en.count('¦'):
+        # a printed list (1924 § XXVIII): each line beside its English in a row of its own, so the two columns stay level
+        note = ('<span class="br-note">%s</span>' % E(p['note'])) if p.get('note') else ''
+        L, R = la.split('¦'), en.split('¦'); rows = []
+        for i, (a, b) in enumerate(zip(L, R)):
+            a, b = a.strip(), b.strip()
+            cls = 'br-lh' if a.startswith('^') else ('' if i == 0 else 'br-li')
+            a, b = xref(a.strip('^'), ed), xref(b.strip('^'), ed)
+            if cls: a, b = '<span class="%s">%s</span>' % (cls, a), '<span class="%s">%s</span>' % (cls, b)
+            if i == len(L) - 1: b += note + '<span class="caer-cite"><a href="#%s">%s</a></span>' % (pid, E(cite))
+            rows.append('<div class="rb-pair br-lrow"><p class="rb-la" lang="la">%s</p><p class="rb-en" lang="en">%s</p></div>' % (a, b))
+        return '<div class="br-list" id="%s">%s</div>' % (pid, ''.join(rows))
+    la, en = xref(lst(la), ed), xref(lst(en), ed)
     if sec['id'] == 'MOD':   # here the book sets the conclusions in plain type, and parts of them would match the bold incipits: none bold
         la, en = [re.sub(r'<b class="rb-inc">(.*?)</b>', r'\1', x) for x in (la, en)]
     note = ('<span class="br-note">%s</span>' % E(p['note'])) if p.get('note') else ''
@@ -255,6 +278,14 @@ CSS = '''
     .rb .br-ai { font-size: .8em; color: var(--muted); font-style: normal; }
     .rb .br-note { display: block; margin-top: 4px; font-size: .82em; font-style: normal; color: var(--rubric); }
     .rb a.br-x { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 2px; }
+    .rb .br-lh { display: block; margin: .2em 0 .35em; font-variant: small-caps; letter-spacing: .03em; font-style: normal; }
+    .rb .rb-en .br-lh { color: var(--muted); }
+    .rb .br-li { display: block; padding-left: 1.1em; text-indent: -1.1em; text-align: left; }
+    .rb .br-list { margin: 0 0 14px; }
+    .rb .br-list .rb-pair { margin: 0 0 3px; }
+    .rb .br-list .rb-pair p { text-align: left; }
+    .rb .br-list .br-lh { margin: .7em 0 .25em; }
+    @media (max-width: 760px) { .rb .br-list .rb-pair { gap: 0; margin-bottom: 7px; } .rb .br-list .br-lh { margin: .6em 0 0; } }
     .rb .rb-pn-n { font-family: var(--caps); color: var(--rubric); font-style: normal; }
     .rb .br-wide { grid-template-columns: 1fr; }
     .rb .br-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
