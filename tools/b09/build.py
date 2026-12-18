@@ -2280,8 +2280,8 @@ def sec_comms9(lst, d, inv=None):
             if t.startswith('Si vero') and inv.day != 12: continue
         out.append(c)
     return out
-NATSS9 = ('nat-1226', 'nat-1227')     # the saints of the Christmas octave as vol. 1 prints them (fix/tempora_nat3.json)
-NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 33, 44], [46, 60, 63], [74, 96, 98]],   # 'Psalmi de Communi unius Martyris, pag. 39*' (v1 pdf 835); 'de Communi Apostolorum, pag. 27*' (pdf 841)
+NATSS9 = ('nat-1226', 'nat-1227', 'nat-1228', 'nat-1229')     # the saints of the Christmas octave as vol. 1 prints them (fix/tempora_nat3.json)
+NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 33, 44], [46, 60, 63], [74, 96, 98]], 'nat-1228': [[1, 2, 7], [8, 10, 14], [23, 24, 71]], 'nat-1229': [[1, 2, 3], [4, 5, 8], [10, 14, 20]],   # 'Psalmi de Communi unius Martyris, pag. 39*' (v1 pdf 835); 'de Communi Apostolorum, pag. 27*' (pdf 841)
            'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [None, 47, None], [95, 96, 97]],
            'nat-0106': [[28, 45, 46], [65, 71, 85], [94, 95, 96]], 'nat-0113': [[28, 45, 46], [65, 71, 85], [86, 95, 96]],
            'nat-inv': [[8, 18, 44], [47, 49, 71], [81, 97, 98]]}
@@ -2309,10 +2309,13 @@ def matins9(d, s, kk, e):
             rows += ps_rows9([[p_] for p_ in nps[ni]], a3, head)
             v = nv[ni] if isinstance(nv, list) and ni < len(nv) else None
             rows.append(P9(vr9(v) if v else ph9('Versus')))
-            rows += mat_lessons9(d, M_, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], bset=ni, close='haec' if kk == 'nat-1225' and ni == 0 else None)
+            rows += mat_lessons9(d, M_, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], bset=ni, close='haec' if kk in ('nat-1225', 'nat-1228') and ni == 0 else None)
         gen = M_.get('genealogy')
         if gen: rows.append(P9('<h>Genealogia</h>\n<n>%s</n>\n%s' % (gen.get('rubric', ''), cf9(gen.get('text', '')))))
-        rows.append(tedeum9())
+        if M_.get('no_tedeum') and w != 0:      # Holy Innocents (v1 pdf 855): 'Non dicatur Canticum Te Deum., sed repetatur ix. Responsorium ... usque ad Versum ..., nisi Dominica fuerit.'
+            r9 = (M_.get('resp') or {}).get('9')
+            rows.append(P9('<n>%s</n>\n<r>℟.</r> %s * %s' % (M_['no_tedeum'], r9[0], r9[1]) if r9 else '<n>%s</n>' % M_['no_tedeum']))
+        else: rows.append(tedeum9())
         return rows
     # one Nocturn
     head = ('In Nocturno', 'Nocturn')

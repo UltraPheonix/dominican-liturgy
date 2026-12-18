@@ -1,10 +1,14 @@
 """nat.py: Christmas-octave saints of the 1909 Breviary (vol. 1 pdf 834-863) from the page reader into Office pieces"""
 import json,re,sys
 sys.path.insert(0,'/tmp/w09'); import rd
-RANGES={'1226':(834,841,'DIE XXVI.','DIE XXVII.'),'1227':(840,848,'DIE XXVII.','DIE XXVIII.'),'1228':(847,858,'DIE XXVIII.','DIE XXIX.'),'1229':(857,863,'DIE XXIX.','DIE XXXI.')}
+RANGES={'1226':(834,841,'DIE XXVI.','DIE XXVII.'),'1227':(840,848,'DIE XXVII.','DIE XXVIII.'),'1228':(847,858,'DIE XXVIII.','DIE XXIX.'),'1229':(857,864,'DIE XXIX.','DIE XXXI.')}
 def cl(t): t=re.sub(r'(\w)- (\w)',r'\1\2',t); t=re.sub(r'\s+',' ',t).strip(); t=re.sub(r'^#+\s*','',t); return t
 def blocks(day):
-    a,b,s,e=RANGES[day]; B=[cl(x['text']) for p in range(a,b+1) for x in rd.page(1,p)]
+    a,b,s,e=RANGES[day]; B0=[cl(x['text']) for p in range(a,b+1) for x in rd.page(1,p)]; B=[]
+    for t in B0:
+        if not t.startswith('R.') and (' GLORIA tibi' in t or re.search(r'Amen\. V\. ',t) or re.search(r'\. Oratio\.$',t)):
+            for u in re.split(r'(?= GLORIA tibi)|(?<=Amen\.) (?=V\. )|(?<=\.) (?=Oratio\.$)',t): B.append(u.strip())
+        else: B.append(t)
     i=next(i for i,t in enumerate(B) if t.startswith(s)); j=next((i2 for i2,t in enumerate(B) if i2>i and t.startswith(e)),len(B))
     return B[i:j], B[j:j+60]
 def vr(t):
