@@ -131,6 +131,11 @@ def build(B,text,hit):
         if a is not None and b is not None and pos[a][0]==pos[b][0]: f=(i-a)/(b-a); pos[i]=(pos[a][0],pos[a][1]+f*(pos[b][1]-pos[a][1]),False)
         elif a is not None and (b is None or i-a<=b-i): pos[i]=(pos[a][0],pos[a][1]+48*(i-a),False)
         else: pos[i]=(pos[b][0],pos[b][1]-48*(b-i),False)
+    # the book's initial stands in the margin of the staff where the piece begins (its letter is not in the words read under the staff):
+    # a first syllable found on the line before the second one is the initial of the next line, sung to that line's first notes
+    if len(SY)>1 and pos[0][0]<pos[1][0]:
+        H1=sorted(B.rows[pos[1][0]]['H'],key=lambda h:h['x'])
+        if H1 and H1[0]['x']<pos[1][1]-12: pos[0]=(pos[1][0],H1[0]['x']-6,True); warn.append('initial moved')
     g='';out=[];CU=[];keys=[];clef=None; rows=sorted({p[0] for p in pos}); rows=list(range(rows[0],rows[-1]+1))
     if len(rows)>14: return {'err':'rows %d'%len(rows)}
     for ri in rows:
