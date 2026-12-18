@@ -3042,6 +3042,9 @@ def eye_common9(cn, tp):
             E[sec] = y
         else: E[sec] = x
     if T.get('mat'): E['mat'] = dict(T['mat'])
+    # 'Hymnus Vírginis Proles., de Communi unius Virginis alterius Temporis' (vol. 1 pdf 1431): the hymn of that Common as printed there,
+    # i.e. for a Virgin not Martyr its own form '(non Martyris)'
+    if cn == 'virg' and re.search(r'alterius Temporis', str((E.get('mat') or {}).get('hymn') or '')) and (E.get('_normal_mat') or {}).get('hymn'): E['mat']['hymn'] = E['_normal_mat']['hymn']
     if cn == 'virg_mart': E['mat'].pop('resp', None)     # 'Si de Virgine Martyre … tria Responsoria ex Communi unius Virginis Martyris alterius Temporis' (not printed here)
     if T.get('al'): E['al'] = T['al']      # the Paschal Common's own ℣. before Lauds
     elif isinstance(E.get('al'), list): E['al'] = [alla9(v) for v in E['al']]

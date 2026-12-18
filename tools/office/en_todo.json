@@ -1537,6 +1537,13 @@
 },
 {
 "kind": "t",
+"la": "Hæc est Virgo sápiens, et una de número prudéntum, allelúia.",
+"n": 6,
+"first": "2027-04-16",
+"hour": "Laudes"
+},
+{
+"kind": "t",
 "la": "Infer dígitum tuum huc, et vide manus meas, et affer manum tuam, et mitte in latus meum.",
 "n": 6,
 "first": "2027-02-19",
@@ -2671,24 +2678,10 @@
 },
 {
 "kind": "t",
-"la": "Cum palma ad regna pervenérunt Sancti: corónas decóris meruérunt de manu Dómini.",
-"n": 2,
-"first": "2027-10-09",
-"hour": "Laudes"
-},
-{
-"kind": "t",
 "la": "Cóntulit ígitur se ad Alexándrum Tértium Pontíficem, a quo benígne accéptus est, et mónachis Pontiniacénsis monastérii Cisterciénsis Ordinis commendátus. Ludovícum deínde Gálliæ regem ejus invitátu convénit: apud quem támdiu fuit, quoad, Pontífice Máximo et ipso rege agéntibus, ab exsílio summa totíus regni gratulatióne revocátur. Sed dum boni pastóris offícium secúrus exséquitur, calumniatórum suásu sæpius rex conquéritur se cum uno sacerdóte pacem in suo regno habére non posse. Qua voce confísi nefárii satéllites, ut eum interfícerent, Cantuáriam clam convenérunt, et vespertínas horas in templo persolvéntem aggréssi sunt.",
 "n": 2,
 "first": "2026-12-29",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Córpora Sanctórum in pace sepúlta sunt: et vivent nómina eórum in ætérnum.",
-"n": 2,
-"first": "2027-10-09",
-"hour": "Laudes"
 },
 {
 "kind": "t",
@@ -3112,13 +3105,6 @@
 },
 {
 "kind": "t",
-"la": "Hi sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni.",
-"n": 2,
-"first": "2027-10-08",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "His plagátus sum in domo eórum, qui me diligébant.",
 "n": 2,
 "first": "2027-03-05",
@@ -3143,13 +3129,6 @@
 "la": "Hæc est Heva viri de látere éxiens, Olli membra gravis dum sopor óccupat: Hanc quippe alter Adam corde scaténtibus Unda et sánguine prócreat.",
 "n": 2,
 "first": "2027-02-18",
-"hour": "Vespera"
-},
-{
-"kind": "t",
-"la": "Hæc est Virgo sápiens, et una de número prudéntum, allelúia.",
-"n": 2,
-"first": "2027-04-16",
 "hour": "Vespera"
 },
 {
@@ -3343,13 +3322,6 @@
 },
 {
 "kind": "t",
-"la": "Justórum autem ánimæ in manu Dei sunt, et non tanget illos torméntum malítiæ.",
-"n": 2,
-"first": "2027-10-09",
-"hour": "Laudes"
-},
-{
-"kind": "t",
 "la": "Laus, honor Patri, genitæque Proli, Cui datum nomen super omne nomen, Et Paracléto decus atque virtus Omne per ævum.",
 "n": 2,
 "first": "2027-01-26",
@@ -3396,13 +3368,6 @@
 "n": 2,
 "first": "2027-02-26",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Mártyres Dómini Dóminum benedícite in ætérnum.",
-"n": 2,
-"first": "2027-10-09",
-"hour": "Laudes"
 },
 {
 "kind": "t",
@@ -3487,6 +3452,13 @@
 "n": 2,
 "first": "2027-01-26",
 "hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Omnipotens sempitérne Deus, qui hodiérna die beátum Plácidum cum Sóciis suis per martyrii palmam ad regna sidérea sublevásti: concéde propítius ut quod in eórum festivitáte depóscimus, ipsórum intercessióne cónsequi mereámur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.",
+"n": 2,
+"first": "2027-10-04",
+"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -7547,6 +7519,13 @@
 "n": 1,
 "first": "2027-04-26",
 "hour": "Prima"
+},
+{
+"kind": "t",
+"la": "Ora pro nobis beáta Scholástica, allelúia.",
+"n": 1,
+"first": "2027-04-16",
+"hour": "Laudes"
 },
 {
 "kind": "t",
