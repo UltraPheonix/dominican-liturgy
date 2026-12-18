@@ -2033,11 +2033,14 @@ def mat_lessons9(d, M_, ns, bset=None, sunday_noc=None, close=None, tu_autem=Tru
                 if bset is None: bset_ = 2 if hom[ns[0]][0] else 0
                 else: bset_ = bset
                 b = BEN[bset_][i % 3]
+                if bset_ == 2 and i == 0 and ns[0] == 1 and len(ns) == 3 and not hom[n][0]: b = 'Ille nos benedícat, qui sine fine vivit et regnat.'     # 'Feria quarta et Sabbato Benedictio Ille nos benedícat. cum ceteris duabus' (v1 pdf 874)
         r = feria_pick9((resp_src or M_.get('resp') or {}).get(str(n)), d)
         extra = None
         if n == 9 and (M_.get('lessons') or {}).get('9b'): extra = [cf9(M_['lessons']['9b'])]
         rows.append(lesson9r(n if len(ns) > 3 or ns[0] != 1 else i + 1, txt, head9((M_.get('lesson_heads') or {}).get(str(n))), hom[n][0], hom[n][1], b, r,
                              tu_autem=tu_autem, close=close if (close and n <= 3) else None, extra=extra, has_resp=has_resp))
+        ln = (M_.get('lesson_notes') or {}).get(str(n))     # a misprint corrected, with its page (RULES.md)
+        if ln: rows.insert(len(rows) - 1, put('⟦f⟧<n>%s</n>' % ln[0], '⟦f⟧<n>%s</n>' % ln[1]))
     return rows
 def ps_rows9(groups, ants, head=('Psalmi', 'Psalms'), single=None, gp=True):
     """psalm rows where a psalm of a group may be unknown (None): its place is marked in preparation"""
@@ -2066,6 +2069,7 @@ def key9(d):
         md = d.strftime('%m%d')
         if md == '1230': return 'nat-1230-dom' if w == 0 else 'nat-1230-sab' if w == 6 else 'nat-1230'
         if md == '0105': return 'nat-0105-dom' if w == 0 else 'nat-0105'
+        if md in ('0102', '0103', '0104'): return 'nat-%s-dom' % md if w == 0 else 'nat-' + md     # the octave days print a Sunday form and a weekday form (v1 pdf 868-890)
         if '0107' <= md <= '0112':
             e6 = datetime.date(d.year, 1, 6)
             inv = e6 + datetime.timedelta(days=3) if e6.weekday() == 6 else e6 + datetime.timedelta(days=(6 - e6.weekday()) % 7)
@@ -2333,7 +2337,12 @@ def vesp2_9(d, s, e, kk, groups, single=None, ants=None, alle=False, comms=(), c
     rows.append(capblk9(res9(cap, 'cap', (kk,)) if cap else None, hy9t(hy, abbr_from=g9(e, 'v1', 'hymn')), vr))
     rows.append(gospel_row('m', res9(V.get('magn'), 'ant', (kk,))))
     rows.append(orblk9(V.get('oratio') or e.get('oratio')))
-    for c in list(V.get('commem') or []) + list(comms): rows.append(comm9(c))
+    own = list(V.get('commem') or []); comms = list(comms)
+    if any(c in comms for c in own): own = []     # the caller passed the II Vespers' own Memoriae already, with their conditions applied (sec_comms9); before, each came twice
+    seen = []
+    for c in own + comms:
+        if c in seen: continue     # the same Memoria printed twice in the files (the Octave of the Epiphany's and the day's own)
+        seen.append(c); rows.append(comm9(c))
     rows.append(conclusio9(alle))
     return rows
 
@@ -2364,6 +2373,8 @@ NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 3
            'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [None, 47, None], [95, 96, 97]],
            'nat-0106': [[28, 45, 46], [65, 71, 85], [94, 95, 96]], 'nat-0113': [[28, 45, 46], [65, 71, 85], [86, 95, 96]],
            'nat-inv': [[8, 18, 44], [47, 49, 71], [81, 97, 98]]}
+NOC_PS9.update({'nat-0102-dom': NOC_PS9['nat-1226'], 'nat-0103-dom': NOC_PS9['nat-1227'], 'nat-0104-dom': NOC_PS9['nat-1228']})   # 'Psalmi ... ut in Festo' (v1 pdf 876)
+NATOCT9 = ('nat-0102', 'nat-0102-dom', 'nat-0103', 'nat-0103-dom', 'nat-0104', 'nat-0104-dom')     # the octave days of St Stephen, St John, the Innocents (fix/tempora_nat4.json)
 def inv_date9(y):
     e6 = datetime.date(y, 1, 6)
     return e6 + datetime.timedelta(days=3) if e6.weekday() == 6 else e6 + datetime.timedelta(days=(6 - e6.weekday()) % 7)
@@ -2411,6 +2422,9 @@ def matins9(d, s, kk, e):
             rows.append(P9('<h>In Nocturno</h>\n' + ('<r>Ant.</r> %s\n' % a1 if a1 else '') + ph9('Psalmi (Psalmus post Ps. 23 et Psalmus post Ps. 47)') + '\n<n>Psalmi 2, 18, 23, 47, 95, 96, 97: ut in Circumcisione.</n>'))
         else: rows += psalm_rows([[p_] for p_ in ps9], None, head, single=a1) if a1 else psalm_rows([[p_] for p_ in ps9], [None] + [False] * 8, head)
         if kk in OCTEP9: bset = noct_of_feria(w)
+    elif kk in NATOCT9:     # 'Super Psalmos sola Aña ... Psalmus Beátus vir ... cum octo ceteris de Communi unius Martyris, pag. 39*' / 'ut in Festo'; 'Benedictiones secundum Feriam' (v1 pdf 874, 881, 888)
+        ps9 = [p_ for g in NOC_PS9[M_['psalms_of']] for p_ in g] if M_.get('psalms_of') else [p_ for nc in cres(M_['psalms_common'])['mat']['noct'] for p_ in nc[0]]
+        rows += psalm_rows([[p_] for p_ in ps9], None, head, single=a1); bset = noct_of_feria(w)
     else:
         nps = [psnum9(x) for x in M_['psalms']] if isinstance(M_.get('psalms'), list) else (psnums9(M_.get('npsalms')) or [])
         if kk == 'tri5' or kk == 'tri6' or not nps: nps = nps or [None, None, None]
@@ -2428,7 +2442,7 @@ def proper9(d):
     if kk == 'nat-0111' and inv_date9(d.year).day == 10: return None      # B. Gundisalvi transferred here (rubric in nat-0110)
     if kk == 'pt0-5' and any(RV.get(c['rank'] or '', 0) >= 3 for c in ECAL.get(d, [])): return None    # precedence with a Duplex feast of the day: not decided here
     ok = kk in NATSS9 or kk in ('nat-1224', 'nat-1225', 'nat-1230', 'nat-0101', 'nat-0105', 'nat-0106', 'nat-inv', 'nat-0113', 'pent39', 'pent49', 'pent56', 'pent60', 'pt0-5') \
-        or kk in CCOCT9 or kk == 'pent46' or kk in OCTEP9 or (kk and re.fullmatch(r'pent5[0-5]', kk) and kk in VT9)
+        or kk in CCOCT9 or kk == 'pent46' or kk in OCTEP9 or (kk and re.fullmatch(r'pent5[0-5]', kk) and kk in VT9) or (kk in NATOCT9 and kk in VT9)
     if not ok: return None
     e = ent9(d)
     if not e: return None
@@ -2453,7 +2467,14 @@ def proper9(d):
         H[h] = little9(d, ss, src, h, la.get(h), orat, dox=dox, laudcap=laudcap, hymn_override=hov)
     # Vespers: I Vespers of tomorrow's proper day, else II Vespers
     H['Vespera'], H['Completorium'] = vespers_compl9(d, ss, kk, e, w)
+    if w != 0 and (kk in NATOCT9 or kk == 'nat-0105'): preces_put9(H, compl=kk != 'nat-0105')     # 'Preces, ut pag. 32. notatum est' / 'Preces ut pag. 151.' (v1 pdf 876, 890; nat-0105: 'Preces et Oratio In hac hora', pdf 331)
     return H
+def preces_put9(H, prime=True, compl=True):
+    conf, vis = ord_row('prime_conf')[0], ord_row('compl_oratio')[0]
+    if prime: H['Prima'] = [ord_row('prime_preces') if r[0] == conf else r for r in H.get('Prima') or []]
+    C = H.get('Completorium') or []
+    i = next((k for k, r in enumerate(C) if r[0] == vis or COMMON[r[0]].startswith('<h>Oratio')), None)
+    if compl and i is not None and any(r[0] == ord_row('compl_concl')[0] for r in C): C.insert(i, ord_row('compl_preces'))
 def eve9(d):
     """(key, entry) of tomorrow when its I Vespers are printed in the files and take today's Vespers"""
     dn = d + datetime.timedelta(days=1); kn = key9(dn)
@@ -2504,6 +2525,8 @@ def vespers_compl9(d, ss, kk, e, w):
         V.append(P9('<h>Capitulum Hymnus Versus</h>\n' + ph9('de j. Vesperis S. Hilarii')))
         V.append(gospel_row('m', None)); V.append(orblk9(None))
         V += [comm9(c) for c in vc]; V.append(conclusio9(False))
+    elif kk in NATOCT9:     # 'AD II. VESPERAS. Super Psalmos Aña. ... Psalmus Dixit Dóminus. cum ceteris de Communi ...' (v1 pdf 872, 880, 887)
+        V = vesp2_9(d, ss, e, kk, [[p_] for p_ in cres(V2['psalms_common'])['v2']['ps']], single=V2.get('ant'), comms=comm_for9(e, 'v2', d))
     elif kk == 'nat-1224' or kk == 'nat-0105':
         V = None
     else:     # Ascension, Pentecost and its week, Trinity, Corpus Christi, Sacred Heart
