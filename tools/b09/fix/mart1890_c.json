@@ -1,13 +1,13 @@
 {
  "days": {
   "03-31": {
-   "pages": "pdf 44",
+   "pages": "pdf 44; IA copy pdf 80-81 (book pp. 65-66)",
    "date_line": "Prídie Kaléndas Aprílis",
-   "text": "Fthecue> in Palæstína : sancti Amos Prophétæ. Quem die Amasías* sacérdos Bethel frequénter plagis affí. et filius ejus * vecte per témpora transfixit : qui póstea semivívus in pátriam devéctus, ibídem exspirávit, sepul-> tusque est cum pátribus suis. In Africa : sanctórum",
+   "text": "Thecuæ in Palæstína : sancti Amos Prophétæ. Quem Amasías * sacérdos Bethel frequénter plagis afflíxit ; et filius ejus * vecte per témpora transfixit : qui póstea semivívus in pátriam devéctus, ibídem exspirávit, sepul[...]sque est cum pátribus suis. In Africa : sanctórum mártyrum Theóduli, Anésii, Felícis, Cornéliæ, et sociórum. In Pérside : sancti Bénjamin Diáconi. Qui cum Dei verbum non desísteret prædicáre, sub Isdegérde rege únguibus arundínibus acútis confixus, et spinósa sude per alvum transmíssa : martyrium consummávit. Romæ : sanctæ Balbínæ vírginis, filiæ beáti Quiríni mártyris. Quæ a sancto Alexándro Papa baptizáta, post devíctum hujus sæculi cursum : sepelítur via Appia juxta patrem suum.",
    "side_notes": [],
-   "note": "",
+   "note": "'Thecuæ' drop capital T + small capitals. Printed side-notes: '* Hujus meminit Amos 7. 10.' and '* Ozias.' Eye-read on the clean Internet Archive copy (martyrologiumsa00domigoog); its left edge is cut, so the line openings come from this copy's reading ('et', 'semi-').",
    "not_ok": [
-    "the reading of this page is garbled at the start (drop capital, a side-note mixed in, words cut): eye pass needed"
+    "'sepul-[tú]sque': the start of the line is cut on the IA scan and lost in this copy's reading; the letters 'tú' (and the accent) not seen"
    ]
   },
   "04-01": {
@@ -353,12 +353,10 @@
   "05-13": {
    "pages": "pdf 60, 61",
    "date_line": "Tértio Idus Maii",
-   "text": "Cremonæ : beáti Albérti Villæoniénsis agri Bergomátis, Tértii Ordinis nostri, miráculis clari. Cujus deposítio fuit die séptima Maii. Festum uplex. Romæ : Dedicátio Ecclésiæ sanctæ Maríæ ad Mártyres ; quam beatus Bonifácius Papa Quartus, expurgáto deórum ómnium véteri fano, quod Pántheon vocabátur, in honórem beátæ semper vírginis Maríæ, et ómnium Mártyrum dedicávit : témpore Phocæ imperatóris. Constantinópoli : beáti Múcii Presbyteri et mártyris. Qui sub Diocletiáno imperatóre et Laodício procónsule, primo Amphiópoli multis pœnis atque cruciátibus ob Christi confessiónem afflíctus ; póstea Byzántium usque perdúctus : capitáli senténtia occúbuit. Heracleæ : sanctæ Glycériæ mártyris Románæ, quæ sub Antoníno imperatóre et Sabíno præside passa est. Alexandríæ : commemorátio plurimórum sanctórum mártyrum, qui ob fidem Cathólicam ab Ariánis in Ecclésia Theónæ occísi sunt. In Palæstína : sancti Joánnis Silentiárii.",
+   "text": "Cremonæ : beáti Albérti Villæoniénsis agri Bergomátis, Tértii Ordinis nostri, miráculis clari. Cujus deposítio fuit die séptima Maii. Festum Duplex. Romæ : Dedicátio Ecclésiæ sanctæ Maríæ ad Mártyres ; quam beátus Bonifácius Papa Quartus, expurgáto deórum ómnium véteri fano, quod Pántheon vocabátur, in honórem beátæ semper vírginis Maríæ, et ómnium Mártyrum dedicávit : témpore Phocæ imperatóris. Constantinópoli : beáti Múcii Presbyteri et mártyris. Qui sub Diocletiáno imperatóre et Laodício procónsule, primo Amphiópoli multis pœnis atque cruciátibus ob Christi confessiónem afflíctus ; póstea Byzántium usque perdúctus : capitáli senténtia occúbuit. Heracleæ : sanctæ Glycériæ mártyris Románæ, quæ sub Antoníno imperatóre et Sabíno præside passa est. Alexandríæ : commemorátio plurimórum sanctórum mártyrum, qui ob fidem Cathólicam ab Ariánis in Ecclésia Theónæ occísi sunt. In Palæstína : sancti Joánnis Silentiárii.",
    "side_notes": [],
-   "note": "",
-   "not_ok": [
-    "hand change at the rank not clear on the scan: 'Duplex' struck through (D scratched) with a caret above -> UNCLEAR (what replaces it?)"
-   ]
+   "note": " the printed rank 'Festum Duplex.' (struck by hand in this copy) and 'beátus': checked on the clean Internet Archive copy (martyrologiumsa00domigoog, Google scan, H. Dessain 1890) (pdf 113).",
+   "not_ok": []
   },
   "05-14": {
    "pages": "pdf 61",
@@ -1854,12 +1852,10 @@
   "11-13": {
    "pages": "pdf 142",
    "date_line": "Idibus Novémbris",
-   "text": "Compluti in Hispánia : sancti Dídaci confessóris Ordinis Minórum, quem Xystu Quintus Sanctórum catálogo adscrípsit. * Festum Ravénnæ : natális sanctórum mártyrum Valentíni, Solutóris, et Victóris, qui sub Diocletiáno imperatóre passi sunt. Aquis in província Narbonénsi : beáti Mítrii claríssimi mártyris. Cæsaréæ in Palæstína : sanctórum Antoníni, Zebínæ, Germáni, et Ennáthæ vírginis ; quæ sub Galério Maximiáno verbéribus cæsa : igne cremáta est. Illi vero, cum líbera voce Firmiliánum præsidem diis immolántem impietátis argúerent : cápite cæsi sunt. In Africa : sanctórum mártyrum Arcádii, Paschásii, Probi, et Eutychiáni Hispanórum. Qui cum in persecutióne Wandálica in Ariánam perfidiam nullátenus declináre pateréntur : a Genseríco rege Ariáno primum proscrípti, deínde in exsílium acti ; atque atrocíssimis supplíciis cruciáti : postrémo divérso mortis génere interémpti sunt. Tunc et Paulílli puéruli, germáni sanctórum Paschásii et Eutychiáni, constántia enítuit. Qui cum a fide Cathólica divélli non posset : fústibus diu cæsus, et ad ínfimam servitútem damnátus est. Romæ : sancti Nicolái Papæ et confessóris. Turónis : sancti Brítii Epíscopi, discípuli beáti Martíni Epíscopi. Memoria Toléti : sancti Eugénii Epíscopi et confessóris. Cremónæ : sancti Homobóni confessóris, quem miráculis clarum Innocéntius Tértius in Sanctórum númerum rétulit.",
+   "text": "Compluti in Hispánia : sancti Dídaci confessóris Ordinis Minórum, quem Xystus Quintus Sanctórum catálogo adscrípsit. * Festum Simplex. Ravénnæ : natális sanctórum mártyrum Valentíni, Solutóris, et Victóris, qui sub Diocletiáno imperatóre passi sunt. Aquis in província Narbonénsi : beáti Mítrii claríssimi mártyris. Cæsaréæ in Palæstína : sanctórum Antoníni, Zebínæ, Germáni, et Ennáthæ vírginis ; quæ sub Galério Maximiáno verbéribus cæsa : igne cremáta est. Illi vero, cum líbera voce Firmiliánum præsidem diis immolántem impietátis argúerent : cápite cæsi sunt. In Africa : sanctórum mártyrum Arcádii, Paschásii, Probi, et Eutychiáni Hispanórum. Qui cum in persecutióne Wandálica in Ariánam perfidiam nullátenus declináre pateréntur : a Genseríco rege Ariáno primum proscrípti, deínde in exsílium acti ; atque atrocíssimis supplíciis cruciáti : postrémo divérso mortis génere interémpti sunt. Tunc et Paulílli puéruli, germáni sanctórum Paschásii et Eutychiáni, constántia enítuit. Qui cum a fide Cathólica divélli non posset : fústibus diu cæsus, et ad ínfimam servitútem damnátus est. Romæ : sancti Nicolái Papæ et confessóris. Turónis : sancti Brítii Epíscopi, discípuli beáti Martíni Epíscopi. Memoria Toléti : sancti Eugénii Epíscopi et confessóris. Cremónæ : sancti Homobóni confessóris, quem miráculis clarum Innocéntius Tértius in Sanctórum númerum rétulit.",
    "side_notes": [],
-   "note": " Handwriting at the top of the page in this copy: 'sancti Thomæ Aquinatis in scholas catholicas' (not applied: no mark shows where it belongs).",
-   "not_ok": [
-    "hand change at the rank not clear on the scan: after '* Festum' the rank word is erased/blank, a 'T' and dots written by hand -> UNCLEAR"
-   ]
+   "note": " Handwriting at the top of the page in this copy: 'sancti Thomæ Aquinatis in scholas catholicas' (not applied: no mark shows where it belongs). 'Xystus' and the printed rank 'Festum Simplex.' (rank erased by hand in this copy): checked on the clean Internet Archive copy (martyrologiumsa00domigoog, Google scan, H. Dessain 1890) (pdf 258).",
+   "not_ok": []
   },
   "11-14": {
    "pages": "pdf 142, 143",
@@ -2251,6 +2247,14 @@
    "text": "Romæ : natális sancti Silvéstri Papæ. Qui magnum Constantínum imperatórem baptizávit, et Nicǽnam Sýnodum confirmávit : multísque áliis rebus sanctíssime gestis, quiévit in pace. Festum Simplex. Apud Sénonas : beatórum Sabiniáni Epíscopi, et Potentiáni. Qui a Pontífice Románo illuc ad prædicándum dirécti : eámdem metrópolim confessiónis suæ martyrio illustrárunt. Ibídem : sanctæ Colúmbæ vírginis et mártyris, quæ igne superáto, in persecutióne Aureliáni imperatóris gládio cæsa est. Rhætiáriæ : sancti Hermétis Exorcístæ. Eódem die : sancti Zótici Presbyteri Románi ; qui Constantinópolim proféctus : alendórum orphanórum curam suscépit. Ravénnæ : sancti Barbatiáni Presbyteri et confessóris. Eódem die : sanctæ Melániæ junióris. Quæ cum viro suo Piniáno Roma abscédens, et Hierosólymam proficíscens ; ibi inter féminas Deo sacras, vir inter Mónachos religiósam vitam exércuit : et ambo sancto fine quievérunt.",
    "side_notes": [],
    "note": "",
+   "not_ok": []
+  },
+  "06-21": {
+   "pages": "IA copy pdf 143-144 (book pp. 129-130)",
+   "date_line": "Undécimo Kaléndas Júlii",
+   "text": "Romæ : sanctæ Demétriæ vírginis, quæ sub Juliáno Apóstata martyrio coronáta est. Syracúsis in Sicília : natális sanctórum mártyrum Rufini et Mártiæ. In Africa : sanctórum mártyrum Cyríaci et Apollináris. Mogúntiæ : sancti Albáni mártyris, qui ob Christi fidem post longos labóres et dura certámina factus est dignus coróna vitæ. Eódem die : sancti Eusébii Epíscopi Samosáteni. Qui témpore Constántii imperatóris Ariáni sub hábitu militári incógnitus Ecclésias Dei visitábat, ut in fide Cathólica illas confirmáret ; deínde sub Valénte in Thráciam relegátur : sed réddita pace Ecclésiæ, témpore Theodósii, ab exsílio revocátus ; cum íterum Ecclésias visitáret, tégula ab Ariána mulíere désuper immíssa : confrácto cápite martyr tandem occúbuit. Apud Tungrénses : sancti Martíni Epíscopi. In pago Ebroicénsi : sancti Leutfrídi Abbátis.",
+   "side_notes": [],
+   "note": "'Romæ' drop capital R + small capitals. 'Die 21.' outer margin. Your copy's reading (labels 06-21) eye-checked on the clean Internet Archive copy (martyrologiumsa00domigoog): 'ob Christi fidem' (not 'ab'), 'Abbátis'.",
    "not_ok": []
   }
  }

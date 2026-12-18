@@ -70,6 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v593: 1890 Martyrology gaps filled from the clean Internet Archive copy (martyrologiumsa00domigoog, approved by Joseph 18 Dec): entries 01-01, 01-17, 01-19, 01-20, 01-27, 01-30, 02-11 (opening under the slip: Desponsatio), 02-20, 03-01 (Tabiæ), 05-13, 06-21 (new), 11-13; 03-31 read but 'sepul[tú]sque' cut on both scans (still marked). OPEN: Joseph's 02-20 slip ruling repeats the Desponsatio that 02-11 prints (1909 Breviary keeps it on 11 Feb).
 - v592: 1909 short responsories of Terce/Sext/None in Paschal time built 'addito suis locis Allelúia' (vol. 1 p. 125*; pattern pp. 113*-124*) on 9 days; placeholders 199 -> 172.
 **The builders produce the whole year 17 Dec 2026 - 31 Dec 2027: all 380 days are built, finished and live** (list: tools/office/b24/built_days.txt). The last 13 (27 Apr; 3-11 June;
 27 July; 2-3 Sept.) follow Joseph's answers (RULINGS.md, 17 Dec, 17:40); the Sacred Heart's octave: Antiphonarium 1933, supplement of 1948, p. 12** (pdf 1221) and the Ordo 1944.
