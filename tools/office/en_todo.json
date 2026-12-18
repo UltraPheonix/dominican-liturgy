@@ -1355,6 +1355,13 @@
 },
 {
 "kind": "t",
+"la": "Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in gáudium dómini tui.",
+"n": 24,
+"first": "2026-11-15",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Et in fines orbis terræ verba eórum.",
 "n": 20,
 "first": "2026-11-30",
@@ -1369,6 +1376,27 @@
 },
 {
 "kind": "t",
+"la": "Ante torum hujus Vírginis frequentáte nobis dúlcia cántica drámatis.",
+"n": 14,
+"first": "2026-11-25",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Dabo Sanctis meis locum nominátum in regno Patris mei, dicit Dóminus.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Ecce merces Sanctórum copiósa est apud Deum: ipsi vero mórtui sunt pro Christo, et vivent in ætérnum.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Fodérunt manus meas et pedes meos: dinumeravérunt ómnia ossa mea.",
 "n": 12,
 "first": "2027-02-19",
@@ -1376,9 +1404,107 @@
 },
 {
 "kind": "t",
+"la": "Fílii hóminum scitóte quia Dóminus sanctum suum mirificávit.",
+"n": 12,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "In univérsa terra glória et honóre coronásti eum.",
+"n": 12,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Justi autem in perpétuum vivent, et apud Dóminum est merces eórum.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Justus Dóminus, et justítias diléxit: æquitátem vidit vultus ejus.",
+"n": 12,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Posuísti Dómine super caput ejus corónam de lápide pretióso.",
+"n": 12,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Sancti, qui sperant in Dómino, habébunt fortitúdinem, assúment pennas ut áquilæ, volábunt et non defícient.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Sanctis, qui in terra sunt ejus, mirificávit omnes voluntátes meas inter illos.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Scuto bonæ voluntátis tuæ coronásti eum Dómine.",
+"n": 12,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Secus decúrsus aquárum plantávit víneam justórum: et in lege Dómini fuit volúntas eórum.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Si coram homínibus torménta passi sunt, spes electórum est immortális in ætérnum.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Tamquam aurum in fornáce probávit eléctos Dóminus: et quasi holocáusta accépit eos in ætérnum.",
+"n": 12,
+"first": "2027-09-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Cælórum regnum, fratres caríssimi, idcírco terrénis rebus símilc dícitur; ut ex his, quæ ánimus novit, surgat ad incógnita, quæ non novit: quátenus exémplo visibilium se ad invisibília rápiat, et per ea, quæ usu dídicit, quasi confricátus incaléscat: ut per hoc, quod scit notum dilígere, discat et incógnita amáre. Ecce enim cælórum regnum thesáuro abscóndito in agro comparátur: quem qui ínvenit homo abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum.",
 "n": 10,
 "first": "2026-11-27",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "In lege Dómini fuit volúntas ejus die ac nocte.",
+"n": 10,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Prædicans præcéptum Dómini, constitútus est in monte sancto ejus.",
+"n": 10,
+"first": "2026-11-23",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Voce mea ad Dóminum clamávi: et exaudívit me de monte sancto suo.",
+"n": 10,
+"first": "2026-11-23",
 "hour": "Matutinum"
 },
 {
@@ -1471,6 +1597,13 @@
 "n": 7,
 "first": "2026-11-30",
 "hour": "Nona"
+},
+{
+"kind": "t",
+"la": "Abstérget Deus omnem lácrimam ab óculis Sanctórum: et jam non erit ámplius neque luctus, neque clamor, sed nec ullus dolor, * Quóniam prióra transiérunt.",
+"n": 6,
+"first": "2027-09-19",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -1578,6 +1711,13 @@
 "hour": "Vespera"
 },
 {
+"kind": "r",
+"la": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Cap. 4.",
+"n": 5,
+"first": "2027-05-01",
+"hour": "Matutinum"
+},
+{
 "kind": "t",
 "la": "Attrítus est propter scélera nostra.",
 "n": 5,
@@ -1597,13 +1737,6 @@
 "n": 5,
 "first": "2027-01-26",
 "hour": "Laudes"
-},
-{
-"kind": "t",
-"la": "Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in gáudium dómini tui.",
-"n": 5,
-"first": "2026-12-31",
-"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -1803,6 +1936,13 @@
 },
 {
 "kind": "t",
+"la": "Ecce Virgo concípiet, et páriet fílium, et vocábitur nomen ejus Emmánuel.",
+"n": 4,
+"first": "2026-12-18",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Et assúmpto Petro et duóbus fíliis Zebedæi, cœpit contristári et mæstus esse.",
 "n": 4,
 "first": "2027-01-26",
@@ -1852,13 +1992,6 @@
 },
 {
 "kind": "t",
-"la": "Fílii hóminum scitóte quia Dóminus sanctum suum mirificávit.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Hic audácter introivit ad Pilátum, et pétiit corpus Jesu.",
 "n": 4,
 "first": "2027-02-26",
@@ -1901,20 +2034,6 @@
 },
 {
 "kind": "t",
-"la": "In lege Dómini fuit volúntas ejus die ac nocte.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "In univérsa terra glória et honóre coronásti eum.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Inténde, próspere procéde, et regna.",
 "n": 4,
 "first": "2026-11-25",
@@ -1926,13 +2045,6 @@
 "n": 4,
 "first": "2027-03-05",
 "hour": "Laudes"
-},
-{
-"kind": "t",
-"la": "Justus Dóminus, et justítias diléxit: æquitátem vidit vultus ejus.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -1978,20 +2090,6 @@
 },
 {
 "kind": "t",
-"la": "Posuísti Dómine super caput ejus corónam de lápide pretióso.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Prædicans præcéptum Dómini, constitútus est in monte sancto ejus.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Pósuit eum in monuménto, in quo nondum quisquam pósitus fúerat.",
 "n": 4,
 "first": "2027-02-26",
@@ -2017,13 +2115,6 @@
 "n": 4,
 "first": "2027-02-25",
 "hour": "Vespera"
-},
-{
-"kind": "t",
-"la": "Scuto bonæ voluntátis tuæ coronásti eum Dómine.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -2090,16 +2181,16 @@
 },
 {
 "kind": "t",
-"la": "Voce mea ad Dóminum clamávi: et exaudívit me de monte sancto suo.",
-"n": 4,
-"first": "2026-12-29",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Zachæus, statúra pusíllus, hoc est, nulla nobilitátis ingénitæ dignitáte sublímis, exiguus méritis, sicut pópulus Natiónum, audíto Dómini Salvatóris advéntu, quem sui non recéperant, vidére cupiébat. Sed nemo fácile Jesum videt: nemo potest Jesum vidére constitútus in terra. Et quia non Prophétas, non Legem habébat, tamquam formæ grátiam naturális, ascéndit in sycómorum, vanitátem scilicet Judæórum vestígio suo próterens, erráta quoque córrigens superióris ætátis: et ídeo Jesum in interióris domus recépit hospítio.",
 "n": 4,
 "first": "2026-11-12",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De libro Sapiéntiæ. Cap. 7.",
+"n": 3,
+"first": "2026-11-25",
 "hour": "Matutinum"
 },
 {
@@ -2143,13 +2234,6 @@
 "n": 3,
 "first": "2027-03-12",
 "hour": "Nona"
-},
-{
-"kind": "t",
-"la": "Collaudamus venerántes Omnes cæli príncipes, Sed præcípue fidélem Médicum et cómitem Raphaélem in virtúte Alligántem dæmonem.",
-"n": 3,
-"first": "2027-10-23",
-"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -2468,6 +2552,27 @@
 },
 {
 "kind": "r",
+"la": "(Ex Actis passionis ejus scriptis a Presbyteris et Diaconis Achaiæ, et ex Romano Breviario.)",
+"n": 2,
+"first": "2026-11-30",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "(Ex Breviario Romano.)",
+"n": 2,
+"first": "2026-11-26",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "(Ex Severo Sulpicio in ejus Vita.)",
+"n": 2,
+"first": "2026-11-11",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "(S. August. in Enchir. cap. 109. et seq. et lib. De cura pro mort. cap. 2.)",
 "n": 2,
 "first": "2026-11-02",
@@ -2479,6 +2584,76 @@
 "n": 2,
 "first": "2027-10-02",
 "hour": "Vespera"
+},
+{
+"kind": "r",
+"la": "De Cánticis canticórum. Cap. 5. et cap. 6.",
+"n": 2,
+"first": "2026-11-21",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Epístola beáti Pauli Apóstoli ad Ephésios. Cap. 2.",
+"n": 2,
+"first": "2026-12-18",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Epístola beáti Pauli Apóstoli ad Gálatas. Cap. 6.",
+"n": 2,
+"first": "2027-02-04",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Cap. 5.",
+"n": 2,
+"first": "2027-04-06",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Sermóne venerábilis Bedæ Presbyteri. (Serm. 18. de Sanctis.)",
+"n": 2,
+"first": "2026-11-09",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De libro Job. Cap. 31.",
+"n": 2,
+"first": "2026-11-11",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De libro Tobíæ. Cap. 12.",
+"n": 2,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Ex libro sancti Ambrósii Epíscopi de Virgínibus. (Lib. 2. post init.)",
+"n": 2,
+"first": "2026-11-21",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Ex libro sancti Joánnis Damascéni de Fide orthodóxa. (Lib. 4. cap. 15.)",
+"n": 2,
+"first": "2026-11-21",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Homilía sancti Augustíni Epíscopi. (In Meditat. cap. 33.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
 },
 {
 "kind": "r",
@@ -2503,9 +2678,37 @@
 },
 {
 "kind": "r",
+"la": "Sermo S. Augustíni Epíscopi. (In Orat. ad beatam Virg.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Augustíni Epíscopi. (In Medit. c. 25.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Augustíni Epíscopi. (In Soliloquiis animæ, cap. 27.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Sermo sancti Augustíni Epíscopi. (Serm. 10. de Sanct. in Append. 72.)",
 "n": 2,
 "first": "2026-12-28",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Cypriáni Epíscopi et Mártyris. (Epist. ad Martyres.)",
+"n": 2,
+"first": "2026-11-08",
 "hour": "Matutinum"
 },
 {
@@ -2517,9 +2720,51 @@
 },
 {
 "kind": "r",
+"la": "Sermo sancti Gregórii Papæ. (Homilia 18. in Ezechiel.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Ildephónsi Archiepíscopi Toletáni. (Lib. de Virgin. Mariæ cap. 1.)",
+"n": 2,
+"first": "2026-12-18",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Sermo sancti Joánnis Chrysóstomi. (Hom. 60. ad populum Antioch.)",
 "n": 2,
 "first": "2027-05-30",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Joánnis Chrysóstomi. (In Hom. de Milit. spir.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Joánnis Chrysóstomi. (Serm. de Martyr. quod aut imitandi sunt, aut non laudandi.)",
+"n": 2,
+"first": "2026-11-09",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Joánnis Chrysóstomi. (Sermo de Mart. quod aut imitandi, aut non laudandi sunt.)",
+"n": 2,
+"first": "2026-11-08",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Máximi Epíscopi. (Ex Homilia 78. quæ est 2. de sancto Eusebio.)",
+"n": 2,
+"first": "2026-11-17",
 "hour": "Matutinum"
 },
 {
@@ -2583,6 +2828,13 @@
 "la": "Andreas Apóstolus, Bethsáidæ vico Galilææ natus, frater Petri, discípulus Joánnis Baptístæ, una cum fratre ante álios Apóstolos a Christo vocátus, post ejúsdem Passiónem et Resurrectiónem, cum in Scythiam Európæ venísset, deínde Epírum ac Thráciam peragrásset, doctrína et miráculis innumerábiles hómines ad Christum convértit. Post, Patras Acháiæ proféctus, et in ea urbe plúrimis ad veritátem evangélicam perdúctis, Ægéam procónsulem, prædicatióni evangélicæ resisténtem, libérrime increpávit",
 "n": 2,
 "first": "2026-11-30",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Angelus Ráphael se ipsum occúltans, ait: Ego sum Azarías magni Ananíæ fílius.",
+"n": 2,
+"first": "2027-10-24",
 "hour": "Matutinum"
 },
 {
@@ -2682,6 +2934,13 @@
 "n": 2,
 "first": "2026-12-29",
 "hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Collaudamus venerántes Omnes cæli príncipes, Sed præcípue fidélem Médicum et cómitem Raphaélem in virtúte Alligántem dæmonem.",
+"n": 2,
+"first": "2027-10-23",
+"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -2825,6 +3084,13 @@
 },
 {
 "kind": "t",
+"la": "Dixit autem Angelus: Apprehénde bránchiam piscis, et trahe eum extra aquas.",
+"n": 2,
+"first": "2027-10-24",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Duas vitas sibi divínitus prædicátas et commendátas novit Ecclésia: quarum una est in fide, áltera in spécie: una in témpore peregrinatiónis, áltera in æternitáte mansiónis: una in labóre, áltera in réquie: una in via, áltera in pátria: una in ópere actiónis, áltera in mercéde contemplatiónis. Una declínat a malo, et facit bonum: áltera nullum habet, a quo declínet, malum; et magnum habet, quo perfruátur, bonum. Una cum hoste pugnat, áltera sine hoste regnat.",
 "n": 2,
 "first": "2026-12-27",
@@ -2923,9 +3189,30 @@
 },
 {
 "kind": "t",
+"la": "Egréssus Tobías invénit júvenem præcínctum et quasi parátum ad ambulándum: et ignórans quod Angelus esset, salutávit eum.",
+"n": 2,
+"first": "2027-10-24",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Emítte Agnum Dómine Dominatórem terræ, de Petra desérti ad montem fíliæ Sion.",
+"n": 2,
+"first": "2026-12-18",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Ergo una bona est, sed adhuc mísera: áltera mélior, et beáta. Ista significáta est per Apóstolum Petrum, illa per Joánnem. Tota hic ágitur ista usque in hujus sæculi finem, et illic ínvenit finem: différtur illa complénda post hujus sæculi finem, sed in futúro sæculo non habet finem. Ideo dícitur huic: Séquere me. De illo autem: Sic eum volo manére donec véniam, quid ad te? tu me séquere. Quid enim est hoc? Quantum sápio, quantum cápio, quid est hoc? nisi, Tu me séquere per imitatiónem, perferéndo temporália mala: ille máneat, donec sempitérna vénio redditúrus bona.",
 "n": 2,
 "first": "2026-12-27",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Est hic Sara Raguélis fília, quæ tibi conjúgio dábitur, et omnis substántia ejus.",
+"n": 2,
+"first": "2027-10-24",
 "hour": "Matutinum"
 },
 {
@@ -3196,6 +3483,13 @@
 },
 {
 "kind": "t",
+"la": "Hi sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni.",
+"n": 2,
+"first": "2026-11-10",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "His plagátus sum in domo eórum, qui me diligébant.",
 "n": 2,
 "first": "2027-03-05",
@@ -3462,6 +3756,13 @@
 },
 {
 "kind": "t",
+"la": "Lúmina fel sanat: sed virtus cordis et jécoris, diáboli expéllit potestátem.",
+"n": 2,
+"first": "2027-10-24",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Magister dicit., pag. 15.",
 "n": 2,
 "first": "2027-03-21",
@@ -3581,6 +3882,13 @@
 },
 {
 "kind": "t",
+"la": "Obsecro te Azaría frater, ut dicas mihi quod remédium habébunt ista, quæ de pisce serváre jussísti.",
+"n": 2,
+"first": "2027-10-24",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Omnes vidéntes me, derisérunt me: locúti sunt lábiis, et movérunt caput.",
 "n": 2,
 "first": "2027-02-26",
@@ -3626,6 +3934,13 @@
 "la": "Pater mi, si possíbile est.",
 "n": 2,
 "first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Per tres dies oratióni cum uxóre tua vacábis: ut in sémine Abrahæ benedictiónem in fíliis consequáris.",
+"n": 2,
+"first": "2027-10-24",
 "hour": "Matutinum"
 },
 {
@@ -3847,6 +4162,13 @@
 },
 {
 "kind": "t",
+"la": "Sanum ducam fílium tuum in regiónem Medórum, et sanum tibi redúcam, allelúia.",
+"n": 2,
+"first": "2027-10-24",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Saucium ferro latus, atque palmas Et pedes clavis, laceráta flagris Membra, et infixam cápiti corónam Monstrat imágo.",
 "n": 2,
 "first": "2027-02-25",
@@ -3858,6 +4180,13 @@
 "n": 2,
 "first": "2026-11-02",
 "hour": "Prima"
+},
+{
+"kind": "t",
+"la": "Septem viros hábuit, quos dæmónium oppréssit: tímeo, ne mihi símile contíngat.",
+"n": 2,
+"first": "2027-10-24",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -4148,6 +4477,20 @@
 },
 {
 "kind": "r",
+"la": "(Ex Epist. Decani et Canonicorum Castri novi in Galliis ad Philippum Coloniensem Archiepiscopum.)",
+"n": 1,
+"first": "2027-09-22",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "(Ex Gaufrido Episc. Alaphensi, Comment. de rebus Britannicis, quæ jam ab omnibus ferme probantur.)",
+"n": 1,
+"first": "2027-10-21",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "(Ex beato Raymundo Capuano, et utroque Brevi Clementis VIII. anno 1594. 1. Octobris, et anno 1601. 23. Februarii emanato.)",
 "n": 1,
 "first": "2027-04-20",
@@ -4162,9 +4505,37 @@
 },
 {
 "kind": "r",
+"la": "(Ex incerto auctore inter opera S. Augustini, Serm. j. in Dom. 15. de B. Tobia, qui est 226. de Temp.)",
+"n": 1,
+"first": "2027-10-24",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "(Ex ipsius scriptis, et ex sancto Gregorio Nanzianz., antiq. ecclesiast. Histor. atque ex Rom. Brev.)",
 "n": 1,
 "first": "2027-05-02",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "(Ex scriptoribus ecclesiast.)",
+"n": 1,
+"first": "2027-08-18",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "(Ex sincerioribus Actis.)",
+"n": 1,
+"first": "2027-07-20",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "(Post Cineres) De Epístola beáti Pauli Apóstoli ad Romános. Cap. 8.",
+"n": 1,
+"first": "2027-02-17",
 "hour": "Matutinum"
 },
 {
@@ -4183,9 +4554,58 @@
 },
 {
 "kind": "r",
+"la": "De Cánticis canticórum. Cap. 2.",
+"n": 1,
+"first": "2027-08-30",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Cánticis canticórum. Cap. 3.",
+"n": 1,
+"first": "2027-07-22",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Cánticis canticórum. Cap. 3. et cap. 4.",
+"n": 1,
+"first": "2027-08-15",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Cánticis canticórum. Cap. 4.",
+"n": 1,
+"first": "2027-06-06",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Cánticis canticórum. Cap. 7.",
+"n": 1,
+"first": "2027-02-04",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Daniéle Prophéta. Cap. 7.",
+"n": 1,
+"first": "2027-09-29",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "De Daniéle Prophéta. Cap. 8.",
 "n": 1,
 "first": "2027-04-07",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Epístola ad Philippénses. Cap. 2.",
+"n": 1,
+"first": "2027-09-14",
 "hour": "Matutinum"
 },
 {
@@ -4197,6 +4617,13 @@
 },
 {
 "kind": "r",
+"la": "De Epístola beáti Jacóbi Apóstoli. Cap. 5.",
+"n": 1,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "De Epístola beáti Pauli Apóstoli ad Colossénses. Cap. 2.",
 "n": 1,
 "first": "2027-05-03",
@@ -4204,23 +4631,30 @@
 },
 {
 "kind": "r",
-"la": "De Epístola beáti Pauli Apóstoli ad Gálatas. Cap. 6.",
+"la": "De Epístola beáti Pauli Apóstoli ad Ephésios. Cap. 1.",
 "n": 1,
-"first": "2027-04-30",
+"first": "2027-06-04",
 "hour": "Matutinum"
 },
 {
 "kind": "r",
-"la": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Cap. 4.",
+"la": "De Epístola beáti Pauli Apóstoli ad Gálatas. Cap. 3.",
 "n": 1,
-"first": "2027-05-01",
+"first": "2027-09-14",
 "hour": "Matutinum"
 },
 {
 "kind": "r",
-"la": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Cap. 5.",
+"la": "De Epístola beáti Pauli Apóstoli ad Gálatas. Cap. 5. et cap. 6.",
 "n": 1,
-"first": "2027-04-06",
+"first": "2027-10-04",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Epístola beáti Pauli Apóstoli ad Philippénses. Cap. 3. et cap. 4.",
+"n": 1,
+"first": "2027-08-16",
 "hour": "Matutinum"
 },
 {
@@ -4228,6 +4662,20 @@
 "la": "De Epístola secúnda beáti Pauli Apóstoli ad Timótheum. Cap. 3.",
 "n": 1,
 "first": "2027-04-29",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Epístola secúnda beáti Petri Apóstoli. Cap. 1.",
+"n": 1,
+"first": "2027-08-06",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Ezechiéle Prophéta. Cap. 28.",
+"n": 1,
+"first": "2027-09-29",
 "hour": "Matutinum"
 },
 {
@@ -4246,6 +4694,13 @@
 },
 {
 "kind": "r",
+"la": "De Lamentatióne Jeremíæ Prophétæ. Cap. 1.",
+"n": 1,
+"first": "2027-03-20",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "De Lectis : nonum Capitulum.",
 "n": 1,
 "first": "2027-06-03",
@@ -4260,6 +4715,20 @@
 },
 {
 "kind": "r",
+"la": "De Sermóne sancti Bernárdi Abbátis. (Serm. 3. de Pass.)",
+"n": 1,
+"first": "2027-06-04",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De Sermóne sancti Joánnis Damascéni. (Orat. 2. de Dormit. Deip. sub fin.)",
+"n": 1,
+"first": "2027-08-22",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "De Sermóne sancti Thomæ Aquinátis. Opusc. 57.",
 "n": 1,
 "first": "2027-05-28",
@@ -4267,9 +4736,30 @@
 },
 {
 "kind": "r",
+"la": "De Zacharía Prophéta. Cap. 12.",
+"n": 1,
+"first": "2027-02-19",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "De libro Job. Cap. 29.",
 "n": 1,
 "first": "2027-05-10",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De libro Numerórum. Cap. 21.",
+"n": 1,
+"first": "2027-09-14",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "De libro Sapiéntiæ. Cap. 6.",
+"n": 1,
+"first": "2027-08-25",
 "hour": "Matutinum"
 },
 {
@@ -4288,6 +4778,13 @@
 },
 {
 "kind": "r",
+"la": "Ex Commentáriis sancti Ansélmi Epíscopi. (In Epist. ad Hebræos, cap. 5.)",
+"n": 1,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Ex Epístola sancti Cypriáni Epíscopi et Mártyris ad Cæcílium. (Lib. 2. Epist. 3. sub init.)",
 "n": 1,
 "first": "2027-06-01",
@@ -4302,9 +4799,37 @@
 },
 {
 "kind": "r",
+"la": "Ex Tractátu sancti Cypriáni Epíscopi et Mártyris. (De Oratione Dominica.)",
+"n": 1,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Ex Tractátu sancti Joánnis Damascéni de Fide orthodóxa. (Lib. 4. cap. 16.)",
+"n": 1,
+"first": "2027-10-30",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Ex Zacharía Prophéta. Cap. 1.",
+"n": 1,
+"first": "2027-10-02",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Ex libro sancti Ambrósii Epíscopi de Sacraméntis. (Lib. 4. cap. 4.)",
 "n": 1,
 "first": "2027-06-02",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Ex libro sancti Ambrósii Epíscopi de Virgínibus. Lib. 5.",
+"n": 1,
+"first": "2027-08-29",
 "hour": "Matutinum"
 },
 {
@@ -4435,6 +4960,13 @@
 },
 {
 "kind": "r",
+"la": "IN NOCTURNO. (Ex Actis et Romano Breviar.)",
+"n": 1,
+"first": "2026-11-10",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Incipit Epístola beáti Pauli Apóstoli ad Hebræos. Cap. 1.",
 "n": 1,
 "first": "2027-05-30",
@@ -4470,9 +5002,44 @@
 },
 {
 "kind": "r",
+"la": "Sermo Innocéntii Papæ Sexti. (In decreto de festo Lanceæ et Clavorum Domini.)",
+"n": 1,
+"first": "2027-02-19",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Ambrósii Epíscopi. (In Luc. c. 23.)",
+"n": 1,
+"first": "2027-02-26",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Augustini Epíscopi. (Serm. 41. Domin. in Palm. de Passione Domini.)",
+"n": 1,
+"first": "2027-02-20",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Augustíni Epíscopi. (Libro de Virginitate.)",
+"n": 1,
+"first": "2027-08-12",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Sermo sancti Augustíni Epíscopi. (Serm. 174. de Tempore.)",
 "n": 1,
 "first": "2027-05-13",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Augustíni Epíscopi. (Serm. 30. de Sanctis.)",
+"n": 1,
+"first": "2027-08-10",
 "hour": "Matutinum"
 },
 {
@@ -4484,9 +5051,58 @@
 },
 {
 "kind": "r",
+"la": "Sermo sancti Bernardíni Senensis. (Ex Serm. 9. de Visitatione.)",
+"n": 1,
+"first": "2027-06-06",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Bernardíni Senénsis. (Serm. I. de S. Joseph.)",
+"n": 1,
+"first": "2027-04-18",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Bernárdi Abbátis. (Ex Hom. 2. super Missus est.)",
+"n": 1,
+"first": "2027-02-11",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Bernárdi Abbátis. (Ex Serm. Dom. infra Oct. Assumpt. B. Mariæ.)",
+"n": 1,
+"first": "2027-03-20",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Sermo sancti Bernárdi Abbátis. (Homil. super Evang. Missus est.)",
 "n": 1,
 "first": "2027-04-07",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Bernárdi Abbátis. (In Ps. Qui hábitat. Serm. 12.)",
+"n": 1,
+"first": "2027-10-02",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Bernárdi Abbátis. (Lib. de Passione Domini, cap. 41.)",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Bernárdi Abbátis. (Sermo 15. super Cantica.)",
+"n": 1,
+"first": "2027-01-15",
 "hour": "Matutinum"
 },
 {
@@ -4505,9 +5121,51 @@
 },
 {
 "kind": "r",
+"la": "Sermo sancti Gregórii Papæ. (Hom. 25. in Evang.)",
+"n": 1,
+"first": "2027-07-22",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Gregórii Papæ. (Hom. 34. in Evang. ante med.)",
+"n": 1,
+"first": "2027-09-29",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Sermo sancti Joánnis Chrysóstomi. (Hom. 3. in varios Matth. locos.)",
 "n": 1,
 "first": "2027-01-04",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Joánnis Chrysóstomi. (Homilia ad Neophytos.)",
+"n": 1,
+"first": "2027-03-12",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Joánnis Damascéni. (Orat. 2. de Dorm. beatæ Mariæ, post init.)",
+"n": 1,
+"first": "2027-08-15",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Leónis Papæ. (Serm. de Transfigur. ante medium.)",
+"n": 1,
+"first": "2027-08-06",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Sermo sancti Máximi Epíscopi. (Homil. de S. Agnete.)",
+"n": 1,
+"first": "2027-09-01",
 "hour": "Matutinum"
 },
 {
@@ -6080,6 +6738,13 @@
 },
 {
 "kind": "t",
+"la": "Et thesáuros Ecclésiæ dedit paupéribus.",
+"n": 1,
+"first": "2027-08-10",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Et tu aliquándo convérsus confírma fratres tuos.",
 "n": 1,
 "first": "2027-01-26",
@@ -6146,6 +6811,13 @@
 "la": "Et óculos víduæ exspectáre non fecit.",
 "n": 1,
 "first": "2027-01-11",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Euge serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in gáudium dómini tui.",
+"n": 1,
+"first": "2027-02-17",
 "hour": "Matutinum"
 },
 {
@@ -7301,6 +7973,13 @@
 "la": "Levavitque vocem suam et flevit.",
 "n": 1,
 "first": "2027-03-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Levíta Lauréntius bonum opus operátus est: qui per signum Crucis cæcos illuminávit, * Et thesáuros Ecclésiæ dedit paupéribus.",
+"n": 1,
+"first": "2027-08-10",
 "hour": "Matutinum"
 },
 {

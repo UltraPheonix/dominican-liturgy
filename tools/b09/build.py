@@ -3304,6 +3304,9 @@ def feast9(d, FX):
         for n in _own_resp9(title):
             if str(n) not in xr: R[str(n)] = None
         M['resp'] = R
+    for n, h_ in (X.get('lesson_heads') or {}).items():      # the heading the feast prints over its own lesson (book, source line, 'Léctio sancti Evangélii secúndum ... Cap.')
+        n = str(n)
+        if h_ and isinstance(h_, str) and ((n in fl and L_.get(n) == fl[n]) or (n == '7' and X.get('gospel7'))): LH[n] = h_.split(' … ')[0].strip()     # '… Homilía' is the homily's title, given apart
     M['lessons'] = L_; M['lesson_heads'] = LH
     if isinstance(X.get('benedictions'), dict) and title in SPROP9: M['benedictions'] = {k: re.sub(r'\s*(?:R\.|℟\.)\s*Amen\.\s*$', '', v) for k, v in X['benedictions'].items()}     # a feast printing its own blessings (Purissimi Cordis, vol. 2 pp. 389-393)
     oct_ = bool(re.match(r'(?:Dies )?Octava|In Octava', title)) and not PFIX.get(title)
