@@ -1087,7 +1087,7 @@ def common_of(t):
     return None
 def feast_common(d, t):
     """the Common of a calendar entry; an octave day takes the Common of its feast"""
-    if re.sub(r'\s*\(translatum\)', '', t) in MOVT9: return None      # the movable feasts print their own Office (not yet read): no Common in its place
+    if re.sub(r'\s*\(translatum\)', '', t) in MOVT9 and not (PFIX.get(re.sub(r'\s*\(translatum\)', '', t)) or {}).get('common'): return None      # the movable feasts print their own Office: no Common in its place until it is read (fix/s_whole.json)
     m = re.match(r'(?:Dies )?Octava (.+)$', t)
     if m:
         uf = (PFIX.get(t) or {}).get('ut_in_festo') if isinstance(PFIX.get(t), dict) else None
@@ -3298,6 +3298,7 @@ def pasch_noct9(d, s, w, E):
     title = re.sub(r'\s*\(translatum\)', '', E.get('_title') or '')
     F_ = (PASCH9.get('forms') or {}).get(title); R_ = (PASCH9.get('rules') or {}).get(title)
     if not (F_ or R_ or E.get('_pasch_full')): return None
+    if (PFIX.get(title) or {}).get('tp_three'): return None      # a feast kept only in Paschal time that prints its three Nocturns for it (Patrocinium S. Joseph, vol. 2 pp. 367-371)
     cn = E['_cn']; noc = noct_of_feria(w); rows = []
     NM = (_ce9(CN_EYE9[cn]).get('mat') or {}) if cn in CN_EYE9 else {}; TC = (_ce9(TP_EYE9[cn]).get('mat') or {}) if cn in TP_EYE9 else {}
     PSc = (EYEPS9.get(cn) or (None,))[0] or [n[0] for n in cres(cn)['mat']['noct']]
