@@ -1,0 +1,603 @@
+{
+ "_about": "Christmas octave: the feasts of St Stephen and St John as vol. 1 prints them (pdf 834-848).",
+ "days": {
+  "nat-1226": {
+   "title": "S. Stéphani Protomártyris",
+   "rank": "Totum Duplex",
+   "pages": "v1 pdf 834-840 (book pp. 748-754)",
+   "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus natalítia celebrámus, qui novit étiam pro persecutóribus exoráre: Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit...",
+   "mat": {
+    "invit": "Christum natum, qui beátum hódie coronávit Stéphanum, * Veníte adorémus.",
+    "nants": [
+     [
+      "Beátus Stéphanus jugi legis Dei meditatióne roborátus, tamquam lignum fructíferum secus salutárium aquárum plantátum decúrsus, fructum martyrii in témpore suo dedit primus.",
+      "Constitútus a Deo prædicátor præceptórum ejus, in timóre sancto illi servíre stúduit: officióque fidéliter perácto, in montem sanctum ejus ascéndere dignus fuit.",
+      "In tribulatióne lápidum se preméntium pósitus, míllia pópuli se circumdántis non tímuit: quia susceptórem suum Jesum, ut eum salvum fáceret, exsúrgere in cælo vidit."
+     ],
+     [
+      "Lúmine vultus tui Dómine insignítus Protomártyr Stéphanus, sacrifícium justítiæ seípsum tibi sacrificávit: ideóque in lætítia cordis, in pace obdórmiens requiéscit.",
+      "Benedictiónis tuæ Dómine múnere justificátus, et scuto tuæ protectiónis in passióne munítus, nóminis sui corónam Stéphanus a te percípere méruit.",
+      "O quam admirábile est nomen tuum Dómine Deus noster, pro quo beátus Stéphanus passus, glória et honóre a te est coronátus, et super cælos dono tuæ magnificéntiæ exaltátus!"
+     ],
+     [
+      "In Dómino Deo suo confísus fortis athléta Stéphanus, lápidum fórtiter sustínuit ictus: et idcírco ad montem virtútum transmigrávit victoriósus.",
+      "Sine mácula beátus Stéphanus ingréssus est Dómine in tabernáculum tuum: et quia operátus est justítiam, requiéscit in monte sancto tuo.",
+      "Dómine, virtus et lætítia rectórum: quóniam tu prævenísti diléctum tibi Stéphanum dono gratúitæ benedictiónis, te primum secútus est morte gloriósæ passiónis: unde cum coróna martyrii dedísti ei vitam in sæculum sæculi."
+     ]
+    ],
+    "nvr": [
+     [
+      "Glória et honóre coronásti eum Dómine.",
+      "Et constituísti eum super ópera mánuum tuárum."
+     ],
+     [
+      "Posuísti Dómine super caput ejus.",
+      "Corónam de lápide pretióso."
+     ],
+     [
+      "Magna est glória ejus in salutári tuo.",
+      "Glóriam et magnum decórem impónes super eum."
+     ]
+    ],
+    "resp": {
+     "1": [
+      "Stéphanus autem plenus grátia et fortitúdine,",
+      "Faciébat prodígia et signa magna in pópulo.",
+      [
+       "Cum esset plenus Spíritu sancto beátus Stéphanus."
+      ],
+      [
+       "Faciébat.",
+       false
+      ]
+     ],
+     "2": [
+      "Vidébant omnes Stéphanum, qui erant in concílio:",
+      "Et intuebántur vultum ejus, tamquam vultum ángeli stantis inter illos.",
+      [
+       "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia, et signa magna in pópulo."
+      ],
+      [
+       "Et intuebántur.",
+       false
+      ]
+     ],
+     "3": [
+      "Intuens in cælum beátus Stéphanus vidit glóriam Dei, et ait:",
+      "Ecce vídeo cælos apértos, et Fílium hóminis stantem A dextris virtútis Dei.",
+      [
+       "Cum autem esset Stéphanus plenus Spíritu sancto, inténdens in cælum, ait."
+      ],
+      [
+       "Ecce vídeo.",
+       "A dextris virtútis Dei."
+      ]
+     ],
+     "4": [
+      "Lapidábant Stéphanum invocántem, et dicéntem: Dómine Jesu Christe áccipe spíritum meum: et",
+      "Ne státuas illis hoc peccátum.",
+      [
+       "Pósitis autem génibus, beátus Stéphanus orábat, dicens."
+      ],
+      [
+       "Ne státuas illis hoc peccátum.",
+       false
+      ]
+     ],
+     "5": [
+      "Impetum fecérunt unanímiter in eum, et ejecérunt eum extra civitátem,",
+      "Invocántem, et dicéntem: Dómine áccipe spíritum meum.",
+      [
+       "Et testes deposuérunt vestiménta sua secus pedes adolescéntis, qui vocabátur Saulus: et lapidábant Stéphanum."
+      ],
+      [
+       "Invocántem.",
+       false
+      ]
+     ],
+     "6": [
+      "Stéphanus servus Dei, quem lapidábant Judæi, vidit cælos apértos: vidit, et introívit:",
+      "Beátus homo, cui cæli patébant.",
+      [
+       "Cum ígitur saxórum crepitántium túrbine quaterétur, inter æthéreos aulæ cæléstis sinus divína ei cláritas fulsit."
+      ],
+      [
+       "Beátus homo.",
+       "Beátus homo."
+      ]
+     ],
+     "7": [
+      "Impii super justum jactúram fecérunt, ut eum morti tráderent:",
+      "At ille gaudens suscépit lápides, ut mererétur accípere corónam glóriæ.",
+      [
+       "Continuérunt aures suas, et ímpetum fecérunt unanímiter in eum."
+      ],
+      [
+       "At ille gaudens.",
+       false
+      ]
+     ],
+     "8": [
+      "Patefáctæ sunt jánuæ cæli Christi Mártyri beáto Stéphano, qui in número Mártyrum invéntus est primus:",
+      "Et ídeo triúmphat in cælis coronátus.",
+      [
+       "Mortem enim, quam Salvátor dignátus est pro ómnibus pati, hanc ille primus réddidit Salvatóri."
+      ],
+      [
+       "Et ídeo.",
+       false
+      ]
+     ],
+     "9": [
+      "Sancte Dei pretióse Protomártyr Stéphane, qui virtúte caritátis circumfúltus úndique, Dóminum pro inimíco exorásti pópulo:",
+      "Funde preces Pro devóto tibi nunc collégio.",
+      [
+       "Ut tuo propitiátus intervéntu, Dóminus nos purgátos a peccátis jungat cæli cívibus."
+      ],
+      [
+       "Funde preces.",
+       "Pro devóto tibi nunc collégio."
+      ]
+     ]
+    },
+    "lessons": {
+     "1": "In diébus illis, crescénte número discipulórum, factum est murmur Græcórum advérsus Hebræos, eo quod despiceréntur in ministério quotidiáno víduæ eórum. Convocántes autem Duódecim multitúdinem discipulórum dixérunt: Non est æquum nos derelínquere verbum Dei, et ministráre mensis. Consideráte ergo, fratres, viros ex vobis boni testimónii septem, plenos Spíritu sancto, et sapiéntia, quos constituámus super hoc opus. Nos vero oratióni, et ministério verbi instántes érimus.",
+     "2": "Et plácuit sermo coram omni multitúdine. Et elegérunt Stéphanum, virum plenum fide, et Spíritu sancto, et Philíppum, et Próchorum, et Nicánorem, et Timónem, et Pármenam, et Nicoláum ádvenam Antiochénum. Hos statuérunt ante conspéctum Apostolórum: et orántes imposuérunt eis manus. Et verbum Dómini crescébat, et multiplicabátur númerus discipulórum in Jerúsalem valde: multa étiam turba sacerdótum obediébat fídei.",
+     "3": "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia et signa magna in pópulo. Surrexérunt autem quidam de synagóga, quæ appellátur Libertinórum, et Cyrenénsium, et Alexandrinórum, et eórum qui erant a Cilícia, et Asia, disputántes cum Stéphano: et non póterant resístere sapiéntiæ, et Spirítui, qui loquebátur. Tunc submisérunt viros, qui dícerent se audivísse eum dicéntem verba blasphémiæ in Móysen, et in Deum.",
+     "4": "Heri celebrávimus temporálem sempitérni Regis nostri natálem: hódie celebrámus triumphálem mílitis passiónem. Heri enim Rex noster trábea carnis indútus, de aula úteri virginális egrédiens, visitáre dignátus est mundum: hódie miles de tabernáculo córporis éxiens, triumphátor migrávit ad cælum. Ille, sempitérnæ Deitátis majestáte serváta, servíle cinctórium carnis assúmens, in hujus sæculi campum pugnatúrus intrávit: iste, depósitis corruptibílibus córporis induméntis, ad cæli palátium perénniter regnatúrus ascéndit.",
+     "5": "Ille descéndit carne velátus: iste ascéndit sánguine laureátus. Ascéndit iste, lapidántibus Judæis: quia ille descéndit, lætántibus Angelis. Glória in excélsis Deo, heri exsultántes sancti Angeli cantavérunt: hódie Stéphanum lætántes in suum consórtium suscepérunt. Heri Dóminus exívit de útero Vírginis: hódie miles egréssus est de ergástulo carnis. Heri Christus pro nobis pannis est involútus: hódie Stéphanus stola est ab eo immortalitátis indútus.",
+     "6": "Heri præsépis angústia Christum portávit infántem: hódie imménsitas cæli suscépit Stéphanum triumphántem. Solus descéndit Dóminus, ut multos eleváret: humiliávit se Rex noster, ut suos mílites exaltáret. Necessárium tamen nobis est, fratres, agnóscere quibus armis præcínctus Stéphanus sævítiam Judæórum pótuit superáre, ut ita meruísset felíciter triumpháre. Stéphanus ergo, ut nóminis sui corónam meruísset accípere, caritátem pro armis habébat, et per ipsam ubíque vincébat.",
+     "7": "Obsérva, juxta Apóstolum scribéntem ad Corínthios, vária esse dona discipulórum Christi: álios prophétas, qui ventúra prædícent: álios sapiéntes, qui novérunt quando débeant proférre sermónem: álios scribas in lege doctíssimos: ex quibus lapidátus est Stéphanus, Paulus occísus, crucifíxus Petrus, flagelláti in Actibus Apostolórum discípuli. Quærimus, quis sit iste Zacharías fílius Barachíæ: quia multos légimus Zacharías.",
+     "8": "In divérsis divérsa legi: et débeo singulórum opiniónes pónere. Alii Zacharíam fílium Barachíæ dicunt, qui in duódecim Prophétis undécimus est, patrísque in eo nomen conséntit: sed ubi occísus sit inter templum et altáre, Scriptúra non lóquitur; máxime cum tempóribus ejus vix ruínæ templi fúerint. Alii Zacharíam patrem Joánnis intélligi volunt, ex quibúsdam apocryphórum sómniis approbántes, quod proptérea occísus sit, quia Salvatóris prædicáret advéntum.",
+     "9": "Alii istum esse volunt Zacharíam, qui occísus est a Joas rege Juda inter templum et altáre, sicut Regum narrat história. Sed observándum quod ille Zacharías non sit fílius Barachíæ, sed fílius Joíadæ sacerdótis: unde et Scriptúra refert: Non fuit recordátus Joas patris ejus Joíadæ, quia sibi fecísset bona. Cum ergo et Zacharíam teneámus, et occisiónis conséntiat locus: quærimus quare Barachíæ dícitur fílius, et non Joíadæ? Barachías lingua nostra Benedíctus Dómini dícitur: et sacerdótis Joíadæ justítia hebræo nómine demonstrátur. In Evangélio quo utúntur Nazaræi, pro fílio Barachíæ, fílium Joíadæ reperímus scriptum."
+    },
+    "lesson_heads": {
+     "1": "In I. Nocturno. De Actibus Apostolórum. Lectio j. Cap. 6.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "In II. Nocturno. Sermo sancti Fulgéntii Epíscopi. (Serm. de S. Steph.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "In III. Nocturno. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 23.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "gospel7": "In illo témpore: Dicébat Jesus Scribis, et Pharisæis: Ecce ego mitto ad vos prophétas, et sapiéntes, et scribas, et ex illis occidétis, et crucifigétis, et ex eis flagellábitis in synagógis vestris. Et réliqua.",
+    "homily7": "Homilía sancti Hierónymi Presbyteri.",
+    "hymn": "Deus tuórum mílitum\nCoróna, sors et præmium,\nLaudes canéntes Mártyris\nAbsólve nexu críminis.\n\nHic nempe, mundi gáudia\nEt blandiménta nóxia\nCadúca rite députans,\nPervénit ad cæléstia.\n\nPœnas cucúrrit fórtiter\nEt sústulit viríliter:\nPro te profúndens sánguinem\nÆtérna dona póssidet.\n\nOb hoc precátu súpplici\nTe póscimus piíssime:\nIn hoc triúmpho Mártyris\nDimítte noxam sérvulis.\n\nGlória tibi Dómine\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen."
+   },
+   "laud": {
+    "ants": [
+     "Lapidavérunt Stéphanum, et ipse invocábat Dóminum dicens: Ne státuas illis hoc peccátum.",
+     "Lápides torréntis illi dulces fuérunt: ipsum sequúntur omnes ánimæ justæ.",
+     "Adhæsit ánima mea post te: quia caro mea lapidáta est pro te, Deus meus.",
+     "Stéphanus vidit cælos apértos, vidit, et introívit: beátus homo cui cæli patébant.",
+     "Ecce vídeo cælos apértos, et Jesum stantem a dextris Dei."
+    ],
+    "cap": [
+     "Act. 6",
+     "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia et signa magna in pópulo."
+    ],
+    "hymn": "Martyr Dei, qui únicum\nPatris sequéndo Fílium,\nVictis triúmphas hóstibus,\nVictor fruens cæléstibus:\n\nTui precátus múnere\nNostrum reátum dílue,\nArcens mali contágium,\nVitæ repéllens tædium.\n\nSolúta sunt jam víncula\nTui sacráti córporis:\nNos solve vinclis sæculi,\nAmóre Fílii Dei.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen.",
+    "vr": [
+     "Coróna áurea super caput ejus.",
+     "Expréssa signo sanctitátis."
+    ],
+    "bened": "Intuens in cælum beátus Stéphanus vidit glóriam Dei, et ait: Ecce vídeo cælos apértos, et Fílium hóminis stantem a dextris Dei.",
+    "commem": [
+     {
+      "title": "Memoria de Nativitate",
+      "ant": "Nésciens Mater Virgo virum péperit sine dolóre Salvatórem sæculórum: ipsum Regem angelórum sola Virgo lactábat úbere de cælo pleno.",
+      "vr": [
+       "Benedíctus qui venit in nómine Dómini.",
+       "Deus Dóminus, et illúxit nobis."
+      ],
+      "oratio": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum."
+     }
+    ]
+   },
+   "prime": {
+    "resp": "Jesu Christe.",
+    "vr": [
+     "Qui natus es de Vírgine María."
+    ]
+   },
+   "terce": {
+    "cap": [
+     "Act. 6",
+     "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia et signa magna in pópulo."
+    ],
+    "resp": [
+     "Glória et honóre coronásti eum Dómine,",
+     "Allelúia, allelúia.",
+     "Et constituísti eum super ópera mánuum tuárum.",
+     "Allelúia.",
+     "Glória et honóre."
+    ],
+    "vr": [
+     "Posuísti Dómine super caput ejus.",
+     "Corónam de lápide pretióso."
+    ]
+   },
+   "sext": {
+    "cap": [
+     "Act. 7.",
+     "Cum esset Stéphanus plenus Spíritu sancto, inténdens in cælum, vidit glóriam Dei, et Jesum stantem a dextris Dei."
+    ],
+    "resp": [
+     "Posuísti Dómine super caput ejus,",
+     "Allelúia, allelúia.",
+     "Corónam de lápide pretióso.",
+     "Allelúia.",
+     "Posuísti."
+    ],
+    "vr": [
+     "Magna est glória ejus in salutári tuo.",
+     "Glóriam et magnum decórem impónes super eum."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Act. 7.",
+     "Pósitis autem génibus, beátus Stéphanus clamávit voce magna dicens: Dómine ne státuas illis hoc peccátum."
+    ],
+    "resp": [
+     "Magna est glória ejus in salutári tuo,",
+     "Allelúia, allelúia.",
+     "Glóriam et magnum decórem impónes super eum.",
+     "Allelúia.",
+     "Magna est."
+    ],
+    "vr": [
+     "Coróna áurea super caput ejus.",
+     "Expréssa signo sanctitátis."
+    ]
+   },
+   "v2": {
+    "cap": [
+     "Act. 6.",
+     "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia et signa magna in pópulo."
+    ],
+    "hymn": "Deus tuórum mílitum\nCoróna, sors et præmium,\nLaudes canéntes Mártyris\nAbsólve nexu críminis.\n\nHic nempe, mundi gáudia\nEt blandiménta nóxia\nCadúca rite députans,\nPervénit ad cæléstia.\n\nPœnas cucúrrit fórtiter\nEt sústulit viríliter:\nPro te profúndens sánguinem\nÆtérna dona póssidet.\n\nOb hoc precátu súpplici\nTe póscimus piíssime:\nIn hoc triúmpho Mártyris\nDimítte noxam sérvulis.\n\nGlória tibi Dómine\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen.",
+    "vr": [
+     "Glória et honóre coronásti eum Dómine.",
+     "Et constituísti eum super ópera mánuum tuárum."
+    ],
+    "magn": "O quam gloriósus est beátus Stéphanus Martyr et Levíta, qui ante Apóstolos regna cæléstia possidére méruit, et ad Patris déxteram Fílium vidére!",
+    "commem": [
+     {
+      "title": "Memoria de S. Joanne",
+      "ant": "Valde honorándus est beátus Joánnes, qui supra pectus Dómini in cena recúbuit.",
+      "vr": [
+       "In omnem terram exívit sonus eórum.",
+       "Et in fines orbis terræ verba eórum."
+      ],
+      "oratio": "Ecclésiam tuam Dómine benignus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ illumináta doctrínis, ad dona pervéniat sempitérna. Per Christum."
+     },
+     {
+      "title": "Memoria de Nativitate",
+      "ant": "Gaudeámus omnes fidéles, Salvátor noster natus est in mundo: hódie procéssit proles magnífici gérminis, et persevérat pudor virginitátis.",
+      "vr": [
+       "Tamquam sponsus.",
+       "Dóminus procédens de thálamo suo."
+      ],
+      "oratio": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum"
+     }
+    ]
+   },
+   "al": [
+    "Ora pro nobis beáte Stéphane.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ],
+   "note": "Read from the page images (vol. 1, v1 pdf 834-840 (book pp. 748-754)) by the page reader; letters and accents set beside the same texts of the 1924 Breviary and of the eye-read files, every difference read on the page image (18 Dec 2026). The memoriae of II Vespers are those printed at the head of the next day ('In I. Vesperis')."
+  },
+  "nat-1227": {
+   "title": "S. Joánnis Apóstoli et Evangelístæ",
+   "rank": "Totum Duplex",
+   "pages": "v1 pdf 840-847 (book pp. 754-761)",
+   "oratio": "Ecclésiam tuam Dómine benígnus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ illumináta doctrínis, ad dona pervéniat sempitérna. Per Dóminum.",
+   "mat": {
+    "invit": "Adorémus regem Apostolórum: * Qui privilégio amóris Joánnem diléxit Apóstolum.",
+    "nants": [
+     [
+      "Joánnes, Apóstolus et Evangelísta, virgo est eléctus a Dómino, atque inter céteros magis diléctus.",
+      "Supra pectus Dómini Jesu recúmbens, Evangélii fluénta de ipso sacro Domínici péctoris fonte potávit.",
+      "Quasi unus de Paradísi flumínibus, Evangelísta Joánnes verbi Dei grátiam in toto terrárum orbe diffúdit."
+     ],
+     [
+      "In fervéntis ólei dólium missus Joánnes Apóstolus, divína se protegénte grátia, illæsus exívit.",
+      "Propter insuperábilem evangelizándi constántiam exsílio relegátus, divínæ visiónis et allocutiónis méruit crebra consolatióne relevári.",
+      "Occúrrit beáto Joánni, ab exsílio reverténti, omnis pópulus virórum ac mulíerum, clamántium et dicéntium: Benedíctus qui venit in nómine Dómini."
+     ],
+     [
+      "Appáruit caro suo Joánni Dóminus Jesus Christus cum discípulis suis, et ait illi: Veni dilécte mi ad me, quia tempus est ut epuléris in convívio meo cum frátribus tuis.",
+      "Expándens manus suas ad Deum dixit: Invitátus ad convívium tuum vénio, grátias agens, quia me dignátus es, Dómine Jesu Christe, ad tuas épulas invitáre: sciens quod ex toto corde meo desiderábam te.",
+      "Dómine súscipe me, ut cum frátribus meis sim, cum quibus véniens invitásti me: áperi mihi jánuam vitæ, et perduc me ad convívium epulárum tuárum: tu enim es Christus Fílius Dei vivi, qui præcépto Patris mundum salvásti: tibi grátias reférimus per infiníta sæculórum sæcula."
+     ]
+    ],
+    "nvr": [
+     [
+      "In omnem terram exívit sonus eórum.",
+      "Et in fines orbis terræ verba eórum."
+     ],
+     [
+      "Constítues eos príncipes super omnem terram.",
+      "Mémores erunt nóminis tui Dómine."
+     ],
+     [
+      "Nimis honoráti sunt amíci tui Deus.",
+      "Nimis confortátus est principátus eórum."
+     ]
+    ],
+    "resp": {
+     "1": [
+      "Valde honorándus est beátus Joánnes, qui supra pectus Dómini in cena recúbuit:",
+      "Cui Christus in cruce Matrem vírginem vírgini commendávit.",
+      [
+       "Virgo est eléctus a Dómino, atque inter céteros magis diléctus."
+      ],
+      [
+       "Cui Christus.",
+       false
+      ]
+     ],
+     "2": [
+      "Hic est discípulus ille, qui testimónium pérhibet de his, et scripsit hæc:",
+      "Et scimus, quia verum est testimónium ejus.",
+      [
+       "Fluénta Evangélii de ipso sacro Domínici péctoris fonte potávit."
+      ],
+      [
+       "Et scimus quia verum est.",
+       false
+      ]
+     ],
+     "3": [
+      "Hic est beatíssimus Evangelísta et Apóstolus Joánnes,",
+      "Qui privilégio amóris præcípui, céteris áltius A Dómino méruit honorári.",
+      [
+       "Hic est discípulus ille, quem diligébat Jesus: qui supra pectus Dómini in cena recúbuit."
+      ],
+      [
+       "Qui privilégio amóris præcípui.",
+       "A Dómino méruit honorári."
+      ]
+     ],
+     "4": [
+      "Qui vícerit, fáciam illum colúmnam in templo meo, dicit Dóminus:",
+      "Et scribam super eum nomen novum, et nomen civitátis novæ Jerúsalem.",
+      [
+       "Vincénti dabo édere de ligno vitæ, quod est in Paradíso Dei mei."
+      ],
+      [
+       "Et scribam.",
+       false
+      ]
+     ],
+     "5": [
+      "Diligébat autem eum Jesus, quóniam speciális prærogatíva castitátis amplióri dilectióne fécerat dignum:",
+      "Quia virgo eléctus ab ipso, virgo in ævum permánsit.",
+      [
+       "In cruce dénique moritúrus, huic Matrem vírginem vírgini commendávit."
+      ],
+      [
+       "Quia virgo eléctus ab ipso.",
+       false
+      ]
+     ],
+     "6": [
+      "Iste est Joánnes, qui supra pectus Dómini in cena recúbuit:",
+      "Beátus Apóstolus, cui reveláta sunt secréta cæléstia.",
+      [
+       "Iste est Joánnes, cui Christus in cruce Matrem vírginem vírgini commendávit."
+      ],
+      [
+       "Beátus Apóstolus.",
+       "Beátus Apóstolus."
+      ]
+     ],
+     "7": [
+      "In illa die suscípiam te servum meum: et ponam te sicut signáculum in conspéctu meo:",
+      "Quóniam ego elégi te, dicit Dóminus.",
+      [
+       "Esto fidélis usque ad mortem, et dabo tibi corónam vitæ."
+      ],
+      [
+       "Quóniam ego elégi te, dicit Dóminus.",
+       false
+      ]
+     ],
+     "8": [
+      "Cibávit illum Dóminus pane vitæ et intelléctus, et aqua sapiéntiæ salutáris potávit eum:",
+      "Et exaltávit eum apud próximos suos.",
+      [
+       "In médio ecclésiæ apéruit os ejus, et implévit eum spíritu sapiéntiæ et intelléctus."
+      ],
+      [
+       "Et exaltávit eum.",
+       false
+      ]
+     ],
+     "9": [
+      "In médio ecclésiæ apéruit os ejus,",
+      "Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus.",
+      [
+       "Jucunditátem et exsultatiónem thesaurizávit super eum."
+      ],
+      [
+       "Et implévit eum.",
+       "Et implévit eum."
+      ]
+     ]
+    },
+    "lessons": {
+     "1": "Quod fuit ab inítio, quod audívimus, quod vídimus óculis nostris, quod perspéximus, et manus nostræ contrectavérunt de verbo vitæ: et vita manifestáta est, et vídimus, et testámur, et annuntiámus vobis vitam ætérnam, quæ erat apud Patrem, et appáruit nobis: quod vídimus et audívimus, annuntiámus vobis, ut et vos societátem habeátis nobíscum, et socíetas nostra sit cum Patre, et cum Fílio ejus Jesu Christo.",
+     "2": "Et hæc scríbimus vobis ut gaudeátis, et gáudium vestrum sit plenum. Et hæc est annuntiátio, quam audívimus ab eo, et annuntiámus vobis: Quóniam Deus lux est, et ténebræ in eo non sunt ullæ. Si dixérimus quóniam societátem habémus cum eo, et in ténebris ambulámus, mentímur, et veritátem non fácimus. Si autem in luce ambulámus sicut et ipse est in luce, societátem habémus ad ínvicem, et sanguis Jesu Christi, Fílii ejus, emúndat nos ab omni peccáto.",
+     "3": "Si dixérimus quóniam peccátum non habémus, ipsi nos sedúcimus, et véritas in nobis non est. Si confiteámur peccáta nostra: fidélis est, et justus, ut remíttat nobis peccáta nostra, et emúndet nos ab omni iniquitáte. Si dixérimus quóniam non peccávimus: mendácem fácimus eum, et verbum ejus non est in nobis.",
+     "4": "Joánnes Apóstolus, quem Jesus amávit plúrimum, fílius Zebedæi, frater Jacóbi Apóstoli, quem Heródes post Passiónem Dómini decollávit, novíssimus ómnium scripsit Evangélium, rogátus ab Asiæ Epíscopis, advérsus Cerínthum, aliósque hæréticos, et máxime tunc Ebionitárum dogma consúrgens, qui ásserunt Christum ante Maríam non fuísse: unde et compúlsus est divínam ejus nativitátem edícere.",
+     "5": "Quartodécimo autem anno, secúndam post Nerónem persecutiónem movénte Domitiáno, in Patmos ínsulam relegátus, scripsit Apocalypsim, quam interpretátur Justínus Martyr, et Irenæus. Interfécto autem Domitiáno, et actis ejus ob nímiam crudelitátem a senátu rescíssis, sub Nerva príncipe rédiit Ephesum: ibíque usque ad Trajánum príncipem persevérans, totas Asiæ fundávit rexítque Ecclésias. Et conféctus sénio, sexagésimo octávo post Passiónem Dómini anno mórtuus, juxta eámdem urbem sepúltus est.",
+     "6": "Beátus Joánnes Evangelísta, cum Ephesi morarétur usque ad últimam senectútem, et vix inter discipulórum manus ad ecclésiam deferrétur, nec posset in plura verba vocem contéxere, nihil áliud per síngulas solébat proférre colléctas, nisi hoc: Filíoli dilígite altérutrum. Tandem discípuli et fratres, qui áderant, tædio affécti quod éadem semper audírent, dixérunt: Magíster, quare hoc semper lóqueris? Qui respóndit dignam Joánne senténtiam: Quia præcéptum Dómini est: et si solum fiat, súfficit.",
+     "7": "Duas vitas sibi divínitus prædicátas et commendátas novit Ecclésia: quarum una est in fide, áltera in spécie: una in témpore peregrinatiónis, áltera in æternitáte mansiónis: una in labóre, áltera in réquie: una in via, áltera in pátria: una in ópere actiónis, áltera in mercéde contemplatiónis. Una declínat a malo, et facit bonum: áltera nullum habet, a quo declínet, malum; et magnum habet, quo perfruátur, bonum. Una cum hoste pugnat, áltera sine hoste regnat.",
+     "8": "Una súbvenit indigénti: áltera ibi est, ubi nullum ínvenit indigéntem. Una aliéna peccáta, ut sua sibi ignoscántur, ignóscit: áltera nec pátitur quod ignóscat, nec facit quod sibi poscat ignósci. Una flagellátur malis, ne extollátur in bonis: áltera tanta plenitúdine grátiæ caret omni malo, ut sine ulla tentatióne supérbiæ cohæreat summo bono.",
+     "9": "Ergo una bona est, sed adhuc mísera: áltera mélior, et beáta. Ista significáta est per Apóstolum Petrum, illa per Joánnem. Tota hic ágitur ista usque in hujus sæculi finem, et illic ínvenit finem: différtur illa complénda post hujus sæculi finem, sed in futúro sæculo non habet finem. Ideo dícitur huic: Séquere me. De illo autem: Sic eum volo manére donec véniam, quid ad te? tu me séquere. Quid enim est hoc? Quantum sápio, quantum cápio, quid est hoc? nisi, Tu me séquere per imitatiónem, perferéndo temporália mala: ille máneat, donec sempitérna vénio redditúrus bona."
+    },
+    "lesson_heads": {
+     "1": "In I. Nocturno. Incipit Epístola prima beáti Joánnis Apóstoli. Lectio j. Cap. 1.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "In II. Nocturno. Ex libro sancti Hierónymi Presbyteri de Scriptóribus ecclesiásticis. Lectio iv.",
+     "5": "Lectio v.",
+     "6": "(Ex Comment. ejusdem in Epist. ad Galatas, lib. 3. c. 6.) Lectio vj.",
+     "7": "In III. Nocturno. Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 21.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "gospel7": "In illo témpore: Dixit Jesus Petro: Séquere me. Convérsus Petrus vidit illum discípulum, quem diligébat Jesus, sequéntem. Et réliqua.",
+    "homily7": "Homilía sancti Augustíni Epíscopi.",
+    "hymn": "Exsúltet cælum láudibus,\nResúltet terra gáudiis:\nApostolórum glóriam\nSacra canunt solémnia.\n\nVos sæcli justi júdices\nEt vera mundi lúmina\nVotis precámur córdium,\nAudíte preces súpplicum.\n\nQui cælum verbo cláuditis,\nSerásque ejus sólvitis,\nNos a peccátis ómnibus\nSólvite jussu, quæsumus.\n\nQuorum præcépto súbditur\nSalus, et languor ómnium,\nSanáte ægros móribus,\nNos reddéntes virtútibus.\n\nUt cum Judex advénerit\nChristus in fine sæculi,\nNos sempitérni gáudii\nFáciat esse cómpotes.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen."
+   },
+   "laud": {
+    "ants": [
+     "Hic est discípulus ille, qui testimónium pérhibet de his, et scimus quia verum est testimónium ejus.",
+     "Hic est discípulus meus: sic eum volo manére donec véniam.",
+     "Ecce puer meus eléctus, quem elégi: pósui super eum spíritum meum.",
+     "Sunt de hic stántibus, qui non gustábunt mortem, donec vídeant Fílium hóminis in regno suo.",
+     "Sic eum volo manére donec véniam: tu me séquere."
+    ],
+    "cap": [
+     "Eccli. 15.",
+     "Qui timet Deum fáciet bona: et qui cóntinens est justítiæ apprehéndet illam, et obviábit illi quasi mater honorificáta."
+    ],
+    "hymn": "Ætérna Christi múnera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLætis canámus méntibus.\n\nEcclesiárum príncipes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lúmina.\n\nDevóta sanctórum fides,\nInvícta spes credéntium,\nPerfécta Christi cáritas\nMundi triúmphat príncipem.\n\nIn his patérna glória,\nIn his volúntas Spíritus,\nExsúltat in his Fílius,\nCælum replétur gáudiis.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen.",
+    "vr": [
+     "Annuntiavérunt ópera Dei.",
+     "Et facta ejus intellexérunt."
+    ],
+    "bened": "Iste est Joánnes, qui supra pectus Dómini in cena recúbuit: beátus Apóstolus, cui reveláta sunt secréta cæléstia.",
+    "commem": [
+     {
+      "title": "Memoria de Nativitate",
+      "ant": "Nésciens Mater Virgo virum péperit sine dolóre Salvatórem sæculórum: ipsum Regem angelórum sola Virgo lactábat úbere de cælo pleno.",
+      "vr": [
+       "Benedíctus qui venit in nómine Dómini.",
+       "Deus Dóminus, et illúxit nobis."
+      ],
+      "oratio": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Christum."
+     },
+     {
+      "title": "Memoria de S. Stephano",
+      "ant": "Ecce vídeo cælos apértos, et Jesum stantem a dextris Dei.",
+      "vr": [
+       "Coróna áurea super caput ejus.",
+       "Expréssa signo sanctitátis."
+      ],
+      "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus natalitia celebrámus, qui novit étiam pro persecutóribus exoráre: Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit...."
+     }
+    ]
+   },
+   "prime": {
+    "resp": "Jesu Christe.",
+    "vr": [
+     "Qui natus es de Vírgine María."
+    ]
+   },
+   "terce": {
+    "cap": [
+     "Eccli. 15.",
+     "Qui timet Deum fáciet bona: et qui cóntinens est justítiæ apprehéndet illam, et obviábit illi quasi mater honorificáta."
+    ],
+    "resp": [
+     "In omnem terram exívit sonus eórum,",
+     "Allelúia, allelúia.",
+     "Et in fines orbis terræ verba eórum.",
+     "Allelúia.",
+     "In omnem terram."
+    ],
+    "vr": [
+     "Constítues eos príncipes super omnem terram.",
+     "Mémores erunt nóminis tui Dómine."
+    ]
+   },
+   "sext": {
+    "cap": [
+     "Eccli. 15.",
+     "Cibávit illum Dóminus pane vitæ et intelléctus, et aqua sapiéntiæ salutáris potávit illum."
+    ],
+    "resp": [
+     "Constítues eos príncipes super omnem terram,",
+     "Allelúia, allelúia.",
+     "Mémores erunt nóminis tui Dómine.",
+     "Allelúia.",
+     "Constítues eos."
+    ],
+    "vr": [
+     "Nimis honoráti sunt amíci tui Deus.",
+     "Nimis confortátus est principátus eórum."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Eccli. 15.",
+     "In médio ecclésiæ apéruit os ejus, et implévit eum Dóminus spíritu sapiéntiæ et intelléctus, et stolam glóriæ índuit eum."
+    ],
+    "resp": [
+     "Nimis honoráti sunt amíci tui Deus,",
+     "Allelúia, allelúia.",
+     "Nimis confortátus est principátus eórum.",
+     "Allelúia.",
+     "Nimis honoráti sunt."
+    ],
+    "vr": [
+     "Annuntiavérunt ópera Dei.",
+     "Et facta ejus intellexérunt."
+    ]
+   },
+   "v2": {
+    "cap": [
+     "Eccli. 15.",
+     "Qui timet Deum fáciet bona: et qui cóntinens est justitiæ apprehéndet illam, et obviábit illi quasi mater honorificáta."
+    ],
+    "hymn": "Exsúltet cælum láudibus,\nResúltet terra gáudiis:\nApostolórum glóriam\nSacra canunt solémnia.\n\nVos sæcli justi júdices\nEt vera mundi lúmina\nVotis precámur córdium,\nAudíte preces súpplicum.\n\nQui cælum verbo cláuditis,\nSerásque ejus sólvitis,\nNos a peccátis ómnibus\nSólvite jussu, quæsumus.\n\nQuorum præcépto súbditur\nSalus, et languor ómnium,\nSanáte ægros móribus,\nNos reddéntes virtútibus.\n\nUt cum Judex advénerit\nChristus in fine sæculi,\nNos sempitérni gáudii\nFáciat esse cómpotes.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen.",
+    "vr": [
+     "In omnem terram exívit sonus eórum.",
+     "Et in fines orbis terræ verba eórum."
+    ],
+    "magn": "In médio ecclésiæ apéruit os ejus, et implévit eum Dóminus spíritu sapiéntiæ et intelléctus, stoláque glóriæ índuit eum, allelúia, allelúia, allelúia.",
+    "commem": [
+     {
+      "title": "Memoria de SS. Innocentibus",
+      "ant": "Ambulábunt mecum in albis, quóniam digni sunt: et non delébo nómina córum de Libro vitæ.",
+      "vr": [
+       "Lætámini in Dómino, et exsultáte justi.",
+       "Et gloriámini omnes recti corde."
+      ],
+      "oratio": "Deus, cujus hodiérna die præcónium Innocéntes Mártyres, non loquéndo sed moriéndo, conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur. Per Christum."
+     },
+     {
+      "title": "Memoria de Nativitate",
+      "ant": "Gaudeámus omnes fidéles, Salvátor noster natus est in mundo: hódie procéssit proles magnífici gérminis, et persevérat pudor virginitátis.",
+      "vr": [
+       "Tamquam sponsus.",
+       "Dóminus procédens de thálamo suo."
+      ],
+      "oratio": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Christum."
+     },
+     {
+      "title": "Memoria de S. Stephano",
+      "ant": "Stéphanus vidit cælos apértos, vidit, et introívit: beátus homo, cui cæli patébant.",
+      "vr": [
+       "Glória et honóre coronásti eum Dómine.",
+       "Et constituísti eum super ópera mánuum tuárum."
+      ],
+      "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus natalítia celebrámus, qui novit étiam pro persecutóribus exoráre: Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit..."
+     }
+    ]
+   },
+   "al": [
+    "Valde honorándus est beátus Joánnes.",
+    "Qui supra pectus Dómini in cena recúbuit."
+   ],
+   "note": "Read from the page images (vol. 1, v1 pdf 840-847 (book pp. 754-761)) by the page reader; letters and accents set beside the same texts of the 1924 Breviary and of the eye-read files, every difference read on the page image (18 Dec 2026). The memoriae of II Vespers are those printed at the head of the next day ('In I. Vesperis')."
+  }
+ }
+}

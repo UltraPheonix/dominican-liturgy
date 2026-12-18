@@ -39,7 +39,7 @@ def take(rd,S):
                 if re.search(r'[^\w]*$',e_).group(0).strip()!=suf.strip(): dif.append(('punct',p_,e_))
         else:
             x=' '.join(a[i1:i2]); y=' '.join(seg[k1:k2]); dif.append(('w',x,y))
-            if (x,y) in KEEP or (x and not y and x.lower().strip(',.:;')=='allelúia'): out+=a[i1:i2]      # the page's words, read on the image
+            if (x,y) in KEEP or (x and not y): out+=a[i1:i2]      # the page's words (read on the image), or words the other text lacks
             else: out+=seg[k1:k2]       # the eye-read letters (the machine reading of the page drops letters and accents)
     return ' '.join(out),dif
 if __name__=='__main__':

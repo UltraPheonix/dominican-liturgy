@@ -304,7 +304,7 @@ def psref(num, lang):
     key = '%s.%s%s' % (shard, 'L' if lang == 'la' else 'E', num)
     if key not in SH.setdefault(shard, {}):
         if not os.path.isdir(DO):      # no copy of the old source here: the psalm as the 1909 psalter already gives it (psalter09.py writes it again)
-            f = os.path.join(OUT, 'psalter', shard + '.json'); OLD9.setdefault(shard, json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {})
+            f = os.path.join(REPO, 'data', 'office1909', 'psalter', shard + '.json'); OLD9.setdefault(shard, json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {})
             if key in OLD9[shard]: SH[shard][key] = OLD9[shard][key]; return '§' + key
         SH[shard][key] = '\n'.join(psalm_lines(num, lang))
     return '§' + key
@@ -2280,7 +2280,9 @@ def sec_comms9(lst, d, inv=None):
             if t.startswith('Si vero') and inv.day != 12: continue
         out.append(c)
     return out
-NOC_PS9 = {'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [None, 47, None], [95, 96, 97]],
+NATSS9 = ('nat-1226', 'nat-1227')     # the saints of the Christmas octave as vol. 1 prints them (fix/tempora_nat3.json)
+NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 33, 44], [46, 60, 63], [74, 96, 98]],   # 'Psalmi de Communi unius Martyris, pag. 39*' (v1 pdf 835); 'de Communi Apostolorum, pag. 27*' (pdf 841)
+           'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [None, 47, None], [95, 96, 97]],
            'nat-0106': [[28, 45, 46], [65, 71, 85], [94, 95, 96]], 'nat-0113': [[28, 45, 46], [65, 71, 85], [86, 95, 96]],
            'nat-inv': [[8, 18, 44], [47, 49, 71], [81, 97, 98]]}
 def inv_date9(y):
@@ -2343,7 +2345,7 @@ def proper9(d):
     if kk and re.fullmatch(r'tri[0-6]', kk) and kk in VT9: return easter9(d, kk, ent9(d))
     if kk == 'nat-0111' and inv_date9(d.year).day == 10: return None      # B. Gundisalvi transferred here (rubric in nat-0110)
     if kk == 'pt0-5' and any(RV.get(c['rank'] or '', 0) >= 3 for c in ECAL.get(d, [])): return None    # precedence with a Duplex feast of the day: not decided here
-    ok = kk in ('nat-1224', 'nat-1225', 'nat-1230', 'nat-0101', 'nat-0105', 'nat-0106', 'nat-inv', 'nat-0113', 'pent39', 'pent49', 'pent56', 'pent60', 'pt0-5') \
+    ok = kk in NATSS9 or kk in ('nat-1224', 'nat-1225', 'nat-1230', 'nat-0101', 'nat-0105', 'nat-0106', 'nat-inv', 'nat-0113', 'pent39', 'pent49', 'pent56', 'pent60', 'pt0-5') \
         or kk in OCTEP9 or (kk and re.fullmatch(r'pent5[0-5]', kk) and kk in VT9)
     if not ok: return None
     e = ent9(d)
@@ -2362,7 +2364,7 @@ def proper9(d):
     if kk == 'nat-1230': src = _merge9({h: VT9['nat-1230-dom'].get(h) for h in ('terce', 'sext', 'none')}, {'prime': e.get('prime') or {}}); la = dict(little_ants9(VT9['nat-1230-dom']), Prima=g9(e, 'laud', 'ant'))
     orat = e.get('oratio') or g9(e, 'laud', 'oratio')
     pal = alle9(d)
-    H['Prima'] = prime9(d, ss, src, la.get('Prima'), quicumque=(w == 0 or kk == 'pent56'), dox=dox, alle=pal)
+    H['Prima'] = prime9(d, ss, src, la.get('Prima'), quicumque=((w == 0 and kk not in NATSS9) or kk == 'pent56'), dox=dox, alle=pal)
     for h in ('Tertia', 'Sexta', 'Nona'):
         hov = hy9t(g9(e, 'terce', 'hymn')) if (h == 'Tertia' and g9(e, 'terce', 'hymn')) else None
         H[h] = little9(d, ss, src, h, la.get(h), orat, dox=dox, laudcap=laudcap, hymn_override=hov)
@@ -2395,6 +2397,8 @@ def vespers_compl9(d, ss, kk, e, w):
     vc = list(sec_comms9(V2.get('commem'), d, inv_date9(d.year))) + comm_for9(e, 'v2', d)
     if kk == 'nat-1225':
         V = vesp2_9(d, ss, e, kk, [[109], [110], [111], [129], [131]], ants=V2.get('ants'), alle=False, comms=vc, cap_from=e.get('v1'))
+    elif kk in NATSS9:     # 'AD II. VESPERAS. Psalmi et Antiphonæ de Nativitate, pag. 214.' (v1 pdf 840, 846)
+        V = vesp2_9(d, ss, e, kk, [[109], [110], [111], [129], [131]], ants=g9(VT9['nat-1225'], 'v2', 'ants'), alle=False, comms=comm_for9(e, 'v2', d))
     elif kk == 'nat-1230':
         V = [lib_row('incipit', lambda t, l: laus(t, l, ss))] + psalm_rows([[109], [110], [111], [129], [131]], g9(VT9['nat-1225'], 'v2', 'ants'))
         V.append(note9('Capitulum, Hymnus et quæ sequuntur de j. Vesperis S. Silvestri, ut die xxxj. Decembris notatum est.'))

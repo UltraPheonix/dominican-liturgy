@@ -145,7 +145,7 @@ def parts(L):
         while x and not x[-1][0].strip(): x.pop()
     return [x for x in out if x]
 def main():
-    check = '--check' in sys.argv; verb = '-v' in sys.argv; base = R + '/data/office1909'
+    check = '--check' in sys.argv; verb = '-v' in sys.argv; base = os.environ.get('F9_BASE') or R + '/data/office1909'
     C = json.load(open(base + '/common.json', encoding='utf-8')); W = collections.Counter()
     if C.get('_fin'): print('finish09: done already'); return
     # English of the same Latin in the 1954 Office
