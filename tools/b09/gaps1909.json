@@ -2750,17 +2750,6 @@
 "after": "Incipit"
 },
 {
-"date": "2027-04-08",
-"day": "S. Ambrósii Ep. Conf. et Eccl. Doct. (translatum) ~ Totum Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
-},
-{
 "date": "2027-04-11",
 "day": "S. Leónis Magni Papæ, Conf. et Eccl. Doct. ~ Totum Duplex",
 "hour": "Matutinum",
@@ -2770,17 +2759,6 @@
 "heading": "Lectio j",
 "before": "℟. Amen.",
 "after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2027-04-11",
-"day": "S. Leónis Magni Papæ, Conf. et Eccl. Doct. ~ Totum Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
 },
 {
 "date": "2027-04-12",
@@ -2858,17 +2836,6 @@
 "heading": "Capitulum",
 "before": "",
 "after": ""
-},
-{
-"date": "2027-04-14",
-"day": "B. Petri Gonzalez Conf. O.P. ~ Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
 },
 {
 "date": "2027-04-15",
@@ -4105,17 +4072,6 @@
 {
 "date": "2027-05-02",
 "day": "S. Athanásii Ep. Conf. et Eccl. Doct. ~ Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
-},
-{
-"date": "2027-05-02",
-"day": "S. Athanásii Ep. Conf. et Eccl. Doct. ~ Duplex",
 "hour": "Vespera",
 "row": 11,
 "line": 2,
@@ -4563,17 +4519,6 @@
 "heading": "Oratio",
 "before": "Orémus.",
 "after": "Conclusio"
-},
-{
-"date": "2027-05-09",
-"day": "S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct. ~ Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
 },
 {
 "date": "2027-05-09",

@@ -2938,8 +2938,7 @@ for _a, _b in (('evang', 'apost'), ('mart', 'mart_pont'), ('doct', 'conf_pont'),
 # the pieces each Common's not_ok names (COMMONS_EYEPASS.md): they stay 'in præparatione'
 NOTOK_C9 = {'Commune unius vel plurium Apostolorum': [('mat', 'nvr', 0)], 'Commune unius Doctoris': [('mat', 'lesson_heads', '4'), ('mat', 'lessons', '9')],
             'Commune unius Virginis Martyris': [('v1', 'magn')], 'Commune unius nec Virginis nec Martyris': [('mat', 'lessons', '6'), ('mat', 'lessons', '7')],
-            'Commune unius Evangelistæ Tempore Paschali': [('v1', 'cap'), ('laud', 'cap'), ('terce', 'cap'), ('v2', 'cap')],
-            'Commune unius Confessoris Tempore Paschali': [('laud', 'bened')]}
+            'Commune unius Evangelistæ Tempore Paschali': [('v1', 'cap'), ('laud', 'cap'), ('terce', 'cap'), ('v2', 'cap')]}
 NOTOK_HY9 = {'Exsúltet cælum láudibus'}     # Apostles: a worn mark in stanza 2 (not_ok)
 ALLE2_9 = '℟℟. ad Horas cum duplici Allelúia dicantur in festis Totis Duplicibus et infra Octavas Solemnes extra Septuagesimam.'   # Commune Apostolorum, p. 26*
 def _nce9(t, c):
