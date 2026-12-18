@@ -3122,12 +3122,15 @@ def _own_lessons9(title):
     """the lesson numbers the machine reading found printed in the feast itself (not yet read by eye)"""
     if title in PLAIN9: return set(PLAIN9[title].get('own_lessons') or [])
     return {x.get('n') for x in (PROP.get(title) or {}).get('lessons', []) if isinstance(x.get('n'), int)}
+TPFORM9 = {'S. Gabriélis Archángeli'}     # feasts whose Paschal form (fix files, '— Tempore Paschali') replaces the other in Paschal time
 def feast9(d, FX):
     """the feast's Office from the eye files: its Common, then its own pieces (flat keys of the fix files) over it"""
     title = re.sub(r'\s*\(translatum\)', '', FX['fe']['title']); key = (d, title)
     if key in FE9: return FE9[key]
     tp = tp_of(d); cn = FX['cn']; E = eye_common9(cn, tp)
     X = dict(PFIX.get(title) or {}); no = set(X.get('not_ok') or [])
+    if tp and title in TPFORM9 and isinstance(PFIX.get(title + ' — Tempore Paschali'), dict):     # 'TEMPORE PASCHALI, in festo S. Gabrielis fiat Officium ut infra notatum est' (vol. 1 p. 1006)
+        X.update({k: v for k, v in PFIX[title + ' — Tempore Paschali'].items() if k not in ('title', 'pages', 'note', 'not_ok')}); no = set(X.get('not_ok') or [])
     E['_full'] = FX['fe']['rank'] != 'Tres Lectiones' and (not tp or 'mat.nants' in X or 'mat.nants1' in X or any(str(n) in (X.get('lessons') or {}) for n in range(4, 10)))
     E['_pasch_full'] = bool(tp and E['_full']); E['_own_nants1'] = X.get('mat.nants1'); E['_feast_resp_own'] = bool(X.get('resp'))
     PF_ = (PASCH9.get('forms') or {}).get(title) if tp else None

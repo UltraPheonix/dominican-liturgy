@@ -1,0 +1,262 @@
+{
+ "_about": "Wholly proper Offices (no Common of their own) switched on from their eye-read entries: 'common' = the Common the builder takes for what the page sends elsewhere (as fix/s_proper.json), with the page's own references. 18 Dec 2026.",
+ "SS. Angelórum Custódum": {
+  "common": "apost",
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   137
+  ],
+  "v2.cap": "Ecce ego mittam., ut in j. Vesperis, pag. 841.",
+  "v2.hymn": "Custódes hóminum., ut in j. Vesperis, pag. 842.",
+  "rubrics_v2": "II Vespers (vol. 2 p. 852): 'Psalmi ut in Festo S. Michaelis ad ij. Vesperas, pag. 822. Super Psalmos Aña Angelis suis., Capitulum Ecce ego mittam. et Hymnus Custódes hóminum., ut in j. Vesperis, hujus Festi, pag. 841. et pag. 842.'",
+  "tert": {
+   "rb": [
+    "Stetit Angelus juxta aram templi,",
+    "Allelúia, allelúia.",
+    "Habens thuríbulum áureum in manu sua.",
+    "Allelúia.",
+    "Stetit."
+   ],
+   "vr": [
+    "Ascéndit fumus arómatum in conspéctu Dómini.",
+    "De manu Angeli."
+   ],
+   "cap": "Ecce ego mittam. ut in Laudibus."
+  },
+  "sext": {
+   "cap": [
+    "Exodi 23.",
+    "Nec contemnéndum putes: quia non dimíttet cum peccáveris, et est nomen meum in illo."
+   ],
+   "rb": [
+    "Ascéndit fumus arómatum in conspéctu Dómini,",
+    "Allelúia, allelúia.",
+    "De manu Angeli.",
+    "Allelúia.",
+    "Ascéndit."
+   ],
+   "vr": [
+    "In conspéctu Angelórum psallam tibi Deus meus.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Exodi 23.",
+    "Si audíeris vocem ejus, et féceris ómnia quæ loquor, inimícus ero inimícis tuis, et afflígam affligéntes te: præcedétque te Angelus meus."
+   ],
+   "rb": [
+    "In conspéctu Angelórum psallam tibi Deus meus,",
+    "Allelúia, allelúia.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo.",
+    "Allelúia.",
+    "In conspéctu."
+   ],
+   "vr": [
+    "Adoráte Deum.",
+    "Omnes Angeli ejus."
+   ]
+  }
+ },
+ "Apparítio S. Michaélis Archángeli": {
+  "ut_in_festo": "S. Michaélis Archángeli",
+  "lessons": {
+   "1": "Aspiciebam donec throni pósiti sunt, et Antíquus diérum sedit: vestiméntum ejus cándidum quasi nix, et capílli cápitis ejus quasi lana munda: thronus ejus flammæ ignis: rotæ ejus ignis accénsus. Flúvius ígneus, rapidúsque egrediebátur a fácie ejus. Míllia míllium ministrábant ei, et décies míllies centéna míllia assistébant ei: judícium sedit, et libri apérti sunt. Aspiciébam propter vocem sermónum grándium, quos cornu illud loquebátur: et vidi quóniam interfécta esset béstia, et perísset corpus ejus, et tráditum esset ad comburéndum igni.",
+   "2": "Hæc dicit Dóminus Deus: Tu signáculum similitúdinis, plenus sapiéntia, et perféctus decóre, in delíciis paradísi Dei fuísti: omnis lapis pretiósus operiméntum tuum: sárdius, topázius, et jaspis, chrysólithus, et onyx, et beryllus, sapphírus, et carbúnculus, et smarágdus: aurum opus decóris tui: et forámina tua in die, qua cónditus es, præparáta sunt. Tu Cherub exténtus, et prótegens, et pósui te in monte sancto Dei, in médio lápidum ignitórum ambulásti. Perféctus in viis tuis a die conditiónis tuæ.",
+   "3": "Et factum est prœlium magnum in cælo: Míchael, et Angeli ejus prœliabántur cum dracóne, et draco pugnábat, et ángeli ejus: et non valuérunt, neque locus invéntus est eórum ámplius in cælo. Et projéctus est draco ille magnus, serpens antíquus, qui vocátur Diábolus et Sátanas, qui sedúcit univérsum orbem: et projéctus est in terram, et ángeli ejus cum illo missi sunt. Et audívi vocem magnam in cælo dicéntem: Nunc facta est salus, et virtus, et regnum Dei nostri, et potéstas Christi ejus: quia projéctus est accusátor fratrum nostrórum, qui accusábat illos ante conspéctum Dei nostri die ac nocte.",
+   "4": "Gelasio Primo Pontífice Máximo, in Apúlia in vértice Gargáni montis, ad cujus radíces íncolunt Sipontíni, Archángeli Michaélis fuit illústris apparítio. Factum est enim, ut ex grégibus armentórum Gargáni, cujúsdam taurus longe discéderet: quem diu conquisítum, in áditu spelúncæ hæréntem invenérunt. Cum vero quidam ex illis, ut taurum confígeret, sagíttam emisísset, retórta sagítta in ipsum récidit sagittárium.",
+   "5": "Quæ res cum præséntes, ac deínceps céteros tanto timóre affecísset, ut ad eam spelúncam própius accédere nemo audéret, Sipontíni Epíscopum consúlunt: qui, indícto trium diérum jejúnio, et oratióne, rem a Deo respóndit quæri oportére. Post tríduum Míchael Archángelus Epíscopum monet in sua tutéla esse eum locum, eóque indício demonstrásse, velle ibi cultum Deo in sui et Angelórum memóriam adhibéri.",
+   "6": "Quare Epíscopus una cum cívibus ad eam spelúncam ire pergit. Quam cum in templi cujúsdam similitúdinem conformátam vidíssent, locum illum divínis offíciis celebráre cœpérunt: qui multis póstea miráculis illustrátus est. Hodiérnus ígitur dies Archángeli Michaélis Apparitióni consecrátus est.",
+   "7": "Post invéntum statérem, post tribúta réddita, quid sibi vult Apostolórum repentína interrogátio, Quis putas, major est in regno cælórum? Quia víderant pro Petro et Dómino idem tribútum rédditum, ex æqualitáte prétii arbitráti sunt Petrum ómnibus Apóstolis esse prælátum, qui in redditióne tribúti Dómino fúerat comparátus: ídeo intérrogant quis major sit in regno cælórum?",
+   "8": "Nisi efficiámini sicut párvuli, non intrábitis in regnum cælórum. Non præcípitur Apóstolis ut ætátem hábeant parvulórum, sed ut innocéntiam: et quod illi per annos póssident, hi possídeant per indústriam: ut malítia, non sapiéntia, párvuli sint. Quicúmque ergo humiliáverit se sicut párvulus iste, hic est major in regno cælórum. Sicut iste párvulus (cujus vobis exémplum tríbuo) non persevérat in iracúndia, non læsus méminit, non videns pulchram mulíerem delectátur, non áliud cógitat et áliud lóquitur: sic et vos, nisi talem habuéritis innocéntiam et ánimi puritátem, non potéritis regnum cælórum intráre.",
+   "9": "Videte ne contemnátis unum ex his pusíllis: quia Angeli eórum in cælis semper vident fáciem Patris mei. Magna dígnitas animárum, ut unaquæque hábeat ab ortu nativitátis in custódiam sui Angelum delegátum. Unde légimus in Apocalypsi Joánnis: Angelo Ephesi, et reliquárum Ecclesiárum scribe hæc. Apóstolus quoque præcipit velári cápita feminárum in Ecclésiis propter Angelos."
+  },
+  "resp": {
+   "1": [
+    "Factum est siléntium in cælo, dum commítteret bellum draco cum Michaéle Archángelo: audíta est vox míllia míllium dicéntium: Salus, honor et virtus",
+    "Omnipoténti Deo.",
+    [
+     "Míllia míllium ministrábant ei, et décies centéna míllia assistébant ei."
+    ],
+    [
+     "Omnipoténti Deo.",
+     false
+    ]
+   ],
+   "2": [
+    "Stetit Angelus juxta aram templi, habens thuríbulum áureum in manu sua: et data sunt ei incénsa multa.",
+    "Et ascéndit fumus arómatum de manu Angeli in conspéctu Dómini.",
+    [
+     "Factum est siléntium in cælo: et accépit Angelus thuríbulum, et implévit illud de igne altáris."
+    ],
+    [
+     "Et ascéndit fumus arómatum.",
+     false
+    ]
+   ],
+   "3": [
+    "Hic est Míchael Archángelus, Princeps milítiæ Angelórum:",
+    "Cujus honor præstat benefícia populórum, Et orátio perdúcit ad regna cælórum.",
+    [
+     "Archángele Christi, per grátiam quam meruísti, te deprecámur ut erípias nos a láqueo mortis."
+    ],
+    [
+     "Cujus honor præstat.",
+     "Et orátio perdúcit ad regna cælórum."
+    ]
+   ],
+   "4": [
+    "Venit Míchael Archángelus cum multitúdine Angelórum, cui trádidit Deus ánimas Sanctórum:",
+    "Ut perdúcat eas in Paradísum exsultatiónis.",
+    [
+     "Data est potéstas Archángelo Michaéli super ánimas Sanctórum."
+    ],
+    [
+     "Ut perdúcat eas.",
+     false
+    ]
+   ],
+   "5": [
+    "Archángeli Michaélis interventióne suffúlti, te Dómine deprecámur",
+    "Ut quos honóre proséquimur contingámus et mente.",
+    [
+     "Perpétuum nobis Dómine tuæ miseratiónis præsta subsídium, quibus et angélica præstitísti suffrágia non deésse."
+    ],
+    [
+     "Ut quos honóre proséquimur.",
+     false
+    ]
+   ],
+   "6": [
+    "Fidélis sermo, et omni acceptióne dignus: Míchael Archángelus pugnávit cum diábolo:",
+    "Grátia Dei ille victor in cælis éxstitit, Et illi hosti antíquo pátuit ruína magna.",
+    [
+     "Gaudent Angeli, lætántur Archángeli, et colláudant in cælis Fílium Dei."
+    ],
+    [
+     "Grátia Dei.",
+     "Et illi hosti antíquo."
+    ]
+   ],
+   "7": [
+    "In conspéctu géntium nolíte timére: vos enim in córdibus vestris adoráte, et timéte Dóminum:",
+    "Angelus enim ejus vobíscum est.",
+    [
+     "Cantáte ei cánticum novum: bene psállite ei in vociferatióne."
+    ],
+    [
+     "Angelus enim ejus vobíscum est.",
+     false
+    ]
+   ],
+   "8": [
+    "In conspéctu Angelórum psallam tibi, et adorábo ad templum sanctum tuum,",
+    "Et confitébor nómini tuo Dómine.",
+    [
+     "Deus meus es tu, et confitébor tibi: Deus meus es tu, et exaltábo te."
+    ],
+    [
+     "Et confitébor nómini tuo Dómine.",
+     false
+    ]
+   ],
+   "9": [
+    "Te sanctum Dóminum in excélsis laudant omnes Angeli dicéntes:",
+    "Te decet laus Et honor Dómine.",
+    [
+     "Chérubim quoque et Séraphim Sanctus proclámant, et omnis cælicus ordo dicéntes."
+    ],
+    [
+     "Te decet laus.",
+     "Et honor Dómine."
+    ]
+   ]
+  },
+  "lesson_heads": {
+   "1": "De Daniéle Prophéta. Lectio j. Cap. 7.",
+   "2": "De Ezechiéle Prophéta. Lectio ij. Cap. 28.",
+   "3": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio iij. Cap. 12.",
+   "4": "(Ex Romano Breviario.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 18.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Accessérunt discípuli ad Jesum, dicéntes: Quis putas, major est in regno cælórum? Et réliqua.",
+  "homily7": "Homilía sancti Hierónymi Presbyteri. (Lib. 3. Comm. in c. 18. Matth.)",
+  "rubrics": [
+   "Vol. 2 p. 452 (pdf 534): 'Omnia quæ hic notata non sunt fiant sicut in præcipuo festo S. Michaelis, die xxix. Septembris.' Own: the II Nocturn (Lectio iv-vj, R. iv-vj)."
+  ],
+  "common": "apost"
+ },
+ "S. Gabriélis Archángeli": {
+  "common": "apost",
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   116
+  ],
+  "v2.cap": "Vidi Angelum Dei., ut in j. Vesperis, pag. 993.",
+  "v2.hymn": "Gabriélem venerémur., ut in j. Vesperis, pag. 993.",
+  "v2.vr": [
+   "Appáruit in templo Angelus Dómini.",
+   "Stans a dextris altáris incénsi."
+  ]
+ },
+ "S. Gabriélis Archángeli — Tempore Paschali": {
+  "tert": {
+   "rubric": "Capitulum Vidi Angelum Dei. ut in Laudibus.",
+   "rb": [
+    "Stetit Angelus juxta aram templi,",
+    "Allelúia, allelúia.",
+    "Habens thuríbulum áureum in manu sua.",
+    "Allelúia.",
+    "Stetit Angelus."
+   ],
+   "vr": [
+    "Ascéndit fumus arómatum in conspéctu Dómini, allelúia.",
+    "De manu Angeli, allelúia."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Apoc. 17.",
+    "Venit ad me unus de septem Angelis, et locútus est ad me dicens: Veni, et osténdam tibi damnatiónem meretrícis magnæ, cum qua fornicáti sunt reges terræ."
+   ],
+   "rb": [
+    "Ascéndit fumus arómatum in conspéctu Dómini,",
+    "Allelúia, allelúia.",
+    "De manu Angeli.",
+    "Allelúia.",
+    "Ascéndit fumus arómatum."
+   ],
+   "vr": [
+    "In conspéctu Angelórum psallam tibi Deus meus, allelúia.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo, allelúia."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Apoc. 18.",
+    "Post hæc vidi Angelum Dei fortem descendéntem de cælo, habéntem potestátem magnam: et terra illumináta est a glória ejus."
+   ],
+   "rb": [
+    "In conspéctu Angelórum psallam tibi Deus meus,",
+    "Allelúia, allelúia.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo.",
+    "Allelúia.",
+    "In conspéctu."
+   ],
+   "vr": [
+    "Adoráte Deum, allelúia.",
+    "Omnes Angeli ejus, allelúia."
+   ]
+  }
+ }
+}
