@@ -2147,6 +2147,17 @@ def ent9(d):
         if M.get('ante_laudes_vr'): base['al'] = M['ante_laudes_vr']
         base['mat'] = {x: F['mat'][x] for x in ('hymn', 'nants', 'npsalms', 'nvr') if x in F['mat']}    # 'Hymnus Ætérne Rex altíssime.'; 'IN NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Festo'
         e['v2'] = {}; e.pop('v1', None)
+        sun = d - datetime.timedelta(days=4)
+        if any(RV.get(c.get('rank') or '', 0) >= RV.get('Duplex', 99) and not c.get('_vot') for c in ECAL.get(sun, [])):     # the Sunday within the octave kept a feast (three lessons in Paschaltide): its homily was not read. 'Si Homilia Dominicæ infra
+            # Octavam Ascensionis lecta non fuerit, neque Feria sexta subsequenti legi possit, in ipsa die Octava Ascensionis duæ primæ Lectiones dicantur
+            # de Homilia ipsius Dominicæ, ut notatum est pag. 547 ... Tertia vero Lectio erit ut supra' (v1 pdf 638; so read, Joseph 18 Dec 2026)
+            S_ = (VT9.get('pent42') or {}).get('mat') or {}
+            M = json.loads(json.dumps(M)); L_ = M.setdefault('lessons', {}); H_ = M.get('lesson_heads') if isinstance(M.get('lesson_heads'), dict) else {}
+            L_['1'] = S_['lessons']['1']; L_['2'] = S_['lessons']['2']
+            H_ = dict(H_); H_['1'] = (S_.get('lesson_heads') or {}).get('1') or H_.get('1'); H_['2'] = 'Lectio ij.'; M['lesson_heads'] = H_
+            for x in ('gospel1', 'homily1', 'gospel_1', 'homily_head_1'):
+                if S_.get(x): M[x] = S_[x]
+            e['_homdom'] = True
         e = _merge9(base, e); e['mat'] = _merge9(base['mat'], M)
     if k in CCOCT9 and k in VT9:     # Corpus Christi octave, v2 pdf 270-284
         e = ccoct9(k, e)
