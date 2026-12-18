@@ -497,11 +497,16 @@ TEMPLATE = '''<!DOCTYPE html>
 </body>
 </html>
 '''
-for book in ('rub', 'caer'):
+def main():
+  for book in ('rub', 'caer'):
     p, N = page(book)
     open(os.path.join(ROOT, BOOK[book]['file']), 'w', encoding='utf8').write(p)
     print(BOOK[book]['file'], len(p), N, 'chapters')
-import json
-open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
+  import json
+  open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
     '/* The rubrics of the Missale O.P. (1939) in English, by paragraph (ids as in rubrics.html), as HTML with the prayers in bold; built by tools/rubrics/build_rubrics.py.\n'
     '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + json.dumps(RUBTEXT, ensure_ascii=False, separators=(',', ':')) + ';\n')
+
+# tools/office/rubrics/brevrub_page.py imports this file for the page's frame (TEMPLATE, CSS) without writing these pages
+if __name__ == '__main__':
+    main()

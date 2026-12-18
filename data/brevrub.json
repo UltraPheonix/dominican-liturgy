@@ -1,5 +1,5 @@
 {
-"_note": "Machine reading of the Breviaries (laptop, dots.mocr), not yet checked against the books; English: AI translation, labelled. Built by tools/office/rubrics/brevrub.py. English: AI translations supplied by Joseph (13 Dec 2026), kept only where the Latin they were made from matches this reading.",
+"_note": "Sections marked \"checked\": \"image\" were read on the page images and carry a full English translation (tools/office/rubrics/text/*.txt); the rest is the machine reading of the Breviaries (laptop, dots.mocr), not yet checked against the books, with AI English where there is any. Built by tools/office/rubrics/brevrub_page.py.",
 "1909": {
 "title": "Rubricæ generales tam de Tempore quam de Sanctis juxta ritum Breviarii FF. Sac. Ord. Prædicatorum",
 "source": "Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909), vol. 1, pp. xxxviiij–lxv",
