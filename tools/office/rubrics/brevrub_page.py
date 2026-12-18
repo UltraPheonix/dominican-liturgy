@@ -107,7 +107,7 @@ def load_text(path):
 def merged():
     d = json.load(open(JSON, encoding='utf-8'))
     for f in sorted(glob.glob(os.path.join(TEXT, '*.txt'))):
-        ed, sec = re.match(r'(\d{4})-([IVXL]+|MOD)\.txt$', os.path.basename(f)).groups()
+        ed, sec = re.match(r'(\d{4})-([IVXL]+|MOD|NOT|TAB)\.txt$', os.path.basename(f)).groups()
         sid, la, en, paras, machine = load_text(f)
         assert sid == sec, f
         secs = d[ed]['sections']
@@ -126,14 +126,14 @@ def merged():
 
 ROM = dict(I=1, V=5, X=10, L=50)
 def RANK(sid):
-    if sid == 'MOD': return 999
+    if sid in ('TAB', 'NOT', 'MOD'): return {'TAB': 997, 'NOT': 998, 'MOD': 999}[sid]   # 1924: the two Tables, their Notanda, the Modus terminandi
     n = 0
     for a, b in zip(sid, sid[1:] + ' '):
         n += -ROM[a] if b != ' ' and ROM[b] > ROM[a] else ROM[a]
     return n
 
 def SEC(s):   # the section's label as printed: "§ X"; the closing Modus terminandi Orationes has none
-    return '' if s['id'] == 'MOD' else '§ ' + s['id']
+    return '' if s['id'] in ('MOD', 'NOT', 'TAB') else '§ ' + s['id']
 
 def ids(ed, sec):
     """the paragraphs' ids: #1909-X-2; one with no number #1909-X-0 (before the first) or #1909-X-2b, -2c (after n. 2)"""
@@ -189,11 +189,15 @@ def pair(ed, sec, p, pid):
     if num and not num.isdigit(): num = ''
     cn = num or (re.sub(r'^.*-(\d+)$', r'\1', pid) if re.search(r'-\d+$', pid) else '')
     if cn == '0': cn = ''          # an opening line before n. 1 (#1924-XXV-0) is cited by its section alone
-    cite = ('Rubr. gen. %s, %s%s, p. %s' % (ed, SEC(sec), (' n. ' + cn) if cn else '', p.get('page') or '?') if sec['id'] != 'MOD'
-            else 'Breviarium %s, Modus terminandi Orationes, p. %s' % (ed, p.get('page') or '?'))
+    cite = ('Rubr. gen. %s, %s%s, p. %s' % (ed, SEC(sec), (' n. ' + cn) if cn else '', p.get('page') or '?') if sec['id'] not in ('MOD', 'NOT', 'TAB')
+            else 'Breviarium %s, %s%s, p. %s' % (ed, {'MOD': 'Modus terminandi Orationes', 'NOT': 'Notanda in Tabellis', 'TAB': 'Tabellæ'}[sec['id']], (' n. ' + cn) if cn and sec['id'] == 'NOT' else '', p.get('page') or '?'))
     if p.get('table'):
         return ('<div class="rb-pair br-wide" id="%s"><div class="rb-la" lang="la">%s</div><p class="rb-en" lang="en"><span class="br-prep">The table as machine-read; English in preparation.</span>'
                 '<span class="caer-cite"><a href="#%s">%s</a></span></p></div>' % (pid, table_html(p['la']), pid, E(cite)))
+    if p['la'].startswith('<table'):   # a Table read on the page (1924 Tabellæ I-II): the Latin table and the English one
+        note = ('<span class="br-note">%s</span>' % E(p['note'])) if p.get('note') else ''
+        return ('<div class="rb-pair br-wide" id="%s"><div class="rb-la" lang="la">%s</div><div class="rb-en" lang="en">%s%s<span class="caer-cite"><a href="#%s">%s</a></span></div></div>'
+                % (pid, table_html(p['la']), table_html(p['en']), note, pid, E(cite)))
     la = ('<span class="rb-pn-n">%s.</span> ' % E(num) if num else '') + la_html(p['la'])
     if p.get('en'):
         en = ('<span class="rb-pn-n">%s.</span> ' % E(num) if num else '') + mark(re.sub(r'\{[^}]+\}', '', p['en']))
@@ -217,7 +221,7 @@ def chapter(ed, secs, i, other_first):
     state = ('' if chk else ' · <span class="br-mr">machine reading, not yet checked against the book</span>')
     head = ('<header class="rb-chh"><p class="rb-kick"><span class="rb-kick-t">%s</span><span class="rb-cnt">%d of %d</span></p>'
             '<h2 class="rb-cht" id="%s">%s</h2><p class="br-srcl">%s%s</p></header>'
-            % (BR.k2('Rubricæ generales %s · %s' % (ed, SEC(sec) or 'Modus terminandi'), 'General rubrics, %s · %s' % (ED[ed]['short'], SEC(sec) or 'Ending the Prayers')), i + 1, N, cid, title, E(src), state))
+            % (BR.k2('Rubricæ generales %s · %s' % (ed, SEC(sec) or {'MOD': 'Modus terminandi', 'NOT': 'Notanda', 'TAB': 'Tabellæ'}[sec['id']]), 'General rubrics, %s · %s' % (ED[ed]['short'], SEC(sec) or {'MOD': 'Ending the Prayers', 'NOT': 'Notes on the Tables', 'TAB': 'The Tables'}[sec['id']])), i + 1, N, cid, title, E(src), state))
     pids = ids(ed, sec)
     body = '<section class="rb-sec">' + ''.join(pair(ed, sec, p, pid) for p, pid in zip(sec['paras'], pids)) + '</section>'
     body = BR.with_size(body)
@@ -291,8 +295,8 @@ def page(d):
     for ed in ('1909', '1924'):
         secs = d[ed]['sections']
         chk = sum(1 for s in secs if s.get('checked') == 'image')
-        nsec = sum(1 for s in secs if s['id'] != 'MOD')
-        state = (('All %d sections read on the page images%s.' % (nsec, ', with the closing Modus terminandi Orationes' if nsec < len(secs) else ''))
+        nsec = sum(1 for s in secs if s['id'] not in ('MOD', 'NOT', 'TAB'))
+        state = (('All %d sections read on the page images%s.' % (nsec, (', with the two Tables, their Notanda and the closing Modus terminandi Orationes' if nsec + 1 < len(secs) else ', with the closing Modus terminandi Orationes') if nsec < len(secs) else ''))
                  if chk == len(secs) else (
             '%d of %d sections read on the page images so far; the rest is a machine reading, not yet checked against the book.' % (chk, len(secs))))
         lists.append('<div class="br-edl" data-ed="%s"><p class="rb-src">%s %s</p><ol class="rb-list">%s</ol></div>'

@@ -63,7 +63,7 @@ function items() {
     {id: 's2', t: 'Booklets', p: 100, s: 'Choir, priest, people, readings and propers sheets, printing from a phone.', d: ''}]],
   ['chk', 'Checking and the site', '', [
     {id: 'c2', t: 'Chant reader', p: null, st: 'y', s: n(K.chant_reader_chants) + ' Office chants read from the 1862 Antiphonary; the words under the notes being corrected.', d: ''},
-    {id: 's6', t: 'Rubrics of the Breviary', p: null, st: 'y', s: 'The general rubrics of 1909 and 1924 in Latin (machine reading); English (AI, marked) for part.', d: ''},
+    {id: 's6', t: 'Rubrics of the Breviary', p: 100, s: 'The general rubrics of 1909 (§§ I-XXXIX) and of 1924 (§§ I-XLIII, the two Tables, their Notanda, the Modus terminandi) in the Library, every section read on the page images, in Latin and English.', d: 'tools/office/rubrics/text/*.txt; the 1924 text also as one file for reading by program: tools/office/rubrics/rubricae_generales_1924.md and .json.'},
     {id: 'k4', t: 'Readers help check', p: 0, st: 'p', s: 'Volunteers choose the right reading of doubtful words; last, once all the text and chant are in.', d: ''},
     {id: 's5', t: 'Offline download', p: 0, st: 'p', s: 'The whole site on a device, when everything is complete.', d: ''}]]
   ];
