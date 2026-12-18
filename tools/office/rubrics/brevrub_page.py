@@ -12,7 +12,8 @@ Sources, in this order:
   data/brevrub.json                       everything else: the machine reading (tools/office/rubrics/brevrub.py), shown as
                                           "machine reading, not yet checked against the book".
 
-Text file format (one file per section, e.g. text/1909-X.txt):
+Text file format (one file per section, e.g. text/1909-X.txt; a line "@machine" marks a file whose Latin is still the
+machine reading, with English drafted on it: nothing in it is marked checked until that line is taken out):
   # ...                                  comment
   ## X | <Latin title as printed> | <English title>
   [2 | xlj | 45]                          a paragraph: the book's number (- when it has none) | printed page | pdf page;
@@ -80,33 +81,38 @@ def mark(t): return INC_RE.sub(r'<b class="rb-inc">\1</b>', E(t))
 # ---- the sources
 def load_text(path):
     """-> (id, la, en, [para]) from a text file; para = dict(n, la, en, page, pdf, note)"""
-    sid = la = en = None; paras = []
+    sid = la = en = None; paras = []; machine = False
     lines = open(path, encoding='utf-8').read().split('\n')
     i = 0
     while i < len(lines):
         l = lines[i]
-        if l.startswith('## '):
+        if l.strip() == '@machine':   # the Latin is still the machine reading, not yet read on the page images: English drafted on it
+            machine = True
+        elif l.startswith('## '):
             sid, la, en = [x.strip() for x in l[3:].split('|')]
         elif l.startswith('['):
             n, page, pdf = [x.strip() for x in l.strip('[] ').split('|')]
             pla, pen = lines[i + 1].strip(), lines[i + 2].strip()
             assert pla and pen, (path, n)
-            p = dict(n='' if n == '-' else n, la=pla, en=pen, page=page, pdf=int(pdf), checked='image')
+            p = dict(n='' if n == '-' else n, la=pla, en=pen, page=page)
+            if pdf.isdigit(): p['pdf'] = int(pdf)
+            if not machine: p['checked'] = 'image'
             paras.append(p); i += 2
         elif l.startswith('! '):
             paras[-1]['note'] = l[2:].strip()
         i += 1
-    return sid, la, en, paras
+    return sid, la, en, paras, machine
 
 def merged():
     d = json.load(open(JSON, encoding='utf-8'))
     for f in sorted(glob.glob(os.path.join(TEXT, '*.txt'))):
         ed, sec = re.match(r'(\d{4})-([IVXL]+)\.txt$', os.path.basename(f)).groups()
-        sid, la, en, paras = load_text(f)
+        sid, la, en, paras, machine = load_text(f)
         assert sid == sec, f
         secs = d[ed]['sections']
         k = next(i for i, s in enumerate(secs) if s['id'] == sec)
-        secs[k] = {'id': sec, 'title': la, 'title_en': en, 'checked': 'image', 'paras': paras}
+        secs[k] = {'id': sec, 'title': la, 'title_en': en, 'paras': paras}
+        if not machine: secs[k]['checked'] = 'image'
     d['_note'] = ('Sections marked "checked": "image" were read on the page images and carry a full English translation '
                   '(tools/office/rubrics/text/*.txt); the rest is the machine reading of the Breviaries (laptop, dots.mocr), not yet '
                   'checked against the books, with AI English where there is any. Built by tools/office/rubrics/brevrub_page.py.')
