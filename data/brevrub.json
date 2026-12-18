@@ -1998,204 +1998,309 @@
 {
 "id": "I",
 "title": "De modo dicendi Officium de Tempore",
+"title_en": "On the manner of saying the Office of the Season",
 "paras": [
 {
 "n": "1",
 "la": "Per totum annum Officium tam diei, quam noctis est de Tempore celebrandum, exceptis Festis, et Octavis Sanctorum, quæ in Kalendario notantur, et exceptis Sabbatis, quibus de B. Virgine agendum præscribitur.",
-"page": ""
+"en": "Throughout the whole year the Office, both of the day and of the night, is to be celebrated of the Season, except for the feasts and Octaves of the Saints that are marked in the Calendar, and except the Saturdays on which the Office of the Blessed Virgin is prescribed.",
+"page": "[17]",
+"pdf": 37,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "Modus autem et ordo dicendi hujusmodi Officium de Tempore per totum annum servetur, prout in Dominica prima post Octavam Epiphaniæ et per ejus hebdomadam disponitur. Quæ igitur suis propriis locis non sunt adnotata, in præfata Dominica et infra ejus hebdomadam requirantur.",
-"page": ""
+"en": "The manner and order of saying this Office of the Season is to be kept throughout the whole year as it is arranged on the first Sunday after the Octave of the Epiphany and through its week. Whatever, therefore, is not noted in its own place is to be looked for on that Sunday and within its week.",
+"page": "[17]",
+"pdf": 37,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Quando vero de Tempore est celebrandum, in omnibus Dominicis, extra tempus Paschale, dicendæ sunt novem Lectiones in Matutinis. In profestis autem seu ferialibus diebus per totum annum (præterquam in Triduo ante Pascha et in die Animarum) tres tantum dicantur.",
-"page": ""
+"en": "When the Office is celebrated of the Season, nine Lessons are to be said at Matins on all Sundays outside Paschaltide. On the days that are not feasts, that is, on ferial days, throughout the whole year (except the three days before Easter and All Souls' Day), only three are said.",
+"page": "[17]",
+"pdf": 37,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "II",
-"title": "De divisione Dominicarum, Feriarum et Vigiliarum",
+"title": "De divisione Dominicarum Feriarum et Vigiliarum",
+"title_en": "On the division of Sundays, Ferias and Vigils",
 "paras": [
 {
 "n": "1",
 "la": "Dominicæ dividuntur in majores et minores. Majores sunt Dominicæ Adventus, Dominicæ a Septuagesima usque ad Dominicam in Albis, et Pentecostes. Ceteræ dicuntur minores. Dominicæ majores aut sunt I classis, quæ in occurrentia, etiam accidentali, Festis quibuslibet præferuntur: Prima Adventus, Prima et Secunda et Tertia et Quarta Quadragesimæ, Passionis, Palmarum, Paschæ, In Albis, Pentecostes; aut sunt II classis, quæ in occurrentia accidentali Festis quibuslibet præferuntur, præterquam Totis Duplicibus I classis: Secunda et Tertia et Quarta Adventus, Septuagesimæ, Sexagesimæ, Quinquagesimæ.",
-"page": ""
+"en": "Sundays are divided into greater and lesser. The greater are the Sundays of Advent, the Sundays from Septuagesima to Low Sunday, and Pentecost. The others are called lesser. The greater Sundays are either of the first class, which in occurrence, even accidental, are preferred to any feasts: the first Sunday of Advent, the first, second, third and fourth Sundays of Lent, Passion Sunday, Palm Sunday, Easter, Low Sunday and Pentecost; or of the second class, which in accidental occurrence are preferred to any feasts except Totum Duplex feasts of the first class: the second, third and fourth Sundays of Advent, Septuagesima, Sexagesima and Quinquagesima.",
+"page": "[17]",
+"pdf": 37,
+"checked": "image",
+"note": "Section title: the last letter of \"Dominicarum\" is damaged on the page, which reads \"Dominicarun\", and no comma is printed after it at the end of the line, p. [17]."
 },
 {
 "n": "2",
 "la": "Feriæ dividuntur in majores et minores. Majores sunt Feriæ Adventus, Quadragesimæ, Quatuor Temporum Septembris et Rogationum. Ceteræ dicuntur minores.",
-"page": ""
+"en": "Ferias are divided into greater and lesser. The greater are the Ferias of Advent, of Lent, of the September Ember Days and of the Rogations. The others are called lesser.",
+"page": "[17]",
+"pdf": 37,
+"checked": "image"
 },
 {
 "n": "",
-"la": "Feriæ majores aut sunt privilegiatæ, quæ in occurrentia Festis quibuslibet præferuntur: Quarta Cinerum. Secunda et Tertia et Quarta Majoris Hebdomadæ, et Triduum ante Pascha; aut non privilegiatæ, quæ in occurrentia Festis tantum trium Lectionum præferuntur: Adventus, Quadragesimæ, Quatuor Temporum Septembris et Rogationum.",
-"page": ""
+"la": "Feriæ majores aut sunt privilegiatæ, quæ in occurrentia Festis quibuslibet præferuntur: Quarta Cinerum. Secunda et {[18]} Tertia et Quarta Majoris Hebdomadæ, et Triduum ante Pascha; aut non privilegiatæ, quæ in occurrentia Festis tantum trium Lectionum præferuntur: Adventus, Quadragesimæ, Quatuor Temporum Septembris et Rogationum.",
+"en": "The greater Ferias are either privileged, which in occurrence are preferred to any feasts: Ash Wednesday, the Monday, Tuesday and Wednesday of Holy Week, and the three days before Easter; or not privileged, which in occurrence are preferred only to feasts of three Lessons: those of Advent, of Lent, of the September Ember Days and of the Rogations.",
+"page": "[17]",
+"pdf": 37,
+"checked": "image"
 },
 {
 "n": "3",
 "la": "Vigiliæ dividuntur in privilegiatas et non privilegiatas. Privilegiatæ sunt Vigiliæ Nativitatis Domini, Pentecostes et Epiphaniæ. Ceteræ dicuntur non privilegiatæ.",
-"page": "[18]"
+"en": "Vigils are divided into privileged and not privileged. The privileged are the Vigils of the Nativity of the Lord, of Pentecost and of the Epiphany. The others are called not privileged.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 },
 {
 "n": "",
 "la": "Vigiliæ privilegiatæ aut sunt I classis, quæ in occurrentia Festis quibuslibet præferuntur: Vigilia Nativitatis Domini et Vigilia Pentecostes; aut II classis, quæ in occurrentia præfertur Festis quibuslibet, præterquam Totis Duplicibus I vel II classis et Festis Domini: Vigilia Epiphaniæ. Vigiliæ communes sunt Vigiliæ Sanctorum, quæ si in aliquam Dominicam inciderint, anticipantur Sabbato, etiamsi alicubi ab aliquo Festo occurrenti sua die perpetuo impeditæ fuerint. Vigiliæ privilegiatæ ipsa die Dominica celebrantur. Vigilia Ascensionis inter Ferias majores Rogationum computatur.",
-"page": "[18]"
+"en": "The privileged Vigils are either of the first class, which in occurrence are preferred to any feasts: the Vigil of the Nativity of the Lord and the Vigil of Pentecost; or of the second class, which in occurrence is preferred to any feasts except Totum Duplex feasts of the first or second class and feasts of the Lord: the Vigil of the Epiphany. The common Vigils are the Vigils of the Saints; if they fall on a Sunday, they are anticipated on the Saturday, even if in some place they are permanently impeded on their own day by a feast that falls then. The privileged Vigils are celebrated on the Sunday itself. The Vigil of the Ascension is counted among the greater Ferias of the Rogations.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 }
 ],
-"title_read": "De divisione Dominicarun Feriarum et Vigiliarum"
+"checked": "image"
 },
 {
 "id": "III",
 "title": "De Tempore Paschali",
+"title_en": "On Paschaltide",
 "paras": [
 {
 "n": "",
 "la": "Tempus Paschale vocatur a Missa Sabbati Sancti in Vigilia Paschæ usque ad primas Vesperas Trinitatis exclusive. Et tunc sive fiat de Tempore, sive de Sanctis, dicendi sunt tantum tres Psalmi, singuli cum Gloria Patri, et tres Lectiones ad Matutinum: in fine Invitatorii et omnium Antiphonarum, Versiculorum et Responsoriorum, additur *Alleluia* et in Responsoriis Horarum duplex *Alleluia* apponitur. Reliqua suis locis notata sunt.",
-"page": "[18]"
+"en": "Paschaltide is the time from the Mass of Holy Saturday on the Vigil of Easter until first Vespers of Trinity exclusive. During it, whether the Office is of the Season or of the Saints, only three Psalms are said, each with Gloria Patri, and three Lessons at Matins; at the end of the Invitatory and of all the Antiphons, Versicles and Responsories, *Alleluia* is added, and in the Responsories of the Hours a double *Alleluia* is set. The rest is noted in its own places.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "IV",
 "title": "De die Dominica celebranda",
+"title_en": "On keeping Sunday",
 "paras": [
 {
 "n": "1",
 "la": "Dies Dominica per totum annum propria sua solemnitate ab omnibus celebretur; ita tamen, ut ejus solemnitas a Vesperis Sabbati præcedentis incipiat; sed neque Sabbato in Vesperis neque in ipsa Dominica dicuntur Preces.",
-"page": "[18]"
+"en": "Sunday is to be celebrated by all throughout the whole year with its own proper solemnity, in such a way, however, that its solemnity begins at Vespers of the Saturday before; but the Preces are said neither at Vespers on the Saturday nor on the Sunday itself.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 },
 {
 "n": "",
 "la": "De occurrentia Dominicæ cum Festis et Octavis Sanctorum vide § XXIX, num. 1 et 2 et 3.",
-"page": "[18]"
+"en": "On the occurrence of a Sunday with feasts and Octaves of the Saints, see § XXIX n. 1, 2 and 3.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "Quomodo autem celebrandum sit Officium, si Dominica Septuagesimæ venerit in prima, vel altera Dominica post Octavam Epiphaniæ, vide in Breviario in Rubrica de Dominica prima post Oct. Epiph. Similiter si Dominicæ post Octavam Trinitatis fuerint plures vel pauciores quam viginti duæ, vide in Breviario in Rubrica post Dominicam XXI et XXII post Oct. Trinitatis.",
-"page": "[18]"
+"en": "How the Office is to be celebrated if Septuagesima Sunday comes on the first or second Sunday after the Octave of the Epiphany, see in the Breviary, in the Rubric for the first Sunday after the Octave of the Epiphany. Likewise, if the Sundays after the Octave of Trinity are more or fewer than twenty-two, see in the Breviary the Rubric after the 21st and 22nd Sundays after the Octave of Trinity.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "V",
 "title": "De Dominica prima mensis",
+"title_en": "On the first Sunday of the month",
 "paras": [
 {
 "n": "",
-"la": "Dominica illa, quæ incidit in Kalendas mensis, vel quæ propinquior est ipsis Kalendis, seu præcedat, seu subsequatur, ipsa erit Dominica prima mensis. Unde si Kalendæ fuerint in secunda, vel tertia, vel quarta Feria, tunc præcedens Dominica erit prima mensis, et inchoabitur Historia. Si in quinta, vel sexta Feria, vel Sabbato Kalendæ fuerint, tunc sequens Dominica erit prima mensis, in qua et dominicalis Historia inchoabitur.",
-"page": "[18]"
+"la": "Dominica illa, quæ incidit in Kalendas mensis, vel quæ propinquior est ipsis Kalendis, seu præcedat, seu subsequatur, {[19]} ipsa erit Dominica prima mensis. Unde si Kalendæ fuerint in secunda, vel tertia, vel quarta Feria, tunc præcedens Dominica erit prima mensis, et inchoabitur Historia. Si in quinta, vel sexta Feria, vel Sabbato Kalendæ fuerint, tunc sequens Dominica erit prima mensis, in qua et dominicalis Historia inchoabitur.",
+"en": "The Sunday that falls on the Kalends (the first day) of the month, or is nearest to the Kalends, whether before or after, is the first Sunday of the month. So if the Kalends fall on Monday, Tuesday or Wednesday, the Sunday before is the first of the month, and the Historia is begun then. If the Kalends fall on Thursday, Friday or Saturday, the Sunday after is the first of the month, and the Sunday Historia is begun on it.",
+"page": "[18]",
+"pdf": 38,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "VI",
 "title": "De Oratione dominicali",
+"title_en": "On the Sunday Collect",
 "paras": [
 {
 "n": "1",
-"la": "Oratio Dominicæ dicenda est in Sabbato præcedenti ad Vesperas: excepto Sabbato Dominicæ infra Octavas Nativitatis, Epiphaniæ, Ascensionis, et Corporis Christi, in quibus ad Vesperas Sabbati neque Memoria Dominicæ tit. Dicenda etiam est ad Laudes, ad Tertiam, Sextam, Nonam, et Vesperas ipsius Dominicæ. In Prima autem et Completorio semper dicuntur Orationes propriæ, nisi aliter notetur.",
-"page": "[19]"
+"la": "Oratio Dominicæ dicenda est in Sabbato præcedenti ad Vesperas: excepto Sabbato Dominicæ infra Octavas Nativitatis, Epiphaniæ, Ascensionis, et Corporis Christi, in quibus ad Vesperas Sabbati neque Memoria Dominicæ fit. Dicenda etiam est ad Laudes, ad Tertiam, Sextam, Nonam, et Vesperas ipsius Dominicæ. In Prima autem et Completorio semper dicuntur Orationes propriæ, nisi aliter notetur.",
+"en": "The Collect of the Sunday is to be said at Vespers on the Saturday before, except on the Saturday before the Sunday within the Octaves of the Nativity, the Epiphany, the Ascension and Corpus Christi, on which not even a Memoria of the Sunday is made at Saturday's Vespers. It is also to be said at Lauds, Terce, Sext, None and Vespers of the Sunday itself. At Prime and Compline their own prayers are always said, unless something else is noted.",
+"page": "[19]",
+"pdf": 39,
+"checked": "image",
+"note": "\"neque Memoria Dominicæ fit\": the book prints \"tit.\"; corrected from \"nec Memoria de illa fit\" in § VII n. 6, p. [20]."
 },
 {
 "n": "2",
 "la": "Dicenda item est eadem dominicalis Oratio ad singulas prædictas Horas in singulis ejusdem hebdomadæ Feriis usque ad Sabbati sequentis Vesperas exclusive, cum de Tempore agitur: nisi recitanda fuerit Oratio alterius Dominicæ propter Homiliam transferendam, ac interponendam, ut contingit quando Dominicæ aliquæ post Octav. Epiphaniæ fuerint omissæ, incidente Dominica Septuagesimæ in primam vel alteram Dominicam post Octavam Epiphaniæ, et non possunt resumi post Octavas Trinitatis; vel quando Dominicæ post Octav. Trinit. sunt pauciores quam viginti duæ: in his enim casibus Oratio illius Dominicæ, cujus et Homilia lecta fuerit, dicetur tantum in Laudibus et Vesperis; ad reliquas vero Horas diei dicetur Oratio Dominicæ immediate præcedentis.",
-"page": "[19]"
+"en": "The same Sunday Collect is likewise to be said at each of these Hours on every Feria of that week, until Vespers of the following Saturday exclusive, when the Office is of the Season; unless the Collect of another Sunday has to be said because its Homily is transferred and put in, as happens when some Sundays after the Octave of the Epiphany have been left out, Septuagesima Sunday falling on the first or second Sunday after the Octave of the Epiphany, and they cannot be taken up again after the Octave of Trinity; or when the Sundays after the Octave of Trinity are fewer than twenty-two. In these cases the Collect of the Sunday whose Homily was read is said only at Lauds and Vespers, and at the other Hours of the day the Collect of the Sunday just before is said.",
+"page": "[19]",
+"pdf": 39,
+"checked": "image"
 },
 {
 "n": "3",
-"la": "Dicenda etiam non est Oratio Dominicæ in Feriis ejusdem hebdomadæ, sed Orationes propriæ Feriarum, si Feriæ eas habuerint: ut contingit in Quadragesima, a quarta Feria Cinerum usque ad Dominicam in Albis exclusive; similiter in in Vigilia Nativitatis Domini, Epiphaniæ, Ascensionis, et Pentecostes, et per hebdomadam Paschæ et Pentecostes, singulis diebus propria est Oratio assignata, quæ in Laudibus et Horis diei ac etiam Vesperis recitari debet. In jejunis autem Quatuor Temporum Adventus et Septembris et in duobus primis diebus Rogationum, Orationes propriæ tantum dicuntur in Laudibus; ad ceteras vero Horas Oratio dominicalis. Orationes autem Feriarum semper inchoandæ sunt in Laudibus.",
-"page": "[19]"
+"la": "Dicenda etiam non est Oratio Dominicæ in Feriis ejusdem hebdomadæ, sed Orationes propriæ Feriarum, si Feriæ eas habuerint: ut contingit in Quadragesima, a quarta Feria Cinerum usque ad Dominicam in Albis exclusive; similiter in in Vigilia Nativitatis Domini, Epiphaniæ, Ascensionis, et Pentecostes, et per hebdomadam Paschæ et Pentecostes, singulis diebus propria est Oratio assignata, quæ in Laudibus et Horis diei ac etiam Vesperis recitari debet. In jejuniis autem Quatuor Temporum Adventus et Septembris et in duobus primis diebus Rogationum, Orationes propriæ tantum dicuntur in Laudibus; ad ceteras vero Horas Oratio dominicalis. Orationes autem Feriarum semper inchoandæ sunt in Laudibus.",
+"en": "The Collect of the Sunday is not said on the Ferias of the week when the Ferias have their own Collects, and these are said instead. So in Lent, from Ash Wednesday to Low Sunday exclusive, and likewise on the Vigils of the Nativity of the Lord, the Epiphany, the Ascension and Pentecost, and through the weeks of Easter and Pentecost, each day has its own Collect, which is to be said at Lauds, at the Hours of the day and also at Vespers. But on the Ember Days of Advent and September, and on the first two Rogation Days, the proper Collects are said only at Lauds, and at the other Hours the Sunday Collect. The Collects of the Ferias always begin at Lauds.",
+"page": "[19]",
+"pdf": 39,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "VII",
 "title": "De Homilia dominicali",
+"title_en": "On the Sunday Homily",
 "paras": [
 {
 "n": "1",
-"la": "In omni Dominica, si de ea fiat Officium, tres ultimæ Lectiones de expositione Evangelii Dominicæ legantur; præterquam in Vigilia Nativitatis Domini, quando in Dominica evenerit: tunc enim Homilia dominicalis omittitur illo anno. Quando vero propter aliquod impedimentum dominicalis Homilia non legitur in Dominica, semper infra hebdomadam suam in aliqua die vacante est legenda.",
-"page": "[19]"
+"la": "In omni Dominica, si de ea fiat Officium. tres ultimæ Lectiones de expositione Evangelii Dominicæ legantur; praeterquam in Vigilia Nativitatis Domini, quando in Dominica evenerit: tunc enim Homilia dominicalis omittitur illo anno. Quando vero propter aliquod impedimentum dominicalis Homilia non {[20]} legitur in Dominica, semper infra hebdomadam suam in aliqua die vacante est legenda.",
+"en": "On every Sunday, if the Office is of the Sunday, the last three Lessons are read from the exposition of the Sunday's Gospel; except on the Vigil of the Nativity of the Lord when it falls on a Sunday, for then the Sunday Homily is left out that year. When the Sunday Homily is not read on the Sunday because something impedes it, it must always be read within its week on some free day.",
+"page": "[19]",
+"pdf": 39,
+"checked": "image"
 },
 {
 "n": "2",
-"la": "Dies vacantes pro legenda Homilia dominicali sunt Tota Duplicia communia et infra, quæ propriam Homiliam vel propria Responsoria non habeant vel omnes Octavæ et Feriæ, quæ propia Homilia non gaudeant, hac tamen lege, ut pro transferenda Homilia dominicali semper dies minus solemnis eligatur respectivæ hebdomadæ; in paritate die priore legatur.",
-"page": "[20]"
+"la": "Dies vacantes pro legenda Homilia dominicali sunt Tota Duplicia communia et infra, quæ propriam Homiliam vel propria Responsoria non habeant vel omnes Octavæ et Feriæ, quæ propria Homilia non gaudeant, hac tamen lege, ut pro transferenda Homilia dominicali semper dies minus solemnis eligatur respectivæ hebdomadæ; in paritate die priore legatur.",
+"en": "The days free for reading the Sunday Homily are the common Totum Duplex feasts and those below them that have no Homily of their own or no Responsories of their own, and all Octaves and Ferias that do not have a Homily of their own; on this condition, however, that the least solemn day of the week concerned is always chosen for the transferred Sunday Homily, and where days are equal it is read on the earlier one.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "3",
-"la": "In Festis novem Lectionum erit tunc Lectio VII, VIII et IX de Homilia dominicali. Diebus infra Octavas I et II Lectio dicitur de Homilia et III de Octava. In Feriis, quæ propia Homilia careant, omnes tres Lectiones sunt de Homilia dominicali translata. Tempore Paschali in Festis I tantum Lectio, infra Octavas et in diebus Octavis I et II dicuntur de ipsa Homilia.",
-"page": "[20]"
+"la": "In Festis novem Lectionum erit tunc Lectio VII, VIII et IX de Homilia dominicali. Diebus infra Octavas I et II Lectio dicitur de Homilia et III de Octava. In Feriis, quæ propria Homilia careant, omnes tres Lectiones sunt de Homilia dominicali translata. Tempore Paschali in Festis I tantum Lectio, infra Octavas et in diebus Octavis I et II dicuntur de ipsa Homilia.",
+"en": "On feasts of nine Lessons, Lessons VII, VIII and IX are then from the Sunday Homily. On days within Octaves, Lessons I and II are said from the Homily and Lesson III from the Octave. On Ferias that have no Homily of their own, all three Lessons are from the transferred Sunday Homily. In Paschaltide, on feasts only Lesson I, and within Octaves and on octave days Lessons I and II, are said from the Homily itself.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "4",
 "la": "Homilia dominicalis transferenda semper dicatur cum suis propriis Responsoriis, præterquam infra Octavas privilegiatas, in quibus Responsoria Octavæ legantur.",
-"page": "[20]"
+"en": "A Sunday Homily that is transferred is always to be said with its own Responsories, except within privileged Octaves, in which the Responsories of the Octave are read.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "5",
 "la": "Quando Homilia dominicalis lecta fuerit, in Feriis et infra Octavas omnes Missae, in Festis vero una Missa erit de Dominica.",
-"page": "[20]"
+"en": "When the Sunday Homily has been read, all the Masses on Ferias and within Octaves, but only one Mass on feasts, are to be of the Sunday.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "6",
-"la": "Quando Festum Totum Duplex I vel II classis, vel Festum Domini in Dominica ante Ascensionem occurrerit, Homilia dominicalis dimittitur illo anno. Quando etiam Circumcisio Domini, vel Octava dies S. Stephani, vel S. Joannis, vel SS. Innocentium, vel Vigilia Epiphaniæ, vel dies Octava Epiphaniæ in Dominica occurrerit, illa Dominica caret proprio Officio et Homilia; nec Memoria de illa fit. Hujus Dominicæ locum tenet Vigilia Epiphaniæ.",
-"page": "[20]"
+"la": "Quando Festum Totum Duplex I vel II classis, vel Festum Domini in Dominica ante Ascensionem occurrerit, Homilia dominicalis dimittitur illo anno. Quando etiam Circumcisio Domini. vel Octava dies S. Stephani, vel S. Joannis, vel SS. Innocentium, vel Vigilia Epiphaniæ, vel dies Octava Epiphaniæ in Dominica occurrerit, illa Dominica caret proprio Officio et Homilia; nec Memoria de illa fit. Hujus Dominicæ locum tenet Vigilia Epiphaniæ.",
+"en": "When a Totum Duplex feast of the first or second class, or a feast of the Lord, falls on the Sunday before the Ascension, the Sunday Homily is left out that year. Also, when the Circumcision of the Lord, the octave day of St. Stephen, of St. John or of the Holy Innocents, the Vigil of the Epiphany, or the octave day of the Epiphany falls on a Sunday, that Sunday has no Office or Homily of its own, and no Memoria is made of it. The place of this Sunday is taken by the Vigil of the Epiphany.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "VIII",
 "title": "De Homilia feriali",
+"title_en": "On the ferial Homily",
 "paras": [
 {
 "n": "1",
 "la": "In Totis Duplicibus communibus et infra, et per Octavas Solemnes et Simplices, et in diebus Octavis earum, quæ incidunt in Ferias majores propriam Homiliam habentes, semper dicenda erit Homilia Feriæ cum suis Responsoriis ferialibus, nisi præfata Festa propriam Homiliam aut propria Responsoria habeant.",
-"page": "[20]"
+"en": "On common Totum Duplex feasts and those below them, and through Solemn and Simple Octaves and on their octave days, when these fall on greater Ferias that have a Homily of their own, the Homily of the Feria is always to be said with its ferial Responsories, unless those feasts have a Homily of their own or Responsories of their own.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "",
 "la": "Tempore Paschali et infra Octavas fiat sicut in § VII n. 3 de Homilia dominicali dictum est.",
-"page": "[20]"
+"en": "In Paschaltide and within Octaves, it is to be done as was said of the Sunday Homily in § VII n. 3.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "2",
-"la": "Quando Homilia ferialis lecta fuerit die infra Octavam Solemne vel Simplicem, tunc omnes Missæ erunt de Feria.",
-"page": "[20]"
+"la": "Quando Homilia ferialis lecta fuerit die infra Octavam Solemnem vel Simplicem, tunc omnes Missæ erunt de Feria.",
+"en": "When the ferial Homily has been read on a day within a Solemn or Simple Octave, then all the Masses are to be of the Feria.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "IX",
 "title": "De Divisione Historiæ dominicalis per Ferias",
+"title_en": "On dividing the Sunday Historia among the Ferias",
 "paras": [
 {
 "n": "1",
-"la": "Per Adventum (præterquam in jejuniis Quatuor Temporum) et a Septuagesima usque ad Cœnam Domini, Responsoria dominicalis Historiæ repetuntur per hebdomadam, quando de Feria agitur, hoc ordine: In secunda et quinta Feria, tria prima: in tertia et sexta Feria, tria media: in quarta Feria et Sabbato, tria ultima Quando autem Festum aliquod infra hebdomadam celebratur, nihilominus præfatus ordo in reliquis Feriis observetur. Similiter fiat in hebdomadis post Octavam Paschæ.",
-"page": "[20]"
+"la": "Per Adventum (præterquam in jejuniis Quatuor Temporum) et a Septuagesima usque ad Cœnam Domini, Responsoria dominicalis Historiæ repetuntur per hebdomadam, quando {[21]} de Feria agitur, hoc ordine: In secunda et quinta Feria, tria prima: in tertia et sexta Feria, tria media: in quarta Feria et Sabbato, tria ultima Quando autem Festum aliquod infra hebdomadam celebratur, nihilominus præfatus ordo in reliquis Feriis observetur. Similiter fiat in hebdomadis post Octavam Paschæ.",
+"en": "Through Advent (except on the Ember Days) and from Septuagesima to Maundy Thursday, the Responsories of the Sunday Historia are repeated through the week, when the Office is of the Feria, in this order: on Monday and Thursday the first three; on Tuesday and Friday the middle three; on Wednesday and Saturday the last three. When some feast is celebrated within the week, this order is still kept on the other Ferias. The same is to be done in the weeks after the Octave of Easter.",
+"page": "[20]",
+"pdf": 40,
+"checked": "image"
 },
 {
 "n": "2",
 "la": "Quando post Octavam Trinitatis Historia dominicalis in Dominica, in qua ponitur, non potuit legi, dicetur in sequentibus Dominicis. — Dominica I post Octavam Epiphaniæ Historia impeditur, si Dominica Septuagesimæ in eam incidat. In hoc casu dicuntur tria prima Responsoria simul cum Homilia dominicali infra hebdomadam post Octavam Epiphaniæ anticipanda. Reliqua Responsoria duobus aliis diebus ferialibus ejusdem hebdomadæ dicentur vel omittentur.",
-"page": "[21]"
+"en": "When, after the Octave of Trinity, a Sunday Historia could not be read on the Sunday on which it is placed, it is said on the following Sundays. On the first Sunday after the Octave of the Epiphany the Historia is impeded if Septuagesima Sunday falls on it. In this case the first three Responsories are said together with the Sunday Homily, which is to be anticipated within the week after the Octave of the Epiphany. The other Responsories are said on two other ferial days of the same week, or left out.",
+"page": "[21]",
+"pdf": 41,
+"checked": "image"
 }
-]
+],
+"checked": "image"
 },
 {
 "id": "X",
 "title": "Quæ sit Dominica prima Adventus",
+"title_en": "Which is the first Sunday of Advent",
 "paras": [
 {
 "n": "",
-"la": "Dominica prima Adness est illa. in qua festum S. Andreæ occurrit: vel ei proximior est, sive præcedat, sive sequatur.",
-"page": "[21]"
+"la": "Dominica prima Adventus est illa. in qua festum S. Andreæ occurrit: vel ei proximior est, sive præcedat, sive sequatur.",
+"en": "The first Sunday of Advent is the Sunday on which the feast of St. Andrew falls, or the one nearest to it, whether before or after.",
+"page": "[21]",
+"pdf": 41,
+"checked": "image",
+"note": "Section title: the end of the line, \"a Adventus\", is blank on the scan of p. [21]; completed from the same title in the 1909 Breviary, § VIII, p. xlj."
 }
 ],
-"title_read": "Quæ sit Dominica prim"
+"checked": "image"
 },
 {
 "id": "XI",

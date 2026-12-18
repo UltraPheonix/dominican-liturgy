@@ -76,7 +76,8 @@ def _pat(w):
     return ''.join(out)
 _all = sorted(set(INC) | {x.upper() for x in INC}, key=len, reverse=True)
 INC_RE = re.compile(r'(?<![\w>])(' + '|'.join(_pat(x) for x in _all) + r')(?![\w<])')
-def mark(t): return INC_RE.sub(r'<b class="rb-inc">\1</b>', E(t))
+def mark(t):   # incipits in bold; *Alleluia*: a word the book sets in italics (1924)
+    return re.sub(r'\*([^*]+)\*', r'<i>\1</i>', INC_RE.sub(r'<b class="rb-inc">\1</b>', E(t)))
 
 # ---- the sources
 def load_text(path):
@@ -170,7 +171,9 @@ def xref(h, ed):
 def la_html(t):
     t = t.replace(' :', '\u00a0:')   # the book sets a space before a colon: keep the colon on its word's line
     t = re.sub(r'(\w+)-\{([^}]+)\}(\w+[.,;:)]*)', r'\1\3 {\2}', t)
-    return re.sub(r'\s*\{([^}]+)\}\s*', r' <span class="caer-pg">[p. \1]</span> ', mark(t)).strip()
+    # a page break: [p. lxj]; the 1924 Breviary numbers these pages in brackets, [18]: p. [18]
+    pg = lambda m: ' <span class="caer-pg">%s</span> ' % (('p.\u202f' + m.group(1)) if m.group(1).startswith('[') else '[p.\u202f%s]' % m.group(1))   # a narrow no-break space: a justified line doesn't stretch it
+    return re.sub(r'\s*\{([^}]+)\}\s*', pg, mark(t)).strip()
 
 def table_html(t):
     # the machine reading's table (1924 § XLII): its cells only, no attributes
@@ -215,8 +218,8 @@ def chapter(ed, secs, i, other_first):
     body = '<section class="rb-sec">' + ''.join(pair(ed, sec, p, pid) for p, pid in zip(sec['paras'], pids)) + '</section>'
     body = BR.with_size(body)
     def pn(cls, s, arrow):
-        return ('<a class="%s" href="#%s-%s"><span class="rb-pn-k">%s</span><span class="rb-h-la">%s %s</span><span class="rb-h-en">%s %s</span></a>'
-                % (cls, ed, s['id'], arrow, SEC(s), E(s.get('title') or ''), SEC(s), E(s.get('title_en') or s.get('title') or '')))
+        return ('<a class="%s" href="#%s-%s"><span class="rb-pn-k">%s</span><span class="rb-h-la">%s %s</span><span class="rb-h-en%s">%s %s</span></a>'
+                % (cls, ed, s['id'], arrow, SEC(s), E(s.get('title') or ''), '' if s.get('title_en') else ' rb-h-same', SEC(s), E(s.get('title_en') or s.get('title') or '')))
     prev = pn('prev', secs[i - 1], '‹ Previous') if i else '<span class="rb-pn-none"></span>'
     nxt = pn('next', secs[i + 1], 'Next ›') if i + 1 < N else '<span class="rb-pn-none"></span>'
     nav = '<nav class="rb-pn hide-print" aria-label="Sections">%s%s<a class="rb-pn-c" href="#contents">All chapters</a></nav>' % (prev, nxt)
@@ -236,6 +239,7 @@ CSS = '''
     .rb .br-ed button[aria-pressed="true"] { background: var(--rubric); color: #fff; }
     .rb .br-ed button[aria-pressed="true"] small { color: rgba(255,255,255,.85); }
     @media (max-width: 600px) { .rb .rb-pair p { text-align: left; hyphens: manual; } }   /* as the readings (style.css): justified text leaves gaps on phones */
+    html:not(.rbl-en) .rb .rb-pn .rb-h-same { display: none; }
     html[data-bred="1909"] .rb .br-edl[data-ed="1924"], html[data-bred="1924"] .rb .br-edl[data-ed="1909"] { display: none; }
     .rb .br-edl .rb-src { margin: 14px 0 4px; }
     .rb .br-edl .rb-row { grid-template-columns: 3.4em minmax(0, 1fr) 14px; }
