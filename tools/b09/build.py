@@ -2570,6 +2570,81 @@ def cant9(num, ant, gp=True, ant_after_only=False):
     if ant_after_only:
         return [psalm_rows([[num]], None, h, gp=gp)[0], P9('<r>Ant.</r> %s' % ant if ant else ph9('Antiphona'))]
     return [psalm_rows([[num]], [ant], h, gp=gp)[0]]
+OD9 = json.load(open(os.path.join(HERE, 'fix', 'eyepass_grok.json'), encoding='utf-8'))['offices']['officium-defunctorum']
+REQ9 = put('Réquiem ætérnam dona eis Dómine: * et lux perpétua lúceat eis.', 'Eternal rest grant unto them, O Lord: * and let perpetual light shine upon them.')
+def dps9(items, head=None):
+    """the psalms of the Office of the Dead (vol. 1 pp. 174*-193*): each psalm (or psalms said as one), 'Réquiem ætérnam' in place of
+    Glória Patri ('Iste ℣. dicatur in fine singulorum Psalmorum et Canticorum'), and its antiphon after it, as the book prints it"""
+    rows = []
+    for i, (ps, ant) in enumerate(items):
+        hd = {'la': head[0], 'en': head[1]} if head and i == 0 else None
+        hd2 = (('Canticum: Magnificat', 'Canticle: Magnificat') if ps == [232] else ('Canticum: Benedictus', 'Canticle: Benedictus') if ps == [231] else None)
+        if hd2: hd = {'la': hd2[0], 'en': hd2[1]}
+        la = psalms_block([ps], None, hd, 'la', None, False)[0]; en_ = psalms_block([ps], None, hd, 'en', None, False)[0]
+        rows += [put(la, en_), REQ9]
+        if ant: rows.append(P9('<r>Ant.</r> %s' % re.sub(r'\s+([:;?!])', r'\1', ant)))     # the page's spacing before the colon, as written elsewhere on the site
+    return rows
+def dorat9(which):
+    """the prayers after the Office of the Dead: 'Fidelium' alone (All Souls, Lauds: 'Oratio tamen Fidélium. sola dicatur') or the
+    three of the ordinary Office for the Brethren, Sisters, Familiars and Benefactors (book 177*-178*)"""
+    O = {re.match(r'(Oratio \w+)', o).group(1) if re.match(r'Oratio \w+\.', o) else str(i): o for i, o in enumerate(OD9['oratio'])}
+    fid = 'Fidélium Deus ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas cum Deo Patre in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum.'
+    L_ = ['<r>℣.</r> A porta ínferi.', '<r>℟.</r> Erue Dómine ánimas eórum.', '<r>℣.</r> Dóminus vobíscum.', '<r>℟.</r> Et cum spíritu tuo.', '<c>O</c>rémus.']
+    if which == 'fidelium': L_ += [cf9(fid), '<r>℟.</r> Amen.']
+    else:
+        L_ += [cf9('Deus, véniæ largítor et humánæ salútis auctor, quæsumus cleméntiam tuam: ut nostræ congregatiónis fratres, soróres, familiáres et benefactóres, qui ex hoc sæculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.'),
+               cf9('Deus, qui nos patrem et matrem honoráre præcepísti, miserére cleménter animábus paréntum nostrórum: eorúmque peccáta dimítte, nosque eos in ætérnæ claritátis gáudio fac vidére.'), cf9(fid), '<r>℟.</r> Amen.']
+    L_ += ['<n>Finita ultima Oratione, non subdatur Dóminus vobíscum., neque Benedicámus Dómino., neque Fidélium., sed tantum:</n>', '<r>℣.</r> Requiéscant in pace.', '<r>℟.</r> Amen.']
+    return P9('<h>Oratio</h>\n' + '\n'.join(L_))
+def dvesp9(which='ordinarium'):
+    """the Vespers of the Dead (book 175*-178*)"""
+    V = OD9['v1']; ps = [114, 119, 120, 129, 137]
+    rows = [note9('Absque Pater noster. absolute inchoetur:')]
+    rows += dps9([([p], a) for p, a in zip(ps, V['ants'])], ('Psalmi', 'Psalms'))
+    rows += dps9([([232], V['magn'])])
+    rows += [note9('Finita post Canticum Antiphona, dicatur secreto Pater noster., deinde legendo voce mediocri:')] + dps9([([145], None)]) + [dorat9(which)]
+    return rows
+def dlaud9(which):
+    """the Lauds of the Dead (book 187*-193*): 62 and 66 under one antiphon ('Hic non dicitur Réquiem'), and 148-150"""
+    L = OD9['laud']; a = L['ants']
+    rows = [note9('Ad Laudes immediate inchoetur:')]
+    rows += dps9([([50], a[0]), ([64], a[1]), ([62, 66], a[2]), ([222], a[3]), ([148, 149, 150], a[4])], ('Psalmi', 'Psalms'))
+    rows += dps9([([231], L['bened'])])
+    rows += [note9('Finita post Canticum Antiphona, dicatur secreto Pater noster., deinde legendo voce mediocri:')] + dps9([([129], None)]) + [dorat9(which)]
+    return rows
+def animae9(d, w):
+    """2 November (vol. 2 pp. 938-943, fix/s_octnov.json, read by eye): Matins and Lauds of the Dead with its own lessons and
+    responsories, the Hours as the page sets them, the Gospel at Pretiosa"""
+    A = PFIX.get('Commemorátio Ómnium Fidélium Defunctórum') or {}; M_ = OD9['mat']; R_ = A.get('rubrics') or []
+    H = {}
+    rows = [note9(R_[0]), note9(R_[1])]
+    ps = [5, 6, 7, 22, 24, 26, 39, 40, 41]
+    RS = {k: v for k, v in (A.get('resp') or {}).items() if k != '9'}
+    r9 = A.get('resp9_printed') or ''
+    r9 = re.sub(r'^℟\. ix\.\s*', '<r>℟.</r> ', r9); r9 = re.sub(r'\s*℣\. ([ivxj]+)\.\s*', lambda m: '\n<r>℣.</r> ', r9); r9 = re.sub(r'\s*℟\.\s*(?=Líbera me)', '\n<r>℟.</r> ', r9)
+    RS['9'] = r9
+    LH = {k: re.sub(r'^IN I+\. NOCTURNO\.\s*', '', v) for k, v in (A.get('lesson_heads') or {}).items()}
+    for ni in range(3):
+        head = ('In %s Nocturno' % ['I', 'II', 'III'][ni], '%s Nocturn' % ['First', 'Second', 'Third'][ni])
+        rows += dps9([([ps[3 * ni + j]], M_['nants'][ni][j]) for j in range(3)], head)
+        rows.append(P9(VR(M_['nvr'][ni], 'la')))
+        if ni == 0: rows.append(note9(R_[3]))
+        rows += mat_lessons9(d, {'lessons': A.get('lessons') or {}, 'lesson_heads': LH, 'resp': RS}, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], tu_autem=False, bless=False)
+    rows.append(note9('Quo dicto, statim inchoentur Laudes.'))
+    H['Matutinum'] = rows
+    H['Laudes'] = [note9(next((r for r in R_ if r.startswith('AD LAUDES')), ''))] + dlaud9('fidelium')
+    fid = dorat9('fidelium')
+    for h in ('Prima', 'Tertia', 'Sexta', 'Nona'):
+        rb = [re.split(r'\s*Deinde ', r)[0] for r in R_ if r.startswith('AD PRIMAM' if h == 'Prima' else 'AD TERTIAM')]
+        rows = notes9(rb[:1])
+        rows += psalm_rows(P['PRIME_PS'] if h == 'Prima' else P['HOUR_PS'][h], None, gp=False)
+        rows.append(P9('<r>Ant.</r> Réquiem ætérnam dona eis Dómine: et lux perpétua lúceat eis.'))
+        if h == 'Prima': rows.append(ord_row('prime_conf'))
+        rows.append(fid)
+        if h == 'Prima': rows += notes9([r for r in R_ if r.startswith('AD PRETIOSA')][:1])
+        if h == 'Nona': rows += notes9([r for r in R_ if r.startswith('Finita Nona')][:1])
+        H[h] = rows
+    return H
 def triduum9(d, kk, e):
     """Holy Thursday, Good Friday, Holy Saturday as the 1909 Breviary prints them: the printed directions stand as rubrics in their
     places, with the psalms of the psalter and the texts of the day"""
@@ -4700,9 +4775,35 @@ def main():
             k_ = next((i for i, (la, _) in enumerate(V_) if i and re.match(r'<h>Capitulum', COMMON.get(la, ''))), len(V_) - 1)
             H['Vespera'] = V_[:k_] + [note9('A capítulo de sequénti: Octava Ascensiónis Dómini (Proprium de Tempore, in præparatióne).')] + comm_eye9([dict(FX['fe'], _d=d)], 'Vespera') + V_[-1:]
             vnext9 = True
-        if animarum9(d):     # its Office of the Dead (Grok's PR, not yet merged) is not in the build: the day is marked, not replaced by the feria
+        if animarum9(d):     # All Souls (vol. 2 pp. 938-943; the Office of the Dead, vol. 1 pp. 174*-193*: fix/eyepass_grok.json)
             c0 = ECAL[d][0]; t = '%s ~ %s' % (c0['title'], c0['rank']); rank = None
-            H = {h: [note_row('%s: Officium in præparatione.' % c0['title'], 'All Souls: the Office is in preparation.')] for h in H}
+            HA = animae9(d, w); P0 = H.get('Prima') or []
+            k_ = next((i for i, r in enumerate(P0) if r[0] == MPH9 or COMMON.get(r[0], '').startswith('<h>Martyrologium')), None)
+            tail = P0[k_:] if k_ is not None else []
+            const_ = ord_row('pretiosa_lectio_const')[0]; gsp = (PFIX.get(c0['title']) or {}).get('pretiosa_gospel')
+            tail = [P9(ordt9('pretiosa_lectio_evang').replace('{GOSPEL}', '⟦c⟧' + cf9(gsp))) if (r[0] == const_ and gsp) else r for r in tail]
+            HA['Prima'] = [r for r in HA['Prima'] if not COMMON.get(r[0], '').startswith('<h>Evangelium')] + tail
+            V0 = list(H.get('Vespera') or [])
+            # vol. 2 p. 943: 'In Vesperis vero sequentibus, super Psalmos Aña. Vidi turbam magnam ... Psalmus Dixit Dóminus. cum ceteris, ut in
+            # Communi plurimorum Martyrum, pag. 62*. Capitulum vero, ℟., Hymnus, ℣., Antiphona ad Magnificat et Oratio erunt de beato Simone'
+            i0 = next((i for i, r in enumerate(V0) if COMMON.get(r[0], '').startswith('<h>Psalmi')), None)
+            i1 = next((i for i, r in enumerate(V0) if COMMON.get(r[0], '').startswith('<h>Capitulum')), None)
+            vt_ = next((r for r in (PFIX.get(c0['title']) or {}).get('rubrics') or [] if r.startswith('In Vesperis vero sequentibus')), '')
+            m_ = re.search(r'Aña\. (Vidi turbam magnam.+?)\s+Psalmus', vt_)
+            if i0 is not None and i1 is not None and m_:
+                g_ = [[p_] for p_ in cres('mm')['v2']['ps']]
+                V0 = V0[:i0] + [note9(vt_.split(' Capitulum vero')[0])] + psalm_rows(g_, None, single=m_.group(1)) + V0[i1:]
+            V0 = [r for r in V0 if 'Commemorátio Omnium Fidélium Defunctórum</n>' not in COMMON.get(r[0], '') and 'Commemorátio Ómnium Fidélium Defunctórum</n>' not in COMMON.get(r[0], '')]   # no Memoria of All Souls at the following Vespers (the page gives only that of the octave)
+            PO_ = PFIX.get('Per Octavam Ómnium Sanctórum') or {}     # 'cum Memoria Octavæ per Añam Salvátor., ℣. Lætámini. et Orationem Omnípotens' (p. 943)
+            if PO_.get('v2.magn'):
+                V0 = [comm9({'title': 'Memoria de Octava Ómnium Sanctórum', 'ant': PO_['v2.magn'], 'vr': PO_['v2.vr'], 'oratio': PO_['oratio']})
+                      if (re.search(r'Octav\w* Ómnium Sanctórum', COMMON.get(r[0], '')) and 'Antiphona (in præparatione)' in COMMON.get(r[0], '')) else r for r in V0]
+            HA['Vespera'] = V0 or [note_row('Vesperæ (in præparatione).', 'Vespers (in preparation).')]
+            HA['Completorium'] = H.get('Completorium') or []
+            H = HA
+        if animarum9(d + datetime.timedelta(days=1)) and d.weekday() != 5 and H.get('Vespera'):     # All Saints, II Vespers (vol. 2 p. 937):
+            # 'Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.'
+            H['Vespera'] = H['Vespera'] + [P9('<h>Vesperæ Defunctorum</h>\n<n>Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.</n>')] + dvesp9('ordinarium')
         if not FX and not prop and not animarum9(d) and sat_bvm9(d):      # the Office of Our Lady on Saturday
             H.update(satbvm9(d, s, w, H)); t = 'Officium B. Mariæ Virginis in Sabbato ~ Tres Lectiones'; rank = None
         vk9 = votday9(d) if not FX and not prop else None
