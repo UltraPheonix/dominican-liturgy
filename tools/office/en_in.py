@@ -19,6 +19,15 @@ def dress(la, en):
         if b.startswith('<%s>' % t): return '%s<%s>%s%s</%s>' % (f, t, en, n, t)
     if re.match(r'^<r>[^<]*</r>$', b): return f + '<r>%s</r>' % en
     m = re.match(r'^<r>[^<]*</r> ', b); return f + (m.group(0) if m else '') + en
+LA_W = re.compile(r'\b(et|est|quod|sunt|cum|nobis|Dómin\w*|Deus|autem|enim|tuam|tuum|meus|super|ejus|qui|quæ|ad|de)\b')
+EN_W = re.compile(r'\b(the|and|of|to|thy|thee|our|is|in|with|for|unto|he|his)\b')
+def latin_en(la, en):
+    """a line of the English column that is Latin: a text line of the Latin cell's kind, with Latin words and almost no English ones"""
+    if en == la and False: return False
+    if PREP in en or en.lstrip('⟦').startswith(('<n>', '<h>')) or re.match(r'^(?:⟦\w*⟧)*<n>', en): return False
+    t = re.sub(r'<[^>]+>|⟦[^⟧]*⟧|⟨[^⟩]*⟩|§\S+', '', en).strip()
+    if len(t) < 25 or la.lstrip('⟦').startswith('<n>'): return False
+    return len(LA_W.findall(t)) >= 3 and len(EN_W.findall(t)) <= 1
 def main():
     rite = '1909' if '1909' in sys.argv else '1954'; base = R + '/data/office' + ('1909' if rite == '1909' else ''); cp = base + '/common.json'
     old = json.load(open(sys.argv[2], encoding='utf-8'))['lines'] if len(sys.argv) > 2 else {}; F.en24('x'); NEW = F.E24
@@ -34,6 +43,7 @@ def main():
                 if len(A) != len(E): continue
                 G = list(E)
                 for i, (x, y) in enumerate(zip(A, E)):
+                    if latin_en(x, y): y = G[i] = dress(x, PREP)          # Latin left in the English column (Joseph 18 Dec 2026): filled below, or "in preparation"
                     if PREP in y:
                         e = F.en24(re.sub(r' ⟨\w+⟩', '', x))
                         if e: G[i] = F.put_star(x, dress(x, re.sub(r'^<r>(?:[℣℟]|Ant)\.</r> ', '', e))); n += 1
