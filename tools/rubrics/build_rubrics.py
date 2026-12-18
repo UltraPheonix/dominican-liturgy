@@ -383,6 +383,7 @@ CSS = r'''
 
     /* ---- the lead under the title, and the book's particulars at the foot of the contents */
     .rb .rb-lead { margin: 4px 0 0; color: var(--muted); font-size: 17px; line-height: 1.45; }
+    @media (max-width: 600px) { .rb .rb-pair p { text-align: left; hyphens: manual; } }   /* on phones, as the readings (style.css): justified text leaves gaps */
     .rb .rb-sources .rb-src { font-style: normal; font-size: 15.5px; margin: 0 0 12px; }
     .rb .rb-sources .ai-note { margin: 0 0 14px; }
     .rb .rb-sources h2 { font-family: var(--caps); letter-spacing: .07em; }

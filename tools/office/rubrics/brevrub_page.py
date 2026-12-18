@@ -40,10 +40,10 @@ OUT = os.path.join(REPO, 'breviary-rubrics.html')
 ED = {
     '1909': dict(short='1909 Office', book='Breviarium O.P. 1909, vol. 1', pdf0=None,
                  la='Rubricæ generales Breviarii (1909)', en='General rubrics of the Breviary (1909)',
-                 word='The general rubrics of the <i>Breviarium juxta ritum S. Ordinis Prædicatorum</i> published by order of the Master of the Order, Fr Hyacinthe-Marie Cormier (Rome, 1909), vol. 1, pp. xxxviiij–lxv: the rubrics of this site’s 1909 Office.'),
+                 word='<i>Breviarium S. Ordinis Prædicatorum</i>, Cormier, Rome 1909, vol. 1, pp. xxxviiij–lxv: the rubrics of the 1909 Office.'),
     '1924': dict(short='1954 Office', book='Breviarium O.P. 1924', pdf0=None,
                  la='Rubricæ generales Breviarii (1924)', en='General rubrics of the Breviary (1924)',
-                 word='The general rubrics of the <i>Breviarium juxta ritum S. Ordinis Prædicatorum</i> published by order of the Master of the Order, Fr Ludwig Theissling (Rome, 1924), pp. [17]–[54]: the rubrics of this site’s 1954 Office.'),
+                 word='<i>Breviarium S. Ordinis Prædicatorum</i>, Theissling, Rome 1924, pp. [17]–[54]: the rubrics of the 1954 Office.'),
 }
 
 # ---- prayers and chants named in the rubrics: bold in both columns, whatever the accents and in capitals too
@@ -240,12 +240,11 @@ def row(ed, s):
 
 CSS = '''
     /* the Breviary's rubrics (tools/office/rubrics/brevrub_page.py): the choice of Breviary, the sections' numbers */
-    .rb .br-ed { display: flex; gap: 0; margin: 22px 0 6px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; max-width: 520px; }
-    .rb .br-ed button { flex: 1 1 0; font: inherit; font-size: 17px; line-height: 1.2; padding: 11px 10px; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
-    .rb .br-ed button + button { border-left: 1px solid var(--line); }
-    .rb .br-ed button small { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
-    .rb .br-ed button[aria-pressed="true"] { background: var(--rubric); color: #fff; }
-    .rb .br-ed button[aria-pressed="true"] small { color: rgba(255,255,255,.85); }
+    .rb .br-ed { display: flex; gap: 2px; margin: 20px 0 6px; padding: 3px; border: 1px solid var(--line); border-radius: 12px; max-width: 520px; }
+    .rb .br-ed button { flex: 1 1 0; font: inherit; font-size: 16px; line-height: 1.2; padding: 8px 10px; border: 0; border-radius: 9px; background: transparent; color: var(--ink); cursor: pointer; }
+    .rb .br-ed button:hover { color: var(--rubric); }
+    .rb .br-ed button small { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .rb .br-ed button[aria-pressed="true"] { background: color-mix(in srgb, var(--rubric) 13%, transparent); color: var(--rubric); }   /* as the Latin / Both / English switch (shell.css .seg.pl-lang) */
     @media (max-width: 600px) { .rb .rb-pair p { text-align: left; hyphens: manual; } }   /* as the readings (style.css): justified text leaves gaps on phones */
     html:not(.rbl-en) .rb .rb-pn .rb-h-same { display: none; }
     html[data-bred="1909"] .rb .br-edl[data-ed="1924"], html[data-bred="1924"] .rb .br-edl[data-ed="1909"] { display: none; }
@@ -296,7 +295,7 @@ def page(d):
         secs = d[ed]['sections']
         chk = sum(1 for s in secs if s.get('checked') == 'image')
         nsec = sum(1 for s in secs if s['id'] not in ('MOD', 'NOT', 'TAB'))
-        state = (('All %d sections read on the page images%s.' % (nsec, (', with the two Tables, their Notanda and the closing Modus terminandi Orationes' if nsec + 1 < len(secs) else ', with the closing Modus terminandi Orationes') if nsec < len(secs) else ''))
+        state = (('Every section read from the page%s.' % ((', with the two Tables, their Notanda and the closing Modus terminandi Orationes' if nsec + 1 < len(secs) else ', with the closing Modus terminandi Orationes') if nsec < len(secs) else ''))
                  if chk == len(secs) else (
             '%d of %d sections read on the page images so far; the rest is a machine reading, not yet checked against the book.' % (chk, len(secs))))
         lists.append('<div class="br-edl" data-ed="%s"><p class="rb-src">%s %s</p><ol class="rb-list">%s</ol></div>'
