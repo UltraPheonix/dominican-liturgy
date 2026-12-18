@@ -1467,7 +1467,8 @@ def with_proper(F, o, title):
         hy = X.get(sec + '.hymn')
         if hy and isinstance(F.get(sec), dict):
             inc = hy[0].split(' / ')[0].rstrip(',.:;')
-            CM.HYMN_TEXT[inc] = (CM._hy(hy), CM._hy(hy)); FIXHY.add(inc)
+            q_ = nb(inc)[:18]; known = inc in CM.HYMN_TEXT or any(n.startswith(nb(inc)[:36]) for n, _, _ in HYALL) or any(kk.startswith(q_) or q_.startswith(kk) for kk in HYMN)
+            if not (X.get('machine') and known): CM.HYMN_TEXT[inc] = (CM._hy(hy), CM._hy(hy)); FIXHY.add(inc)   # a machine reading never replaces a hymn known from elsewhere
             F[sec] = dict(F[sec], hymn=inc)
     M_ = dict(F['mat']); tp = F.get('_tp')
     iv = get('mat', 'invit')
@@ -1853,7 +1854,7 @@ def octx9(d):
         fd = datetime.date(d.year, int(md[:2]), int(md[3:5]))
         if 0 <= (d - fd).days <= 7: return t, X
     return None
-SPROP9 = set(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8'))) | set(json.load(open(os.path.join(HERE, 'fix', 's_whole.json'), encoding='utf-8')))
+SPROP9 = set(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8'))) | set(json.load(open(os.path.join(HERE, 'fix', 's_whole.json'), encoding='utf-8'))) | set(json.load(open(os.path.join(HERE, 'fix', 's_machine09.json'), encoding='utf-8')))
 def _ctitle9(r):
     m = re.match(r'<h>Commemoratio</h>\n<n>(.+?)</n>', COMMON.get(r[0], '')); return m.group(1) if m else None
 def _octgen9(t):
@@ -1887,7 +1888,7 @@ def octeve9(d, s, w, FX, TX, vnext9, H):
     C9, dx = None, None
     # only the Compline of the wholly proper Offices (fix/s_proper.json, {ant, nunc_ant} with hymn_dox); the 'compl' notes of other
     # files (Expectation, Auxilium Christianorum, Presentation: other shapes, strophes in their rubric) are not placed yet
-    if isinstance(VOe.get('compl'), dict) and (vt in SPROP9 or (VOe.get('ut_in_festo') in SPROP9)) and 'nunc_ant' in VOe['compl']: C9, dx = VOe['compl'], VOe.get('hymn_dox')
+    if isinstance(VOe.get('compl'), dict) and (vt in SPROP9 or (VOe.get('ut_in_festo') in SPROP9)) and 'nunc_ant' in VOe['compl']: C9, dx = VOe['compl'], VOe.get('compl_dox') or VOe.get('hymn_dox')     # compl_dox: strophes printed for the Compline hymn only (Compassio, vol. 1 pdf 749)
     else:
         ox = octx9(d)
         if ox and (ox[1].get('per_octavam') or {}).get('compl') and ox[1].get('compl'):
@@ -3171,6 +3172,7 @@ def feast9(d, FX):
     if X.get('al'): E['al'] = [alla9(v) for v in X['al']] if tp else X['al']
     if X.get('psalms'): E['_psalms'] = X['psalms']
     if X.get('psalms_v2'): E['_psalms_v2'] = X['psalms_v2']
+    if X.get('psalms_v1'): E['_psalms_v1'] = X['psalms_v1']     # I Vespers psalms printed in the feast ('Psalmus Crédidi. cum ceteris ut in secundis Vesperis', vol. 1 pdf 678)
     if X.get('resp'):
         R = dict(M.get('resp') or {})
         for n, r in X['resp'].items():
@@ -3442,6 +3444,9 @@ def flittle9(d, s, E, hour):
         # the ℣. of ℟. Jesu Christe the feast prints ('prime': {'resp_verse'}), or its octave's ('per totam Octavam, nisi fiat Officium
         # de Tempore', Immaculate Conception, vol. 1 p. 714)
         rv = ((PFIX.get(re.sub(r'\s*\(translatum\)', '', E.get('_title') or '')) or {}).get('prime') or {}).get('resp_verse')
+        rb_ = ((PFIX.get(re.sub(r'\s*\(translatum\)', '', E.get('_title') or '')) or {}).get('prime') or {}).get('rb_vr')
+        mrb = re.match(r'℟\.\s*(.+?)\s*℣\.\s*(.+)$', rb_ or '')
+        if not rv and mrb: rv = [mrb.group(1), mrb.group(2)]     # 'AD PRIMAM. R. Jesu Christe. V. Qui ...' as one line (Purissimi Cordis, vol. 2 p. 393; Passion feasts, vol. 1 pdf 678-763)
         ox = octx9(d)
         if not rv and ox and (ox[1].get('per_octavam') or {}).get('prime'): rv = (ox[1].get('prime') or {}).get('resp_verse')
         pe = {'prime': {'vr': [rv[1]]}} if isinstance(rv, list) and len(rv) == 2 else {}
@@ -3485,7 +3490,8 @@ def fvesp9(d, s, w, E, which, comms, split=None, ps_from=None):
         # § XXI n. 4 (pdf 54): 'In primis Vesperis Octavæ diei Officium fiet, sicut in aliis ejusdem Octavæ diebus, excepta Antiphona ad
         # Magnificat, quæ sumetur ex primis Vesperis festi' (§ XXII n. 1: the same in solemn Octaves): the feast's Vespers psalms
         od = E['_title'].startswith('Octava ') and E['_rank'] in ('Solemnis', 'Simplex')
-        if cn in ('apost', 'evang') or td: rows += psalm_rows(LP, None, single=a) if a else psalm_rows(LP, [None] * 5)
+        if E.get('_psalms_v1'): g = [[p_] for p_ in E['_psalms_v1']]; rows += psalm_rows(g, None, single=a) if a else psalm_rows(g, [None] * len(g))
+        elif cn in ('apost', 'evang') or td: rows += psalm_rows(LP, None, single=a) if a else psalm_rows(LP, [None] * 5)
         elif od or (ps_from and rk >= 2):
             # § XV n. 1 (pdf 51): the Duplex 'in primis Vesperis ... habebit Antiphonam propriam, vel ex Communi desumptam, super quinque
             # Psalmos, (qui erunt de Feria currente, vel de festo præcedenti, vel de Octava, si infra eam celebretur)'
@@ -4601,7 +4607,7 @@ def main():
             H['Laudes'] = flauds9(d, fs, E9, comm_eye9(hi_, 'Laudes') + (sunmem9(d, 'laud') if w == 0 else []) + feriamem9(d, 'laud') + comm_eye9(lo_, 'Laudes'))
             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = flittle9(d, fs, E9, h)
             H['Completorium'] = compline(d, fs, w) if not (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('hymn_dox') else compl9(d, fs, w, {}, inpace=w in (0, 6) and fs != 'pass', dox=dox9(d))
-            if (o or {}).get('machine'):   # (Joseph, 12 Dec 2026: "Live now, marked")
+            if (o or {}).get('machine') or (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('machine'):   # (Joseph, 12 Dec 2026: "Live now, marked"); fix/s_machine09.json
                 mn = note_row('Partes própriæ hujus Officii ex lectióne machinæ sumptæ sunt, nondum cum libro collátæ.',
                               'The proper parts of this Office are a machine reading of the 1909 Breviary, not yet checked against the book.')
                 for h in H: H[h].insert(0, mn)

@@ -1,0 +1,2163 @@
+{
+ "_about": "Wholly proper Offices taken from the page reader's text of the 1909 Breviary (machine reading, marked on the site as not yet checked against the book; Joseph 12 Dec 2026: 'Live now, marked'). Built 18 Dec 2026 by /tmp/p9/pf/pfparse.py; differences with the Mac Vision reading checked where listed in 'checked'.",
+ "SS. Lanceæ et Clavorum D. N. J. C.": {
+  "pages": "v1 pdf 700-711 (book pp. 614-625)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Unus mílitum láncea latus ejus apéruit, et contínuo exivit sanguis et aqua.",
+  "v1.cap": [
+   "1. Joan. 5.",
+   "Carissimi, Quis est qui vincit mundum, nisi qui credit quóniam Jesus est Fílius Dei? Hic est, qui venit per aquam et sánguinem, Jesus Christus: non in aqua solum, sed in aqua et sánguine."
+  ],
+  "v1.resp": [
+   "Unus mílitum láncea latus ejus apéruit,",
+   "Et contínuo exivit sanguis, et aqua.",
+   "In die illa erit fons patens dómui David, et habitántibus Jerúsalem.",
+   "Et contínuo.",
+   "Et contínuo."
+  ],
+  "v1.vr": [
+   "Fodérunt manus meas et pedes meos.",
+   "Dinumeravérunt ómnia ossa mea."
+  ],
+  "v1.magn": "Delens quod advérsus nos erat chirógraphum decréti, quod erat contrárium nobis, et ipsum tulit de médio, affígens illud cruci.",
+  "oratio": "Deus, qui in assúmptæ carnis infirmitáte Clavis affígi et Láncea vulnerári pro mundi salúte voluísti: concéde propítius ut qui eorúmdem Clavórum et Lánceæ solémnia venerámur in terris, de glorióso victóriæ tuæ triúmpho gratulémur in cælis. Qui vivis.",
+  "v1.hymn": [
+   "Quænam lingua tibi o Láncea débitas / Grates pro mérito est apta repéndere? / Christi vivificum namque áperis latus, / Unde Ecclésia náscitur.",
+   "Hæc est Heva viri de látere éxiens, / Olli membra gravis dum sopor óccupat: / Hanc quippe alter Adam corde scaténtibus / Unda et sánguine prócreat.",
+   "O clavi æqua manet vos quoque grátia, / Christi quando sacris ártubus ínsiti, / Delétum Dómini sánguine figitis / Mortis chirógraphum cruci.",
+   "Te Jesu Súperi láudibus éfferant, / Qui Clavórum áditus sígnaque que Lánceæ / In cælo rétines, vivus ubi ímperas / Cum Patre atque Paráclito. Amen."
+  ],
+  "mat.invit": "Christum Láncea et Clavis vulnerátum * Venite adorémus.",
+  "mat.hymn": [
+   "Salvete Clavi et Láncea, / Squalóre nuper óbsita, / Quæ mersa Christi córpori, / Almo rubétis sánguine.",
+   "Vos ad scelus Judáica / Elégerat perfídia: / Sed in ministra grátiæ / Vos vertit e cælo Deus.",
+   "Nam quot sacratis ártubus / Sculpsístis olim vúlnera, / E tot reclúsis fóntibus / Dona éffluunt cæléstia.",
+   "Clavis foráto et Láncea, / Jesu tibi sit glória, / Cum Patre et almo Spíritu / Nunc, et per omne sæculum. Amen."
+  ],
+  "mat.nants": [
+   [
+    "Ad Jesum autem cum veníssent, non fregérunt ejus crura: sed unus militum láncea latus ejus apéruit.",
+    "Exívit sanguis et aqua: et qui vidit testimónium perhíbuit, et verum est testimónium ejus.",
+    "Alia Scriptúra dicit: Vidébunt in quem transfixérunt."
+   ],
+   [
+    "Aspícient ad me, quem confixérunt: et plangent eum planctu quasi super unigénitum.",
+    "Quid sunt plagæ istæ in médio mánuum tuárum?",
+    "His plagátus sum in domo eórum, qui diligébant me."
+   ],
+   [
+    "Fodérunt manus meas et pedes meos: dinumeravérunt ómnia ossa mea.",
+    "Nisi vídero in mánibus ejus fixúram clavórum, et mittam dígitum meum in locum clavórum, et mittam manum meam in latus ejus, non credam.",
+    "Infer dígitum tuum huc, et vide manus meas, et affer manum tuam, et mitte in latus meum."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Quem tu percussísti, persecúti sunt.",
+    "Et super dolórem vúlnerum meórum addidérunt."
+   ],
+   [
+    "Ipse vulnerátus est propter iniquitátes nostras.",
+    "Attrítus est propter scélera nostra."
+   ],
+   [
+    "Disciplína pacis nostræ super eum.",
+    "Et livóre ejus sanáti sumus."
+   ]
+  ],
+  "laud.ant": [
+   "Unus mílitum láncea latus ejus apéruit, et continuo exivit sanguis, et aqua.",
+   "Fodérunt manus meas et pedes meos: dinumeravérunt ómnia ossa mea.",
+   "Tres sunt, qui testimónium dant in terra: spíritus, aqua, et sanguis: et hi tres unum sunt.",
+   "Quid turbáti estis, et cogitatiónes ascéndunt in corda vestra? Vidéte manus meas, et pedes meos, quia ego ipse sum.",
+   "Infer dígitum tuum huc, et vide manus meas, et affer manum tuam, et mitte in latus meum."
+  ],
+  "laud.cap": [
+   "1. Joann. 5.",
+   "Carissimi, Quis est qui vincit mundum, nisi qui credit quóniam Jesus est Fílius Dei? Hic est qui venit per aquam et sánguinem, Jesus Christus, non in aqua solum, sed in aqua et sánguine."
+  ],
+  "laud.hymn": [
+   "Tinctam ergo Christi sánguine / Convértite in me cúspidem: / Feríte cor, pedes, manus: / Pœnam a nocénte súmite.",
+   "At, quæso, culpis débitas / Quas jure plagas figitis, / Cruóre divíno illitæ / Fiant medéla spíritus.",
+   "Sit gressus ad malum ímpotens, / Manus nocére désinant, / Omnísque corde e sáucio / Profánus ardor éxeat.",
+   "Clavis foráto et Láncea, / Jesu tibi sit glória, / Cum Patre et almo Spíritu, / Nunc, et per omne sæculum. Amen."
+  ],
+  "laud.vr": [
+   "Fodérunt manus meas et pedes meos.",
+   "Dinumeravérunt ómnia ossa mea."
+  ],
+  "laud.bened": "Inglórius erit inter viros aspéctus ejus, et forma ejus inter fílios hóminum. Iste aspérget gentes multas.",
+  "al": [
+   "Ipse vulnerátus est propter iniquitátes nostras.",
+   "Attrítus est propter scélera nostra."
+  ],
+  "psalms": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    5,
+    8
+   ],
+   [
+    95,
+    96,
+    97
+   ]
+  ],
+  "gospel7": "In illo témpore: Sciens Jesus quia ómnia consummáta sunt, ut consummarétur Scriptúra, dixit: Sítio. Et réliqua.",
+  "homily7": "Homilía sancti Augustini Episcopi. (Tract. 120. in Joannem.)",
+  "lessons": {
+   "1": "Hæc dicit Dóminus: Effúndam super domum David, et super habitatóres Jerúalem spiritum grátiæ, et precum: et aspícient ad me, quem confixérunt: et plangent eum planctu quasi super unigénitum, et dolébunt super eum, ut doléri solet in morte primogéniti. In die illa magnus erit planctus in Jerúsalem, sicut planctus Adadrémmon in campo Magéddon. Et planget terra: famíliæ et famíliæ seórsum: famíliæ domus David seórsum, et mulíeres eórum seórsum: famíliæ domus Nathan seórsum, et mulíeres eórum seórsum: famíliæ domus Levi seórsum, et mulíeres eórum seórsum: famíliæ Sémei seórsum, et mulíeres eórum seórsum. Omnes famíliæ réliquæ, famíliæ et famíliæ seórsum, et mulíeres eórum seórsum.",
+   "2": "In die illa erit fons patens dómui David, et habitántibus Jerúsalem in ablutionem peccatóris, et menstruátæ. Et erit in die illa, dicit Dóminus exercítuum: Dispérdam nómina idolórum de terra, et non memorabúntur ultra: et pseudoprophétas, et spiritum immúndum áuferam de terra. Et erit, cum prophetáverit quíspiam ultra, dicent ei pater ejus, et mater ejus, qui genuérunt eum: Non vives: quia mendácium locútus es in nómine Dómini: et configent eum pater ejus, et mater ejus, genitóres ejus, cum prophetáverit. Et erit: In die illa confundéntur prophétæ, unusquísque ex visióne sua cum prophetáverit: nec operiéntur pállio sáccino, ut mentiántur: sed dicet: Non sum prophéta, homo agrícola ego sum: quóniam Adam exémplum meum ab adolescéntia mea.",
+   "3": "Et dicétur ei: Quid sunt plagæ istæ in médio mánuum tuárum? Et dicet: His plagátus sum in domo eórum, qui diligébant me. Frámea suscitáre super pastórem meum, et super virum cohæréntem mihi, dicit Dóminus exercítuum: pércute pastórem, et dispergéntur oves: et convértam manum meam ad párvulos. Et erunt in omni terra, dicit Dóminus: partes duæ in ea dispergéntur, et defícient: et tértia pars relinquétur in ea. Et ducam tértiam partem per ignem, et uram eos sicut úritur argéntum: et probábo eos sicut probátur aurum. Ipse vocábit nomen meum, et ego exáudiam eum. Dicam: Pópulus meus es; et ipse dicet: Dóminus Deus meus.",
+   "4": "In Redemptóris nostri Dómini Jesu Christi sacratíssíma Passióne sic nos gloriári opórtet, ut ipsíus Passiónis cuncta mystéria dinumerántes et mérita, síngulis étiam ejus salutáribus instruméntis gloriémur. Inter quæ illud celébriter memorándum est, quod ipse Salvátor, emísso in cruce jam spíritu, sustínuit perforári Láncea latus suum, ut inde sánguinis et aquæ profluéntibus undis formarétur única et immaculáta ac virgo sancta mater Ecclésia, sponsa sua. O beatíssima ipsíus sacri láteris apertúra, unde nobis tot et tanta divinæ pietátis dona fluxérunt! O felix Láncea, quæ tot bona nobis effícere, et ad tanti triúmphi glóriam méruit superáddi!",
+   "5": "Hæc, latus ipsum aperiéndo, sacratíssimas jánuas nobis regni cæléstis apéruit. Hæc vulnerándo jam mórtuum, vúlnera nostra sanávit, vitámque nobis réddidit, et salútem. Hæc innóxium transfigéndo, illius sánguine culpas nostras abstérsit: et demum ejúsdem sacratíssimis undis irrigáta, cæcitátis nostræ ténebras sústulit, et nos ipsíus divinæ pietátis flúviis mundávit. Illi étiam dulces Clavi, quibus ipse Salvátor eídem cruci fuit affixus, quíque non solum immaculáto respérgi sánguine, et molem ferre tanti pónderis meruérunt, sed et nos étiam per ipsórum salutíferas plagas dulcédinem tantam ipsíus divinæ caritátis accépimus, ut manus nostræ a peccáti solútæ néxibus, pedésque nostri a mortis láqueis fúerint liberáti, sunt devotíssime recoléndi.",
+   "6": "Quid enim vúlnere et plagis hujúsmodi sánctius? Quid eis salúbrius, ex quibus salus nostra procéssit, et in quibus assídue se possunt curáre ánimæ devotórum? Licet igitur Láncea et Clavi prædicti, aliaque ipsíus Passiónis salutária instruménta, sint a cunctis fidélibus Christi ubílibet veneránda, et de ipsa étiam Passióne in eádem Ecclésia solémnia annis síngulis Offícia celebréntur et fiant; dignum tamen et convéniens reputámus, si de ipsíus Passiónis speciálibus instruméntis, et præsértim in pártibus, in quibus instruménta ipsa dicúntur habéri, solémne ac speciále festum celebrétur et fiat; nosque illos fidéles Christi, qui áliqua ex instruméntis ipsius habére se gaudent, in eórum devotióne divínis Offíciis, atque munéribus speciáliter foveánus.",
+   "7": "Unus militum láncea latus ejus apéruit, et contínuo exívit sanguis, et aqua. Vigilánti verbo Evangelista usus est, ut non diceret, Latus ejus percússit, aut vulnerávit, aut quid áliud: sed, Apéruit; ut illic quodámmodo vitæ óstium panderétur, unde sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille sanguis, qui fusus est, in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum; hæc et lavácrum præstat, et potum. Hoc prænuntiábat, quod Noe in látere arcæ óstium fácere jussus est, quo intrárent animália, quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia.",
+   "8": "Propter hoc prima múlier facta est de látere viri dormiéntis, et appelláta est Vita, matérque vivórum. Magnum quippe significávit bonum ante magnum prævaricatiónis malum. Hic secúndus Adam, inclináto cápite, in cruce dormívit, ut inde formarétur ei conjux, quæ de látere dormiéntis efflúxit. O mors, unde mórtui revivíscunt! Quid isto sånguine múndius? quid vúnere isto salúbrius? Facta sunt enim hæc, inquit, ut Scriptúra implerétur: Os non comminuétis ex eo. Et íterum ália Scriptúra dicit: Vidébunt in quem transfixérunt.",
+   "9": "Duo testimónia de Scriptúris réddidit síngulis rebus, quas factas fuísse narrávit. Nam quia díxerat, Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura; ad hoc pértinet testimónium, Os non comminuétis ex eo: quod præcéptum est eis, qui celebráre Pascha jussi sunt ovis immolatióne, in véterí Lege, quæ Domínicæ Passiónis umbra præcésserat. Unde Pascha nostrum immolátus est Christus: de quo Isaías Prophéta díxerat: Sicut ovis ad occisiónem ductus est. Item quia subjúnxerat dicens, Sed unus mílitum láncea latus ejus apéruit: ad hoc pértinet álterum testimónium, Vidébunt in quem transfixérunt. Ubi promíssus est Christus, in ea, qua crucifíxus est, carne ventúrus."
+  },
+  "lesson_heads": {
+   "1": "De Zacharía Prophéta. Lectio j. Cap. 12.",
+   "2": "Lectio ij. Cap. 13.",
+   "3": "Lectio iij.",
+   "4": "Sermo Innocéntii Papæ Sexti. (In decreto de festo Lanceæ et Clavorum Domini.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura,",
+    "Sed unus militum láncea latus ejus apéruit.",
+    [
+     "Et qui vidit, testimónium perhíbuit, et verum est testimónium ejus."
+    ],
+    [
+     "Sed unus militum.",
+     false
+    ]
+   ],
+   "2": [
+    "Unus militum láncea latus ejus apéruit,",
+    "Et contínuo exívit sanguis, et aqua.",
+    [
+     "In die illa erit fons patens dómui David, et habitántibus Jerúsalem."
+    ],
+    [
+     "Et contínuo exívit sanguis et aqua.",
+     false
+    ]
+   ],
+   "3": [
+    "In die illa erit fons patens dómui David, et habitántibus Jerúsalem",
+    "In ablutionem peccatóris, et menstruátæ.",
+    [
+     "Hic est, qui venit per aquam et sánguinem, Jesus Christus."
+    ],
+    [
+     "In ablutionem.",
+     "In ablutionem."
+    ]
+   ],
+   "4": [
+    "Hic est, qui venit per aquam et sánguinem, Jesus Christus:",
+    "Non in aqua solum, sed in aqua et sánguine.",
+    [
+     "Tres sunt, qui testimónium dant in terra: spíritus, aqua, et sanguis: et hi tres unum sunt."
+    ],
+    [
+     "Non in aqua solum.",
+     false
+    ]
+   ],
+   "5": [
+    "Quóniam circumdedérunt me canes multi: concílium malignántium obsédit me.",
+    "Fodérunt manus meas et pedes meos.",
+    [
+     "Dicétur ei: Quid sunt plagæ istæ in médio mánuum tuárum?"
+    ],
+    [
+     "Fodérunt manus meas et pedes meos.",
+     false
+    ]
+   ],
+   "6": [
+    "Dicétur ei: Quid sunt plagæ istæ in médio mánuum tuárum? Et dicet:",
+    "His plagátus sum in domo eórum, qui diligébant me.",
+    [
+     "Nisi vídero in mánibus ejus fixúram clavórum, non credam."
+    ],
+    [
+     "His plagátus sum.",
+     "His plagátus sum."
+    ]
+   ],
+   "7": [
+    "Facta sunt hæc ut Scriptúra implerétur: Os non comminuétis ex eo. Et íterum ália Scriptúra dicit:",
+    "Vidébunt in quem transfixérunt.",
+    [
+     "Effúndam super domum David, et super habitatóres Jerúsalem spíritum grátiæ, et precum."
+    ],
+    [
+     "Vidébunt in quem transfixérunt.",
+     false
+    ]
+   ],
+   "8": [
+    "Effúndam super domum David, et super habitatóres Jerúsalem spíritum grátiæ, et precum:",
+    "Et aspícient ad me, quem confixérunt.",
+    [
+     "Et plangent eum planctu quasi super unigénitum."
+    ],
+    [
+     "Et aspícient ad me.",
+     false
+    ]
+   ],
+   "9": [
+    "Omnes amíci mei dereliquérunt me, et prævaluérunt insidiántes mihi: trádidit me, quem diligébam: et terribílibus óculis plaga crudéli percutiéntes,",
+    "Acéto potábant me.",
+    [
+     "Et dedérunt in escam meam fel, et in siti mea."
+    ],
+    [
+     "Acéto potábant me.",
+     "Acéto potábant me."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Caríssimi, Quis est qui vincit mundum., ut in Laudibus.",
+   "rb": [
+    "Fodérunt manus meas",
+    "Et pedes meos.",
+    "Dinumeravérunt ómnia ossa mea.",
+    "Et pedes meos.",
+    "Fodérunt manus meas."
+   ],
+   "vr": [
+    "Quem tu percussísti, persecúti sunt.",
+    "Et super dolórem vúlnerum meórum addidérunt."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "1. Petri 2.",
+    "Fratres, Christus passus est pro nobis, vobis relínquens exémplum ut sequámini vestígia ejus. Qui peccátum non fecit, nec invéntus est dolus in ore ejus."
+   ],
+   "rb": [
+    "Quem tu percussísti,",
+    "Persecúti sunt.",
+    "Et super dolórem vúlnerum meórum addidérunt.",
+    "Persecúti sunt.",
+    "Quem tu percussísti."
+   ],
+   "vr": [
+    "Ipse vulnerátus est propter iniquitátes nostras.",
+    "Attrítus est propter scélera nostra."
+   ]
+  },
+  "non": {
+   "cap": [
+    "1. Petri 2.",
+    "Qui peccáta nostra ipse pértulit in córpore suo super lignum: ut peccatis mór tui, justítiæ vivámus: cujus livóre sanáti estis."
+   ],
+   "rb": [
+    "Ipse vulnerátus est",
+    "Propter iniquitátes nostras.",
+    "Attrítus est propter scélera nostra.",
+    "Propter iniquitátes nostras.",
+    "Ipse vulnerátus est."
+   ],
+   "vr": [
+    "Disciplina pacis nostræ super eum.",
+    "Cujus livóre sanáti sumus."
+   ]
+  },
+  "prime": {
+   "rb_vr": "℟. Jesu Christe. ℣. Qui vulnerátus es pro nobis."
+  },
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   115
+  ],
+  "v2.ant": "Unus militum láncea latus ejus apéruit, et contínuo exivit sanguis et aqua.",
+  "v2.cap": "Caríssimi, Quis est, qui vincit mundum, ut in j. Vesperis.",
+  "v2.hymn": "Quænam lingua tibi., ut in j. Vesperis.",
+  "v2.vr": [
+   "Fodérunt manus meas et pedes meos.",
+   "Dinumeravérunt ómnia ossa mea."
+  ],
+  "v2.magn": "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: et nos putávimus eum quasi leprósum, et percússum a Deo, et humiliátum."
+ },
+ "SS. Sindonis D. N. J. C.": {
+  "pages": "v1 pdf 711-723 (book pp. 625-637)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Joseph nóbilis decúrio, vir bonus et justus, et ipse dives, erat exspéctans regnum Dei.",
+  "v1.cap": [
+   "Isa. 63.",
+   "Quis est iste, qui venit de Edom, tinctis véstibus de Bosra? Iste formósus in stola sua, grádiens in multitúdine fortitúdinis suæ. Ego, qui loquor justítiam, et propugnátor sum ad salvándum."
+  ],
+  "v1.resp": [
+   "Accépto Dómini córpore, Joseph invólvit illud in sindone munda, et pósuit illud in monuménto suo novo,",
+   "Quod excíderat in petra.",
+   "Et advólvit saxum magnum ad óstium monuménti.",
+   "Quod excíderat.",
+   "Quod excíderat."
+  ],
+  "v1.vr": [
+   "Tuam Síndonem venerámur Dómine.",
+   "Tuam recólimus Passiónem."
+  ],
+  "v1.magn": "Joseph, vir bonus et justus, accéssit ad Pilátum, et pétiit corpus Jesu: quo accépto, invólvit illud in sindone munda.",
+  "oratio": "Deus, qui nobis in sancta Síndone, qua corpus tuum sacratíssimum, e cruce depósitum, a Joseph involútum fuit, Passiónis tuæ vestigia reliquisti: concéde propítius ut per mortem et sepultúram tuam ad resurrectionis glóriam perducámur. Qui vivis.",
+  "v1.hymn": [
+   "Gloriam sacræ celebrémus omnes / Síndonis: lætis recolámus hymnis / Et piis votis monuménta nostræ / Certa salútis:",
+   "Quæ refert semper veneránda Síndon / Sánguine impréssis decoráta signis, / Dum cruce ex alta tulit involútum / Corpus Iésu.",
+   "Reddit hæc sævos ánimo dolóres, / Quos tulit, casum miserátus Adæ, / Christus humáni géneris Redémptor, / Morte perémpta.",
+   "Saucium ferro latus, atque palmas / Et pedes clavis, laceráta flagris / Membra, et infixam cápiti corónam / Monstrat imágo.",
+   "Quis pius, siccis óculis et absque / Intimi cordis gémitu, notáta / Vívaque indígnæ simulácra mortis / Cérnere possit?",
+   "Nostra cum solum tibi Christe culpa / Causa tantórum fúerit malórum, / Nostra debétur tibi vita: vitam / Dédimus ipsam.",
+   "Sit tibi Fili decus atque virtus, / Qui tuo mundum rédimis cruóre, / Quique cum summo Genitóre et almo / Flámine regnas. Amen."
+  ],
+  "mat.invit": "Christum Dóminum, qui Passiónis suæ memóriam in sacra Síndone rénovat, *Veníte adorémus.",
+  "mat.hymn": [
+   "Mysterium mirábile / Hac luce nobis pánditur, / Verus Dei cum Fílius / Mortem cruéntam sústinet.",
+   "Causam tuéndo sérvuli, / Reíque formam véstiens, / Pro servo herus suspénditur, / Pro sonte justus pléctitur.",
+   "Necis manent insígnia / Impréssa sacra in Síndone, / Quæ post triúmphum nóbilem / Corpus cruéntum invólverat.",
+   "Sunt mortis hæc, et tártari / Mundíque victi insígnia: / Trophæa sunt hæc ínclyta / Ductóris invictíssimi.",
+   "Debemus ergo hanc grátiam / Nostræ salútis víndici, / Ut dæmonis contra dolos / Hac militémus téssera.",
+   "Vitæ vetústæ mórtui, / Surgámus in vitam novam: / Christum secúti per crucem, / Christi fruémur glória.",
+   "Præsta Pater piíssime, / Patríque compar Unice, / Cum Spíritu Paráclito / Regnans per omne sæculum. Amen."
+  ],
+  "mat.nants": [
+   [
+    "Rubrum est induménttum tuum, et vestiménta tua sicut calcántium in torculári.",
+    "Aspérsus est sanguis super vestiménta mea, ómnia induménta mea inquinávi.",
+    "Divisérunt sibi vestiménta mea, et super vestem meam misérunt sortem."
+   ],
+   [
+    "Quasi abscónditus vultus ejus et despéctus, unde nec reputávimus eum.",
+    "Omnes vidéntes me, derisérunt me: locúti sunt lábiis, et movérunt caput.",
+    "Trádidit in mortem animam suam: et ipse peccáta multórum tulit."
+   ],
+   [
+    "Caro mea requiéscet in spe: quia non dabis sanctum tuum vidére corruptionem.",
+    "Convertísti planctum meum in gáudium mihi: considísti saccum meum, et circumdedísti me lætítia.",
+    "Factus sum sicut homo sine adjutório, inter mórtuos liber."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Tuam Síndonem venerámur Dómine.",
+    "Tuam recólimus Passiónem."
+   ],
+   [
+    "Adorámus te Christe, et benedícimus tibi.",
+    "Quia per crucem tuam redemísti mundum."
+   ],
+   [
+    "Omnis terra adóret te, et psallat tibi.",
+    "Psalmum dicat nómini tuo Dómine."
+   ]
+  ],
+  "laud.ant": [
+   "Joseph nóbilis decúrio, vir bonus et justus, et ipse dives, erat exspéctans regnum Dei.",
+   "Hic audácter introivit ad Pilátum, et pétiit corpus Jesu.",
+   "Cum cognovísset Pilátus a centurióne, quod jam mórtuus esset, donávit corpus Jesu.",
+   "Joseph autem mercátus síndonem, et depónens eum invólvit síndone.",
+   "Pósuit eum in monuménto, in quo nondum quisquam pósitus fúerat."
+  ],
+  "laud.cap": [
+   "Isaiæ 63.",
+   "Quis est iste, qui venit de Edom, tinctis véstibus de Bosra? Iste formósus in stola sua, grádiens in multitúdine fortitúdinis suæ. Ego, qui loquor justítiam, et propugnátor sum ad salvándum."
+  ],
+  "laud.hymn": [
+   "Jesu, dulcis amor meus, / Ac si præsens sis, accédo: / Te compléctor cum afféctu, / Tuórum memor vúlnerum.",
+   "O quam nudum hic te cerno, / Vulnerátum, et disténtum, / Inquinátum, involútum / In hoc sacráto tégmine!",
+   "Salve caput cruentátum / Spinis, cujus dulcis vultus / Immutávit suum florem, / Quem cæli tremit cúria.",
+   "Salve latus Salvatóris, / Salve mitis apertúra, / Super rosam rubicúnda, / Medéla salutífera.",
+   "Manus sanctæ, vos avéte, / Dirís clavis perforátæ: / Ne repéllas me Salvátor / De tuis sanctis pédibus. Amen."
+  ],
+  "laud.vr": [
+   "Dóminus regnávit, decórem induit.",
+   "Induit Dóminus fortitúdinem, et præcínxit se virtúte."
+  ],
+  "laud.bened": "Joseph nóbilis decúrio, exspéctans et ipse regnum Dei, mercátus est síndonem, et depónens corpus Jesu, invólvit illud in síndone.",
+  "al": [
+   "Abscóndit me Deus in tabernáculo suo.",
+   "In die malórum protéxit me."
+  ],
+  "psalms": [
+   [
+    4,
+    15,
+    14
+   ],
+   [
+    23,
+    26,
+    29
+   ],
+   [
+    53,
+    75,
+    87
+   ]
+  ],
+  "gospel7": "In illo témpore: Cum jam sero esset factum (quia erat parascéve, quod est ante sabbatum) venit Joseph ab Arimathæa nóbilis decúrio, qui et ipse erat exspéctans regnum Dei. Et réliqua.",
+  "homily7": "Homilia venerábilis Bedæ Presbyteri. (In Feria 3. Palmarum.)",
+  "lessons": {
+   "1": "Quis crédidit audítui nostro? et bráchium Dómini cui revelátum est? Et ascéndet sicut virgúltum coram eo, et sicut radix de terra sitiénti: non est spécies ei, neque decor: et vídimus eum, et non erat aspéctus, et desiderávimus eum: despéctum, et novissimum virórum, virum dolórum, et sciéntem infirmitátem: et quasi abscónditus vultus ejus et despéctus, unde nec reputávimus eum. Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: et nos putávimus eum quasi leprósum, et percússum a Deo et humiliátum. Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: disciplína pacis nostræ super eum, et livóre ejus sanáti sumus.",
+   "2": "Omnes nos quasi oves errávimus, unusquísque in viam suam declinávit: et póssuit Dóminus in eo iniquitátem ómnium nostrum. Oblátus est quia ipse vóluit, et non apéruit os suum: sicut ovis ad occisiónem ducétur, et quasi agnus coram tondénte se obmutéscet, et non apériet os suum. De angústia, et de judício sublátus est: generatiónem ejus quis enarrábit? Quia abscíssus est de terra vivéntium: propter scelus pópuli mei percússi eum. Et dabit impios pro sepultúra, et divitem pro morte sua: eo quod iniquitátem non fécerit, neque dolus fúerit in ore ejus.",
+   "3": "Et Dóminus vóluit contérere eum in infirmitáte: si posúerit pro peccáto ánimam suam, vidébit semen longævum, et volúntas Dómini in manu ejus dirigétur. Pro eo quod laborávit ánima ejus, vidébit et saturábitur: in scientia sua justificábit ipse justus servus meus multos, et iniquitátes eórum ipse portábit. Ideo dispértiam ei plúrimos: et fórtium dívidet spólia, pro eo quod trádidit in mortem ánimam suam, et cum scelerátis reputátus est: et ipse peccáta multórum tulit, et pro transgressóribus rogávit.",
+   "4": "Quid sibi vult, quod non Apóstoli, sed Joseph et Nicodémus, ut Joánnes dicit, Christum sepéliunt? Unus, justus et constans; alter, qui erat magíster in Israel. Talis enim Christi est sepultúra, quæ justítiam magisteriúnque hábeat. Obstrúitur ígitur tergiversándi locus, et doméstico Judæi testimónio revincúntur. Nam si Apóstoli sepelíssent, dicerent útique non sepúltum, quem sepúltum raptum esse dixérunt. Justus autem Christi corpus óperit síndone, innocens ungit unguénto. Namque hæc non otióse distíncta reperímus: quia justítia vestit Ecclésiam, innocéntia grátiam subminístrat.",
+   "5": "Vesti ergo et tu Dómini corpus glória sua, ut et ipse sis justus. Et si mórtuum credis, óperi tamen divinitátis propriæ plenitúdine: unge illud myrrha et áloe, ut bonus odor Christi sis. Bonum linteum misit Joseph ille vir justus: et fortásse illud, quod Petrus vidit e cælo ad se esse demíssum, in quo erant généra quadrúpedum, et ferárum, et vólucrum, ad similitúdinem Gentílium figuráta. Mystico ígitur unguénto illo pístico consepelítur Ecclésia, quæ diversitátem populórum fídei suæ communióne sociávit.",
+   "6": "Hunc Joseph justum Lucas dixit, Matthæus dívitem. Et mérito dives hoc loco dícitur, ubi corpus súscipit Christi: suscipiéndo enim dívitem, nescívit fidei paupertátem. Dives est ergo, qui justus est. Justus ígitur síndone invólvit: Israelíta vero et divérsos miscet virtútum odóres, et áloes mittit quasi libras centum, hoc est, perféctæ fidei quantitátem. Et ligavérunt corpus Jesu juxta consuetúdinem speciálem Judæórum, non útique nodis perfídiæ, sed fidei ligatúris: et posuérunt in horto, cui frequénter Ecclésia compárátur, quæ diversórum habet poma meritórum, florésque virtútum.",
+   "7": "Parasceve græce, latíne præparátio dicitur, quo nómine Judæi, qui inter Græcos morabántur, sextam sabbati appellábant; eo quod, in illa, ea quæ requiéi Sabbati necessária essent præparáre solérent: juxta hoc, quod de manna quondam præcéptum est: Sexta autem die colligétis duplum. Quia ergo sexta die factus est homo, et tota est mundi creatúra perfécta, séptima autem Cónditor ab ópere suo requiévit, unde et hanc Sabbatum, hoc est réquiem, vóluit appellári: recte Salvátor eádem sexta die crucifixus, humánæ restauratiónis implévit arcánum: ideóque cum accepisset acétum, dixit: Consummátum est: hoc est, Sextæ diéi, quod pro mundi refectióne suscépi, jam totum est opus explétum. Sabbato autem in sepúlcro requiéscens, Resurrectionis, quæ octáva die ventúra erat, exspectábat événtum.",
+   "8": "Venit, inquit, Joseph ab Arimathæa nóbilis decúrio, qui et ipse erat exspéctans regnum Dei, et audácter introivit ad Pilátum, et pétiit corpus Jesu. Magnae quidem Joseph iste dignitátiss ad sæculum; sed majóris apud Deum mériti fuísse laudátur. Talem namque exsístere decébat eum, qui corpus Dómini sepelíret, qui et per justítiam meritórum tali ministério dignus esset, et per nobilitátem poténtiæ sæculáris facultátem posset obtinére ministrándi. Non enim quílibet ignótus aut medíocris ad præsidem accédere, et Crucíxi corpus póterat impetráre.",
+   "9": "Joseph autem mercátus est síndonem, et depónens eum invólvit síndone. Ex símplici sepultúra Dómini, ambítio divitum condemnátur, qui ne in túmulis quidem possunt carére divítiis. Póssumus autem juxta intelligéntiam spirituálem hoc sentíre, quod corpus Dómini non auro, non gemmis, et sérico, sed linteámine puro obvolvéndum sit. Quamquam et hoc significat quod ille in síndone munda invólvat Jesum, qui pura eum mente suscéperit. Hinc Ecclésiæ mos obtínuit, ut sacrifícium altáris non in sérico, neque in panno tincto, sed in lino terréno celebrétur, sicut corpus est Dómini in síndone munda depósitum."
+  },
+  "lesson_heads": {
+   "1": "De Isaía Prophéta. Lectio j. Cap. 53.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "Sermo sancti Ambrósii Epíscopi. (In Luc. c. 23.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Marcum. Lectio vij. Cap. 15.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Ecce vidimus eum non habéntem spéciem, neque decórem: aspéctus ejus in eo non est: hic peccáta nostra portávit, et pro nobis dolet: ipse autem vulnerátus est propter iniquitátes nostras:",
+    "Cujus livóre sanáti sumus.",
+    [
+     "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit."
+    ],
+    [
+     "Cujus livóre sanáti sumus.",
+     false
+    ]
+   ],
+   "2": [
+    "Quid sunt plagæ istæ in médio mánuum tuárum?",
+    "Et dicet: His plagátus sum in domo eórum, qui diligébant me.",
+    [
+     "Frámea suscitáre super pastórem meum, et super virum cohæréntem mihi."
+    ],
+    [
+     "Et dicet.",
+     false
+    ]
+   ],
+   "3": [
+    "Tuam Síndonem venerámur Dómine, tuam gloriósam recólimus Passiónem:",
+    "Miserére nobis, qui passus es pro nobis.",
+    [
+     "Salva præséntem catérvam, in tuis hódie láudibus congregátam."
+    ],
+    [
+     "Miserére nobis.",
+     "Miserére nobis."
+    ]
+   ],
+   "4": [
+    "O admirábilis Sindon, in qua involútus est thesáurus noster,",
+    "Redémptio captivórum.",
+    [
+     "Gaudet totus mundus, qui redémptus est sánguine Dómini sui."
+    ],
+    [
+     "Redémptio captivórum.",
+     false
+    ]
+   ],
+   "5": [
+    "Tulérunt túnicam Joseph fratres ejus, et in sánguine hædi, quem occíderant, tinxérunt: mitténtes qui ferrent ad patrem, et dicerent:",
+    "Hanc invénimus: vide num túnica filii tui sit, an non.",
+    [
+     "Quam cum agnovísset pater, ait: Túnica filii mei est, fera péssima devorávit eum."
+    ],
+    [
+     "Hanc invénimus.",
+     false
+    ]
+   ],
+   "6": [
+    "Christus passus est pro nobis, vobis relinquens exemplum ut sequámini vestígia ejus:",
+    "Qui peccátum non fecit, nec invéntus est dolus in ore ejus.",
+    [
+     "Qui cum maledicerétur, non maledicébat: cum paterétur, non comminabátur."
+    ],
+    [
+     "Qui peccátum non fecit.",
+     "Qui peccátum non fecit."
+    ]
+   ],
+   "7": [
+    "Mercátus est Joseph síndonem mundam, ut invólveret in ea corpus Dómini:",
+    "Venit ergo, et tulit corpus ejus.",
+    [
+     "Rogávit Pilátum Joseph ab Arimathæa ut tólleret corpus Jesu."
+    ],
+    [
+     "Venit ergo, et tulit corpus ejus.",
+     false
+    ]
+   ],
+   "8": [
+    "Hæc est Sindon digníssima,",
+    "In qua salútis Auctor de cruce depósitus invólvi dignátus est.",
+    [
+     "Ut nos consepúlti cum eo, véteris hóminis exúviis depósitis, innocéntiæ síndone tegerémur."
+    ],
+    [
+     "In qua.",
+     false
+    ]
+   ],
+   "9": [
+    "Accépto Dómini corpore, Joseph invólvit illud in síndone munda, et pósuit illud in monuménto suo novo,",
+    "Quod excíderat in petra.",
+    [
+     "Et advólvit saxum magnum ad óstium monuménti."
+    ],
+    [
+     "Quod excíderat in petra.",
+     "Quod excíderat in petra."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Quis est iste. ut in Laudibus.",
+   "rb": [
+    "Tuam Síndonem",
+    "Venerámur Dómine.",
+    "Tuam recólimus Passiónem.",
+    "Venerámur Dómine.",
+    "Tuam Síndonem."
+   ],
+   "vr": [
+    "Adorámus te Christe, et benedícimus tibi.",
+    "Quia per mortem tuam redemísti mundum."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Isaiæ 63.",
+    "Quare ergo rubrum est induméntum tuum, et vestiménta tua sicut calcántium in torculári? Tórcular calcávi solus, et de géntibus non est vir mecum."
+   ],
+   "rb": [
+    "Adorámus te Christe,",
+    "Et benedícimus tibi.",
+    "Quia per mortem tuam redemísti mundum.",
+    "Et benedícimus tibi.",
+    "Adorámus te Christe."
+   ],
+   "vr": [
+    "Omnis terra adóret te, et psallat tibi.",
+    "Psalmum dicat nómini tuo Dómine."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Isaiæ 63.",
+    "Circumspexi, et non erat auxiliátor: quæsívi, et non fuit qui adjuváret: et salvávit mihi bráchium meum, et indignátio mea ipsa auxiliáta est mihi."
+   ],
+   "rb": [
+    "Omnis terra adóret te,",
+    "Et psallat tibi.",
+    "Psalmum dicat nómini tuo Dómine.",
+    "Et psallat tibi.",
+    "Omnis terra adóret te."
+   ],
+   "vr": [
+    "Dóminus regnávit, decórem induit.",
+    "Induit Dóminus fortitúdinem, et præcínxit se virtúte."
+   ]
+  },
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   141
+  ],
+  "v2.ant": "Joseph nóbilis decúrio, vir bonus et justus, et ipse dives, erat exspéctans regnum Dei.",
+  "v2.cap": "Quis est iste., ut in j. Vesperis.",
+  "v2.hymn": "Glóriam sacræ., ut in j. Vesperis.",
+  "v2.vr": [
+   "Tuam Síndonem venerámur Dómine.",
+   "Tuam recólimus Passiónem."
+  ],
+  "v2.magn": "Homo quidam dives ab Arimathæa, nómine Joseph, accépto córpore Jesu, invólvit illud in síndone munda."
+ },
+ "SS. Quinque Vulnerum D. N. J. C.": {
+  "pages": "v1 pdf 723-734 (book pp. 637-648)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit.",
+  "v1.cap": [
+   "Isa. 53.",
+   "Christus vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: cujus livóre sanáti sumus."
+  ],
+  "v1.resp": [
+   "Gratificávit nos Deus in dilécto Fílio suo:",
+   "In quo habémus redemptiónem per sánguinem ejus, in remissiónem peccatórum.",
+   "Ecce venit plenitúdo témporis, in quo misit Deus Fílium suum in terras.",
+   "In quo habémus.",
+   "In quo habémus."
+  ],
+  "v1.vr": [
+   "Vidébunt in quem transfixérunt.",
+   "Et dolébunt super eum, ut in morte primogéniti."
+  ],
+  "v1.magn": "Dum in cruce pendéret unigénitus Dei Fílius, et ab ómnibus subsanarétur, Mater ejus Virgo María ipsum verum Deum et hóminem cóndolens venerabátur.",
+  "oratio": "Deus, qui unigéniti Fílii tui Passióne et per quinque Vúlnera ejus sánguinis effusióne, humánam natúram peccáto pérditam reparásti: tribue nobis, quæsumus, ut qui ab eo suscépta Vúlnera venerámur in terris, ejúsdem pretiosíssimi sánguinis fructum cónsequi mereámur in cælis. Per eúmdem.",
+  "v1.hymn": [
+   "Pange lingua gloriósi / Prœlium certáminis, / Et super crucis trophæum / Dic triúmphum nóbilem, / Quáliter Redémptor orbis / Immolátus vícerit.",
+   "De paréntis protoplásti / Fraude Factor cóndolens, / Quando pomi noxiális / Morsu in mortem córruit, / Ipse lignum tunc notávit, / Damna ligni ut sólveret.",
+   "Hoc opus nostræ salútis / Ordo depopóscerat, / Multifórmis proditóris / Ars ut artem fálleret, / Et medélam ferret inde / Hostis unde læserat.",
+   "Quando venit ergo sacri / Plenitúdo témporis, / Missus est ab arce Patris / Natus, orbis Cónditor, / Ac de ventre virgináli / Caro factus pródiit.",
+   "Vagit infans inter arcta / Cónditus præsépia: / Membra pannis involúta / Virgo mater álligat, / Et manus pedésque et crura / Stricta cingit fáscia.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri, Filióque, / Inclyto Paráclito: / Cui laus est et potéstas / Per ætérna sæcula. Amen."
+  ],
+  "mat.invit": "Christum in cruce confíxum, quinque plagis vulnerátum, * Veníte adorémus.",
+  "mat.hymn": "Pange lingua gloriósi Prœlium certáminis, ut in j. Vesperis.",
+  "mat.nants": [
+   [
+    "Quis est qui venit de Edom, tinctis véstibus de Bosra?",
+    "Quare rubrum est induméntum tuum, et vestiménta tua sicut calcántium in torculári?",
+    "Tórcular calcávi solus, et de géntibus non fuit vir mecum."
+   ],
+   [
+    "Fodérunt manus meas et pedes meos: dinumeravérunt ómnia ossa mea.",
+    "A planta pedis usque ad vérticem non est in eo sánitas.",
+    "Vulnus, et livor, et plaga tumens, non est circumligáta, nec curáta medicámine, neque fota óleo."
+   ],
+   [
+    "Quid sunt plagæ istæ in médio mánuum tuárum?",
+    "His plagátus sum in domo eórum, qui me diligébant.",
+    "In amaritúdine sermo meus est, et manus plagæ meæ aggraváta est super gémitum meum."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Fodérunt manus meas et pedes meos.",
+    "Dinumeravérunt ómnia ossa mea."
+   ],
+   [
+    "Vere languóres nostros ipse tulit.",
+    "Et dolóres nostros ipse portávit."
+   ],
+   [
+    "Ipse vulnerátus est propter iniquitátes nostras.",
+    "Attrítus est propter scélera nostra."
+   ]
+  ],
+  "laud.ant": [
+   "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit.",
+   "Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra.",
+   "Alligávit Dóminus plagam pópuli sui, et percussúram ejus sanávit.",
+   "Omnis, quí transíbit, stupébit super omnes plagas ejus.",
+   "O vos omnes, qui transítis per viam, atténdite, et vidéte, si est dolor sicut dolor meus."
+  ],
+  "laud.cap": [
+   "Isaiæ 53.",
+   "Christus vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: cujus livóre sanáti sumus."
+  ],
+  "laud.hymn": [
+   "Lustris sex qui jam peráctis / Tempus implens córporis, / Se volénte natus ad hoc, / Passióni déditus, / Agnus in crucis levátur / Immolándus stípite. / Hic acétum, fel, arúndo, / Spina, clavi, láncea: / Mite corpus perforátur, / Sanguis, unda prófluit: / Terra, pontus, astra, mundus, / Quo lavántur flúmine!",
+   "Crux fidélis, inter omnes / Arbor una nóbilis: / Nulla silva talem profert / Fronde, flore, gérmine: / Dulce lignum dulces clavos, / Dulce pondus sústinet.",
+   "Flecte ramos arbor alta, / Tensa laxa víscera, / Et rigor lentéscat ille, / Quem dedit natívitas, / Ut supérni membra Regis / Miti tendas stípite.",
+   "Sola digna tu fuísti / Ferre sæclí prétium, / Atque portum præparáre / Nauta mundo náufrago: / Quem sacer cruor perúnxit / Fusus Agni córpore.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri, Filióque, / Inclyto Paráclito: / Cui laus est et potéstas / Per ætérna sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Vidébunt in quem transfixérunt.",
+   "Et dolébunt super eum ut in morte primogéniti."
+  ],
+  "laud.bened": "Unus militum láncea latus ejus apéruit, et continuo exívit sanguis et aqua.",
+  "al": [
+   "Fodérunt manus meas et pedes meos.",
+   "Dinumeravérunt ómnia ossa mea."
+  ],
+  "psalms": [
+   [
+    10,
+    14,
+    23
+   ],
+   [
+    21,
+    65,
+    75
+   ],
+   [
+    95,
+    96,
+    97
+   ]
+  ],
+  "gospel7": "In illo témpore: Sciens Jesus quia ómnia consummáta sunt, ut consummarétur Scriptúra, dixit: Sítio. Et réliqua.",
+  "homily7": "Homilía sancti Cyrílli Epíscopi Alexandríni. (Lib. 12. Comment. in Joan.)",
+  "lessons": {
+   "1": "Quis crédidit audítui nostro? et bráchium Dómini cui revelátum est? Et ascéndet sicut virgúltum coram eo, et sicut radix de terra sitiénti: non est spécies ei, neque decor: et vidimus eum, et non erat aspéctus, et desderávimus eum: despéctum, et novíssimum virórum, virum dolórum, et sciéntem infirmitátem: et quasi abscónditus vultus ejus et despéctus, unde nec reputávimus eum. Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: et nos putávimus eum quasi leprósum, et percússum a Deo et humiliátum. Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: disciplína pacis nostræ super eum, et livóre ejus sanáti sumus.",
+   "2": "Omnes nos quasi oves errávimus, unusquisque in viam suam declinávit: et pósuit Dóminus in eo iniquitátem ómnium nostrum. Oblátus est quia ipse vóluit, et non apéruit os suum: sicut ovis ad occisiónem ducétur, et quasi agnus coram tondénte se obmutéscet, et non apériet os suum. De angústia, et de judicio sublátus est: generatiónem ejus quis enarrábit? Quia abscíssus est de terra vivéntium: propter scelus pópuli mei percússi eum. Et dabit ímpios pro sepultúra, et dívitem pro morte sua: eo quod iniquitátem non fécerit, neque dolus fúerit in ore ejus. Et Dóminus vóluit contérere eum in infirmitáte.",
+   "3": "Quis est iste, qui venit de Edom, tinctis véstibus de Bosra? Iste formósus in stola sua, grádiens in multitúdine fortitúdinis suæ. Ego, qui loquor justítiam, et propugnátor sum ad salvándum. Quare ergo rubrum est induméntum tuum, et vestiménta tua sicut calcántium in torculári? Tórcular calcávi solus, et de géntibus non est vir mecum: calcávi eos in furóre meo, et conculcávi eos in ira mea: et aspérsus est sanguis eórum super vestiménta mea, et ómnia induménta mea inquinávi. Dies enim ultiónis in corde meo, annus redemptiónis meæ venit. Circumspéxi, et non erat auxiliátor: quæsívi, et non fuit qui adjuváret.",
+   "4": "Captus ergo Jesus, post plúrimas illusiónes tam Judæórum quam Géntium, post sanguinis plures effusiónes, clavis immítibus, mánibus simul et pédibus perforátur, et configitur ligno crucis Salvátor noster mitíssimus Jesus. Intuére, et réspice rosam Passiónis sanguíneæ, quómodo rubet in indícium ardentíssimæ caritatis. Conténdunt pássio, et cáritas: illa ut plus árdeat, ista ut plus rúbeat.",
+   "5": "Vide quómodo hoc flore rosæ florúerit óptima vitis nostra rubicúndus Jesus. Vide totum corpus, sícubi rosæ sanguíneæ florem non invénias. Inspice manum unam et álteram, si florem rosæ non invénias in utráque. Inspice pedem unum et álterum, numquid non rósei? Inspice láteris apertúram, quia nec illa caret rosa, quamvis ipsa subrúbea sit propter mistúram aquæ: quia, sicut narrat Evangelísta, cum unus militum láncea latus ejus perforásset, exívit sanguis et aqua.",
+   "6": "Respice, Dómine sancte Pater, de sanctuário tuo, et de excélso cælórum habitáculo, et intuére hanc sacrosánctam hóstiam, quam tibi offert magnus Póntifex noster, sanctus puer tuus Dóminus Jesus, pro peccatis fratrum suórum, et esto placábilis super multitúdine malítiæ nostræ. Cognósce, Pater, túnicam filii tui Joseph. Heu! fera péssima devorávit eum, et conculcávit in furóre suo vestiméntum ejus. Ecce quinque scissúras lamentábiles in eo relíquit.",
+   "7": "Cum ab immánibus Judæis omnis in Christum expléta esset impietas, nec quidquam jam ad summam crudelitátem réliquum esset, ad extrémum caro Christi sanctíssima próprium quiddam ac naturále rursus pátitur. Multis enim, ac váriis dolóribus exciccáta, siti torquétur. Graves síquidem dolóres magnam ad sitim commovéndam vim habent, naturáli quodam et inexplicábili calóre húmidum consuméntes, et ígneis ardóribus præcórdia uréntes.",
+   "8": "Consummatum esse ait impietátis judáicæ modum, et impoténtem sæviéndi ánimum. Quid enim Judæi intentátum reliquérunt, aut quid non extrémæ crudelitátis adhibuérunt? Quod supplícii aut contuméliæ genus prætermisérunt? Quam ob rem jure, Consummátum est, ait. Sed hora jam eum ad prædicándum spirítibus, qui apud inferos erant, invitánte (advénit enim ut mortuórum ac vivórum dominarétur) ipsam pro nobis mortem suscépit; commúnem hanc natúræ nostræ passiónem sustínuit in carne sua.",
+   "9": "Cum autem Jesum caput inclinásse comperíssent, et jam eum exspirásse putárent, frustra ejus crura confríngi existimant: sed cum adhuc mortuum esse nonníhil diffíderent, láncea latus ejus perfódiunt, unde cruor aqua mistus scatúriit, quod Eulogiæ mysticæ, et sancti Baptísmatis inágo quædam erat, atque primítiæ. Christi enim est vere, et a Christo sanctum Baptísma, et mysticæ Eulogíæ vis ex sancta ejus nobis carne pródiit."
+  },
+  "lesson_heads": {
+   "1": "De Isaia Prophéta. Lectio j. Cap. 53.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij. Cap. 63.",
+   "4": "Sermo sancti Bernárdi Abbátis. (Lib. de Passione Domini, cap. 41.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Gratificávit nos Deus in dilécto Fílio suo:",
+    "In quo habémus redemptiónem per sánguinem ejus, in remissiónem peccatórum.",
+    [
+     "Ecce venit plenitúdo témporis, in quo misit Deus Fílium suum in terras."
+    ],
+    [
+     "In quo habémus.",
+     false
+    ]
+   ],
+   "2": [
+    "Nos, qui aliquándo erámus longe, facti sumus prope per sánguinem Jesu Christi:",
+    "Ipse est pax nostra, qui fecit útraque unum.",
+    [
+     "A Dómino factum est istud: et est mirábile in óculis nostris."
+    ],
+    [
+     "Ipse est pax nostra.",
+     false
+    ]
+   ],
+   "3": [
+    "In primogénito ex mórtuis complácuit omnem plenitúdinem divinitátis inhabitáre: et per eum reconciliáre ómnia in ipsum,",
+    "Pacíhcans per sánguinem crucis ejus, sive quæ in cælis, sive quæ in terris sunt.",
+    [
+     "Ipse est caput córporis Ecclésiæ, in omnibus primátum tenens."
+    ],
+    [
+     "Pacificans.",
+     "Pacificans."
+    ]
+   ],
+   "4": [
+    "Per mortem dextrúxit Jesus eum, qui mortis habébat impérium:",
+    "Ut liberáret eos, qui timóre mortis obnóxii erant servitúti.",
+    [
+     "Unde début per ómnia frátribus assimilári, ut miséricors fieret."
+    ],
+    [
+     "Ut liberáret eos.",
+     false
+    ]
+   ],
+   "5": [
+    "Per hóminem mors, et per hóminem resurréctio mortuórum:",
+    "Et sicut in Adam omnes peccavérunt, ita in Christo omnes vivificabúntur.",
+    [
+     "Novíssime autem inimica destruétur mors."
+    ],
+    [
+     "Et sicut in Adam.",
+     false
+    ]
+   ],
+   "6": [
+    "Vídimus Jesum, propter Passiónem mortis, glória et honóre coronátum:",
+    "Ut pro ómnibus gustáret mortem.",
+    [
+     "Decébat eum, qui multos filios in glóriam addúxerat, auctórem salútis eórum per Passiónem consummári."
+    ],
+    [
+     "Ut pro ómnibus gustáret mortem.",
+     "Ut pro ómnibus gustáret mortem."
+    ]
+   ],
+   "7": [
+    "Manifestáta est grátia Dei per illuminatiónem Salvatoris nostri Jesu Christi,",
+    "Qui destrúxit mortem, illuminávit autem vitam in incorruptiónem.",
+    [
+     "Liberávit, et vocávit nos vocatióne sua sancta per grátiam, quæ data est nobis in Christo."
+    ],
+    [
+     "Qui destrúxit mortem.",
+     false
+    ]
+   ],
+   "8": [
+    "Dignus es Dómine accípere librum, et aperire signácula ejus: quóniam occísus es, et redemísti nos Deo",
+    "In sánguine tuo.",
+    [
+     "Fecísti enim nos Deo nostro regnum, et sacerdótes."
+    ],
+    [
+     "In sánguine tuo.",
+     false
+    ]
+   ],
+   "9": [
+    "Ecce vídimus eum non habéntem spéciem, neque decórem: aspéctus ejus in eo non est: hic peccáta nostra portávit, et pro nobis dolet: ipse autem vulnerátus est propter iniquitátes nostras:",
+    "Cujus livóre sanáti sumus.",
+    [
+     "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit."
+    ],
+    [
+     "Cujus.",
+     "Cujus."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Christus vulnerátus est., ut in Laudibus.",
+   "rb": [
+    "Fodérunt manus meas",
+    "Et pedes meos.",
+    "Dinumeravérunt ómnia ossa mea.",
+    "Et pedes meos.",
+    "Fodérunt."
+   ],
+   "vr": [
+    "O vos omnes, qui transítis per viam.",
+    "Atténdite, et vidéte dolórem meum."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Isa. 50.",
+    "Faciem meam non avérti ab increpántibus, et conspuéntibus in me. Dóminus Deus auxiliátor meus, et ideo non sum confúsus."
+   ],
+   "rb": [
+    "Vere languóres nostros",
+    "Ipse tulit.",
+    "Et dolóres nostros ipse portávit.",
+    "Ipse tulit.",
+    "Vere."
+   ],
+   "vr": [
+    "Disciplína pacis nostræ super eum.",
+    "Et livóre ejus sanáti sumus."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Isa. 53.",
+    "Tradidit Christus in mortem ánimam suam, et cum scelerátis reputátus est: et ipse peccáta multórum tulit, et pro transgressóribus rogávit."
+   ],
+   "rb": [
+    "Ipse vulnerátus est",
+    "Propter iniquitátes nostras.",
+    "Attritus est propter scélera nostra.",
+    "Propter iniquitátes nostras.",
+    "Ipse."
+   ],
+   "vr": [
+    "Oblátus est quia ipse vóluit.",
+    "Et non apéruit os suum."
+   ]
+  },
+  "v2.ant": "Vere languóres nostros ipse tulít, et dolóres nostros ipse portávit.",
+  "v2.cap": "Christus vulneratus est., ut in j. Vesperis.",
+  "v2.hymn": null,
+  "v2.vr": [
+   "Vidébunt in quem transfixérunt.",
+   "Et dolébunt super eum ut in morte primogéniti."
+  ],
+  "v2.magn": "Ego sum vestra redémptio: manus meæ, quæ vos fecérunt, clavis confixæ sunt: propter vos flagélis cæsus sum, spinis coronatus sum: aquam pétii pendens, et acétum porrexérunt: in escam meam fel dedérunt, et in latus lánceam: mórtuus et sepúltus resurréxi: vobíscum sum, et vivo in ætérnum.",
+  "psalms_v1": [
+   115,
+   119,
+   139,
+   140,
+   141
+  ],
+  "psalms_v2": [
+   115,
+   119,
+   139,
+   140,
+   141
+  ]
+ },
+ "Pretiosissimi Sanguinis D. N. J. C.": {
+  "pages": "v1 pdf 734-748 (book pp. 648-662)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Quis est iste, qui venit de Edom, tinctis véstibus de Bosra? Iste formósus in stola sua.",
+  "v1.cap": [
+   "Hebr. 9.",
+   "Fratres, Christus assistens póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est non hujus creaciónis: neque per sánguinem hircórum, aut vitulórum, sed per prórium sánguinem introívit semel in Sancta, ætérna redemptióne invénta."
+  ],
+  "v1.resp": [
+   "Dignus es Dómine accipere librum, et aperíre signácula ejus: quóniam occísus es, et redemísti nos Deo",
+   "In sánguine tuo.",
+   "Fecísti enim nos Deo nostro regnum, et sacerdótes.",
+   "In sánguine tuo.",
+   "In sánguine tuo."
+  ],
+  "v1.vr": [
+   "Redemísti nos Dómine in Sanguine tuo.",
+   "Et fecísti nos Deo nostro regnum."
+  ],
+  "v1.magn": "Accessístis ad Sion montem et civitátem Dei vivéntis, Jerúsalem cæléstem, et Testaménti novi mediatórem Jesum, et sánguinis aspersiónem mélius loquéntem quam Abel.",
+  "oratio": "Omnipotens sempitérne Deus, qui unigénitum Fílium tuum mundi Redemptórem constituísti, ac ejus Sanguine placári voluísti: concéde, quæsumus, salútis nostræ prétium solémni cultu ita venerári, atque a præséntis vitæ malis ejus virtúte deféndi in terris, ut fructu perpétuo lætémur in cælis. Per eúmdem.",
+  "v1.hymn": [
+   "Festivis résonent cómpita vócibus, / Cives lætitiam fróntibus éxplicent: / Tædis flammíferis órdine pródeant / Instrúcti púeri et senes.",
+   "Quem dura móriens Christus in árbore / Fudit multíplici vúlnere Sánguinem, / Nos facti mémores dum cólimus, decet / Saltem fúndere lácrimas.",
+   "Humano géneri pernícies gravis / Adámi véteris crímine cóntigit: / Adámi intégritas et píetas novi / Vitam réddidit ómnibus.",
+   "Clamorem válidum summus ab æthere / Languéntis Géniti si Pater áudiit, / Placári pótius Sánguine débuit, / Et nobis véniam dare. / Hoc quicúmque stolam Sanguine próluit / Abstérgit máculas, et róseum decus, / Quo fiat símilis prótinus ángelis, / Et Regi pláceat, capit. / Arecto instábilis trámite póstmodum / Se nullus rétrahat; meta sed última / Tangátur: tríbuet nóbile præmium / Qui cursum Deus ádjuvat.",
+   "Nobis propítius sis Génitor potens: / Ut quos unígenæ Sanguine Fílii / Emísti, et plácido Flámine récreas, / Cæli ad cúlmina tránsferas. Amen."
+  ],
+  "mat.invit": "Christum Dei Fílium, qui suo nos redémit Sanguine, * Venite adorémus.",
+  "mat.hymn": [
+   "Ira justa Conditóris / Imbre aquárum vindice Criminósum mersit orbem, / Noe in arca sóspite: Mira tandem vis amóris / Lavit orbem Sanguine.",
+   "Tam salúbri terra felix / Irrigáta plúvia, Ante spinis quæ scatébat, / Germinávit flósculos: Inque néctaris sapórem / Transiére absínthia.",
+   "Triste prótinus venénum / Dirus anguis pósuit, Et cruénta belluárum / Désiit ferócia: Mitis / Agni vulneráti Hæc fuit victória.",
+   "O scientiæ supérnæ / Altitúdo impérvia! O suávitas benígni / Prædicánda péctoris! Servus erat morte dignus, / Rex luit pœnam óptimus.",
+   "Quando culpis provocámus Ultiónem / Júdicis, Tunc loquéntis protegámur / Sánguinis præséntia: Ingruéntium malórum / Tunc recédant ágmina.",
+   "Te redémptus laudet orbis Grata servans múnera, / O salútis sempitérnæ Dux et auctor inclyte, / Qui tenes beáta regna Cum / Parénte et Spíritu. Amen."
+  ],
+  "mat.nants": [
+   [
+    "Postquam consummáti sunt dies octo ut circumciderétur puer: vocátum est nomen ejus Jesus.",
+    "Factus in agonía, prolíxius orábat: et factus est sudor ejus sicut guttæ sanguinis decurréntis in terram.",
+    "Judas, qui eum trádidit, pœniténtia ductus, rétulit triginta argénteos, dicens: Peccávi, tradens sánguinem justum."
+   ],
+   [
+    "Pilátus volens pópulo satisfácere, trádidit illis Jesum flagéllis cæsum.",
+    "Videns autem quia nihil proficeret, accépta aqua, lavit manus coram pópulo, dicens: Innocens ego sum a sánguine Justi hujus.",
+    "Et respóndens univérsus pópulus dixit: Sanguis ejus super nos, et super fílios nostros."
+   ],
+   [
+    "Exívit ergo Jesus portans corónam spíneam, et purpúreum vestiméntum: et dixit eis: Ecce homo.",
+    "Et bájulans sibi crucem exívit in eum, qui dícitur Calváriæ locum: ubi crucifixérunt eum.",
+    "Ut vidérunt eum jam mórtuum, non fregérunt ejus crura, sed unus militum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Redemísti nos Dómine.",
+    "In Sánguine tuo."
+   ],
+   [
+    "Sanguis Jesu Christi Fílii Dei.",
+    "Emúndat nos ab omni peccáto."
+   ],
+   [
+    "Christus diléxit nos.",
+    "Et lavit nos a peccatis nostris in sanguine suo."
+   ]
+  ],
+  "laud.ant": [
+   "Hi, qui amícti sunt stolis albis, qui sunt? et unde venérunt?",
+   "Hi sunt, qui venérunt de tribulatióne magna, et lavérunt stolas suas in sánguine Agni.",
+   "Ideo sunt ante thronum Dei, et sérviunt ei die ac nocte.",
+   "Et ipsi vicérunt dracónem propter sánguinem Agni, et propter testaméntum verbi sui.",
+   "Beáti qui lavant stolas suas in sánguine Agni."
+  ],
+  "laud.cap": [
+   "Hebr. 9.",
+   "Fratres, Christus assistens póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non hujus creatiónis: neque per sánguinem hircórum, aut vitulórum, sed per próprium sánguinem introivit semel in Sancta, ætérna redemptióne invénta."
+  ],
+  "laud.hymn": [
+   "Salvete Christi vúlnera, / Imménsi amóris pignora, / Quibus perénnes rívuli / Manant rubéntis sánguinis.",
+   "Nitore stellas víncitis, / Rosas odóre et bálsama, / Prétio lapíllos índicos, / Mellis favos dulcédine.",
+   "Per VOS patet gratíssimum / Nostris asylum méntibus: / Non huc furor minántium / Unquam penétrat hóstium.",
+   "Quot Jesus in prætório / Flagélla nudus éxcipit! / Quot scissa pellis úndique / Stillat cruóris gúttulas!",
+   "Frontem venústam, proh dolor! / Coróna pungit spínea: / Clavi, retúsa cúspide, / Pedes manúsque pérforant.",
+   "Postquam sed ille trádidit / Amans volénsque spíritum, / Pectus ferítur láncea, / Geminúsque liquor éxsilit.",
+   "Ut plena sit redémptio, / Sub torculári stringitur: / Suíque Jesus ímmemor, / Sibi nil resérvat sánguinis.",
+   "Venite, quotquot críminum / Funésta labes ínficit: / In hoc salútis bálneo / Qui se lavat mundábitur.",
+   "Summi ad Paréntis déxteram / Sedénti habénda est grátia: / Qui nos redémit Sánguine, / Sanctóque firmat Spiritu. Amen."
+  ],
+  "laud.vr": [
+   "Justificáti in Sánguine Christi.",
+   "Salvi érimus ab ira per ipsum."
+  ],
+  "laud.bened": "Erit sánguis Agni vobis in signum, dicit Dóminus: et vidébo sánguinem, et transíbo vos, nec erit in vobis plaga dispérdens.",
+  "al": [
+   "Te ergo quæsumus, tuis fámulis súveni.",
+   "Quos pretióso Sánguine redemísti."
+  ],
+  "psalms": [
+   [
+    2,
+    3,
+    15
+   ],
+   [
+    22,
+    29,
+    63
+   ],
+   [
+    73,
+    87,
+    93
+   ]
+  ],
+  "gospel7": "In illo témpore: Cum accepisset Jesus acétum, dixit: Consummátum est. Et inclináto cápite trádidit spíritum. Et réliqua.",
+  "homily7": "Homilía sancti Augustíni Episcopi. (Tract. 120. in Joannem.)",
+  "lessons": {
+   "1": "Christus assístens póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non hujus creatiónis: neque per sánguinem hircórum, aut vitulórum, sed per prórium sánguinem introívit semel in Sancta, ætérna redemptióne invénta. Si enim sanguis hircórum, et taurórum, et cinis vitulæ aspérsus inquinátos sanctificat ad emundatiónem carnis: quanto magis sanguis Christi, qui per Spiritum sanctum semetípsum óbtulit immaculátum Deo, emundábit consciéntiam nostram ab opéribus mórtuis, ad serviéndum Deo vivénti? Et ídeo novi testaménti mediátor est: ut morte intercedénte, in redemptiónem eárum prævaricatiónum, quæ erant sub prióri testaménto, repromissiónem accípiant qui vocáti sunt ætérnæ hereditátis.",
+   "2": "Ubi enim testaméntum est: mors necésse est intercédat testatóris. Testaméntum enim in mórtuis confirmátum est: alióquin nondum valet, dum vivit qui testátus est. Unde nec primum quidem sine sánguine dedicátum est. Lecto enim omni mandáto legis a Móyse univérso pópulo: accípiens sánguinem vitulórum, et hircórum cum aqua, et lana coccínea, et hyssópo: ipsum quoque librum, et omnem pópulum aspérsit, dicens: Hic sanguis testaménti, quod mandávit ad vos Deus. Etiam tabernáculum, et ómnia vasa ministérii sánguine simíliter aspérsit. Et ómnia pene in sánguine secúndum legem mundántur: et sine sánguinis effusióne non fit remíssio.",
+   "3": "Habentes ítaque fratres fidúciam in intróitu Sanctórum in sánguine Christi, quam initiávit nobis viam novam, et vivéntem per velámen, id est, carnem suam, et sacerdótem magnum super domum Dei: accedámus cum vero corde in plenitúdine fídei, aspérsi corda a consciéntia mala, et ablúti corpus aqua munda, teneámus spei nostræ confessionem indeclinábilem, (fidélis enim est qui repromísit) et considerémus invicem in provocatiónem caritátis, et bonórum óperum.",
+   "4": "Vultis Sánguinis Christi audíre virtútem? Redeámus ad ejus exémplum, et priórem typum recordémur, et prístinam Scriptúram narrémus. In Ægypto, nocte média, Ægyptiis Deus plagam décimam minabátur, ut eórum primogénita deperírent, quia primogénitum ejus pópulum detinébant. Sed ne amáta plebs Judæórum una cum illis periclitarétur, quia unus locus continébat univérsos, remédium discretiónis invéntum est. Proínde exémplum mirábile, ut discas in veritáte virtútem. Ira divínæ indignatiónis operabátur, et domos síngulas Mórtifer circuíbat. Quid ígitur Móyses? Occídite, inquit, agnum annículum, et sánguine ejus liníte jánuas. Quid ais Móyses? Sanguis ovis rationálem hóminem liberáre consuévit? Valde, inquit: non eo quod sanguis est, sed quia Dominici Sánguinis per eum demonstrátur exémplum.",
+   "5": "Nam sicut regnántium státuæ, quæ sine causa sunt, et sermóne, nonnúnquam ad se confugiéntibus homínibus, ánima et ratióne decorátis, subveníre consuevérunt, non quia sunt ære conféctæ, sed quia rétinent imáginem principálem: ita et sanguis ille, qui irrationális fuit, ánimas habéntes hómines liberávit, non quia sanguis fuit, sed quia hujus Sánguinis ostendébat advéntum. Et tunc Angelus ille vastátor, cum linítos postes atque áditus pervidéret, transjécit gressus, et non est ausus intráre. Nunc ergo si viderit inimícus, non póstibus impósiitum sánguinem typi, sed fidélium ore lucéntem Sánguinem veritátis Christi, templi póstibus dedicátum, multo magis se súbtrahet. Si enim Angelus cessit exémplo, quanto magis terrébitur inimícus, si ipsam perspéxerit veritátem! Vis et áliam hujus Sánguinis scrutári virtútem? Volo. Unde primum cucúrrit inspícias, et de quo fonte manávit. De ipsa primum cruce procéssit: latus illud Domínicum inítium fuit. Mórtuo enim, ait, Jesu, et adhuc in cruce pendénte, appróximat miles, latus láncea percússit, et exínde aqua fluxit, et sanguis: unum baptísmatis symbolum, áliud sacraménti. Ideo non ait, Exiit sanguis, et aqua; sed, Exiit aqua primum, et sanguis: quia primum baptísmate dilúimur, et póstea mystério dedicámur.",
+   "6": "Latus miles apéruit, et templi sancti paríetem patefécit. Et ego thesáurum præclárum invéni, et fulgéntes divítias me grátulor reperíre. Sic et de illo agno factum est. Judæi ovem occidérunt, et ego fructum de sacraménto cognóvi. De látere sanguis, et aqua. Nolo tam fácile, auditor, tránseas tanti secréta mystérii. Restat enim mihi mystica atque secretális orátio. Dixi baptísmatis symbolum, et mysteriórum aquam illam, et sánguinem demonstráre. Ex his enim sancta fundáta est Ecclésia per lavácri regeneratiónem, et renovatiónem Spíritus sancti. Per baptísma, inquam, et mystéria, quæ ex látere vidéntur esse proláta. Ex látere ígitur suo Christus ædificávit Ecclésiam, sicut de látere Adam ejus conjux Heva proláta est. Nam hac de causa Paulus quoque testátur dicens: De córpore ejus, et de óssibus ejus sumus: latus vidélicet illud significans. Nam sicut de illo látere Deus fecit féminam procreári, sic et de suo látere Christus aquam nobis, et sánguinem dedit, unde repararétur Ecclésia.",
+   "7": "Vigilanti verbo Evangélista usus est, ut non diceret, Latus ejus percússit, aut vulnerávit, aut quid áliud, sed, Apéruit. Ut illic quodámmodo vitæ óstium panderétur, unde sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille Sanguis, qui fusus est, in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum: hæc et lavácrum præstat, et potum. Hoc prænuntiábat, quod Noe in látere arcæ óstium fácere jussus est, quo intrárent animália, quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia. Propter hoc prima múlier facta est de látere viri dormiéntis, et appelláta est Vita, matérque vivórum. Magnum quippe significávit bonum, ante magnum prævaricatiónis malum. Hic secúndus Adam, inclináto cápite, in cruce dormívit, ut inde formarétur ei conjux, quæ de látere dormiéntis efflúxit. O mors, unde mórtui revivíscunt! Quid isto Sanguine múndius? Quid vúlnere isto salúbrius?",
+   "8": "Tenebantur hómines captívi sub diábolo, et dæmónibus serviébant: sed redémpti sunt a captivitáte. Véndere enim se potuérunt, sed redímere non potuérunt. Venit Redémptor, et dedit prétium: fudit Sánguinem suum, et emit orbem terrárum. Quæritis quid émerit? Vidéte quid déderit, et inveniétis quid émerit. Sanguis Christi prétium est. Tanti quid valet? Quid, nisi totus orbis? Quid, nisi omnes gentes? Valde ingráti sunt prétio suo, aut multum supérbi sunt, qui dicunt, aut illud tam parum esse, ut solos Afros émerit, aut se tam magnos esse, pro quibus solis illud sit datum. Non ergo exsúltent, non supérbiant. Pro toto dedit, quantum dedit.",
+   "9": "Habuit ille Sánguinem, unde nos redímeret, et ad hoc accépit Sánguinem, ut esset quem pro nobis rediméndis effúnderet. Sanguis Dómini tui, si vis, datus est pro te; si nolúeris esse, non est datus pro te. Forte enim dicis: Hábuit Sánguinem Deus meus, quo me redímeret; sed jam cum passus est, totum dedit: quid illi remánsit, ut det et pro me? Hoc est magnum, qui semel dedit, et pro ómnibus dedit. Sanguis Christi volénti est salus, nolénti supplícium. Quid ergo dúbitas, qui mori non vis, a secúnda pótius morte liberári, qua liberáris, si vis tóllere crucem tuam, et sequi Dóminum: quia ille tulit suam, et quæsívit servum."
+  },
+  "lesson_heads": {
+   "1": "De Epistola beáti Pauli Apóstoli ad Hebræos. Lectio j. Cap. 9.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij. Cap. 10.",
+   "4": "Sermo sancti Joánnis Chrysóstomi. (Homilia ad Neophytos.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Jesus, ut sanctificáret per suum sánguinem pópulum, extra portam passus est.",
+    "Exeámus ígitur ad eum extra castra, impropérium ejus portántes.",
+    [
+     "Nondum enim usque ad sánguinem restitístis, advérsus peccátum repugnántes."
+    ],
+    [
+     "Exeámus ígitur ad eum.",
+     false
+    ]
+   ],
+   "2": [
+    "Móyses sumptum sánguinem respérsit in pópulum,",
+    "Et ait: Hic est sanguis fœderis, quod pépigit Dóminus vobíscum.",
+    [
+     "Fide celebrávit Pascha, et sánguinis effusióne: ne qui vastábat primitíva, tángeret eos."
+    ],
+    [
+     "Et ait.",
+     false
+    ]
+   ],
+   "3": [
+    "Vos, qui aliquándo erátis longe, facti estis prope in sánguine Christi.",
+    "Ipse enim est pax nostra, qui fecit útraque unum.",
+    [
+     "Complácuit per eum reconciliáre ómnia in ipsum, pacíficans per sánguinem crucis ejus, sive quæ in terris, sive quæ in cælis sunt."
+    ],
+    [
+     "Ipse enim est pax nostra.",
+     "Ipse enim est pax nostra."
+    ]
+   ],
+   "4": [
+    "In timóre incolátus vestri conversámini:",
+    "Sciéntes quod non corruptibilibus auro, vel argénto redémpti estis.",
+    [
+     "Sed pretióso sanguine quasi Agni immaculáti Christi."
+    ],
+    [
+     "Sciéntes.",
+     false
+    ]
+   ],
+   "5": [
+    "Empti estis prétio magno:",
+    "Glorificáte, et portáte Deum in córpore vestro.",
+    [
+     "Prétio empti estis, nolite fieri servi hóminum."
+    ],
+    [
+     "Glorificáte.",
+     false
+    ]
+   ],
+   "6": [
+    "Comméndat caritátem suam Deus in nobis:",
+    "Quóniam cum adhuc peccatóres essémus, secúndum tempus, Christus pro nobis mórtuus est.",
+    [
+     "Multo igitur magis nunc justificáti in Sánguine ipsíus, salvi érimus ab ira per ipsum."
+    ],
+    [
+     "Quóniam.",
+     "Quóniam."
+    ]
+   ],
+   "7": [
+    "Hic est, qui venit per aquam et sánguinem, Jesus Christus:",
+    "Non in aqua solum, sed in aqua et sánguine.",
+    [
+     "In die illa erit fons patens dómui David, et habitántibus Jerúsalem in ablutionem peccatóris."
+    ],
+    [
+     "Non in aqua solum.",
+     false
+    ]
+   ],
+   "8": [
+    "Prædestinávit nos Deus in adoptiónem filiórum per Jesum Christum:",
+    "In quo habémus redemptiónem per Sánguinem ejus.",
+    [
+     "Remissiónem peccatórum secúndum divítias grátiæ ejus, quæ superabundávit in nobis."
+    ],
+    [
+     "In quo habémus.",
+     false
+    ]
+   ],
+   "9": [
+    "Dignus es Dómine accipere librum, et aperíre signácula ejus: quóniam occísus es, et redemísti nos Deo",
+    "In Sánguine tuo.",
+    [
+     "Fecísti enim nos Deo nostro regnum, et sacerdótes."
+    ],
+    [
+     "In Sánguine tuo.",
+     "In Sánguine tuo."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Fratres, Christus assistens., ut in Laudibus.",
+   "rb": [
+    "Redemísti nos Dómine",
+    "In Sánguine tuo.",
+    "Ex omni tribu, et lingua, et pópulo, et natióne.",
+    "In Sánguine tuo.",
+    "Redemísti nos."
+   ],
+   "vr": [
+    "Sánguis Jesu Christi Fílii Dei.",
+    "Emúndat nos ab omni peccáto."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Hebr. 9.",
+    "Si sánguis hircórum, et taurórum, et cinis vítulæ aspérsus inquinátos sanctíficat ad emundatiónem carnis: quanto magis Sánguis Christi, qui per Spíritum sanctum semetípsum óbtulit immaculátum Deo, emundábit consciéntiam nostram ab opéribus mórtuis, ad serviéndum Deo vivénti?"
+   ],
+   "rb": [
+    "Sanguis Jesu Christi Fílii Dei",
+    "Emúndat nos.",
+    "Ab omni peccáto.",
+    "Emúndat nos.",
+    "Sanguis."
+   ],
+   "vr": [
+    "Christus diléxit nos.",
+    "Et lavit nos in Sánguine suo."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Hebr. 9.",
+    "Accipiens Móyses sánguinem vitulórum, et hircórum cum aqua, et lana coccínea, et hyssópo: ipsum quoque librum, et omnem pópulum aspérsit, dicens: Hic sanguis testaménti, quod mandávit ad vos Deus."
+   ],
+   "rb": [
+    "Christus diléxit nos, et lavit nos",
+    "In Sánguine suo.",
+    "Et fecit nos regnum, et sacerdótes Deo, et Patri.",
+    "In Sánguine suo.",
+    "Christus."
+   ],
+   "vr": [
+    "Justificáti in Sánguine Christi.",
+    "Salvi érimus ab ira per ipsum."
+   ]
+  },
+  "prime": {
+   "rb_vr": "℟. Jesu Christe. ℣. Qui tuo nos Sánguine redemísti."
+  },
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   147
+  ],
+  "v2.ant": "Hi, qui amícti sunt stolis albis, qui sunt? et unde venérunt?",
+  "v2.cap": "Fratres, Christus assistens., ut in j. Vesperis.",
+  "v2.hymn": "Festívis., ut in j. Vesperis.",
+  "v2.vr": [
+   "Te ergo quæsumus, tuis fámulis súbveni.",
+   "Quos pretióso Ságuine redemísti."
+  ],
+  "v2.magn": "Habébitis autem hunc diem in monuméntum: et celebrábitis eum solémnem Dómino in generatiónibus vestris cultu sempitérno."
+ },
+ "Compassio B. Mariæ": {
+  "pages": "v1 pdf 748-763 (book pp. 662-677)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Ecce Regína Mártyrum, quem génuit Regem, mori luget spinis coronátum. Pia Mater intercéde pro nobis ómnibus.",
+  "v1.cap": [
+   "Isa. 21.",
+   "Angustia possédit me sicut angústia parturiéntis: conturbáta sum cum vidérem: emárcuit cor meum, ténebræ stupefecérunt me."
+  ],
+  "v1.resp": [
+   "Innocens et expers críminis móritur misértus hóminis.",
+   "Cum simus causa supplicii, simus et mæróris sócii: Vírginis Matris et Fílii nos urget stimulus amóris.",
+   "Recolámus cum lácrimis tristítiam Genitricis, grátiam peténtes Géniti.",
+   "Cum simus.",
+   "Vírginis Matris."
+  ],
+  "v1.vr": [
+   "Sancta Dei Génitrix, Virgo dulcis atque pia.",
+   "Christum Regem morti tráditum pro nobis exóra."
+  ],
+  "v1.magn": "Beatíssimæ Vírginis Maríæ Compassiónem pio ánimo recolámus, ut ipsa pro nobis intercédat ad Fílium crucifixum.",
+  "oratio": "Interveniat pro nobis, quæsumus Dómine Jesu Christe, nunc et in hora mortis nostræ apud tuam cleméntiam beáta Virgo María Mater tua: cujus sacratíssimam ánimam in hora benedictæ Passiónis tuæ dolóris gládius pertransivit, et in gloriósa Resurrectióne tua ingens gáudium lætificávit. Qui vivis.",
+  "v1.hymn": [
+   "Mentes juvet fidélium / Planctum Maríæ plángere, / Mori videt dum Fílium / Toto cruéntum córpore.",
+   "Quanto dolóris vúlnere / Pectus cruéntat illius / Amíssus uno fúnere / Sponsus, Parens et Fílius!",
+   "Materna nulla dúrior, / Nec ulla par afflíctio: / Nam nulla proles cárior, / Nec ulla par diléctio.",
+   "Quot cara Proles éxcipit / Inflícta carni vérbera, / Tot mæsta Mater súscipit / Infíxa cordi vúlnera.",
+   "Hunc spina, clavus, láncea / Dum pungit, illam cónficit / Mæróre, qui vel sáxea / Movére corda súfficit.",
+   "Sic ensis ille sáucium / Cor figit ac transvérberat, / Quem jam diu præcónium / Sancti Senis prædíxerat.",
+   "Pii Maríæ sérvuli, / Christi redémpti sánguine, / Tantum dolórem flébili / Recogitáte lúmine.",
+   "Sit summa Christo glória, / Amára cujus Pássio / Ætérna nobis gáudia / Matrisque det Compássio. Amen."
+  ],
+  "mat.invit": "Cum María Vírgine veníte plorémus: * Ac in cruce pósitum Jesum adorémus.",
+  "mat.hymn": "Mentes juvet fidé- lium., ut in j. Vesperis.",
+  "mat.nants": [
+   [
+    "Anima mea turbáta est valde: sed tu Dómine úsquequo?",
+    "Usquequo exaltábitur inimícus meus super me? réspice, et exáudi me Dómine Deus meus.",
+    "Defécit in dolóre vita mea: et anni mei in gemítibus."
+   ],
+   [
+    "Dómine, ante te omne desidérium meum: et gémitus meus a te non est abscónditus.",
+    "Obmútui, et non apérui os meum, quóniam tu fecísti: ámove a me plagas tuas.",
+    "Omnia excélsa tua, et fluctus tui super me transiérunt."
+   ],
+   [
+    "Tu es Deus fortitúdo mea: quare me repulísti? et quare tristis incédo, dum afflígit me inimícus?",
+    "Quem tu percussísti Dómine, persecúti sunt ímpii: et super dolórem meum addidérunt.",
+    "In die tribulatiónis meæ Deum exquisívi mánibus meis: rénuit consolári ánima mea."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Sancta Dei Génitrix, Virgo dulcis atque pia.",
+    "Christum Regem morti tráditum pro nobis exóra."
+   ],
+   [
+    "Virgo Mater Christi juxta crucem astitísti.",
+    "Præparáta mori propter amórem Fílii."
+   ],
+   [
+    "Virgo tuum Fílium in cruce elevátum.",
+    "Redde tua prece miseris placátum."
+   ]
+  ],
+  "laud.ant": [
+   "Atténdite univérsi pópuli, et vidéte dolórem meum.",
+   "Contrítum est cor meum in médio mei, contremuérunt ómnia ossa mea.",
+   "Hórruit Vírginis auditus blasphémos audiéndo: expávit ejus aspéctus parricídas vidéndo.",
+   "Fácies mea intúmuit a fletu, et pálpebræ meæ caligavérunt.",
+   "Plangam eum quasi unigénitum, quia innocens Fílius occísus est."
+  ],
+  "laud.cap": [
+   "Isaiæ 21.",
+   "Angustia possédit me sicut angústia parturiéntis: conturbáta sum cum vidérem; emárcuit cor meum, ténebræ stupefecérunt me."
+  ],
+  "laud.hymn": [
+   "Dum crimen Adæ sólvitur / Fluóre Christi sánguinis, / Hevæ volúptas pénditur / Fletu Maríæ Vírginis.",
+   "Illum crucis dum stipiti / Catérva figit éffera, / Quanto tremóre cóncuti / Matérna sentit víscera!",
+   "Cui melle succum lácteum / Suaviórem præbuit, / Potum dari nunc félleum / Quantum gemens exhórruit!",
+   "Quam deflet inter nóxios / Nudum peti convíciis, / Cujus repéndi régios / Vidit favóres fásciis!",
+   "Sic summa partus témpore / Quæ sensit olim gáudia, / Nunc summa multo fénore / Mortis repéndunt tædia.",
+   "Pii Maríæ sérvuli, / Christi redémpti sánguine, / Tantum dolórem flébili / Recogitáte lúmine.",
+   "Sit summa Christo glória, / Amára cujus Pássio / Ætérna nobis gáudia / Matrísque det Compássio. Amen."
+  ],
+  "laud.vr": [
+   "Sancta Dei Génitrix, Vírgo dulcis atque pía.",
+   "Christum Regem morti tráditum pro nobis exóra."
+  ],
+  "laud.bened": "Ecce pósitus est hic in signum cui contradicétur: et tuam ipsíus ánimam pertransíbit gládius, ut reveléntur ex multis córdibus cogitatiónes.",
+  "al": [
+   "Tuam ipsíus ánimam dolóris gládius pertransibit.",
+   "Ut reveléntur ex multis córdibus cogitatiónes."
+  ],
+  "psalms": [
+   [
+    6,
+    12
+   ],
+   [
+    37,
+    38,
+    41
+   ],
+   [
+    42,
+    68,
+    76
+   ]
+  ],
+  "gospel7": "In illo témpore: Stabant juxta crucem Jesu Mater ejus, et soror Matris ejus, Maria Cléophæ, et María Magdaléne. Et réliqua.",
+  "homily7": "Homilia sancti Augustini Epíscopi. (Tract. 119. in Joannem.)",
+  "lessons": {
+   "1": "O vos omnes, qui transítis per viam, atténdite, et vidéte si est dolor sicut dolor meus: quóniam Dóminus pósuit me desolátam, tota die mæróre conféctam. Tórcular calcávit Dóminus vírgini fíliæ Juda. Idcírco ego plorans, et óculus meus dedúcens aquas: quia longe factus est a me consolátor. Audíte óbsecro univérsi pópuli, et vidéte dolórem meum.",
+   "2": "et cap. 2. V IDE Dómine quóniam tríbulor, conturbátus est venter meus: subvérsum est cor meum in memetípsa, quóniam amaritúdine plena sum. Audiérunt quia ingemísco ego, et non est qui consolétur me: omnes inimíci mei audiérunt malum meum, lætáti sunt, quóniam tu fecísti: multi enim gémitus mei, et cor meum mærens. Defecérunt præ lácrimis óculi mei, conturbáta sunt víscera mea.",
+   "3": "Cuit comparábo te? vel cui assimilábo te filia Jerúsalem? Cui exæquábo te, et consolábor te virgo filia Sion? Magna est enim velut mare contritio tua: quis medébitur tui? Fecit Dóminus quæ cogitávit, complévit sermónem suum, quem præcéperat a diébus antíquis: destrúxit, et non pepércit, et lætificávit super te inimícum, et exaltávit cornu hóstium tuórum. Deduc quasi torréntem lácrimas per diem, et noctem: non des réquiem tibi, neque táceat pupilla óculi tui.",
+   "4": "Martyrium Vírginis (duodécima inter stellas diadématis ejus) tam in Simeónis prophetía quam in ipsa Domínicæ Passiónis história commendátur. Pósitus est hic, ait sanctus Senex de párvulo Jesu, in signum, cui contradicétur: et tuam ipsius ánimam pertransíbit gládius. Vere tuam, o beáta Mater, ánimam gládius pertransívit: alióquin nonnisi eam pertránsiens, carnem Fílii tui penetráret. Et quidem póstea quam emísit spíritum tuus ille Jesus, ipsíus plane non áttigit ánimam crudélis láncea, quæ ipsíus apéruit latus: sed tuam útique ánimam pertransívit. Ipsíus nimírum ánima jam ibi non erat; sed tua plane inde nequibat avélli.",
+   "5": "Tuam ergo pertransívit ánimam vis dolóris, ut plus quam mártyrem non immérito prædicémus, in qua nimírum corpóreæ sensum passiónis excésserit compassiónis afféctus. An non tibi plus quam gládius fuit sermo ille, revéra pertránsiens ánimam, Múlier, ecce filius tuus? O commutatiónem! Joánes tibi pro Jesu tráditur, servus pro dómino, discípulus pro magístro, filius Zebedæi pro Fílio Dei, homo purus pro Deo vero. Quómodo non tuam affectuosíssimam ánimam pertransíret hæc audítio; quando et nostra, licet sáxea, licet férrea péctora, sola recordátio scindit?",
+   "6": "Non mirémini fratres quod María martyr in ánima fuísse dicátur. Mirétur qui non memínerit se audísse Paułum inter máxima Géntium crimina memorántem, quod sine affectióne fuissent. Longe id fuit a Maríæ viscéribus: longe id sit a sérvulis ejus. Sed forte quis dicat, Numquid non eum præscíerat moritúrum? Et indubitánter. Numquid non sperábat contínuo resurrectúrum? Et fidénter. Super hæc dóluit crucifixum? Et veheménter. Alióquin quisnam tu frater, aut unde tibi hæc sapiéntia, ut miréris plus Maríam compatiéntem quam Fílium Maríæ patiéntem? Ille étiam mori córpore pótuit: ista cómmori corde non pótuit? Fecit illud cáritas, qua majórem nemo hábuit: fecit et hoc cáritas, cui post illam símilis áltera non fuit.",
+   "7": "Hæc est illa hora, de qua Jesus, aquam conversúrus in vinum, díxerat Matri: Quid mihi et tibi est, múlier? nondum venit hora mea. Hanc ítaque horam prædixerat, quæ tunc nondum vénerat, in qua debéret agnóscere Matrem moritúrus, de qua fúerat mortáliter natus. Tunc ergo divina factúrus, non divinitátis, sed infirmitátis Matrem velut incógnitam repellébat: nunc autem humána jam pátiens, ex qua fúerat factus homo, afféctu commendábat humáno. Tunc enim qui María creáverat, innotescébat in virtúte: nunc vero quem María pepérerat, pendébat in cruce.",
+   "8": "Moralis ígitur insinuátur locus. Facit quod faciendum ádmonet, et exémplo suo ministros instrúxit Præcéptor bonus, ut a filiis piis impendátur cura paréntibus: tamquam lignum illud, ubi erant fixa membra moriéntis, étiam cáthedra fúerit magístri docéntis. Ex hac sane doctrína didícerat Paulus Apóstolus, quod docébat, quando dicébat: Si quis autem suis, et máxime domésticis non próvidet, fidem negávit, et est infidéli detérior. Quid vero tam cuíque domésticum quam paréntes filiis, aut paréntibus filii?",
+   "9": "Hujus ítaque salubérrimi præcépti ipse Magíster sanctórum de se ipso constituébat exémplum, quando Matri álterum pro se filium quodammodo providébat. Nam cur hoc fécerit, quod séquitur indicat: Ex illa hora accépit eam discípulus in sua. Sed in quæ sua Joánnes Matrem Dómini accépit? Neque enim non ex eis erat, qui dixérunt: Ecce nos reliquimus ómnia. Sic debémus accípere quod dictum est, ut ad ejus curam quidquid ei esset necessárium pertinéret. Suscépit ergo eam in sua, non prædia, quæ nulla própria possidébat: sed officia, quæ própria dispensatióne exsequénda curábat."
+  },
+  "lesson_heads": {
+   "1": "De Lamentatióne Jeremíæ Prophétæ. Lectio j. Cap. 1.",
+   "2": "Lectio ij. Cap. 1.",
+   "3": "Lectio iij.",
+   "4": "Sermo sancti Bernárdi Abbátis. (Ex Serm. Dom. infra Oct. Assumpt. B. Mariæ.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Abjécto subter unam árborem fílio, ábiit Agar, sedítque e regióne procul, et dixit: Non vidébo moriéntem púerum:",
+    "Levavitque vocem suam et flevit.",
+    [
+     "Stabat autem juxta crucem Jesu Mater ejus, et soror Matris ejus Maria Cléophæ, et María Magdaléne."
+    ],
+    [
+     "Levavitque vocem suam et flevit.",
+     false
+    ]
+   ],
+   "2": [
+    "Cum esset in itineris diversório Móyses, volébat eum occidere Dóminus, ob filií sui præpútium: quod ubi acutíssima petra circumcídit, tétigit pedes ejus Séphora, dicens:",
+    "Sponsus sánguinum tu mihi es.",
+    [
+     "Cum transíret ex hoc mundo ad Patrem Jesus, dixit Matri suæ: Múlier ecce fílius tuus."
+    ],
+    [
+     "Sponsus sánguinum tu mihi es.",
+     false
+    ]
+   ],
+   "3": [
+    "Vox in excélso audíta est lamentatiónis, luctus, et fletus Rachel plorántis fílios suos,",
+    "Et noléntis consolári super eis, Quia non sunt.",
+    [
+     "Quiéscat vox tua a plorátu, et óculi tui a lácrimis: quia est merces óperi tuo."
+    ],
+    [
+     "Et noléntis consolári.",
+     "Quia non sunt."
+    ]
+   ],
+   "4": [
+    "Ne vocétis me Noémi, hoc est pulchram, sed vocáte me Mara, id est amáram:",
+    "Quia amaritúdine valde me replévit Omnípotens.",
+    [
+     "Pósuit me Dóminus desolátam, tota die mæróre conféctam."
+    ],
+    [
+     "Quia amaritúdine.",
+     false
+    ]
+   ],
+   "5": [
+    "Respha, crucifixis duóbus filiis suis in monte coram Dómino, cilícium substrávit sibi supra petram: et non dimisit béstias laceráre eos",
+    "Per diem et noctem.",
+    [
+     "Replévit me amaritudínibus, et inebriávit me absínthio."
+    ],
+    [
+     "Per diem et noctem.",
+     false
+    ]
+   ],
+   "6": [
+    "Flebat mater Tobíæ irremediabílibus lácrimis, atque dicébat: Heu heu me, fili mi, lumen oculórum meórum, báculus senectútis meæ,",
+    "Solátium vitæ nostræ!",
+    [
+     "Omnia simul in te uno habéntes noli dimítere nos."
+    ],
+    [
+     "Solátium vitæ nostræ.",
+     "Solátium vitæ nostræ."
+    ]
+   ],
+   "7": [
+    "Ecce hic pósitus est in ruínam, et resurrectionem multórum: et in signum, cui contradicétur:",
+    "Et tuam ipsíus ánimam dolóris gládius pertransíbit.",
+    [
+     "Ut reveléntur ex multis córdibus cogitatiónes."
+    ],
+    [
+     "Et tuam.",
+     false
+    ]
+   ],
+   "8": [
+    "Christo bajulánte crucem, mulíeres sequebántur flentes: ad quas convérsus ait:",
+    "Nolíte flere super me, sed flete super vos, et super filios vestros.",
+    [
+     "Beátæ stériles, quæ non lactavérunt."
+    ],
+    [
+     "Nolíte.",
+     false
+    ]
+   ],
+   "9": [
+    "Cum vidisset Jesus Matrem, et discípulum, quem diligébat, stantes juxta crucem, dixit Matri suæ: Múlier, ecce filius tuus; deínde discípulo:",
+    "Ecce Mater tua.",
+    [
+     "Et ex illa hora accépit eam discípulus in sua."
+    ],
+    [
+     "Ecce Mater tua.",
+     "Ecce Mater tua."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Angústia possédit me., ut in Laudibus.",
+   "rb": [
+    "Sancta Dei Génitrix,",
+    "Virgo dulcis atque pia.",
+    "Christum Regem morti tráditum pro nobis exóra.",
+    "Virgo dulcis atque pia.",
+    "Sancta Dei Génitrix."
+   ],
+   "vr": [
+    "Virgo Mater Christi, juxta crucem astitísti.",
+    "Præparáta mori propter amórem Fílii."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Jerem. 9.",
+    "Quis dabit cápiti meo aquam, et óculis meis fontem lacrimárum? et plorábo die ac nocte."
+   ],
+   "rb": [
+    "Virgo Mater Christi",
+    "Juxta crucem astitísti.",
+    "Præparáta mori propter amórem Fílii.",
+    "Juxta crucem astitísti.",
+    "Virgo Mater Christi."
+   ],
+   "vr": [
+    "Virgo tuum Fílium in cruce elevátum.",
+    "Redde tua prece míseris placátum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Cant. 1.",
+    "Nigra sum, sed formósa, fíliæ Jerúsalem, sicut tabernácula Cedar, sicut pelles Salomónis. Nolíte me consideráre quod fusca sim, quia decorávit me sol: fílii matris meæ pugnavérunt contra me."
+   ],
+   "rb": [
+    "Virgo tuum Fílium",
+    "In cruce elevátum.",
+    "Redde tua prece míseris placátum.",
+    "In cruce elevátum.",
+    "Virgo tuum Fílium."
+   ],
+   "vr": [
+    "Tuam ipsíus ánimam dolóris gládius pertransíbit.",
+    "Ut reveléntur ex multis córdibus cogitatiónes."
+   ]
+  },
+  "prime": {
+   "rb_vr": "℟. Jesu Christe. ℣. Qui passus es coram Vírgine María."
+  },
+  "psalms_v2": [
+   115,
+   119,
+   139,
+   140,
+   141
+  ],
+  "v2.ant": "Atténdite univérsi pópuli, et vidéte dolórem meum.",
+  "v2.cap": null,
+  "v2.hymn": null,
+  "v2.vr": [
+   "Sancta Dei Génitrix, Virgo dulcis atque pia.",
+   "Christum Regem morti tráditum pro nobis exóra."
+  ],
+  "v2.magn": "Ante thronum Trinitátis, miserórum miseráta, pia Mater pietátis sis pro nobis advocáta: quæ super pœnis cunctis tui Nati, et ærúmnis, atque ejus infámiis, necnon culpa tuæ gentis, in imménsum es afflícta: ne simília sint nobis modo quocúmque nóxia, mérito tui dolóris da optáta remédia.",
+  "psalms_v1": [
+   115,
+   119,
+   139,
+   140,
+   141
+  ],
+  "compl": {
+   "ant": "Virgo María, non est ulla símilem passa dolórem inter mulieres, dum crucifíxum cernis mori Filium. Ora pro nobis pia Dei Génitrix.",
+   "nunc_ant": "Sub tuum præsídium confúgimus sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus: sed a perículis cunctis líbera nos semper, Virgo benedicta."
+  },
+  "compl_dox": [
+   "Pii Maríæ sérvuli, / Christi redémpti sánguine, / Tantum dolórem flébili / Recogitáte lúmine.",
+   "Sit summa Christo glória, / Amára cujus Pássio / Ætérna nobis gáudia / Matrisque det Compássio. Amen."
+  ],
+  "benedictions": {
+   "1": "Alma Virgo vírginum intercédat pro nobis ad Dóminum.",
+   "2": "Sancta Dei Génitrix sit nobis auxiliátrix.",
+   "3": "Nos cum Prole pia benedicat Virgo María.",
+   "4": "Ab hoste malígno erípiat nos Dei Génitrix Virgo.",
+   "5": "Jesus Maríæ Fílius sit nobis clemens et propítius.",
+   "6": "Stella María maris succúrrat piíssima nobis.",
+   "7": "Evangélica léctio sit nobis salus et protéctio.",
+   "8": "In omni tribulatióne et angústia subvéniat nobis pia Virgo María.",
+   "9": "Ad societátem civium supernórum perdúcat nos Regina angelórum."
+  }
+ },
+ "Oratio D. N. J. C. in Monte Oliveti": {
+  "pages": "v1 pdf 667-678 (book pp. 581-592)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Venit Jesus cum discípulis suis in vilam, quæ dicitur Gethsémani, et dixit illis: Sedéte hic, donec vadam illuc et orem.",
+  "v1.cap": [
+   "Matth. 26.",
+   "Venit Jesus ad discipulos suos, et invénit eos dormiéntes, et dicit Petro: Sic non potuístis una hora vigiláre mecum? Vigiláte, et oráte ut non intrétis in tentatiónem."
+  ],
+  "v1.resp": [
+   "In monte Olivéti orávit ad Patrem: Pater, si fíeri potest, tránseat a me calix iste. Spíritus quidem promptus est, caro autem infírma:",
+   "Fiat volúntas tua.",
+   "Verúmtamen non sicut ego volo, sed sicut tu vis.",
+   "Fiat volúntas tua.",
+   "Fiat volúntas tua."
+  ],
+  "v1.vr": [
+   "Tristis est ánima mea.",
+   "Usque ad mortem."
+  ],
+  "v1.magn": "Pósitis génibus orábat dicens: Pater, si vis, transfer cálicem istum a me: verúmtamen non mea volúntas, sed tua fiat.",
+  "oratio": "Domine Jesu Christe, qui in horto verbo et exémplo nos oráre docuísti ad tentatiónum perícula superánda: concéde propítius ut nos, oratióni semper inténti, ejus copiósum fructum cónsequi mereámur. Qui vivis.",
+  "v1.hymn": [
+   "Aspice ut Verbum Patris a supérnis / Sédibus clemens et amóre flagrans / Pérditis culpa génitis medéri / Pergit Adámi.",
+   "Flebilem mundi míserans ruínam, / Et volens nostros reparáre casus, / Orat et prona véniam precátur / Fronte Magíster.",
+   "Fluctuat, secum tot acérba volvens: / Hunc, ait supplex, cálicem dolóris / Mi Pater transfer; tua sed volúntas, / Non mea, fiat.",
+   "Cum premat tristis pavor ima cordis, / Déficit languens Dóminus; per artus / Ságuinis sudor fluit, atque guttis / Terra madéscit.",
+   "At celer summo véniens Clympo / Angelus Jesum récreat jacéntem: / Córpori vires rédeunt, novóque / Róbore surgit.",
+   "Laus, honor Patri, genitæque Proli, / Cui datum nomen super omne nomen, / Et Paracléto decus atque virtus / Omne per ævum. Amen."
+  ],
+  "mat.invit": "Christum Jesum in monte Olivárum orántem * Veníte adorémus.",
+  "mat.hymn": "Aspice ut Verbum., ut in j. Vesperis.",
+  "mat.nants": [
+   [
+    "Ante oratiónem præpara ánimam tuam, et noli esse quasi homo, qui tentat Deum.",
+    "Non impediáris oráre semper, et ne vereáris usque ad mortem justificári.",
+    "Omnia quæcúmque petiéritis in oratióne credéntes, accipiétis."
+   ],
+   [
+    "Cum orátis, non éritis sicut hypócritæ, qui amant in synagógis, et in ángulis plateárum stantes oráre, ut videántur ab homínibus.",
+    "Tu autem cum oráveris, intra in cubículum tuum, et clauso óstio, ora Patrem tuum in abscóndito.",
+    "Factum est autem in illis diébus, éxiit Jesus in montem oráre, et erat pernóctans in oratióne Dei."
+   ],
+   [
+    "Tribulátio, et angústia invenérunt me: mandáta tua meditátio mea est.",
+    "Sustínui qui simul contristarétur, et non fuit: et qui consolarétur, et non invéni.",
+    "Adhæsit paviménto ánima mea: vivifica me secúndum verbum tuum."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Tristis est ánima mea.",
+    "Usque ad mortem."
+   ],
+   [
+    "Pater mi, si possíbile est.",
+    "Tránseat a me calix iste."
+   ],
+   [
+    "Vigiláte, et oráte.",
+    "Ut non intrétis in tentatiónem."
+   ]
+  ],
+  "laud.ant": [
+   "Venit Jesus cum discípulis suis in villam, quæ dícitur Gethsémani, et dixit illis: Sedéte hic, donec vadam illuc et orem.",
+   "Et assúmpto Petro et duóbus fíliis Zebedæi, cœpit contristári et mæstus esse.",
+   "Tunc ait illis: Tristis est ánima mea usque ad mortem: sustinéte hic, et vigiláte mecum.",
+   "Et progréssus pusillum, prócidit in fáciem suam, orans, et dicens: Pater mi, si possíbile est, tránseat a me calix iste.",
+   "Pater mi, si non potest hic calix transíre nisi bibam illum, fiat volúntas tua."
+  ],
+  "laud.cap": [
+   "Matth. 26.",
+   "Venit Jesus ad discípulos suos, et invénit eos dormiéntes, et dicit Petro: Sic non potuistis una hora vigiláre mecum? Vigiláte, et oráte ut non intrétis in tentatiónem."
+  ],
+  "laud.hymn": [
+   "Venit e cælo Mediátor alto, / Quem sacri dudum cecinére vates: / Parce mæróri lacrimísque amáris, / Fília Sion.",
+   "Attulit mortem vetus hortus, unde / Culpa prodívit: novus iste vitam / Hortus en affert, ubi nocte Jesus / Pérmanet orans.",
+   "Vindicem placat Genitóris iram: / Réprimit forti jaciénda dextra / Fúlmina: occúrrit scéleri expiándo Sponte Redémptor. / Sic teret duros láqueos Avérni, / Et diu clausam reserábit aulam: / Nos ad ætérna révocans beáti Gáudia regni.",
+   "Laus, honor Patri, genitæque Proli, / Cui datum nomen super omne nomen, / Et Paracléto decus atque virtus / Omne per ævum. Amen."
+  ],
+  "laud.vr": [
+   "Doce nos oráre.",
+   "Sic ergo vos orábitis."
+  ],
+  "laud.bened": "Factus in agonía prolixius orábat. Et factus est sudor ejus sicut guttæ sanguinis decurréntis in terram.",
+  "al": [
+   "Christus factus in agonía.",
+   "Prolíxius orábat."
+  ],
+  "psalms": [
+   [
+    16,
+    27,
+    141
+   ],
+   [
+    42,
+    63,
+    120
+   ],
+   [
+    3,
+    12,
+    87
+   ]
+  ],
+  "gospel7": "In illo témpore: Egréssus Jesus ibat secúndum consuetúdinem in montem Olivárum. Secúti sunt autem illum et discípuli. Et réliqua.",
+  "homily7": "Homilía sancti Ambrósii Epíscopi. (L. 10. Comm. in Luc. cap. 22.)",
+  "lessons": {
+   "1": "Bona est orátio cum jejúnio, et eleemósyna magis quam thesáuros auri recondere: quóniam eleemósyna a morte líberat, et ipsa est, quæ purgat peccáta, et facit invenire misericórdiam et vitam ætérnam. Qui autem fáciunt peccátum, et iniquitátem, hostes sunt ánimæ suæ. Manifésto ergo vobis veritátem, et non abscóndam a vobis occúltum sermónem. Quando orábas cum lácrimis, et sepeliébas mórtuos, et derelinquébas prándium tuum, et mórtuos abscondébas per diem in domo tua, et nocte sepeliébas eos, ego óbtuli oratiónem tuam Dómino. Et quia accéptus eras Deo, necésse fuit ut tentátio probáret te.",
+   "2": "O rate pro invicem ut salvémini: multum enim valet deprecátio justi assídua. Elías homo erat símilis nobis passíbilis: et oratióne orávit ut non plúeret super terram, et non pluit annos tres, et menses sex. Et rursum orávit: et cælum dedit plúviam, et terra dedit fructum suum. Fratres mei, si quis ex vobis erráverit a veritáte, et convérterit quis eum: scire debet quóniam qui convérti fécerit peccatórem ab errore viæ suæ, salvábit ánimam ejus a morte, et opériet multitúdinem peccatórum.",
+   "3": "Christus non semetípsum clarificávit ut póntifex fíeret: sed qui locútus est ad eum: Filius meus es tu, ego hódie génui te. Quemádmodum et in álio loco dicit: Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. Qui in diébus carnis suæ preces, supplicationésque ad eum, qui possit illum salvum fácere a morte, cum clamóre válido, et lácrimis ófferens, exaudítus est pro sua reveréntia. Et quidem cum esset Filius Dei, dídicit ex iis, quæ passus est, obediéntiam: et consummátus, factus est ómnibus obtemperántibus sibi causa salútis ætérnæ, appellátus a Deo Póntifex juxta órdinem Melchísedech.",
+   "4": "Nec verbis tantum, sed et factis Dóminus oráre nos dócuit, ipse orans frequénter, et déprecans, et quid fácere nos oportéret, exémpli sui contestatióne demónstrans, sicut scriptum est: Ipse autem fuit secédens in solitúdinem, et adórans. Et íterum: Exívit in montem oráre, et fuit pernóctans in oratióne Dei. Quod si ille orábat, qui síne peccáto erat, quanto magis peccatóres opórtet oráre! Et si ille per totam noctem júgiter vígilans contínuis précibus orábat, quanto nos magis in frequentánda oratióne debémus nocte vigiláre! Orábat autem Dóminus, et rogábat non pro se: quid enim pro se innocens precarétur? sed pro delictis nostris, sicut et ipse declárat, cum dicit ad Petrum: Ecce Sátanas expetívit ut vos vexáret quómodo tríticum: ego autem rogávi pro te, ne defíciat fides tua. Et póstmodum pro ómnibus Patrem deprecátur, dicens: Non pro his autem rogo solis, sed et pro illis, qui creditúri sunt per verbum ipsórum in me, ut omnes unum sint, sicut tu Pater in me, et ego in te, ut et ipsi in nobis unum sint.",
+   "5": "Sicut verus Póntifex óbtulit preces: nam in Evangélio sæpe légitur orásse, et máxime apud Lucam, qui Sacerdótis in eo descrípsit persónam. Sed et quidquid ipse egit in carne, preces et supplicatiónes fuérunt pro homínibus. Tota vita sua Patrem orávit de Resurrectióne carnis suæ, ac de nostra salúte, et instánte jam Passióne óbtulit supplicatiónes, id est humíllimas et instantíssimas oratiónes cum summa devotióne cordis et affectióne, quando factus in agonia prolíxius orábat, et factus est sudor ejus sicut guttæ sánguinis decurréntis in terram. Et has preces supplicationésque óbtulit, id est óbviam tulit Patri per exauditiónem sibi obviánti. Obtulit eas ad eum, qui posset illum a morte salvum fácere, id est resuscitáre: ad eum, quem scivit esse sufficiéntem ut salváret eum, id est immortálem et impassíbilem fáceret eripiéndo a morte, ut nec ánima remanéret in inférno, nec caro putrésceret in sepúlcro.",
+   "6": "E T óbtulit has cum clamóre válido, id est cum intentióne piæ devotiónis vehementíssima et efficacissima, ut quando prolíxius orábat, et étiam cum lácrimis; quia in illa prolíxa oratióne credéndus est lácrimas effudisse, cum et guttæ sánguinis pro sudóre decúrrerent ab ejus córpore: et exaudítus est, quia quod quæsierat accépit in Resurrectióne. Exaudítus est, id est extra númerum aliórum ómnium audítus est, quóniam super omnem creatúram, post labóris sui militiam, a Patre sublimátus est: et hoc pro sui reveréntia, id est secúndum hoc, quod ipse, sicut Dei Filius, dignus est reveréntia et veneratióne. Vel pro sua reveréntia in Deum, id est propter quod ipse super ómnia Patrem revéritus est et honorávit. Sive pro sua reveréntia, id est sicut sua religio méruit. Sánguinis quoque ejus effúsio potest intélligi clamor válidus, in quo exaudítus est pro reveréntia ejúsdem Passiónis. Reveréntia est, quod sine peccáto passus est sola caritáte.",
+   "7": "Transfer a me cálicem istum. Quasi homo mortem recúsans, quasi Deus senténtiam suam servans. Opórtet enim mori nos sæculo, ut resurgámus Deo: ut juxta divínam senténtiam lex maledictiónis, resolúta in terræ limum, natúræ fine solvátur. Quod autem ait, Non mea volúntas, sed tua fiat: suam ad hóminem rétulit, Patris ad Divinitátem. Volúntas enim hóminis, temporális: volúntas Divinitátis, ætérna. Non ália volúntas Patris, ália Filii. Una enim volúntas, ubi una Divínitas. Disce tamen Deo esse subjéctus, ut non quod ipse vis éligas, sed quod Deo scias esse placitúrum.",
+   "8": "Deinde verbórum ipsórum proprietátem considerémus. Tristis est, inquit, ánima mea. Et álibi: Nunc ánima mea turbáta est valde. Non ergo suscípiens, sed suscépta turbátur. Anima enim obnóxia passiónibus, Divínitas líbera. Dénique: Spíritus promptus, caro autem infírma. Tristis autem est, non ipse, sed ánima. Non est tristis sapiéntia, non divína substántia, sed ánima. Suscépit enim ánimam meam, suscépit corpus meum. Non me feféllit, ut áliud esset, et áliud viderétur. Tristis videbátur, et tristis erat, non pro sua Passióne, sed pro nostra dispersióne.",
+   "9": "Denique ait: Percútiam pastórem, et dispergéntur oves gregis. Tristis erat, quia nos párvulos relinquébat. Céterum, quam constánter se morti obtúlerit, consequéntia declárant: quandóquidem quæréntibus occúrrit, turbátos confirmávit, trépidos provocávit, proditórem ósculi dignatióne suscépit. Nec illud distat a vero, si tristis erat pro persecutóribus suis, quos sciébat immánis sacrilégii pœnas datúros. Et ídeo dixit: Transfer hunc cálicem a me. Non quia Deus, Dei Fílius, mortem timébat: sed quia nec malos pro se períre volébat."
+  },
+  "lesson_heads": {
+   "1": "De libro Tobíæ. Lectio j. Cap. 12.",
+   "2": "Lectio ij. Cap. 5.",
+   "3": "Lectio iij. Cap. 5.",
+   "4": "Ex Tractátu sancti Cypriáni Epíscopi et Mártyris. (De Oratione Dominica.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 22.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "In ómnibus grátias ágite:",
+    "Sine intermissióne oráte.",
+    [
+     "Hæc est enim volúntas Dei in Christo Jesu in ómnibus vobis."
+    ],
+    [
+     "Sine intermissióne oráte. De Epístola beáti Jacóbi Apóstoli.",
+     false
+    ]
+   ],
+   "2": [
+    "Cum stábitis ad orándum,",
+    "Dimíttite si quid habétis advérsus áliquem.",
+    [
+     "Ut et Pater vester, qui in cælis est, dimíttat vobis peccáta vestra."
+    ],
+    [
+     "Dimíttite. De Epístola beáti Pauli Apóstoli ad Hebræos.",
+     false
+    ]
+   ],
+   "3": [
+    "Exaudívit Dóminus deprecatiónem meam:",
+    "Dóminus oratiónem meam suscépit.",
+    [
+     "Clamávi in toto corde meo, exáudi me Dómine."
+    ],
+    [
+     "Dóminus oratiónem meam suscépit.",
+     "Dóminus oratiónem meam suscépit."
+    ]
+   ],
+   "4": [
+    "Simon, Simon, ecce Sátanas expetivit vos ut cribráret sicut tríticum:",
+    "Ego autem rogávi pro te ut non defíciat fides tua.",
+    [
+     "Et tu aliquándo convérsus confírma fratres tuos."
+    ],
+    [
+     "Ego autem rogávi pro te. Ex Commentáriis sancti Ansélmi Epíscopi. (In Epist. ad Hebræos, cap. 5-)",
+     false
+    ]
+   ],
+   "5": [
+    "Orátio humíliántis se nubes penetrábit:",
+    "Et donec propínquet, non consolábitur.",
+    [
+     "Et non discédet donec Altíssimus aspíciat."
+    ],
+    [
+     "Et donec propínquet.",
+     false
+    ]
+   ],
+   "6": [
+    "Fiant aures tuæ auscultántes, et óculi tui apérti,",
+    "Ut áudias oratiónem servi tui.",
+    [
+     "Quam ego oro coram te hódie nocte ac die."
+    ],
+    [
+     "Ut áudias oratiónem servi tui.",
+     "Ut áudias oratiónem servi tui."
+    ]
+   ],
+   "7": [
+    "Veni in altitúdinem maris,",
+    "Et tempéstas demérsit me.",
+    [
+     "Salvum me fac Deus, quóniam intravérunt aquæ usque ad ánimam meam."
+    ],
+    [
+     "Et tempéstas demérsit me.",
+     false
+    ]
+   ],
+   "8": [
+    "Intret in conspéctu tuo orátio mea:",
+    "Inclina aurem tuam ad precem meam.",
+    [
+     "Quia repléta est malis ánima mea, et vita mea inférno appropinquávit."
+    ],
+    [
+     "Inclína aurem tuam ad precem meam.",
+     false
+    ]
+   ],
+   "9": [
+    "In monte Olivéti orávit ad Patrem: Pater, si fieri potest, tránseat a me calix iste. Spíritus quidem promptus est, caro autem infirma:",
+    "Fiat volúntas tua.",
+    [
+     "Verúmtamen non sicut ego volo, sed sicut tu vis."
+    ],
+    [
+     "Fiat volúntas tua.",
+     "Fiat volúntas tua."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": [
+    "Matth. 26.",
+    "Venit Jesus ad discípulos suos, et invénit eos dormiéntes, et dicit Petro: sic non potuístis una hora vigiláre mecum? Vigiláte, et oráte ut non intrétis in tentatiónem."
+   ],
+   "rb": [
+    "Tristis est",
+    "Anima mea.",
+    "Usque ad mortem.",
+    "Anima mea.",
+    "Tristis est."
+   ],
+   "vr": [
+    "Pater mi, si possíbile est.",
+    "Tránseat a me calix iste."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Luc. 21.",
+    "Vigilate ítaque, omni témpore orántes, ut digni habeámini fúgere ista ómnia, quæ futúra sunt, et stare ante Fílium hóminis."
+   ],
+   "rb": [
+    "Pater mi,",
+    "Si possíbile est.",
+    "Tránseat a me calix iste.",
+    "Si possíbile est.",
+    "Pater mi."
+   ],
+   "vr": [
+    "Vigiláte et oráte.",
+    "Ut non intrétis in tentatiónem."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Matth. 5.",
+    "Orate pro persequéntibus, et calumniántibus vos: ut sitis fílii Patris vestri, qui in cælis est."
+   ],
+   "rb": [
+    "Vigiláte,",
+    "Et oráte.",
+    "Ut non intrétis in tentatiónem.",
+    "Et oráte.",
+    "Vigiláte."
+   ],
+   "vr": [
+    "Factus est sudor ejus.",
+    "Sicut guttæ sanguinis."
+   ]
+  },
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   115
+  ],
+  "v2.ant": null,
+  "v2.cap": null,
+  "v2.hymn": null,
+  "v2.vr": [
+   "Factus est sudor ejus.",
+   "Sicut guttæ sanguinis."
+  ],
+  "v2.magn": "Ecce appropinquávit hora, et Fílius hóminis tradétur in manus peccatórum."
+ },
+ "Commemoratio Passionis D. N. J. C.": {
+  "pages": "v1 pdf 678-692 (book pp. 592-606)",
+  "machine": true,
+  "common": "mart",
+  "v1.ant": "Cálicem salutáris accípiam: et nomen Dómini invocábo.",
+  "v1.cap": [
+   "Phi1ipp. 2.",
+   "Fratres, Hoc enim sentíte in vobis, quod et in Christo Jesu: qui cum in forma Dei esset, non rapínam arbitrátus est esse se æquálem Deo: sed semetípsum exinanívit formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo. Humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis."
+  ],
+  "v1.resp": [
+   "Vínea mea elécta, ego te plantávi, dicit Dóminus: et tu facta es mihi nimis amára,",
+   "Quia parásti crucem Salvatóri tuo.",
+   "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi.",
+   "Quia.",
+   "Quia."
+  ],
+  "v1.vr": [
+   "Oblátus est, quia ipse vóluit.",
+   "Et livóre ejus sanáti sumus."
+  ],
+  "v1.magn": "O vos omnes, qui transitis per viam, atténdite, et vidéte, si est dolor sicut dolor meus.",
+  "oratio": "Omnipotens sempitérne Deus, qui, humáno géneri ad imitandum humilitátis exémplum, Salvatórem nostrum carnem súmere, et crucem subíre fecísti: concéde propítius ut sicut solémnem commemoratiónem Passiónis ejus celebrámus, ita et patiéntiæ ipsíus habére documénta, et resurrectionis consórtia mereámur. Per eúmdem.",
+  "v1.hymn": [
+   "Mærentes óculi spárgite lácrimas, / Et luctu résonent íntima córdium: / Illátas réfero Númini ab ímpiis / Pœnas et fera vúlnera.",
+   "Accincta heu! gládiis turba satéllitum / Arréptum Dóminum fústibus impetit: / Nunc cædit cólaphis, nunc quatit hórridis / Divínum caput íctibus. HAUD finis scéleri: tráditur improbo / Christus carnífici; nec mora, bárbarus / In Regem súperum non timet ímpio / Ausu vértere déxteram. AUDITE o pópuli: Numen amábile, / Manánte ex húmeris úndique sanguine, / Lictóris rábidi sústinet impetum, / Et vocem premit innocens. QUIS non illácrimet? Jam nova cóndidit / Torménta indómitæ gentis iníquitas: / Infigit cérebro, proh dolor! éfferis / Sertum vépribus ásperum.",
+   "Heu crimen! tráhitur fúnibus improbis / Funésti Dóminus supplícii ad locum: / Illic oppétiit fúnere, spíritum / Patri restítuens suo.",
+   "Passo pro míseris tam fera vúlnera / In terris résonet débita glória; / Sacrúmque assidue nomen in æthera / Humánum genus éfferat. Amen."
+  ],
+  "mat.invit": "Christum Regem crucifixum * Veníte adorémus.",
+  "mat.hymn": [
+   "Aspice, infámi Deus ipse ligno / Pendet, effúso mádidus cruóre: / Aspice, immíti manus alma clavo / Fínditur alte.",
+   "Hunc, velut pravi scéleris minístrum, / Inter indígnos médium latrónes / Cerne: crudélis fuit ísta gentis / Dira volúntas.",
+   "Pallet, heu! vultus; caput ecce lassum / Fléctitur: clausis óculis, Redémptor / Spíritum sacro méritis onústum / Fundit ab ore.",
+   "O cor, aes durum súperas, geméndo / Ni scelus tergas: tua culpa Christum / Stípiti affíxit: tua culpa morti / Súbdidit atræ.",
+   "Sit Deo ætérnum decus omne in ævum, / Qui pius nostri géneris Redémptor, / Críminis labem míseris nocéntem / Ságuine tersit. Amen."
+  ],
+  "mat.nants": [
+   [
+    "Astitérunt reges terræ, et príncipes convenérunt in unum advérsus Dóminum, et advérsus Christum ejus.",
+    "Multiplicáti sunt qui tríbulant me: multi insúrgunt advérsum me.",
+    "Divisérunt sibi vestiménta mea, et super vestem meam misérunt sortem."
+   ],
+   [
+    "Inimíci mei dixérunt mala mihi: Quando moriétur, et períbit nomen ejus?",
+    "Aliéni insurrexérunt in me, et fortes quæsiérunt ánimam meam.",
+    "Conculcavérunt me inimici mei tota die: advérsum me omnes cogitationes eórum, in malum."
+   ],
+   [
+    "Fílii hóminum dentes eórum arma et sagittæ: et lingua eórum gládius acútus.",
+    "Intendérunt arcum rem amáram, ut sagittent in occúltis immaculátum.",
+    "Factus sum sicut homo sine adjutório, inter mórtuos liber."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Oblátus est, quia ipse vóluit.",
+    "Et livóre ejus sanáti sumus."
+   ],
+   [
+    "Próprio Fílio suo non pepércit Deus.",
+    "Sed pro nobis ómnibus trádidit illum."
+   ],
+   [
+    "Factus est obédiens usque ad mortem.",
+    "Mortem autem crucis."
+   ]
+  ],
+  "laud.ant": [
+   "Fui flagellátus tota die, et castigátio mea in matutínis.",
+   "Veni ad montem myrrhæ, et ad collem thuris: tamquam agnus ad occisiónem ductus obmútui, et non apérui os meum.",
+   "Fodérunt manus meas et pedes meos: dinumeravérunt ómnia ossa mea.",
+   "Consolántem me quæsivi, et non invéni: dedérunt in escam meam fel, et in siti mea potavérunt me acéto.",
+   "Cum accepísset Jesus acétum, dixit: Consummátum est. Et inclináto cápite emísit spíritum."
+  ],
+  "laud.cap": [
+   "Phi1ipp. 2.",
+   "Fratres, Hoc enim sentite in vobis, quod et in Christo Jesu: qui cum in forma Dei esset, non rapínam arbitrátus est esse se æquálem Deo: sed semetipsum exinanívit formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo. Humiliávit semetipsum factus obédiens usque ad mortem, mortem autem crucis."
+  ],
+  "laud.hymn": [
+   "Sævo dolórum túrbine / Jactátur, atris óbrutus / Pœnis, acérba sústinens / Redémptor affixus cruci.",
+   "Pedes manúsque horríbili / Clavi cruéntant vúlnere: / Cor, vultus, artus, péctora / Sacro redúndant sanguine.",
+   "Flet, orat, et clamans obit; / Cor Matris ictum cóncidit: / Heu Mater! heu Fili! dolor / Ingráta frangat péctora.",
+   "Montes, sepúlcra, sáxaque / Scindúntur; arva, flúmina, / Rupes et æquor cóntremunt, / Templíque velum scínditur.",
+   "Sol, luna, cælum, sídera / Plangunt, et orbis íngemit: / O vos viri, vos párvuli, / Nuptæ, puéllæ plángite.",
+   "Astate mæréntes cruci, / Pedes beátos úngite, / Laváte fletu, térgite / Comis, et ore lámbite,",
+   "Tu caritátis victima, / Ut nostra tollas crímina, / Nobis salúbri pérficis / Adoptiónem sánguine.",
+   "Nostra ergo pax et gáudium / Sis, vita, Jesu, et præmium: / Sis ductor et lux in via, / Merces, coróna in pátria. Amen."
+  ],
+  "laud.vr": [
+   "Ipse vulnerátus est propter iniquitátes nostras.",
+   "Et attrítus est propter scélera nostra."
+  ],
+  "laud.bened": "Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura: sed unus militum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua.",
+  "al": [
+   "Miserére nostri Jesu benígne.",
+   "Qui passus es cleménter pro nobis."
+  ],
+  "psalms": [
+   [
+    2,
+    3,
+    21
+   ],
+   [
+    40,
+    53,
+    55
+   ],
+   [
+    56,
+    63,
+    87
+   ]
+  ],
+  "gospel7": "In illo témpore: Sciens Jesus quia ómnia consummáta sunt, ut consummarétur Scriptúra, dixit: Sítio. Et réliqua.",
+  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Hom. 84. in cap. 19. Joannis, ante medium.)",
+  "lessons": {
+   "1": "Commendat caritátem suam Deus in nobis: quóniam cum adhuc peccatóres essémus, secúndum tempus, Christus pro nobis mórtuus est: multo ígitur magis nunc justificáti in sánguine ipsíus, salvi érimus ab ira per ipsum. Si enim cum inimíci essémus, reconciliáti sumus Deo per mortem Filii ejus: multo magis reconciliáti, salvi érimus in vita ipsius. Non solum autem: sed et gloriámur in Deo per Dóminum nostrum Jesum Christum, perquem nunc reconciliatiónem accépimus. Si enim uníus delicto mors regnávit per unum: multo magis abundántiam grátiæ, et donatiónis, et justítiæ accipiéntes, in vita regnábunt per unum Jesum Christum.",
+   "2": "Igitur, sicut per uníus delictum in omnes hómines in condemnationem: sic et per uníus justitiam in omnes hómines in justificationem vitæ. Sicut enim per inobediéntiam uníus hóminis, peccatóres constitúti sunt multi: ita et per uníus obeditiónem, justi constituéntur multi. Lex autem subintrávit ut abundáret delictum. Ubi autem abundávit delictum, superabundávit grátia: ut sicut regnávit peccátum in mortem: ita et grátia regnet per justítiam in vitam ætérnam, per Jesum Christum Dóminum nostrum.",
+   "3": "Quid ergo dicémus? Permanébimus in peccáto ut grátia abúndet? Absit. Qui enim mórtui sumus peccáto, quómodo adhuc vivémus in illo? An ignorátis quia quicúmque baptizáti sumus in Christo Jesu, in morte ipsius baptizáti sumus? Consepúlti enim sumus cum illo per baptismum in mortem: ut quómodo Christus surréxit a mórtuis per glóriam Patris, ita et nos in novitáte vitæ ambulémus. Si enim complantáti facti sumus similitúdini mortis ejus: simul et resurrectiónis érimus. Hoc sciéntes, quia vetus homo noster simul crucífixus est, ut destruátur corpus peccáti, et ultra non serviámus peccáto. Qui enim mórtuus est, justificátus est a peccáto. Si autem mórtui sumus cum Christo: crédimus quia simul étiam vivémus cum Christo.",
+   "4": "Admonet nos, fratres carissimi, ad solemnitátem Domínicæ Passiónis dies ipse, in quo eam nec muta eleménta tacuérunt. Célebret eam lux fídei linguis hóminum, quam conclamavérunt étiam siléntia tenebrárum. Hódie Dóminus noster in statéra crucis prétium nostræ salútis appéndit, et una morte univérsum mundum, sicut ómnium Cónditor, ita ómnium Reparátor absólvit. Indubitánter enim credámus quod totum mundum redémit, qui plus dedit quam totus mundus valéret. Méritum enim redémptæ mercédis dignitas insígnis prétii supergréssa est. Inter redémptum et rediméntem dispensátio fuit, compensátio non fuit. Qui ergo non habébat peccáta própria, digne delévit aliéna. Solus hic pia victima pro ómnibus cécidit, ut omnes leváret: et quia débitum solus non hábuit, recte fenus misericórdiæ pro debitóribus erogávit.",
+   "5": "Perpende inter hæc, qui talem pro nobis dedit pecúniam, qualem a nobis sit exactúrus usúram. In hac ítaque die fides prophéticæ annuntiaciónis impléta est, ita dicéntis: Corpus meum dedi percutiéntibus, et genas meas velléntibus: fáciem meam non avérti a fœditáte sputórum. Suscépit mala nostra, ut tribúeret bona sua. Hinc intelligámus quantum hóminem dilígere dignátus sit ante culpam, quem sic diligit post ruínam. Agnósce homo quantum váleas, et quantum débeas: et dum tantam redemptiónis tuæ pérspicis dignitátem, ipse tibi indícito peccándi pudórem. Ecce pro ímpio píetas flagellátur, pro stulto sapiéntia illúditur, pro mendáce véritas necátur, damnátur justítia pro iníquo, misericórdia afficitur pro crudéli, pro misero replétur sincéritas acéto, inebriátur felle dulcédo, addícitur innocéntia pro reo, móritur vita pro mórtuo.",
+   "6": "Expavit scelus hóminum natúra rerum, et quem creatúra rebéllis non agnóscit, eum mundi Dóminum tremens terra testátur, et cæli Regem sol fúgiens confitétur. Chlámyde coccínea indúitur, quia sánguine Mártyrum suórum Ecclésiæ corpus ornátur. Coróna spínea cápiti ejus impónitur, quia púnctio peccatórum nostrórum, quorum remissióne Redemptóris glória strúitur, áridis tríbulis comparátur. Studeámus nunc e divérso, ut membrórum vita cápitis sit coróna. Quod vero sitire se in cruce pósitus dicit, fidem incrédulæ gentis concupiscit: sed e contra acétum malítiæ pórrigunt, quia vinum sapiéntiæ, quod a Deo accéperant, peccándo corrúperant. Velum templi scínditur, quia Synagóga honóre nudátur, observátio antíqua dissólvitur, Ecclésiæ únitas præmonstrátur. Monuménta aperiúntur, quia mortis jura jure superántur.",
+   "7": "Sciens Jesus ómnia consummáta, ait: Sítio: étiam hoc verbo prophetíam implens. Tu autem astántium pravitátem intéllige: nam licet innúmeros habeámus inimícos, qui nos gravíssime persecútí sunt, cum tamen intérimi eos vidémus, fléctimur misericórdia. Hi vero nil moti, magis efferántur, et irrídent, acetúmque in spóngia pórrigunt, ut bibat tamquam reus. Nam propter hoc hyssópum ádditur, quo gustáto, mórtuus est. Vides quam non perturbáte, et quam poténter ómnia transigéntem. Quod et prósequens osténdit: Cum enim ómnia consummáta essent, inclináto cápite, quod affíxum non erat, trádidit spíritum, hoc est exspirávit.",
+   "8": "Atqui non post inclinátum caput exspirátur; sed post exspiratiónem caput inclinátur. Hic autem contra áccidit: per quod osténdit eum Evangelísta esse ómnium Dóminum. Judæi autem camélum devorántes, et cúlicem excolántes, tantum nefas ausi, de die consúltant: Quóniam Parascéve erat, ut non remanérent in cruce córpora sabbato, rogavérunt Pilátum, ut frangeréntur eórum crura. Vides quanti sit véritas. Per ea, quæ illi fáciunt, prophetía implétur: ália enim ex hoc manifestáta est. Venérunt ergo milites, et aliórum fregérunt crura, non Christi: sed ad Judæórum grátiam conciliándam, latus ejus láncea aperuérunt, et mórtuo adhuc insúltant. O péssimam voluntátem, ac scelestíssimam!",
+   "9": "Noli tamen perturbári dilectíssime: quæ enim malo illi ánimo patrárunt, veritáti consentiébant. Prophetia hinc impléta est, ínquiens: Vidébunt in quem transfixérunt. Neque hoc tantum, sed non creditúris fuit fídei arguméntum, ut Thomæ, et qui cum eo erant. Ad hæc et arcánum mystérium consummátum est: exívit enim sanguis et aqua. Non casu et simplíciter hi fontes scaturiérunt: sed quóniam ex ambóbus Ecclésia constitúta est. Sciunt hoc initiáti: per aquam enim regeneráti, sanguine et carne nutríti sunt. Hinc mystéria ortum habent; ut quóties ad admirándum cálicem accédis, tamquam ab ipso látere háuriens accédas."
+  },
+  "lesson_heads": {
+   "1": "De Epístola beáti Pauli Apóstoli ad Romános. Lectio j. Cap. 5.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij. Cap. 6.",
+   "4": "Sermo sancti Augustini Epíscopi. (Serm. 41. Domin. in Palm. de Passione Domini.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Vinea mea elécta, ego te plantávi, dicit Dóminus, et tu facta es mihi nimis amára:",
+    "Quia parásti crucem Salvatóri tuo.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Quia parásti crucem Salvatóri tuo.",
+     false
+    ]
+   ],
+   "2": [
+    "Ego edúxi te de Ægypto, demérso Pharaóne in Mare rubrum, et ante te præívi in colúmna nubis:",
+    "Et tu me tradidísti Princípibus sacerdótum, et me duxísti ad prætórium Piláti.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Et tu me tradidísti.",
+     false
+    ]
+   ],
+   "3": [
+    "Ego propter te flagellávi Ægyptum cum primogénitis suis:",
+    "Et tu me flagellátum tradidísti, Qui tamquam agnus coram tondénte se obmútui, et non apérui os meum.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Et tu me flagellátum tradidísti.",
+     "Qui tamquam agnus."
+    ]
+   ],
+   "4": [
+    "Ego propter te Chananæórum reges percússi, et dedi tibi sceptrum regále:",
+    "Et tu dedísti cápiti meo spíneam corónam, et percussísti arúndine caput meum.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? responde mihi."
+    ],
+    [
+     "Et tu.",
+     false
+    ]
+   ],
+   "5": [
+    "Ego duxi te per desértum quadraginta annis, et manna cibávi te:",
+    "Et tu me cecidísti álapis et flagéllis.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Et tu me cecidísti álapis et flagéllis.",
+     false
+    ]
+   ],
+   "6": [
+    "Ego exaltávi te magna virtúte:",
+    "Et tu me suspendísti in patíbulo crucis, In qua expándi manus meas ad pópulum non credéntem, et contradicéntem.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Et tu me suspendísti.",
+     "In qua expándi manus meas."
+    ]
+   ],
+   "7": [
+    "Ego te potávi aqua salútis de petra:",
+    "Et tu me potásti felle et acéto.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Et tu me potásti felle et acéto.",
+     false
+    ]
+   ],
+   "8": [
+    "Ego ante te apérui mare:",
+    "Et tu aperuísti láncea latus Salvatóri tuo, qui redémit mundum in sánguine suo.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Et tu aperuísti láncea.",
+     false
+    ]
+   ],
+   "9": [
+    "Ego plantávi te víneam meam eléctam: et tu convérsa es in amaritúdinem,",
+    "Ut me crucifígeres, et Barábbam dimítteres.",
+    [
+     "Pópule meus, quid feci tibi, aut in quo contristávi te? respónde mihi."
+    ],
+    [
+     "Ut me crucifígeres.",
+     "Ut me crucifígeres."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Fratres, Hoc enim sentíte in vobis., ut in Laudibus.",
+   "rb": [
+    "Oblátus est,",
+    "Quia ipse vóluit.",
+    "Et livóre ejus sanáti sumus.",
+    "Quia.",
+    "Oblátus est."
+   ],
+   "vr": [
+    "Próprio Fílio suo non pepércit Deus.",
+    "Sed pro nobis ómnibus trádidit illum."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Zach. 13.",
+    "Quid sunt plagæ istæ in médio mánuum tuárum? Et dicet: His plagátus sum in domo eórum qui diligébant me."
+   ],
+   "rb": [
+    "Próprio Fílio suo",
+    "Non pepércit Deus.",
+    "Sed pro nobis ómnibus trádidit illum.",
+    "Non pepércit Deus.",
+    "Próprio."
+   ],
+   "vr": [
+    "Factus est obédiens usque ad mortem.",
+    "Mortem autem crucis."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Isa. 53.",
+    "Generationem ejus quis enarrábit? quia abscíssus est de terra vivéntium: propter scelus pópuli mei percússi eum."
+   ],
+   "rb": [
+    "Factus est obédiens",
+    "Usque ad mortem.",
+    "Mortem autem crucis.",
+    "Usque.",
+    "Factus est."
+   ],
+   "vr": [
+    "Ipse vulnerátus est propter iniquitátes nostras.",
+    "Et attrítus est propter scélera nostra."
+   ]
+  },
+  "prime": {
+   "rb_vr": "℟. Jesu Christe. ℣. Qui pro nobis pati dignátus es."
+  },
+  "psalms_v2": [
+   115,
+   119,
+   139,
+   140,
+   141
+  ],
+  "v2.ant": "Fui flagellátus tota die: et castigátio mea in matutinis.",
+  "v2.cap": null,
+  "v2.hymn": null,
+  "v2.vr": [
+   "Oblátus est, quia ipse vóluit.",
+   "Et livóre ejus sanáti sumus."
+  ],
+  "v2.magn": "Depónens Joseph corpus Jesu invólvit síndone, et pósuit eum in monuménto excíso. Fuit planctus magnus in illa die. Mulíeres autem sedéntes contra sepúlcrum dolébant, sicut doléri solet in morte primogéniti.",
+  "psalms_v1": [
+   115,
+   119,
+   139,
+   140,
+   141
+  ],
+  "hymn_dox": [
+   "Sit laus Patri ac Paráclito, / Natóque Patris único, / Nostræ dedit qui pródigus / Prétium salútis sánguinem. Amen."
+  ]
+ }
+}
