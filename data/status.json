@@ -164,9 +164,9 @@
   },
   "o09_read_exact": 94,
   "o09_martyrology_days_missing": {
-   "days": 36,
+   "days": 1,
    "of": 426,
-   "date": "2026-12-16"
+   "date": "2026-12-18"
   },
   "o09_ordo1913_same_day": {
    "same": 264,
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 594,
- "updated": "2026-12-18T09:32Z"
+ "version": 595,
+ "updated": "2026-12-18T09:33Z"
 }
