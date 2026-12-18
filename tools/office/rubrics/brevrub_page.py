@@ -64,10 +64,10 @@ def _pat(w):
     out = []
     for ch in w:
         if ch in _FOLD: out.append('[' + _FOLD[ch] + ']')
-        elif ch == 'æ': out.append('(?:æ|ǽ|ae)')
-        elif ch == 'Æ': out.append('(?:Æ|Ǽ|AE)')
-        elif ch == 'œ': out.append('(?:œ|oe)')
-        elif ch == 'Œ': out.append('(?:Œ|OE)')
+        elif ch == 'æ': out.append('(?:æ|ǽ|ae|œ)')
+        elif ch == 'Æ': out.append('(?:Æ|Ǽ|AE|Œ)')
+        elif ch == 'œ': out.append('(?:œ|oe|æ)')   # the books spell cœlis and cælis
+        elif ch == 'Œ': out.append('(?:Œ|OE|Æ)')
         elif ch == 'j': out.append('[ji]')
         elif ch == 'J': out.append('[JI]')
         elif ch == ' ': out.append(r',?\s+')
@@ -124,9 +124,10 @@ def ids(ed, sec):
     for p in sec['paras']:
         if p.get('n'):
             last, extra = p['n'], 0; out.append('%s-%s-%s' % (ed, sec['id'], last))
-        else:   # before any number: 0, 0b, 0c ...; after n. 2: 2b, 2c ...
+        else:   # the book prints no "1." on a section's first paragraph (it opens with a large initial), but cites it as n. 1: so #1909-X-1; then 1b, 1c ...; after n. 2: 2b, 2c ...
             extra += 1
-            suf = '' if (last == '0' and extra == 1) else chr(ord('a') + extra - (1 if last == '0' else 0))
+            if last == '0': last, extra = '1', 0      # the first unnumbered paragraph is n. 1 itself
+            suf = chr(ord('a') + extra) if extra else ''      # 1, 1b, 1c; 2b, 2c
             out.append('%s-%s-%s%s' % (ed, sec['id'], last, suf))
     # the machine reading repeats a number here and there (a section run into the next): those get -r2, -r3 until checked
     seen = {}
@@ -143,7 +144,15 @@ def pages(sec):
     return ('p. ' + a) if a == b else ('pp. %s–%s' % (a, b))
 
 # ---- the page
+def xref(h, ed):
+    # the rubrics' own cross-references ("infra § XXIV. num. 16.", "§ III. n. 5") open that paragraph; the § keeps its number on the same line
+    def f(m):
+        sec, n = m.group(1), m.group(2)
+        return '<a class="br-x" href="#%s-%s%s">%s</a>' % (ed, sec, ('-' + n) if n else '', m.group(0).replace(' ', '\u00a0', 1))
+    return re.sub(r'§ ?([IVXL]+)\b(?:\.?,? ?(?:num|n)\. ?(\d+))?', f, h)
+
 def la_html(t):
+    t = t.replace(' :', '\u00a0:')   # the book sets a space before a colon: keep the colon on its word's line
     t = re.sub(r'(\w+)-\{([^}]+)\}(\w+[.,;:)]*)', r'\1\3 {\2}', t)
     return re.sub(r'\s*\{([^}]+)\}\s*', r' <span class="caer-pg">[p. \1]</span> ', mark(t)).strip()
 
@@ -154,7 +163,8 @@ def table_html(t):
 
 def pair(ed, sec, p, pid):
     num = p.get('n')
-    cite = 'Rubr. gen. %s, § %s%s, p. %s' % (ed, sec['id'], (' n. ' + num) if num else '', p.get('page') or '?')
+    cn = num or (re.sub(r'^.*-(\d+)$', r'\1', pid) if re.search(r'-\d+$', pid) else '')
+    cite = 'Rubr. gen. %s, § %s%s, p. %s' % (ed, sec['id'], (' n. ' + cn) if cn else '', p.get('page') or '?')
     if p.get('table'):
         return ('<div class="rb-pair br-wide" id="%s"><div class="rb-la" lang="la">%s</div><p class="rb-en" lang="en"><span class="br-prep">The table as machine-read; English in preparation.</span>'
                 '<span class="caer-cite"><a href="#%s">%s</a></span></p></div>' % (pid, table_html(p['la']), pid, E(cite)))
@@ -164,6 +174,7 @@ def pair(ed, sec, p, pid):
         if p.get('en_src') == 'ai' and not p.get('checked'): en += ' <span class="br-ai">(AI)</span>'
     else:
         en = '<span class="br-prep">English in preparation.</span>'
+    la, en = xref(la, ed), xref(en, ed)
     note = ('<span class="br-note">%s</span>' % E(p['note'])) if p.get('note') else ''
     return ('<div class="rb-pair" id="%s"><p class="rb-la" lang="la">%s</p><p class="rb-en" lang="en">%s%s<span class="caer-cite"><a href="#%s">%s</a></span></p></div>'
             % (pid, la, en, note, pid, E(cite)))
@@ -214,6 +225,7 @@ CSS = '''
     .rb .br-prep { color: var(--muted); font-style: italic; }
     .rb .br-ai { font-size: .8em; color: var(--muted); font-style: normal; }
     .rb .br-note { display: block; margin-top: 4px; font-size: .82em; font-style: normal; color: var(--rubric); }
+    .rb a.br-x { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 2px; }
     .rb .rb-pn-n { font-family: var(--caps); color: var(--rubric); font-style: normal; }
     .rb .br-wide { grid-template-columns: 1fr; }
     .rb .br-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
