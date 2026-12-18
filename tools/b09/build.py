@@ -3202,6 +3202,11 @@ def pasch_noct9(d, s, w, E):
     else: rows += ps_rows9([[p_] for p_ in ps], [None, False, False], ('In Nocturno', 'Nocturn'))
     rows.append(P9(vr9(vr) if vr else ph9('Versus')))
     L = dict(X.get('lessons') or {}); H = dict(X.get('lesson_heads') or {}); RS = dict(X.get('resp') or {})
+    if R_ and R_.get('keep'):      # the day's own three lessons and responsories as built (only the psalms and antiphons follow the Order's rule)
+        M0 = E.get('mat') or {}; L = {k: v for k, v in (M0.get('lessons') or {}).items() if k in ('1', '2', '3')}; H = {k: v for k, v in (M0.get('lesson_heads') or {}).items() if k in ('1', '2', '3')}
+        RS = {k: v for k, v in (M0.get('resp') or {}).items() if k in ('1', '2', '3')}
+        for k_ in ('gospel1', 'homily1'):
+            if M0.get(k_): X[k_] = M0[k_]
     if R_:
         FL = (E.get('_feast_lessons') or {})
         for i, spec in enumerate(R_.get('lessons') or [], 1):
