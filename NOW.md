@@ -76,6 +76,10 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
 start of a line: c choir, a alone, s priest, l not, f full rubrics, n no other Hour follows) and marks the file fin:1 (a second run changes nothing). check54 and the Latin diff run on the days
 BEFORE finishing; tools/check/qc_office.py [1954|1909] after it (must show only missing English). 1909: after tools/b09/build.py run psalter09.py /tmp/w09 --write and finish09.py.
 **Chant of Matins (v549-v553):** Psalm 94 in notes (Matutinum 1936); 783 + 80 Matins melodies read from the Antiphonarium O.P. 1862 (tools/omr/ant62: model on the laptop, line ends checked custos against the next line's first note; 53 line ends read by eye, tools/omr/ant62/eye.json; staves cut in two by a hole in the lines joined again). Still missing: see TODO § 6. 1909 Paschal-time Matins of feasts with a full Office (27 days, Rubr. gen. § X n. 2): NEXT.
+**1909, night of 17-18 Dec (v554-v565):** one Nocturn in Paschaltide (pasch09.py, 27 days); Duet's gap fills (gapsin09.py, image-checked); whole Offices built from the page and merged with tools/b09/merge09.py
+(build a few days with B9_FROM/B9_TO/B9_OUT, finish with F9_BASE, merge, then fill09.py, en_in.py 1909, after.sh 1909): 26-31 Dec (fix/tempora_nat3.json), the Corpus Christi octave (ccoct9), the Ascension octave day (pent46);
+Ascensiontide Compline. After fill09.py check common.json: it drops entries other days still use (restore them from HEAD). The trial build of Paschal days needed the 1954 hymn index to see
+the blocks rewritten in v542 (fixed in v565). Left: TODO § 1 ("Whole Offices still in præparatione").
 **English from Duet:** PRs change only tools/office/b24/en24.json (each PR holds the ones before it); copy the newest, then tools/office/en_in.py 1954 and 1909, ennum.py, push.
 **1954 Martyrology:** live (v546): tools/office/martyr54.py (run by after.sh 1954) from tools/office/mart25/mart1925.json.
 **Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,
@@ -112,6 +116,11 @@ Helper notes and page quotes: tools/office/b24/notes/.
 - Do Scripture references ("Cap. 2", "Eccli. 45") count as Latin in the English column?
 - Antiphon doubling on lesser days (§ XIX), when H2's research is in.
 - St Joseph's octave day prints "R. iij Festi" after lessons ij and iij: kept as printed.
+- 1909 (18 Dec): Holy Innocents' memoria antiphon prints "córum" (for eórum?, v1 pdf 847): kept as printed. Innocents' Compline rubric "℟. In manus tuas. dicatur cum duplici Allelúia., etiamsi Dominica non fuerit" (pdf 857) shown as printed.
+- 1909: names put for N. in a Common: "Thomas" (29 Dec), "Silvéster" (as printed on his pages) and the dative "Silvéstro" (invitatory, 31 Dec): right?
+- 1909: Corpus Christi octave antiphons: five printed "juxta ordinem et numerum dierum", taken as Fri, Sat, Mon, Tue, Wed (the Sunday has its own Office). Right?
+- 1909: Ascension octave day 2027: the Sunday homily (9 May, St Gregory Nazianzen) — was it read? The page's rubric is shown; the lessons and the Pretiosa Gospel (Mark 16) are those for "not read in the Nocturn".
+- 1909: "Iesu nostra redémptio" (the live Compline hymn of Paschaltide) is spelled with I, from the chant text; the 1909 page spells Jesu. Change to Jesu?
 
 ## 6. Places
 - Laptop (Mac M4 Max), ~/Desktop/overnight: pdfs/ (all books: breviarium_1924, breviarium_1962 pars prior/altera,
