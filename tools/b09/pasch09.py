@@ -96,7 +96,7 @@ def main():
         j0 = next((i for i, r in enumerate(M) if NOCT.match(re.sub(r'^\s+', '', get(r[0])))), None)
         j1 = next((i for i in range(len(M) - 1, -1, -1) if re.match(r'^(?:⟦\w*⟧)?<h>Te Deum', get(M[i][0]))), None)
         if j0 is None: print(d, 'no Nocturn in the file'); continue
-        if not any(re.match(r'^(?:⟦\w*⟧)?<h>In II Nocturno', get(r[0])) for r in M): continue     # one Nocturn already
+        if '--force' not in sys.argv and not any(re.match(r'^(?:⟦\w*⟧)?<h>In II Nocturno', get(r[0])) for r in M): continue     # one Nocturn already (--force: put it in again)
         if j1 is None or j1 < j0: j1 = len(M) - 1
         R2 = []
         for la, en in new:
