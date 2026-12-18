@@ -2422,7 +2422,56 @@
    ],
    "mat": {
     "invit": "Repléti sunt omnes Spíritu sancto, * Allelúia.",
-    "hymn": "Jam Christus astra ascénderat"
+    "hymn": "Jam Christus astra ascénderat",
+    "nants": [
+     "Factus est repénte de cælo sonus adveniéntis spíritus veheméntis, allelúia, allelúia."
+    ],
+    "gospel1": "In illo témpore: Dixit Jesus Nicodémo: Sic Deus diléxit mundum, ut Fílium suum unigénitum daret: ut omnis, qui credit in eum, non péreat, sed hábeat vitam ætérnam. Et réliqua.",
+    "homily1": "Homilía sancti Augustíni Episcopi. (Tract. 12. in Joann.)",
+    "lesson_heads": {
+     "1": "Lectio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 3."
+    },
+    "lessons": {
+     "1": "Nostis, fratres, quia invidia diáboli mors intrávit in mundum. Jesus autem Fílius Dei mortem suscépit, et mortem suspéndit in cruce, et de ipsa morte liberántur mortáles. Sicut, inquit, Móyses exaltávit serpéntem in desérto, ita exaltári opórtet Fílium hóminis. Magnum sacraméntum. Quómodo, qui intuebántur illum serpéntem, non períbant mórsibus serpéntum; sic, qui intuéntur fide mortem Christi, sanántur a mórsibus peccatórum. Sed illi sanabántur ad vitam temporálem; hi autem ad vitam ætérnam.",
+     "2": "Non enim misit Deus Fílium suum in mundum, ut júdicet mundum, sed ut salvétur mundus per ipsum. Ergo, quantum in médico est, sanáre venit ægrótum. Ipse se intérimit, qui præcépta médici serváre non vult. Venit Salvátor in mundum. Quare Salvátor dictus est mundi, nisi ut salvet mundum, non ut júdicet mundum? Salvári non vis ab ipso? ex te judicáberis. Et quid dicam, Judicáberis? Vide quid ait: Qui credit in eum, non judicátur. Qui autem non credit: quid dictúrum sperábas, nisi, Judicátur? Jam, inquit, judicátus est.",
+     "3": "Nondum appáruit judícium: sed jam factum est judícium. Novit enim Dóminus qui sunt ejus: novit qui permáneant ad corónam, qui permáneant ad flammam. Novit in área sua tríticum, novit et páleam: novit ségetem, novit et zizánia. Jam judicátus est qui non credit. Quare judicátus? Quia non credit in nómine unigéniti Fílii Dei. Hoc est autem judícium: quia lux venit in mundum, et dilexérunt hómines magis ténebras quam lucem: erant enim mala ópera eórum."
+    },
+    "resp": {
+     "1": [
+      "Jam non dicam vos servos, sed amícos meos, quia ómnia cognovístis, quæ operátus sum in médio vestri, allelúia.",
+      "Accípite Spíritum sanctum in vobis Paráclitum: ipse est, quem Pater mittet vobis, allelúia.",
+      [
+       "Quorum remiséritis peccáta, remittúntur eis."
+      ],
+      [
+       "Accípite Spíritum sanctum.",
+       false
+      ]
+     ],
+     "2": [
+      "Disciplínam, et sapiéntiam dócuit eos Dóminus, allelúia: firmávit in illis grátiam Spíritus sancti,",
+      "Et intelléctu adimplévit corda eórum, allelúia, allelúia.",
+      [
+       "Repentíno namque sónitu Spíritus sanctus super eos venit."
+      ],
+      [
+       "Et intelléctu adimplévit.",
+       false
+      ]
+     ],
+     "3": [
+      "Ultimo festivitáti die dicébat Jesus: Qui in me credit, flúmina de ventre ejus fluent aquæ vivæ,",
+      "Allelúia.",
+      [
+       "Hoc autem dicébat de Spíritu, quem acceptúri erant credéntes in eum."
+      ],
+      [
+       "Allelúia.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "machine_note": "Ex lectióne machinæ, nondum cum libro collátæ: Lectiones et Responsoria (Brev. S.O.P. 1909 vol. 1, pdf p. 657-658)."
    },
    "al": [
     "Emítte Spíritum tuum, et creabúntur, allelúia.",
@@ -2435,9 +2484,8 @@
    "v2": {
     "magn": "Non enim misit Deus Fílium suum in mundum, ut júdicet mundum: sed ut salvétur mundus per ipsum, allelúia."
    },
-   "not_ok": [
-    "mat.lessons and resp (pass 2 not done, v1 pdf 657-658)"
-   ]
+   "not_ok": [],
+   "note": "Lessons j-iij and their responsories and the nocturn antiphon: machine reading (v1 pdf 657-658), marked on the page (18 Dec 2026)."
   },
   "pent51": {
    "pages": "v1 pdf 659-660 (book p. 573-574)",
@@ -2449,7 +2497,56 @@
    ],
    "mat": {
     "invit": "Repléti sunt omnes Spíritu sancto, * Allelúia.",
-    "hymn": "Jam Christus astra ascénderat"
+    "hymn": "Jam Christus astra ascénderat",
+    "nants": [
+     "Confírma hoc Deus, quod operátus es in nobis: a templo sancto tuo, quod est in Jerúsalem, allelúia, allelúia."
+    ],
+    "gospel1": "In illo témpore: Dixit Jesus Pharisæis: Amen, amen dico vobis: qui non intrat per óstium in ovile óvium, sed ascéndit aliúnde: ille fur est, et latro. Qui autem intrat per óstium, pastor est óvium. Et réliqua.",
+    "homily1": "Homilia sancti Augustíni Episcopi. (Tract. 45. in Joan. post init.)",
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 10."
+    },
+    "lessons": {
+     "1": "Dominus de grege suo, et de óstio, quo intrátur ad ovile, similitúdinem propósuit in hodiérna lectióne. Dicant ergo pagáni, Bene vívimus. Si per óstium non intrant, quid eis prodest, unde gloriántur? Ad hoc enim debet unicuique prodésse bene vívere, ut detur illi semper vívere. Nam cui non datur semper vívere, quid prodest bene vívere? Quia nec bene vívere dicéndi sunt, qui finem bene vivéndi vel cæcitáte nésciunt, vel inflatióne contémnunt. Non est autem cuíquam spes vera et certa semper vivéndi, nisi agnóscat Vitam, quæ est Christus, et per jánuam intret in ovile.",
+     "2": "Fuérunt ergo quidam philósophi de virtútibus et vítiis subtília multa tractántes, dividéntes, definiéntes, ratiocinatiónes acutíssimas concludéntes, libros impléntes, suam sapiéntiam buccis crepántibus ventilántes, qui étiam dícere audérent homínibus: Nos sequímini, sectam nostram tenéte, si vultis bene vívere. Sed non intrábant per óstium: pérdere volébant, mactáre, et occídere. Quid de istis dicam?",
+     "3": "Ecce ipsi Pharisæi legébant, et in eo, quod legébant, Christum sonábant, ventúrum sperábant, et præséntem non agnoscébant. Jactábant se étiam ipsi inter Vidéntes, hoc est inter sapiéntes, et negábant Christum, et non intrábant per óstium. Et hos dimittámus. Videámus illos, si forte ipsi intrant per óstium in ovile, qui ipsius Christi nómine gloriántur. Innumerábiles enim sunt, qui se Vidéntes non solum jactant, sed a Christo illuminátos vidéri volunt. Sunt autem hærétici. Forte ipsi per jánuam intravérunt? Absit."
+    },
+    "resp": {
+     "1": [
+      "Loquebántur váriis linguis Apóstoli magnália Dei.",
+      "Prout Spíritus sanctus dabat éloqui illis, allelúia.",
+      [
+       "Repléti sunt omnes Spíritu sancto, et cœpérunt loqui."
+      ],
+      [
+       "Prout Spíritus sanctus.",
+       false
+      ]
+     ],
+     "2": [
+      "Apparuérunt Apóstolis dispertítæ linguæ tamquam ignis, allelúia,",
+      "Seditque supra singulos eórum Spíritus sanctus, allelúia, allelúia.",
+      [
+       "Spíritus Dómini replévit totam domum, ubi erant Apóstoli sedéntes."
+      ],
+      [
+       "Seditque.",
+       false
+      ]
+     ],
+     "3": [
+      "Spíritus Dómini replévit orbem terrárum,",
+      "Et hoc, quod cóntinet ómnia, sciéntiam habet vocis, Allelúia, allelúia.",
+      [
+       "Omnium est enim ártifex, omnem habens virtútem, ómnia prospiciens."
+      ],
+      [
+       "Et hoc, quod cóntinet ómnia.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    },
+    "machine_note": "Ex lectióne machinæ, nondum cum libro collátæ: Lectiones et Responsoria (Brev. S.O.P. 1909 vol. 1, pdf p. 659-660)."
    },
    "al": [
     "Emítte Spíritum tuum, et creabúntur, allelúia.",
@@ -2462,9 +2559,8 @@
    "v2": {
     "magn": "Ego sum óstium, dicit Dóminus: per me si quis introíerit, salvábitur, et páscua invéniet, allelúia."
    },
-   "not_ok": [
-    "mat.lessons, nocturn antiphon and resp (pass 2 not done, v1 pdf 659-660)"
-   ]
+   "not_ok": [],
+   "note": "Lessons j-iij and their responsories and the nocturn antiphon: machine reading (v1 pdf 659-660), marked on the page (18 Dec 2026)."
   },
   "pent52": {
    "pages": "v1 pdf 660-662 (book p. 574-576)",
@@ -2476,7 +2572,56 @@
    ],
    "mat": {
     "invit": "Repléti sunt omnes Spíritu sancto, * Allelúia.",
-    "hymn": "Jam Christus astra ascénderat"
+    "hymn": "Jam Christus astra ascénderat",
+    "nants": [
+     "Emítte Spíritum tuum, et creabúntur: et renovábis fáciem terræ, allelúia, allelúia."
+    ],
+    "gospel1": "In illo témpore: Dixit Jesus turbis Judæórum: Nemo potest venire ad me, nisi Pater, qui misit me, tráxerit eum. Et réliqua.",
+    "homily1": "Homilía sancti Augustíni Epíscopi. (Tract. 26. in Joan. post init.)",
+    "lesson_heads": {
+     "1": "Lectio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 6."
+    },
+    "lessons": {
+     "1": "Magna grátiæ commendátio. Nemo venit, nisi tractus. Quem trahat, et quem non trahat, quare istum trahat, et illum non trahat, noli velle judicáre, si non vis erráre. Semel áccipe, et intéllige. Nondum tráheris: ora ut traháris. Quid hic dícimus, fratres? Si tráhimur ad Christum, ergo inviti crédimus, ergo violéntia adhibétur, non volúntas excitátur. Noli cogitáre te invítum trahi: tráhitur ánimus et amóre. Nec dicas, Quómodo voluntáte credo, si trahor? Ego dico: Parum est voluntáte ire: étiam tráheris voluptáte.",
+     "2": "Est quædam volúptas cordis, cui panis dulcis est ille cæléstis; Porro si Poétæ dícere lícuit, Trahit sua quemque volúptas; non necéssitas, sed volúptas; non obligátio, sed delectátio: quanto fórtius nos dícere debémus trahi hóminem ad Christum, qui delectátur veritáte, delectátur beatitúdine, delectátur justítia, delectátur sempitérna vita, quod totum Christus est! Da amántem, et sentit quod dico: da desiderántem, da fervéntem, da in ista solitúdine peregrinántem, atque sitiéntem, et fontem ætérnæ pátriæ suspirántem: da talem, et scit quid dicam.",
+     "3": "Et ego resuscitábo eum in novíssimo die. Reddo illi quod amat; reddo quod sperat. Vidébit quod adhuc non vidéndo crédidit, manducábit quod esúriit, saturábitur eo quod sitívit. Ubi? In resurrectione mortuórum, quia ego resuscitábo eum in novíssimo die. Scriptum est enim in Prophétis: Et erunt omnes docíbiles Dei. Quare hoc dixi, o Judæi? Pater vos non dócuit: quómodo me potéstis agnóscere? Omnes regni illíus hómines docíbiles Dei erunt: non ab homínibus áudient. Et si ab homínibus áudiunt; tamen, quod intélligunt intus datur, intus corúscat, intus revelátur."
+    },
+    "resp": {
+     "1": [
+      "Advénit ignis divínus, non combúrens, sed illúminans, non consúmens, sed lucens: et invénit corda discipulórum receptácula munda:",
+      "Et tríbuit eis charísmatum dona, allelúia, allelúia.",
+      [
+       "Invénit eos concórdes caritáte, et illustrávit eos inúndans divítias Deitátis."
+      ],
+      [
+       "Et tribuit eis.",
+       false
+      ]
+     ],
+     "2": [
+      "Facta autem hac voce, convénit multitúdo, et mente confúsa est, quia audiébat unusquísque lingua sua",
+      "Illos loquéntes magnália Dei, allelúia, allelúia, allelúia.",
+      [
+       "Nonne ecce omnes isti, qui loquúntur, Galilæi sunt? et quómodo nos audívimus unusquísque lingua sua."
+      ],
+      [
+       "Illos loquéntes.",
+       false
+      ]
+     ],
+     "3": [
+      "Spíritus sanctus replévit totam domum, ubi erant Apóstoli: et apparuérunt illis dispertítæ linguæ tamquam ignis, sedítque supra síngulos eórum;",
+      "Et repléti sunt omnes Spíritu sancto, Allelúia, allelúia, allelúia.",
+      [
+       "Dum essent discípuli in unum congregáti propter metum Judæórum, sonus repénte de cælo venit super eos."
+      ],
+      [
+       "Et repléti sunt.",
+       "Allelúia, allelúia, allelúia."
+      ]
+     ]
+    },
+    "machine_note": "Ex lectióne machinæ, nondum cum libro collátæ: Lectiones et Responsoria (Brev. S.O.P. 1909 vol. 1, pdf p. 660-661)."
    },
    "al": [
     "Emítte Spíritum tuum, et creabúntur, allelúia.",
@@ -2489,9 +2634,8 @@
    "v2": {
     "magn": "Ego sum panis vivus, qui de cælo descéndi: si quis manducáverit ex hoc pane, vivet in ætérnum: et panis, quem ego dabo, caro mea est pro mundi vita, allelúia, allelúia."
    },
-   "not_ok": [
-    "mat.lessons, nocturn antiphon and resp (pass 2 not done, v1 pdf 660-661)"
-   ]
+   "not_ok": [],
+   "note": "Lessons j-iij and their responsories and the nocturn antiphon: machine reading (v1 pdf 660-661), marked on the page (18 Dec 2026)."
   },
   "pent53": {
    "pages": "v1 pdf 662-663 (book p. 576-577)",
@@ -2503,7 +2647,56 @@
    ],
    "mat": {
     "invit": "Repléti sunt omnes Spíritu sancto, * Allelúia.",
-    "hymn": "Jam Christus astra ascénderat"
+    "hymn": "Jam Christus astra ascénderat",
+    "nants": [
+     "Factus est repénte de cælo sonus adveniéntis spíritus veheméntis, allelúia, allelúia."
+    ],
+    "gospel1": "In illo témpore: Convocátis Jesus duódecim Apóstolis, dedit illis virtútem, et potestátem super ómnia dæmónia, et ut languóres curárent. Et réliqua.",
+    "homily1": "Homilía sancti Ambrósii Epíscopi. (Lib. 6. in cap. 9. Lucæ, initio.)",
+    "lesson_heads": {
+     "1": "Lectio sancti Evangélii secúndum Lucam. Lectio j. Cap. 9."
+    },
+    "lessons": {
+     "1": "Qualis débeat esse, qui evangelizat regnum Dei, præcéptis evangélicis designátur: Ut sine virga, sine pera, sine calceaménto, sine pane, sine pecúnia, hoc est subsídii sæculáris adminícula non requírens, fidéque tutus, putet sibi, quo minus ea requírat, magis posse suppétere. Quæ possunt, qui volunt, ad eum deriváre tractátum, ut spiritálem tantúmmodo locus iste formáre videátur afféctum: qui velut induméntum quodam videátur córporis exuísse, non solum potestáte rejécta, contemptisque divítiis, sed étiam carnis ipsíus illécebris abdicátis.",
+     "2": "Quibus primo ómnium datur pacis atque constántiæ generále mandátum, ut pacem ferant, constántiam servent, hospitális necessitúdinis jura custódiant: aliénum a prædicatóre regni cæléstis ástruens cursitáre per domos, et inviolábilis hospítii jura mutáre. Sed ut hospítii grátia deferénda censétur: ita étiam, si non recipiántur, excutiéndum púlverem, et egrediéndum de civitáte mandátur. Quo mandáto non medíocris boni remunerátio docétur hospítii: ut non solum pacem tribuámus hospítibus, verum étiam, si qua eos terrénæ obúmbrant delicta levitátis, recéptis apostolica prædicationis vestigii, auferántur.",
+     "3": "Nec otióse, secúndum Matthæum, domus, quam ingrediántur Apóstoli, eligénda decérnitur: ut mutándi hospítii necessitudinisque violándæ causa non súppetat. Non tamen éadem cáutio receptóri mandátur hospítii; ne, dum hospes elígitur, hospitálitas ipsa minuátur. Sed hæc, ut secúndum lítteram de hospítii religióne venerábilis est forma præcépti, ita étiam de mystério senténtia cæléstis arrídet. Etenim, cum domus elígitur, dignus hospes inquíritur. Videamus, ne forte Ecclésia præferénda designétur, et Christus."
+    },
+    "resp": {
+     "1": [
+      "Jam non dicam vos servos, sed amícos meos, quia ómnia cognovístis, quæ operátus sum in médio vestri, allelúia.",
+      "Accípite Spíritum sanctum in vobis Paráclitum: ipse est, quem Pater mittet vobis, allelúia.",
+      [
+       "Quorum remiséritis peccáta, remittúntur eis."
+      ],
+      [
+       "Accípite Spíritum sanctum.",
+       false
+      ]
+     ],
+     "2": [
+      "Disciplínam, et sapiéntiam dócuit eos Dóminus, allelúia: firmávit in illis grátiam Spíritus sancti,",
+      "Et intelléctu adimplévit corda eórum, allelúia, allelúia.",
+      [
+       "Repentíno namque sónitu Spíritus sanctus super eos venit."
+      ],
+      [
+       "Et intelléctu.",
+       false
+      ]
+     ],
+     "3": [
+      "Ultimo festivitátis die dicébat Jesus: Qui in me credit, flúmina de ventre ejus fluent aquæ vivæ:",
+      "Allelúia.",
+      [
+       "Hoc autem dicébat de Spíritu, quem acceptúri erant credéntes in eum."
+      ],
+      [
+       "Allelúia.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "machine_note": "Ex lectióne machinæ, nondum cum libro collátæ: Lectiones et Responsoria (Brev. S.O.P. 1909 vol. 1, pdf p. 662-663)."
    },
    "al": [
     "Emítte Spíritum tuum, et creabúntur, allelúia.",
@@ -2516,9 +2709,8 @@
    "v2": {
     "magn": "Egréssi duódecim Apóstoli, circuíbant per castélla, evangelizántes, et curántes ubíque, allelúia, allelúia."
    },
-   "not_ok": [
-    "mat.lessons, nocturn antiphon and resp (pass 2 not done, v1 pdf 662-663)"
-   ]
+   "not_ok": [],
+   "note": "Lessons j-iij and their responsories and the nocturn antiphon: machine reading (v1 pdf 662-663), marked on the page (18 Dec 2026)."
   },
   "pent54": {
    "pages": "v1 pdf 663-665 (book p. 577-579)",
@@ -2529,7 +2721,56 @@
    ],
    "mat": {
     "invit": "Repléti sunt omnes Spíritu sancto, * Allelúia.",
-    "hymn": "Jam Christus astra ascénderat"
+    "hymn": "Jam Christus astra ascénderat",
+    "nants": [
+     "Confírma hoc Deus, quod operátus es in nobis: a templo sancto tuo, quod est in Jerúsalem, allelúia, allelúia."
+    ],
+    "gospel1": "In illo témpore: Factum est in una diérum, et Jesus sedébat docens. Et erant Pharisæi sedéntes, et Legis doctóres, qui vénerant ex omni castéllo Galilææ, et Judææ, et Jerúsalem: et virtus Dómini erat ad sanándum eos. Et réliqua.",
+    "homily1": "Homilía sancti Ambrósii Epíscopi. (Lib. 5. in cap. 5. Lucæ, post initium.)",
+    "lesson_heads": {
+     "1": "Lectio sancti Evangélii secúndum Lucam. Lectio j. Cap. 5."
+    },
+    "lessons": {
+     "1": "Non otiósa hujus paralytici, nec angústa medicína est, quando Dóminus et orásse præmíttitur: non útique propter suffrágium, sed propter exemplum. Imitándi enim spécimen dedit, non precándi ambitum requisívit. Et conveniéntibus ex omni Galilæa et Judæa et Jerúsalem Legis doctóribus, inter ceterórum remédia debilium, paralytici istíus medicína descríbitur. Primum ómnium, quod ante diximus, unusquísque æger peténdæ precatóres salútis debet adhibére: per quos vitæ nostræ compágo resolúta, actuúmque nostrórum clauda vestígia verbi cæléstis remédio reforméntur.",
+     "2": "Sint ígitur áliqui monitóres mentis, qui ánimum hóminis, quamvis exterióris córporis debilitáte torpéntem, ad superióra érigant. Quorum rursus adminículis et attóllere et humiliáre se possit, ut facílius ante Jesum locétur, Dóminico vidéri dignus aspéctu. Humilitátem enim réspicit Dóminus, quia respéxit humilitátem ancillæ suæ. Quorum fidem, inquit, ut vidit, dixit: Homo, remittúntur tibi peccáta tua.",
+     "3": "Magnus Dóminus, qui aliórum mérito ignóscit áliis: et dum álios probat, áliis reláxat erráta. Cur apud te, o homo, colléga non váleat, cum apud Dóminum servus et interveniéndi méritum, et jus hábeat impetrándi? Disce, qui júdicas, ignóscere: disce, qui æger es, impetráre. Si grávium peccatórum diffídis véniam, ádhibe precatóres, ádhibe Ecclésiam, quæ pro te precétur; cujus contemplatióne, quod tibi Dóminus negáre posset, ignóscat."
+    },
+    "resp": {
+     "1": [
+      "Loquebántur váriis linguis Apóstoli magnália Dei.",
+      "Prout Spíritus sanctus dabat éloqui illis, allelúia.",
+      [
+       "Repléti sunt omnes Spíritu sancto, et cœpérunt loqui."
+      ],
+      [
+       "Prout Spíritus sanctus.",
+       false
+      ]
+     ],
+     "2": [
+      "Apparuérunt Apóstolis dispertítæ linguæ tamquam ignis, allelúia,",
+      "Seditque supra singulos eórum Spíritus sanctus, allelúia, allelúia.",
+      [
+       "Spíritus Dómini replévit totam domum, ubi erant Apóstoli sedéntes."
+      ],
+      [
+       "Sedítque.",
+       false
+      ]
+     ],
+     "3": [
+      "Spíritus Dómini replévit orbem terrárum,",
+      "Et hoc, quod cóntinet ómnia, sciéntiam habet vocis, Allelúia, allelúia.",
+      [
+       "Omnium est enim ártifex, omnem habens virtútem, ómnia prospiciens."
+      ],
+      [
+       "Et hoc, quod cóntinet ómnia.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    },
+    "machine_note": "Ex lectióne machinæ, nondum cum libro collátæ: Lectiones et Responsoria (Brev. S.O.P. 1909 vol. 1, pdf p. 663-664)."
    },
    "al": [
     "Emítte Spíritum tuum, et creabúntur, allelúia.",
@@ -2542,10 +2783,8 @@
    "v2": {
     "magn": "Tulit ergo paralyticus lectum suum, in quo jacébat, magníficans Deum. Et omnis plebs, ut vidit, dedit laudem Deo, allelúia."
    },
-   "not_ok": [
-    "mat (lessons, nocturn antiphon, resp: pass 2 not done, v1 pdf 663-664)"
-   ],
-   "note": "Magnificat antiphon printed 'paralyticus' without accent."
+   "not_ok": [],
+   "note": "Magnificat antiphon printed 'paralyticus' without accent. Lessons j-iij and their responsories and the nocturn antiphon: machine reading (v1 pdf 663-664), marked on the page (18 Dec 2026)."
   },
   "pent55": {
    "pages": "v1 pdf 665-666 (book p. 579-580)",

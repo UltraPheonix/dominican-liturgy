@@ -1349,7 +1349,7 @@
 {
 "kind": "t",
 "la": "Glória Patri, et Fílio, et Spirítui Sancto.",
-"n": 99,
+"n": 98,
 "first": "2026-11-12",
 "hour": "Tertia"
 },
@@ -4295,6 +4295,27 @@
 },
 {
 "kind": "r",
+"la": "Homilía sancti Ambrósii Epíscopi. (Lib. 5. in cap. 5. Lucæ, post initium.)",
+"n": 1,
+"first": "2027-05-21",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Homilía sancti Ambrósii Epíscopi. (Lib. 6. in cap. 9. Lucæ, initio.)",
+"n": 1,
+"first": "2027-05-20",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
+"la": "Homilía sancti Augustíni Episcopi. (Tract. 12. in Joann.)",
+"n": 1,
+"first": "2027-05-17",
+"hour": "Matutinum"
+},
+{
+"kind": "r",
 "la": "Homilía sancti Augustíni Episcopi. (Tract. 74. in Joann.)",
 "n": 1,
 "first": "2027-05-15",
@@ -4585,13 +4606,6 @@
 "la": "Agnetis de Monte Politiáno, Ordinis sancti Domínici, Vírginis integérrimæ nativitátem faces divinitus accénsæ in cubículo matris illustrárunt. Claustrále institútum ampléxa est nono ætátis anno: et quintumdécimum necdum egréssa, Summi Pontíficis jussu, moniálibus invíta præfícitur. Ejus léctulus nuda humus, cervícal saxum fuit: et quíndecim annos in pane et aqua jejunávit. Sæpe inter orándum, nec major annis quatuórdecim, a terra cúbito tollebátur; ejúsque pállium roris cándidi guttis, quæ crucis effigiem síngulæ referébant, respergebátur: ac locus, ubi génua fixisset, súbito pulchérrimis flóribus ornabátur. A sacra Deípara Jesum forma lacténtis orans excépit: eúmque aliquándiu sinu compléxa, párvulam crucem ténui filo nexam ab ejúsdem collo detráxit.",
 "n": 1,
 "first": "2027-04-20",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Alternántes concrepándo Melos damus vócibus. Collaudamus venerántes Omnes cæli mílites,",
-"n": 1,
-"first": "2027-05-08",
 "hour": "Matutinum"
 },
 {
@@ -5513,6 +5527,13 @@
 },
 {
 "kind": "t",
+"la": "Dominus de grege suo, et de óstio, quo intrátur ad ovile, similitúdinem propósuit in hodiérna lectióne. Dicant ergo pagáni, Bene vívimus. Si per óstium non intrant, quid eis prodest, unde gloriántur? Ad hoc enim debet unicuique prodésse bene vívere, ut detur illi semper vívere. Nam cui non datur semper vívere, quid prodest bene vívere? Quia nec bene vívere dicéndi sunt, qui finem bene vivéndi vel cæcitáte nésciunt, vel inflatióne contémnunt. Non est autem cuíquam spes vera et certa semper vivéndi, nisi agnóscat Vitam, quæ est Christus, et per jánuam intret in ovile.",
+"n": 1,
+"first": "2027-05-18",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Dum crimen Adæ sólvitur Fluóre Christi sánguinis, Hevæ volúptas pénditur Fletu Maríæ Vírginis.",
 "n": 1,
 "first": "2027-03-20",
@@ -5859,6 +5880,13 @@
 "la": "Et donec propínquet, non consolábitur.",
 "n": 1,
 "first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Et ego resuscitábo eum in novíssimo die. Reddo illi quod amat; reddo quod sperat. Vidébit quod adhuc non vidéndo crédidit, manducábit quod esúriit, saturábitur eo quod sitívit. Ubi? In resurrectione mortuórum, quia ego resuscitábo eum in novíssimo die. Scriptum est enim in Prophétis: Et erunt omnes docíbiles Dei. Quare hoc dixi, o Judæi? Pater vos non dócuit: quómodo me potéstis agnóscere? Omnes regni illíus hómines docíbiles Dei erunt: non ab homínibus áudient. Et si ab homínibus áudiunt; tamen, quod intélligunt intus datur, intus corúscat, intus revelátur.",
+"n": 1,
+"first": "2027-05-19",
 "hour": "Matutinum"
 },
 {
@@ -6248,6 +6276,13 @@
 },
 {
 "kind": "t",
+"la": "Fuérunt ergo quidam philósophi de virtútibus et vítiis subtília multa tractántes, dividéntes, definiéntes, ratiocinatiónes acutíssimas concludéntes, libros impléntes, suam sapiéntiam buccis crepántibus ventilántes, qui étiam dícere audérent homínibus: Nos sequímini, sectam nostram tenéte, si vultis bene vívere. Sed non intrábant per óstium: pérdere volébant, mactáre, et occídere. Quid de istis dicam?",
+"n": 1,
+"first": "2027-05-18",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Gabrielem venerémur, Summi Regis núntium, Per quem Deus delegávit Suum ministérium, Mundo lapso nuntiándo Jesum Dei Fílium.",
 "n": 1,
 "first": "2027-04-07",
@@ -6300,13 +6335,6 @@
 "la": "Glória Patri, et Fílio, et Spirítui Sancto. Pacificans.",
 "n": 1,
 "first": "2027-03-05",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Glóriam Christo canámus, Glóriam Paráclito: Qui trinus et unus Deus Exstat ante sæcula.",
-"n": 1,
-"first": "2027-05-08",
 "hour": "Matutinum"
 },
 {
@@ -7270,6 +7298,13 @@
 },
 {
 "kind": "t",
+"la": "Magna grátiæ commendátio. Nemo venit, nisi tractus. Quem trahat, et quem non trahat, quare istum trahat, et illum non trahat, noli velle judicáre, si non vis erráre. Semel áccipe, et intéllige. Nondum tráheris: ora ut traháris. Quid hic dícimus, fratres? Si tráhimur ad Christum, ergo inviti crédimus, ergo violéntia adhibétur, non volúntas excitátur. Noli cogitáre te invítum trahi: tráhitur ánimus et amóre. Nec dicas, Quómodo voluntáte credo, si trahor? Ego dico: Parum est voluntáte ire: étiam tráheris voluptáte.",
+"n": 1,
+"first": "2027-05-19",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Magnus Dóminus, et laudábilis nimis: * Et sapiéntiæ ejus non est númerus.",
 "n": 1,
 "first": "2027-06-04",
@@ -7585,6 +7620,13 @@
 },
 {
 "kind": "t",
+"la": "Nec otióse, secúndum Matthæum, domus, quam ingrediántur Apóstoli, eligénda decérnitur: ut mutándi hospítii necessitudinisque violándæ causa non súppetat. Non tamen éadem cáutio receptóri mandátur hospítii; ne, dum hospes elígitur, hospitálitas ipsa minuátur. Sed hæc, ut secúndum lítteram de hospítii religióne venerábilis est forma præcépti, ita étiam de mystério senténtia cæléstis arrídet. Etenim, cum domus elígitur, dignus hospes inquíritur. Videamus, ne forte Ecclésia præferénda designétur, et Christus.",
+"n": 1,
+"first": "2027-05-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Nec verbis tantum, sed et factis Dóminus oráre nos dócuit, ipse orans frequénter, et déprecans, et quid fácere nos oportéret, exémpli sui contestatióne demónstrans, sicut scriptum est: Ipse autem fuit secédens in solitúdinem, et adórans. Et íterum: Exívit in montem oráre, et fuit pernóctans in oratióne Dei. Quod si ille orábat, qui síne peccáto erat, quanto magis peccatóres opórtet oráre! Et si ille per totam noctem júgiter vígilans contínuis précibus orábat, quanto nos magis in frequentánda oratióne debémus nocte vigiláre! Orábat autem Dóminus, et rogábat non pro se: quid enim pro se innocens precarétur? sed pro delictis nostris, sicut et ipse declárat, cum dicit ad Petrum: Ecce Sátanas expetívit ut vos vexáret quómodo tríticum: ego autem rogávi pro te, ne defíciat fides tua. Et póstmodum pro ómnibus Patrem deprecátur, dicens: Non pro his autem rogo solis, sed et pro illis, qui creditúri sunt per verbum ipsórum in me, ut omnes unum sint, sicut tu Pater in me, et ego in te, ut et ipsi in nobis unum sint.",
 "n": 1,
 "first": "2027-01-26",
@@ -7676,6 +7718,13 @@
 },
 {
 "kind": "t",
+"la": "Non otiósa hujus paralytici, nec angústa medicína est, quando Dóminus et orásse præmíttitur: non útique propter suffrágium, sed propter exemplum. Imitándi enim spécimen dedit, non precándi ambitum requisívit. Et conveniéntibus ex omni Galilæa et Judæa et Jerúsalem Legis doctóribus, inter ceterórum remédia debilium, paralytici istíus medicína descríbitur. Primum ómnium, quod ante diximus, unusquísque æger peténdæ precatóres salútis debet adhibére: per quos vitæ nostræ compágo resolúta, actuúmque nostrórum clauda vestígia verbi cæléstis remédio reforméntur.",
+"n": 1,
+"first": "2027-05-21",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Non pepércit Deus.",
 "n": 1,
 "first": "2027-02-20",
@@ -7711,6 +7760,13 @@
 },
 {
 "kind": "t",
+"la": "Nondum appáruit judícium: sed jam factum est judícium. Novit enim Dóminus qui sunt ejus: novit qui permáneant ad corónam, qui permáneant ad flammam. Novit in área sua tríticum, novit et páleam: novit ségetem, novit et zizánia. Jam judicátus est qui non credit. Quare judicátus? Quia non credit in nómine unigéniti Fílii Dei. Hoc est autem judícium: quia lux venit in mundum, et dilexérunt hómines magis ténebras quam lucem: erant enim mala ópera eórum.",
+"n": 1,
+"first": "2027-05-17",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Nonnisi revérsos in natúram puerórum introíre regnum cælórum Dóminus docet: id est per simplicitátem puerílem vítia córporum nostrórum animæque revocánda. Púeros autem, credéntes omnes per audiéntiæ fidem nuncupávit. Hi enim patrem sequúntur, matrem amant, próximo velle malum nésciunt, curam opum négligunt: non insoléscunt, non odérunt, non mentiúntur, dictis credunt, et quod áudiunt verum habent. Reverténdum ígitur est ad simplicitátem infántium: quia in ea collocáti, spéciem humilitátis Domínicæ circumferémus.",
 "n": 1,
 "first": "2027-10-02",
@@ -7721,6 +7777,13 @@
 "la": "Nos, qui aliquándo erámus longe, facti sumus prope per sánguinem Jesu Christi: * Ipse est pax nostra, qui fecit útraque unum.",
 "n": 1,
 "first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Nostis, fratres, quia invidia diáboli mors intrávit in mundum. Jesus autem Fílius Dei mortem suscépit, et mortem suspéndit in cruce, et de ipsa morte liberántur mortáles. Sicut, inquit, Móyses exaltávit serpéntem in desérto, ita exaltári opórtet Fílium hóminis. Magnum sacraméntum. Quómodo, qui intuebántur illum serpéntem, non períbant mórsibus serpéntum; sic, qui intuéntur fide mortem Christi, sanántur a mórsibus peccatórum. Sed illi sanabántur ad vitam temporálem; hi autem ad vitam ætérnam.",
+"n": 1,
+"first": "2027-05-17",
 "hour": "Matutinum"
 },
 {
@@ -8023,13 +8086,6 @@
 "n": 1,
 "first": "2027-03-17",
 "hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Paradíso redde tuo Nos sola cleméntia. Gloriam Patri melódis Personémus vócibus:",
-"n": 1,
-"first": "2027-05-08",
-"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -8355,6 +8411,13 @@
 },
 {
 "kind": "t",
+"la": "Qualis débeat esse, qui evangelizat regnum Dei, præcéptis evangélicis designátur: Ut sine virga, sine pera, sine calceaménto, sine pane, sine pecúnia, hoc est subsídii sæculáris adminícula non requírens, fidéque tutus, putet sibi, quo minus ea requírat, magis posse suppétere. Quæ possunt, qui volunt, ad eum deriváre tractátum, ut spiritálem tantúmmodo locus iste formáre videátur afféctum: qui velut induméntum quodam videátur córporis exuísse, non solum potestáte rejécta, contemptisque divítiis, sed étiam carnis ipsíus illécebris abdicátis.",
+"n": 1,
+"first": "2027-05-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Qualis est diléctus tuus ex dilécto, o pulchérrima mulíerum? qualis est diléctus tuus ex dilécto, quia sic adjurásti nos? Diléctus meus candidus et rubicúndus, eléctus ex míllibus, totus desiderábilis. Talis est diléctus meus, et ipse est amícus meus, filiæ Jerúsalem. Quo ábii diléctus tuus o pulchérrima mulíerum? quo declinávit diléctus tuus, et quærémus eum tecum? Pulchra es amica mea, suávis, et decóra sicut Jerúsalem: terríbilis ut castrórum ácies ordináta. Una est colúmba mea, perfécta mea, una est matris suæ, elécta genitríci suæ. Vidérunt eam filiæ, et beatíssimam prædicavérunt: reginæ laudavérunt eam.",
 "n": 1,
 "first": "2027-06-06",
@@ -8586,6 +8649,13 @@
 },
 {
 "kind": "t",
+"la": "Quibus primo ómnium datur pacis atque constántiæ generále mandátum, ut pacem ferant, constántiam servent, hospitális necessitúdinis jura custódiant: aliénum a prædicatóre regni cæléstis ástruens cursitáre per domos, et inviolábilis hospítii jura mutáre. Sed ut hospítii grátia deferénda censétur: ita étiam, si non recipiántur, excutiéndum púlverem, et egrediéndum de civitáte mandátur. Quo mandáto non medíocris boni remunerátio docétur hospítii: ut non solum pacem tribuámus hospítibus, verum étiam, si qua eos terrénæ obúmbrant delicta levitátis, recéptis apostolica prædicationis vestigii, auferántur.",
+"n": 1,
+"first": "2027-05-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Quicumque certum quæritis Rebus levámen ásperis, Seu culpa mordet ánxia, Seu pœna vos premit comes:",
 "n": 1,
 "first": "2027-06-04",
@@ -8694,13 +8764,6 @@
 "la": "Quiéscat vox tua a plorátu, et óculi tui a lácrimis: quia est merces óperi tuo.",
 "n": 1,
 "first": "2027-03-20",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Quo custóde, procul pelle Rex Christe piíssime Omne nefas inimíci: Mundo corde et córpore",
-"n": 1,
-"first": "2027-05-08",
 "hour": "Matutinum"
 },
 {
@@ -9104,13 +9167,6 @@
 },
 {
 "kind": "t",
-"la": "Sed præcípue Primátem Cæléstis exércitus Michaélem, in virtúte Conteréntem Zábulum.",
-"n": 1,
-"first": "2027-05-08",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Sed quid, putas, mandávit de te? Ut custódiant te. Quantam tibi debet hoc verbum inférre reveréntiam, afférre devotiónem, conférre fidúciam! Reveréntiam pro præséntia, devotiónem pro benevoléntia, fidúciam pro custódia. Caute ámbula, ut vidélicet cui adsunt Angeli, sicut eis mandátum est, in ómnibus viis tuis. In quovis diversório, in quovis ángulo, Angelo tuo reveréntiam habe. Tu ne áudeas illo præsénte, quod vidénte me non audéres. An præséntem esse dúbitas, quem non vides? Si fidem cónsulas, ea tibi angélicam probat præséntiam non deésse.",
 "n": 1,
 "first": "2027-10-02",
@@ -9233,6 +9289,13 @@
 "la": "Sine intermissióne oráte.",
 "n": 1,
 "first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Sint ígitur áliqui monitóres mentis, qui ánimum hóminis, quamvis exterióris córporis debilitáte torpéntem, ad superióra érigant. Quorum rursus adminículis et attóllere et humiliáre se possit, ut facílius ante Jesum locétur, Dóminico vidéri dignus aspéctu. Humilitátem enim réspicit Dóminus, quia respéxit humilitátem ancillæ suæ. Quorum fidem, inquit, ut vidit, dixit: Homo, remittúntur tibi peccáta tua.",
+"n": 1,
+"first": "2027-05-21",
 "hour": "Matutinum"
 },
 {
@@ -9447,13 +9510,6 @@
 },
 {
 "kind": "t",
-"la": "Tibi Christe splendor Patris, Vita, virtus córdium, In conspéctu Angelórum Votis, voce psállimus:",
-"n": 1,
-"first": "2027-05-08",
-"hour": "Matutinum"
-},
-{
-"kind": "t",
 "la": "Timéntibus eum.",
 "n": 1,
 "first": "2027-06-04",
@@ -9576,6 +9632,13 @@
 "la": "Ubi enim testaméntum est: mors necésse est intercédat testatóris. Testaméntum enim in mórtuis confirmátum est: alióquin nondum valet, dum vivit qui testátus est. Unde nec primum quidem sine sánguine dedicátum est. Lecto enim omni mandáto legis a Móyse univérso pópulo: accípiens sánguinem vitulórum, et hircórum cum aqua, et lana coccínea, et hyssópo: ipsum quoque librum, et omnem pópulum aspérsit, dicens: Hic sanguis testaménti, quod mandávit ad vos Deus. Etiam tabernáculum, et ómnia vasa ministérii sánguine simíliter aspérsit. Et ómnia pene in sánguine secúndum legem mundántur: et sine sánguinis effusióne non fit remíssio.",
 "n": 1,
 "first": "2027-03-12",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Ultimo festivitáti die dicébat Jesus: Qui in me credit, flúmina de ventre ejus fluent aquæ vivæ, * Allelúia.",
+"n": 1,
+"first": "2027-05-17",
 "hour": "Matutinum"
 },
 {

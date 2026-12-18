@@ -47,9 +47,9 @@
  },
  "o09_parts": {
   "rows": 50944,
-  "placeholder": 231,
+  "placeholder": 215,
   "days": 426,
-  "days_with_placeholder": 88
+  "days_with_placeholder": 83
  },
  "o09_audit": {
   "ok": 51,
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 588,
- "updated": "2026-12-18T08:30Z"
+ "version": 589,
+ "updated": "2026-12-18T08:38Z"
 }
