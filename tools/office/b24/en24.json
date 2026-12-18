@@ -169663,6 +169663,566 @@
    "n": 1,
    "src": "AI translation",
    "pass2": "17 Dec 2026 verify"
+  },
+  "t|alexandriae sanctorum martyrum mennae hermogenis et eugraphi qui sub galerio maximiano passi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Alexandria, the holy Martyrs Mennas, Hermogenes and Eugraphus, who suffered under Galerius Maximian.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Alexandríæ sanctórum Mártyrum Mennæ, Hermógenis et Eúgraphi; qui sub Galério Maximiáno passi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|ancyrae in galatia sancti gemelli martyris qui post dira tormenta sub iuliano apostata crucis supplicio martyrium consummavit": {
+   "batch": "en-mart-14",
+   "en": "At Ancyra in Galatia, Saint Gemellus, Martyr, who, after dreadful torments, under Julian the Apostate, completed his martyrdom by the punishment of the cross.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Ancýræ, in Galátia, sancti Gemélli Mártyris, qui, post dira torménta, sub Juliáno Apóstata, crucis supplício martýrium consummávit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|apud leontinos in sicilia sanctorum martyrum mercurii et sociorum militum qui sub tertyllo praeside tempore licinii imperatoris gladio caesi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Lentini in Sicily, the holy Martyrs Mercurius and his Companions, soldiers, who, under the Governor Tertyllus, in the time of the Emperor Licinius, were slain with the sword.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Apud Leontínos, in Sicília, sanctórum Mártyrum Mercúrii et Sociórum mílitum; qui, sub Tertýllo Prǽside, témpore Licínii Imperatóris, gládio cæsi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|brixiae sancti deusdedit episcopi": {
+   "batch": "en-mart-14",
+   "en": "At Brescia, Saint Deusdedit, Bishop.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Bríxiæ sancti Deúsdedit Epíscopi.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|emeritae in hispania passio sanctae eulaliae virginis quae sub maximiano imperatore cum esset annorum duodecim ibi iussu daciani praesidis pro confessione christi plurima tormenta est perpessa novissime in equuleo suspensa et exungulata faculis ardentibus ex utroque latere appositis hausto igne spiritum reddidit": {
+   "batch": "en-mart-14",
+   "en": "At Mérida in Spain, the passion of Saint Eulalia, Virgin, who, under the Emperor Maximian, when she was twelve years old, there, by order of the Governor Dacian, endured very many torments for the confession of Christ; at the last, hung on the rack and torn with hooks, burning torches being applied to both her sides, she drew in the fire and gave up her spirit.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Eméritæ, in Hispánia, pássio sanctæ Euláliæ Vírginis, quæ, sub Maximiáno Imperatóre, cum esset annórum duódecim, ibi, jussu Daciáni Prǽsidis, pro confessióne Christi, plúrima torménta est perpéssa; novíssime, in equúleo suspénsa et exunguláta, fáculis ardéntibus ex utróque látere appósitis, hausto igne, spíritum réddidit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|eodem die sanctorum martyrum carpophori presbyteri et abundii diaconi qui in diocletiani persecutione primo fustibus crudelissime caesi deinde in carcerem negato cibo et potu retrusi et rursum in equuleo torti et post haec diu in carcere macerati novissime gladio percussi sunt": {
+   "batch": "en-mart-14",
+   "en": "On the same day, the holy Martyrs Carpophorus, Priest, and Abundius, Deacon, who, in the persecution of Diocletian, were first most cruelly beaten with clubs, then thrust back into prison, food and drink being denied them, and again tortured on the rack, and after this long wasted in prison, and at last struck with the sword.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Eódem die sanctórum Mártyrum Carpóphori Presbýteri, et Abúndii Diáconi; qui, in Diocletiáni persecutióne, primo fústibus crudelíssime cæsi, deínde in cárcerem, negáto cibo et potu, retrúsi, et rursum in equúleo torti, et post hæc diu in cárcere maceráti, novíssime gládio percússi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|item ibidem sanctae iuliae virginis et martyris quae beatae eulaliae socia fuit et illi ad passionem properanti individua comes adhaesit": {
+   "batch": "en-mart-14",
+   "en": "Likewise in the same place, Saint Julia, Virgin and Martyr, who was the companion of blessed Eulalia, and clung to her as an inseparable companion as she hastened to her passion.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Item ibídem sanctæ Júliæ, Vírginis et Mártyris; quæ beátæ Euláliæ sócia fuit, et illi ad passiónem properánti indivídua comes adhǽsit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|laureti in piceno translatio sacrae domus genitricis dei mariae qua in domo verbum caro factum est": {
+   "batch": "en-mart-14",
+   "en": "At Loreto in Picenum, the Translation of the holy House of Mary, Mother of God, in which house the Word was made flesh.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Lauréti, in Picéno, Translátio sacræ Domus Genitrícis Dei Maríæ, qua in domo Verbum caro factum est.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|romae beati gregorii papae tertii qui sanctitate meritisque praeclarus migravit in caelum": {
+   "batch": "en-mart-14",
+   "en": "At Rome, blessed Gregory the Third, Pope, who, illustrious for holiness and merits, passed to heaven.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Romæ beáti Gregórii Papæ Tértii, qui sanctitáte meritísque præclárus migrávit in cælum.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|viennae in gallia sancti sindulphi episcopi et confessoris": {
+   "batch": "en-mart-14",
+   "en": "At Vienne in Gaul, Saint Sindulphus, Bishop and Confessor.",
+   "first": "2027-12-09",
+   "kind": "AI",
+   "la": "Viénnæ, in Gállia, sancti Sindúlphi, Epíscopi et Confessóris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|ambiani in gallia sanctorum martyrum victorici et fusciani sub eodem imperatore in quorum naribus et auribus iussit rictiovarus praeses immitti tarinchas et clavis ardentibus tempora transfigi deinde oculos evelli ac postmodum eorum corpora iaculari sicque una cum sancto gentiano eorum hospite capitibus amputatis migraverunt ad dominum": {
+   "batch": "en-mart-14",
+   "en": "At Amiens in Gaul, the holy Martyrs Victoricus and Fuscian, under the same Emperor, into whose nostrils and ears the Governor Rictiovarus ordered pointed stakes to be driven, and their temples to be pierced with burning nails, then their eyes to be torn out, and afterwards their bodies to be shot with darts; and so, together with Saint Gentian, their host, their heads being cut off, they passed to the Lord.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "Ambiáni, in Gállia, sanctórum Mártyrum Victórici et Fusciáni, sub eódem Imperatóre, in quorum náribus et áuribus jussit Rictiovárus Præses immítti tarínchas, et clavis ardéntibus témpora transfígi, deínde óculos evélli, ac póstmodum eórum córpora jaculári; sicque, una cum sancto Gentiáno, eórum hóspite, capítibus amputátis, migravérunt ad Dóminum.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|constantinopoli sancti danielis stylitae": {
+   "batch": "en-mart-14",
+   "en": "At Constantinople, Saint Daniel the Stylite.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "Constantinópoli sancti Daniélis Stylítæ.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in hispania sancti eutychii martyris": {
+   "batch": "en-mart-14",
+   "en": "In Spain, Saint Eutychius, Martyr.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "In Hispánia sancti Eutýchii Mártyris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in perside sancti barsabae martyris": {
+   "batch": "en-mart-14",
+   "en": "In Persia, Saint Barsabas, Martyr.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "In Pérside sancti Bársabæ Mártyris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|item romae passio sancti trasonis qui cum christianos laborantes in thermis aliisque operibus publicis fatigatos et in carcere positos de suis facultatibus aleret iussu maximiani tentus est et cum aliis duobus id est pontiano et praetextato martyrio coronatus": {
+   "batch": "en-mart-14",
+   "en": "Likewise at Rome, the passion of Saint Thraso, who, when he was feeding from his own means the Christians who laboured in the baths and were worn out with other public works, and those placed in prison, was seized by order of Maximian, and with two others, that is, Pontian and Praetextatus, was crowned with martyrdom.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "Item Romæ pássio sancti Trasónis, qui, cum Christiános laborántes in thermis, aliísque opéribus públicis fatigátos, et in cárcere pósitos, de suis facultátibus áleret, jussu Maximiáni tentus est, et cum áliis duóbus, id est Pontiáno et Prætextáto, martýrio coronátus.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|placentiae sancti sabini episcopi miraculis clari": {
+   "batch": "en-mart-14",
+   "en": "At Piacenza, Saint Sabinus, Bishop, renowned for miracles.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "Placéntiæ sancti Sabíni Epíscopi, miráculis clari.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|romae sancti damasi primi papae et confessoris qui apollinarem haeresiarcham damnavit et petrum episcopum alexandrinum fugatum restituit multa etiam sanctorum martyrum corpora invenit eorumque memorias versibus exornavit": {
+   "batch": "en-mart-14",
+   "en": "At Rome, Saint Damasus the First, Pope and Confessor, who condemned the heresiarch Apollinaris and restored Peter, Bishop of Alexandria, who had been driven out; he also found the bodies of many holy Martyrs, and adorned their memorials with verses.",
+   "first": "2027-12-10",
+   "kind": "AI",
+   "la": "Romæ sancti Dámasi Primi, Papæ et Confessóris; qui Apollinárem hæresiárcham damnávit, et Petrum, Epíscopum Alexandrínum, fugátum restítuit; multa étiam sanctórum Mártyrum córpora invénit, eorúmque memórias vérsibus exornávit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|alexandriae sanctarum ammonariae virginis mercuriae dionysiae et alterius ammonariae harum prima in persecutione decii inauditis tormentorum generibus superatis beatum vitae finem ferro caedente percepit tres vero aliae cum iudex a feminis superari erubesceret ac dubitaret ne eadem in illas exercens cruciamenta virili earum etiam constantia vinceretur statim iussae sunt decollari": {
+   "batch": "en-mart-14",
+   "en": "At Alexandria, the holy women Ammonaria, Virgin, Mercuria, Dionysia and another Ammonaria. The first of these, in the persecution of Decius, having overcome unheard-of kinds of torments, received a blessed end of life by the stroke of the sword; but the three others, since the Judge was ashamed to be overcome by women, and feared lest, inflicting the same tortures on them, he should be conquered also by their manly constancy, were ordered to be beheaded at once.",
+   "first": "2027-12-11",
+   "kind": "AI",
+   "la": "Alexandríæ sanctárum Ammonáriæ Vírginis, Mercúriæ, Dionýsiæ et altérius Ammonáriæ. Harum prima, in persecutióne Décii, inaudítis tormentórum genéribus superátis, beátum vitæ finem, ferro cædénte, percépit; tres vero áliæ, cum Judex a féminis superári erubésceret, ac dubitáret ne, éadem in illas exércens cruciaménta, viríli eárum étiam constántia vincerétur, statim jussæ sunt decollári.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|alexandriae sanctorum martyrum epimachi et alexandri qui sub decio imperatore cum fuissent multo tempore in vinculis atque diversis suppliciis affecti perdurassent in fide ignibus tandem consumpti sunt sanctus vero epimachus simul cum sancto gordiano martyre festiva celebritate colitur sexto idus maii": {
+   "batch": "en-mart-14",
+   "en": "At Alexandria, the holy Martyrs Epimachus and Alexander, who, under the Emperor Decius, when they had been a long time in chains and, afflicted with divers punishments, had persevered in the faith, were at last consumed by fire. But Saint Epimachus, together with Saint Gordian, Martyr, is honoured with a festal solemnity on the sixth day before the Ides of May.",
+   "first": "2027-12-11",
+   "kind": "AI",
+   "la": "Alexandríæ sanctórum Mártyrum Epímachi et Alexándri, qui, sub Décio Imperatóre, cum fuíssent multo témpore in vínculis atque, divérsis supplíciis affécti, perdurássent in fide, ígnibus tandem consúmpti sunt. Sanctus vero Epímachus, simul cum sancto Gordiáno Mártyre, festíva celebritáte cólitur sexto Idus Maji.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|eodem die sanctorum martyrum hermogenis donati et aliorum viginti duorum": {
+   "batch": "en-mart-14",
+   "en": "On the same day, the holy Martyrs Hermogenes, Donatus and twenty-two others.",
+   "first": "2027-12-11",
+   "kind": "AI",
+   "la": "Eódem die sanctórum Mártyrum Hermógenis, Donáti et aliórum vigínti duórum.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|romae sancti synesii martyris qui beati xysti papae secundi tempore ordinatus lector et cum multos convertisset ad christum apud aurelianum imperatorem accusatus martyrii coronam gladio percussus accepit": {
+   "batch": "en-mart-14",
+   "en": "At Rome, Saint Synesius, Martyr, who, ordained Lector in the time of blessed Xystus the Second, Pope, and, having converted many to Christ, being accused before the Emperor Aurelian, received the crown of martyrdom, struck with the sword.",
+   "first": "2027-12-11",
+   "kind": "AI",
+   "la": "Romæ sancti Synésii Mártyris, qui, beáti Xysti Papæ Secúndi témpore ordinátus Lector, et, cum multos convertísset ad Christum, apud Aureliánum Imperatórem accusátus, martýrii corónam gládio percússus accépit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|treviris sanctorum martyrum maxentii constantii crescentii iustini et sociorum qui in persecutione diocletiani sub rictiovaro praeside passi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Trier, the holy Martyrs Maxentius, Constantius, Crescentius, Justinus and their Companions, who suffered in the persecution of Diocletian, under the Governor Rictiovarus.",
+   "first": "2027-12-11",
+   "kind": "AI",
+   "la": "Tréviris sanctórum Mártyrum Maxéntii, Constántii, Crescéntii, Justíni et Sociórum; qui in persecutióne Diocletiáni, sub Rictiováro Prǽside, passi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in armenia passio sanctorum martyrum eustratii auxentii eugenii mardarii et orestis in persecutione diocletiani ex ipsis eustratius primum sub lysia deinde sebaste sub agricolao praeside una cum oreste exquisitis tormentis cruciatus in fornacem missus reddidit spiritum orestes autem in stratum ferreum ignitum positus migravit ad dominum ceteri apud arabracos saevissimis agitati suppliciis sub lysia praeside diversimode martyrium consummarunt eorum corpora postea romam translata in ecclesia sancti apollinaris honorifice collocata sunt": {
+   "batch": "en-mart-14",
+   "en": "In Armenia, the passion of the holy Martyrs Eustratius, Auxentius, Eugene, Mardarius and Orestes, in the persecution of Diocletian. Of these, Eustratius, first under Lysias, then at Sebaste, under the Governor Agricolaus, tortured together with Orestes with exquisite torments, was thrown into a furnace and gave up his spirit; Orestes, laid on a fiery iron bed, passed to the Lord; the others, at Arabraca, harassed with most cruel punishments under the Governor Lysias, completed their martyrdom in divers ways. Their bodies, afterwards translated to Rome, were placed with honour in the Church of Saint Apollinaris.",
+   "first": "2027-12-12",
+   "kind": "AI",
+   "la": "In Arménia pássio sanctórum Mártyrum Eustrátii, Auxéntii, Eugénii, Mardárii et Oréstis, in persecutióne Diocletiáni. Ex ipsis Eustrátius, primum sub Lýsia, deínde Sebáste, sub Agricoláo Prǽside, una cum Oréste exquisítis torméntis cruciátus, in fornácem missus réddidit spíritum; Oréstes autem, in stratum férreum ignítum pósitus, migrávit ad Dóminum; céteri apud Arábracos, sævíssimis agitáti supplíciis, sub Lýsia Prǽside, diversímode martýrium consummárunt. Eórum córpora, póstea Romam transláta, in Ecclésia sancti Apollináris honorífice collocáta sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in sulcitana insula apud sardiniam passio sancti antiochi sub hadriano imperatore": {
+   "batch": "en-mart-14",
+   "en": "On the island of Sulcis, near Sardinia, the passion of Saint Antiochus, under the Emperor Hadrian.",
+   "first": "2027-12-12",
+   "kind": "AI",
+   "la": "In Sulcitána ínsula, apud Sardíniam, pássio sancti Antíochi, sub Hadriáno Imperatóre.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in territorio argentoratensi sanctae othiliae virginis": {
+   "batch": "en-mart-14",
+   "en": "In the territory of Strasbourg, Saint Odilia, Virgin.",
+   "first": "2027-12-12",
+   "kind": "AI",
+   "la": "In território Argentoraténsi sanctæ Othíliæ Vírginis.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|molini in gallia natalis sanctae ioannae franciscae fremiot de chantal viduae quae ordinis sanctimonialium visitationis sanctae mariae fuit institutrix ac nobilitate generis vitae sanctimonia quam in quadruplici statu constanter duxit et miraculorum dono illustris a clemente decimo tertio pontifice maximo in sanctarum numerum relata est sacrum eius corpus annesium in sabaudia translatum fuit et solemni pompa in prima sui ordinis ecclesia tumulatum ipsius autem festum duodecimo kalendas septembris ab universa ecclesia clemens papa decimus quartus celebrari mandavit": {
+   "batch": "en-mart-14",
+   "en": "At Moulins in Gaul, the birthday of Saint Jane Frances Frémiot de Chantal, Widow, who was the Foundress of the Order of Nuns of the Visitation of holy Mary; and, illustrious for nobility of birth, for the holiness of life which she led constantly in a fourfold state, and for the gift of miracles, she was placed in the number of the Saints by Clement the Thirteenth, Sovereign Pontiff. Her sacred body was translated to Annecy in Savoy, and buried with solemn pomp in the first Church of her Order. Her feast Pope Clement the Fourteenth commanded to be kept by the whole Church on the twelfth day before the Kalends of September.",
+   "first": "2027-12-12",
+   "kind": "AI",
+   "la": "Molíni, in Gállia, natális sanctæ Joánnæ-Francíscæ Frémiot de Chantal Víduæ, quæ Ordinis Sanctimoniálium Visitatiónis sanctæ Maríæ fuit Institútrix; ac, nobilitáte géneris, vitæ sanctimónia, quam in quadrúplici statu constánter duxit, et miraculórum dono illústris, a Cleménte Décimo tértio, Pontífice Máximo, in Sanctárum númerum reláta est. Sacrum ejus corpus Annésium, in Sabáudia, translátum fuit, et solémni pompa in prima sui Ordinis Ecclésia tumulátum. Ipsíus autem festum duodécimo Kaléndas Septémbris ab univérsa Ecclésia Clemens Papa Décimus quartus celebrári mandávit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|alexandriae sanctorum martyrum heronis arsenii isidori et dioscori pueri horum tres primos iudex in persecutione deciana cum eos variis tormentis dilanians pari armatos constantia videret tradi ignibus iubet dioscorus vero multipliciter flagellatus divino nutu ad consolationem fidelium dimissus est": {
+   "batch": "en-mart-14",
+   "en": "At Alexandria, the holy Martyrs Hero, Arsenius, Isidore, and Dioscorus, a boy. The first three of these the Judge, in the Decian persecution, when, tearing them with divers torments, he saw them armed with equal constancy, ordered to be given to the fire; but Dioscorus, scourged in many ways, was by the will of God let go for the consolation of the faithful.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Alexandríæ sanctórum Mártyrum Herónis, Arsénii, Isidóri, et Dióscori púeri. Horum tres primos Judex, in persecutióne Deciána, cum eos, váriis torméntis dilánians, pari armátos constántia vidéret, tradi ígnibus jubet; Dióscorus vero, multiplíciter flagellátus, divíno nutu ad consolatiónem fidélium dimíssus est.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|antiochiae natalis sanctorum martyrum drusi zosimi et theodori": {
+   "batch": "en-mart-14",
+   "en": "At Antioch, the birthday of the holy Martyrs Drusus, Zosimus and Theodore.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Antiochíæ natális sanctórum Mártyrum Drusi, Zósimi et Theodóri.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|bergomi sancti viatoris episcopi et confessoris": {
+   "batch": "en-mart-14",
+   "en": "At Bergamo, Saint Viator, Bishop and Confessor.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Bérgomi sancti Viatóris, Epíscopi et Confessóris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|eodem die passio sanctorum iusti et abundii qui sub numeriano imperatore et olybrio praeside coniecti in ignem et cum inde evasissent illaesi gladio percussi sunt": {
+   "batch": "en-mart-14",
+   "en": "On the same day, the passion of Saints Justus and Abundius, who, under the Emperor Numerian and the Governor Olybrius, were cast into the fire, and, when they had come out of it unhurt, were struck with the sword.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Eódem die pássio sanctórum Justi et Abúndii, qui, sub Numeriáno Imperatóre et Olýbrio Prǽside, conjécti in ignem, et, cum inde evasíssent illǽsi, gládio percússi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in cypro natalis beati spiridionis episcopi qui unus fuit ex illis confessoribus quos galerius maximianus dextro oculo effosso et sinistro poplite succiso ad metalla damnaverat hic prophetiae dono et signorum gloria inclytus fuit et in nicaeno concilio philosophum ethnicum christianae religioni insultantem devicit et ad fidem perduxit": {
+   "batch": "en-mart-14",
+   "en": "In Cyprus, the birthday of blessed Spiridion, Bishop, who was one of those Confessors whom Galerius Maximian, their right eye having been dug out and their left hamstring cut, had condemned to the mines. He was renowned for the gift of prophecy and the glory of signs, and at the Council of Nicaea he overcame a heathen philosopher who was insulting the Christian religion, and brought him to the faith.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "In Cypro natális beáti Spiridiónis Epíscopi, qui unus fuit ex illis Confessóribus, quos Galérius Maximiánus, dextro óculo effósso et sinístro póplite succíso, ad metálla damnáverat. Hic prophetíæ dono et signórum glória ínclytus fuit, et in Nicǽno Concílio philósophum éthnicum, Christiánæ religióni insultántem, devícit et ad fidem perdúxit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|mediolani sancti matroniani eremitae": {
+   "batch": "en-mart-14",
+   "en": "At Milan, Saint Matronian, Hermit.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Medioláni sancti Matroniáni Eremítæ.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|neapoli in campania sancti agnelli abbatis virtute miraculorum illustris qui obsessam urbem saepe visus est crucis vexillo ab hostibus liberare": {
+   "batch": "en-mart-14",
+   "en": "At Naples in Campania, Saint Agnellus, Abbot, illustrious for the power of miracles, who was often seen to deliver the besieged city from the enemy with the standard of the Cross.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Neápoli, in Campánia, sancti Agnélli Abbátis, virtúte miraculórum illústris, qui obséssam urbem sæpe visus est Crucis vexíllo ab hóstibus liberáre.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|papiae sancti pompeii episcopi": {
+   "batch": "en-mart-14",
+   "en": "At Pavia, Saint Pompeius, Bishop.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Papíæ sancti Pompéji Epíscopi.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|rhemis passio sanctorum nicasii episcopi eutropiae virginis sororis eius et sociorum martyrum qui a barbaris ecclesiae hostibus caesi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Rheims, the passion of Saints Nicasius, Bishop, Eutropia, Virgin, his sister, and their Companions, Martyrs, who were slain by barbarian enemies of the Church.",
+   "first": "2027-12-13",
+   "kind": "AI",
+   "la": "Rhemis pássio sanctórum Nicásii Epíscopi, Eutrópiæ Vírginis soróris ejus, et Sociórum Mártyrum, qui a bárbaris Ecclésiæ hóstibus cæsi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|apud iberos trans pontum euxinum sanctae christianae ancillae quae miraculorum virtute gentem illam tempore constantini ad christi fidem perduxit": {
+   "batch": "en-mart-14",
+   "en": "Among the Iberians, beyond the Euxine Sea, Saint Christiana, a handmaid, who, by the power of miracles, brought that nation to the faith of Christ in the time of Constantine.",
+   "first": "2027-12-14",
+   "kind": "AI",
+   "la": "Apud Ibéros, trans Pontum Euxínum, sanctæ Christiánæ ancíllæ, quæ miraculórum virtúte gentem illam, témpore Constantíni, ad Christi fidem perdúxit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|ibidem sancti valeriani episcopi qui cum esset annorum plus octoginta in persecutione wandalica sub rege ariano genserico conventus ab eo ut traderet ecclesiae utensilia idque constanter renuisset extra civitatem singularis iussus est pelli cumque praeceptum esset ut nullus eum neque in domo neque in agro dimitteret habitare multo tempore in strata publica nudo sub aere iacuit et in confessione et defensione catholicae veritatis cursum beatae vitae complevit": {
+   "batch": "en-mart-14",
+   "en": "In the same place, Saint Valerian, Bishop, who, being more than eighty years old, in the Vandal persecution, under the Arian King Genseric, was called upon by him to hand over the vessels of the Church, and, having constantly refused, was ordered to be driven alone out of the city; and since it was commanded that no one should let him dwell either in a house or in a field, he lay a long time on the public road under the open sky, and, in the confession and defence of the Catholic truth, completed the course of a blessed life.",
+   "first": "2027-12-14",
+   "kind": "AI",
+   "la": "Ibídem sancti Valeriáni Epíscopi, qui, cum esset annórum plus octogínta, in persecutióne Wandálica, sub Rege Ariáno Genseríco, convéntus ab eo ut tráderet Ecclésiæ utensília, idque constánter renuísset, extra civitátem singuláris jussus est pelli; cumque præcéptum esset ut nullus eum neque in domo neque in agro dimítteret habitáre, multo témpore in strata pública nudo sub áëre jácuit, et, in confessióne et defensióne cathólicæ veritátis, cursum beátæ vitæ complévit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in africa passio sanctorum faustini lucii candidi caeliani marci ianuarii et fortunati": {
+   "batch": "en-mart-14",
+   "en": "In Africa, the passion of Saints Faustinus, Lucius, Candidus, Caelian, Mark, Januarius and Fortunatus.",
+   "first": "2027-12-14",
+   "kind": "AI",
+   "la": "In Africa pássio sanctórum Faustíni, Lúcii, Cándidi, Cæliáni, Marci, Januárii et Fortunáti.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in territorio aurelianensi sancti maximini confessoris": {
+   "batch": "en-mart-14",
+   "en": "In the territory of Orléans, Saint Maximinus, Confessor.",
+   "first": "2027-12-14",
+   "kind": "AI",
+   "la": "In território Aurelianénsi sancti Maximíni Confessóris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|romae sanctorum martyrum irenaei antonii theodori saturnini victoris et aliorum decem et septem qui in persecutione valeriani pro christo passi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Rome, the holy Martyrs Irenaeus, Antony, Theodore, Saturninus, Victor, and seventeen others, who suffered for Christ in the persecution of Valerian.",
+   "first": "2027-12-14",
+   "kind": "AI",
+   "la": "Romæ sanctórum Mártyrum Irenǽi, Antónii, Theodóri, Saturníni, Victóris, et aliórum decem et septem; qui, in persecutióne Valeriáni, pro Christo passi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|vercellis ordinatio sancti eusebii episcopi et martyris": {
+   "batch": "en-mart-14",
+   "en": "At Vercelli, the Ordination of Saint Eusebius, Bishop and Martyr.",
+   "first": "2027-12-14",
+   "kind": "AI",
+   "la": "Vercéllis Ordinátio sancti Eusébii, Epíscopi et Mártyris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|formiis in campania sanctae albinae virginis et martyris sub decio imperatore": {
+   "batch": "en-mart-14",
+   "en": "At Formia in Campania, Saint Albina, Virgin and Martyr, under the Emperor Decius.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "Fórmiis, in Campánia, sanctæ Albínæ, Vírginis et Mártyris, sub Décio Imperatóre.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|gazae in palaestina sancti irenionis episcopi": {
+   "batch": "en-mart-14",
+   "en": "At Gaza in Palestine, Saint Irenion, Bishop.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "Gazæ, in Palæstína, sancti Ireniónis Epíscopi.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in africa passio plurimarum sanctarum virginum quae in persecutione wandalica sub ariano rege hunnerico suspendia pondera laminasque ignitas perpessae martyrii agonem feliciter consummarunt": {
+   "batch": "en-mart-14",
+   "en": "In Africa, the passion of very many holy Virgins, who, in the Vandal persecution, under the Arian King Huneric, having endured hangings, weights and fiery plates, happily completed the struggle of martyrdom.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "In Africa pássio plurimárum sanctárum Vírginum, quæ, in persecutióne Wandálica, sub Ariáno Rege Hunneríco, suspéndia, póndera laminásque ignítas perpéssæ, martýrii agónem felíciter consummárunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in hibernia sancti beani episcopi": {
+   "batch": "en-mart-14",
+   "en": "In Ireland, Saint Bean, Bishop.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "In Hibérnia sancti Beáni Epíscopi.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|ravennae sanctorum martyrum valentini magistri militum eiusque filii concordii atque navalis et agricolae qui in persecutione maximiani pro christo passi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Ravenna, the holy Martyrs Valentine, master of the soldiers, and his son Concordius, and Navalis and Agricola, who suffered for Christ in the persecution of Maximian.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "Ravénnæ sanctórum Mártyrum Valentíni, magístri mílitum, ejúsque fílii Concórdii, atque Navális et Agrícolæ; qui, in persecutióne Maximiáni, pro Christo passi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|sanctorum trium puerorum id est ananiae azariae et misaelis quorum corpora apud babyloniam sub quodam specu sunt posita": {
+   "batch": "en-mart-14",
+   "en": "The Three holy Children, that is, Ananias, Azarias and Misael, whose bodies are laid near Babylon, under a certain cave.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "Sanctórum Trium Puerórum, id est Ananíæ, Azaríæ et Misaélis; quorum córpora apud Babylóniam, sub quodam specu, sunt pósita.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|viennae in gallia beati adonis episcopi et confessoris": {
+   "batch": "en-mart-14",
+   "en": "At Vienne in Gaul, blessed Ado, Bishop and Confessor.",
+   "first": "2027-12-15",
+   "kind": "AI",
+   "la": "Viénnæ, in Gállia, beáti Adónis, Epíscopi et Confessóris.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|andaniae apud septem ecclesias in belgio beatae beggae viduae quae fuit soror sanctae gertrudis": {
+   "batch": "en-mart-14",
+   "en": "At Andenne, near Seven Churches, in Belgium, blessed Begga, Widow, who was the sister of Saint Gertrude.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Andániæ, apud Septem Ecclésias, in Bélgio, beátæ Beggæ Víduæ, quæ fuit soror sanctæ Gertrúdis.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|bigardis prope bruxellas in brabantia sanctae wivinae virginis cuius egregiam sanctitatem miracula crebra testantur": {
+   "batch": "en-mart-14",
+   "en": "At Bigard, near Brussels in Brabant, Saint Wivina, Virgin, whose excellent holiness frequent miracles attest.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Bigárdis, prope Bruxéllas, in Brabántia, sanctæ Wivínæ Vírginis, cujus egrégiam sanctitátem mirácula crebra testántur.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|constantinopoli sanctae olympiadis viduae": {
+   "batch": "en-mart-14",
+   "en": "At Constantinople, Saint Olympias, Widow.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Constantinópoli sanctæ Olympíadis Víduæ.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|eleutheropoli in palaestina sanctorum martyrum floriani calanici et sociorum quinquaginta et octo qui tempore heraclii imperatoris a saracenis ob christi fidem occisi sunt": {
+   "batch": "en-mart-14",
+   "en": "At Eleutheropolis in Palestine, the holy Martyrs Florian, Calanicus, and their fifty-eight Companions, who, in the time of the Emperor Heraclius, were slain by the Saracens for the faith of Christ.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Eleutherópoli, in Palæstína, sanctórum Mártyrum Floriáni, Calaníci, et Sociórum quinquagínta et octo; qui, témpore Heráclii Imperatóris, a Saracénis ob Christi fidem occísi sunt.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|eodem die translatio sancti ignatii episcopi et martyris qui tertius post beatum petrum apostolum antiochenam rexit ecclesiam eius corpus ab urbe roma ubi ipse sub traiano gloriose martyrium tertiodecimo kalendas ianuarii consummaverat antiochiam delatum ibidem in coemeterio ecclesiae extra portam daphniticam positum fuit in qua celebritate sanctus ioannes chrysostomus concionem ad populum habuit postmodum vero eius reliquiae rursus romam translatae sunt et in ecclesia sancti clementis una cum corpore eiusdem beatissimi papae et martyris summa veneratione reconditae": {
+   "batch": "en-mart-14",
+   "en": "On the same day, the Translation of Saint Ignatius, Bishop and Martyr, who, third after blessed Peter the Apostle, ruled the Church of Antioch. His body was carried from the city of Rome, where he himself, under Trajan, had gloriously completed his martyrdom on the thirteenth day before the Kalends of January, to Antioch, and there laid in the cemetery of the Church, outside the gate of Daphne; at which solemnity Saint John Chrysostom preached a sermon to the people. Afterwards his relics were translated again to Rome, and laid with the greatest veneration in the Church of Saint Clement, together with the body of the same most blessed Pope and Martyr.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Eódem die Translátio sancti Ignátii, Epíscopi et Mártyris; qui, tértius post beátum Petrum Apóstolum, Antiochénam rexit Ecclésiam. Ejus corpus ab urbe Roma, ubi ipse, sub Trajáno, glorióse martýrium tertiodécimo Kaléndas Januárii consummáverat, Antiochíam delátum, ibídem, in cœmetério Ecclésiæ, extra portam Daphníticam, pósitum fuit; in qua celebritáte sanctus Joánnes Chrysóstomus conciónem ad pópulum hábuit. Póstmodum vero ejus relíquiæ rursus Romam translátæ sunt, et in Ecclésia sancti Cleméntis, una cum córpore ejúsdem beatíssimi Papæ et Mártyris, summa veneratióne recónditæ.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|in monasterio fuldensi sancti sturmii abbatis et saxoniae apostoli quem innocentius papa secundus in concilio secundo lateranensi in sanctorum numerum retulit": {
+   "batch": "en-mart-14",
+   "en": "In the monastery of Fulda, Saint Sturmius, Abbot and Apostle of Saxony, whom Pope Innocent the Second, at the second Lateran Council, placed in the number of the Saints.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "In monastério Fuldénsi sancti Stúrmii, Abbátis et Saxóniæ Apóstoli; quem Innocéntius Papa Secúndus, in Concílio secúndo Lateranénsi, in Sanctórum númerum rétulit.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|massiliae in gallia beati lazari episcopi sanctarum mariae magdalenae ac marthae fratris quem dominus in evangelio appellasse amicum et a mortuis excitasse legitur": {
+   "batch": "en-mart-14",
+   "en": "At Marseilles in Gaul, blessed Lazarus, Bishop, the brother of Saints Mary Magdalen and Martha, whom the Lord in the Gospel is read to have called His friend and to have raised from the dead.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Massíliæ, in Gállia, beáti Lázari Epíscopi, sanctárum Maríæ Magdalénæ ac Marthæ fratris, quem Dóminus in Evangélio appellásse amícum et a mórtuis excitásse légitur.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
+  },
+  "t|romae natalis sancti ioannis de matha presbyteri et confessoris qui ordinis sanctissimae trinitatis redemptionis captivorum fundator exstitit ipsius tamen festivitas ex dispositione innocentii papae undecimi agitur sexto idus februarii": {
+   "batch": "en-mart-14",
+   "en": "At Rome, the birthday of Saint John of Matha, Priest and Confessor, who was the Founder of the Order of the most holy Trinity for the redemption of captives. His feast, however, by the arrangement of Pope Innocent the Eleventh, is kept on the sixth day before the Ides of February.",
+   "first": "2027-12-16",
+   "kind": "AI",
+   "la": "Romæ natális sancti Joánnis de Matha, Presbýteri et Confessóris; qui Ordinis sanctíssimæ Trinitátis redemptiónis captivórum Fundátor éxstitit. Ipsíus tamen festívitas, ex dispositióne Innocéntii Papæ Undécimi, ágitur sexto Idus Februárii.",
+   "n": 1,
+   "src": "AI translation",
+   "pass2": "17 Dec 2026 verify"
   }
  },
  "unsure": {
@@ -172541,6 +173101,36 @@
    "la": "Myræ, quæ est metrópolis Lýciæ, natális sancti Nicolái, Epíscopi et Confessóris; de quo, inter plura miraculórum insígnia, illud memorábile fertur, quod Imperatórem Constantínum ab intéritu quorúmdam se invocántium, longe constitútus, ad misericórdiam per visum mónitis defléxit et minis Eódem die sancti Polychrónii Presbýteri, qui, témpore Constántii Imperatóris, cum ad altáre Missas ágeret, invásus est ab Ariánis et jugulátus.",
    "n": 1,
    "why": "Two entries run together at “minis Eódem die”, with the stop missing."
+  },
+  "t|sancti melchiadis papae et martyris cuius dies natalis recensetur tertio idus ianuarii romae via ostiensi dedicatio basilicae sancti pauli apostoli quae simul cum dedicatione basilicae sancti petri apostolorum principis annua celebritate recolitur quartodecimo kalendas decembris": {
+   "first": "2027-12-09",
+   "la": "Sancti Melchíadis, Papæ et Mártyris; cujus dies natális recensétur tértio Idus Januárii Romæ, via Ostiénsi, Dedicátio Basílicæ sancti Pauli Apóstoli; quæ, simul cum Dedicatióne Basílicæ sancti Petri, Apostolórum Príncipis, ánnua celebritáte recólitur quartodécimo Kaléndas Decémbris.",
+   "n": 1,
+   "why": "Two entries run together after “tértio Idus Januárii”, with the stop missing before “Romæ, via Ostiénsi”."
+  },
+  "t|cameraci in gallia sancti authberti episcopi et confessoris in pago pontivo in gallia sancti iudoci presbyteri et confessoris": {
+   "first": "2027-12-12",
+   "la": "Cameráci, in Gállia, sancti Authbérti, Epíscopi et Confessóris. In pago Pontívo, in Gállia, sancti Judóci, Presbýteri et Confessóris.",
+   "n": 1,
+   "why": "Two entries run together at “In pago Pontívo”."
+  },
+  "t|syracusis in sicilia natalis sanctae luciae virginis et martyris i persecutione diocletiani haec nobilis virgo cum eam lenones quibus iubente paschasio consulari tradita erat ut a populo castitati eius illuderetur ducere vellent nullatenus per illos moveri potuit nec funibus additis nec boum iugis plurimis deinde vero picem resinam ac fervens oleum nil laesa superans tandem gladio in gutture percussa martyrium consummavit": {
+   "first": "2027-12-12",
+   "la": "Syracúsis, in Sicília, natális sanctæ Lúciæ, Vírginis et Mártyris, i persecutióne Diocletiáni. Hæc nóbilis Virgo, cum eam lenónes quibus, jubénte Paschásio Consulári, trádita erat ut a pópulo castitáti ejus illuderétur, dúcere vellent, nullátenus per illos movéri pótuit, nec fúnibus ádditis, nec boum jugis plúrimis; deínde vero, picem, resínam ac fervens óleum nil læsa súperans, tandem, gládio in gútture percússa, martýrium consummávit.",
+   "n": 1,
+   "why": "“i persecutióne” is a typo for “in persecutióne”."
+  },
+  "t|ubedae in hispania natalis sancti ioannis a cruce presbyteri et confessoris sanctae teresiae in carmelitarum reformatione socii quem a summo pontifice benedicto decimo tertio sanctis adscriptum pius papa undecimus doctorem universalis ecclesiae declaravit ipsius tamen festivitas agitur octavo kalendas decembris": {
+   "first": "2027-12-13",
+   "la": "Ubedae, in Hispania, natalis sancti Joannis a Cruce Presbyteri et Confessoris, sanctae Teresiae in Carmelitarum reformatione socii: quem a Summo Pontifice Benedicto Decimo tertio Sanctis adscriptum, Pius Papa Undecimus Doctorem universalis Ecclesiae declaravit. Ipsius tamen festivitas agitur octavo Kalendas Decembris.",
+   "n": 1,
+   "why": "Written without accents and with “ae” throughout (“Ubedae”, “sanctae Teresiae”, “Ecclesiae”)."
+  },
+  "t|genuae beati sebastiani maggii confessoris ordinis nostri qui virtutum exemplo et praedicatione verbi dei in aliquot italiae urbibus solidam pietatem confirmavit sancti eusebii episcopi vercellensis et martyris cuius dies natalis kalendis augusti et ordinatio decimo octavo kalendas ianuarii refertur": {
+   "first": "2027-12-15",
+   "la": "Génuæ beáti Sebastiáni Mággii Confessóris Ordinis nostri; qui, virtútum exémplo, et prædicatióne verbi Dei, in áliquot Itáliæ úrbibus sólidam pietátem confirmávit. sancti Eusébii, Epíscopi Vercellénsis et Mártyris; cujus dies natális Kaléndis Augústi, et Ordinátio décimo octávo Kaléndas Januárii refértur.",
+   "n": 1,
+   "why": "Two entries run together at “confirmávit. sancti Eusébii”, the second starting with a small letter."
   }
  }
 }
