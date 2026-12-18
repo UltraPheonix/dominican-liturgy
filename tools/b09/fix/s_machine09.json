@@ -427,7 +427,7 @@
    "5": "Vesti ergo et tu Dómini corpus glória sua, ut et ipse sis justus. Et si mórtuum credis, óperi tamen divinitátis propriæ plenitúdine: unge illud myrrha et áloe, ut bonus odor Christi sis. Bonum linteum misit Joseph ille vir justus: et fortásse illud, quod Petrus vidit e cælo ad se esse demíssum, in quo erant généra quadrúpedum, et ferárum, et vólucrum, ad similitúdinem Gentílium figuráta. Mystico ígitur unguénto illo pístico consepelítur Ecclésia, quæ diversitátem populórum fídei suæ communióne sociávit.",
    "6": "Hunc Joseph justum Lucas dixit, Matthæus dívitem. Et mérito dives hoc loco dícitur, ubi corpus súscipit Christi: suscipiéndo enim dívitem, nescívit fidei paupertátem. Dives est ergo, qui justus est. Justus ígitur síndone invólvit: Israelíta vero et divérsos miscet virtútum odóres, et áloes mittit quasi libras centum, hoc est, perféctæ fidei quantitátem. Et ligavérunt corpus Jesu juxta consuetúdinem speciálem Judæórum, non útique nodis perfídiæ, sed fidei ligatúris: et posuérunt in horto, cui frequénter Ecclésia compárátur, quæ diversórum habet poma meritórum, florésque virtútum.",
    "7": "Parasceve græce, latíne præparátio dicitur, quo nómine Judæi, qui inter Græcos morabántur, sextam sabbati appellábant; eo quod, in illa, ea quæ requiéi Sabbati necessária essent præparáre solérent: juxta hoc, quod de manna quondam præcéptum est: Sexta autem die colligétis duplum. Quia ergo sexta die factus est homo, et tota est mundi creatúra perfécta, séptima autem Cónditor ab ópere suo requiévit, unde et hanc Sabbatum, hoc est réquiem, vóluit appellári: recte Salvátor eádem sexta die crucifixus, humánæ restauratiónis implévit arcánum: ideóque cum accepisset acétum, dixit: Consummátum est: hoc est, Sextæ diéi, quod pro mundi refectióne suscépi, jam totum est opus explétum. Sabbato autem in sepúlcro requiéscens, Resurrectionis, quæ octáva die ventúra erat, exspectábat événtum.",
-   "8": "Venit, inquit, Joseph ab Arimathæa nóbilis decúrio, qui et ipse erat exspéctans regnum Dei, et audácter introivit ad Pilátum, et pétiit corpus Jesu. Magnae quidem Joseph iste dignitátiss ad sæculum; sed majóris apud Deum mériti fuísse laudátur. Talem namque exsístere decébat eum, qui corpus Dómini sepelíret, qui et per justítiam meritórum tali ministério dignus esset, et per nobilitátem poténtiæ sæculáris facultátem posset obtinére ministrándi. Non enim quílibet ignótus aut medíocris ad præsidem accédere, et Crucíxi corpus póterat impetráre.",
+   "8": "Venit, inquit, Joseph ab Arimathæa nóbilis decúrio, qui et ipse erat exspéctans regnum Dei, et audácter introivit ad Pilátum, et pétiit corpus Jesu. Magnae quidem Joseph iste dignitátis ad sæculum; sed majóris apud Deum mériti fuísse laudátur. Talem namque exsístere decébat eum, qui corpus Dómini sepelíret, qui et per justítiam meritórum tali ministério dignus esset, et per nobilitátem poténtiæ sæculáris facultátem posset obtinére ministrándi. Non enim quílibet ignótus aut medíocris ad præsidem accédere, et Crucíxi corpus póterat impetráre.",
    "9": "Joseph autem mercátus est síndonem, et depónens eum invólvit síndone. Ex símplici sepultúra Dómini, ambítio divitum condemnátur, qui ne in túmulis quidem possunt carére divítiis. Póssumus autem juxta intelligéntiam spirituálem hoc sentíre, quod corpus Dómini non auro, non gemmis, et sérico, sed linteámine puro obvolvéndum sit. Quamquam et hoc significat quod ille in síndone munda invólvat Jesum, qui pura eum mente suscéperit. Hinc Ecclésiæ mos obtínuit, ut sacrifícium altáris non in sérico, neque in panno tincto, sed in lino terréno celebrétur, sicut corpus est Dómini in síndone munda depósitum."
   },
   "lesson_heads": {
@@ -681,7 +681,8 @@
    "Christus vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: cujus livóre sanáti sumus."
   ],
   "laud.hymn": [
-   "Lustris sex qui jam peráctis / Tempus implens córporis, / Se volénte natus ad hoc, / Passióni déditus, / Agnus in crucis levátur / Immolándus stípite. / Hic acétum, fel, arúndo, / Spina, clavi, láncea: / Mite corpus perforátur, / Sanguis, unda prófluit: / Terra, pontus, astra, mundus, / Quo lavántur flúmine!",
+   "Lustris sex qui jam peráctis / Tempus implens córporis, / Se volénte natus ad hoc, / Passióni déditus, / Agnus in crucis levátur / Immolándus stípite.",
+   "Hic acétum, fel, arúndo, / Spina, clavi, láncea: / Mite corpus perforátur, / Sanguis, unda prófluit: / Terra, pontus, astra, mundus, / Quo lavántur flúmine!",
    "Crux fidélis, inter omnes / Arbor una nóbilis: / Nulla silva talem profert / Fronde, flore, gérmine: / Dulce lignum dulces clavos, / Dulce pondus sústinet.",
    "Flecte ramos arbor alta, / Tensa laxa víscera, / Et rigor lentéscat ille, / Quem dedit natívitas, / Ut supérni membra Regis / Miti tendas stípite.",
    "Sola digna tu fuísti / Ferre sæclí prétium, / Atque portum præparáre / Nauta mundo náufrago: / Quem sacer cruor perúnxit / Fusus Agni córpore.",
@@ -935,7 +936,9 @@
    "Festivis résonent cómpita vócibus, / Cives lætitiam fróntibus éxplicent: / Tædis flammíferis órdine pródeant / Instrúcti púeri et senes.",
    "Quem dura móriens Christus in árbore / Fudit multíplici vúlnere Sánguinem, / Nos facti mémores dum cólimus, decet / Saltem fúndere lácrimas.",
    "Humano géneri pernícies gravis / Adámi véteris crímine cóntigit: / Adámi intégritas et píetas novi / Vitam réddidit ómnibus.",
-   "Clamorem válidum summus ab æthere / Languéntis Géniti si Pater áudiit, / Placári pótius Sánguine débuit, / Et nobis véniam dare. / Hoc quicúmque stolam Sanguine próluit / Abstérgit máculas, et róseum decus, / Quo fiat símilis prótinus ángelis, / Et Regi pláceat, capit. / Arecto instábilis trámite póstmodum / Se nullus rétrahat; meta sed última / Tangátur: tríbuet nóbile præmium / Qui cursum Deus ádjuvat.",
+   "Clamorem válidum summus ab æthere / Languéntis Géniti si Pater áudiit, / Placári pótius Sánguine débuit, / Et nobis véniam dare.",
+   "Hoc quicúmque stolam Sanguine próluit / Abstérgit máculas, et róseum decus, / Quo fiat símilis prótinus ángelis, / Et Regi pláceat, capit.",
+   "Arecto instábilis trámite póstmodum / Se nullus rétrahat; meta sed última / Tangátur: tríbuet nóbile præmium / Qui cursum Deus ádjuvat.",
    "Nobis propítius sis Génitor potens: / Ut quos unígenæ Sanguine Fílii / Emísti, et plácido Flámine récreas, / Cæli ad cúlmina tránsferas. Amen."
   ],
   "mat.invit": "Christum Dei Fílium, qui suo nos redémit Sanguine, * Venite adorémus.",
@@ -992,7 +995,7 @@
   "laud.hymn": [
    "Salvete Christi vúlnera, / Imménsi amóris pignora, / Quibus perénnes rívuli / Manant rubéntis sánguinis.",
    "Nitore stellas víncitis, / Rosas odóre et bálsama, / Prétio lapíllos índicos, / Mellis favos dulcédine.",
-   "Per VOS patet gratíssimum / Nostris asylum méntibus: / Non huc furor minántium / Unquam penétrat hóstium.",
+   "Per vos patet gratíssimum / Nostris asylum méntibus: / Non huc furor minántium / Unquam penétrat hóstium.",
    "Quot Jesus in prætório / Flagélla nudus éxcipit! / Quot scissa pellis úndique / Stillat cruóris gúttulas!",
    "Frontem venústam, proh dolor! / Coróna pungit spínea: / Clavi, retúsa cúspide, / Pedes manúsque pérforant.",
    "Postquam sed ille trádidit / Amans volénsque spíritum, / Pectus ferítur láncea, / Geminúsque liquor éxsilit.",
@@ -1623,7 +1626,8 @@
   "laud.hymn": [
    "Venit e cælo Mediátor alto, / Quem sacri dudum cecinére vates: / Parce mæróri lacrimísque amáris, / Fília Sion.",
    "Attulit mortem vetus hortus, unde / Culpa prodívit: novus iste vitam / Hortus en affert, ubi nocte Jesus / Pérmanet orans.",
-   "Vindicem placat Genitóris iram: / Réprimit forti jaciénda dextra / Fúlmina: occúrrit scéleri expiándo Sponte Redémptor. / Sic teret duros láqueos Avérni, / Et diu clausam reserábit aulam: / Nos ad ætérna révocans beáti Gáudia regni.",
+   "Vindicem placat Genitóris iram: / Réprimit forti jaciénda dextra / Fúlmina: occúrrit scéleri expiándo / Sponte Redémptor.",
+   "Sic teret duros láqueos Avérni, / Et diu clausam reserábit aulam: / Nos ad ætérna révocans beáti / Gáudia regni.",
    "Laus, honor Patri, genitæque Proli, / Cui datum nomen super omne nomen, / Et Paracléto decus atque virtus / Omne per ævum. Amen."
   ],
   "laud.vr": [
@@ -1667,10 +1671,10 @@
   },
   "lesson_heads": {
    "1": "De libro Tobíæ. Lectio j. Cap. 12.",
-   "2": "Lectio ij. Cap. 5.",
-   "3": "Lectio iij. Cap. 5.",
+   "2": "De Epístola beáti Jacóbi Apóstoli. Lectio ij. Cap. 5.",
+   "3": "De Epístola beáti Pauli Apóstoli ad Hebræos. Lectio iij. Cap. 5.",
    "4": "Ex Tractátu sancti Cypriáni Epíscopi et Mártyris. (De Oratione Dominica.) Lectio iv.",
-   "5": "Lectio v.",
+   "5": "Ex Commentáriis sancti Ansélmi Epíscopi. (In Epist. ad Hebræos, cap. 5.) Lectio v.",
    "6": "Lectio vj.",
    "7": "Lectio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 22.",
    "8": "Lectio viij.",
@@ -1684,7 +1688,7 @@
      "Hæc est enim volúntas Dei in Christo Jesu in ómnibus vobis."
     ],
     [
-     "Sine intermissióne oráte. De Epístola beáti Jacóbi Apóstoli.",
+     "Sine intermissióne oráte.",
      false
     ]
    ],
@@ -1695,7 +1699,7 @@
      "Ut et Pater vester, qui in cælis est, dimíttat vobis peccáta vestra."
     ],
     [
-     "Dimíttite. De Epístola beáti Pauli Apóstoli ad Hebræos.",
+     "Dimíttite.",
      false
     ]
    ],
@@ -1717,7 +1721,7 @@
      "Et tu aliquándo convérsus confírma fratres tuos."
     ],
     [
-     "Ego autem rogávi pro te. Ex Commentáriis sancti Ansélmi Epíscopi. (In Epist. ad Hebræos, cap. 5-)",
+     "Ego autem rogávi pro te.",
      false
     ]
    ],
@@ -1868,7 +1872,10 @@
   "oratio": "Omnipotens sempitérne Deus, qui, humáno géneri ad imitandum humilitátis exémplum, Salvatórem nostrum carnem súmere, et crucem subíre fecísti: concéde propítius ut sicut solémnem commemoratiónem Passiónis ejus celebrámus, ita et patiéntiæ ipsíus habére documénta, et resurrectionis consórtia mereámur. Per eúmdem.",
   "v1.hymn": [
    "Mærentes óculi spárgite lácrimas, / Et luctu résonent íntima córdium: / Illátas réfero Númini ab ímpiis / Pœnas et fera vúlnera.",
-   "Accincta heu! gládiis turba satéllitum / Arréptum Dóminum fústibus impetit: / Nunc cædit cólaphis, nunc quatit hórridis / Divínum caput íctibus. HAUD finis scéleri: tráditur improbo / Christus carnífici; nec mora, bárbarus / In Regem súperum non timet ímpio / Ausu vértere déxteram. AUDITE o pópuli: Numen amábile, / Manánte ex húmeris úndique sanguine, / Lictóris rábidi sústinet impetum, / Et vocem premit innocens. QUIS non illácrimet? Jam nova cóndidit / Torménta indómitæ gentis iníquitas: / Infigit cérebro, proh dolor! éfferis / Sertum vépribus ásperum.",
+   "Accincta heu! gládiis turba satéllitum / Arréptum Dóminum fústibus impetit: / Nunc cædit cólaphis, nunc quatit hórridis / Divínum caput íctibus.",
+   "Haud finis scéleri: tráditur improbo / Christus carnífici; nec mora, bárbarus / In Regem súperum non timet ímpio / Ausu vértere déxteram.",
+   "Audite o pópuli: Numen amábile, / Manánte ex húmeris úndique sanguine, / Lictóris rábidi sústinet impetum, / Et vocem premit innocens.",
+   "Quis non illácrimet? Jam nova cóndidit / Torménta indómitæ gentis iníquitas: / Infigit cérebro, proh dolor! éfferis / Sertum vépribus ásperum.",
    "Heu crimen! tráhitur fúnibus improbis / Funésti Dóminus supplícii ad locum: / Illic oppétiit fúnere, spíritum / Patri restítuens suo.",
    "Passo pro míseris tam fera vúlnera / In terris résonet débita glória; / Sacrúmque assidue nomen in æthera / Humánum genus éfferat. Amen."
   ],
@@ -2159,5 +2166,257 @@
   "hymn_dox": [
    "Sit laus Patri ac Paráclito, / Natóque Patris único, / Nostræ dedit qui pródigus / Prétium salútis sánguinem. Amen."
   ]
+ },
+ "Translatio S. Catharinæ Senensis V. O. P.": {
+  "pages": "v1 pdf 692-700 (book pp. 606-614)",
+  "machine": true,
+  "common": "virg",
+  "v1.ant": "Immortáli laude Catharina Virgo Senénsis est efferénda: quandóquidem suæ sanctitátis præstántia univérso géneri humáno innótuit.",
+  "v1.cap": [
+   "Sap. 8.",
+   "Hanc amávi, et exquisívi a juventúte mea, et quæsívi sponsam mihi eam assúmere, et amátor factus sum formæ illíus, dicit Dóminus omnípotens."
+  ],
+  "v1.resp": [
+   "Vitam Catharínæ innocentíssimam mirácula illa notíssimam effíciunt,",
+   "Quæ vivens atque vita functa líquido osténdit.",
+   "Curávit ægrótos, vitam mórtuis restítuit, et id genus multa fecit.",
+   "Quæ vivens.",
+   "Quæ vivens."
+  ],
+  "v1.vr": [
+   "Ora pro nobis beáta Catharína.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v1.magn": "Vírginis Catharínæ hæc dies est dicáta sacris, ut nunquam tantæ sanctitátis præstántia mortálium memória excídere queat, et cunctis celebérrima perpétuo fiat.",
+  "oratio": "Deus, qui beátæ Catharínæ, virginitátis et patiéntiæ speciáli privilégio decorátæ, malignántium spirituum certámina víncere, et in amóre tui nóminis inconcússe permanére tribuísti: concéde, quæsumus, ut ejus imitatióne, calcáta mundi nequitia et ómnium hóstium superátis insídiis, ad tuam secúre glóriam transeámus. Per.",
+  "v1.hymn": [
+   "Hæc tuæ Virgo monuménta laudis, / Quæ tuis læti Catharína sacris / Hoc quidem pacto modulámur omnes, / Perfer Olympo.",
+   "Si satis digne néqueant reférri, / Annuas nobis véniam, precámur: / Non sumus tanti ingénii, fatémur, / Optima Virgo.",
+   "Quis fuit dignas modulátus unquam / Vírginis laudes? Quis in orbe toto / Féminæ invíctæ peritúra nunquam / Cármina pandet?",
+   "Prædita exémplis Catharína claris, / Móribus præstans, sápiens abúnde, / Témperans, fortis, pia, justa, prudens, / Æthera scandis.",
+   "Quem latet virtus facinúsque clarum, / Quo nequit dici sánctius per orbem? / Vúlnerum formam miseráta Christi / Exprimis ipsa.",
+   "Nam brevis, mæstæ miseræque vitæ / Et malis cunctis pénitus refértæ / Fórtiter spernens pretiósa quæque / Sidera adísti.",
+   "Gratias summas habeámus omnes / Fílio magni Genitóris almo: / Spíritum sanctum venerémur, et sit / Laus tamen una. Amen."
+  ],
+  "mat.invit": "Christum Regem regum súpplices adorémus: * Qui immortáli glória Vírginem Senénsem dotávit Catharínam.",
+  "mat.hymn": [
+   "Laudibus Virgo nimis efferénda / Jure censéris, quóniam triúmphos / Ipsa cælórum, probitáte mira, / Nacta refúlges.",
+   "Præmium sanctæ tamen ipsa vitæ / Et simul munus probitátis almæ / Accipis cælo, cumuláta cunctis / Dénique rebus.",
+   "Tu gravem, sacris méritis refértum, / Orbis exémplar, pietáte plenum / Prædicatórum veneráta Patrem, / Ordine fulges.",
+   "Nulla jam rerum plácuit volúptas, / Nullus ornátus, nitor ecce nullus / Córporis, semper fúgiens iníquæ / Cármina vitæ.",
+   "Sæpius corpus dómitans acérbe, / Quam pie flagris cruor hinc et inde / Flúxerat rívis, hominúmque demum / Crimina flebas!",
+   "Qui per ingéntes variósque casus / Orbe terrárum cruciántur omnes, / Quotque vel curis agitántur ipsi / Undique diris.",
+   "Suppetent nobis tótidem canénda, / Si tuæ laudes repetántur omnes: / Tu quidem longe pietáte cunctis / Inclyta præstas.",
+   "Gratias summas habeámus omnes / Fílio magni Genitóris almo: / Spíritum sanctum venerémur, et sit / Laus tamen una. Amen."
+  ],
+  "mat.nants": [
+   [
+    "Admirábilem Dei nostri cleméntiam contemplári máxima Catharinæ constántia nos semper effíciet.",
+    "Misericórdia summa erga egénos atque ægrótos summópere affécta, ipsórum ærúmnas deflére hæc Virgo solébat.",
+    "Christiános quidem tanta caritáte prosequebátur, ut eórum amóre incénsa diu noctúque flagráret."
+   ],
+   [
+    "Mirificam Vírginis Catharínæ caritátem quis non admirétur, quæ nihil præter Christum amáre pótuit?",
+    "Vúlnerum enim sui ætérni Sponsi simulácra in córporo suo ferre méruit.",
+    "Perpétuæ laudi hæc præmia Vírgini sanctæ procul dubio erunt: fiet síquidem posteritáti nótior."
+   ],
+   [
+    "Nulla unquam delébit oblívio beneficia, quæ sunt erga hómines, Catharínæ.",
+    "Semper sancta hæc Virgo vixit: felix óbiit: beáta in cælo regnábit in ætérnum.",
+    "Ætérnum hæc Virgo assecúta est præmium: et cæléstium rerum vere párticeps effécta Christo frúitur."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Diffúsa est grátia in lábiis tuis.",
+    "Proptérea benedíxit te Deus in ætérnum."
+   ],
+   [
+    "Spécie tua et pulchritúdine tua.",
+    "Inténde, próspere procéde, et regna."
+   ],
+   [
+    "Adjuvábit eam Deus vultu suo.",
+    "Deus in médio ejus, non commovébitur."
+   ]
+  ],
+  "laud.ant": [
+   "Omnipoténti Virgo Catharína Dei Fílio solum óbsequi atque servíre constítuit.",
+   "Exsultabúnda cæli múnera contemplabátur, quæ cunctis rebus máxime præpósuit.",
+   "Divinis namque oblectáta rebus, diu noctúque orationibus atque vigíliis óperam dabit.",
+   "Rerum ómnium Conditóri Catharína benedicébat, qui beatitúdinis sémitam mortálibus osténdit.",
+   "Laudávit Catharína semper Dóminum, et ab eo in excélsis exaltáta est."
+  ],
+  "laud.cap": [
+   "Sap. 8.",
+   "Hanc amávi, et exquisívi a juventúte mea, et quæsivi sponsam mihi eam assúmere, et amátor factus sum formæ illíus, dicit Dóminus omnípotens."
+  ],
+  "laud.hymn": [
+   "Jam ferox miles tibi sæpe cessit, / Et duces iras posuére sævas: / Hi necem diram pópulo mináti / Sæpe Senénsi.",
+   "Quid! Quod et sacris stúdiis frequénter / Víribus summis óperam dedisti, / Litteræ doctæ lepidæque claris / Urbibus exstant.",
+   "Niteris verbis revocáre lapsos, / Niteris rectum suadére cunctis: / Sic ais: Tantum próbitas beátos / Efficit omnes.",
+   "Jura tu sævæ tremebúnda mortis / Fórtiter temnens, nihil extiméscens, / Præmium nostræ vocitáre vitæ / Sæpe solébas.",
+   "Unde cum tempus properáret ipsum, / Quo sacros artus cinerésque busto / Línqueres, cælos aditúra, flentes / Ipsa docébas.",
+   "Sic sacrum Christi veneráta Corpus, / Hóstiam libans, lácrimis obórtis, / Díxeras cunctis documénta vitæ / Voce supréma.",
+   "Gratias summas habeámus omnes / Fílio magni Genitóris almo: / Spíritum sanctum venerémur, et sit / Laus tamen una. Amen."
+  ],
+  "laud.vr": [
+   "Adducéntur regi vírgines post eam.",
+   "Próximæ ejus afferéntur tibi."
+  ],
+  "laud.bened": "Máxima est Catharínæ Vírginis Senénsis præstántia, quæ incolumitátem languéntibus et vitam mórtuis restitúere pótuít.",
+  "al": [
+   "Ora pro nobis beáta Catharína.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "psalms": null,
+  "gospel7": "In illo témpore: Dixit Jesus turbis parábolam hanc: Símile est regnum cælórum grano sinápis, quod accípiens homo seminávit in agro suo. Et réliqua.",
+  "homily7": "Homilía sancti Petri Chrysólogi. (In cap. 13. Matth.)",
+  "lessons": {
+   "1": "Quam pulchri sunt gressus tui in calceaméntis, filia príncipis! Quam pulchra es, et quam decóra caríssima, in deliciis! Statúra tua assimiláta est palmæ, et úbera tua botris. Dixi: Ascéndam in palmam, et apprehéndam fructus ejus: et erunt úbera tua sicut botri víneæ: et odor oris tui sicut malórum. Guttur tuum sicut vínum óptimum, dignum dilécto meo ad potándum, labiísque et déntibus illíus ad ruminándum. Ego dilécto meo, et ad me convérsio ejus. Veni dilécte mi, egrediámur in agrum, commorémur in villis. Mane surgámus ad víneas, videámus si flóruit vínea, si flores fructus partúriunt, si floruérunt mala púnica: ibi dabo tibi úbera mea. Mandrágoræ dedérunt odórem. In portis nostris ómnia poma: nova et vétera, dilécte mi, servávi tibi.",
+   "2": "Diligentibus Deum ómnia cooperántur in bonum, iis, qui secúndum propósitum vocáti sunt sancti. Nam quos præscívit, et prædestinávit confórmes fieri imáginis Fílii sui, ut sit ipse primogénitus in multis frátribus. Quos autem prædestinávit, hos et vocávit: et quos vocávit, hos et justificávit: quos autem justificávit, illos et glorificávit. Quid ergo dicémus ad hæc? Si Deus pro nobis, quis contra nos? Quis ergo nos separábit a caritáte Christi? tribulátio? an angústia? an fames? an núditas? an perículum? an persecútio? an gládius? Sed in his ómnibus superámus propter eum, qui diléxit nos. Certus sum enim, quia neque mors, neque vita, neque ángeli, neque principátus, neque virtútes, neque instántia, neque futúra, neque fortitúdo, neque altitúdo, neque profúndum, neque creatúra ália póterit nos separáre a caritáte Dei, quæ est in Christo Jesu Dómino nostro.",
+   "3": "Mihi autem absit gloriári, nisi in cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifixus est, et ego mundo. In Christo enim Jesu neque circumcísio áliquid valet, neque præpútium, sed nova creatúra. Et quicúmque hanc régulam secúti fúerint, pax super illos, et misericórdia, et super Israel Dei. De cétero nemo mihi moléstus sit: ego enim stígmata Dómini Jesu in córporo meo porto. Grátia Dómini nostri Jesu Christi, cum spíritu vestro, fratres. Amen.",
+   "4": "Virginis sanctíssimæ Catharínæ Senénsis de Pœniténtia beáti Domínici, quæ Romæ ad súperos evolávit haud procul ab ecclésia sanctæ Maríæ super Minérvam, corpus húmili primum sepúlcro in ejúsdem cœmetério cónditum fuit. Sed cum ejus virtútum et prodigiórum fama longe latéque dimanáret, et populórum frequéntia in dies succrésceret, illud beátus Raymúndus Capuánus Ordinis Prædicatórum generális Magíster, ántea ipsi Vírgini a confessiónibus, in eámdem ecclésiam transférri et collocári fecit anno millésimo tercentésimo octuagésimo quinto. Deínde cum de illíus sanctitáte et cultus confirmatióne apud Apostólicam Sedem agerétur, sanctus Antoninus Minervitáni convéntus præféctus, anno millésimo quadringentésimo trigésimo, ut ipse scribit, a prióri loco ad sacéllum beátæ Maríæ a Rosário nuncupátæ tránstulit, atque ossa in sarcóphago áffabre exscúlpto collocávit, donec a Pio Secúndo, Vírgine Sanctórum albo insérta, sub altári repósita fuére, ubi usque ad annum millésimum octingentésimum quinquagésimum quintum quievérunt.",
+   "5": "Interea vero per Ecclésiam univérsam Catharínæ nomen, et sanctitátis fama et prodigiórum multitúdine, ita mirífice percrébuit, ut a viris principibus, a piis ascetériis, atque a devótis civitátibus sacrárum exuviárum partículæ certátim exquíri, et thesáuri loco habéri cœperint: ideóque ut eórum desidériis fieret satis, non semel sacrum monuméntum reserári opórtuit. In prióri autem translatióne beátus Raymúndus virgíneum caput, a córpore avúlsum, Senas rogátu cívium transmiserat, quod magna pompa ac lætítia excéptum, in ecclésia sancti Domínici cólitur usque in hodiérnum diem. Deínceps sæculo decimoquárto et decimoquínto læva, pes, scápula, aliæque insígnes relíquiæ vel ecclésiis Ordinis, vel ascetériis concéssæ fuérunt, quibus beátæ Catharínæ cultus, Dómino cooperánte ac confirmánte sequéntibus signis, mirum in modum amplificátus est in pópulis: unde ejus ossa post mortem prophetásse, fidélium pietátem jure dixisse, históriæ testántur.",
+   "6": "Qui fidélium pius cultus erga relíquias seráphicæ Vírginis, licet nunquam fúerit intermíssus, novum tamen triúmphum postuláre videbátur. Quam ob rem Minervitáno templo magnificéntius instauráto, et in elegantiórem formam redácto, ad aram máximam, tamquam ad nobiliórem sedem, sacrum pignus esse transferéndum Patres censuérunt. Die itaque quinta Augústi anni millésimi octingentésimi quinquagésimi quinti, sacra lípsana e prióri loco edúcta, ac de more recógnita, per Urbem solémni supplicatiónis ritu, Fratrum Prædicatórum gestántibus húmeris deláta fuérunt. Præcedébant Mendicántium Ordines, et Canonicórum collégia, necnon viri augustáles almæ Urbis rectores: Epíscopi ad látera incedébant, subsequéntibus urbánis Præsúlibus, Soróribus tértii Ordinis, ac mira pópuli Románi frequéntia. Tandem sub ara príncipe, quam ipso sancti Patris nostri Domínici festo Pius Nonus Póntifex Máximus suis mánibus consecráverat, repósita sunt die nona, postquam per tríduum públicæ fidélium veneratióni fuísent propósita. Cujus solemnióris Translatiónis idem Pónifex, ex sacræ Rítuum Congregatiónis decréto, indúlsit ut in Ordine Prædicatórum quotánnis sub ritu Toto Dúplici memória celebrarétur, assignáta Féria quinta post Domínicam Sexagésimæ, qua die ántea fieri solébat sub ritu Dúplici Commemorátio sanctæ Catharínæ Senénsis, seu Desponsatiónis ejus, quóniam ea die Christo Vírginum sponso seráphicam Vírginem mystice desponsátam fuisse tradebátur, quemádmodum beátus Raymúndus, sanctus Antoninus, aliíque gravíssimi testántur scriptóres.",
+   "7": "Audistis fratres quemádmodum grano sinápis tota regni cæléstis comparáta est magnitúdo. Quærens Christus in cælo et in terra, nihil invénit, nisi granum sinápis, in quo poténtiam totam supérnæ dominatiónis inclúdat: et illud regnum singularitáte potens, æternitáte felix, divinitáte fulgens, diffúsum toto cælo, tota terra dilatátum, in grani sinápis coárctat et cogit angústias. Spes ista est credéntium tota? Exspectátio ista est fidélium summa? Ista est felícitas vírginum, longis continéntiæ labóribus comparáta? Fratres, non fácile Domínicis moveámur in dictis. Nam si infírmum Dei fórtius est homínibus, hoc minimum Dei tota magnitúdine mundi magnificéntius invenitur: si modo hoc granum sinápis nos sic nostris seminémus in méntibus, ut intelligéntiæ nobis magnam in árborem crescat.",
+   "8": "Grani ergo sinápis instar est regnum Dei: quod de supernis affértur verbo, suscipitur audítu, fide séritur, credulitáte radicátur, spe crescit, confessióne diffúnditur, virtúte ténditur et dilatátur in ramos, ad quos vocat aves cæli, id est spirituáles sensus, atque in ipsis eas quiéta súscipit mansióne. Véniat hæréticus: véniat, quia redeúntibus Ecclesiæ semper patéscit ingréssus. Véniat, áudiat, et pietáti Dominicæ jam désinat oblatráre. Si cæléstis regni majéstas omnis ad grani sinápis similitúdinem venit: quid quéritur, quod Deus ad hóminem, Dóminus servi descéndit ad formam? Sic enim venit, ut tibi totum per fidem crésceret, cui jam totum defécerat per natúram.",
+   "9": "Sed atténdite quia Christus est regnum cælórum, qui velut granum sinápis in hortum virgínei córporis missus, orbe toto crucis in árborem crevit: ac tantum dedit fructus sui sapórem, cum téritur Passióne, ut quidquid est vitále, suo saporáret et condíret attáctu. Nam sicut in integritáte grani sinápis virtus habétur occúlta; appáret vero virtus ejus vehementíssime, si terátur: ita Christus córporer teri vóluit, qui suam nóluit latère virtútem. Et nos, fratres, terámus istud granum sinápis, ut ejus vim in hac similitúdine sentiámus. Terámus granum illud, ut ora nostra fervéntia vivido fructu sui sapóris succéndat: et ita ignis ejus toto nobis árdeat et flammétur in péctore, atque nostræ ignorántiæ totum nobis áuferat sua degustatióne fastídium."
+  },
+  "lesson_heads": {
+   "1": "De Cánticis canticórum. Lectio j. Cap. 7.",
+   "2": "De Epístola beáti Pauli Apóstoli ad Romános. Lectio ij. Cap. 8.",
+   "3": "De Epístola beáti Pauli Apóstoli ad Gálatas. Lectio iij. Cap. 6.",
+   "4": "Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Lectio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 13.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "resp": {
+   "1": [
+    "Catharína Virgo Jesu Christo virginitátem perpétuam dicávit:",
+    "Cujus sponsa sanctíssima íllico effécta est.",
+    [
+     "Maríam autem Vírginem adhuc puélla exorávit ut Fílii sui ancilla fíeret."
+    ],
+    [
+     "Cujus sponsa sanctíssima íllico effécta est.",
+     false
+    ]
+   ],
+   "2": [
+    "Virtútis ac ætérnum probitátis munus Catharína sectáta, ea quæ córpori mortáli videréntur ornátui,",
+    "Omnésque mundi fastus abégit.",
+    [
+     "Christo namque Deo nostro se pénitus dedit."
+    ],
+    [
+     "Omnésque.",
+     false
+    ]
+   ],
+   "3": [
+    "Summis est enim Vígo Catharína efferénda láudibus:",
+    "Quóniam sanctíssimum vivéndi modum virginibus osténdit.",
+    [
+     "Immortálem quidem vitam cælo mérito adépta est."
+    ],
+    [
+     "Quóniam.",
+     "Quóniam."
+    ]
+   ],
+   "4": [
+    "Divínam hæc Virgo vitam semper dégere visa est:",
+    "Et divínum dénique consecúta est præmium.",
+    [
+     "A córporis namque illécebris fórtiter abhórruit."
+    ],
+    [
+     "Et divínum.",
+     false
+    ]
+   ],
+   "5": [
+    "Felix ea Virgo est, quæ Jesu Christo Dómino pro víribus óbsequens,",
+    "Múnera sibi præparat ætérna.",
+    [
+     "Spretis autem humánæ vitæ mortálibus rebus."
+    ],
+    [
+     "Múnera sibi præparat ætérna.",
+     false
+    ]
+   ],
+   "6": [
+    "Præcónia tuárum laudum, Catharína Virgo, tua pietáte minóra esse fatémur:",
+    "Quóniam ómnium virtútum génere prædita, humánas laudes exsúperas.",
+    [
+     "Divínis enim ubíque láudibus celebránda vidéris."
+    ],
+    [
+     "Quóniam.",
+     "Quóniam."
+    ]
+   ],
+   "7": [
+    "Nihil huic Virgini sátius, nihílque dígnius in rerum natúra visum est, quam Jesu Christi præcépta,",
+    "Et vitam ætérnam ómnibus persuadére.",
+    [
+     "Dedit enim semper óperam revocáre pérditos."
+    ],
+    [
+     "Et vitam ætérnam.",
+     false
+    ]
+   ],
+   "8": [
+    "Sapiéntia atque doctrína hæc Virgo reférta, códices nonnúllos cóndidit edidítque:",
+    "Ut veram vivéndi rationem ómnibus osténderet.",
+    [
+     "His illa humánas fragilésque res spérnere suádet."
+    ],
+    [
+     "Ut veram.",
+     false
+    ]
+   ],
+   "9": [
+    "Vitam Catharínæ innocentíssimam mirácula illa notíssimam effíciunt,",
+    "Quæ vivens, atque vita functa líquido osténdit.",
+    [
+     "Curávit ægrótos, vitam mórtuis restítuit, et id genus multa fecit."
+    ],
+    [
+     "Quæ vivens.",
+     "Quæ vivens."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": "Hanc amávi., ut in Laudibus."
+  },
+  "sext": {
+   "cap": [
+    "Sap. 8.",
+    "Dóminus ómnium diléxit illam: doctrix est enim disciplínæ Dei, et eléctrix óperum illíus."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Eccli. 11.",
+    "Brevis in volatílibus est apis, et inítium dulcóris habet fructus illíus."
+   ]
+  },
+  "v2.ant": "Omnipoténti Virgo Catharina Dei Fílio solum óbsequi atque servire constítuit.",
+  "v2.cap": "Hanc amávi., ut in j. Vesperis, pag. 605.",
+  "v2.hymn": "Hæc tuæ Virgo., ut in j. Vesperis, pag. 606.",
+  "v2.vr": [
+   "Ora pro nobis beáta Catharina.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v2.magn": "O Virgo máxima glória præstans, cujus sacra stata orbis univérsus hodiérna die célebrat, quam ángeli cum láudibus éfferunt, ac céteri supérni cives admirántur: age apud Deum, quo mentes nostræ semper divínis præcéptis obtémperent, nosque virtútibus aliísque bonis áugeat."
  }
 }

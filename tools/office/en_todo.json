@@ -1747,6 +1747,13 @@
 },
 {
 "kind": "t",
+"la": "Divinis namque oblectáta rebus, diu noctúque orationibus atque vigíliis óperam dabit.",
+"n": 4,
+"first": "2027-02-04",
+"hour": "Laudes"
+},
+{
+"kind": "t",
 "la": "Dum Jesus factus in agonía prolíxius oráret, appáruit ei de cælo Angelus confórtans eum, allelúia.",
 "n": 4,
 "first": "2027-04-07",
@@ -1968,13 +1975,6 @@
 "n": 4,
 "first": "2027-01-26",
 "hour": "Laudes"
-},
-{
-"kind": "t",
-"la": "Usque ad mortem.",
-"n": 4,
-"first": "2027-01-25",
-"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -2311,6 +2311,13 @@
 "n": 3,
 "first": "2027-02-25",
 "hour": "Vespera"
+},
+{
+"kind": "t",
+"la": "Usque ad mortem.",
+"n": 3,
+"first": "2027-01-26",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -2790,20 +2797,6 @@
 },
 {
 "kind": "t",
-"la": "Et manus pedésque et crura Stricta cingit fáscia. Glória et honor Deo Usquequáque altíssimo,",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
-"la": "Et medélam ferret inde Hostis unde læserat. Quando venit ergo sacri Plenitúdo témporis,",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Et pedes meos.",
 "n": 2,
 "first": "2027-02-19",
@@ -2986,13 +2979,6 @@
 },
 {
 "kind": "t",
-"la": "Hoc opus nostræ salútis Ordo depopóscerat, Multifórmis proditóris Ars ut artem fálleret,",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Homo quidam dives ab Arimathæa, nómine Joseph, accépto córpore Jesu, invólvit illud in síndone munda.",
 "n": 2,
 "first": "2027-02-26",
@@ -3032,6 +3018,13 @@
 "n": 2,
 "first": "2026-12-26",
 "hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Immortáli laude Catharina Virgo Senénsis est efferénda: quandóquidem suæ sanctitátis præstántia univérso géneri humáno innótuit.",
+"n": 2,
+"first": "2027-02-03",
+"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -3238,13 +3231,6 @@
 },
 {
 "kind": "t",
-"la": "Missus est ab arce Patris Natus, orbis Cónditor, Ac de ventre virgináli Caro factus pródiit.",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Nahum Prophétæ in Bégabar quiescéntis. Ro - mæ : sanctórum mártyrum Diodóri Presbyteri et Mariáni Diáconi, cum áliis plúribus, qui jubénte Numeriáno príncipe martyrii glóriam meruérunt. Eódem die : sancti Ansáni mártyris. Qui sub Diocletiáno imperatóre Romæ Christum conféssus, et in cárcerem trusus ; deínde Senas in Túscia perdúctus : ibídem cápitis obtruncatióne martyrii cursum perfécit. Nárniæ : sancti Próculi Epíscopi et mártyris, qui post multa egrégia ópera a Tótila Gothórum rege jussus est decollári. In civitáte Casalénsi : sancti Evásii Epíscopi et mártyris. Medioláni : sancti Castritiáni Epíscopi, qui in máxima Ecclésiæ perturbaióne virtútum méritis, ac rerum pie religioséque gestárum laude enítuit. Noviómi in Bélgio : sancti Elígii Epíscopi, cujus vitam admirándam múltiplex signórum númerus comméndat. Eódem die : sanctæ Natáliæ uxóris beáti Hadriáni mártyris. Quæ sub Diocletiáno imperatóre sanctis martyribus Nicomedíæ in cárcere deténtis, multo témpore ministrávit ; impletóque eórum certámine Constantinópolim profécta : ibídem in pace quiévit.",
 "n": 2,
 "first": "2026-11-30",
@@ -3350,13 +3336,6 @@
 },
 {
 "kind": "t",
-"la": "Pange lingua gloriósi Prœlium certáminis, Et super crucis trophæum Dic triúmphum nóbilem,",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Pater mi, si possíbile est.",
 "n": 2,
 "first": "2027-01-26",
@@ -3396,13 +3375,6 @@
 "n": 2,
 "first": "2026-12-28",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Quando pomi noxiális Morsu in mortem córruit, Ipse lignum tunc notávit, Damna ligni ut sólveret.",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -3497,13 +3469,6 @@
 },
 {
 "kind": "t",
-"la": "Quáliter Redémptor orbis Immolátus vícerit. De paréntis protoplásti Fraude Factor cóndolens,",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Quæ refert semper veneránda Síndon Sánguine impréssis decoráta signis, Dum cruce ex alta tulit involútum Corpus Iésu.",
 "n": 2,
 "first": "2027-02-25",
@@ -3515,6 +3480,13 @@
 "n": 2,
 "first": "2027-02-18",
 "hour": "Vespera"
+},
+{
+"kind": "t",
+"la": "Quóniam sanctíssimum vivéndi modum virginibus osténdit.",
+"n": 2,
+"first": "2027-02-04",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -3665,13 +3637,6 @@
 },
 {
 "kind": "t",
-"la": "Tristis est ánima mea.",
-"n": 2,
-"first": "2027-01-25",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Trádidit in mortem animam suam: et ipse peccáta multórum tulit.",
 "n": 2,
 "first": "2027-02-26",
@@ -3756,13 +3721,6 @@
 },
 {
 "kind": "t",
-"la": "Vagit infans inter arcta Cónditus præsépia: Membra pannis involúta Virgo mater álligat,",
-"n": 2,
-"first": "2027-03-04",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: et nos putávimus eum quasi leprósum, et percússum a Deo, et humiliátum.",
 "n": 2,
 "first": "2027-02-19",
@@ -3809,6 +3767,13 @@
 "n": 2,
 "first": "2027-01-06",
 "hour": "Laudes"
+},
+{
+"kind": "t",
+"la": "Vúlnerum enim sui ætérni Sponsi simulácra in córporo suo ferre méruit.",
+"n": 2,
+"first": "2027-02-04",
+"hour": "Matutinum"
 },
 {
 "kind": "r",
@@ -4967,6 +4932,13 @@
 },
 {
 "kind": "t",
+"la": "Dimíttite si quid habétis advérsus áliquem.",
+"n": 1,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Disciplina pacis nostræ super eum.",
 "n": 1,
 "first": "2027-02-19",
@@ -5020,13 +4992,6 @@
 "n": 1,
 "first": "2027-11-07",
 "hour": "Laudes"
-},
-{
-"kind": "t",
-"la": "Dómine Jesu Christe, qui in horto verbo et exémplo nos oráre docuísti ad tentatiónum perícula superánda: concéde propítius ut nos, oratióni semper inténti, ejus copiósum fructum cónsequi mereámur. Qui vivis et regnas per ómnia sæcula sæculórum.",
-"n": 1,
-"first": "2027-01-25",
-"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -5103,6 +5068,13 @@
 "la": "Ego ante te apérui mare: * Et tu aperuísti láncea latus Salvatóri tuo, qui redémit mundum in sánguine suo.",
 "n": 1,
 "first": "2027-02-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Ego autem rogávi pro te ut non defíciat fides tua.",
+"n": 1,
+"first": "2027-01-26",
 "hour": "Matutinum"
 },
 {
@@ -5296,6 +5268,20 @@
 },
 {
 "kind": "t",
+"la": "Et manus pedésque et crura Stricta cingit fáscia. Glória et honor Deo Usquequáque altíssimo,",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Et medélam ferret inde Hostis unde læserat. Quando venit ergo sacri Plenitúdo témporis,",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Et noléntis consolári super eis, Quia non sunt.",
 "n": 1,
 "first": "2027-03-20",
@@ -5380,7 +5366,7 @@
 },
 {
 "kind": "t",
-"la": "Et tu aliquándo convérsus confírma fratres tuos. Ego autem rogávi pro te. Ex Commentáriis sancti Ansélmi Epíscopi. (In Epist. ad Hebræos, cap. 5-)",
+"la": "Et tu aliquándo convérsus confírma fratres tuos.",
 "n": 1,
 "first": "2027-01-26",
 "hour": "Matutinum"
@@ -5758,6 +5744,13 @@
 },
 {
 "kind": "t",
+"la": "Hoc opus nostræ salútis Ordo depopóscerat, Multifórmis proditóris Ars ut artem fálleret,",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Hora competenti ante prandium a Sacrista paucis ictibus campana pulsetur : ut Fratres ad refectionem venire non tardent. Postmodum pulsetur cymbalum, si cibus est paratus : alioquin non pulsetur, donec sit paratus. Ablutis vero manibus, Prior nolam Refectorii pulset : et tunc Fratres ingrediantur. Quibus ingressis, dicat Benedicite, qui dicit Versiculos : et Conventus prosequatur Benedictionem. Servitores autem incipiant ab inferioribus : usque ad mensam Prioris ascendentes.",
 "n": 1,
 "first": "2027-05-29",
@@ -5828,7 +5821,7 @@
 },
 {
 "kind": "t",
-"la": "Hæc est enim volúntas Dei in Christo Jesu in ómnibus vobis. Sine intermissióne oráte. De Epístola beáti Jacóbi Apóstoli.",
+"la": "Hæc est enim volúntas Dei in Christo Jesu in ómnibus vobis.",
 "n": 1,
 "first": "2027-01-26",
 "hour": "Matutinum"
@@ -6262,6 +6255,13 @@
 },
 {
 "kind": "t",
+"la": "Interea vero per Ecclésiam univérsam Catharínæ nomen, et sanctitátis fama et prodigiórum multitúdine, ita mirífice percrébuit, ut a viris principibus, a piis ascetériis, atque a devótis civitátibus sacrárum exuviárum partículæ certátim exquíri, et thesáuri loco habéri cœperint: ideóque ut eórum desidériis fieret satis, non semel sacrum monuméntum reserári opórtuit. In prióri autem translatióne beátus Raymúndus virgíneum caput, a córpore avúlsum, Senas rogátu cívium transmiserat, quod magna pompa ac lætítia excéptum, in ecclésia sancti Domínici cólitur usque in hodiérnum diem. Deínceps sæculo decimoquárto et decimoquínto læva, pes, scápula, aliæque insígnes relíquiæ vel ecclésiis Ordinis, vel ascetériis concéssæ fuérunt, quibus beátæ Catharínæ cultus, Dómino cooperánte ac confirmánte sequéntibus signis, mirum in modum amplificátus est in pópulis: unde ejus ossa post mortem prophetásse, fidélium pietátem jure dixisse, históriæ testántur.",
+"n": 1,
+"first": "2027-02-04",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Intret in conspéctu tuo orátio mea: * Inclina aurem tuam ad precem meam.",
 "n": 1,
 "first": "2027-01-26",
@@ -6570,6 +6570,13 @@
 },
 {
 "kind": "t",
+"la": "Mihi autem absit gloriári, nisi in cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifixus est, et ego mundo. In Christo enim Jesu neque circumcísio áliquid valet, neque præpútium, sed nova creatúra. Et quicúmque hanc régulam secúti fúerint, pax super illos, et misericórdia, et super Israel Dei. De cétero nemo mihi moléstus sit: ego enim stígmata Dómini Jesu in córporo meo porto. Grátia Dómini nostri Jesu Christi, cum spíritu vestro, fratres. Amen.",
+"n": 1,
+"first": "2027-02-04",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Minutio quater in anno fieri possit : prima in mense Septembri, secunda post Natale ; tertia post Pascha : quarta post festum sancti Joannis Baptistae. Praeter has minutiones, nullus audeat sibi minuere : nisi discretio Prioris propter aliquam causam judicaverit aliter alicui esse faciendum. Minuti extra Refectorium cum silentio comedant, ubi commode poterit observari : et secundum quod facultas domus permiserit, commodius procurentur. Causa vero minutionis : carnes non comedant. Tu autem Dómine miserére nostri.",
 "n": 1,
 "first": "2027-06-02",
@@ -6581,6 +6588,13 @@
 "n": 1,
 "first": "2027-02-20",
 "hour": "Laudes"
+},
+{
+"kind": "t",
+"la": "Missus est ab arce Patris Natus, orbis Cónditor, Ac de ventre virgináli Caro factus pródiit.",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -7116,6 +7130,13 @@
 },
 {
 "kind": "t",
+"la": "Pange lingua gloriósi Prœlium certáminis, Et super crucis trophæum Dic triúmphum nóbilem,",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Papiæ : beátæ Sibyllínæ vírginis Tértii Ordinis Prædicatórum. Quæ duodénnis corporálibus lumínibus orbáta, áptior réddita fuit ad passiónis Dómini nostri Jesu Christi mystéria contemplánda : quæ in suis opéribus exprímere máxime státuit. Festum Duplex. Cæsaréæ in Palæstína : natális beáti Alexándri Epíscopi. Qui de Cappadócia ex própria civitáte, ubi erat Epíscopus. sanctórum locórum desidério Hierosólymam véniens, cum Narcíssus ejúsdem urbis Epíscopus jam senex Ecclésiam régeret, divína revelatióne ejus gubernácula suscépit ; póstmodum vero in persecutióne Décii, cum jam longævæ ætátis veneránda canítie præfulgéret, ductus Cæsaréam, et clausus in cárcere : ob confessiónem Christi martyrium complévit. Augústæ : sancti Narcíssi Epíscopi. Qui primus in Rhætia Evangélium prædicávit ; deínde in Hispániam proféctus, cum Gerúndæ multos ad Christi fidem convertísset : ibídem in persecutióne Diocletiáni cum Felíce Diácono martyrii palmam accépit. Nicomedíæ : sanctórum decem míllium mártyrum, qui pro Christi confessióne gládio percússi sunt. In Británnia : sancti Eduárdi regis, qui dolis novércæ necátus, multis miráculis cláruit. Hierosólymis : sancti Cyrílli Epíscopi. Qui ab Ariánis multas fidei causa perpéssus injúrias ; et ab Ecclésia sua sæpe pulsus : tandem sanctitátis glória clarus, in pace quiévit. Cujus intemerátæ fidei Synodus œcuménica Dámaso scribens : præclárum testimónium dedit. Lucæ in Túscia : sancti * Frigidiáni Epíscopi virtúte miraculórum illústris. Cujus festívitas quartodécimo Kaléndas Decémbris, quando ejus corpus translátum fuit : potíssimum recólitur.",
 "n": 1,
 "first": "2027-03-17",
@@ -7389,13 +7410,6 @@
 },
 {
 "kind": "t",
-"la": "Pósitis génibus orábat dicens: Pater, si vis, transfer cálicem istum a me: verúmtamen non mea volúntas, sed tua fiat.",
-"n": 1,
-"first": "2027-01-25",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Pósuit me Dóminus desolátam, tota die mæróre conféctam.",
 "n": 1,
 "first": "2027-03-20",
@@ -7459,6 +7473,13 @@
 },
 {
 "kind": "t",
+"la": "Quando pomi noxiális Morsu in mortem córruit, Ipse lignum tunc notávit, Damna ligni ut sólveret.",
+"n": 1,
+"first": "2027-03-05",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Quando procedébam ad portam civitátis, et in platéa parábant cáthedram mihi: vidébant me júvenes, et abscondebántur: et senes assurgéntes stabant. Príncipes cessábant loqui, et dígitum superponébant ori suo. Vocem suam cohibébant duces, et lingua eórum gútturi suo adhærébat. Auris áudiens beatificábat me, et óculus videns testimónium reddébat mihi: eo quod liberássem páuperem vociferántem, et pupillum, cui non esset adjútor. Benedíctio peritúri super me veniébat, et cor víduæ consolátus sum.",
 "n": 1,
 "first": "2027-05-10",
@@ -7504,6 +7525,13 @@
 "la": "Qui cum maledicerétur, non maledicébat: cum paterétur, non comminabátur.",
 "n": 1,
 "first": "2027-02-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Qui fidélium pius cultus erga relíquias seráphicæ Vírginis, licet nunquam fúerit intermíssus, novum tamen triúmphum postuláre videbátur. Quam ob rem Minervitáno templo magnificéntius instauráto, et in elegantiórem formam redácto, ad aram máximam, tamquam ad nobiliórem sedem, sacrum pignus esse transferéndum Patres censuérunt. Die itaque quinta Augústi anni millésimi octingentésimi quinquagésimi quinti, sacra lípsana e prióri loco edúcta, ac de more recógnita, per Urbem solémni supplicatiónis ritu, Fratrum Prædicatórum gestántibus húmeris deláta fuérunt. Præcedébant Mendicántium Ordines, et Canonicórum collégia, necnon viri augustáles almæ Urbis rectores: Epíscopi ad látera incedébant, subsequéntibus urbánis Præsúlibus, Soróribus tértii Ordinis, ac mira pópuli Románi frequéntia. Tandem sub ara príncipe, quam ipso sancti Patris nostri Domínici festo Pius Nonus Póntifex Máximus suis mánibus consecráverat, repósita sunt die nona, postquam per tríduum públicæ fidélium veneratióni fuísent propósita. Cujus solemnióris Translatiónis idem Pónifex, ex sacræ Rítuum Congregatiónis decréto, indúlsit ut in Ordine Prædicatórum quotánnis sub ritu Toto Dúplici memória celebrarétur, assignáta Féria quinta post Domínicam Sexagésimæ, qua die ántea fieri solébat sub ritu Dúplici Commemorátio sanctæ Catharínæ Senénsis, seu Desponsatiónis ejus, quóniam ea die Christo Vírginum sponso seráphicam Vírginem mystice desponsátam fuisse tradebátur, quemádmodum beátus Raymúndus, sanctus Antoninus, aliíque gravíssimi testántur scriptóres.",
+"n": 1,
+"first": "2027-02-04",
 "hour": "Matutinum"
 },
 {
@@ -7735,6 +7763,13 @@
 "la": "Quot nunc dicunt, Vellem ipsíus Christi formam aspícere, figúram, vestiménta, calceaménta! Ecce eum vides, ipsum tangis, ipsum mandúcas. Et tu quidem vestiménta cupis vidére: ipse vero tibi concédit non tantum vidére, verum et manducáre, et tángere, et intra te súmere. Igitur accédat nemo cum náusea, nemo resolútus, omnes accénsi, omnes fervéntes et excitáti. Nam si Judæi stantes, et calceaménta in pédibus habéntes, et báculos mánibus gestántes, agnum cum festinatióne comedébant: te multo magis opórtet esse solértem.",
 "n": 1,
 "first": "2027-05-30",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Quáliter Redémptor orbis Immolátus vícerit. De paréntis protoplásti Fraude Factor cóndolens,",
+"n": 1,
+"first": "2027-03-05",
 "hour": "Matutinum"
 },
 {
@@ -8047,6 +8082,13 @@
 },
 {
 "kind": "t",
+"la": "Sed atténdite quia Christus est regnum cælórum, qui velut granum sinápis in hortum virgínei córporis missus, orbe toto crucis in árborem crevit: ac tantum dedit fructus sui sapórem, cum téritur Passióne, ut quidquid est vitále, suo saporáret et condíret attáctu. Nam sicut in integritáte grani sinápis virtus habétur occúlta; appáret vero virtus ejus vehementíssime, si terátur: ita Christus córporer teri vóluit, qui suam nóluit latère virtútem. Et nos, fratres, terámus istud granum sinápis, ut ejus vim in hac similitúdine sentiámus. Terámus granum illud, ut ora nostra fervéntia vivido fructu sui sapóris succéndat: et ita ignis ejus toto nobis árdeat et flammétur in péctore, atque nostræ ignorántiæ totum nobis áuferat sua degustatióne fastídium.",
+"n": 1,
+"first": "2027-02-04",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Sed cum, exardescénte invídia, propter eum inter Epíscopos magna esset exórta seditio, sponte cessit Episcopátu, ac Naziánzum revérsus est: cui Ecclésiæ cum Eulálium præficiéndum curásset, totum se ad contemplatiónem et scriptiónem divinárum rerum cóntulit. Scripsit autem multa, et solúta oratióne et cármine, mirábili pietáte et eloquéntia. Consubstantialitátis Fílii fuit acérrimus propugnátor. Illibátam a puerítia virginitátem ad óbitum usque servávit. Demum sénio et labóribus fractus, imperatóre Theodósio, ad cæléstem vitam evolávit: splendidíssimum sciéntiæ et doctrínæ jubar semper hábitus.",
 "n": 1,
 "first": "2027-05-09",
@@ -8159,6 +8201,13 @@
 },
 {
 "kind": "t",
+"la": "Sine intermissióne oráte.",
+"n": 1,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Sit Deo ætérnum decus omne in ævum, Qui pius nostri géneris Redémptor, Críminis labem míseris nocéntem Ságuine tersit.",
 "n": 1,
 "first": "2027-02-20",
@@ -8260,6 +8309,13 @@
 "la": "Summa hujus Vírginis abstinéntia fuit, et admirábilis vitæ austéritas. Nam cum vini et cárnium usum prorsus abjecísset, nec pulmentáriis ullis uterétur, ad extrémum eo dedúcta est, ut nec legúmina éderet, nec pane vescerétur, nisi cælésti, quem verus Christiánus in Sacraménto sumit altáris. Per annos círciter octo, mínimo herbárum succo, earúmque parum reténto, et Communióne sacra, sustentáta est. Ad Communiónem altáris, quæ illi fere quotidiána fuit, quasi ad cæléstes núptias invitáta esset, summa cum alacritáte proficiscebátur. Cilício sub veste utebátur. Lectum sibi ex tábulis confécerat, atque in eo jacens brevíssimum capiébat somnum: raro enim ultra duas horas intérdiu noctúque dormiébat. Réliquum omne tempus vigilándo, orándo, prædicándo, ópera misericórdiæ agéndo consúmpsit. Spissis córdulis carnem suam macerávit. Dolóre cápitis pene assídue torquebátur. Fuit in ea Spíritus prophetíæ, et multa prædíxit ántequam fierent, et occultíssima revelávit. Rapiebátur sæpe a Spíritu, et in áere suspénsa divínis contemplatiónibus pascebátur: ádeo extra se acta, ut expúncta, percússaque nihil omníno sentíret: idque frequénter ei contingébat, dum diviníssima reficerétur Eucharístia.",
 "n": 1,
 "first": "2027-05-07",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Summis est enim Vígo Catharína efferénda láudibus: * Quóniam sanctíssimum vivéndi modum virginibus osténdit.",
+"n": 1,
+"first": "2027-02-04",
 "hour": "Matutinum"
 },
 {
@@ -8390,6 +8446,13 @@
 },
 {
 "kind": "t",
+"la": "Tristis est ánima mea.",
+"n": 1,
+"first": "2027-01-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Tu Vatis précibus curris alácriter: Monstras hebdómadum sacráta témpora, Quæ nos æthérei gérmine Príncipis Ditábunt bene gáudiis.",
 "n": 1,
 "first": "2027-04-07",
@@ -8502,7 +8565,7 @@
 },
 {
 "kind": "t",
-"la": "Ut et Pater vester, qui in cælis est, dimíttat vobis peccáta vestra. Dimíttite. De Epístola beáti Pauli Apóstoli ad Hebræos.",
+"la": "Ut et Pater vester, qui in cælis est, dimíttat vobis peccáta vestra.",
 "n": 1,
 "first": "2027-01-26",
 "hour": "Matutinum"
@@ -8519,6 +8582,13 @@
 "la": "Ut nos consepúlti cum eo, véteris hóminis exúviis depósitis, innocéntiæ síndone tegerémur.",
 "n": 1,
 "first": "2027-02-26",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Vagit infans inter arcta Cónditus præsépia: Membra pannis involúta Virgo mater álligat,",
+"n": 1,
+"first": "2027-03-05",
 "hour": "Matutinum"
 },
 {
@@ -8593,7 +8663,7 @@
 },
 {
 "kind": "t",
-"la": "Venit, inquit, Joseph ab Arimathæa nóbilis decúrio, qui et ipse erat exspéctans regnum Dei, et audácter introivit ad Pilátum, et pétiit corpus Jesu. Magnae quidem Joseph iste dignitátiss ad sæculum; sed majóris apud Deum mériti fuísse laudátur. Talem namque exsístere decébat eum, qui corpus Dómini sepelíret, qui et per justítiam meritórum tali ministério dignus esset, et per nobilitátem poténtiæ sæculáris facultátem posset obtinére ministrándi. Non enim quílibet ignótus aut medíocris ad præsidem accédere, et Crucíxi corpus póterat impetráre.",
+"la": "Venit, inquit, Joseph ab Arimathæa nóbilis decúrio, qui et ipse erat exspéctans regnum Dei, et audácter introivit ad Pilátum, et pétiit corpus Jesu. Magnae quidem Joseph iste dignitátis ad sæculum; sed majóris apud Deum mériti fuísse laudátur. Talem namque exsístere decébat eum, qui corpus Dómini sepelíret, qui et per justítiam meritórum tali ministério dignus esset, et per nobilitátem poténtiæ sæculáris facultátem posset obtinére ministrándi. Non enim quílibet ignótus aut medíocris ad præsidem accédere, et Crucíxi corpus póterat impetráre.",
 "n": 1,
 "first": "2027-02-26",
 "hour": "Matutinum"
@@ -8722,6 +8792,13 @@
 "la": "Vinea mea elécta, ego te plantávi, dicit Dóminus, et tu facta es mihi nimis amára: * Quia parásti crucem Salvatóri tuo.",
 "n": 1,
 "first": "2027-02-20",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Virginis sanctíssimæ Catharínæ Senénsis de Pœniténtia beáti Domínici, quæ Romæ ad súperos evolávit haud procul ab ecclésia sanctæ Maríæ super Minérvam, corpus húmili primum sepúlcro in ejúsdem cœmetério cónditum fuit. Sed cum ejus virtútum et prodigiórum fama longe latéque dimanáret, et populórum frequéntia in dies succrésceret, illud beátus Raymúndus Capuánus Ordinis Prædicatórum generális Magíster, ántea ipsi Vírgini a confessiónibus, in eámdem ecclésiam transférri et collocári fecit anno millésimo tercentésimo octuagésimo quinto. Deínde cum de illíus sanctitáte et cultus confirmatióne apud Apostólicam Sedem agerétur, sanctus Antoninus Minervitáni convéntus præféctus, anno millésimo quadringentésimo trigésimo, ut ipse scribit, a prióri loco ad sacéllum beátæ Maríæ a Rosário nuncupátæ tránstulit, atque ossa in sarcóphago áffabre exscúlpto collocávit, donec a Pio Secúndo, Vírgine Sanctórum albo insérta, sub altári repósita fuére, ubi usque ad annum millésimum octingentésimum quinquagésimum quintum quievérunt.",
+"n": 1,
+"first": "2027-02-04",
 "hour": "Matutinum"
 },
 {
