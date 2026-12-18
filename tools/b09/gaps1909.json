@@ -463,69 +463,14 @@
 },
 {
 "date": "2026-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Matutinum",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Laudes",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
+"day": "S. Silvéstri Papæ et Conf ~ Simplex",
 "hour": "Prima",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Tertia",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Sexta",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Nona",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
+"row": 11,
+"line": 8,
+"what": "Lectio de Evangelio (in præparatione).",
+"heading": "Lectio",
+"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
+"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
 },
 {
 "date": "2027-01-01",
@@ -8097,68 +8042,24 @@
 },
 {
 "date": "2027-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Matutinum",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Laudes",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
+"day": "S. Silvéstri Papæ et Conf ~ Simplex",
 "hour": "Prima",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
+"row": 10,
+"line": 2,
+"what": "Lectio de Martyrologio (in præparatione).",
+"heading": "Martyrologium",
+"before": "Kaléndis Januárii : Luna quarta.",
+"after": "Ad Pretiosa"
 },
 {
 "date": "2027-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Tertia",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Sexta",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-12-31",
-"day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Nona",
-"row": 0,
-"line": 0,
-"what": "Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.",
-"heading": "",
-"before": "",
-"after": ""
+"day": "S. Silvéstri Papæ et Conf ~ Simplex",
+"hour": "Prima",
+"row": 12,
+"line": 8,
+"what": "Lectio de Evangelio (in præparatione).",
+"heading": "Lectio",
+"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
+"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
 }
 ]

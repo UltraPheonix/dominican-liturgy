@@ -1260,6 +1260,291 @@
     "Ut digni efficiámur promissiónibus Christi."
    ],
    "note": "Read from the page images (vol. 1, v1 pdf 857-863 (book pp. 771-777)) by the page reader; letters and accents set beside the same texts of the 1924 Breviary and of the eye-read files, every difference read on the page image (18 Dec 2026). The memoriae of II Vespers are those printed at the head of the next day ('In I. Vesperis'), or in the Vespers themselves (29 Dec)."
+  },
+  "nat-1231": {
+   "title": "S. Silvéstri Papæ et Conf.",
+   "rank": "Simplex",
+   "pages": "v1 pdf 863-868 (book pp. 777-782)",
+   "oratio": "Da, quæsumus omnípotens Deus: ut beáti Silvéstri, Confessóris tui atque Pontíficis, veneránda solémnitas et devotiónem nobis áugeat, et salútem. Per Dóminum.",
+   "mat": {
+    "invit": "Confessórum Regem adorémus: * Qui cæléstis regni méritum et glóriam cóntulit sancto suo Silvéstro.",
+    "nants": [
+     [
+      "Beátus vir, qui in lege Dómini meditátur: volúntas ejus pérmanet die ac nocte, et ómnia quæcúmque fáciet, semper prosperabúntur.",
+      "Beátus iste Sanctus, qui confísus est in Dómino: prædicávit præcéptum Dómini, constitútus est in monte sancto ejus.",
+      "Tu es glória mea, tu es suscéptor meus Dómine: tu exáltas caput meum, et exaudísti me de monte sancto tuo."
+     ],
+     [
+      "Invocántem exaudívit Dóminus Sanctum suum: Dóminus exaudívit eum, et constítuit eum in pace.",
+      "Læténtur omnes, qui sperant in te Dómine: quóniam tu benedixísti justo, scuto bonæ voluntátis tuæ coronásti eum.",
+      "Dómine Dóminus noster, quam admirábile est nomen tuum in univérsa terra! quia glória et honóre coronásti Sanctum tuum, et constituísti eum super ópera mánuum tuárum."
+     ],
+     [
+      "Dómine, iste Sanctus habitábit in tabernáculo tuo: operátus est justítiam, requiéscet in monte sancto tuo.",
+      "Vitam pétiit a te, et tribuísti ei Dómine: glóriam et magnum decórem imposuísti super eum: posuísti in cápite ejus corónam de lápide pretióso.",
+      "Hic accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo: quia hæc est generátio quæréntium Dóminum."
+     ]
+    ],
+    "nvr": [
+     [
+      "Amávit eum Dóminus, et ornávit eum.",
+      "Stolam glóriæ índuit eum."
+     ],
+     [
+      "Justum dedúxit Dóminus per vias rectas.",
+      "Et osténdit illi regnum Dei."
+     ],
+     [
+      "Justus ut palma florébit in domo Dómini.",
+      "Sicut cedrus Líbani multiplicábitur."
+     ]
+    ],
+    "resp": {
+     "1": [
+      "Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam:",
+      "Intra in gáudium dómini tui.",
+      [
+       "Dómine quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum."
+      ],
+      [
+       "Intra.",
+       false
+      ]
+     ],
+     "2": [
+      "Justus germinábit sicut lílium,",
+      "Et florébit in ætérnum ante Dóminum.",
+      [
+       "Plantátus in domo Dómini, in átriis domus Dei nostri."
+      ],
+      [
+       "Et florébit.",
+       false
+      ]
+     ],
+     "3": [
+      "Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit angelórum:",
+      "Quóniam in hac peregrinatióne solo córpore constitútus, cogitatióne et aviditáte In illa ætérna pátria conversátus est.",
+      [
+       "Vínculis carnis absolútus, taléntum sibi créditum Dómino suo duplicátum reportávit."
+      ],
+      [
+       "Quóniam.",
+       "In illa ætérna pátria."
+      ]
+     ],
+     "4": [
+      "Magnificávit eum in conspéctu regum,",
+      "Et dedit illi corónam glóriæ.",
+      [
+       "Státuit illi testaméntum sempitérnum, et beatificávit illum in glória."
+      ],
+      [
+       "Et dedit illi.",
+       false
+      ]
+     ],
+     "5": [
+      "Amávit eum Dóminus, et ornávit eum: stolam glóriæ índuit eum,",
+      "Et ad portas Paradísi coronávit eum.",
+      [
+       "Induit eum Dóminus lorícam fídei, et ornávit eum."
+      ],
+      [
+       "Et ad portas Paradísi.",
+       false
+      ]
+     ],
+     "6": [
+      "Sancte Silvéster Christi Conféssor audi rogántes sérvulos:",
+      "Et impetrátam cælitus Tu defer indulgéntiam.",
+      [
+       "O sancte Silvéster sidus áureum, Dómini grátia, servórum gémitus sólita súscipe cleméntia."
+      ],
+      [
+       "Et impetrátam.",
+       "Tu defer indulgéntiam."
+      ]
+     ],
+     "7": [
+      "Justus ut palma florébit: sicut cedrus Líbani multiplicábitur: plantátus in domo Dómini,",
+      "In átriis domus Dei nostri florébit.",
+      [
+       "Glória, et divítiæ in domo ejus: et justítia ejus manet in sæculum sæculi."
+      ],
+      [
+       "In átriis.",
+       false
+      ]
+     ],
+     "8": [
+      "Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum:",
+      "Honestávit illum in labóribus, et complévit labóres illíus.",
+      [
+       "Immortális est enim memória illíus: quia apud Deum nota est, et apud hómines."
+      ],
+      [
+       "Honestávit illum.",
+       false
+      ]
+     ],
+     "9": [
+      "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris,",
+      "Et vos símiles homínibus exspectántibus dóminum suum Quando revertátur a núptiis.",
+      [
+       "Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit."
+      ],
+      [
+       "Et vos.",
+       "Quando."
+      ]
+     ]
+    },
+    "lessons": {
+     "1": "Nihil ergo nunc damnatiónis est iis, qui sunt in Christo Jesu: qui non secúndum carnem ámbulant. Lex enim spíritus vitæ in Christo Jesu liberávit me a lege peccáti et mortis. Nam quod impossíbile erat legi, in quo infirmabátur per carnem: Deus Fílium suum mittens in similitúdinem carnis peccáti, et de peccáto damnávit peccátum in carne, ut justificátio legis implerétur in nobis, qui non secúndum carnem ambulámus, sed secúndum spíritum.",
+     "2": "Qui enim secúndum carnem sunt: quæ carnis sunt, sápiunt. Qui vero secúndum spíritum sunt: quæ sunt spíritus, séntiunt. Nam prudéntia carnis, mors est: prudéntia autem spíritus, vita et pax. Quóniam sapiéntia carnis inimíca est Deo: legi enim Dei non est subjécta: nec enim potest. Qui autem in carne sunt, Deo placére non possunt.",
+     "3": "Vos autem in carne non estis, sed in spíritu: si tamen spíritus Dei hábitat in vobis. Si quis autem Spíritum Christi non habet: hic non est ejus. Si autem Christus in vobis est: corpus quidem mórtuum est propter peccátum, spíritus vero vivit propter justificatiónem. Quod si Spíritus ejus, qui suscitávit Jesum a mórtuis, hábitat in vobis: qui suscitávit Jesum Christum a mórtuis, vivificábit et mortália córpora vestra, propter inhabitántem Spíritum ejus in vobis.",
+     "4": "Silvester Románus, patre Rufíno, trigésimo ætátis anno Présbyter sanctæ Románæ Ecclésiæ creátus, cum in Melchíadis póstea locum successísset, a Constantíno imperatóre sanctórum Apostolórum Petri et Pauli præcéptis obtemperánte, dum in Sorácte monte latitáret, accersítus, eum, lepra perfúsum et ex infántium sánguine bálneum sibi paráre cogitántem, Baptísmo sanávit: atque ad propagándam Christi religiónem, exstrúctis públice templis, sacris imagínibus, donísque ac munéribus magnificentíssimis ab eo exornátis, inflammávit.",
+     "5": "Sub hoc Pontífice, legátis illíus præsidéntibus, Nicænum concílium, cui Constantínus intérfuit, advérsus impietátem Arii hábitum est, ab eóque, peténtibus univérsis Pátribus, confirmátum: et áliud Romæ, in quo considéntibus ducéntis octogínta quátuor Epíscopis, dénuo Aríus condemnátus est. A solo Epíscopo chrisma cónfici, baptizáti vérticem ungi, in líneo tantum velo sacrifícium altáris fíeri, síngulos Ordines ante altiórem gradum exercéri státuit: láicum clérico crimen inférre, clericúmve coram láico causam dícere vétuit, et ália multa fecit Ecclésiæ utília decréta.",
+     "6": "Sabbati ac Domínicæ diéi nómine reténto, réliquos hebdómadæ dies Férias appellári, ut jam ántea cœperant, vóluit: quo significarétur cléricos, ab omni aliárum rerum cura feriátos, uni Deo quotídie vacáre debére. Qui ex illis egérent cum copiósis conjúnxit; et ut sacris virgínibus ad victum necessária suppéterent provídit: insígni quoque in céteros páuperes benignitáte ac vitæ sanctitáte conspícuus. Vixit in pontificátu annos vigínti unum, menses decem, diem unum.",
+     "7": "Sancti Evangélii, fratres caríssimi, apérta vobis est léctio recitáta: sed ne alíquibus ipsa ejus planities alta fortásse videátur, eam sub brevitáte transcúrrimus: quátenus ejus exposítio ita nesciéntibus fiat cógnita, ut tamen sciéntibus non sit onerósa. Lumbórum nómine luxúria designátur, cum Dóminus dicit, Sint lumbi vestri præcíncti. Lumbos enim præcíngimus, cum carnis luxúriam per continéntiam coarctámus.",
+     "8": "Sed quia minus est mala non ágere, nisi étiam quisque stúdeat et bonis opéribus insudáre, prótinus ádditur: Et lucérnæ ardéntes in mánibus vestris. Lucérnas quippe ardéntes in mánibus tenémus, cum per bona ópera próximis nostris lucis exémpla demonstrámus. De quibus profécto opéribus Dóminus dicit: Lúceat lux vestra coram homínibus: ut vídeant ópera vestra bona, et gloríficent Patrem vestrum, qui in cælis est.",
+     "9": "Duo autem sunt, quæ jubéntur, et lumbos præcíngere, et lucérnas tenére: ut et mundítia sit castitátis in córpore, et lumen veritátis in operatióne. Redemptóri étenim nostro unum sine áltero nequáquam placére potest: si aut is, qui bona agit, adhuc luxúriæ inquinaménta non déserit; aut is, qui castitáte præéminet, necdum se per bona ópera exércet. Nec cástitas ergo magna est sine bono ópere, nec opus bonum est áliquid sine castitáte."
+    },
+    "lesson_heads": {
+     "1": "In I. Nocturno. De Epístola beáti Pauli Apóstoli ad Romános. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "In II. Nocturno. (Ex sincerioribus Actis ejus et Romano Breviario.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "In III. Nocturno. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 12.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum quando revertátur a núptiis. Et réliqua.",
+    "homily7": "Homilía sancti Gregórii Papæ. (Homil. 13. in Evang.)",
+    "hymn": "Iste Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per orbem,\nHódie lætus méruit secréta\nScándere cæli.\n\nQui pius, prudens, húmilis, pudícus,\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.\n\nOb sacrum cujus méritum frequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fúerint graváta,\nRestituúntur.\n\nUnde nunc noster chorus in honórem\nIpsíus hymnum canit hunc libénter:\nUt piis ejus précibus juvémur,\nOmne per ævum.\n\nSit salus illi, decus atque virtus,\nQui supra cæli résidens cacúmen,\nTótius mundi máchinam gubérnat\nTrinus et unus.\nAmen."
+   },
+   "laud": {
+    "ants": [
+     "Dómine quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum.",
+     "Beátus ille servus, quem cum vénerit Dóminus, et pulsáverit jánuam, invénerit vigilántem.",
+     "Fidélis servus et prudens, quem constítuit Dóminus super famíliam suam, ut det illis in témpore trítici mensúram.",
+     "Ecce vere Israelíta, in quo dolus non est.",
+     "Serve bone et fidélis intra in gáudium Dómini tui."
+    ],
+    "cap": [
+     "Eccli. 45.",
+     "Dilectus Deo et homínibus, cujus memória in benedictióne est: símilem illum fecit in glória sanctórum."
+    ],
+    "hymn": "Jesu Redémptor ómnium,\nCoróna confiténtium,\nIn hac die cleméntius\nNostris favéto précibus:\n\nTui sacri qua nóminis\nConféssor almus cláruit,\nCujus celébrat ánnua\nDevóta plebs solémnia.\n\nQui rite mundi gáudia\nHujus cadúca réspuens,\nCum ángelis cæléstibus\nLætus potítur præmiis.\n\nHujus benígnus ánnue\nNobis sequi vestígia:\nHujus precátu sérvulis\nDimítte noxam críminis.\n\nGloria tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen.",
+    "vr": [
+     "Justus germinábit sicut lílium.",
+     "Et florébit in ætérnum ante Dóminum."
+    ],
+    "bened": "Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.",
+    "commem": [
+     {
+      "title": "Memoria de Nativitate",
+      "ant": "Nésciens Mater Virgo virum péperit sine dolóre Salvatórem sæculórum: ipsum Regem angelórum sola Virgo lactábat úbere de cælo pleno.",
+      "vr": [
+       "Benedíctus qui venit in nómine Dómini.",
+       "Deus Dóminus, et illúxit nobis."
+      ],
+      "oratio": "Concede, quæsumus, omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Christum."
+     },
+     {
+      "title": "Memoria de S. Stephano",
+      "ant": "Ecce vídeo cælos apértos, et Jesum stantem a dextris Dei.",
+      "vr": [
+       "Coróna áurea super caput ejus.",
+       "Expréssa signo sanctitátis."
+      ],
+      "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus natalítia celebrámus, qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum. ℟. Amen."
+     },
+     {
+      "title": "Memoria de S. Joanne",
+      "ant": "Hic est discípulus ille, qui testimónium pérhibet de his: et scimus quia verum est testimónium ejus.",
+      "vr": [
+       "Annuntiavérunt ópera Dei.",
+       "Et facta ejus intellexérunt."
+      ],
+      "oratio": "Ecclesiam tuam Dómine benígnus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ illumináta doctrínis, ad dona pervéniat sempitérna. Per Christum."
+     },
+     {
+      "title": "Memoria de SS. Innocentibus",
+      "ant": "Heródes irátus occídit multos púeros in Béthlehem Judæ civitáte David.",
+      "vr": [
+       "Mirábilis Deus.",
+       "In Sanctis suis."
+      ],
+      "oratio": "Deus, cujus hodiérna die præcónium Innocéntes Mártyres, non loquéndo sed moriéndo, conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur. Per Dóminum."
+     }
+    ]
+   },
+   "prime": {
+    "resp": "Jesu Christe.",
+    "vr": [
+     "Qui natus es de Vírgine María."
+    ]
+   },
+   "terce": {
+    "cap": [
+     "Eccli. 45.",
+     "Dilectus Deo et homínibus, cujus memória in benedictióne est: símilem illum fecit in glória sanctórum."
+    ],
+    "resp": [
+     "Amávit eum Dóminus, et ornávit eum,",
+     "Allelúia, allelúia.",
+     "Stolam glóriæ induit eum.",
+     "Allelúia.",
+     "Amávit eum."
+    ],
+    "vr": [
+     "Justum dedúxit Dóminus per vias rectas.",
+     "Et osténdit illi regnum Dei."
+    ]
+   },
+   "sext": {
+    "cap": [
+     "Eccli. 39.",
+     "Justus cor suum tradet ad vigilándum dilúculo ad Deum, qui fecit illum, et in conspéctu Altíssimi deprecábitur."
+    ],
+    "resp": [
+     "Justum dedúxit Dóminus per vias rectas,",
+     "Allelúia, allelúia.",
+     "Et osténdit illi regnum Dei.",
+     "Allelúia.",
+     "Justum."
+    ],
+    "vr": [
+     "Justus ut palma florébit in domo Dómini.",
+     "Sicut cedrus Líbani multiplicábitur."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Sap. 10.",
+     "Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum: honestávit illum in labóribus, et complévit labóres illíus."
+    ],
+    "resp": [
+     "Justus ut palma florébit in domo Dómini,",
+     "Allelúia, allelúia.",
+     "Sicut cedrus Líbani multiplicábitur.",
+     "Allelúia.",
+     "Justus."
+    ],
+    "vr": [
+     "Justus germinábit sicut lílium.",
+     "Et florébit in ætérnum ante Dóminum."
+    ]
+   },
+   "al": [
+    "Ora pro nobis beáte Silvéster.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ],
+   "note": "From s_decfeb.json (read from the page images, v1 pdf 863-868). Matins as the page orders: \"Quæ infra notata non sunt dicantur de Communi unius Confessoris, pag. 68*\" (v1 pdf 1373-1385, eye-read), with \"Silvéster\" (vocative, as printed in the ℣. and Magnificat antiphon) and \"Silvéstro\" (dative) for N.; \"IN III. NOCTURNO. Homilia in Evangelium Sint lumbi., ut in Communi unius Confessoris non Pontificis, pag. 83*\" (v1 pdf 1389-1390). Simplex: no II Vespers; the Vespers of 31 Dec are I Vespers of the Circumcision."
   }
  }
 }

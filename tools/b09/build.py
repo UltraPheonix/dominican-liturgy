@@ -2280,8 +2280,9 @@ def sec_comms9(lst, d, inv=None):
             if t.startswith('Si vero') and inv.day != 12: continue
         out.append(c)
     return out
-NATSS9 = ('nat-1226', 'nat-1227', 'nat-1228', 'nat-1229')     # the saints of the Christmas octave as vol. 1 prints them (fix/tempora_nat3.json)
-NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 33, 44], [46, 60, 63], [74, 96, 98]], 'nat-1228': [[1, 2, 7], [8, 10, 14], [23, 24, 71]], 'nat-1229': [[1, 2, 3], [4, 5, 8], [10, 14, 20]],   # 'Psalmi de Communi unius Martyris, pag. 39*' (v1 pdf 835); 'de Communi Apostolorum, pag. 27*' (pdf 841)
+NATSS9 = ('nat-1226', 'nat-1227', 'nat-1228', 'nat-1229', 'nat-1231')     # the saints of the Christmas octave as vol. 1 prints them (fix/tempora_nat3.json)
+NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 33, 44], [46, 60, 63], [74, 96, 98]], 'nat-1228': [[1, 2, 7], [8, 10, 14], [23, 24, 71]], 'nat-1229': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1231': [[1, 2, 3], [4, 5, 8], [14, 20, 23]],   # Commune unius Confessoris Pontificis, Psalmi 1-23 (v1 pdf 1374-1379)
+             # 'Psalmi de Communi unius Martyris, pag. 39*' (v1 pdf 835); 'de Communi Apostolorum, pag. 27*' (pdf 841)
            'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [None, 47, None], [95, 96, 97]],
            'nat-0106': [[28, 45, 46], [65, 71, 85], [94, 95, 96]], 'nat-0113': [[28, 45, 46], [65, 71, 85], [86, 95, 96]],
            'nat-inv': [[8, 18, 44], [47, 49, 71], [81, 97, 98]]}
@@ -2400,7 +2401,7 @@ def vespers_compl9(d, ss, kk, e, w):
     vc = list(sec_comms9(V2.get('commem'), d, inv_date9(d.year))) + comm_for9(e, 'v2', d)
     if kk == 'nat-1225':
         V = vesp2_9(d, ss, e, kk, [[109], [110], [111], [129], [131]], ants=V2.get('ants'), alle=False, comms=vc, cap_from=e.get('v1'))
-    elif kk in NATSS9:     # 'AD II. VESPERAS. Psalmi et Antiphonæ de Nativitate, pag. 214.' (v1 pdf 840, 846)
+    elif kk in NATSS9 and kk != 'nat-1231':     # (31 Dec, Simplex: 'no II Vespers'; I Vespers of the Circumcision) 'AD II. VESPERAS. Psalmi et Antiphonæ de Nativitate, pag. 214.' (v1 pdf 840, 846)
         V = vesp2_9(d, ss, e, kk, [[109], [110], [111], [129], [131]], ants=g9(VT9['nat-1225'], 'v2', 'ants'), alle=False, comms=comm_for9(e, 'v2', d))
     elif kk == 'nat-1230':
         V = [lib_row('incipit', lambda t, l: laus(t, l, ss))] + psalm_rows([[109], [110], [111], [129], [131]], g9(VT9['nat-1225'], 'v2', 'ants'))

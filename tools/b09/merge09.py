@@ -10,6 +10,14 @@ for ds in sys.argv[2:]:
         for r in rows:
             for k in r:
                 if k: B[k] = S.get('b', {}).get(k) or C[k]
+    HS = os.environ.get('M9_HOURS')   # only these Hours (comma list), the others kept as they are
+    if HS:
+        HS = HS.split(','); keep = {h: r for h, r in D['h'].items() if h not in HS}
+        for h, rows in keep.items():
+            for r in rows:
+                for k in r:
+                    if k and k in D['b']: B[k] = D['b'][k]
+        S['h'] = {h: (S['h'][h] if h in HS else D['h'][h]) for h in list(D['h'])}
     D['h'] = S['h']; D['t'] = S['t']; D['b'] = B
     if 'tv' in S: D['tv'] = S['tv']
     json.dump(D, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); print(ds, D['t'], sum(len(v) for v in D['h'].values()), 'rows')
