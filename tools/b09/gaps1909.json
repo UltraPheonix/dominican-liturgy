@@ -176,39 +176,6 @@
 "after": "Canticum: Magnificat"
 },
 {
-"date": "2026-11-25",
-"day": "S. Catharínæ Virg. et Mart. ~ Totum Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-11-25",
-"day": "S. Catharínæ Virg. et Mart. ~ Totum Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-11-25",
-"day": "S. Catharínæ Virg. et Mart. ~ Totum Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
 "date": "2026-11-28",
 "day": "Dies infra Octavam S. Catharínæ Virg. et Mart. ~ Infra Octavam Simplicem",
 "hour": "Matutinum",
@@ -229,50 +196,6 @@
 "heading": "Lectio ij",
 "before": "℟. Amen.",
 "after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2026-11-28",
-"day": "Dies infra Octavam S. Catharínæ Virg. et Mart. ~ Infra Octavam Simplicem",
-"hour": "Matutinum",
-"row": 19,
-"line": 5,
-"what": "Lectio (in præparatione).",
-"heading": "Lectio iij",
-"before": "℟. Amen.",
-"after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2026-11-30",
-"day": "S. Andréæ Apóstoli ~ Totum Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-11-30",
-"day": "S. Andréæ Apóstoli ~ Totum Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2026-11-30",
-"day": "S. Andréæ Apóstoli ~ Totum Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
 },
 {
 "date": "2026-12-05",
@@ -878,17 +801,6 @@
 "heading": "Martyrologium",
 "before": "Sextodécimo Kaléndas Februárii : Luna nona.",
 "after": "Ad Pretiosa"
-},
-{
-"date": "2027-01-18",
-"day": "Cáthedra Romána S. Petri ~ Duplex",
-"hour": "Matutinum",
-"row": 3,
-"line": 3,
-"what": "Hymnus (in præparatione).",
-"heading": "Hymnus",
-"before": "Hymnum inchoant in Duplicibus et supra duo Cantores, alias unus; et dicitur alte",
-"after": "In I Nocturno"
 },
 {
 "date": "2027-01-18",
@@ -1626,28 +1538,6 @@
 "heading": "Capitulum",
 "before": "",
 "after": "Oratio"
-},
-{
-"date": "2027-02-21",
-"day": "Dominica II in Quadragesima ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Vespera",
-"row": 8,
-"line": 3,
-"what": "Hymnus (in præparatione).",
-"heading": "Hymnus",
-"before": "Hymnum inchoant in Duplicibus et supra duo Cantores, alias unus; et dicitur alte",
-"after": "Versiculum in Duplicibus et Totis Duplicibus dicunt duo, in medio chori; alias V"
-},
-{
-"date": "2027-02-22",
-"day": "Cáthedra Antiochéna S. Petri ~ Duplex",
-"hour": "Matutinum",
-"row": 3,
-"line": 3,
-"what": "Hymnus (in præparatione).",
-"heading": "Hymnus",
-"before": "Hymnum inchoant in Duplicibus et supra duo Cantores, alias unus; et dicitur alte",
-"after": "In I Nocturno"
 },
 {
 "date": "2027-02-26",
@@ -2640,17 +2530,6 @@
 "after": "Tu autem, Dómine, miserére nostri."
 },
 {
-"date": "2027-04-12",
-"day": "Dies infra Octavam S. Vincéntii O.P. ~ Infra Octavam Simplicem",
-"hour": "Matutinum",
-"row": 13,
-"line": 5,
-"what": "Lectio (in præparatione).",
-"heading": "Lectio iij",
-"before": "℟. Amen.",
-"after": "Tu autem, Dómine, miserére nostri."
-},
-{
 "date": "2027-04-13",
 "day": "B. Margarítæ de Castéllo Virg. O.P. ~ Duplex",
 "hour": "Vespera",
@@ -3562,17 +3441,6 @@
 "heading": "Capitulum",
 "before": "",
 "after": ""
-},
-{
-"date": "2027-04-21",
-"day": "B. Bartholomǽi Mart. O.P. ~ Duplex",
-"hour": "Matutinum",
-"row": 9,
-"line": 7,
-"what": "Lectio (in præparatione).",
-"heading": "Lectio j",
-"before": "℟. Amen.",
-"after": "Tu autem, Dómine, miserére nostri."
 },
 {
 "date": "2027-04-22",
@@ -4598,17 +4466,6 @@
 "after": "Te Deum"
 },
 {
-"date": "2027-05-18",
-"day": "Feria Tertia [infra Hebdomadam Pentecostes] ~ Proprium de Tempore",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
 "date": "2027-05-19",
 "day": "Feria Quarta [infra Hebdomadam Pentecostes] ~ Proprium de Tempore",
 "hour": "Matutinum",
@@ -5027,72 +4884,6 @@
 "after": "Ad Pretiosa"
 },
 {
-"date": "2027-06-29",
-"day": "SS. Petri et Pauli Apostolórum ~ Totum Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-06-29",
-"day": "SS. Petri et Pauli Apostolórum ~ Totum Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-06-29",
-"day": "SS. Petri et Pauli Apostolórum ~ Totum Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-06-30",
-"day": "Commemorátio S. Pauli Apóstoli ~ Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-06-30",
-"day": "Commemorátio S. Pauli Apóstoli ~ Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-06-30",
-"day": "Commemorátio S. Pauli Apóstoli ~ Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
 "date": "2027-07-04",
 "day": "Dies infra Octavam SS. Petri et Pauli Apostolórum ~ Infra Octavam Solemnem",
 "hour": "Matutinum",
@@ -5212,72 +5003,6 @@
 "heading": "Lectio iij",
 "before": "℟. Amen.",
 "after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2027-07-06",
-"day": "Octava SS. Petri et Pauli Apostolórum ~ Solemnis",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-07-06",
-"day": "Octava SS. Petri et Pauli Apostolórum ~ Solemnis",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-07-06",
-"day": "Octava SS. Petri et Pauli Apostolórum ~ Solemnis",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-07-09",
-"day": "SS. Joánnis O.P. et Sociórum MM. ~ Totum Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-07-09",
-"day": "SS. Joánnis O.P. et Sociórum MM. ~ Totum Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-07-09",
-"day": "SS. Joánnis O.P. et Sociórum MM. ~ Totum Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
 },
 {
 "date": "2027-07-12",
@@ -5564,17 +5289,6 @@
 "heading": "Memoria de Octava S. Rosæ a Lima O.P.",
 "before": "℟. Amen.",
 "after": "Conclusio"
-},
-{
-"date": "2027-09-17",
-"day": "Impréssio Stigmatum S. Francísci ~ Duplex",
-"hour": "Prima",
-"row": 12,
-"line": 8,
-"what": "Lectio de Evangelio (in præparatione).",
-"heading": "Lectio",
-"before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
-"after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
 },
 {
 "date": "2027-10-02",
@@ -6070,72 +5784,6 @@
 "heading": "Hymnus",
 "before": "",
 "after": "Canticum: Magnificat"
-},
-{
-"date": "2027-11-25",
-"day": "S. Catharínæ Virg. et Mart. ~ Totum Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-11-25",
-"day": "S. Catharínæ Virg. et Mart. ~ Totum Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-11-25",
-"day": "S. Catharínæ Virg. et Mart. ~ Totum Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-11-30",
-"day": "S. Andréæ Apóstoli ~ Totum Duplex",
-"hour": "Tertia",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-11-30",
-"day": "S. Andréæ Apóstoli ~ Totum Duplex",
-"hour": "Sexta",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
-},
-{
-"date": "2027-11-30",
-"day": "S. Andréæ Apóstoli ~ Totum Duplex",
-"hour": "Nona",
-"row": 5,
-"line": 7,
-"what": "Responsorium (in præparatione).",
-"heading": "Capitulum",
-"before": "",
-"after": ""
 },
 {
 "date": "2027-12-06",

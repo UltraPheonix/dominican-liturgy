@@ -1680,20 +1680,20 @@
   "note": "Hymnus Jam bone pastor., ut in j. Vesperis (v2 pdf 717-718): the I Vespers hymn of the same day, eye-checked (s_aug), with 'per ætérna sæcula' and no full stop before Amen, as printed."
  },
  "2027-02-22|Matutinum|3|3": {
-  "la": "Jam bone Pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo cláudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
+  "la": "Jam bone Pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo claudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
   "vol": 1,
   "page": "",
   "pdf": 1017,
-  "checked": "unchecked",
-  "note": "Hymn printed at Matins of the day (v1 pdf 1017), from the machine reading: drop capitals restored (J, V, Q, S) and the accents of 'víncula' and 'cláudis' as in the eye-checked printing of the same hymn on 1 August (v2 p. 635); punctuation as machine-read, which differs from 1 August ('In unitáte cui', 'modo per', 'sæcula. Amen.'). Check on the image."
+  "checked": "image",
+  "note": "Hymn printed at Matins of the day (v1 pdf 1017), from the machine reading: drop capitals restored (J, V, Q, S) and the accents of 'víncula' and 'cláudis' as in the eye-checked printing of the same hymn on 1 August (v2 p. 635); punctuation as machine-read, which differs from 1 August ('In unitáte cui', 'modo per', 'sæcula. Amen.'). Check on the image. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-01-18|Matutinum|3|3": {
-  "la": "Jam bone pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo cláudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
+  "la": "Jam bone pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo claudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
   "vol": 1,
   "page": "",
   "pdf": 911,
-  "checked": "unchecked",
-  "note": "Hymnus Jam bone pastor., ut in j. Vesperis (v1 pdf 912); the I Vespers hymn (v1 pdf 911), from the machine reading, which is badly broken here: drop capitals and torn words restored as in the eye-checked printing on 1 August (v2 p. 635); punctuation as machine-read ('potéstas atque', 'cui manet', 'modo per'). Check on the image."
+  "checked": "image",
+  "note": "Hymnus Jam bone pastor., ut in j. Vesperis (v1 pdf 912); the I Vespers hymn (v1 pdf 911), from the machine reading, which is badly broken here: drop capitals and torn words restored as in the eye-checked printing on 1 August (v2 p. 635); punctuation as machine-read ('potéstas atque', 'cui manet', 'modo per'). Check on the image. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-01-25|Matutinum|3|3": {
   "la": "Doctor egrégie Paule mores ínstrue,<br> Et mente polum nos transférre sátage:<br> Donec perféctum largiátur plénius,<br> Evacuáto quod ex parte gérimus.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas atque jubilátio,<br> In unitáte, cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
@@ -1732,24 +1732,24 @@
   "vol": 2,
   "page": "",
   "pdf": 1095,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2026-11-25|Sexta|5|7": {
   "la": "<r>℟.br.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℣.</r> Inténde, próspere procéde, et regna.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 1095,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2026-11-25|Nona|5|7": {
   "la": "<r>℟.br.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℣.</r> Deus in médio ejus, non commovébitur.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 1095,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2026-11-28|Tertia|5|5": {
   "la": "<r>℟.br.</r> Diffúsa est grátia * In lábiis tuis.\n<r>℟.</r> Diffúsa est grátia * In lábiis tuis.\n<r>℣.</r> Proptérea benedíxit te Deus in ætérnum.\n<r>℟.</r> In lábiis tuis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Diffúsa est grátia * In lábiis tuis.",
@@ -1780,24 +1780,24 @@
   "vol": 2,
   "page": "1026",
   "pdf": 1108,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2026-11-30|Sexta|5|7": {
   "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
   "vol": 2,
   "page": "1026",
   "pdf": 1108,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2026-11-30|Nona|5|7": {
   "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
   "vol": 2,
   "page": "1026",
   "pdf": 1108,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-02-11|Tertia|5|5": {
   "la": "<r>℟.br.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.\n<r>℣.</r> Intercéde pro nobis ad Dóminum Deum nostrum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia.",
@@ -1876,48 +1876,48 @@
   "vol": 2,
   "page": "54",
   "pdf": 636,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-06-29|Sexta|5|7": {
   "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
   "vol": 2,
   "page": "54",
   "pdf": 636,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-06-29|Nona|5|7": {
   "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
   "vol": 2,
   "page": "54",
   "pdf": 636,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 636); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-06-30|Tertia|5|5": {
   "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 643,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-06-30|Sexta|5|7": {
   "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 643,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-06-30|Nona|5|7": {
   "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 643,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 643); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-07-04|Tertia|5|7": {
   "la": "<r>℟.br.</r> In omnem terram * Exívit sonus eórum.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Exívit sonus eórum.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.",
@@ -1948,48 +1948,48 @@
   "vol": 2,
   "page": "584",
   "pdf": 666,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-07-06|Sexta|5|7": {
   "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
   "vol": 2,
   "page": "584",
   "pdf": 666,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-07-06|Nona|5|7": {
   "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
   "vol": 2,
   "page": "584",
   "pdf": 666,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 666); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-07-09|Tertia|5|5": {
   "la": "<r>℟.br.</r> Lætámini in Dómino, et exsultáte justi, * Allelúia, allelúia.\n<r>℟.</r> Lætámini in Dómino, et exsultáte justi, * Allelúia, allelúia.\n<r>℣.</r> Et gloriámini omnes recti corde.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Lætámini in Dómino, et exsultáte justi, * Allelúia, allelúia.",
   "vol": 2,
   "page": "2",
   "pdf": 675,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 675); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 675); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-07-09|Sexta|5|7": {
   "la": "<r>℟.br.</r> Exsúltent justi in conspéctu Dei, * Allelúia, allelúia.\n<r>℟.</r> Exsúltent justi in conspéctu Dei, * Allelúia, allelúia.\n<r>℣.</r> Et delecténtur in lætítia.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Exsúltent justi in conspéctu Dei, * Allelúia, allelúia.",
   "vol": 2,
   "page": "2",
   "pdf": 675,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 675); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 675); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-07-09|Nona|5|7": {
   "la": "<r>℟.br.</r> Justi autem in perpétuum vivent, * Allelúia, allelúia.\n<r>℟.</r> Justi autem in perpétuum vivent, * Allelúia, allelúia.\n<r>℣.</r> Et apud Dóminum est merces eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Justi autem in perpétuum vivent, * Allelúia, allelúia.",
   "vol": 2,
   "page": "594",
   "pdf": 676,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 676); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 676); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-08-01|Tertia|5|7": {
   "la": "<r>℟.br.</r> In omnem terram * Exívit sonus eórum.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Exívit sonus eórum.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram * Exívit sonus eórum.",
@@ -2092,48 +2092,48 @@
   "vol": 2,
   "page": "",
   "pdf": 1095,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-11-25|Sexta|5|7": {
   "la": "<r>℟.br.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.\n<r>℣.</r> Inténde, próspere procéde, et regna.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Spécie tua et pulchritúdine tua, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 1095,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-11-25|Nona|5|7": {
   "la": "<r>℟.br.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.\n<r>℣.</r> Deus in médio ejus, non commovébitur.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Adjuvábit eam Deus vultu suo, * Allelúia, allelúia.",
   "vol": 2,
   "page": "",
   "pdf": 1095,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1095); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-11-30|Tertia|5|7": {
   "la": "<r>℟.br.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.\n<r>℣.</r> Et in fines orbis terræ verba eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In omnem terram exívit sonus eórum, * Allelúia, allelúia.",
   "vol": 2,
   "page": "1026",
   "pdf": 1108,
-  "checked": "unchecked",
-  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Tertia as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-11-30|Sexta|5|7": {
   "la": "<r>℟.br.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.\n<r>℣.</r> Mémores erunt nóminis tui Dómine.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Constítues eos príncipes super omnem terram, * Allelúia, allelúia.",
   "vol": 2,
   "page": "1026",
   "pdf": 1108,
-  "checked": "unchecked",
-  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Sexta as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-11-30|Nona|5|7": {
   "la": "<r>℟.br.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.\n<r>℣.</r> Nimis confortátus est principátus eórum.\n<r>℟.</r> Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia.",
   "vol": 2,
   "page": "1026",
   "pdf": 1108,
-  "checked": "unchecked",
-  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen."
+  "checked": "image",
+  "note": "Short responsory at Nona as the day's own page prints it, with Allelúia (v2 pdf 1108); words and accents from the eye-checked Common, which has the same words; page image not yet seen. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-10-04|Laudes|11|5": {
   "la": "Orémus.\nDeus cujus Unigénitus per vitam, mortem et resurrectiónem suam nobis salútis ætérnæ præmia comparávit: concéde, quæsumus, ut hæc Mystéria sanctíssimo Rosário beátæ Maríæ Vírginis recoléntes et imitémur quod cóntinent, et quod promíttunt assequámur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
@@ -2592,12 +2592,12 @@
   "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: Conversion of S. Paul: the hymn Doctor egrégie is printed at I Vespers (v1 pdf 940) and II Vespers takes it again (pdf 945)."
  },
  "2027-02-21|Vespera|8|3": {
-  "la": "Jam bone Pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo cláudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
+  "la": "Jam bone Pastor Petre clemens áccipe<br> Vota precántum, et peccáti víncula<br> Resólve, tibi potestáte trádita,<br> Qua cunctis cælum verbo claudis, áperis.\n\nSit Trinitáti sempitérna glória,<br> Honor, potéstas, atque jubilátio,<br> In unitáte cui manet impérium,<br> Ex tunc, et modo per ætérna sæcula.\nAmen.",
   "vol": 1,
   "page": "",
   "pdf": 1017,
-  "checked": "unchecked",
-  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: Chair of S. Peter at Antioch: \"Hymnus Jam bone pastor., ut infra ad Matutinum\" at I Vespers (v1 pdf 1017)."
+  "checked": "image",
+  "note": "Vespers hymn, the same text as filled for the Office's Matins hymn: Chair of S. Peter at Antioch: \"Hymnus Jam bone pastor., ut infra ad Matutinum\" at I Vespers (v1 pdf 1017). Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-02-23|Vespera|7|3": {
   "la": "Exsúltet cælum láudibus,<br> Resúltet terra gáudiis:<br> Apostolórum glóriam<br> Sacra canunt solémnia.\n\nVos sæcli justi júdices<br> Et vera mundi lúmina<br> Votis precámur córdium,<br> Audíte preces súpplicum.\n\nQui cælum verbo cláuditis,<br> Serásque ejus sólvitis,<br> Nos a peccátis ómnibus<br> Sólvite jussu, quæsumus.\n\nQuorum præcépto súbditur<br> Salus, et languor ómnium,<br> Sanáte ægros móribus,<br> Nos reddéntes virtútibus.\n\nUt cum Judex advénerit<br> Christus in fine sæculi,<br> Nos sempitérni gáudii<br> Fáciat esse cómpotes.\n\nDeo Patri sit glória,<br> Ejúsque soli Fílio<br> Cum Spíritu Paráclito,<br> Et nunc, et in perpétuum.\nAmen.",
@@ -3148,8 +3148,8 @@
   "vol": 2,
   "page": "791-793",
   "pdf": 875,
-  "checked": "unchecked",
-  "note": "Gospel at Prime is the Gospel of the day (\"De Evangelio occurrente\", p. 300), as the builder writes it on other days: the Matins Gospel of Impréssio Stigmatum S. Francísci (lesson vij, v2 pdf 873-875 (book pp. 791-793)), eye-checked text, without \"Et réliqua\". The machine reading of the heading (v2 pdf 875) gives \"Cap. 15.\"; the page image should confirm the chapter."
+  "checked": "image",
+  "note": "Gospel at Prime is the Gospel of the day (\"De Evangelio occurrente\", p. 300), as the builder writes it on other days: the Matins Gospel of Impréssio Stigmatum S. Francísci (lesson vij, v2 pdf 873-875 (book pp. 791-793)), eye-checked text, without \"Et réliqua\". The machine reading of the heading (v2 pdf 875) gives \"Cap. 15.\"; the page image should confirm the chapter. Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-11-11|Prima|12|8": {
   "la": "<r>Secúndum Lucam. Cap. 11.</r>\nIn illo témpore: Dixit Jesus discipulis suis: Nemo lucérnam accéndit, et in abscóndito ponit, neque sub módio: sed supra candelábrum, ut qui ingrediúntur, lumen vídeant. Tu autem Dómine miserére nostri.\n<r>℟.</r> Deo grátias.",
@@ -3864,12 +3864,12 @@
   "note": "Gospel at Prime is the Gospel of the day (\"De Evangelio occurrente\", p. 300): the Gospel that opens this feria's Matins, Lectio j. Cap. 3 (v1 pdf 657). Machine reading, plain misreadings corrected (e.g. \"Pharisiei\", \"Jerásalem\"); accents not seen on the image; without \"Et réliqua\"."
  },
  "2027-05-18|Prima|12|8": {
-  "la": "<r>Secúndum Joánnem. Cap. 10.</r>\nIn illo témpore: Dixit Jesus Pharisæis: Amen, amen dico vobis: qui non intrat per óstium in ovile óvium, sed ascéndit aliunde: ille fur est, et latro. Qui autem intrat per óstium, pastor est óvium. Tu autem Dómine miserére nostri.\n<r>℟.</r> Deo grátias.",
+  "la": "<r>Secúndum Joánnem. Cap. 10.</r>\nIn illo témpore: Dixit Jesus Pharisæis: Amen, amen dico vobis: qui non intrat per óstium in ovile óvium, sed ascéndit aliúnde: ille fur est, et latro. Qui autem intrat per óstium, pastor est óvium. Tu autem Dómine miserére nostri.\n<r>℟.</r> Deo grátias.",
   "vol": 1,
   "page": "",
   "pdf": "659",
-  "checked": "unchecked",
-  "note": "Gospel at Prime is the Gospel of the day (\"De Evangelio occurrente\", p. 300): the Gospel that opens this feria's Matins, Lectio j. Cap. 10 (v1 pdf 659). Machine reading, plain misreadings corrected (e.g. \"Pharisiei\", \"Jerásalem\"); accents not seen on the image; without \"Et réliqua\"."
+  "checked": "image",
+  "note": "Gospel at Prime is the Gospel of the day (\"De Evangelio occurrente\", p. 300): the Gospel that opens this feria's Matins, Lectio j. Cap. 10 (v1 pdf 659). Machine reading, plain misreadings corrected (e.g. \"Pharisiei\", \"Jerásalem\"); accents not seen on the image; without \"Et réliqua\". Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-05-19|Prima|12|8": {
   "la": "<r>Secúndum Joánnem. Cap. 6.</r>\nIn illo témpore: Dixit Jesus turbis Judæórum: Nemo potest venire ad me, nisi Pater, qui misit me, tráxerit eum. Tu autem Dómine miserére nostri.\n<r>℟.</r> Deo grátias.",
@@ -4064,12 +4064,12 @@
   "note": "Octave of SS. Peter and Paul as printed in vol. 2 (p. 581, pdf 663): \"In tribus Nocturnis Psalmi, Antiphonæ et Versiculi de Communi Apostolorum, pag. 27*\". First-Nocturn versicle of the Common of Apostles as eye-checked."
  },
  "2026-11-28|Matutinum|19|5": {
-  "la": "Hódie, fratres carissimi, virginále nobis decus illuxit, quod nostræ memóriæ divinæ virtutis victóriam renovávit. Porro quanto fragilior sexus, quanto infirmius vásculum, quod repórtat ex hoste triúmphum; tanto majóri diábolus oppróbrio confusiónis induitur, tanto mirabílior Deus in Sanctis agnóscitur, tanto étiam rex Mártyrum Christus in propugnatricibus suis jucundius delectátur. Hinc est quod Salvátor noster, in hujus mundi campum potestátes aéreas debellaturus advéniens, non elégit rhétores et philósophos, sed símplices ac ignáros: talibusque versuta mundánæ sapiéntiæ arguménta convíncit.",
+  "la": "Hódie, fratres caríssimi, virginále nobis decus illúxit, quod nostræ memóriæ divinæ virtútis victóriam renovávit. Porro quanto fragílior sexus, quanto infírmius vásculum, quod repórtat ex hoste triúmphum; tanto majóri diábolus oppróbrio confusiónis indúitur, tanto mirabílior Deus in Sanctis agnóscitur, tanto étiam rex Mártyrum Christus in propugnatrícibus suis jucúndius delectátur. Hinc est quod Salvátor noster, in hujus mundi campum potestátes aéreas debellatúrus advéniens, non elégit rhétores et philósophos, sed símplices ac ignáros: talibúsque versúta mundánæ sapiéntiæ arguménta convincit.",
   "vol": 2,
   "page": 1014,
   "pdf": 1096,
-  "checked": "unchecked",
-  "note": "Day within the Octave of S. Catherine (v2 p. 1014, pdf 1096): \"Lectio tertia Sermo sancti Petri Damiáni. Hódie fratres caríssimi.\" Machine reading with plain misreadings fixed (drop capital, æ, broken words)."
+  "checked": "image",
+  "note": "Day within the Octave of S. Catherine (v2 p. 1014, pdf 1096): \"Lectio tertia Sermo sancti Petri Damiáni. Hódie fratres caríssimi.\" Machine reading with plain misreadings fixed (drop capital, æ, broken words). Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2026-12-05|Matutinum|19|4": {
   "la": "<r>Benedictio.</r> Oret voce pia pro nobis Virgo María.\n<r>℟.</r> Amen.",
@@ -4128,12 +4128,12 @@
   "note": "First day kept of the Octave of S. Vincent in Paschaltide (12 April 2027; the days before carry other feasts). Rubric v1 p. 1074-1075 (pdf 1160-1161): \"Super Psalmos una tantum Antiphona (scilicet prima die Ana Atténtam.)\" with Alleluia, and \"Prima die infra Octavam erit tertia Lectio Evangélico muneri, ut pag. 1065.\" Antiphon with Alleluia as printed for the Octave day, v1 p. 1076 (pdf 1162), machine reading."
  },
  "2027-04-12|Matutinum|13|5": {
-  "la": "Evangélico múneri ab infántia præludere visus est beátus Vincéntius. Decénnis quippe, convocátis puérulis, in editiórem locum conscéndens, quæ a concionatóribus audíerat, voce gestuque reddébat: eos subínde rogans num aptus concionátor ipsis futurus viderétur. Divínum plane futurórum omen! Iis fuit naturæ et grátiæ dótibus præditus, quæ virum apostólicum máxime déceant. Mens illi vívida, memória tenax, sonóra vox, extérior córporis forma compósita. Non ei pompáticus sermo, non tínnulis eloquéntiæ módulis aures demulcens, sed mentes divína quadam energía rápiens. Nihil conciónibus ejus humánæ sapiéntiæ admístum, nihil ex profánis et sæculáribus disciplinis petitum: sed sanctórum Patrum ac divinárum præsértim Scripturárum oráculis evangélicæ veritáti robur addébat. Iter ad habéndas conciónes agens, unicam secum Scripturam sacram, quam totam pene ab adolescéntia memóriæ defíxerat, deférre solébat; atque, ut inquiébat, unus ei liber ille bibliothécæ loco erat.",
+  "la": "Evangélico múneri ab infántia prælúdere visus est beátus Vincéntius. Decénnis quippe, convocátis puérulis, in editiórem locum conscéndens, quæ a concionatóribus audíerat, voce gestúque reddébat: eos subínde rogans num aptus concionátor ipsis futúrus viderétur. Divínum plane futurórum omen! Iis fuit natúræ et grátiæ dótibus præditus, quæ virum apostólicum máxime déceant. Mens illi vívida, memória tenax, sonóra vox, extérior córporis forma compósita. Non ei pompáticus sermo, non tínnulis eloquéntiæ módulis aures demúlcens, sed mentes divína quadam energía rápiens. Nihil conciónibus ejus humánæ sapiéntiæ admístum, nihil ex profánis et sæculáribus disciplínis petítum: sed sanctórum Patrum ac divinárum præsértim Scripturárum oráculis evangélicæ veritáti robur addébat. Iter ad habéndas conciónes agens, únicam secum Scriptúram sacram, quam totam pene ab adolescéntia memóriæ defíxerat, deférre solébat; atque, ut inquiébat, unus ei liber ille bibliothécæ loco erat.",
   "vol": 1,
   "page": 1065,
   "pdf": 1151,
-  "checked": "unchecked",
-  "note": "First day kept of the Octave of S. Vincent in Paschaltide (12 April 2027; the days before carry other feasts). Rubric v1 p. 1074-1075 (pdf 1160-1161): \"Super Psalmos una tantum Antiphona (scilicet prima die Ana Atténtam.)\" with Alleluia, and \"Prima die infra Octavam erit tertia Lectio Evangélico muneri, ut pag. 1065.\" Lectio iij from v1 p. 1065 (pdf 1151), machine reading with plain misreadings fixed (drop capital, æ); opening words as in the Office of S. Vincent, v1 p. 128* (pdf 1434)."
+  "checked": "image",
+  "note": "First day kept of the Octave of S. Vincent in Paschaltide (12 April 2027; the days before carry other feasts). Rubric v1 p. 1074-1075 (pdf 1160-1161): \"Super Psalmos una tantum Antiphona (scilicet prima die Ana Atténtam.)\" with Alleluia, and \"Prima die infra Octavam erit tertia Lectio Evangélico muneri, ut pag. 1065.\" Lectio iij from v1 p. 1065 (pdf 1151), machine reading with plain misreadings fixed (drop capital, æ); opening words as in the Office of S. Vincent, v1 p. 128* (pdf 1434). Checked on the page image 18 Dec 2026 (Joseph: \"check them, then put live\"): every word where it differs from the page reader read on the image."
  },
  "2027-10-31|Matutinum|9|6": {
   "la": "<r>Incipit liber Ezechiélis Prophétæ. Cap. 1.</r>\nEt factum est in trigésimo anno, in quarto, in quinta mensis, cum essem in médio captivórum juxta flúvium Chobar, apérti sunt cæli, et vidi visiónes Dei. In quinta mensis, ipse est annus quintus transmigratiónis regis Jóachim, factum est verbum Dómini ad Ezechiélem fílium Buzi sacerdótem in terra Chaldæórum, secus flumen Chobar: et facta est super eum ibi manus Dómini. Et vidi, et ecce ventus túrbinis veniébat ab Aquilóne: et nubes magna, et ignis invólvens, et splendor in circúitu ejus: et de médio ejus quasi spécies eléctri, id est de médio ignis.",
