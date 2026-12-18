@@ -2365,7 +2365,7 @@ def comm_for9(e, where, d):
     for c in e.get('commem') or []:
         t = c.get('title') or ''
         if re.search(r'\bsi\b[^,]*Dominica', t) and d.weekday() != 6: continue
-        at = 'laud' if re.search(r'Laud', t) else 'v1' if re.search(r'j\. Vesperis|I\. Vesperas', t) else 'v2' if re.search(r'Vesper', t) else None
+        at = 'laud' if re.search(r'Laud', t) else 'v1' if re.search(r'(?<![iI])j\. Vesperis|(?<!I)I\. Vesperas', t) else 'v2' if re.search(r'Vesper', t) else None
         if at == where: out.append(c)
     return out
 def sec_comms9(lst, d, inv=None):

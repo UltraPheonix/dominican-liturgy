@@ -1349,7 +1349,7 @@
 {
 "kind": "t",
 "la": "Glória Patri, et Fílio, et Spirítui Sancto.",
-"n": 98,
+"n": 97,
 "first": "2026-11-12",
 "hour": "Tertia"
 },
@@ -2027,6 +2027,13 @@
 },
 {
 "kind": "t",
+"la": "In illo témpore: Ingréssus Jesus perambulábat Jéricho. Et ecce vir nómine Zachæus: et hic princeps erat publicanórum, et ipse dives. Tu autem Dómine miserére nostri.",
+"n": 4,
+"first": "2026-11-12",
+"hour": "Prima"
+},
+{
+"kind": "t",
 "la": "Inténde, próspere procéde, et regna.",
 "n": 4,
 "first": "2026-11-25",
@@ -2115,13 +2122,6 @@
 "n": 4,
 "first": "2027-06-04",
 "hour": "Laudes"
-},
-{
-"kind": "t",
-"la": "Stolam glóriæ índuit eum.",
-"n": 4,
-"first": "2027-01-13",
-"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -2293,13 +2293,6 @@
 },
 {
 "kind": "t",
-"la": "Iste Conféssor Dómini sacrátus, Festa plebs cujus célebrat per orbem, Hódie lætus méruit secréta Scándere cæli.",
-"n": 3,
-"first": "2026-12-30",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Iste est Joánnes, qui supra pectus Dómini in cena recúbuit: * Beátus Apóstolus, cui reveláta sunt secréta cæléstia.",
 "n": 3,
 "first": "2026-12-27",
@@ -2325,13 +2318,6 @@
 "n": 3,
 "first": "2027-02-14",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Ob sacrum cujus méritum frequénter Membra languéntum modo sanitáti, Quólibet morbo fúerint graváta, Restituúntur.",
-"n": 3,
-"first": "2026-12-30",
-"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -2398,13 +2384,6 @@
 },
 {
 "kind": "t",
-"la": "Qui pius, prudens, húmilis, pudícus, Sóbrius, castus fuit et quiétus, Vita dum præsens vegetávit ejus Córporis artus.",
-"n": 3,
-"first": "2026-12-30",
-"hour": "Vespera"
-},
-{
-"kind": "t",
 "la": "Qui privilégio Annuntiatiónis Gabriélem illustrávit Archángelum, allelúia.",
 "n": 3,
 "first": "2027-04-07",
@@ -2447,10 +2426,10 @@
 },
 {
 "kind": "t",
-"la": "Sit salus illi, decus atque virtus, Qui supra cæli résidens cacúmen, Tótius mundi máchinam gubérnat Trinus et unus.",
+"la": "Stolam glóriæ índuit eum.",
 "n": 3,
-"first": "2026-12-30",
-"hour": "Vespera"
+"first": "2027-01-18",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -3609,13 +3588,6 @@
 },
 {
 "kind": "t",
-"la": "In illo témpore: Ingréssus Jesus perambulábat Jéricho. Et ecce vir nómine Zachæus: et hic princeps erat publicanórum, et ipse dives. Tu autem Dómine miserére nostri.",
-"n": 2,
-"first": "2026-11-18",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "In illo témpore: Respóndens Jesus discipulis suis, ait illis: Habéte fidem Dei. Amen dico vobis, quia quicúmque díxerit huic monti, Tóllere, et míttere in mare: et non hæsitáverit in corde suo, sed credíderit, quia quodcúmque díxerit fiat, fiet ei. Tu autem Dómine miserére nostri.",
 "n": 2,
 "first": "2026-11-17",
@@ -3689,6 +3661,13 @@
 "la": "Intercessio nos, quæsumus Dómine, beáti Hilariónis Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.",
 "n": 2,
 "first": "2027-10-21",
+"hour": "Vespera"
+},
+{
+"kind": "t",
+"la": "Iste Conféssor Dómini sacrátus, Festa plebs cujus célebrat per orbem, Hódie lætus méruit secréta Scándere cæli.",
+"n": 2,
+"first": "2026-12-30",
 "hour": "Vespera"
 },
 {
@@ -3889,6 +3868,13 @@
 },
 {
 "kind": "t",
+"la": "Ob sacrum cujus méritum frequénter Membra languéntum modo sanitáti, Quólibet morbo fúerint graváta, Restituúntur.",
+"n": 2,
+"first": "2026-12-30",
+"hour": "Vespera"
+},
+{
+"kind": "t",
 "la": "Obmútui, et non apérui os meum, quóniam tu fecísti: ámove a me plagas tuas.",
 "n": 2,
 "first": "2027-03-20",
@@ -4064,6 +4050,13 @@
 },
 {
 "kind": "t",
+"la": "Qui pius, prudens, húmilis, pudícus, Sóbrius, castus fuit et quiétus, Vita dum præsens vegetávit ejus Córporis artus.",
+"n": 2,
+"first": "2026-12-30",
+"hour": "Vespera"
+},
+{
+"kind": "t",
 "la": "Quia per mortem tuam redemísti mundum.",
 "n": 2,
 "first": "2027-02-26",
@@ -4229,6 +4222,13 @@
 "n": 2,
 "first": "2026-12-31",
 "hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Sit salus illi, decus atque virtus, Qui supra cæli résidens cacúmen, Tótius mundi máchinam gubérnat Trinus et unus.",
+"n": 2,
+"first": "2026-12-30",
+"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -6195,13 +6195,6 @@
 "la": "Deus, qui pópulo tuo ætérnæ salútis beátum Ambrósium minístrum tribuísti: præsta, quæsumus, ut quem doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Christum Dóminum nostrum.",
 "n": 1,
 "first": "2027-04-07",
-"hour": "Vespera"
-},
-{
-"kind": "t",
-"la": "Deus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti: præsta, quæsumus, ut quem doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.",
-"n": 1,
-"first": "2027-01-13",
 "hour": "Vespera"
 },
 {
@@ -10480,13 +10473,6 @@
 "n": 1,
 "first": "2027-03-05",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Unde nunc noster chorus in honórem Ipsius hymnum canit hunc libénter: Ut piis ejus précibus juvémur, Omne per ævum.",
-"n": 1,
-"first": "2027-01-13",
-"hour": "Vespera"
 },
 {
 "kind": "t",
