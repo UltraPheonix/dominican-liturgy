@@ -14,11 +14,15 @@ def en_line(l):
     if re.match(r'^(⟦\w*⟧)?<r>[^<]*</r>$', l): return re.sub(r'<r>[^<]*</r>', '<r>%s</r>' % PREP, l)
     if not l.strip(): return l
     return PREP
+MACH = '--machine' in sys.argv     # fills read from the machine reading, the words where it and Duet differ settled on the page image: put in, and the Hour marked
+                                   # as the build marks machine-read pieces (Joseph, 12 Dec 2026: "Live now, marked")
+KIND = [(r'^(?:⟦\w*⟧)?<h>Lectio', 'Lectio', 'Lesson'), (r'^(?:⟦\w*⟧)?<h>Responsorium', 'Responsorium', 'Responsory'), (r'^(?:⟦\w*⟧)?<r>Ant\.', 'Antiphona', 'Antiphon'),
+        (r'^(?:⟦\w*⟧)?<h>Capitulum', 'Capitulum', 'Chapter'), (r'^(?:⟦\w*⟧)?<h>Hymnus', 'Hymnus', 'Hymn'), (r'^(?:⟦\w*⟧)?<h>Oratio', 'Oratio', 'Prayer')]
 def main():
-    fills = json.load(open(sys.argv[1], encoding='utf-8')); check = '--check' in sys.argv
+    fills = json.load(open(sys.argv[1], encoding='utf-8')); check = '--check' in sys.argv; marks = collections.defaultdict(list)
     C = json.load(open(R + '/data/office1909/common.json', encoding='utf-8')); st = collections.Counter(); left = []; files = {}
     for key, v in sorted(fills.items()):
-        if v.get('checked') != 'image': st['not checked on the image: left'] += 1; continue
+        if v.get('checked') != 'image' and not (MACH and v.get('checked') == 'machine'): st['not checked on the image: left'] += 1; continue
         date, hour, cell, line = key.split('|'); cell, line = int(cell), int(line)
         f = '%s/data/office1909/%s/%s.json' % (R, date[:4], date[5:])
         if f not in files: files[f] = json.load(open(f, encoding='utf-8'))
@@ -48,6 +52,9 @@ def main():
         i, j = F.hid(la), F.hid('en' + en)
         if la == en: j = i
         B[i] = la; B[j] = en; rows[cell] = [i, j]; st['filled'] += 1
+        if v.get('checked') == 'machine':
+            k_ = next(((a_, b_) for rx, a_, b_ in KIND if re.match(rx, A[0]) or re.match(rx, new[0])), ('Pars', 'Part'))
+            marks[(f, hour)].append((k_, 'vol. %s, pdf p. %s' % (v.get('vol'), v.get('pdf'))))
         if rep:
             k, a_ = rep; A2 = get(rows[k][0]).split('\n'); E2 = get(rows[k][1]).split('\n') if len(rows[k]) > 1 else []
             if re.match(r'^(?:Sicut erat|§\d)', A2[-1]):
@@ -56,6 +63,14 @@ def main():
                 la, en = '\n'.join(A2), '\n'.join(E2); i, j = F.hid(la), F.hid('en' + en)
                 if la == en: j = i
                 B[i] = la; B[j] = en; rows[k] = [i, j]; st['antiphon said again after its psalm(s)'] += 1
+    for (f, hour), L in marks.items():
+        D = files[f]; B = D.setdefault('b', {}); ks = []
+        for k_, _ in L:
+            if k_ not in ks: ks.append(k_)
+        src = '; '.join(sorted({s_ for _, s_ in L}))
+        la = '⟦f⟧<n>Ex lectióne machinæ, nondum cum libro collátæ: %s (Brev. S.O.P. 1909 %s).</n>' % (', '.join(k[0] for k in ks), src)
+        en = '⟦f⟧<n>Machine reading of the 1909 Breviary, not yet checked against the book: %s (1909 Breviary %s).</n>' % (', '.join(k[1] for k in ks), src)
+        i, j = F.hid(la), F.hid('en' + en); B[i] = la; B[j] = en; D['h'][hour].insert(0, [i, j]); st['Hours marked as machine reading'] += 1
     if not check:
         for f, D in files.items(): json.dump(D, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('gapsin09:', dict(st)); print('left:', len(left), collections.Counter(w for _, w in left))
