@@ -23167,6 +23167,13 @@
 },
 {
 "kind": "t",
+"la": "Corónam de lápide pretióso.",
+"n": 2,
+"first": "2027-04-24",
+"hour": "Nona"
+},
+{
+"kind": "t",
 "la": "Cóntulit ígitur se ad Alexándrum Tértium Pontíficem, a quo benígne accéptus est, et mónachis Pontiniacénsis monastérii Cisterciénsis Ordinis commendátus. Ludovícum deínde Gálliæ regem ejus invitátu convénit: apud quem támdiu fuit, quoad, Pontífice Máximo et ipso rege agéntibus, ab exsílio summa totíus regni gratulatióne revocátur. Sed dum boni pastóris offícium secúrus exséquitur, calumniatórum suásu sæpius rex conquéritur se cum uno sacerdóte pacem in suo regno habére non posse. Qua voce confísi nefárii satéllites, ut eum interfícerent, Cantuáriam clam convenérunt, et vespertínas horas in templo persolvéntem aggréssi sunt.",
 "n": 2,
 "first": "2026-12-29",
@@ -23220,6 +23227,20 @@
 "n": 2,
 "first": "2026-12-27",
 "hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Et apud Dóminum est merces eórum.",
+"n": 2,
+"first": "2027-02-17",
+"hour": "Nona"
+},
+{
+"kind": "t",
+"la": "Et constituísti eum super ópera mánuum tuárum.",
+"n": 2,
+"first": "2027-04-24",
+"hour": "Sexta"
 },
 {
 "kind": "t",
@@ -24091,13 +24112,6 @@
 },
 {
 "kind": "t",
-"la": "Corónam de lápide pretióso.",
-"n": 1,
-"first": "2027-08-03",
-"hour": "Sexta"
-},
-{
-"kind": "t",
 "la": "Cracoviæ in Polónia : natális* sancti Stanislái Epíscopi et mártyris, qui a Bolesláo ímpio rege necátus est. Natalis est Festum Duplex. Romæ via Salária : natális beáti Anthimi Presbyteri. Qui post virtútum et prædicatiónis insígnia, Idus Maii. in persecutióne Diocletiáni in Tíberim præcipitátus, et ab Angelo exínde eréptus, oratório próprio restitútus est : deínde cápite punítus, victor migrávit ad cælos. Eódem die : sancti Evéllii mártyris. Qui cum esset de família Nerónis, ad passiónem sancti Torpétis in Christum crédidit : pro quo et decollátus est. Item Romæ : sanctórum mártyrum Máximi, Bassi, et Fábii, qui sub Diocletiáno via Salária cæsi sunt. Auximi in Picéno : sanctórum mártyrum Sisínii Diáconi, Dioclétii, et Floréntii, discipulórum sancti Anthimi Presbyteri. Qui sub Diocletiáno lapídibus óbruti : martyrium complevérunt. Varénnis : sancti Gangúlphi mártyris. Viénnæ : sancti Mamérti Epíscopi. Qui ob imminéntem cladem solémnes ante Ascensiónem Dómini triduánas Litanías in ea urbe piens comprobávit. Apud Silviníacum : deposítio sancti Maióli Abbatis Cluniacénsis, cujus vita sanctis méritis fuit præclára.",
 "n": 1,
 "first": "2027-05-10",
@@ -24207,20 +24221,6 @@
 "n": 1,
 "first": "2027-01-12",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Et apud Dóminum est merces eórum.",
-"n": 1,
-"first": "2027-02-17",
-"hour": "Nona"
-},
-{
-"kind": "t",
-"la": "Et constituísti eum super ópera mánuum tuárum.",
-"n": 1,
-"first": "2027-08-03",
-"hour": "Tertia"
 },
 {
 "kind": "t",
@@ -30983,6 +30983,13 @@
 "n": 1,
 "first": "2027-04-09",
 "hour": "Prima"
+},
+{
+"kind": "t",
+"la": "Tuum gloriósum recólimus triúmphum.",
+"n": 1,
+"first": "2027-04-24",
+"hour": "Tertia"
 },
 {
 "kind": "t",

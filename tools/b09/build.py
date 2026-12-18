@@ -711,12 +711,15 @@ def little(d, s, w, hour):
         cap = ('1. Tim. 1.', 'Regi sæculórum immortáli, et invisíbili, soli Deo honor et glória in sæcula sæculórum. Amen.') if sun_cap else ('Zach. 8.', 'Pacem et veritátem dilígite, ait Dóminus omnípotens.')
         js = s not in ('pass',)
         la = '<h>Capitulum Responsorium Versus</h>\n<r>%s</r>\n<c>%s</c>%s\n<r>℟.</r> Deo grátias.\n\n' % (cap[0], cap[1][0], cap[1][1:])
-        if js: la += '<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.\n\n' % ('Qui ventúrus es in mundum.' if s == 'adv' else 'Qui sedes ad déxteram Patris.')
-        la += '<r>℣.</r> Exsúrge Dómine ádjuva nos.\n<r>℟.</r> Et líbera nos propter nomen tuum.'
+        tpp = js and alle9(d) and (d - easter(d.year)).days >= 7     # Paschaltide (vol. 1 pdf 593): '℟. Jesu Christe Fili Dei vivi miserére nobis, * Allelúia, allelúia. ... ℣. Exsúrge Dómine, ádjuva nos, allelúia.'
+        if tpp: la += '<r>℟.br.</r> Jesu Christe Fili Dei vivi miserére nobis, * Allelúia, allelúia. Jesu Christe.\n<r>℣.</r> %s Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.\n\n' % (prime_v9(d) or 'Qui sedes ad déxteram Patris.')
+        elif js: la += '<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.\n\n' % ('Qui ventúrus es in mundum.' if s == 'adv' else 'Qui sedes ad déxteram Patris.')
+        la += '<r>℣.</r> Exsúrge Dómine ádjuva nos, allelúia.\n<r>℟.</r> Et líbera nos propter nomen tuum, allelúia.' if tpp else '<r>℣.</r> Exsúrge Dómine ádjuva nos.\n<r>℟.</r> Et líbera nos propter nomen tuum.'
         e1 = en(cap[1]) or cap[1]
         en_ = '<h>Chapter Responsory Verse</h>\n<r>%s</r>\n%s\n<r>℟.</r> Thanks be to God.\n\n' % (cap[0], e1)
-        if js: en_ += '<r>℟.br.</r> Jesus Christ, Son of the living God, * Have mercy on us. Jesus Christ.\n<r>℣.</r> Who sittest at the right hand of the Father. Have mercy on us.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. Jesus Christ.\n\n'
-        en_ += '<r>℣.</r> Arise, O Lord, help us.\n<r>℟.</r> And deliver us for thy name\'s sake.'
+        if tpp: en_ += '<r>℟.br.</r> Jesus Christ, Son of the living God, have mercy on us, * Alleluia, alleluia. Jesus Christ.\n<r>℣.</r> %s Alleluia, alleluia.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. Jesus Christ.\n\n' % {'Qui surrexísti a mórtuis.': 'Who didst rise from the dead.', 'Qui scandis supra sídera.': 'Who dost ascend above the stars.'}.get(prime_v9(d) or '', 'Who sittest at the right hand of the Father.')
+        elif js: en_ += '<r>℟.br.</r> Jesus Christ, Son of the living God, * Have mercy on us. Jesus Christ.\n<r>℣.</r> Who sittest at the right hand of the Father. Have mercy on us.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. Jesus Christ.\n\n'
+        en_ += '<r>℣.</r> Arise, O Lord, help us, alleluia.\n<r>℟.</r> And deliver us for thy name\'s sake, alleluia.' if tpp else '<r>℣.</r> Arise, O Lord, help us.\n<r>℟.</r> And deliver us for thy name\'s sake.'
         rows.append(put(la, en_))
         rows += prime_tail9(sun_cap)
         return rows
@@ -1313,7 +1316,8 @@ def feast_little(d, s, w, hour, F, fe, ants, oratio, rk):
         pv = 'Qui natus es de Vírgine María.' if F['_cn'] == 'bvm' else 'Qui surrexísti a mórtuis.' if tp else 'Qui sedes ad déxteram Patris.'
         cap = ('1. Tim. 1.', 'Regi sæculórum immortáli, et invisíbili, soli Deo honor et glória in sæcula sæculórum. Amen.')
         la = '<h>Capitulum Responsorium Versus</h>\n<r>%s</r>\n<c>%s</c>%s\n<r>℟.</r> Deo grátias.\n\n' % (cap[0], cap[1][0], cap[1][1:])
-        la += '<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis%s. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.\n\n' % (', allelúja, allelúja' if tp else '', pv)
+        if tp: la += '<r>℟.br.</r> Jesu Christe Fili Dei vivi miserére nobis, * Allelúia, allelúia. Jesu Christe.\n<r>℣.</r> %s Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.\n\n' % pv     # vol. 1 pdf 593
+        else: la += '<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.\n\n' % pv
         la += '<r>℣.</r> Exsúrge Dómine ádjuva nos%s.\n<r>℟.</r> Et líbera nos propter nomen tuum%s.' % ((', allelúja',) * 2 if tp else ('', ''))
         en_ = '<h>Chapter Responsory Verse</h>\n<r>%s</r>\n%s\n<r>℟.</r> Thanks be to God.\n\n<r>℟.br.</r> Jesus Christ, Son of the living God, * Have mercy on us.\n<r>℣.</r> %s\n\n<r>℣.</r> Arise, O Lord, help us.\n<r>℟.</r> And deliver us for thy name\'s sake.' % (cap[0], en(cap[1]) or cap[1], ant_en(pv))
         rows.append(put(la, en_))
@@ -2240,6 +2244,7 @@ def prime_v9(d):
     md = d.strftime('%m%d'); k = (d - easter(d.year)).days
     if md >= '1225' or md <= '0105': return g9(VT9.get('nat-1225'), 'prime', 'vr', 0)
     if '0106' <= md <= '0113': return g9(VT9.get('nat-0106'), 'prime', 'vr', 0)
+    if 7 <= k <= 38: return 'Qui surrexísti a mórtuis.'     # vol. 1 pdf 593 (Dominica in Albis): '... ¶ Et sic dicatur usque ad Ascensionem, nisi aliter notetur.'
     if 39 <= k <= 48:
         m = re.search(r'V\. ([^.]+\.)', g9(VT9.get('pent39'), 'prime', 'resp_note') or ''); return m.group(1) if m else None
     return 'Qui sedes ad déxteram Patris.' if k < 0 or k > 55 or k >= 49 else None
@@ -2265,7 +2270,8 @@ def prime9(d, s, e, ant, oratio=None, quicumque=False, hymn=True, dox=None, alle
         pv = pv or prime_v9(d)
         if pv:
             A = ', allelúia, allelúia' if alle else ''
-            L_.append('<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis%s. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.' % (A, pv))
+            if alle: L_.append(rbr9(['Jesu Christe Fili Dei vivi miserére nobis,', 'Allelúia, allelúia.', pv, 'Allelúia, allelúia.', 'Jesu Christe.']))     # vol. 1 pdf 593: '℟. Jesu Christe Fili Dei vivi miserére nobis, * Allelúia, allelúia. Jesu Christe. ℣. Qui surrexísti a mórtuis. Allelúia, allelúia. Glória. Jesu Christe.'
+            else: L_.append('<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis%s. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.' % (A, pv))
         else: L_.append(ph9('Responsorium breve'))
     v2 = P_.get('vr') if isinstance(P_.get('vr'), list) and len(P_['vr']) == 2 else None
     L_ += ['', VR(v2, 'la') if v2 else '<r>℣.</r> Exsúrge Dómine ádjuva nos%s.\n<r>℟.</r> Et líbera nos propter nomen tuum%s.' % ((', allelúia',) * 2 if alle else ('', ''))]
@@ -3390,7 +3396,7 @@ def flittle9(d, s, E, hour):
         # Rubr. gen. § XV n. 2 (vol. 1 p. xlv), the Duplex: 'Si in Dominica occurrerit, dicitur semper in Prima Symbolum S. Athanasii
         # QUICUMQUE VULT SALVUS ESSE' (Ordo 1913, 23 Nov: S. Clemens, Duplex, on the last Sunday after Pentecost: 'Q.'); the Totum Duplex
         # omits it (§ XVI n. 2: 'in Prima dimittitur Symbolum S. Athanasii: excepto festo SS. Trinitatis')
-        return prime9(d, s, pe, a, dox=dox9(d), alle=tp, quicumque=d.weekday() == 6 and E.get('_rank') == 'Duplex')
+        return prime9(d, s, pe, a, dox=dox9(d), alle=tp or 7 <= (d - easter(d.year)).days < 56, quicumque=d.weekday() == 6 and E.get('_rank') == 'Duplex')
     sec = HSEC9[hour]; X = dict(E.get(sec) or {})
     if isinstance(X.get('ant'), str) and sec in E.get('_own', ()): a = X['ant']     # printed for this Hour in the feast (read by eye)
     X['cap'] = capres9(E, sec); X['vr'] = vrres9(E, sec)
