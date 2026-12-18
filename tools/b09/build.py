@@ -3210,6 +3210,15 @@ def feast9(d, FX):
             if isinstance(x, dict): return {k: (scrub(v) if not k.startswith('_') else v) for k, v in x.items()}
             return x
         for k_ in [k for k in E if not k.startswith('_')]: E[k_] = scrub(E[k_])
+    M_s = E.get('mat') if isinstance(E.get('mat'), dict) else None
+    if E.get('_cn') == 'abb' and M_s is not None and not any(str(i) in (M_s.get('lessons') or {}) for i in (1, 2, 3)):
+        # Commune unius Abbatis (vol. 1 pdf 1391): 'IN I. NOCTURNO. Lectiones de Scriptura currente ..., nisi aliter notetur.'
+        oc = g9(VT9.get(key9(d) or ''), 'mat') or {}; ol = oc.get('lessons') or {}; oh = oc.get('lesson_heads') or {}
+        if all(str(i) in ol for i in (1, 2, 3)) and not oc.get('gospel1'):
+            M_s['lessons'] = dict(M_s.get('lessons') or {}, **{str(i): ol[str(i)] for i in (1, 2, 3)})
+            lh = M_s.get('lesson_heads'); lh = dict(lh) if isinstance(lh, dict) else {}
+            for i in (1, 2, 3): lh[str(i)] = oh.get(str(i)) or 'Lectio %s.' % ['j', 'ij', 'iij'][i - 1]
+            M_s['lesson_heads'] = lh
     E['_own'] = own; E['_title'] = title; E['_rk'] = FX['rk']; E['_rank'] = FX['fe']['rank']
     FE9[key] = E
     return E
@@ -3364,7 +3373,7 @@ def fmat9(d, s, w, E):
         if tp and isinstance(v, list) and not ('mat.nvr' in E['_own'] or (ni == 0 and 'mat.nvr1' in E['_own'])): v = [alla9(x) for x in v]
         rows += ps_rows9([[p_] for p_ in PS[ni]], a3, head)
         rows.append(P9(vr9(v) if v else ph9('Versus')))
-        rows += mat_lessons9(d, M, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], bset=ni)
+        rows += mat_lessons9(d, M, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], bset=ni, close='haec' if ni == 0 and season(d)[0] == 'adv' and re.search(r'Isaí', str((M.get('lesson_heads') or {}).get('1') if isinstance(M.get('lesson_heads'), dict) else '')) else None)     # the Advent close of Isaias' lessons
     # Te Deum: § XV n. 1 (vol. 1 p. xlv) the Duplex 'Canticum TE DEUM semper dicitur' (and so the Totum Duplex, § XVI, and the octave day
     # of a solemn Octave, § XXII n. 2 p. xlix 'Canticum TE DEUM. semper dicitur, etiam infra Septuagesimam'); the Simplex (and the octave
     # day of a simple Octave, § XXI n. 4 'servato modo festi Simplicis'): § XIV n. 2 p. xliv 'semper dicatur, nisi a Septuagesima usque
