@@ -1853,7 +1853,7 @@ def octx9(d):
         fd = datetime.date(d.year, int(md[:2]), int(md[3:5]))
         if 0 <= (d - fd).days <= 7: return t, X
     return None
-SPROP9 = set(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8')))
+SPROP9 = set(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8'))) | set(json.load(open(os.path.join(HERE, 'fix', 's_whole.json'), encoding='utf-8')))
 def _ctitle9(r):
     m = re.match(r'<h>Commemoratio</h>\n<n>(.+?)</n>', COMMON.get(r[0], '')); return m.group(1) if m else None
 def _octgen9(t):
@@ -3210,6 +3210,7 @@ def feast9(d, FX):
             if str(n) not in xr: R[str(n)] = None
         M['resp'] = R
     M['lessons'] = L_; M['lesson_heads'] = LH
+    if isinstance(X.get('benedictions'), dict) and title in SPROP9: M['benedictions'] = {k: re.sub(r'\s*(?:R\.|℟\.)\s*Amen\.\s*$', '', v) for k, v in X['benedictions'].items()}     # a feast printing its own blessings (Purissimi Cordis, vol. 2 pp. 389-393)
     oct_ = bool(re.match(r'(?:Dies )?Octava|In Octava', title)) and not PFIX.get(title)
     if oct_:     # an octave day not yet read by eye: its lessons, responsories and antiphons are proper or the feast's, never the Common's
         M['lessons'] = {}; M['lesson_heads'] = {}; M['resp'] = {str(n): None for n in range(1, 10)}; M.pop('gospel7', None); M.pop('homily7', None)
