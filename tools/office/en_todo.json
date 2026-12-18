@@ -3,7 +3,7 @@
 {
 "kind": "t",
 "la": "Non demum arctémur malis Pro qualitáte críminis, Sed cum beátis cómpotes Simus perénnes cælibes.",
-"n": 6,
+"n": 8,
 "first": "2026-11-29",
 "hour": "Matutinum"
 },
@@ -13,6 +13,13 @@
 "n": 3,
 "first": "2027-03-12",
 "hour": "Matutinum"
+},
+{
+"kind": "n",
+"la": "in præparatione: not yet built from the 1924 pages",
+"n": 2,
+"first": "2026-11-13",
+"hour": "Vespera"
 },
 {
 "kind": "t",
@@ -37,6 +44,20 @@
 },
 {
 "kind": "t",
+"la": "Cameráci, in Gállia, sancti Authbérti, Epíscopi et Confessóris. In pago Pontívo, in Gállia, sancti Judóci, Presbýteri et Confessóris.",
+"n": 2,
+"first": "2026-12-12",
+"hour": "Prima"
+},
+{
+"kind": "t",
+"la": "Génuæ beáti Sebastiáni Mággii Confessóris Ordinis nostri; qui, virtútum exémplo, et prædicatióne verbi Dei, in áliquot Itáliæ úrbibus sólidam pietátem confirmávit. sancti Eusébii, Epíscopi Vercellénsis et Mártyris; cujus dies natális Kaléndis Augústi, et Ordinátio décimo octávo Kaléndas Januárii refértur.",
+"n": 2,
+"first": "2026-12-15",
+"hour": "Prima"
+},
+{
+"kind": "t",
 "la": "Hierosólymis Præsentátio beátæ Dei Genitrícis Vírginis Maríæ. in Templo Eódem die natális beáti Rufi, de quo sanctus Paulus Apóstolus ad Romános scribit.",
 "n": 2,
 "first": "2026-11-20",
@@ -54,6 +75,13 @@
 "la": "In Anglia sancti Justi Epíscopi, qui, una cum Augustíno, Mellíto et áliis a beáto Gregório Papa in eam ínsulam missus ad prædicándum Evangélium, ibídem, sanctitáte célebris, obdormívit in Dómino. In óppido Milledúno, in Gállia, sancti Leónis Confessóris.",
 "n": 2,
 "first": "2026-11-09",
+"hour": "Prima"
+},
+{
+"kind": "t",
+"la": "Myræ, quæ est metrópolis Lýciæ, natális sancti Nicolái, Epíscopi et Confessóris; de quo, inter plura miraculórum insígnia, illud memorábile fertur, quod Imperatórem Constantínum ab intéritu quorúmdam se invocántium, longe constitútus, ad misericórdiam per visum mónitis defléxit et minis Eódem die sancti Polychrónii Presbýteri, qui, témpore Constántii Imperatóris, cum ad altáre Missas ágeret, invásus est ab Ariánis et jugulátus.",
+"n": 2,
+"first": "2026-12-05",
 "hour": "Prima"
 },
 {
@@ -107,10 +135,24 @@
 },
 {
 "kind": "t",
+"la": "Sancti Melchíadis, Papæ et Mártyris; cujus dies natális recensétur tértio Idus Januárii Romæ, via Ostiénsi, Dedicátio Basílicæ sancti Pauli Apóstoli; quæ, simul cum Dedicatióne Basílicæ sancti Petri, Apostolórum Príncipis, ánnua celebritáte recólitur quartodécimo Kaléndas Decémbris.",
+"n": 2,
+"first": "2026-12-09",
+"hour": "Prima"
+},
+{
+"kind": "t",
 "la": "Simon, patre Rodúlpho, opuléntis ac nóbilis óppidi sancti Archángeli prope Arimínum in Flamínia Cómite, sæculo décimo tértio mediánte ortum hábuit. Quo témpore diræ factiónes, quibus a divinárum litterárum ac veræ pietátis stúdio cives ope ac poténtia præclarióres avellebántur, contentiónibus, dissídiis et armis illos implicábant. Inter hæc fuit enutrítus Simon, donec Sancti Spíritus afflátu cernens mundi glóriam, præter suam inanitátem, in perníciem addúcere, illam spérnere, Deóque sibi esse serviéndum duxit in Ordine Prædicatórum, annos natus septem et vigínti. Vividióra tunc erant exémpla sanctitátis et virtútum ómnium, quibus sanctus Petrus Martyr et Angélicus Doctor sanctus Thomas Aquínas cœnóbium sancti Catáldi civitátis Ariminénsis honestáverant: quibus permótus, ibi Religiónis hábitum suscípere státuit. Recógitans vero quod Dóminus Jesus, propósito sibi gáudio, sustínuit crucem confusióne contémpta; ut magis illi conformarétur, quamquam summo loco natus, et Epíscopi Ariminénsis ejúsdem Ordinis, nec non Archipresbyteri, qui eídem in Epicopátu succéssit, nepos esset, objurgatiónibus et humanárum ratiónum posthábitis moméntis, inter láicos, quos Convérsos appéllant, ibídem adscríbi humíllime postulávit et obtínuit. Tu autem Dómine miserére nostri.",
 "n": 2,
 "first": "2026-11-03",
 "hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Syracúsis, in Sicília, natális sanctæ Lúciæ, Vírginis et Mártyris, i persecutióne Diocletiáni. Hæc nóbilis Virgo, cum eam lenónes quibus, jubénte Paschásio Consulári, trádita erat ut a pópulo castitáti ejus illuderétur, dúcere vellent, nullátenus per illos movéri pótuit, nec fúnibus ádditis, nec boum jugis plúrimis; deínde vero, picem, resínam ac fervens óleum nil læsa súperans, tandem, gládio in gútture percússa, martýrium consummávit.",
+"n": 2,
+"first": "2026-12-12",
+"hour": "Prima"
 },
 {
 "kind": "t",
@@ -121,17 +163,24 @@
 },
 {
 "kind": "t",
+"la": "Ubedae, in Hispania, natalis sancti Joannis a Cruce Presbyteri et Confessoris, sanctae Teresiae in Carmelitarum reformatione socii: quem a Summo Pontifice Benedicto Decimo tertio Sanctis adscriptum, Pius Papa Undecimus Doctorem universalis Ecclesiae declaravit. Ipsius tamen festivitas agitur octavo Kalendas Decembris.",
+"n": 2,
+"first": "2026-12-13",
+"hour": "Prima"
+},
+{
+"kind": "t",
 "la": "Veheménter angebátur nothos vidére puérulos aliósque líberos paréntibus orbátos máximis óbrui malis; quibus reparándis, Limæ, ut ad pietátem et honestátem institueréntur, percélebre collégium excitándum curávit. Eo quoque procéssit ejus humanitátis sensus, ut vel bruta ipsa animália suam óperam salutárem curámque continénter fúerint expérta. Deus vero tam excelléntem Servi sui caritátem supérnis donis mirum in modum exornáre sibi complácuit. Divíno hinc lúmine collustrátus et futúra prædíxit, et córdium abscóndita cognóvit, et dæmonum artes furentésque ímpetus detéxit ac profligávit. Et licet rudis et ignárus, gravíssimas theológicas questiónes sic dirimébat, ut vel ipsi doctíssimi viri admiraréntur, ejúsque sapiéntiam divínitus haustam celebrárent. Dignus prætérea a Deo rédditus, ut cum cælítibus collóquia habéret, multis coruscáret miráculis, et tandem extrémum ætérnæ suæ retributiónis diem appropinquáre cognósceret, quem plúries et clare maniféstum fecit. Morbo ítaque diútino corréptus, ut omnes cœnóbii Religiósi moriénti adéssent eníxe postulávit, a quibus de cunctis ab eo accéptis offénsis véniam pétiit. Defíxis dein in Crucifíxi imágine óculis, quam præ mánibus tenébat, ad ea verba Evangélii, quod astántes recitábant, Verbum caro factum est, imágine Crucifíxi in péctore depósita, seréna fronte hilaríque vultu, innocéntem ánimam réddidit Creatóri, anno millésimo sexcentésimo trigésimo nono, tértio Nonas Novémbris, anno ætátis suæ sexagésimo. Multis vivens et post óbitum miráculis cláruit. Quibus rite ágnitis ac probátis, Gregórius Décimus sextus Póntifex Máximus illum Beatórum albo accénsuit, ejúsque festum cum Offício et Missa in univérso Prædicatórum Ordine et Limána diœcési celebrári concéssit. Tu autem Dómine miserére nostri.",
 "n": 2,
 "first": "2026-11-05",
 "hour": "Matutinum"
 },
 {
-"kind": "n",
-"la": "in præparatione: not yet built from the 1924 pages",
+"kind": "r",
+"la": "(3 In Evang. Missus est).",
 "n": 1,
-"first": "2026-11-29",
-"hour": "Vespera"
+"first": "2026-12-05",
+"hour": "Matutinum"
 },
 {
 "kind": "r",
@@ -331,10 +380,10 @@
 },
 {
 "kind": "t",
-"la": "Cameráci, in Gállia, sancti Authbérti, Epíscopi et Confessóris. In pago Pontívo, in Gállia, sancti Judóci, Presbýteri et Confessóris.",
+"la": "Cantáte Dómino cánticum novum, laus ejus ab extrémis terræ: qui descénditis in mare, et plenitúdo ejus, ínsulæ, et habitatóres eárum. Sublevétur desértum, et civitátes ejus: in dómibus habitábit Cedar: laudáte, habitatóres Petræ, de vértice móntium clamábunt. Ponént Dómino glóriam, et laudem ejus in ínsulis nuntiábunt. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
 "n": 1,
-"first": "2027-12-12",
-"hour": "Prima"
+"first": "2026-12-15",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -383,6 +432,13 @@
 "la": "Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári; exáudi, exáudi me, ut ánimam meam in sinu Abrahæ Patriárchæ tui júbeas collocári.",
 "n": 1,
 "first": "2027-11-02",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Cum audísset María Angelum, turbáta est in sermóne, et cogitábat qualis esset ista salutátio. Solent vírgines, quæ veræ vírgines sunt, semper pávidæ, et numquam esse secúræ; et ut cáveant timénda, étiam tuta pertiméscere: sciéntes se in vasis fictílibus thesáurum portáre pretiósum, et nimis árduum esse vívere angélice inter hómines, et in terris more cæléstium conversári. Ac proínde quidquid novum, quidquid súbitum fúerit ortum, suspéctas habent insídias, totum contra se æstimant machinátum. Idcírco et María turbáta est in sermóne Angeli, Turbáta est, sed non perturbáta: et cogitábat qualis esset ista salutátio. Quod turbáta est, verecúndiæ fuit virginális: quod non perturbáta, fortitúdinis: quod tácuit, et cogitávit, prudéntiæ singuláris. Tu autem Dómine miserére nostri.",
+"n": 1,
+"first": "2026-12-05",
 "hour": "Matutinum"
 },
 {
@@ -464,6 +520,20 @@
 },
 {
 "kind": "t",
+"la": "Dómine Deus meus es tu, exaltábo te, et confitébor nómini tuo: quóniam fecísti mirabília, cogitatiónes antíquas fidéles, amen. Quia posuísti civitátem in túmulum, urbem fortem in ruínam, domum alienórum: ut non sit cívitas, et in sempitérnum non ædificétur. Super hoc laudábit te pópulus fortis, cívitas géntium robustárum timébit te. Quia factus es fortitúdo páuperi, fortitúdo egéno in tribulatióne sua: spes a túrbine, umbráculum ab æstu. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+"n": 1,
+"first": "2026-12-09",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Dómine miserére nostri: te enim exspectávimus: esto bráchium nostrum in mane, et salus nostra in témpore tribulatiónis. A voce Angeli fugérunt pópuli, et ab exaltatióne tua dispérsæ sunt gentes. Et congregabúntur spólia vestra sicut collígitur bruchus, velut cum fossæ plenæ fuérint de eo. Magnificátus est Dóminus, quóniam habitávit in excélso: implévit Sion judício et justítia. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+"n": 1,
+"first": "2026-12-14",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Ecce enim dominátor Dóminus exercítuum áuferet a Jerúsalem, et a Juda válidum et fortem, omne robur panis, et omne robur aquæ: fortem, et virum bellatórem, júdicem, et prophétam, et aríolum, et senem: príncipem super quinquaginta, et honorábilem vultu, et consiliárium, et sapiéntem de architéctis, et prudéntem elóquii mystici. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
 "n": 1,
 "first": "2026-12-01",
@@ -516,6 +586,13 @@
 "la": "Et dixit ad me: Fili hóminis vade ad domum Israël, et loquéris verba mea ad eos. Non enim ad pópulum profúndi sermónis, et ignótæ linguæ tu mítteris ad domum Israël: neque ad pópulos multos profúndi sermónis, et ignótæ linguæ, quorum non possis audíre sermónes: et si ad illos mitteréris, ipsi audírent te. Domus autem Israël nolunt audíre te: quia nolunt audíre me. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
 "n": 1,
 "first": "2026-11-03",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
+"la": "Et erit fides in tempóribus tuis: divítiæ salútis sapiéntia et sciéntia: timor Dómini ipse est thesáurus ejus. Contérriti sunt in Sion peccatóres, possédit tremor hypócritas: quis póterit habitáre de vobis cum igne devoránte? quis habitábit ex vobis cum ardóribus sempitérnis? Qui ámbulat in justítiis, et lóquitur veritátem. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+"n": 1,
+"first": "2026-12-14",
 "hour": "Matutinum"
 },
 {
@@ -628,13 +705,6 @@
 "la": "Granátæ, in Hispánia, sancti Joánnis de Deo Confessóris, qui Ordinis Fratrum Hospitalitátis infirmórum fuit Institútor, a misericórdia in páuperes et sui despéctu éxstitit insígnis; quem Leo Décimus tértius, Póntifex Máximus, cæléstem ómnium hospitálium et infirmórum Patrónum renuntiávit.",
 "n": 1,
 "first": "2027-03-07",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Génuæ beáti Sebastiáni Mággii Confessóris Ordinis nostri; qui, virtútum exémplo, et prædicatióne verbi Dei, in áliquot Itáliæ úrbibus sólidam pietátem confirmávit. sancti Eusébii, Epíscopi Vercellénsis et Mártyris; cujus dies natális Kaléndis Augústi, et Ordinátio décimo octávo Kaléndas Januárii refértur.",
-"n": 1,
-"first": "2027-12-15",
 "hour": "Prima"
 },
 {
@@ -898,6 +968,13 @@
 },
 {
 "kind": "t",
+"la": "Ipsíssima verba, quibus divínæ Scriptúræ de increáta Sapiéntia loquúntur, ejúsque sempitérnas orígines repræséntant, consuévit (Ecclésia) tum in ecclesiásticis Offíciis, tum in sacrosáncta Liturgía adhibére, et ad illíus Vírginis primórdia transférre, quæ uno eodémque decréto cum divínæ Sapientiæ incarnatióne fúerant præstitúta. Quamvis autem hæc ómnia penes fidéles ubíque prope recépta osténdant, quo stúdio ejúsmodi de immaculáta Vírginis Conceptióne doctrínam ipsa quoque Romána Ecclésia, ómnium Ecclesiárum mater et magístra, fúerit proseccúta, tamen illústria hujus Ecclésiæ facta digna plane sunt, quæ nominátim recenseántur, cum tanta sit ejúsdem Ecclésiæ dígnitas atque auctóritas, quanta illi omníno debétur, quæ est cathólicæ veritáts et unitáts centrum, in qua sola inviolabíliter fuit custodíta relígio, et ex qua tráducem fídei réliquæ omnes Ecclésiæ mutuéntur opórtet. Tu autem Dómine miserére nostri.",
+"n": 1,
+"first": "2026-12-12",
+"hour": "Matutinum"
+},
+{
+"kind": "t",
 "la": "Ira justa Conditóris Imbre aquárum víndice Criminósum mersit orbem, Noë in arca sóspite: Mira tandem vis amóris Lavit orbem Sánguine.",
 "n": 1,
 "first": "2027-07-01",
@@ -992,13 +1069,6 @@
 "la": "Morbínii, in Rhǽtia, beáti Andréæ Piscariénsis, Prædicatóris insígnis; qui apud Vallem Tellínam magna sanctitátis, doctrínæ, ac exímiæ caritátis monuménta relíquit, miraculísque cláruit. Romæ, via Cornélia, sanctórum Mártyrum Márii et Marthæ conjúgum, et filiórum Audifácis et Abachum, nobílium Persárum; qui Romam, tempóribus Cláudii Príncipis, ad oratiónem vénerant. Ex eis vero, post tolerátos fustes, equúleum, ignes, ungues férreos manuúmque præcisiónem, Martha in Nympha necáta est; céteri sunt decolláti, et córpora eórum incénsa.",
 "n": 1,
 "first": "2027-01-18",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Myræ, quæ est metrópolis Lýciæ, natális sancti Nicolái, Epíscopi et Confessóris; de quo, inter plura miraculórum insígnia, illud memorábile fertur, quod Imperatórem Constantínum ab intéritu quorúmdam se invocántium, longe constitútus, ad misericórdiam per visum mónitis defléxit et minis Eódem die sancti Polychrónii Presbýteri, qui, témpore Constántii Imperatóris, cum ad altáre Missas ágeret, invásus est ab Ariánis et jugulátus.",
-"n": 1,
-"first": "2027-12-05",
 "hour": "Prima"
 },
 {
@@ -1318,13 +1388,6 @@
 },
 {
 "kind": "t",
-"la": "Sancti Melchíadis, Papæ et Mártyris; cujus dies natális recensétur tértio Idus Januárii Romæ, via Ostiénsi, Dedicátio Basílicæ sancti Pauli Apóstoli; quæ, simul cum Dedicatióne Basílicæ sancti Petri, Apostolórum Príncipis, ánnua celebritáte recólitur quartodécimo Kaléndas Decémbris.",
-"n": 1,
-"first": "2027-12-09",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Sancti Pauli, primi Eremítæ, Confessóris; qui quarto Idus Jánuarii inter beatórum ágmina translátus fuit.",
 "n": 1,
 "first": "2027-01-14",
@@ -1430,17 +1493,17 @@
 },
 {
 "kind": "t",
-"la": "Stéphanus in Hungáriam Christi fidem et régium nomen invéxit. Régia coróna a Románo Pontífice impetráta, ejúsque jussu in Regem inúnctus, regnum Sedi Apostólicæ óbtulit. Vária pietátis domicília Romæ, Hierosólymis, Constantinópoli, in Hungária archiepiscopátum Strigoniénsem, episcopátus decem admirábili religióne et munificéntia fundávit. Par in páuperes amor et liberálitas, quos véluti Christum ipsum compléctens, néminem a se mæréntem ac vácuum unquam dimísit, quin ad eórum inópiam sublevándam amplíssimis facultátibus erogátis, domésticam quoque supelléctilem exímia benignitáte frequénter distríbuit: suis ínsuper mánibus laváre páuperum pedes, noctu solus et ignótus nosocomía frequentáre, decumbéntibus inservíre, ac cétera caritátis offícia exhibére consuévit: quarum virtútum mérito, illíus déxtera, resolúto cétero córporo, incorrúpta permánsit. Tu autem Dómine miserére nostri.",
+"la": "Spíritus enim robustórum quasi turbo impéllens paríetem. Sicut æstus in siti, tumúltum alienórum humiliábis: et quasi calóre sub nube torrénte propáginem fórtium marcéscere fácies. Et fáciet Dóminus exercítuum ómnibus pópulis in monte hoc convívium pínguium, convívium vindémiæ, pínguium medullatórum, vindémiæ defæcátæ. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
 "n": 1,
-"first": "2027-09-02",
+"first": "2026-12-09",
 "hour": "Matutinum"
 },
 {
 "kind": "t",
-"la": "Syracúsis, in Sicília, natális sanctæ Lúciæ, Vírginis et Mártyris, i persecutióne Diocletiáni. Hæc nóbilis Virgo, cum eam lenónes quibus, jubénte Paschásio Consulári, trádita erat ut a pópulo castitáti ejus illuderétur, dúcere vellent, nullátenus per illos movéri pótuit, nec fúnibus ádditis, nec boum jugis plúrimis; deínde vero, picem, resínam ac fervens óleum nil læsa súperans, tandem, gládio in gútture percússa, martýrium consummávit.",
+"la": "Stéphanus in Hungáriam Christi fidem et régium nomen invéxit. Régia coróna a Románo Pontífice impetráta, ejúsque jussu in Regem inúnctus, regnum Sedi Apostólicæ óbtulit. Vária pietátis domicília Romæ, Hierosólymis, Constantinópoli, in Hungária archiepiscopátum Strigoniénsem, episcopátus decem admirábili religióne et munificéntia fundávit. Par in páuperes amor et liberálitas, quos véluti Christum ipsum compléctens, néminem a se mæréntem ac vácuum unquam dimísit, quin ad eórum inópiam sublevándam amplíssimis facultátibus erogátis, domésticam quoque supelléctilem exímia benignitáte frequénter distríbuit: suis ínsuper mánibus laváre páuperum pedes, noctu solus et ignótus nosocomía frequentáre, decumbéntibus inservíre, ac cétera caritátis offícia exhibére consuévit: quarum virtútum mérito, illíus déxtera, resolúto cétero córporo, incorrúpta permánsit. Tu autem Dómine miserére nostri.",
 "n": 1,
-"first": "2027-12-12",
-"hour": "Prima"
+"first": "2027-09-02",
+"hour": "Matutinum"
 },
 {
 "kind": "t",
@@ -1475,13 +1538,6 @@
 "la": "Tábiæ beáti Christóphori de Medioláno Confessóris Ordinis Prædicatórum, illíus convéntus et ecclésiæ fundatóris, qui a prædicatióne multos ad Christum convértit.",
 "n": 1,
 "first": "2027-02-28",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Ubedae, in Hispania, natalis sancti Joannis a Cruce Presbyteri et Confessoris, sanctae Teresiae in Carmelitarum reformatione socii: quem a Summo Pontifice Benedicto Decimo tertio Sanctis adscriptum, Pius Papa Undecimus Doctorem universalis Ecclesiae declaravit. Ipsius tamen festivitas agitur octavo Kalendas Decembris.",
-"n": 1,
-"first": "2027-12-13",
 "hour": "Prima"
 },
 {
