@@ -363,17 +363,6 @@
 "after": ""
 },
 {
-"date": "2026-11-26",
-"day": "S. Andréæ Avellíni Conf. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quinto Kaléndas Decémbris : Luna décima séptima.",
-"after": "Ad Pretiosa"
-},
-{
 "date": "2026-11-28",
 "day": "Dies infra Octavam S. Catharínæ Virg. et Mart. ~ Infra Octavam Simplicem",
 "hour": "Matutinum",
@@ -581,17 +570,6 @@
 "heading": "Lectio",
 "before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
 "after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2026-12-21",
-"day": "S. Thomæ Apóstoli ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
 },
 {
 "date": "2026-12-23",
@@ -1155,17 +1133,6 @@
 "after": "Ant. Homo natus est in ea: et ipse fundávit eam Altíssimus."
 },
 {
-"date": "2027-01-01",
-"day": "In Circumcisione Domini ~ Totum duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quarto Nonas Januárii : Luna vicésima quarta.",
-"after": "Ad Pretiosa"
-},
-{
 "date": "2027-01-02",
 "day": "Tempus Nativitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
 "hour": "Matutinum",
@@ -1441,17 +1408,6 @@
 "after": "Psalmi 2, 18, 23, 47, 95, 96, 97: ut in Circumcisione."
 },
 {
-"date": "2027-01-06",
-"day": "In Epiphania Domini ~ Totum duplex",
-"hour": "Laudes",
-"row": 0,
-"line": 1,
-"what": "Versus (in præparatione).",
-"heading": "Incipit",
-"before": "Incipit",
-"after": "Deus in adjutórium inchoat Hebdomadarius; Chorus respondet. ⟨642b⟩"
-},
-{
 "date": "2027-01-07",
 "day": "Prima die infra Octavam Epiphaniæ ~ Proprium de Tempore",
 "hour": "Prima",
@@ -1652,17 +1608,6 @@
 {
 "date": "2027-01-12",
 "day": "Per Octavam Epiphaniæ, quando de Octava agitur ~ Proprium de Tempore",
-"hour": "Laudes",
-"row": 0,
-"line": 1,
-"what": "Versus (in præparatione).",
-"heading": "Incipit",
-"before": "Incipit",
-"after": "Deus in adjutórium inchoat Hebdomadarius; Chorus respondet. ⟨642b⟩"
-},
-{
-"date": "2027-01-12",
-"day": "Per Octavam Epiphaniæ, quando de Octava agitur ~ Proprium de Tempore",
 "hour": "Prima",
 "row": 12,
 "line": 8,
@@ -1681,17 +1626,6 @@
 "heading": "Memoria B. Stéphanæ de Quinzánis V. O.P.",
 "before": "Ad memorias stant, detecto capite; ad conclusionem ultimæ orationis, si nomen Je",
 "after": "℣. Diffúsa est grátia in lábiis tuis."
-},
-{
-"date": "2027-01-15",
-"day": "SS. Nóminis Jesu ~ Totum Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Decimoséptimo Kaléndas Februárii : Luna octáva.",
-"after": "Ad Pretiosa"
 },
 {
 "date": "2027-01-16",
@@ -1735,17 +1669,6 @@
 "what": "Lectio de Martyrologio (in præparatione).",
 "heading": "Martyrologium",
 "before": "Tertiodécimo Kaléndas Februárii : Luna duodécima.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-01-20",
-"day": "SS. Fabiáni Papæ et Sebastiáni MM. ~ Totum Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Duodécimo Kaléndas Februárii : Luna tértia décima.",
 "after": "Ad Pretiosa"
 },
 {
@@ -1923,28 +1846,6 @@
 "heading": "",
 "before": "",
 "after": "Incipit"
-},
-{
-"date": "2027-01-27",
-"day": "S. Joánnis Chrysóstomi Ep. Conf. et Eccl. Doct. ~ Duplex",
-"hour": "Vespera",
-"row": 13,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Memoria S. Agnétis secúndo",
-"before": "Memoria S. Agnétis secúndo",
-"after": "Versus (in præparatione)."
-},
-{
-"date": "2027-01-27",
-"day": "S. Joánnis Chrysóstomi Ep. Conf. et Eccl. Doct. ~ Duplex",
-"hour": "Vespera",
-"row": 13,
-"line": 2,
-"what": "Versus (in præparatione).",
-"heading": "Memoria S. Agnétis secúndo",
-"before": "Antiphona (in præparatione).",
-"after": "Orémus."
 },
 {
 "date": "2027-01-28",
@@ -2145,17 +2046,6 @@
 "after": "Incipit"
 },
 {
-"date": "2027-02-06",
-"day": "S. Dorothéæ Virg. et Mart. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Séptimo Idus Februárii : Luna prima.",
-"after": "Ad Pretiosa"
-},
-{
 "date": "2027-02-10",
 "day": "Feria Quarta post Cineres ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
 "hour": "Prima",
@@ -2164,28 +2054,6 @@
 "what": "Lectio de Martyrologio (in præparatione).",
 "heading": "Martyrologium",
 "before": "Tértio Idus Februárii : Luna quinta.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-02-14",
-"day": "Dominica I in Quadragesima ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
-"hour": "Prima",
-"row": 13,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quintodécimo Kaléndas Mártii : Luna nona.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-02-15",
-"day": "B. Jordáni Saxónis Conf. O.P. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quartodécimo Kaléndas Mártii : Luna décima.",
 "after": "Ad Pretiosa"
 },
 {
@@ -2572,50 +2440,6 @@
 "heading": "Hymnus",
 "before": "Hymnum inchoant in Duplicibus et supra duo Cantores, alias unus; et dicitur alte",
 "after": "In I Nocturno"
-},
-{
-"date": "2027-02-23",
-"day": "S. Petri Damiáni Ep. Conf. et Eccl. Doct. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Sexto Kaléndas Mártii : Luna décima octáva.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-02-24",
-"day": "S. Matthíæ Apóstoli ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
-"date": "2027-02-24",
-"day": "S. Matthíæ Apóstoli ~ Totum Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quinto Kaléndas Mártii : Luna décima nona.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-02-25",
-"day": "B. Constántii a Fabriáno Conf. O.P. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quarto Kaléndas Mártii : Luna vicésima.",
-"after": "Ad Pretiosa"
 },
 {
 "date": "2027-02-26",
@@ -3672,17 +3496,6 @@
 "heading": "Capitulum",
 "before": "",
 "after": ""
-},
-{
-"date": "2027-04-12",
-"day": "Dies infra Octavam S. Vincéntii O.P. ~ Infra Octavam Simplicem",
-"hour": "Matutinum",
-"row": 4,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "In Nocturno",
-"before": "In Nocturno",
-"after": "Ad antiphonam stant, cooperto capite. Dum psalmus dicitur, stat chorus qui Horam"
 },
 {
 "date": "2027-04-12",
@@ -4864,17 +4677,6 @@
 {
 "date": "2027-04-25",
 "day": "S. Marci Evangelístæ ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In Nocturno",
-"before": "Ant. Tristítia vestra, allelúia, vertétur in gáudium, allelúia.",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
-"date": "2027-04-25",
-"day": "S. Marci Evangelístæ ~ Totum Duplex",
 "hour": "Prima",
 "row": 5,
 "line": 7,
@@ -5124,17 +4926,6 @@
 "heading": "Lectio j",
 "before": "℟. Amen.",
 "after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2027-04-28",
-"day": "S. Pauli a Cruce Conf. ~ Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
 },
 {
 "date": "2027-04-28",
@@ -6437,17 +6228,6 @@
 {
 "date": "2027-05-14",
 "day": "B. Ægídii Conf. O.P. ~ Duplex",
-"hour": "Laudes",
-"row": 9,
-"line": 1,
-"what": "Antiphona (in præparatione).",
-"heading": "Canticum: Benedictus",
-"before": "Canticum: Benedictus",
-"after": "Stant omnes detecto capite, et sic manent usque ad finem Horæ. ⟨655⟩"
-},
-{
-"date": "2027-05-14",
-"day": "B. Ægídii Conf. O.P. ~ Duplex",
 "hour": "Vespera",
 "row": 9,
 "line": 1,
@@ -6598,17 +6378,6 @@
 "heading": "Responsorium iij",
 "before": "Responsorium iij",
 "after": "Te Deum"
-},
-{
-"date": "2027-05-17",
-"day": "Feria Secunda [infra Hebdomadam Pentecostes] ~ Totum Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quintodécimo Kaléndas Júnii : Luna duodécima.",
-"after": "Ad Pretiosa"
 },
 {
 "date": "2027-05-17",
@@ -7832,28 +7601,6 @@
 "after": "Incipit"
 },
 {
-"date": "2027-06-11",
-"day": "S. Bárnabæ Apóstoli ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
-"date": "2027-06-11",
-"day": "S. Bárnabæ Apóstoli ~ Totum Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Prídie Idus Júnii : Luna octáva.",
-"after": "Ad Pretiosa"
-},
-{
 "date": "2027-06-20",
 "day": "Dominica III post Octavam Trinitatis ~ Psalterium et Proprium de Tempore (Sanctorale in præparatione)",
 "hour": "Prima",
@@ -8184,50 +7931,6 @@
 "after": "Conclusio"
 },
 {
-"date": "2027-07-22",
-"day": "S. Maríæ Magdalénæ ~ Totum Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Décimo Kaléndas Augústi : Luna décima nona.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-07-25",
-"day": "S. Jacóbi Apóstoli ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
-"date": "2027-07-31",
-"day": "S. Ignátii Conf. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Kaléndis Augústi : Luna vicésima octáva.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-08-01",
-"day": "S. Petri Apóstoli ad Víncula ~ Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
 "date": "2027-08-02",
 "day": "B. Joánnæ de Aza Matris S. P. N. Domínici ~ Duplex",
 "hour": "Matutinum",
@@ -8259,17 +7962,6 @@
 "heading": "Lectio iij",
 "before": "℟. Amen.",
 "after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2027-08-02",
-"day": "B. Joánnæ de Aza Matris S. P. N. Domínici ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Tértio Nonas Augústi : Luna prima.",
-"after": "Ad Pretiosa"
 },
 {
 "date": "2027-08-03",
@@ -8437,17 +8129,6 @@
 "after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
 },
 {
-"date": "2027-08-24",
-"day": "S. Bartholomǽi Apóstoli ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
 "date": "2027-08-29",
 "day": "Decollátio S. Joánnis Baptístæ ~ Duplex",
 "hour": "Matutinum",
@@ -8501,17 +8182,6 @@
 "heading": "Lectio",
 "before": "Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel",
 "after": "Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu n"
-},
-{
-"date": "2027-09-21",
-"day": "S. Matthǽi Apóstoli et Evangelístæ ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
 },
 {
 "date": "2027-10-02",
@@ -8798,50 +8468,6 @@
 "heading": "",
 "before": "",
 "after": "Incipit"
-},
-{
-"date": "2027-10-08",
-"day": "S. Birgíttæ Víduæ ~ Simplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Séptimo Idus Octóbris : Luna nona.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-10-14",
-"day": "B. Magdalénæ de Panatériis Virg. O.P. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Idibus Octóbris : Luna quinta décima.",
-"after": "Ad Pretiosa"
-},
-{
-"date": "2027-10-18",
-"day": "S. Lucæ Evangelístæ ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
-},
-{
-"date": "2027-10-28",
-"day": "SS. Simónis et Judæ Apostolórum ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
 },
 {
 "date": "2027-10-30",
@@ -9251,17 +8877,6 @@
 "after": ""
 },
 {
-"date": "2027-11-26",
-"day": "S. Andréæ Avellíni Conf. ~ Duplex",
-"hour": "Prima",
-"row": 10,
-"line": 2,
-"what": "Lectio de Martyrologio (in præparatione).",
-"heading": "Martyrologium",
-"before": "Quinto Kaléndas Decémbris : Luna vicésima octáva.",
-"after": "Ad Pretiosa"
-},
-{
 "date": "2027-11-30",
 "day": "S. Andréæ Apóstoli ~ Totum Duplex",
 "hour": "Tertia",
@@ -9370,17 +8985,6 @@
 "heading": "Lectio iij",
 "before": "℟. Amen.",
 "after": "Tu autem, Dómine, miserére nostri."
-},
-{
-"date": "2027-12-21",
-"day": "S. Thomæ Apóstoli ~ Totum Duplex",
-"hour": "Matutinum",
-"row": 7,
-"line": 0,
-"what": "Versus (in præparatione).",
-"heading": "In I Nocturno",
-"before": "Ant. Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dóm",
-"after": "Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt. ⟨665⟩"
 },
 {
 "date": "2027-12-26",
