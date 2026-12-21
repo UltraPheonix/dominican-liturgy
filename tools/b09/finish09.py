@@ -5,19 +5,30 @@
 # (vol. 1, pdf 71; vol. 2, pdf 67: the first, the last or the only prayer has the long ending, one between them the short); the
 # repetitions of the responsories from the words of the responsory itself. The verses of a strophe stand together (<br>). The
 # English of a line that has none is the English of the same Latin line in the 1954 Office.
-import collections, glob, json, os, re, sys
+import collections, difflib, glob, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 sys.path[:0] = [os.path.join(R, 'tools', 'office', 'b24'), os.path.dirname(os.path.abspath(__file__))]
 import finish24 as F
 from psalter09 import house
 PREP, plain, hid = F.PREP, F.plain, F.hid
+# The cue of a repetition, for this Office only (finish24.from_cue finds it, also with a letter apart): every word must be the
+# cue's own word. The end of a verse, "Víndica Dómine sánguinem nostrum.", is no cue of "Víndica Dómine sánguinem Sanctórum
+# tuórum" (SS. Innocents, ℟. vij: vol. 1 p. 768, pdf 854; 4 January, ℟. j: p. 803, pdf 889)
+from_cue24 = F.from_cue
+def from_cue(resp, cue):
+    r = from_cue24(resp, cue)
+    if not r: return r
+    c, w = F.words(cue.replace('...', '')), F.words(r[0]); w = w[:len(c)]
+    if w == c or (len(w) == len(c) and w[:-1] == c[:-1] and w[-1].startswith(c[-1])): return r
+    return r if len(w) == len(c) and all(difflib.SequenceMatcher(None, x, y).ratio() > .8 for x, y in zip(w, c)) else None
+F.from_cue = from_cue
 # words after a large initial: the book prints them in capitals, without accents
 CAPS = {'Confiteor': 'Confíteor', 'Misereatur': 'Misereátur', 'Concede': 'Concéde', 'Protege': 'Prótege', 'Ecclesiæ': 'Ecclésiæ', 'Dirigere': 'Dirígere', 'Visita': 'Vísita', 'Oremus': 'Orémus', 'Alleluia': 'Allelúia', 'Gloria': 'Glória', 'Actiones': 'Actiónes', 'Domine': 'Dómine', 'Venite': 'Veníte'}
 def decap(l):
     def f(m):
         w = m.group(1) + m.group(2); return CAPS.get(w, w)
-    return re.sub(r'<[ch]>([A-ZÆŒ])</[ch]>(\w*)', f, l)
-KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad hunc Vers|Sequens versus|Pater noster,? (?:et Credo in Deum,? )?secreto|Orémus|Oratio absque|De S\. P\. N\.|Credo in Deum, secreto)|præparatione|^Dies infra|^Preces feriales|^Commemorátio|^Officium')
+    return re.sub(r'<[ch]>([A-ZÆŒÁÉÍÓÚ])</[ch]>(\w*)', f, l)
+KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad hunc Vers|Sequens versus|Pater noster,? (?:et Credo in Deum,? )?secreto|Orémus|Oratio absque|De S\. P\. N\.|Credo in Deum, secreto)|præparatione|^Dies infra|^Preces feriales|^Commemorátio|^Officium|^Prædicto modo dicantur Laudes|^Non dicatur Capitulum, neque|^Repetita post Canticum|^Subjungat Diaconus|^Et sic terminentur simul|^hic altiori voce|^Prosternant se fratres')     # the last seven: what the choir does on Christmas Eve and in Christmas night, shown to the choir also without the full rubrics
 SHORT = {                                                           # the ordinary rubrics in the short words of both Offices
     'Secreto dicatur Pater noster.': 'Pater noster, secreto.', 'Pater noster. secreto.': 'Pater noster, secreto.', 'Pater noster secreto.': 'Pater noster, secreto.', 'Pater noster...': 'Pater noster, secreto.',
     'Secreto Pater noster et Credo in Deum.': 'Pater noster, et Credo in Deum, secreto.', 'Pater noster et Credo in Deum secreto.': 'Pater noster, et Credo in Deum, secreto.',
@@ -86,7 +97,10 @@ def cell(L, hour, warn):
     if m is not None and 'præparatione' not in ' '.join(a for a, _ in L[m:m + 3]):
         z = m + 1
         while z < len(L) and not re.match(r'^<r>[℣℟]|^<h>(?!.</h>)', L[z][0]): z += 1
-        L = L[:m + 1] + F.hymn([(a, e or PREP) for a, e in L[m + 1:z]], warn) + ([('', '')] if z < len(L) else []) + L[z:]
+        H = F.hymn([(a, e or PREP) for a, e in L[m + 1:z]], warn)
+        # the second verse has nine syllables, and the division by syllables put 'Cum' at its end; as printed (vol. 1 pp. 247, 256, 260): 'Qui apparuísti hódie, / Cum Patre et sancto Spíritu'
+        H = [(re.sub(r'(Qui apparuísti hódie,?) Cum<br> Patre', r'\1<br> Cum Patre', a), e) for a, e in H]
+        L = L[:m + 1] + H + ([('', '')] if z < len(L) else []) + L[z:]
     return L
 T09 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 'titles_en09.json'), encoding='utf-8'))
 T54 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office', 'b24', 'fix', 'titles_en.json'), encoding='utf-8'))

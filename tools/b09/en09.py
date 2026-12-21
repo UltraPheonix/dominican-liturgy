@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""The English of the lines in fix/en_lines09.json into the 1909 days: python3 tools/b09/en09.py   (last step of tools/office/after.sh 1909; a second run changes nothing)
+finish09.py gives a line the English of the same Latin line in the 1954 Office; where that is wrong or is Latin itself, the file here wins. Also the
+headings of the Gospel at the Pretiosa ("Secúndum Lucam. Cap. 1."), which stood in Latin in the English column, and the answer Deo grátias after it.
+Only the English column is touched."""
+import glob, hashlib, json, os, re
+R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); D9 = os.environ.get('D9') or R + '/data/office1909'
+T = json.load(open(R + '/tools/b09/fix/en_lines09.json', encoding='utf-8'))['lines']
+hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
+EV = {'Matthæum': 'Matthew', 'Matthǽum': 'Matthew', 'Marcum': 'Mark', 'Lucam': 'Luke', 'Joánnem': 'John'}
+PRE = re.compile(r'^((?:⟦\w*⟧)*)(<[nhr]>)?(.*?)(</[nhr]>)?$')
+def body(x):
+    """a line's marks before, its text without tags, its marks after"""
+    m = re.match(r'^((?:⟦\w*⟧)*(?:<r>(?:[℣℟]\.(?:br\.)?|Ant\.)</r> |<[nhr]>(?!.*</[nhr]> ))?)(.*?)(</[nhr]>)?$', x)
+    return m.group(1), re.sub(r'\s+', ' ', re.sub(r'<br> ?', ' ', re.sub(r'</?[nhrc]>', '', m.group(2)))).strip(), m.group(3) or ''
+def english(x, y):
+    a, t, z = body(x)
+    if t in T: return a + T[t] + z
+    m = re.match(r'^Secúndum (Matth[æǽ]um|Marcum|Lucam|Joánnem)\. Cap\. (\d+)\.$', t)
+    if m and re.search(r'Sec[uú]ndum|English in prep', y): return '%sAccording to %s. Chapter %s%s' % (a, EV[m.group(1)], m.group(2), z)
+    if t == 'Deo grátias.' and y == x: return a + 'Thanks be to God.' + z
+    return y
+def main():
+    cp = D9 + '/common.json'; C = json.load(open(cp, encoding='utf-8')); n = days = 0
+    for f in sorted(glob.glob(D9 + '/20??/*.json')):
+        d = json.load(open(f, encoding='utf-8')); B = d.setdefault('b', {}); ch = False
+        for rows in d['h'].values():
+            for r in rows:
+                if len(r) < 2 or not r[1]: continue
+                la, en = B.get(r[0]) or C.get(r[0], ''), B.get(r[1]) or C.get(r[1], ''); A, E = la.split('\n'), en.split('\n')
+                if len(A) != len(E): continue
+                G = [english(x, y) for x, y in zip(A, E)]
+                if G != E:
+                    n += sum(p != q for p, q in zip(G, E)); t = '\n'.join(G); r[1] = hid('en' + t); B[r[1]] = t; ch = True
+        if ch: days += 1; json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('en09: %d lines, %d days' % (n, days))
+if __name__ == '__main__': main()

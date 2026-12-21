@@ -7,7 +7,7 @@
  },
  "o54_built_pieces": {
   "machine": 43048,
-  "eye": 1672,
+  "eye": 1614,
   "missing": 2
  },
  "o54_audit": {
@@ -47,10 +47,10 @@
   "open": 85
  },
  "o09_parts": {
-  "rows": 51304,
-  "placeholder": 138,
+  "rows": 51319,
+  "placeholder": 133,
   "days": 426,
-  "days_with_placeholder": 60
+  "days_with_placeholder": 55
  },
  "o09_audit": {
   "ok": 51,
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 607,
- "updated": "2026-12-21T21:45Z"
+ "version": 608,
+ "updated": "2026-12-21T21:57Z"
 }

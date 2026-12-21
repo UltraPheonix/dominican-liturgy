@@ -44,9 +44,10 @@ def prostrate(date, hour, day, nxt, text, rite):
     t = (day.get('t') or [''])[0]
     if not is_feria(t): return hour == 'Vespera' and bool(KY.search(text('Vespera')))      # the feria's Vespers after a feast of three lessons
     if hour in ('Laudes', 'Tertia', 'Sexta', 'Nona', 'Vespera'): return bool(KY.search(text(hour)))
-    # 1954: the Vigil of Christmas has none, at Matins either (Matins follows Lauds below, which has no Preces that day): Brev. 1924, p. 248 (pdf 326), "AD MATUTINUM. Non
-    # fiant Prostrationes."; p. 250 (pdf 328), "in Laudibus et deinceps ... sicut in festo Duplici"; Cæremoniale, n. 1344, "Ad Matutinum nec prostrationes fiant"
-    if rite == '1909' and hour == 'Matutinum' and date[5:] == '12-24': return True     # the Breviary of 1909: not looked at here, as before
+    # the Vigil of Christmas has none, at Matins either (Matins follows Lauds below, which has no Preces that day), in both Offices:
+    # 1954: Brev. 1924, p. 248 (pdf 326), "AD MATUTINUM. Non fiant Prostrationes."; p. 250 (pdf 328), "in Laudibus et deinceps ... sicut in festo Duplici"; Cæremoniale, n. 1344, "Ad Matutinum nec prostrationes fiant"
+    # 1909: Brev. 1909, vol. 1 p. 195 (pdf 281), "AD MATUTINUM. Non fiant Prostrationes." (Ordo 1913, 24 Dec.: "Prostr. et preces omitt.")
+    if hour == 'Matutinum' and date[5:] == '12-24': return False
     if hour in ('Matutinum', 'Prima'): return bool(KY.search(text('Laudes')))
     if '12-17' <= date[5:] <= '12-23': return is_feria((nxt or {}).get('t', [''])[0]) and bool(KY.search(text('Laudes')))
     return bool(KY.search(text('Vespera')))
@@ -221,6 +222,9 @@ def day_(date, hour, cells, pr, rite):
             j = first(r'^℣\. Jube'); gos = any(re.match(r'^(?:Secúndum|Léctio sancti|In illo témpore)', x) for x in P)
             k = j if j is not None else top
             if gos: at(k, 'Ad benedictionem inclinant usque ad genua; ad Evangelium stant, detecto capite.', 'At the blessing all bow to the knees; at the Gospel they stand, heads uncovered.', '665c')
+            elif j is not None and rite != '1909':          # the lesson of the Rule at the Pretiosa, its blessing: "at all the blessings before the lessons, whether in choir, in chapter or at table" (Cæremoniale, n. 758)
+                at(j, 'Ad benedictionem inclinant usque ad genua.', 'At the blessing all bow to the knees.', '758')
+                k = first(r'^Séquitur in Régula'); at(j if k is None else k, 'Ad lectionem sedent.', 'At the lesson all sit.', '665c')
             else: at(k, 'Ad lectionem sedent.', 'At the lesson all sit.', '665c')
         for k in range(len(L) + 1):
             M += add.get(k, [])

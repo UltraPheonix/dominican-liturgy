@@ -861,6 +861,80 @@
    "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
   ],
   "omit_bvm": true,
-  "note": "vol. 1 pdf 891-898 (book pp. 805-812), the Memoriae, Compline and strophe as the page prints them (texts as read by eye in the Epiphany octave, fix/tempora_nat.json): 'Memoria de Octava Epiphaniæ: Aña. Vidéntes stellam ... V. Reges Tharsis ... Oratio Deus, qui hodiérna die' (I and II Vespers), 'Aña. Descéndit Spíritus sanctus ... V. Adoráte Dóminum. R. In aula sancta ejus.' (Lauds); 'Omittitur Memoria de B. Maria Virgine in utrisque Vespris et Laudibus. AD UTRUMQUE COMPLETORIUM. Super Psalmos Aña. Lux de luce ... In fine Hymni dicatur hæc Stropha: Gloria tibi Dómine, Qui apparuísti hódie ... Prædicta Stropha concludantur etiam Hymni ad Primam, Tertiam, Sextam et Nonam. Ad Nunc dimittis Aña. Allelúia, Omnes de Saba vénient.'"
+  "note": "vol. 1 pdf 891-898 (book pp. 805-812), the Memoriae, Compline and strophe as the page prints them (texts as read by eye in the Epiphany octave, fix/tempora_nat.json): 'Memoria de Octava Epiphaniæ: Aña. Vidéntes stellam ... V. Reges Tharsis ... Oratio Deus, qui hodiérna die' (I and II Vespers), 'Aña. Descéndit Spíritus sanctus ... V. Adoráte Dóminum. R. In aula sancta ejus.' (Lauds); 'Omittitur Memoria de B. Maria Virgine in utrisque Vespris et Laudibus. AD UTRUMQUE COMPLETORIUM. Super Psalmos Aña. Lux de luce ... In fine Hymni dicatur hæc Stropha: Gloria tibi Dómine, Qui apparuísti hódie ... Prædicta Stropha concludantur etiam Hymni ad Primam, Tertiam, Sextam et Nonam. Ad Nunc dimittis Aña. Allelúia, Omnes de Saba vénient.' His own hymns, chapters and versicles (21 Dec 2026, read on the page images, pdf 891-892, 895, 897-898): I Vespers p. 805, Matins p. 806, Lauds p. 811, 'AD TERTIAM. Capitulum Diréctus est ... ℟℟. et ℣℣. Horarum de Communi unius Confessoris, pag. 76*', Sext and None p. 812; II Vespers: 'Capitulum Diréctus est., Hymnus Ad sacerdótis. et ℣. Ora pro nobis., ut in j. Vesperis, pag. 805.' The words printed in capitals have their accents (Áttamen, Illíus, Évidens, Brácari, Júbilo); 'Matthæum' as printed.",
+  "v1.hymn": [
+   "Ad sacerdótis nova Gundisálvi / Festa, decúrsu redeúntis anni, / Cónfluat cantu résonans canóro / Turba fidélis.",
+   "Áttamen plausu modulatióre / Prædicatórum sacer Ordo, cujus / Exstitit magnum decus ille, sacros / Cóncinat hymnos.",
+   "Magna magnárum documénta vivens / Ante virtútum dedit: ad supérna / Regna translátus dat ubíque vitæ / Signa beátæ.",
+   "Illíus nomen pópuli cadéntis / Solis, afflícti várie, salútant: / Fállitur nemo, queritúrve mæstus / Damna repúlsæ.",
+   "Illíus currunt ad opem sepúlcri, / Díssiti quamvis procul, agminátim: / Nec capit duplex Amaránthus amplas / Sæpe catérvas.",
+   "Laus sit ætérnæ pia Trinitáti, / Cujus e cælo párilis potéstas, / Quidquid est, quidquid viget ac movétur, / Omne gubérnat. Amen."
+  ],
+  "v1.vr": [
+   "Ora pro nobis beáte Gundisálve.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "mat.hymn": [
+   "Noctis excússo médiæ sopóre, / Excitet mentes fámulus beátus: / Inque divínas pia gesta laudes / Ora resólvant.",
+   "Fonte lustráli simul atque tinctus, / Péndulam passi Dómini figúram / Et Genitrícis mémori tenébat / Mente puéllus.",
+   "Évidens signum, fore post utríque / Déditum cultu fámulum perénni, / Bucinatórem Crucis, et beátæ / Virginitátis.",
+   "Brácari talem pópuli per omne / Tempus expérti, meminére, prisci / Túrduli; talem Tamacána felix / Prædicat ora.",
+   "Usque Vaccæos modo Vettonésque / Ténditur gressu properánte fama: / Cis Tagum late, populósa transque / Mœnia complens.",
+   "Laus sit ætérnæ pia Trinitáti, / Cujus e cælo párilis potéstas, / Quidquid est, quidquid viget ac movétur, / Omne gubérnat. Amen."
+  ],
+  "lesson_heads": {
+   "1": "De libro Ecclesiástici. Cap. 6.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Cap. 11."
+  },
+  "laud.cap": [
+   "Eccli. 49.",
+   "Diréctus est divínitus in pœniténtiam gentis, et tulit abominatiónes impietátis. Et gubernávit ad Dóminum cor ipsíus, et in diébus peccatórum corroborávit pietátem."
+  ],
+  "laud.hymn": [
+   "Pellit e cælo rubicúndus umbram / Lúcifer crassam, próperans reférre / Ob diem sancti bona Gundisálvi / Gáudia mundo.",
+   "Júbilo mentis, bona lux Ibéris / Fulget extrémis, mérito colénda: / Nunc decet festa redimíre passos / Fronde capíllos.",
+   "Nunc decet postes operíre lauris, / Et maris rorem gracilésque myrtos / Per fores passim pátulas locáre, / More triúmphi.",
+   "Nunc et aulæis decoráta pictis / Templa divínos résonent honóres: / Crebra de plenis óleant acérris / Thura per aras.",
+   "Sic honorátur píetas, et istud / Præmium donant áditi labóres / Pro Deo: vitæ tríbuit moléstæ / Tália Christus.",
+   "Laus sit ætérnæ pia Trinitáti, / Cujus e cælo párilis potéstas, / Quidquid est, quidquid viget ac movétur, / Omne gubérnat. Amen."
+  ],
+  "laud.vr": [
+   "Justus germinábit sicut lílium.",
+   "Et florébit in ætérnum ante Dóminum."
+  ],
+  "tert": {
+   "cap": [
+    "Eccli. 49.",
+    "Diréctus est divínitus in pœniténtiam gentis, et tulit abominatiónes impietátis. Et gubernávit ad Dóminum cor ipsíus, et in diébus peccatórum corroborávit pietátem."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Eccli. 47.",
+    "Dedit in celebratiónibus decus, et ornávit témpora sua usque ad consummatiónem vitæ, ut laudárent nomen sanctum Dómini, et amplificárent Dei sanctitátem."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Eccli. 48.",
+    "Non superávit illum verbum áliquod, et mórtuum prophetávit corpus ejus. In vita sua fecit monstra, et in morte mirabília operátus est."
+   ]
+  },
+  "v2.cap": [
+   "Eccli. 49.",
+   "Diréctus est divínitus in pœniténtiam gentis, et tulit abominatiónes impietátis. Et gubernávit ad Dóminum cor ipsíus, et in diébus peccatórum corroborávit pietátem."
+  ],
+  "v2.hymn": [
+   "Ad sacerdótis nova Gundisálvi / Festa, decúrsu redeúntis anni, / Cónfluat cantu résonans canóro / Turba fidélis.",
+   "Áttamen plausu modulatióre / Prædicatórum sacer Ordo, cujus / Exstitit magnum decus ille, sacros / Cóncinat hymnos.",
+   "Magna magnárum documénta vivens / Ante virtútum dedit: ad supérna / Regna translátus dat ubíque vitæ / Signa beátæ.",
+   "Illíus nomen pópuli cadéntis / Solis, afflícti várie, salútant: / Fállitur nemo, queritúrve mæstus / Damna repúlsæ.",
+   "Illíus currunt ad opem sepúlcri, / Díssiti quamvis procul, agminátim: / Nec capit duplex Amaránthus amplas / Sæpe catérvas.",
+   "Laus sit ætérnæ pia Trinitáti, / Cujus e cælo párilis potéstas, / Quidquid est, quidquid viget ac movétur, / Omne gubérnat. Amen."
+  ],
+  "v2.vr": [
+   "Ora pro nobis beáte Gundisálve.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ]
  }
 }

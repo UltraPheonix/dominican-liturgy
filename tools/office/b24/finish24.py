@@ -44,6 +44,27 @@ DVR = ('⟦f⟧' + n_('Si is, qui lóquitur, non fúerit Sacérdos, vel Diáconu
        '⟦f⟧' + n_('If he who speaks is not a Priest or a Deacon, instead of ℣. The Lord be with you, he must say ℣. O Lord, hear my prayer, and ℟. And let my cry come unto thee.'))
 JUBE = [('⟦c⟧' + V + 'Jube domne benedícere.', '⟦c⟧' + V + 'Pray, sir, a blessing.'),
         ('⟦a⟧' + V + 'Jube Dómine benedícere.', '⟦a⟧' + V + 'Grant, Lord, a blessing.')]
+# the blessing before the lesson of the Rule at the Pretiosa: "Postea dicto Jube Domne benedícere, si de Evangelio ... ¶ Si vero de Regula seu de Constitutionibus, detur Benedictio:
+# Reguláribus disciplínis ínstruat nos Magíster cæléstis. ℟. Amen." (p. 21, pdf 99); "¶ Jube domne benedícere omnibus semper præmittitur Benedictionibus." (p. 390, pdf 468);
+# Cæremoniale, n. 295: "the Blessing is asked with Jube Domne". The builders gave it as a rubric or as bare words, and without the Jube
+RULE_BL = 'Reguláribus disciplínis ínstruat nos Magíster cæléstis.'
+RULE_CITE = 'the blessing before it: "Postea dicto Jube Domne benedícere ... ¶ Si vero de Regula seu de Constitutionibus, detur Benedictio: Reguláribus disciplínis ínstruat nos Magíster cæléstis. ℟. Amen." (p. 21, pdf 99, read on the page image); "Jube domne benedícere" before every blessing (p. 390, pdf 468)'
+def rule_blessing(L):
+    """the rubrics, the Jube domne, the blessing and Amen, or None"""
+    T = [re.sub(r'^⟦\w*⟧', '', a) for a, _ in L]; k = next((i for i, t in enumerate(T) if t.startswith('<n>¶ Si vero de Regula seu de Constitutionibus, detur Benedictio:')), None)
+    if k is None or RULE_BL not in ' '.join(T[k:]) or not all(t.startswith('<n>') for t in T[:k]): return None
+    rub = [x if x[0].startswith('⟦') else fl('f', x) for x in L[:k]] + [fl('f', (n_('¶ Si vero de Regula seu de Constitutionibus, detur Benedictio:'), n_('¶ But if the reading is from the Rule or from the Constitutions, the Blessing is given:')))]
+    return rub + JUBE + [('<r>Benedictio.</r> ' + RULE_BL, '<r>Blessing.</r> May the heavenly Master instruct us in the disciplines of the Rule.'), AM]
+def no_gloria(L):
+    """the canticle Benedícite has no Glória Patri: "¶ Hic non dicitur Glória Patri, neque Amen." (p. 12, pdf 88, under Dan. 3, 57-88 et 56); its last verses are "Benedicámus Patrem et
+    Fílium cum Sancto Spíritu" and "Benedíctus es". The canticle Dan. 3, 52-57 (pp. 16-17, pdf 94-95) keeps it"""
+    N = []; dan = False
+    for a, e in L:
+        if a == '<r>Dan. 3, 57-88 et 56</r>': dan = True
+        elif dan and re.match(r'^(?:gloria patri et filio et spiritui sancto|sicut erat in principio)\b', plain(a)): continue
+        elif a.startswith('<r>Psalmus'): dan = False
+        N.append((a, e))
+    return N
 CONF_P = ('Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.',
           'I confess to almighty God, to blessed Mary ever Virgin, to blessed Dominic our Father, to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I beseech you to pray for me.')
 MIS_T = ('Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.',
@@ -641,6 +662,10 @@ def hour_(cells, hour, date, special, warn):
             ben = [x for x in L[1:] if not plain(x[0]).startswith('iube') and plain(x[0]) != 'amen']
         elif hour == 'Prima' and isb and len(L) <= 5: ben = [x for x in L if not plain(x[0]).startswith('iube') and plain(x[0]) != 'amen' and '<n>' not in x[0]]
         elif hour == 'Prima' and len(L) <= 3 and t[-1] == 'amen' and t[0].startswith('postea dicto iube'): ben = [x for x in L if plain(x[0]) != 'amen' and '<n>' not in x[0]]
+        rb = rule_blessing(L) if hour == 'Prima' and nx and nx[0][0] == '<h>Lectio de Regula</h>' else None
+        if rb:
+            C[i + 1] = [[nx[0]] + rb + nx[1:], '; '.join(x for x in (C[i + 1][1], cite, RULE_CITE) if isinstance(x, str))]
+            i += 1; continue
         if ben is not None and len(ben) == 1 and nx and nx[0][0].startswith('<h>') and not nx[0][0].startswith('<h>Resp'):
             rub = [fl('f', x) for x in L if x[0].startswith('<n>')]
             bl = (re.sub(r'^(?:<r>Benedictio\.?</r> )?', '<r>Benedictio.</r> ', ben[0][0]), re.sub(r'^(?:<r>Blessing\.?</r> )?', '<r>Blessing.</r> ', ben[0][1]))
@@ -780,6 +805,7 @@ def hour_(cells, hour, date, special, warn):
             L = L[:m + 1] + hymn(L[m + 1:z], warn) + L[z:]
         # the rubrics: what applies to the words beside it stays; the rest with Full rubrics
         N = []
+        L = no_gloria(L)
         for a, e in L:
             if '<n>' in a: a = VR_RUB.sub(lambda m: {'V': '℣. ', 'R': '℟. '}[m.group(1)], a); e = VR_RUB.sub(lambda m: {'V': '℣. ', 'R': '℟. '}[m.group(1)], e)
             m = re.match(r'^<n>(Deinde, omisso Glória Patri, subjungatur:) Kyrie eléison', a)

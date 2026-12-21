@@ -130,7 +130,7 @@ OUT['nat-1228']['prime']={'resp':'Jesu Christe.','vr':['Qui natus es de Vírgine
 e=OUT['nat-1228']; e['mat']['hymn']=strophes54(['QUÆ vox, quæ póterit lingua retéxere Quæ tu Martyribus múnera præparas? Rubri nam fluído sánguine, láureis Ditántur bene fúlgidis.','TE summa Déitas únaque póscimus Ut culpas ábluas, nóxia súbtrahas: Des pacem fámulis, nos quoque glóriam Per cuncta tibi sæcula.'])
 e['mat']['no_tedeum']="Non dicatur Canticum Te Deum., sed repetatur ix. Responsorium Centum quadragínta quátuor míllia. usque ad Versum Hi empti sunt., nisi Dominica fuerit."
 e['mat']['homily7']='Homilía sancti Hierónymi Presbyteri. (Lib. 1. Com. in cap. 2. Matth. et apud Gloss. ord.)'
-mk('1229','S. Thomæ Ep. et Mart.','S. Thomæ Ep. et Mart.','Totum Duplex','v1 pdf 857-863 (book pp. 771-777)',
+mk('1229','S. Thomæ Ep. et Mart.','S. Thomæ Ep. et Mart.','Simplex','v1 pdf 857-863 (book pp. 771-777)',
    {'1':'In I. Nocturno. De Epístola beáti Pauli Apóstoli ad Romános. Lectio j. Cap. 6.','2':'Lectio ij. Cap. 7.','3':'Lectio iij.','4':'In II. Nocturno. (Ex probatis Auctoribus vitæ ejus, et ex Rom. Breviar.) Lectio iv.','5':'Lectio v.','6':'Lectio vj.','7':'In III. Nocturno. Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 10.','8':'Lectio viij.','9':'Lectio ix.'},
    None,[],['Memoria de Nativitate','Memoria de S. Stephano','Memoria de S. Joanne','Memoria de SS. Innocentibus'])
 TH=OUT['nat-1229']

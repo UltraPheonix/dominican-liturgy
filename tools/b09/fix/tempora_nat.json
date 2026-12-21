@@ -26,7 +26,7 @@
    "oratio": "Deus, qui nos redemptiónis nostræ ánnua exspectatióne lætíficas: præsta ut Unigénitum tuum, quem redemptórem læti suscípimus, veniéntem quoque júdicem secúri videámus: Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit.",
    "mat": {
     "invit": "Hódie sciétis quia véniet Dóminus: * Et mane vidébitis glóriam ejus.",
-    "hymn": "Verbum supérnum pródiens",
+    "hymn": "Verbum supérnum pródiens., pag. 195",
     "nvr": [
      [
       "Hódie sciétis quia véniet Dóminus.",
@@ -494,7 +494,7 @@
     "ant": "Natus est nobis hódie Salvátor, qui est Christus Dóminus, in civitáte David.",
     "nunc": "Allelúia, Verbum caro factum est, allelúia: et habitávit in nobis, allelúia, allelúia."
    },
-   "note": "compl_v1 = Compline after I Vespers (evening of 24 Dec); compl = Compline of the feast day. Little-Hours responsories: [first words, rest after *, verse, repeat after verse, repeat after Glória] as printed (repeats abbreviated in print: 'Verbum.', 'Notum.', 'Ipse.'). Hymn 'Christe Redémptor ómnium' line 2 printed 'Ex Patri Patris Unice' (kept as printed; misprint for Patre?). The book prints 'allelúia' (with i). Both passes done. Lesson vj printed 'dilectissimi' without accent (kept). In II. Nocturno psalms 47, 71, 84; in III. Nocturno psalms 88, 95, 97 (printed in full). Ant. 8 printed 'Læténtur … exsúltet' as on p. 210. Extra Matins keys: benedictions (7-9), gospel8/homily8, gospel9/homily9, genealogy (the Liber generationis sung after R. ix, before the Te Deum)."
+   "note": "compl_v1 = Compline after I Vespers (evening of 24 Dec); compl = Compline of the feast day. Little-Hours responsories: [first words, rest after *, verse, repeat after verse, repeat after Glória] as printed (repeats abbreviated in print: 'Verbum.', 'Notum.', 'Ipse.'). Hymn 'Christe Redémptor ómnium' line 2: p. 201 prints 'Ex Patri Patris Unice'; the Breviary's own ERRATA (vol. 1 pdf 1559: 'Pag. 201. col. 2. lin. 7. Ex Patri / Ex Patre') corrects it to 'Ex Patre'. The book prints 'allelúia' (with i). Both passes done. Lesson vj printed 'dilectissimi' without accent (kept). In II. Nocturno psalms 47, 71, 84; in III. Nocturno psalms 88, 95, 97 (printed in full). Ant. 8 printed 'Læténtur … exsúltet' as on p. 210. Extra Matins keys: benedictions (7-9), gospel8/homily8, gospel9/homily9, genealogy (the Liber generationis sung after R. ix, before the Te Deum)."
   },
   "nat-1230-dom": {
    "pages": "v1 pdf 303-308 (book p. 217-222)",
@@ -984,6 +984,47 @@
        "Salutáre suum."
       ],
       "oratio": "Omnípotens sempitérne Deus, dírige actus nostros in beneplácito tuo; ut in nómine dilécti Fílii tui mereámur bonis opéribus abundáre: Qui tecum vivit."
+     }
+    ]
+   },
+   "v2": {
+    "pages": "vol. 1 pp. 778-779 (pdf 864-865): 'Memoria fiat de Octavis Nativitatis, S. Stephani, S. Joannis et SS. Innocentium, ut eadem die xxxj. Decembris in j. Vesperis notatum est. Ultimo fiat Memoria de Dominica' (p. 226, pdf 312)",
+    "commem": [
+     {
+      "title": "Memoria de Nativitate",
+      "ant": "Gaudeámus omnes fidéles, Salvátor noster natus est in mundo: hódie procéssit proles magnífici gérminis, et persevérat pudor virginitátis.",
+      "vr": [
+       "Tamquam sponsus.",
+       "Dóminus procédens de thálamo suo."
+      ],
+      "oratio": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Christum."
+     },
+     {
+      "title": "Memoria de S. Stephano",
+      "ant": "Stéphanus vidit cælos apértos, vidit, et introívit: beátus homo, cui cæli patébant.",
+      "vr": [
+       "Glória et honóre coronásti eum Dómine.",
+       "Et constituísti eum super ópera mánuum tuárum."
+      ],
+      "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus natalítia celebrámus, qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum. ℟. Amen."
+     },
+     {
+      "title": "Memoria de S. Joanne",
+      "ant": "Valde honorándus est beátus Joánnes, qui supra pectus Dómini in cena recúbuit.",
+      "vr": [
+       "In omnem terram exívit sonus eórum.",
+       "Et in fines orbis terræ verba eórum."
+      ],
+      "oratio": "Ecclésiam tuam Dómine benígnus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ illumináta doctrínis, ad dona pervéniat sempitérna. Per Christum."
+     },
+     {
+      "title": "Memoria de SS. Innocentibus",
+      "ant": "A bimátu et infra occídit multos púeros Heródes propter Dóminum.",
+      "vr": [
+       "Lætámini in Dómino, et exsultáte justi.",
+       "Et gloriámini omnes recti corde."
+      ],
+      "oratio": "Deus, cujus hodiérna die præcónium Innocéntes Mártyres, non loquéndo sed moriéndo, conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur. Per."
      }
     ]
    },
@@ -4080,7 +4121,7 @@
   "Verbum supérnum pródiens": "Verbum supérnum pródiens,\nA Patre olim éxiens,\nQui natus orbi súbvenis\nCursu declívi témporis:\n\nIllúmina nunc péctora,\nTuóque amóre cóncrema,\nAudíto ut præcónio,\nSint pulsa tandem lúbrica.\n\nJudéxque cum post áderis\nRimári facta péctoris,\nReddens vicem pro ábditis,\nJustísque regnum pro bonis:\n\nNon demum arctémur malis\nPro qualitáte críminis:\nSed cum beátis cómpotes\nSimus perénnes cælibes.\n\nLaus, honor, virtus, glória\nDeo Patri, et Fílio,\nSancto simul Paráclito\nIn sempitérna sæcula. Amen.",
   "Vox clara ecce íntonat": "Vox clara ecce íntonat,\nObscúra quæque íncrepat:\nPellántur éminus sómnia,\nAb æthere Christus prómicat.\n\nMens jam resúrgat tórpida,\nQuæ sorde exstat sáucia:\nSidus refúlget jam novum,\nUt tollat omne nóxium.\n\nE sursum Agnus míttitur\nLaxáre gratis débitum:\nOmnes pro indulgéntia\nVocem demus cum lácrimis:\n\nSecúndo ut cum fúlserit,\nMundúmque horror cínxerit,\nNon pro reátu púniat,\nSed pius nos tunc prótegat.\n\nLaus, honor, virtus glória\nDeo Patri, et Fílio,\nSancto simul Paráclito,\nIn sempitérna sæcula. Amen.",
   "Veni Redémptor géntium": "Veni Redémptor géntium,\nOsténde partum Vírginis:\nMirétur omne sæculum:\nTalis decet partus Deum.\n\nNon ex viríli sémine,\nSed mystico spirámine\nVerbum Dei factum caro\nFructúsque ventris flóruit.\n\nAlvus tuméscit Vírginis,\nClaustra pudóris pérmanent,\nVexílla virtútum micant,\nVersátur in templo Deus.\n\nProcédens de thálamo suo,\nPudóris aula régia,\nGéminæ gigas substántiæ,\nAlacris ut currat viam.\n\nEgréssus ejus a Patre,\nRegréssus ejus ad Patrem:\nExcúrsus usque ad ínferos,\nRecúrsus ad sedem Dei.\n\nÆquális ætérno Patri,\nCarnis trophæo accíngere:\nInfírma nostri córporis\nVirtúte firmans pérpeti.\n\nPræsépe jam fulget tuum,\nLuménque nox spirat novum,\nQuod nulla nox intérpolet,\nFidéque jugi lúceat.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
-  "Christe Redémptor ómnium": "Christe Redémptor ómnium,\nEx Patri Patris Unice,\nSolus ante princípium\nNatus ineffabíliter.\n\nTu lumen, tu splendor Patris,\nTu spes perénnis ómnium,\nInténde quas fundunt preces\nTui per orbem fámuli.\n\nMeménto salútis auctor,\nQuod nostri quondam córporis\nEx illibáta Vírgine\nNascéndo formam súmpseris.\n\nSic præsens testátur dies,\nCurrens per anni círculum,\nQuod solus a sede Patris\nMundi salus advéneris.\n\nHunc cælum, terra, hunc mare,\nHunc omne quod in eis est,\nAuctórem advéntus tui\nLaudans exsúltat cántico.\n\nNos quoque, qui sancto tuo\nRedémpti sánguine sumus,\nOb diem natális tui\nHymnum novum concínimus.\n\nGlória tibi Dómine. etc. ut in j. Vesperis.",
+  "Christe Redémptor ómnium": "Christe Redémptor ómnium,\nEx Patre Patris Unice,\nSolus ante princípium\nNatus ineffabíliter.\n\nTu lumen, tu splendor Patris,\nTu spes perénnis ómnium,\nInténde quas fundunt preces\nTui per orbem fámuli.\n\nMeménto salútis auctor,\nQuod nostri quondam córporis\nEx illibáta Vírgine\nNascéndo formam súmpseris.\n\nSic præsens testátur dies,\nCurrens per anni círculum,\nQuod solus a sede Patris\nMundi salus advéneris.\n\nHunc cælum, terra, hunc mare,\nHunc omne quod in eis est,\nAuctórem advéntus tui\nLaudans exsúltat cántico.\n\nNos quoque, qui sancto tuo\nRedémpti sánguine sumus,\nOb diem natális tui\nHymnum novum concínimus.\n\nGlória tibi Dómine. etc. ut in j. Vesperis.",
   "A solis ortus cárdine": "A solis ortus cárdine\nAd usque terræ límitem,\nChristum canámus príncipem\nNatum María Vírgine.\n\nBeátus Auctor sæculi\nServíle corpus índuit:\nUt carne carnem líberans,\nNe pérderet quos cóndidit.\n\nCastæ paréntis víscera\nCæléstis intrat grátia:\nVenter puéllæ bájulat\nSecréta quæ non nóverat.\n\nDomus pudíci péctoris\nTemplum repénte fit Dei:\nIntácta nésciens virum\nVerbo concépit fílium.\n\nEníxa est puérpera\nQuem Gábriel prædíxerat:\nQuem matris alvo géstiens\nClausus Joánnes sénserat.\n\nFœno jacére pértulit,\nPræsépe non abhórruit:\nParvóque lacte pastus est,\nPer quem nec ales ésurit.\n\nGaudet chorus cæléstium,\nEt Angeli canunt Deo:\nPalámque fit pastóribus\nPastor, Creátor ómnium.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
   "Christe, Redémptor ómnium (In Circumcisione, pag. 230)": "Christe, Redémptor ómnium,\nEx Patre Patris Unice,\nSolus ante princípium\nNatus ineffabíliter.\n\nTu lumen, tu splendor Patris,\nTu spes perénnis ómnium,\nInténde quas fundunt preces\nTui per orbem fámuli.\n\nMeménto, salútis Auctor,\nQuod nostri quondam córporis\nEx illibáta Vírgine\nNascéndo formam súmpseris.\n\nSic præsens testátur dies,\nCurrens per anni círculum,\nQuod solus a sede Patris\nMundi salus advéneris.\n\nHunc cælum, terra, hunc mare,\nHunc omne quod in eis est,\nAuctórem advéntus tui\nLaudans exsúltat cántico.\n\nNos quoque, qui sancto tuo\nRedémpti sánguine sumus,\nOb diem natális tui\nHymnum novum concínimus.\n\nGlória tibi Dómine,\nQui natus es de Vírgine,\nCum Patre, et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
   "Hostis Heródes ímpie": "Hostis Heródes ímpie\nChristum veníre quid times?\nNon éripit mortália\nQui regna dat cæléstia.\n\nIbant Magi, quam víderant,\nStellam sequéntes præviam:\nLumen requírunt lúmine,\nDeum faténtur múnere.\n\nLavácra puri gúrgitis\nCæléstis Agnus áttigit:\nPeccáta, quæ non détulit,\nNos abluéndo sústulit.\n\nNovum genus poténtiæ:\nAquæ rubéscunt hýdriæ,\nVinúmque jussa fúndere,\nMutávit unda oríginem.\n\nGlória tibi Dómine,\nQui apparuísti hódie,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",

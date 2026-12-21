@@ -164,7 +164,8 @@ def TP(d, k):
 # the Proper of Time read by eye against the page (fix/tempora_*.json, TEMPORA_EYEPASS.md; Joseph 9 Dec 2026): keys as okey()
 VT = {}
 HYMALT9 = {}
-HYPAGE9 = {('Verbum supérnum pródiens', '2'): 'A Patre olim'}   # the book's page names which of two hymns with one incipit
+HYPAGE9 = {('Verbum supérnum pródiens', '2'): 'A Patre olim',   # the book's page names which of two hymns with one incipit
+           ('Verbum supérnum pródiens', '195'): 'A Patre olim'}    # the Vigil of Christmas prints Advent's hymn in full (vol. 1 p. 195, pdf 281), not Corpus Christi's
 for _f in sorted(glob.glob(os.path.join(HERE, 'fix', 'tempora_*.json')), key=lambda f: ('tempora_hist' in f, f)):   # hist last: its pent42/pent63 corrected the earlier files' slips (PR #3)
     try: VT.update(json.load(open(_f, encoding='utf-8')).get('days', {}))
     except Exception as _e: print('tempora fix file', _f, _e)
@@ -305,14 +306,21 @@ def psalm_lines(num, lang):
     if n == 234: out = [(0, l if l.startswith('<n>') else l) for _, l in out]
     return [x[1] for x in out]
 OLD9 = {}
+# a verse the source of the psalms left out: Ps. 94, 6, printed on the Epiphany, In III. Nocturno (vol. 1 p. 252, pdf 338, read on the page):
+# 'Veníte adorémus, et procidámus : et plorémus ante Dóminum, qui fecit nos. * Quia ipse est Dóminus Deus noster :'
+PSADD9 = {'09.L94': ('<n>94:5</n>', '<n>94:6</n> Veníte adorémus, et procidámus: et plorémus ante Dóminum, qui fecit nos. * Quia ipse est Dóminus Deus noster:'),
+          '09.E94': ('<n>94:5</n>', '<n>94:6</n> Come let us adore and fall down: and weep before the Lord that made us. For he is the Lord our God:')}     # Douay-Rheims
+def psadd9(key, t):
+    if key not in PSADD9 or PSADD9[key][1].split(' ')[0] in t: return t
+    a, x = PSADD9[key]; L_ = t.split('\n'); i = next(k for k, l in enumerate(L_) if l.startswith(a)); return '\n'.join(L_[:i + 1] + [x] + L_[i + 1:])
 def psref(num, lang):
     n = int(re.match(r'\d+', str(num)).group()); shard = '%02d' % min(n // 10, 99)
     key = '%s.%s%s' % (shard, 'L' if lang == 'la' else 'E', num)
     if key not in SH.setdefault(shard, {}):
         if not os.path.isdir(DO):      # no copy of the old source here: the psalm as the 1909 psalter already gives it (psalter09.py writes it again)
             f = os.path.join(REPO, 'data', 'office1909', 'psalter', shard + '.json'); OLD9.setdefault(shard, json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {})
-            if key in OLD9[shard]: SH[shard][key] = OLD9[shard][key]; return '§' + key
-        SH[shard][key] = '\n'.join(psalm_lines(num, lang))
+            if key in OLD9[shard]: SH[shard][key] = psadd9(key, OLD9[shard][key]); return '§' + key
+        SH[shard][key] = psadd9(key, '\n'.join(psalm_lines(num, lang)))
     return '§' + key
 CANT = {210: ('Canticum trium Puerorum', 'Canticle of the Three Children', 'Dan 3'), 221: ('Canticum Isaiæ', 'Canticle of Isaias', 'Isa 12'),
         222: ('Canticum Ezechíæ', 'Canticle of Ezechias', 'Isa 38'), 223: ('Canticum Annæ', 'Canticle of Anna', '1 Reg 2'),
@@ -781,6 +789,76 @@ def vespers(d, s, w):
     elif s == 'pasch': rows += memoria_row('Vespera', s)[:1]
     rows.append(lib_row('conclusio'))
     return rows
+COMPR9 = {     # the forms of the short responsory of Compline as the Psalter prints them
+    # p. 152 (pdf 238): 'R. In pace in idípsum * Dórmiam et requiéscam. Non repetatur, sed immediate dicatur V. Si dédero ... Dórmiam. Glória. R. In pace.'
+    'pace': ('<r>℟.br.</r> In pace in idípsum * Dórmiam et requiéscam.\n<r>℣.</r> Si dédero somnum óculis meis, et pálpebris meis dormitatiónem. Dórmiam.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. In pace.',
+             '<r>℟.br.</r> In peace, in the selfsame, * I will sleep and I will rest.\n<r>℣.</r> If I shall give sleep to my eyes, or slumber to my eyelids. I will sleep.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. In peace.'),
+    # p. 150 (pdf 236): 'R. In manus tuas Dómine * Comméndo spíritum meum. In manus. V. Redemísti me Dómine Deus veritátis. Comméndo. Glória. In manus.'
+    'manus': ('<r>℟.br.</r> In manus tuas, Dómine, * Comméndo spíritum meum.\n<r>℣.</r> Redemísti me, Dómine, Deus veritátis. Comméndo.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. In manus.',
+              '<r>℟.br.</r> Into thy hands, O Lord, * I commend my spirit.\n<r>℣.</r> Thou hast redeemed me, O Lord, God of truth. I commend.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. Into thy hands.'),
+    # p. 153 (pdf 239), Paschal time: 'R. In manus tuas Dómine comméndo spíritum meum, * Allelúia, allelúia. In manus. V. Redemísti me Dómine, Deus
+    # veritátis. Allelúia, allelúia. Glória. In manus.'
+    'al': ('<r>℟.br.</r> In manus tuas Dómine comméndo spíritum meum, * Allelúia, allelúia.\n<r>℣.</r> Redemísti me Dómine, Deus veritátis. Allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. In manus.',
+           '<r>℟.br.</r> Into thy hands, O Lord, I commend my spirit, * Alleluia, alleluia.\n<r>℣.</r> Thou hast redeemed me, O Lord, God of truth. Alleluia, alleluia.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. Into thy hands.')}
+# Passiontide, p. 153: 'Et omisso Glória Patri., reincipitur R. In manus. (In Festis tamen Sanctorum dicitur R. In manus. cum Glória Patri.)'
+COMPR9['manus0'] = tuple('\n'.join(x.split('\n')[:2]) for x in COMPR9['manus'])
+def complof9(d):
+    """the Office whose Vespers are said on d, and so its Compline: (the entry of off9, its day), or (None, None) when it is of the season
+    (the Sunday, the feria). By vpair9; where that leaves the day to the Proper of Time, by its own entry"""
+    dn = d + datetime.timedelta(days=1); r = vpair9(d); A, B = off9(d), off9(dn)
+    if r in ('v1', 'split'): return B, dn
+    if r in ('v2', 'oct'): return A, d
+    if r: return None, None                      # 'splitsun': a Capitulo de Dominica; 'v2s': the Sunday's II Vespers
+    TD = {'kind': 'tempus', 'cls': 4}
+    ev = eve9(d)
+    if ev and ev[0] in TOTUM9: return TD, dn     # I Vespers of a Totum Duplex of the Proper of Time
+    if key9(d) in TOTUM9 and proper9_ok(d): return TD, d
+    if animarum9(d) and B['kind'] == 'feast': return B, dn       # vol. 2 p. 943: the Vespers after All Souls are of the following Office
+    if A['kind'] == 'feast' and A['cls'] > 1: return A, d        # a feast of three lessons ends at None (§ XIII n. 1)
+    return None, None
+def proper9_ok(d):
+    """the day's Proper of Time is what is said (a Friday after the octave of Corpus Christi kept by a Duplex is not)"""
+    return not (key9(d) == 'pt0-5' and any(RV.get(c['rank'] or '', 0) >= 3 for c in ECAL.get(d, [])))
+def compr9(d):
+    """which short responsory Compline has. 'R. In manus tuas. per totum annum dicantur ad Completorium, nisi aliter signetur' (vol. 1 p. 293, pdf 379).
+    Otherwise signed:
+    (1) p. 152 (pdf 238), under the heading 'A SABBATO POST CINERES AD SABBATUM ANTE DOMINICAM IN PASSIONE': 'Sequens R. In pace. dicatur tantum in
+    Sabbatis et Dominicis diebus, in festis Duplicibus et Totis Duplicibus ad utrumque Completorium, et infra Octavas Solemnes. (Ceteris autem
+    diebus, dicatur R. In manus., pag. 150.)' (Ordo 1913, 8 Feb., the Saturday after Ash Wednesday: 'In Compl. dic. R. In pace usque ad Sab. ante
+    Dom. in Pass. exclus.');
+    (2) p. 153 (pdf 239), 'A SABBATO ANTE DOMINICAM IN PASSIONE AD CENAM DOMINI EXCLUSIVE': 'omisso Glória Patri., reincipitur R. In manus. (In
+    Festis tamen Sanctorum dicitur R. In manus. cum Glória Patri.)' (Completorium 1911, pdf 33: 'quando de Tempore agitur'; Ordo 1916, 8 Apr.: 'In Compl.
+    R. In manus. cum Gloria Patri. usque ad Dom. Palmarum exclus. (quia non agitur de Tempore)');
+    (3) p. 153, 'A SABBATO POST PASCHA AD SABBATUM POST PENTECOSTEN' ('exclusive', Completorium 1911, pdf 19): with the double Allelúia;
+    (4) Christmas: 'Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia' (p. 214, pdf 300);
+    from the first Compline: 'In Nativitate Domini. Ad I. Completorium. R. In manus tuas. cum Allelúia. quotidie dicatur usque ad Octavam diem
+    Epiphaniæ inclusive, etiam in Festo et in Octava Sanctorum Innocentium Martyrum' (Completorium S.O.P. 1911, p. 40); the Innocents (p. 771, pdf 857);
+    13 Jan. (p. 287, pdf 373);
+    (5) Compline's is one of the Responsoria Horarum ('a Fratre qui scriptus est ad Responsoria Horarum ... addito vel omisso Allelúia., juxta
+    Rubricas', Completorium 1911, pp. 7-8). A Totum Duplex: 'Responsoria Horarum, etiam extra tempus Paschale, dicuntur cum duplici ALLELUIA,
+    præterquam a Septuagesima usque ad Pascha' (§ XVI, pdf 51). Solemn Octaves: 'dicuntur quotidie (extra Septuagesimam tamen) cum ALLELUIA; quod
+    etiam servetur in festis Duplicibus, et in Octavis aut festis Simplicibus, infra Octavas Solemnes occurrentibus' (§ XXII n. 2, pdf 55); on their
+    Sundays the Office is of the Octave (§ XXII n. 6), but in Advent it is of the Sunday, from the Chapter of the Saturday's Vespers, and the
+    Octave counts there as a Simplex one (§ XXII n. 5), 'absque ALLELUIA' (§ XXI n. 3; Ordo 1913, 14 Dec.: 'RR. hor. sine Allel.')"""
+    n = (easter(d.year) - d).days; md = d.strftime('%m%d')
+    if md >= '1224' or md <= '0113' or -54 <= n <= -6: return 'al'
+    if -67 <= n <= -60: return 'al'      # Corpus Christi and its octave: printed so, and 'Eodem modo dicatur Completorium per totam Octavam, etiam in festis Sanctorum' (vol. 2 pdf 258)
+    o, od = complof9(d)
+    if 16 <= n <= 43: return 'pace' if d.weekday() in (5, 6) or (o and o['cls'] >= 3) or (o and in_solemn_oct9(od)) else 'manus'
+    if 4 <= n <= 15: return 'manus' if o else 'manus0'
+    if n <= 0 or n > 64:      # outside Septuagesima (its Saturday, n = 64, is after the last Allelúia) to Easter
+        if o and (o['cls'] >= 4 or o['cls'] == 3.5 or in_solemn_oct9(od)): return 'al'
+    return 'manus'
+def complresp9(d, H):
+    """the responsory of a Compline built in the ordinary way (In pace or In manus) in the form of its day"""
+    for i, r in enumerate(H.get('Completorium') or []):
+        la, en_ = COMMON.get(r[0], ''), COMMON.get(r[1], '')
+        m = re.search(r'<r>℟\.br\.</r> In (?:pace in idípsum|manus tuas)', la); e = re.search(r'<r>℟\.br\.</r> In(?:to thy hands| peace)', en_)
+        if not la.startswith('<h>Capitulum</h>') or not m: continue
+        if not e: e = re.search(r'<r>℟\.br\.</r>', en_)
+        f_ = compr9(d)
+        if f_ == 'al' and '* Allelúia, allelúia' in la: return      # printed so on the day's own page (Corpus Christi, vol. 2 pdf 258)
+        x = COMPR9[f_]; H['Completorium'][i] = put(la[:m.start()] + x[0], en_[:e.start()] + x[1]); return
 def compline(d, s, w, raw=False):
     E = easter(d.year)
     if not raw and s == 'pasch' and 39 <= (d - E).days <= 47:      # pent39 rubrics: 'Istæ duæ Strophæ Tu esto. et Glória tibi Dómine, qui scandis. dicantur in fine omnium
@@ -855,7 +933,8 @@ def mart_date_en9(t):
 MARTEN9 = {}
 _pe = os.path.join(HERE, 'fix', 'mart1890_en.json')
 if os.path.exists(_pe): MARTEN9 = json.load(open(_pe, encoding='utf-8'))['days']
-def _rub9(t): return re.sub(r'\s*⟪r⟫(.*?)⟪/r⟫\s*', lambda m: '\n<n>%s</n>\n' % m.group(1).strip(), t)
+def _rub9(t):      # what the choir does at the Nativity of the Lord (Martyrologium O.P. 1890, 25 Dec., pdf 159: 'Prosternant se fratres, et facto signo a Prælato, surgant') stands for the choir also without the full rubrics
+    return re.sub(r'\s*⟪r⟫(.*?)⟪/r⟫\s*', lambda m: '\n%s<n>%s</n>\n' % ('⟦c⟧' if re.match(r'hic altiori voce|Prosternant se fratres|here it is said in a louder|The brethren prostrate', m.group(1).strip()) else '', m.group(1).strip()), t)
 def mart9(d):
     t = d + datetime.timedelta(days=1); k = t.strftime('%m-%d'); e = MART9.get(k); age = _luna.age(t)
     if not e or e.get('not_ok') or not e.get('text'):
@@ -1206,7 +1285,8 @@ def lesson9(n, x, bl, rsp, lang_note):
         else: la.append('<n>%s</n>' % lang_note[0]); en_.append('<n>%s</n>' % lang_note[1])
     else:
         la.append('<n>%s</n>' % lang_note[0]); en_.append('<n>%s</n>' % lang_note[1])
-    la.append('Tu autem, Dómine, miserére nostri.\n<r>℟.</r> Deo grátias.'); en_.append('But thou, O Lord, have mercy on us.\n<r>℟.</r> Thanks be to God.')
+    if x and ok and 'Convertímini ad me, et salvi éritis.' in x['la'][-60:]: la.append('<r>℟.</r> Deo grátias.'); en_.append('<r>℟.</r> Thanks be to God.')     # p. 295, as in lesson9r
+    else: la.append('Tu autem, Dómine, miserére nostri.\n<r>℟.</r> Deo grátias.'); en_.append('But thou, O Lord, have mercy on us.\n<r>℟.</r> Thanks be to God.')
     if rsp:
         la.append('\n<h>Responsorium %s</h>\n' % ROMN[n] + resp9(rsp, 'la')); en_.append('\n<h>Responsory</h>\n' + resp9(rsp, 'en'))
     return put('\n'.join(la), '\n'.join(en_))
@@ -1389,7 +1469,10 @@ def proper_entry(d, title):
 
 def office_season(d, s):
     """the season used for a feast's Office on a day whose Tempore is wholly proper but admits feasts"""
-    if s in ('pent', 'tri', 'nat'): return 'pasch' if (d - easter(d.year)).days < 49 else 'pt'
+    # B. Gundisalvi within the octave of the Epiphany is not in Paschal time: Compline has Te lucis with the strophe 'Glória tibi Dómine, qui
+    # apparuísti', 'in fine omnium Hymnorum ejusdem metri, etiam de Sanctis per Octavam Epiphaniæ' (vol. 1 p. 247, pdf 333)
+    if s == 'nat': return 'nat'
+    if s in ('pent', 'tri'): return 'pasch' if (d - easter(d.year)).days < 49 else 'pt'
     return s
 FD_CACHE = {}
 PROP = {}
@@ -1834,6 +1917,8 @@ def hy9t(spec, abbr_from=None, dox=None):
     """a hymn for the page: the eye-checked text, else (an incipit from the Psalterium) the existing 1909 library; dox =
     the seasonal last stanza(s) for hymns of that metre"""
     p_ = hyplain9(spec, abbr_from)
+    if p_ is None and HYM9.get(spec) and not HYMALT9.get(spec):      # the hymn is known, only its last strophe ('etc. ut in j. Vesperis') is not found: never another hymn of the same first words (30 Dec. had All Saints')
+        print('hymn: last strophe not found:', spec); return None
     if p_:
         if dox and not re.search(r'Veni Creátor|Verbum supérnum', p_[:40]): p_ = '\n\n'.join(_st9(p_)[:-1] + dox)
         return _hyfmt(p_)
@@ -2014,7 +2099,9 @@ def lesson9r(n, txt, head=None, gospel=None, homily=None, bless=None, resp=None,
     if homily and txt: la.append('<r>%s</r>' % homily)
     la.append(cf9(txt) if txt else ph9('Lectio'))
     if extra: la += extra
-    if close == 'haec': la.append('<r>℟.</r> Deo grátias.' if txt and 'Convertímini ad me, et salvi éritis.' in txt[-60:] else 'Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.\n<r>℟.</r> Deo grátias.')
+    # 'Per hanc clausulam Tu autem. terminantur semper Lectiones, nisi ... ubi loco Tu autem. erit signatum ut dicatur: Hæc dicit Dóminus Deus. etc.' (vol. 1 p. 295, pdf 381)
+    haec_ = bool(txt) and 'Convertímini ad me, et salvi éritis.' in txt[-60:]
+    if close == 'haec' or haec_: la.append('<r>℟.</r> Deo grátias.' if haec_ else 'Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.\n<r>℟.</r> Deo grátias.')
     elif tu_autem: la.append('Tu autem, Dómine, miserére nostri.\n<r>℟.</r> Deo grátias.')
     if has_resp: la.append('\n<h>Responsorium %s</h>\n' % ROMN[n] + ((resp9L(resp) if not isinstance(resp, str) else resp) if resp else ph9('Responsorium')))
     return P9('\n'.join(la))
@@ -2279,8 +2366,34 @@ def prime_v9(d):
     if 7 <= k <= 38: return 'Qui surrexísti a mórtuis.'     # vol. 1 pdf 593 (Dominica in Albis): '... ¶ Et sic dicatur usque ad Ascensionem, nisi aliter notetur.'
     if 39 <= k <= 48:
         m = re.search(r'V\. ([^.]+\.)', g9(VT9.get('pent39'), 'prime', 'resp_note') or ''); return m.group(1) if m else None
+    # 'Versus Qui ventúrus es in mundum. dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, nisi aliter notetur.' (vol. 1 p. 165, pdf 251)
+    if season(d)[0] == 'adv': return 'Qui ventúrus es in mundum.'
     return 'Qui sedes ad déxteram Patris.' if k < 0 or k > 55 or k >= 49 else None
-def prime9(d, s, e, ant, oratio=None, quicumque=False, hymn=True, dox=None, alle=False):
+def natalle9(d):
+    """the short responsories of the Hours with the double Allelúia from Christmas to the octave day of the Epiphany: 'Ab hac die usque in
+    crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia., excepto festo sanctorum Innocentium' (vol. 1
+    p. 214, pdf 300; 'etiam in festis Sanctorum', p. 257, pdf 343); the Innocents: 'Responsoria ad Primam, Tertiam, Sextam et Nonam dicantur
+    absque Allelúia., nisi Dominica fuerit' (p. 770, pdf 856): Prime is one of them"""
+    md = d.strftime('%m%d')
+    return (md >= '1225' or md <= '0113') and not (md == '1228' and d.weekday() != 6)
+def horalle9(d, E=None, kk=None):
+    """the short responsories of the Hours with the double Allelúia outside Paschal time. Totum Duplex: 'Responsoria Horarum, etiam extra tempus
+    Paschale, dicuntur cum duplici ALLELUIA, præterquam a Septuagesima usque ad Pascha' (§ XVI n. 2, vol. 1 pdf 51). Solemn Octaves: 'dicuntur quotidie
+    (extra Septuagesimam tamen) cum ALLELUIA; quod etiam servetur in festis Duplicibus, et in Octavis aut festis Simplicibus, infra Octavas Solemnes
+    occurrentibus' (§ XXII n. 2, pdf 55; an Advent Sunday in them is of the Sunday, § XXII n. 5). 'R. R. de Communi Sanctorum ad Horas cum duplici
+    Allelúia. dicantur in festis Totis Duplicibus et infra Octavas Solemnes extra Septuagesimam' (p. 33*, pdf 1339). Christmas to the Epiphany's octave
+    day: natalle9. Prime is one of the Hours ('Responsoria ad Primam, Tertiam, Sextam et Nonam', p. 770, pdf 856).
+    E: the feast's Office (_rk 4 also for a day of a solemn Octave; 'Solemnis' is its octave day), kk: the key of a day of the Proper of Time"""
+    n = (easter(d.year) - d).days
+    if natalle9(d): return True
+    if 1 <= n <= 63: return False       # from Septuagesima
+    return bool(E and (E['_rk'] >= 4 or E.get('_rank') == 'Solemnis' or in_solemn_oct9(d))) or kk in TOTUM9 + CCOCT9
+def allresp9(r):
+    """a short responsory of the Common in that form, as the book prints it: 'R. Reges Tharsis et ínsulæ múnera ófferent, * Allelúia, allelúia. Reges
+    Tharsis. V. Reges Arabum et Saba dona addúcent. Allelúia. Glória. Reges Tharsis.' (vol. 1 p. 257, pdf 343)"""
+    if not isinstance(r, (list, tuple)) or len(r) < 5 or not all(isinstance(x, str) for x in r) or re.search('allel', ' '.join(r[:2]), re.I): return r
+    return [r[0].rstrip() + ' ' + lc1(r[1].strip()).rstrip(' .,:;') + ',', 'Allelúia, allelúia.', r[2], 'Allelúia.', r[4]]
+def prime9(d, s, e, ant, oratio=None, quicumque=False, hymn=True, dox=None, alle=False, dbl=False):
     """Prime of a proper day: the chapter Regi sæculórum, ℟. Jesu Christe with the verse the files print, then as in the psalter"""
     P_ = e.get('prime') or {}
     rows = [ord_row('incipit_prime', lambda t, l: laus(t, l, s))]
@@ -2302,7 +2415,7 @@ def prime9(d, s, e, ant, oratio=None, quicumque=False, hymn=True, dox=None, alle
         pv = pv or prime_v9(d)
         if pv:
             A = ', allelúia, allelúia' if alle else ''
-            if alle: L_.append(rbr9(['Jesu Christe Fili Dei vivi miserére nobis,', 'Allelúia, allelúia.', pv, 'Allelúia, allelúia.', 'Jesu Christe.']))     # vol. 1 pdf 593: '℟. Jesu Christe Fili Dei vivi miserére nobis, * Allelúia, allelúia. Jesu Christe. ℣. Qui surrexísti a mórtuis. Allelúia, allelúia. Glória. Jesu Christe.'
+            if alle or dbl or natalle9(d): L_.append(rbr9(['Jesu Christe Fili Dei vivi miserére nobis,', 'Allelúia, allelúia.', pv, 'Allelúia, allelúia.', 'Jesu Christe.']))     # vol. 1 pdf 593: '℟. Jesu Christe Fili Dei vivi miserére nobis, * Allelúia, allelúia. Jesu Christe. ℣. Qui surrexísti a mórtuis. Allelúia, allelúia. Glória. Jesu Christe.'
             else: L_.append('<r>℟.br.</r> Jesu Christe Fili Dei vivi * Miserére nobis%s. Jesu Christe.\n<r>℣.</r> %s Miserére nobis.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. Jesu Christe.' % (A, pv))
         else: L_.append(ph9('Responsorium breve'))
     v2 = P_.get('vr') if isinstance(P_.get('vr'), list) and len(P_['vr']) == 2 else None
@@ -2344,7 +2457,27 @@ def lauds9(d, s, e, kk, nocap=False, alle=False, comms=()):
     for c in list(La.get('commem') or []) + list(comms):
         rows.append(comm9(c))
     rows.append(conclusio9(alle))
+    if kk == 'nat-1225':
+        # vol. 1 p. 212 (pdf 298): 'Finito Te Deum., si Missa immediate non sequatur, dicatur: V. Puer natus est nobis.'; p. 213 (pdf 299), after Lauds
+        t0 = COMMON[rows[0][0]]; rows[0] = P9(t0.replace('<h>Incipit</h>\n', '<h>Incipit</h>\n<n>Finito Te Deum., si Missa immediate non sequatur, dicatur:</n>\n', 1))
+        rows.append(put(LAUDMISSA9, LAUDMISSA9_EN))
     return rows
+LAUDMISSA9 = '\n'.join(['<h>Quando Missa fuerit celebranda</h>',      # the rubric's own words, vol. 1 p. 213 (pdf 299)
+    '<n>Prædicto modo dicantur Laudes, quando Missa non celebratur inter Matutinum et Laudes. Quando vero Missa fuerit celebranda, statim post Te Deum. inchoetur; et dicta Communione In splendóribus., absque Versiculo et absque Deus in adjutórium. immediate inchoetur Antiphona j. Laudum.</n>',
+    '<n>Non dicatur Capitulum, neque Hymnus, neque ℣., sed immediate post quintam Antiphonam dicatur ad Benedictus Aña. Glória in excélsis Deo.</n>',
+    '<n>Repetita post Canticum Antiphona prædicta, dicat Sacerdos, qui cantavit Missam:</n>',
+    '<r>℣.</r> Dóminus vobíscum.', '<r>℟.</r> Et cum spíritu tuo.', 'Orémus.',
+    'Da nobis, quæsumus Dómine Deus noster: ut qui Nativitátem Dómini nostri Jesu Christi mystériis nos frequentáre gaudémus, dignis conversatiónibus ad ejus mereámur perveníre consórtium: Qui tecum vivit.',
+    '<r>℟.</r> Amen.', '<r>℣.</r> Dóminus vobíscum.', '<r>℟.</r> Et cum spíritu tuo.', '<n>Subjungat Diaconus:</n>', '<r>℣.</r> Ite missa est.', '<r>℟.</r> Deo grátias.',
+    '<n>Et sic terminentur simul Missa et Laudes.</n>'])
+LAUDMISSA9_EN = '\n'.join(['<h>When Mass is to be celebrated</h>',
+    '<n>Lauds are said in the aforesaid manner when Mass is not celebrated between Matins and Lauds. But when Mass is to be celebrated, it is begun at once after the Te Deum; and when the Communion In splendóribus has been said, the first antiphon of Lauds is begun at once, without the versicle and without Deus in adjutórium.</n>',
+    '<n>Neither chapter, nor hymn, nor versicle is said, but directly after the fifth antiphon there is said at the Benedictus the antiphon Glory to God in the highest.</n>',
+    '<n>When this antiphon has been repeated after the canticle, the priest who sang the Mass says:</n>',
+    '<r>℣.</r> The Lord be with you.', '<r>℟.</r> And with thy spirit.', 'Let us pray.',
+    'Grant us, we beseech thee, O Lord our God: that we who rejoice to keep in these mysteries the Nativity of our Lord Jesus Christ, may by worthy living deserve to come to his fellowship: who liveth and reigneth with thee.',
+    '<r>℟.</r> Amen.', '<r>℣.</r> The Lord be with you.', '<r>℟.</r> And with thy spirit.', '<n>The deacon adds:</n>', '<r>℣.</r> Go, the Mass is ended.', '<r>℟.</r> Thanks be to God.',
+    '<n>And so the Mass and Lauds end together.</n>'])
 def vesp2_9(d, s, e, kk, groups, single=None, ants=None, alle=False, comms=(), cap_from=None):
     V = e.get('v2') or {}
     rows = [lib_row('incipit', lambda t, l: laus(t, l, s))]
@@ -2387,7 +2520,8 @@ def sec_comms9(lst, d, inv=None):
 NATSS9 = ('nat-1226', 'nat-1227', 'nat-1228', 'nat-1229', 'nat-1231')     # the saints of the Christmas octave as vol. 1 prints them (fix/tempora_nat3.json)
 NOC_PS9 = {'nat-1226': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1227': [[18, 33, 44], [46, 60, 63], [74, 96, 98]], 'nat-1228': [[1, 2, 7], [8, 10, 14], [23, 24, 71]], 'nat-1229': [[1, 2, 3], [4, 5, 8], [10, 14, 20]], 'nat-1231': [[1, 2, 3], [4, 5, 8], [14, 20, 23]],   # Commune unius Confessoris Pontificis, Psalmi 1-23 (v1 pdf 1374-1379)
              # 'Psalmi de Communi unius Martyris, pag. 39*' (v1 pdf 835); 'de Communi Apostolorum, pag. 27*' (pdf 841)
-           'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [None, 47, None], [95, 96, 97]],
+           'nat-1225': [[2, 18, 44], [47, 71, 84], [88, 95, 97]], 'nat-0101': [[2, 18, 23], [44, 47, 86], [95, 96, 97]],     # vol. 1 p. 230 (2, 18, 23), p. 234 (47, 86), pp. 235-236 (95-97); p. 233, with the first psalm of the II Nocturn, is missing from the scan: Ps. 44 as the Antiphonarium O.P. 1862, t. 1 pp. 219-220 (pdf 224-225), prints it beside the same two others (Ant. iv. ... Ps. Eructávit.; Ant. v. Suscépimus, cum Ps. Magnus Dóminus; Ant. vj. Homo, cum Ps. Fundaménta)
+          
            'nat-0106': [[28, 45, 46], [65, 71, 85], [94, 95, 96]], 'nat-0113': [[28, 45, 46], [65, 71, 85], [86, 95, 96]],
            'nat-inv': [[8, 18, 44], [47, 49, 71], [81, 97, 98]]}
 NOC_PS9.update({'nat-0102-dom': NOC_PS9['nat-1226'], 'nat-0103-dom': NOC_PS9['nat-1227'], 'nat-0104-dom': NOC_PS9['nat-1228']})   # 'Psalmi ... ut in Festo' (v1 pdf 876)
@@ -2399,6 +2533,7 @@ def matins9(d, s, kk, e):
     M_ = e.get('mat') or {}; w = (d.weekday() + 1) % 7
     rows = [antemat9(), lib_row('mat_incipit', lambda t, l: laus(t, l, s))]
     v1hy = g9(e, 'v1', 'hymn') or g9(VT9.get(e.get('_week_of') or ''), 'v1', 'hymn')
+    if kk == 'nat-1230': v1hy = g9(VT9['nat-1225'], 'v1', 'hymn')     # 'Hymnus Christe Redémptor ómnium., ut in Nativitate Domini, pag. 201.' (vol. 1 p. 222, pdf 308), whose last strophe is 'ut in j. Vesperis'
     if kk != 'nat-0106':     # Epiphany: 'Non dicatur Invitatorium, neque Hymnus'
         iv = M_.get('invit'); iv = res9(iv, 'ant', (kk, 'nat-0101')) if iv and isref9(iv) else iv
         rows.append(lat9(invit_row(iv, 9)))
@@ -2417,8 +2552,14 @@ def matins9(d, s, kk, e):
             v = nv[ni] if isinstance(nv, list) and ni < len(nv) else None
             rows.append(P9(vr9(v) if v else ph9('Versus')))
             rows += mat_lessons9(d, M_, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], bset=ni, close='haec' if kk in ('nat-1225', 'nat-1228') and ni == 0 else None)
+            if kk == 'nat-1225' and ni == 0:      # vol. 1 p. 203 (pdf 289)
+                rows[-3] = P9(re.sub(r'^(<h>Lectio \w+</h>\n)', r'\1<n>Tres Lectiones sequentes legantur sine titulo.</n>\n', COMMON[rows[-3][0]]))
         gen = M_.get('genealogy')
-        if gen: rows.append(P9('<h>Genealogia</h>\n<n>%s</n>\n%s' % (gen.get('rubric', ''), cf9(gen.get('text', '')))))
+        # 'Postea sequitur: Dóminus vobíscum. R. Et cum spíritu tuo. Inítium sancti Evangélii secúndum Matthæum. R. Glória tibi Dómine. Cap. 1.' (vol. 1
+        # p. 211, pdf 297; the Epiphany, 'Sequéntia sancti Evangélii secúndum Lucam', p. 255, pdf 341): said, so shown as said
+        mg = re.match(r'(Postea sequitur:) Dóminus vobíscum\. ℟\. Et cum spíritu tuo\. (.+?)\. ℟\. Glória tibi Dómine\. (Cap\. \d+\.)$', (gen or {}).get('rubric', ''))
+        if gen and mg: rows.append(P9('<h>Genealogia</h>\n<n>%s</n>\n%s<r>%s. %s</r>\n<r>℟.</r> Glória tibi Dómine.\n%s' % (mg.group(1), DV9L, mg.group(2), mg.group(3), cf9(gen.get('text', '')))))
+        elif gen: rows.append(P9('<h>Genealogia</h>\n<n>%s</n>\n%s' % (gen.get('rubric', ''), cf9(gen.get('text', '')))))
         if M_.get('no_tedeum') and w != 0:      # Holy Innocents (v1 pdf 855): 'Non dicatur Canticum Te Deum., sed repetatur ix. Responsorium ... usque ad Versum ..., nisi Dominica fuerit.'
             r9 = (M_.get('resp') or {}).get('9')
             rows.append(P9('<n>%s</n>\n<r>℟.</r> %s * %s' % (M_['no_tedeum'], r9[0], r9[1]) if r9 else '<n>%s</n>' % M_['no_tedeum']))
@@ -2434,10 +2575,10 @@ def matins9(d, s, kk, e):
     if kk == 'nat-1224':
         groups, ants, _ = P['FER_MAT'][str(w)]; rows += psalm_rows(groups, ants, head)
     elif kk in ('nat-1230', 'nat-0105') or kk in OCTEP9:
-        ps9 = {'nat-1230': [2, 18, 44, 47, 71, 84, 88, 95, 97], 'nat-0105': [2, 18, 23, None, 47, None, 95, 96, 97]}.get(kk, [28, 45, 46, 65, 71, 85, 86, 95, 96])
-        if None in ps9:
-            rows.append(P9('<h>In Nocturno</h>\n' + ('<r>Ant.</r> %s\n' % a1 if a1 else '') + ph9('Psalmi (Psalmus post Ps. 23 et Psalmus post Ps. 47)') + '\n<n>Psalmi 2, 18, 23, 47, 95, 96, 97: ut in Circumcisione.</n>'))
-        else: rows += psalm_rows([[p_] for p_ in ps9], None, head, single=a1) if a1 else psalm_rows([[p_] for p_ in ps9], [None] + [False] * 8, head)
+        # 5 Jan.: 'Super Psalmos sola Aña. Dóminus dixit ad me ... Psalmus Quare fremuérunt gentes. cum octo ceteris ut in Circumcisione, pag. 230. et
+        # sequentibus.' (vol. 1 p. 245, pdf 331): the nine psalms of 1 Jan. (NOC_PS9)
+        ps9 = {'nat-1230': [2, 18, 44, 47, 71, 84, 88, 95, 97], 'nat-0105': [p_ for g_ in NOC_PS9['nat-0101'] for p_ in g_]}.get(kk, [28, 45, 46, 65, 71, 85, 86, 95, 96])
+        rows += psalm_rows([[p_] for p_ in ps9], None, head, single=a1) if a1 else psalm_rows([[p_] for p_ in ps9], [None] + [False] * 8, head)
         if kk in OCTEP9: bset = noct_of_feria(w)
     elif kk in NATOCT9:     # 'Super Psalmos sola Aña ... Psalmus Beátus vir ... cum octo ceteris de Communi unius Martyris, pag. 39*' / 'ut in Festo'; 'Benedictiones secundum Feriam' (v1 pdf 874, 881, 888)
         ps9 = [p_ for g in NOC_PS9[M_['psalms_of']] for p_ in g] if M_.get('psalms_of') else [p_ for nc in cres(M_['psalms_common'])['mat']['noct'] for p_ in nc[0]]
@@ -2479,12 +2620,22 @@ def proper9(d):
     if kk in CCOCT9: la = little_ants9(VT9['pent60']); laudcap = g9(VT9['pent60'], 'laud', 'cap')     # 'AD HORAS. Omnia dicantur ut in Festo' (pent61, pent63, pent67)
     orat = e.get('_hours_oratio') or e.get('oratio') or g9(e, 'laud', 'oratio')
     pal = alle9(d)
-    H['Prima'] = prime9(d, ss, src, la.get('Prima'), quicumque=((w == 0 and kk not in NATSS9) or kk == 'pent56'), dox=dox, alle=pal)
+    # 'in omnibus Dominicis, nisi festum Totum Duplex evenerit, dicatur Symbolum sancti Athanasii' (vol. 1 p. 29, pdf 115); 'Si in die Dominica de eo
+    # fiat Officium, in Prima dimittitur Symbolum S. Athanasii : excepto festo SS. Trinitatis, in quo dicitur' (§ XVI n. 2, pdf 51): not on the
+    # Finding of our Lord nor at Pentecost (Ordo 1913, 12 Jan. and 11 May: no 'Q.')
+    H['Prima'] = prime9(d, ss, src, la.get('Prima'), quicumque=((w == 0 and kk not in NATSS9 + TOTUM9) or kk == 'pent56'), dox=dox, alle=pal, dbl=horalle9(d, kk=kk))
     for h in ('Tertia', 'Sexta', 'Nona'):
         hov = hy9t(g9(e, 'terce', 'hymn')) if (h == 'Tertia' and g9(e, 'terce', 'hymn')) else None
         H[h] = little9(d, ss, src, h, la.get(h), orat, dox=dox, laudcap=laudcap, hymn_override=hov)
     # Vespers: I Vespers of tomorrow's proper day, else II Vespers
     H['Vespera'], H['Completorium'] = vespers_compl9(d, ss, kk, e, w)
+    # the octave of the Epiphany is a Simplex one ('Ad Primam et Completorium dicuntur Preces', § XXI n. 3, pdf 54). Prime: 'Preces et Oratio In hac hora'
+    # (vol. 1 p. 260, pdf 346); the octave day: 'Preces (nisi Dominica fuerit)' (p. 286, pdf 372; Ordo 1913, 13 Jan.: 'In Prim. preces'). Compline: 'Si in
+    # Vesperis Officium fuerit de Octava, dicantur Preces in Completorio, finita post Canticum Nunc dimittis. Aña Allelúia, Omnes de Saba vénient.'
+    # (p. 261, pdf 347); the eve of the octave day: 'Finita post Canticum Nunc dimíttis Antiphona, dicantur Preces' (p. 282, pdf 368); its own evening:
+    # 'Omittantur Preces' (p. 287, pdf 373). Not when the evening is of tomorrow's feast (the Inventio, B. Gundisalvi)
+    if w != 0 and (kk in OCTEP9 or kk == 'nat-0113'):
+        preces_put9(H, compl=kk in OCTEP9 and (eve9(d) or ('nat-0113',))[0] == 'nat-0113' and off9(d + datetime.timedelta(days=1))['kind'] != 'feast')
     if w != 0 and (kk in NATOCT9 or kk == 'nat-0105'): preces_put9(H, compl=kk != 'nat-0105')     # 'Preces, ut pag. 32. notatum est' / 'Preces ut pag. 151.' (v1 pdf 876, 890; nat-0105: 'Preces et Oratio In hac hora', pdf 331)
     return H
 def preces_put9(H, prime=True, compl=True):
@@ -2521,7 +2672,9 @@ def vespers_compl9(d, ss, kk, e, w):
         g_ = [c for c in ECAL.get(d + datetime.timedelta(days=1), []) if c['title'].startswith('B. Gundisálvi')]
         G_ = PFIX.get('B. Gundisálvi Conf. O.P.') or {}
         if g_ and G_.get('v1.magn') and G_.get('oratio'):     # his I Vespers (vol. 1 p. 805-806): Ad Magnificat Aña., 'V. Ora pro nobis beáte Gundisálve. R. Ut digni efficiámur promissiónibus Christi.', Oratio
-            vc = vc + [{'title': g_[0]['title'], 'ant': G_['v1.magn'], 'vr': ['Ora pro nobis beáte Gundisálve.', 'Ut digni efficiámur promissiónibus Christi.'], 'oratio': G_['oratio']}]
+            # before the octave's: 'Memoria festi Simplicis, et supra, præcedit Memoriam Octavæ non solemnis' (§ XXXIII n. 1, vol. 1 pdf 68), and the page prints
+            # the octave's as 'Deinde ... de Octava Epiphaniæ Memoria sic fiat' (p. 281, pdf 367)
+            vc = [{'title': g_[0]['title'], 'ant': G_['v1.magn'], 'vr': ['Ora pro nobis beáte Gundisálve.', 'Ut digni efficiámur promissiónibus Christi.'], 'oratio': G_['oratio']}] + vc
     if kk == 'nat-1225':
         V = vesp2_9(d, ss, e, kk, [[109], [110], [111], [129], [131]], ants=V2.get('ants'), alle=False, comms=vc, cap_from=e.get('v1'))
     elif kk in NATSS9 and kk != 'nat-1231':     # (31 Dec, Simplex: 'no II Vespers'; I Vespers of the Circumcision) 'AD II. VESPERAS. Psalmi et Antiphonæ de Nativitate, pag. 214.' (v1 pdf 840, 846)
@@ -3072,7 +3225,7 @@ NOTOK_C9 = {'Commune unius vel plurium Apostolorum': [('mat', 'nvr', 0)], 'Commu
             'Commune unius Virginis Martyris': [('v1', 'magn')], 'Commune unius nec Virginis nec Martyris': [('mat', 'lessons', '6'), ('mat', 'lessons', '7')],
             'Commune unius Evangelistæ Tempore Paschali': [('v1', 'cap'), ('laud', 'cap'), ('terce', 'cap'), ('v2', 'cap')]}
 NOTOK_HY9 = {'Exsúltet cælum láudibus'}     # Apostles: a worn mark in stanza 2 (not_ok)
-ALLE2_9 = '℟℟. ad Horas cum duplici Allelúia dicantur in festis Totis Duplicibus et infra Octavas Solemnes extra Septuagesimam.'   # Commune Apostolorum, p. 26*
+ALLE2_9 = '℟℟. de Communi Sanctorum ad Horas cum duplici Allelúia. dicantur in festis Totis Duplicibus et infra Octavas Solemnes extra Septuagesimam.'   # Commune Apostolorum, vol. 1 p. 33* (pdf 1339, seen)
 def _nce9(t, c):
     c = json.loads(json.dumps(c)); M = c.get('mat')
     if not c.get('al'):      # 'Ante Laudes ℣. … ℟. …' given only as a rubric
@@ -3200,10 +3353,13 @@ def hyseason9(t, d, title=None):
         src = next((k for k, v in HYMC9.items() if v == t and k in DUAE9), None)
         add = _tppair9(HYMC9.get(DUAE9.get(src), ''), d) if src else None
         return body[:m.start()] + '\n\n' + add if add else None
-    if t.startswith('Iste Conféssor') and title and re.match(r'(?:Translátio|Convérsio|Ordinátio|Impréssio|Octava|Dies Octava|Commemorátio)', title):
-        alt = re.search(r'ita inchoetur:\s*\n\n(.+?)\n\nOb sacrum', t, re.S)
+    # 'Si in aliquo die celebretur Officium alicujus Confessoris, et non sit natalis ipsius, præfatus Hymnus ita inchoetur: Iste Conféssor Dómini
+    # sacrátus / Sóbrius, castus fuit et quiétus, / Vita dum præsens vegetávit ejus / Córporis artus. / Ob sacrum cujus, etc., ut supra.' (vol. 1
+    # p. 68*, pdf 1374; the same p. 122*, pdf 1428). Not his natalis: a feast kept on another day than its own ('translatum'), and an Ordination,
+    # Translation, Conversion. (Feasts whose own day in the Calendar is not the day of death are not settled here.)
+    if t.startswith('Iste Conféssor') and title and (title.endswith('(translatum)') or re.match(r'(?:Translátio|Convérsio|Ordinátio|Impréssio|Octava|Dies Octava|Commemorátio)', title)):
         st = _st9(body); i = next((j for j, x in enumerate(st) if x.startswith('Ob sacrum')), None)
-        if alt and i is not None: return '\n\n'.join([alt.group(1)] + st[i:])
+        if i is not None: return '\n\n'.join(['Iste Conféssor Dómini sacrátus\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.'] + st[i:])
     return body
 FE9 = {}
 _OWNMAP9 = {('v1', 'ant'): ('v1', 'ants'), ('v1', 'magn'): ('v1', 'magn'), ('mat', 'invit'): ('mat', 'invit'), ('mat', 'nants'): ('mat', 'nants'),
@@ -3368,7 +3524,7 @@ def feast9(d, FX):
             lh = M_s.get('lesson_heads'); lh = dict(lh) if isinstance(lh, dict) else {}
             for i in (1, 2, 3): lh[str(i)] = oh.get(str(i)) or 'Lectio %s.' % ['j', 'ij', 'iij'][i - 1]
             M_s['lesson_heads'] = lh
-    E['_own'] = own; E['_title'] = title; E['_rk'] = FX['rk']; E['_rank'] = FX['fe']['rank']
+    E['_own'] = own; E['_title'] = title; E['_rk'] = FX['rk']; E['_rank'] = FX['fe']['rank']; E['_transl'] = '(translatum)' in FX['fe']['title']
     FE9[key] = E
     return E
 def capres9(E, sec):
@@ -3393,7 +3549,7 @@ def hyres9(E, sec, d):
 def hyres9_(E, sec, d):
     h = g9(E, sec, 'hymn')
     if isinstance(h, str) and re.search(r'ut in j\. Vesperis', h): h = g9(E, 'v1', 'hymn')
-    return hyc9(h, d, E.get('_title'))
+    return hyc9(h, d, (E.get('_title') or '') + (' (translatum)' if E.get('_transl') else ''))
 def ants5_9(E):
     a = g9(E, 'laud', 'ants')
     if isinstance(a, list) and len(a) == 1 and isinstance(a[0], str) and 'ut in Communi Apostol' in a[0]:     # 'Sancti tui. et ceteræ quatuor ut in Communi Apostolorum Temporis Paschalis'
@@ -3565,7 +3721,7 @@ def flittle9(d, s, E, hour):
         # Rubr. gen. § XV n. 2 (vol. 1 p. xlv), the Duplex: 'Si in Dominica occurrerit, dicitur semper in Prima Symbolum S. Athanasii
         # QUICUMQUE VULT SALVUS ESSE' (Ordo 1913, 23 Nov: S. Clemens, Duplex, on the last Sunday after Pentecost: 'Q.'); the Totum Duplex
         # omits it (§ XVI n. 2: 'in Prima dimittitur Symbolum S. Athanasii: excepto festo SS. Trinitatis')
-        return prime9(d, s, pe, a, dox=dox9(d), alle=tp or 7 <= (d - easter(d.year)).days < 56, quicumque=d.weekday() == 6 and E.get('_rank') == 'Duplex')
+        return prime9(d, s, pe, a, dox=dox9(d), alle=tp or 7 <= (d - easter(d.year)).days < 56, quicumque=d.weekday() == 6 and E.get('_rank') == 'Duplex', dbl=horalle9(d, E))
     sec = HSEC9[hour]; X = dict(E.get(sec) or {})
     if isinstance(X.get('ant'), str) and sec in E.get('_own', ()): a = X['ant']     # printed for this Hour in the feast (read by eye)
     X['cap'] = capres9(E, sec); X['vr'] = vrres9(E, sec)
@@ -3573,6 +3729,8 @@ def flittle9(d, s, E, hour):
     if isinstance(r, str):      # printed in one line: '… * … V. … Glória. …'
         m = re.match(r'(.+?)\s*\*\s*(.+?)\s*V\.\s*(.+?)\s*(?:Glória\.?\s*(.*))?$', r)
         X['resp'] = [m.group(1), m.group(2), m.group(3), '', m.group(4) or ''] if m else None
+    r0 = X.get('resp')
+    if not tp and horalle9(d, E): X['resp'] = allresp9(r0)
     rows = little9(d, s, {sec: X}, hour, a, E.get('oratio'), dox=dox9(d))
     if not X.get('resp'):
         i = next((k for k, x in enumerate(rows) if 'Capitulum Responsorium Versus' in COMMON[x[0]]), None)
@@ -3583,7 +3741,7 @@ def flittle9(d, s, E, hour):
             rows[i] = P9(la)
     # § XVI n. 2 (vol. 1 p. xlv) the Totum Duplex; § XXII n. 2 (p. xlix) within solemn Octaves 'quod etiam servetur in festis Duplicibus,
     # et in Octavis aut festis Simplicibus, infra Octavas Solemnes occurrentibus' (extra Septuagesimam)
-    printed_ = any('℟.br.' in COMMON.get(x[0], '') and 'Allelúia, allelúia' in COMMON.get(x[0], '') for x in rows)
+    printed_ = X.get('resp') is r0 and any('℟.br.' in COMMON.get(x[0], '') and 'Allelúia, allelúia' in COMMON.get(x[0], '') for x in rows)
     if (E['_rk'] >= 4 or (in_solemn_oct9(d) and not printed_)) and not tp and s not in ('sept', 'cin', 'quad', 'pass'): rows.insert(-2, note9(ALLE2_9))
     return rows
 @antph9
@@ -3717,6 +3875,10 @@ def off9(x):
     s, wk, n, prop = season(x); w = (x.weekday() + 1) % 7
     r = {'kind': 'other'}
     if animarum9(x): pass
+    # the Vigil of Christmas has no I Vespers: its page begins 'AD MATUTINUM' (vol. 1 p. 195, pdf 281); for the concurrence it is a feria of
+    # Advent. A Duplex on 23 Dec. keeps its II Vespers with the feria's Memoria (§ XV with § XIV; § XXXII nn. 2-3, vol. 1 pdf 66; Ordo 1913,
+    # 23 Dec.: 'In V. m. sequ. (Ana: O Emanuel)')
+    elif key9(x) == 'nat-1224': r = {'kind': 'fer'}
     elif not hard_proper(x) and not (prop and s in ('nat', 'tri') and not (s == 'nat' and x.month == 1 and x.day == 11)):     # B. Gundisalvi on 11 Jan (hard_proper)
         F = feast_day(x)
         if F: r = {'kind': 'feast', 'cls': CLS9.get(F['fe']['rank'], 0), 'lvl': xlevel9(F['fe']['title']), 'F': F, 'oct': F.get('oct')}
@@ -3825,6 +3987,12 @@ def feriamem9(d, where):
     X = ov9(d, True)
     if where == 'laud': S_ = X.get('laud') or {}; a = res9(S_.get('bened'), 'ant'); cap = sv(P['CAP']['laud_fer'], s)
     else: S_ = X.get('v2') or {}; a = res9(S_.get('magn'), 'ant'); cap = sv(P['CAP']['vesp_fer'], s)
+    if where == 'v2' and '1217' <= d.strftime('%m%d') <= '1223': a = g9(VT9.get('adv-oant'), 'ants', str(d.day)) or a      # the antiphon O of the day (vol. 1 pp. 186-187, pdf 272-273; Ordo 1913, 23 Dec.: 'm. ... (Ana: O Emanuel)')
+    if where == 'laud' and d.strftime('%m%d') == '1221' and any(c['title'].startswith('S. Thomæ Apóstoli') for c in ECAL.get(d, [])[:1]):
+        # 'Ad Memoriam de Adventu, omissa Antiphona Feriæ currentis, dicitur sequens Aña. Nolíte timére: quinta enim die véniet ad vos Dóminus
+        # noster. ... Si vero festum S. Thomæ transferatur, dimittatur Aña Nolíte timére., et dicatur Antiphona signata ad Benedictus Feriæ
+        # currentis.' (vol. 1 p. 747, pdf 833; the same p. 188, pdf 274)
+        a = 'Nolíte timére: quinta enim die véniet ad vos Dóminus noster.'
     v = res9(S_.get('vr'), 'vr') if S_.get('vr') else (tuple(cap[3:5]) if cap else None)
     o = res9(S_.get('oratio') or X.get('oratio'), 'or') if (S_.get('oratio') or X.get('oratio')) else week_oratio(d, s)
     L_ = ['<h>Commemoratio</h>', '<n>%s</n>' % (title(d, s, wk, n) or 'De Feria'), '<r>Ant.</r> %s' % a if a else ph9('Antiphona'), VR(list(v), 'la') if v else ph9('Versus')]
@@ -4635,8 +4803,17 @@ def gospel9(d, rkname):
     souls = animarum9(d)                                             # All Souls, on whatever day the build keeps it
     # the octaves of the Proper of Time that are Solemn (Easter, Pentecost, Christmas, Epiphany) and Ascension and Corpus Christi:
     # the wholly proper days come here with no rank name, and in_solemn_oct9 covers the saints' octaves only
-    md = (d.month, d.day); tempo = 0 <= k <= 7 or 49 <= k <= 56 or k in (39, 60) or md >= (12, 25) or (1, 6) <= md <= (1, 13) or md == (1, 1)
+    md = (d.month, d.day); tempo = 0 <= k <= 7 or 49 <= k <= 56 or k in (39, 60) or md >= (12, 25) or md in ((1, 1), (1, 6), (1, 13))
+    # the octave of the Epiphany is Simplex: 'in die Octava Octavæ Simplicis, non vero infra Octavam Simplicem'; its own page: 'AD PRETIOSA. Legendum est de
+    # Constitutionibus.' (vol. 1 p. 260, pdf 346; Ordo 1913, 7 Jan.: 'Constit. et Preces in Prima ... Ita fit per tot. oct., cum de ea agitur')
     return w == 0 or rkname in ('Totum Duplex', 'Duplex', 'Solemnis', 'Simplex') or in_solemn_oct9(d) or (season(d)[0] == 'cin' and w == 3) or vig or souls or tempo
+def pretgosp9(e):
+    """the Gospel a day of the Proper of Time prints under 'AD PRETIOSA. Evangelium.' (Christmas: 'Secúndum Joánnem. Cap. 1. In princípio erat
+    Verbum', vol. 1 p. 213, pdf 299, not the first Gospel of its Matins); None when the page prints none (then fill09.py: vol. 1 p. 300)"""
+    for r in e.get('rubrics') or []:
+        m = re.match(r'Ad Pretiosa\. .*?Secúndum (Matth[æǽ]um|Marcum|Lucam|Joánnem)\. Cap\. (\d+)\. (.+?) Tu autem Dómine\.?$', r)
+        if m: return '⟦c⟧<r>Secúndum %s. Cap. %s.</r>\n⟦c⟧%s Tu autem Dómine miserére nostri.\n⟦c⟧<r>℟.</r> Deo grátias.' % (m.group(1), m.group(2), cf9(m.group(3)))
+    return None
 def ordpost9(d, H, rkname, vnext):
     """the Preces at Prime and Compline on their days, and the Gospel's form of the Pretiosa lesson on its days"""
     conf, const, vis = ord_row('prime_conf')[0], ord_row('pretiosa_lectio_const')[0], ord_row('compl_oratio')[0]
@@ -4846,8 +5023,9 @@ def main():
         else:     # a wholly proper day (e.g. the Vigil of Christmas): only the Gospel's form of the Pretiosa lesson, p. 300
             const = ord_row('pretiosa_lectio_const')[0]
             for i, r in enumerate(H.get('Prima') or []):
-                if r[0] == const and (gospel9(d, None) or g9(ent9(d) or {}, 'pretiosa', 'gospel')):     # a day that prints its Gospel 'AD PRETIOSA' (In Octava Ascensionis, v1 pdf 638-639)
-                    H['Prima'][i] = P9(ordt9('pretiosa_lectio_evang').replace('{GOSPEL}', '⟦c⟧' + ph9('Lectio de Evangelio')))
+                if r[0] == const and (gospel9(d, 'Totum Duplex' if key9(d) in TOTUM9 else None) or g9(ent9(d) or {}, 'pretiosa', 'gospel')):     # a day that prints its Gospel 'AD PRETIOSA' (In Octava Ascensionis, v1 pdf 638-639)
+                    H['Prima'][i] = P9(ordt9('pretiosa_lectio_evang').replace('{GOSPEL}', pretgosp9(ent9(d) or {}) or '⟦c⟧' + ph9('Lectio de Evangelio')))
+        complresp9(d, H)
         if H.get('Prima'):
             H['Prima'] = [mart9(d) if r[0] == MPH9 else r for r in H['Prima']]
             if any(r[0] == CONSTPH9 for r in H['Prima']): CDAYS9.append(d)

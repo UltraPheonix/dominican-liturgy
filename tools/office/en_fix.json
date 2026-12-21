@@ -1,0 +1,513 @@
+[
+{
+"la": "Alma Virgo vírginum intercédat pro nobis ad Dóminum",
+"old": "*",
+"new": "May the loving Virgin of virgins intercede for us with the Lord.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Nos cum Prole pia benedícat Virgo María",
+"old": "*",
+"new": "May the Virgin Mary, with her loving Son, bless us.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Jesus Maríæ Fílius sit nobis clemens et propítius",
+"old": "*",
+"new": "May Jesus, the Son of Mary, be merciful and gracious to us.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Stella María maris succúrrat piíssima nobis",
+"old": "*",
+"new": "May Mary, most loving Star of the Sea, succour us.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Ad gáudia Paradísi perdúcat nos misericórdia Christi",
+"old": "*",
+"new": "May the mercy of Christ lead us to the joys of Paradise.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Speciósa facta es et suávis",
+"old": "O holy Mother of God.",
+"new": "Thou art become beautiful and sweet.",
+"src": "file: 1954/1909 2026-11-21 Nona (Thou art become beautiful, And sweet.), wording regularised"
+},
+{
+"la": "Solémnitas gloriósæ Vírginis Maríæ ex sémine Abrahæ",
+"old": "This day was born the glorious Virgin Mary, a child of the seed of Abraham, a daughter of the tribe of Judah, a Princess of the lineage of David.",
+"new": "The solemnity of the glorious Virgin Mary, sprung from the seed of Abraham, born of the tribe of Juda, of the illustrious stock of David.",
+"src": "file: the same Latin as responsory, 1954 2026-12-22 Matutinum",
+"part": true
+},
+{
+"la": "Solémnitas est hódie sanctæ Maríæ Vírginis",
+"old": "This day is the Birthday of the holy Virgin Mary",
+"new": "This day is the solemnity of the holy Virgin Mary",
+"src": "file: edited from the Nativity English (Birthday -> solemnity)",
+"part": true
+},
+{
+"la": "Solemnitátem hodiérnam perpétuæ Vírginis",
+"old": "Let us this day keep solemnly the Birthday of Mary, Mother but still Maiden, her Birth, a step toward the loftiness of her throne.",
+"new": "Let us this day keep solemnly the solemnity of Mary, Mother of God and ever Virgin, whereby a step was made toward the loftiness of her throne.",
+"src": "AI (own translation, to be read by a Dominican)",
+"part": true
+},
+{
+"la": "Visitatiónem hodiérnam perpétuæ Vírginis",
+"old": "Let us this day keep solemnly the Birthday of Mary, Mother but still Maiden, her Birth, a step toward the loftiness of her throne.",
+"new": "Let us this day keep solemnly the Visitation of Mary, Mother of God and ever Virgin, whereby a step was made toward the loftiness of her throne.",
+"src": "AI (own translation, to be read by a Dominican)",
+"part": true
+},
+{
+"la": "Nam et sævítia Heródis volens primórdia",
+"old": "Thus were these glad tidings loudly proclaimed, both by the novelty of their story, and the iniquity of their enemies. Then was the Saviour borne into Egypt, that nation, of a long time hardened in idolatry, might by the mysterious virtue which went out of Him, even when His presence was unknown, be prepared for the saving light so soon to dawn on them, and might receive the Truth as a wanderer even before they had banished falsehood.",
+"new": "Let us therefore acknowledge, beloved, in the Magi who adored Christ, the firstfruits of our calling and of our faith; and with exulting hearts let us celebrate the beginnings of blessed hope.",
+"src": "AI (own translation, to be read by a Dominican) of S. Leo, Serm. 3 in Epiph., last sentences",
+"part": true
+},
+{
+"la": "Stella, quam víderant Magi in Oriénte, antecedébat eos, usque dum",
+"old": "and when they had opened their treasures, they presented unto Him gifts; gold, and frankincense, and myrrh.",
+"new": "The star, which the wise men had seen in the East, went before them, until it came and stood over where the Child was.",
+"src": "Douay-Rheims Matt. 2:9"
+},
+{
+"la": "Sed quóniam prona quadam cupiditáte peccándi",
+"old": "*",
+"new": "But since, through a certain headlong desire of sinning, the frailty of human flesh and mind is entangled in inextricable vices, therefore by the eighth day of circumcision was foreshown the future cleansing of all guilt in the age of the resurrection. For this is that saying: Every male opening the womb shall be called holy to the Lord. For by the words of the law the Virgin's childbearing was promised. And truly holy, because spotless.",
+"src": "file: 1909 2027-01-01 Matutinum lesson viii (the 1954 English held a Roman text with two sentences more)",
+"rite": "1954"
+},
+{
+"la": "Stéphanus autem plenus grátia et fortitúdine",
+"old": "Stéphanus autem full of grace and power, * he did great wonders and miracles among the people",
+"new": "And Stephen, full of grace and fortitude, * did great wonders and signs among the people",
+"src": "Douay-Rheims Acts 6:8",
+"part": true
+},
+{
+"la": "Stéphanus autem plenus grátia et fortitúdine",
+"old": "Stéphanus autem full of grace and power, he did great wonders and miracles among the people",
+"new": "And Stephen, full of grace and fortitude, did great wonders and signs among the people",
+"src": "Douay-Rheims Acts 6:8",
+"part": true
+},
+{
+"la": "Glória tibi Dómine, Qui natus es de Vírgine",
+"old": "Glory be to thee, O Lord, Eternal praise and glory be, Whom with the Father we adore And Holy Ghost forevermore.",
+"new": "Glory be to thee, O Lord, who wast born of the Virgin, with the Father and the Holy Ghost, for everlasting ages.",
+"src": "file: 1954 2027-01-01 Matutinum"
+},
+{
+"la": "Sancta et immaculáta virgínitas",
+"old": "O Mary, * how holy and how spotless is thy virginity! I am too dull to praise thee! For thou hast borne in thy breast Him Whom the heavens cannot contain.",
+"new": "O Mary, how holy and how spotless is thy virginity! I am too dull to praise thee! * For thou hast borne in thy breast Him Whom the heavens cannot contain.",
+"src": "file: 1954 2026-12-29 Matutinum, star where the Latin has it"
+},
+{
+"la": "Isti sunt viri sancti, quos elégit Dóminus",
+"old": "These men are saints, whom the Lord hath chosen in love unfeigned, and hath given them glory everlasting. These are they By the light of * whose teaching the Church is glorified, even as the moon is glorified by the light of the sun.",
+"new": "These men are saints, whom the Lord hath chosen in love unfeigned, and hath given them glory everlasting: * By whose teaching the Church is glorified, even as the moon is glorified by the light of the sun.",
+"src": "file: 1954 2027-02-24 Matutinum, star where the Latin has it"
+},
+{
+"la": "Cujus non sum dignus corrígiam calceaménti sólvere",
+"old": "Whose I am not worthy.",
+"new": "Whose shoe I am not worthy to loose.",
+"src": "file: 1909 2027-01-01 Matutinum"
+},
+{
+"la": "Víndica Dómine sánguinem Sanctórum tuórum",
+"old": "Avenge, * O Lord, our blood.",
+"new": "Avenge, O Lord, the blood of thy saints, * which hath been shed.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Et vitam ætérnam ómnibus persuadére, allelúia",
+"old": "Alleluia.",
+"new": "And to persuade all of eternal life, alleluia.",
+"src": "file: 1954 2027-04-30 Matutinum",
+"rite": "1909"
+},
+{
+"la": "Quid molésti estis huic mulíeri",
+"old": "*",
+"new": "Why do you trouble this woman? for she hath wrought a good work upon me.",
+"src": "Douay-Rheims Matt. 26:10"
+},
+{
+"la": "Mittens hæc múlier in corpus meum",
+"old": "*",
+"new": "For she in pouring this ointment upon my body, hath done it for my burial.",
+"src": "Douay-Rheims Matt. 26:12"
+},
+{
+"la": "Ipsi vero in vanum quæsiérunt ánimam meam",
+"old": "*",
+"new": "But they have sought my soul in vain, they shall go into the lower parts of the earth.",
+"src": "Douay-Rheims Ps. 62:10"
+},
+{
+"la": "Alliga Dómine in vínculis natiónes géntium",
+"old": "*",
+"new": "Bind, O Lord, the nations of the Gentiles in chains, and their kings in fetters.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Puéllæ saltánti imperávit mater",
+"old": "*",
+"new": "The mother commanded the dancing girl: Ask for nothing else but the head of John.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Et osténde fáciem tuam, et salvi érimus",
+"old": "Forgive the misdeeds of your people.",
+"new": "And show thy face, and we shall be saved.",
+"src": "Douay-Rheims Ps. 79:4"
+},
+{
+"la": "Et illic iter, quo osténdam illi salutáre Dei",
+"old": "He comes to save His people.",
+"new": "And there is the way by which I will show him the salvation of God.",
+"src": "Douay-Rheims Ps. 49:23"
+},
+{
+"la": "Veníte, exsultémus Dómino",
+"old": "Let us adore the Lord He is our Creator.",
+"new": "Come, let us praise the Lord with joy:{*}let us joyfully sing to God our Saviour.",
+"src": "Douay-Rheims Ps. 94:1 (the first verse of the same cell)"
+},
+{
+"la": "Veníte, exsultémus Dómino",
+"old": "Let us adore the * Lord He is our Creator.",
+"new": "Come, let us praise the Lord with joy:{*}let us joyfully sing to God our Saviour.",
+"src": "Douay-Rheims Ps. 94:1 (the first verse of the same cell)"
+},
+{
+"la": "Hæc tua virgo duplíci beáta sórte",
+"old": "This thy Virgin, blessed with a twofold Who, in her body vanquishing the weakness, the frailty of her sex, overcame in her body a bloody world.",
+"new": "This thy Virgin, blessed with a twofold lot, while she was eager to subdue the weakness of the sex of the body, in the body subdued a bloody world.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Hujus obténtu Deus alme nostris",
+"old": "By his pleading, O gracious God, our Purge our offences, pardon our transgressions, That we may sing to thee with pure heart a gracious hymn.",
+"new": "By his pleading, O gracious God, spare now our sins, forgiving our faults, that with pure heart we may sing to thee a gracious hymn.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Hujus obténtu Deus alme nostris",
+"old": "By his pleading, O gracious God, our Purge our offences, pardon our transgressions, So that hereafter we to thee may render Praise with thanksgiving.",
+"new": "By his pleading, O gracious God, spare now our sins, forgiving our faults, that with pure heart we may sing to thee a gracious hymn.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Quæ vox, quæ póterit lingua retéxere",
+"old": "What voice, what tongue can tell Those brave martyrs of thine crowned with thy laurels rare; Man's tongue never can tell, never can half declare, are richly decked with shining.",
+"new": "What voice, what tongue can tell the gifts which thou preparest for thy Martyrs, who, red with flowing blood, are richly adorned with shining laurels?",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Quæ vox, quæ póterit lingua retéxere",
+"old": "What voice, what tongue can tell the gifts which thou preparest for thy Martyrs? Man's tongue never can tell, never can half declare, How pure now is their bliss above!",
+"new": "What voice, what tongue can tell the gifts which thou preparest for thy Martyrs, who, red with flowing blood, are richly adorned with shining laurels?",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Domus pudíci pectoris",
+"old": "Soon rises, in that modest shrine, The Temple of the Lord Divine The stainless and unwedded one, Within her womb conceived the Son.",
+"new": "The home of a chaste heart becomes of a sudden the temple of God: untouched, knowing not man, she conceived the Son by the Word.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Nos quoque, qui sancto tuo",
+"old": "We also, who by thy holy have been redeemed by blood, for the day of thy birth Sing the new song of ransomed earth.",
+"new": "We also, who have been redeemed by thy holy blood, sing a new hymn for the day of thy birth.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Qui pius, prudens, húmilis, pudícus",
+"old": "Who, being loving, prudent, humble, chaste, Peaceful and sober, chaste was he, and lowly. While that life’s vigour, coursing through his members, Quickened his being.",
+"new": "Who, loving, prudent, humble, modest, sober, chaste and peaceful, while the present life quickened the limbs of his body.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Abstérget Deus omnem lácrimam",
+"old": "*",
+"new": "",
+"star_after": "neither shall there be any more pain;",
+"before": "sed nec ullus dolor,",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Benedícam Dóminum in omni témpore",
+"old": "*",
+"new": "",
+"star_after": "at all times.",
+"before": "in omni témpore",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Beátam me dicent omnes generatiónes",
+"old": "*",
+"new": "",
+"star_after": "shall call me blessed:",
+"before": "generatiónes",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Beátam me dicent omnes generatiónes",
+"old": "*",
+"new": "",
+"star_after": "hath done great things to me,",
+"before": "Dóminus magna",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Corde et ánimo Christo canámus",
+"old": "*",
+"new": "",
+"star_after": "let us sing glory to Christ,",
+"before": "canámus glóriam",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Descéndit Jesus cum eis",
+"old": "*",
+"new": "",
+"star_after": "and came to Nazareth,",
+"before": "venit Názareth",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Domus mea Domus oratiónis vocábitur",
+"old": "*",
+"new": "",
+"star_after": "findeth:",
+"before": "ínvenit",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Ego te tuli de domo patris tui",
+"old": "*",
+"new": "",
+"star_after": "whithersoever thou wentest,",
+"before": "ambulásti",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Emítte Agnum Dómine dominatórem",
+"old": "*",
+"new": "",
+"star_after": "from the rock of the wilderness",
+"before": "Petra desérti",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Euge serve bone",
+"old": "*",
+"new": "",
+"star_after": "I will make thee ruler over many things;",
+"before": "te constítuam",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "In manus tuas, Dómine, Comméndo",
+"old": "*",
+"new": "",
+"star_after": "Into thy hands, O Lord,",
+"before": "In manus tuas Dómine",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "In manus tuas Dómine comméndo spíritum meum",
+"old": "*",
+"new": "",
+"star_after": "I commend my spirit,",
+"before": "spíritum meum",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Levíta Lauréntius bonum opus",
+"old": "*",
+"new": "",
+"star_after": "through the Sign of the Cross,",
+"before": "illuminávit",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Magnus sanctus Paulus, vas electiónis",
+"old": "*",
+"new": "",
+"star_after": "worthy to be glorified,",
+"before": "glorificándus",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Mihi vívere Christus est",
+"old": "*",
+"new": "",
+"star_after": "and to die is gain:",
+"before": "mori lucrum",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Nihil huic Vírgini sátius",
+"old": "*",
+"new": "",
+"star_after": "commandments of Jesus Christ,",
+"before": "Christi præcépta",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Peto Dómine ut de vínculo",
+"old": "*",
+"new": "",
+"star_after": "neither take thou vengeance of my sins;",
+"before": "peccátis meis",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Quæ est ista, quæ procéssit sicut sol",
+"old": "*",
+"new": "",
+"star_after": "beautiful as Jerusalem?",
+"before": "Jerúsalem",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Quæ est ista, quæ procéssit sicut sol",
+"old": "*",
+"new": "",
+"star_after": "declared her blessed:",
+"before": "beátam dixérunt",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Sancte Paule Apóstole, prædicátor veritátis",
+"old": "*",
+"new": "",
+"star_after": "pray for us to God",
+"before": "ad Deum",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Scio cui crédidi",
+"old": "*",
+"new": "",
+"star_after": "committed unto Him",
+"before": "depósitum meum serváre",
+"src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Víndica Dómine sánguinem Sanctórum",
+"old": "*",
+"new": "",
+"star_after": "the blood of thy saints",
+"before": "Sanctórum tuórum",
+"src": "asterisk moved to the Latin division; words untouched",
+"rite": "1909"
+},
+{
+"la": "Crástina die Erit vobis salus",
+"old": "*",
+"new": "",
+"star_after": "Tomorrow",
+"before": "Crástina die",
+"src": "asterisk moved to the Latin division; words untouched",
+"rite": "1909"
+},
+{
+"la": "Scholas Thomæ Paulus ingréditur, sacra simul",
+"old": "Paul enters the schools of Thomas, together they speak of the sacred mysteries: * at last the heavenly Man is worthily drawn by rapture to the rewards of heaven.",
+"new": "Paul enters the schools of Thomas, together they speak of the sacred mysteries: at last he is worthily drawn by rapture, * the heavenly Man, to the rewards of heaven.",
+"src": "AI (own translation, to be read by a Dominican) (the order of the Latin words, so that the asterisk falls where the Latin has it)"
+},
+{
+"la": "Angelus Dómini appáruit Joseph, dicens",
+"old": "But while he thought on these things, behold, the angel of the Lord * appeared unto him in a dream, saying: Joseph, thou son of David, fear not to take unto thee, Mary, thy wife; for that which is conceived in her is of the Holy Ghost: and she shall bring forth a son, and thou shalt call His name Jesus.",
+"new": "The angel of the Lord appeared to Joseph, saying: Joseph, thou son of David, fear not to take unto thee Mary thy wife; for that which is conceived in her is of the Holy Ghost: * and she shall bring forth a son: and thou shalt call his name Jesus.",
+"src": "Douay-Rheims Matt. 1:20-21"
+},
+{
+"la": "Ne timúeris cum dívite",
+"old": "Be not thou afraid the things which made him rich, or his glory shall not descend with him to the sepulchre.",
+"new": "Be not afraid: his glory shall not descend with the rich man into the sepulchre.",
+"src": "AI (own translation, to be read by a Dominican)"
+},
+{
+"la": "Valeriánus in cubículo Cæcíliam cum Angelo orántem invénit.",
+"old": "*",
+"new": "Valerian found Cecilia praying in her chamber with the Angel.",
+"src": "file: 1954 2027-11-22",
+"rite": "1909"
+},
+{
+"la": "Cæcília fámula tua Dómine quasi apis tibi argumentósa desérv",
+"old": "*",
+"new": "Cecilia thy handmaid, O Lord, serveth thee like a busy bee.",
+"src": "file: 1954 2027-11-22",
+"rite": "1909"
+},
+{
+"la": "Est secrétum Valeriáne, quod tibi volo dícere: Angelum Dei h",
+"old": "*",
+"new": "There is a secret, Valerian, which I wish to tell thee: I have an Angel of God for my lover, who guardeth my body with exceeding zeal.",
+"src": "file: 1954 2027-11-22",
+"rite": "1909"
+},
+{
+"la": "Natívitas tua Dei Génitrix Virgo gáudium annuntiávit univérs",
+"old": "*",
+"new": "Thy Nativity, O Virgin Mother of God, hath proclaimed joy to the whole world:{*}For from thee hath risen the Sun of justice, Christ our God, who, taking away the curse, hath given blessing, and confounding death, hath bestowed on us life everlasting.",
+"src": "file: 1909 2027-09-15",
+"rite": "1909"
+},
+{
+"la": "Qui de terra est de terra lóquitur, qui de cælo venit super ",
+"old": "*",
+"new": "He that is of the earth, of the earth he speaketh: he that cometh from heaven is above all: and what he hath seen and heard, that he testifieth: and no man receiveth his testimony: but he that hath received his testimony hath set to his seal that God is true.",
+"src": "file: 1954 2026-12-31",
+"rite": "1909"
+},
+{
+"la": "Ambulans Jesus juxta mare Galilææ vidit Petrum et Andréam fr",
+"old": "*",
+"new": "Jesus walking by the sea of Galilee saw Peter and Andrew his brother, and said to them: Come ye after me, I will make you to be fishers of men. And they, leaving their nets and the ship, followed him.",
+"src": "file: 1954 2026-11-29",
+"rite": "1909"
+},
+{
+"psalter": "61",
+"rite": "1954",
+"old": "<n>118:25</n> English in preparation",
+"new": "<n>118:25</n> My soul hath cleaved to the pavement: * quicken thou me according to thy word.",
+"src": "file: data/office/psalter/11.json (Ps 118:25, the English of the same verse)"
+},
+{
+"psalter": "61",
+"rite": "1954",
+"old": "<n>113:22</n> English in preparation",
+"new": "<n>113:22</n> May the Lord add blessings upon you: * upon you, and upon your children.",
+"src": "file: data/office/psalter/11.json (Ps 113:22)"
+},
+{
+"la": "In mortem trádimur propter Jesum, sed non angustiámur",
+"old": "worketh for us above measure exceedingly * An eternal weight of glory.",
+"new": "above measure exceedingly * Worketh for us an eternal weight of glory.",
+"part": true,
+"src": "Douay-Rheims 2 Cor 4:17, cut where the Latin is cut"
+},
+{
+"la": "Jesu Christe Fili Dei vivi miserére nobis, Allelúia",
+"old": "* Have mercy on us, alleluia, alleluia.",
+"new": "have mercy on us, * Alleluia, alleluia.",
+"part": true,
+"src": "asterisk moved to the Latin division; words untouched"
+}
+]
