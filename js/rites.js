@@ -14,7 +14,7 @@
     {id: 'general', file: 'penance', tab: 'General absolution', la: 'Absolutio generalis', en: 'General Absolution', ed: '1909'},
     {id: 'anointing', file: 'anointing', tab: 'Anointing', la: 'De Sacramento Extremæ Unctionis', en: 'The Anointing of a Sick Friar'},
     {id: 'dying', file: 'anointing', tab: 'Blessing of the dying', la: 'Benedictio Apostolica in articulo mortis', en: 'The Apostolic Blessing at the Hour of Death'}];
-  var SHORT = {ad: 'Procession', 'in': 'In the sickroom', ven: 'Pardon and Confiteor', ps: 'Penitential Psalms', un: 'Anointing', or: 'Prayers', abs: 'Absolution', mort: 'Blessing at the hour of death', com: 'Holy Communion', fin: 'Conclusion', obit: 'If death comes first'};
+  var SHORT = {ad: 'Procession', 'in': 'In the sickroom', ven: 'Pardon and Confiteor', ps: 'Penitential Psalms', un: 'Anointing', or: 'Prayers', abs: 'Absolution', mort: 'Blessing at the hour of death', com: 'Holy Communion', fin: 'Conclusion', obit: 'If death comes'};
   var DATA = {}, PS = null, cur = null, KEY = 'rites2';
   var DEF = {era: 'new', rub: 'short', who: 'm', pen: 'cleric', form: 'com', grp: 'friars', occ: 'feast', priest: 'no', unct: 'all', comm: 'no', death: 'no', time: 'whole'};
   var S = {}; Object.keys(DEF).forEach(function (k) { S[k] = DEF[k]; });
