@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 21 Dec 2026, v610. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
+Last updated: 21 Dec 2026, v611. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -70,6 +70,8 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v611 (21 Dec): rites page rebuilt (Joseph: "the rites should build themselves based on the options"): four tabs (Confession, General absolution, Anointing, Blessing of the dying); the choices are a plain Settings panel, beside the text on a computer and a sheet on a phone (js/rites.js settings(), row(); a first form as one sentence was refused by Joseph); build() puts together only what is said in the case chosen, nothing struck out or folded; Print or save as PDF, this rite or all the rites (print(), #rtPrint, A4). 284 combinations of the choices tested: no stray mark, no empty line. Old addresses (#penance-mortis) still open.
+- check54 and two identical rebuilds run on the 24 days 21 Dec to 13 Jan of the 1954 Office (21 Dec, 22:20): check54 only EN-LATIN before finishing; all 24 days byte-identical on the second build.
 - **FIRST NEXT TIME (found 21 Dec, 22:20): v607 and v608 went live without two parts of the gate (RULES § 3): check54 and the two byte-identical rebuilds.** Run on the Christmas days that night (results: /tmp/rb on that machine, and the entry above this one when written); still to run on every other day those pushes changed, and the rebuild on the 1909. A push is not made again without all four.
 - v610 (21 Dec): the Office page marks its AI English (about 15,800 of the 17,600 filed English lines are AI or adapted by AI; until now nothing on the page said so): a line under the head when the English is shown, and at the foot. TODO: mark each AI line itself.
 - v609 (21 Dec): new page rites.html (Other Sacraments + Rites, sixth tab "Rites" on a phone, Joseph): Penance (Breviaries 1909 and 1924, Formularium 1913) and the Anointing of a sick friar (Processionarium 1913 and 1930); data/rites built by tools/rites/build.py; the Latin read twice on the pages, the English AI and marked so. New page emergency.html (static, works offline, no window ever opens over it): absolution in danger of death (Brev. 1924 p. 181*, 1909 p. 212*), one anointing (Proc. 1930 p. 164), Apostolic blessing in necessity (Proc. 1930 p. 169), questions to a dying lay person (Proc. 1930 pp. 211-213), baptism in the traditional ROMAN form with Joseph's leave (21 Dec; "Traditional stuff only": Rituale Romanum, typical edition 1925, tit. II cap. 1 nn. 8, 16, cap. 2 n. 19, seen on the page images of the 1937 Pustet printing, pdf 13, 14, 26, 27; nothing modern on this page). Its button is in the sidebar, on a phone the red cross at the top (js/shell.js). Next for the rites: sick and dying, habit, profession, veiling, burial, blessings, chant, booklets.

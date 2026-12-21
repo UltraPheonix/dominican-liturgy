@@ -417,7 +417,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Rites: a second reader for the English and for the sister and plural forms
 - [ ] Rites: Communion of the sick, hour of death, commendation, burial (Processionarium 1913 pp. 162-218, 1930 pp. 158-215)
 - [ ] Rites: reception to the habit, profession, veiling of nuns (1913 pp. 146-161, 1930 pp. 149-157); the nuns' own ceremonial to be found
-- [ ] Rites: blessings, chant, printable booklets
+- [x] Rites: print or save as PDF, this rite or all of them (v611, 21 Dec 2026)
+- [ ] Rites: blessings, chant
 
 ## 11. Laptop and tools
 - [x] Overnight reading with the battery guard; second readings of all queued books (done 12 Dec 2026).

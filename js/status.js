@@ -133,7 +133,7 @@ var N = [
  ['k3', 'check', 'y', 'Word cut-outs', 'Doubtful words checked as small pictures instead of whole pages.', ['k1']],
  ['k4', 'check', 'p', 'Readers help check', 'Volunteers choose the right reading; the site updates when enough agree.', ['k3', 'c5', 'proof']],
  ['k5', 'check', 'p', 'Accounts', 'Login; settings and favourites on every device.', ['k4']],
- ['r1', 'site', 'y', 'Other Sacraments + Rites', 'Penance, Anointing and the emergency page are open; habit, professions, veiling and burial next.', []],
+ ['r1', 'site', 'y', 'Other Sacraments + Rites', 'Confession, general absolution, Anointing, the blessing of the dying and the emergency page are open, with a PDF; habit, professions, veiling and burial next.', []],
  ['s1', 'site', 'g', 'Today page and search', 'Home page, search and the Daily Ordo.', []],
  ['s2', 'site', 'g', 'Booklets', 'Choir, priest, people, readings and propers; printing from a phone.', ['m3']],
  ['s3', 'site', 'g', 'Laptop control centre', 'Progress, temperatures, pause, queue, lock-in; from anywhere with Tailscale.', []],
