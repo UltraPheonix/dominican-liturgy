@@ -344,6 +344,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       fixed in code with pages (blessings p. 390; Nunc dimittis once; "Miserére mihi" p. 50; Prime R. Allelúia pp. 267/343/294/214;
       one Orémus p. 31; Pretiosa prayer split p. 20), dry-tested; full rebuild, EN-LATIN, en_corpus.json and the rest: NOW.md § 4.
 
+- [ ] **v607 and v608 (21 Dec) went live without check54 and the two byte-identical rebuilds**: run both on every day they changed (Christmas days done the same night, see NOW.md § 4); rebuild test for the 1909 too.
+- [x] The Office page says that its English is partly AI (v610, 21 Dec 2026).
+- [ ] Mark each AI line of the English itself (tools/office/b24/en24.json has the kind of every line); look through the published English in Joseph's Drive first (the Office Book for Dominican Sisters, 1941).
+- [ ] 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
 ## 7. Chant for both Offices
 - [x] Chant tied to the words for both Offices (tools/chant/match_offices.py): about 1,200 more texts have their Dominican chant (antiphons outside Matins 1,550 of 1,698;
       hymns 218 of 248; short responsories 382 of 405); 45 letter slips of GregoBase corrected; 35 words that differ in the Antiphonary noted — done 17 Dec 2026, v539.
@@ -409,7 +413,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 
 - [x] Other Sacraments + Rites: the page, Penance and the Anointing of a sick friar (v609, 21 Dec 2026)
 - [x] Emergency page: absolution, baptism, anointing, blessing of the dying, sorrow for sin (v609, 21 Dec 2026)
-- [ ] Rites: see the baptism form on a page image of the Rituale Romanum (ASK: may the 1937 printing be downloaded for that?)
+- [x] Rites: the baptism form seen on the page images of the Rituale Romanum, 1937 printing (Joseph allowed the download; 21 Dec 2026, v610)
 - [ ] Rites: a second reader for the English and for the sister and plural forms
 - [ ] Rites: Communion of the sick, hour of death, commendation, burial (Processionarium 1913 pp. 162-218, 1930 pp. 158-215)
 - [ ] Rites: reception to the habit, profession, veiling of nuns (1913 pp. 146-161, 1930 pp. 149-157); the nuns' own ceremonial to be found

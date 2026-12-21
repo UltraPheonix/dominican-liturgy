@@ -114,7 +114,7 @@ var N = [
  ['a10', 'o09', 'v', 'Praying alone vs. in choir', 'Instructions and options for each Hour.', ['a1']],
  ['a11', 'o09', 'y', 'Special Offices', 'Office of the Dead built for All Souls; the Anniversaries, the Office of Our Lady and of St Dominic still to come.', ['a4']],
  ['a13', 'o09', 'y', 'Chant of the Hours', 'Shared with the 1954 Office where the texts agree.', ['c4']],
- ['a12', 'o09', 'y', 'English', 'Published translations where they exist; AI translations marked.', ['a4']],
+ ['a12', 'o09', 'y', 'English', 'Published translations where they exist; the rest is AI, and every Hour says so.', ['a4']],
  ['engine', 'o54', 'y', 'Ranking of the days', 'Pre-1955 rules: concurrence, commemorations, Te Deum, preces, Compline.', []],
  ['b24read', 'o54', 'g', '1924 Breviary read', 'All pages, twice.', []],
  ['doubts', 'o54', 'y', 'Doubtful words settled', 'Zoomed re-reading, then by eye.', ['b24read']],
