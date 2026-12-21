@@ -39,12 +39,14 @@ def confit(L, hour):
         elif re.match(r'^Confíteor Deo', t) and x[0].startswith('⟦a'): out.append((SOLUS[0] % ('Completorium' if hour == 'Completorium' else 'Primam, vel Completorium'), SOLUS[1] % ('Compline' if hour == 'Completorium' else 'Prime, or Compline')))
         out.append(x)
     return out
-def prostrate(date, hour, day, nxt, text):
+def prostrate(date, hour, day, nxt, text, rite):
     """the Office of this Hour is of the feria, and the prostrations are made; text(hour): the Latin of an Hour"""
     t = (day.get('t') or [''])[0]
     if not is_feria(t): return hour == 'Vespera' and bool(KY.search(text('Vespera')))      # the feria's Vespers after a feast of three lessons
     if hour in ('Laudes', 'Tertia', 'Sexta', 'Nona', 'Vespera'): return bool(KY.search(text(hour)))
-    if hour == 'Matutinum' and date[5:] == '12-24': return True     # the Vigil of Christmas: as a Duplex only from Lauds (Brev. 1924 p. 250)
+    # 1954: the Vigil of Christmas has none, at Matins either (Matins follows Lauds below, which has no Preces that day): Brev. 1924, p. 248 (pdf 326), "AD MATUTINUM. Non
+    # fiant Prostrationes."; p. 250 (pdf 328), "in Laudibus et deinceps ... sicut in festo Duplici"; Cæremoniale, n. 1344, "Ad Matutinum nec prostrationes fiant"
+    if rite == '1909' and hour == 'Matutinum' and date[5:] == '12-24': return True     # the Breviary of 1909: not looked at here, as before
     if hour in ('Matutinum', 'Prima'): return bool(KY.search(text('Laudes')))
     if '12-17' <= date[5:] <= '12-23': return is_feria((nxt or {}).get('t', [''])[0]) and bool(KY.search(text('Laudes')))
     return bool(KY.search(text('Vespera')))
@@ -180,8 +182,9 @@ def day_(date, hour, cells, pr, rite):
             if j is not None and j + 1 < len(P) and P[j + 1].startswith('℟.'):
                 vers = True; at(j, 'Versiculum in Duplicibus et Totis Duplicibus dicunt duo, in medio chori; alias Versicularius, in loco suo.', 'On Duplex and Totum Duplex feasts two say the versicle, in the middle of the choir; otherwise the versicularian, in his place.', '664', 'cf')
         if re.match(r'^Te Deum', head) or re.match(r'^Hymnus Te Deum', head): at(top, 'In Duplicibus et supra inchoant duo Cantores, alias unus; et dicitur alternatim.', 'On Duplex feasts and above two cantors begin it, otherwise one; and it is said alternately.', '654', 'cf'); at(top, 'Stant, chorus contra chorum; ad versum Te ergo quǽsumus genua flectunt.', 'All stand, choir facing choir; at the verse Te ergo quǽsumus they kneel.', '770')
-        if re.match(r'^Capitulum', head): at(top, 'Capitulum legit Hebdomadarius, stans versus ad altare; Chorus respondet Deo grátias.', 'The Hebdomadarian reads the chapter, standing, facing the altar; the Choir answers Deo grátias.', '666', 'cf')
-        if re.match(r'^Capitulum', head): at(top, 'Stant versi ad invicem, et deinceps non sedent usque ad finem Horæ.' if not (hour in ('Tertia', 'Sexta', 'Nona', 'Completorium', 'Vespera') and prolix) else 'Stant versi ad invicem.', 'All stand facing each other, and do not sit again until the end of the Hour.' if not (hour in ('Tertia', 'Sexta', 'Nona', 'Completorium', 'Vespera') and prolix) else 'All stand facing each other.', '666')
+        cap_ = re.match(r'^Capitulum', head) and (rite == '1909' or not any(x.startswith('Non dicatur Capitulum') for x in P))          # 1954, Christmas Lauds: "Non dicatur Capitulum, neque Hymnus neque ℣." (Brev. 1924, p. 266, pdf 344)
+        if cap_: at(top, 'Capitulum legit Hebdomadarius, stans versus ad altare; Chorus respondet Deo grátias.', 'The Hebdomadarian reads the chapter, standing, facing the altar; the Choir answers Deo grátias.', '666', 'cf')
+        if cap_: at(top, 'Stant versi ad invicem, et deinceps non sedent usque ad finem Horæ.' if not (hour in ('Tertia', 'Sexta', 'Nona', 'Completorium', 'Vespera') and prolix) else 'Stant versi ad invicem.', 'All stand facing each other, and do not sit again until the end of the Hour.' if not (hour in ('Tertia', 'Sexta', 'Nona', 'Completorium', 'Vespera') and prolix) else 'All stand facing each other.', '666')
         if (head.startswith('Preces') or head == 'Oratio') and any(KY.search(x) for x in P) and gp:
             j = first(r'^Pater noster\b.*secreto'); k = first(r'K[yý]rie'); w = '672' if hour == 'Completorium' else '673' if hour == 'Prima' else '674'
             if k is not None: at(k, 'Cantor inchoat Kýrie, eléison, et chorus prosequitur.', 'The cantor begins Kýrie, eléison, and the choir goes on.', w, 'cf')
@@ -282,7 +285,7 @@ def main():
                 if len(A) != len(E_): E_ = (E_ + [''] * len(A))[:len(A)]
                 cells.append(list(zip(A, E_)))
             if rite == '1909': cells = book09(date, hour, cells)
-            X = dead_(date, hour, day_(date, hour, cells, prostrate(date, hour, d, nx and nx[1], text), rite), rite); rr = []
+            X = dead_(date, hour, day_(date, hour, cells, prostrate(date, hour, d, nx and nx[1], text, rite), rite), rite); rr = []
             for r, L in zip(rows + [None] * len(X), X) if len(rows) == len(X) else ((None, L) for L in X):
                 la, en = '\n'.join(x for x, _ in L), '\n'.join(y for _, y in L); i = hid(la); j = hid('en' + en) if en != la else i; T = new if rite == '1909' else b2
                 T[i], T[j] = la, en; rr.append([i, j]); lines += sum('⟨' in x for x, _ in L)

@@ -726,7 +726,7 @@
     }
     if (isEmber(key) && !/^Pent0/.test(key)) parts.al = [];
     if (isVigil(key) && !/^(Dec24|Jan5a|AscVig)$/.test(key) && !(key === 'Dec24' && d && d.getDay() === 0)) parts.al = [];
-    if (/Innocent/.test(titleText(key)) && d && d.getDay() !== 0) parts.al = [];
+    if (/Innocent/.test(titleText(key)) && d && d.getDay() !== 0 && !(d.getMonth() === 0 && d.getDate() === 4)) parts.al = [];   // the octave day, 4 Jan.: "cum Gloria et Alleluia" (Ordo 1944)
     var vp = votivePA(key);
     if (vp) {
       if (vp['in']) parts['in'] = [{id: vp['in']}];
@@ -2347,7 +2347,8 @@
     var mk = function (k, la, en, cite) { var g = gospelOfKey39(k); return g && g.ref ? {g: g, key: k, r: la + ' (' + cite + '): ' + en + ':'} : null; };
     // a. "nisi ad tertiam Missam Natalis Domini, loco cujus dicitur Evangelium Cum natus esset Jesus" (p. 54); the Mass, p. 25:
     // "Loco Evangelii In princípio, dícitur: Sequéntia sancti Evangélii secúndum Matthǽum. c. 2 Cum natus esset Jesus …"
-    if (key === 'Dec25_3') return mk('Epi', 'Loco Evangélii In princípio, dícitur', 'in place of the Gospel In principio is said', 'Missal p. 25');
+    // (the days in the octave say the same Mass, but only the third Mass of the day itself has this Gospel)
+    if (key === 'Dec25_3' && d.getMonth() === 11 && d.getDate() === 25) return mk('Epi', 'Loco Evangélii In princípio, dícitur', 'in place of the Gospel In principio is said', 'Missal p. 25');
     // The 1960 calendar: the same rules (Joseph, RULINGS.md 3 Dec 2026 17:07: "the only thing the 1960 should be used for is
     // the calendar and missing prayers"; the Last Gospel follows the 1939 rules applied to the 1960 calendar's day). A proper
     // last Gospel comes only from a Sunday, a Lenten feria, an Ember day or the Rogations that the 1960 calendar commemorates

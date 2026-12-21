@@ -24,7 +24,11 @@ def syl(s):
     return n, n - e
 METRES = {'8888': [8]*4, '8787': [8,7]*2, '878787': [8,7]*3, '887887': [8,8,7]*2, '11115': [11,11,11,5], '1212128': [12,12,12,8], '121278': [12,12,7,8],
           '6666': [6]*4, '12x4': [12]*4, '888x8': [8]*8, '7x4': [7]*4, '11x5': [11]*5, '6x6':[6]*6, '8x6': [8]*6, '767x': [7,6]*4, '4x6': [4,4,7]*2, '10x4':[10]*4, '13x':[13]*4, '12x5':[12]*5, '8x5':[8]*5, '12x8':[12,8]*2, '8x2':[8]*2, '887':[8,8,7], '7777776':[7]*6}
-def split(text, metre=None, small=False):
+def late(W, i, j):
+    """a stop before the last word of a verse, and none after it: the verse ends at the stop, where the syllables allow both ("Qui apparuísti
+    hódie, | Cum Patre et Sancto Spíritu", p. 347, pdf 425; the elisions had let in "hódie, Cum | Patre")"""
+    return 0.03 if j - i > 1 and re.search(r'[,;:.!?]$', W[j - 2]) and not re.search(r'[,;:.!?]$', W[j - 1]) else 0.0
+def split(text, metre=None, small=False, stops=False):
     """(list of strophes, each a list of verses; the metre's name; how many syllables do not agree), or None"""
     t = re.sub(r'\s+', ' ', text).strip()
     am = ''
@@ -49,7 +53,7 @@ def split(text, metre=None, small=False):
                     if lo > want + 2: break
                     d = 0 if lo <= want <= hi else min(abs(want - lo), abs(want - hi))
                     if d > 3: continue
-                    q = (j, (p + 1) % len(M)); c = c0 + low + d * d * 1.0 + (0.0 if (hi == want) else 0.02)
+                    q = (j, (p + 1) % len(M)); c = c0 + low + d * d * 1.0 + (0.0 if (hi == want) else 0.02) + (late(W, i, j) if stops else 0.0)
                     if q not in S or c < S[q][0]: S[q] = (c, (a, p))
         end = S.get((N, 0))
         if not end: continue
@@ -63,7 +67,7 @@ def split(text, metre=None, small=False):
                 if p == 0: st.append([])
                 st[-1].append(' '.join(W[a:b]))
             best = (c, st, name, end[0])
-    if not small and (not best or best[3] > 5): return split(text, metre, True)
+    if not small and (not best or best[3] > 5): return split(text, metre, True, stops)
     if not best: return None
     st = best[1]
     if am: st.append([am])

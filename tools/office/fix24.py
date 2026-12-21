@@ -61,9 +61,13 @@ ENDS = {
  'Ant. Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit Angelórum': '123',
  '℣. Prótege Dómine pópulum tuum, et Apostolórum tuórum patrocínio confidéntem': '1785',
 }
+# lines of ENDS whose stop stands in the Breviary of 1924 itself (read on the page images, 21 Dec 2026)
+OWN24 = {('438',): 'the stop at the end of the strophe, a comma on the page (p. 361, pdf 439), as the same strophe is printed p. 347 (pdf 425): "Mutávit unda oríginem."'}
+# a space before a stop: the reader gave the wide setting of a justified line ("tenére : ut" at the end of a full line, beside "florébit: sicut" and "ádditur: Et", p. 95*, pdf 1995); the book has none
+SPACE = re.compile(r'(?<=[a-zà-ÿæœǽ]) (?=[:;,!?](?:[ \n<]|$))')
 pl = lambda x: re.sub(r'<[^>]+>|⟦\w*⟧', '', x).strip()
 def ends(w):
-    out = [re.sub(r',?$', '.', l) if pl(l) in ENDS else l for l in w.split('\n')]
+    out = [re.sub(r',?$', '.', l, count=1) if pl(l) in ENDS else l for l in w.split('\n')]          # (count: a comma at the end gave two stops)
     return '\n'.join(out), sorted({ENDS[pl(l)] for l in w.split('\n') if pl(l) in ENDS})
 # whole lines: (the Latin line or its beginning, what to do): 'drop', or the words before which it is divided, in Latin and in English
 LINES = [('<r>℟.</r> Et cum spíritu tuo. Orémus.', 'drop', 'said already, with its two forms, in the lines before'),
@@ -92,17 +96,18 @@ def main():
                 a2, e2, w2 = lines(a, B.get(r[1], '') if len(r) > 1 else a)
                 if w2:
                     i, j = hid(a2), hid('en' + e2); B[i] = a2; B[j] = e2; q = K.get(r[0]); K[i] = '; '.join(([q] if isinstance(q, str) else []) + w2); r[0] = i; r[1] = j; a = a2; ch = True; n['lines'] = n.get('lines', 0) + 1
-                w = a; why = []
+                w = SPACE.sub('', a); why = []
+                if w != a: n['space before a stop'] = n.get('space before a stop', 0) + 1
                 for o, x, y in FIX:
                     if o.endswith('$'): z = '\n'.join(x if l == o[:-1] else l for l in w.split('\n'))     # ($: a whole line)
                     else: z = w.replace(o, x)
                     if z != w: w = z; why.append(y); n[o] = n.get(o, 0) + 1
                 z, pg = ends(w)
-                if pg: w = z; why.append('the stop at the end of the line, left out on the page (pdf %s), as in the Breviary of 1909' % ', '.join(pg)); n['final stop'] = n.get('final stop', 0) + 1
+                if pg: w = z; why.append(OWN24.get(tuple(pg)) or 'the stop at the end of the line, left out on the page (pdf %s), as in the Breviary of 1909' % ', '.join(pg)); n['final stop'] = n.get('final stop', 0) + 1
                 if w == a: continue
                 i = hid(w); B[i] = w; k = K.get(r[0]); ch = True
-                note = '; '.join([k] if isinstance(k, str) else []) + ('; ' if isinstance(k, str) else '') + '; '.join(why)
-                K[i] = note
+                note = '; '.join(([k] if isinstance(k, str) else []) + why)
+                if note: K[i] = note
                 if len(r) > 1 and r[1] == r[0]: r[1] = i
                 elif 'Et réliqua.\n<r>Homilía sancti Gregórii Papæ' in w:                 # its English line, the same place
                     E, A = B[r[1]].split('\n'), w.split('\n'); q = A.index('<r>Homilía sancti Gregórii Papæ</r>')

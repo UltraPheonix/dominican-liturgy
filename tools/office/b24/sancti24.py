@@ -2495,6 +2495,11 @@ def CM(fam):
             if k_ in ('L', 'R'): C[k_] = {**B['C'][k_], **v_}
             elif k_ in ('tert', 'sext', 'non'): C[k_] = {x: (v_.get(x) or B['C'][k_][x]) for x in ('cap', 'rbr', 'V')}
             elif v_ is not None and k_ != 'label': C[k_] = v_
+        if fam == 'VNM':      # "IN UTRISQUE VESPERIS ET AD MATUTINUM Hymnus Vírginis Proles ... Vírginis festum cánimus beátæ" (p. 112*, pdf 2012), without the two strophes of a
+            # Martyr; printed before the first Nocturn, under no heading of an Hour. Paschaltide too: "sicut in alio Tempore cum Allelúia" (p. 128*, pdf 2026)
+            hy = piece_hymn(u['head'])
+            if not hy or not any('cánimus beátæ' in l for l in hy['l']): raise SystemExit('the hymn of a Virgin not a Martyr (p. 112*) not read')
+            C['v1_hymn'] = C['v2_hymn'] = C['mat_hymn'] = dict(hy, note='"In utrisque Vesperis et ad Matutinum" (p. 112*, pdf 2012)')
     mat = []; plab = []
     for n, nk in enumerate(('n1', 'n2', 'n3')):
         ps = common_psalms(u.get(nk, []))
@@ -4305,7 +4310,10 @@ def auto_mem(m, date, hour):
         try: names, seenw = (None, []) if tf == 'PM' else names_of(bl, lab)
         except NotHandled: names, seenw = None, []          # no name read: good where the Common's antiphon and V. print no "N." (memoria_add stops if one is left)
     except (NotHandled, SystemExit): return None
-    hr = 'laud' if hour == 'laud' else ('v1' if m['kind'] == 'sequentis' else 'v2')
+    # a feast itself impeded (kind 'feast') whose day is the morrow, on its eve: the pieces of its I Vespers, as the feast that follows ("Sanctorum Memoria fiat per Antiphonas
+    # proprias, aut ex Communi Sanctorum desumptas, quæ notantur in Vesperis", § XXXII.7, p. [42]; Ordo S.O.P. 1944, 20 Oct., the eve of S. Ursula: "ant. Gaudent., V. Laetamini.")
+    eve = bool(re.match(r'^S\d{4}', k)) and k[1:5] == (datetime.date.fromisoformat(date) + datetime.timedelta(1)).strftime('%m%d')
+    hr = 'laud' if hour == 'laud' else ('v1' if m['kind'] == 'sequentis' or m['kind'] == 'feast' and eve else 'v2')
     note = {'sequentis': 'de sequenti', 'praecedentis': 'de præcedenti'}.get(m['kind'])
     if names: note = (note + '; ' if note else '') + 'N.: %s (forms printed in the entry: %s; ruling of 17 Dec 2026)' % (', '.join(names[c] for c in ('nom', 'gen', 'dat', 'acc', 'voc')), ', '.join(seenw))
     if names is None and any(re.search(r'\bN\.', z['l'][0]) for z in fam_piece(FM[tf], hr)): return None          # the Common's "N." with no name: the entry's own pieces, if any (auto_mem_own)

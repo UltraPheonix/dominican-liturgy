@@ -542,7 +542,8 @@ def compline(day, ant, apg, nd_ant, nd_pg, nat_dox_on=True, cite_ant='', resp_ru
         if resp_rub: c += '; this day: "%s" (p. %s, pdf %d)' % (resp_rub[0], S.pnum(resp_rub[1]), resp_rub[1])
         if day.date[5:] == '12-24':
             c += ('; the Compline after the I Vespers is of the feast: its page, p. 253 (pdf 331), prints only the two antiphons, so the '
-                  'Christmastide form (ruling 16 Dec 2026: p. 267\'s "Ab hac die" belongs to Christmas Day, whose Office begins at I Vespers)')
+                  'Christmastide form (ruling 16 Dec 2026: p. 267\'s "Ab hac die" belongs to Christmas Day, whose Office begins at I Vespers)'
+                  '; Antiphonarium S.O.P. 1933, p. 98 (pdf 102), read on the page image, "Ad I Completorium Festi": "In manus tuas, cum Allelúia, quotidie dicatur usque ad Octavam diem Epiphaniæ inclusive, etiam in Festo et in Octava Sanctorum Innocentium Martyrum"')
         day.add(H, '<h>Responsorium breve</h>\n' + '\n'.join(short_resp(rb['t'])),
                 [rb['pg']] + ([resp_rub[1]] if resp_rub else []), eye=True, cite=c)
         day.question(H, 'Responsorium breve', 'Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?',
@@ -2251,10 +2252,14 @@ def build_vig_epi(date, e):
     pa = VB[idx(VB, r'^Ant\. O admirábile commércium, ut in Laudibus\.$', i1, i3)]
     pc = VB[idx(VB, r'^Capitulum Regi sæculórum immortáli, R\. Jesu Christe cum V\. Qui natus es de Vírgine María\. Oratio In hac hora\. Nullæ Preces\.$', i1, i3)]
     pe = VB[idx(VB, r'^Legendum est Evangelium Vigiliæ\.$', ip, i1)]
-    prime(day, lant, pa['pg'])
+    # the Gospel itself, as the book used at the Pretiosa prints it: Martyrologium S.O.P. 1925, p. 341 (pdf 187), "In Vigilia Epiphaniæ, nisi Dominica fuerit.
+    # Secúndum Matthǽum. In illo témpore: Defúncto Heróde ..."; its rule p. 338 (pdf 186): "in Vigilia Epiphaniæ Evangelium de Vigilia legatur" (read on the page
+    # images, 21 Dec 2026). "puérum" there is a misprint: "Púerum" in the Breviary of 1924, the same Gospel, p. 345 (pdf 423)
+    prime(day, lant, pa['pg'], pret_gospel=('Secúndum Matthǽum.', 'In illo témpore: Defúncto Heróde, ecce Angelus Dómini appáruit in somnis Joseph in Ægýpto, dicens. '
+          'Surge, et áccipe púerum, et matrem ejus: et vade in terram Israël. Defúncti sunt enim: qui quærébant ánimam púeri. Tu autem.', [pe['pg']]))
     day.k[day.h['Prima'][2][0]] += P % (hr['t'], S.pnum(hr['pg']), hr['pg']) + P % (pa['t'], S.pnum(pa['pg']), pa['pg']) + P % (pc['t'], S.pnum(pc['pg']), pc['pg'])
     lr = [i for i, r in enumerate(day.h['Prima']) if day.b[r[0]].startswith('<h>Lectio</h>')][0]
-    day.k[day.h['Prima'][lr][0]] += P % (pe['t'], S.pnum(pe['pg']), pe['pg']) + RB
+    day.k[day.h['Prima'][lr][0]] += '; the Gospel from the Martyrologium S.O.P. 1925, p. 341 (pdf 187), read on the page image; "puérum" there corrected by the Breviary of 1924, p. 345 (pdf 423), "Púerum"' + P % (pe['t'], S.pnum(pe['pg']), pe['pg']) + RB
     # ---------------- Terce, Sext, None: "Antiphonæ, Capitula, R. et V. ut in Circumcisione pag. 321. Oratio Corda nostra, ut supra."
     tr = VB[idx(VB, r'^Antiphonæ, Capitula, R\. et V\. ut in Circumcisione pag\. 321\. Oratio Corda nostra, ut supra\.$', i3)]
     TR = P % (tr['t'], S.pnum(tr['pg']), tr['pg'])

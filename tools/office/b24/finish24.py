@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import hymn24
 PREP = 'English in preparation'
+Y54 = False          # True in main(), the 1954 run: what is settled by the Breviary of 1924 alone; tools/b09/finish09.py, which borrows functions from here, keeps its own output
 V, R = '<r>℣.</r> ', '<r>℟.</r> '
 def n_(s): return '<n>%s</n>' % s
 def plain(s):
@@ -270,11 +271,16 @@ def responsory(L):
         if s.group(1) == '℟':
             NOTE.append(('R-V', a[:120]))
             if len(words(a)) < 5 or 'usque ad' in a: return None
-        # a ℣.: its verse, and the cues printed after it on the same line
+        # a ℣.: its verse, and the cues printed after it on the same line. A comma before the Allelúia repeated ("V. Mémores erunt nóminis tui Dómine,
+        # Allelúia. Glória. Constítues eos.", St John at Sext, p. 284, pdf 362) for the stop it has everywhere else ("verba eórum. Allelúia. Glória.", p. 283)
+        if Y54 and ' * Allelúia, allelúia' in body: a = re.sub(r', Allelúia\. (?=Glória\b)', '. Allelúia. ', a); e = re.sub(r', Alleluia\. (?=Glory\b)', '. Alleluia. ', e)
         P, Q = cues(a, e); k = len(P); tail = []
         while k > 1:
             p = P[k - 1]
             if re.match(GPC, p): tail.insert(0, ('gp', p, Q[k - 1])); k -= 1; continue
+            # words after a colon belong to the verse unless they are the very words of the responsory: "Sub throno Dei Sancti clamant: Víndica Dómine
+            # sánguinem nostrum. — Qui effúsus est." (28 Dec., R. vij, p. 293, pdf 371) is no cue of "Víndica Dómine sánguinem Sanctórum tuórum"
+            if Y54 and P[k - 2].endswith(':') and ' %s ' % ' '.join(words(p)) not in ' %s ' % ' '.join(words(body)): break
             if len(words(p)) <= 12 and from_cue(body, p): tail.insert(0, ('cue', p, Q[k - 1])); k -= 1; continue
             break
         if tail:
@@ -339,7 +345,7 @@ def hymn(L, warn):
     T = [x for x in L if x not in rub]
     if not T: return L
     full = ' '.join(re.sub(r'<br> ?', ' ', a) for a, _ in T)
-    s = hymn24.split(full)
+    s = hymn24.split(full, stops=Y54)
     if not s or s[2] > 5: warn('HYMN', full[:60]); return L
     S = s[0]; amen = None
     if S[-1] in (['Amen.'], ['Amen']): amen = S.pop()
@@ -787,7 +793,7 @@ def hour_(cells, hour, date, special, warn):
                 t = re.sub(r'</?n>', '', a)
                 if special or head == 'quando missa celebratur':
                     if not a.startswith('<n>¶') or 'extra' not in t:
-                        a = re.sub(r',? (?:ut supra,? )?pag\. ?\d+\*?(?:-\d+)?,?', '', a); e = re.sub(r',? (?:as above,? )?(?:on )?p(?:age|\.) ?\d+\*?(?:-\d+)?,?', '', e)
+                        a = re.sub(r',? (?:ut supra,? )?pag\. ?\d+\*?(?:-\d+)?,?', '', a); e = re.sub(r',? (?:as above,? )?(?:on )?p(?:age|\.) ?\d+\*?(?:-\d+)?,?', '', e); a, e = a.replace('etc..', 'etc.'), e.replace('etc..', 'etc.')        # ("Psalmos Deus in nómine tuo, etc. pag. 27. Post síngulos autem", p. 1749, pdf 1825: two stops were left)
                 elif not RUB_KEEP.match(t) and t not in ('Oratio absque Orémus.', 'De S. P. N. Dominico:', 'Credo in Deum, secreto; deinde alte:'): a, e = '⟦f⟧' + a, '⟦f⟧' + e
             N.append((a, e))
         L = N
@@ -810,6 +816,7 @@ def hour_(cells, hour, date, special, warn):
     return res
 
 def main():
+    global Y54; Y54 = True
     a = sys.argv[1:]; W = []; check = '--check' in a; n = 0
     files = []
     for p in [x for x in a if not x.startswith('--')]:

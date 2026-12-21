@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 16 Dec 2026, 20:50 Rome, after v495 (all helpers stopped and saved) (live = v494). Older handoff (Nov): tools/HANDOFF.md (history only).
+Last updated: 21 Dec 2026, v607. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -70,6 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v607 (21 Dec): 1954 Office, first delivery of the whole-site check, 285 day files: Compline's R. In manus with double Alleluia on Tota Duplicia and in solemn octaves (tools/office/allel24.py; 1924 §§ XIX, XX, XXIV, XXVI; Antiphonarium 1933 p. 88; Ordo 1944, 1 Nov.); 24 Dec no prostrations (posture.py); 25 Dec Lauds; 27 Dec Sext; 28 Dec R. vij; 2 Jan Vespers; 5 Jan Pretiosa; Virgins' hymn for one who is not a Martyr (25 places); 1925 Martyrology (49 places). js: Compline's hymn takes its seasonal tune again (office.js chantSegs), last Gospel of the third Christmas Mass only on 25 Dec, Alleluia on 4 Jan (app.js).
 - v604: 1954 2026-11-14 (NOM3 Joánnes), 11-16 (_feria_de split, pdf 950), 11-21 (_rnum_lower 'R. IV.') built; 1909 key9: Prima..Quarta die infra Oct. Epiph. counted not dated (2027-01-12 = Quarta die); Martyrology 31 Mar 'sepultúsque' supplied with note: 1909 Martyrology complete.
 - v602: Library, Breviary rubrics 1924 complete: §§ XXVIII-XLIII, Tabellæ (TAB), Notanda (NOT), Modus (MOD) as tools/office/rubrics/text/1924-*.txt from rubricae_generales_1924.json, English by Claude; brevrub_page.py takes NOT/TAB and renders a <table> paragraph.
 - v601: 1954 2026-11-13, 12-05, 12-06, 12-09, 12-10, 12-12, 12-13, 12-14, 12-15 rebuilt from 1924; left: 11-08, 11-10 (Epi5r), 11-14 (N.), 11-16 (FERIA SECUNDA pdf 950-952), 11-21 (lessons run into responsories), 11-22, 11-27 (Pent24), 11-28 (Vigil S. Andreæ), 12-16 (Ember day with a feast).

@@ -633,11 +633,11 @@
     }
     segs = segs.filter(function (g) { return !g.no && (chantMap[g.key] || g.file); });
     if (toneCtx && toneCtx.hour === 'Completorium') segs.forEach(function (g) {
-      var tl = g.key === 'hytelucisanteterminum' && teLucisTune(toneCtx, state.date);
+      var tl = /^hytelucisanteterminum/.test(g.key) && teLucisTune(toneCtx, state.date);   // the key is the whole first strophe where the text has it on one line
       if (tl) { g.file = 'C49-telucis-' + tl; g.mode = TLMODE[tl] || ''; }
       if (g.key === 'rbinmanustuasdominecommendospiritummeum' && lentResp(curDay) === 'manusPass') { g.file = 'C49-inmanus-pass'; g.mode = '4'; g.kind = 'rb'; }
       if (g.kind === 'an' && g.key === 'alleluiaalleluiaalleluia') { g.file = '6913'; g.mode = '8'; }   // C49 p. 63 (Antiphonarium 1933)
-      if (g.key === 'hyiesunostraredemptio') {   // Paschaltide hymn: stanzas 5-6 by period (C49 pp. 64-66)
+      if (/^hyiesunostraredemptio/.test(g.key)) {   // Paschaltide hymn: stanzas 5-6 by period (C49 pp. 64-66)
         var E = easterOf(state.date.getFullYear()), f = Math.round((state.date - E) / 864e5);
         g.file = '5793-' + (f < 39 ? 'res' : f < 49 ? 'asc' : 'pent'); g.mode = '4';
       }

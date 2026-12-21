@@ -107,7 +107,7 @@ var N = [
  ['a1', 'o09', 'g', 'Calendar and structure', 'Every day and Hour laid out with 1909 ranks.', []],
  ['a2', 'o09', 'g', 'Breviary read (both volumes)', 'Read twice on the laptop.', []],
  ['a4', 'o09', 'y', 'Feasts’ own texts on the site', 'Prayers, antiphons, lessons; marked “machine reading” until checked.', ['a2', 'a1']],
- ['a6', 'o09', 'y', 'Martyrology at Prime', 'The 1890 Martyrology on every day but one; damaged pages read from a clean copy.', ['a1']],
+ ['a6', 'o09', 'y', 'Martyrology at Prime', 'The 1890 Martyrology on every day; damaged pages read from a clean copy; about 40 entries still have small faults, being corrected.', ['a1']],
  ['a9', 'o09', 'y', 'Rubrics audit', 'Paragraph by paragraph against the Ordos of 1913 and 1916.', ['a1']],
  ['a8', 'o09', 'y', 'Every day checked against the Ordo', 'Office, rank and commemorations for each day.', ['a4', 'a9']],
  ['a10', 'o09', 'v', 'Praying alone vs. in choir', 'Instructions and options for each Hour.', ['a1']],

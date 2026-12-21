@@ -44,13 +44,6 @@
 },
 {
 "kind": "t",
-"la": "Cameráci, in Gállia, sancti Authbérti, Epíscopi et Confessóris. In pago Pontívo, in Gállia, sancti Judóci, Presbýteri et Confessóris.",
-"n": 2,
-"first": "2026-12-12",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Coloniae Agrippinae sancti Alberti, Episcopi quondam Ratisbonensis et Confessoris ex Ordine Praedicatorum, cognomento Magni: qui morum sanctitate, salutis animarum zelo et praecellenti doctrina refulgens, catholicam illustravit Ecclesiam atque a Pio Papa Undecimo Doctor Ecclesiae universalis declaratus est.",
 "n": 2,
 "first": "2026-11-14",
@@ -61,41 +54,6 @@
 "la": "Génuæ beáti Sebastiáni Mággii Confessóris Ordinis nostri; qui, virtútum exémplo, et prædicatióne verbi Dei, in áliquot Itáliæ úrbibus sólidam pietátem confirmávit. sancti Eusébii, Epíscopi Vercellénsis et Mártyris; cujus dies natális Kaléndis Augústi, et Ordinátio décimo octávo Kaléndas Januárii refértur.",
 "n": 2,
 "first": "2026-12-15",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Hierosólymis Præsentátio beátæ Dei Genitrícis Vírginis Maríæ. in Templo Eódem die natális beáti Rufi, de quo sanctus Paulus Apóstolus ad Romános scribit.",
-"n": 2,
-"first": "2026-11-20",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "IIn Béthlehem Judæ natális sanctórum Innocéntium Mártyrum, qui pro Christo ab Heróde Rege interfécti sunt.",
-"n": 2,
-"first": "2026-12-27",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "In Africa sanctórum Mártyrum Secúndi, Fidentiáni et Várici. Apud Arcum, in território Santonénsi, natális sancti Machúti, Aleténsis in Gállia Epíscopi; qui, in Anglia natus, a primǽvo ætátis suæ tirocínio miráculis emícuit.",
-"n": 2,
-"first": "2026-11-14",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "In Anglia sancti Justi Epíscopi, qui, una cum Augustíno, Mellíto et áliis a beáto Gregório Papa in eam ínsulam missus ad prædicándum Evangélium, ibídem, sanctitáte célebris, obdormívit in Dómino. In óppido Milledúno, in Gállia, sancti Leónis Confessóris.",
-"n": 2,
-"first": "2026-11-09",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Myræ, quæ est metrópolis Lýciæ, natális sancti Nicolái, Epíscopi et Confessóris; de quo, inter plura miraculórum insígnia, illud memorábile fertur, quod Imperatórem Constantínum ab intéritu quorúmdam se invocántium, longe constitútus, ad misericórdiam per visum mónitis defléxit et minis Eódem die sancti Polychrónii Presbýteri, qui, témpore Constántii Imperatóris, cum ad altáre Missas ágeret, invásus est ab Ariánis et jugulátus.",
-"n": 2,
-"first": "2026-12-05",
 "hour": "Prima"
 },
 {
@@ -310,13 +268,6 @@
 },
 {
 "kind": "t",
-"la": "Amaránthi in Lusitánia beáti Gundisálvi Confessóris Ordini Prædicatórum: qui plenus spíritu sancti Patris sui Domínici prædicatiónem Evangélii vitæ exémplo, et miraculórum frequéntia júgiter obsignávit. Romæ, via Salária, natális sancti Marcélli Primi, Papæ et Mártyris; qui, ob cathólicæ fídei confessiónem, jubénte Maxéntio tyránno, primo cæsus est fústibus, deínde ad servítium animálium cum custódia pública deputátus, et ibídem, serviéndo indútus amíctu cilícino, defúnctus est.",
-"n": 1,
-"first": "2027-01-15",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Ancýræ, in Galátia. sancti Eustáchii Mártyris, qui, váriis tormentórum genéribus excruciátus, atque demérsus in flumen sed inde ab Angelo eréptus, demum, colúmba e cælis adveniénte, ad prǽmia ætérna vocátus est.",
 "n": 1,
 "first": "2027-07-27",
@@ -359,13 +310,6 @@
 },
 {
 "kind": "t",
-"la": "Apud Sántonas, in Gállia, sancti Viviáni, Epíscopi et Confessóris Item sancti Móysis Æthíopis, qui, ex insígni latróne insígnis Anachorétæ, multos latrónes convértit et secum duxit ad monastérium.",
-"n": 1,
-"first": "2027-08-27",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Apud Villam Regálem, in Hispánia, sancti Paschális, ex Ordine Minórum, Confessóris, miræ innocéntiæ et pœniténtiæ viri; quem Leo Papa Décimus tértius cæléstem eucharisticórum Cœ́tuum et Societátum a sanctíssima Eucharístia Patrónum declarávit.",
 "n": 1,
 "first": "2027-05-16",
@@ -387,24 +331,10 @@
 },
 {
 "kind": "t",
-"la": "Assísii, in Umbria, natális sancti Francísci, Levítæ et Confessóris; Assísii, in Umbria, natális sancti Francísci, Levítæ et Confessóris; qui trium Ordinum, scílicet Fratrum Minórum, Páuperum Dominárum, ac Fratrum et Sorórum de Pœniténtia Fundátor éxstitit. Ipsíus autem vitam, sanctitáte ac miráculis plenam, sanctus Bonaventúra conscrípsit.",
-"n": 1,
-"first": "2027-10-03",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Astipulántur enim sibi ínvicem utriúsque Fœderis páginæ: et quem subvelámine mysteriórum præcedéntia signa promíserant, maniféstum atque perspícuum præséntis glóriæ splendor osténdit. His ergo sacramentórum revelatiónibus Petrus Apóstolus incitátus, mundána spernens, et terréna fastídiens, in æternórum desidérium quodam mentis rapiebátur excéssu: et gáudio totíus visiónis implétus, ibi cum Jesu optábat habitáre, ubi manifésta ejus glória lætabátur. Tu autem Dómine miserére nostri.",
 "n": 1,
 "first": "2027-08-06",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Aureliánis, in Gállia, sancti Avíti, Presbýteri et Confessóris. In Phrýgia sancti Hypátii Confessóris.",
-"n": 1,
-"first": "2027-06-16",
-"hour": "Prima"
 },
 {
 "kind": "t",
@@ -513,20 +443,6 @@
 },
 {
 "kind": "t",
-"la": "Cæsaréæ, in Cappadócia, sancti Eupsýchii Mártyris, qui, sub Hadriáno Imperatóre, accusátus quod Christiánus esset, in cárcerem conjéctus est; et, paulo post inde emíssus, patrimónium statim véndidit, et prétium partim paupéribus, partim accusatóribus, tamquam benefactóribus, distríbuit. Sed, íterum comprehénsus, atque, cum sacrificáre nollet idólis, sævíssime dilaniátus et gládio confóssus, sub Saprítio Júdice martýrium consummávit Pompejópoli, in Cilícia, sancti Sozóntis Mártyris, qui sub Maximiáno Imperatóre, in ignem injéctus, réddidit spíritum.",
-"n": 1,
-"first": "2027-09-06",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Cæsaréæ, in Cappadócia, sancti Górdii Centuriónis, Mártyris; de cujus láudibus exstat præclára Basilíi Magni orátio, in ejus die In Cilícia sanctórum Mártyrum Zósimi, et Athanásii Commentariénsis.",
-"n": 1,
-"first": "2027-01-02",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Cæsaréæ, in Cappadócia, sanctæ Julíttæ Mártyris, quæ, cum bona sua, a quodam poténte sibi usurpáta, in judício repéteret, atque ille exceptiónem daret quod ut Christiána non debéret audíri, mox a Júdice jussa est thus idólis offérre, ut posset audíri. Quod illa constánter recúsans, in ignem conjécta est, sicque spíritum Deo réddidit; corpus autem a flamma remánsit illǽsum. Ejus præcláras laudes sanctus Basilíus Magnus egrégio encómio celebrávit.",
 "n": 1,
 "first": "2027-07-29",
@@ -594,13 +510,6 @@
 "n": 1,
 "first": "2026-12-01",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Edéssæ, in Mesopotámia, sancti Ephræm, Diáconi Edesséni et Confessóris; qui, post multos labóres pro Christi fide suscéptos, doctrína et sanctitáte conspícuus, sub Valénte Imperatóre quiévit in Dómino, et a Benedícto Papa Décimo quinto Doctor Ecclésiæ universális est declarátus Romæ, via Ardeatína, natális sanctórum Mártyrum Marci et Marcelliáni fratrum, qui in persecutióne Diocletiáni, a Júdice Fabiáno tenti et ad stípitem alligáti, in pédibus clavos acútos accepérunt; cumque non cessárent laudáre Christum, lánceis per látera transfíxi sunt, et cum glória martýrii ad sidérea regna migrárunt.",
-"n": 1,
-"first": "2027-06-17",
-"hour": "Prima"
 },
 {
 "kind": "t",
@@ -849,27 +758,6 @@
 },
 {
 "kind": "t",
-"la": "IIn Bithýnia natális beáti Lucæ Evangelístæ, qui, multa passus pro Christi nómine, óbiit Spíritu Sancto plenus. Ipsíus autem ossa póstea Constantinópolim transláta sunt, et inde Patávium deláta.",
-"n": 1,
-"first": "2027-10-17",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "IIn Pedemóntio natális beáti Bartholomǽi Cervérii de Saviliáno Ordinis nostri; qui doctrína et sanctitátis fama claríssimus, multum in expurgándis ab hærética pravitáte Subalpínis regiónibus allaborávit, et ab hæréticis tandem occísus, cæléste regnum ingréssus est Martyr gloriósus.",
-"n": 1,
-"first": "2027-04-21",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "IIn monastério Turris, diœcésis Squillacénsis, in Calábria, sancti Brunónis Confessóris, qui Ordinis Carthusianórum fuit Institútor.",
-"n": 1,
-"first": "2027-10-05",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Ibis, in América Meridionáli, beáti Joánnis Massías Hispáni; qui terrénis ómnibus abdicátis, Prædicatórum Ordinis institútum inter Convérsos proféssus est. Mira humilitáte, patiéntia, et integritáte vitæ effúlsit, ac miráculis cláruit.",
 "n": 1,
 "first": "2027-09-17",
@@ -996,13 +884,6 @@
 },
 {
 "kind": "t",
-"la": "In monastério Dervénsi, in Gállia, sancti Berchárii, Abbátis et In Africa sanctórum Mártyrum ducentórum septuagínta, páriter In Africa sanctórum Mártyrum ducentórum septuagínta, páriter coronatórum.",
-"n": 1,
-"first": "2027-10-15",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "In monastério Enachduinénsi, in Hibérnia, tránsitus sancti Brendáni. Presbýteri et Clonferténsis Abbátis.",
 "n": 1,
 "first": "2027-05-15",
@@ -1017,37 +898,9 @@
 },
 {
 "kind": "t",
-"la": "In pago Antisiodorénsi beáti Románi Abbátis, qui sancto Benedícto ministrávit in specu; inde, in Gállias proféctus, ibi, ædificáto monastério relictísque multis sanctitátis alúmnis, quiévit in Dómino. Apud Aquínum sancti Fulci Confessóris.",
-"n": 1,
-"first": "2027-05-21",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "In província Narbonénsi sancti Ægídii, Abbátis et Confessóris; cujus nómine est appellátum óppidum, quod póstea crevit in loco, ubi ipse monastérium eréxerat et mortális vitæ cursus absólverat. Sentiáni, in fínibus Apúliæ, pássio sanctórum Donáti et altérius Felícis; qui, sanctórum Bonifátii et Theclæ fílii, a Valeriáno Júdice, sub Maximiáno Imperatóre, jussi sunt, post vária torménta, cápite præcídi hodiérna die, in qua et festívitas aliórum ex duódecim frátribus, quorum natális respectívis diébus ágitur, institúta est celebrári. Ipsórum vero duódecim fratrum córpora Benevéntum póstea transláta sunt, ibíque honorífice asserváta.",
-"n": 1,
-"first": "2027-08-31",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "In regno Tunquinensi beatórum Martyrum Josephi Mariae Sanjurjo et Melchioris Sampedro, Episcoporum Ordinis Praedicatorum, triumque et viginti Sociorum, qui multa diversis tempóribus pro Christi fide torménta perpessi, gloriosam martyrii palmam perceperunt.",
 "n": 1,
 "first": "2027-07-26",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "In território Constantiénsi, in Gállia, sancti Lautónis Epíscopi. In monte Glonna, ad Lígerim flumen, in Gállia, sancti Floréntii Presbýteri.",
-"n": 1,
-"first": "2027-09-21",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "In território Tarvanénsi, in Gállia, sancti Audomári Epíscopi. In monastério Cluanénsi, in Hibérnia, sancti Queráni, Presbýteri et Abbátis.",
-"n": 1,
-"first": "2027-09-08",
 "hour": "Prima"
 },
 {
@@ -1083,20 +936,6 @@
 "la": "Item Romæ sancti Eleuthérii, Papæ et Mártyris; qui multos nóbiles Romanórum ad fidem Christi perdúxit, et sanctos Damiánum et Fugátium in Británniam misit, qui-Lúcium Regem, cum uxóre ipsíus ac toto fere pópulo, baptizárunt.",
 "n": 1,
 "first": "2027-05-25",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Item Romæ sanctórum Mártyrum Narcíssi et Crescentiónis. Apud Leódium, in Bélgio, beáti Lambérti, Epíscopi Trajecténsis, qui, cum régiam domum zelo religiónis increpásset, a nocéntibus ínnocens occísus est, sicque aulam regni cæléstis perpétuo victúrus intrávit.",
-"n": 1,
-"first": "2027-09-16",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Item Romæ, via Latína, ad Centum Aulas, natális sanctórum Mártyrum Quarti et Quincti, quorum córpora Cápuam transláta sunt. Apud Leontínos, in Sicília, sanctórum Mártyrum Alphíi, Philadélphi et Cyríni.",
-"n": 1,
-"first": "2027-05-09",
 "hour": "Prima"
 },
 {
@@ -1171,30 +1010,9 @@
 },
 {
 "kind": "t",
-"la": "Maróniæ, prope Antiochíam, in Sýria, sancti Malchi Mónachi. In castro Laudunénsi sanctæ Cilíniæ, matris beáti Remígii, Epíscopi Rheménsis.",
-"n": 1,
-"first": "2027-10-20",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Montis Cerignonis, Dioecesis Feretranae, Beati Dominici Spadafora, Ordinis nostri, assiduo orationis studio ac regulari observantia insignis, divinique verbi praeconis eximii, cuius immemorabilem cultum Benedictus Papa décimus quintus ratum habuit et confirmávit.",
 "n": 1,
 "first": "2027-10-11",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Morbínii, in Rhǽtia, beáti Andréæ Piscariénsis, Prædicatóris insígnis; qui apud Vallem Tellínam magna sanctitátis, doctrínæ, ac exímiæ caritátis monuménta relíquit, miraculísque cláruit. Romæ, via Cornélia, sanctórum Mártyrum Márii et Marthæ conjúgum, et filiórum Audifácis et Abachum, nobílium Persárum; qui Romam, tempóribus Cláudii Príncipis, ad oratiónem vénerant. Ex eis vero, post tolerátos fustes, equúleum, ignes, ungues férreos manuúmque præcisiónem, Martha in Nympha necáta est; céteri sunt decolláti, et córpora eórum incénsa.",
-"n": 1,
-"first": "2027-01-18",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Narbóne, in Gállia, sancti Rústici, Epíscopi et Confessóris; qui cláruit tempóribus Valentiniáni et Leónis Imperatórum. Apud Salérnum sancti Gaudiósi Epíscopi.",
-"n": 1,
-"first": "2027-10-25",
 "hour": "Prima"
 },
 {
@@ -1283,13 +1101,6 @@
 },
 {
 "kind": "t",
-"la": "Perúsii beáti Nicolái Pálea de Juvenátio Confessóris Ordinis nostri, Perusíni et Tranénsis convéntus fundatóris; qui a beáto Domínico Patre nostro ad Ordinem recéptus, et in prædicatióne verbi Dei comes admíssus, in ómnium virtútum exercítio mirabíliter ) resplénduit. romæ, via Flamínia, natális sancti Valentíni, Presbýteri et Mártyris; qui, post multa sanitátum et doctrínæ insígnia, fústibus cæsus et decollátus est, sub Cláudio Cǽsare.",
-"n": 1,
-"first": "2027-02-13",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Petrus, cæpto jam sæculo décimo quarto, ex noblíssima Savilianénsi Cambianórum família ortus perhibétur in eo tunc Taurinénsis, nunc vero Salutiénsis diœcésis óppido, quod Rodulphia, et vulgo Ruffía appellátur. Divíno Númine aflátum cepit eum a púero magna terrenárum rerum contémptio: indéque mundo ejúsque oblectatiónibus valedícens, Prædicatórum Ordini nomen dedit. Institútum illud proféssus, tot jam insígnium virórum sanctitáte, doctrína, gestísque fórtibus illustrátum, eórum imitatióni ádeo fervénter incúbuit, ut brevi præstantióribus quibúsque Ordinis alúmnis compararétur. Ac inter virtútes, quibus egrégie auctus ornatúsque est, præcípua laude celebrántur religiósa illa, quam semper retínuit, patérnæ domus et consanguineórum oblívio; tum patientíssima paupértas, ac profúnda humílitas, quæ vel ipsa oris modéstia et affabilitáte mirífice apparéret. Tu autem Dómine miserére nostri.",
 "n": 1,
 "first": "2026-11-07",
@@ -1332,13 +1143,6 @@
 },
 {
 "kind": "t",
-"la": "Putéolis, in Campánia, sanctórum Mártyrum Januárii, Beneventánæ civitátis Epíscopi, ejúsque Diáconi Festi, et Desidérii Lectóris; Sósii, Diáconi Ecclésiæ Misenátis; Próculi, Diáconi Puteoláni; Eutýchii et Acútii. Hi omnes, post víncula et cárceres, cápite cæsi sunt, sub Diocletiáno Príncipe. Corpus sancti Januárii delátum fuit Neápolim, atque honorífice in Ecclésia tumulátum; ubi étiam beatíssimi Mártyris sanguis in ampúlla vítrea adhuc servátur, qui, in conspéctu cápitis illíus pósitus, velut recens liquéscere et ebullíre conspícitur In Palæstína sanctórum Mártyrum et Ægýpti Episcopórum Pélei, Nili et Elíæ; qui, témpore persecutiónis Diocletiáni, cum plúrimis Cléricis, pro Christo sunt igne consúmpti.",
-"n": 1,
-"first": "2027-09-18",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Quando procedébam ad portam civitátis, et in platéa parábant cáthedram mihi: vidébant me júvenes, et abscondebántur: et senes assurgéntes stabant. Príncipes cessábant loqui, et dígitum superponébant ori suo. Vocem suam cohibébant duces, et lingua eórum gútturi suo adhærébat. Auris áudiens beatificábat me, et óculus videns testimónium reddébat mihi: eo quod liberássem páuperem vociferántem, et pupíllum, cui non esset adjútor. Benedíctio peritúri super me veniébat, et cor víduæ consolátus sum. Tu autem Dómine miserére nostri.",
 "n": 1,
 "first": "2027-05-10",
@@ -1363,13 +1167,6 @@
 "la": "Ravénnæ sancti Agapíti, Epíscopi et Confessóris. Colóniæ Agrippínæ sancti Heribérti Epíscopi, sanctitáte célebris.",
 "n": 1,
 "first": "2027-03-15",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Ravénnæ, via Lauretína, natális sancti Edístii Mártyris. In Lýcia sanctæ Domnínæ Mártyris, sub Diocletiáno Imperatóre.",
-"n": 1,
-"first": "2027-10-11",
 "hour": "Prima"
 },
 {
@@ -1451,20 +1248,6 @@
 },
 {
 "kind": "t",
-"la": "Romæ beáti Innocéntii Papæ Quinti, ántea Fratris Petri de Tarantásia Ordinis Prædicatórum, doctrína et sanctitáte præcelléntis; qui Lugdúni Archiepíscopus, dein Cardinális Epíscopus Ostiénsis, demum Póntifex Máximus, ad tuéndam Ecclésiæ libertátem et Christianórum concórdiam suávi prudéntia adlaborávit. Multis in vita et post mortem miráculis cláruit Apud Nolam, Campániæ urbem, natális beáti Paulíni, Epíscopi et Confessóris; qui ex nobilíssimo et opulentíssimo factus est pro Christo pauper et húmilis, et, quod supérerat, seípsum pro rediméndo víduæ fílio, quem Wándali, Campánia devastáta, captívum in Africam abdúxerant, in servitútem dedit. Cláruit autem non solum eruditióne et copiósa vitæ sanctitáte, sed étiam poténtia advérsus dǽmones; ejúsque præcláras laudes sancti Ambrósius, Hierónymus, Augustínus et Gregórius Papa scriptis suis celebrárunt. Ipsíus corpus, póstea Benevéntum et inde Romam translátum, tandem, Summi Pontíficis Pii Décimi jussu, Nolæ restitútum fuit.",
-"n": 1,
-"first": "2027-06-21",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Romæ sancti Aloísii Gonzágæ, Clérici e Societáte Jesu et Confessóris, principátus contémptu et innocéntia vitæ claríssimi Item Romæ sanctæ Demétriæ Vírginis, quæ, sanctórum Mártyrum Flaviáni et Dafrósæ fília ac sanctæ Vírginis et Mártyris Bibiánæ soror, ipsa quoque, sub Juliáno Apóstata, martýrio coronáta est.",
-"n": 1,
-"first": "2027-06-20",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Romæ sanctórum Mártyrum Chrysánthi et Daríæ uxóris, qui, post multas, quas sub Celeríno Præfécto pro Christo sustinuérunt, passiónes, a Numeriáno Imperatóre jussi sunt via Salária in Arenário depóni, atque vivéntes illic terra et lapídibus óbrui. ibídem natális sancti Marcellíni, Papæ et Mártyris; qui, sub Maximiáno, pro fide Christi, una cum Cláudio, Cyríno et Antoníno, cápite truncátus est. Quo témpore ita magna fuit persecútio, ut decem et septem míllia Christianórum, intra unum mensem, martýrio coronaréntur. Ipsíus tamen sancti Marcellíni festum, una cum festo sancti Cleti, Papæ et Mártyris, sexto Kaléndas Maji celebrátur.",
 "n": 1,
 "first": "2027-10-24",
@@ -1479,13 +1262,6 @@
 },
 {
 "kind": "t",
-"la": "Romæ sanctórum Mártyrum Faustíni, Timóthei et Venústi In Africa sanctórum Mártyrum Casti et Æmílii, qui per passiónis ignem martýrium consummárunt. Hos (ut beátus Cypriánus scribit), in prima congressióne devíctos, Dóminus victóres in secúndo prǽlio réddidit, ut fortióres ígnibus fíerent qui ígnibus ante cessíssent.",
-"n": 1,
-"first": "2027-05-21",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Romæ, via Aurélia, sancti Felícis Secúndi, Papæ et Mártyris; qui, ab Ariáno Imperatóre Constántio, ob cathólicæ fídei defensiónem, e sede sua dejéctus, et Ceræ, in Túscia, occúlte gládio necátus, glorióse occúbuit. Ejus corpus, inde a Cléricis raptum, eádem via sepúltum fuit; póstea vero, ad Ecclésiam sanctórum Cosmæ et Damiáni delátum, ibídem, Gregório Décimo tértio Summo Pontífice, repértum et sub altári, una cum relíquiis sanctórum Mártyrum Marci Marcelljáni et Tranquillíni, atque in eódem loco, prídie Kaléndas Augústi, cum eis recónditum. In quo étiam altári invénta fuérunt córpora sanctórum Mártyrum Abúndii Presbýteri, et Abundántii Diáconi; quæ, non multo post, ad Ecclésiam Societátis Jesu solémniter transláta sunt prídie natális eórum.",
 "n": 1,
 "first": "2027-07-28",
@@ -1493,23 +1269,9 @@
 },
 {
 "kind": "t",
-"la": "Romæ, via Salária véteri, in cœmetério Basíllæ, natális sanctórum Mártyrum Proti et Hyacínthi fratrum, eunuchórum beátæ Eugéniæ. Hi, sub Galliéno Imperatóre, deprehénsi quod essent Christiáni, sacrificáre cogúntur; sed non consentiéntes, primo duríssime verberáti sunt, ac tandem páriter decolláti. Legióne, in Hispánia, sancti Vincéntii, Abbátis et Mártyris.",
-"n": 1,
-"first": "2027-09-10",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Rupefidéli, in Hispánia, beátæ Joánnæ de Aza matris beatíssimi Patriárchæ Domínici; quæ exímia virtúte, ac pietáte Deo amábilis, Calorógæ obdormívit in ósculo Dómini.",
 "n": 1,
 "first": "2027-08-07",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Sancti Alfónsi-Maríæ de Ligório, Fundatóris Congregatiónis a sanctíssimo Redemptóre nuncupátæ, Epíscopi sanctæ Agáthæ Gothórum, Confessóris et Ecclésiæ Doctóris; qui requiévit in Dómino prídie hujus diéi Romæ, in cœmetério Callísti, natális sancti Stéphani Primi, Papæ et Mártyris; qui, in persecutióne Valeriáni, dum Missæ Sacrum perágeret, et, superveniéntibus milítibus, ante altáre intrépidus et immóbilis cœpta mystéria perfíceret, in sede sua decollátus est.",
-"n": 1,
-"first": "2027-08-01",
 "hour": "Prima"
 },
 {
@@ -1549,13 +1311,6 @@
 },
 {
 "kind": "t",
-"la": "Sancti Zephyríni, Papæ et Mártyris; cujus dies natális tertiodécimo Kaléndas Januárii recensétur Cardónæ, in Hispánia, tránsitus sancti Raymúndi Nonnáti, Cardinális et Confessóris, ex Ordine beátæ Maríæ de Mercéde redemptiónis captivórum, vitæ sanctitáte et miráculis clari. Ipsíus tamen festum recólitur prídie Kaléndas Septémbris.",
-"n": 1,
-"first": "2027-08-25",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Sanctæ Angelæ Meríci Vírginis, ex tértio Ordine sancti Francísci; accipiéndam corónam immarcescíbilem sexto Kaléndas Februárii a cælésti Sponso vocáta est.",
 "n": 1,
 "first": "2027-05-30",
@@ -1563,30 +1318,9 @@
 },
 {
 "kind": "t",
-"la": "Sanctæ Joánnæ-Francíscæ Frémiot de Chantal, Víduæ, quæ Ordini Sanctimoniálium Visitatiónis sanctæ Maríæ fuit Institútrix cujus dies natális recólitur Idibus Decémbris Romæ, in agro Veráno, sanctæ Cyríacæ, Víduæ et Mártyris; quæ, in persecutióne Valeriáni, cum se súaque ómnia in Sanctórum ministéria impendísset, demum, martýrium pro Christo súbiens, vitam quoque ipsam libénter impéndit.",
-"n": 1,
-"first": "2027-08-20",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Sanctæ Martínæ, Vírginis et Mártyris; cujus dies natális Kaléndis Januárii recólitur Edéssæ, in Sýria, sancti Barsimǽi Epíscopi, qui, cum Gentíles plúrimos convertísset ad fidem et præmisísset ad corónam, eos secútus est, sub Trajáno, cum palma martýrii.",
-"n": 1,
-"first": "2027-01-29",
-"hour": "Prima"
-},
-{
-"kind": "t",
 "la": "Sanctæ Terésiæ a Jesu Infánte, Virginis, ex Ordine Carmelitárum Excalceatórum, peculiáris omnium Missionum Patronae, cujus dies natalis pridie Kalendas Octobris recensetur.",
 "n": 1,
 "first": "2027-10-02",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Sanctórum septem Fundatórum Ordinis Servórum beátæ Maríæ Vírginis, Confessórum; quorum deposítio respectívis diébus recólitur. Quos autem in vita unus veræ fraternitátis spíritus sociávit, et indivísa post óbitum venerátio pópuli prosecúta est, eos Leo Décimus tértius, Póntifex Máximus, una páriter Sanctórum fastis accénsuit In Africa sancti Damiáni, mílitis et Mártyris.",
-"n": 1,
-"first": "2027-02-11",
 "hour": "Prima"
 },
 {
@@ -1643,20 +1377,6 @@
 "la": "Tarracóne, in Hispánia, Beáti Petri Armengáudii, ex Ordine beáte Maríæ de Mercéde redemptiónis captivórum; qui, multa pro fidélibus rediméndis in Africa passus, tandem, in convéntu sanctæ Maríæ Pratórum, beáto fine quiévit.",
 "n": 1,
 "first": "2027-04-26",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Tunéti, in Africa, beáti Antónii Neyrot Ordinis nostri; qui cum a fide defecísset, illam paulo post suo sánguine glorióse signavit, ejúsque corpus Rívulos fuit translátum Apud Babylónem sancti Ezechiélis Prophétæ, qui, a Júdice pópuli Israël, quod eum de cultu idolórum argúeret, interféctus, in sepúlcro Sem et Arpháxad, Abrahæ progenitórum, sepúltus est; ad quod sepúlcrum, oratiónis causa, multi conflúere consuevérunt.",
-"n": 1,
-"first": "2027-04-09",
-"hour": "Prima"
-},
-{
-"kind": "t",
-"la": "Turónis, in Gállia, natális beáti Martíni, Epíscopi et Confessóris: cujus vita tantis éxstitit miráculis gloriósa, ut trium mortuórum suscitátor esse merúerit Cotyǽi, in Phrýgia, insígnis pássio sancti Mennæ, Ægýptii mílitis, qui, in persecutióne Diocletiáni, postquam, abjécto milítiæ cíngulo, méruit cælésti Regi secréta conversatióne in erémo militáre, procéssit in públicum, et, se Christiánum líbera voce declárans, primo diris cruciátibus examinátur; novíssime, fixis in oratióne génibus, Dómino Jesu Christo grátias agens, gládio cæsus est, ac multis post mortem miráculis cláruit.",
-"n": 1,
-"first": "2027-11-10",
 "hour": "Prima"
 },
 {
@@ -1721,13 +1441,6 @@
 "n": 1,
 "first": "2027-11-29",
 "hour": "Matutinum"
-},
-{
-"kind": "t",
-"la": "Vilnæ, in Lithuánia, beáti Casimíri Confessóris, e Casimíro Rege progéniti; quem Leo Décimus, Románus Póntifex, in Sanctórum númerum rétulit Romæ, via Appia, natális sancti Lúcii Primi, Papæ et Mártyris; qui, primo in persecutióne Valeriáni ob Christi fidem exsílio relegátus, et póstmodum divíno nutu ad Ecclésiam suam redíre permíssus, tandem, cum plúrimum advérsus Novatiános laborásset, cápitis obtruncatióne martýrium complévit. Eum vero sanctus Cypriánus summis láudibus celebrávit.",
-"n": 1,
-"first": "2027-03-03",
-"hour": "Prima"
 },
 {
 "kind": "t",
