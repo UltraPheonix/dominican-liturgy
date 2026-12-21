@@ -418,6 +418,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Rites: Communion of the sick, hour of death, commendation, burial (Processionarium 1913 pp. 162-218, 1930 pp. 158-215)
 - [ ] Rites: reception to the habit, profession, veiling of nuns (1913 pp. 146-161, 1930 pp. 149-157); the nuns' own ceremonial to be found
 - [x] Rites: print or save as PDF, this rite or all of them (v611, 21 Dec 2026)
+- [x] Rites: every rubric in its place, right over its words, in the look of the Office; the remarks out of the prayers (v615, 22 Dec 2026)
 - [ ] Rites: blessings, chant
 
 ## 11. Laptop and tools

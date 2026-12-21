@@ -138,3 +138,6 @@
 - Other Sacraments + Rites: its own page in the main menu, a sixth tab "Rites" on a phone; two editions with a switch; the name, friar or sister, one or several; chant and booklets after the texts; the English goes live marked as an AI translation.
 - Emergency absolution: a button in the sidebar as it is (on a phone the red cross at the top), no bar at the top of the page. "use dominican"; "you can use the roman baptism formula for emergencies"; "Traditional stuff only".
 - Rites page: "the rites should build themselves based on the options", no crossed-out words; "just give a simple settings view"; "The settings should be in a button, not always there"; labels must be specific (not "Friar / Friars": who the sick person is, and how many); each rite its own tab with its complete rite; a PDF of all the prayers. Emergency page: no line about calling for help at the top.
+
+## 22 Dec 2026 (Joseph): the rites page
+- "The rubrics are in weird spots. There's this weird thing that says to be notated ... Please clean it up. It needs to be functional." So: one rubric in each place, right over the words it leads to, saying who says or does them; no two lead-ins run together; no remarks of the site among the prayers; "Notandum" is not a heading of the page but a case with its own name.

@@ -6,6 +6,10 @@ import re
 #                       [+...]     words the book gives only by "..." or by a page number, completed;   *...*  words that are said, inside a rubric
 # Kinds: H heading · R rubric · V versicle · A response (answer) · P prayer · O Oremus · F formula · T antiphon or other words said · S the seven psalms
 # ref=1: the rite sends to this place of the same book ("ut supra, pag. ..."); help=1: not in the rite, from the Breviary of the same edition
+# sh: the short rubric (English). ONE rubric stands right before the words it leads to, and says who says or does them; sh='' when the rubric before or after already says it.
+# shA: the short rubric when every case is printed together; x='short' a line of the short form only, x='full' of the full form only; or=1 the lines of an alternative ("if he cannot...");
+# fold='title' folded away under that title; wh: the place anointed, beside its heading; tm: the forms of the blessing of the dying in which a line stands ('' = only when all are printed);
+# first='or' with short rubrics the line opens that section (it is done then); note, fix: numbered notes, never in the middle of the text.
 
 SW = [
  dict(id='priest', label='The sick friar is', vals=[['no', 'not a priest'], ['yes', 'a priest']], dflt='no', m=1),
@@ -135,6 +139,10 @@ E['bsi'] = ('If the sick man is so near to death that there is time neither for 
 E['bmors'] = 'And if death presses very near, let him say:'
 
 # ---------------------------------------------------------------- the Latin
+# the Confiteor as both Breviaries print it for one who says it before the brethren (1909 vol. 1 p. 31, 1924 p. 30: the same words); the Misereatur of the Processionals (1913 pp. 164-165, 1930 p. 160: the same words)
+CONF = 'Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.'
+MIS = 'Misereátur {tui|tui|vestri|vestri} omnípotens Deus, et dimíttat {tibi ómnia peccáta tua|tibi ómnia peccáta tua|vobis ómnia peccáta vestra|vobis ómnia peccáta vestra}, líberet {te|te|vos|vos} ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat {te|te|vos|vos} ad vitam ætérnam. Amen.'
+FT = 'The words of the Confiteor and the Misereátur'
 def sicut(c13):
     """the text of 1913 (c13 true) or of 1930; the two are written out apart wherever they differ"""
     a = c13
@@ -152,28 +160,28 @@ def sicut(c13):
     # 1. the signal and the procession
     part('ad', 'The signal and the procession', [
       L('R', 'Ad ungendum ' + X('infirmum', 'Infirmum') + ' Fratrem fiant signa cum Campana, prout superius dictum est ad Communionem Infirmi pag. ' + X('162.;', '158;'), E['bell'] % X(162, 158), X(166, 162),
-        sh='The bell is rung in two signals, as for the Communion of the sick.'),
+        sh=''),
       L('R', 'fiat signum per ictus cum Campana Capituli, vel illa qua solet pulsari primum signum ad Horas, aliqualiter tamen prolixius quam sit primum signum ad Horas; et facto modico intervallo, iterum pulsetur eadem Campana, '
-             'sed aliquantulum prolixius quam prius.', E['bell2'], X(pp(162, 163), 158), ref=1, sh='A signal by strokes, longer than the first signal for the Hours; after a short interval a second, a little longer.'),
+             'sed aliquantulum prolixius quam prius.', E['bell2'], X(pp(162, 163), 158), ref=1, sh='The bell of the Chapter, or the one that rings the first signal for the Hours, is rung by strokes, somewhat longer than for the Hours; after a short interval it is rung again, a little longer.'),
       L('R', 'et Sacrista interim provideat de Fratribus, qui Aquam benedictam, cereos, laternam cum lumine, et Crucem sine hasta deferant.', E['sacr'], X(166, 162),
-        sh='The Sacristan finds friars to carry the holy water, candles, a lantern and a cross without its staff.'),
+        sh='Meanwhile the Sacristan sees to {friars|sisters|friars|sisters} who will carry the holy water, the candles, a lantern with a light, and a cross without its staff.'),
       L('R', 'Fratribus congregatis, Prælatus, vel ille cui injunctum fuerit, indutus Superpelliceo cum Stola violacea, procedat ad infirmum, præcedente Aqua benedicta, et duobus Ceroferariis in Superpelliceis cum cereis ad '
              'Unctionem accendendis; deinde laterna cum lumine, subsequente Cruce: post Crucem sequatur Sacrista' + X(',', '') + ' qui Oleum sanctum portet, quod semper sit in Ecclesia, vel Sacristia, et annuatim renovetur.', E['proc'], X(166, 162),
-        sh='The priest, in surplice and violet stole, goes to the {sick man|sick sister|sick man|sick sister}: holy water, two candle-bearers, lantern, cross, the Sacristan with the holy Oil.'),
+        sh='When all have gathered, they go to the {sick friar|sick sister|sick friars|sick sisters} in this order: the holy water; two candle-bearers in surplices; the lantern; the cross; the Sacristan with the holy Oil, and with six balls of cotton wool or pieces of linen in a vessel; the Prelate, or the priest charged with it, in surplice and violet stole, with the Processional; the whole community in silence, the seniors first.'),
       L('R', 'Portet etiam in aliquo vase bombacium, seu gossypium, in sex globulos distinctum; vel tot particulas panni linei ad extergendas uncturas; postea sequatur qui facit Officium cum Libello Processionali; deinde sequatur totus '
-             'Conventus in silentio, Senioribus præcedentibus.', E['cotton'], X(166, 162), sh='He carries also six balls of cotton wool or pieces of linen. The community follows in silence, seniors first.'),
+             'Conventus in silentio, Senioribus præcedentibus.', E['cotton'], X(166, 162), sh=''),
     ])
     # 2. the arrival
     part('in', 'In the sickroom', [
-      L('R', 'Cum autem qui facit Officium pervenerit ad Infirmum, dicat aliquantulum alte:', E['arr'], X(166, 162), sh='Come to the {sick man|sick sister|sick man|sick sister}, the priest says in a somewhat raised voice:'),
+      L('R', 'Cum autem qui facit Officium pervenerit ad Infirmum, dicat aliquantulum alte:', E['arr'], X(166, 162), sh='On reaching the {sick friar|sick sister|sick friars|sick sisters}, the priest says in a somewhat raised voice, and the community answers:'),
       L('V', 'Pax huic dómui.', E['pax'], X(166, 162)),
-      L('R', 'Et Conventus respondeat:', E['resp'], X(166, 162), sh='The community answers:'),
+      L('R', 'Et Conventus respondeat:', E['resp'], X(166, 162), sh=''),
       L('A', 'Et ómnibus habitántibus in ea.', E['pax2'], X(166, 162)),
-      L('R', 'Postea aspergat Infirmum Aqua benedicta, ut supra dictum est, pag. ' + X('164; ', '159; ') , E['asp'] % X(164, 159), X(167, 162), sh='He sprinkles the {sick man|sick sister|sick man|sick sister} with holy water, saying:'),
-      L('R', 'Sacerdos, conversus ad Infirmum, dicat Antiphonam:', E['asp2'], X(164, 159), ref=1, sh='Turned towards the {sick man|sick sister|sick man|sick sister}, the antiphon:'),
+      L('R', 'Postea aspergat Infirmum Aqua benedicta, ut supra dictum est, pag. ' + X('164; ', '159; ') , E['asp'] % X(164, 159), X(167, 162), sh=''),
+      L('R', 'Sacerdos, conversus ad Infirmum, dicat Antiphonam:', E['asp2'], X(164, 159), ref=1, sh='Turned towards the {sick friar|sick sister|sick friars|sick sisters}, the priest says the antiphon:'),
       L('T', X('Aspérges me Dómine hyssópo, et mundábor: lavábis me, et super nivem dealbábor.', 'Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.'), E['asp3'], X(164, 159), ref=1),
-      L('R', 'Et aspergat Infirmum et cubiculum Aqua benedicta.', E['asp4'], X(164, 159), ref=1, sh='He sprinkles the {sick man|sick sister|sick man|sick sister} and the room.'),
-      L('R', 'deinde dicat:', E['then'], X(167, 162), sh='Then he says:')]
+      L('R', 'Et aspergat Infirmum et cubiculum Aqua benedicta.', E['asp4'], X(164, 159), ref=1, sh='He sprinkles the {sick friar|sick sister|sick friars|sick sisters} and the room with holy water. Then he says:'),
+      L('R', 'deinde dicat:', E['then'], X(167, 162), sh='')]
       + dom(X(167, 162), X(164, 159)) + [
       orem(X(167, 162)),
       L('P', X('Dómine Deus, qui per Apóstolum tuum Jacóbum locútus es dicens: Infirmátur quis in vobis, indúcat Presbyteros Ecclésiæ, et orent super eum, ungéntes eum Oleo sancto in nómine Dómini; et orátio fídei salvábit Infírmum, et '
@@ -188,60 +196,58 @@ def sicut(c13):
     # 3. the pardon and the Confiteor
     part('ven', 'The asking of pardon, and the Confiteor', [
       L('R', 'Hac Oratione finita, et responso ' + X('*Amen.*,', '*Amen,*') + ' Infirmus, ut supra dictum est, pag. ' + X('164.,', '160,') + ' ad insinuationem illius qui facit Officium, humiliter roget Prælatum, et ceteros qui astant, ut si quid contra eos deliquit, ei '
-             'dimittant, nisi hoc factum fuerit ante Communionem.', E['ask'] % X(164, 160), X(167, 163), sh='The {sick man|sick sister|sick man|sick sister} humbly asks pardon of the Prelate and of all present, unless {he|she|he|she} did so before Communion.'),
-      L('R', 'Postea dicat Infirmus ' + X('*Confíteor.* etc.,', '*Confíteor,* etc.,') + ' ut supra, pag. ' + X('164.', '160.'), E['askc'] % X(164, 160), X(167, 163), sh='Then {he|she|he|she} says the Confiteor, as follows:'),
+             'dimittant, nisi hoc factum fuerit ante Communionem.', E['ask'] % X(164, 160), X(167, 163), sh='At a sign from the priest, the {sick friar|sick sister|sick friars|sick sisters} humbly {asks|asks|ask|ask} the Prelate and all present to forgive {him|her|them|them} if {he|she|they|they} {has|has|have|have} offended them in anything, and the priest answers for {the friars|the sisters|the friars|the sisters} that all is forgiven. (This is left out if it was done before Communion.)'),
+      L('R', 'Postea dicat Infirmus ' + X('*Confíteor.* etc.,', '*Confíteor,* etc.,') + ' ut supra, pag. ' + X('164.', '160.'), E['askc'] % X(164, 160), X(167, 163), sh=''),
       L('R', 'Infirmus, ad insinuationem Sacerdotis qui facit Officium, roget humiliter Prælatum, et ceteros adstantes, ut si quid contra eos deliquit, ipsi misericorditer dimittatur; et Sacerdote ex parte Fratrum respondente quod ei totum '
-             'dimittitur, Infirmus dicat ' + X('*Confíteor.*;', '*Confíteor;*'), E['ask1'], X(164, 160), ref=1, sh='The priest answers for the friars that all is forgiven {him|her|him|her}; then the {sick man|sick sister|sick man|sick sister} says the Confiteor:'),
-      L('T', X('Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.',
-               'Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.'),
+             'dimittitur, Infirmus dicat ' + X('*Confíteor.*;', '*Confíteor;*'), E['ask1'], X(164, 160), ref=1, sh='Then the {sick friar|sick sister|sick friars|sick sisters} {says|says|say|say}:'),
+      L('T', CONF,
         E['conf'], brev(*X(('31', 117), ('30', 108))), help=1,
-        note='The Processional gives only the first word. These are the words of the Order’s Confiteor as the Breviary prints them for one who says it before the brethren (at Prime).'),
-      L('R', 'vel si illud dicere nequiverit, tundens pectus suum, si commode poterit, dicat', E['ask2'], X(164, 160), ref=1, sh='If {he|she|he|she} cannot say it, {he|she|he|she} strikes {his|her|his|her} breast, if {he|she|he|she} can, and says:'),
-      L('T', 'Mea culpa de ómnibus peccátis meis.', E['meac'], X(164, 160), ref=1),
-      L('R', 'Conventus vero pro ipso dicat ' + X('*Confíteor.*', '*Confíteor.*'), E['ask3'], X(164, 160), ref=1, sh='And the community says the Confiteor for {him|her|him|her}.'),
-      L('R', X('et Sacerdos dicat', 'Et Sacerdos dicat'), E['mis0'], X(164, 160), ref=1, sh='The priest:'),
-      L('T', 'Misereátur {tui|tui|vestri|vestri} omnípotens Deus, et dimíttat {tibi ómnia peccáta tua|tibi ómnia peccáta tua|vobis ómnia peccáta vestra|vobis ómnia peccáta vestra}, líberet {te|te|vos|vos} ab omni malo, salvet et confírmet in omni ópere bono, '
-             'et perdúcat {te|te|vos|vos} ad vitam ætérnam. Amen.', E['mis'], X(pp(164, 165), 160), ref=1),
-      L('R', 'Postea Prælatus, sive faciat Officium, sive non, dicat:', E['abs0'], X(165, 160), ref=1, sh='The Prelate, whether he does the Office or not:'),
+        note='The Processional prints only “Confíteor”. The words are those of the Breviary, where one says it before the brethren, at Prime.', notef='It is printed there for friars (“vobis Fratres”).'),
+      L('R', 'vel si illud dicere nequiverit, tundens pectus suum, si commode poterit, dicat', E['ask2'], X(164, 160), ref=1, sh='If {he|she|they|they} cannot say it, {he|she|they|they} {strikes|strikes|strike|strike} {his|her|their|their} breast, if {he|she|they|they} can, and {says|says|say|say}:', **{'or': 1}),
+      L('T', 'Mea culpa de ómnibus peccátis meis.', E['meac'], X(164, 160), ref=1, **{'or': 1}),
+      L('R', 'Conventus vero pro ipso dicat ' + X('*Confíteor.*', '*Confíteor.*'), E['ask3'], X(164, 160), ref=1, sh='and the community says the Confiteor for {him|her|them|them}.', **{'or': 1}),
+      L('R', X('et Sacerdos dicat', 'Et Sacerdos dicat'), E['mis0'], X(164, 160), ref=1, sh='Then the priest says:'),
+      L('T', MIS, E['mis'], X(pp(164, 165), 160), ref=1),
+      L('R', 'Postea Prælatus, sive faciat Officium, sive non, dicat:', E['abs0'], X(165, 160), ref=1, sh='Then the Prelate, whether or not he is the priest of the Anointing, says the following; if he is absent, the priest says it:'),
       L('T', 'Absolutiónem et remissiónem ómnium peccatórum tríbuat {tibi|tibi|vobis|vobis} omnípotens et miséricors Dóminus. Amen.', E['abs'], X(165, 160), ref=1),
-      L('R', '¶ Si vero Prælatus absens fuerit, tunc Sacerdos faciens Officium dicat *Absolutiónem,* etc.', E['abs1'], X(165, 160), ref=1, sh='If the Prelate is absent, the priest who does the Office says it.'),
+      L('R', '¶ Si vero Prælatus absens fuerit, tunc Sacerdos faciens Officium dicat *Absolutiónem,* etc.', E['abs1'], X(165, 160), ref=1, sh=''),
       L('R', '¶ Si Prælatus fuerit communicandus, similiter et ipse roget Fratres ut ei dimittant, si quid circa illos deliquit, et ille, qui facit Officium, respondeat, ut supra. Deinde Prælatus dicat ' +
              X('*Confíteor.*; et Conventus subjungat *Misereátur.* etc.; et faciens Officium dicat *Absolutiónem...*', '*Confíteor;* et Conventus subjungat *Misereátur,* etc.; et faciens Officium dicat *Absolutiónem...*') +
              ' Postmodum pariter Fratres rogent Prælatum ut dimittat eis quidquid contra eum deliquerunt; et illo remittente, petant pariter ab ipso Absolutionem, et dicant ' +
              X('*Confíteor.* etc.; et ipse subjungat *Misereátur vestri.* et *Absolutiónem.* etc.', '*Confíteor,* etc., et ipse subjungat *Misereátur vestri,* et *Absolutiónem,* etc.'), E['prel1'], X(165, 160), ref=1,
-        sh='If the {sick man|sick sister|sick man|sick sister} is the Prelate himself, he asks pardon of the friars and they of him, with the Confiteor on both sides.'),
-      L('R', 'Si Prælatus infirmitate impediente loqui nequiverit, servetur circa eum id solum quod circa alios superius notatum est.', E['prel2'], X(165, 161), ref=1, sh='If the Prelate cannot speak, only what was said for the others is done.'),
+        fold='If the {sick friar is|sick sister is|sick friars include|sick sisters include} the Prelate', sh='The Prelate also asks the community for forgiveness, and the priest answers as above. The Prelate says the Confiteor, the community the *Misereátur*, and the priest the *Absolutiónem*. Then the community in turn asks the Prelate to forgive whatever they have done against him; when he has forgiven it, they ask him for absolution and say the Confiteor, and he says the *Misereátur vestri* and the *Absolutiónem*.'),
+      L('R', 'Si Prælatus infirmitate impediente loqui nequiverit, servetur circa eum id solum quod circa alios superius notatum est.', E['prel2'], X(165, 161), ref=1, fold='If the {sick friar is|sick sister is|sick friars include|sick sisters include} the Prelate', sh='If sickness keeps the Prelate from speaking, only what is given above for the others is done.'),
     ])
     # 4. the cross and the psalms
     part('ps', 'The kissing of the cross, and the Penitential Psalms', [
-      L('R', 'His expeditis, qui facit Officium offerat Infirmo Crucem ad osculandum:', E['cross'], X(167, 163), sh='The priest offers the cross to the {sick man|sick sister|sick man|sick sister} to kiss.'),
+      L('R', 'His expeditis, qui facit Officium offerat Infirmo Crucem ad osculandum:', E['cross'], X(167, 163), sh='The priest offers the cross to the {sick friar|sick sister|sick friars|sick sisters} to kiss.'),
       L('R', 'quo facto, et Cruce reddita, incipiat Antiphonam ' + X('*Intret orátio.*', '*Intret orátio,*') + ' et Psalmum ' + X('*Dómine, ne in furóre.*;', '*Dómine, ne in furóre;*') + ' et Conventus stando prosequatur ipsum, et reliquos Psalmos Pœnitentiales, pag. ' +
-             X('6.,', '6,') + ' terminando quemlibet per *Glória Patri.*', E['cross2'], X(167, 163), sh='He begins the antiphon and the first psalm; the community, standing, says the seven Penitential Psalms, each ended with the Gloria Patri, while he anoints.'),
+             X('6.,', '6,') + ' terminando quemlibet per *Glória Patri.*', E['cross2'], X(167, 163), sh='When it has been given back, he begins the antiphon:'),
       L('T', 'Intret orátio.', E['intret0'], X(167, 163), lab='Ant.'),
+      L('R', '-', '-', X(167, 163), x='short', sh='and the psalm *Dómine, ne in furóre.* The community, standing, goes on with it and with the other Penitential Psalms, ending each with the *Glória Patri.* Meanwhile the priest anoints, as below.'),
       dict(k='S', ed=X('1913', '1930'), src=pp(6, 13), ref=1),
       L('T', X('Glória Patri, et Fílio, et Spirítui sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.', 'Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.'),
         E['gp'], brev('1', X(87, 77)), help=1, gloria=1),
     ])
     # 5. the anointings
+    WH = {'Ad os': 'closed, on the outside', 'Ad manus': 'each hand held open, [[priest=no|on the palm]][[priest=yes|on the back, because he is a priest]]', 'Ad pedes': 'on the upper part of each foot'}   # from the rubric "primo faciens"
     part('un', 'The Anointing', [
       L('R', 'Dum autem hi Psalmi dicuntur, accedat ad Infirmum Sacerdos, et intincto dextro pollice, Oleo sancto inungat ordinatim singulas partes in formam Crucis, distribuendo verba formæ cujuscumque Unctionis ad ambas partes quæ unguntur;',
-        E['un1'], X(167, 163), sh='While the psalms are said, the priest dips his right thumb in the holy Oil and anoints each part in the form of a cross, dividing the words between the two parts (eyes, ears...).'),
+        E['un1'], X(167, 163), sh='While the psalms are being said, the priest goes to the {sick friar|sick sister|sick friars|sick sisters} and dips his right thumb in the holy Oil.[[unct=all| He anoints each place in the form of a cross, dividing the words of each form between the two parts that are anointed.]]'),
       L('R', 'primo faciens, cum dicto pollice intincto, Crucem in oculis, ' + X('dicens: *Per istam unctiónem.* etc.;', 'dicens *Per istam unctiónem,* etc.;') + ' deinde in auribus, in naribus, in ore clauso exterius, in utraque manu expansa, '
              '[[priest=no|interius si ungendus non sit ' + X('Sacerdos:]]', 'Sacerdos;]]') + ' [[priest=yes|nam si Sacerdos est, ungitur in utraque manu expansa, exterius, seu superius;]] inungitur etiam in utroque pede superius.',
-        E['un2'], X(pp(167, 168), 163), sh='First the eyes; then the ears, nostrils, the closed mouth, the hands ([[priest=no|on the palms;]] [[priest=yes|for a priest, on the backs]]), and the upper part of the feet.'),
+        E['un2'], X(pp(167, 168), 163), sh=''),
       L('R', 'Quoties vero ' + X('dicitur: *Per istam unctiónem.* etc.,', 'dicitur *Per istam unctiónem,* etc.,') + ' detergatur unctura ab aliquo Fratre, cui Sacrista innuerit; et mutentur globuli bombacii, seu gossypii, vel panni in qualibet detersione, quos in vase mundo repositos '
-             'postea Sacrista comburat, et cineres in piscinam projiciat.', E['un3'], X(168, pp(163, 164)), sh='After each anointing a friar wipes the place with fresh cotton wool, to be burned afterwards.'),
+             'postea Sacrista comburat, et cineres in piscinam projiciat.', E['un3'], X(168, pp(163, 164)), sh='[[unct=all|After each anointing {a friar|a sister|a friar|a sister} wipes the place with a fresh ball of cotton wool, or a fresh cloth. The Sacristan burns them afterwards and casts the ashes into the sacrarium.]]'),
       L('H', X('Forma Sacramenti Extremæ Unctionis.', 'Forma Sacramenti Extremæ Unctionis'), E['form'], X(168, 164)),
-    ] + sum([[L('H2', la + X('.', ''), en, p, **{'if': 'unct=all'}),
+    ] + sum([[L('H2', la + X('.', ''), en, p, **dict({'if': 'unct=all'}, **({'wh': WH[la]} if la in WH else {}))),
               L('F', 'Per istam unctiónem' + X(' ', ', ') + 'et suam sanctam ac piíssimam ' + X('misericórdiam, ', 'misericórdiam ' if la == 'Ad os' else 'misericórdiam, ') + 'indúlgeat tibi Deus quidquid deliquísti ' + fin, E['per'] + ef, p, **{'if': 'unct=all'})]
-             + ([L('R', '[[priest=no|interius si ungendus non sit Sacerdos]] · [[priest=yes|si Sacerdos est, exterius, seu superius]]', '[[priest=no|on the palms, if he is not a priest]] · [[priest=yes|on the backs of the hands, if he is a priest]]', X(168, 163),
-                  sh='[[priest=no|On the palms]] · [[priest=yes|on the backs of the hands, for a priest]]', rep=1, **{'if': 'unct=all'})] if la == 'Ad manus' else [])
              for la, fin, (en, ef), p in zip(['Ad oculos', 'Ad aures', 'Ad nares', 'Ad os', 'Ad manus', 'Ad pedes'], ['per visum.', 'per audítum.', 'per odorátum.', 'per gustum.', 'per tactum.', 'per gressum.'], E['parts'],
                                              X([168] * 5 + [169], [164] * 6))], []) + [
-      L('R', '¶ In casu urgenti et veræ necessitatis sufficit forma sequens cum una tantum unctione in fronte vel in alia parte corporis:', E['urg'], X(169, 164), sh='In urgent and true necessity one anointing is enough, on the forehead or elsewhere, with this form:', urg=1, **{'if': 'unct=one'}),
+      L('R', '¶ In casu urgenti et veræ necessitatis sufficit forma sequens cum una tantum unctione in fronte vel in alia parte corporis:', E['urg'], X(169, 164), sh='In urgent and true necessity one anointing is enough, on the forehead or on another part of the body, with this form:', urg=1, **{'if': 'unct=one'}),
       L('F', 'Per istam sanctam unctiónem indúlgeat tibi Dóminus quidquid deliquísti. Amen.', E['urg2'], X(169, 164), after=X('(S. C. Off. 25. April. 1906.)', '(C. S. Off. 25 Apr. 1906).'), afteren='(Congregation of the Holy Office, 25 April 1906.)', **{'if': 'unct=one'}),
       L('R', 'Peracta Unctione, Sacerdos detergat pollicem cum sale et pane, et abluat digitos aqua in vase mundo, tergatque manutergio ad hoc ibidem a Sacrista præparato, et ipsa ablutio projiciatur in piscinam.', E['wash'], X(169, 165),
-        sh='The priest cleans his thumb with salt and bread, washes and dries his fingers; the water goes into the sacrarium.'),
+        sh='[[unct=one|{A friar|A sister|A friar|A sister} wipes the place with cotton wool or a cloth, which the Sacristan burns afterwards. ]]When the Anointing is finished, the priest wipes his thumb with salt and bread, washes his fingers and dries them. The water is poured into the sacrarium.'),
     ])
     # 6. the versicles and prayers
     ver = [
@@ -256,19 +262,19 @@ def sicut(c13):
       ('V', 'Dómine, exáudi oratiónem meam.', 4, 0)]
     vp = X(169, 165)
     lines = [
-      L('R', 'Finitis Psalmis, subjungatur Antiphona', E['fin'], vp, sh='When the psalms are ended, the antiphon:'),
+      L('R', 'Finitis Psalmis, subjungatur Antiphona', E['fin'], vp, sh='When the psalms are ended, the antiphon is added:'),
       L('T', X('Intret orátio mea in conspéctu tuo: inclína aurem tuam ad preces nostras Dómine.', 'Intret orátio mea in conspéctu tuo: inclína aurem tuam ad preces nostras, Dómine.'), E['intret'], vp, lab='Ant.'),
-      L('R', 'Postea dicat Sacerdos aliquantulum alte, sine nota, ' + X('*Pater noster.*,', '*Pater noster,*') + ' et Conventus silenter dicat ipsum.', E['pn1'], vp, sh='The priest says the Our Father in a somewhat raised voice, without a note; the community says it silently.'),
+      L('R', 'Postea dicat Sacerdos aliquantulum alte, sine nota, ' + X('*Pater noster.*,', '*Pater noster,*') + ' et Conventus silenter dicat ipsum.', E['pn1'], vp, sh='The priest says the Our Father in a somewhat raised voice, without singing it; the community says it silently.'),
       L('T', 'Pater noster, qui es in cælis, sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus '
-             'debitóribus nostris. Et ne nos indúcas in tentatiónem. Sed líbera nos a malo. Amen.', E['pn'], brev('1', X(87, 77)), help=1),
-      L('R', 'Quo finito, dicat Sacerdos alte, ut supra,', E['pn2'], vp, sh='Then the priest, aloud:'),
+             'debitóribus nostris. Et ne nos indúcas in tentatiónem. Sed líbera nos a malo. Amen.', E['pn'], brev('1', X(87, 77)), help=1, note='The Processional prints only “Pater noster”. The words are those of the Breviary.'),
+      L('R', 'Quo finito, dicat Sacerdos alte, ut supra,', E['pn2'], vp, sh='Then the priest says aloud, and the community answers:'),
       L('V', 'Et ne nos [+indúcas in tentatiónem].', E['ne'], vp, fill=pg(13)),
       L('A', 'Sed líbera nos a malo.', E['ne2'], 13, ref=1)]
     for k, la, i, j in ver:
         o = {}
-        if not a and i == 0 and j == 0: o['note'] = 'The book prints here: “Salvum fac servum tuum, vel (ancíllam tuam, et sic deinceps.)”, that is, “or thy handmaid, and so on through the rest”: its own rule for the feminine in all that follows.'
-        if not a and i == 2 and j == 0: o['fix'] = 'From here down to “Dómine, exáudi oratiónem meam” the book of 1930 prints ℣. and ℟. the wrong way round (“℟. Nihil profíciat... ℣. Et fílius...”). They are set right here from the same versicles on its p. 159.'
-        if a and i == 0 and j == 0: o['note'] = 'The book of 1913 prints these versicles for one friar only. The feminine and the plural follow its own forms elsewhere: “Salvam fac Ancíllam tuam” (p. 172), “Salvos fac servos tuos... Mitte eis... tuére eos... Esto eis” (p. 13).'
+        if not a and i == 0 and j == 0: o['note'] = 'The book prints “Salvum fac servum tuum, vel (ancíllam tuam, et sic deinceps.)”: for a sister the feminine is used from here on.'
+        if not a and i == 2 and j == 0: o['fix'] = 'From here to “Dómine, exáudi oratiónem meam” the book prints ℣. and ℟. the wrong way round. They are set right from the same versicles on its p. 159.'
+        if a and i == 0 and j == 0: o['note'] = 'The book prints these versicles for one friar only. The feminine and the plural follow its own forms on pp. 172 and 13.'
         lines.append(L(k, la, E['v'][i][j], vp, **o))
     lines += [L('A', 'Et clamor meus ad te véniat.', E['v'][4][1], X(164, 159), ref=1)] + dom(vp, X(164, 159))
     f1 = '{fámulum tuum|fámulam tuam|fámulos tuos|fámulas tuas}'; f3 = '{fámulo tuo|fámulæ tuæ|fámulis tuis|famulábus tuis}'
@@ -292,70 +298,71 @@ def sicut(c13):
     part('or', 'The versicles and prayers', lines)
     # 7. the absolution
     part('abs', 'The Absolution', [
-      L('R', 'Deinde qui facit Officium, faciat Absolutionem Infirmo sub hac forma:', E['ab0'], X(171, 167), sh='The priest gives the {sick man|sick sister|sick man|sick sister} the Absolution:'),
+      L('R', 'Deinde qui facit Officium, faciat Absolutionem Infirmo sub hac forma:', E['ab0'], X(171, 167), sh='Then the priest gives the {sick friar|sick sister|sick friars|sick sisters} the Absolution, in this form:'),
       L('F', 'Dóminus Jesus Christus, qui dixit discípulis suis: Quæcúmque ligavéritis super terram, erunt ligáta et in cælis' + X('; et quæcumque', ': et quæcúmque') + ' solvéritis super terram, erunt solúta et in cælis: de quorum número nos, quamvis indígnos, esse '
              'vóluit: ipse {te|te|vos|vos} absólvat per ministérium nostrum ab ómnibus peccátis {tuis|tuis|vestris|vestris}, quæcúmque cogitatióne, vel locutióne, atque operatióne negligénter {egísti|egísti|egístis|egístis}; atque a néxibus peccatórum '
              '{tuórum absolútum|tuórum absolútam|vestrórum absolútos|vestrórum absolútas} perdúcere dignétur ad regna cælórum: Qui vivit et regnat cum Deo Patre in unitáte ' + X('Spíritus sancti Deus, per ómnia sæcula sæculórum.', 'Spíritus Sancti Deus, per ómnia sǽcula sæculórum.'),
         E['ab'], X(171, 167)),
       amen(X(171, 167))])
     # 8. the blessing at the hour of death, where the book prints it
-    part('mort', *blessing(a, L, X, dom, orem, amen, pg, pp), **{'if': 'death=yes'})
+    part('mort', *blessing(a, L, X, dom, orem, amen, pg, pp, brev), **{'if': 'death=yes'})
     # 9. the end, without Communion or with it
     ex = lambda p: [orem(p), L('P', 'Exáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus: et míttere dignéris sanctum Angelum tuum de cælis, qui custódiat, fóveat, prótegat, vísitet, atque deféndat omnes habitántes in hoc habitáculo. ' + PER_LA,
                               E['ex'], X(pp(165, 166), 161), ref=1), L('A', 'Amen.', 'Amen.', X(166, 161), ref=1)]
     e0, e1 = X(173, 169), X(173, 170)
-    part('fin', 'The end, when Communion is not given now', [
-      L('R', 'Expletis Orationibus, et dicta Absolutione, si tunc non est communicandus Infirmus, dicat Sacerdos:', E['end0'], e0, sh='If the {sick man|sick sister|sick man|sick sister} is not to receive Communion now:')] + dom(e0, X(164, 161)) + ex(e0) + [
+    part('fin', 'Conclusion', [
+      L('R', 'Expletis Orationibus, et dicta Absolutione, si tunc non est communicandus Infirmus, dicat Sacerdos:', E['end0'], e0, sh='Then the priest says:', shA='If the {sick friar|sick sister|sick friars|sick sisters} {is|is|are|are} not to receive Communion now, the priest says:')] + dom(e0, X(164, 161)) + ex(e0) + [
       L('R', 'Postmodum asperso Infirmo Aqua benedicta, relinquatur ibi Crux' + X(',', '') + ' et collocetur ita, quod Infirmus possit Crucifixum respicere. Et sic egredientibus Fratribus, Sacerdos et Ministri ad Sacristiam revertantur.', E['end1'], e1,
-        sh='The {sick man|sick sister|sick man|sick sister} is sprinkled with holy water; the cross is left where {he|she|he|she} can see the crucifix. All go out, and the priest and ministers return to the sacristy.')], **{'if': 'comm=no'})
-    part('com', 'Holy Communion, when it is given now', [
+        sh='The {sick friar|sick sister|sick friars|sick sisters} {is|is|are|are} sprinkled with holy water. The cross is left there, placed so that {he|she|they|they} can look upon the crucifix. The community goes out, and the priest and the ministers return to the sacristy.')], enA='Conclusion, when Communion is not given now', **{'if': 'comm=no'})
+    part('com', 'Holy Communion', [
       L('R', '¶ Si Infirmus communicandus fuerit, finitis Psalmis, interim dum Orationes dicuntur, exeat Sacerdos aliquis, cui Cantor innuerit, et cum duobus Ceroferariis et aliquibus Fratribus, uno ex eis deferente nolam, adferat Communionem.', E['co1'], e1,
-        sh='After the psalms, while the prayers are said, another priest goes out with two candle-bearers and some friars, one with a small bell, and brings the Blessed Sacrament.'),
+        first='or', sh='While the following prayers are being said, another priest, at a sign from the Cantor, goes out with two candle-bearers and some {friars|sisters|friars|sisters}, one of them carrying a small bell, and brings Holy Communion.'),
       L('R', 'Et facta Absolutione prædicta' + X('', ',') + ' ille qui facit Unctionis Officium, proposita sibi Eucharistia, communicet Infirmum secundum modum supra, pag. ' + X('164.', '160') + ' notatum in Communione.', E['co2'] % X(164, 160), e1,
-        sh='After the Absolution, the priest of the Anointing gives the {sick man|sick sister|sick man|sick sister} Communion:',
-        note='The page to which the book sends begins with the asking of pardon and the Confiteor, given above in this rite; the book does not say whether they are said again. From there it goes on as follows.'),
-      L('R', 'Sacerdos proponat Infirmo Eucharistiam, et quærat ab eo:', E['co3'], X(165, 161), ref=1, sh='The priest holds the Eucharist before the {sick man|sick sister|sick man|sick sister} and asks:'),
+        sh=''),
+      L('R', 'Sacerdos proponat Infirmo Eucharistiam, et quærat ab eo:', E['co3'], X(165, 161), ref=1, sh='The priest holds the Eucharist before the {sick friar|sick sister|sick friars|sick sisters}, and asks:',
+        note='The book sends here to its rite of Communion of the sick. That rite begins with the asking of pardon and the Confiteor, already said above; the book does not say whether they are said again.'),
       L('T', 'Credis quod hic sit Christus Salvátor mundi?', E['co4'], X(165, 161), ref=1),
-      L('R', 'Et responso ' + X('*Credo.*,', '*Credo,*') + ' porrigat ei Eucharistiam, dicens:', E['co5'], X(165, 161), ref=1, sh='When {he|she|he|she} has answered “Credo”, the priest gives {him|her|him|her} the Eucharist, saying:'),
+      L('R', 'Et responso ' + X('*Credo.*,', '*Credo,*') + ' porrigat ei Eucharistiam, dicens:', E['co5'], X(165, 161), ref=1, sh='The {sick friar|sick sister|sick friars|sick sisters} {answers|answers|answer|answer} *Credo.* The priest gives {him|her|them|them} the Eucharist, saying:'),
       L('F', 'Corpus Dómini nostri Jesu Christi custódiat te, et perdúcat ad vitam ætérnam. Amen.', E['co6'], X(165, 161), ref=1),
-      L('R', 'Postea abluat digitos in vas ad hoc præparatum, eosque Purificatorio tergat, et det Infirmo ablutionem.', E['co7'], X(165, 161), ref=1, sh='He washes and dries his fingers, and gives the {sick man|sick sister|sick man|sick sister} the water of the washing.'),
-      L('R', 'Quo facto, dicat:', E['co8'], e1, sh='Then he says:')] + dom(e1, X(164, 161)) + ex(e1) + [
-      L('R', 'Postmodum asperso Infirmo Aqua benedicta, egrediantur Fratres, ut supra.', E['co9'], X(174, 170), sh='The {sick man|sick sister|sick man|sick sister} is sprinkled with holy water, and the friars go out as above.')], **{'if': 'comm=yes'})
+      L('R', 'Postea abluat digitos in vas ad hoc præparatum, eosque Purificatorio tergat, et det Infirmo ablutionem.', E['co7'], X(165, 161), ref=1, sh='He washes his fingers in the vessel made ready for this, dries them with a purificator, and gives the {sick friar|sick sister|sick friars|sick sisters} the water of the washing. Then he says:'),
+      L('R', 'Quo facto, dicat:', E['co8'], e1, sh='')] + dom(e1, X(164, 161)) + ex(e1) + [
+      L('R', 'Postmodum asperso Infirmo Aqua benedicta, egrediantur Fratres, ut supra.', E['co9'], X(174, 170), sh='The {sick friar|sick sister|sick friars|sick sisters} {is|is|are|are} sprinkled with holy water. The cross is left there, placed so that {he|she|they|they} can look upon the crucifix. The community goes out, and the priest and the ministers return to the sacristy.')], enA='Holy Communion, when it is given now', **{'if': 'comm=yes'})
     part('obit', 'If death comes before the end', [
       L('R', 'Si, antequam terminetur Officium Unctionis, Fratrem mori contigerit, statim cognita ejus morte, intermissis omnibus, incipiatur Commendatio Animæ, post obitum Fratris ' + X('*Subveníte.*,', '*Subveníte,*') + ' sicut infra, pag. ' + X('182.', '180.'),
-        E['mort'] % X(182, 180), X(174, 170), sh='If {he|she|he|she} dies before the Anointing is ended, all is broken off and the Commendation of the soul after death, “Subveníte”, is begun at once.')])
+        E['mort'] % X(182, 180), X(174, 170), sh='If the {sick friar|sick sister|sick friar|sick sister} dies before the Anointing is ended, everything is broken off as soon as the death is known, and the Commendation of the soul after death is begun: *Subveníte.*',
+        note='The Commendation of the soul (p. %d) is not on this site yet.' % X(182, 180))])
     return Pp
 
-def blessing(a, L, X, dom, orem, amen, pg, pp):
+def blessing(a, L, X, dom, orem, amen, pg, pp, brev):
     """The apostolic blessing at the hour of death, printed inside this rite (1913 pp. 171-173, 1930 pp. 167-169)."""
     p1, p2, p3 = X(171, 167), X(172, 168), X(173, 169)
     fam = '{Fámuli tui|Ancíllæ tuæ|Famulórum tuórum|Ancillárum tuárum}' if a else '{fámuli tui|ancíllæ tuæ|famulórum tuórum|ancillárum tuárum}'
     o = []
     if a:
-        o += [L('H', 'Formula', 'The Formula', 171),
+        o += [L('H', 'Formula', 'The Formula', 171, x='full'),
               L('R', 'Benedictionis impertiendæ in articulo mortis constitutis, ab iis qui facultatem habent a Sede apostolica, præscripta a SS. D. N. Benedicto PP. XIV. in Constitutione 5. Aprilis 1747, quæ incipit: *Pia Mater.*',
                 'of the Blessing to be given to those who are at the point of death, by those who have the faculty from the Apostolic See, prescribed by our most holy Lord Pope Benedict XIV in the Constitution of 5 April 1747 which begins *Pia Mater*.', 171,
-                sh='The Blessing for those at the point of death (Benedict XIV), given by one who has the faculty from the Apostolic See.'),
+                sh='This Blessing is given by a priest who has the faculty for it from the Apostolic See.'),
               L('R', 'Quæ formula (ex Brevi Apostolico *Quo univérsi.* Leonis Papæ XIII. sub die 7. Julii 1882.) retineri debet quoad omnes, etiam Regulares, Tertiarios.... atque etiam (ex Const. ejusdem *Ubi primum.* sub die 2. Octobris 1898.) quoad Confratres SS. Rosarii.',
                 'This formula (by the Apostolic Brief *Quo universi* of Pope Leo XIII, of 7 July 1882) is to be kept for all, even Regulars, Tertiaries..., and also (by his Constitution *Ubi primum*, of 2 October 1898) for the members of the Confraternity of the most holy Rosary.', 171,
-                sh='The same formula is kept for all: Regulars, Tertiaries, and members of the Confraternity of the Rosary.')]
+                sh='')]
     else:
-        o += [L('H', 'Ritus Benedictionis Apostolicæ in articulo mortis', 'The Rite of the Apostolic Blessing at the Hour of Death', 167),
-              L('H2', 'a Benedicto XIV præscripta', 'prescribed by Benedict XIV', 167),
-              L('R', 'Sacerdos Infirmi cubiculum ingressus dicat', 'Let the priest, on entering the sick man’s room, say:', 167, sh='On entering the room:'),
+        o += [L('H', 'Ritus Benedictionis Apostolicæ in articulo mortis', 'The Rite of the Apostolic Blessing at the Hour of Death', 167, x='full'),
+              L('H2', 'a Benedicto XIV præscripta', 'prescribed by Benedict XIV', 167, x='full'),
+              L('R', 'Sacerdos Infirmi cubiculum ingressus dicat', 'Let the priest, on entering the sick man’s room, say:', 167, sh='On entering the room, the priest says:'),
               L('V', 'Pax huic dómui.', E['pax'], 167), L('A', 'Et ómnibus habitántibus in ea.', E['pax2'], 167),
-              L('R', 'Mox Infirmum et lectum ejus et cubiculum aspergat Aqua benedicta, dicens Ant.', 'Then let him sprinkle the sick man, his bed and the room with holy water, saying the antiphon:', 167, sh='He sprinkles the {sick man|sick sister|sick man|sick sister}, {his|her|his|her} bed and the room:'),
+              L('R', 'Mox Infirmum et lectum ejus et cubiculum aspergat Aqua benedicta, dicens Ant.', 'Then let him sprinkle the sick man, his bed and the room with holy water, saying the antiphon:', 167, sh='He sprinkles the {sick friar|sick sister|sick friars|sick sisters}, {his|her|their|their} {bed|bed|beds|beds} and the room with holy water, saying:'),
               L('T', 'Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.', E['asp3'], 167, lab='Ant.'),
-              L('R', 'Quod si ægrotus voluerit confiteri, audiat illum, et absolvat.', 'If the sick man wishes to confess, let him hear him and absolve him.', 167, sh='If the {sick man|sick sister|sick man|sick sister} wishes to confess, the priest hears {him|her|him|her} and absolves {him|her|him|her}.'),
+              L('R', 'Quod si ægrotus voluerit confiteri, audiat illum, et absolvat.', 'If the sick man wishes to confess, let him hear him and absolve him.', 167, sh='If the {sick friar|sick sister|sick friars|sick sisters} {wishes|wishes|wish|wish} to confess, the priest hears {him|her|them|them} and absolves {him|her|them|them}.'),
               L('R', 'Si confessionem non petat, excitet illum ad eliciendum actum contritionis; de hujus Benedictionis efficacia ac virtute, si tempus ferat, breviter admoneat; tum instruat atque hortetur ut morbi incommoda ac dolores in anteactæ vitæ expiationem '
                      'libenter perferat, Deoque sese paratum offerat ad ultro acceptandum quidquid ei placuerit, et mortem ipsam patienter obeundam in satisfactionem pœnarum, quas peccando promeruit.',
                 'If he does not ask to confess, let him move him to make an act of contrition; let him, if there is time, tell him briefly of the efficacy and power of this Blessing; then let him teach and exhort him to bear willingly the troubles and pains of his sickness '
                 'in expiation of his past life, and to offer himself to God, ready to accept freely whatever shall please him, and to undergo death itself with patience in satisfaction for the punishments which he has deserved by his sins.', 167,
-                sh='If not, the priest moves {him|her|him|her} to an act of contrition, tells {him|her|him|her} briefly of the power of this Blessing, and exhorts {him|her|him|her} to accept {his|her|his|her} sickness, and death itself, in satisfaction for {his|her|his|her} sins.'),
+                sh='If not, the priest moves {him|her|them|them} to make an act of contrition and, if there is time, tells {him|her|them|them} briefly of the power of this Blessing. He exhorts {him|her|them|them} to bear the pains of sickness willingly in expiation of {his|her|their|their} past life, and to accept whatever God pleases, even death itself, in satisfaction for {his|her|their|their} sins.'),
               L('R', 'Tum piis ipsum verbis consoletur, in spem erigens, fore ut ex divinæ munificentiæ largitate eam pœnarum remissionem, et vitam sit consecuturus æternam.',
-                'Then let him comfort him with devout words, raising him to the hope that by the bounty of God’s generosity he will obtain that remission of punishment, and life everlasting.', 167, sh='He comforts {him|her|him|her}, and raises {him|her|him|her} to hope.'),
+                'Then let him comfort him with devout words, raising him to the hope that by the bounty of God’s generosity he will obtain that remission of punishment, and life everlasting.', 167, sh='Then he comforts {him|her|them|them} with devout words, and raises {him|her|them|them} to the hope of pardon and of eternal life.'),
               L('R', 'Quando hujusmodi Benedictio Apostolica pluribus simul Infirmis impertitur, omnia dicantur semel ut infra singulari tantum numero in pluralem immutato.',
-                'When this Apostolic Blessing is given to several sick people together, let everything be said once, as below, only the singular number being changed into the plural.', 168, sh='For several together, all is said once, in the plural.'),
+                'When this Apostolic Blessing is given to several sick people together, let everything be said once, as below, only the singular number being changed into the plural.', 168, sh=''),
               L('R', 'Postea dicat:', 'Afterwards let him say:', 168, sh='Then he says:')]
     o += [L('V', 'Adjutórium nostrum in nómine Dómini.', E['adj'], p1 if a else 168), L('A', 'Qui fecit cælum et terram.', E['adj2'], p2),
           L('T', X('Ne reminiscáris Dómine delícta ', 'Ne reminiscáris, Dómine, delícta ') + fam + ', neque vindíctam sumas de peccátis {ejus|ejus|eórum|eárum}.', E['bant'], p2, lab='Ant.'),
@@ -377,28 +384,31 @@ def blessing(a, L, X, dom, orem, amen, pg, pp):
                    'suórum remissiónem et véniam cleménter indúlge: ut {ejus ánima|ejus ánima|eórum ánimæ|eárum ánimæ} in hora éxitus sui te júdicem propitiátum {invéniat|invéniat|invéniant|invéniant}, et in sánguine ejúsdem Fílii tui ab omni mácula '
                    '{ablúta|ablúta|ablútæ|ablútæ}, transíre ad vitam {mereátur|mereátur|mereántur|mereántur} perpétuam. Per eúmdem Christum Dóminum nostrum.'), E['bpr'], p2),
           amen(p2),
-          L('R', 'Tum, dicto ab uno ex adstantibus ' + X('*Confíteor.*, Sacerdos dicat *Misereátur.* Deinde:', '*Confíteor,* Sacerdos dicat *Misereátur.* Deinde:'), E['bconf'], p2, sh='One of those present says the Confiteor; the priest says “Misereátur”. Then:'),
+          L('R', '-', '-', p2, x='short', sh='One of those present says the Confiteor, and the priest the *Misereátur*:'),
+          L('T', CONF, E['conf'], brev(*X(('31', 117), ('30', 108))), help=1, fold=FT, note='The book prints only “Confíteor” and “Misereátur”. The words are those said in the Anointing: the Confiteor from the Breviary, as one says it before the brethren; the Misereátur from the Processional, p. %s.' % X('164', '160')),
+          L('T', MIS, E['mis'], X(pp(164, 165), 160), ref=1, fold=FT),
+          L('R', 'Tum, dicto ab uno ex adstantibus ' + X('*Confíteor.*, Sacerdos dicat *Misereátur.* Deinde:', '*Confíteor,* Sacerdos dicat *Misereátur.* Deinde:'), E['bconf'], p2, sh='Then the priest says:'),
           L('F', X('Dóminus noster Jesus Christus Fílius', 'Dóminus noster Jesus Christus, Fílius') + ' Dei vivi, qui beáto Petro Apóstolo suo dedit potestátem ligándi atque solvéndi, per suam piíssimam misericórdiam recípiat confessiónem '
                  '{tuam, et restítuat tibi|tuam, et restítuat tibi|vestram, et restítuat vobis|vestram, et restítuat vobis} stolam primam, quam in Baptísmate {recepísti|recepísti|recepístis|recepístis}' + X('; ', ': ') + 'et ego, facultáte mihi ab Apostólica Sede tribúta, '
                  'Indulgéntiam plenáriam et remissiónem ómnium peccatórum {tibi|tibi|vobis|vobis} ' + X('concédo: In nómine Patris ✠, et Fílii, et Spíritus sancti. Amen.', 'concédo. In nómine Pa ✠ tris, et Fílii, et Spíritus Sancti. Amen.'),
-            E['bdom'], X(172, pp(168, 169))),
-          L('F', 'Per sacrosáncta humánæ reparatiónis mystéria remíttat {tibi|tibi|vobis|vobis} omnípotens Deus omnes præséntis et futúræ vitæ pœnas, Paradísi portas apériat, et ad gáudia sempitérna perdúcat. Amen.', E['bsac'], X(pp(172, 173), 169)),
-          L('F', X('Benedícat {te|te|vos|vos} omnípotens Deus, Pater ✠, et Fílius, et Spíritus sanctus. Amen.', 'Benedícat {te|te|vos|vos} omnípotens Deus, Pa ✠ ter, et Fílius, et Spíritus Sanctus. Amen.'), E['bben'], p3),
+            E['bdom'], X(172, pp(168, 169)), tm='whole,near'),
+          L('F', 'Per sacrosáncta humánæ reparatiónis mystéria remíttat {tibi|tibi|vobis|vobis} omnípotens Deus omnes præséntis et futúræ vitæ pœnas, Paradísi portas apériat, et ad gáudia sempitérna perdúcat. Amen.', E['bsac'], X(pp(172, 173), 169), tm='whole,near'),
+          L('F', X('Benedícat {te|te|vos|vos} omnípotens Deus, Pater ✠, et Fílius, et Spíritus sanctus. Amen.', 'Benedícat {te|te|vos|vos} omnípotens Deus, Pa ✠ ter, et Fílius, et Spíritus Sanctus. Amen.'), E['bben'], p3, tm='whole,near'),
           L('R', X('¶ Si Infirmus sit adeo morti proximus, ut neque confessionis generalis faciendæ, neque præmissarum precum recitandarum suppetat tempus, statim Sacerdos Benedictionem ei impertiatur, dicendo: *Dóminus noster Jesus Christus.*, ut supra.',
                    '¶ Si vero Infirmus sit adeo morti proximus, ut neque confessionis generalis faciendæ, neque præmissarum precum recitandarum suppetat tempus, statim Sacerdos benedictionem ei impertiatur, dicendo: *Dóminus noster,* ut supra.'),
-            E['bsi'] % X(' Jesus Christ', ''), p3, sh='If {he|she|he|she} is so near death that there is no time for the Confiteor and the prayers, the priest begins at once at “Dóminus noster”.'),
-          L('R', '¶ Et si mors proxime urgeat, dicat:', E['bmors'], p3, sh='If death presses very near, he says:')]
+            E['bsi'] % X(' Jesus Christ', ''), p3, tm='near', top=1, sh='There is no time for the Confiteor and the prayers. The priest gives the Blessing at once, saying:', shA='If the {sick friar|sick sister|sick friars|sick sisters} {is|is|are|are} so near death that there is no time for the Confiteor and the prayers, the priest gives the Blessing at once, beginning at *Dóminus noster,* as above.'),
+          L('R', '¶ Et si mors proxime urgeat, dicat:', E['bmors'], p3, tm='very', sh='Death is very near. The priest says:', shA='If death presses very near, he says:')]
     if a:
         o += [L('F', 'Indulgéntiam plenáriam et remissiónem ómnium peccatórum {tibi|tibi|vobis|vobis} concédo. In nómine ✠ Patris, et Fílii, et Spíritus sancti. Amen.',
-                'I grant {thee|thee|you|you} a plenary indulgence and the remission of all sins. In the name ✠ of the Father, and of the Son, and of the Holy Ghost. Amen.', 173)]
+                'I grant {thee|thee|you|you} a plenary indulgence and the remission of all sins. In the name ✠ of the Father, and of the Son, and of the Holy Ghost. Amen.', 173, tm='very')]
     else:
         ego = 'I, by the faculty given to me by the Apostolic See, grant {thee|thee|you|you} a plenary indulgence and the remission of all sins%s. In the name of the Father ✠, and of the Son, and of the Holy Ghost. Amen.'
-        o += [L('F', 'Ego, facultáte mihi ab Apostólica Sede tribúta, indulgéntiam plenáriam et remissiónem ómnium peccatórum {tibi|tibi|vobis|vobis} concédo. In nómine Pa ✠ tris, et Fílii, et Spíritus Sancti. Amen.', ego % '', 169),
-              L('R', '*Per sacrosáncta,* etc. ut supra.', '*Through the most holy mysteries*, etc., as above.', 169, sh='Then “Per sacrosáncta”, as above.'),
-              L('R', '*Benedícat te,* etc. ut supra.', '*May almighty God bless thee*, etc., as above.', 169, sh='And “Benedícat te”, as above.'),
-              L('R', 'In casu vero necessitatis sufficit dicere:', 'But in a case of necessity it is enough to say:', 169, sh='In necessity it is enough to say:'),
+        o += [L('F', 'Ego, facultáte mihi ab Apostólica Sede tribúta, indulgéntiam plenáriam et remissiónem ómnium peccatórum {tibi|tibi|vobis|vobis} concédo. In nómine Pa ✠ tris, et Fílii, et Spíritus Sancti. Amen.', ego % '', 169, tm='very')] + [dict(l, tm='very', noall=1) for l in o if l['la'].startswith('Per sacrosáncta') or l['la'].startswith('Benedícat {te')] + [
+              L('R', '*Per sacrosáncta,* etc. ut supra.', '*Through the most holy mysteries*, etc., as above.', 169, tm='', sh='Then *Per sacrosáncta,* as above;'),
+              L('R', '*Benedícat te,* etc. ut supra.', '*May almighty God bless thee*, etc., as above.', 169, tm='', sh='and *Benedícat te,* as above.'),
+              L('R', 'In casu vero necessitatis sufficit dicere:', 'But in a case of necessity it is enough to say:', 169, tm='need', sh='In necessity it is enough for the priest to say:'),
               L('F', 'Ego, facultáte mihi ab Apostólica Sede tribúta, Indulgéntiam plenáriam et remissiónem ómnium peccatórum {tibi|tibi|vobis|vobis} concédo, et benedíco {te|te|vos|vos}. In nómine Pa ✠ tris, et Fílii, et Spíritus Sancti. Amen.',
-                ego % ', and I bless {thee|thee|you|you}', 169)]
+                ego % ', and I bless {thee|thee|you|you}', 169, tm='need')]
     return 'The Apostolic Blessing at the hour of death', o
 
 RITE = dict(id='anointing', title=dict(la='De Sacramento Extremæ Unctionis', en='The Anointing of a Sick Friar'), sub='Extreme Unction, given in the convent: from the bell to the end, with every rubric.',

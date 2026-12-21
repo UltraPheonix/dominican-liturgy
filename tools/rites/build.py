@@ -19,7 +19,9 @@ def check(r):
                 assert l['k'] in KINDS and l['src'], w
                 if l['k'] == 'S': continue
                 assert l['la'].strip() and l['en'].strip(), w
-                if l['k'] == 'R': assert l.get('sh') or l.get('full'), 'no short rubric: ' + w
+                if l.get('x') == 'short' and l['la'] == '-': assert l['k'] == 'R' and l['sh'], w; continue
+                if l['k'] == 'R': assert 'sh' in l, 'no short rubric: ' + w
+                assert l.get('x') in (None, 'short', 'full'), w
                 for t in TOK.findall(l.get('sh', '')): assert t.count('|') == 3, w + ' ' + t
                 for f in ('la', 'en'):
                     for t in TOK.findall(l[f]): assert t == 'N' or t.count('|') == 3, w + ' ' + t

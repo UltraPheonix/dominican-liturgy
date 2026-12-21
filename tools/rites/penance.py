@@ -6,6 +6,8 @@
 
 SW = [
  dict(id='pen', label='The penitent', vals=[['cleric', 'a cleric'], ['lay', 'a layman'], ['woman', 'a woman']], dflt='cleric', g={'woman': 'f'}, short='penitent'),
+ dict(id='mensa', label='Given by', vals=[['no', 'the Prelate'], ['yes', 'the Master, a Provincial, their Vicar, or one they commission']], dflt='no'),
+ dict(id='occ', label='When', vals=[['feast', 'great feasts'], ['chap', 'Chapters'], ['leo', 'with plenary indulgence'], ['el', 'before an election']], dflt='feast'),
  dict(id='grp', label='General absolution of', vals=[['friars', 'friars'], ['conv', 'lay brothers only'], ['sisters', 'sisters']], dflt='friars', eds=['1909']),
 ]
 B9 = lambda p: 'Breviarium 1909, vol. 1, p. %s* (pdf %d)' % (p, 1306 + p)
@@ -30,7 +32,7 @@ E['om'] = '*May almighty God have mercy* may be left out, and it will be enough 
 E['si2'] = 'If thou art held by any bond of excommunication, ' + SUSPE + ' and interdict, from which I can absolve thee: I absolve thee. ' + NOME
 E['item'] = 'Likewise I absolve thee from all thy sins. ' + NOME
 E['brev'] = 'I absolve thee from all censures and sins. ' + NOME
-E['jub'] = ('If thou art held by any bond, or by any bonds, of excommunication ' + SUSPE + ' and interdict, from which one or from which ones I can absolve thee: by the authority entrusted to me and granted to thee by our most holy Lord the Pope (or by {N}) '
+E['jub'] = ('If thou art held by any bond, or by any bonds, of excommunication[[pen=cleric|, (suspension)]] and interdict, from which one or from which ones I can absolve thee: by the authority entrusted to me and granted to thee by our most holy Lord the Pope (or by {N}) '
             'I absolve thee, and I restore thee to the holy sacraments of the Church, to the communion and unity of the faithful. ' + NOME)
 E['jub2'] = '*May almighty God have mercy upon thee*, etc., *May our Lord Jesus Christ*, etc., as on p. %s.'
 E['not'] = ('But if the confessor is certain of an excommunication, and has obtained faculty over it, after what is to be said first let him say this: *I absolve thee from the bond of excommunication, which thou hast incurred for such or such a cause*, etc. '
@@ -41,8 +43,8 @@ E['gsi'] = ('If you are held by any bond of excommunication, suspension, and int
 E['gsis'] = E['gsi'].replace('excommunication, suspension, and interdict', 'excommunication and interdict')
 E['gead'] = 'By the same authority I dispense you from irregularity, or irregularities, if you have contracted any, one or more, and I make you fit for the exercise of your Orders and offices.'
 E['git'] = ('Likewise by the same authority I absolve you from every transgression of the Rule, and of the Constitutions, and of the admonitions of your superiors, and from every penance forgotten and neglected, and most of all from the penalty which is due '
-            'for the breaking of silence between two Chapters (If it is the Master of the Order or his Vicar, the Prior Provincial or his Vicar, or one who has a special commission from them, let him add: and at table), and from all the other things from which '
-            'absolution is customarily given on the like solemnities, (or Chapters): that you may be absolved here, and before the judgment seat of our Lord Jesus Christ, and may have life everlasting, and live for ever and ever. Amen.')
+            'for the breaking of silence between two Chapters[[mensa=yes| and at table]], and from all the other things from which '
+            'absolution is customarily given [[occ=feast|on the like solemnities]][[occ=chap|in the like Chapters]]: that you may be absolved here, and before the judgment seat of our Lord Jesus Christ, and may have life everlasting, and live for ever and ever. Amen.')
 E['gpen'] = 'Afterwards let him enjoin a penance at his discretion.'
 # the Formularium of 1913
 E['f1'] = ('Friars and Sisters gain the plenary indulgence if, having confessed and been refreshed by Holy Communion, they have received the general Absolution, with the following formula, from the superiors of the Order or from other religious deputed by them '
@@ -72,7 +74,7 @@ E['e1'] = 'When the friars have said *I confess*, let the one who presides say: 
 E['e2'] = 'When the friars have answered *Amen*, let the one who presides add:'
 E['e3'] = 'Likewise by the same authority I dispense you from irregularity, (or irregularities,) if you have contracted any, (or more than one,) and I make you fit for the exercise of your Orders and offices.'
 E['e4'] = ('Likewise by the same authority I absolve you from every transgression of the Rule and of the Constitutions and of the admonitions of your superiors, and from every penance forgotten and neglected; and most of all from the penalty which is due for the '
-           'breaking of silence between two Chapters (and at table), and from all the other things from which absolution is customarily given on the like solemnities, (or Chapters): that you may be absolved here, and before the judgment seat of our Lord Jesus Christ, '
+           'breaking of silence between two Chapters[[mensa=yes| (and at table)]], and from all the other things from which absolution is customarily given on the like solemnities, (or Chapters): that you may be absolved here, and before the judgment seat of our Lord Jesus Christ, '
            'and may have life everlasting, and live for ever and ever.')
 E['e5'] = ('(The words *and at table* may be said only by the Master of the Order, or by the Vicar General of the Order, or by the Prior Provincial or the Vicar Provincial, or by the Vicar of a Congregation, or by one who has express faculty from them.)')
 E['s1'] = 'When *I confess* and *May almighty God have mercy* have been said, as above, let the one who presides add:'
@@ -87,14 +89,14 @@ def forms(o):
     return [
      dict(id='com', la=H('I. Forma communius observanda in confessione sacramentali'), en='I. The form more commonly kept in sacramental confession', src=B(0), lines=[
       L('F', si + ', et restítuo te sanctis sacraméntis Ecclésiæ, communióni et unitáti fidélium. ' + NOM(S), E['si'], B(0)),
-      L('R', '¶ Si Pœnitens sit laicus, omittitur verbum *suspensiónis.*', E['lay'], B(0), sh='For a layman the word “suspensiónis” is left out.'),
+      L('R', '¶ Si Pœnitens sit laicus, omittitur verbum *suspensiónis.*', E['lay'], B(0), sh=''),
       L('T', 'Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua, líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam. Amen.', E['mis'], B(0)),
       L('F', 'Dóminus noster Jesus Christus, Fílius Dei vivi, per suam ' + ('piissimam' if o else 'piíssimam') + ' misericórdiam te absólvat: et auctoritáte ipsíus, qua fungor, ego absólvo te ab ómnibus peccátis tuis, ut sis {absolútus|absolúta|absolúti|absolútæ} hic, et ante tribúnal ejúsdem '
              'Dómini nostri Jesu Christi, habeásque vitam ætérnam, et vivas in sæcula sæculórum. In nómine Patris ✠, et Fílii, ✠ et Spíritus %s. ✠ Amen.' % S, E['dom'], B(0)),
       L('T', 'Pássio Dómini nostri Jesu Christi, et mérita beátæ Maríæ semper Vírginis, et beáti Domínici Patris nostri et ómnium Sanctórum, et quidquid boni féceris et inténdis fácere, aut mala quæ sústines et sustinébis, sint tibi in remissiónem peccatórum, '
              'in augméntum grátiæ' + (',' if o else '') + ' et præmium vitæ ætérnæ. ' + NOM(S), E['pas'], B(0))]),
      dict(id='brevior', la=H('II. Forma brevior observanda in reconciliatione, seu in confessionibus frequentioribus et brevioribus'), en='II. The shorter form, to be kept in a reconciliation, or in more frequent and shorter confessions', src=B(1), lines=[
-      L('R', 'Omitti poterit ' + ('*Misereátur.*,' if o else '*Misereátur,*') + ' et satis erit dicere:', E['om'], B(1), sh='“Misereátur” may be left out; it is enough to say:'),
+      L('R', 'Omitti poterit ' + ('*Misereátur.*,' if o else '*Misereátur,*') + ' et satis erit dicere:', E['om'], B(1), sh='The *Misereátur* may be left out, and it is enough to say:'),
       L('F', si + '. ' + NOM(S), E['si2'], B(1)),
       L('F', 'Item ego absólvo te ab ómnibus peccátis tuis. ' + NOM(S), E['item'], B9(212) if o else B(1))]),
      dict(id='mortis', la=H('III. Forma brevissima observanda urgente necessitate in mortis periculo'), en='III. The shortest form, to be kept in urgent necessity, in danger of death', src=B(2), lines=[
@@ -103,29 +105,45 @@ def forms(o):
       L('F', 'Si tenéris áliquo vínculo vel alíquibus vínculis excommunicatiónis ' + SUSP + ' et interdícti, a quo vel a quibus ego possim te absólvere: auctoritáte mihi commíssa et tibi concéssa a Sanctíssimo Dómino nostro Papa (vel a {N}) ego absólvo te, et '
              'restítuo te sanctis sacraméntis Ecclésiæ, communióni et unitáti fidélium. In nómine Patris, ✠ et Fílii, et Spíritus %s. Amen.' % S, E['jub'], B(3)),
       L('R', ('*Misereátur tui omnípotens Deus.*, etc. *Dóminus noster Jesus Christus.*, etc., ut pag. 211*.' if o else '*Misereátur tui omnípotens Deus,* etc. *Dóminus noster Jesus Christus,* etc. ut pag. 180*.').replace('211*.', '211⁎.').replace('180*.', '180⁎.'),
-        E['jub2'] % ('211⁎' if o else '180⁎'), B(3), sh='Then “Misereátur tui” and “Dóminus noster Jesus Christus”, as in the common form.', go='com')]),
-     dict(id='not', la=H('Notandum'), en='To be noted', src=B(3), lines=[
+        E['jub2'] % ('211⁎' if o else '180⁎'), B(3), sh='Then he says, as in the common form:', go='com')]),
+     dict(id='not', la=H('Notandum'), en='Note', src=B(3), aside='If the confessor is certain of an excommunication', lines=[
+      L('R', '-', '-', B(3), x='short', sh='If the confessor is certain of an excommunication, and has obtained faculty to absolve from it, he first says:'),
+      L('F', 'Absólvo te a vínculo excommunicatiónis, quam incurrísti propter talem, vel talem causam, etc.', 'I absolve thee from the bond of excommunication, which thou hast incurred for such or such a cause, etc.', B(3), x='short'),
+      L('R', '-', '-', B(3), x='short', sh='Then he absolves from sins, as above.'),
       L('R', 'At si de excommunicatione Confessarius sit certus, et facultatem super ea obtinuerit, post præmittenda, dicat sic: *Absólvo te a vínculo excommunicatiónis, quam incurrísti propter talem, vel talem causam' + ('.*,' if o else ',*') + ' etc. '
-             'Deinde a peccatis absolvat, ut supra.', E['not'], B(3), full=1)])]
+             'Deinde a peccatis absolvat, ut supra.', E['not'], B(3), x='full', sh='')])]
 
-MENSA = '(Si fuerit Magister Ordinis aut ejus Vicarius, Prior Provincialis aut ejus Vicarius, vel ab eis habuerit specialem commissionem, addat: et in mensa)'
+# the Confiteor and the Misereatur, which these rites give only by their first words: Breviary 1909, vol. 1, p. 32, as the choir says them to the Prelate at Prime
+CONFP = 'Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et tibi Pater: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor te oráre pro me.'
+CONFPE = 'I confess to almighty God, to blessed Mary ever Virgin, to blessed Dominic our Father, to all the Saints, and to thee, Father, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I beseech thee to pray for me.'
+MISV = 'Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat vos ad vitam ætérnam.'
+MISVE = 'May almighty God have mercy upon you, and forgive you all your sins: deliver you from all evil, save and confirm you in every good work, and bring you to life everlasting.'
+P32 = 'Breviarium 1909, vol. 1, p. 32 (pdf 118)'
+WHO = '{friars|sisters|friars|sisters}'
+def CM(src, note, mis=1, who='The Prelate'):
+    return ([L('R', '-', '-', src, x='short', sh='The ' + WHO + ' say the Confiteor:'), L('T', CONFP, CONFPE, P32, help=1, note=note)]
+            + ([L('R', '-', '-', src, x='short', sh=who + ' answers:'), L('T', MISV, MISVE, P32, help=1), L('A', 'Amen.', 'Amen.', P32, help=1)] if mis else []))
+NCM = 'The book prints only the first words of the Confiteor and of the Misereátur. They stand here as the Breviary of 1909 prints them at Prime, where they are said to the Prelate.'
+MENSA = lambda src: L('R', '(Si fuerit Magister Ordinis aut ejus Vicarius, Prior Provincialis aut ejus Vicarius, vel ab eis habuerit specialem commissionem, addat: *et in mensa*)',
+  '(If it is the Master of the Order or his Vicar, the Prior Provincial or his Vicar, or one who has a special commission from them, let him add: *and at table*)', src,
+  sh='[[mensa=yes|The words *et in mensa* are added only by the Master of the Order, a Prior Provincial, their Vicars, or one who has a special commission from them.]]', note='The book prints this rubric inside the formula, before “et ab ómnibus áliis”.')
 GEN = [
- dict(id='genf', la='V. Absolutio generalis fratribus danda in solemnibus festis et capitulis.', en='V. The general absolution to be given to the friars on solemn feasts and in Chapters', src=B9(212), lines=[
-  L('R', 'Dicto *Confíteor... et tibi Pater.*, etc., et *Misereátur vestri.*, etc., dicat Prælatus:', E['gdic'], B9(212), sh='After the Confiteor (“et tibi Pater”) and “Misereátur vestri”, the Prelate says:'),
+ dict(id='genf', la='V. Absolutio generalis fratribus danda in solemnibus festis et capitulis.', en='V. The general absolution to be given to the friars on solemn feasts and in Chapters', src=B9(212), lines=CM(B9(212), NCM) + [
+  L('R', 'Dicto *Confíteor... et tibi Pater.*, etc., et *Misereátur vestri.*, etc., dicat Prælatus:', E['gdic'], B9(212), sh='Then the Prelate says:'),
   L('F', 'Si tenémini áliquo vínculo excommunicatiónis, suspensiónis, et interdícti, in quantum se exténdunt grátiæ et privilégia Ordini nostro indúlta, mihi commíssa, et vobis concéssa, ego absólvo vos, et restítuo vos sacrosánctis Sacraméntis Ecclésiæ, communióni et '
          'unitáti fidélium. In nómine Patris, ✠ et Fílii, et Spíritus sancti. Amen.', E['gsi'], B9(212)),
   L('F', 'Eádem auctoritáte ego dispénso vobíscum super irregularitáte, sive irregularitátibus, si quam, vel si quas contraxístis, et habílito vos exsecutióni Ordinum et officiórum vestrórum.', E['gead'], B9(212)),
-  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ, et Constitutiónum, et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta, et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula ' + MENSA +
-         ', et ab ómnibus áliis, de quibus consuévit fíeri absolútio in consimílibus Solemnitátibus, (vel Capítulis): ut sitis absolúti hic et ante tribúnal Dómini nostri Jesu Christi, habeatísque vitam ætérnam, et vivátis in sæcula sæculórum. Amen.',
+  MENSA(B9(212)),
+  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ, et Constitutiónum, et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta, et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula[[mensa=yes| et in mensa]], et ab ómnibus áliis, de quibus consuévit fíeri absolútio in consimílibus [[occ=feast|Solemnitátibus]][[occ=chap|Capítulis]]: ut sitis absolúti hic et ante tribúnal Dómini nostri Jesu Christi, habeatísque vitam ætérnam, et vivátis in sæcula sæculórum. Amen.',
     E['git'], 'Breviarium 1909, vol. 1, pp. 212*-213* (pdf 1518-1519)'),
-  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], B9(213), sh='Then he enjoins a penance, as he sees fit.')]),
- dict(id='gens', la='VI. Absolutio generalis sororibus danda in solemnibus festis et capitulis.', en='VI. The general absolution to be given to the sisters on solemn feasts and in Chapters', src=B9(213), lines=[
-  L('R', 'Dicto *Confíteor Deo.... et tibi Pater.*, etc., et *Misereátur vestri.*, etc., dicat Prælatus:', E['gdic'].replace('*I confess...', '*I confess to God....'), B9(213), sh='After the Confiteor (“et tibi Pater”) and “Misereátur vestri”, the Prelate says:'),
+  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], B9(213), sh='Afterwards he gives a penance, as he sees fit.')]),
+ dict(id='gens', la='VI. Absolutio generalis sororibus danda in solemnibus festis et capitulis.', en='VI. The general absolution to be given to the sisters on solemn feasts and in Chapters', src=B9(213), lines=CM(B9(213), NCM) + [
+  L('R', 'Dicto *Confíteor Deo.... et tibi Pater.*, etc., et *Misereátur vestri.*, etc., dicat Prælatus:', E['gdic'].replace('*I confess...', '*I confess to God....'), B9(213), sh='Then the Prelate says:'),
   L('F', 'Si tenémini áliquo vínculo excommunicatiónis et interdícti, in quantum se exténdunt grátiæ et privilégia Ordini nostro indúlta, mihi commíssa et vobis concéssa, ego absólvo vos, et restítuo vos sacrosánctis sacraméntis Ecclésiæ, communióni et unitáti '
          'fidélium. In nómine Patris, ✠ et Fílii, et Spíritus sancti. Amen.', E['gsis'], B9(213)),
-  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ, et Constitutiónum, et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta, et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula ' + MENSA +
-         ', et ab ómnibus áliis, de quibus consuévit fíeri absolútio in consimílibus Solemnitátibus, (vel Capítulis,) ut sitis absolútæ hic, et ante tribúnal Dómini nostri Jesu Christi, habeatísque vitam ætérnam, et vivátis in sæcula sæculórum. Amen.', E['git'], B9(213)),
-  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], B9(213), sh='Then he enjoins a penance, as he sees fit.')])]
+  MENSA(B9(213)),
+  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ, et Constitutiónum, et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta, et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula[[mensa=yes| et in mensa]], et ab ómnibus áliis, de quibus consuévit fíeri absolútio in consimílibus [[occ=feast|Solemnitátibus]][[occ=chap|Capítulis]], ut sitis absolútæ hic, et ante tribúnal Dómini nostri Jesu Christi, habeatísque vitam ætérnam, et vivátis in sæcula sæculórum. Amen.', E['git'], B9(213)),
+  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], B9(213), sh='Afterwards he gives a penance, as he sees fit.')])]
 IM = '[+Et ne nos indúcas in tentatiónem.]'
 FORM = [
  dict(id='frep', la='In reconciliatione, et in casu mortis repentinæ, vel alias imminentis.', en='In a reconciliation, and in the case of sudden death, or of death otherwise at hand', src=F3(121), book='Formularium 1913', lines=[
@@ -134,15 +152,16 @@ FORM = [
  dict(id='leo', la='Formula absolutionis generalis pro Regularibus, juxta decretum SS. D. N. Leonis Papæ XIII sub die VII. Julii M.DCCCLXXXII.', en='The formula of general absolution for Regulars, by the decree of our most holy Lord Pope Leo XIII of 7 July 1882', src=F3(67), book='Formularium 1913', lines=[
   L('R', 'Fratres et Sorores lucrantur Indulgentiam plenariam, si confessi et S. Communione refecti, adhibita sequenti formula a Superioribus Ordinis vel ab aliis Religiosis ab ipsis deputatis. (Sorores ab earum Confessario, vel ab alio Sacerdote, etiam non approbato ad '
          'earum confessiones audiendas, ab Ordinario tamen delegato) Absolutionem generalem acceperint et juxta mentem Summi Pontificis oraverint.', E['f1'], F3(67), after='(1) Cfr. Acta Capituli generalis an. M.DCCCCX., pag. 132. Decl. 38.', afteren='(1) See the Acts of the General Chapter of 1910, p. 132, Declaration 38.',
-    sh='A plenary indulgence for friars and sisters who, after confession and Communion, receive this absolution and pray for the Pope’s intentions.'),
+    sh='Friars and sisters gain a plenary indulgence if, after confession and Holy Communion, they receive this absolution and pray for the Pope’s intentions.[[grp=sisters| Sisters receive it from their confessor, or from another priest delegated by the Ordinary.]]'),
   L('R', 'Religiosi istam Absolutionem accipere possunt, etiam privatim, in pervigilio festorum, quibus est annexa, illi vero qui legitimo impedimento detinentur, a Superiore dignoscendo, quominus in die assignata illam recipere possint, uno ex septem diebus festum immediate '
-         'sequentibus.', E['f2'], F3(67, 68), sh='It may be received, even privately, on the eve of the feast; if one is lawfully hindered, within the seven days after it.'),
+         'sequentibus.', E['f2'], F3(67, 68), sh='It may be received, even privately, on the eve of the feast; by those who are lawfully hindered, on one of the seven days after it.'),
+  L('R', '-', '-', F3(68), x='short', fold='The days on which it is given', sh='Christmas, the Circumcision, the Epiphany, Easter, the Ascension, Pentecost, the Holy Trinity, Corpus Christi, the Sacred Heart; the Purification, Annunciation, Visitation, Assumption, Nativity, Presentation and Immaculate Conception of our Lady, and (added in 1917) the Rosary; Saints Peter and Paul, All Saints, St Dominic, St Thomas Aquinas, St Catherine of Siena, All Saints of the Order; each day of Holy Week, and the day on which the canonical visitation ends.'),
   L('R', 'Dies isti sunt: Nativitatis Domini, Circumcisionis, Epiphaniæ, Paschatis Resurrectionis, Ascensionis, Pentecostes, Sanctissimæ Trinitatis, Corporis Christi, Sacratissimi Cordis Jesu, Purificationis Beatæ Mariæ Virginis, Annuntiationis Beatæ Mariæ Virginis, '
          'Visitationis Beatæ Mariæ Virginis, Assumptionis Beatæ Mariæ Virginis, Nativitatis Beatæ Mariæ Virginis, Præsentationis Beatæ Mariæ Virginis, Immaculatæ Conceptionis Beatæ Mariæ Virginis, Sanctorum Apostolorum Petri et Pauli, Omnium Sanctorum, Sancti Patris '
          'Dominici, Sancti Thomæ Aquinatis, Sanctæ Catharinæ Senensis, Omnium Sanctorum Ordinis, Singulis diebus hebdomadæ sanctæ, Et die qua terminatur visitatio canonica, (Pius X, 12 Augusti 1908).', E['f3'], F3(68),
-    sh='The days: the great feasts of our Lord and of our Lady, Saints Peter and Paul, All Saints, St Dominic, St Thomas, St Catherine of Siena, All Saints of the Order, each day of Holy Week, and the last day of the canonical visitation.'),
-  L('R', 'Diebus notatis supra pag. 68 pro absolutione generali cum Indulgentia Plenaria addendus est dies festus SS. Rosarii B. M. V. ex concessione Benedicti XV f. r. sub die 11 Junii 1917.', E['f3b'], F3(131), sh='Added in 1917: the feast of the Rosary.',
-    note='From the appendix added to the book in 1919.'),
+    sh='', fold='The days on which it is given'),
+  L('R', 'Diebus notatis supra pag. 68 pro absolutione generali cum Indulgentia Plenaria addendus est dies festus SS. Rosarii B. M. V. ex concessione Benedicti XV f. r. sub die 11 Junii 1917.', E['f3b'], F3(131), sh='', fold='The days on which it is given', note='From the appendix added to the book in 1919.'),
+  L('R', '-', '-', F3(68), x='short', sh='The antiphon, versicles and prayers:'),
   L('T', 'Ne reminiscáris Dómine delícta nostra vel paréntum nostrórum, neque vindíctam sumas de peccátis nostris.', E['nerem'], F3(68), lab='Ant.'),
   L('T', 'Kyrie eléison. Christe eléison. Kyrie eléison.', 'Lord, have mercy. Christ, have mercy. Lord, have mercy.', F3(68)),
   L('T', 'Pater noster...', 'Our Father...', F3(69)),
@@ -155,39 +174,47 @@ FORM = [
   L('P', 'Exáudi, quæsumus Dómine, súpplicum preces, et confiténtium tibi parce peccátis: ut páriter nobis indulgéntiam tríbuas benígnus et pacem.', E['d2'], F3(69)),
   L('P', 'Ineffábilem nobis Dómine misericórdiam tuam cleménter osténde: ut simul nos et a peccátis ómnibus éxuas, et a pœnis, quas pro his merémur, erípias.', E['d3'], F3(69)),
   L('P', 'Deus, qui culpa offénderis, pœniténtia placáris; preces pópuli tui supplicántis propítius réspice, et flagélla tuæ iracúndiæ, quæ pro peccátis nostris merémur, avérte. Per Christum Dóminum nostrum.', E['d4'], F3(69)), L('A', 'Amen.', 'Amen.', F3(69)),
-  L('T', 'Confíteor.... Misereátur.... Absolutiónem....', '*I confess.... May almighty God have mercy.... Absolution....*', F3(69)),
+] + CM(F3(69), NCM.replace('The book prints only the first words of the Confiteor and of the Misereátur.', 'The book prints only “Confíteor.... Misereátur.... Absolutiónem....”.').replace('They stand here', 'The first two stand here'), who='The priest') + [
+  L('T', 'Absolutiónem et remissiónem ómnium peccatórum tríbuat vobis omnípotens et miséricors Dóminus. Amen.', 'May the almighty and merciful Lord grant you absolution and remission of all your sins. Amen.', 'Processionarium 1913, p. 165 (pdf 181)', help=1, note='The words are those of the Processionarium of 1913, p. 165, which has them for one person (“tibi”).'),
+  L('R', '-', '-', F3(70), x='short', sh='Then he gives the absolution:'),
   L('F', 'Dóminus noster Jesus Christus per mérita suæ sacratíssimæ Passiónis vos absólvat, et grátiam suam vobis infúndat. Et ego, auctoritáte ipsíus, et beatórum Apostolórum Petri et Pauli et Summórum Pontíficum Ordini nostro ac vobis concéssa et mihi in hac parte commíssa, '
          'absólvo vos ab omni vínculo excommunicatiónis majóris vel minóris, [[grp=friars|(suspensiónis)]] et interdícti, si quod forte incurrístis, et restítuo vos unióni et participatióni fidélium, necnon sacrosánctis Ecclésiæ Sacraméntis. Item eádem auctoritáte absólvo vos '
          'ab omni transgressióne votórum et régulæ, constitutiónum, ordinatiónum et admonitiónum majórum nostrórum, ab ómnibus pœniténtiis oblítis, seu étiam negléctis, concédens vobis remissiónem et indulgéntiam ómnium peccatórum, quibus contra Deum et próximum fragilitáte '
          'humána, ignorántia, vel malítia deliquístis, ac de quibus jam [[grp=friars,conv|conféssi]] [[grp=sisters|(vel conféssæ)]] estis. In nómine Patris ✠, et Fílii, et Spíritus sancti. Amen.', E['leo'], F3(70),
     fix='The book has no stop before “Item”.'),
-  L('R', '(Si detur Absolutio Sororibus vel solis Fratribus Conversis, omittatur vox *suspensiónis.*)', E['leo2'], F3(70), sh='For sisters, or for lay brothers only, “suspensiónis” is left out.')]),
+  L('R', '(Si detur Absolutio Sororibus vel solis Fratribus Conversis, omittatur vox *suspensiónis.*)', E['leo2'], F3(70), sh='')]),
  dict(id='elf', la='Formula absolutionis ante electionem canonicam et in aliis quibusdam rerum articulis fratribus impertiendæ.', en='The formula of absolution to be given to the friars before a canonical election and at certain other times', src=F3(71), book='Formularium 1913', lines=[
   L('R', 'Absolutionis generalis cum Indulgentia plenaria præcedentem formulam nonnisi in festivitatibus supra recensitis usurpare licitum est. Cum autem in diversis alterius modi casibus generalem Absolutionem Fratribus dare Præsides jubeantur, aut ab Ordinis ipso primordio '
          'consueverint, nempe ante canonicam electionem, cui Absolutio a censuris præmittenda est (1), in Capitulis generalibus et provincialibus (2) et in quibusdam aliis rerum articulis (3) hæc jugi usu firmata formula recitetur:', E['leo3'], F3(70, 71),
     after='(1) Constitut. Ord. Præd. Dist. ij. cap. ij. De elect. Prioris convent. Decl. vj n. 552. — (2) Ibid. Dist. ij. cap. ix. De solemni celebrat. Capituli n. 901. (3) Missali Ord. Præd. a Clemente IV. primum, deinde a Romanis Pontificibus pluries approbat., HUMBERTI Oper. de Vita regulari Ed. Berthier tom. ij. De officio Magistri Ord. pp. 186 et 187.',
-    afteren=E['leo4'], sh='The formula of Leo XIII is used only on the feasts listed. Before a canonical election, in Chapters, and at certain other times, this older formula of the Order is said:'),
-  L('R', 'Dicto a Fratribus *Confíteor.*, dicat qui præest: *Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat vos ad vitam ætérnam.*', E['e1'], F3(71), full=1),
-  L('R', 'Responso a Fratribus *Amen.*, subdat qui præest:', E['e2'], F3(71), sh='The friars answer “Amen”; the one who presides goes on:'),
+    afteren=E['leo4'], sh='This older formula of the Order is said before a canonical election, in Chapters, and at certain other times. (The formula with plenary indulgence is kept for its own feasts.)'),
+  ] + CM(F3(71), NCM.replace('of the Confiteor and of the Misereátur','of the Confiteor').replace('They stand here','The words stand here').replace('they are said','it is said'), 0) + [
+  L('R', '-', '-', F3(71), x='short', sh='The one who presides says:'),
+  L('T', 'Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat vos ad vitam ætérnam.', MISVE, F3(71), x='short'),
+  L('A', 'Amen.', 'Amen.', F3(71), x='short'),
+  L('R', 'Dicto a Fratribus *Confíteor.*, dicat qui præest: *Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat vos ad vitam ætérnam.*', E['e1'], F3(71), x='full', sh=''),
+  L('R', 'Responso a Fratribus *Amen.*, subdat qui præest:', E['e2'], F3(71), sh='Then he goes on:'),
   L('F', 'Si tenémini áliquo vínculo excommunicatiónis, suspensiónis et interdícti, in quantum se exténdunt grátiæ et privilégia Ordini nostro indúlta, mihi commíssa et vobis concéssa, ego absólvo vos, et restítuo vos sacrosánctis Sacraméntis Ecclésiæ, communióni et unitáti '
          'fidélium: In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.', E['gsi'], F3(71, 72)),
   L('F', 'Item eádem auctoritáte ego dispénso vobíscum super irregularitáte, (sive irregularitátibus,) si quam, (vel si quas) contraxístis, et habílito vos exsecutióni Ordinum et officiórum vestrórum.', E['e3'], F3(72)),
-  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ et Constitutiónum et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta; et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula (et in mensa), et ab '
+  L('R', '-', '-', F3(72), x='short', sh='[[mensa=yes|The words *et in mensa* are said only by the Master of the Order, the Vicar General, a Prior Provincial or his Vicar, the Vicar of a Congregation, or one who has express faculty from them.]]'),
+  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ et Constitutiónum et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta; et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula[[mensa=yes| (et in mensa)]], et ab '
          'ómnibus áliis, de quibus consuévit fíeri absolútio in consimílibus Solemnitátibus, (vel Capítulis) ut sitis absolúti hic, et ante tribúnal Dómini nostri Jesu Christi, habeatísque vitam ætérnam, et vivátis in sæcula sæculórum.', E['e4'], F3(72)),
   L('A', 'Amen.', 'Amen.', F3(72)),
   L('R', '(Verba *et in mensa,* nonnisi a Magistro Ordinis, aut a Vicario Generali Ordinis, aut a Priore Provinciali aut a Vicario Provinciali, aut a Vicario Congregationis aut ab eo qui expressam ab eis facultatem habuerit, dici possunt.)', E['e5'], F3(72),
-    sh='“Et in mensa” is said only by the Master of the Order, the Vicar General, the Provincial or his Vicar, the Vicar of a Congregation, or one who has express faculty from them.'),
-  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], F3(72), sh='Then he enjoins a penance, as he sees fit.')]),
- dict(id='els', la='Formula absolutionis ante electionem canonicam etc. sororibus impertiendæ.', en='The formula of absolution to be given to the sisters before a canonical election, etc.', src=F3(73), book='Formularium 1913', lines=[
-  L('R', 'Dicto *Confíteor.* et *Misereátur.*, ut supra, subdat qui præest:', E['s1'], F3(73), sh='After the Confiteor and “Misereátur vestri”, as above:'),
+    sh=''),
+  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], F3(72), sh='Afterwards he gives a penance, as he sees fit.')]),
+ dict(id='els', la='Formula absolutionis ante electionem canonicam etc. sororibus impertiendæ.', en='The formula of absolution to be given to the sisters before a canonical election, etc.', src=F3(73), book='Formularium 1913', lines=CM(F3(73), NCM, who='The one who presides') + [
+  L('R', 'Dicto *Confíteor.* et *Misereátur.*, ut supra, subdat qui præest:', E['s1'], F3(73), sh='Then he goes on:'),
   L('F', 'Si tenémini áliquo vínculo excommunicatiónis et interdícti, in quantum se exténdunt grátiæ et privilégia Ordini nostro indúlta, mihi commíssa et vobis concéssa, ego absólvo vos, et restítuo vos sacrosánctis Sacraméntis Ecclésiæ, communióni et unitáti fidélium. In '
          'nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.', E['gsis'], F3(73)),
-  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ et Constitutiónum et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta, et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula (et in mensa), et ab '
+  L('R', '-', '-', F3(72), x='short', sh='[[mensa=yes|The words *et in mensa* are said only by the Master of the Order, the Vicar General, a Prior Provincial or his Vicar, the Vicar of a Congregation, or one who has faculty from them, or by the one set over the sisters.]]'),
+  L('F', 'Item eádem auctoritáte absólvo vos ab omni transgressióne Régulæ et Constitutiónum et admonitiónum Majórum vestrórum, et ab omni pœniténtia oblíta et neglécta, et máxime a pœna, quæ debétur propter fractiónem siléntii inter duo Capítula[[mensa=yes| (et in mensa)]], et ab '
          'ómnibus áliis, de quibus consuévit fíeri absolútio in consimílibus Solemnitátibus (vel Capítulis): ut sitis absolútæ hic, et ante tribúnal Dómini nostri Jesu Christi, habeatísque vitam ætérnam, et vivátis in sæcula sæculórum.', E['e4'], F3(73)),
   L('A', 'Amen.', 'Amen.', F3(73)),
   L('R', '(Verba *et in mensa,* nonnisi a Magistro Ordinis, aut a Vicario Generali Ordinis, aut a Priore Provinciali, aut a Vicario Provinciali, aut a Vicario Congregationis, aut ab eo qui ab eis facultatem habuerit, aut a Sororum Præposito dici possunt.)', E['s2'], F3(73, 74),
-    sh='“Et in mensa” is said only by those named above, or by the one set over the Sisters.'),
-  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], F3(74), sh='Then he enjoins a penance, as he sees fit.')])]
+    sh=''),
+  L('R', 'Postea pœnitentiam injungat ad libitum suum.', E['gpen'], F3(74), sh='Afterwards he gives a penance, as he sees fit.')])]
 GROUP = lambda ps, g, gen=None: [dict(p, group=g) for p in ps]
 RITE = dict(id='penance', title=dict(la='Absolutiones', en='The Rite of Penance'), sub='The absolutions of the Order: in confession, in danger of death, in time of Jubilee; and the general absolutions.',
   who=None, several=0, name=0, sw=SW,
