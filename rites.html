@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dominican Rite — Other Sacraments + Rites</title>
+<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(sessionStorage.getItem('vt')){sessionStorage.removeItem('vt');document.write('<link rel="expect" href="#vt-ready" blocking="render">')}if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
+<script>/* the page's language (js/pagelang.js has the same rule): the reader's pick here, while Settings > Language is as it was then; otherwise Settings > Language */try{var S={tap:'la',both:'both',en:'en'},s=localStorage.getItem('enMode')||'tap';if(!S[s])s='tap';var m=/^(la|both|en)@(tap|both|en)$/.exec(localStorage.getItem('ritesLang')||'');document.documentElement.classList.add('rtl-'+(m&&m[2]===s?m[1]:S[s]))}catch(e){document.documentElement.classList.add('rtl-both')}</script>
+  <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <!-- the screen an iPhone or iPad shows while the app opens from the home screen (splash/) -->
+  <link rel="apple-touch-startup-image" href="splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1488x2266.png" media="(device-width: 744px) and (device-height: 1133px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1620x2160.png" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1640x2360.png" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-1668x2388.png" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="splash/splash-2048x2732.png" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dominican Rite">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F1EADD">
+    <style>
+    /* Other Sacraments + Rites (js/rites.js) */
+    .rt main { max-width: 1000px; }
+    .rt main h1 { margin: 0; font-size: 34px; line-height: 1.1; font-weight: 600; text-wrap: balance; }
+    .rt-h1en, .rt-h1la { display: block; }
+    .rt-h1la { font-weight: 400; font-style: italic; font-size: .56em; line-height: 1.3; color: var(--muted); margin-top: 5px; }
+    .rt-sub { color: var(--muted); font-size: 18px; line-height: 1.4; margin: 8px 0 0; max-width: 680px; }
+    .rt-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap; margin: 0 0 18px; }
+    .rt-back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-family: var(--caps); letter-spacing: .07em; font-size: 15px; color: var(--rubric); text-decoration: none; white-space: nowrap; }
+    .rt-back:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .rt .seg.pl-lang button { min-height: 40px; min-width: 52px; font-size: 13px; }
+    .rt-list { list-style: none; margin: 24px 0; padding: 0; max-width: 680px; border-top: 1px solid var(--line); }
+    .rt-list a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 4px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+    .rt-list a:hover b { color: var(--rubric); }
+    .rt-list b { display: block; font-weight: 600; font-size: 22px; line-height: 1.2; } .rt-list i { display: block; color: var(--muted); font-size: 16px; margin: 2px 0 4px; } .rt-list small { display: block; font-size: 15.5px; line-height: 1.35; color: var(--muted); }
+    .rt-list svg { flex: none; color: var(--muted); }
+    .rt-fac { max-width: 680px; margin: 0 0 12px; font-size: 16px; line-height: 1.45; color: var(--muted); }
+    .rt-edrow { display: flex; align-items: center; gap: 14px; margin: 20px 0 6px; }
+    .rt-ed { max-width: 680px; margin: 0 0 12px; font-size: 16px; line-height: 1.4; color: var(--ink); }
+    .rt-k { font-family: var(--caps); letter-spacing: .06em; font-size: 15px; color: var(--ink); }
+    .rt-seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--card, transparent); max-width: 100%; }
+    .rt-seg button { flex: 1 1 auto; min-height: 44px; min-width: 64px; padding: 6px 14px; border: 0; border-left: 1px solid var(--line); margin-left: -1px; background: none; color: var(--ink); font: inherit; font-size: 16px; line-height: 1.2; cursor: pointer; }
+    .rt-seg button[aria-checked="true"] { background: color-mix(in srgb, var(--rubric) 13%, transparent); color: var(--rubric); font-weight: 600; }
+    .rt-seg button:focus-visible, .rt summary:focus-visible, .rt-name input:focus-visible { outline: 2px solid var(--rubric); outline-offset: -2px; }
+    /* the choices, the contents: two quiet boxes that open */
+    .rt-opt, .rt-in { max-width: 680px; margin: 10px 0 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card, transparent); }
+    .rt details > summary { list-style: none; cursor: pointer; } .rt details > summary::-webkit-details-marker { display: none; }
+    .rt-opt > summary, .rt-in > summary, .rt-off > summary, .rt-ps > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 8px 14px; box-sizing: border-box; }
+    .rt-opt > summary::after, .rt-in > summary::after, .rt-off > summary::after, .rt-ps > summary::after { content: "›"; flex: none; font-size: 22px; line-height: 1; color: var(--rubric); transition: transform .15s; }
+    .rt-opt[open] > summary::after, .rt-in[open] > summary::after, .rt-off[open] > summary::after, .rt-ps[open] > summary::after { transform: rotate(90deg); }
+    .rt-opt > summary b, .rt-in > summary span { font-family: var(--caps); font-weight: 500; letter-spacing: .07em; font-size: 16px; color: var(--rubric); }
+    .rt-opt > summary small { display: block; font-size: 15.5px; line-height: 1.3; color: var(--muted); }
+    .rt-set { padding: 2px 14px 12px; border-top: 1px solid var(--line); }
+    .rt-row { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; padding: 9px 0; }
+    .rt-names { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 9px 0 4px; }
+    .rt-name label { display: block; font-size: 15px; color: var(--muted); margin: 0 0 3px; }
+    .rt-name input { width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 12px; font: inherit; font-size: 17px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; }
+    .rt-hint { margin: 6px 0; font-size: 15px; line-height: 1.4; color: var(--muted); max-width: 680px; }
+    .rt-in ol { list-style: none; margin: 0; padding: 2px 14px 8px; border-top: 1px solid var(--line); }
+    .rt-in a { display: flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; line-height: 1.25; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+    .rt-in li:last-child a { border-bottom: 0; } .rt-in a:hover { color: var(--rubric); } .rt-in li.off a { color: var(--muted); }
+    /* the text */
+    .rt-grp { margin: 44px 0 0; padding-top: 18px; border-top: 1px solid var(--line); font-family: var(--caps); letter-spacing: .08em; font-size: 15px; color: var(--muted); }
+    .rt-part, .rt-ps { scroll-margin-top: 14px; } .rt-part { margin: 34px 0 0; }
+    .rt-grp + .rt-part { margin-top: 10px; }
+    .rt .rt-t2 { margin: 0 0 12px; font-family: inherit; font-weight: 600; font-size: 23px; line-height: 1.2; letter-spacing: 0; color: var(--rubric); text-wrap: balance; max-width: 760px; }
+    .rt-t2.rt-two span { display: block; } .rt-t2.rt-two .rt-en { font-size: .82em; font-weight: 500; font-style: italic; color: var(--muted); margin-top: 3px; }
+    .rt #rites p { overflow-wrap: break-word; }
+    .rt-l { margin: 0 0 13px; }
+    .rt-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+    .rt .rt-pair p { margin: 0; font-size: 19px; line-height: 1.46; max-width: none; text-align: left; hyphens: manual; overflow-wrap: break-word; }
+    .rt .rt-pair .rt-en { color: var(--muted); }
+    .rt-m { color: var(--rubric); font-style: normal; }
+    .rt-x { color: var(--rubric); font-weight: 600; }
+    .rt-a { margin-top: -8px; }
+    .rt .rt-rub .rt-pair p, .rt #rites .rt-sh > summary { font-size: 17px; line-height: 1.42; color: var(--rubric); }
+    .rt .rt-rub .rt-pair .rt-en { font-style: italic; }
+    .rt .rb-inc { font-weight: 600; color: var(--ink); font-style: normal; }
+    .rt-sh > summary { display: flex; align-items: center; min-height: 32px; }
+    .rt-sh > summary > span > i { border-bottom: 1px dotted color-mix(in srgb, var(--rubric) 55%, transparent); }
+    .rt-sh[open] > .rt-pair { margin: 4px 0 6px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card, transparent); }
+    .rt .rt-f .rt-pair { border-left: 3px solid var(--rubric); padding: 2px 0 2px 14px; }
+    .rt .rt-f .rt-pair .rt-la { font-size: 21px; font-weight: 600; line-height: 1.42; }
+    .rt .rt-o .rt-pair p { font-family: var(--caps); letter-spacing: .05em; color: var(--rubric); font-size: 17px; margin-top: 12px; }
+    .rt .rt-h .rt-pair p { font-family: var(--caps); letter-spacing: .05em; font-size: 20px; margin-top: 18px; } .rt .rt-h2 .rt-pair p { font-family: var(--caps); letter-spacing: .06em; font-size: 17px; color: var(--rubric); margin-top: 6px; }
+    .rt-h2 { margin-bottom: 4px; }
+    .rt-help .rt-pair { background: color-mix(in srgb, var(--ink) 4%, transparent); border-radius: 10px; padding: 10px 12px; }
+    .rt-add { color: var(--muted); } .rt-n { border-bottom: 1px solid var(--rubric); }
+    .rt-cs.off { opacity: .5; } .rt-cs.off.cut { text-decoration: line-through; }
+    .rt-pg { font-family: var(--serif); font-size: 14px; font-style: normal; font-weight: 400; letter-spacing: 0; color: var(--muted); white-space: nowrap; margin-left: .35em; } html.rtl-both .rt-pair .rt-en .rt-pg { display: none; }
+    .rt-help .rt-pg { display: block; white-space: normal; margin: 4px 0 0; }
+    .rt .rt-note { margin: 5px 0 0; font-size: 15px; line-height: 1.4; color: var(--muted); max-width: 680px; padding-left: 10px; border-left: 2px solid var(--line); }
+    .rt-cite { font-size: .84em; color: var(--muted); font-style: normal; } .rt .rt-go { margin: 2px 0 0; } .rt-go a { display: inline-flex; align-items: center; min-height: 40px; }
+    .rt-off, .rt-ps { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 14px; }
+    .rt-off { border-style: dashed; }
+    .rt-off > summary, .rt-off > summary small, .rt-ps > summary small { font-size: 16px; color: var(--muted); line-height: 1.3; } .rt-off > summary b, .rt-ps > summary b { display: block; font-weight: 600; font-size: 18px; color: var(--ink); } .rt-ps > summary small { display: block; }
+    .rt-off[open], .rt-ps[open] { padding-bottom: 8px; } .rt-off[open] > *:not(summary), .rt-ps[open] > *:not(summary) { margin-left: 14px; margin-right: 14px; }
+    .rt-psalm { margin-top: 10px; } .rt .rt-psalm h4 { margin: 16px 0 6px; font-family: var(--caps); font-weight: 500; letter-spacing: .06em; font-size: 18px; color: var(--rubric); } .rt-psalm h4 small { color: var(--muted); font-size: 14px; letter-spacing: 0; font-family: var(--serif); }
+    .rt-psalm .rt-pair { margin: 0 0 6px; }
+    .rt-foot { margin: 48px 0 0; padding-top: 14px; border-top: 1px solid var(--line); max-width: 680px; } .rt .rt-foot p, .rt-caer { font-size: 15.5px; line-height: 1.45; color: var(--muted); margin: 0 0 8px; max-width: 680px; } .rt-caer { margin-top: 30px; }
+    /* one language: one measure */
+    html.rtl-la .rt-pair > .rt-en, html.rtl-en .rt-pair > .rt-la, html.rtl-la .rt-t2 .rt-en, html.rtl-en .rt-t2 .rt-la { display: none; }
+    html.rtl-la .rt-pair, html.rtl-en .rt-pair { grid-template-columns: minmax(0, 680px); }
+    html.rtl-en .rt .rt-pair .rt-en { color: var(--ink); } html.rtl-en .rt .rt-rub .rt-pair .rt-en, html.rtl-en .rt .rt-o .rt-pair .rt-en { color: var(--rubric); } html.rtl-en .rt .rt-f .rt-pair .rt-en { font-size: 21px; font-weight: 600; }
+    html.rtl-en .rt-t2.rt-two .rt-en { font-size: 1em; font-weight: 600; font-style: normal; color: inherit; margin: 0; }
+    @media (max-width: 760px) {
+      .rt main h1 { font-size: 28px; } .rt-pair { grid-template-columns: minmax(0, 1fr); } .rt .rt-pair p { font-size: 20px; } .rt .rt-pair .rt-en { font-size: 17px; margin-top: 2px; } html.rtl-en .rt .rt-pair .rt-en { font-size: 20px; }
+      .rt .rt-rub .rt-pair p { font-size: 17px; } .rt .rt-f .rt-pair .rt-la { font-size: 22px; } .rt-row { align-items: flex-start; flex-direction: column; } .rt-row .rt-seg { width: 100%; } .rt-names { grid-template-columns: 1fr; }
+      .rt-sh > summary { min-height: 40px; } .rt-part { margin-top: 28px; } .rt-part, .rt-ps { scroll-margin-top: 84px; }
+    }
+    @media print { .rt-bar, .rt-opt, .rt-in, .rt-edrow { display: none !important; } .rt-l, .rt-pair { break-inside: avoid; } }
+  </style>
+
+</head>
+
+<body class="rt shell pg-rites">
+<header class="top hide-print">
+  <div class="top-in">
+    <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
+      <span class="t1">Dominican Rite</span></a>
+    <nav class="nav" aria-label="Main"><a href="./">Mass</a><a href="office.html">Office</a><a href="rites.html" aria-current="page">Rites</a><a href="library.html">Library</a></nav>
+    <div class="top-tools"></div>
+  </div>
+</header>
+<div class="content"><div class="inner">
+  <main id="rites">
+    <h1>Other Sacraments + Rites</h1>
+    <noscript><p>This page needs JavaScript to show the rites.</p></noscript>
+  </main>
+</div></div>
+<script src="js/ui.js"></script>
+<script src="js/ask.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/pagelang.js"></script>
+<script src="js/rites.js"></script>
+</body>
+</html>

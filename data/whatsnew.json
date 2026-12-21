@@ -1,31 +1,23 @@
 {
- "id": "2026-12-13",
+ "id": "2026-12-21",
  "title": "What’s new",
- "week": "The week of 14 December 2026",
+ "week": "The week of 21 December 2026",
  "items": [
   {
-   "t": "The 1954 Office from its own Breviary",
-   "d": "417 of the 426 days now come word for word from the Dominican Breviary of 1924, each piece citing its page, among them All Souls, the Sundays of Advent and the octave of the Immaculate Conception."
+   "t": "Emergency absolution",
+   "d": "The red cross in the sidebar, at the top on a phone: in danger of death, the Order’s shortest forms of absolution and anointing, the blessing of the dying, baptism, and sorrow for sin."
   },
   {
-   "t": "The 1909 Office nearly whole",
-   "d": "The Friday feasts of the Passion, St Joseph’s Patronage, St Michael, the Rosary, the Sacred Heart and All Souls are built from the 1909 Breviary, and the Martyrology of 1890 is read at Prime."
+   "t": "Other Sacraments + Rites",
+   "d": "A new page with the Dominican rite of Penance and the Anointing of a sick friar, each from two editions of the Order’s books, in Latin and English. The habit, the professions and burial come next."
   },
   {
-   "t": "The rubrics of the Breviary",
-   "d": "The general rubrics of both Breviaries, 1909 and 1924, are in the Library, every section read from the page, in Latin and English, with the two tables of occurrence and concurrence."
+   "t": "Christmas, checked rubric by rubric",
+   "d": "Both Offices from 21 December to 13 January corrected by their own Breviaries: Compline and the Hours of great feasts, Christmas Eve and Christmas Day, the octave days and the Epiphany."
   },
   {
-   "t": "Rubrics one tap away",
-   "d": "In the Office, a rubric cited by its § opens that very paragraph of the rubrics."
-  },
-  {
-   "t": "The Cæremoniale for the Office",
-   "d": "The articles of the Cæremoniale of 1869 on the Office in choir are in the Library, in Latin and English."
-  },
-  {
-   "t": "More of the Office in chant",
-   "d": "More antiphons and responsories with their notes from the Antiphonary of 1862, each checked by eye against the page."
+   "t": "Better English in the Office",
+   "d": "About 4,400 lines now stand beside the right Latin."
   }
  ]
 }

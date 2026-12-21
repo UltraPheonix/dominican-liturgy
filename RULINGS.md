@@ -131,3 +131,9 @@
 - Purissimi Cordis B.M.V. (Saturday after the Sacred Heart) is kept, beside 22 August.
 - Within the octave of the Sacred Heart the Feast's lessons are repeated, with a note.
 - Obvious misprints of the 1924 book are corrected with a note, where the 1909 or 1962 Breviary or the Vulgate prints the right word.
+
+## 21 Dec 2026 (Joseph): the whole-site check, the rites, the emergency page
+- "The rubrics, both in the general instruction and the daily particular rubrics, need to be followed for each perfectly." "Make sure that the 1909 rubrics are used for 1909 and 1924 for 1924, do not mix them up at all."
+- 1909, "Mutanda et addenda" (vol. 1 pdf 1560) is followed: Holy Name on the first Sunday after the octave of the Epiphany, B. Francis de Capillas 15 Jan, the Apparition 11 Feb, the Espousals 20 Feb. This replaces the ruling of 12 Dec 2026.
+- Other Sacraments + Rites: its own page in the main menu, a sixth tab "Rites" on a phone; two editions with a switch; the name, friar or sister, one or several; chant and booklets after the texts; the English goes live marked as an AI translation.
+- Emergency absolution: a button in the sidebar as it is (on a phone the red cross at the top), no bar at the top of the page. "use dominican"; "you can use the roman baptism formula for emergencies"; "Traditional stuff only".

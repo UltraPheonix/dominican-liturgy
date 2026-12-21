@@ -43,6 +43,12 @@
   var sbtn = el('button', {type: 'button', class: 'srch-btn', 'aria-label': 'Search', title: 'Search (Ctrl K)'});
   sbtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="srch-l">Search</span><kbd>⌘K</kbd>';
   if (tools) tools.insertBefore(sbtn, tools.firstChild);
+  // Emergency absolution: a button in the sidebar of every page; on a phone, which has no sidebar, the red cross beside Search (Joseph, 21 Dec 2026)
+  if (tools && path !== 'emergency.html') {
+    var emx = el('a', {class: 'em-cross', href: 'emergency.html', 'aria-label': 'Emergency absolution', title: 'Emergency absolution'});
+    emx.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#B3261E"/><path fill="#fff" d="M10.300 5.500h3.400v4.800h4.800v3.400h-4.800v4.800h-3.400v-4.800H5.500v-3.400h4.800z"/></svg><span>Emergency</span>';
+    tools.insertBefore(emx, tools.firstChild);
+  }
   var dlg = el('div', {class: 'srch hide-print', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Search', hidden: ''});
   var inp = el('input', {type: 'text', enterkeyhint: 'search', placeholder: window.innerWidth < 500 ? 'Ask: “Vespers tonight”…' : 'Ask: “booklets for Sunday”, “Vespers tonight”…', 'aria-label': 'Search the site', autocomplete: 'off', spellcheck: 'false'});
   var res = el('div', {class: 'srch-res', role: 'listbox'});
@@ -67,8 +73,9 @@
         [['Matutinum', 'Matins'], ['Laudes', 'Lauds'], ['Prima', 'Prime'], ['Tertia', 'Terce'], ['Sexta', 'Sext'], ['Nona', 'None'], ['Vespera', 'Vespers'], ['Completorium', 'Compline']].forEach(function (h) {
           rows.push(['Hour', h[1], h[0] + ' · the Office of today', 'office.html#' + h[0]]);
         });
+        rows.push(['Page', 'Emergency absolution', 'in danger of death: absolution, baptism, anointing, the blessing of the dying, sorrow for sin', 'emergency.html']);
         rows.push(['Page', 'Library', 'every chant, the psalm tones, the rubrics, the Cæremoniale', 'library.html'], ['Page', 'Booklets', 'print the choir, priest, people and readings booklets', 'booklet.html'],
-          ['Page', 'Daily Ordo', 'the day in short: the Mass, Gloria, Credo, Preface, commemorations; a week to print', 'ordo.html'], ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Holy Week set', 'the whole week in one printed booklet: choir, priest, people, readings', 'holyweek-set.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
+          ['Page', 'Daily Ordo', 'the day in short: the Mass, Gloria, Credo, Preface, commemorations; a week to print', 'ordo.html'], ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Other Sacraments + Rites', 'the Dominican rites of Penance and of the Anointing of the sick', 'rites.html'], ['Page', 'The Rite of Penance', 'absolution, confession, in danger of death, Jubilee; the general absolutions', 'rites.html#penance'], ['Page', 'The Anointing of a Sick Friar', 'Extreme Unction, last rites, the apostolic blessing at the hour of death; for a friar or a sister', 'rites.html#anointing'], ['Page', 'Holy Week set', 'the whole week in one printed booklet: choir, priest, people, readings', 'holyweek-set.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
         for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'in any of the psalm tones', 'psalms.html#ps=' + pn]);
         [['232', 'Magnificat'], ['231', 'Benedictus'], ['233', 'Nunc dimittis']].forEach(function (c) { rows.push(['Psalm tone', c[1], 'the canticle in any of the psalm tones', 'psalms.html#ps=' + c[0]]); });
         ok(rows);
@@ -299,7 +306,7 @@
   (function () {
     var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
     var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
-      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
+      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'rites.html': 'Rites', 'emergency.html': 'Emergency', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
     var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
     var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
