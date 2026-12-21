@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 21 Dec 2026, v611. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
+Last updated: 21 Dec 2026, v612. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -70,7 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
-- v611 (21 Dec): rites page rebuilt (Joseph: "the rites should build themselves based on the options"): four tabs (Confession, General absolution, Anointing, Blessing of the dying); the choices are a plain Settings panel, beside the text on a computer and a sheet on a phone (js/rites.js settings(), row(); a first form as one sentence was refused by Joseph); build() puts together only what is said in the case chosen, nothing struck out or folded; Print or save as PDF, this rite or all the rites (print(), #rtPrint, A4). 284 combinations of the choices tested: no stray mark, no empty line. Old addresses (#penance-mortis) still open.
+- v611 (21 Dec): rites page rebuilt (Joseph: "the rites should build themselves based on the options"): four tabs (Confession, General absolution, Anointing, Blessing of the dying); the choices are a plain Settings panel behind the Settings button (v612, Joseph: "in a button, not always there"), under the button on a computer and a sheet on a phone (js/rites.js settings(), row(); a first form as one sentence was refused by Joseph); build() puts together only what is said in the case chosen, nothing struck out or folded; Print or save as PDF, this rite or all the rites (print(), #rtPrint, A4). 284 combinations of the choices tested: no stray mark, no empty line. Old addresses (#penance-mortis) still open.
 - check54 and two identical rebuilds run on the 24 days 21 Dec to 13 Jan of the 1954 Office (21 Dec, 22:20): check54 only EN-LATIN before finishing; all 24 days byte-identical on the second build.
 - **FIRST NEXT TIME (found 21 Dec, 22:20): v607 and v608 went live without two parts of the gate (RULES § 3): check54 and the two byte-identical rebuilds.** Run on the Christmas days that night (results: /tmp/rb on that machine, and the entry above this one when written); still to run on every other day those pushes changed, and the rebuild on the 1909. A push is not made again without all four.
 - v610 (21 Dec): the Office page marks its AI English (about 15,800 of the 17,600 filed English lines are AI or adapted by AI; until now nothing on the page said so): a line under the head when the English is shown, and at the foot. TODO: mark each AI line itself.

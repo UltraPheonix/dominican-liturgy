@@ -1,7 +1,7 @@
 /* Other Sacraments + Rites (rites.html), asked for by Joseph on 21 Dec 2026: the rites of the Order outside the Mass and the Office, from the Order's own
    books, in Latin and English. The texts are data/rites/*.json, built by tools/rites/build.py; nothing of a rite is written here.
    - Each rite has its own tab (rites.html#anointing; #anointing-un opens it at a section).
-   - The choices are a plain panel of settings, beside the text on a computer and a sheet on a phone. The rite builds itself from them (Joseph, 21 Dec: "the rites should build themselves based on the options"): only what is said and done in the case chosen stands on the page;
+   - The choices are a plain panel of settings behind the Settings button: it opens under the button on a computer, as a sheet on a phone. The rite builds itself from them (Joseph, 21 Dec: "the rites should build themselves based on the options"): only what is said and done in the case chosen stands on the page;
      nothing is struck out or folded away as "not chosen".
    - Two editions, never mixed. A word that changes is {friar|sister|friars|sisters} in the data; [[choice=value|words]] stand only in that case.
    - Rubrics short (one paragraph in English, a tap opens the whole rubric) or in full. Print or save as PDF: this rite, or all of them. All choices stay on the device. */
@@ -153,7 +153,7 @@
     return w;
   }
 
-  // ---- the settings: one row for each choice, plain buttons (Joseph, 21 Dec: "just give a simple settings view"); beside the text on a computer, a sheet on a phone
+  // ---- the settings: one row for each choice, plain buttons (Joseph, 21 Dec: "just give a simple settings view"; "in a button, not always there")
   var open = false;
   function row(id, label, opts, dflt) {
     var v = S[id]; if (!opts.some(function (x) { return x[0] === v; })) v = S[id] = dflt || opts[0][0];
@@ -209,10 +209,10 @@
     box.appendChild(nav);
     box.appendChild(el('header', {class: 'rt-head'}, [el('h1', {html: '<span>' + esc(sis ? 'The Anointing of a Sick Sister' : t.en) + '</span><span class="rt-h1la" lang="la">' + esc(t.la) + '</span>'})]));
     var sb = el('button', {type: 'button', class: 'rt-setbtn', 'aria-expanded': open ? 'true' : 'false', html: '<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.600" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="8" cy="17" r="2.600" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>Settings'}); sb.addEventListener('click', function () { sheetOpen(!open); });
-    box.appendChild(el('div', {class: 'rt-act hide-print'}, [sb, printBtn()]));
     var done = el('button', {type: 'button', class: 'rt-done', text: 'Done'}); done.addEventListener('click', function () { sheetOpen(false); });
     var back = el('div', {class: 'rt-back hide-print'}); back.addEventListener('click', function () { sheetOpen(false); });
-    var side = el('aside', {class: 'rt-side hide-print', 'aria-label': 'Settings of this rite'}, [el('div', {class: 'rt-sideh'}, [el('h2', {text: 'Settings'}), printBtn(), done]), set]);
+    var side = el('aside', {class: 'rt-side hide-print', 'aria-label': 'Settings of this rite'}, [el('div', {class: 'rt-sideh'}, [el('h2', {text: 'Settings'}), done]), set]);
+    box.appendChild(el('div', {class: 'rt-act hide-print'}, [sb, printBtn(), back, side]));
     var tx = build(c), secs = tx.querySelectorAll('.rt-part'), main = el('div', {class: 'rt-main'});
     if (secs.length > 2) {
       var j = el('nav', {class: 'rt-jump hide-print', 'aria-label': 'Parts of this rite'});
@@ -220,7 +220,7 @@
     }
     main.appendChild(el('p', {class: 'rt-hint hide-print', html: (S.rub === 'short' ? 'Tap a red line for the whole rubric. ' : '') + '<span class="rt-ai">The English is an unofficial AI translation.</span>' + (t.file === 'anointing' && (S.who === 'mm' || S.who === 'ff') ? ' ' + esc(r.sevnote) : '')}));
     main.appendChild(tx); main.appendChild(foot(t, r, E));
-    box.appendChild(el('div', {class: 'rt-cols'}, [main, back, side])); side.scrollTop = sy;
+    box.appendChild(main); side.scrollTop = sy;
     d.title = 'Dominican Rite — ' + t.en;
     if (keep) window.scrollTo(0, y); spy();
   }
