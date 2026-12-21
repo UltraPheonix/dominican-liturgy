@@ -1,0 +1,58 @@
+POSITION
+('2026-11-01', 'Vespera', 2, 3, 'Memoria Dominicæ', 'L')
+('2027-03-25', 'Laudes', 1, 1, 'Oratio', 'S')
+('2027-03-25', 'Vespera', 2, 2, 'Oratio', 'S')
+('2027-03-26', 'Laudes', 1, 1, 'Oratio', 'S')
+('2027-03-26', 'Vespera', 1, 1, 'Oratio', 'S')
+('2027-03-27', 'Laudes', 1, 1, 'Oratio', 'S')
+('2027-03-27', 'Vespera', 2, 2, 'Oratio', 'S')
+('2027-08-18', 'Laudes', 2, 3, 'Memoria de Octava Assumptionis B. Mariæ V.', 'L')
+('2027-08-22', 'Laudes', 3, 4, 'Memoria diei Octavæ Assumptionis B. Mariæ V.', 'L')
+CONSIST
+e in templo gloriae tuae praesentari mereamur {'T+eiusdem': (8, [('2026-11-20', 'Vespera'), ('2026-11-21', 'Laudes'), ('2026-11-21', 'Tertia')]), 'T': (1, [('2026-11-21', 'Vespera')])}
+ereamur protegente eripi te liberante salvari {'VI': (36, [('2026-11-29', 'Laudes'), ('2026-11-29', 'Tertia'), ('2026-11-29', 'Sexta')]), 'T': (1, [('2027-03-01', 'Vespera')])}
+erris intercessorem habere mereamur in caelis {'T': (61, [('2026-12-03', 'Vespera'), ('2026-12-04', 'Laudes'), ('2026-12-04', 'Tertia')]), 'VI': (30, [('2027-04-13', 'Vespera'), ('2027-04-14', 'Laudes'), ('2027-04-14', 'Tertia')])}
+da nobis quaesumus domine imitari quod colimus ut discamus e {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': (14, [('2026-12-25', 'Vespera'), ('2026-12-26', 'Laudes'), ('2026-12-26', 'Tertia')]), '? qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum.': (11, [('2026-12-29', 'Laudes'), ('2026-12-29', 'Vespera'), ('2026-12-30', 'Laudes')])}
+deus qui salutis aeternae beatae mariae virginitate fecunda  {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': (11, [('2027-01-02', 'Laudes'), ('2027-01-04', 'Laudes'), ('2027-01-04', 'Vespera')]), '? Christum Dóminum nostrum.': (2, [('2027-01-16', 'Laudes'), ('2027-01-30', 'Laudes')])}
+ non obtinet eius nobis intercessione donetur {'VI': (6, [('2027-03-18', 'Vespera'), ('2027-03-19', 'Laudes'), ('2027-03-19', 'Tertia')]), 'T': (5, [('2027-09-21', 'Laudes'), ('2027-09-21', 'Tertia'), ('2027-09-21', 'Sexta')])}
+ recolentes secundum cor tuum vivere valeamus {'T': (1, [('2027-06-04', 'Vespera')]), 'T+eiusdem': (11, [('2027-06-05', 'Laudes'), ('2027-06-05', 'Tertia'), ('2027-06-05', 'Sexta')])}
+spes nostra domine qui beatae catharinae cor teipso plenum c {'?NONE:obis fixus fuit in cruce: Christus Dóminus noster.': (2, [('2027-09-03', 'Vespera'), ('2027-09-04', 'Vespera')]), '? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': (4, [('2027-09-04', 'Laudes'), ('2027-09-04', 'Tertia'), ('2027-09-04', 'Sexta')])}
+BOOK
+NOTFOUND liberati ad caelestem patriam perducamur {'T': [('2026-11-19', 'Vespera')]}
+DIFF in templo gloriae tuae praesentari mereamur | site T+eiusdem | book {'T'} [('2026-11-20', 'Vespera'), ('2026-11-21', 'Laudes'), ('2026-11-21', 'Tertia'), ('2026-11-21', 'Sexta')] 8
+SPEC deus qui nos redemptionis nostrae annua exspectatione laetif {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 8}
+SPEC deus qui nos redemptionis nostrae annua expectatione laetifi {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 2}
+SPEC da nobis quaesumus domine imitari quod colimus ut discamus e {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 14, '? qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum.': 11}
+SPEC deus qui salutis aeternae beatae mariae virginitate fecunda  {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 11, '? Christum Dóminum nostrum.': 2}
+NOTFOUND salutaris paenitentiae restaurare possimus {'T': [('2027-01-18', 'Vespera')]}
+NOTFOUND quaerere tibique soli servire valeamus {'T': [('2027-01-30', 'Vespera')]}
+NOTFOUND ab ecclesia tua cunctam repelle nequitiam {'T': [('2027-02-16', 'Vespera')]}
+NOTFOUND circa nos pietatis semper viscera sentiamus {'T': [('2027-02-23', 'Vespera')]}
+NOTFOUND inveniantur stabiles et in opere efficaces {'T': [('2027-02-24', 'Vespera')]}
+NOTFOUND virtutis mereatur protectione defendi {'T': [('2027-02-26', 'Vespera')]}
+NOTFOUND propitiationis continuum praestent auxilium {'T': [('2027-03-09', 'Laudes')]}
+NOTFOUND semitam mandatorum tuorum semper curramus {'T': [('2027-03-09', 'Vespera')]}
+NOTFOUND laborantem propitius respirare concede {'T': [('2027-03-09', 'Vespera')]}
+NOTFOUND mitigatis facilius caelestia capiamus {'T': [('2027-03-11', 'Laudes')]}
+NOTFOUND indulgentiam propitius largire culparum {'T': [('2027-03-15', 'Laudes')]}
+NOTFOUND et capaces sanctae novitatis efficiat {'T': [('2027-03-23', 'Vespera')]}
+SPEC respice quaesumus domine super hanc familiam tuam pro qua do {'?NONE:nibus tradi nocéntium, et crucis subíre torméntum.': 19}
+SPEC sancta maria et omnes sancti intercedant pro nobis ad dominu {'? qui vivit et regnat per ómnia sæcula sæculórum.': 3}
+SPEC non subiungatur fidelium neque pater noster neque salve regi {'?NONE: Fidélium, neque Pater noster, neque Salve Regína.': 1}
+SPEC deus qui gentium multitudinem mira beati vincentii confessor {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 6}
+NOTFOUND tuorum participes efficiamur et gloriae {'VI': [('2027-04-26', 'Vespera')]}
+NOTFOUND cuncta se per eam impetrasse laetetur {'VI': [('2027-05-30', 'Vespera')]}
+NOTFOUND quoque satisfactionis exhibeamus officium {'E': [('2027-06-03', 'Vespera')]}
+NOTFOUND secundum cor tuum vivere valeamus {'T': [('2027-06-04', 'Vespera')], 'T+eiusdem': [('2027-06-05', 'Laudes')]}
+NOTFOUND semitam mandatorum tuorum semper curramus {'T': [('2027-06-11', 'Vespera')]}
+SPEC praesta quaesumus omnipotens deus ut familia tua per viam sa {'? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 1}
+NOTFOUND meritis aeternitatis gloriam consequamur {'VI': [('2027-07-05', 'Vespera')]}
+NOTFOUND nostrae subsidium dignanter exoret {'T': [('2027-07-26', 'Vespera')]}
+NOTFOUND et multiplici nos suffragio consoletur {'T': [('2027-08-01', 'Laudes')]}
+NOTFOUND regno perfrui cum ipso mereamur in caelis {'T': [('2027-08-17', 'Vespera')]}
+NOTFOUND sectantes praemia consequamur aeterna {'E': [('2027-09-02', 'Vespera')]}
+SPEC spes nostra domine qui beatae catharinae cor teipso plenum c {'?NONE:obis fixus fuit in cruce: Christus Dóminus noster.': 2, '? qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia ': 4}
+NOTFOUND incensi in tua dilectione semper vivamus {'T': [('2027-09-19', 'Vespera')]}
+NOTFOUND et mandatis tuis iugiter inhaerere {'T': [('2027-10-10', 'Vespera')]}
+NOTFOUND eius suavissimo subdantur imperio {'TV': [('2027-10-30', 'Vespera')]}
+421 26

@@ -1,0 +1,5 @@
+[{"url":"rites.html#anointing","out":"s_a1","do":["scrollTo(0,640)"]},
+ {"url":"rites.html#anointing","out":"s_a2","do":["document.querySelector('.rt-opt').open=true","document.querySelector('.rt-seg[aria-label=\"For a\"] [data-v=f]').click()","document.querySelector('.rt-opt').scrollIntoView()"]},
+ {"url":"rites.html#anointing-un","out":"s_a3"},
+ {"url":"rites.html","out":"s_h1300","size":[1300,900]},
+ {"url":"rites.html#anointing-in","out":"s_a1300","size":[1300,900]}]

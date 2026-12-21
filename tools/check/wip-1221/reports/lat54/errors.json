@@ -1,0 +1,535 @@
+[
+ {
+  "la_id": "d5eb8c40aa",
+  "first_place": [
+   "2027-09-25",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-09-25 Matutinum"
+  ],
+  "site": "in número totíus sanctitátis",
+  "should_be": "innúmera totíus sanctitátis",
+  "pdf_page": 1703,
+  "certainty": "CONFIRMED",
+  "severity": "A"
+ },
+ {
+  "la_id": "507f103de4",
+  "first_place": [
+   "2026-12-08",
+   "Tertia"
+  ],
+  "places": 11,
+  "dates": [
+   "2026-12-08 Tertia",
+   "2026-12-09 Tertia",
+   "2026-12-10 Tertia",
+   "2026-12-12 Tertia",
+   "2026-12-14 Tertia",
+   "2026-12-15 Tertia",
+   "2027-12-08 Tertia",
+   "2027-12-09 Tertia",
+   "2027-12-10 Tertia",
+   "2027-12-14 Tertia",
+   "2027-12-15 Tertia"
+  ],
+  "site": "Non dum erant abyssi",
+  "should_be": "Nondum erant abyssi",
+  "pdf_page": 1064,
+  "certainty": "CONFIRMED",
+  "severity": "A"
+ },
+ {
+  "la_id": "67c5d55208",
+  "first_place": [
+   "2026-11-14",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2026-11-14 Matutinum"
+  ],
+  "site": "quos cúmque morbos",
+  "should_be": "quoscúmque morbos",
+  "pdf_page": 1862,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "29cd2494d6",
+  "first_place": [
+   "2027-10-14",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-10-14 Matutinum"
+  ],
+  "site": "Ejúsdem pietáti fuit",
+  "should_be": "Ejúsdem pietátis fuit",
+  "pdf_page": 1773,
+  "certainty": "CONFIRMED",
+  "severity": "A"
+ },
+ {
+  "la_id": "fb4bc2edad",
+  "first_place": [
+   "2027-06-08",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-06-08 Matutinum"
+  ],
+  "site": "immolásset víctima,",
+  "should_be": "immolásset víctimam,",
+  "pdf_page": 830,
+  "certainty": "CONFIRMED",
+  "severity": "A"
+ },
+ {
+  "la_id": [
+   "2b165733f4",
+   "495d5215f5"
+  ],
+  "first_place": [
+   "2027-02-28",
+   "Matutinum"
+  ],
+  "places": 3,
+  "dates": [
+   "2027-02-28 Matutinum",
+   "2027-03-01 Matutinum",
+   "2027-03-04 Matutinum"
+  ],
+  "site": "Congregatis autem cunctis",
+  "should_be": "Congregátis autem cunctis",
+  "pdf_page": 567,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": [
+   "4502d26dd4",
+   "7d8bde9715",
+   "991b56d165"
+  ],
+  "first_place": [
+   "2026-11-09",
+   "Matutinum"
+  ],
+  "places": 5,
+  "dates": [
+   "2026-11-09 Matutinum",
+   "2026-11-18 Matutinum",
+   "2027-04-23 Matutinum",
+   "2027-11-09 Matutinum",
+   "2027-11-18 Matutinum"
+  ],
+  "site": "sicut crystallum. Et",
+  "should_be": "sicut crystállum. Et",
+  "pdf_page": 1867,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": [
+   "37570f1d6a",
+   "4a00cce9e8"
+  ],
+  "first_place": [
+   "2027-04-25",
+   "Matutinum"
+  ],
+  "places": 2,
+  "dates": [
+   "2027-04-25 Matutinum",
+   "2027-05-23 Matutinum"
+  ],
+  "site": "símile crystalló:",
+  "should_be": "símile crystállo:",
+  "pdf_page": 1319,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "b8a84bd4ce",
+  "first_place": [
+   "2027-07-22",
+   "Laudes"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-07-22 Laudes"
+  ],
+  "site": "Gemmaque lucet",
+  "should_be": "Gémmaque lucet",
+  "pdf_page": 1519,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "9789cbdcd1",
+  "first_place": [
+   "2027-07-16",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-07-16 Matutinum"
+  ],
+  "site": "præscriptas frequentárunt",
+  "should_be": "præscríptas frequentárunt",
+  "pdf_page": 1503,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "60bb492d3a",
+  "first_place": [
+   "2027-05-16",
+   "Tertia"
+  ],
+  "places": 7,
+  "dates": [
+   "2027-05-16 Tertia",
+   "2027-05-17 Tertia",
+   "2027-05-18 Tertia",
+   "2027-05-19 Tertia",
+   "2027-05-20 Tertia",
+   "2027-05-21 Tertia",
+   "2027-05-22 Tertia"
+  ],
+  "site": "scíamus da Patrem",
+  "should_be": "sciámus da Patrem",
+  "pdf_page": 766,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "7c06c006a8",
+  "first_place": [
+   "2027-09-02",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-09-02 Matutinum"
+  ],
+  "site": "calámítas",
+  "should_be": "calámitas",
+  "pdf_page": 894,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "c811766042",
+  "first_place": [
+   "2027-06-03",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-06-03 Matutinum"
+  ],
+  "site": "antequam ad altáre",
+  "should_be": "ántequam ad altáre",
+  "pdf_page": 825,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "9ec70bb65f",
+  "first_place": [
+   "2027-01-17",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-01-17 Matutinum"
+  ],
+  "site": "qui dicantur dii",
+  "should_be": "qui dicántur dii",
+  "pdf_page": 469,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "332b78d924",
+  "first_place": [
+   "2027-11-08",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-11-08 Matutinum"
+  ],
+  "site": "cui nomen erat Joannes",
+  "should_be": "cui nomen erat Joánnes",
+  "pdf_page": 1837,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "3e88a5ab24",
+  "first_place": [
+   "2027-09-12",
+   "Matutinum"
+  ],
+  "places": 3,
+  "dates": [
+   "2027-09-12 Matutinum",
+   "2027-09-19 Matutinum",
+   "2027-09-26 Matutinum"
+  ],
+  "site": "Benedictus es Dómine, qui non",
+  "should_be": "Benedíctus es Dómine, qui non",
+  "pdf_page": 901,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "3ae024b1cb",
+  "first_place": [
+   "2027-07-26",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-07-26 Matutinum"
+  ],
+  "site": "Benedictus, qui orántibus",
+  "should_be": "Benedíctus, qui orántibus",
+  "pdf_page": 1529,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "8eb0fe8ca2",
+  "first_place": [
+   "2027-10-07",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-10-07 Matutinum"
+  ],
+  "site": "Benedictus vero Décimus quartus",
+  "should_be": "Benedíctus vero Décimus quartus",
+  "pdf_page": 1760,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "106895b061",
+  "first_place": [
+   "2026-11-16",
+   "Matutinum"
+  ],
+  "places": 2,
+  "dates": [
+   "2026-11-16 Matutinum",
+   "2027-11-16 Matutinum"
+  ],
+  "site": "Benedictus Décimus tértius",
+  "should_be": "Benedíctus Décimus tértius",
+  "pdf_page": 1864,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "0dc75ea46d",
+  "first_place": [
+   "2027-02-15",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-02-15 Matutinum"
+  ],
+  "site": "in óppido Botergæ",
+  "should_be": "in óppido Botérgæ",
+  "pdf_page": 1184,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "9ad54dfdb1",
+  "first_place": [
+   "2026-12-12",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2026-12-12 Matutinum"
+  ],
+  "site": "divínæ Sapientiæ incarnatióne",
+  "should_be": "divínæ Sapiéntiæ incarnatióne",
+  "pdf_page": 1067,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "b4525b56b6",
+  "first_place": [
+   "2027-04-14",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-04-14 Matutinum"
+  ],
+  "site": "Omnium singulárium gratiárum",
+  "should_be": "Omnium singulárium grátiárum",
+  "pdf_page": 1014,
+  "certainty": "CONFIRMED",
+  "severity": "C",
+  "note": "book misprint, not a site error"
+ },
+ {
+  "la_id": "752ef4d2b3",
+  "first_place": [
+   "2027-01-31",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-01-31 Matutinum"
+  ],
+  "site": "Exponendo ergo quod dixit",
+  "should_be": "Exponéndo ergo quod dixit",
+  "pdf_page": 522,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "59f0dabe52",
+  "first_place": [
+   "2027-12-20",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-12-20 Matutinum"
+  ],
+  "site": "ab adolescéntia abjéctam",
+  "should_be": "ab adólescéntia abjéctam",
+  "pdf_page": 323,
+  "certainty": "SUSPECTED",
+  "severity": "C",
+  "note": "book misprint, not a site error"
+ },
+ {
+  "la_id": [
+   "2deb3735bc",
+   "677fbcfde0"
+  ],
+  "first_place": [
+   "2026-11-07",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2026-11-07 Matutinum"
+  ],
+  "site": "veritátiis",
+  "should_be": "veritátis",
+  "pdf_page": 1834,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "2deb3735bc",
+  "first_place": [
+   "2026-11-07",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2026-11-07 Matutinum"
+  ],
+  "site": "integritátiis",
+  "should_be": "integritátis",
+  "pdf_page": 1834,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "677fbcfde0",
+  "first_place": [
+   "2026-11-07",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2026-11-07 Matutinum"
+  ],
+  "site": "Purificationis beátæ",
+  "should_be": "Purificatiónis beátæ",
+  "pdf_page": 1834,
+  "certainty": "CONFIRMED",
+  "severity": "B"
+ },
+ {
+  "la_id": "6459055f45",
+  "first_place": [
+   "2027-07-06",
+   "Matutinum"
+  ],
+  "places": 1,
+  "dates": [
+   "2027-07-06 Matutinum"
+  ],
+  "site": "solus ascéndit?",
+  "should_be": "solus ascéndít? (misprint of the book; site normalised)",
+  "pdf_page": 1482,
+  "certainty": "CONFIRMED",
+  "severity": "C"
+ },
+ {
+  "id": "mart-IIn-2027-04-21",
+  "site": "IIn Pedemóntio natális beáti Bartholomǽi Cervérii",
+  "should_be": "In Pedemóntio ... (drop-cap I printed once, then 'n')",
+  "pdf_page": "martyrologium_1925 pdf 64 (entry of 22 April)",
+  "places": [
+   "2027-04-21 Prima Martyrologium"
+  ],
+  "certainty": "confirmed on image",
+  "severity": "B"
+ },
+ {
+  "id": "mart-IIn-2027-10-05",
+  "site": "IIn monastério Turris, diœcésis Squillacénsis",
+  "should_be": "In monastério Turris ...",
+  "pdf_page": "martyrologium_1925 pdf 145 (entry of 6 October)",
+  "places": [
+   "2027-10-05 Prima Martyrologium"
+  ],
+  "certainty": "same fault as confirmed p64/p150; page not viewed",
+  "severity": "B"
+ },
+ {
+  "id": "mart-IIn-2027-10-17",
+  "site": "IIn Bithýnia natális beáti Lucæ Evangelístæ",
+  "should_be": "In Bithýnia ...",
+  "pdf_page": "martyrologium_1925 pdf 150 (entry of 18 October)",
+  "places": [
+   "2027-10-17 Prima Martyrologium"
+  ],
+  "certainty": "confirmed on image",
+  "severity": "B"
+ },
+ {
+  "id": "triumphatóri",
+  "site": "triumphatóri (2027-03-21 Laudes)",
+  "should_be": "triúmphatóri (book prints triúm-phatóri, with a second accent on tó: double accent in the book)",
+  "pdf_page": "605",
+  "places": [
+   "2027-03-21 Laudes"
+  ],
+  "certainty": "confirmed on image (first accent); classify C, book form",
+  "severity": "C"
+ }
+]

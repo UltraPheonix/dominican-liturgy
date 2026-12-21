@@ -1,0 +1,32 @@
+485 (vol. 1 1182, 1184)|Per octavam S. Agnetis. Ad Memoriam in Laudibus|2027-04-21 to 26 Lauds|BROKEN|report A6
+503|Per octavam S. Petri Martyris, Memoriae|2027-04-30 to 05-05|ok|eye
+511|Per octavam S. Catharinae Senensis, Memoriae|2027-05-01 to 06|ok|eye
+vol. 1 1194|In Nocturno Tres Psalmi et tres Antiphonae ... V. Laetamini|2027-04-26 Matins|BROKEN|report A22
+vol. 1 1197|Omnia ut in Festo, pag. 1092. et sequentibus|2027-04-27|BROKEN|report A4
+vol. 1 1228|Invitatorium et Hymnus ut in Festo; Omnia ut in Festo (pdf 1230)|2027-05-07|BROKEN|report A4
+vol. 1 1231|In Nocturno Psalmus 5. 8. 10., own antiphons|2027-05-08 Matins|BROKEN|report A23
+676|Memoria octavae SS. Joannis et Sociorum in Laudibus|2027-07-11 Lauds|BROKEN|report A8
+685-686|Ad Memoriam in j. Vesperis Aña. In potentia brachii tui|2027-07-15, 16 Vesp.|BROKEN|report A9, A16
+713|In octava S. Mariae Magdalenae, j. Vesp. Celsi meriti Maria|2027-07-28 Vesp.|BROKEN|report A16
+737|Per octavam S. Dominici, Laudes V. Justus ut palma|2027-08-07, 08, 09 Lauds|BROKEN|report A10
+764|S. Tiburtius; S. Emygdius, versicles|2027-08-10, 13 Vesp., 08-14 Lauds|BROKEN|report A11, A12
+781|Memoria Assumptionis V. Speciosa facta es|2027-08-21 Lauds|BROKEN|report A13
+787|Per octavam S. Hyacinthi, Vesp. Tuum Domine fac sentiamus|2027-08-17 to 21 Vesp.|BROKEN|report A14
+790|In octava S. Laurentii, j. Vesp. Beatus Laurentius dum in craticula|2027-08-16 Vesp.|BROKEN|report A16
+800|In octava S. Hyacinthi, j. Vesp. Magnus praeco Hyacinthus|2027-08-22 Vesp.|BROKEN|report A16
+816|Per octavam S. Augustini, Vesp. Laetare mater nostra Jerusalem|2027-08-29, 30, 31, 09-01, 02 Vesp.|BROKEN|report A15
+832, 836|In octava S. Augustini, omnia ut in Festo|2027-09-03 Vesp., 09-04|BROKEN|report A4
+839|In octava S. Rosae, j. Vesp.|2027-09-05 Vesp.|BROKEN|report A16
+868|In octava Nativitatis B. M. V., j. Vesp.|2027-09-14 Vesp.|BROKEN|report A16
+901|Per octavam S. Michaelis, Memoriae|2027-09-30 to 10-04|ok|eye
+945, 948|In octava S. P. Francisci, omnia ut in Festo|2027-10-10 Vesp., 10-11|BROKEN|report A4
+951-954|In octava S. Michaelis, Memoriae; octave of the Rosary, versicles|2027-10-05, 06, 08|BROKEN|report A16, A17, A19
+962|In octava S. Ludovici Bertrandi, Memoriae|2027-10-16 Vesp., 10-17 Lauds and Vesp.|BROKEN|report A16, A17
+1056|Per octavam S. Martini, V. de Communi secundum ordinem Memoriarum|2027-11-12 to 17; other days in dupv.json|BROKEN|report A24
+1070|In octava S. Martini, Memoriae|2027-11-17, 18|BROKEN|report A16, A17
+1100|Die xxviij. Novembris B. Zedislavae Berkianae, Duplex|2027-11-28|BROKEN|missing in the calendar and on every day. report B2
+1109, 1111|In octava S. Catharinae V. et M., Memoriae|2027-12-01 Vesp., 12-02|BROKEN|report A16, A17
+581-1111 (54 blocks)|Homilia in Evangelium ... de Communi|54 days of 2027|BROKEN|script lh.py, seen on pdf 610, 655, 684, 1197, 1198. report A20
+581-1111 (Lectiones ... de Communi)|Lectiones Beatus vir. de Communi and the like|all such feasts 2027|ok|script lh.py
+1294, 1297, 1300|Pater noster. Et ne nos inducas in tentationem|2026-11-02, 2027-11-02 Matins|BROKEN|said only at the first Nocturn. report B1
+1367|Errata / Corrige|2026-12-25, 2027-03-03, 05-23, 05-24, 05-27 to 06-03, 07-08, 07-16, 12-25|BROKEN|seven printed corrections not applied. report A25

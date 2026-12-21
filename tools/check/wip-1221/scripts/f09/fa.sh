@@ -1,0 +1,1 @@
+cd /tmp/wt-f09; B9_FROM=2026-11-01 B9_TO=2027-12-31 B9_OUT=/tmp/f09/FA nice python3 tools/b09/build.py > /tmp/f09/FA.log 2>&1 && F9_BASE=/tmp/f09/FA nice python3 tools/b09/finish09.py > /tmp/f09/FAfin.log 2>&1; echo done >> /tmp/f09/FAfin.log

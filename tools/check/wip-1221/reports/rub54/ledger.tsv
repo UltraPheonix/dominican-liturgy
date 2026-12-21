@@ -1,0 +1,221 @@
+section	number	printed page	what it orders	result	dates where broken / remark	how checked
+§ I	1	37	Office of the season except on feasts, octaves and our Lady's Saturdays	followed		own occurrence model (engine.py) against the title of all 420 days
+§ I	2	37	form of the seasonal Office as in the 1st Sunday after the Epiphany octave	followed		hymns, chapters, psalms, responsories, prayers of all Sundays and ferias compared by season (caps.py, resp.py, psal.py, collect.py)
+§ I	3	37	Sundays outside Paschaltide nine lessons, ferias three	followed		mat.py, all 420 days
+§ II	1	37	greater Sundays, 1st and 2nd class	followed		own occurrence model (engine.py) against the title of all 420 days; ranks in the titles
+§ II	2	37	greater and lesser ferias	followed		own occurrence model (engine.py) against the title of all 420 days
+§ II	-	37	privileged ferias	followed		own occurrence model (engine.py) against the title of all 420 days
+§ II	3	38	privileged and other vigils	followed		own occurrence model (engine.py) against the title of all 420 days
+§ II	-	38	which vigils give way; vigils on Sunday kept on Saturday	followed		own occurrence model (engine.py) against the title of all 420 days (30 Oct 2027: Vigil of All Saints)
+§ III	-	38	Paschaltide: 3 psalms, 3 lessons, Alleluia everywhere, double in short responsories	followed		tp.py, alle.py, mat.py: 28 Mar - 22 May 2027
+§ IV	1	38	Sunday begins on Saturday at Vespers; no Preces then	followed		preces.py
+§ IV	-	38	reference to § XXIX	followed		see § XXIX
+§ IV	2	38	resumed and anticipated Sundays: see their own rubrics	BROKEN	2027-01-20; 2027-11-03 (or 11-04)	hom.py, by hand; the resumed Sundays of 31 Oct, 7 and 14 Nov 2027 themselves are right
+§ V	-	38	which Sunday is the first of the month; the Historia begins there	followed		noc1.py: 1 and 29 Aug, 3 and 31 Oct 2027
+§ VI	1	39	Sunday prayer from Saturday Vespers through the Hours; own prayers at Prime and Compline	followed		collect.py
+§ VI	2	39	Sunday prayer in the week; prayer of the anticipated Sunday at Lauds and Vespers only	BROKEN	2027-01-20 (prayer or Memoria of the 2nd Sunday after the Epiphany octave missing)	collect.py, by hand
+§ VI	3	39	ferias with a prayer of their own; Ember days of Advent and September only at Lauds	BROKEN	2027-12-15 (Memoria of the Ember day)	collect.py, memfer.py, page 235
+§ VII	1	39	the Sunday homily, if impeded, is read on a free day of the week	BROKEN	2027-01-20, 07-28, 08-18, 08-26, 10-07, 10-12, 11-03 (or 11-04)	hom.py; right on 04-26
+§ VII	2	40	which days are free for it (the least solemn, then the first)	BROKEN	same dates	same
+§ VII	3	40	how many lessons of it on feasts, octaves, ferias	BROKEN	same dates	same
+§ VII	4	40	it is read with its own responsories	BROKEN	same dates; as a result also R. ix of 2027-10-17 and 11-07	same; Ordo 1944, 3 and 8 Oct.
+§ VII	5	40	the Mass on such days	not applicable		concerns the Mass
+§ VII	6	40	when the Sunday homily is dropped; Sundays of 1-13 Jan	followed		by hand: 3 and 10 Jan, 25 Apr - 2 May 2027
+§ VIII	1	40	ferial homily with its responsories on lesser feasts in greater ferias	BROKEN	2027-09-18	evg.py: all Lent, Ember and Rogation days
+§ VIII	-	40	the same in Paschaltide and octaves	followed		2027-05-04 by hand
+§ VIII	2	40	the Mass on such days	not applicable		concerns the Mass
+§ IX	1	40	Sunday responsories repeated in the week by weekday	followed		resp.py
+§ IX	2	41	a Historia not read on its Sunday is said on the next	BROKEN	2027-06-13 (R. ix "Honor virtus" instead of "Factum est"); 2027-01-20 (three responsories with the homily)	resp.py; Ordo 1944, 25 June
+§ X	-	41	the first Sunday of Advent	followed		29 Nov 2026, 28 Nov 2027
+§ XI	1	41	feasts on their day unless impeded	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XI	2	41	guests follow the Office of the convent	not applicable		
+§ XII	1	41	three Nocturns with 9 psalms and 9 lessons; feasts of three lessons one Nocturn	followed		mat.py
+§ XII	2	42	on feasts the psalms of the weekday	BROKEN	see XII.4 and XII.6	psal.py, compl.py, vps.py
+§ XII	3	42	exceptions: feasts and octaves of the Lord etc.: Sunday psalms at Lauds, Hours, Compline; Common at Matins and Vespers	followed	one doubtful: 2027-06-08 Vespers	psal.py, vps.py
+§ XII	4	42	all other feasts: ferial psalms; feasts with own antiphons at Matins, Lauds, Vespers keep them with their psalms	BROKEN	Hours: 2027-05-24, 09-25, 11-11 (and 2026-11-11); Vespers: 2027-09-30, 11-22, 11-23, 12-03, 12-06 (and 2026-11-23, 12-03); Compline: 2027-04-21, 07-05, 07-06, 07-27, 08-26	psal.py, vps.py, compl.py; pages 1301, 1627, 1804, 1807, 980
+§ XII	5	42	I Nocturn from current Scripture with ferial responsories, and its exceptions	followed	2027-09-18 falls under VIII.1	noc1.py, resp.py
+§ XII	6	42	Lauds psalms of the 1st place, versicles and antiphons as through the year	followed		psal.py, versicle list by weekday
+§ XII	-	43	Matins: what is proper, what is ferial	BROKEN	2027-09-18	mat.py, noc1.py
+§ XII	-	43	Lauds and Vespers: ferial psalms, the rest of the feast	BROKEN	2027-09-30, 12-03 (and 2026-12-03) Vespers	vps.py
+§ XII	-	43	Little Hours and Compline: psalms always ferial	BROKEN	2027-04-21, 05-24, 07-05, 07-06, 07-27, 08-26, 09-25, 11-11 (and 2026-11-11)	psal.py, compl.py
+§ XII	-	43	Terce, Sext, None: chapter, responsory, prayer from the Proper or Common	BROKEN	2027-02-12 (should be the Common of Martyrs), 2027-07-06 (chapters should be of the Common of Apostles)	chapter of Terce against Lauds, all feasts (caps.py); pages 1099, 1407
+§ XII	7	43	our Lady's Saturday, three-lesson feasts, days in octaves: how built	followed		three.py, mat.py
+§ XII	-	43	nine psalms without a break, third versicle only	followed		mat.py, versicle list
+§ XII	8	43	Totum Duplex: five own psalms at I Vespers, not divided; solemn octave days excepted	BROKEN	2027-05-12, 06-10 (octave days given the festal psalms)	vps.py; Ordo 1944, 24 May and 22 June
+§ XII	9	43	equal Duplex feasts divide Vespers at the chapter	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XII	10	43	Paschaltide: one Nocturn	followed		mat.py
+§ XII	-	43	which psalms and versicle in each week of Paschaltide; which lesson is ferial	followed		psal.py, versicle list, noc1.py
+§ XIII	1	44	the kinds of feasts	followed		ranks in the titles
+§ XIII	2	44	Roman equivalents of the ranks	not applicable		explanation only
+§ XIV	1	44	feasts of a Memoria only	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XIV	2	44	when these are omitted	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XV	1	45	three-lesson feasts: ferial psalms, from the chapter to None, Preces, R. iii/vi/ix by weekday (Virgins R. ix)	followed		three.py, preces.py
+§ XV	2	45	three-lesson feasts: one Alleluia at Benedicamus in Paschaltide, no Te Deum	followed		Benedicamus list; none falls in Paschaltide 2027
+§ XV	3	45	their I Vespers after a Sunday or a Duplex	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XV	4	45	when they have only a Memoria	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XV	5	45	when they are omitted	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XVI	1	45	Simplex: from the chapter of I Vespers	followed		vresp.py, vps.py
+§ XVI	-	45	Simplex: double Alleluia at Benedicamus; Te Deum; from Septuagesima R. ix repeated up to the verse; Preces at Prime and Compline	BROKEN	R. ix repeated wrongly: 2027-02-17, 03-06, 03-10 (feasts), and on the Sundays listed under finding 21	rrep.py, page 435
+§ XVI	2	46	Simplex feasts in Holy Week: Memoria	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XVI	3	46	impeded Simplex: Memoria	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XVI	4	46	when omitted	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XVII	-	46	Semiduplex: responsory at I Vespers	followed		vresp.py, 22 evenings
+§ XVIII	1	46	Duplex: from the chapter, responsory, no Preces, Te Deum	followed		vresp.py, preces.py, mat.py
+§ XVIII	2	46	their Memoria	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XVIII	3	46	no Quicumque when a Duplex is commemorated	followed		20 Sundays
+§ XIX	1	46	Totum Duplex: psalms of I Vespers under one antiphon, responsory, whole antiphon before and after the canticles	followed		vps.py, vresp.py (all antiphons are printed whole by ruling)
+§ XIX	2	47	common Totum Duplex: responsories of the Hours with double Alleluia	BROKEN	Compline: compline_alleluia.tsv (160 evenings; 129 from 21 Dec 2026); at Terce, Sext, None followed	compall.py
+§ XX	1	47	1st and 2nd class: the same	BROKEN	Compline: compline_alleluia.tsv (160 evenings; 129 from 21 Dec 2026)	compall.py
+§ XX	2	47	impeded 1st and 2nd class feasts are transferred	followed		own occurrence model (engine.py) against the title of all 420 days: S. Thomas 8 Mar, S. Vincent 5 Apr, Annunciation 6 Apr 2027
+§ XXI	1	47	when our Lady's Saturday is kept	followed		own occurrence model (engine.py) against the title of all 420 days: 6 Saturdays
+§ XXI	2	47	its form: Te Deum, Benedicamus, ends at None	followed		mat.py
+§ XXI	3	47	her Memoria on other Saturdays and when not	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXII	1	48	kinds of octaves	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXII	2	48	most solemn octaves	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXII	3	48	solemn octaves	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXII	4	48	simple octaves	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXII	5	48	octaves of three lessons	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXII	6	48	octaves of a Memoria only	followed		Memoriae of 7 Dec, 17 Aug, 4 Sept seen; S. Martin has none (common Totum Duplex by 1954), Nativity of our Lady omitted on 15 Sept (same Person)
+§ XXII	7	48	privileged octaves	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXII	8	48	octaves not in the Roman Breviary stop from 17 Dec, Ash Wednesday, Vigil of Pentecost	not applicable		no such octave falls there
+§ XXIII	1	48	octaves of a Memoria only: when they end	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXIII	2	48	Memoria on the octave day even on higher feasts	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXIV	1	49	octaves of three lessons: Preces, Alleluia at the Hours, Te Deum	followed		2 - 4 Jan 2027 by hand
+§ XXIV	2	49	built like a three-lesson feast	followed		4 Jan 2027
+§ XXV	-	49	heading	not applicable		
+§ XXV	1	49	days in a simple octave	followed		7-12 Jan, 25 June, 25 and 27 Oct 2027
+§ XXV	2	49	I Vespers of a simple octave day from the chapter without responsory	followed		28 Oct 2027 gives way to the Apostles; none else falls
+§ XXV	3	49	octaves in Paschaltide	followed		mat.py
+§ XXV	4	49	Sundays and feasts in simple octaves; Epiphany octave	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXV	5	50	simple octaves within solemn ones	not applicable		none in 2026-27
+§ XXVI	1	50	solemn octaves like simple ones	BROKEN	2027-05-12, 06-10 (I Vespers psalms)	vps.py
+§ XXVI	2	50	no Preces, Te Deum daily, responsories of the Hours with Alleluia	BROKEN	Compline: compline_alleluia.tsv (160 evenings; 129 from 21 Dec 2026)	compall.py; the rest followed
+§ XXVI	3	50	which feasts are commemorated in them	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXVI	-	50	reference	not applicable		
+§ XXVI	4	50	solemn octaves in Advent: Sundays	followed		12 Dec 2026/2027
+§ XXVI	5	50	when the octave Memoria is dropped	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXVII	-	51	most solemn octaves; Trinity octave commemorated on the Friday and Saturday after Corpus Christi	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers; 28 and 29 May 2027 seen
+§ XXVIII	1	51	marks of the nobler Office	followed	one breach under b)	own occurrence model (engine.py) against the title of all 420 days
+§ XXVIII	-	51	a) higher rank	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXVIII	-	51	b) greater solemnity: holy day or octave	BROKEN	2027-08-16 (Vespers)	page [35]
+§ XXVIII	-	51	c) primary before secondary	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXVIII	-	51	d) dignity of the person	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXVIII	2	51	e) introduction	not applicable		no local calendar on the site
+§ XXVIII	-	51	e) proper feasts of a place	not applicable		no local calendar on the site
+§ XXVIII	3	52	heading	not applicable		
+§ XXVIII	-	52	list: 1st class primary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	53	list: 1st class secondary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	53	list: 2nd class primary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	53	list: 2nd class secondary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	54	list: common primary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	54	list: common secondary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	54	list: other primary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	55	list: other secondary	followed		lists used in engine.py; ranks changed by 1954 taken from the Ordo 1944
+§ XXVIII	-	55	list of holy days	BROKEN	2027-08-16: S. Joachim is on the list, not used by the site	page [35], image
+§ XXIX	1	56	occurrence: the nobler wins	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXIX	2	56	greater Sundays	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXIX	3	56	lesser Sundays	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXIX	-	56	Sundays from 25 Dec to 13 Jan	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXIX	4	56	transfers of 1st and 2nd class	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXIX	5	56	other feasts not transferred: Memoria or nothing	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXIX	6	57	three-lesson feasts	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXIX	7	57	feasts on Sundays; the Sunday homily goes into the week	BROKEN	homily: dates of VII.1	hom.py
+§ XXIX	8	57	All Souls	followed		2 Nov 2026 and 2027
+§ XXIX	9	57	two Offices of the same Person: no Memoria of the other	BROKEN	2027-08-21 Vespers, 2027-08-22 Lauds and Vespers (octave day of the Assumption beside the Immaculate Heart)	by hand; compare Ordo 1944, 15 Sept.
+§ XXIX	10	57	which octaves exclude feasts	followed		own occurrence model (engine.py) against the title of all 420 days
+§ XXIX	11	58	reference to Table I	not applicable		
+§ XXX	1	58	feasts always impeded	not applicable		no feast of the site's calendar is always impeded except those the Ordo 1944 places
+§ XXX	2	58	fixed place of such feasts	not applicable		no feast of the site's calendar is always impeded except those the Ordo 1944 places
+§ XXX	3	58	no feast fixed to a Sunday but the four named	followed		Holy Name, Holy Family, Trinity, Rosary; Christ the King since 1925
+§ XXX	4	58	All Souls excludes all	followed		2 Nov
+§ XXX	5	58	feasts always falling in an octave of the same Person	BROKEN	see XXIX.9	
+§ XXX	6	59	octaves of such feasts	not applicable		no feast of the site's calendar is always impeded except those the Ordo 1944 places
+§ XXXI	1	59	what concurrence is	not applicable		definition
+§ XXXI	2	59	the nobler has whole Vespers, in equality the following	BROKEN	2027-08-16	own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXI	3	59	greater Sundays	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXI	4	59	lesser Sundays; feasts of the Lord on a Sunday	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers; 31 Oct 2027 Christ the King keeps II Vespers
+§ XXXI	5	59	Vespers of the Corpus Christi octave day before the Sacred Heart	doubtful	2027-06-03: the site has I Vespers of the Sacred Heart	replaced by the higher rank and privileged octave of 1928-29: Ordo 1944, 15 June: "Vesp. seq., nulla mem. - Compl. de oct. Corp. Christi"; Compline on the site is of the Sacred Heart (supplement of 1948)
+§ XXXI	6	60	common Totum Duplex after a solemn octave day; octave days from the chapter	followed	psalms: see XII.8	own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXI	7	60	equal Duplex, Semiduplex, Simplex in a row	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXI	8	60	Duplex after a lesser feast or within an octave: ferial psalms	followed	2027-06-08 follows this; the Ordo 1944 (19, 21 June) has the psalms of the Sacred Heart	vps.py
+§ XXXI	9	60	Semiduplex and Simplex	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXI	10	60	Simplex between two Duplex	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXI	11	60	Christmas octave: own rubrics	followed		25 Dec - 1 Jan against the Ordo 1944
+§ XXXI	12	60	same Person in concurrence	BROKEN	2027-08-21, 08-22 (octave day of the Assumption)	by hand
+§ XXXI	13	60	reference to Table II	not applicable		
+§ XXXII	1	60	1st class: Memoria of the preceding	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	-	61	1st class: Memoriae in occurrence	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	-	61	1st class: Memoria of the following	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	2	61	2nd class: Memoria of the preceding	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	-	61	2nd class: Memoriae in occurrence	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	-	61	2nd class: Memoria of the following	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	3	61	Memoria of the impeded Sunday; of a Sunday that cannot be resumed on a weekday	BROKEN	2027-01-20	by hand
+§ XXXII	4	61	Memoria of the feria in Advent, Lent, Rogations when a feast is kept	BROKEN	2027-11-29 (Memoria of the same feria on a feria); wrong text 2027-12-15, 2027-12-22	memfer.py
+§ XXXII	5	61	which Offices are commemorated	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	6	62	each by antiphon, versicle and prayer	followed		mstruct.py: 936 Memoriae
+§ XXXII	7	62	antiphons and versicles of the Memoriae of Saints; second and third of the same Common	BROKEN	findings 17, 18 and 19: Lauds 2027-01-27, 03-01, 07-31, 09-03, 10-07 (and 2026-11-14); Vespers 2027-07-30, 09-03, 10-06; eve Vespers: 21 dates in 2027	mcomm2.py; pages 59*, 70*, 76*, 84*, 87*
+§ XXXII	8	62	our Lady on Saturdays	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	9	62	our Lady 2-12 Jan, Easter, Sundays, with its texts	BROKEN	text "T P. Allelúia" outside Paschaltide: 2027-01-24, 06-20, 06-27, 09-05, 09-26, 10-17, 11-14, 11-28, 12-05, 12-19 (and 2026-11-29)	memo texts; dates of the Memoria right
+§ XXXII	10	63	the Cross in Paschaltide	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXII	11	63	none on All Souls	followed		2 Nov
+§ XXXIII	1	63	order of the Memoriae	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXIII	2	63	first the concurring Office; inseparable Memoriae	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXIII	-	63	following before preceding, other things equal	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+§ XXXIV	1	63	Dedication of the own church 22 Oct with simple octave	followed		22-29 Oct 2027
+§ XXXIV	2	64	Dedication of the cathedral	not applicable		no diocese on the site
+§ XXXV	1	64	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	64	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	64	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	2	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	-	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXV	3	65	local feasts, Patrons, Titulars, feasts of the Order in single places	not applicable		no local calendar on the site
+§ XXXVI	-	65	the feast's prayer at all Hours; the Vigil's prayer at I Vespers and when not	followed		I Vespers against Lauds prayers (collect.py); 30-31 Oct 2027
+§ XXXVII	1	66	Vigil on a feria: all of the feria with the homily of the Vigil	BROKEN	2027-11-29 (the feria commemorated beside itself at Lauds)	by hand; Ordo 1944, 29 Nov.
+§ XXXVII	2	66	Vigil on Sunday goes to Saturday; homily dropped on nine-lesson days	followed		evg.py
+§ XXXVII	3	66	two Vigils together	not applicable		none
+§ XXXVIII	-	66	at what time Matins may be said	not visible in the Office pages		
+§ XXXIX	1	66	Athanasian Creed: when	followed		Trinity and 6 Sundays; 20 Sundays seen
+§ XXXIX	2	67	Litany of the Saints on 25 April and the Rogation days, also out of choir	BROKEN	2027-04-25, 05-03, 05-04, 05-05 (no Litany, no rubric)	whole text of the days searched; pages 169*-172*; Ordo 1944, 25 Apr.
+§ XL	-	67	Little Office no longer binding	not applicable		
+§ XLI	1	67	prostrations: when	BROKEN	2026-12-24, 2027-12-24 Matins ("Non fiant Prostrationes", p. 248)	prost.py, all days
+§ XLI	2	67	prostrations in the Office of the Dead	not applicable		
+§ XLII	1	67	Preces at all Hours of the feria	doubtful	2027-02-10: none on the site, but printed for the day (pp. 457-458)	preces.py
+§ XLII	2	67	Paschaltide: Preces only at Prime and Compline	followed		preces.py
+§ XLII	3	67	when Preces are left out at None	followed		preces.py, prost.py
+§ XLII	4	67	Preces daily at Prime and Compline; when not	followed		preces.py
+§ XLII	5	67	Epiphany octave; Saturday; no Preces with a Memoria of a Duplex, only Prime and Compline with a lesser one	doubtful	followed to the letter; but the Ordo 1944 keeps all Preces on Ash Wednesday (23 Feb.) and Holy Tuesday (4 Apr.) with a Duplex commemorated: 2027-02-10, 03-22, 03-23, 03-24	preces.py; question for Joseph
+§ XLII	6	68	Holy Saturday Vespers said privately: Pater noster first	followed		rubric is on the page of 27 Mar 2027
+§ XLII	7	68	Pater noster after Requiescant in pace	followed		rubrics of 2 Nov 2027 at Prime and None; at Lauds none is printed
+§ XLII	8	68	how to separate Matins from Lauds in private	BROKEN	the direction is on no day (it is also printed on p. 394)	ends of Matins; may be meant as an omission
+§ XLIII	-	68	Office of the Dead binding on the four Anniversaries of the Order	not visible in the Office pages	4 Feb, 12 July, 5 Sept, 10 Nov: the site has no word of it	text of these days searched
+§ XLIII	-	68	Lauds of the Dead without psalms 66, 148, 149; psalm 150 last	followed		2 Nov 2026 and 2027
+Tables	-	69	key of Table I	not applicable		
+Tables	-	69	Table I	followed		own occurrence model (engine.py) against the title of all 420 days
+Tables	-	70	key of Table II	not applicable		
+Tables	-	70	Table II	BROKEN	2027-08-16	own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Notanda	1	71	how to read the Tables	not applicable		
+Notanda	2	71	as § XXX.3	followed		
+Notanda	3	71	Holy Name on 2 Jan, Holy Family on 12 Jan in some years	not applicable		2027: Sundays 3 and 10 Jan
+Notanda	4	71	what the great feasts of the Lord exclude	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Notanda	5	71	three-lesson feasts under a 2nd class feast	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Notanda	6	71	local feasts always impeded	not applicable		
+Notanda	7	71	as § XXIX.9, same Person	BROKEN	2027-08-21, 2027-08-22	by hand
+Notanda	8	72	feasts and privileged octave days of the Lord over a lesser Sunday	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Notanda	9	72	no Memoria of the Sunday at Christmas and after	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Notanda	10	72	All Souls on a Sunday	not applicable		Monday 2026, Tuesday 2027
+Notanda	11	72	a transferred feast leaves its Memoria behind	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Notanda	12	72	no three-lesson feast after a Duplex	followed		own model of the Memoriae (vmodel3.py): 403 Lauds, 398 Vespers
+Modus terminandi	-	73	heading of the endings	not applicable		
+Modus terminandi	-	73	Per Dominum	followed		ends2.py: 421 prayers, 395 found in the book with the same ending; first and last long, middle short on 840 Lauds and Vespers
+Modus terminandi	-	73	Per eumdem	followed		ends2.py: 421 prayers, 395 found in the book with the same ending; first and last long, middle short on 840 Lauds and Vespers
+Modus terminandi	-	73	Qui tecum vivit	followed	long form in a middle prayer 2027-08-18 and 08-22 Lauds ("Veneranda", printed whole in the book, p. 1516)	ends2.py: 421 prayers, 395 found in the book with the same ending; first and last long, middle short on 840 Lauds and Vespers
+Modus terminandi	-	73	Qui vivis	followed		ends2.py: 421 prayers, 395 found in the book with the same ending; first and last long, middle short on 840 Lauds and Vespers
+Modus terminandi	-	73	in unitate ejusdem	followed		ends2.py: 421 prayers, 395 found in the book with the same ending; first and last long, middle short on 840 Lauds and Vespers
+Modus terminandi	-	73	short ending after Salve Regina, at Pretiosa	followed		ends2.py: 421 prayers, 395 found in the book with the same ending; first and last long, middle short on 840 Lauds and Vespers
+Modus terminandi	-	73	several prayers without a break: one ending	followed		2 Nov, Conclusio blocks
+Modus terminandi	-	73	"Respice, quaesumus" long on Holy Wednesday, none in the Triduum	followed		24-27 Mar 2027
+Modus terminandi	-	73	other exceptions in their places	not applicable		particular rubrics

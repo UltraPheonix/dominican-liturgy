@@ -1,0 +1,67 @@
+extra Gloria 2026-11-29 Dominica I Adventus Responsorium j SUN1
+noG passion 2027-03-14 Dominica in Passione Responsorium iij SUN1
+noG passion 2027-03-14 Dominica in Passione Responsorium vj SUN1
+noG passion 2027-03-14 Dominica in Passione Responsorium ix SUN1
+noG passion 2027-03-15 Feria II infra Hebdomadam Pass Responsorium iij FERM
+noG passion 2027-03-16 Feria III infra Hebdomadam Pas Responsorium iij FERM
+Gloria in Passiontide 2027-03-17 S. Patricii Ep. et Conf. Responsorium iij D
+Gloria in Passiontide 2027-03-17 S. Patricii Ep. et Conf. Responsorium vj D
+noG passion 2027-03-17 S. Patricii Ep. et Conf. Responsorium ix D
+Gloria in Passiontide 2027-03-18 S. Cyrilli Ep. Hierosolymitani Responsorium iij D
+Gloria in Passiontide 2027-03-18 S. Cyrilli Ep. Hierosolymitani Responsorium vj D
+Gloria in Passiontide 2027-03-18 S. Cyrilli Ep. Hierosolymitani Responsorium ix D
+Gloria in Passiontide 2027-03-19 S. Joseph Sponsi B. Mariæ V. C Responsorium iij TD1
+Gloria in Passiontide 2027-03-19 S. Joseph Sponsi B. Mariæ V. C Responsorium vj TD1
+Gloria in Passiontide 2027-03-19 S. Joseph Sponsi B. Mariæ V. C Responsorium ix TD1
+Gloria in Passiontide 2027-03-20 B. Ambrosii Sansedonii Conf. O Responsorium iij D
+Gloria in Passiontide 2027-03-20 B. Ambrosii Sansedonii Conf. O Responsorium vj D
+noG passion 2027-03-20 B. Ambrosii Sansedonii Conf. O Responsorium ix D
+noG passion 2027-03-21 Dominica in Ramis Palmarum Responsorium iij SUN1
+noG passion 2027-03-21 Dominica in Ramis Palmarum Responsorium vj SUN1
+noG passion 2027-03-21 Dominica in Ramis Palmarum Responsorium ix SUN1
+noG passion 2027-03-22 Feria II Majoris Hebdomadæ Responsorium iij FERP
+noG passion 2027-03-23 Feria III Majoris Hebdomadæ Responsorium iij FERP
+noG passion 2027-03-24 Feria IV Majoris Hebdomadæ Responsorium iij FERP
+extra Gloria 2027-05-23 Festum SS. Trinitatis Responsorium v TD1
+extra Gloria 2027-05-25 SS. Trinitas Responsorium ij INSO
+no Gloria 2027-06-29 SS. Petri et Pauli Apostolorum Responsorium vj
+extra Gloria 2027-11-28 Dominica I Adventus Responsorium j SUN1
+('DEF', 'TRIN', False, '℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟℣℟℣℟℣℟℣℟') 2 ['2026-11-02', '2027-11-02']
+('FERP', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℟') 3 ['2027-03-22', '2027-03-23', '2027-03-24']
+('FERP', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℟|℟℣℟|℟℣℟|℟℣℟℟|℟℣℟|℟℣℟|℟℣℟℟') 3 ['2027-03-25', '2027-03-26', '2027-03-27']
+('FERP', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 1 ['2027-02-10']
+('x', 'ADV', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 6 ['2026-12-17', '2026-12-18', '2026-12-19']
+('x', 'ADV', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟G') 4 ['2026-12-13', '2026-12-20', '2027-12-12']
+('x', 'ADV', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟℟G') 2 ['2026-12-06', '2027-12-05']
+('x', 'ADV', False, '℟℣℟℣℟℣℟℣℟G|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟℟G') 2 ['2026-11-29', '2027-11-28']
+('x', 'ADV', True, '℟℣℟|℟℣℟|℟℣℟℣℟G') 8 ['2026-12-05', '2026-12-09', '2026-12-10']
+('x', 'ADV', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 24 ['2026-11-30', '2026-12-01', '2026-12-03']
+('x', 'ADV', True, '℟℣℟|℟℣℟|℟℣℟℣℟℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 4 ['2026-12-02', '2027-12-01', '2027-12-04']
+('x', 'EPI', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 10 ['2027-01-14', '2027-01-15', '2027-01-16']
+('x', 'NAT', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 2 ['2026-12-24', '2027-12-24']
+('x', 'NAT', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟℟|℟℣℟|℟℣℟℣℟℟G') 2 ['2026-12-28', '2027-12-28']
+('x', 'NAT', True, '℟℣℟|℟℣℟|℟℣℟℣℟G') 7 ['2027-01-04', '2027-01-05', '2027-01-07']
+('x', 'NAT', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 18 ['2026-12-25', '2026-12-26', '2026-12-27']
+('x', 'PASC', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 3 ['2027-04-07', '2027-04-08', '2027-04-12']
+('x', 'PASC', True, '℟℣℟|℟℣℟|℟℣℟℣℟G') 53 ['2027-03-28', '2027-03-29', '2027-03-30']
+('x', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℟') 2 ['2027-03-15', '2027-03-16']
+('x', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℟|℟℣℟|℟℣℟|℟℣℟℟|℟℣℟|℟℣℟|℟℣℟℟℟') 2 ['2027-03-14', '2027-03-21']
+('x', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 4 ['2027-02-18', '2027-02-26', '2027-03-05']
+('x', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟G') 6 ['2027-02-16', '2027-02-19', '2027-02-25']
+('x', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟℟G') 7 ['2027-02-14', '2027-02-17', '2027-02-21']
+('x', 'QUAD', False, '℟℣℟|℟℣℟|℟℣℟℣℟℟G') 4 ['2027-02-20', '2027-02-27', '2027-03-03']
+('x', 'QUAD', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℟') 2 ['2027-03-17', '2027-03-20']
+('x', 'QUAD', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 12 ['2027-02-11', '2027-02-12', '2027-02-13']
+('x', 'SEPT', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 2 ['2027-01-26', '2027-02-03']
+('x', 'SEPT', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟G') 2 ['2027-01-31', '2027-02-07']
+('x', 'SEPT', False, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟℟G') 1 ['2027-01-24']
+('x', 'SEPT', False, '℟℣℟|℟℣℟|℟℣℟℣℟℟G') 1 ['2027-02-06']
+('x', 'SEPT', False, '℟℣℟|℟℣℟|℟℣℟℣℟℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟℟G') 1 ['2027-01-30']
+('x', 'SEPT', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 9 ['2027-01-25', '2027-01-28', '2027-01-29']
+('x', 'SEPT', True, '℟℣℟|℟℣℟|℟℣℟℣℟℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 1 ['2027-01-27']
+('x', 'TRIN', False, '℟℣℟|℟℣℟|℟℣℟℣℟G') 19 ['2027-06-15', '2027-06-16', '2027-06-17']
+('x', 'TRIN', True, '℟℣℟|℟℣℟G|℟℣℟℣℟G') 1 ['2027-05-25']
+('x', 'TRIN', True, '℟℣℟|℟℣℟|℟℣℟℣℟G') 14 ['2027-05-28', '2027-05-29', '2027-05-31']
+('x', 'TRIN', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟G|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 1 ['2027-05-23']
+('x', 'TRIN', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟|℟℣℟℣℟G') 1 ['2027-06-29']
+('x', 'TRIN', True, '℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G|℟℣℟|℟℣℟|℟℣℟℣℟G') 174 ['2026-11-01', '2026-11-03', '2026-11-04']

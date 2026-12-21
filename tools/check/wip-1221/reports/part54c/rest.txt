@@ -1,0 +1,138 @@
+c56	4 Feb 2027 (Translation of S. Catherine)	ok	read on the day; page of the book compared
+c57	19 Mar 2027 is S. Joseph: the Compassion has only a Memoria	none-in-range	Memoria at Lauds and Vespers read
+c58	14 Apr 2027, None	ok	V. "Dedísti mihi protectiónem salútis tuæ"
+c59	15, 16, 17, 19 Apr 2027	ok	ferial antiphons, psalms and V.; lessons i-ij Scripture with RR.; iij of the octave
+c60	21 Apr 2027	ok	image pdf 1019: "R. ij Festi", "R. iij Festi"; site has both
+c61	none: no Sunday homily to be read on the octave day in 2027	none-in-range	
+c62	none	none-in-range	
+c63	4 June 2027	ok	superseded: the site uses the later Office of the Sacred Heart (Ant. 1933 suppl., Ordo 1944), V. "Qui Corde fundis grátiam"
+c64	all Offices with nine lessons, 21 Dec 2026 - 31 Dec 2027	BROKEN	src1.py: I Nocturn right on every day but 3 Dec 2027 (and 2026) S. Francis Xavier; 9 June suspected; see report A8, A9
+c65	19 Jan, 16 Aug, 3 Sept, 15 Nov 2027	ok	I Nocturn of the Common on feasts raised to II class
+c66	29 Nov 2027	ok	Office of the feria, homily of the Vigil, RR. of the feria (a doubled Memoria de Adventu at Lauds: rub54 no. 10)
+c67	29 Nov 2027	ok	Lauds of the 2nd place, 4 psalms at Prime, Preces at all Hours but None
+c68	none: 30 Nov is a Tuesday in 2027	none-in-range	
+c69	6 Dec 2027 Vespers	ok	order of the Memoriæ read
+c70	7 Dec 2026 and 2027 Lauds	ok	read
+c71	8 Dec 2027	ok	read
+c72	8 - 15 Dec 2027	ok	hyl.py, pv.py: ending and Prime V.
+c73	8 - 15 Dec 2027	ok	hp.py, mat.py
+c74	-	not-a-rubric	
+c75	8 Dec 2027	ok	read
+c76	9 - 14 Dec 2027	ok	mat.py
+c77	none	none-in-range	
+c78	15 Dec 2027	ok	octave day read
+c84	-	not-a-rubric	(lessons of 16 Jan read all the same)
+c85	none	none-in-range	
+c86	23 Jan 2027	ok	read
+c87	25 Jan 2027	ok	read
+c88	-	not-a-rubric	
+c89	27 Jan 2027 Vespers, 28 Jan Lauds	ok	Memoria S. Agnetis secundo
+c90	3 Feb 2027	ok	three lessons, R. ix of the Common (Wednesday)
+c91	none	none-in-range	
+c92	11 Feb 2027	ok	read
+c93	none: 11 Feb 2027 is after Septuagesima	none-in-range	no Alleluia said, rightly
+c94	12 Feb 2027, Terce, Sext, None	BROKEN	image pdf 1175; site has the chapters, RR. and VV. of one Confessor ; report A17 (also rub54 no. 13)
+c95	none	none-in-range	
+c96	13 Feb 2027	ok	read
+c97	22 Feb 2027	ok	read
+c98	22 Feb 2027	ok	read
+c99	-	not-a-rubric	
+c100	-	not-a-rubric	
+c101	-	not-a-rubric	
+c102	8 Mar 2027 (S. Thomas, moved from Sunday 7 Mar)	ok	read
+c103	8 Mar and 13 Nov 2027 (and 13 Nov 2026), II Vespers	BROKEN	images pdf 1219, 1220; site has "Dómine quinque talénta"; see report A12
+c104	none: 24 Mar 2027 is in Holy Week	none-in-range	
+c105	-	not-a-rubric	
+c106	-	not-a-rubric	
+c107	6 Apr 2027 (Annunciation moved)	ok	read
+c108	-	not-a-rubric	
+c109	6 Apr 2027	ok	read
+c110	6 Apr 2027	ok	read
+c111	-	not-a-rubric	
+c112	4 Feb 2027	ok	read
+c113	4 Feb and 30 Apr 2027	ok	lh.py: "Diffúsa est", "Spécie tua", "Adjuvábit eam"
+c114	none: 1 Apr 2027 is in Easter week	none-in-range	
+c115	23 Apr 2027 Vespers, 24 Apr	ok	Crown of Thorns read
+c116	none	none-in-range	
+c117	24 Apr 2027	ok	read
+c118	24 Apr 2027	ok	read
+c119	none	none-in-range	
+c120	24 Apr 2027	ok	read
+c121	24 Apr 2027	ok	read
+c122	25 Apr 2027	ok	Common of Evangelists in Paschaltide
+c123	25 Apr 2027	ok	read
+c124	25 Apr 2027 (S. Mark)	BROKEN	image pdf 1320; no word of the Litanies on the day; see report B2 (also rub54 no. 16)
+c125	none: Easter is not on 25 April	none-in-range	
+c126	28 Apr 2027 Vespers	ok	S. Peter Martyr read
+c127	29 Apr 2027	ok	read
+c128	none	none-in-range	
+c129	29 Apr 2027	ok	read
+d0	1 May 2027	ok	read
+d1	1 May 2027	ok	read
+d2	none	none-in-range	
+d3	3 May 2027	ok	read
+d4	4 May 2027 Vespers, 5 May	ok	read
+d5	none	none-in-range	
+d6	5 May 2027	ok	read
+d7	5 May 2027	ok	read
+d8	none: 6 May 2027 is the Ascension	none-in-range	
+d9	none: same	none-in-range	
+d10	none	none-in-range	
+d11	10 May 2027	ok	read
+d12	10 May 2027	ok	read
+d13	none	none-in-range	
+d14	none: 24 May 2027 is after Trinity (see the added rubric p. 1304)	none-in-range	
+d15	none: same	none-in-range	
+d16	none: same	none-in-range	
+d17	none: same	none-in-range	
+d18	none: same	none-in-range	
+d19	none: same	none-in-range	
+d20	none: 25 May 2027 is in the octave of the Trinity	none-in-range	§ XXVI.3
+d21	23 June 2027	ok	Vigil of S. John read
+d22	23 June 2027	ok	read
+d23	24 June 2027	ok	read
+d24	24 June 2027	ok	read
+d25	26 June 2027	ok	read (the I Nocturn: see the added rubric p. 1356)
+d26	29 June 2027	ok	read
+d27	none	none-in-range	
+d28	none	none-in-range	
+d29	30 June 2027	ok	read
+d30	30 June 2027	ok	read
+d31	none: Vespers of 30 June are the I Vesp. of the Precious Blood	none-in-range	Ordo 1944 "nulla mem."
+d32	none: same	none-in-range	
+d33	none: same	none-in-range	
+d34	1 July 2027	ok	Ps. 109-112, 147
+d35	1 July 2027	ok	read
+d36	none in this form: the day before is the Precious Blood	none-in-range	the Memoriæ of 2 July read
+d37	2 July 2027	ok	read
+d38	2 July 2027	ok	read
+d39	2 July 2027	ok	read
+d40	6 July 2027	ok	three Nocturns of the feria (the chapters of the Hours are wrong: added rubric p. 1407)
+d41	16 July 2027	ok	read
+d42	none: 1 Aug 2027 is a Sunday	none-in-range	
+d43	-	not-a-rubric	
+d44	5 Aug 2027	ok	read
+d45	6 Aug 2027	ok	read
+d46	6 Aug 2027	ok	read
+d47	10 Aug 2027	ok	read
+d48	14 Aug 2027	ok	Vigil read
+d49	14 Aug 2027	ok	read
+d50	14 - 22 Aug 2027	ok	hyl.py, pv.py
+d51	14 - 22 Aug 2027	ok	hyl.py, pv.py
+d52	15 - 22 Aug 2027	BROKEN	18 and 22 Aug Lauds: long ending on a middle prayer; see report C1 (also rub54 no. 27)
+d53	15 - 22 Aug 2027	ok	read
+d54	15 - 22 Aug 2027	ok	read
+d55	16 Aug 2027 Vespers, 17 Aug	ok	hymns and V. of S. Hyacinth read (whether these Vespers are his: rub54 no. 6)
+d56	none: 29 Aug 2027 is a Sunday	none-in-range	
+d57	none: same	none-in-range	
+d58	none: same	none-in-range	
+d59	none: same	none-in-range	
+d60	30 Aug 2027	ok	read
+d61	3, 4 Sept 2027 Vespers	ok	read
+d62	8 Sept 2027	ok	read
+d63	8 Sept 2027	ok	read
+d64	9 Sept 2027	ok	three lessons, R. iij of the Common (Thursday)
+d65	none: 12 Sept 2027 is a Sunday	none-in-range	
+d66	-	not-a-rubric	
+d67	14 Sept 2027	ok	read
+d68	none	none-in-range	

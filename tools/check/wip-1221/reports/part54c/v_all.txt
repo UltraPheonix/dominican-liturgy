@@ -1,0 +1,200 @@
+c79	Vespers 17-23 Dec 2026 (7), 2027 (7)	ok	script on Magnificat antiphon / Memoria de Adventu; O Thoma first on 20 Dec (I Vesp.), then O Clavis as Memoria
+c80	Vespers with Memoria de Adventu, 14-23 Dec 2026, 13-23 Dec 2027	ok	"Roráte cæli" on every one (16 Dec 2026 = past day on old text)
+c81	Vespers 12-18 Dec 2026, 11-17 Dec 2027	ok	"Aurem tuam" as Oratio or Memoria on all; 16 Dec 2026 past, old text
+c82	Vespers 19-23 Dec 2026, 18-23 Dec 2027	ok	"Excita ... magna nobis virtute" on all
+c83	none: S. Thomas stays on 21 Dec in 2026 (Mon) and 2027 (Tue)	none-in-range	"Nolíte timére: quinta enim die" is said at Lauds both years
+c0	Compline 15 (I Vesp.) - 21 May 2027	ok	Ant. "Allelúia, Spíritus Paráclitus" 16-21 May; 22 May "Salva nos" (script)
+c1	16-22 May 2027, little Hours	ok	Prime 53, 118; Terce-None 118 on 7 days (hp.py)
+c2	Terce 16-22 May 2027	ok	"Veni Creátor" 7 days
+c3	Vespers 17-21 May 2027	ok	Ant. Dum compleréntur, Ps. 109 110 111, Beáta nobis; Magnificat ant. and prayer of the feria
+c4	Terce, Sext, None, Vespers 18-22 May 2027 (Vespers to 21 May)	ok	prayer = Lauds, compared by script
+c5	Terce, Sext, None of 23 May 2027	ok	prayer = Lauds (script)
+c6	Prime 23 May 2027	ok	"Symbolum Athanasianum" after the psalms, read
+c7	25 May (octave), 26 May (S. Philip) 2027; 24 May has its own lessons	ok	ferial ant., psalms and V.; Invit. "Deum verum"; RR. iv-vj on Tuesday, vij-ix on Wednesday (S. Philip)
+c10	27 May - 3 June 2027, 8 days, all Hours	ok	script: "allelúia" on every versicle of the Sacrament, on none of the Memoriæ
+c11	Vespers 26, 27 May, Lauds 27 May 2027	ok	no Memoria of the Trinity
+c12	26 May (Compline) - 3 June 2027	ok	pv.py: "Glória tibi Dómine, Qui natus" on all hymns of that metre; Lauds hymn keeps "Uni trinóque"; no Saint's Office falls in the octave
+c13	Compline 26 May - 2 June 2027	ok	hymn ending and antiphons the same each day (3 June: I Vesp. of the Sacred Heart, later Office)
+c14	27 May - 3 June 2027	ok	Prime V. "Qui natus es" 8 days, 118 at Terce-None
+c15	28, 29, 31 May, 1, 2 June 2027	ok	hp.py, pv.py: all as on the feast
+c16	28 May 2027	ok	psalms of Sunday at the Hours
+c17	28 May (Lauds, Vespers), 29 May (Lauds) 2027	ok	Memoria de Octava SS. Trinitatis there and nowhere else
+c18	30 May 2027 Prime	ok	no Symbolum
+c19	-	not-a-rubric	lesson text
+c8	Tuesday 25 May 2027	ok	Lectio iij "Crédimus sanctam Trinitátem" = p. 717 (pdf 795)
+c9	Wednesday: 26 May 2027 is S. Philip Neri	none-in-range	duplicate heading of the Wednesday/other sermon; S. Philip has the Office
+c20	Sundays 6 June - 21 Nov 2027	ok	structure as I post Epiph.: psalter, own lessons, RR., prayer (script)
+c22	Sundays 13 June - 18 July 2027 (6)	ok	RR. i-viij "Deus ómnium" on each; 6 June RR. of the octave of the Sacred Heart (§ VII.4)
+c23	13 June 2027	BROKEN	first time the Historia is read (6 June had the RR. of the Sacred Heart): R. ix must be "Factum est dum tólleret"; site "Honor, virtus" (pdf 829); report A11 (also rub54 no. 9)
+c24	20, 27 June, 4, 11, 18 July 2027	ok	"Honor, virtus" 5 Sundays; 13 June see above
+c25	ferias June-Nov 2027	ok	structure
+c28	all weekdays 12 June - 27 Nov 2027 with current Scripture (about 80)	ok	wrr.py: one set of RR. for each weekday, as pp. 750-756 (pdf 830-834); exceptions 26 June and 23 Nov are errors, see report
+c29	Sundays 13 June - 21 Nov 2027	ok	II, III Nocturn, antiphons and prayers from pp. 877-920: checked by first words and page
+c31	1, 8 Aug 2027 (15, 22 feasts)	ok	RR. "In princípio"
+c32	1 Aug "Verbum iníquum"; 8 Aug "Honor, virtus"	ok	src/mat scripts
+c34	29 Aug, 5 Sept 2027	ok	RR. "Si bona"
+c35	29 Aug "Nocte os meum"; 5 Sept "Honor, virtus"	ok	mat.py
+c36	12 Sept "Dómine rex"; 19, 26 Sept "Honor, virtus"	ok	mat.py
+c39	none: September (as the book counts) has five Sundays in 2027 (29 Aug, 5, 12, 19, 26 Sept)	none-in-range	Judith 19 Sept, Esther 26 Sept
+c40	17, 24 Oct 2027 (3, 10, 31 Oct feasts)	ok	RR. "Adapériat"
+c41	17 Oct "Ornavérunt"; 24 Oct "Honor, virtus"	ok	mat.py
+c43	7, 14, 21 Nov 2027	ok	RR. "Vidi Dóminum"; 7 Nov R. ix "Laudábilis", then "Honor"
+c44	November 2027 has four Sundays (31 Oct, 7, 14, 21 Nov): Ezechiel left out	ok	31 Oct Christ the King; 7 Nov Daniel, 14 Nov Osee, 21 Nov Micheas; November 2026 = past
+c19	-	not-a-rubric	lesson text
+c38	-	not-a-rubric	lesson text
+c42	-	not-a-rubric	lesson text
+c48	-	not-a-rubric	lesson text
+c45	= item 23, printed again p. 882 (pdf 960)	BROKEN	13 June 2027, R. ix report A11
+c46	= item 24	ok	see 24
+c47	= item 22	ok	see 22
+c21	Saturday Vespers before the Sunday's Office, 12 June - 27 Nov 2027 (14)	ok	Ps. 143 j, 143 ij, 144 j-iij on all 14 (script); feasts on Sunday have their own I Vesp.
+c26	ferial Offices after Trinity 2027 (12)	ok	prayer of the Sunday at Lauds, Terce, Sext, None, compared by script
+c27	23 June, 14 Aug, 29 Nov 2027	ok	Lauds and Hours: prayer of the Sunday before (29 Nov: Advent I)
+c30	Saturdays 31 July - 20 Nov 2027	ok	Vespers prayer = Sunday's Lauds prayer, script
+c33	28 Aug 2027: the Sunday after is 29 Aug	ok	Memoria Dominicæ at Vespers has "Cum audísset Job"
+c37	September Ember days 2027 (15, 17, 18) all have a Saint's Office	none-in-range	no ferial Office; 18 Sept see report (homily in the wrong Nocturn)
+c49	2027 has 25 Sundays after the Octave of the Trinity (2026 past)	none-in-range	
+c50	same	none-in-range	
+c51	same	none-in-range	
+c52	same	none-in-range	
+c53	31 Oct (Memoria), 7, 14 Nov 2027	ok	prayers "Deus qui nos in tantis", "Famíliam tuam", "Præsta quæsumus ... rationabília" = III, IV, V post Oct. Epiph.
+c54	2027 has 25	none-in-range	
+c55	21 Nov 2027	ok	"Excita ... voluntátes", Gospel "Cum vidéritis"
+c56	4 Feb 2027 (Translation of S. Catherine)	ok	read on the day; page of the book compared
+c57	19 Mar 2027 is S. Joseph: the Compassion has only a Memoria	none-in-range	Memoria at Lauds and Vespers read
+c58	14 Apr 2027, None	ok	V. "Dedísti mihi protectiónem salútis tuæ"
+c59	15, 16, 17, 19 Apr 2027	ok	ferial antiphons, psalms and V.; lessons i-ij Scripture with RR.; iij of the octave
+c60	21 Apr 2027	ok	image pdf 1019: "R. ij Festi", "R. iij Festi"; site has both
+c61	none: no Sunday homily to be read on the octave day in 2027	none-in-range	
+c62	none	none-in-range	
+c63	4 June 2027	ok	superseded: the site uses the later Office of the Sacred Heart (Ant. 1933 suppl., Ordo 1944), V. "Qui Corde fundis grátiam"
+c64	all Offices with nine lessons, 21 Dec 2026 - 31 Dec 2027	BROKEN	src1.py: I Nocturn right on every day but 3 Dec 2027 (and 2026) S. Francis Xavier; 9 June suspected; see report A8, A9
+c65	19 Jan, 16 Aug, 3 Sept, 15 Nov 2027	ok	I Nocturn of the Common on feasts raised to II class
+c66	29 Nov 2027	ok	Office of the feria, homily of the Vigil, RR. of the feria (a doubled Memoria de Adventu at Lauds: rub54 no. 10)
+c67	29 Nov 2027	ok	Lauds of the 2nd place, 4 psalms at Prime, Preces at all Hours but None
+c68	none: 30 Nov is a Tuesday in 2027	none-in-range	
+c69	6 Dec 2027 Vespers	ok	order of the Memoriæ read
+c70	7 Dec 2026 and 2027 Lauds	ok	read
+c71	8 Dec 2027	ok	read
+c72	8 - 15 Dec 2027	ok	hyl.py, pv.py: ending and Prime V.
+c73	8 - 15 Dec 2027	ok	hp.py, mat.py
+c74	-	not-a-rubric	
+c75	8 Dec 2027	ok	read
+c76	9 - 14 Dec 2027	ok	mat.py
+c77	none	none-in-range	
+c78	15 Dec 2027	ok	octave day read
+c84	-	not-a-rubric	(lessons of 16 Jan read all the same)
+c85	none	none-in-range	
+c86	23 Jan 2027	ok	read
+c87	25 Jan 2027	ok	read
+c88	-	not-a-rubric	
+c89	27 Jan 2027 Vespers, 28 Jan Lauds	ok	Memoria S. Agnetis secundo
+c90	3 Feb 2027	ok	three lessons, R. ix of the Common (Wednesday)
+c91	none	none-in-range	
+c92	11 Feb 2027	ok	read
+c93	none: 11 Feb 2027 is after Septuagesima	none-in-range	no Alleluia said, rightly
+c94	12 Feb 2027, Terce, Sext, None	BROKEN	image pdf 1175; site has the chapters, RR. and VV. of one Confessor ; report A17 (also rub54 no. 13)
+c95	none	none-in-range	
+c96	13 Feb 2027	ok	read
+c97	22 Feb 2027	ok	read
+c98	22 Feb 2027	ok	read
+c99	-	not-a-rubric	
+c100	-	not-a-rubric	
+c101	-	not-a-rubric	
+c102	8 Mar 2027 (S. Thomas, moved from Sunday 7 Mar)	ok	read
+c103	8 Mar and 13 Nov 2027 (and 13 Nov 2026), II Vespers	BROKEN	images pdf 1219, 1220; site has "Dómine quinque talénta"; see report A12
+c104	none: 24 Mar 2027 is in Holy Week	none-in-range	
+c105	-	not-a-rubric	
+c106	-	not-a-rubric	
+c107	6 Apr 2027 (Annunciation moved)	ok	read
+c108	-	not-a-rubric	
+c109	6 Apr 2027	ok	read
+c110	6 Apr 2027	ok	read
+c111	-	not-a-rubric	
+c112	4 Feb 2027	ok	read
+c113	4 Feb and 30 Apr 2027	ok	lh.py: "Diffúsa est", "Spécie tua", "Adjuvábit eam"
+c114	none: 1 Apr 2027 is in Easter week	none-in-range	
+c115	23 Apr 2027 Vespers, 24 Apr	ok	Crown of Thorns read
+c116	none	none-in-range	
+c117	24 Apr 2027	ok	read
+c118	24 Apr 2027	ok	read
+c119	none	none-in-range	
+c120	24 Apr 2027	ok	read
+c121	24 Apr 2027	ok	read
+c122	25 Apr 2027	ok	Common of Evangelists in Paschaltide
+c123	25 Apr 2027	ok	read
+c124	25 Apr 2027 (S. Mark)	BROKEN	image pdf 1320; no word of the Litanies on the day; see report B2 (also rub54 no. 16)
+c125	none: Easter is not on 25 April	none-in-range	
+c126	28 Apr 2027 Vespers	ok	S. Peter Martyr read
+c127	29 Apr 2027	ok	read
+c128	none	none-in-range	
+c129	29 Apr 2027	ok	read
+d0	1 May 2027	ok	read
+d1	1 May 2027	ok	read
+d2	none	none-in-range	
+d3	3 May 2027	ok	read
+d4	4 May 2027 Vespers, 5 May	ok	read
+d5	none	none-in-range	
+d6	5 May 2027	ok	read
+d7	5 May 2027	ok	read
+d8	none: 6 May 2027 is the Ascension	none-in-range	
+d9	none: same	none-in-range	
+d10	none	none-in-range	
+d11	10 May 2027	ok	read
+d12	10 May 2027	ok	read
+d13	none	none-in-range	
+d14	none: 24 May 2027 is after Trinity (see the added rubric p. 1304)	none-in-range	
+d15	none: same	none-in-range	
+d16	none: same	none-in-range	
+d17	none: same	none-in-range	
+d18	none: same	none-in-range	
+d19	none: same	none-in-range	
+d20	none: 25 May 2027 is in the octave of the Trinity	none-in-range	§ XXVI.3
+d21	23 June 2027	ok	Vigil of S. John read
+d22	23 June 2027	ok	read
+d23	24 June 2027	ok	read
+d24	24 June 2027	ok	read
+d25	26 June 2027	ok	read (the I Nocturn: see the added rubric p. 1356)
+d26	29 June 2027	ok	read
+d27	none	none-in-range	
+d28	none	none-in-range	
+d29	30 June 2027	ok	read
+d30	30 June 2027	ok	read
+d31	none: Vespers of 30 June are the I Vesp. of the Precious Blood	none-in-range	Ordo 1944 "nulla mem."
+d32	none: same	none-in-range	
+d33	none: same	none-in-range	
+d34	1 July 2027	ok	Ps. 109-112, 147
+d35	1 July 2027	ok	read
+d36	none in this form: the day before is the Precious Blood	none-in-range	the Memoriæ of 2 July read
+d37	2 July 2027	ok	read
+d38	2 July 2027	ok	read
+d39	2 July 2027	ok	read
+d40	6 July 2027	ok	three Nocturns of the feria (the chapters of the Hours are wrong: added rubric p. 1407)
+d41	16 July 2027	ok	read
+d42	none: 1 Aug 2027 is a Sunday	none-in-range	
+d43	-	not-a-rubric	
+d44	5 Aug 2027	ok	read
+d45	6 Aug 2027	ok	read
+d46	6 Aug 2027	ok	read
+d47	10 Aug 2027	ok	read
+d48	14 Aug 2027	ok	Vigil read
+d49	14 Aug 2027	ok	read
+d50	14 - 22 Aug 2027	ok	hyl.py, pv.py
+d51	14 - 22 Aug 2027	ok	hyl.py, pv.py
+d52	15 - 22 Aug 2027	BROKEN	18 and 22 Aug Lauds: long ending on a middle prayer; see report C1 (also rub54 no. 27)
+d53	15 - 22 Aug 2027	ok	read
+d54	15 - 22 Aug 2027	ok	read
+d55	16 Aug 2027 Vespers, 17 Aug	ok	hymns and V. of S. Hyacinth read (whether these Vespers are his: rub54 no. 6)
+d56	none: 29 Aug 2027 is a Sunday	none-in-range	
+d57	none: same	none-in-range	
+d58	none: same	none-in-range	
+d59	none: same	none-in-range	
+d60	30 Aug 2027	ok	read
+d61	3, 4 Sept 2027 Vespers	ok	read
+d62	8 Sept 2027	ok	read
+d63	8 Sept 2027	ok	read
+d64	9 Sept 2027	ok	three lessons, R. iij of the Common (Thursday)
+d65	none: 12 Sept 2027 is a Sunday	none-in-range	
+d66	-	not-a-rubric	
+d67	14 Sept 2027	ok	read
+d68	none	none-in-range	

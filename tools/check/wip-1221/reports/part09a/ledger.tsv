@@ -1,0 +1,468 @@
+v1 pdf 95 (p. 9) a0	¶ Usque ad Quadragesimam V. Memor fui nocte	8 Sundays: 2027-01-24,01-31,02-07,06-20,06-27,09-12,10-17,10-31	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 95 (p. 9) a1	¶ A Dominica j. Quadragesimæ usque ad Dominicam	3 Sundays: 2027-02-14,02-21,02-28	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 96 (p. 10) a2	¶ Psalmi secundi et tertii Nocturni terminantur singuli	22 simple Sundays	ok	Gloria after every psalm in II-III nocturn, after the 4th in I; script ft.py: all values grouped by date, compared with the page
+v1 pdf 99 (p. 13) a3	¶ Usque ad Quadragesimam V. Média nocte surgébam	8 Sundays: 2027-01-24,01-31,02-07,06-20,06-27,09-12,10-17,10-31	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 99 (p. 13) a4	¶ A Dominica j. Quadragesimæ usque ad Dominicam	3 Sundays: 2027-02-14,02-21,02-28	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 101 (p. 15) a5	¶ Usque ad Quadragesimam V. Exaltáre Dómine in	8 Sundays: 2027-01-24,01-31,02-07,06-20,06-27,09-12,10-17,10-31	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 101 (p. 15) a6	¶ A Dominica j. Quadragesimæ usque ad Dominicam	3 Sundays: 2027-02-14,02-21,02-28	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 102 (p. 16) a7	Canticum SS. Ambrosii et Augustini, quod dicendum erit	all days	ok	Te Deum absent on all Sundays of Advent and Septuagesima-Palm Sunday, present on the others; feasts tested by rub09
+v1 pdf 102 (p. 16) a8	In aliis Officiis dicatur, vel omittatur secundum quod	all days	ok	Te Deum absent on all Sundays of Advent and Septuagesima-Palm Sunday, present on the others; feasts tested by rub09
+v1 pdf 103 (p. 17) a9	Dicto V. ante Laudes pro Tempore, ut supra,	all days	ok	versicle, then Deus in adjutorium; script ft.py: all values grouped by date, compared with the page
+v1 pdf 103 (p. 17) a10	¶ Infra Septuagesimam, omis- so Allelúia., dicitur :	2027-01-23 Vespers to 03-27	known	right at all Hours but Compline of 23 Jan (rub09 item 43)
+v1 pdf 103 (p. 17) a11	¶ Dominica j. post Octavam Epiphaniæ et deinceps	5 Sundays after Trinity one antiphon; 17 others five	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 103 (p. 17) a12	ad Septuagesimam; Dominica j. post Octavam Trinitatis et	5 Sundays after Trinity one antiphon; 17 others five	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 103 (p. 17) a13	¶ Sequentes Psalmi dicuntur ad Laudes in Dominicis	all feasts, octaves, vigils	ok	Pss 92 99 62 66 Benedicite 148-150; script ft.py: all values grouped by date, compared with the page
+v1 pdf 106 (p. 20) a14	¶ Prædicta Antiphona dicatur ad Laudes super Psalmos	0	none-in-range	no ferial or simple Sunday Office between Low Sunday and Ascension
+v1 pdf 106 (p. 20) a15	¶ Sicque ad omnia Capitula respondetur semper :	2901 chapters	ok	script: Deo gratias after every chapter
+v1 pdf 108 (p. 22) a16	¶ Istæ duæ Strophæ dicantur in fine omnium	2027-04-03 V to 05-05 None (32 days at the Little Hours)	BROKEN	report A3: missing at Prime-None on 32 days (128 hymns), and in proper hymns of S. Peter Martyr, S. Pius V, S. Antoninus
+v1 pdf 109 (p. 23) a17	¶ Canticum Benedíctus. per totum annum dicitur in	all days	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 109 (p. 23) a18	Antiphona et Oratio, prout suo loco notatum fuerit.	all days	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 109 (p. 23) a19	In omnibus Dominicis per totum annum, quando de	22 simple Sundays	known	present on all; twice on 2027-03-21 (rub09 item 27)
+v1 pdf 109 (p. 23) a20	¶ Modum terminandi Horas require ante Completorium.	all days	ok	ending of the Hours as p. 146-147
+v1 pdf 113 (p. 27) a21	Si non sequatur aliqua Hora, dicatur :	all days	ok	Fidelium shown at the end of the Pretiosa
+v1 pdf 113 (p. 27) a22	¶ Si recitatus fuerit Obitus alicujus Magistri Generalis,	days when an obit or anniversary is read	not-checked	the site announces no obit or anniversary at the Pretiosa, so the rubric has nothing to act on; whether the 1890 Martyrology has them was not checked
+v1 pdf 113 (p. 27) a23	¶ Si recitatum fuerit Anniversarium, dicto Ps. De	days when an obit or anniversary is read	not-checked	the site announces no obit or anniversary at the Pretiosa, so the rubric has nothing to act on; whether the 1890 Martyrology has them was not checked
+v1 pdf 113 (p. 27) a24	¶ Si eadem die Anniversarium et Obitus inciderint,	days when an obit or anniversary is read	not-checked	the site announces no obit or anniversary at the Pretiosa, so the rubric has nothing to act on; whether the 1890 Martyrology has them was not checked
+v1 pdf 115 (p. 29) a25	¶ In festo sanctissimæ Trinitatis et in omnibus	Sundays	known	rub09 item 6 (10 Jan, 16 May, 4 Jul, 22 Aug 2027)
+v1 pdf 116 (p. 30) a26	¶ Dominicis diebus.	8 Advent Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 116 (p. 30) a27	¶ Ferialibus diebus.	2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 116 (p. 30) a28	¶ Dominicis diebus.	5 Sundays after Trinity	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 116 (p. 30) a29	¶ Ferialibus diebus.	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 117 (p. 31) a30	¶ Antiphonæ in Dominicis et Ferialibus diebus ad	Sundays	ok	proper antiphons found on each Sunday
+v1 pdf 117 (p. 31) a31	¶ Capitulum Regi sæculórum. dicatur ad Primam omni-	408 days	ok	pr.py: Regi saeculorum on all but 12 days without chapter and 6 ferias
+v1 pdf 117 (p. 31) a32	¶ Ferialibus vero diebus, nisi in Parasceve et	6 ferias: 2026-12-19, 2027-02-10, 03-22..24, 05-15	ok	pr.py: Pacem et veritatem
+v1 pdf 117 (p. 31) a33	¶ R. Jesu Christe. semper dicatur, nisi quando	all days	ok	pr.py: absent only 14, 21-24 Mar, Triduum, Easter week, All Souls
+v1 pdf 117 (p. 31) a34	¶ V. Exsúrge. semper dicatur, nisi in die	all days	ok	pr.py: Exsurge absent only Triduum, Easter week, All Souls
+v1 pdf 118 (p. 32) a35	¶ Quando autem Frater solus dicit Primam, vel	all days	ok	the form for one alone is there with its flag
+v1 pdf 118 (p. 32) a36	¶ Si dictum fuerit Capitulum Regi sæculórum., dicatur	days with Regi saeculorum	BROKEN	report A6: 2027-05-15 has Pacem but In hac hora
+v1 pdf 125 (p. 39) a37	¶ Ferialibus diebus.	8 Advent Sundays / 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 125 (p. 39) a38	¶ Dominicis diebus.	8 Sundays / 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 125 (p. 39) a39	¶ Ferialibus diebus.	Sundays per annum; 2027-02-10	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 128 (p. 42) a40	¶ Dominicis diebus.	8 Advent Sundays / 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 128 (p. 42) a41	¶ Ferialibus diebus.	8 Sundays / 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 128 (p. 42) a42	¶ Dominicis diebus.	Sundays per annum; 2027-02-10	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 128 (p. 42) a43	¶ Ferialibus diebus.	Sundays per annum; 2027-02-10	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 131 (p. 45) a44	¶ Dominicis diebus.	8 Advent Sundays / 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 131 (p. 45) a45	¶ Ferialibus diebus.	2026-12-19	known	rub09 item 37 (past)
+v1 pdf 131 (p. 45) a46	¶ In omni Sabbato et in Vigilia cujuslibet	2026-12-19	known	rub09 item 37 (past)
+v1 pdf 131 (p. 45) a47	¶ Dominicis diebus.	Sundays after Trinity	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 133 (p. 47) a48	¶ Prædictum Invitatorium dicatur Feria secunda ad Ma-	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 133 (p. 47) a49	¶ Sequentes Psalmi et se- quentes Antiphonæ super	2027-03-22	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 133 (p. 47) a50	¶ Psalmi de Nocturno bini et bini terminantur	2027-03-22	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 143 (p. 57) a51	¶ Sequentes Psalmi et Canticum Confitébor. dicantur in	2027-03-22	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 143 (p. 57) a52	¶ Antiphonæ vero dicantur, quando in Feriis secundis	0	none-in-range	22 Mar has its own antiphons
+v1 pdf 147 (p. 61) a53	Finita Oratione, seu finitis Orationibus (si plures dicendæ	ferias with Preces	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 147 (p. 61) a54	Diebus Ferialibus, Psalmus Dóminus regnávit. et ceteri dicuntur	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 147 (p. 61) a55	Prædictum Invitatorium dicatur Feria tertia ad Matutinum, quando	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 147 (p. 61) a56	Sequentes Psalmi et sequentes Antiphonæ super Psalmos in	2027-03-23	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 155 (p. 69) a57	¶ Sequentes Psalmi et Canticum Ego dixi. dicantur	2027-03-23	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 155 (p. 69) a58	¶ Antiphonæ vero dicantur quando in Feriis tertiis	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 159 (p. 73) a59	¶ Prædictum Invitatorium dicatur Feria quarta ad Matutinum,	2027-02-10 (Ash Wednesday), psalms also 03-24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 159 (p. 73) a60	¶ Sequentes Psalmi et sequentes Antiphonæ super Psalmos	2027-02-10, 03-24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 159 (p. 73) a61	¶ Psalmi de Nocturno bini et bini terminantur	2027-02-10, 03-24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 167 (p. 81) a62	Sequentes Psalmi et Canticum Exsultávit cor meum. dicantur	2027-02-10 (Ash Wednesday), psalms also 03-24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 167 (p. 81) a63	Antiphonæ vero dicantur quando in Feriis quartis de	2027-02-10 (Ash Wednesday), psalms also 03-24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 170 (p. 84) a64	Ad Benedictus Antiphona propria; Preces feriales ut pag.	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 171 (p. 85) a65	Preces ut pag. 61., Oratio Dominicæ præterquam Feria	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 171 (p. 85) a66	¶ Prædictum Invitatorium dicatur Feria quinta ad Matutinum	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 171 (p. 85) a67	¶ Sequentes Psalmi et sequentes Antiphonæ super Psalmos	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 171 (p. 85) a68	¶ Psalmi de Nocturno bini et bini terminentur	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 182 (p. 96) a69	Sequentes Psalmi et Canticum Cantémus Dómino. dicantur in	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 182 (p. 96) a70	Antiphonæ vero dicantur quando in Feriis quintis de	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 185 (p. 99) a71	¶ Prædictum Invitatorium dicatur Feria sexta ad Matutinum,	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 185 (p. 99) a72	¶ Sequentes Psalmi et sequentes Antiphonæ super Psalmos	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 185 (p. 99) a73	¶ Psalmi de Nocturno bini et bini terminentur	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 191 (p. 105) a74	Sequens Psalmus Veníte, exsultémus Dómino. hic omittitur, quando	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 193 (p. 107) a75	Sequentes Psalmi et Canticum Dómine audívi audítum tuum.	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 193 (p. 107) a76	Antiphonæ vero dicantur quando in Feriis sextis de	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 195 (p. 109) a77	Ad Benedictus Antiphona propria; Preces feriales, ut pag.	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 195 (p. 109) a78	Preces, ut pag. 61.; Oratio Dominicæ præterquam Feria	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 196 (p. 110) a79	¶ Prædictum Invitatorium dicatur Sabbato ad Matutinum, quando	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 196 (p. 110) a80	¶ Sequentes Psalmi et sequentes Antiphonæ super Psalmos	2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 196 (p. 110) a81	¶ Psalmi de Nocturno bini et bini terminentur	2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 207 (p. 121) a82	¶ Sequentes Psalmi et Canticum Audíte cæli. dicantur	2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 207 (p. 121) a83	¶ Antiphonæ vero dicantur, quando de Sabbato agitur,	0	none-in-range	19 Dec 2026 has the antiphons of p. 188
+v1 pdf 210 (p. 124) a84	Ad Benedictus Antiphona propria; Preces feriales, ut pag.	2026-12-19	ok	own prayer of Ember Saturday
+v1 pdf 210 (p. 124) a85	¶ Sequentes Psalmi dicantur omnibus Dominicis in Vesperis,	13 Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 210 (p. 124) a86	¶ Antiphonæ vero super Psalmos dicantur in Vesperis	13 Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 210 (p. 124) a87	¶ Tempore Paschali super Psalmos dicitur una tantum	0	none-in-range	Vespers of 4 Apr are I Vespers of the Annunciation
+v1 pdf 213 (p. 127) a88	¶ Tempore Resurrectionis ad Vesperas Dominicis diebus super	0	none-in-range	Vespers of 4 Apr are I Vespers of the Annunciation
+v1 pdf 215 (p. 129) a89	¶ Canticum Magnificat. per totum annum dicitur in	all days	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 215 (p. 129) a90	Antiphona ad Magnificat et Oratio prout suis locis	all days	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 216 (p. 130) a91	In omnibus Dominicis per totum annum, quando de	2027-03-21	known	there twice (rub09 item 27); other Sundays give Vespers to a feast from the chapter
+v1 pdf 216 (p. 130) a92	SEQUENTES Psalmi dicuntur suis Feriis ad Vesperas, quando	2027-03-22..24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 216 (p. 130) a93	¶ Antiphonæ vero super Psalmos dicantur Feriis ab	2027-03-22..24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 216 (p. 130) a94	¶ Tempore Resurrectionis, dicitur super Psalmos una tantum	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 217 (p. 131) a95	¶ Hæc Antiphona, quæ est unum tantum Allelúia.,	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 217 (p. 131) a96	Ad Magnificat Antiphona propria. Et dicuntur Preces (nisi	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 218 (p. 132) a97	Capitulum, Hymnus et V. ut in Feriis secundis	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 218 (p. 132) a98	Omni tempore (exceptis septem diebus proximis ante Vigiliam	2027-03-22, 03-23, 03-24	known	right 22, 23 Mar; 24 Mar rub09 item 19
+v1 pdf 219 (p. 133) a99	Dóminus vobíscum., ac deinde Benedicámus Dómino. R. Deo	2027-03-22,23	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 230 (p. 144) a100	¶ Tempore Resurrectionis, in Vesperis Sabbati, super omnes	2027-04-03	ok	Alleluia thrice over the five psalms
+v1 pdf 230 (p. 144) a101	(Si in prima Dominica post Octavam Epiphaniæ inchoan-	2027-01-16, 01-23	ok	R. Deus qui sedes rightly absent; Igitur gives way to II Vespers of S. Raymund (TD), Sunday as Memoria
+v1 pdf 231 (p. 145) a102	Capitulum Christus resurgens., pag. 128.; Hymnus Ad cenam	0	none-in-range	every Sunday of Paschaltide is taken
+v1 pdf 231 (p. 145) a103	Sequentes Psalmi dicuntur in omni festo Toto Duplici	I Vespers of TD	ok	psalms by rank tested by rub09 psv.py; seen here on 9 Jan
+v1 pdf 237 (p. 151) a104	¶ Si sit alius, omisso super vos., dicat	all days	ok	both forms with flags; Salve Regina follows
+v1 pdf 237 (p. 151) a105	Data Benedictione, nisi di- cendum fuerit Completorium de	all days	ok	both forms with flags; Salve Regina follows
+v1 pdf 238 (p. 152) a106	Jube domne benedícere., Benedictio Noctem quiétam., Lectio Fratres	2027-02-13..03-12	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 238 (p. 152) a107	¶ Sequens R. In pace. dicatur tantum in	2027-02-13..03-12 (28 evenings)	BROKEN	report A5: Non repetatur; besides rub09 item 17
+v1 pdf 238 (p. 152) a108	¶ Sequens Antiphona dicatur ad Nunc dimittis quotidie	2027-02-13..02-26	known	20 Feb Salva nos (rub09 item 17); others right
+v1 pdf 238 (p. 152) a109	¶ Sequens vero Antiphona cum suo X. dicatur	2027-02-27..03-12 (14 evenings)	BROKEN	report A5: the versicle Ne projicias and Sancte Deus are missing
+v1 pdf 239 (p. 153) a110	Jube domne benedícere. Benedictio Noctem quiétam., Lectio Fratres	2027-03-13..03-24	ok	frame of Compline right; the responsory is report A5
+v1 pdf 239 (p. 153) a111	¶ Sequens Antiphona dicatur ad Nunc dimittis quotidie,	2027-03-13..03-24	known	13 Mar (rub09 item 17), 20 Mar (item 15); others right
+v1 pdf 239 (p. 153) a112	Super Psalmos Aña. Allelúia, allelúia, allelúia, allelúia, (nisi	2027-04-03..05-21	ok	co.py
+v1 pdf 240 (p. 154) a113	¶ Duæ ultimæ Strophæ ab Octava Paschæ ad	2027-04-03..05-04; 05-05..05-14; 05-15..05-21	ok	co.py, both strophes
+v1 pdf 240 (p. 154) a114	¶ Duæ ultimæ Strophæ a Vi- gilia Ascensionis	2027-04-03..05-04; 05-05..05-14; 05-15..05-21	ok	co.py, both strophes
+v1 pdf 240 (p. 154) a115	¶ Duæ ultimæ Strophæ a Vi- gilia Pentecostes	2027-04-03..05-04; 05-05..05-14; 05-15..05-21	ok	co.py, both strophes
+v1 pdf 240 (p. 154) a116	¶ Sequentes Antiphonæ di- cantur quotidie suis Tempori-	2027-04-03..05-21	ok	co.py, also on feasts
+v1 pdf 240 (p. 154) a117	¶ Tempore Resurrectionis : Ad Nunc dimittis Aña.	2027-04-03..05-05; 05-05..05-14	known	5 May wrong antiphon (rub09 item 18)
+v1 pdf 240 (p. 154) a118	¶ Tempore Ascensionis : Ad Nunc dimittis Aña.	2027-04-03..05-05; 05-05..05-14	known	5 May wrong antiphon (rub09 item 18)
+v1 pdf 240 (p. 154) a119	¶ Ad Nunc dimittis Aña. Al- elúia, Spíritus	2027-05-15..05-21	known	15 May (rub09 item 18)
+v1 pdf 242 (p. 156) a120	¶ Ubi consuetum fuerit, V. Ora pro nobis.	Saturdays; eves of ferias	known	Litanies not built (TODO l. 133; rub09 item 44)
+v1 pdf 242 (p. 156) a121	Post Completorium, quantumvis ea die solemne festum fuerit,	Saturdays; eves of ferias	known	Litanies not built (TODO l. 133; rub09 item 44)
+v1 pdf 246 (p. 160) a122	Deinde Hebdomadarius inci- piat Psalmum 50. Miserére mei	2027-02-09, 03-21..23	known	no note on the discipline (rub09 item 44)
+v1 pdf 246 (p. 160) a123	¶ Quod si post Completorium Disciplinæ in Choro	2027-02-09, 03-21..23	known	no note on the discipline (rub09 item 44)
+v1 pdf 246 (p. 160) a124	¶ Fratres vero qui Disciplinis non intersunt tenentur	2027-02-09, 03-21..23	known	no note on the discipline (rub09 item 44)
+v1 pdf 248 (p. 162) a125	T Et ita per clausulam Hæc dicit Dóminus	both Advents and 25 Dec	ok	every lesson of Isaiah closes with Haec dicit
+v1 pdf 248 (p. 162) a126	T Quando hoc R. dicendum erit infra Hebdomadam,	0	none-in-range	no feria of Advent week I
+v1 pdf 251 (p. 165) a127	¶ Non dicitur Te Deum. per totum Adventum,	8 Advent Sundays	known	repetition only in a full-rubrics note (rub09 item 35)
+v1 pdf 251 (p. 165) a128	¶ Hic V. dicatur quotidie per Adventum ante	8 Sundays, 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 251 (p. 165) a129	¶ Versus Qui ventúrus es in mundum. dicatur	Advent feasts	known	xmas09 A5
+v1 pdf 251 (p. 165) a130	Capitula, Responsoria et Versiculi de Adventu, ut in	8 Sundays, 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 252 (p. 166) a131	Hujus diei Capitula, Hymni, V. et R. Horarum	8 Sundays, 2026-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 252 (p. 166) a132	Hoc Invitatorium dicatur quotidie per Adventum in profestis	0	none-in-range	no profestive day of Advent
+v1 pdf 252 (p. 166) a133	Oratio Dominicæ dicatur ad Laudes, Tertiam, Sextam, Nonam	every Memoria of the feria or Sunday in both Advents	ok	prayer of the right Sunday; Ember days their own
+v1 pdf 258 (p. 172) a134	SED dimíssis Joánnis discípulis, quid de eódem Joánne	-	not-a-rubric	text of a homily
+v1 pdf 269 (p. 183) a135	T Prædicta tria R R. et alia quæ	0	none-in-range	2026-12-19 only (past), responsories of the day
+v1 pdf 272 (p. 186) a136	¶ Debent sequentes septem Antiphonæ quæ incipiunt per	2026-12-17..23, 2027-12-17..23	BROKEN	report A9: 17 Dec 2027 (past: 17, 18 Dec 2026)
+v1 pdf 273 (p. 187) a137	Antiphonæ hic subjunctæ per sex Ferias proximas ante	2026-12-19	ok	Saturday set Intuemini, p. 188
+v1 pdf 274 (p. 188) a138	T Si vero festum S. Thomæ Apostoli transferatur	0	none-in-range	S. Thomas is not transferred; 24 Dec is no Sunday
+v1 pdf 274 (p. 188) a139	T Quando Vigilia Nativitatis Domini hac Dominica evenerit,	0	none-in-range	S. Thomas is not transferred; 24 Dec is no Sunday
+v1 pdf 274 (p. 188) a140	T Si vero hodie non evenerit, dicitur Officium	2026-12-20, 2027-12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 282 (p. 196) a141	Non repetatur prædictum R. Sanctificámini fílii Israel, nisi	2026-12-24, 2027-12-24	ok	iij. R. not begun again; no Preces, Regi saeculorum
+v1 pdf 282 (p. 196) a142	T Hac die in Laudibus et deinceps usque	2026-12-24, 2027-12-24	ok	iij. R. not begun again; no Preces, Regi saeculorum
+v1 pdf 284 (p. 198) a143	Post Orationem autem Vigi- liæ, Memoria fiat de	0	none-in-range	24 Dec is no Sunday
+v1 pdf 287 (p. 201) a144	I Ista Stropha Glória tibi Dómine, Qui natus	25 Dec-5 Jan, every hymn of the metre	known	str.py: only 30 Dec Matins wrong (xmas09 A8)
+v1 pdf 299 (p. 213) a145	¶ Prædicto modo dicantur Laudes, quando Missa non	2026-12-25, 2027-12-25	known	xmas09 B2
+v1 pdf 299 (p. 213) a146	¶ Iste V. dicatur quotidie ad Primam, etiam	25 Dec-5 Jan	ok	pr.py: Qui natus es daily (its Alleluia: a148)
+v1 pdf 299 (p. 213) a147	¶ Hæc Oratiodicaturetiam ad Sextam, Nonam et ij.	25 Dec	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 300 (p. 214) a148	Ab hac die usque in crastinum Octavæ Epiphaniæ	25 Dec-13 Jan	known	xmas09 A2, rub09 item 3
+v1 pdf 302 (p. 216) a149	¶ Prædicti Psalmi cum suis Antiphonis dicantur quotidie	25 Dec-4 Jan	ok	psalms, antiphons, Memoria and Compline antiphons day by day
+v1 pdf 302 (p. 216) a150	Et fiat Memoria de S. Stephano Protomartyre :	25 Dec-4 Jan	ok	psalms, antiphons, Memoria and Compline antiphons day by day
+v1 pdf 302 (p. 216) a151	¶ Prædictæ Antiphonæ dicantur quotidie in Completorio usque	25 Dec-4 Jan	ok	psalms, antiphons, Memoria and Compline antiphons day by day
+v1 pdf 303 (p. 217) a152	¶ Si festum Nativitatis Domini, vel S. Stephani,	2026-12-30, 2027-12-30	ok	homily and Lauds Memoria right; Vespers see a156
+v1 pdf 303 (p. 217) a153	Proxima die post festum S. Thomæ Episcopi et	0	none-in-range	30 Dec is no Sunday
+v1 pdf 303 (p. 217) a154	Invitatorium Christus natus est nobis., Hymnus Christe Redémptor	0	none-in-range	30 Dec is no Sunday
+v1 pdf 307 (p. 221) a155	Deinde fiat Memoria de Dominica :	0	none-in-range	30 Dec is no Sunday
+v1 pdf 308 (p. 222) a156	Capitulum et quæ sequuntur erunt de S. Silvestro.	2026-12-30, 2027-12-30	known	xmas09 A10
+v1 pdf 309 (p. 223) a157	¶ Feria secunda et Feria quinta, R. j.	2027-12-30 (Thu)	ok	responsories of Mon/Thu
+v1 pdf 309 (p. 223) a158	¶ Feria tertia et Feria sexta, R. j.	0	none-in-range	30 Dec is Wed (2026), Thu (2027)
+v1 pdf 309 (p. 223) a159	¶ Feria quarta R. j. Beáta Dei Génitrix	2026-12-30 (Wed)	ok	responsories of Wednesday
+v1 pdf 309 (p. 223) a160	¶ Feria secunda et Feria quinta, R. ij.	2027-12-30 (Thu)	ok	responsories of Mon/Thu
+v1 pdf 309 (p. 223) a161	¶ Feria tertia et Feria sexta, R. ij.	0	none-in-range	30 Dec is Wed (2026), Thu (2027)
+v1 pdf 310 (p. 224) a162	¶ Feria quarta, R. ij. Beáta viscera Mariæ	2026-12-30 (Wed)	ok	responsories of Wednesday
+v1 pdf 310 (p. 224) a163	¶ Feria secunda et Feria quinta, R. iij.	2027-12-30 (Thu)	ok	responsories of Mon/Thu
+v1 pdf 310 (p. 224) a164	¶ Feria tertia et Feria sexta R. iij.	0	none-in-range	30 Dec is Wed (2026), Thu (2027)
+v1 pdf 310 (p. 224) a165	¶ Feria quarta, R. iij. Verbum caro factum	2026-12-30 (Wed)	ok	responsories of Wednesday
+v1 pdf 310 (p. 224) a166	¶ Prædicta Aña Quem vidístis. dicatur etiam ad	30 Dec	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 311 (p. 225) a167	Deinde fiat Memoria de Do- minica :	30 Dec	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 312 (p. 226) a168	Memoria fiat de Octavis Nativitatis, S. Stephani, S.	0	none-in-range	30 Dec is no Saturday
+v1 pdf 312 (p. 226) a169	Ultimo fiat Memoria de Dominica infra Octavam Nativitatis	0	none-in-range	30 Dec is no Saturday
+v1 pdf 313 (p. 227) a170	¶ Prædicta Aña Quem vidístis. dicatur etiam ad	0	none-in-range	30 Dec is no Saturday
+v1 pdf 314 (p. 228) a171	Memoria de Octavis S. Stephani, S. Joannis et	2027-01-01	ok	three Memoriae
+v1 pdf 314 (p. 228) a172	Memoria fiat de Octavis Nativitatis, S. Stephani, S.	0	none-in-range	30 Dec is no Saturday
+v1 pdf 316 (p. 230) a173	T Si Circumcisio primas Ve- speras in Dominica	0	none-in-range	31 Dec is no Sunday
+v1 pdf 333 (p. 247) a174	¶ Hæc Stropha Glória tibi Dómine, qui apparuísti.	5-13 Jan 2027, every hymn of the metre	BROKEN	report A1: 11 Jan Lauds; all others right (str.py)
+v1 pdf 333 (p. 247) a175	¶ Reges Tharsis et ínsulæ múnera ófferent.	-	not-a-rubric	versicle and its response
+v1 pdf 333 (p. 247) a176	¶ Reges Arabum et Saba dona addúcent.	-	not-a-rubric	versicle and its response
+v1 pdf 333 (p. 247) a177	¶ Prædictæ Antiphonæ dicantur quotidie in Completorio usque	5-13 Jan 2027	ok	co.py; 9, 10 Jan own antiphons of the Inventio (aliter notetur)
+v1 pdf 339 (p. 253) a178	¶ Prædicta Aña Veníte adorémus. cum suo Psalmo	2027-01-06; 01-07,08,09,12,13	ok	Ps 94 only on the feast, then Ps 86
+v1 pdf 342 (p. 256) a179	T. Et dicatur quotidie usque ad diem Octavam	6-13 Jan 2027	ok	pr.py: Qui apparuisti; 10 Jan Qui inventus es (own)
+v1 pdf 343 (p. 257) a180	¶ Et sic deinceps usque in crastinum Octavæ	6-13 Jan 2027	known	right at Terce-None except 11 Jan; Prime, Compline (rub09 item 3)
+v1 pdf 345 (p. 259) a181	Versiculus ante Lectiones (nisi aliter signetur) et tria	2027-01-07,08,09,12	ok	versicle and responsories by weekday
+v1 pdf 346 (p. 260) a182	T Per Octavam Epiphaniæ fiat quotidie Memoria de	2027-01-07,08,09,12,13	ok	Memoria of Our Lady; rightly none 9 V, 10, 11, 13 V
+v1 pdf 347 (p. 261) a183	T Si in Vesperis Officium fuerit de Octava,	2027-01-07, 01-08, 01-12	known	rub09 item 5
+v1 pdf 347 (p. 261) a184	mus Fundaménta ejus., ut pag. 253. notatum est.	2027-01-07; 01-08	ok	Ps 86 for 94
+v1 pdf 349 (p. 263) a185	¶ Feria tertia et Feria sexta R. iij.	0	none-in-range	first day is a Thursday
+v1 pdf 349 (p. 263) a186	¶ Feria quarta et Sabbato R. iij. Tria	0	none-in-range	first day is a Thursday
+v1 pdf 349 (p. 263) a187	Omnia fiant ut per Octavam, pag. 259. et	2027-01-07,08,09,12	known	right but for Preces and Pretiosa (rub09 item 5)
+v1 pdf 349 (p. 263) a188	mus., qui omitti debet; et loco illius dicendus	2027-01-07; 01-08	ok	Ps 86 for 94
+v1 pdf 349 (p. 263) a189	¶ Feria secunda et Feria quinta V. Reges	0	none-in-range	second day is a Friday
+v1 pdf 349 (p. 263) a190	¶ Feria tertia et Feria sexta V. Omnes	2027-01-08 (Fri)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 349 (p. 263) a191	¶ Feria quarta et Sabbato V. Omnis terra	0	none-in-range	second day is a Friday
+v1 pdf 349 (p. 263) a192	¶ Feria secunda et Feria quinta R. j.	0	none-in-range	second day is a Friday
+v1 pdf 351 (p. 265) a193	¶ Feria secunda et Feria quinta R. iij.	0	none-in-range	second day is a Friday
+v1 pdf 351 (p. 265) a194	¶ Feria tertia et Feria sexta R. iij.	2027-01-08 (Fri)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 351 (p. 265) a195	¶ Feria quarta et Sabbato R. iij. Tria	0	none-in-range	second day is a Friday
+v1 pdf 351 (p. 265) a196	Omnia fiant ut per Octavam, pag. 259. et	2027-01-07,08,09,12	known	right but for Preces and Pretiosa (rub09 item 5)
+v1 pdf 351 (p. 265) a197	Super Psalmos sola Aña. Psállite Deo nostro, psállite	2027-01-09 (Sat)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 351 (p. 265) a198	¶ Feria secunda et Feria quinta V. Reges	0	none-in-range	third day is a Saturday
+v1 pdf 351 (p. 265) a199	¶ Feria tertia et Feria sexta V. Omnes	0	none-in-range	third day is a Saturday
+v1 pdf 351 (p. 265) a200	¶ Feria quarta et Sabbato V. Omnis terra	2027-01-09 (Sat)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 352 (p. 266) a201	¶ Feria secunda et Feria quinta R. j.	0	none-in-range	third day is a Saturday
+v1 pdf 352 (p. 266) a202	¶ Feria tertia et Feria sexta R. j.	0	none-in-range	third day is a Saturday
+v1 pdf 352 (p. 266) a203	¶ Feria quarta et Sabbato R. j. Stella,	2027-01-09 (Sat)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 352 (p. 266) a204	¶ Feria secunda et Feria quinta R. ij.	0	none-in-range	third day is a Saturday
+v1 pdf 352 (p. 266) a205	¶ Feria tertia et Feria sexta R. ij.	0	none-in-range	third day is a Saturday
+v1 pdf 352 (p. 266) a206	¶ Feria quarta et Sabbato R. ij. Vidéntes	2027-01-09 (Sat)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 353 (p. 267) a207	¶ Feria secunda et Feria quinta R. iij.	0	none-in-range	third day is a Saturday
+v1 pdf 353 (p. 267) a208	¶ Feria tertia et Feria sexta R. iij.	0	none-in-range	third day is a Saturday
+v1 pdf 353 (p. 267) a209	¶ Feria quarta et Sabbato R. iij. Tria	2027-01-09 (Sat)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 353 (p. 267) a210	Omnia fiant ut per Octavam, pag. 259. et	2027-01-07,08,09,12	known	right but for Preces and Pretiosa (rub09 item 5)
+v1 pdf 353 (p. 267) a211	Super Psalmos sola Aña. Omnis terra adóret te,	2027-01-12 (Tue)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 353 (p. 267) a212	Versiculus dicatur secundum Feriam, nisi aliter notetur, scilicet	2027-01-12 (Tue)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 353 (p. 267) a213	¶ Feria secunda et Feria quinta V. Reges	0	none-in-range	fourth day is a Tuesday
+v1 pdf 353 (p. 267) a214	¶ Feria tertia et Feria sexta V. Omnes	2027-01-12 (Tue)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 353 (p. 267) a215	¶ Feria quarta et Sabbato, omisso V. tertii	0	none-in-range	fourth day is a Tuesday
+v1 pdf 355 (p. 269) a216	¶ Feria secunda et Feria quinta R. iij.	0	none-in-range	fourth day is a Tuesday
+v1 pdf 355 (p. 269) a217	¶ Feria tertia et Feria sexta R. iij.	2027-01-12 (Tue)	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 355 (p. 269) a218	¶ Feria quarta et Sabbato R. iij. Tria	0	none-in-range	fourth day is a Tuesday
+v1 pdf 355 (p. 269) a219	Omnia fiant ut per Octavam, pag. 259. et	2027-01-07,08,09,12	known	right but for Preces and Pretiosa (rub09 item 5)
+v1 pdf 355 (p. 269) a220	¶ Inventio D. N. Jesu Christi in crastino	0	none-in-range	the Inventio is on 10 Jan 2027
+v1 pdf 355 (p. 269) a221	¶ Si in die ix. Januarii evenerit, festum	0	none-in-range	the Inventio is on 10 Jan 2027
+v1 pdf 355 (p. 269) a222	¶ Si Inventio Domini in die x. Januarii	2027-01-10, 01-11	ok	B. Gundisalvus on Monday, no I Vespers, Memoria on 10 Jan (its place: report B1)
+v1 pdf 355 (p. 269) a223	¶ Si Inventio Domini in die xj. Januarii	0	none-in-range	the Inventio is on 10 Jan 2027
+v1 pdf 355 (p. 269) a224	¶ Si Inventio Domini in die xij. Januarii	0	none-in-range	the Inventio is on 10 Jan 2027
+v1 pdf 355 (p. 269) a225	¶ Si dies Epiphaniæ Dominica fuerit, festum Inventionis	0	none-in-range	the Inventio is on 10 Jan 2027
+v1 pdf 356 (p. 270) a226	Deinde fiat Memoria de Octava Epiphaniæ :	2027-01-09 V, 01-10 L V	ok	Memoria of the octave as printed
+v1 pdf 366 (p. 280) a227	Deinde fiat Memoria de Octava Epiphaniæ :	2027-01-09 V, 01-10 L V	ok	Memoria of the octave as printed
+v1 pdf 367 (p. 281) a228	Deinde (nisi Inventio Domini secundas Vesperas in die	2027-01-09 V, 01-10 L V	ok	Memoria of the octave as printed
+v1 pdf 367 (p. 281) a229	¶ Si vero Inventio Domini secundas Vesperas in	0	none-in-range	12 Jan is no Sunday
+v1 pdf 367 (p. 281) a230	¶ Si Dominica infra Octavam Epiphaniæ in die	0	none-in-range	12 Jan is no Sunday
+v1 pdf 368 (p. 282) a231	¶ Si vero dies xij. Januarii extra Dominicam	2027-01-12 V	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 368 (p. 282) a232	¶ Psalmi, Antiphonæ et Versiculi trium Nocturnorum ut	2027-01-13	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 373 (p. 287) a233	Non fiat Memoria de B. Maria Virgine.	2027-01-13 V	ok	no Memoria of Our Lady
+v1 pdf 374 (p. 288) a234	¶ Si vero festum S. Hilarii in Dominica	0	none-in-range	14 Jan is no Sunday; Holy Name on 15 Jan
+v1 pdf 374 (p. 288) a235	¶ Ubi tamen festum SS. Nominis Jesu Dominica	0	none-in-range	14 Jan is no Sunday; Holy Name on 15 Jan
+v1 pdf 375 (p. 289) a236	¶ Aliis diebus usque ad proximam primam Dominicam	2027-01-15, 01-16	ok	their own lessons; 14 Jan: extra line
+v1 pdf 375 (p. 289) a237	tribus Feriis recitari debet, ut in Rubricis Generalibus	0	none-in-range	17 Jan is S. Antony, no free Sunday or feria
+v1 pdf 375 (p. 289) a238	¶ Si Dominica Septuagesimæ venerit hac Dominica j.,	0	none-in-range	17 Jan is S. Antony, no free Sunday or feria
+v1 pdf 375 (p. 289) a239	¶ Si vero a Dominica j. post Octavam	2027-01-18 or 19	known	rub09 item 26, 11
+v1 pdf 376 (p. 290) a240	¶ Si tamen in casibus prædictis non erit	2027-01-18 or 19	known	rub09 item 26, 11
+v1 pdf 376 (p. 290) a241	¶ Sicque per V. Deus in adjutórium. inchoentur	all Hours	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 376 (p. 290) a242	Deinde dicantur quinque Psalmi, et totidem Antiphonæ prout	2026-12-05, 12-19	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 376 (p. 290) a243	¶ Sicque ad omnia Capitula respondeatur semper :	2901 chapters	ok	script
+v1 pdf 376 (p. 290) a244	Deinde dicatur R. Deus, qui sedes super thronum,	0	none-in-range	I Vespers of 17 Jan are of S. Antony
+v1 pdf 376 (p. 290) a245	¶ Capitulum præcedens, Hymnus, et V. dicantur omnibus	2027-01-30	known	rub09 item 14
+v1 pdf 377 (p. 291) a246	Sabbato post Octavam Trinitatis et deinceps omnibus Sabbatis	0	none-in-range	no I Vespers of a Sunday after Trinity
+v1 pdf 377 (p. 291) a247	¶ Omni vero tempore, quando Historia dominicalis in	2027-01-30	known	rub09 item 14
+v1 pdf 377 (p. 291) a248	¶ Post V. statim sequitur Canticum Magnificat., pag.	all days	ok	both forms with flags
+v1 pdf 377 (p. 291) a249	¶ Si is, qui loquitur, non fuerit Sacerdos,	all days	ok	both forms with flags
+v1 pdf 377 (p. 291) a250	¶ At si Memoria occurrerit facienda, dicta hac	all Memoriae	known	rub09 item 30
+v1 pdf 377 (p. 291) a251	Subjunctis XX. Dóminus vobíscum. et Benedicámus Dómino. responsoque	all Hours	ok	Fidelium absent in the Triduum and on All Souls
+v1 pdf 378 (p. 292) b0	Quando vero plures Horæ simul sunt dicendæ, tunc	all Hours	ok	notes and texts there; Alleluia in Paschaltide: report B3
+v1 pdf 378 (p. 292) b1	Dicto Fidélium., subjungatur secreto Pater noster. et deinde	all Hours	ok	notes and texts there; Alleluia in Paschaltide: report B3
+v1 pdf 379 (p. 293) b2	¶ Et ita semper inchoetur Completorium, nisi Feria	all days	ok	co.py; Triduum rightly without
+v1 pdf 379 (p. 293) b3	Postea dicantur Psalmus 4. Cum invocárem., Psalmus 30.	all days	ok	co.py; Triduum rightly without
+v1 pdf 379 (p. 293) b4	¶ Prædicta Aña Miserére. et prædicti Psalmi dicantur	all days	ok	co.py; Triduum rightly without
+v1 pdf 379 (p. 293) b5	¶ Capitulum Tu in nobis es. et R.	all days	known	xmas09 A1, rub09 item 2
+v1 pdf 379 (p. 293) b6	Hymnus Te lucis. et V. Custódi nos Dómine.	all days	ok	co.py
+v1 pdf 379 (p. 293) b7	Deinde dicatur Canticum Nunc dimittis., pag. 150.	all days	ok	co.py
+v1 pdf 379 (p. 293) b8	¶ Canticum Nunc dimittis. in Completorio semper dicatur.	all days	ok	co.py
+v1 pdf 379 (p. 293) b9	¶ Et ita Preces quotidie in Completorio dicantur,	2027-01-02,04,07,08,12; 03-22,23	known	rub09 items 5, 19
+v1 pdf 380 (p. 294) b10	¶ Oratio Vísita, quæsumus. semper dicatur, nisi in	all days	ok	co.py
+v1 pdf 380 (p. 294) b11	¶ Benedictio semper detur, nisi in die Cenæ,	all days	ok	co.py
+v1 pdf 380 (p. 294) b12	Postea dicatur Aña Salve Regína. pag. 151.	all days	ok	co.py
+v1 pdf 380 (p. 294) b13	¶ Poterit deinde addi Antiphona, V. et Oratio	all days	ok	co.py
+v1 pdf 380 (p. 294) b14	¶ Hoc Invitatorium et Psalmus Veníte. dicantur Dominicis	8 Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page (invitatory of Septuagesima is its own)
+v1 pdf 380 (p. 294) b15	¶ In aliisetiam diebus, quando dicitur quodcumque Invitatorium,	all days	ok	Ps 94 in the same form
+v1 pdf 380 (p. 294) b16	Postea dicatur Hymnus Nocte surgéntes., pag. 2.	8 Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page (invitatory of Septuagesima is its own)
+v1 pdf 380 (p. 294) b17	¶ Isti duo Hymni Nocte surgéntes. ad Matutinum,	8 Sundays, 2027-02-10	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 381 (p. 295) b18	¶ Et hoc semper observetur ante j. Lectionem	all days	ok	rub09 jube.py; seen
+v1 pdf 381 (p. 295) b19	¶ Jube domne benedícere. omnibus semper præmittitur Benedictionibus.	all days	ok	rub09 jube.py; seen
+v1 pdf 381 (p. 295) b20	¶ Hæc Benedictio et octo sequentes erunt dicendæ	all days	BROKEN	report A2: Our Lady 22 days; 2027-03-23, 03-24; past 2026-11-10, 11-28, 12-11, 12-12
+v1 pdf 381 (p. 295) b21	¶ Tempore vero Paschali, Dominica die, quando non	2027-04-11,04-25,05-02,05-09	ok	ben.py
+v1 pdf 381 (p. 295) b22	¶ Quotiescumque autem in aliqua Feria legitur Homilia,	three-lesson days with a homily	ok	ben.py: Evangelica lectio, Divinum auxilium, Ad societatem; Our Lady own on 5 Apr
+v1 pdf 381 (p. 295) b23	¶ Titulus cuilibet Lectioni præfixus, legi semper debet,	89 days	known	xmas09 B8
+v1 pdf 381 (p. 295) b24	¶ Per hanc clausulam Tu autem. terminantur semper	lessons with Haec dicit: 2027-01-06, 02-14, 03-14, 03-21, 03-23, 03-24	BROKEN	report A4: 14 lessons closed twice
+v1 pdf 382 (p. 296) b25	NEQUE enim si manducavérimus, abundábimus : neque si	-	not-a-rubric	lesson
+v1 pdf 383 (p. 297) b26	T Si autem sequatur Homilia, sicut modo, Benedictio.	homilies	ok	ben.py
+v1 pdf 383 (p. 297) b27	T Verba Léctio sancti Evangélii secúndum N. dicantur	all homilies	BROKEN	report B2: title missing on 5 days from today
+v1 pdf 384 (p. 298) b28	¶ Postquam præcedens Hi- storia Dómine ne in	0	none-in-range	no second Sunday after the octave
+v1 pdf 384 (p. 298) b29	Deinde dicatur Canticum Te Deum., pag. 16., quod	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 384 (p. 298) b30	¶ Prædictus F. dicatur ante Laudes Dominicis diebus	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 384 (p. 298) b31	¶ Hæc Aña Regnávit Dómi- nus. sola dicatur	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 385 (p. 299) b32	T Quando prædicti Psalmi, quando vero alii in	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 385 (p. 299) b33	T Hoc Capitulum Benedíctio. dicatur omnibus Dominicis ab	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 385 (p. 299) b34	T Hic V. in Dominicis dicatur ad Laudes	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 385 (p. 299) b35	Post V. statim sequitur Canticum Benedíctus., pag. 23.	Sundays per annum	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 385 (p. 299) b36	T In omnibus Dominicis per totum annum, quando	simple Sundays	known	21 Mar twice (rub09 item 27)
+v1 pdf 385 (p. 299) b37	Postea legatur Lectio de Martyrologio; qua finita, et	all days	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 386 (p. 300) b38	T De Evangelio occurrente legendum est omnibus diebus	all days	known	rub09 items 5, 19, 34; xmas54 B2
+v1 pdf 386 (p. 300) b39	T Quando Matutinæ cum Laudibus in sero dicuntur,	all days	ok	the site gives the Pretiosa at Prime every day
+v1 pdf 386 (p. 300) b40	T Prædictus Hymnus dicatur per totum annum ad	414 days	ok	pr.py
+v1 pdf 386 (p. 300) b41	T Psalmi isti, et sequentium Horarum, semper dicantur	Sundays	known	rub09 item 6
+v1 pdf 386 (p. 300) b42	T Prædictis autem Psalmis in Septuagesima et deinceps	8 Sundays Septuagesima-Palm Sunday	ok	Pss 21-25, 53, 92, 118 parts
+v1 pdf 387 (p. 301) b43	nisi in Cena Domini, et deinceps usque ad	all days	ok	pr.py
+v1 pdf 387 (p. 301) b44	¶ R. Jesu Christe, semper dicatur, nisi a	all days	ok	pr.py
+v1 pdf 387 (p. 301) b45	¶ V. Exsúrge. semper dicatur, nisi in die	all days	ok	pr.py
+v1 pdf 387 (p. 301) b46	Deinde dicitur Confíteor. et Misereátur., sicut supra pag.	all days	ok	pr.py
+v1 pdf 387 (p. 301) b47	¶ Confíteor. in Prima semper dicatur, nisi in	all days	ok	pr.py
+v1 pdf 387 (p. 301) b48	¶ Oratio In hac hora. semper dicatur, quando	413 days	BROKEN	report A6: 15 May
+v1 pdf 387 (p. 301) b49	¶ Ad Tertiam autem, Sextam et Nonam dicatur	Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 387 (p. 301) b50	¶ Prædicti tres Hymni ad Tertiam, Sextam et	Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 388 (p. 302) b51	post Octavam Trinitatis ac deinceps in Dominicis usque	Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 388 (p. 302) b52	¶ Prædicti Psalmi dicantur omnibus Dominicis in Vesperis,	Sundays; II Vespers of Simplex and above	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 388 (p. 302) b53	¶ In festis vero Simplicibus et supra, tam	Sundays; II Vespers of Simplex and above	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 388 (p. 302) b54	¶ Capitulum Dóminus dírigat. dicatur omnibus Dominicis in	0	none-in-range	all these Vespers pass to a feast at the chapter
+v1 pdf 388 (p. 302) b55	¶ Hymnus Lucis Creátor óptime., et V. Dirigátur.	0	none-in-range	all these Vespers pass to a feast at the chapter
+v1 pdf 389 (p. 303) b56	T In omnibus Dominicis per totum annum, quando	simple Sundays	known	21 Mar twice (rub09 item 27)
+v1 pdf 390 (p. 304) b57	T Capitulum Nox præcéssit. dicatur quoties de Feria	2027-02-10	ok	V. In matutinis also in the Memoriae 11-13 Feb
+v1 pdf 390 (p. 304) b58	T Hoc modo dicantur Preces ad Laudes, Tertiam,	2027-02-10, 03-22..24	ok	Preces at Lauds-None; Prime is report A6
+v1 pdf 390 (p. 304) b59	Absoluto Completorio, et ter- minatis Orationibus post Lita-	2027-02-09, 03-21..23	known	rub09 item 44
+v1 pdf 393 (p. 307) b60	HÆC autem ómnia operátur unus atque idem Spíritus,	-	not-a-rubric	lesson
+v1 pdf 395 (p. 309) b61	QUID ergo est, fratres? Cum convenítis, unusquísque vestrum	-	not-a-rubric	lesson
+v1 pdf 395 (p. 309) b62	V Sciendum quod ordo præcedentis hebdomadæ de Invitatoriis,	per annum	ok	sums up rubrics tested above
+v1 pdf 395 (p. 309) b63	ad Dominicam j. Quadragesimæ; singula prædictorum quatuor a	per annum	ok	sums up rubrics tested above
+v1 pdf 404 (p. 318) b64	MIROR quod sic tam cito transferimini ab eo,	-	not-a-rubric	lesson
+v1 pdf 413 (p. 327) b65	QUIS est iste, qui séminat, nisi sensus noster,	-	not-a-rubric	lesson
+v1 pdf 414 (p. 328) b66	PROPTER quod et Deus exal- távit illum, et	-	not-a-rubric	lesson
+v1 pdf 417 (p. 331) b67	T. Nec deinceps dicatur Allelúia. usque ad Sabbatum	2027-01-23..03-27	known	rub09 items 20, 40, 43
+v1 pdf 421 (p. 335) b68	T Non dicatur Te Deum. usque ad Pascha,	Septuagesima-Palm Sunday	known	rub09 item 35
+v1 pdf 422 (p. 336) b69	Non repetatur R. (et sic in aliis R.	8 Sundays, Terce Sext None	BROKEN	report A5
+v1 pdf 423 (p. 337) b70	TR. matutinalia præcedentis Dominicæ et aliarum subsequentium usque	2027-02-10, 03-22..24	ok	responsories by nocturn and weekday
+v1 pdf 440 (p. 354) b71	T. Ab hac die et deinceps usque ad	2027-02-10, 03-22..24	ok	feria prayer at the Hours
+v1 pdf 440 (p. 354) b72	Dicta in Laudibus Oratione de Feria Præsta Dómine	2027-02-10 Lauds	BROKEN	report A7
+v1 pdf 441 (p. 355) b73	T. Ab hac die usque ad Fe- riam	2027-02-10, 03-22..24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 441 (p. 355) b74	Hodie, finita Nona, Fratres in choro prostrati dicant	2027-02-10 None	BROKEN	report B4: no note
+v1 pdf 442 (p. 356) b75	¶ Hac die et deinceps usque ad Sabbatum	Lent	not-checked	the clock time of Vespers: the site shows no note; nothing in the text to test
+v1 pdf 442 (p. 356) b76	¶ Si Vesperæ de Feria non fuerint, fiet	2027-02-10 V..02-13	ok	antiphon, versicle, prayer of each feria
+v1 pdf 442 (p. 356) b77	¶ Ordo hujus Feriæ servetur usque ad Vesperas	2027-02-10 V..02-13	ok	antiphon, versicle, prayer of each feria
+v1 pdf 442 (p. 356) b78	¶ Prædicta vero tria Capitula dicantur quotidie ad	0	none-in-range	no feria of Lent before Holy Week
+v1 pdf 445 (p. 359) b79	T R. In pace, dicatur tantum in Sabbatis	2027-02-13..03-12	BROKEN	report A5 (non repetatur); rub09 item 17
+v1 pdf 445 (p. 359) b80	T Hymnus Christe, qui lux es. dicatur quotidie	2027-02-13..03-24	ok	co.py
+v1 pdf 445 (p. 359) b81	T Aña Evígila. dicatur ad Nunc dimittis quotidie	2027-02-13..02-26	known	20 Feb
+v1 pdf 450 (p. 364) b82	¶ Prædicta tria Capitula dicantur deinceps ad Horas	3 Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 451 (p. 365) b83	Dominicam iij. Quadragesimæ exclusive dicantur cum de Tempore	3 Sundays	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 452 (p. 366) b84	¶ Ad Horas diei Añæ et Capitula in	0	none-in-range	no Office of that feria in the range (all taken by feasts)
+v1 pdf 452 (p. 366) b85	¶ Psalmi Vesperarum cum suis Antiphonis ut in	2027-03-22..24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 455 (p. 369) b86	IN caritáte autem duo præcépta nobis commendátur: Diliges	-	not-a-rubric	lesson
+v1 pdf 458 (p. 372) b87	QUÆ significántur enim, útique ipsa dicúntur; putántur autem	-	not-a-rubric	lesson
+v1 pdf 467 (p. 381) b88	¶ Hæc Antiphona cum suo V. dicatur quotidie	2027-02-27..03-12	BROKEN	report A5: versicle missing
+v1 pdf 471 (p. 385) b89	¶ Hæc Responsoria dicantur quotidie ad Horas, quando	2027-02-28	ok	its own responsories
+v1 pdf 486 (p. 400) b90	QUOD ait Dóminus, Ego sum lux mundi: clarum	-	not-a-rubric	lesson
+v1 pdf 487 (p. 401) b91	inimícus meus: Præválui advérsus eum. — Exsúrge. Non	2027-03-14, 03-21..24	ok	no Gloria; cues still written short (rub09 item 36)
+v1 pdf 487 (p. 401) b92	Et ab hac die usque ad Pascha exclusive,	2027-03-14, 03-21..24	ok	no Gloria; cues still written short (rub09 item 36)
+v1 pdf 488 (p. 402) b93	Hæc Antiphona dicatur quotidie ad Nunc dimittis usque	2027-03-13..24	known	13 Mar (rub09 item 17)
+v1 pdf 492 (p. 406) b94	T. Ab hac die usque ad Dominicam in	2027-03-14..04-03	ok	pr.py; kept on the feasts 15-20 Mar
+v1 pdf 493 (p. 407) b95	T Prædicta Capitula, Hymni, VV. et R R.	2027-03-14, 03-21..24	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 493 (p. 407) b96	T Hoc Invitatorium deinceps quotidie dicatur usque ad	2027-03-22..24	BROKEN	report A8
+v1 pdf 499 (p. 413) b97	Dicto ultimo Versu Psalmi Veníte exsultémus. usque ad	2027-03-21	BROKEN	report A8
+v1 pdf 504 (p. 418) b98	Hodie post Completorium, a Fratribus genuflexis usque ad	2027-03-22, 03-23	known	no note (rub09 item 44)
+v1 pdf 506 (p. 420) b99	Deinde dicantur Preces et Oratio Dómine Deus omnípotens.,	2027-03-22, 03-23, 03-24	BROKEN	report A6
+v1 pdf 507 (p. 421) b100	¶ Hodie et cras, finita ad Nunc dimittis	2027-03-22, 03-23	known	rub09 item 19
+v1 pdf 507 (p. 421) b101	Post Orationem Vísita. dicto Dóminus vobíscum, Benedicámus Dómino.	2027-03-22	known	Little Office not built
+v1 pdf 507 (p. 421) b102	¶ Hodie et cras post Completorium, a Fratribus	2027-03-22, 03-23	known	no note (rub09 item 44)
+v1 pdf 507 (p. 421) b103	¶ Qui autem tunc non fuerint in Choro	2027-03-22, 03-23	known	no note (rub09 item 44)
+v1 pdf 507 (p. 421) b104	Terminatis Litaniis Sanctorum cum suis Orationibus, dentur Disciplinæ,	2027-03-22, 03-23	known	no note (rub09 item 44)
+v1 pdf 509 (p. 423) b105	tens., ut ad Primam in Psalterio, pag. 32.	2027-03-22, 03-23, 03-24	BROKEN	report A6
+v1 pdf 509 (p. 423) b106	Omnia fiant ut in præcedenti Feria, pag. 421.	2027-03-23	known	rub09 item 19
+v1 pdf 509 (p. 423) b107	Terminatis Litaniis Sanctorum cum suis Orationibus, dentur Disciplinæ,	2027-03-22, 03-23	known	no note (rub09 item 44)
+v1 pdf 512 (p. 426) b108	Deinde dicantur Preces et Oratio Dómine Deus omnípotens.,	2027-03-22, 03-23, 03-24	BROKEN	report A6
+v1 pdf 512 (p. 426) b109	¶ Hoc triduo ante Matutinum non dicatur Dómine	2027-03-25	ok	z.py; notes there
+v1 pdf 514 (p. 428) b110	¶ Non dicatur Glória Patri. in fine Psalmorum	2027-03-25	ok	z.py; notes there
+v1 pdf 516 (p. 430) b111	¶ Et ita usque ad Sabbatum sanctum inclusive,	2027-03-25	ok	z.py; notes there
+v1 pdf 528 (p. 442) b112	Hac die non fiant prostrationes ad Horas, propter	2027-03-25	ok	z.py; notes there
+v1 pdf 528 (p. 442) b113	Usque ad Completorium Sabbati exclusive, non dicatur Deus	2027-03-25..27	ok	z.py; Amen after the prayer is an extra line (report A8)
+v1 pdf 528 (p. 442) b114	Antiphonæ vero Salve Regina. et Pie Pater Domínice.	2027-03-25..27	ok	z.py; Amen after the prayer is an extra line (report A8)
+v1 pdf 529 (p. 443) b115	Confíteor. non dicatur usque ad Completorium Sabbati exclusive.	2027-03-25..27	ok	z.py; Amen after the prayer is an extra line (report A8)
+v1 pdf 530 (p. 444) b116	Hodie finita Nona, Fratres in Choro prostrati dicant	2027-03-25..27	ok	z.py; Amen after the prayer is an extra line (report A8)
+v1 pdf 530 (p. 444) b117	Oratione et Absolutione, ut pag. 198*. notatum est.	2027-03-25..27	ok	z.py; Amen after the prayer is an extra line (report A8)
+v1 pdf 533 (p. 447) b118	ad Altare vultibus Fratres se signaverint, Psalmus Crédidi.	2027-03-25 V	BROKEN	report A8: Amen
+v1 pdf 533 (p. 447) b119	Completorium voce mediocri dicatur, ita tamen quod sonus	2027-03-25 Compline	ok	z.py
+v1 pdf 533 (p. 447) b120	Non dicitur Jube domne., nec Benedictio Noctem quiétam.	2027-03-25 Compline	ok	z.py
+v1 pdf 549 (p. 463) b121	Pronuntiatis Luna et quæ de Calendario et Martyrologio	2027-03-26 Prime	BROKEN	report B5
+v1 pdf 549 (p. 463) b122	¶ Extra Chorum autem vel Capitulum dicatur	2027-03-26 Prime	BROKEN	report B5
+v1 pdf 550 (p. 464) b123	Non dicatur Capitulum, nec Responsorium nec Versiculus; sed	2027-03-26, 03-27	ok	Miserere at each Hour; z.py
+v1 pdf 550 (p. 464) b124	Fratres prostrati super formas, dicto Pater noster., surgant;	2027-03-26, 03-27	ok	Miserere at each Hour; z.py
+v1 pdf 550 (p. 464) b125	Finito Psalmo Ecce nunc., continuo dicatur Canticum Nunc	2027-03-26, 03-27	ok	Miserere at each Hour; z.py
+v1 pdf 563 (p. 477) b126	Non dicatur Capitulum, nec Responsorium, nec Versiculus, nec	2027-03-26, 03-27	ok	Miserere at each Hour; z.py
+v1 pdf 563 (p. 477) b127	Pronuntiatis Luna et quæ de Calendario et Martyrologio	2027-03-27 Prime	BROKEN	report B5
+v1 pdf 564 (p. 478) b128	Non dicatur Capitulum, nec Responsorium, nec Versiculus; sed	2027-03-26, 03-27	ok	Miserere at each Hour; z.py
+v1 pdf 565 (p. 479) b129	¶ Qui Vesperas privatim recitat, dicto Pater noster.,	2027-03-27 V	known	rub09 item 45
+v1 pdf 566 (p. 480) b130	T Hac die, et per totam Hebdomadam usque	2027-03-28..04-03	ok	z.py
+v1 pdf 567 (p. 481) b131	Hic V. dicatur in Nocturno in Dominica et	2027-03-28..04-03	ok	z.py
+v1 pdf 568 (p. 482) b132	Hic V. dicatur ante Laudes usque ad Ascensionem,	2027-03-28..04-03	ok	z.py
+v1 pdf 569 (p. 483) b133	¶ Hac die et per totam Hebdomadam usque	2027-03-28..04-03	ok	z.py
+v1 pdf 569 (p. 483) b134	Post quintam Antiphonam Laudum Respóndens autem, ut supra,	2027-03-28..04-03	ok	z.py
+v1 pdf 569 (p. 483) b135	¶ Et sic cum duplici Allelúia. dicatur Benedicámus,	Paschaltide	known	rub09 item 40
+v1 pdf 571 (p. 485) b136	¶ Prædicti tres tantum Psal- mi, prædicta Antiphona	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 571 (p. 485) b137	¶ Hoc triduo terminata ad Vesperas Oratione, sequitur	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 571 (p. 485) b138	¶ Et hoc modo his tribus diebus Vesperæ	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 571 (p. 485) b139	¶ Qui vero extra Chorum sunt omnia dicant	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 572 (p. 486) b140	Data Benedictione, Aña Salve Regína. et reliqua more	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 572 (p. 486) b141	T. Idem modus dicendi Completorium servetur usque ad	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 575 (p. 489) b142	¶ Usque ad Vesperas Sabbati exclusive, Oratio quæ	2027-03-28..04-02	ok	z.py, co.py
+v1 pdf 575 (p. 489) b143	¶ Hoc modo dicatur Prima per totam Hebdomadam,	2027-03-28..04-03	BROKEN	report A8: 3 Apr
+v1 pdf 576 (p. 490) b144	¶ Sequentibus Hebdomadæ diebus, Tertia, Sexta et Nona	2027-03-28..04-03	BROKEN	report A8: 3 Apr
+v1 pdf 577 (p. 491) b145	¶ Hic V. dicatur in Nocturno Feriæ tertiæ	2027-03-28..04-04	ok	z.py
+v1 pdf 580 (p. 494) b146	T. Hic Y. dicatur in Nocturno Feriæ iv.	2027-03-28..04-04	ok	z.py
+v1 pdf 582 (p. 496) b147	Post Confíteor. et Misereátur., subjungatur consueta Oratio In	2027-03-28..04-04	ok	z.py
+v1 pdf 582 (p. 496) b148	Post Antiphonam ad Nunc dimittis, subjungatur consueta Oratio	2027-03-28..04-04	ok	z.py
+v1 pdf 585 (p. 499) b149	Postea fiat Memoria de Cruce, ut Feria quarta,	2027-03-28..04-04	ok	z.py
+v1 pdf 588 (p. 502) b150	Postea fiat Memoria de Cruce ut Feria quarta,	2027-03-28..04-04	ok	z.py
+v1 pdf 590 (p. 504) b151	¶ Prædicta Oratio dicatur etiam ad Tertiam, Sextam	2027-03-28..04-04	ok	z.py
+v1 pdf 591 (p. 505) b152	Postea fiat Memoria de Cruce: Aña. Crucem sanctam	2027-03-28..04-04	ok	z.py
+v1 pdf 591 (p. 505) b153	Omnia ut in Psalterio pro Resurrectionis Tempore notatum	2027-04-03..05-21	known	rub09 items 2, 43
+v1 pdf 591 (p. 505) b154	¶ Hoc Invitatorium dicatur Dominicis	2027-04-04	ok	script ft.py: all values grouped by date, compared with the page
+v1 pdf 593 (p. 507) b155	T Prædicto modo in Vesperis et in Laudibus,	2027-04-04, 04-23, 04-27	BROKEN	report A7: 23, 27 Apr Lauds
+v1 pdf 593 (p. 507) b156	T Et sic dicatur usque ad Ascensionem, nisi	2027-04-04..05-05	ok	pr.py, 32 days
+v1 pdf 594 (p. 508) b157	¶ In omni Officio usque ad festum Trinitatis	Paschaltide	BROKEN	report B3; the rest rub09 item 21
+v1 pdf 594 (p. 508) b158	Non fiant Prostrationes ad ullas Horas, nec ad	2027-04-23, 04-27	ok	Preces at Prime only
+v1 pdf 595 (p. 509) b159	Ad Benedictus (exceptis Feriis Rogationum) Antiphona quæ per	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 595 (p. 509) b160	¶ Hodie incipit Historia Di- gnus es., nisi	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 601 (p. 515) b161	T Prædictum Invitatorium, Hymnus, Psalmi, Antiphona super Psalmos	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 602 (p. 516) b162	¶ Quando pro prædictis Responsoriis dicenda sint Responsoria	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 607 (p. 521) b163	Quæ hic notata non sunt dicantur ut in	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 612 (p. 526) b164	Hodie incipit Historia Si oblitus., nisi festum impediat,	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 619 (p. 533) b165	¶ Post Completorium hujus diei, et duorum dierum	0	none-in-range	no ferial or Sunday Office between 5 Apr and 5 May
+v1 pdf 620 (p. 534) b166	¶ Si festum Simplex vel majus, vel dies	0	none-in-range	both days are feasts: homily left out
+v1 pdf 620 (p. 534) b167	¶ Hæc Oratio in hac die et sequenti	2027-05-03, 05-04	BROKEN	report A7
+v1 pdf 620 (p. 534) b168	¶ Si in hac Feria de aliquo Festo	2027-05-03, 05-04	BROKEN	report A7
+v1 pdf 621 (p. 535) b169	¶ Si vero in hac Feria de aliquo	2027-05-04	BROKEN	report A7
+v1 pdf 621 (p. 535) b170	¶ Gavísi sunt discipuli, allelúia. R. Viso Dómino,	-	not-a-rubric	versicles of that Memoria
+v1 pdf 621 (p. 535) b171	¶ Mane nobíscum Dómine, allelúia. R. Quóniam advesperáscit,	-	not-a-rubric	versicles of that Memoria
+v1 pdf 622 (p. 536) b172	¶ Si festum Simplex vel ma- jus, vel	2027-05-05	ok	homily left out
+v1 pdf 622 (p. 536) b173	¶ Prædicta Oratio dicatur etiam ad Tertiam, Sextam,	0	none-in-range	the vigil is S. Pius V
+v1 pdf 622 (p. 536) b174	¶ De Cruce non fit Memoria.	2027-05-05	ok	Memoria of the vigil at Lauds, none of the Cross
+v1 pdf 622 (p. 536) b175	¶ Si in Vigilia Ascensionis Domini de aliquo	2027-05-05	ok	Memoria of the vigil at Lauds, none of the Cross
+v1 pdf 623 (p. 537) b176	I Istæ duæ Strophæ Tu esto. et Glória	2027-05-05 V..05-15	BROKEN	report A3: S. Antoninus 9 May V, 10 May M L
+v1 pdf 623 (p. 537) b177	I Hæc Antiphona dicatur ad Nunc dimittis usque	2027-05-05..05-14	known	5 May (rub09 item 18)
+v1 pdf 627 (p. 541) b178	T Hic Versus dicatur ad Pri- mam quotidie	2027-05-06..05-15	ok	pr.py
+v1 pdf 630 (p. 544) b179	¶ Infra Octavam Ascensionis omittitur Memoria de festo	2027-05-06..05-13	BROKEN	report A7
+v1 pdf 630 (p. 544) b180	¶ Si infra Octavam Ascensionis Officium de ipsa	0	none-in-range	no free day in the octave
+v1 pdf 630 (p. 544) b181	Antiphona super Psalmos, Psalmi, V., Lectiones et R.	0	none-in-range	no free day in the octave
+v1 pdf 630 (p. 544) b182	¶ Si tamen in Nocturno lecta fuerit Homilia	0	none-in-range	no free day in the octave
+v1 pdf 636 (p. 550) b183	PETRUS autem, et Joannes ascendébant in templum ad	-	not-a-rubric	lesson
+v1 pdf 638 (p. 552) b184	¶ Si Homilia Dominicæ infra Octavam Ascensionis lecta	2027-05-13	ok	homily of the Sunday i-ij; Gospel Cum venerit in choir
+v1 pdf 638 (p. 552) b185	¶ Si in Nocturno lecta fuerit Homilia Dominicalis,	2027-05-13	ok	homily of the Sunday i-ij; Gospel Cum venerit in choir
+v1 pdf 639 (p. 553) b186	Si vero in Nocturno lecta non fuerit Homilia	0	none-in-range	homily read; 14 May is B. Aegidius
+v1 pdf 639 (p. 553) b187	Non fiant Prostrationes ad ullas Horas, nec dicantur	0	none-in-range	homily read; 14 May is B. Aegidius
+v1 pdf 640 (p. 554) b188	Omnia ut in Vigilia Pentecostes, præter Orationem, quæ	0	none-in-range	homily read; 14 May is B. Aegidius
+v1 pdf 640 (p. 554) b189	T Si festum in hac sexta Feria evenerit,	2027-05-14	ok	no Memoria of the Ascension
+v1 pdf 640 (p. 554) b190	T Post Completorium hujus diei, dicatur in Choro	2027-05-14	known	rub09 item 44
+v1 pdf 648 (p. 562) b191	I. Istæ duæ ultimæ Strophæ dicantur in fine	2027-05-16..05-22	ok	str.py; Veni Creator with Sit laus only
+v1 pdf 649 (p. 563) b192	Ad Nunc dimittis Aña. Allelúia, Spíritus Paráclitus, allelúia,	2027-05-15..05-21	known	15 May (rub09 item 18)
+v1 pdf 655 (p. 569) b193	T. Idem modus servetur ad Horas per totam	2027-05-16..05-22	ok	ft.py, prayers of each day
+v1 pdf 657 (p. 571) b194	Idem modus servetur in Vesperis quotidie usque ad	2027-05-16..05-22	ok	ft.py, prayers of each day
+v1 pdf 658 (p. 572) b195	T. Usque ad primas Vesperas SS. Trinitatis exclusive,	2027-05-16..05-22	ok	ft.py, prayers of each day
+v1 pdf 666 (p. 580) b196	In Dedicatione Ecclesiæ, in Anniversario ejusdem, per Octavam	0	none-in-range	no Dedication of a particular church in the calendar
+v1 pdf 667 (p. 581) b197	Super Psalmos Aña. Venit Jesus cum discípulis suis	0	none-in-range	I Vespers impeded by the Conversion of S. Paul
+v1 pdf 675 (p. 589) b198	5. Pater mi, si non potest hic calix	-	not-a-rubric	antiphon
+v1 pdf 689 (p. 603) b199	¶ Præcedens Stropha dicatur etiam in fine Hymnorum	2027-02-20	ok	strophe at Prime-None
+
+# rubrics found on the pages and not in the lists
+v1 pdf 373	Celebratur festum S. Hilarii, in cujus primo Nocturno	2027-01-14	known	rub09 item 39; also seen here on pdf 373 and 899
+v1 pdf 239	Et omisso Gloria Patri., reincipitur R. In manus.	2027-03-14..03-24 Compline	BROKEN	report A5
+v1 pdf 237	Omni Sabbato per totum annum, finita Antiphona Salve (pdf 240)	60 Saturdays	known	Litanies not built
+v1 pdf 528	Non dicatur Qui tecum., neque Amen., neque Benedicamus	2027-03-25..27, 19 Hours	BROKEN	report A8
+v1 pdf 565	Detur Benedictio, et dicatur Aña Salve Regina., superaddendo Alleluia	2027-03-27 Compline	BROKEN	report A8
+v1 pdf 565	deinde immediate Canticum Nunc dimittis. Aña. Alleluia quater	2027-03-27 Compline	BROKEN	report B6
+v1 pdf 488	Non dicatur Gloria Patri sed post ultimum Versum bis	2027-03-14	BROKEN	report A8
+v1 pdf 511	Fiat Memoria de Officio Votivo in Feriis quartis	2027-03-24 L; pdf 509: 03-23 V	BROKEN	report A7
+v1 pdf 86	In festis B. Mariae V. (blessings)	25 Matins	BROKEN	report A2
+v1 pdf 821	Ad Memoriam de Adventu Aña O. V. Ex Sion	2027-12-17 V, 12-18 V	BROKEN	report A9
+v1 pdf 126	Ferialibus diebus R. Erue a framea, without repeat	2027-03-22..24	BROKEN	report A5
+v1 pdf 645	Kyrie eleison ... Domine Deus omnipotens (Prime)	2027-05-15	BROKEN	report A6
+v1 pdf 892	Praedicta Stropha concludantur etiam Hymni ad Primam	2027-01-11	ok	Little Hours right; Matins, Lauds, Vespers: report A1
+v1 pdf 1120	subdantur tres sequentes: Quaesumus, Maria Mater, Gloria	2027-04-05..04-12	BROKEN	report A3

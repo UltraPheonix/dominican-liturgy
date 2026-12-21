@@ -1,0 +1,1407 @@
+[
+ {
+  "rite": "1954",
+  "la": "Ant. Quid molésti estis huic mulíeri? opus enim bonum operáta est in me.",
+  "en_now": "Ant. The Master saith: My time is at hand; I will keep the Passover at thy house with My disciples.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/03-18.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "d5dede1568",
+     "32e8cce2e9",
+     "99553a30c4"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-03-18",
+    "Laudes",
+    12,
+    2
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Quid molésti estis huic mulíeri? opus enim bonum operáta est in me.",
+  "en_now": "Ant. The Master saith: My time is at hand; I will keep the Passover at thy house with My disciples.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/03-18.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "d5dede1568",
+     "32e8cce2e9",
+     "99553a30c4"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-03-14",
+    "Matutinum",
+    4,
+    4
+   ],
+   [
+    "2027-03-14",
+    "Matutinum",
+    6,
+    39
+   ],
+   [
+    "2027-03-18",
+    "Laudes",
+    11,
+    2
+   ],
+   [
+    "2027-03-21",
+    "Matutinum",
+    4,
+    4
+   ],
+   [
+    "2027-03-21",
+    "Matutinum",
+    6,
+    39
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "Ant. Mittens hæc múlier in corpus meum hoc unguéntum, ad sepeliéndum me fecit.",
+  "en_now": "Ant. With desire I have desired to eat this Passover with you before I suffer.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/03-18.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "29f0b96a70",
+     "11084ae382",
+     "5cc3afc70f"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-03-18",
+    "Vespera",
+    12,
+    2
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Mittens hæc múlier in corpus meum hoc unguéntum, ad sepeliéndum me fecit.",
+  "en_now": "Ant. With desire I have desired to eat this Passover with you before I suffer.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/03-18.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "29f0b96a70",
+     "11084ae382",
+     "5cc3afc70f"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-03-14",
+    "Matutinum",
+    15,
+    1
+   ],
+   [
+    "2027-03-14",
+    "Matutinum",
+    17,
+    57
+   ],
+   [
+    "2027-03-18",
+    "Vespera",
+    12,
+    1
+   ],
+   [
+    "2027-03-21",
+    "Matutinum",
+    15,
+    1
+   ],
+   [
+    "2027-03-21",
+    "Matutinum",
+    17,
+    57
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Ipsi vero in vanum quæsiérunt ánimam meam, introíbunt in inferióra terræ.",
+  "en_now": "Ant. But thou, O Lord, knowest all their plans to put me to death.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/03-24.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "340b191948"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-03-24",
+    "Laudes",
+    3,
+    0
+   ],
+   [
+    "2027-03-24",
+    "Laudes",
+    3,
+    21
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Alliga Dómine in vínculis natiónes géntium, et reges eárum in compédibus.",
+  "en_now": "Ant. The Lord helpeth them to right that suffer wrong, but as for the way of the ungodly, he turneth it upside down.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/03-24.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "4843624bbe"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-03-24",
+    "Laudes",
+    5,
+    0
+   ],
+   [
+    "2027-03-24",
+    "Laudes",
+    5,
+    35
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Valeriánus in cubículo Cæcíliam cum Angelo orántem invénit.",
+  "en_now": "Ant. Busy like a bee, O Lord, did thine handmaiden Cecilia serve thee.",
+  "en_right": {
+   "text": "Ant. Valerian found Cecilia praying in her chamber with the Angel.",
+   "on_file_at": [
+    "1954",
+    "2027-11-22",
+    "Laudes"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/11-22.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "47a71910cc",
+     "dafa7edd19",
+     "2f7d9ef6c5"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-11-22",
+    "Laudes",
+    3,
+    0
+   ],
+   [
+    "2027-11-22",
+    "Laudes",
+    3,
+    21
+   ],
+   [
+    "2027-11-22",
+    "Sexta",
+    2,
+    4
+   ],
+   [
+    "2027-11-22",
+    "Sexta",
+    4,
+    20
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Cæcília fámula tua Dómine quasi apis tibi argumentósa desérvit.",
+  "en_now": "Ant. I have asked the Lord for three days, that I may consecrate my house as a Church.",
+  "en_right": {
+   "text": "Ant. Cecilia thy handmaid, O Lord, serveth thee like a busy bee.",
+   "on_file_at": [
+    "1954",
+    "2027-11-22",
+    "Laudes"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/11-22.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "5571cbd9f8",
+     "2702c6852a",
+     "9d14808c4d"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-11-22",
+    "Laudes",
+    5,
+    0
+   ],
+   [
+    "2027-11-22",
+    "Laudes",
+    5,
+    35
+   ],
+   [
+    "2027-11-22",
+    "Nona",
+    2,
+    4
+   ],
+   [
+    "2027-11-22",
+    "Nona",
+    4,
+    20
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Est secrétum Valeriáne, quod tibi volo dícere: Angelum Dei hábeo amatórem, qui nimio zelo custódit corpus meum.",
+  "en_now": "Ant. Valerian found Cecilia praying in her chamber, and with her the Angel.",
+  "en_right": {
+   "text": "Ant. There is a secret, Valerian, which I wish to tell thee: I have an Angel of God for my lover, who guardeth my body with exceeding zeal.",
+   "on_file_at": [
+    "1954",
+    "2027-11-22",
+    "Laudes"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/11-22.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "e3347921c9",
+     "d55c4a3788",
+     "c33247fb0f"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-11-22",
+    "Laudes",
+    2,
+    0
+   ],
+   [
+    "2027-11-22",
+    "Laudes",
+    2,
+    9
+   ],
+   [
+    "2027-11-22",
+    "Tertia",
+    2,
+    4
+   ],
+   [
+    "2027-11-22",
+    "Tertia",
+    4,
+    20
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "Ant. Veníte, exsultémus Dómino: Jubilémus Deo salutári nostro.",
+  "en_now": "Ant. Let us adore the Lord He is our Creator.",
+  "en_right": {
+   "text": "(no antiphon English on file; the English of the first verse of the same cell is \"Come let us praise the Lord with joy: let us joyfully sing to God our saviour.\" - cell line 3, e.g. data/office/2027/01-17.json Matutinum Invitatory, id fb8d173c76)",
+   "on_file_at": null,
+   "note": "null if the antiphon must be its own line"
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json and its twin in the 1909 build (DO English \"Adoremus Dominum quoniam ipse fecit nos\" kept under the Dominican Latin \"Veníte, exsultémus\")",
+    "example": "tools/office/b24/orig/2027/01-17.json block fb8d173c76"
+   }
+  ],
+  "places": [
+   [
+    "2027-01-17",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-06-13",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-06-20",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-06-27",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-07-04",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-07-11",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-07-18",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-08-01",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-08-08",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-08-29",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-09-05",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-09-12",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-09-19",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-09-26",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-10-17",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-10-24",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-11-07",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-11-14",
+    "Matutinum",
+    1,
+    6
+   ],
+   [
+    "2027-11-21",
+    "Matutinum",
+    1,
+    6
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Veníte, exsultémus Dómino: * Jubilémus Deo salutári nostro.",
+  "en_now": "Ant. Let us adore the * Lord He is our Creator.",
+  "en_right": {
+   "text": "(no antiphon English on file; the English of the first verse of the same cell is \"Come let us praise the Lord with joy: let us joyfully sing to God our saviour.\" - cell line 3, e.g. data/office/2027/01-17.json Matutinum Invitatory, id fb8d173c76)",
+   "on_file_at": null,
+   "note": "null if the antiphon must be its own line"
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json and its twin in the 1909 build (DO English \"Adoremus Dominum quoniam ipse fecit nos\" kept under the Dominican Latin \"Veníte, exsultémus\")",
+    "example": "tools/office/b24/orig/2027/01-17.json block fb8d173c76"
+   }
+  ],
+  "places": [
+   [
+    "2027-06-20",
+    "Matutinum",
+    2,
+    5
+   ],
+   [
+    "2027-06-20",
+    "Matutinum",
+    2,
+    10
+   ],
+   [
+    "2027-06-20",
+    "Matutinum",
+    2,
+    14
+   ],
+   [
+    "2027-06-20",
+    "Matutinum",
+    2,
+    18
+   ],
+   [
+    "2027-06-27",
+    "Matutinum",
+    2,
+    5
+   ],
+   [
+    "2027-06-27",
+    "Matutinum",
+    2,
+    10
+   ],
+   [
+    "2027-06-27",
+    "Matutinum",
+    2,
+    14
+   ],
+   [
+    "2027-06-27",
+    "Matutinum",
+    2,
+    18
+   ],
+   [
+    "2027-09-12",
+    "Matutinum",
+    2,
+    5
+   ],
+   [
+    "2027-09-12",
+    "Matutinum",
+    2,
+    10
+   ],
+   [
+    "2027-09-12",
+    "Matutinum",
+    2,
+    14
+   ],
+   [
+    "2027-09-12",
+    "Matutinum",
+    2,
+    18
+   ],
+   [
+    "2027-10-17",
+    "Matutinum",
+    2,
+    5
+   ],
+   [
+    "2027-10-17",
+    "Matutinum",
+    2,
+    10
+   ],
+   [
+    "2027-10-17",
+    "Matutinum",
+    2,
+    14
+   ],
+   [
+    "2027-10-17",
+    "Matutinum",
+    2,
+    18
+   ],
+   [
+    "2027-10-31",
+    "Matutinum",
+    3,
+    5
+   ],
+   [
+    "2027-10-31",
+    "Matutinum",
+    3,
+    10
+   ],
+   [
+    "2027-10-31",
+    "Matutinum",
+    3,
+    14
+   ],
+   [
+    "2027-10-31",
+    "Matutinum",
+    3,
+    18
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "Ant. Veníte exsultémus Dómino: Jubilémus Deo salutári nostro.",
+  "en_now": "Ant. Let us adore the Lord He is our Creator.",
+  "en_right": {
+   "text": "(no antiphon English on file; the English of the first verse of the same cell is \"Come let us praise the Lord with joy: let us joyfully sing to God our saviour.\" - cell line 3, e.g. data/office/2027/01-17.json Matutinum Invitatory, id fb8d173c76)",
+   "on_file_at": null,
+   "note": "null if the antiphon must be its own line"
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json and its twin in the 1909 build (DO English \"Adoremus Dominum quoniam ipse fecit nos\" kept under the Dominican Latin \"Veníte, exsultémus\")",
+    "example": "tools/office/b24/orig/2027/01-17.json block fb8d173c76"
+   }
+  ],
+  "places": [
+   [
+    "2027-01-17",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-06-13",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-06-20",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-06-27",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-07-04",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-07-11",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-07-18",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-08-01",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-08-08",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-08-29",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-09-05",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-09-12",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-09-19",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-09-26",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-10-17",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-10-24",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-11-07",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-11-14",
+    "Matutinum",
+    1,
+    20
+   ],
+   [
+    "2027-11-21",
+    "Matutinum",
+    1,
+    20
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Puéllæ saltánti imperávit mater: Nihil áliud petas nisi caput Joánnis.",
+  "en_now": "Ant. O Lord my King, give me in a charger the head of John the Baptist.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "3f121f571a",
+     "38d20dd3a5",
+     "0769b789dc"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-08-29",
+    "Laudes",
+    2,
+    0
+   ],
+   [
+    "2027-08-29",
+    "Laudes",
+    2,
+    9
+   ],
+   [
+    "2027-08-29",
+    "Tertia",
+    2,
+    4
+   ],
+   [
+    "2027-08-29",
+    "Tertia",
+    4,
+    20
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Natívitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
+  "en_now": "Ant. Let us tell again of the right worthy Birth of the glorious Virgin Mary, who gained the honour of Motherhood without losing the guilelessness of a Maid.",
+  "en_right": {
+   "text": "Ant. Thy Nativity, O Virgin Mother of God, hath proclaimed joy to the whole world: For from thee hath risen the Sun of justice, Christ our God, who, taking away the curse, hath given blessing, and confounding death, hath bestowed on us life everlasting.",
+   "on_file_at": [
+    "1909",
+    "2027-09-15",
+    "Vespera"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/09-08.json"
+    ],
+    "n_days": 1
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "2d038f299e"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-09-08",
+    "Vespera",
+    9,
+    1
+   ],
+   [
+    "2027-09-08",
+    "Vespera",
+    9,
+    17
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Qui de terra est de terra lóquitur, qui de cælo venit super omnes est: et quod vidit et audívit hoc testátur, et testimónium ejus nemo áccipit: qui autem accéperit ejus testimónium signávit quia Deus verax est.",
+  "en_now": "Ant. God, for His great love wherewith He loved us, sent His Own Son in the likeness of sinful flesh. Alleluia.",
+  "en_right": {
+   "text": "Ant. He that is of the earth, of the earth he speaketh: he that cometh from heaven is above all: and what he hath seen and heard, that he testifieth: and no man receiveth his testimony: but he that hath received his testimony hath set to his seal that God is true.",
+   "on_file_at": [
+    "1954",
+    "2026-12-31",
+    "Vespera"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2026/12-22.json",
+     "ig/2026/12-31.json",
+     "ig/2027/12-31.json"
+    ],
+    "n_days": 3
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "a14e52de22",
+     "8d0f8390c4"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2026-12-31",
+    "Vespera",
+    9,
+    1
+   ],
+   [
+    "2026-12-31",
+    "Vespera",
+    9,
+    17
+   ],
+   [
+    "2027-12-31",
+    "Vespera",
+    9,
+    1
+   ],
+   [
+    "2027-12-31",
+    "Vespera",
+    9,
+    17
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1909",
+  "la": "Ant. Ambulans Jesus juxta mare Galilææ vidit Petrum et Andréam fratrem ejus, et ait illis: Veníte post me, fáciam vos fíeri piscatóres hóminum. At illi, relíctis rétibus et navi, secúti sunt eum.",
+  "en_now": "Ant. One of the two which followed the Lord was Andrew, Simon Peter's brother. Alleluia.",
+  "en_right": {
+   "text": "Ant. Jesus walking by the sea of Galilee saw Peter and Andrew his brother, and said to them: Come ye after me, I will make you to be fishers of men. And they, leaving their nets and the ship, followed him.",
+   "on_file_at": [
+    "1954",
+    "2026-11-29",
+    "Vespera"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "4945682ad2"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-11-29",
+    "Vespera",
+    9,
+    1
+   ],
+   [
+    "2027-11-29",
+    "Vespera",
+    9,
+    17
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+  "en_now": "℟. Forgive the misdeeds of your people.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2026/12-20.json",
+     "ig/2027/11-28.json",
+     "ig/2027/12-05.json",
+     "ig/2027/12-12.json",
+     "ig/2027/12-19.json"
+    ],
+    "n_days": 5
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "6c56205424"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-11-28",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-11-29",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-05",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-12",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-17",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-18",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-19",
+    "Nona",
+    7,
+    1
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "℟. Et osténde fáciem tuam, et salvi érimus.",
+  "en_now": "℟. Forgive the misdeeds of your people.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2026/12-20.json",
+     "ig/2027/11-28.json",
+     "ig/2027/12-05.json",
+     "ig/2027/12-12.json",
+     "ig/2027/12-19.json"
+    ],
+    "n_days": 5
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "6c56205424"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-11-28",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-05",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-12",
+    "Nona",
+    7,
+    1
+   ],
+   [
+    "2027-12-19",
+    "Nona",
+    7,
+    1
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "℣. Stella, quam víderant Magi in Oriénte, antecedébat eos, usque dum véniens staret supra ubi erat Puer.",
+  "en_now": "℣. and when they had opened their treasures, they presented unto Him gifts; gold, and frankincense, and myrrh.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/01-06.json",
+     "ig/2027/01-07.json",
+     "ig/2027/01-12.json",
+     "ig/2027/01-13.json"
+    ],
+    "n_days": 4
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "8e2a2b5284",
+     "9760b0d8f2",
+     "f115ea5d7b",
+     "0fdaa74278",
+     "4b73ab3a90"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-01-06",
+    "Matutinum",
+    32,
+    2
+   ],
+   [
+    "2027-01-09",
+    "Matutinum",
+    17,
+    2
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1954",
+  "la": "℣. Stella, quam víderant Magi in Oriénte, antecedébat eos, usque dum véniens stáret supra ubi erat Puer.",
+  "en_now": "℣. and when they had opened their treasures, they presented unto Him gifts; gold, and frankincense, and myrrh.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/01-06.json",
+     "ig/2027/01-07.json",
+     "ig/2027/01-12.json",
+     "ig/2027/01-13.json"
+    ],
+    "n_days": 4
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "8e2a2b5284",
+     "9760b0d8f2",
+     "f115ea5d7b",
+     "0fdaa74278",
+     "4b73ab3a90"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-01-13",
+    "Matutinum",
+    33,
+    2
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "℣. Stella, quam víderant Magi in Oriénte, antecedébat eos, usque dum véniens staret supra ubi erat Puer.",
+  "en_now": "℣. and when they had opened their treasures, they presented unto Him gifts; gold, and frankincense, and myrrh.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/01-06.json",
+     "ig/2027/01-07.json",
+     "ig/2027/01-12.json",
+     "ig/2027/01-13.json"
+    ],
+    "n_days": 4
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "8e2a2b5284",
+     "9760b0d8f2",
+     "f115ea5d7b",
+     "0fdaa74278",
+     "4b73ab3a90"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-01-06",
+    "Matutinum",
+    32,
+    2
+   ],
+   [
+    "2027-01-09",
+    "Matutinum",
+    18,
+    2
+   ],
+   [
+    "2027-01-13",
+    "Matutinum",
+    34,
+    2
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "℟. Et illic iter, quo osténdam illi salutáre Dei.",
+  "en_now": "℟. He comes to save His people.",
+  "en_right": null,
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2027/02-03.json",
+     "ig/2027/02-10.json",
+     "ig/2027/06-23.json",
+     "ig/2027/09-22.json"
+    ],
+    "n_days": 4
+   }
+  ],
+  "places": [
+   [
+    "2027-02-10",
+    "Matutinum",
+    12,
+    2
+   ],
+   [
+    "2027-06-23",
+    "Matutinum",
+    12,
+    2
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1909",
+  "la": "℟. Et vitam ætérnam ómnibus persuadére, allelúia.",
+  "en_now": "℟. Alleluia.",
+  "en_right": {
+   "text": "℟. And to persuade all of eternal life, alleluia.",
+   "on_file_at": [
+    "1954",
+    "2027-04-30",
+    "Matutinum"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/orig/<year>/<MM-DD>.json (old Divinum Officium day build, English kept when the Latin was replaced)",
+    "days": [
+     "ig/2026/12-01.json",
+     "ig/2026/12-18.json",
+     "ig/2026/12-19.json",
+     "ig/2026/12-20.json",
+     "ig/2026/12-21.json",
+     "ig/2026/12-25.json",
+     "ig/2026/12-27.json",
+     "ig/2026/12-29.json",
+     "ig/2026/12-30.json",
+     "ig/2026/12-31.json",
+     "ig/2027/01-01.json",
+     "ig/2027/01-04.json"
+    ],
+    "n_days": 101
+   },
+   {
+    "file": "data/office1909/common.json",
+    "keys": [
+     "9d8fe8ce6b",
+     "be3b6168d9",
+     "8673d868fb",
+     "f9ade73a92",
+     "2bc2bf0f76",
+     "91894c9182"
+    ]
+   }
+  ],
+  "places": [
+   [
+    "2027-04-30",
+    "Matutinum",
+    10,
+    4
+   ],
+   [
+    "2027-05-07",
+    "Matutinum",
+    10,
+    4
+   ]
+  ],
+  "source_note": "1909: the English is in data/office1909/common.json, written by tools/b09/build.py en() (DO English looked up by the Latin, positional pairing of the DO section lines, then a 0.93 fuzzy match); the DO files are not on this machine, so the exact DO section was not opened."
+ },
+ {
+  "rite": "1954",
+  "la": "℟. Cujus non sum dignus corrígiam calceaménti sólvere.",
+  "en_now": "℟. Whose I am not worthy.",
+  "en_right": {
+   "text": "℟. Whose shoe I am not worthy to loose.",
+   "on_file_at": [
+    "1909",
+    "2027-01-01",
+    "Matutinum"
+   ]
+  },
+  "source_file": [
+   {
+    "file": "tools/office/b24/en24.json",
+    "key": "t|cuius non sum dignus",
+    "kind": "AI"
+   }
+  ],
+  "places": [
+   [
+    "2027-01-02",
+    "Matutinum",
+    13,
+    6
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ },
+ {
+  "rite": "1954",
+  "la": "℟. Víndica Dómine sánguinem Sanctórum tuórum, * Qui effúsus est.",
+  "en_now": "℟. Avenge, * O Lord, our blood.",
+  "en_right": {
+   "text": "℟. Avenge, * O Lord, the blood of thy saints which is shed.",
+   "on_file_at": [
+    "1909",
+    "2026-12-28",
+    "Matutinum"
+   ]
+  },
+  "source_file": [],
+  "places": [
+   [
+    "2026-12-28",
+    "Matutinum",
+    31,
+    3
+   ],
+   [
+    "2027-12-28",
+    "Matutinum",
+    31,
+    3
+   ]
+  ],
+  "source_note": "1954: the English is carried from the old day build tools/office/b24/orig/<year>/<MM-DD>.json (assemble24.english reads the former day file first); en24.json has no entry for this Latin."
+ }
+]

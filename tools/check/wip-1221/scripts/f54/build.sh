@@ -1,0 +1,7 @@
+# build.sh DIR : the touched dates, each with the builder of built_days.txt
+cd $1; export B24PAGES=/home/claude/b24pages/breviarium_1924 LABELS=/home/claude/labels
+B=tools/office/b24
+nice python3 $B/proper24.py 2026-12-25 2026-12-27 2026-12-28 2027-01-05 2027-01-06 2027-01-07 2027-01-08 2027-01-09 2027-01-10 2027-01-11 2027-01-12 2027-01-13 2027-12-25 2027-12-27 2027-12-28
+nice python3 $B/paschal24.py 2027-04-12 2027-04-13 2027-04-26 2027-04-27 2027-05-11 2027-05-12
+nice python3 $B/tempora24.py build 2027-10-12
+nice python3 $B/sancti24.py 2026-11-16 2027-01-02 2027-06-08 2027-06-09 2027-07-21 2027-07-23 2027-07-29 2027-08-05 2027-08-06 2027-08-12 2027-08-18 2027-08-19 2027-09-04 2027-10-13 2027-10-29 2027-10-30 2027-11-16

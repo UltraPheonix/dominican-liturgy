@@ -1,0 +1,7845 @@
+{
+ "meta": {
+  "area": "english",
+  "date": "2026-12-21",
+  "places format": "(date, Hour, row index in day.h[Hour], line index inside the cell)",
+  "method": "all 10,706 (1954) and 10,265 (1909) distinct [latinId,englishId] pairs from all 426 days, incl. priest variants; each expanded as js/office.js cell() does in all 16 role-flag states"
+ },
+ "A_english_translates_other_text_or_wrong_division": [
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Quid molésti estis huic mulíeri",
+   "example": [
+    "Ant. Quid molésti estis huic mulíeri? opus enim bonum operáta est in me.",
+    "Ant. The Master saith: My time is at hand; I will keep the Passover at thy house with My disciples."
+   ],
+   "n_places_all": 1,
+   "n_places_from_2026-12-21": 1,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-18",
+     "Laudes",
+     12,
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Quid molésti estis huic mulíeri",
+   "example": [
+    "Ant. Quid molésti estis huic mulíeri? opus enim bonum operáta est in me.",
+    "Ant. The Master saith: My time is at hand; I will keep the Passover at thy house with My disciples."
+   ],
+   "n_places_all": 5,
+   "n_places_from_2026-12-21": 5,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-14",
+     "Matutinum",
+     4,
+     4
+    ],
+    [
+     "2027-03-14",
+     "Matutinum",
+     6,
+     39
+    ],
+    [
+     "2027-03-18",
+     "Laudes",
+     11,
+     2
+    ],
+    [
+     "2027-03-21",
+     "Matutinum",
+     4,
+     4
+    ],
+    [
+     "2027-03-21",
+     "Matutinum",
+     6,
+     39
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Mittens hæc múlier in corpus meum",
+   "example": [
+    "Ant. Mittens hæc múlier in corpus meum hoc unguéntum, ad sepeliéndum me fecit.",
+    "Ant. With desire I have desired to eat this Passover with you before I suffer."
+   ],
+   "n_places_all": 1,
+   "n_places_from_2026-12-21": 1,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-18",
+     "Vespera",
+     12,
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Mittens hæc múlier in corpus meum",
+   "example": [
+    "Ant. Mittens hæc múlier in corpus meum hoc unguéntum, ad sepeliéndum me fecit.",
+    "Ant. With desire I have desired to eat this Passover with you before I suffer."
+   ],
+   "n_places_all": 5,
+   "n_places_from_2026-12-21": 5,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-14",
+     "Matutinum",
+     15,
+     1
+    ],
+    [
+     "2027-03-14",
+     "Matutinum",
+     17,
+     57
+    ],
+    [
+     "2027-03-18",
+     "Vespera",
+     12,
+     1
+    ],
+    [
+     "2027-03-21",
+     "Matutinum",
+     15,
+     1
+    ],
+    [
+     "2027-03-21",
+     "Matutinum",
+     17,
+     57
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Ipsi vero in vanum quæsiérunt ánimam meam, introíbunt",
+   "example": [
+    "Ant. Ipsi vero in vanum quæsiérunt ánimam meam, introíbunt in inferióra terræ.",
+    "Ant. But thou, O Lord, knowest all their plans to put me to death."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-24",
+     "Laudes",
+     3,
+     0
+    ],
+    [
+     "2027-03-24",
+     "Laudes",
+     3,
+     21
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Alliga Dómine in vínculis",
+   "example": [
+    "Ant. Alliga Dómine in vínculis natiónes géntium, et reges eárum in compédibus.",
+    "Ant. The Lord helpeth them to right that suffer wrong, but as for the way of the ungodly, he turneth it upside down."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-24",
+     "Laudes",
+     5,
+     0
+    ],
+    [
+     "2027-03-24",
+     "Laudes",
+     5,
+     35
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Valeriánus in cubículo Cæcíliam",
+   "example": [
+    "Ant. Valeriánus in cubículo Cæcíliam cum Angelo orántem invénit.",
+    "Ant. Valerian found Cecilia praying in her chamber with the Angel."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-22",
+     "Laudes",
+     4,
+     0
+    ],
+    [
+     "2027-11-22",
+     "Laudes",
+     4,
+     14
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Valeriánus in cubículo Cæcíliam",
+   "example": [
+    "Ant. Valeriánus in cubículo Cæcíliam cum Angelo orántem invénit.",
+    "Ant. Busy like a bee, O Lord, did thine handmaiden Cecilia serve thee."
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-22",
+     "Laudes",
+     3,
+     0
+    ],
+    [
+     "2027-11-22",
+     "Laudes",
+     3,
+     21
+    ],
+    [
+     "2027-11-22",
+     "Sexta",
+     2,
+     4
+    ],
+    [
+     "2027-11-22",
+     "Sexta",
+     4,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Cæcília fámula tua Dómine quasi apis",
+   "example": [
+    "Ant. Cæcília fámula tua Dómine quasi apis tibi argumentósa desérvit.",
+    "Ant. Cecilia thy handmaid, O Lord, serveth thee like a busy bee."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-22",
+     "Laudes",
+     6,
+     0
+    ],
+    [
+     "2027-11-22",
+     "Laudes",
+     6,
+     17
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Cæcília fámula tua Dómine quasi apis",
+   "example": [
+    "Ant. Cæcília fámula tua Dómine quasi apis tibi argumentósa desérvit.",
+    "Ant. I have asked the Lord for three days, that I may consecrate my house as a Church."
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-22",
+     "Laudes",
+     5,
+     0
+    ],
+    [
+     "2027-11-22",
+     "Laudes",
+     5,
+     35
+    ],
+    [
+     "2027-11-22",
+     "Nona",
+     2,
+     4
+    ],
+    [
+     "2027-11-22",
+     "Nona",
+     4,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Est secrétum Valeriáne",
+   "example": [
+    "Ant. Est secrétum Valeriáne, quod tibi volo dícere: Angelum Dei hábeo amatórem, qui nímio zelo custódit corpus meum.",
+    "Ant. There is a secret, Valerian, which I wish to tell thee: I have an Angel of God for my lover, who guardeth my body with exceeding zeal."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-22",
+     "Laudes",
+     3,
+     0
+    ],
+    [
+     "2027-11-22",
+     "Laudes",
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Est secrétum Valeriáne",
+   "example": [
+    "Ant. Est secrétum Valeriáne, quod tibi volo dícere: Angelum Dei hábeo amatórem, qui nimio zelo custódit corpus meum.",
+    "Ant. Valerian found Cecilia praying in her chamber, and with her the Angel."
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-22",
+     "Laudes",
+     2,
+     0
+    ],
+    [
+     "2027-11-22",
+     "Laudes",
+     2,
+     9
+    ],
+    [
+     "2027-11-22",
+     "Tertia",
+     2,
+     4
+    ],
+    [
+     "2027-11-22",
+     "Tertia",
+     4,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Veníte, exsultémus Dómino: (\\*|Jubilémus)",
+   "example": [
+    "Ant. Veníte, exsultémus Dómino: * Jubilémus Deo, salutári nostro.",
+    "Ant. Let us adore the Lord * He is our Creator."
+   ],
+   "n_places_all": 31,
+   "n_places_from_2026-12-21": 19,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-17",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-06-13",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-06-20",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-06-27",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-07-04",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-07-11",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-07-18",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-08-01",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-08-08",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-08-29",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-09-05",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-09-12",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-09-19",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-09-26",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-10-17",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-10-24",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-11-07",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-11-14",
+     "Matutinum",
+     1,
+     6
+    ],
+    [
+     "2027-11-21",
+     "Matutinum",
+     1,
+     6
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Veníte, exsultémus Dómino: (\\*|Jubilémus)",
+   "example": [
+    "Ant. Veníte, exsultémus Dómino: * Jubilémus Deo salutári nostro.",
+    "Ant. Let us adore the * Lord He is our Creator."
+   ],
+   "n_places_all": 20,
+   "n_places_from_2026-12-21": 20,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-06-20",
+     "Matutinum",
+     2,
+     5
+    ],
+    [
+     "2027-06-20",
+     "Matutinum",
+     2,
+     10
+    ],
+    [
+     "2027-06-20",
+     "Matutinum",
+     2,
+     14
+    ],
+    [
+     "2027-06-20",
+     "Matutinum",
+     2,
+     18
+    ],
+    [
+     "2027-06-27",
+     "Matutinum",
+     2,
+     5
+    ],
+    [
+     "2027-06-27",
+     "Matutinum",
+     2,
+     10
+    ],
+    [
+     "2027-06-27",
+     "Matutinum",
+     2,
+     14
+    ],
+    [
+     "2027-06-27",
+     "Matutinum",
+     2,
+     18
+    ],
+    [
+     "2027-09-12",
+     "Matutinum",
+     2,
+     5
+    ],
+    [
+     "2027-09-12",
+     "Matutinum",
+     2,
+     10
+    ],
+    [
+     "2027-09-12",
+     "Matutinum",
+     2,
+     14
+    ],
+    [
+     "2027-09-12",
+     "Matutinum",
+     2,
+     18
+    ],
+    [
+     "2027-10-17",
+     "Matutinum",
+     2,
+     5
+    ],
+    [
+     "2027-10-17",
+     "Matutinum",
+     2,
+     10
+    ],
+    [
+     "2027-10-17",
+     "Matutinum",
+     2,
+     14
+    ],
+    [
+     "2027-10-17",
+     "Matutinum",
+     2,
+     18
+    ],
+    [
+     "2027-10-31",
+     "Matutinum",
+     3,
+     5
+    ],
+    [
+     "2027-10-31",
+     "Matutinum",
+     3,
+     10
+    ],
+    [
+     "2027-10-31",
+     "Matutinum",
+     3,
+     14
+    ],
+    [
+     "2027-10-31",
+     "Matutinum",
+     3,
+     18
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Veníte exsultémus Dómino: (\\*|Jubilémus)",
+   "example": [
+    "Ant. Veníte exsultémus Dómino: Jubilémus Deo salutári nostro.",
+    "Ant. Let us adore the Lord He is our Creator."
+   ],
+   "n_places_all": 19,
+   "n_places_from_2026-12-21": 19,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-17",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-06-13",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-06-20",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-06-27",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-07-04",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-07-11",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-07-18",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-08-01",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-08-08",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-08-29",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-09-05",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-09-12",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-09-19",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-09-26",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-10-17",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-10-24",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-11-07",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-11-14",
+     "Matutinum",
+     1,
+     20
+    ],
+    [
+     "2027-11-21",
+     "Matutinum",
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Puéllæ saltánti imperávit mater",
+   "example": [
+    "Ant. Puéllæ saltánti imperávit mater: Nihil áliud petas nisi caput Joánnis.",
+    "Ant. O Lord my King, give me in a charger the head of John the Baptist."
+   ],
+   "n_places_all": 4,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-08-29",
+     "Laudes",
+     2,
+     0
+    ],
+    [
+     "2027-08-29",
+     "Laudes",
+     2,
+     9
+    ],
+    [
+     "2027-08-29",
+     "Tertia",
+     2,
+     4
+    ],
+    [
+     "2027-08-29",
+     "Tertia",
+     4,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Natívitas tua Dei Génitrix Virgo gáudium annuntiávit",
+   "example": [
+    "Ant. Natívitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedi",
+    "Ant. Thy Nativity, O Virgin Mother of God, hath proclaimed joy to the whole world: For from thee hath risen the Sun of justice, Christ our God, who, taking away"
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-09-08",
+     "Vespera",
+     9,
+     1
+    ],
+    [
+     "2027-09-08",
+     "Vespera",
+     9,
+     17
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Natívitas tua Dei Génitrix Virgo gáudium annuntiávit",
+   "example": [
+    "Ant. Natívitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedi",
+    "Ant. Let us tell again of the right worthy Birth of the glorious Virgin Mary, who gained the honour of Motherhood without losing the guilelessness of a Maid."
+   ],
+   "n_places_all": 3,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-09-08",
+     "Vespera",
+     9,
+     1
+    ],
+    [
+     "2027-09-08",
+     "Vespera",
+     9,
+     17
+    ],
+    [
+     "2027-09-15",
+     "Vespera",
+     12,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Qui de terra est de terra lóquitur",
+   "example": [
+    "Ant. Qui de terra est de terra lóquitur, qui de cælo venit super omnes est: et quod vidit et audívit hoc testátur, et testimónium ejus nemo áccipit: qui autem a",
+    "Ant. He that is of the earth, of the earth he speaketh: he that cometh from heaven is above all: and what he hath seen and heard, that he testifieth: and no man"
+   ],
+   "n_places_all": 4,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2026-12-31",
+     "Vespera",
+     10,
+     1
+    ],
+    [
+     "2026-12-31",
+     "Vespera",
+     10,
+     17
+    ],
+    [
+     "2027-12-31",
+     "Vespera",
+     10,
+     1
+    ],
+    [
+     "2027-12-31",
+     "Vespera",
+     10,
+     17
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Qui de terra est de terra lóquitur",
+   "example": [
+    "Ant. Qui de terra est de terra lóquitur, qui de cælo venit super omnes est: et quod vidit et audívit hoc testátur, et testimónium ejus nemo áccipit: qui autem a",
+    "Ant. God, for His great love wherewith He loved us, sent His Own Son in the likeness of sinful flesh. Alleluia."
+   ],
+   "n_places_all": 4,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2026-12-31",
+     "Vespera",
+     9,
+     1
+    ],
+    [
+     "2026-12-31",
+     "Vespera",
+     9,
+     17
+    ],
+    [
+     "2027-12-31",
+     "Vespera",
+     9,
+     1
+    ],
+    [
+     "2027-12-31",
+     "Vespera",
+     9,
+     17
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1954",
+   "latin_pattern": "Ant. Ambulans Jesus juxta mare Galilææ",
+   "example": [
+    "Ant. Ambulans Jesus juxta mare Galilææ vidit Petrum et Andréam fratrem ejus, et ait illis: Veníte post me, fáciam vos fíeri piscatóres hóminum. At illi, relícti",
+    "Ant. Jesus walking by the sea of Galilee saw Peter and Andrew his brother, and said to them: Come ye after me, I will make you to be fishers of men. And they, l"
+   ],
+   "n_places_all": 6,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-29",
+     "Vespera",
+     10,
+     1
+    ],
+    [
+     "2027-11-29",
+     "Vespera",
+     10,
+     17
+    ],
+    [
+     "2027-12-06",
+     "Vespera",
+     14,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ANT-WRONG",
+   "rite": "1909",
+   "latin_pattern": "Ant. Ambulans Jesus juxta mare Galilææ",
+   "example": [
+    "Ant. Ambulans Jesus juxta mare Galilææ vidit Petrum et Andréam fratrem ejus, et ait illis: Veníte post me, fáciam vos fíeri piscatóres hóminum. At illi, relícti",
+    "Ant. One of the two which followed the Lord was Andrew, Simon Peter's brother. Alleluia."
+   ],
+   "n_places_all": 4,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-29",
+     "Vespera",
+     9,
+     1
+    ],
+    [
+     "2027-11-29",
+     "Vespera",
+     9,
+     17
+    ]
+   ]
+  },
+  {
+   "tag": "EN-VERSE-WRONG",
+   "rite": "1954",
+   "latin_pattern": "℟. Et osténde fáciem tuam, et salvi érimus",
+   "example": [
+    "℟. Et osténde fáciem tuam, et salvi érimus.",
+    "℟. Forgive the misdeeds of your people."
+   ],
+   "n_places_all": 14,
+   "n_places_from_2026-12-21": 7,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-28",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-11-29",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-05",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-12",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-17",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-18",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-19",
+     "Nona",
+     7,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "EN-VERSE-WRONG",
+   "rite": "1909",
+   "latin_pattern": "℟. Et osténde fáciem tuam, et salvi érimus",
+   "example": [
+    "℟. Et osténde fáciem tuam, et salvi érimus.",
+    "℟. Forgive the misdeeds of your people."
+   ],
+   "n_places_all": 9,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-11-28",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-05",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-12",
+     "Nona",
+     7,
+     1
+    ],
+    [
+     "2027-12-19",
+     "Nona",
+     7,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "EN-VERSE-WRONG",
+   "rite": "1954",
+   "latin_pattern": "℣. Stella, quam víderant Magi in Oriénte, antecedébat",
+   "example": [
+    "℣. Stella, quam víderant Magi in Oriénte, antecedébat eos, usque dum véniens staret supra ubi erat Puer.",
+    "℣. and when they had opened their treasures, they presented unto Him gifts; gold, and frankincense, and myrrh."
+   ],
+   "n_places_all": 3,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-06",
+     "Matutinum",
+     32,
+     2
+    ],
+    [
+     "2027-01-09",
+     "Matutinum",
+     17,
+     2
+    ],
+    [
+     "2027-01-13",
+     "Matutinum",
+     33,
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "EN-VERSE-WRONG",
+   "rite": "1909",
+   "latin_pattern": "℣. Stella, quam víderant Magi in Oriénte, antecedébat",
+   "example": [
+    "℣. Stella, quam víderant Magi in Oriénte, antecedébat eos, usque dum véniens staret supra ubi erat Puer.",
+    "℣. and when they had opened their treasures, they presented unto Him gifts; gold, and frankincense, and myrrh."
+   ],
+   "n_places_all": 3,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-06",
+     "Matutinum",
+     32,
+     2
+    ],
+    [
+     "2027-01-09",
+     "Matutinum",
+     18,
+     2
+    ],
+    [
+     "2027-01-13",
+     "Matutinum",
+     34,
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "EN-VERSE-WRONG",
+   "rite": "1954",
+   "latin_pattern": "℟. Et illic iter, quo osténdam illi salutáre Dei",
+   "example": [
+    "℟. Et illic iter, quo osténdam illi salutáre Dei.",
+    "℟. He comes to save His people."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-02-10",
+     "Matutinum",
+     12,
+     2
+    ],
+    [
+     "2027-06-23",
+     "Matutinum",
+     12,
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "EN-TRUNC",
+   "rite": "1954",
+   "latin_pattern": "℟. Et vitam ætérnam ómnibus persuadére, allelúia",
+   "example": [
+    "℟. Et vitam ætérnam ómnibus persuadére, allelúia.",
+    "℟. And to persuade all of eternal life, alleluia."
+   ],
+   "n_places_all": 1,
+   "n_places_from_2026-12-21": 1,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-04-30",
+     "Matutinum",
+     9,
+     4
+    ]
+   ]
+  },
+  {
+   "tag": "EN-TRUNC",
+   "rite": "1909",
+   "latin_pattern": "℟. Et vitam ætérnam ómnibus persuadére, allelúia",
+   "example": [
+    "℟. Et vitam ætérnam ómnibus persuadére, allelúia.",
+    "℟. Alleluia."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-04-30",
+     "Matutinum",
+     10,
+     4
+    ],
+    [
+     "2027-05-07",
+     "Matutinum",
+     10,
+     4
+    ]
+   ]
+  },
+  {
+   "tag": "EN-TRUNC",
+   "rite": "1954",
+   "latin_pattern": "℟. Cujus non sum dignus corrígiam calceaménti sólvere",
+   "example": [
+    "℟. Cujus non sum dignus corrígiam calceaménti sólvere.",
+    "℟. Whose shoe I am not worthy to loose."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-01",
+     "Matutinum",
+     13,
+     6
+    ],
+    [
+     "2027-01-02",
+     "Matutinum",
+     13,
+     6
+    ]
+   ]
+  },
+  {
+   "tag": "EN-TRUNC",
+   "rite": "1909",
+   "latin_pattern": "℟. Cujus non sum dignus corrígiam calceaménti sólvere",
+   "example": [
+    "℟. Cujus non sum dignus corrígiam calceaménti sólvere.",
+    "℟. Whose shoe I am not worthy to loose."
+   ],
+   "n_places_all": 1,
+   "n_places_from_2026-12-21": 1,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-01",
+     "Matutinum",
+     14,
+     7
+    ]
+   ]
+  },
+  {
+   "tag": "EN-TRUNC",
+   "rite": "1954",
+   "latin_pattern": "℟. Víndica Dómine sánguinem Sanctórum tuórum, \\* Qui effúsus est",
+   "example": [
+    "℟. Víndica Dómine sánguinem Sanctórum tuórum, * Qui effúsus est.",
+    "℟. Avenge, * O Lord, our blood."
+   ],
+   "n_places_all": 2,
+   "n_places_from_2026-12-21": 2,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2026-12-28",
+     "Matutinum",
+     31,
+     3
+    ],
+    [
+     "2027-12-28",
+     "Matutinum",
+     31,
+     3
+    ]
+   ]
+  },
+  {
+   "tag": "EN-TRUNC",
+   "rite": "1909",
+   "latin_pattern": "℟. Víndica Dómine sánguinem Sanctórum tuórum, \\* Qui effúsus est",
+   "example": [
+    "℟. Víndica Dómine sánguinem Sanctórum tuórum, * Qui effúsus est.",
+    "℟. Avenge, * O Lord, the blood of thy saints which is shed."
+   ],
+   "n_places_all": 3,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2026-12-28",
+     "Matutinum",
+     32,
+     3
+    ],
+    [
+     "2027-01-04",
+     "Matutinum",
+     16,
+     4
+    ],
+    [
+     "2027-12-28",
+     "Matutinum",
+     32,
+     3
+    ]
+   ]
+  },
+  {
+   "tag": "EN-STRAY",
+   "rite": "1954",
+   "latin_pattern": "Ant. Juste et pie vivámus, exspectántes beátam spem",
+   "example": [
+    "Ant. Juste et pie vivámus, exspectántes beátam spem, et advéntum Dómini.",
+    "Ant. Let us live justly and godly, looking for the blessed hope, and the coming of the Lord."
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-12-12",
+     "Laudes",
+     6,
+     0
+    ],
+    [
+     "2027-12-12",
+     "Laudes",
+     6,
+     17
+    ],
+    [
+     "2027-12-12",
+     "Nona",
+     2,
+     4
+    ],
+    [
+     "2027-12-12",
+     "Nona",
+     4,
+     19
+    ]
+   ]
+  },
+  {
+   "tag": "EN-STRAY",
+   "rite": "1909",
+   "latin_pattern": "Ant. Juste et pie vivámus, exspectántes beátam spem",
+   "example": [
+    "Ant. Juste et pie vivámus, exspectántes beátam spem, et advéntum Dómini.",
+    "Ant. 5 = Let us live in justice and godliness, looking for the blessed hope and coming of the Lord, alleluia."
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 4,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-12-12",
+     "Laudes",
+     5,
+     0
+    ],
+    [
+     "2027-12-12",
+     "Laudes",
+     5,
+     35
+    ],
+    [
+     "2027-12-12",
+     "Nona",
+     2,
+     4
+    ],
+    [
+     "2027-12-12",
+     "Nona",
+     4,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-NOALLEL",
+   "rite": "1909",
+   "latin_pattern": "℟.?(br\\.)? ?In manus tuas, Dómine, \\* Comméndo spíritum meum. Allelúja",
+   "example": [
+    "℟.br. In manus tuas, Dómine, * Comméndo spíritum meum. Allelúja, allelúja.",
+    "℟.br. Into thy hands, O Lord, * I commend my spirit."
+   ],
+   "n_places_all": 87,
+   "n_places_from_2026-12-21": 87,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-01-11",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-01-11",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-01-11",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-05",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-05",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-05",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-06",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-06",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-06",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-07",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-07",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-07",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-08",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-08",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-08",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-09",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-09",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-09",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-12",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-12",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-12",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-13",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-13",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-13",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-14",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-14",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-14",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-15",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-15",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-15",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-16",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-16",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-16",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-19",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-19",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-19",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-20",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-20",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-20",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-21",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-21",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-21",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-22",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-22",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-22",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-23",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-23",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-23",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-26",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-26",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-26",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-27",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-27",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-27",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-28",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-28",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-28",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-29",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-29",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-29",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-30",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-04-30",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-30",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-03",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-03",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-04",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-04",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-04",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-07",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-07",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-07",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-10",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-10",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-10",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-11",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-11",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-11",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-12",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-12",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-12",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-13",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-13",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-13",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-14",
+     "Completorium",
+     9,
+     3
+    ],
+    [
+     "2027-05-14",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-14",
+     "Completorium",
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ALLEL-EXTRA",
+   "rite": "1954",
+   "latin_pattern": "Ant. Nos autem gloriári opórtet in Cruce Dómini",
+   "example": [
+    "Ant. Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi, allelúia.",
+    "Ant. But it behoveth us to glory in the Cross of our Lord Jesus Christ, alleluia."
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 8,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-05-03",
+     "Laudes",
+     4,
+     0
+    ],
+    [
+     "2027-05-03",
+     "Laudes",
+     4,
+     14
+    ],
+    [
+     "2027-05-03",
+     "Sexta",
+     2,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Sexta",
+     4,
+     19
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     4,
+     0
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     4,
+     14
+    ],
+    [
+     "2027-09-14",
+     "Sexta",
+     2,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Sexta",
+     4,
+     19
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ALLEL-EXTRA",
+   "rite": "1909",
+   "latin_pattern": "Ant. Nos autem gloriári opórtet in Cruce Dómini",
+   "example": [
+    "Ant. Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi.",
+    "Ant. But us it behoveth to glory in the Cross of our Lord Jesus Christ. (Alleluia.)"
+   ],
+   "n_places_all": 8,
+   "n_places_from_2026-12-21": 8,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-05-03",
+     "Laudes",
+     3,
+     0
+    ],
+    [
+     "2027-05-03",
+     "Laudes",
+     3,
+     21
+    ],
+    [
+     "2027-05-03",
+     "Sexta",
+     2,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Sexta",
+     4,
+     20
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     3,
+     0
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     3,
+     21
+    ],
+    [
+     "2027-09-14",
+     "Sexta",
+     2,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Sexta",
+     4,
+     20
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ALLEL-EXTRA",
+   "rite": "1954",
+   "latin_pattern": "Ant. O magnum pietátis opus",
+   "example": [
+    "Ant. O magnum pietátis opus! Mors mórtua tunc est, in ligno quando mórtua Vita fuit, allelúia, allelúia.",
+    "Ant. O great work of love! Death then died, when Life died on the tree, alleluia, alleluia."
+   ],
+   "n_places_all": 10,
+   "n_places_from_2026-12-21": 10,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-05-03",
+     "Laudes",
+     2,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Laudes",
+     2,
+     15
+    ],
+    [
+     "2027-05-03",
+     "Prima",
+     2,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Prima",
+     4,
+     19
+    ],
+    [
+     "2027-05-03",
+     "Vespera",
+     1,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Vespera",
+     5,
+     6
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     2,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     2,
+     15
+    ],
+    [
+     "2027-09-14",
+     "Prima",
+     2,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Prima",
+     4,
+     19
+    ]
+   ]
+  },
+  {
+   "tag": "EN-ALLEL-EXTRA",
+   "rite": "1909",
+   "latin_pattern": "Ant. O magnum pietátis opus",
+   "example": [
+    "Ant. O magnum pietátis opus! Mors mórtua tunc est, in ligno quando mórtua Vita fuit.",
+    "Ant. O what a work of love was that when Life and death died together upon the Tree. (Alleluia.)"
+   ],
+   "n_places_all": 12,
+   "n_places_from_2026-12-21": 12,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-05-03",
+     "Laudes",
+     1,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Laudes",
+     1,
+     15
+    ],
+    [
+     "2027-05-03",
+     "Prima",
+     2,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Prima",
+     4,
+     20
+    ],
+    [
+     "2027-05-03",
+     "Vespera",
+     1,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Vespera",
+     5,
+     6
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     1,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Laudes",
+     1,
+     15
+    ],
+    [
+     "2027-09-14",
+     "Prima",
+     2,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Prima",
+     4,
+     20
+    ],
+    [
+     "2027-09-14",
+     "Vespera",
+     1,
+     4
+    ],
+    [
+     "2027-09-14",
+     "Vespera",
+     5,
+     6
+    ]
+   ]
+  },
+  {
+   "tag": "EN-LATIN",
+   "rite": "1954",
+   "latin_pattern": "Stéphanus autem",
+   "example": [
+    "℟. Stéphanus autem plenus grátia et fortitúdine, * Faciébat prodígia et signa magna in pópulo.",
+    "℟. Stéphanus autem full of grace and power, * he did great wonders and miracles among the people."
+   ],
+   "n_places_all": 10,
+   "n_places_from_2026-12-21": 10,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2026-12-26",
+     "Laudes",
+     7,
+     4
+    ],
+    [
+     "2026-12-26",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2026-12-26",
+     "Matutinum",
+     11,
+     2
+    ],
+    [
+     "2026-12-26",
+     "Tertia",
+     5,
+     4
+    ],
+    [
+     "2026-12-26",
+     "Vespera",
+     6,
+     4
+    ],
+    [
+     "2027-12-26",
+     "Laudes",
+     7,
+     4
+    ],
+    [
+     "2027-12-26",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-12-26",
+     "Matutinum",
+     11,
+     2
+    ],
+    [
+     "2027-12-26",
+     "Tertia",
+     5,
+     4
+    ],
+    [
+     "2027-12-26",
+     "Vespera",
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "tag": "EN-LATIN",
+   "rite": "1909",
+   "latin_pattern": "Stéphanus autem",
+   "example": [
+    "℟. Stéphanus autem plenus grátia et fortitúdine, * Faciébat prodígia et signa magna in pópulo.",
+    "℟. Stéphanus autem full of grace and power, * he did great wonders and miracles among the people."
+   ],
+   "n_places_all": 15,
+   "n_places_from_2026-12-21": 15,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2026-12-26",
+     "Laudes",
+     6,
+     4
+    ],
+    [
+     "2026-12-26",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2026-12-26",
+     "Matutinum",
+     12,
+     2
+    ],
+    [
+     "2026-12-26",
+     "Tertia",
+     5,
+     4
+    ],
+    [
+     "2026-12-26",
+     "Vespera",
+     6,
+     4
+    ],
+    [
+     "2027-01-02",
+     "Laudes",
+     6,
+     4
+    ],
+    [
+     "2027-01-02",
+     "Tertia",
+     5,
+     4
+    ],
+    [
+     "2027-01-02",
+     "Vespera",
+     6,
+     4
+    ],
+    [
+     "2027-08-03",
+     "Laudes",
+     6,
+     4
+    ],
+    [
+     "2027-08-03",
+     "Tertia",
+     5,
+     4
+    ],
+    [
+     "2027-12-26",
+     "Laudes",
+     6,
+     4
+    ],
+    [
+     "2027-12-26",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-26",
+     "Matutinum",
+     12,
+     2
+    ],
+    [
+     "2027-12-26",
+     "Tertia",
+     5,
+     4
+    ],
+    [
+     "2027-12-26",
+     "Vespera",
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "tag": "EN-LATIN",
+   "rite": "1954",
+   "latin_pattern": "Benedictio. (Oret voce pia|In omni tribulatióne|Ad societátem cívium)",
+   "example": [
+    "Benedictio. Ad societátem cívium supernórum perdúcat nos Rex Angelórum.",
+    "Benedictio. Ad societátem cívium supernórum perdúcat nos Rex Angelórum."
+   ],
+   "n_places_all": 1,
+   "n_places_from_2026-12-21": 0,
+   "places_from_2026-12-21 (date,hour,row,line)": []
+  },
+  {
+   "tag": "EN-LATIN-1909",
+   "rite": "1909",
+   "latin_pattern": "Lætábor ego super elóquia",
+   "example": [
+    "℟. Lætábor ego super elóquia tua.",
+    "℟. Lætábor ego super elóquia tua. *"
+   ],
+   "n_places_all": 3,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-22",
+     "Nona",
+     6,
+     5
+    ],
+    [
+     "2027-03-23",
+     "Nona",
+     6,
+     5
+    ],
+    [
+     "2027-03-24",
+     "Nona",
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "tag": "EN-LATIN-1909",
+   "rite": "1909",
+   "latin_pattern": "De ore leónis",
+   "example": [
+    "℟.br. De ore leónis líbera me, Dómine: * Et a córnibus unicórnium humilitátem meam.",
+    "℟.br. De ore leónis líbera me, Dómine: * Et a córnibus unicórnium humilitátem meam. *"
+   ],
+   "n_places_all": 3,
+   "n_places_from_2026-12-21": 3,
+   "places_from_2026-12-21 (date,hour,row,line)": [
+    [
+     "2027-03-22",
+     "Sexta",
+     6,
+     2
+    ],
+    [
+     "2027-03-23",
+     "Sexta",
+     6,
+     2
+    ],
+    [
+     "2027-03-24",
+     "Sexta",
+     6,
+     2
+    ]
+   ]
+  }
+ ],
+ "B_latin_left_in_english_cell_identical_to_latin": [
+  {
+   "rite": "1909",
+   "text": "Deinde dicto Fidélium ánimæ per misericórdiam Dei requiéscant in pace., et responso Amen., subjungatur secreto Pater noster. et Credo in Deum.",
+   "n": 373,
+   "days": 373,
+   "first": [
+    [
+     "2026-12-21",
+     "Completorium",
+     14,
+     18
+    ],
+    [
+     "2026-12-22",
+     "Completorium",
+     14,
+     18
+    ],
+    [
+     "2026-12-23",
+     "Completorium",
+     14,
+     18
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "℟. Deo grátias.",
+   "n": 40,
+   "days": 40,
+   "first": [
+    [
+     "2026-12-26",
+     "Prima",
+     12,
+     10
+    ],
+    [
+     "2026-12-27",
+     "Prima",
+     12,
+     10
+    ],
+    [
+     "2026-12-28",
+     "Prima",
+     12,
+     10
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Memoria de Nativitate",
+   "n": 18,
+   "days": 10,
+   "first": [
+    [
+     "2026-12-26",
+     "Laudes",
+     11,
+     2
+    ],
+    [
+     "2026-12-26",
+     "Vespera",
+     12,
+     1
+    ],
+    [
+     "2026-12-27",
+     "Laudes",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Joánnem. Cap. 19.",
+   "n": 5,
+   "days": 5,
+   "first": [
+    [
+     "2027-02-19",
+     "Prima",
+     13,
+     8
+    ],
+    [
+     "2027-02-20",
+     "Prima",
+     13,
+     8
+    ],
+    [
+     "2027-03-05",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Joánnem. Cap. 21.",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2026-12-27",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-01-03",
+     "Prima",
+     13,
+     8
+    ],
+    [
+     "2027-12-27",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In illo témpore: Dixit Jesus Petro: Séquere me. Convérsus Petrus vidit illum discípulum, quem diligébat Jesus, sequéntem. Tu autem Dómine miserére nostri.",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2026-12-27",
+     "Prima",
+     12,
+     9
+    ],
+    [
+     "2027-01-03",
+     "Prima",
+     13,
+     9
+    ],
+    [
+     "2027-12-27",
+     "Prima",
+     12,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 5.",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2027-01-29",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-05-09",
+     "Prima",
+     13,
+     8
+    ],
+    [
+     "2027-06-20",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "℣. Quasi qui invénit spólia multa.",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2027-03-22",
+     "Nona",
+     6,
+     4
+    ],
+    [
+     "2027-03-23",
+     "Nona",
+     6,
+     4
+    ],
+    [
+     "2027-03-24",
+     "Nona",
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Post ℣. I. Nocturni: Dicto Pater noster. secreto, non pronuntietur Et ne nos., sed facto signo a Prælato, Lector incipiat legere; et hoc etiam fiat ante quartam",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2027-03-25",
+     "Matutinum",
+     6,
+     0
+    ],
+    [
+     "2027-03-26",
+     "Matutinum",
+     5,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Matutinum",
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "¶ Hoc triduo, finito ix. ℟., non dicatur ℣. ante Laudes, sed statim inchoetur Ad Laudes.",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2027-03-25",
+     "Matutinum",
+     35,
+     0
+    ],
+    [
+     "2027-03-26",
+     "Matutinum",
+     34,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Matutinum",
+     34,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Deinde dicatur Aña.",
+   "n": 3,
+   "days": 3,
+   "first": [
+    [
+     "2027-03-28",
+     "Vespera",
+     8,
+     2
+    ],
+    [
+     "2027-03-29",
+     "Vespera",
+     8,
+     2
+    ],
+    [
+     "2027-03-30",
+     "Vespera",
+     8,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 1.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-04-07",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-10-03",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Postea sequitur: Dóminus vobíscum. ℟. Et cum spíritu tuo. Inítium sancti Evangélii secúndum Matthæum. ℟. Glória tibi Dómine. Cap. 1.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-25",
+     "Matutinum",
+     37,
+     1
+    ],
+    [
+     "2027-12-25",
+     "Matutinum",
+     37,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad II. Vesperas: Et fiat Memoria de S. Stephano Protomartyre",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-25",
+     "Vespera",
+     11,
+     2
+    ],
+    [
+     "2027-12-25",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 23.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-26",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-12-26",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 2.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-28",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-12-28",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In illo témpore: Angelus Dómini appáruit in somnis Joseph, dicens: Surge, et áccipe Púerum, et Matrem ejus, et fuge in Ægyptum, et esto ibi usque dum dicam tibi",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-28",
+     "Prima",
+     12,
+     9
+    ],
+    [
+     "2027-12-28",
+     "Prima",
+     12,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Memoria de S. Thoma",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-28",
+     "Vespera",
+     11,
+     2
+    ],
+    [
+     "2027-12-28",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Joánnem. Cap. 10.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-29",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-12-29",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In illo témpore: Dixit Jesus Pharisæis: Ego sum pastor bonus. Bonus pastor ánimam suam dat pro óvibus suis. Tu autem Dómine miserére nostri.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-29",
+     "Prima",
+     12,
+     9
+    ],
+    [
+     "2027-12-29",
+     "Prima",
+     12,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Capitulum, Hymnus et quæ sequuntur de j. Vesperis S. Silvestri, ut die xxxj. Decembris notatum est.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-30",
+     "Vespera",
+     6,
+     0
+    ],
+    [
+     "2027-12-30",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Vesperas: Ultimo fiat Memoria de Dominica infra Octavam Nativitatis Domini",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-30",
+     "Vespera",
+     10,
+     2
+    ],
+    [
+     "2027-12-30",
+     "Vespera",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 12.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-31",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-12-31",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "et secreto Pater noster. Deinde subjungatur alte:",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-01-02",
+     "Completorium",
+     12,
+     4
+    ],
+    [
+     "2027-01-04",
+     "Completorium",
+     12,
+     4
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secreto dicatur: Credo in Deum..., deinde alte:",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-01-02",
+     "Completorium",
+     12,
+     9
+    ],
+    [
+     "2027-01-04",
+     "Completorium",
+     12,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 25.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-01-16",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-05-12",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In illo témpore: Dixit Jesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Tu autem Dómine miserére nostri.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-01-29",
+     "Prima",
+     12,
+     9
+    ],
+    [
+     "2027-05-09",
+     "Prima",
+     13,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Post ℣. II. Nocturni: Pater noster. secreto.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-03-26",
+     "Matutinum",
+     16,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Matutinum",
+     16,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Post ℣. III. Nocturni: Pater noster. secreto.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-03-26",
+     "Matutinum",
+     27,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Matutinum",
+     27,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Interim dum hæc cantantur, Fratres sint versi ad Altare.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-03-26",
+     "Laudes",
+     8,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Laudes",
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 18.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-05-08",
+     "Prima",
+     12,
+     8
+    ],
+    [
+     "2027-10-02",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad duos priores versus sequentis Strophæ genuflectitur:",
+   "n": 3,
+   "days": 2,
+   "first": [
+    [
+     "2027-05-22",
+     "Vespera",
+     7,
+     7
+    ],
+    [
+     "2027-05-23",
+     "Matutinum",
+     3,
+     7
+    ],
+    [
+     "2027-05-23",
+     "Vespera",
+     7,
+     7
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Hic genuflectitur usque ad Genitóri.",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-05-26",
+     "Vespera",
+     7,
+     11
+    ],
+    [
+     "2027-05-27",
+     "Vespera",
+     7,
+     11
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Memoriam de Octava SS. Trinitatis in Laudibus",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2027-05-28",
+     "Laudes",
+     11,
+     2
+    ],
+    [
+     "2027-05-29",
+     "Laudes",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-01",
+     "Vespera",
+     13,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Matutinum et ad Horas non fiant prostrationes.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Matutinum",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "AD MATUTINUM. Non dicatur Dómine lábia mea apéries., neque Deus in adjutórium., neque Veníte exsultémus., neque Hymnus; sed dicto Pater noster. et Credo., postq",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Matutinum",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "IN I. NOCTURNO. ¶ Novem Lectiones sequentes legantur sine Benedictione, et sine titulo. Sed dicto Pater noster.... Et ne nos indúcas in tentatiónem. ℟. Sed líbe",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Matutinum",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "AD LAUDES. Omnia desumantur ex Officio Defunctorum, pag. 187*. Oratio tamen Fidélium. sola dicatur.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Laudes",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Laudes immediate inchoetur:",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Laudes",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "AD PRIMAM. Dicto Pater noster. et Credo in Deum., omissis ℣. Deus in adjutórium. et Hymno, signent se Fratres versis ad altare vultibus, et dicant Psalmos consu",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Prima",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "AD PRETIOSA. Pretiósa. more solito dicatur cum sequenti Evangelio:",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Prima",
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "AD TERTIAM, SEXTAM ET NONAM. Dicto Pater noster., omissis ℣. Deus in adjutórium. et Hymno signent se Fratres versis ad altare vultibus, et dicant Psalmos consue",
+   "n": 3,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Nona",
+     0,
+     0
+    ],
+    [
+     "2027-11-02",
+     "Sexta",
+     0,
+     0
+    ],
+    [
+     "2027-11-02",
+     "Tertia",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finita Nona, dicatur Pater noster., deinde Aña. Salve Regína. et Aña. Pie Pater Domínice., cum ℣℣. et Orationibus quæ in fine Horarum dici consueverunt, et sic ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Nona",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In Vesperis vero sequentibus, super Psalmos Aña. Vidi turbam magnam, quam dinumeráre nemo póterat, ex ómnibus géntibus stantes ante thronum. Psalmus Dixit Dómin",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-02",
+     "Vespera",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Octava Omnium Sanctórum.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-07",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Felícis de Valois Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-19",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Joánnis a Cruce Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-23",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Psalmi 2, 18, 23, 47, 95, 96, 97: ut in Circumcisione.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-05",
+     "Matutinum",
+     4,
+     3
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Postea sequitur: Dóminus vobíscum. ℟. Et cum spíritu tuo. Sequéntia sancti Evangélii secúndum Lucam. ℟. Glória tibi Dómine. Cap. 3.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-06",
+     "Matutinum",
+     35,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Deinde (nisi Inventio Domini secundas Vesperas in die xij. Januarii habuerit) de Octava Epiphaniæ Memoria sic fiat",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-10",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Antiphona super Psalmos, Capitulum, Responsorium, Hymnus, ℣., Antiphona ad Magnificat et Oratio de j. Vesperis S. Hilarii.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-13",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad II. Vesperas (S. Hilarii): Ad Memoriam de Octava die",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-13",
+     "Vespera",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Andréæ a Peschiéra Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-18",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 16.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-18",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 11.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-19",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 22.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-26",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Ignátii Ep. et Mart.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-01-31",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 13.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-04",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Joánnis de Matha Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-07",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 6.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-10",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In illo témpore: Dixit Jesus discípulis suis: Cum jejunátis, nolíte fíeri sicut hypócritæ tristes. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-10",
+     "Prima",
+     12,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 1.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-11",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Jordáni Saxónis Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-14",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Lauréntii a Ripafrácta Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-17",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Cáthedra Antiochéna S. Petri.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-21",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Petri Damiáni Ep. Conf. et Eccl. Doct.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-22",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Marcum. Cap. 15.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-26",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Christóphori a Mediolano Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-28",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 11.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-02-28",
+     "Prima",
+     15,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Casimíri Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-03",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Petri Nolásco Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-10",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "S. Gregórii Magni Papæ, Conf. et Eccl. Doct. (translatum)",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-12",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Andréæ Corsíni Ep. et Conf. (translatum).",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-14",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Sibyllínæ de Biscóssis Virg. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-17",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Matutinum. Officium celebratur ad modum festi Duplicis. ¶ Hoc triduo ante Matutinum non dicatur Dómine lábia mea apéries., nec Deus in adjutórium., neque Inv",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Matutinum",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "¶ Non dicatur Glória Patri. in fine Psalmorum et Canticorum.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Matutinum",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Post ℣. II. et III. Nocturni: Pater noster. secreto.",
+   "n": 2,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Matutinum",
+     17,
+     0
+    ],
+    [
+     "2027-03-25",
+     "Matutinum",
+     28,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Laudes: Capitulum non dicitur, nec Hymnus, nec Versiculus; sed finita quinta Antiphona, inchoetur Canticum Zachariæ. Luc. 1.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finita Antiphona post Benedictus, duo Fratres stantes ante gradus Altaris dicant: Kyrie eléison. Et Choro respondente Kyrie eléison iterum illi duo Fratres dica",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Interim dum hæc cantantur, Fratres stent versi ad Altare.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finito Versu Mortem autem crucis., prosternant se omnes, et dicto Pater noster. secreto, Conventus mediocri voce alternatim dicat Psalmum 50. Miserére mei Deus.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "¶ Hac die non fiant prostrationes ad Horas, propter solemnitatem Cenæ, nisi in hac Hora Laudum tantum.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "¶ Usque ad Completorium Sabbati exclusive, non dicatur Deus in adjutórium. in principio Horarum; nec Convérte nos. ad Completorium; nec Glória Patri in fine Psa",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     13,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "¶ Antiphonæ vero Salve Regína. et Pie Pater Domínice. cum Versiculis et Orationibus in terminatione Horarum dici solitis omittantur usque ad Pascha exclusive.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Laudes",
+     14,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Primam. Dicto Pater noster. et Credo in Deum., postquam versis vultibus ad Altare Fratres se signaverint, dicantur tres Psalmi consueti absque Glória Patri. ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Prima",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Tertiam, Sextam et Nonam. Dicto Pater noster., postquam versis vultibus ad Altare Fratres se signaverint, dicantur Psalmi consueti, absque Glória Patri. Supe",
+   "n": 3,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Nona",
+     0,
+     0
+    ],
+    [
+     "2027-03-25",
+     "Sexta",
+     0,
+     0
+    ],
+    [
+     "2027-03-25",
+     "Tertia",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Hodie finita Nona, Fratres in Choro prostrati dicant septem Psalmos Pœnitentiales, pag. 193*. omisso Glória Patri., subjungendo in fine Añam Ne reminiscáris. Ex",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Nona",
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Vesperas. ¶ Si Vesperæ intra Missam cantandæ fuerint, facta post Communionem Fratrum Processione, absque Pater noster. et absque Deus in adjutórium. dicantur",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Vespera",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Vesperas: Finita quinta Antiphona immediate inchoetur Canticum B. Mariæ V. Luc. 1. … Aña. Cenántibus autem illis … Dóminus vobíscum. ℟. Et cum spíritu tuo. O",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Vespera",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "¶ Ubi Vesperæ extra Missam dicendæ fuerint, præmisso Pater noster., postquam versis ad Altare vultibus Fratres se signaverint, Psalmus Crédidi. et ceteri cum su",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Vespera",
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Completorium. Completorium voce mediocri dicatur, ita tamen quod sonus psalmodiæ clare distincteque resonet (quod etiam abhinc omnibus Horis in psalmodia et ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-25",
+     "Completorium",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Feria VI. in Parasceve. Ad Matutinum. Facto signo a Prælato, prosternant se Fratres; et dicto Pater noster. et Credo in Deum., facto signo surgant; et postquam ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Matutinum",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Laudes: Non dicatur Capitulum, neque Hymnus, neque Versiculus, sed finita quinta Antiphona, immediate dicatur Canticum Zachariæ. Luc. 1.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Laudes",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finita post Benedictus Aña, duo Fratres stantes ante gradus Altaris dicant: Kyrie eléison. Et Choro respondente Kyrie eléison., iterum illi duo Fratres dicant: ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Laudes",
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finito Versu Mortem autem crucis., prosternant se omnes, et dicto Pater noster. secreto, Conventus mediocri voce alternatim dicat Psalmum 50. Miserére mei Deus.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Laudes",
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Primam. Fratres prostrati super formas, dicto Pater noster. et Credo in Deum., surgant, et postquam versis ad Altare vultibus se signaverint, absque ℣. Deus ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Prima",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Pretiosa. Pronuntiatis Luna et quæ de Calendario et Martyrologio pronuntianda sunt, Pretiósa. dicatur ut in die Cenæ, pag. 443. notatum est, cum Lectione tam",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Prima",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Tertiam, Sextam et Nonam. Fratres prostrati super formas, dicto Pater noster., surgant, et postquam versis ad Altare vultibus se signaverint, absque ℣. Deus ",
+   "n": 3,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Nona",
+     0,
+     0
+    ],
+    [
+     "2027-03-26",
+     "Sexta",
+     0,
+     0
+    ],
+    [
+     "2027-03-26",
+     "Tertia",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Tertiam, Sextam et Nonam (cont.): Super Psalmos Aña. Christus factus est pro nobis obédiens usque ad mortem, mortem autem crucis. Non dicatur Capitulum, nec ",
+   "n": 3,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Nona",
+     1,
+     0
+    ],
+    [
+     "2027-03-26",
+     "Sexta",
+     1,
+     0
+    ],
+    [
+     "2027-03-26",
+     "Tertia",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Vesperas. Fratres prostrati super formas, dicto Pater noster., surgant; et postquam versis ad Altare vultibus se signaverint, Psalmus Crédidi. et ceteri cum ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Vespera",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Completorium. Fratres prostrati super formas, dicto Pater noster., surgant, et postquam se signaverint, dicant quatuor Psalmos consuetos voce mediocri. Finit",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-26",
+     "Completorium",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Sabbato Sancto. Ad Matutinum. Facto signo a Prælato, prosternant se Fratres; et dicto Pater noster. et Credo in Deum., facto signo surgant; et postquam versis a",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Matutinum",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Laudes: Non dicatur Capitulum, neque Hymnus, neque Versiculus, sed finita quinta Antiphona, inchoetur Canticum Zachariæ. Luc. 1.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Laudes",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finita Antiphona post Benedictus, duo Fratres stantes ante gradus Altaris dicant: Kyrie eléison. Et Choro respondente Kyrie eléison., iterum illi duo Fratres di",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Laudes",
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Finito Versu Mortem autem crucis., prosternant se omnes, et dicto Pater noster. secreto, Conventus mediocri voce alternatim dicat Psalmum 50. Miserére mei Deus.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Laudes",
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Primam. Fratres prostrati super formas, dicto Pater noster. et Credo in Deum., surgant, et postquam versis ad Altare vultibus se signaverint, absque ℣. Deus ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Prima",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Pretiosa. Pronuntiatis Luna et quæ de Calendario et Martyrologio pronuntianda sunt, Pretiósa. dicatur ut in die Cenæ, pag. 443. notatum est, cum sequenti tam",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Prima",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Tertiam, Sextam et Nonam. Fratres prostrati super formas, dicto Pater noster., surgant, et postquam versis ad Altare vultibus se signaverint, absque ℣. Deus ",
+   "n": 3,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-27",
+     "Nona",
+     0,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Sexta",
+     0,
+     0
+    ],
+    [
+     "2027-03-27",
+     "Tertia",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 24.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-03-30",
+     "Prima",
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "S. Ambrósii Ep. Conf. et Eccl. Doct. (translatum)",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-04-07",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Antónii Neyrot Mart. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-04-09",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Claræ Gambacúrtæ Vid. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-04-16",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 3.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-04-18",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Matthǽum. Cap. 10.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-02",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "In illo témpore: Dixit Jesus discípulis suis: Cum persequéntur vos in civitáte ista, fúgite in áliam. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-02",
+     "Prima",
+     13,
+     9
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Octava Ascensiónis Dómini (Proprium de Tempore, in præparatióne).",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-12",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Memoriam B. Mariæ V. in Laudibus",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-15",
+     "Laudes",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Joánnem. Cap. 14.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-15",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Memoriam de Octava SS. Trinitatis in Vesperis",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-28",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Memoriam de Dominica (Laudes)",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-30",
+     "Laudes",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 14.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-30",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Ad Memoriam de Dominica (Vesperas)",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-30",
+     "Vespera",
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Joánnem. Cap. 15.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-04",
+     "Prima",
+     13,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "Secúndum Lucam. Cap. 2.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-06",
+     "Prima",
+     12,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Joánnis Domínici Ep. et Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-09",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Basílii Ep. et Conf. et Eccl. Doct.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-13",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Benedícti Abbátis (translatum).",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-20",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Decem míllium Mártyrum.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-22",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Francísci de Paula Conf. (translatum).",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-27",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Antónii Maríæ Zaccaría Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-07-04",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Octava SS. Petri et Pauli Apostolórum.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-07-05",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-07-07",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Jacóbi a Varágine Ep. et Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-07-12",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Camílli de Lellis Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-07-23",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Joánnis de Salérno Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-08-08",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Emygdii Ep. et Mart.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-08-13",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Octava Assumptiónis B. Maríæ Virg.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-08-21",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Joséphi Calasánctii Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-08-26",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Octava S. Augustíni.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-09-03",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Rosæ a Vitérbio Virg.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-09-06",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Andréæ Abellónii Conf. O.P. (translatum).",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-09-12",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Francísci de Possádas Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-09-19",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Magdalénæ de Panatériis Virg. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-10-13",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Colúmbæ Virg. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-10-19",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Bartholomæi de Bregántia Ep. et Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-10-22",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: BB. Petri Sanz Ep. et Sociórum MM. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-10-26",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: B. Jacóbi de Benefáctis Ep. et Conf. O.P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-11-28",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: Octava Conceptiónis immaculátæ B. Maríæ Virg.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-12-14",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Norbérti Ep. et Conf.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-12-16",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "text": "A capítulo de sequénti: S. Domínici Sylénsis Abbátis.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-12-19",
+     "Vespera",
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria de Octava SS. Trinitatis",
+   "n": 7,
+   "days": 5,
+   "first": [
+    [
+     "2027-05-24",
+     "Laudes",
+     12,
+     0
+    ],
+    [
+     "2027-05-24",
+     "Vespera",
+     11,
+     0
+    ],
+    [
+     "2027-05-25",
+     "Vespera",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria de Octava Nativitatis S. Joannis Baptistæ",
+   "n": 5,
+   "days": 3,
+   "first": [
+    [
+     "2027-06-25",
+     "Vespera",
+     12,
+     0
+    ],
+    [
+     "2027-06-26",
+     "Laudes",
+     12,
+     0
+    ],
+    [
+     "2027-06-26",
+     "Vespera",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "(Lib. 4, Cap. 49 in Luc. 11)",
+   "n": 2,
+   "days": 2,
+   "first": [
+    [
+     "2026-12-22",
+     "Matutinum",
+     33,
+     11
+    ],
+    [
+     "2027-12-22",
+     "Matutinum",
+     33,
+     11
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria B. Gualæ Episcopi et Confessoris",
+   "n": 3,
+   "days": 2,
+   "first": [
+    [
+     "2027-09-02",
+     "Vespera",
+     12,
+     0
+    ],
+    [
+     "2027-09-03",
+     "Laudes",
+     12,
+     0
+    ],
+    [
+     "2027-09-03",
+     "Vespera",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria diei Octavæ SS. Rosarii B. M. V.",
+   "n": 3,
+   "days": 2,
+   "first": [
+    [
+     "2027-10-09",
+     "Vespera",
+     14,
+     0
+    ],
+    [
+     "2027-10-10",
+     "Laudes",
+     13,
+     0
+    ],
+    [
+     "2027-10-10",
+     "Vespera",
+     13,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria B. Hosannæ de Catharo Virginis O. P.",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-04-27",
+     "Vespera",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria de Octava SS. Corporis Christi",
+   "n": 2,
+   "days": 1,
+   "first": [
+    [
+     "2027-05-30",
+     "Laudes",
+     12,
+     0
+    ],
+    [
+     "2027-05-30",
+     "Vespera",
+     11,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria S. Francisci Caracciolo Confessoris",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-04",
+     "Laudes",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria S. Joannis",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-28",
+     "Laudes",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria S. Petri Apostoli",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-30",
+     "Laudes",
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria S. Joannis Baptistæ",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-06-30",
+     "Laudes",
+     13,
+     0
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "text": "Memoria B. Antonii ab Ecclesia Confessoris",
+   "n": 1,
+   "days": 1,
+   "first": [
+    [
+     "2027-07-27",
+     "Vespera",
+     11,
+     0
+    ]
+   ]
+  }
+ ],
+ "B_responsory_asterisk_in_different_place_in_english": [
+  {
+   "rite": "1954",
+   "latin": "℟. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in ",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-16",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-15",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-16",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-17",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-19",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-23",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-25",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-01",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-02",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-04",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-06",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-10",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-12",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-17",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-18",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-03-20",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-06-14",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-07-14",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-07-17",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-08-16",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-08-25",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-09-03",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-09-17",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-11-15",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-12-03",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Emítte Agnum Dómine dominatórem terræ, de Petra desérti * Ad montem fíliæ Sion.",
+   "english": "℟. Send forth the Lamb, O Lord, * the Ruler of the land, from the rock of the wilderness unto the mo",
+   "star_pos_latin": 0.71,
+   "star_pos_english": 0.24,
+   "places_from_2026-12-21": [
+    [
+     "2027-12-18",
+     "Matutinum",
+     15,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Sancta et immaculáta virgínitas, quibus te láudibus éfferam néscio: * Quia quem cæli cápere non p",
+   "english": "℟. O Mary, * how holy and how spotless is thy virginity! I am too dull to praise thee! For thou hast",
+   "star_pos_latin": 0.53,
+   "star_pos_english": 0.06,
+   "places_from_2026-12-21": [
+    [
+     "2026-12-25",
+     "Matutinum",
+     25,
+     2
+    ],
+    [
+     "2027-12-25",
+     "Matutinum",
+     25,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Víndica Dómine sánguinem Sanctórum tuórum, * Qui effúsus est.",
+   "english": "℟. Avenge, * O Lord, our blood.",
+   "star_pos_latin": 0.7,
+   "star_pos_english": 0.32,
+   "places_from_2026-12-21": [
+    [
+     "2026-12-28",
+     "Matutinum",
+     31,
+     3
+    ],
+    [
+     "2027-12-28",
+     "Matutinum",
+     31,
+     3
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Sancta et immaculáta virgínitas, quibus te láudibus éfferam, néscio: * Quia quem cæli cápere non ",
+   "english": "℟. O Mary, * how holy and how spotless is thy virginity! I am too dull to praise thee! For thou hast",
+   "star_pos_latin": 0.54,
+   "star_pos_english": 0.06,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-01",
+     "Matutinum",
+     22,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in ",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-18",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Magnus sanctus Paulus, vas electiónis, vere digne est glorificándus: * Qui et méruit thronum duod",
+   "english": "℟. Paul is made one of the chiefest among the Saints, * and a chosen vessel; verily he is worthy to ",
+   "star_pos_latin": 0.61,
+   "star_pos_english": 0.3,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-25",
+     "Matutinum",
+     24,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Sancte Paule Apóstole, prædicátor veritátis, et doctor Géntium, intercéde pro nobis ad Deum, * Qu",
+   "english": "℟. O Holy Apostle Paul, * Preacher of the truth, and Teacher of the Gentiles, pray for us to God Who",
+   "star_pos_latin": 0.85,
+   "star_pos_english": 0.19,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-25",
+     "Matutinum",
+     33,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Euge serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in g",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-02-12",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-02-22",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tu",
+   "english": "℟. But while he thought on these things, behold, the angel of the Lord * appeared unto him in a drea",
+   "star_pos_latin": 0.75,
+   "star_pos_english": 0.23,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-18",
+     "Vespera",
+     7,
+     3
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "Ant. Christum Dei Fílium, qui putári dignátus est Fílius Joseph, * Veníte adorémus.",
+   "english": "Ant. O come, let us worship * Christ the Son of God, Who vouchsafed to be supposed the son of Joseph",
+   "star_pos_latin": 0.77,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     1,
+     3
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tu",
+   "english": "℟. But while he thought on these things, behold, the angel of the Lord * appeared unto him in a drea",
+   "star_pos_latin": 0.75,
+   "star_pos_english": 0.23,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     35,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Abstérget Deus omnem lácrimam ab óculis Sanctórum: et jam non erit ámplius neque luctus, neque cl",
+   "english": "℟. God shall wipe away all tears from the eyes of His Saints * and there shall be no more sorrow, no",
+   "star_pos_latin": 0.81,
+   "star_pos_english": 0.32,
+   "places_from_2026-12-21": [
+    [
+     "2027-06-26",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-10-09",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Scio cui crédidi, et certus sum quia potens est depósitum meum serváre * In illum diem.",
+   "english": "℟. I know Whom I have believed, * and am persuaded that He is able to keep that which I have committ",
+   "star_pos_latin": 0.81,
+   "star_pos_english": 0.24,
+   "places_from_2026-12-21": [
+    [
+     "2027-06-30",
+     "Matutinum",
+     11,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum: * Qui",
+   "english": "℟. O Holy Apostle Paul, * Preacher of the truth, and Teacher of the Gentiles, pray for us to God Who",
+   "star_pos_latin": 0.85,
+   "star_pos_english": 0.19,
+   "places_from_2026-12-21": [
+    [
+     "2027-06-30",
+     "Matutinum",
+     35,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Levíta Lauréntius bonum opus operátus est: qui per signum Crucis cæcos illuminávit, * Et thesáuro",
+   "english": "℟. Lawrence the Deacon * performed a pious act by giving sight to the blind through the Sign of the ",
+   "star_pos_latin": 0.67,
+   "star_pos_english": 0.14,
+   "places_from_2026-12-21": [
+    [
+     "2027-08-10",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Peto Dómine ut de vínculo impropérii hujus absólvas me, aut certe désuper terram erípias me: ne r",
+   "english": "℟. I entreat thee, O Lord, that thou wouldest loose me from this reproach, or that thou wouldest tak",
+   "star_pos_latin": 0.83,
+   "star_pos_english": 0.43,
+   "places_from_2026-12-21": [
+    [
+     "2027-09-12",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-09-19",
+     "Matutinum",
+     9,
+     2
+    ],
+    [
+     "2027-09-26",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1954",
+   "latin": "℟. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in ",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-09-30",
+     "Matutinum",
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in ",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2026-12-23",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-01-14",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-01-17",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-01-19",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-01-27",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-01-29",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-08",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-09",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-12",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-15",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-16",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-18",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-02-27",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-01",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-02",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-04",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-06",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-08",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-10",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-11",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-13",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-15",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-16",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-03-17",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-05-26",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-05",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-07",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-10",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-12",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-13",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-14",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-16",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-21",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-22",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-25",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-28",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-03",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-05",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-07",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-12",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-13",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-14",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-15",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-17",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-19",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-24",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-27",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-28",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-30",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-07",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-08",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-09",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-19",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-20",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-23",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-31",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-03",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-06",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-10",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-13",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-17",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-25",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-26",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-30",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-05",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-07",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-11",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-12",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-16",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-19",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-22",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-23",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-25",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-26",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-03",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-04",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-05",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-13",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-14",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-24",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-29",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-02",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-03",
+     "Matutinum",
+     11,
+     2
+    ],
+    [
+     "2027-12-07",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-09",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-16",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-17",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-20",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-23",
+     "Matutinum",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Abstérget Deus omnem lácrimam ab óculis Sanctórum: et jam non erit ámplius neque luctus, neque cl",
+   "english": "℟. God shall wipe away all tears from the eyes of His Saints * and there shall be no more sorrow, no",
+   "star_pos_latin": 0.81,
+   "star_pos_english": 0.32,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-20",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-19",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-23",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-06-26",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-07-11",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-08-13",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-09-18",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-01",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-10-27",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-11-06",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-01",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-11",
+     "Matutinum",
+     10,
+     2
+    ],
+    [
+     "2027-12-14",
+     "Matutinum",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Quæ est ista, quæ procéssit sicut sol, et formósa tamquam Jerúsalem? * Vidérunt eam fíliæ Sion, e",
+   "english": "℟. Who is she that went forth as the sun, and beautiful as Jerusalem? The daughters of Sion saw her,",
+   "star_pos_latin": 0.49,
+   "star_pos_english": 0.81,
+   "places_from_2026-12-21": [
+    [
+     "2027-12-10",
+     "Matutinum",
+     14,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Domus mea Domus oratiónis vocábitur, dicit Dóminus: in ea omnis, qui petit, áccipit: et qui quæri",
+   "english": "℟. My house shall be called the house of prayer, saith the Lord: * In it every one that asketh, rece",
+   "star_pos_latin": 0.82,
+   "star_pos_english": 0.35,
+   "places_from_2026-12-21": [
+    [
+     "2027-12-10",
+     "Matutinum",
+     25,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Sancta et immaculáta virgínitas, quibus te láudibus éfferam néscio: * Quia quem cæli cápere non p",
+   "english": "℟. O Mary, * how holy and how spotless is thy virginity! I am too dull to praise thee! For thou hast",
+   "star_pos_latin": 0.53,
+   "star_pos_english": 0.06,
+   "places_from_2026-12-21": [
+    [
+     "2026-12-25",
+     "Matutinum",
+     25,
+     2
+    ],
+    [
+     "2027-12-25",
+     "Matutinum",
+     25,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Víndica Dómine sánguinem Sanctórum tuórum, * Qui effúsus est.",
+   "english": "℟. Avenge, * O Lord, the blood of thy saints which is shed.",
+   "star_pos_latin": 0.7,
+   "star_pos_english": 0.17,
+   "places_from_2026-12-21": [
+    [
+     "2026-12-28",
+     "Matutinum",
+     32,
+     3
+    ],
+    [
+     "2027-12-28",
+     "Matutinum",
+     32,
+     3
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Sancta et immaculáta virgínitas, quibus te láudibus éfferam, néscio: * Quia quem cæli cápere non ",
+   "english": "℟. O Mary, * how holy and how spotless is thy virginity! I am too dull to praise thee! For thou hast",
+   "star_pos_latin": 0.54,
+   "star_pos_english": 0.06,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-01",
+     "Matutinum",
+     23,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Víndica Dómine sánguinem Sanctórum tuórum, * Qui effúsus est.",
+   "english": "℟. Avenge, * O Lord, the blood of thy saints which is shed.",
+   "star_pos_latin": 0.7,
+   "star_pos_english": 0.17,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-04",
+     "Matutinum",
+     16,
+     4
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in ",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-18",
+     "Matutinum",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Magnus sanctus Paulus, vas electiónis, vere digne est glorificándus, * Qui et méruit thronum duod",
+   "english": "℟. Paul is made one of the chiefest among the Saints, * and a chosen vessel; verily he is worthy to ",
+   "star_pos_latin": 0.61,
+   "star_pos_english": 0.3,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-24",
+     "Vespera",
+     7,
+     7
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Magnus sanctus Paulus, vas electiónis, vere digne est glorificándus: * Qui et méruit thronum duod",
+   "english": "℟. Paul is made one of the chiefest among the Saints, * and a chosen vessel; verily he is worthy to ",
+   "star_pos_latin": 0.61,
+   "star_pos_english": 0.3,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-25",
+     "Matutinum",
+     26,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Sancte Paule Apóstole, prædicátor veritátis, et doctor Géntium, intercéde pro nobis ad Deum, * Qu",
+   "english": "℟. O Holy Apostle Paul, * Preacher of the truth, and Teacher of the Gentiles, pray for us to God Who",
+   "star_pos_latin": 0.85,
+   "star_pos_english": 0.19,
+   "places_from_2026-12-21": [
+    [
+     "2027-01-25",
+     "Matutinum",
+     35,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Euge serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam: * Intra in g",
+   "english": "℟. Well done, thou good and faithful servant; * thou hast been faithful over a few things, I will ma",
+   "star_pos_latin": 0.74,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-02-22",
+     "Matutinum",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tu",
+   "english": "℟. But while he thought on these things, behold, the angel of the Lord * appeared unto him in a drea",
+   "star_pos_latin": 0.75,
+   "star_pos_english": 0.23,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-18",
+     "Vespera",
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "Ant. Christum Dei Fílium, qui putári dignátus est Fílius Joseph, * Veníte adorémus.",
+   "english": "Ant. O come, let us worship * Christ the Son of God, Who vouchsafed to be supposed the son of Joseph",
+   "star_pos_latin": 0.77,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "Ant. Christum Dei Fílium, qui putári dignátus est Fílius Joseph, * Veníte adorémus.",
+   "english": "Ant. O come, let us worship * Christ the Son of God, Who vouchsafed to be supposed the son of Joseph",
+   "star_pos_latin": 0.77,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     2,
+     10
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "Ant. Christum Dei Fílium, qui putári dignátus est Fílius Joseph, * Veníte adorémus.",
+   "english": "Ant. O come, let us worship * Christ the Son of God, Who vouchsafed to be supposed the son of Joseph",
+   "star_pos_latin": 0.77,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     2,
+     14
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "Ant. Christum Dei Fílium, qui putári dignátus est Fílius Joseph, * Veníte adorémus.",
+   "english": "Ant. O come, let us worship * Christ the Son of God, Who vouchsafed to be supposed the son of Joseph",
+   "star_pos_latin": 0.77,
+   "star_pos_english": 0.27,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     2,
+     18
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tu",
+   "english": "℟. But while he thought on these things, behold, the angel of the Lord * appeared unto him in a drea",
+   "star_pos_latin": 0.75,
+   "star_pos_english": 0.23,
+   "places_from_2026-12-21": [
+    [
+     "2027-03-19",
+     "Matutinum",
+     36,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. In manus tuas, Dómine, * Comméndo spíritum meum. Allelúja, allelúja.",
+   "english": "℟. Into thy hands, O Lord, I commend my spirit, * Alleluia, alleluia.",
+   "star_pos_latin": 0.35,
+   "star_pos_english": 0.68,
+   "places_from_2026-12-21": [
+    [
+     "2027-04-05",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-06",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-08",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-09",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-12",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-13",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-14",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-15",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-16",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-19",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-20",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-21",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-22",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-23",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-26",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-28",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-29",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-04-30",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-03",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-04",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-07",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-10",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-11",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-12",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-13",
+     "Completorium",
+     9,
+     4
+    ],
+    [
+     "2027-05-14",
+     "Completorium",
+     9,
+     4
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. In manus tuas, Dómine, * Comméndo spíritum meum. Allelúja, allelúja.",
+   "english": "℟. Into thy hands, O Lord, I commend my spirit, * Alleluia, alleluia.",
+   "star_pos_latin": 0.35,
+   "star_pos_english": 0.68,
+   "places_from_2026-12-21": [
+    [
+     "2027-04-05",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-06",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-08",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-09",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-12",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-13",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-14",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-15",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-16",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-19",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-20",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-21",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-22",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-23",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-26",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-28",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-29",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-04-30",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-03",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-04",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-07",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-10",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-11",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-12",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-13",
+     "Completorium",
+     9,
+     8
+    ],
+    [
+     "2027-05-14",
+     "Completorium",
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Sancta et immaculáta virgínitas, quibus te láudibus éfferam néscio: * Quia quem cæli cápere non p",
+   "english": "℟. O Mary, * how holy and how spotless is thy virginity! I am too dull to praise thee! For thou hast",
+   "star_pos_latin": 0.53,
+   "star_pos_english": 0.06,
+   "places_from_2026-12-21": [
+    [
+     "2027-05-24",
+     "Matutinum",
+     10,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Quæ est ista, quæ procéssit sicut sol, et formósa tamquam Jerúsalem? * Vidérunt eam fíliæ Sion, e",
+   "english": "℟. Who is she that went forth as the sun, and beautiful as Jerusalem? The daughters of Sion saw her,",
+   "star_pos_latin": 0.49,
+   "star_pos_english": 0.81,
+   "places_from_2026-12-21": [
+    [
+     "2027-05-24",
+     "Matutinum",
+     23,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Beátam me dicent omnes generatiónes: * Quia fecit mihi Dóminus magna, qui potens est: et sanctum ",
+   "english": "℟. All generations shall call me blessed: for the Lord hath done great things to me, * He that is mi",
+   "star_pos_latin": 0.35,
+   "star_pos_english": 0.66,
+   "places_from_2026-12-21": [
+    [
+     "2027-05-24",
+     "Matutinum",
+     34,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Scio cui crédidi, et certus sum quia potens est depósitum meum serváre * In illum diem.",
+   "english": "℟. I know Whom I have believed, * and am persuaded that He is able to keep that which I have committ",
+   "star_pos_latin": 0.81,
+   "star_pos_english": 0.24,
+   "places_from_2026-12-21": [
+    [
+     "2027-06-30",
+     "Matutinum",
+     12,
+     1
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum, * Qui",
+   "english": "℟. O Holy Apostle Paul, * Preacher of the truth, and Teacher of the Gentiles, pray for us to God Who",
+   "star_pos_latin": 0.85,
+   "star_pos_english": 0.19,
+   "places_from_2026-12-21": [
+    [
+     "2027-06-30",
+     "Matutinum",
+     36,
+     2
+    ]
+   ]
+  },
+  {
+   "rite": "1909",
+   "latin": "℟. Peto Dómine ut de vínculo impropérii hujus absólvas me, aut certe désuper terram erípias me: ne r",
+   "english": "℟. I entreat thee, O Lord, that thou wouldest loose me from this reproach, or that thou wouldest tak",
+   "star_pos_latin": 0.83,
+   "star_pos_english": 0.43,
+   "places_from_2026-12-21": [
+    [
+     "2027-09-12",
+     "Matutinum",
+     10,
+     2
+    ]
+   ]
+  }
+ ],
+ "B_1954_psalter_english_missing_but_exists_in_psalter/11.json": {
+  "118:25 (Prima)": [
+   [
+    "2026-12-21",
+    "Prima"
+   ],
+   [
+    "2026-12-22",
+    "Prima"
+   ],
+   [
+    "2026-12-24",
+    "Prima"
+   ],
+   [
+    "2026-12-25",
+    "Prima"
+   ],
+   [
+    "2026-12-26",
+    "Prima"
+   ],
+   [
+    "2026-12-27",
+    "Prima"
+   ],
+   [
+    "2026-12-28",
+    "Prima"
+   ],
+   [
+    "2026-12-30",
+    "Prima"
+   ],
+   [
+    "2027-01-01",
+    "Prima"
+   ],
+   [
+    "2027-01-03",
+    "Prima"
+   ],
+   [
+    "2027-01-05",
+    "Prima"
+   ],
+   [
+    "2027-01-06",
+    "Prima"
+   ],
+   [
+    "2027-01-07",
+    "Prima"
+   ],
+   [
+    "2027-01-08",
+    "Prima"
+   ],
+   [
+    "2027-01-09",
+    "Prima"
+   ],
+   [
+    "2027-01-10",
+    "Prima"
+   ],
+   [
+    "2027-01-11",
+    "Prima"
+   ],
+   [
+    "2027-01-12",
+    "Prima"
+   ],
+   [
+    "2027-01-13",
+    "Prima"
+   ],
+   [
+    "2027-01-17",
+    "Prima"
+   ],
+   [
+    "2027-01-18",
+    "Prima"
+   ],
+   [
+    "2027-01-19",
+    "Prima"
+   ],
+   [
+    "2027-01-23",
+    "Prima"
+   ],
+   [
+    "2027-01-24",
+    "Prima"
+   ],
+   [
+    "2027-01-25",
+    "Prima"
+   ],
+   [
+    "2027-01-31",
+    "Prima"
+   ],
+   [
+    "2027-02-02",
+    "Prima"
+   ],
+   [
+    "2027-02-07",
+    "Prima"
+   ],
+   [
+    "2027-02-11",
+    "Prima"
+   ],
+   [
+    "2027-02-13",
+    "Prima"
+   ],
+   [
+    "2027-02-14",
+    "Prima"
+   ],
+   [
+    "2027-02-21",
+    "Prima"
+   ],
+   [
+    "2027-02-22",
+    "Prima"
+   ],
+   [
+    "2027-02-24",
+    "Prima"
+   ],
+   [
+    "2027-02-28",
+    "Prima"
+   ],
+   [
+    "2027-03-07",
+    "Prima"
+   ],
+   [
+    "2027-03-08",
+    "Prima"
+   ],
+   [
+    "2027-03-14",
+    "Prima"
+   ],
+   [
+    "2027-03-19",
+    "Prima"
+   ],
+   [
+    "2027-03-21",
+    "Prima"
+   ],
+   [
+    "2027-03-25",
+    "Prima"
+   ],
+   [
+    "2027-03-26",
+    "Prima"
+   ],
+   [
+    "2027-03-27",
+    "Prima"
+   ],
+   [
+    "2027-03-28",
+    "Prima"
+   ],
+   [
+    "2027-03-29",
+    "Prima"
+   ],
+   [
+    "2027-03-30",
+    "Prima"
+   ],
+   [
+    "2027-03-31",
+    "Prima"
+   ],
+   [
+    "2027-04-01",
+    "Prima"
+   ],
+   [
+    "2027-04-02",
+    "Prima"
+   ],
+   [
+    "2027-04-03",
+    "Prima"
+   ],
+   [
+    "2027-04-04",
+    "Prima"
+   ],
+   [
+    "2027-04-05",
+    "Prima"
+   ],
+   [
+    "2027-04-06",
+    "Prima"
+   ],
+   [
+    "2027-04-11",
+    "Prima"
+   ],
+   [
+    "2027-04-14",
+    "Prima"
+   ],
+   [
+    "2027-04-18",
+    "Prima"
+   ],
+   [
+    "2027-04-20",
+    "Prima"
+   ],
+   [
+    "2027-04-24",
+    "Prima"
+   ],
+   [
+    "2027-04-25",
+    "Prima"
+   ],
+   [
+    "2027-04-29",
+    "Prima"
+   ],
+   [
+    "2027-04-30",
+    "Prima"
+   ],
+   [
+    "2027-05-01",
+    "Prima"
+   ],
+   [
+    "2027-05-02",
+    "Prima"
+   ],
+   [
+    "2027-05-03",
+    "Prima"
+   ],
+   [
+    "2027-05-05",
+    "Prima"
+   ],
+   [
+    "2027-05-06",
+    "Prima"
+   ],
+   [
+    "2027-05-08",
+    "Prima"
+   ],
+   [
+    "2027-05-09",
+    "Prima"
+   ],
+   [
+    "2027-05-10",
+    "Prima"
+   ],
+   [
+    "2027-05-13",
+    "Prima"
+   ],
+   [
+    "2027-05-15",
+    "Prima"
+   ],
+   [
+    "2027-05-16",
+    "Prima"
+   ],
+   [
+    "2027-05-17",
+    "Prima"
+   ],
+   [
+    "2027-05-18",
+    "Prima"
+   ],
+   [
+    "2027-05-19",
+    "Prima"
+   ],
+   [
+    "2027-05-20",
+    "Prima"
+   ],
+   [
+    "2027-05-21",
+    "Prima"
+   ],
+   [
+    "2027-05-22",
+    "Prima"
+   ],
+   [
+    "2027-05-23",
+    "Prima"
+   ],
+   [
+    "2027-05-24",
+    "Prima"
+   ],
+   [
+    "2027-05-27",
+    "Prima"
+   ],
+   [
+    "2027-05-28",
+    "Prima"
+   ],
+   [
+    "2027-05-29",
+    "Prima"
+   ],
+   [
+    "2027-05-30",
+    "Prima"
+   ],
+   [
+    "2027-05-31",
+    "Prima"
+   ],
+   [
+    "2027-06-01",
+    "Prima"
+   ],
+   [
+    "2027-06-02",
+    "Prima"
+   ],
+   [
+    "2027-06-03",
+    "Prima"
+   ],
+   [
+    "2027-06-04",
+    "Prima"
+   ],
+   [
+    "2027-06-05",
+    "Prima"
+   ],
+   [
+    "2027-06-06",
+    "Prima"
+   ],
+   [
+    "2027-06-07",
+    "Prima"
+   ],
+   [
+    "2027-06-08",
+    "Prima"
+   ],
+   [
+    "2027-06-11",
+    "Prima"
+   ],
+   [
+    "2027-06-13",
+    "Prima"
+   ],
+   [
+    "2027-06-20",
+    "Prima"
+   ],
+   [
+    "2027-06-24",
+    "Prima"
+   ],
+   [
+    "2027-06-27",
+    "Prima"
+   ],
+   [
+    "2027-06-29",
+    "Prima"
+   ],
+   [
+    "2027-06-30",
+    "Prima"
+   ],
+   [
+    "2027-07-01",
+    "Prima"
+   ],
+   [
+    "2027-07-02",
+    "Prima"
+   ],
+   [
+    "2027-07-04",
+    "Prima"
+   ],
+   [
+    "2027-07-09",
+    "Prima"
+   ],
+   [
+    "2027-07-11",
+    "Prima"
+   ],
+   [
+    "2027-07-16",
+    "Prima"
+   ],
+   [
+    "2027-07-18",
+    "Prima"
+   ],
+   [
+    "2027-07-22",
+    "Prima"
+   ],
+   [
+    "2027-07-25",
+    "Prima"
+   ],
+   [
+    "2027-07-26",
+    "Prima"
+   ],
+   [
+    "2027-08-01",
+    "Prima"
+   ],
+   [
+    "2027-08-04",
+    "Prima"
+   ],
+   [
+    "2027-08-05",
+    "Prima"
+   ],
+   [
+    "2027-08-06",
+    "Prima"
+   ],
+   [
+    "2027-08-08",
+    "Prima"
+   ],
+   [
+    "2027-08-10",
+    "Prima"
+   ],
+   [
+    "2027-08-15",
+    "Prima"
+   ],
+   [
+    "2027-08-16",
+    "Prima"
+   ],
+   [
+    "2027-08-17",
+    "Prima"
+   ],
+   [
+    "2027-08-22",
+    "Prima"
+   ],
+   [
+    "2027-08-24",
+    "Prima"
+   ],
+   [
+    "2027-08-28",
+    "Prima"
+   ],
+   [
+    "2027-08-29",
+    "Prima"
+   ],
+   [
+    "2027-08-30",
+    "Prima"
+   ],
+   [
+    "2027-09-03",
+    "Prima"
+   ],
+   [
+    "2027-09-05",
+    "Prima"
+   ],
+   [
+    "2027-09-08",
+    "Prima"
+   ],
+   [
+    "2027-09-12",
+    "Prima"
+   ],
+   [
+    "2027-09-14",
+    "Prima"
+   ],
+   [
+    "2027-09-15",
+    "Prima"
+   ],
+   [
+    "2027-09-19",
+    "Prima"
+   ],
+   [
+    "2027-09-21",
+    "Prima"
+   ],
+   [
+    "2027-09-24",
+    "Prima"
+   ],
+   [
+    "2027-09-25",
+    "Prima"
+   ],
+   [
+    "2027-09-26",
+    "Prima"
+   ],
+   [
+    "2027-09-29",
+    "Prima"
+   ],
+   [
+    "2027-10-02",
+    "Prima"
+   ],
+   [
+    "2027-10-03",
+    "Prima"
+   ],
+   [
+    "2027-10-04",
+    "Prima"
+   ],
+   [
+    "2027-10-10",
+    "Prima"
+   ],
+   [
+    "2027-10-17",
+    "Prima"
+   ],
+   [
+    "2027-10-18",
+    "Prima"
+   ],
+   [
+    "2027-10-22",
+    "Prima"
+   ],
+   [
+    "2027-10-24",
+    "Prima"
+   ],
+   [
+    "2027-10-28",
+    "Prima"
+   ],
+   [
+    "2027-10-31",
+    "Prima"
+   ],
+   [
+    "2027-11-01",
+    "Prima"
+   ],
+   [
+    "2027-11-02",
+    "Prima"
+   ],
+   [
+    "2027-11-07",
+    "Prima"
+   ],
+   [
+    "2027-11-09",
+    "Prima"
+   ],
+   [
+    "2027-11-11",
+    "Prima"
+   ],
+   [
+    "2027-11-12",
+    "Prima"
+   ],
+   [
+    "2027-11-13",
+    "Prima"
+   ],
+   [
+    "2027-11-14",
+    "Prima"
+   ],
+   [
+    "2027-11-15",
+    "Prima"
+   ],
+   [
+    "2027-11-18",
+    "Prima"
+   ],
+   [
+    "2027-11-21",
+    "Prima"
+   ],
+   [
+    "2027-11-28",
+    "Prima"
+   ],
+   [
+    "2027-11-30",
+    "Prima"
+   ],
+   [
+    "2027-12-05",
+    "Prima"
+   ],
+   [
+    "2027-12-08",
+    "Prima"
+   ],
+   [
+    "2027-12-12",
+    "Prima"
+   ],
+   [
+    "2027-12-19",
+    "Prima"
+   ],
+   [
+    "2027-12-21",
+    "Prima"
+   ],
+   [
+    "2027-12-22",
+    "Prima"
+   ],
+   [
+    "2027-12-24",
+    "Prima"
+   ],
+   [
+    "2027-12-25",
+    "Prima"
+   ],
+   [
+    "2027-12-26",
+    "Prima"
+   ],
+   [
+    "2027-12-27",
+    "Prima"
+   ],
+   [
+    "2027-12-28",
+    "Prima"
+   ],
+   [
+    "2027-12-30",
+    "Prima"
+   ]
+  ],
+  "113:22 (Vespera)": [
+   [
+    "2027-01-17",
+    "Vespera"
+   ],
+   [
+    "2027-01-24",
+    "Vespera"
+   ],
+   [
+    "2027-01-31",
+    "Vespera"
+   ],
+   [
+    "2027-02-07",
+    "Vespera"
+   ],
+   [
+    "2027-02-14",
+    "Vespera"
+   ],
+   [
+    "2027-02-21",
+    "Vespera"
+   ],
+   [
+    "2027-02-28",
+    "Vespera"
+   ],
+   [
+    "2027-03-14",
+    "Vespera"
+   ],
+   [
+    "2027-03-21",
+    "Vespera"
+   ],
+   [
+    "2027-04-11",
+    "Vespera"
+   ],
+   [
+    "2027-04-18",
+    "Vespera"
+   ],
+   [
+    "2027-06-13",
+    "Vespera"
+   ],
+   [
+    "2027-06-20",
+    "Vespera"
+   ],
+   [
+    "2027-06-27",
+    "Vespera"
+   ],
+   [
+    "2027-07-04",
+    "Vespera"
+   ],
+   [
+    "2027-07-11",
+    "Vespera"
+   ],
+   [
+    "2027-07-18",
+    "Vespera"
+   ],
+   [
+    "2027-08-01",
+    "Vespera"
+   ],
+   [
+    "2027-08-08",
+    "Vespera"
+   ],
+   [
+    "2027-09-05",
+    "Vespera"
+   ],
+   [
+    "2027-09-12",
+    "Vespera"
+   ],
+   [
+    "2027-09-19",
+    "Vespera"
+   ],
+   [
+    "2027-09-26",
+    "Vespera"
+   ],
+   [
+    "2027-10-24",
+    "Vespera"
+   ],
+   [
+    "2027-11-07",
+    "Vespera"
+   ],
+   [
+    "2027-11-21",
+    "Vespera"
+   ],
+   [
+    "2027-11-28",
+    "Vespera"
+   ],
+   [
+    "2027-12-05",
+    "Vespera"
+   ],
+   [
+    "2027-12-12",
+    "Vespera"
+   ],
+   [
+    "2027-12-19",
+    "Vespera"
+   ]
+  ],
+  "note": "data/office/psalter/61.json keys 61.3e5d94a7fe,61.754108235e,61.86c7d4fdaee ('<n>118:25</n> English in preparation') and 61.0d42919c5e ('113:22'); English exists in data/office/psalter/11.json keys 11.E118d, 11.E113"
+ },
+ "C_psalm_verse_asterisk_count_differs": {
+  "1954": {
+   "150:5 Laudáte ": [
+    30,
+    [
+     "150:5 Laudáte eum in cymbalis benesonántibus: * laudáte eum in cymbalis jubilatiónis: * omnis spírit",
+     "150:5 Praise him on high sounding cymbals: praise him on cymbals of joy: * let every spirit praise t"
+    ],
+    [
+     "2027-11-02",
+     "Laudes"
+    ]
+   ]
+  },
+  "1909": {
+   "148:14 Hymnus ": [
+    376,
+    [
+     "148:14 Hymnus ómnibus sanctis ejus: * fíliis Israël, pópulo appropinquánti sibi.",
+     "148:14 A hymn to all his saints: to the children of Israel, a people approaching him."
+    ],
+    [
+     "2027-11-01",
+     "Laudes"
+    ]
+   ],
+   "94:1 Veníte, e": [
+    1,
+    [
+     "94:1 Veníte, exsultémus Dómino: * Jubilémus Deo salutári nostro.",
+     "94:1 O come, let us sing unto the Lord : let us make a joyful noise to the God of our salvation."
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:2 Præoccupé": [
+    1,
+    [
+     "94:2 Præoccupémus fáciem ejus in confessióne: * et in psalmis jubilémus ei.",
+     "94:2 Let us come before His presence with thanksgiving, and make a joyful noise unto Him with psalms"
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:3 Quóniam D": [
+    1,
+    [
+     "94:3 Quóniam Deus magnus Dóminus: * et Rex magnus super omnes deos.",
+     "94:3 For the Lord is a great God, and a great King above all gods."
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:4 Quia in m": [
+    1,
+    [
+     "94:4 Quia in manu ejus sunt omnes fines terræ: * et altitúdines móntium ipsíus sunt.",
+     "94:4 In His hand are the inmost depths of the earth : and the heights of the hills are His also."
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:5 Quóniam i": [
+    1,
+    [
+     "94:5 Quóniam ipsíus est mare, et ipse fecit illud: * et siccam manus ejus formavérunt.",
+     "94:5 For the sea is His, and He made it, and His hands formed the dry land."
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:7 Et nos pó": [
+    1,
+    [
+     "94:7 Et nos pópulus páscuæ ejus, et oves manus ejus. * Hódie si vocem ejus audiéritis, nolíte obdurá",
+     "94:7 And we are the people of His pasture, and the sheep of His hand. Today if ye will hear His voic"
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:8 Sicut in ": [
+    1,
+    [
+     "94:8 Sicut in irritatióne secúndum diem tentatiónis in desérto: † ubi tentavérunt me patres vestri, ",
+     "94:8 As in the Provocation, and as in the day of Temptation in the wilderness, when your fathers tem"
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:9 Quadragín": [
+    1,
+    [
+     "94:9 Quadragínta annis offénsus fui generatióni illi, * et dixi: Semper hi errant corde.",
+     "94:9 Forty years long was I grieved with that generation, and said: It is a people that do alway err"
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ],
+   "94:10 Et isti ": [
+    1,
+    [
+     "94:10 Et isti non cognovérunt vias meas: † ut jurávi in ira mea: * Si introíbunt in réquiem meam.",
+     "94:10 And they have not known My ways; unto whom I sware in My wrath that they should not enter into"
+    ],
+    [
+     "2027-01-06",
+     "Matutinum"
+    ]
+   ]
+  }
+ },
+ "B_unfilled_N_1909": [
+  {
+   "date": "2027-06-08",
+   "hour": "Laudes",
+   "row": 0,
+   "latin": "℣. Ora pro nobis beáta N.",
+   "english": "℣. Pray for us, blessed N.",
+   "should": "name of S. Angela Merici (or the Common-of-Virgins form)"
+  }
+ ]
+}

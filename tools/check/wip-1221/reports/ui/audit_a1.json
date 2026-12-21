@@ -1,0 +1,348 @@
+{
+ "booklet.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "21 Dec. \u2014 S. Thom\u00e6 Apostoli \u2014 Propria Missae O.P.",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [
+   "BUTTON#.fb-x 30x30 \"\u00d7\""
+  ],
+  "wide": [],
+  "h1": 0,
+  "hskip": [],
+  "clip": [],
+  "fixed": [
+   "HEADER#siteMenu.top hide-print top0 h68 w360",
+   "NAV#.nav top669 h71 w360",
+   "DIV#.bv-foot bv-foot-nav top573 h96 w336",
+   "ASIDE#plcCard.fb-card plc-card hid top408 h270 w340"
+  ],
+  "contrast": 1,
+  "contrastTop": [
+   [
+    "1.06",
+    "BUTTON.bv-go",
+    "Getting it ready\u2026 2 of 10"
+   ]
+  ],
+  "errs": [],
+  "fails": []
+ },
+ "breviary-rubrics.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Dominican Rite \u2014 Rubric\u00e6 Breviarii",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [
+   "A#. 77x38 \"Chants\"",
+   "A#. 71x38 \"Tones\"",
+   "A#. 81x38 \"Rubrics\"",
+   "A#. 86x38 \"Breviary\"",
+   "A#. 119x38 \"C\u00e6remoniale\"",
+   "A#. 112x38 \"Processions\"",
+   "A#. 81x38 \"Prayers\"",
+   "A#. 102x38 \"Holy Week\"",
+   "A#. 70x38 \"About\"",
+   "A#. 73x38 \"Status\"",
+   "BUTTON#.on 61x32 \"Latin\"",
+   "BUTTON#. 59x32 \"Both\"",
+   "BUTTON#. 77x32 \"English\""
+  ],
+  "wide": [
+   "A#. r=483",
+   "SPAN#.ls r=468",
+   "A#. r=603",
+   "SPAN#.ls r=588",
+   "A#. r=692",
+   "SPAN#.ls r=677"
+  ],
+  "h1": 1,
+  "hskip": [],
+  "clip": [],
+  "fixed": [
+   "HEADER#siteMenu.top hide-print top0 h68 w360",
+   "NAV#.nav top669 h71 w360"
+  ],
+  "contrast": 0,
+  "contrastTop": [],
+  "errs": [],
+  "fails": []
+ },
+ "caeremoniale.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Dominican Rite \u2014 C\u00e6remoniale O.P. 1869",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [
+   "A#. 77x38 \"Chants\"",
+   "A#. 71x38 \"Tones\"",
+   "A#. 81x38 \"Rubrics\"",
+   "A#. 86x38 \"Breviary\"",
+   "A#. 119x38 \"C\u00e6remoniale\"",
+   "A#. 112x38 \"Processions\"",
+   "A#. 81x38 \"Prayers\"",
+   "A#. 102x38 \"Holy Week\"",
+   "A#. 70x38 \"About\"",
+   "A#. 73x38 \"Status\"",
+   "BUTTON#.on 61x32 \"Latin\"",
+   "BUTTON#. 59x32 \"Both\"",
+   "BUTTON#. 77x32 \"English\""
+  ],
+  "wide": [
+   "A#. r=462",
+   "A#. r=540",
+   "SPAN#.ls r=525",
+   "A#. r=621",
+   "SPAN#.ls r=606"
+  ],
+  "h1": 1,
+  "hskip": [],
+  "clip": [],
+  "fixed": [
+   "HEADER#siteMenu.top hide-print top0 h68 w360",
+   "NAV#.nav top669 h71 w360"
+  ],
+  "contrast": 0,
+  "contrastTop": [],
+  "errs": [],
+  "fails": []
+ },
+ "holyweek-set.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Dominican Rite \u2014 The Holy Week set",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [],
+  "wide": [],
+  "h1": 1,
+  "hskip": [],
+  "clip": [],
+  "fixed": [
+   "NAV#.nav top669 h71 w360"
+  ],
+  "contrast": 0,
+  "contrastTop": [],
+  "errs": [],
+  "fails": []
+ },
+ "holyweek.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Dominica in Palmis \u2014 Propria Missae O.P.",
+  "dupIds": [
+   "PodatusLowerShort",
+   "PodatusUpperShort",
+   "PunctumQuadratum",
+   "PodatusLower",
+   "PodatusUpper",
+   "PunctumInclinatumDescendens",
+   "DoClef",
+   "CustosShort",
+   "CustosLong",
+   "FaClef"
+  ],
+  "imgNoAlt": [],
+  "noName": [
+   "<button type=\"button\" class=\"hw-la-btn hide-print\">Show the Latin text of the Missal</button>",
+   "<button type=\"button\" class=\"hw-vel hide-print\">Vel: the second printed form (Proc. p. 438)</button>"
+  ],
+  "small": [
+   "BUTTON#.day-step 36x36 \"\u2039\"",
+   "BUTTON#.hw-dlab day-pick 149x36 \"Palm Sunday\n21 Mar\"",
+   "BUTTON#.day-step 36x36 \"\u203a\"",
+   "BUTTON#.tm-chip pg-chip hide-print 72x36 \"Choir \u25be\"",
+   "BUTTON#.pl-btn hide-print pl-push 32x32 \"Play this chant\"",
+   "BUTTON#.pl-btn hide-print 32x32 \"Play this chant\""
+  ],
+  "wide": [],
+  "h1": 1,
+  "hskip": [],
+  "clip": [],
+  "fixed": [
+   "NAV#.nav top669 h71 w360",
+   "DIV#.ph-cap hide-print top624 h52 w197"
+  ],
+  "contrast": 3,
+  "contrastTop": [
+   [
+    "2.06",
+    "SPAN.hw-dd",
+    "21 Mar"
+   ],
+   [
+    "2.06",
+    "SPAN.tm-l",
+    "Choir"
+   ],
+   [
+    "2.30",
+    "SPAN.hw-dn",
+    "Palm Sunday"
+   ]
+  ],
+  "errs": [],
+  "fails": []
+ },
+ "library.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Dominican Rite \u2014 Chant library",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [
+   "A#. 77x38 \"Chants\"",
+   "A#. 71x38 \"Tones\"",
+   "A#. 81x38 \"Rubrics\"",
+   "A#. 86x38 \"Breviary\"",
+   "A#. 119x38 \"C\u00e6remoniale\"",
+   "A#. 112x38 \"Processions\"",
+   "A#. 81x38 \"Prayers\"",
+   "A#. 102x38 \"Holy Week\"",
+   "A#. 70x38 \"About\"",
+   "A#. 73x38 \"Status\"",
+   "BUTTON#.on 61x32 \"Latin\"",
+   "BUTTON#. 59x32 \"Both\"",
+   "BUTTON#. 77x32 \"English\""
+  ],
+  "wide": [
+   "A#. r=483",
+   "SPAN#.ls r=468",
+   "A#. r=603",
+   "SPAN#.ls r=588",
+   "A#. r=692",
+   "SPAN#.ls r=677"
+  ],
+  "h1": 0,
+  "hskip": [],
+  "clip": [],
+  "fixed": [
+   "HEADER#siteMenu.top hide-print top0 h68 w360",
+   "NAV#.nav top669 h71 w360"
+  ],
+  "contrast": 0,
+  "contrastTop": [],
+  "errs": [],
+  "fails": []
+ },
+ "office.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Compline \u2014 S. Thom\u00e6 Apostoli",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [
+   "BUTTON#prevDay.day-step 36x36 \"\u2039\"",
+   "SPAN#dayMeta.day-d day-pick 145x36 \"Mon 21 Dec \u00b7 Today\"",
+   "BUTTON#nextDay.day-step 36x36 \"\u203a\"",
+   "BUTTON#.tm-chip pg-chip hide-print 110x36 \"Office 1954 \u25be\"",
+   "BUTTON#.ph-oc 74x38 \"Matins\"",
+   "BUTTON#.ph-oc 69x38 \"Lauds\"",
+   "BUTTON#.ph-oc 67x38 \"Prime\"",
+   "BUTTON#.ph-oc 66x38 \"Terce\"",
+   "BUTTON#.ph-oc 58x38 \"Sext\"",
+   "BUTTON#.ph-oc 64x38 \"None\"",
+   "BUTTON#.ph-oc 84x38 \"Vespers\"",
+   "BUTTON#.ph-oc on 92x38 \"Compline\"",
+   "SUMMARY#. 324x34 \"Pages of the book, a\""
+  ],
+  "wide": [],
+  "h1": 1,
+  "hskip": [
+   "1>3"
+  ],
+  "clip": [],
+  "fixed": [
+   "NAV#.nav top669 h71 w360",
+   "DIV#.ph-cap hide-print top624 h52 w252",
+   "DIV#.o-tip hide-print on top624 h41 w261"
+  ],
+  "contrast": 14,
+  "contrastTop": [
+   [
+    "1.06",
+    "SPAN.ph-odr",
+    "Totum Duplex II classis"
+   ],
+   [
+    "1.07",
+    "P.ph-ok",
+    "Mon 21 Dec"
+   ],
+   [
+    "1.07",
+    "P.ph-ola",
+    "Ad Completorium"
+   ],
+   [
+    "1.08",
+    "H1.ph-on",
+    "Compline"
+   ]
+  ],
+  "errs": [],
+  "fails": []
+ },
+ "ordo.html|360|light": {
+  "scrollW": 360,
+  "vw": 360,
+  "title": "Dominican Rite \u2014 Daily Ordo",
+  "dupIds": [],
+  "imgNoAlt": [],
+  "noName": [],
+  "small": [
+   "BUTTON#odDay. 84x32 \"One day\"",
+   "BUTTON#odWeek. 77x32 \"A week\"",
+   "BUTTON#odPrint.od-b od-print 59x38 \"Print\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\"",
+   "A#. 73x30 \"The Mass\"",
+   "A#. 78x30 \"The Office\"",
+   "A#. 67x30 \"Booklets\""
+  ],
+  "wide": [],
+  "h1": 0,
+  "hskip": [],
+  "clip": [
+   "H2.od-dt \"Monday 21 December\" 159>1",
+   "H2.od-dt \"Tuesday 22 December\" 163>1",
+   "H2.od-dt \"Wednesday 23 December\" 185>1",
+   "H2.od-dt \"Thursday 24 December\" 175>1",
+   "H2.od-dt \"Friday 25 December\" 151>1",
+   "H2.od-dt \"Saturday 26 December\" 173>1"
+  ],
+  "fixed": [
+   "HEADER#siteMenu.top hide-print top0 h68 w360",
+   "NAV#.nav top669 h71 w360"
+  ],
+  "contrast": 0,
+  "contrastTop": [],
+  "errs": [],
+  "fails": []
+ }
+}

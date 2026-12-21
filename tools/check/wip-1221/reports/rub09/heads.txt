@@ -1,0 +1,573 @@
+## Matutinum
+   4682 None 2026-11-01
+   426 Lectio j 2026-11-01
+   426 Responsorium j 2026-11-01
+   426 Lectio ij 2026-11-01
+   426 Responsorium ij 2026-11-01
+   426 Lectio iij 2026-11-01
+   426 Responsorium iij 2026-11-01
+   421 Ante Matutinum 2026-11-01
+   421 Incipit 2026-11-01
+   420 Invitatorium 2026-11-01
+   413 Hymnus 2026-11-01
+   392 Te Deum 2026-11-01
+   344 In I Nocturno 2026-11-01
+   344 In II Nocturno 2026-11-01
+   344 Lectio iv 2026-11-01
+   344 Responsorium iv 2026-11-01
+   344 Lectio v 2026-11-01
+   344 Responsorium v 2026-11-01
+   344 Lectio vj 2026-11-01
+   344 Responsorium vj 2026-11-01
+   344 In III Nocturno 2026-11-01
+   344 Lectio vij 2026-11-01
+   344 Responsorium vij 2026-11-01
+   344 Lectio viij 2026-11-01
+   344 Responsorium viij 2026-11-01
+   344 Lectio ix 2026-11-01
+   344 Responsorium ix 2026-11-01
+   82 In Nocturno 2026-11-10
+   3 Genealogia 2026-12-25
+## Laudes
+   2187 None 2026-11-01
+   426 Psalmi 2026-11-01
+   426 Canticum: Benedictus 2026-11-01
+   426 Oratio 2026-11-01
+   421 Incipit 2026-11-01
+   421 Conclusio 2026-11-01
+   412 Capitulum 2026-11-01
+   412 Hymnus 2026-11-01
+   76 Memoria Feriæ 2026-11-30
+   32 Memoria Dominicæ 2026-11-01
+   22 Memoria de Beata Maria 2026-11-29
+   14 Memoria 2026-12-26
+   12 Memoria de Octava S. Martíni 2026-11-12
+   11 Memoria de Octava S. Catharínæ Virg. et Mart. 2026-11-26
+   11 Memoria de S. Stephano 2026-12-27
+   10 Memoria de Octava Omnium Sanctórum 2026-11-03
+   10 Memoria de S. Joanne 2026-12-28
+   9 Memoria de SS. Innocentibus 2026-12-29
+   8 Memoria de Octava Conceptiónis immaculátæ B. Maríæ Virg. 2026-12-09
+   7 Memoria de B. Maria Virgine 2027-01-02
+   6 Memoria Officium B. Maríæ Vírginis in Sabbato 2026-11-28
+   6 Memoria de Octava S. Raymúndi Conf. O.P. 2027-01-24
+   6 Memoria de Octava S. Catharínæ de Ríciis Virg. O.P. 2027-02-14
+   6 Memoria de Octava S. Thomæ Aquinátis O.P. 2027-03-08
+   6 Memoria de Octava S. Agnétis Virg. O.P. 2027-04-21
+   6 Memoria de Octava S. Petri Mart. O.P. 2027-04-30
+   6 Memoria de Octava S. Joánnis Baptístæ 2027-06-25
+   6 Memoria de Octava Visitatiónis B. Maríæ Virg. 2027-07-03
+   6 Memoria de Octava SS. Joánnis et Sociórum MM. 2027-07-10
+   6 Memoria de Octava S. Maríæ Magdalénæ 2027-07-23
+   6 Memoria de Octava S. P. N. Domínici 2027-08-05
+   6 Memoria de Octava Assumptiónis B. Maríæ Virg. 2027-08-16
+   6 Memoria de Octava S. Hyacínthi O.P. 2027-08-17
+   6 Memoria de Octava S. Augustíni 2027-08-29
+   6 Memoria de Octava S. Rosæ a Lima O.P. 2027-08-31
+   6 Memoria de Octava Nativitátis B. Maríæ Virg. 2027-09-09
+   6 Memoria de Octava S. Michaélis 2027-09-30
+   6 Memoria de Octava SS. Rosarii B. Mariæ Virg. 2027-10-04
+   6 Memoria de Octava S. P. N. Francísci 2027-10-05
+   6 Memoria de Octava S. Ludovíci Bertrándi 2027-10-11
+   5 Memoria Officium S. P. N. Domínici (in Feriis tertiis) 2026-11-10
+   5 Memoria de Octava S. Vincéntii O.P. 2027-04-07
+   5 Memoria de Octava S. Catharínæ Senénsis O.P. 2027-05-01
+   5 Memoria de Octava SS. Petri et Pauli Apostolórum 2027-06-30
+   5 Memoria de Octava S. Lauréntii 2027-08-11
+   3 Memoria de Octava S. Andréæ Apóstoli 2026-12-05
+   2 Memoria S. Theodóri Mart. 2026-11-09
+   2 Memoria S. Mennæ Mart. 2026-11-11
+   2 Memoria S. Brítii Ep. et Conf. 2026-11-13
+   2 Memoria diei Octavæ S. Martíni 2026-11-18
+   2 Memoria S. Chrysógoni Mart. 2026-11-24
+   2 Memoria SS. Vitális et Agrícolæ MM. 2026-11-27
+   2 Memoria S. Saturníni Ep. et Mart. 2026-11-29
+   2 Memoria diei Octavæ S. Catharínæ Virg. et Mart. 2026-12-02
+   2 Memoria S. Bibiánæ Virg. et Mart. 2026-12-02
+   2 Memoria diei Octavæ S. Andréæ Apóstoli 2026-12-07
+   2 Memoria S. Dámasi Papæ et Conf. 2026-12-11
+   2 Memoria de Octava Epiphaniæ 2027-01-10
+   2 Memoria de B. Maria V. 2027-01-13
+   1 Memoria S. Mauri Abbátis 2027-01-15
+   1 Memoria S. Marcélli Papæ et Mart. 2027-01-16
+   1 Memoria S. Priscæ Virg. et Mart. 2027-01-18
+   1 Memoria S. Felícis Presb. et Mart. 2027-01-19
+   1 Memoria S. Emerentiánæ Virg. et Mart. 2027-01-23
+   1 Memoria S. Timóthei Ep. et Mart. 2027-01-24
+   1 Memoria de Octava S. Vincéntii Mart. 2027-01-24
+   1 Memoria S. Polycárpi Ep. et Mart. 2027-01-26
+   1 Memoria S. Juliáni Ep. et Conf. 2027-01-27
+   1 Memoria S. Agnétis secúndo 2027-01-28
+   1 Memoria diei Octavæ S. Vincéntii Mart. 2027-01-29
+   1 Memoria S. Pauli primi Eremítæ 2027-01-29
+   1 Memoria diei Octavæ S. Raymúndi Conf. O.P. 2027-01-30
+   1 Memoria SS. Vedásti et Amándi Confessórum 2027-02-06
+   1 Memoria S. Apollóniæ Virg. et Mart. 2027-02-09
+   1 Memoria S. Joseph Conf. et Sponsi B. Maríæ Virg. 2027-02-11
+   1 Memoria diei Octavæ S. Catharínæ de Ríciis Virg. O.P. 2027-02-20
+   1 Memoria S. Valentíni Mart. 2027-02-21
+   1 Memoria S. Albíni Ep. et Conf. 2027-03-01
+   1 Memoria diei Octavæ S. Thomæ Aquinátis O.P. 2027-03-14
+   1 Memoria de Octava S. Joseph 2027-03-20
+   1 Memoria de S. P. N. Dominico 2027-03-23
+   1 Memoria de Cruce 2027-04-04
+   1 Memoria diei Octavæ S. Vincéntii O.P. 2027-04-13
+   1 Memoria SS. Tibúrtii, Valeriáni et Máximi MM. 2027-04-16
+   1 Memoria S. Adalbérti Ep. et Mart. 2027-04-24
+   1 Memoria S. Vitális Mart. 2027-04-28
+   1 Memoria SS. Alexándri, Evéntii et Theodúli MM. 2027-05-03
+   1 Memoria SS. Gordiáni et Epímachi MM. 2027-05-10
+   1 Memoria diei Octavæ S. Pii Quinti O.P. 2027-05-12
+   1 Memoria SS. Nérei, Achíllei et Pancrátii MM. 2027-05-12
+   1 Memoria S. Maríæ de Pazzis Virg. 2027-05-25
+   1 Memoria S. Urbáni Papæ Mart. 2027-05-25
+   1 Memoria S. Medárdi Ep. et Conf. 2027-06-08
+   1 Memoria SS. Primi et Feliciáni MM. 2027-06-09
+   1 Memoria SS. Basilídis, Cyríni, Nabóris et Nazárii MM. 2027-06-12
+   1 Memoria SS. Viti, Modésti et Crescéntiæ MM. 2027-06-15
+   1 Memoria S. Martiális Ep. et Conf. 2027-06-16
+   1 Memoria SS. Quirici et Julíttæ MM. 2027-06-16
+   1 Memoria SS. Marci et Marcelliáni MM. 2027-06-20
+   1 Memoria S. Leónis Secúndi Papæ et Conf. 2027-06-28
+   1 Memoria SS. Procéssi et Martiniáni MM. 2027-07-03
+   1 Memoria diei Octavæ Visitatiónis B. Maríæ Virg. 2027-07-09
+   1 Memoria Septem Fratrum MM. 2027-07-10
+   1 Memoria S. Procópii Abbátis 2027-07-11
+   1 Memoria diei Octavæ SS. Joánnis et Sociórum MM. 2027-07-16
+   1 Memoria S. Aléxii Conf. 2027-07-17
+   1 Memoria S. Praxédis Virg. 2027-07-21
+   1 Memoria S. Libórii Ep. et Conf. 2027-07-23
+   1 Memoria S. Apollináris Ep. et Mart. 2027-07-23
+   1 Memoria S. Christínæ Virg. et Mart. 2027-07-24
+   1 Memoria SS. Christóphori et Cucuphátis MM. 2027-07-25
+   1 Memoria SS. Nazárii, Celsi et Pantaleónis MM. 2027-07-28
+   1 Memoria diei Octavæ S. Maríæ Magdalénæ 2027-07-29
+   1 Memoria SS. Felícis, Simplícii, Faustíni et Beatrícis MM. 2027-07-29
+   1 Memoria SS. Abdon et Sennen MM. 2027-07-30
+   1 Memoria S. Germáni Ep. et Conf. 2027-07-31
+   1 Memoria SS. Machabæórum MM. 2027-08-01
+   1 Memoria S. Stéphani Papæ et Mart. 2027-08-02
+   1 Memoria SS. Xysti Papæ, Felícis et Agapíti MM. 2027-08-06
+   1 Memoria S. Donáti Ep. et Mart. 2027-08-07
+   1 Memoria SS. Cyríaci, Largi et Smarágdi MM. 2027-08-08
+   1 Memoria S. Tibúrtii Mart. 2027-08-11
+   1 Memoria S. Eusébii Presbyteri et Conf. 2027-08-14
+   1 Memoria diei Octavæ S. Lauréntii 2027-08-17
+   1 Memoria S. Agapíti Mart. 2027-08-18
+   1 Memoria SS. Timóthei et Symphoriáni MM. 2027-08-22
+   1 Memoria diei Octavæ S. Hyacínthi O.P. 2027-08-23
+   1 Memoria S. Rufi Ep. et Mart. 2027-08-27
+   1 Memoria S. Sabínæ Mart. 2027-08-29
+   1 Memoria SS. Felícis et Adáucti MM. 2027-08-30
+   1 Memoria S. Ægídii Abbátis 2027-09-01
+   1 Memoria diei Octavæ S. Rosæ a Lima O.P. 2027-09-06
+   1 Memoria S. Marcélli Mart. 2027-09-07
+   1 Memoria S. Gorgónii Mart. 2027-09-09
+   1 Memoria SS. Proti et Hyacínthi MM. 2027-09-11
+   1 Memoria diei Octavæ Nativitátis B. Maríæ Virg. 2027-09-15
+   1 Memoria S. Nicomédis Mart. 2027-09-15
+   1 Memoria S. Euphémiæ Virg. et Mart. 2027-09-16
+   1 Memoria S. Lambérti Ep. et Mart. 2027-09-17
+   1 Memoria S. Wenceslái Mart. 2027-09-28
+   1 Memoria S. Remígii Ep. et Conf. 2027-10-01
+   1 Memoria SS. Plácidi et Sociórum MM. 2027-10-05
+   1 Memoria diei Octavæ S. Michaélis 2027-10-06
+   1 Memoria diei Octavæ SS. Rosarii B. Mariæ Virg. 2027-10-10
+   1 Memoria S. Leodegárii Ep. et Mart. 2027-10-11
+   1 Memoria S. Callísti Papæ et Mart. 2027-10-14
+   1 Memoria diei Octavæ S. Ludovíci Bertrándi 2027-10-17
+   1 Memoria S. Marci Papæ et Conf. 2027-10-20
+   1 Memoria SS. Sérgii, Bacchi, Marcélli et Apulei MM. 2027-10-20
+   1 Memoria S. Hilariónis Abbátis 2027-10-22
+   1 Memoria SS. Crispíni et Crispiniáni MM. 2027-10-25
+   1 Memoria S. Quintíni Mart. 2027-10-31
+   1 Memoria SS. Quátuor Coronatórum MM. 2027-11-10
+## Prima
+   1357 None 2026-11-01
+   426 Psalmi 2026-11-01
+   426 Oratio 2026-11-01
+   424 Ad Pretiosa 2026-11-01
+   423 Martyrologium 2026-11-01
+   423 Lectio 2026-11-01
+   423 Commemoratio defunctorum 2026-11-01
+   421 Incipit 2026-11-01
+   414 Hymnus 2026-11-01
+   414 Capitulum 2026-11-01
+   409 Responsorium breve 2026-11-01
+   401 Confiteor 2026-11-01
+   22 Preces 2026-11-10
+   1 Evangelium 2027-03-27
+## Tertia
+   1375 None 2026-11-01
+   426 Psalmi 2026-11-01
+   426 Oratio 2026-11-01
+   421 Incipit 2026-11-01
+   421 Conclusio 2026-11-01
+   414 Hymnus 2026-11-01
+   414 Capitulum 2026-11-01
+   382 Responsorium breve 2026-11-01
+## Sexta
+   1375 None 2026-11-01
+   426 Psalmi 2026-11-01
+   426 Oratio 2026-11-01
+   421 Incipit 2026-11-01
+   421 Conclusio 2026-11-01
+   414 Hymnus 2026-11-01
+   414 Capitulum 2026-11-01
+   382 Responsorium breve 2026-11-01
+## Nona
+   1380 None 2026-11-01
+   426 Psalmi 2026-11-01
+   426 Oratio 2026-11-01
+   421 Incipit 2026-11-01
+   421 Conclusio 2026-11-01
+   414 Hymnus 2026-11-01
+   414 Capitulum 2026-11-01
+   382 Responsorium breve 2026-11-01
+## Vespera
+   2205 None 2026-11-01
+   428 Psalmi 2026-11-01
+   427 Canticum: Magnificat 2026-11-01
+   427 Oratio 2026-11-01
+   424 Conclusio 2026-11-01
+   423 Incipit 2026-11-01
+   416 Capitulum 2026-11-01
+   413 Hymnus 2026-11-01
+   96 Memoria Dominicæ 2026-11-07
+   65 Memoria Feriæ 2026-11-30
+   23 Memoria 2026-12-25
+   12 Memoria de Octava Omnium Sanctórum 2026-11-01
+   12 Memoria de Octava S. Martíni 2026-11-12
+   12 Memoria de Octava S. Catharínæ Virg. et Mart. 2026-11-26
+   9 Memoria de S. Joanne 2026-12-26
+   8 Memoria de SS. Innocentibus 2026-12-27
+   8 Memoria de S. Stephano 2026-12-27
+   6 Memoria de Octava S. Raymúndi Conf. O.P. 2027-01-24
+   6 Memoria de Octava S. Catharínæ de Ríciis Virg. O.P. 2027-02-14
+   6 Memoria de Octava S. Thomæ Aquinátis O.P. 2027-03-08
+   6 Memoria de Octava S. Vincéntii O.P. 2027-04-07
+   6 Memoria de Octava Visitatiónis B. Maríæ Virg. 2027-07-03
+   6 Memoria de Octava SS. Joánnis et Sociórum MM. 2027-07-10
+   6 Memoria de Octava S. Maríæ Magdalénæ 2027-07-23
+   6 Memoria de Octava S. Hyacínthi O.P. 2027-08-17
+   6 Memoria de Octava S. Rosæ a Lima O.P. 2027-08-31
+   6 Memoria de Octava Nativitátis B. Maríæ Virg. 2027-09-09
+   6 Memoria de Octava S. Michaélis 2027-09-30
+   6 Memoria de Octava SS. Rosarii B. Mariæ Virg. 2027-10-04
+   6 Memoria de Octava S. Ludovíci Bertrándi 2027-10-11
+   5 Memoria de Octava Conceptiónis immaculátæ B. Maríæ Virg. 2026-12-12
+   5 Memoria de B. Maria Virgine 2027-01-02
+   5 Memoria de Cruce 2027-03-31
+   5 Memoria de Octava S. Agnétis Virg. O.P. 2027-04-21
+   5 Memoria de Octava S. Petri Mart. O.P. 2027-04-30
+   5 Memoria de Octava S. Joánnis Baptístæ 2027-06-25
+   5 Memoria de Octava S. P. N. Domínici 2027-08-05
+   5 Memoria de Octava Assumptiónis B. Maríæ Virg. 2027-08-16
+   5 Memoria de Octava S. Augustíni 2027-08-29
+   5 Memoria de Octava S. P. N. Francísci 2027-10-05
+   4 Memoria B. Petri de Rúffia Mart. O.P. 2026-11-06
+   4 Memoria S. Dídaci Conf. 2026-11-12
+   4 Memoria S. Elísabeth Víduæ 2026-11-18
+   4 Memoria S. Cleméntis Papæ et Mart. 2026-11-22
+   4 Memoria de Octava S. Catharínæ Senénsis O.P. 2027-05-01
+   4 Memoria de Octava SS. Petri et Pauli Apostolórum 2027-06-30
+   4 Memoria de Octava S. Lauréntii 2027-08-11
+   3 Memoria Ordinatiónis S. Ambrósii Ep. Conf. et Eccl. Doct. 2026-12-07
+   3 Memoria B. Sebastiáni Maggi Conf. O.P. 2026-12-15
+   3 Memoria S. Domínici Sylénsis Abbátis 2026-12-22
+   3 Responsorium 2027-03-28
+   2 Vesperæ Defunctorum 2026-11-01
+   2 Memoria S. Cároli Ep. et Conf. 2026-11-03
+   2 Memoria B. Martíni de Porres Conf. O.P. 2026-11-04
+   2 Memoria BB. Hierónymi, Valentíni, Francísci, Hyacínthi et Sociórum MM. O.P. 2026-11-05
+   2 Memoria diei Octavæ Omnium Sanctórum 2026-11-08
+   2 Memoria S. Theodóri Mart. 2026-11-08
+   2 Memoria Dedicatiónis Basílicæ SS. Salvatóris 2026-11-11
+   2 Memoria B. Joánnis Lícii Conf. O.P. 2026-11-14
+   2 Memoria B. Lúciæ a Nárnia Virg. O.P. 2026-11-15
+   2 Memoria S. Gregórii Thaumatúrgi Ep. et Conf. 2026-11-16
+   2 Memoria Dedicatiónis Basilicárum SS. Petri et Pauli Apostolórum 2026-11-17
+   2 Memoria diei Octavæ S. Martíni 2026-11-18
+   2 Memoria S. Felícis de Valois Conf. 2026-11-20
+   2 Memoria S. Cæcíliæ Virg. et Mart. 2026-11-21
+   2 Memoria S. Chrysógoni Mart. 2026-11-23
+   2 Memoria S. Joánnis a Cruce Conf. 2026-11-24
+   2 Memoria S. Andréæ Avellíni Conf. 2026-11-25
+   2 Memoria B. Margarítæ de Sabáudia Vid. O.P. 2026-11-26
+   2 Memoria SS. Vitális et Agrícolæ MM. 2026-11-26
+   2 Memoria B. Jacóbi de Benefáctis Ep. et Conf. O.P. 2026-11-30
+   2 Memoria B. Joánnis a Vercéllis Conf. O.P. 2026-12-01
+   2 Memoria S. Bibiánæ Virg. et Mart. 2026-12-01
+   2 Memoria S. Francísci Xavérii Conf. 2026-12-02
+   2 Memoria diei Octavæ S. Catharínæ Virg. et Mart. 2026-12-02
+   2 Memoria S. Bárbaræ Virg. et Mart. 2026-12-03
+   2 Memoria de Octava S. Andréæ Apóstoli 2026-12-05
+   2 Memoria diei Octavæ S. Andréæ Apóstoli 2026-12-06
+   2 Memoria S. Nicolái Ep. et Conf. 2026-12-08
+   2 Memoria S. Dámasi Papæ et Conf. 2026-12-10
+   2 Memoria B. Maríæ Mancíni Víduæ O.P. 2026-12-21
+   2 Memoria de S. Silvestro 2026-12-31
+   2 Memoria de Octava Epiphaniæ 2027-01-09
+   2 Memoria de B. Maria V. 2027-01-12
+   2 Memoria B. Stéphanæ de Quinzánis V. O.P. 2027-01-15
+   2 Memoria Cáthedræ Romanæ S. Petri 2027-01-17
+   2 Memoria S. Joánnis Chrysóstomi Ep. Conf. et Eccl. Doct. 2027-01-26
+   2 Memoria S. Blásii Ep. et Mart. 2027-02-02
+   2 Memoria B. Reginaldi Conf. O.P. 2027-02-11
+   2 Memoria Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum 2027-02-16
+   2 Memoria B. Constántii a Fabriáno Conf. O.P. 2027-02-24
+   2 Memoria B. Margarítæ de Hungária Virg. O.P. 2027-03-02
+   2 Memoria B. Jordáni a Pisis Conf. O.P. 2027-03-05
+   2 Memoria B. Petri de Jeremía Conf. O.P. 2027-03-09
+   2 Memoria S. Patrítii Ep. Conf. 2027-03-16
+   2 Memoria B. Antónii Pavónii Mart. O.P. 2027-04-08
+   2 Memoria S. Scholásticæ Virg. 2027-04-15
+   2 Memoria B. Nicolái Páleæ Conf. O.P. 2027-04-18
+   2 Memoria S. Geórgii Mart. 2027-04-22
+   2 Memoria diei Octavæ S. Agnétis Virg. O.P. 2027-04-26
+   2 Memoria S. Catharínæ Senénsis Virg. O.P. 2027-04-29
+   2 Memoria S. Athanásii Ep. Conf. et Eccl. Doct. 2027-05-01
+   2 Memoria S. Mónicæ Vid. 2027-05-03
+   2 Memoria S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct. 2027-05-08
+   2 Memoria B. Joánnæ de Lusitánia Virg. O.P. 2027-05-11
+   2 Memoria S. Francísci Caracciolo Conf. 2027-06-04
+   2 Memoria BB. Dianæ, Cæcíliæ et Amátæ Vírginum O.P. 2027-06-08
+   2 Memoria S. Antónii de Pádua Conf. 2027-06-12
+   2 Memoria B. Innocéntii Quinti Papæ et Conf. O.P. 2027-06-21
+   2 Memoria diei Octavæ S. Joánnis Baptístæ 2027-06-30
+   2 Memoria B. Benedícti Undécimi Papæ et Conf. O.P. 2027-07-06
+   2 Memoria S. Joánnis Gualbérti Abbátis 2027-07-11
+   2 Memoria S. Henríci Imperatóris Conf. 2027-07-14
+   2 Memoria S. Margarítæ Virg. et Mart. 2027-07-19
+   2 Memoria B. Joánnæ Urbevetánæ Virg. O.P. 2027-07-22
+   2 Memoria Inventiónis Córporis S. Stéphani Protomártyris 2027-08-02
+   2 Memoria S. Maríæ ad Nives 2027-08-04
+   2 Memoria B. Augustíni Luceríni Ep. et Conf. O.P. 2027-08-07
+   2 Memoria SS. Hippólyti et Sociórum MM. 2027-08-12
+   2 Memoria S. Joánnæ Francíscæ Frémiot de Chantal Vid. 2027-08-20
+   2 Memoria B. Jacóbi a Mevánia Conf. O.P. 2027-08-22
+   2 Memoria S. Philíppi Benítii Conf. 2027-08-25
+   2 Memoria Decollatiónis S. Joánnis Baptístæ 2027-08-28
+   2 Memoria B. Gualæ Ep. et Conf. O.P. 2027-09-02
+   2 Memoria B. Bertrándi a Garrígua Conf. O.P. 2027-09-05
+   2 Memoria SS. Januárii Ep. et Sociórum MM. 2027-09-18
+   2 Memoria SS. Mauritii et Sociórum MM. 2027-09-21
+   2 Memoria SS. Cosmæ et Damiáni MM. 2027-09-26
+   2 Memoria SS. Eustáchii et Sociórum MM. 2027-09-30
+   2 Memoria S. Birgíttæ Víduæ 2027-10-07
+   2 Memoria S. Eduárdi Regis et Conf. 2027-10-12
+   2 Memoria S. Petri ab Alcántara Conf. 2027-10-18
+   2 Memoria B. Petri a Tiferno Conf. O.P. 2027-10-21
+   2 Memoria B. Damiáni a Finário Conf. O.P. 2027-10-25
+   2 Memoria B. Benvenútæ Bojáni Virg. O.P. 2027-10-28
+   2 Memoria B. Maríæ Bartholomææ Virg. O.P. 2027-11-09
+   2 Memoria B. Jacóbi Salomónii Conf. O.P. 2027-12-08
+   2 Memoria BB. Sadoc et Sociórum MM. O.P. 2027-12-13
+   2 Memoria B. Joánnis Massías Conf. O.P. 2027-12-22
+   1 Memoria diei Octavæ Conceptiónis immaculátæ B. Maríæ Virg. 2026-12-14
+   1 Memoria de Octava die S. Stephani Protomartyris 2027-01-01
+   1 Memoria de Octava die S. Joannis Evangelistæ 2027-01-02
+   1 Memoria de Octava die SS. Innocentium 2027-01-03
+   1 Memoria B. Gundisálvi Conf. O.P. 2027-01-10
+   1 Memoria S. Hilárii Ep., Conf. et Eccl. Doct. 2027-01-14
+   1 Memoria S. Mauri Abbátis 2027-01-14
+   1 Memoria S. Marcélli Papæ et Mart. 2027-01-15
+   1 Memoria S. Priscæ Virg. et Mart. 2027-01-17
+   1 Memoria S. Felícis Presb. et Mart. 2027-01-18
+   1 Memoria B. Andréæ a Peschiéra Conf. O.P. 2027-01-19
+   1 Memoria SS. Fabiáni Papæ et Sebastiáni MM. 2027-01-20
+   1 Memoria S. Agnétis Virg. et Mart. 2027-01-21
+   1 Memoria S. Vincéntii Mart. 2027-01-22
+   1 Memoria S. Emerentiánæ Virg. et Mart. 2027-01-22
+   1 Memoria S. Timóthei Ep. et Mart. 2027-01-23
+   1 Memoria de Octava S. Vincéntii Mart. 2027-01-24
+   1 Memoria S. Polycárpi Ep. et Mart. 2027-01-25
+   1 Memoria S. Juliáni Ep. et Conf. 2027-01-26
+   1 Memoria S. Agnétis secúndo 2027-01-27
+   1 Memoria S. Francísci Salésii Ep. Conf. et Eccl. Doct. 2027-01-28
+   1 Memoria diei Octavæ S. Vincéntii Mart. 2027-01-28
+   1 Memoria S. Pauli primi Eremítæ 2027-01-28
+   1 Memoria S. Martínæ Virg. et Mart. 2027-01-29
+   1 Memoria diei Octavæ S. Raymúndi Conf. O.P. 2027-01-30
+   1 Memoria S. Ignátii Ep. et Mart. 2027-02-01
+   1 Memoria S. Agathæ Virg. et Mart. 2027-02-04
+   1 Memoria S. Dorothéæ Virg. et Mart. 2027-02-05
+   1 Memoria SS. Vedásti et Amándi Confessórum 2027-02-05
+   1 Memoria B. Bernárdi Scammácca Conf. O.P. 2027-02-08
+   1 Memoria S. Apollóniæ Virg. et Mart. 2027-02-08
+   1 Memoria B. Gregórii Papæ X Conf. 2027-02-15
+   1 Memoria B. Lauréntii a Ripafrácta Conf. O.P. 2027-02-18
+   1 Memoria Commemoratio Passionis D. N. J. C. 2027-02-19
+   1 Memoria diei Octavæ S. Catharínæ de Ríciis Virg. O.P. 2027-02-20
+   1 Memoria S. Valentíni Mart. 2027-02-20
+   1 Memoria Cáthedræ Antiochénæ S. Petri 2027-02-22
+   1 Memoria S. Petri Damiáni Ep. Conf. et Eccl. Doct. 2027-02-23
+   1 Memoria B. Marcolíni Conf. O.P. 2027-02-26
+   1 Memoria S. Albíni Ep. et Conf. 2027-02-28
+   1 Memoria B. Henríci Susónis Conf. O.P. 2027-03-01
+   1 Memoria S. Casimíri Conf. 2027-03-04
+   1 Memoria S. Joánnis de Deo Conf. 2027-03-07
+   1 Memoria S. Francíscæ Románæ Vid. 2027-03-08
+   1 Memoria S. Petri Nolásco Conf. 2027-03-11
+   1 Memoria diei Octavæ S. Thomæ Aquinátis O.P. 2027-03-14
+   1 Memoria S. Romuáldi Abbátis 2027-03-15
+   1 Memoria B. Sibyllínæ de Biscóssis Virg. O.P. 2027-03-18
+   1 Memoria Compassio B. Mariæ 2027-03-19
+   1 Memoria de Octava S. Joseph 2027-03-20
+   1 Memoria de Beata Maria 2027-03-21
+   1 Memoria de S. P. N. Dominico 2027-03-22
+   1 Memoria S. Vincéntii Ferrérii Conf. O.P. 2027-04-05
+   1 Memoria B. Antónii Neyrot Mart. O.P. 2027-04-10
+   1 Memoria B. Petri Gonzalez Conf. O.P. 2027-04-13
+   1 Memoria diei Octavæ S. Vincéntii O.P. 2027-04-13
+   1 Memoria S. Hermenegíldi Mart. 2027-04-14
+   1 Memoria SS. Tibúrtii, Valeriáni et Máximi MM. 2027-04-16
+   1 Memoria B. Claræ Gambacúrtæ Vid. O.P. 2027-04-17
+   1 Memoria B. Bartholomæi Mart. O.P. 2027-04-20
+   1 Memoria B. Alvari Cordubénsis Conf. O.P. 2027-04-21
+   1 Memoria S. Adalbérti Ep. et Mart. 2027-04-23
+   1 Memoria S. Marci Evangelístæ 2027-04-24
+   1 Memoria BB. Domínici et Gregórii Confessórum O.P. 2027-04-25
+   1 Memoria S. Vitális Mart. 2027-04-27
+   1 Memoria S. Pauli a Cruce Conf. 2027-04-28
+   1 Memoria diei Octavæ S. Catharínæ Senénsis O.P. 2027-05-07
+   1 Memoria SS. Gordiáni et Epímachi MM. 2027-05-09
+   1 Memoria S. Stanislái Ep. Mart. 2027-05-10
+   1 Memoria SS. Nérei, Achíllei et Pancrátii MM. 2027-05-11
+   1 Memoria B. Ægídii Conf. O.P. 2027-05-14
+   1 Memoria Translatiónis S. P. N. Domínici Conf. 2027-05-24
+   1 Memoria S. Maríæ de Pazzis Virg. 2027-05-24
+   1 Memoria S. Urbáni Papæ Mart. 2027-05-24
+   1 Memoria S. Philíppi Néri Conf. 2027-05-25
+   1 Memoria S. Servátii Ep. et Conf. 2027-06-06
+   1 Memoria S. Angelæ Meríciæ Virg. 2027-06-07
+   1 Memoria S. Medárdi Ep. et Conf. 2027-06-07
+   1 Memoria SS. Primi et Feliciáni MM. 2027-06-08
+   1 Memoria B. Joánnis Domínici Ep. et Conf. O.P. 2027-06-10
+   1 Memoria B. Stéphani Bandélli Conf. O.P. 2027-06-11
+   1 Memoria SS. Basilídis, Cyríni, Nabóris et Nazárii MM. 2027-06-11
+   1 Memoria S. Basílii Ep. et Conf. et Eccl. Doct. 2027-06-14
+   1 Memoria B. Aimónis Taparélli Conf. O.P. 2027-06-15
+   1 Memoria SS. Viti, Modésti et Crescéntiæ MM. 2027-06-15
+   1 Memoria B. Villánæ de Bottis Vid. O.P. 2027-06-16
+   1 Memoria S. Martiális Ep. et Conf. 2027-06-16
+   1 Memoria B. Osánnæ Mantuánæ Virg. O.P. 2027-06-17
+   1 Memoria SS. Gervásii et Protásii MM. 2027-06-18
+   1 Memoria SS. Marci et Marcelliáni MM. 2027-06-20
+   1 Memoria Decem míllium Mártyrum 2027-06-23
+   1 Memoria B. Ambrósii Sansedónii Conf. O.P. 2027-06-24
+   1 Memoria SS. Joánnis et Pauli MM. 2027-06-25
+   1 Memoria S. Francísci de Paula Conf. 2027-06-28
+   1 Memoria Commemoratiónis S. Pauli Apóstoli 2027-06-29
+   1 Memoria B. Marci Mutinénsis Conf. O.P. 2027-07-02
+   1 Memoria S. Antónii Maríæ Zaccaría Conf. 2027-07-05
+   1 Memoria Impressiónis sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P. 2027-07-08
+   1 Memoria S. Joánnis ante Portam Latínam 2027-07-09
+   1 Memoria diei Octavæ Visitatiónis B. Maríæ Virg. 2027-07-09
+   1 Memoria Septem Fratrum MM. 2027-07-09
+   1 Memoria BB. Ignátii Delgado, Domínici Henares O.P. et Sociórum MM. 2027-07-10
+   1 Memoria S. Procópii Abbátis 2027-07-10
+   1 Memoria B. Jacóbi a Varágine Ep. et Conf. O.P. 2027-07-13
+   1 Memoria B. Alberti a Bérgomo Conf. O.P. 2027-07-16
+   1 Memoria diei Octavæ SS. Joánnis et Sociórum MM. 2027-07-16
+   1 Memoria B. Ceslái Conf. O.P. 2027-07-17
+   1 Memoria S. Aléxii Conf. 2027-07-17
+   1 Memoria S. Vincéntii a Paulo Conf. 2027-07-18
+   1 Memoria S. Praxédis Virg. 2027-07-20
+   1 Memoria S. Hierónymi Æmiliáni Conf. 2027-07-21
+   1 Memoria S. Libórii Ep. et Conf. 2027-07-22
+   1 Memoria S. Camílli de Lellis Conf. 2027-07-24
+   1 Memoria S. Annæ Matris B. Maríæ Virg. 2027-07-25
+   1 Memoria B. Augustíni de Bugélla Conf. O.P. 2027-07-26
+   1 Memoria B. Antónii ab Ecclésia Conf. O.P. 2027-07-27
+   1 Memoria S. Marthæ Virg. 2027-07-28
+   1 Memoria B. Mannis Conf. O.P. 2027-07-29
+   1 Memoria diei Octavæ S. Maríæ Magdalénæ 2027-07-29
+   1 Memoria SS. Abdon et Sennen MM. 2027-07-29
+   1 Memoria S. Ignátii Conf. 2027-07-30
+   1 Memoria S. Germáni Ep. et Conf. 2027-07-30
+   1 Memoria S. Petri Apóstoli ad Víncula 2027-07-31
+   1 Memoria B. Joánnæ de Aza Matris S. P. N. Domínici 2027-08-01
+   1 Memoria S. Stéphani Papæ et Mart. 2027-08-01
+   1 Memoria S. Cajetáni Conf. 2027-08-06
+   1 Memoria B. Joánnis de Salérno Conf. O.P. 2027-08-09
+   1 Memoria diei Octavæ S. P. N. Domínici 2027-08-10
+   1 Memoria S. Claræ Virg. 2027-08-11
+   1 Memoria S. Emygdii Ep. et Mart. 2027-08-14
+   1 Memoria S. Hyacínthi Conf. O.P. 2027-08-15
+   1 Memoria B. Æmíliæ Bicchiéri Virg. O.P. 2027-08-16
+   1 Memoria S. Rochi Conf. 2027-08-17
+   1 Memoria diei Octavæ S. Lauréntii 2027-08-17
+   1 Memoria S. Alphónsi Maríæ de Ligório Ep. Conf. et Eccl. Doct. 2027-08-18
+   1 Memoria S. Bernárdi Abbátis et Eccl. Doct. 2027-08-19
+   1 Memoria diei Octavæ S. Hyacínthi O.P. 2027-08-23
+   1 Memoria S. Ludovíci Gálliæ Regis Conf. 2027-08-24
+   1 Memoria S. Rufi Ep. et Mart. 2027-08-26
+   1 Memoria S. Joséphi Calasánctii Conf. 2027-08-27
+   1 Memoria S. Raymúndi Nonnáti Conf. 2027-08-30
+   1 Memoria S. Philuménæ Virg. et Mart. 2027-08-31
+   1 Memoria S. Ægídii Abbátis 2027-08-31
+   1 Memoria S. Stéphani Hungáriæ Regis Conf. 2027-09-01
+   1 Memoria B. Catharínæ a Raconísio Virg. O.P. 2027-09-04
+   1 Memoria diei Octavæ S. Rosæ a Lima O.P. 2027-09-06
+   1 Memoria S. Marcélli Mart. 2027-09-06
+   1 Memoria S. Rosæ a Vitérbio Virg. 2027-09-07
+   1 Memoria Conversiónis S. Augustíni Ep. Conf. et Eccl. Doct. 2027-09-08
+   1 Memoria S. Nicolái a Tolentíno Conf. 2027-09-09
+   1 Memoria S. Joánnis Nepomucéni Mart. 2027-09-10
+   1 Memoria B. Andréæ Abellónii Conf. O.P. 2027-09-13
+   1 Memoria Commemoratiónis S. P. N. Domínici Conf. in Suriáno 2027-09-14
+   1 Memoria B. Imeldæ Virg. O.P. 2027-09-15
+   1 Memoria diei Octavæ Nativitátis B. Maríæ Virg. 2027-09-15
+   1 Memoria S. Euphémiæ Virg. et Mart. 2027-09-15
+   1 Memoria Impressiónis Stigmatum S. Francísci 2027-09-16
+   1 Memoria S. Lambérti Ep. et Mart. 2027-09-16
+   1 Memoria SS. Cornélii Papæ et Cypriáni Ep. MM. 2027-09-17
+   1 Memoria B. Francísci de Possádas Conf. O.P. 2027-09-20
+   1 Memoria S. Theclæ Virg. feminárum Protomártyris 2027-09-23
+   1 Memoria S. Thomæ de Villanova Ep. et Conf. 2027-09-24
+   1 Memoria B. Dalmátii Monérii Conf. O.P. 2027-09-25
+   1 Memoria S. Wenceslái Mart. 2027-09-27
+   1 Memoria S. Joséphi a Cupertíno Conf. 2027-09-28
+   1 Memoria S. Hierónymi Presbyteri, Conf. et Eccl. Doct. 2027-09-29
+   1 Memoria S. Remígii Ep. et Conf. 2027-09-30
+   1 Memoria SS. Angelórum Custódum 2027-10-02
+   1 Memoria S. P. N. Francísci Conf. 2027-10-03
+   1 Memoria B. Raymúndi a Cápua Conf. O.P. 2027-10-04
+   1 Memoria SS. Plácidi et Sociórum MM. 2027-10-04
+   1 Memoria S. Brunónis Conf. 2027-10-05
+   1 Memoria B. Matthæi Carrérii Conf. O.P. 2027-10-06
+   1 Memoria diei Octavæ S. Michaélis 2027-10-06
+   1 Memoria SS. Dionysii Ep. et Sociórum MM. 2027-10-09
+   1 Memoria diei Octavæ S. P. N. Francísci 2027-10-10
+   1 Memoria diei Octavæ SS. Rosarii B. Mariæ Virg. 2027-10-10
+   1 Memoria S. Leodegárii Ep. et Mart. 2027-10-10
+   1 Memoria B. Jacóbi ab Ulma Conf. O.P. 2027-10-11
+   1 Memoria S. Callísti Papæ et Mart. 2027-10-13
+   1 Memoria B. Magdalénæ de Panatériis Virg. O.P. 2027-10-14
+   1 Memoria S. Petri Cælestíni Papæ et Conf. 2027-10-15
+   1 Memoria diei Octavæ S. Ludovíci Bertrándi 2027-10-17
+   1 Memoria B. Colúmbæ Virg. O.P. 2027-10-20
+   1 Memoria S. Marci Papæ et Conf. 2027-10-20
+   1 Memoria S. Hilariónis Abbátis 2027-10-21
+   1 Memoria B. Bartholomæi de Bregántia Ep. et Conf. O.P. 2027-10-23
+   1 Memoria B. Ludovíci Maríæ Grignon de Montfort Conf. O.P. 2027-10-24
+   1 Memoria SS. Crispíni et Crispiniáni MM. 2027-10-25
+   1 Memoria BB. Petri Sanz Ep. et Sociórum MM. O.P. 2027-10-27
+   1 Memoria SS. Quátuor Coronatórum MM. 2027-11-10
+   1 Memoria BB. Guillélmi O.P. et Sociórum MM. 2027-11-30
+   1 Memoria BB. Alphónsi Navarréte O.P. et Sociórum MM. 2027-12-10
+   1 Memoria S. Norbérti Ep. et Conf. 2027-12-17
+## Completorium
+   2136 None 2026-11-01
+   426 Psalmi 2026-11-01
+   426 Canticum: Nunc dimittis 2026-11-01
+   426 Oratio 2026-11-01
+   424 Incipit 2026-11-01
+   424 Lectio 2026-11-01
+   423 Conclusio 2026-11-01
+   423 Salve Regina 2026-11-01
+   417 Capitulum 2026-11-01
+   417 Responsorium 2026-11-01
+   417 Hymnus 2026-11-01
+   2 Preces 2027-01-02

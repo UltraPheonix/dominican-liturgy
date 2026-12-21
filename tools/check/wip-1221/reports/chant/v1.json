@@ -1,0 +1,2578 @@
+{
+"empty notes ()": [
+"data/chant/op/10000.gabc",
+"data/chant/op/10001.gabc",
+"data/chant/op/10002.gabc",
+"data/chant/op/10003.gabc",
+"data/chant/op/10004.gabc",
+"data/chant/op/10005.gabc",
+"data/chant/op/10006.gabc",
+"data/chant/op/10007.gabc",
+"data/chant/op/10010.gabc",
+"data/chant/op/10011.gabc",
+"data/chant/op/12025.gabc",
+"data/chant/op/12555.gabc",
+"data/chant/op/15212.gabc",
+"data/chant/op/15263.gabc",
+"data/chant/op/15297.gabc",
+"data/chant/op/16394.gabc",
+"data/chant/op/17755.gabc",
+"data/chant/op/2013.gabc",
+"data/chant/op/2036.gabc",
+"data/chant/op/2081.gabc",
+"data/chant/op/2141.gabc",
+"data/chant/op/2157.gabc",
+"data/chant/op/2172.gabc",
+"data/chant/op/2211.gabc",
+"data/chant/op/2214.gabc",
+"data/chant/op/2241.gabc",
+"data/chant/op/2258.gabc",
+"data/chant/op/2349.gabc",
+"data/chant/op/2427.gabc",
+"data/chant/op/2435.gabc",
+"data/chant/op/2442.gabc",
+"data/chant/op/2496.gabc",
+"data/chant/op/2535.gabc",
+"data/chant/op/2568.gabc",
+"data/chant/op/2595.gabc",
+"data/chant/op/2729.gabc",
+"data/chant/op/2733.gabc",
+"data/chant/op/2736.gabc",
+"data/chant/op/2743.gabc",
+"data/chant/op/2754.gabc",
+"data/chant/op/2769.gabc",
+"data/chant/op/2787.gabc",
+"data/chant/op/2867.gabc",
+"data/chant/op/2911.gabc",
+"data/chant/op/2914.gabc",
+"data/chant/op/3056.gabc",
+"data/chant/op/3074.gabc",
+"data/chant/op/3078.gabc",
+"data/chant/op/3120.gabc",
+"data/chant/op/3129.gabc",
+"data/chant/op/3149.gabc",
+"data/chant/op/3153.gabc",
+"data/chant/op/3156.gabc",
+"data/chant/op/3170.gabc",
+"data/chant/op/3178.gabc",
+"data/chant/op/4582.gabc",
+"data/chant/op/4595.gabc",
+"data/chant/op/4903.gabc",
+"data/chant/op/4909.gabc",
+"data/chant/op/4913.gabc",
+"data/chant/op/4946.gabc",
+"data/chant/op/5034.gabc",
+"data/chant/op/5258.gabc",
+"data/chant/op/5356.gabc",
+"data/chant/op/5363.gabc",
+"data/chant/op/5414.gabc",
+"data/chant/op/5432.gabc",
+"data/chant/op/5500.gabc",
+"data/chant/op/5606.gabc",
+"data/chant/op/5621.gabc",
+"data/chant/op/5641.gabc",
+"data/chant/op/5813.gabc",
+"data/chant/op/5957.gabc",
+"data/chant/op/6036.gabc",
+"data/chant/op/6262.gabc",
+"data/chant/op/6289.gabc",
+"data/chant/op/6442.gabc",
+"data/chant/op/6544.gabc",
+"data/chant/op/6568.gabc",
+"data/chant/op/6580.gabc",
+"data/chant/op/6587.gabc",
+"data/chant/op/6616.gabc",
+"data/chant/op/6732.gabc",
+"data/chant/op/6818.gabc",
+"data/chant/op/6892.gabc",
+"data/chant/op/6894.gabc",
+"data/chant/op/6927.gabc",
+"data/chant/op/6951.gabc",
+"data/chant/op/6957.gabc",
+"data/chant/op/7032.gabc",
+"data/chant/op/7156.gabc",
+"data/chant/op/7203.gabc",
+"data/chant/op/9895.gabc",
+"data/chant/op/9896.gabc",
+"data/chant/op/9897.gabc",
+"data/chant/op/9898.gabc",
+"data/chant/op/9899.gabc",
+"data/chant/op/9901.gabc",
+"data/chant/op/9903.gabc",
+"data/chant/op/9904.gabc",
+"data/chant/op/9905.gabc",
+"data/chant/op/9906.gabc",
+"data/chant/op/9912.gabc",
+"data/chant/op/9913.gabc",
+"data/chant/op/9914.gabc",
+"data/chant/op/9917.gabc",
+"data/chant/op/9918.gabc",
+"data/chant/op/9920.gabc",
+"data/chant/op/9922.gabc",
+"data/chant/op/9923.gabc",
+"data/chant/op/9924.gabc",
+"data/chant/op/9925.gabc",
+"data/chant/op/9926.gabc",
+"data/chant/op/9928.gabc",
+"data/chant/op/9934.gabc",
+"data/chant/op/9945.gabc",
+"data/chant/op/9947.gabc",
+"data/chant/op/9948.gabc",
+"data/chant/op/9949.gabc",
+"data/chant/op/9960.gabc",
+"data/chant/op/9961.gabc",
+"data/chant/op/9962.gabc",
+"data/chant/op/9973.gabc",
+"data/chant/op/9977.gabc",
+"data/chant/op/9978.gabc",
+"data/chant/op/9979.gabc",
+"data/chant/op/9980.gabc",
+"data/chant/op/9982.gabc",
+"data/chant/op/9983.gabc",
+"data/chant/op/9984.gabc",
+"data/chant/op/9985.gabc",
+"data/chant/op/9986.gabc",
+"data/chant/op/9987.gabc",
+"data/chant/op/9991.gabc",
+"data/chant/op/9992.gabc",
+"data/chant/op/9993.gabc",
+"data/chant/op/9995.gabc",
+"data/chant/op/9997.gabc",
+"data/chant/op/9998.gabc",
+"data/chant/op/9999.gabc",
+"data/chant/op/AP38-natus.gabc",
+"data/chant/op/AP38-passus.gabc",
+"data/chant/op/AP38-venturus.gabc",
+"data/chant/op/AP39-apparuisti.gabc",
+"data/chant/op/AP39-familia.gabc",
+"data/chant/op/AP39-natus.gabc",
+"data/chant/op/AP39-passus.gabc",
+"data/chant/op/AP39-primatum.gabc",
+"data/chant/op/AP39-salvati.gabc",
+"data/chant/op/AP39-sanguine.gabc",
+"data/chant/op/AP39-scandis.gabc",
+"data/chant/op/AP39-surrexisti.gabc",
+"data/chant/op/J1-382-2.gabc",
+"data/chant/op/J1-480-0.gabc",
+"data/chant/op/J2-441-8.gabc",
+"data/chant/op/Na42a.gabc",
+"data/chant/op/RC-salva-nos.gabc",
+"data/chant/op/Ta1-1061.gabc",
+"data/chant/op/Ta1-1074.gabc",
+"data/chant/op/Ta1-117.gabc",
+"data/chant/op/Ta1-234.gabc",
+"data/chant/op/Ta1-334.gabc",
+"data/chant/op/Ta1-5.gabc",
+"data/chant/op/Ta1-644.gabc",
+"data/chant/op/Ta1-703.gabc",
+"data/chant/op/Ta1-752.gabc",
+"data/chant/op/Ta1-851.gabc",
+"data/chant/op/Ta1-960.gabc",
+"data/chant/op/Ta1-974.gabc",
+"data/chant/op/Ta2a-771.gabc",
+"data/chant/op/Ta2a-778.gabc",
+"data/chant/op/Ta2b-42.gabc",
+"data/chant/op/Ta2b-569.gabc",
+"data/chant/op/Ta2b-668.gabc",
+"data/chant/op/Ta2b-936.gabc",
+"data/chant/op/Ta3-399.gabc",
+"gabc/4289.gabc",
+"gabc/4700.gabc",
+"gabc/5489.gabc",
+"gabc/5529.gabc",
+"gabc/5585.gabc",
+"gabc/5670.gabc",
+"gabc/5712.gabc",
+"gabc/6051.gabc",
+"gabc/6124.gabc",
+"gabc/6158.gabc",
+"gabc/6443.gabc",
+"gabc/6450.gabc",
+"gabc/6453.gabc",
+"gabc/6619.gabc",
+"gabc/6801.gabc",
+"gabc/6986.gabc",
+"gabc/7015.gabc",
+"gabc/7979.gabc",
+"gabc/8711.gabc",
+"gabc/9848.gabc",
+"gabc/9849.gabc",
+"gabc/9850.gabc",
+"gabc/9851.gabc",
+"gabc/9852.gabc",
+"gabc/9853.gabc",
+"gabc/9854.gabc",
+"gabc/9855.gabc",
+"gabc/9856.gabc",
+"gabc/9857.gabc",
+"gabc/9858.gabc",
+"gabc/9867.gabc",
+"gabc/9868.gabc",
+"gabc/9869.gabc",
+"gabc/9870.gabc",
+"gabc/9871.gabc",
+"gabc/9877.gabc",
+"gabc/9878.gabc",
+"gabc/9881.gabc",
+"gabc/9882.gabc",
+"gabc/9883.gabc",
+"gabc/9884.gabc",
+"gabc/9885.gabc",
+"gabc/9886.gabc",
+"gabc/op-exsultet-5.gabc",
+"gabc/op-g28-pent0s-al6.gabc",
+"gabc/op-hw-improperia-1.gabc",
+"gabc/op-hw-improperia-2.gabc",
+"gabc/op-hw-improperia-3.gabc",
+"gabc/op-hyf-o6894.gabc",
+"gabc/op-hyf-o9947.gabc",
+"gabc/op-hyf-op13-glorialaus.gabc",
+"gabc/op-lit-2.gabc",
+"gabc/op-pange-iii.gabc",
+"gabc/op-pange-v.gabc",
+"gabc/op-pange-vi.gabc",
+"gabc/op-pater-solemn.gabc",
+"gabc/op-pax-domini.gabc",
+"gabc/op-praef-dominic-solemn.gabc",
+"gabc/op13-collegerunt.gabc",
+"gabc/op13-glorialaus.gabc",
+"gabc/op13-ingrediente.gabc",
+"gabc/op13-unusautem.gabc",
+"gabc/op59-ps147.gabc",
+"gabc/op59-ps150-laudes.gabc",
+"gabc/op59-ps22.gabc",
+"gabc/r/101.gabc",
+"gabc/r/1034.gabc",
+"gabc/r/1344.gabc",
+"gabc/r/3371.gabc",
+"gabc/r/3498.gabc",
+"gabc/r/3701.gabc",
+"gabc/r/415.gabc",
+"gabc/r/429.gabc",
+"gabc/r/59.gabc",
+"gabc/r/635.gabc",
+"gabc/r/646.gabc",
+"gabc/r/756.gabc",
+"gabc/r/772.gabc",
+"gabc/r/979.gabc"
+],
+"unbalanced <>": [
+"data/chant/op/10006.gabc",
+"data/chant/op/10007.gabc",
+"data/chant/op/11334.gabc",
+"data/chant/op/18453.gabc",
+"data/chant/op/18500.gabc",
+"data/chant/op/4208.gabc",
+"data/chant/op/4210.gabc",
+"data/chant/op/4225.gabc",
+"data/chant/op/4226.gabc",
+"data/chant/op/4592.gabc",
+"data/chant/op/4593.gabc",
+"data/chant/op/4711.gabc",
+"data/chant/op/4717.gabc",
+"data/chant/op/4747.gabc",
+"data/chant/op/4757.gabc",
+"data/chant/op/4797.gabc",
+"data/chant/op/4801.gabc",
+"data/chant/op/4803.gabc",
+"data/chant/op/4812.gabc",
+"data/chant/op/4819.gabc",
+"data/chant/op/4824.gabc",
+"data/chant/op/4842.gabc",
+"data/chant/op/4874.gabc",
+"data/chant/op/4888.gabc",
+"data/chant/op/4905.gabc",
+"data/chant/op/4919.gabc",
+"data/chant/op/4921.gabc",
+"data/chant/op/4923.gabc",
+"data/chant/op/4944.gabc",
+"data/chant/op/4946.gabc",
+"data/chant/op/4954.gabc",
+"data/chant/op/4965.gabc",
+"data/chant/op/4970.gabc",
+"data/chant/op/4971.gabc",
+"data/chant/op/5022.gabc",
+"data/chant/op/5026.gabc",
+"data/chant/op/5047.gabc",
+"data/chant/op/5078.gabc",
+"data/chant/op/5086.gabc",
+"data/chant/op/5094.gabc",
+"data/chant/op/5098.gabc",
+"data/chant/op/5106.gabc",
+"data/chant/op/5108.gabc",
+"data/chant/op/5135.gabc",
+"data/chant/op/5180.gabc",
+"data/chant/op/5190.gabc",
+"data/chant/op/5205.gabc",
+"data/chant/op/5208.gabc",
+"data/chant/op/5220.gabc",
+"data/chant/op/5243.gabc",
+"data/chant/op/5246.gabc",
+"data/chant/op/5247.gabc",
+"data/chant/op/5250.gabc",
+"data/chant/op/5258.gabc",
+"data/chant/op/5262.gabc",
+"data/chant/op/5264.gabc",
+"data/chant/op/5271.gabc",
+"data/chant/op/5278.gabc",
+"data/chant/op/5284.gabc",
+"data/chant/op/5289.gabc",
+"data/chant/op/5295.gabc",
+"data/chant/op/5320.gabc",
+"data/chant/op/5327.gabc",
+"data/chant/op/5333.gabc",
+"data/chant/op/5341.gabc",
+"data/chant/op/5360.gabc",
+"data/chant/op/5365.gabc",
+"data/chant/op/5380.gabc",
+"data/chant/op/5390.gabc",
+"data/chant/op/5391.gabc",
+"data/chant/op/5420.gabc",
+"data/chant/op/5421.gabc",
+"data/chant/op/5458.gabc",
+"data/chant/op/5463.gabc",
+"data/chant/op/5470.gabc",
+"data/chant/op/5476.gabc",
+"data/chant/op/5486.gabc",
+"data/chant/op/5493.gabc",
+"data/chant/op/5495.gabc",
+"data/chant/op/5511.gabc",
+"data/chant/op/5517.gabc",
+"data/chant/op/5521.gabc",
+"data/chant/op/5528.gabc",
+"data/chant/op/5551.gabc",
+"data/chant/op/5555.gabc",
+"data/chant/op/5557.gabc",
+"data/chant/op/5580.gabc",
+"data/chant/op/5590.gabc",
+"data/chant/op/5596.gabc",
+"data/chant/op/5605.gabc",
+"data/chant/op/5615.gabc",
+"data/chant/op/5627.gabc",
+"data/chant/op/5636.gabc",
+"data/chant/op/5641.gabc",
+"data/chant/op/5646.gabc",
+"data/chant/op/5649.gabc",
+"data/chant/op/5652.gabc",
+"data/chant/op/5654.gabc",
+"data/chant/op/5664.gabc",
+"data/chant/op/5667.gabc",
+"data/chant/op/5672.gabc",
+"data/chant/op/5679.gabc",
+"data/chant/op/5689.gabc",
+"data/chant/op/5697.gabc",
+"data/chant/op/5699.gabc",
+"data/chant/op/5700.gabc",
+"data/chant/op/5704.gabc",
+"data/chant/op/5714.gabc",
+"data/chant/op/5720.gabc",
+"data/chant/op/5728.gabc",
+"data/chant/op/5753.gabc",
+"data/chant/op/5766.gabc",
+"data/chant/op/5783.gabc",
+"data/chant/op/5788.gabc",
+"data/chant/op/5813.gabc",
+"data/chant/op/5814.gabc",
+"data/chant/op/5830.gabc",
+"data/chant/op/5840.gabc",
+"data/chant/op/5849.gabc",
+"data/chant/op/5855.gabc",
+"data/chant/op/5860.gabc",
+"data/chant/op/5868.gabc",
+"data/chant/op/5881.gabc",
+"data/chant/op/5899.gabc",
+"data/chant/op/5900.gabc",
+"data/chant/op/5904.gabc",
+"data/chant/op/5917.gabc",
+"data/chant/op/5950.gabc",
+"data/chant/op/5955.gabc",
+"data/chant/op/5957.gabc",
+"data/chant/op/5961.gabc",
+"data/chant/op/5972.gabc",
+"data/chant/op/5985.gabc",
+"data/chant/op/6002.gabc",
+"data/chant/op/6043.gabc",
+"data/chant/op/6060.gabc",
+"data/chant/op/6080.gabc",
+"data/chant/op/6092.gabc",
+"data/chant/op/6108.gabc",
+"data/chant/op/6117.gabc",
+"data/chant/op/6121.gabc",
+"data/chant/op/6122.gabc",
+"data/chant/op/6174.gabc",
+"data/chant/op/6176.gabc",
+"data/chant/op/6198.gabc",
+"data/chant/op/6205.gabc",
+"data/chant/op/6207.gabc",
+"data/chant/op/6218.gabc",
+"data/chant/op/6228.gabc",
+"data/chant/op/6231.gabc",
+"data/chant/op/6234.gabc",
+"data/chant/op/6269.gabc",
+"data/chant/op/6274.gabc",
+"data/chant/op/6277.gabc",
+"data/chant/op/6282.gabc",
+"data/chant/op/6305.gabc",
+"data/chant/op/6314.gabc",
+"data/chant/op/6316.gabc",
+"data/chant/op/6326.gabc",
+"data/chant/op/6330.gabc",
+"data/chant/op/6343.gabc",
+"data/chant/op/6355.gabc",
+"data/chant/op/6368.gabc",
+"data/chant/op/6374.gabc",
+"data/chant/op/6383.gabc",
+"data/chant/op/6431.gabc",
+"data/chant/op/6436.gabc",
+"data/chant/op/6439.gabc",
+"data/chant/op/6442.gabc",
+"data/chant/op/6444.gabc",
+"data/chant/op/6464.gabc",
+"data/chant/op/6473.gabc",
+"data/chant/op/6478.gabc",
+"data/chant/op/6483.gabc",
+"data/chant/op/6497.gabc",
+"data/chant/op/6513.gabc",
+"data/chant/op/6515.gabc",
+"data/chant/op/6522.gabc",
+"data/chant/op/6544.gabc",
+"data/chant/op/6550.gabc",
+"data/chant/op/6579.gabc",
+"data/chant/op/6580.gabc",
+"data/chant/op/6586.gabc",
+"data/chant/op/6590.gabc",
+"data/chant/op/6600.gabc",
+"data/chant/op/6630.gabc",
+"data/chant/op/6638.gabc",
+"data/chant/op/6639.gabc",
+"data/chant/op/6657.gabc",
+"data/chant/op/6676.gabc",
+"data/chant/op/6680.gabc",
+"data/chant/op/6701.gabc",
+"data/chant/op/6709.gabc",
+"data/chant/op/6748.gabc",
+"data/chant/op/6754.gabc",
+"data/chant/op/6771.gabc",
+"data/chant/op/6783.gabc",
+"data/chant/op/6784.gabc",
+"data/chant/op/6800.gabc",
+"data/chant/op/6803.gabc",
+"data/chant/op/6815.gabc",
+"data/chant/op/6828.gabc",
+"data/chant/op/6850.gabc",
+"data/chant/op/6866.gabc",
+"data/chant/op/6867.gabc",
+"data/chant/op/6871.gabc",
+"data/chant/op/6880.gabc",
+"data/chant/op/6910.gabc",
+"data/chant/op/6942.gabc",
+"data/chant/op/6955.gabc",
+"data/chant/op/6973.gabc",
+"data/chant/op/6981.gabc",
+"data/chant/op/6989.gabc",
+"data/chant/op/6996.gabc",
+"data/chant/op/6997.gabc",
+"data/chant/op/7002.gabc",
+"data/chant/op/7040.gabc",
+"data/chant/op/7041.gabc",
+"data/chant/op/7072.gabc",
+"data/chant/op/7073.gabc",
+"data/chant/op/7080.gabc",
+"data/chant/op/7089.gabc",
+"data/chant/op/7095.gabc",
+"data/chant/op/7098.gabc",
+"data/chant/op/7105.gabc",
+"data/chant/op/7106.gabc",
+"data/chant/op/7113.gabc",
+"data/chant/op/7121.gabc",
+"data/chant/op/7122.gabc",
+"data/chant/op/7173.gabc",
+"data/chant/op/7178.gabc",
+"data/chant/op/7187.gabc",
+"data/chant/op/7192.gabc",
+"data/chant/op/7205.gabc",
+"data/chant/op/7211.gabc",
+"data/chant/op/7218.gabc",
+"data/chant/op/7223.gabc",
+"data/chant/op/8043.gabc",
+"data/chant/op/9901.gabc",
+"data/chant/op/9917.gabc",
+"data/chant/op/9925.gabc",
+"data/chant/op/9928.gabc",
+"data/chant/op/9934.gabc",
+"data/chant/op/9949.gabc",
+"data/chant/op/9960.gabc",
+"data/chant/op/9961.gabc",
+"data/chant/op/9995.gabc",
+"data/chant/op/9997.gabc",
+"data/chant/op/9998.gabc",
+"data/chant/op/AP39-apparuisti.gabc",
+"data/chant/op/AP39-familia.gabc",
+"data/chant/op/AP39-natus.gabc",
+"data/chant/op/AP39-passus.gabc",
+"data/chant/op/AP39-primatum.gabc",
+"data/chant/op/AP39-salvati.gabc",
+"data/chant/op/AP39-sanguine.gabc",
+"data/chant/op/AP39-scandis.gabc",
+"data/chant/op/AP39-surrexisti.gabc",
+"data/chant/op/C49-inpace.gabc",
+"gabc/4214.gabc",
+"gabc/4215.gabc",
+"gabc/4283.gabc",
+"gabc/4294.gabc",
+"gabc/4295.gabc",
+"gabc/4299.gabc",
+"gabc/4695.gabc",
+"gabc/4728.gabc",
+"gabc/4810.gabc",
+"gabc/4856.gabc",
+"gabc/4860.gabc",
+"gabc/4864.gabc",
+"gabc/4870.gabc",
+"gabc/4872.gabc",
+"gabc/4899.gabc",
+"gabc/4930.gabc",
+"gabc/4934.gabc",
+"gabc/4939.gabc",
+"gabc/4952.gabc",
+"gabc/4966.gabc",
+"gabc/5045.gabc",
+"gabc/5062.gabc",
+"gabc/5126.gabc",
+"gabc/5170.gabc",
+"gabc/5178.gabc",
+"gabc/5182.gabc",
+"gabc/5206.gabc",
+"gabc/5273.gabc",
+"gabc/5304.gabc",
+"gabc/5326.gabc",
+"gabc/5330.gabc",
+"gabc/5367.gabc",
+"gabc/5369.gabc",
+"gabc/5407.gabc",
+"gabc/5409.gabc",
+"gabc/5417.gabc",
+"gabc/5437.gabc",
+"gabc/5473.gabc",
+"gabc/5489.gabc",
+"gabc/5503.gabc",
+"gabc/5669.gabc",
+"gabc/5675.gabc",
+"gabc/5706.gabc",
+"gabc/5733.gabc",
+"gabc/5797.gabc",
+"gabc/5837.gabc",
+"gabc/5848.gabc",
+"gabc/5854.gabc",
+"gabc/5870.gabc",
+"gabc/5872.gabc",
+"gabc/5885.gabc",
+"gabc/5938.gabc",
+"gabc/5947.gabc",
+"gabc/6139.gabc",
+"gabc/6143.gabc",
+"gabc/6146.gabc",
+"gabc/6191.gabc",
+"gabc/6196.gabc",
+"gabc/6214.gabc",
+"gabc/6221.gabc",
+"gabc/6260.gabc",
+"gabc/6323.gabc",
+"gabc/6411.gabc",
+"gabc/6433.gabc",
+"gabc/6488.gabc",
+"gabc/6528.gabc",
+"gabc/6541.gabc",
+"gabc/6549.gabc",
+"gabc/6575.gabc",
+"gabc/6582.gabc",
+"gabc/6664.gabc",
+"gabc/6726.gabc",
+"gabc/6834.gabc",
+"gabc/6887.gabc",
+"gabc/6899.gabc",
+"gabc/6924.gabc",
+"gabc/6943.gabc",
+"gabc/6982.gabc",
+"gabc/7022.gabc",
+"gabc/7050.gabc",
+"gabc/7085.gabc",
+"gabc/7103.gabc",
+"gabc/7138.gabc",
+"gabc/7170.gabc",
+"gabc/7212.gabc",
+"gabc/7213.gabc",
+"gabc/7217.gabc",
+"gabc/7228.gabc",
+"gabc/7245.gabc",
+"gabc/7300.gabc",
+"gabc/7302.gabc",
+"gabc/7307.gabc",
+"gabc/7310.gabc",
+"gabc/7315.gabc",
+"gabc/7317.gabc",
+"gabc/7343.gabc",
+"gabc/7348.gabc",
+"gabc/7550.gabc",
+"gabc/7550s.gabc",
+"gabc/7858.gabc",
+"gabc/7870.gabc",
+"gabc/7980.gabc",
+"gabc/9648.gabc",
+"gabc/9651.gabc",
+"gabc/9652.gabc",
+"gabc/9854.gabc",
+"gabc/9882.gabc",
+"gabc/op-abl-a08.gabc",
+"gabc/op-abl-a12.gabc",
+"gabc/op-abl-a13.gabc",
+"gabc/op-g28-ky-II-agnus.gabc",
+"gabc/op-g28-ky-II-gloria.gabc",
+"gabc/op-g28-ky-III-agnus.gabc",
+"gabc/op-g28-ky-IV-ite.gabc",
+"gabc/op-g28-ky-V-agnus.gabc",
+"gabc/op-g28-ky-V-gloria.gabc",
+"gabc/op-g50-timete-in.gabc",
+"gabc/op-proc-olumen.gabc",
+"gabc/op-ten-h-u05.gabc"
+],
+"odd chars in text": [
+[
+"data/chant/op/10538.gabc",
+[
+"ta solémnia \\greheightsta"
+]
+],
+[
+"data/chant/op/11342.gabc",
+[
+"um  e-jus,  \\grecross Et ",
+"  Gloria.   \\grecross  Et"
+]
+],
+[
+"data/chant/op/11358.gabc",
+[
+"grediémini, \\grecross Et ",
+"Sancto.   – \\grecross Et "
+]
+],
+[
+"data/chant/op/15296.gabc",
+[
+"aría  máris \\grealtcross ",
+"tui Sáncto. \\grealtcross "
+]
+],
+[
+"data/chant/op/15298.gabc",
+[
+"in æternum, \\grealtcross ",
+"ben. Glória \\grealtcross "
+]
+],
+[
+"data/chant/op/15745.gabc",
+[
+"ngélicus.   2. Consérvans",
+"reúntium.   3. Mundum cal"
+]
+],
+[
+"data/chant/op/16393.gabc",
+[
+"consídera;  \\grecross Et ",
+"ro.  Glória \\grecross Et "
+]
+],
+[
+"data/chant/op/18464.gabc",
+[
+"lam regiam, \\grecross Per",
+".  Gloria.  \\grecross Per"
+]
+],
+[
+"data/chant/op/18465.gabc",
+[
+"ti  rui-næ. \\grecross Ant",
+"d.  Gloria. \\grecross Ant"
+]
+],
+[
+"data/chant/op/18466.gabc",
+[
+",  quæ sunt \\grecross Jus",
+"m.  Gloria. \\grecross Jus"
+]
+],
+[
+"data/chant/op/18472.gabc",
+[
+"it coram te \\grecross Omn",
+"Ut  Gloria. \\grecross Omn"
+]
+],
+[
+"data/chant/op/18477.gabc",
+[
+"Toto factus \\grecross In ",
+"tui sancto. \\grecross In."
+]
+],
+[
+"data/chant/op/18778.gabc",
+[
+"Tu, Dómine, \\greheightsta"
+]
+],
+[
+"data/chant/op/18789.gabc",
+[
+"unt loquélæ \\greheightsta"
+]
+],
+[
+"data/chant/op/4696.gabc",
+[
+"æli cúriam. 2. Prædicatór",
+" c'aelicus. 3. Carnis lib"
+]
+],
+[
+"data/chant/op/4771.gabc",
+[
+" vestígiis. 2. Spoliátis ",
+"ro míseris. 3. Assúmptus "
+]
+],
+[
+"data/chant/op/4779.gabc",
+[
+" custódiam. 2. Procul rec",
+"ur córpora. 3. Maria, mat"
+]
+],
+[
+"data/chant/op/4823.gabc",
+[
+"ens ómnium. 2. Te adoránd",
+"mus líberi. 3. Sit Deo Pa"
+]
+],
+[
+"data/chant/op/4913.gabc",
+[
+"órdia. Str. 2. Hac vidit ",
+" aut.  Str. 4. Matérna ob"
+]
+],
+[
+"data/chant/op/4937.gabc",
+[
+"artus Deum. 2. Non ex vir",
+"is flóruit. 3. Alvus tumé"
+]
+],
+[
+"data/chant/op/4943.gabc",
+[
+"d Hésperum. 2. Hæc a paré",
+"e déxteram. 3. Miris modi"
+]
+],
+[
+"data/chant/op/5015.gabc",
+[
+"us óptimum. 2. Hi sunt qu",
+" c'aelitus. 3. Hi pro te "
+]
+],
+[
+"data/chant/op/5016.gabc",
+[
+"eis véniam. 2. Jánitor cæ",
+" póssident. 3. Olívæ binæ"
+]
+],
+[
+"data/chant/op/5042.gabc",
+[
+"cipe votum. 2. Hæc tua Vi",
+"ore sæclum. 3. Unde nec m"
+]
+],
+[
+"data/chant/op/5054.gabc",
+[
+" pláusibus. 2. Periclitán",
+"expóscitur. 3. Recépta cl"
+]
+],
+[
+"data/chant/op/5061.gabc",
+[
+"i et senes. 2. Quem dura ",
+"e lácrimas. 3. Humáno gén"
+]
+],
+[
+"data/chant/op/5145.gabc",
+[
+"us vócibus. 2. Collaudámu",
+"em Zábulum. 3. Quo custód"
+]
+],
+[
+"data/chant/op/5168.gabc",
+[
+"s Valéntia. 2. Immo paren",
+" cleméntia. 3. Hæc, Ludov"
+]
+],
+[
+"data/chant/op/5218.gabc",
+[
+"ndere cæli. 2. Qui pius, ",
+"oris artus. 3. Ob sacrum "
+]
+],
+[
+"data/chant/op/5296.gabc",
+[
+", pángimus. 2. Ave redúnd",
+"ta, Fílium. 3. Ave dolens"
+]
+],
+[
+"data/chant/op/5310.gabc",
+[
+"lis rádium. 2. Thomas in ",
+" sapiéntiæ. 3. De cujus f"
+]
+],
+[
+"data/chant/op/5363.gabc",
+[
+"s méntibus. 2. Dux et Pat",
+"postólicus. 3. Patrem sec"
+]
+],
+[
+"data/chant/op/5364.gabc",
+[
+"a Domínica. 2. Corónat Re",
+"ert glóriæ. 3. De spináru"
+]
+],
+[
+"data/chant/op/5373.gabc",
+[
+"t ínclytus. 2. Puer in fi",
+"tis régula. 3. Carnem aff"
+]
+],
+[
+"data/chant/op/5432.gabc",
+[
+"princípium. 2. Te cælórum",
+"r s'aecula. 3. {\\it Genuf"
+]
+],
+[
+"data/chant/op/5494.gabc",
+[
+"to cáritas. 2. María, div",
+"ans óscula. 3. Tuque ex v"
+]
+],
+[
+"data/chant/op/5501.gabc",
+[
+"te gérimus. 2. Sit Trinit"
+]
+],
+[
+"data/chant/op/5548.gabc",
+[
+"omnípotens. 2. Is téneris",
+"o súbdidit. 3. Prædicatór"
+]
+],
+[
+"data/chant/op/5774.gabc",
+[
+"hus grátiæ. 2. Scandens t",
+" humánitus: 3. Ut trina r"
+]
+],
+[
+"data/chant/op/5793-asc.gabc",
+[
+"e témporum: 2. Quæ te vic",
+"e tólleres? 3. Inférni cl"
+]
+],
+[
+"data/chant/op/5793-pent.gabc",
+[
+"e témporum: 2. Quæ te vic",
+"e tólleres? 3. Inférni cl"
+]
+],
+[
+"data/chant/op/5793-res.gabc",
+[
+"e témporum: 2. Quæ te vic",
+"e tólleres? 3. Inférni cl"
+]
+],
+[
+"data/chant/op/5793.gabc",
+[
+"e témporum: 2. Quæ te vic",
+"e tólleres? 3. Inférni cl"
+]
+],
+[
+"data/chant/op/5824.gabc",
+[
+"ibus adsis. 2. Hac die sa",
+"ine gestit. 3. Inter hos "
+]
+],
+[
+"data/chant/op/5968.gabc",
+[
+"e Tonántem. 2. Alme Vincé",
+"ipe laudes. 3. Rite mox a"
+]
+],
+[
+"data/chant/op/6018.gabc",
+[
+"as núptias. 2. Regális ha",
+"nam Númine. 3. Oráre doct"
+]
+],
+[
+"data/chant/op/6026.gabc",
+[
+"tor ómnium. 2. Plaudat fr",
+"m láudibus. 3. Demptum so"
+]
+],
+[
+"data/chant/op/6127.gabc",
+[
+" triúmphum. 2. Ipsa se pr",
+"rædicatóre. 3. O specus f"
+]
+],
+[
+"data/chant/op/6136.gabc",
+[
+"em grátiam. 2. María soro",
+"itæ límina. 3. Post fluxæ"
+]
+],
+[
+"data/chant/op/6140.gabc",
+[
+"tástrophen. 2. Spectátrix",
+"itus dabat. 3. Pendens an"
+]
+],
+[
+"data/chant/op/6223.gabc",
+[
+"pr'aesulum. 2. Amatórem p",
+" dísserens. 3. Quæ obscúr"
+]
+],
+[
+"data/chant/op/6344.gabc",
+[
+"is, áperis. 2. Sit Trinit"
+]
+],
+[
+"data/chant/op/6384.gabc",
+[
+"is áffatim. 2. Quam sæpe,",
+"t sénsibus! 3. Leváre cur"
+]
+],
+[
+"data/chant/op/6387.gabc",
+[
+"iéi gáudia. 2. Hic Michae",
+"sit ímpium. 3. Ecclésiæ p"
+]
+],
+[
+"data/chant/op/6427.gabc",
+[
+"s oríginem: 2. Qui mane j",
+"m flétibus. 3. Ne mens gr"
+]
+],
+[
+"data/chant/op/6429.gabc",
+[
+"oris artus. 2. Ob sacrum "
+]
+],
+[
+"data/chant/op/6441.gabc",
+[
+"t cæléstia. 2. Ibant Magi",
+"tur múnere. 3. Lavácra pu"
+]
+],
+[
+"data/chant/op/6458.gabc",
+[
+" súpplicum. 2. Vos Patria",
+"i Mártyres. 3. Vos juncta"
+]
+],
+[
+"data/chant/op/6475.gabc",
+[
+"ce míseris. 2. Cætus omne",
+"tur véniam. 3. Baptísta C"
+]
+],
+[
+"data/chant/op/6485.gabc",
+[
+" præséntia. 2. Nil cánitu",
+"Dei Fílius. 3. Jesu, spes"
+]
+],
+[
+"data/chant/op/6520.gabc",
+[
+"r árbitrum. 2. Scelésta t",
+"um dícimus: 3. O Christe,"
+]
+],
+[
+"data/chant/op/6531.gabc",
+[
+"ra salútis. 2. Quidquid e",
+"en in illo. 3. Sparsa sum"
+]
+],
+[
+"data/chant/op/6587.gabc",
+[
+"fer Olýmpo. 2. Si satis d",
+"tima Virgo. 3. Quis fuit "
+]
+],
+[
+"data/chant/op/6591.gabc",
+[
+"s pr'aemia. 2. Fulta fide",
+" gentílium. 3. Victi Chri"
+]
+],
+[
+"data/chant/op/6678.gabc",
+[
+"s Vírginum. 2. Spreto nov",
+"re súbigit. 3. Virtúte ma"
+]
+],
+[
+"data/chant/op/6713.gabc",
+[
+" sánguinem. 2. Sed te man",
+"a cóncides. 3. O caritáti"
+]
+],
+[
+"data/chant/op/6764.gabc",
+[
+"te Joánnes. 2. Núntius ce",
+"ine promit. 3. Ille, prom"
+]
+],
+[
+"data/chant/op/6810.gabc",
+[
+"us in orbe. 2. Digna Gusm",
+"te loquélæ. 3. Rite, doct"
+]
+],
+[
+"data/chant/op/6856.gabc",
+[
+"discípulos. 2. Ignis vibr",
+"te férvidi. 3. Linguis lo"
+]
+],
+[
+"data/chant/op/6894.gabc",
+[
+" 1. Originále "
+]
+],
+[
+"data/chant/op/6903.gabc",
+[
+"nis glóriæ. 2. Illústre q",
+"lo et chao. 3. Hic ille r"
+]
+],
+[
+"data/chant/op/6927.gabc",
+[
+"r'aedicans. 2. Precámur s",
+"tem tríbue. 3. Ne gravis "
+]
+],
+[
+"data/chant/op/7032.gabc",
+[
+"m Vírginem. 2. Virgo prop",
+"um núntiat. 3. Verbum, qu"
+]
+],
+[
+"data/chant/op/7077.gabc",
+[
+"t hóstibus. 2. Nam quod c",
+"us ádvocat. 3. Huc custos"
+]
+],
+[
+"data/chant/op/7083.gabc",
+[
+"áta cómite: 2. Nova vénie",
+" puríssimo: 3. Portæ nite"
+]
+],
+[
+"data/chant/op/9934.gabc",
+[
+" súpplicum. 2. Qui cóndol",
+"s remédium. 3. Vergénte m"
+]
+],
+[
+"data/chant/op/9945.gabc",
+[
+"dragenário. 2. Scrutátor ",
+"is grátiam. 3. Multum qui"
+]
+],
+[
+"data/chant/op/9946.gabc",
+[
+"patíbulo.   2. Quo vulner",
+"sánguine.   3. Impléta su"
+]
+],
+[
+"data/chant/op/9947.gabc",
+[
+"s príncipi. 2. Cujus corp",
+"ívimus Deo. 3. Protécti P"
+]
+],
+[
+"data/chant/op/9973.gabc",
+[
+"n córdibus. 2. Te mane la",
+"t s'aecula. 3. Deo Patri "
+]
+],
+[
+"data/chant/op/C49-telucis-adv.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-alb.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-ang.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-bvma.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. María, Mat"
+]
+],
+[
+"data/chant/op/C49-telucis-bvmb.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. María, Mat"
+]
+],
+[
+"data/chant/op/C49-telucis-cc.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-ck.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-crc.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-d.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-dom.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-domtr.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-epi.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-fer.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-fra.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-hf.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Jesu, tuis"
+]
+],
+[
+"data/chant/op/C49-telucis-hn.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-hn2.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-i.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-mdol.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Pii Maríæ "
+]
+],
+[
+"data/chant/op/C49-telucis-mm.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-nat.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-os.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-pb.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-ros.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. María, Mat"
+]
+],
+[
+"data/chant/op/C49-telucis-sab.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-scj.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Glória tib"
+]
+],
+[
+"data/chant/op/C49-telucis-sd.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-spd.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-td.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-tdii.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-ter.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-tom.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-tri.gabc",
+[
+"custódiam.  2. Procul rec",
+"r córpora.  3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/C49-telucis-viii.gabc",
+[
+" custódiam. 2. Procul rec",
+"ur córpora. 3. Præsta, Pa"
+]
+],
+[
+"data/chant/op/Na1b.gabc",
+[
+" témporis:  2. Illúmina n",
+"m lúbrica.  3. Judéxque c"
+]
+],
+[
+"data/chant/op/Nn11b.gabc",
+[
+"er hymnos.  2. Ut pio Reg",
+"ere vitam.  3. Præstet ho"
+]
+],
+[
+"data/chant/op/Ta1-234.gabc",
+[
+" cæléstia.  2. Ibant magi",
+"ur múnere.  3. Lavácra pu"
+]
+],
+[
+"data/chant/op/Ta1-644.gabc",
+[
+"i gáudium;  2. Inter rubé",
+"m vúlneri;  3. Turris dra"
+]
+],
+[
+"data/chant/op/Ta1-703.gabc",
+[
+" 1. Iesu, rex ",
+"derábilis;  2. Quando cor"
+]
+],
+[
+"data/chant/op/Ta1-752.gabc",
+[
+" 1. O gloriósa"
+]
+],
+[
+"data/chant/op/Ta1-960.gabc",
+[
+" 1. Iesu, coró"
+]
+],
+[
+"data/chant/op/Ta2a-594.gabc",
+[
+"bis.  Iesu. = Per quem sa"
+]
+],
+[
+"data/chant/op/Ta2a-771.gabc",
+[
+" 1. Cælitum, I",
+"ipe laudes. 2. Te, satum "
+]
+],
+[
+"data/chant/op/Ta2b-42.gabc",
+[
+" 1. Auróra luc",
+"us úlulat,  2. Cum rex il"
+]
+],
+[
+"data/chant/op/Ta2b-569.gabc",
+[
+" 1. Láudibus, ",
+" refúlges.  2. Prǽmium sa"
+]
+],
+[
+"gabc/5670.gabc",
+[
+"c  dies,  pp197. V/. Dica"
+]
+],
+[
+"gabc/5877.gabc",
+[
+" Amen.  Die 15 Septembris"
+]
+],
+[
+"gabc/6051.gabc",
+[
+"c  dies,  pp197. V/. Bene"
+]
+],
+[
+"gabc/6124.gabc",
+[
+"c  dies,  pp197. V/. Déxt"
+]
+],
+[
+"gabc/6450.gabc",
+[
+"c  dies,  pp197. V/. Lápi"
+]
+],
+[
+"gabc/7293.gabc",
+[
+"mínibus  bon\\ae voluntáti",
+"Deus,  Rex c\\aeléstis,  D"
+]
+],
+[
+"gabc/7295.gabc",
+[
+"Pleni sunt c\\aeli et terr"
+]
+],
+[
+"gabc/7299.gabc",
+[
+"  K\\'yrie, eléis",
+"on. \\emph{iij.} C"
+]
+],
+[
+"gabc/7300.gabc",
+[
+"mínibus  bon\\ae voluntáti",
+" Deus  Rex c\\aeléstis,  D"
+]
+],
+[
+"gabc/7301.gabc",
+[
+"Pleni sunt c\\aeli  et ter"
+]
+],
+[
+"gabc/7304.gabc",
+[
+"  K\\'yrie,   elé",
+"ison.  \\emph{iij.}  "
+]
+],
+[
+"gabc/7306.gabc",
+[
+"Pleni sunt c\\aeli et terr"
+]
+],
+[
+"gabc/7309.gabc",
+[
+"  K\\'yrie,  eléi",
+"son. \\emph{iij}.  "
+]
+],
+[
+"gabc/7311.gabc",
+[
+"célsis Deo. \\emph{vel} Gl",
+"mínibus  bon\\ae voluntáti"
+]
+],
+[
+"gabc/7312.gabc",
+[
+"Pleni sunt c\\aeli et terr"
+]
+],
+[
+"gabc/7314.gabc",
+[
+"  K\\'yrie,  eléi",
+"son.  K\\'yrie,  eléi"
+]
+],
+[
+"gabc/7319.gabc",
+[
+"  K\\'yrie,  eléi",
+"son. \\emph{iij.}  "
+]
+],
+[
+"gabc/7320.gabc",
+[
+"mínibus  bon\\ae voluntáti",
+" Deus  Rex c\\aeléstis,  D"
+]
+],
+[
+"gabc/7322.gabc",
+[
+"Pleni sunt c\\aeli et terr"
+]
+],
+[
+"gabc/7324.gabc",
+[
+"  K\\'yrie, el\\'e",
+"ison. \\emph{iij}. C"
+]
+],
+[
+"gabc/7325.gabc",
+[
+"s, Sanctus D\\'ominus Deus",
+" S\\'abaoth. Ple"
+]
+],
+[
+"gabc/7326.gabc",
+[
+" tollis pecc\\'ata mundi, ",
+" miser\\'ere nobis. "
+]
+],
+[
+"gabc/7342.gabc",
+[
+"Per ómnia s{\\'\\ae}cula s{",
+"\\ae}culórum. "
+]
+],
+[
+"gabc/7343.gabc",
+[
+"Per ómnia s{\\'\\ae}cula s{",
+"\\ae}culórum. "
+]
+],
+[
+"gabc/7347.gabc",
+[
+"er,  et in s\\'\\aecula s\\a",
+"almis, loco \\textbf{\\emph"
+]
+],
+[
+"gabc/7348.gabc",
+[
+"ltémus, et l\\aetémur in e",
+"er,  et in s\\'\\aecula s\\a"
+]
+],
+[
+"gabc/7542.gabc",
+[
+"  Vir erat \\greheightsta"
+]
+],
+[
+"gabc/9852.gabc",
+[
+" dies,  pag.197 V/. Dicat"
+]
+],
+[
+"gabc/op-g28-ky-VI-kyrie.gabc",
+[
+",  eléison. \\emph{iij.} C",
+",  eléison. \\emph{iij.} K"
+]
+],
+[
+"gabc/op-g28-ky-VIII-agnus.gabc",
+[
+"rére nobis. \\emph{ij.} Ag"
+]
+],
+[
+"gabc/op-g28-ky-VIII-kyrie.gabc",
+[
+",  eléison. \\emph{iij.} C",
+"e, eléison. \\emph{iij.} K"
+]
+],
+[
+"gabc/op-g28-requiem-agnus.gabc",
+[
+" tollis pecc\\'ata mundi, ",
+"dona eis r\\'equiem. \\em"
+]
+],
+[
+"gabc/op-g28-requiem-sanctus.gabc",
+[
+", Sanctus, D\\'ominus Deus",
+" S\\'abaoth. Ple"
+]
+],
+[
+"gabc/op-hy-adoro-te.gabc",
+[
+"m déficit.  2. Visus, tac",
+"is vérius.  3. In cruce l"
+]
+],
+[
+"gabc/op-hy-sacris-solemniis.gabc",
+[
+" et ópera.  2. Noctis rec",
+" pátribus.  3. Post agnum"
+]
+],
+[
+"gabc/op-hy-verbum-supernum.gabc",
+[
+" vésperam.  2. In mortem ",
+"iscípulis.  3. Quibus sub"
+]
+],
+[
+"gabc/op-hyf-o4718.gabc",
+[
+"s péctori.  2. Os, lingua",
+" próximos.  3. Præsta, Pa"
+]
+],
+[
+"gabc/op-hyf-o4739.gabc",
+[
+" magnália.  2. Ex omni ge",
+"ur ómnium.  3. Judǽa tunc"
+]
+],
+[
+"gabc/op-hyf-o4753.gabc",
+[
+"términans.  2. Largíre cl",
+"et glória.  3. Præsta, Pa"
+]
+],
+[
+"gabc/op-hyf-o4866.gabc",
+[
+"t Terésiæ.  2. Sponsíque ",
+"am glóriæ.  3. Te, Sponse"
+]
+],
+[
+"gabc/op-hyf-o4869.gabc",
+[
+"océntibus.  2. Linguam re",
+"s háuriat.  3. Sint pura "
+]
+],
+[
+"gabc/op-hyf-o4881.gabc",
+[
+"it órbita.  2. Quod lingu",
+" ápprobat.  3. Hunc post "
+]
+],
+[
+"gabc/op-hyf-o4913.gabc",
+[
+" primórdia. 2. Sol, qui p",
+"t sánctius. 3. Ad hanc fr"
+]
+],
+[
+"gabc/op-hyf-o4935.gabc",
+[
+"ipoténtem.  2. Ut Deus no",
+"a polórum.  3. Præstet ho"
+]
+],
+[
+"gabc/op-hyf-o4973.gabc",
+[
+" méntibus.  2. Terróre vi",
+"póssident.  3. Tradúntur "
+]
+],
+[
+"gabc/op-hyf-o4974.gabc",
+[
+"ns gáudia.  2. Hinc te pr",
+"na grátia.  3. Ut cum rep"
+]
+],
+[
+"gabc/op-hyf-o4995.gabc",
+[
+"udia vitæ.  2. O nimis fe",
+"re seréno.  3. Hinc stygi"
+]
+],
+[
+"gabc/op-hyf-o4997.gabc",
+[
+"æléstibus.  2. Tui precát",
+"ns tǽdium.  3. Solúta sun"
+]
+],
+[
+"gabc/op-hyf-o5069.gabc",
+[
+"it límina.  2. Visus sati",
+"næ glóriæ.  3. Quem jam s"
+]
+],
+[
+"gabc/op-hyf-o5254.gabc",
+[
+"revólvere.  2. Nobis salú",
+"s crímina.  3. Sit quinqu"
+]
+],
+[
+"gabc/op-hyf-o5305.gabc",
+[
+" solémnia.  2. Vos sæcli ",
+"súpplicum.  3. Qui cælum "
+]
+],
+[
+"gabc/op-hyf-o5368.gabc",
+[
+"scit dies.  2. Sic Ludoví",
+" tigrídes.  3. Bis ob fid"
+]
+],
+[
+"gabc/op-hyf-o5379.gabc",
+[
+" pérmanet.  2. Omnis illa",
+" prǽdicat.  3. Hoc in tem"
+]
+],
+[
+"gabc/op-hyf-o5550.gabc",
+[
+" pláudite.  2. Non Ille r",
+"xit ómnia.  3. O ter beát"
+]
+],
+[
+"gabc/op-hyf-o5656.gabc",
+[
+"s pángere.  2. Hanc ergo ",
+" ínclítam.  3. Hanc prima"
+]
+],
+[
+"gabc/op-hyf-o5657.gabc",
+[
+"ime vatum!  2. Serta ter ",
+"us ornant.  3. Nunc poten"
+]
+],
+[
+"gabc/op-hyf-o5711.gabc",
+[
+"ms áccipe.  2. Qui pergis",
+"ns prǽmia.  3. Quocúmque "
+]
+],
+[
+"gabc/op-hyf-o5729.gabc",
+[
+"dulcédine.  2. Quam felix",
+"m súperat.  3. Splendor p"
+]
+],
+[
+"gabc/op-hyf-o5794.gabc",
+[
+" génerans.  2. De cælo ce",
+" lárgiens.  3. Hoc te, Re"
+]
+],
+[
+"gabc/op-hyf-o5798.gabc",
+[
+"ovidéntia:  2. Adésto sup",
+" méntibus.  3. Tuúsque no"
+]
+],
+[
+"gabc/op-hyf-o5919.gabc",
+[
+"e Vírgini.  2. Almo cum t",
+"rum docet.  3. Tu natum D"
+]
+],
+[
+"gabc/op-hyf-o5975.gabc",
+[
+"érti vias.  2. Qui factus",
+"es lúmine.  3. Greges min"
+]
+],
+[
+"gabc/op-hyf-o6008.gabc",
+[
+"s stípite.  2. Hic acétum",
+"r flúmine!  3. Crux fidél"
+]
+],
+[
+"gabc/op-hyf-o6262.gabc",
+[
+"us láurea.  2. Hunc vita ",
+"prædicant.  3. Ventis et "
+]
+],
+[
+"gabc/op-hyf-o6284.gabc",
+[
+"o gérmine.  2. Vos Trinit",
+" favóniis.  3. Vos Angeló"
+]
+],
+[
+"gabc/op-hyf-o6313.gabc",
+[
+"rcomiénsi.  2. Astra cons",
+"s in ævum.  3. Plaudit et"
+]
+],
+[
+"gabc/op-hyf-o6595.gabc",
+[
+"ssa úbere.  2. Hic simple",
+"n frágili,  3. Vili conté"
+]
+],
+[
+"gabc/op-hyf-o6616.gabc",
+[
+" prómicat.  2. Mens jam r",
+"ne nóxium.  3. E sursum A"
+]
+],
+[
+"gabc/op-hyf-o6696.gabc",
+[
+" Domínico.  2. Vergénte m",
+" míttitur.  3. Doctrínam "
+]
+],
+[
+"gabc/op-hyf-o6724.gabc",
+[
+"a Vírgine.  2. Beátus auc",
+" cóndidit.  3. Castæ Paré"
+]
+],
+[
+"gabc/op-hyf-o6826.gabc",
+[
+"intérmina!  2. Tu cáritas",
+"s pérpeti.  3. Fides, cor"
+]
+],
+[
+"gabc/op-hyf-o6830.gabc",
+[
+"Sánguinis.  2. Nitóre ste",
+"dulcédine.  3. Per vos pa"
+]
+],
+[
+"gabc/op-hyf-o7033.gabc",
+[
+" merídiem:  2. Exstíngue ",
+"m córdium.  3. Præsta, Pa"
+]
+],
+[
+"gabc/op-hyf-o7117.gabc",
+[
+"ere cælum.  2. Angelum pa",
+"ra cuncta.  3. Angelus fo"
+]
+],
+[
+"gabc/op-hyf-o7147.gabc",
+[
+" víctimas.  2. Glória tib"
+]
+],
+[
+"gabc/op-hyf-o7169.gabc",
+[
+"r cǽlicum.  2. Qui te gus",
+" díligunt.  3. O Jesu mi "
+]
+],
+[
+"gabc/op-hyf-o7226.gabc",
+[
+" précibus.  2. Beáta quoq",
+"a péllite.  3. Vates ætér"
+]
+],
+[
+"gabc/op-hyf-o7240.gabc",
+[
+"i péctora.  2. Qui díceri",
+"is únctio.  3. Tu septifó"
+]
+],
+[
+"gabc/op-hyf-o9947.gabc",
+[
+"s príncipi. 2. Cujus corp",
+"ívimus Deo. 3. Protécti P"
+]
+],
+[
+"gabc/op-hyf-oTa1-752.gabc",
+[
+"áto úbere.  2. Quod Heva ",
+" facta es.  3. Tu Regis a"
+]
+],
+[
+"gabc/op-hyf-oTa1-851.gabc",
+[
+" críminis.  2. Hic nempe ",
+" cæléstia.  3. Pœnas cucú"
+]
+],
+[
+"gabc/op-hyf-oTa1-960.gabc",
+[
+"e prǽmium.  2. Da supplic",
+"m vínculi.  3. Anni recúr"
+]
+],
+[
+"gabc/op-hyf-op-pange-iii.gabc",
+[
+"t géntium.  2. Nobis datu",
+"it órdine.  3. In suprémæ"
+]
+],
+[
+"gabc/op-hyf-op-pange-v.gabc",
+[
+"t géntium.  2. Nobis datu",
+"it órdine.  3. In suprémæ"
+]
+],
+[
+"gabc/op-hyf-op-pange-vi.gabc",
+[
+"t géntium.  2. Nobis datu",
+"it órdine.  3. In suprémæ"
+]
+],
+[
+"gabc/op-hyf-op-tantum-iii.gabc",
+[
+" deféctui.  2. Genitóri, "
+]
+],
+[
+"gabc/op-hyf-pange-passio.gabc",
+[
+"s vícerit.  2. De parénti",
+" sólveret.  3. Hoc opus n"
+]
+],
+[
+"gabc/op-pange-iii.gabc",
+[
+"t géntium.  2. Nobis datu",
+"it órdine.  3. In suprémæ"
+]
+],
+[
+"gabc/op-pange-v.gabc",
+[
+"t géntium.  2. Nobis datu",
+"it órdine.  3. In suprémæ"
+]
+],
+[
+"gabc/op-pange-vi.gabc",
+[
+"t géntium.  2. Nobis datu",
+"it órdine.  3. In suprémæ"
+]
+],
+[
+"gabc/op-vexilla.gabc",
+[
+"patíbulo.   2. Quo vulner",
+"sánguine.   3. Impléta su"
+]
+],
+[
+"gabc/op59-ps147.gabc",
+[
+"uum, Sion.  2. Quóniam "
+]
+],
+[
+"gabc/op59-ps150-laudes.gabc",
+[
+"útis eius.  2. Laudáte eu"
+]
+],
+[
+"gabc/op59-ps22.gabc",
+[
+"ollocávit.  2. Super aqua"
+]
+],
+[
+"gabc/r/101.gabc",
+[
+"Llelúia. {*}~ij.     V/. "
+]
+],
+[
+"gabc/r/119.gabc",
+[
+"Llelúia. {*}~ij.         "
+]
+],
+[
+"gabc/r/127.gabc",
+[
+"Llelúia. {*}~ij.         "
+]
+],
+[
+"gabc/r/159.gabc",
+[
+"Llelúia. {*}~ij.   V/. Dé"
+]
+],
+[
+"gabc/r/199.gabc",
+[
+"Llelúia. {*}~ij.       V/"
+]
+],
+[
+"gabc/r/32.gabc",
+[
+"Llelúia. {*}~ij.     V/. "
+]
+],
+[
+"gabc/r/362.gabc",
+[
+"otens est.  ~~~T. P. Alle"
+]
+],
+[
+"gabc/r/405.gabc",
+[
+"Llelúia. {*}~ij.   V/. Re"
+]
+],
+[
+"gabc/r/429.gabc",
+[
+"Llelúia. {*}~ij.         "
+]
+],
+[
+"gabc/r/440.gabc",
+[
+"Llelúia. {*}~ij.     V/. "
+]
+],
+[
+"gabc/r/500.gabc",
+[
+"Llelúia. {*}~ij.     V/. "
+]
+],
+[
+"gabc/r/59.gabc",
+[
+"  VEni ~~~~~~~~~~* de Líb"
+]
+],
+[
+"gabc/r/633.gabc",
+[
+"Llelúia. {*}~ij.     V/. "
+]
+]
+],
+"no final double bar": [
+"data/chant/op/6993.gabc",
+"gabc/7310.gabc",
+"gabc/op-exsultet-3.gabc",
+"gabc/op-exsultet-4.gabc",
+"gabc/op-hw-quad6s-f4.gabc",
+"gabc/op-passio-en-jo-00.gabc",
+"gabc/op-passio-en-jo-01.gabc",
+"gabc/op-passio-en-jo-103.gabc",
+"gabc/op-passio-en-jo-108.gabc",
+"gabc/op-passio-en-jo-109.gabc",
+"gabc/op-passio-en-jo-110.gabc",
+"gabc/op-passio-en-jo-111.gabc",
+"gabc/op-passio-en-jo-112.gabc",
+"gabc/op-passio-en-jo-16.gabc",
+"gabc/op-passio-en-jo-21.gabc",
+"gabc/op-passio-en-jo-28.gabc",
+"gabc/op-passio-en-jo-35.gabc",
+"gabc/op-passio-en-jo-62.gabc",
+"gabc/op-passio-en-jo-91.gabc",
+"gabc/op-passio-en-jo-98.gabc",
+"gabc/op-passio-en-lc-00.gabc",
+"gabc/op-passio-en-lc-09.gabc",
+"gabc/op-passio-en-lc-104.gabc",
+"gabc/op-passio-en-lc-108.gabc",
+"gabc/op-passio-en-lc-109.gabc",
+"gabc/op-passio-en-lc-110.gabc",
+"gabc/op-passio-en-lc-53.gabc",
+"gabc/op-passio-en-lc-82.gabc",
+"gabc/op-passio-en-lc-85.gabc",
+"gabc/op-passio-en-mt-02.gabc",
+"gabc/op-passio-en-mt-03.gabc",
+"gabc/op-passio-en-mt-05.gabc",
+"gabc/op-passio-en-mt-06.gabc",
+"gabc/op-passio-en-mt-08.gabc",
+"gabc/op-passio-en-mt-11.gabc",
+"gabc/op-passio-en-mt-12.gabc",
+"gabc/op-passio-en-mt-13.gabc",
+"gabc/op-passio-en-mt-14.gabc",
+"gabc/op-passio-en-mt-15.gabc",
+"gabc/op-passio-en-mt-16.gabc",
+"gabc/op-passio-en-mt-17.gabc",
+"gabc/op-passio-en-mt-18.gabc",
+"gabc/op-passio-en-mt-19.gabc",
+"gabc/op-passio-jo-01.gabc",
+"gabc/op-passio-jo-02.gabc",
+"gabc/op-passio-jo-03.gabc",
+"gabc/op-passio-jo-04.gabc",
+"gabc/op-passio-jo-08.gabc",
+"gabc/op-passio-jo-12.gabc",
+"gabc/op-passio-jo-13.gabc",
+"gabc/op-passio-jo-14.gabc",
+"gabc/op-passio-jo-15.gabc",
+"gabc/op-passio-lc-01.gabc",
+"gabc/op-passio-lc-02.gabc",
+"gabc/op-passio-lc-03.gabc",
+"gabc/op-passio-lc-04.gabc",
+"gabc/op-passio-lc-05.gabc",
+"gabc/op-passio-lc-09.gabc",
+"gabc/op-passio-lc-10.gabc",
+"gabc/op-passio-lc-11.gabc",
+"gabc/op-passio-lc-12.gabc",
+"gabc/op-passio-lc-13.gabc",
+"gabc/op-passio-lc-16.gabc",
+"gabc/op-passio-lc-17.gabc",
+"gabc/op-passio-lc-18.gabc",
+"gabc/op-passio-lc-19.gabc",
+"gabc/op-passio-lc-20.gabc",
+"gabc/op-passio-lc-21.gabc",
+"gabc/op-passio-lc-23.gabc",
+"gabc/op-passio-lc-24.gabc",
+"gabc/op-passio-mc-01.gabc",
+"gabc/op-passio-mc-02.gabc",
+"gabc/op-passio-mc-04.gabc",
+"gabc/op-passio-mc-07.gabc",
+"gabc/op-passio-mc-08.gabc",
+"gabc/op-passio-mc-09.gabc",
+"gabc/op-passio-mc-10.gabc",
+"gabc/op-passio-mc-11.gabc",
+"gabc/op-passio-mc-13.gabc",
+"gabc/op-passio-mc-15.gabc",
+"gabc/op-passio-mc-16.gabc",
+"gabc/op-passio-mc-19.gabc",
+"gabc/op-passio-mc-20.gabc",
+"gabc/op-passio-mc-21.gabc",
+"gabc/op-passio-mc-22-b.gabc",
+"gabc/op-passio-mc-22-vel.gabc",
+"gabc/op-passio-mc-22.gabc",
+"gabc/op-passio-mt-03.gabc",
+"gabc/op-passio-mt-04.gabc",
+"gabc/op-passio-mt-06.gabc",
+"gabc/op-passio-mt-08.gabc",
+"gabc/op-passio-mt-10.gabc",
+"gabc/op-passio-mt-11.gabc",
+"gabc/op-passio-mt-12.gabc",
+"gabc/op-passio-mt-13.gabc",
+"gabc/op-passio-mt-14.gabc",
+"gabc/op-passio-mt-15-vel.gabc",
+"gabc/op-passio-mt-15.gabc",
+"gabc/op-passio-mt-16.gabc"
+],
+"no source/book header": [
+"gabc/op-passio-en-jo-00.gabc",
+"gabc/op-passio-en-jo-01.gabc",
+"gabc/op-passio-en-jo-02.gabc",
+"gabc/op-passio-en-jo-03.gabc",
+"gabc/op-passio-en-jo-04.gabc",
+"gabc/op-passio-en-jo-05.gabc",
+"gabc/op-passio-en-jo-06.gabc",
+"gabc/op-passio-en-jo-07.gabc",
+"gabc/op-passio-en-jo-08.gabc",
+"gabc/op-passio-en-jo-09.gabc",
+"gabc/op-passio-en-jo-10.gabc",
+"gabc/op-passio-en-jo-100.gabc",
+"gabc/op-passio-en-jo-101.gabc",
+"gabc/op-passio-en-jo-102.gabc",
+"gabc/op-passio-en-jo-103.gabc",
+"gabc/op-passio-en-jo-104.gabc",
+"gabc/op-passio-en-jo-105.gabc",
+"gabc/op-passio-en-jo-106.gabc",
+"gabc/op-passio-en-jo-107.gabc",
+"gabc/op-passio-en-jo-108.gabc",
+"gabc/op-passio-en-jo-109.gabc",
+"gabc/op-passio-en-jo-11.gabc",
+"gabc/op-passio-en-jo-110.gabc",
+"gabc/op-passio-en-jo-111.gabc",
+"gabc/op-passio-en-jo-112.gabc",
+"gabc/op-passio-en-jo-113.gabc",
+"gabc/op-passio-en-jo-12.gabc",
+"gabc/op-passio-en-jo-13.gabc",
+"gabc/op-passio-en-jo-14.gabc",
+"gabc/op-passio-en-jo-15.gabc",
+"gabc/op-passio-en-jo-16.gabc",
+"gabc/op-passio-en-jo-17.gabc",
+"gabc/op-passio-en-jo-18.gabc",
+"gabc/op-passio-en-jo-19.gabc",
+"gabc/op-passio-en-jo-20.gabc",
+"gabc/op-passio-en-jo-21.gabc",
+"gabc/op-passio-en-jo-22.gabc",
+"gabc/op-passio-en-jo-23.gabc",
+"gabc/op-passio-en-jo-24.gabc",
+"gabc/op-passio-en-jo-25.gabc",
+"gabc/op-passio-en-jo-26.gabc",
+"gabc/op-passio-en-jo-27.gabc",
+"gabc/op-passio-en-jo-28.gabc",
+"gabc/op-passio-en-jo-29.gabc",
+"gabc/op-passio-en-jo-30.gabc",
+"gabc/op-passio-en-jo-31.gabc",
+"gabc/op-passio-en-jo-32.gabc",
+"gabc/op-passio-en-jo-33.gabc",
+"gabc/op-passio-en-jo-34.gabc",
+"gabc/op-passio-en-jo-35.gabc",
+"gabc/op-passio-en-jo-36.gabc",
+"gabc/op-passio-en-jo-37.gabc",
+"gabc/op-passio-en-jo-38.gabc",
+"gabc/op-passio-en-jo-39.gabc",
+"gabc/op-passio-en-jo-40.gabc",
+"gabc/op-passio-en-jo-41.gabc",
+"gabc/op-passio-en-jo-42.gabc",
+"gabc/op-passio-en-jo-43.gabc",
+"gabc/op-passio-en-jo-44.gabc",
+"gabc/op-passio-en-jo-45.gabc",
+"gabc/op-passio-en-jo-46.gabc",
+"gabc/op-passio-en-jo-47.gabc",
+"gabc/op-passio-en-jo-48.gabc",
+"gabc/op-passio-en-jo-49.gabc",
+"gabc/op-passio-en-jo-50.gabc",
+"gabc/op-passio-en-jo-51.gabc",
+"gabc/op-passio-en-jo-52.gabc",
+"gabc/op-passio-en-jo-53.gabc",
+"gabc/op-passio-en-jo-54.gabc",
+"gabc/op-passio-en-jo-55.gabc",
+"gabc/op-passio-en-jo-56.gabc",
+"gabc/op-passio-en-jo-57.gabc",
+"gabc/op-passio-en-jo-58.gabc",
+"gabc/op-passio-en-jo-59.gabc",
+"gabc/op-passio-en-jo-60.gabc",
+"gabc/op-passio-en-jo-61.gabc",
+"gabc/op-passio-en-jo-62.gabc",
+"gabc/op-passio-en-jo-63.gabc",
+"gabc/op-passio-en-jo-64.gabc",
+"gabc/op-passio-en-jo-65.gabc",
+"gabc/op-passio-en-jo-66.gabc",
+"gabc/op-passio-en-jo-67.gabc",
+"gabc/op-passio-en-jo-68.gabc",
+"gabc/op-passio-en-jo-69.gabc",
+"gabc/op-passio-en-jo-70.gabc",
+"gabc/op-passio-en-jo-71.gabc",
+"gabc/op-passio-en-jo-72.gabc",
+"gabc/op-passio-en-jo-73.gabc",
+"gabc/op-passio-en-jo-74.gabc",
+"gabc/op-passio-en-jo-75.gabc",
+"gabc/op-passio-en-jo-76.gabc",
+"gabc/op-passio-en-jo-77.gabc",
+"gabc/op-passio-en-jo-78.gabc",
+"gabc/op-passio-en-jo-79.gabc",
+"gabc/op-passio-en-jo-80.gabc",
+"gabc/op-passio-en-jo-81.gabc",
+"gabc/op-passio-en-jo-82.gabc",
+"gabc/op-passio-en-jo-83.gabc",
+"gabc/op-passio-en-jo-84.gabc",
+"gabc/op-passio-en-jo-85.gabc",
+"gabc/op-passio-en-jo-86.gabc",
+"gabc/op-passio-en-jo-87.gabc",
+"gabc/op-passio-en-jo-88.gabc",
+"gabc/op-passio-en-jo-89.gabc",
+"gabc/op-passio-en-jo-90.gabc",
+"gabc/op-passio-en-jo-91.gabc",
+"gabc/op-passio-en-jo-92.gabc",
+"gabc/op-passio-en-jo-93.gabc",
+"gabc/op-passio-en-jo-94.gabc",
+"gabc/op-passio-en-jo-95.gabc",
+"gabc/op-passio-en-jo-96.gabc",
+"gabc/op-passio-en-jo-97.gabc",
+"gabc/op-passio-en-jo-98.gabc",
+"gabc/op-passio-en-jo-99.gabc",
+"gabc/op-passio-en-lc-00.gabc",
+"gabc/op-passio-en-lc-01.gabc",
+"gabc/op-passio-en-lc-02.gabc",
+"gabc/op-passio-en-lc-03.gabc",
+"gabc/op-passio-en-lc-04.gabc",
+"gabc/op-passio-en-lc-05.gabc",
+"gabc/op-passio-en-lc-06.gabc",
+"gabc/op-passio-en-lc-07.gabc",
+"gabc/op-passio-en-lc-08.gabc",
+"gabc/op-passio-en-lc-09.gabc",
+"gabc/op-passio-en-lc-10.gabc",
+"gabc/op-passio-en-lc-100.gabc",
+"gabc/op-passio-en-lc-101.gabc",
+"gabc/op-passio-en-lc-102.gabc",
+"gabc/op-passio-en-lc-103.gabc",
+"gabc/op-passio-en-lc-104.gabc",
+"gabc/op-passio-en-lc-105.gabc",
+"gabc/op-passio-en-lc-106.gabc",
+"gabc/op-passio-en-lc-107.gabc",
+"gabc/op-passio-en-lc-108.gabc",
+"gabc/op-passio-en-lc-109.gabc",
+"gabc/op-passio-en-lc-11.gabc",
+"gabc/op-passio-en-lc-110.gabc",
+"gabc/op-passio-en-lc-111.gabc",
+"gabc/op-passio-en-lc-12.gabc",
+"gabc/op-passio-en-lc-13.gabc",
+"gabc/op-passio-en-lc-14.gabc",
+"gabc/op-passio-en-lc-15.gabc",
+"gabc/op-passio-en-lc-16.gabc",
+"gabc/op-passio-en-lc-17.gabc",
+"gabc/op-passio-en-lc-18.gabc",
+"gabc/op-passio-en-lc-19.gabc",
+"gabc/op-passio-en-lc-20.gabc",
+"gabc/op-passio-en-lc-21.gabc",
+"gabc/op-passio-en-lc-22.gabc",
+"gabc/op-passio-en-lc-23.gabc",
+"gabc/op-passio-en-lc-24.gabc",
+"gabc/op-passio-en-lc-25.gabc",
+"gabc/op-passio-en-lc-26.gabc",
+"gabc/op-passio-en-lc-27.gabc",
+"gabc/op-passio-en-lc-28.gabc",
+"gabc/op-passio-en-lc-29.gabc",
+"gabc/op-passio-en-lc-30.gabc",
+"gabc/op-passio-en-lc-31.gabc",
+"gabc/op-passio-en-lc-32.gabc",
+"gabc/op-passio-en-lc-33.gabc",
+"gabc/op-passio-en-lc-34.gabc",
+"gabc/op-passio-en-lc-35.gabc",
+"gabc/op-passio-en-lc-36.gabc",
+"gabc/op-passio-en-lc-37.gabc",
+"gabc/op-passio-en-lc-38.gabc",
+"gabc/op-passio-en-lc-39.gabc",
+"gabc/op-passio-en-lc-40.gabc",
+"gabc/op-passio-en-lc-41.gabc",
+"gabc/op-passio-en-lc-42.gabc",
+"gabc/op-passio-en-lc-43.gabc",
+"gabc/op-passio-en-lc-44.gabc",
+"gabc/op-passio-en-lc-45.gabc",
+"gabc/op-passio-en-lc-46.gabc",
+"gabc/op-passio-en-lc-47.gabc",
+"gabc/op-passio-en-lc-48.gabc",
+"gabc/op-passio-en-lc-49.gabc",
+"gabc/op-passio-en-lc-50.gabc",
+"gabc/op-passio-en-lc-51.gabc",
+"gabc/op-passio-en-lc-52.gabc",
+"gabc/op-passio-en-lc-53.gabc",
+"gabc/op-passio-en-lc-54.gabc",
+"gabc/op-passio-en-lc-55.gabc",
+"gabc/op-passio-en-lc-56.gabc",
+"gabc/op-passio-en-lc-57.gabc",
+"gabc/op-passio-en-lc-58.gabc",
+"gabc/op-passio-en-lc-59.gabc",
+"gabc/op-passio-en-lc-60.gabc",
+"gabc/op-passio-en-lc-61.gabc",
+"gabc/op-passio-en-lc-62.gabc",
+"gabc/op-passio-en-lc-63.gabc",
+"gabc/op-passio-en-lc-64.gabc",
+"gabc/op-passio-en-lc-65.gabc",
+"gabc/op-passio-en-lc-66.gabc",
+"gabc/op-passio-en-lc-67.gabc",
+"gabc/op-passio-en-lc-68.gabc",
+"gabc/op-passio-en-lc-69.gabc",
+"gabc/op-passio-en-lc-70.gabc",
+"gabc/op-passio-en-lc-71.gabc",
+"gabc/op-passio-en-lc-72.gabc",
+"gabc/op-passio-en-lc-73.gabc",
+"gabc/op-passio-en-lc-74.gabc",
+"gabc/op-passio-en-lc-75.gabc",
+"gabc/op-passio-en-lc-76.gabc",
+"gabc/op-passio-en-lc-77.gabc",
+"gabc/op-passio-en-lc-78.gabc",
+"gabc/op-passio-en-lc-79.gabc",
+"gabc/op-passio-en-lc-80.gabc",
+"gabc/op-passio-en-lc-81.gabc",
+"gabc/op-passio-en-lc-82.gabc",
+"gabc/op-passio-en-lc-83.gabc",
+"gabc/op-passio-en-lc-84.gabc",
+"gabc/op-passio-en-lc-85.gabc",
+"gabc/op-passio-en-lc-86.gabc",
+"gabc/op-passio-en-lc-87.gabc",
+"gabc/op-passio-en-lc-88.gabc",
+"gabc/op-passio-en-lc-89.gabc",
+"gabc/op-passio-en-lc-90.gabc",
+"gabc/op-passio-en-lc-91.gabc",
+"gabc/op-passio-en-lc-92.gabc",
+"gabc/op-passio-en-lc-93.gabc",
+"gabc/op-passio-en-lc-94.gabc",
+"gabc/op-passio-en-lc-95.gabc",
+"gabc/op-passio-en-lc-96.gabc",
+"gabc/op-passio-en-lc-97.gabc",
+"gabc/op-passio-en-lc-98.gabc",
+"gabc/op-passio-en-lc-99.gabc",
+"gabc/op-passio-en-mt-00.gabc",
+"gabc/op-passio-en-mt-01.gabc",
+"gabc/op-passio-en-mt-02.gabc",
+"gabc/op-passio-en-mt-03.gabc",
+"gabc/op-passio-en-mt-04.gabc",
+"gabc/op-passio-en-mt-05.gabc",
+"gabc/op-passio-en-mt-06.gabc",
+"gabc/op-passio-en-mt-07.gabc",
+"gabc/op-passio-en-mt-08.gabc",
+"gabc/op-passio-en-mt-09.gabc",
+"gabc/op-passio-en-mt-10.gabc",
+"gabc/op-passio-en-mt-11.gabc",
+"gabc/op-passio-en-mt-12.gabc",
+"gabc/op-passio-en-mt-13.gabc",
+"gabc/op-passio-en-mt-14.gabc",
+"gabc/op-passio-en-mt-15.gabc",
+"gabc/op-passio-en-mt-16.gabc",
+"gabc/op-passio-en-mt-17.gabc",
+"gabc/op-passio-en-mt-18.gabc",
+"gabc/op-passio-en-mt-19.gabc",
+"gabc/op-passio-en-mt-20.gabc",
+"gabc/op-passio-en-mt-21.gabc"
+],
+"unbalanced parens": [
+"gabc/op-passio-en-mt-01.gabc"
+]
+}

@@ -1,0 +1,348 @@
+[
+ {
+  "la_id": [
+   "284db19793"
+  ],
+  "first_place": "2026-11-27 Matutinum",
+  "places": 10,
+  "site": "terrénis rebus símilc dícitur",
+  "should_be": "terrénis rebus símile dícitur",
+  "vol": "1 pdf813 / 2 pdf1400,1417 (readings)",
+  "pdf_page": "1909.1:813",
+  "certainty": "CONFIRMED by 3 readings (page image not re-viewed)",
+  "severity": "A"
+ },
+ {
+  "la_id": [
+   "3b56ce7e31",
+   "591a832920"
+  ],
+  "first_place": "2027-03-14 Matutinum In III Nocturno",
+  "places": 2,
+  "site": "Ant. Magíster dicit., pag. 15.",
+  "should_be": "full antiphon \"Magíster dicit: Tempus meum prope est: apud te fácio pascha cum discípulis meis\" (book prints the same cue at 1909.1 pdf490/501, but the site expands cues elsewhere)",
+  "vol": "1",
+  "pdf_page": "1909.1:490,501; text 101",
+  "certainty": "SUSPECTED (decide whether cue stays)",
+  "severity": "B"
+ },
+ {
+  "la_id": [
+   "4b5236aa56"
+  ],
+  "first_place": "2027-06-08 Laudes Incipit",
+  "places": 1,
+  "site": "Ora pro nobis beáta N.",
+  "should_be": "Ora pro nobis beáta Angela (name of the day, S. Angela Merici)",
+  "vol": "1 pdf693/698/814 pattern",
+  "pdf_page": "",
+  "certainty": "CONFIRMED N. left in",
+  "severity": "B"
+ },
+ {
+  "la_id": [
+   "a212253c0b",
+   "0aa30d310a",
+   "8f9d902b00",
+   "bad127aa9e",
+   "a45b7bf3ad",
+   "de181decab",
+   "59c3fa8d38",
+   "d5def1ee62",
+   "59446804f8",
+   "8a1cea8438",
+   "a405617c7a",
+   "e7b70fc50c",
+   "756de3334f",
+   "5a951029c4",
+   "537e29cc37",
+   "a86b747658",
+   "e18bd161ae",
+   "5e961b5acb",
+   "19e4f92511",
+   "dbc66818d6",
+   "576d7ab492",
+   "a64e719393",
+   "740e09eee2",
+   "83ceb77a60",
+   "443fc7d23b",
+   "b6dd7d24ca"
+  ],
+  "first_place": "2027-01-11 Completorium",
+  "places": 230,
+  "site": "Allelúja / allelúja (j) in responsories, antiphons, versicles (Gavísi sunt / Viso Dómino / Mane nobíscum / In manus tuas ... allelúja)",
+  "should_be": "Allelúia / allelúia as printed (readings of 1909.1 pdf239 and 1909.2 pdf104,129 all read -ia; site uses -ia in 3,250 other places)",
+  "vol": "1,2",
+  "pdf_page": "1909.1:239; 1909.2:104",
+  "certainty": "SUSPECTED (spelling copied from 1924?)",
+  "severity": "C"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 11-06)",
+  "first_place": "2026-11-05",
+  "places": 2,
+  "dates": [
+   "2026-11-05",
+   "2027-11-05"
+  ],
+  "site": "Thiníssæ line replaced by junk: \"Festum Duplex. — Thiníssæ in Africa : Natális... Evangelium Videns Jesus turbas. de Communi plurimorum Martyrum. N A B C D LIMÆ in AmérTertiárii Orlémniter nuncuppœniténtia ita scmortem clarésce Zacharíæ\"",
+  "should_be": "book (m.pdf p.253): \"Thinissæ in Africa : natális sancti Felícis mártyris. Qui confessus, et ad tormenta dilátus : álio die ... in carcere exánimis.\" then Theópoli, Barcinóne, Apud Bergas, Fundis, Lemóvicis; Dominican add. Festum Patrocínii? (check)",
+  "vol": "martyrologium_1890",
+  "pdf_page": "m.pdf 253 seen",
+  "certainty": "CONFIRMED (m.pdf image)",
+  "severity": "A"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 12-02)",
+  "first_place": "2026-12-01",
+  "places": 2,
+  "dates": [
+   "2026-12-01",
+   "2027-12-01"
+  ],
+  "site": "\"Romæ : pássio sancto imperatóre s bátis cæsa est : done In Africa : natális san Januárii, et Victor sunt. Aquiléiæ : sa ris. Apud Forum C natis ... Edéssæ : sa Pelágia Pœnitens a Phrygia : sancti Sil Octáva sanctæ Catl XVIII A Tértio IN Sanciáno ...\" (cut-off words, next day heading run in)",
+  "should_be": "book m.pdf p.274: \"Romæ : pássio sanctæ Bibiánæ vírginis. Quæ sub Juliáno imperatóre sacrílego, ob Christum támdiu plumbátis cæsa est: donec rédderet spíritum. Festum Simplex. In Africa : natális sanctórum mártyrum Severi, Secúri, Januárii, et Victoríni, qui ibídem martyrio coronáti sunt. Aquiléiæ : sancti Chromátii Epíscopi et confessóris. Apud Forum Cornélii : sancti Petri Epíscopi Ravennátis, cognoménto Chrysólogi, doctrína et sanctitáte célebris. Edéssæ : sancti Nonni Epíscopi, cujus précibus Pelágia Pœnitens ad Christum convérsa est. Tróade : sancti Silváni Epíscopi, miráculis clari. Item : Octáva sanctæ Catharínæ vírginis et mártyris. Simplex.\"",
+  "vol": "martyrologium_1890",
+  "pdf_page": "m.pdf 274 seen",
+  "certainty": "CONFIRMED (m.pdf image)",
+  "severity": "A"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 10-06)",
+  "first_place": "2027-10-05",
+  "places": 1,
+  "dates": [
+   "2027-10-05"
+  ],
+  "site": "junk: \"nínì. Agénni in mártyris ; cujus t animátus : agóris : commemoqui in perse ... sancti equiéscit. Item : plex. ELOGIUM MARTYROLOGIO ORD. PRÆD. INSERENDUM Tertio Nonas Octobris NURIMBÉRGÆ ... Gxvi VIGLEVANI\"",
+  "should_be": "book m.pdf p.230 (Oct 6: \"In Calábria : sancti Brunónis ... Festum Duplex. Laodicéæ ...\") ; page-slip text run in",
+  "vol": "martyrologium_1890",
+  "pdf_page": "m.pdf 230 seen",
+  "certainty": "CONFIRMED (m.pdf image)",
+  "severity": "A"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 06-10)",
+  "first_place": "2027-06-09",
+  "places": 1,
+  "dates": [
+   "2027-06-09"
+  ],
+  "site": "\"a b c d é f g h i k l m n p q r s t u B UDÆ :\" (calendar letters of the page) at start, \"XVI. A\" at end",
+  "should_be": "start \"Budæ : natális beáti Joánnis Domínici ...\" ; delete letters row and trailing \"XVI. A\"",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 06-13)",
+  "first_place": "2027-06-12",
+  "places": 1,
+  "dates": [
+   "2027-06-12"
+  ],
+  "site": "trailing \"XIII. D\"",
+  "should_be": "delete",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 06-02)",
+  "first_place": "2027-06-01",
+  "places": 1,
+  "dates": [
+   "2027-06-01"
+  ],
+  "site": "trailing \"XXIV. 25. G\"",
+  "should_be": "delete",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 04-16)",
+  "first_place": "2027-04-15",
+  "places": 1,
+  "dates": [
+   "2027-04-15"
+  ],
+  "site": "trailing \"xu B\"",
+  "should_be": "delete",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 07-06)",
+  "first_place": "2027-07-05",
+  "places": 1,
+  "dates": [
+   "2027-07-05"
+  ],
+  "site": "\"Festum duplex. F xx Nonis Junii. LUNA PERUSII : beáti Benedícti Undécimi\"",
+  "should_be": "\"Perusii : beáti Benedícti Undécimi\" (no heading junk)",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 07-13)",
+  "first_place": "2027-07-12",
+  "places": 1,
+  "dates": [
+   "2027-07-12"
+  ],
+  "site": "trailing numeral \"viri. 24\"",
+  "should_be": "\"viri.\"",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 07-12)",
+  "first_place": "2027-07-11",
+  "places": 1,
+  "dates": [
+   "2027-07-11"
+  ],
+  "site": "\"sub ELOGIUM MARTYROLOGIO ORD. PRÆD. INSERENDUM IN Tunquíno orientáli ... (Ex Decreto S. Rit. Congr. d. d. 24 Novembris 1900)\" slip heading run into sentence",
+  "should_be": "remove slip heading; join text",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "A"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 12-03)",
+  "first_place": "2026-12-02",
+  "places": 2,
+  "dates": [
+   "2026-12-02",
+   "2027-12-02"
+  ],
+  "site": "end \"Medioláni : sancti Miroclétis Epíscopi et confessóris. ELOGIUM MARTYROLOGIO INSERENDUM DIE SECUNDA DECEMBRIS.\"",
+  "should_be": "end after \"confessóris.\" ; also \"Natalis fuit IV. Nonas Decembris\" marginal note inline",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "A"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 05-27)",
+  "first_place": "2027-05-26",
+  "places": 1,
+  "dates": [
+   "2027-05-26"
+  ],
+  "site": "\"R. P. D. Augustin bendum censuerunt ... † CAI. CARD. A Pro propter\"",
+  "should_be": "cut-off decree text",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "A"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 05-29)",
+  "first_place": "2027-05-28",
+  "places": 1,
+  "dates": [
+   "2027-05-28"
+  ],
+  "site": "\"témpore Honórii im* In vita S. Ambrosii. peratóris\"",
+  "should_be": "footnote inside word: \"imperatóris\"",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Prima Martyrologium (fix mart1890*.json key 04-11 04-12 04-18 04-19 04-22 07-04 07-19 07-20 07-30 08-01 08-11 10-12 11-15)",
+  "first_place": "2026-11-14",
+  "places": 14,
+  "dates": [
+   "2026-11-14",
+   "2027-04-10",
+   "2027-04-11",
+   "2027-04-17",
+   "2027-04-18",
+   "2027-04-21",
+   "2027-07-03",
+   "2027-07-18",
+   "2027-07-19",
+   "2027-07-29",
+   "2027-07-31",
+   "2027-08-10",
+   "2027-10-11",
+   "2027-11-14"
+  ],
+  "site": "drop capital split from its word: \"S alónæ\", \"A pud\", \"M essánæ\", \"B ríxiæ\", \"M edioláni\", \"M elitínæ\", \"R omæ\", \"I bídem\", \"E ódem\", \"A nastasiópoli\", \"A ugústæ\", \"C æsaréæ\", \"V i énnæ\", \"E déssæ\"",
+  "should_be": "join: Salónæ, Apud, Messánæ, Bríxiæ, Medioláni, Melitínæ, Romæ, Ibídem, Eódem, Anastasiópoli, Augústæ, Cæsaréæ, Viénnæ, Edéssæ",
+  "vol": "martyrologium_1890",
+  "pdf_page": "text",
+  "certainty": "CONFIRMED (junk visible in the site text; page not viewed)",
+  "severity": "B",
+  "note": "also 11-15 key is 11-15"
+ },
+ {
+  "la_id": "accent sample",
+  "first_place": "see places",
+  "places": 60,
+  "site": "site lacks accents the book prints: Maria->María(6), Comedi->Comédi(2), Exsultet->Exsúltet(2), concupivit->concupívit(2), Angelus->ángelus(8), sanguinis->sánguinis(6), Anima->ánima(5), Catharina->Catharína(5), requies->réquies(2), professor->proféssor(2), sanguine->sánguine(2), Officium->Offícium(2), commendo->comméndo(3), Accipite->Accípite(2), justificationes->justificatiónes(2), Priusquam->Priúsquam(2), Expressa->Expréssa(3), Stephanus->Stéphanus(2), Genitricis->Genitrícis(2)",
+  "should_be": "accented as printed",
+  "vol": "1,2",
+  "pdf_page": "proved on image: Angelus->ángelus (1.247), Maria->María (2.1019), sanguinis->sánguinis (1.672), contínuo (1.689), discípuli (2.1053); site right and readings wrong: exivit, Venite, Victor, relinquis, dicit",
+  "certainty": "CONFIRMED for the 5 proved, SUSPECTED for the list (2 readings against 1)",
+  "severity": "B"
+ },
+ {
+  "la_id": "Allelúja",
+  "first_place": "2027-01-11",
+  "places": 230,
+  "site": "allelúja",
+  "should_be": "allelúia (page 1.239 etc; Vision and the other reading both -ia)",
+  "vol": "1",
+  "pdf_page": "1.239",
+  "certainty": "CONFIRMED by 2 readings and the page crop at 1.239 (\"Allelúia\")",
+  "severity": "C"
+ },
+ {
+  "la_id": "06-20 martyrology",
+  "first_place": "2027-06-19 Prima",
+  "places": 1,
+  "site": "entry is dots only",
+  "should_be": "see mart_fixes.json",
+  "vol": "mart1890",
+  "pdf_page": "m.pdf 142-143",
+  "certainty": "CONFIRMED",
+  "severity": "A"
+ },
+ {
+  "la_id": "07-06 martyrology",
+  "first_place": "2027-07-05 Prima",
+  "places": 1,
+  "site": "slip fragment and next-day text",
+  "should_be": "see mart_fixes.json",
+  "vol": "mart1890",
+  "pdf_page": "m.pdf 153-154",
+  "certainty": "CONFIRMED",
+  "severity": "A"
+ },
+ {
+  "la_id": "accent types confirmed on image (126-type list)",
+  "first_place": "see acc_confirmed.json",
+  "places": 200,
+  "site": "allelúja->allelúia (51); Angelus->ángelus (8); Maria->María (6); Allelúja->Allelúia (6); sanguinis->sánguinis (6); Anima->ánima (5); creatúra->creátura (4); Cæsaréæ->Cæsáreæ (4); feminéo->femíneo (3); commendo->comméndo (3); Expressa->Expréssa (3); Comedi->Comédi (2); Exsultet->Exsúltet (2); concupivit->concupívit (2); mínistrat->minístrat (2); irascéris->irásceris (2); sanguine->sánguine (2); alíisque->aliísque (2); justificationes->justificatiónes (2); Priusquam->Priúsquam (2); eádem->éadem (2); Stephanus->Stéphanus (2); Genitricis->Genitrícis (2); superérunt->supérerunt (1); effícaces->efficáces (1); Dominicus->Domínicus (1); paréntesque->parentésque (1); perniciose->pernicióse (1); mulierem->mulíerem (1); dicuntur->dicúntur (1); déseruit->deséruit (1); quousque->quoúsque (1); coaluisse->coaluísse (1); custódito->custodíto (1); exhíbe->éxhibe (1); medíocriter->mediócriter (1); imméríti->immériti (1); péregit->perégit (1); munitus->munítus (1); Altissime->Altíssime (1); Filium->Fílium (1); recondere->recóndere (1); potuistis->potuístis (1); cypressína->cypréssina (1); Sosténeus->Sostenéus (1); accídit->áccidit (1); responde->respónde (1); corpore->córpore (1); aperire->aperíre (1); pertransibit->pertransíbit (1); fílios->filíos (1); crediderunt->credidérunt (1); Défecit->Defécit (1); Etenim->étenim (1); consurrexistis->consurrexístis (1); iúbilat->júbilat (1); Allelúja->allelúia (1); etiam->étiam (1); inclyta->ínclyta (1); Æterno->Ætérno (1); perdítos->pérditos (1); offendisset->offendísset (1); opinio->opínio (1); dilectissimi->dilectíssimi (1); alleluia->allelúia (1); Improperium->impropérium (1); Humilitate->Humilitáte (1); Brixiam->Bríxiam (1); adamantínos->adamántinos (1); persecutiones->persecutiónes (1); reluctans->relúctans (1); imbuit->ímbuit (1); eáque->éaque (1); Ostende->osténde (1); obtínuerat->obtinúerat (1); inviseret->invíseret (1); bibere->bíbere (1); Heróde->Hérode (1); thesáurum->thesaúrum (1); aúdiat->áudiat (1); colueritis->coluéritis (1); multitúdine->multitúdíne (1); rábiem->rábiém (1); credidisti->credidísti (1); spiritus->spíritus (1); exspectamus->exspectámus (1); bonáque->bónaque (1); indéque->índeque (1); hominibus->homínibus (1); apposíta->appósita (1); áliud->àliud (1); cetérique->ceteríque (1); exercítibus->exércitibus (1); Venerunt->Venérunt (1); Constitues->constítues (1); claruérit->clarúerit (1); oborítur->obóritur (1); Confirmata->Confirmáta (1); immortalisque->immortalísque (1); devotissimus->devotíssimus (1)",
+  "should_be": "accent as printed (the right-hand form of each pair is the laptop reading, which agrees with the Mac Vision reading and with the page image at one place)",
+  "vol": "1,2",
+  "pdf_page": "page and place per type in acc_confirmed.json ([vol,page])",
+  "certainty": "CONFIRMED on the page image at the place given for each type; the count n is the number of lines using the word as aligned, not re-checked place by place",
+  "severity": "B"
+ }
+]

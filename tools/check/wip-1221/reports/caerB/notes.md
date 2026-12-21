@@ -1,0 +1,13 @@
+- 1909 English block n.669 (ncf) at end of Laudes/Tertia/Sexta/Nona/Vespera, 421-424 days (posture.py OLD regex wants ⟦cf⟧, flag is ⟦ncf⟧) -> English in Latin + duplicates 669/669b notes
+- 1335b Aspiciens: both: reincipiatur missing (1924 pdf 288 p., 1909 v1 pdf 248 p.162 img); 1909 extra line Nuntia nobis before V.ij; note 659 "Sedent" instead of "interim stent"
+- 1392/770 Quos sanguine: 1954 40 days none; 1909 rubric "Ad hunc Vers. genuflectatur" 34 days, missing 6 (02-19,02-20,02-26,03-05,03-12,03-20)
+- 1396/656 Media vita V.: note missing both; 1909 V. Ne projicias itself missing 15 days (02-27..03-13) v1 p.152-3
+- 1347 1909 no notes, rubrics f only
+- 1354 25 Dec Gen. / 6 Jan: no standing note; deacon
+- 1909 Triduum Amen after Respice (19 Hours); Kyrie etc. only in f line (Basic default loses) ; Pater noster
+- 1954 25,26 Mar Lauds: one Domine miserere / Christus Dominus dropped (pdf 630 img, 652)
+- Triduum notes wrong: 664 versicle by one (1428); 661 resp by one (1430); 867 lamentation order (1430, 867b); 665 "ad Et ne nos surgunt" (1429)
+- 1435 inclinent at Respice 25 Mar
+- 1426b candles
+- All Saints lessons order 867b/1684
+- Sat Holy Vesp: 652 note stands twice contradictory

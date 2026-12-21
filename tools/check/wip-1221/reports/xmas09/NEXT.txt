@@ -1,0 +1,8 @@
+For the fixer of the second delivery (1909 Office, 14 January to 31 December 2027). Worktree /tmp/wt-f09 as delivered.
+- The builder's rules already hold for the whole year. /tmp/f09/fullyear = the whole 1909 data with them applied (days, common.json), finished (after.sh and en_in.py: second run changes nothing).
+  The delivery is that tree with every day after 2027-01-13 put back to HEAD (revert.py does it).
+- FB = build of the unchanged builder, FA = build of the present one (fa.sh, 3 min). Take-over into the live days, keeping hand fills: copy FA to FA1, change, fa.sh, then `python3 tw.py FA1 FA --write` (dry without --write; CONFLICT = look by hand), then after.sh 1909, en_in.py 1909. To start from the delivered tree instead: copy fullyear over data/office1909.
+- kinds.py A B = changes between two builds by kind; dall.py = HEAD against worktree by kind; lists.py = Alleluia lists against rub09 item 3 (whole year: all agree but 4 July 2027, Terce, Sext, None).
+- Constitutions at the Pretiosa run in one cycle: four more days in January shift the portion of every later such day (seen in fullyear, not in the delivery: the first later days repeat portions read on 7-12 January until the second delivery is in).
+- Also in the rules, not yet delivered: Lent's "In pace" on 20 weekdays, 13 March, Passiontide without Gloria Patri except on feasts, Paschal form of Compline, no Quicumque at Pentecost, "Iste Confessor" on transferred feasts, Pretiosa and Prime on Trinity to Sacred Heart, lessons with "Convertimini" in Lent.
+- Not in the rules: Quicumque on days of solemn octaves on a Sunday (4 July, 22 August; 8 November 2026), 13 March "O Rex gloriose" (p. 153), the errata of vol. 2 and pp. 861, 1047.

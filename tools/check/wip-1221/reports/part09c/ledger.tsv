@@ -1,0 +1,467 @@
+page	rubric	days governed	verdict	how checked / evidence
+pdf 749	¶ Hodie in utrisque Vesperis et Laudibus omittitur	none: the Compassion is 20 Mar 2027, the Annunciation is transferred to 5 Apr	none-in-range	calendar
+pdf 749	In fine Hymni Christe, qui lux es et	19-20 Mar 2027, Compline	known	rub09 item 15
+pdf 773	¶ Si festum hoc propter Dominicam transferatur, in	none: 30 Nov is a Monday in 2026, a Tuesday in 2027	none-in-range	calendar
+pdf 779	¶ Hæc Oratio dicatur ad Tertiam, Sextam, Nonam	2, 8 and 9-15 Dec 2026 and 2027, Terce to II Vespers	ok	O.py: the same prayer at every Hour
+pdf 787	Post Memoriam de Adventu fiat Memoria de Octava	6 Dec 2026, 6 Dec 2027 (Vespers)	BROKEN	place and order right; the antiphon "ut infra" (Ambulans Jesus) is not said: site "Beáti éritis" (report B1). pdf 788 image
+pdf 788	In Laudibus post Memoriam de Adventu fiat Memoria	7 Dec 2026, 7 Dec 2027 (Lauds)	BROKEN	place right; antiphon should be "Concéde nobis hóminem justum": site "Vos, qui secúti estis me" (report B1). pdf 788 image
+pdf 790	¶ Sic dicatur Completorium per totam Octavam, etiam	7-15 Dec 2026 and 2027, Compline	ok	C.py: all days; Saturday Vespers of the Sunday (12 Dec 2026, 11 Dec 2027) rightly ordinary; the short responsory is the known error
+pdf 790	¶ Prædictæ vero duæ Stro- phæ María Mater	8-15 Dec 2026 and 2027, all hymns	ok	H.py, every Hour
+pdf 800	¶ Prædicta Oratio dicatur etiam ad Tertiam, Sextam,	2, 8 and 9-15 Dec 2026 and 2027, Terce to II Vespers	ok	O.py: the same prayer at every Hour
+pdf 800	¶ Et dicatur per totam Octavam, nisi fiat	2, 8 and 9-15 Dec 2026 and 2027, Terce to II Vespers	ok	O.py: the same prayer at every Hour
+pdf 803	H. Hodie in utrisque Vesperis et Laudibus omittitur	9 Dec V, 10 Dec L V, 2026 and 2027	ok	M.py: no Memoria of the octave
+pdf 803	Super Psalmos Aña Virgo María. et duæ ultimæ	9-10 Dec 2026 and 2027, Compline and Little Hours	ok	C.py, H.py
+pdf 814	T Si Festum hoc transferatur, sic terminetur Hymnus:	14 Dec 2026 (S. Lucy transferred from Sunday), Lauds	BROKEN	SUSPECTED, past day: site ends the hymn with María Mater / Glória tibi; the page: "Si Festum hoc transferatur, sic terminetur: Sit Christe Rex piíssime". The octave rubric (pdf 790) would allow the site's form
+pdf 815	¶ In tribus Nocturnis, omnia quæ hic notata	15 Dec 2026 and 2027, Matins	ok	psalms, antiphons, versicles as on the feast; piece test 0 missing
+pdf 820	Septem proximis diebus ante Vigiliam Nativitatis, cum ali-	17-23 Dec 2026 and 2027, Vespers	BROKEN	right on 19-23 Dec; 17 Dec 2027 V (O Sapiéntia) has "Beáta es María"; past: 17 Dec 2026 V "Lætámini cum Jerúsalem", 18 Dec 2026 V "Beáta es María" for O Adónai (report B3). pdf 820 image
+pdf 820	Sequens Y. dicatur quotidie ad Memoriam de Adventu	17 and 18 Dec 2026 and 2027, Vespers (exception for the Expectation)	BROKEN	on both Vespers of the Expectation the ℣. is "Ex Sion spécies decóris ejus"; site "Roráte cæli" on all four evenings; other days right (report B3). pdf 820-821 images
+pdf 820	Sequens Oratio dicatur ad prædictam Memoriam in Ve-	13 Dec 2026 - 18 Dec; 12-17 Dec 2027	ok	Aurem tuam to Friday, Excita from the Saturday on
+pdf 821	In fine Hymni dicantur duæ Strophæ María Mater	17-18 Dec 2026 and 2027, Compline	known	rub09 item 15
+pdf 833	T. Si vero festum S. Thomæ transferatur, dimittatur	none: 21 Dec is a Monday (2026) and a Tuesday (2027), not transferred	none-in-range	calendar; the antiphon Nolíte timére itself is the known error xmas09 A4
+pdf 834	¶ Cum hæc Oratio dicitur ad Memoriam, et	27 Dec 2026 - 1 Jan 2027; 27-31 Dec 2027	ok	script: short ending whenever another Memoria follows
+pdf 840	De S. Stephano fiat quotidie Memoria in Laudibus	27 Dec 2026 - 1 Jan 2027; 27-31 Dec 2027	known	present every day except 30 Dec Vespers (xmas09 A10)
+pdf 844	ERGO una bona est, sed adhuc mísera :		not-a-rubric	text of a lesson or chapter
+pdf 847	De S. Joanne fiat quotidie Memoria in Laudibus	28 Dec 2026 - 2 Jan 2027; 28-31 Dec 2027	known	present every day except 30 Dec Vespers (xmas09 A10)
+pdf 855	Non dicatur Canticum Te Deum., sed repetatur ix.	28 Dec 2026, 28 Dec 2027, Matins	ok	no Te Deum, ninth responsory repeated to the ℣.
+pdf 856	T. Responsoria ad Primam, Tertiam, Sextam et Nonam	28 Dec 2026, 28 Dec 2027, Prime to None	ok	no Alleluia
+pdf 857	De SS. Innocentibus fiat quotidie Memoria in Laudibus	29 Dec 2026 - 3 Jan 2027; 29-31 Dec 2027	known	present every day except 30 Dec Vespers (xmas09 A10)
+pdf 863	T In crastino S. Thomæ Episcopi et Martyris,	30 Dec 2026 (Wed), 30 Dec 2027 (Thu)	ok	Office as p. 222
+pdf 865	¶ Ultimo fiat Memoria de Dominica infra Octavam	30 Dec 2026, 30 Dec 2027, Vespers	known	Sunday's Memoria right (Erant Joseph, Verbum caro) but the four before it missing: xmas09 A10
+pdf 865	Quæ infra notata non sunt dicantur de Communi	31 Dec 2026 and 2027	ok	psalms, antiphons, hymn of the Common; read in xmas09
+pdf 865	VOS autem in carne non estis, sed in		not-a-rubric	text of a lesson or chapter
+pdf 867	T Ultimo fiat Memoria de Do- minica, si	none: the Sunday's Memoria is made on 30 Dec, 31 Dec is a Thursday / Friday	none-in-range	calendar, p. 222
+pdf 871	Omissa Memoria de Nativitate Domini, fiant sequentes Memoriæ	none: 2 Jan 2027 is a Saturday (form for Sunday)	none-in-range	the weekday form has the same Memoriae; site right
+pdf 871	T In Octava die S. Stephani et deinceps	2-4, 7-9, 12-13 Jan 2027, Lauds and Vespers	ok	M.py: every day, last place; rightly absent 1, 5, 6 Jan, 9 Jan V, 10, 11, 13 Jan V
+pdf 876	Preces, ut pag. 32. notatum est; Oratio In	2 Jan 2027 (Sat): Prime, II Vespers, Compline	ok	s.py, M.py: Preces, whole II Vespers with St John, Innocents, Our Lady
+pdf 876	Omnia eodem modo fiant ac si Octava dies	2 Jan 2027 (Sat): Prime, II Vespers, Compline	ok	s.py, M.py: Preces, whole II Vespers with St John, Innocents, Our Lady
+pdf 876	Preces ut pag. 151. notatum est.	2 Jan 2027 (Sat): Prime, II Vespers, Compline	ok	s.py, M.py: Preces, whole II Vespers with St John, Innocents, Our Lady
+pdf 883	Preces, ut pag. 32. notatum est; Oratio In	none: 3 Jan 2027 is a Sunday (weekday form)	none-in-range	calendar
+pdf 883	Omnia eodem modo fiant ac si Octava dies	none: 3 Jan 2027 is a Sunday (weekday form)	none-in-range	calendar
+pdf 883	¶ Prædictus modus servandus est etiam si Dominica	none: 3 Jan 2027 is a Sunday (weekday form)	none-in-range	calendar
+pdf 883	Preces, ut pag. 151. notatum est.	none: 3 Jan 2027 is a Sunday (weekday form)	none-in-range	calendar
+pdf 883	¶ In tribus Nocturnis Psalmi, Antiphonæ et V.	none: 4 Jan 2027 is a Monday (Sunday form)	none-in-range	calendar
+pdf 886	Omissis Memoriis de Nativi- tate, de S. Stephano	none: 4 Jan 2027 is a Monday (Sunday form)	none-in-range	calendar
+pdf 890	Preces, ut pag. 32. notatum est. Oratio In	4 Jan 2027 (Mon): Prime, Little Hours, II Vespers, Compline	ok	Preces, double Alleluia, whole II Vespers with Our Lady; compared
+pdf 890	Antiphonæ, Capitula, R. cum duplici Allelúia., V. et	4 Jan 2027 (Mon): Prime, Little Hours, II Vespers, Compline	ok	Preces, double Alleluia, whole II Vespers with Our Lady; compared
+pdf 890	Omnia eodem modo fiant ac si Octava dies	4 Jan 2027 (Mon): Prime, Little Hours, II Vespers, Compline	ok	Preces, double Alleluia, whole II Vespers with Our Lady; compared
+pdf 890	Preces ut pag. 151. notatum est.	4 Jan 2027 (Mon): Prime, Little Hours, II Vespers, Compline	ok	Preces, double Alleluia, whole II Vespers with Our Lady; compared
+pdf 893	FILI, si atténderis mihi, disces : et si		not-a-rubric	text of a lesson or chapter
+pdf 899	¶ Si Dominica non fuerit, Psalmus Dixit Dóminus.	13 Jan 2027, Vespers	ok	every piece compared with the page
+pdf 899	Deinde fiat Memoria de Octava die Epiphaniæ per	13 Jan 2027, Vespers	ok	Fontes aquárum, Reges Tharsis, Deus cujus Unigénitus
+pdf 899	¶ Si vero dies Octava Epiphaniæ Dominica fuerit,	none: 13 and 14 Jan 2027 are Wednesday and Thursday	none-in-range	calendar
+pdf 899	¶ Si Dominica non fuerit dicantur Lectiones De	14 Jan 2027, Matins, lessons i-iii	BROKEN	site: Ecclesiasticus 14 and 24 (Common of a Doctor); book: 1 Cor 3 "Et ego fratres" (report A11). pdf 899 and 373 images; Ordo 1913 and 1916
+pdf 899	¶ Si vero, Dominica fuerit, dicantur Lectiones De	none: 13 and 14 Jan 2027 are Wednesday and Thursday	none-in-range	calendar
+pdf 899	¶ Si festum S. Hilarii transferri contigerit, dicantur	none: St Hilary is not transferred in 2027	none-in-range	calendar
+pdf 900	CHRISTUS humiliávit semetípsum factus obédiens usque ad mortem,		not-a-rubric	text of a lesson or chapter
+pdf 902	PETRUS autem, et Joánnes ascendébant in templum ad		not-a-rubric	text of a lesson or chapter
+pdf 906	omne nomen : ut in nómine Jesu omne		not-a-rubric	text of a lesson or chapter
+pdf 937	Ubi de Octava die S. Raymundi Officium celebrari	none: 30 Jan 2027 has St Martina, the octave day only a Memoria	none-in-range	calendar
+pdf 937	Lectiones de Scriptura Feriæ currentis. Si autem talis	none: as above	none-in-range	calendar
+pdf 947	bat, et martyrii æstu flagrábat. Coram Dilécto velis		not-a-rubric	text of a lesson or chapter
+pdf 949	In j. Vesperis et Laudibus fiat Memoria de	27 Jan V, 28 Jan L 2027	ok	antiphons and place as printed
+pdf 955	In j. Vesperis et Laudibus Memoria de Octava	28 Jan V, 29 Jan L 2027	BROKEN	Memoria made, but with the Common's antiphons; "ut infra": Sacram præséntis diéi / Egrégius Dei Martyr (report B1). pdf 955, 957 images
+pdf 957	In utrisque Vesperis et Laudibus Memoria de Octava	29 Jan V, 30 Jan L V 2027	BROKEN	29 Jan V has the feast's antiphon O beáte Raymúnde; p. 872: Doctrínæ suæ rádiis; ℣. Ora pro nobis at Vespers (report B1). pdf 958 image
+pdf 960	DIGNUM autem vidétur, quia tanti Viri fécimus mentió-		not-a-rubric	text of a lesson or chapter
+pdf 968	Si festum Purificationis B. Mariæ V. in Septuagesima,	2 Feb 2027, Terce, Sext, None	known	rub09 item 20
+pdf 978	¶ Ante Cineres, dicantur Lectiones de Scriptura currente.	none: 7 Feb 2027 is a Sunday, the feast goes to 16 Mar	none-in-range	calendar
+pdf 978	¶ Post Cineres vero, dicantur Lectiones sequentes :	16 Mar 2027 (St Romuald transferred)	ok	Audíte fílii (Prov.) as printed
+pdf 984	Ante alias quascumque Memorias, fiat Memoria de S.	10 Feb V, 11 Feb L 2027	known	rub09 item 24
+pdf 984	¶ In tribus Nocturnis, Psalmi, Antiphonæ et Versiculi	11 Feb 2027, Matins	ok	psalms, antiphons, versicles of the Common of Our Lady; the rest proper
+pdf 988	Ante aliam quamcumque Memoriam fiat Memoria de S.	10 Feb V, 11 Feb L 2027	known	rub09 item 24
+pdf 989	Ante alias quascumque Memorias fiat Memoria de S.	11 Feb 2027, II Vespers	BROKEN	no Memoria of St Joseph at all (Ecce fidélis servus); falls away if the feast goes to 20 Feb, where the same is due (report Q1, B3). pdf 989
+pdf 997	¶ R R. et V V. Horarum de	13 Feb 2027, Terce, Sext, None	ok	short responsories and versicles of one Virgin (hrs.py)
+pdf 997	¶ Si aliquando contigerit fieri Officium de die	none: every day 14-19 Feb 2027 has a feast	none-in-range	calendar
+pdf 1001	IN festo sanctorum septem Confessorum, Ordinis Servorum B.	17 Feb 2027	ok	form outside Paschaltide used; piece test 0 missing
+pdf 1001	T Si vero infra Tempus Paschale translatum fuerit,	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1008	Si festum SS. Septem Fundatorum Ordinis Servorum B.	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1009	F. Feria secunda et Feria quinta dicantur tres	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1009	F. Feria tertia et Feria sexta dicantur tres	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1009	F. Feria quarta et Sabbato dicantur tres Psalmi	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1010	¶ Penultima Stropha Tempore Resurrectionis :	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1010	¶ Penultima Stropha Tempore Ascensionis :	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1011	¶ Si hoc festum solam Memoriam in ij.	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1011	¶ Si tamen præcedens V. Lætámini. post Hymnum	none: the feast is 17 Feb 2027, outside Paschaltide	none-in-range	calendar
+pdf 1015	¶ Infra Septuagesimam, reincipiatur R. ix. O sponsa	none: 20 Feb 2027 has another feast, the octave day only a Memoria	none-in-range	calendar
+pdf 1016	IN festo Cathedræ S. Petri, si extra Tempus	21 Feb V, 22 Feb 2027	BROKEN	site gives the Common of Apostles from the first psalm of Matins to None, not the Office printed here (report A2). pdf 1017, 1020 images
+pdf 1016	Si vero infra Tempus Paschale translatum fuerit, fiat	none: 22 Feb is in Lent	none-in-range	calendar
+pdf 1017	¶ In tribus Nocturnis dicantur Psalmi, Antiphonæ et	22 Feb 2027, Matins	BROKEN	site: Psalms 18, 33, 44 ..., antiphons In omnem terram; book: one Confessor (Psalms 1, 2, 3 ...; Beátus vir) (report A2). pdf 1017 image
+pdf 1034	FILI, si atténderis mihi, dísces : et si		not-a-rubric	text of a lesson or chapter
+pdf 1042	in quo saliétur? Si doctor erráverit, a quo		not-a-rubric	text of a lesson or chapter
+pdf 1043	1. Adest dies lætítiæ, quo Thomas Doctor íclytus		not-a-rubric	first antiphon of Lauds
+pdf 1044	Super Psalmos Aña. Adest dies lætítiæ, quo Thomas	7 Mar 2027, II Vespers	ok	antiphon and psalms right (hymn and versicle: see the added row)
+pdf 1055	TEMPORE PASCHALI, Lectio j. erit de Scriptura currente;	none: 17 Mar is in Lent	none-in-range	calendar
+pdf 1057	Festum S. Joseph celebretur cum Octava Solemni, quæ	19-20 Mar 2027	ok	octave stops at Palm Sunday, 21 Mar
+pdf 1057	Si festum S. Joseph ante Dominicam in Ramis	19 Mar 2027	ok	Lenten form used
+pdf 1057	Si vero Tempore Paschali celebrandum fuerit, de ipso	none: 19 Mar 2027 is in Lent	none-in-range	calendar
+pdf 1063	TEMPORE PASCHALI, in festo S. Joseph fiat Officium	none: 19 Mar 2027 is in Lent	none-in-range	calendar
+pdf 1063	T Si infra Octavam S. Joseph Tempore Quadragesimæ,	20 Mar 2027, Lauds	ok	Memoria made: Ipse Jesus erat
+pdf 1064	Quando tamen Dominica in Ramis Palmarum infra Octavam	21-24 Mar 2027	ok	no Memoria of the octave
+pdf 1065	¶ Feria quarta et Sabbato :	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1065	¶ Si sequatur in crastino festum Duplex, super	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1066	¶ Si vero in crastino de Dominica agendum	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1066	Et fiat Memoria de Octava S. Joseph.	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1066	¶ Si Vesperæ a Capitulo de Dominica fuerint,	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1066	Cetera fiant ut pag. 979. notatum est.	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1067	Cetera fiant ut pag. 979. notatum est.	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1067	¶ Quæ in Nocturnis hic posita non sunt	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1067	¶. iv. Ascéndit Joseph a Galilæa de civitáte	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1069	Omnia fiant ut in Festo pro Tempore Quadragesimæ	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1069	TEMPORE PASCHALI, in Octava die S. Joseph fiat	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1076	¶ Si vero legenda fuerit Homilia Dominicalis, dentur	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1076	Omnia ut in Festo pro Tempore Paschali, pag.	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1076	¶ Si in Nocturno lecta fuerit Homilia Dominicalis,	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1076	¶ Si vero in Nocturno lecta non fuerit	none: no Office of the octave or of its octave day in 2027 (Compassion 20 Mar, Palm Sunday 21 Mar); not in Paschaltide	none-in-range	calendar
+pdf 1079	T Cum vero Tempore Pa- schali celebrandum fuerit,	none: B. Ambrose Sansedoni is transferred to 25 June	none-in-range	calendar
+pdf 1092	TEMPORE PASCHALI, in festo S. Gabrielis fiat Officium	6 Apr V, 7 Apr 2027	ok	Paschal form used; piece test: every piece in its Hour (the Memoria at I Vespers is missing, report B4)
+pdf 1098	¶ Quod si incidat in Hebdo- madam Majorem	5 Apr 2027	ok	kept on the Monday after Low Sunday
+pdf 1098	Annuntiatio celebretur cum Octava Solemni, quæ tamen omnino	5-12 Apr 2027	known	octave not kept: rub09 item 9
+pdf 1098	¶ Si Annuntiatio B. Mariæ ante Dominicam in	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1098	¶ Cum vero Tempore Pa- schali celebranda fuerit,	4 Apr V, 5 Apr 2027	BROKEN	Paschal form used, but: hymns without their last strophes, no short responsories at Terce, Sext, None, versicle of II Vespers wrong (report A5). pdf 1120, 1123, 1124 images
+pdf 1100	Sic dicatur Completorium per totam Octavam, etiam in	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1108	Prædictæ duæ ultimæ Strophæ María Mater grátiæ. et	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1108	Iste dicatur per totam Octavam, etiam in festis,	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1109	T EMPORE PASCHALI, in Annuntiatione B. Mariæ fiat	5 Apr 2027	BROKEN	as pdf 1098 (report A5)
+pdf 1109	T Si infra Octavam Annuntiationis B. Mariæ Virginis,	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1109	(Si infra Octavam Annuntiationis de una Sancta nec	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1110	T Quando tamen Dominica in Ramis Palmarum infra	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1112	T Si Vesperæ integræ de Octava fuerint, omnia	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1112	T Si in crastino de Dominica agendum fuerit	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1112	T Si fiat Officium de Octava aut de	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1112	T Si vero Sabbatum fuerit et sequens Dominica	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1113	Cetera fiant ut pag. 1025. et pag. 1026.	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1114	Cetera fiant ut pag. 1025. et pag. 1026.	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1114	Cetera fiant ut pag. 1025. et pag. 1026.	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1115	Cetera fiant ut pag. 1025. et pag. 1026.	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1115	sive. Octava vero Annuntiatiónis consideretur ut Octava Simplex	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1115	Si tamen sequatur in crastino Dominicæ Festum Totum	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1118	Omnia ut in Festo, pro Tempore Quadragesimæ, pag.	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1118	TEMPORE PASCHALI, in Octava die Annuntiationis fiat Officium	none: the feast is kept in Paschaltide in 2027	none-in-range	calendar
+pdf 1124	T Iste V. dicatur per totam Octavam Annuntiationis,	5-12 Apr 2027, Prime	known	rub09 item 16
+pdf 1126	¶ Si Feria secunda aut quinta fuerit, Benedictio	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1126	¶ Si Feria tertia aut sexta fuerit, Benedictio	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1126	¶ Si Feria quarta aut Sabbatum fuerit, Benedictio	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1126	¶ Si Feria secunda aut quinta fuerit, Benedictio	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1126	¶ Si Feria tertia aut sexta fuerit Benedictio	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1126	¶ Si Feria quarta aut Sabbatum fuerit, Benedictio	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1127	¶ Si vero legenda fuerit Homilia Dominicæ primæ	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1127	Lectio iij. Sermo sancti Joánnis Damascéni. Jam tempus	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1128	¶ Si in Nocturno lecta non fuerit Homilia	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1128	¶ Si vero lecta fuerit in Nocturno Homilia	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1128	¶ Si Octava dies S. Joseph Tempore Quadragesimæ	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1128	¶ Si vero post Pascha celebranda fuerit, de	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1128	¶ Si Octava dies Annuntiationis B. Mariæ Virginis	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1128	pore Quadragesimæ celebranda fuerit, omnia fiant ut pag.	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1128	¶ Si vero post Pascha celebranda fuerit, de	12 Apr 2027	known	12 Apr is given to the octave of St Vincent, should be the octave day of the Annunciation: rub09 item 9
+pdf 1130	T Si tamen festum S. Francisci de Paula	none: 12 Apr 2027 is a Monday; St Joseph has no octave day after Easter; Annunciation not in Lent; St Francis of Paula 28 June	none-in-range	calendar
+pdf 1131	Ad Magnificat Aña. Vírginis Catharínæ hæc dies est		not-a-rubric	Magnificat antiphon
+pdf 1137	TEMPORE PASCHALI, ad utrasque Vesperas, Matutinum, Laudes et	none: the Stigmata are transferred to 8 July	none-in-range	calendar
+pdf 1140	SI festum S. Vincentii Ferrerii ante Dominicam in	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1140	Si vero Tempore Paschali celebrandum fuerit, de ipso	5 Apr V, 6 Apr 2027	BROKEN	Paschal form used and every other piece right; at II Vespers site "Iste Conféssor", book "Mente jucúnda" (report A4). pdf 1160 image
+pdf 1141	¶ Quando hæc Oratio dicitur ad Memoriam et	none in Lent; see pdf 1156	none-in-range	calendar
+pdf 1147	T Quando hæc Oratio dicitur ad Memoriam et	none in Lent; see pdf 1156	none-in-range	calendar
+pdf 1147	TEMPORE PASCHALI, in Festo S. Vincentii Ferrerii fiat	5 Apr V, 6 Apr 2027	BROKEN	Paschal form used and every other piece right; at II Vespers site "Iste Conféssor", book "Mente jucúnda" (report A4). pdf 1160 image
+pdf 1147	SI infra Octavam S. Vincentii, Tempore Quadragesimæ, de	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	Octavam S. Vincentii evenerit, Memoria de ipsa Octava	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	SI vero infra Octavam S. Vincentii, Tempore Quadragesimæ,	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	¶ Feria secunda et Feria quinta V. Amávit	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	¶ Feria tertia et Feria sexta V. Justum	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	¶ Feria quarta et Sabbato V. Justus ut	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	¶ Feria secunda et Feria quinta R. j.	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1148	¶ Feria tertia et Feria sexta R. j.	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1150	¶ Si sequatur in crastino Festum Duplex, omisso	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1150	¶ Hæc Oratio, si in Vesperis primo aut	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1150	¶ Si vero in crastino de Dominica agendum	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1150	¶ Quod si Vesperæ de Octava integræ esse	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1151	¶ Si Vesperæ integræ vel ab Antiphona de	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1151	¶ Si Vesperæ fuerint a Capitulo de Dominica,	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1151	¶ Si autem Vesperæ de Octava integræ fuerint,	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1151	Cetera fiant ut pag. 1063. notatum est.	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1152	Cetera ut pag. 1063. notatum est.	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1153	¶ Hæc Oratio, quando eam sequitur aliqua Memoria,	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1153	S¹ vero in Octava die S. Vincentii, Tempore	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1155	TEMPORE PASCHALI, in Octava die S. Vincentii Ferrerii	12 Apr V, 13 Apr 2027	ok	form of p. 1075; only a Memoria, B. Margaret has the Office. Its antiphons at Vespers: report B1
+pdf 1156	T Quando hæc Oratio dicitur ad Memoriam et	7-12 Apr 2027, Lauds and Vespers	ok	script: short ending whenever another Memoria follows (exceptions: rub09 item 30)
+pdf 1160	Quando hæc Oratio dicitur ad Memoriam, et eam	7-12 Apr 2027, Lauds and Vespers	ok	script: short ending whenever another Memoria follows (exceptions: rub09 item 30)
+pdf 1160	QUANDO vero infra Octavam S. Vincentii de ipsa	12 Apr 2027	known	the day belongs to the Annunciation: rub09 item 9
+pdf 1161	Ante Lectiones, nisi legenda fuerit Homilia, dentur Benedictiones	12 Apr 2027	known	the day belongs to the Annunciation: rub09 item 9
+pdf 1161	Tria Responsoria dicantur secundum Feriam, ut pag. 1062.	12 Apr 2027	known	the day belongs to the Annunciation: rub09 item 9
+pdf 1162	Sí vero de Octava die S. Vincentii Tempore	none: 13 Apr 2027 has B. Margaret of Castello	none-in-range	calendar
+pdf 1162	T Tempore Resurrectionis, de Cruce fiat Memoria in	none: 13 Apr 2027 has B. Margaret of Castello	none-in-range	calendar
+pdf 1164	T Si in Nocturno lecta fuerit Homilia Dominicæ,	none: 13 Apr 2027 has B. Margaret of Castello	none-in-range	calendar
+pdf 1164	T Si vero Homilia in Nocturno lecta non	none: 13 Apr 2027 has B. Margaret of Castello	none-in-range	calendar
+pdf 1166	TEMPORE PASCHALI, Lectio prima Exístimo., secunda et tertia	9 Apr 2027	BROKEN	lessons right; at Pretiosa site "Amen, amen dico vobis" (Joan. 12), book "Ego sum vitis vera" (report A8). pdf 1166 image
+pdf 1169	¶ Si Octava dies S. Vincentii Ferrerii Tempore	none: St Vincent is kept on 6 Apr 2027, after Easter	none-in-range	calendar
+pdf 1169	¶ Si vero post Pascha celebranda fuerit, de	12 Apr V, 13 Apr 2027	ok	form of p. 1075; only a Memoria, B. Margaret has the Office. Its antiphons at Vespers: report B1
+pdf 1182	S. vero infra Octavam S. Agnetis, Tempore Paschali,	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1183	¶ Feria secunda et Feria quinta.	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1183	¶ Feria tertia et Feria sexta.	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1183	¶ Feria quarta et Sabbato.	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1184	¶ Temp. Resurrect. Memoria de Cruce, ut pag.	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1184	¶ Temp. Resurrect. fiat Memoria de Cruce, ut	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1184	Tres Psalmi et V. de Communi unius Virginis,	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1185	Cetera fiant ut pag. 1096. et sequentibus notatum	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1185	Tres Psalmi et V. de Communi unius Virginis,	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1185	Cetera fiant ut pag. 1096. notatum est.	none: every day 21-26 Apr 2027 has a feast	none-in-range	calendar
+pdf 1186	Tempore Resurrectionis, Memoria de Cruce in utrisque Vesperis,	none: St George has neither Vespers of his own (Duplex before, Totum Duplex after)	none-in-range	calendar
+pdf 1187	T Tempore Resurrectionis, Memoria de Cruce in Laudibus,	23 Apr 2027, Lauds	BROKEN	no Memoria of the Cross (report A9). pdf 1187 image
+pdf 1188	¶ Ultima Stropha utroque Tempore :	23 Apr V, 24 Apr 2027	ok	Laus Christo Regi glóriæ, H.py
+pdf 1188	¶ Benedictiones secundum ordinem Nocturnorum, scilicet Dominica, Feria	24 Apr 2027 (Saturday), Matins	BROKEN	first blessing "Evangélica léctio"; on a Saturday "Ille nos benedícat" (report A7). pdf 1188 image
+pdf 1192	Quæ hic notata non sunt dicantur de Communi	24 Apr V (Memoria), 25 Apr 2027	BROKEN	at Lauds, Terce and Vespers site "Jam non estis hóspites", book "Qui timet Deum fáciet bona" (report A6). pdf 1192, 1422 images
+pdf 1194	Benedictiones dentur secundum ordinem Nocturnorum, ut in festo	26 Apr 2027 (Monday)	ok	Benedictióne perpétua and the two others
+pdf 1201	Duæ ultimæ Strophæ Tempore Resurrectionis et Tempore Ascensionis	28 Apr V, 29 Apr 2027, Vespers, Matins, Lauds	BROKEN	site "Laus et perénnis glória" (report A5b). pdf 1201, 1203
+pdf 1204	¶ Si contigerit de die Octava S. Petri	none: no Office of the octave of St Peter Martyr in 2027	none-in-range	calendar
+pdf 1206	¶ Benedictiones secundum ordinem Nocturnorum, scilicet Dominica, Feria	30 Apr 2027 (Friday)	ok	Deus Pater omnípotens and the two others
+pdf 1209	¶ R R. et V V. Horarum de	30 Apr 2027, Terce, Sext, None	ok	hrs.py
+pdf 1209	(Si in Laudibus de aliqua Virgine factum fuerit	none: no other Virgin 1-7 May 2027	none-in-range	calendar
+pdf 1210	SI contigerit in aliqua die infra Octavam S.	none: 1-6 May 2027 have feasts; no Office of the octave	none-in-range	calendar
+pdf 1212	Si lecta fuerit Homilia, legatur Evangelium ut in	none: 1-6 May 2027 have feasts; no Office of the octave	none-in-range	calendar
+pdf 1226	T In utrisque Vesperis et in Laudibus Ascensionis,	5 May V, 6 May L V 2027	ok	no Memoria of St Pius. So rub09 item 22 is wrong for 5 May Vespers: he is rightly absent. pdf 1226 image
+pdf 1226	T Si vero infra Octavam aut in die	none: Pentecost is 16 May, the octave of St Pius ends 12 May; St John before the Latin Gate is 10 July	none-in-range	calendar
+pdf 1226	Quæ hic notata non sunt dicantur de Communi	9 July V, 10 July 2027 (transferred)	BROKEN	an Evangelist: chapters should be Qui timet Deum, Cibávit illum, In médio; site has those of the Apostles (report A6). pdf 1226, 1342 text
+pdf 1226	T In utrisque Vesperis et Laudibus Memoria de	none: Pentecost is 16 May, the octave of St Pius ends 12 May; St John before the Latin Gate is 10 July	none-in-range	calendar
+pdf 1230	nec Homilia Rogationum, nec Homilia Vigiliæ; sed in	none: 7 May 2027 is a Friday, no Rogation day	none-in-range	calendar
+pdf 1230	Si vero Homilia lecta non fuerit, dicatur ad	7 May 2027, Pretiosa	BROKEN	site "decem virgínibus"; book "grano sinápis" (report A8). pdf 1230
+pdf 1242	T In utrisque Vesperis et in Laudibus Ascensionis,	none: the octave of St Antoninus begins after the Ascension in 2027	none-in-range	calendar
+pdf 1242	T Si vero infra Octavam aut in die	15 May 2027, Lauds	BROKEN	no Memoria of St Antoninus (report A9). pdf 1242 image
+pdf 1243	De eo autem in j. Vesperis Pentecostes et	15 May V 2027 and after	ok	none made
+pdf 1243	Si hoc festum in aliqua Dominica, aut in	none: 11 May 2027 is a Tuesday after the Ascension	none-in-range	calendar
+pdf 1244	In utrisque Vesperis et Lau-dibus Memoria de Octava	11 May V, 12 May L V 2027	known	rub09 item 22
+pdf 1245	V. Justus germinábit sicut lílium, allelúia. R. Et	12 May 2027, Lauds	known	the Memoria itself is missing: rub09 item 22
+pdf 1249	¶ Benedictiones secundum ordinem Nocturnorum, scilicet Dominica, Feria	none: Conversion of St Augustine 9 Sept, 17 May is in the octave of Pentecost	none-in-range	calendar
+pdf 1253	In utrisque Vesperis et Laudibus Memoria de Octava	none: Conversion of St Augustine 9 Sept, 17 May is in the octave of Pentecost	none-in-range	calendar
+pdf 1255	QUOD cum præsidi nuntiá- tum esset, extémplo Ve-		not-a-rubric	lesson
+pdf 1268	¶ Penultima Stropha Tempore Resurrectionis :	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1268	¶ Penultima Stropha Tempore Ascensionis :	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1268	¶ Si Translatio S. P. N. Do- minici	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1268	¶ Tempore Resurrectionis : GLORIA tibi Dómine, Qui	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1268	¶ Tempore vero Ascensionis : GLORIA tibi Dómine,	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1271	¶ Penultima Stropha Tempore Resurrectionis :	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1271	¶ Penultima Stropha Tempore Ascensionis :	none: 25 May 2027 is after Trinity, outside Paschaltide	none-in-range	calendar
+pdf 1271	¶ R. et V. Horarum de Communi unius	25 May 2027, Terce, Sext, None	ok	hrs.py
+pdf 1290	Quæ hic notata non sunt fiant ut in	8 June V, 9 June 2027	ok	one Virgin, not a Martyr: hymns, chapters, responsories
+pdf 1296	Quæ hic notata non sunt dicantur de Communi	28 Nov 2027 (Sunday: transferred); 28 Nov 2026 (past)	BROKEN	B. Zedislava is not in the site's calendar at all, though Joseph ruled to add her (12 Dec, ruling 15) (report Q1). pdf 1296, 1560
+pdf 1306	Quæ hic posita non sunt fiant ut in	20 Feb 2027	BROKEN	the site keeps the Espousals on 11 Feb and the Passion on 20 Feb (report Q1). pdf 1297, 1306 images
+pdf 1307	In fine Hymni dicantur duæ Strophæ María Mater.	19-20 Feb 2027, Compline and Hours	BROKEN	as 241; the strophes at Compline also missing on the site's day, 10-11 Feb (rub09 item 15)
+pdf 1316	¶ Infra Septuagesimam non dicitur Allelúia. in Responso-riis	2 and 11 Feb 2027, Terce, Sext, None	known	rub09 item 20
+pdf 1317	NOTANDUM quod primo anno Dedicationis Ecclesiæ Officium inchoatur	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1317	In Vesperis diei quo Ecclesia dedicata est cantetur	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1317	rum Simplicium, et dicetur Oratio Deus, qui invisibiliter.	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1317	Cetera, sive in die sive per Octavam fiant	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1318	SECUNDO anno, et deinceps singulis annis in Anniversario	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1318	T De Dedicatione vero Matricis Ecclesiæ fiat ut	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1329	habet labórem, dedicátio exsultatiónem. Quod hic fiébat, quando	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1329	CONSECRATIONEM altáris hódie celebrámus, in quo nobis divína	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1330	Quæ hic notata non sunt fiant ut in	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1331	¶ Si festum Dedicationis Ec- clesiæ, vel Anniversarium	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1331	tutinum Invitatorium, Hymnus ut supra, et tres Psalmi	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1331	¶ Idem servetur Tempore Paschali per totam Octavam,	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1331	¶ In Octava autem die, Le- ctiones erunt	none: Dedication of one's own church has no date on the site	none-in-range	not on the site
+pdf 1332	Super Psalmos Aña. Estóte fortes in bello, et	23 Feb 2027, Vespers	ok	"dicit Dóminus" for Allelúia
+pdf 1335	¶ Lectiones pro omnibus tribus Nocturnis petantur ex	all feasts of Apostles	ok	own lessons in all three Nocturns; piece test
+pdf 1345	¶ Si contingat fieri plures Memorias de aliis	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1345	Pro j. Memoria dicatur Aña Iste est., ut	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1345	Pro ij. Memoria dicatur Aña Qui me conféssus	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1345	¶ Versiculi autem hoc ordine dicantur :	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1354	¶ Si contingat fieri plures Memorias de aliis	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1354	Pro j. Memoria dicatur Aña Hic est., ut	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1354	Pro ij. Memoria dicatur Aña Lætábitur., ut infra,	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1354	Pro iij. Memoria dicatur Aña Qui mihi minístrat.,	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1354	¶ Versiculi autem hoc ordine dicantur :	none: no day with a Memoria of a second single Martyr beside a Martyr of the Common	none-in-range	rota2.py
+pdf 1354	Cetera fiant ut in Rubricis generalibus § xiij.	3 Feb 2027 and the like	ok	three-lesson feast built as § xiii
+pdf 1357	¶ Aliud Evangelium simili-ter pro Martyre Pontifice, et	3 Feb 2027	ok	Si quis vult post me as named on the page; 1 Feb (p. 50*) is wrong, report A3
+pdf 1357	¶ Aliud Evangelium.	3 Feb 2027	ok	Si quis vult post me as named on the page; 1 Feb (p. 50*) is wrong, report A3
+pdf 1359	¶ Alia Oratio.		not-a-rubric	heading of a second prayer
+pdf 1359	¶ Si contingat fieri plures Memorias de aliis	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1359	Pro j. Memoria dicatur Aña Abstérget., ut ad	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1359	Pro ij. Memoria dicatur Aña Justórum autem ánimæ.,	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1359	¶ Versiculi autem hoc ordine dicantur :	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1367	¶ Si contingat fieri plures Memorias de aliis	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1367	¶ Versiculi autem hoc ordine dicantur :	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1369	Pro j. Memoria dicatur Aña Gaudent., ut ad	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1370	Pro ij. Memoria dicatur Aña Hi sunt., ut	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1370	Pro iij. Memoria dicatur Aña Mártyres Dómini., quæ	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1370	¶ Versiculi autem hoc ordine dicantur :	19-20 Jan, 18, 25 June 2027 and the like	ok	rota2.py: 1 case right, the others have proper antiphons
+pdf 1370	¶ Aliæ Lectiones de pluribus Martyribus Novem Lectionum.	20 Jan 2027	ok	no page orders these lessons on a day in range
+pdf 1371	¶ Aliud Evangelium.	20 Jan 2027	BROKEN	the page of SS. Fabian and Sebastian names the Gospel Descéndens Jesus (p. 65*); site reads Cum audiéritis prœlia (report A3). pdf 920 image
+pdf 1372	¶ Aliud Evangelium.	20 Jan 2027	BROKEN	the page of SS. Fabian and Sebastian names the Gospel Descéndens Jesus (p. 65*); site reads Cum audiéritis prœlia (report A3). pdf 920 image
+pdf 1374	¶ Si in aliquo die celebretur Officium alicujus	23 Dec 2026 and 22 more days, Matins, and the Vespers that go with them	BROKEN	site always "Hódie lætus méruit secréta" (report A10). pdf 1374 image
+pdf 1374	¶ Alia Oratio.		not-a-rubric	heading of a second prayer
+pdf 1374	¶ Si contingat fieri plures Memorias de aliis	48 Vespers	ok	rota2.py; exceptions under pdf 1384
+pdf 1374	Pro j. Memoria dicatur Aña Similábo., ut ad	48 Vespers	ok	rota2.py; exceptions under pdf 1384
+pdf 1374	Pro ij. Memoria dicatur Aña Dómine quinque talénta.,	48 Vespers	ok	rota2.py; exceptions under pdf 1384
+pdf 1374	¶ Versiculi autem hoc ordine dicantur :	48 Vespers	ok	rota2.py; exceptions under pdf 1384
+pdf 1374	¶ Ad faciendam vero Memoriam plurium Confessorum in	28 Oct 2027 and the like: no Memoria of several Confessors	none-in-range	calendar
+pdf 1382	¶ Versiculi autem hoc ordine dicantur :	27 Jan, 1 Mar, 16, 28 June, 17, 31 July, 22 Oct, 13 Nov 2027, Lauds	known	rub09 item 29; the versicle goes with the antiphon
+pdf 1382	¶ Ad faciendam vero Memoriam plurium Confessorum in	6 Feb 2027, Lauds (SS. Vedast and Amandus)	BROKEN	site "Euge serve bone", book "Sint lumbi vestri præcíncti" ℣. Mirábilis Deus (report B1). pdf 977 image, 1382
+pdf 1384	¶ Si contingat fieri plures Memorias de aliis	28 Feb, 17 and 30 July 2027, Vespers	BROKEN	same antiphon or versicle as the day's own (report B2); 16 June, 17 July also rub09 item 29
+pdf 1384	Pro j. Memoria dicatur Aña Conféssor Dómini., ut	28 Feb, 17 and 30 July 2027, Vespers	BROKEN	same antiphon or versicle as the day's own (report B2); 16 June, 17 July also rub09 item 29
+pdf 1384	Pro iij. Memoria dicatur Aña Ecce vere Israelíta.,	28 Feb, 17 and 30 July 2027, Vespers	BROKEN	same antiphon or versicle as the day's own (report B2); 16 June, 17 July also rub09 item 29
+pdf 1384	¶ Versiculi autem hoc ordine dicantur :	28 Feb, 17 and 30 July 2027, Vespers	BROKEN	same antiphon or versicle as the day's own (report B2); 16 June, 17 July also rub09 item 29
+pdf 1384	¶ Aliud Evangelium de Confessore Pontifice Novem Lectionum.	24 days from 17 Jan to 16 Dec 2027	BROKEN	the Gospel named on the saint's page is not read; the site always takes the first of the Common (report A3). pdf 912, 919, 920, 980, 1030, 1037 images
+pdf 1385	Omnia fiant ut in Communi unius Confessoris Pontificis,	14, 27, 29 Jan, 23 Feb, 13 Mar 2027 and the like	ok	hymns, chapters, homily of Doctors; first Nocturn see report A11
+pdf 1387	Omnia fiant ut in Communi unius Confessoris Pontificis	all such feasts	ok	com.py, pieces.py
+pdf 1390	¶ Aliud Evangelium.	24 days from 17 Jan to 16 Dec 2027	BROKEN	the Gospel named on the saint's page is not read; the site always takes the first of the Common (report A3). pdf 912, 919, 920, 980, 1030, 1037 images
+pdf 1390	VENDITE quæ possidétis, et date eleemósynam. Nolíte, inquit,		not-a-rubric	text of a homily
+pdf 1390	¶ Aliud Evangelium.	24 days from 17 Jan to 16 Dec 2027	BROKEN	the Gospel named on the saint's page is not read; the site always takes the first of the Common (report A3). pdf 912, 919, 920, 980, 1030, 1037 images
+pdf 1391	Omnia fiant ut in Communi unius Confessoris Pontificis,	all such feasts	ok	com.py, pieces.py
+pdf 1391	¶ Si autem Feria currens Lectiones de Scriptura	16 Mar, 21 June 2027	ok	lessons compared
+pdf 1393	Pro j. Memoria dicatur Aña Accínxit., ut ad	15 Sept V 2027	known	rub09 item 29
+pdf 1393	Pro ij. Memoria dicatur Aña Hæc est Virgo	none: never two or three Virgins together	none-in-range	rota2.py
+pdf 1401	¶ Si contingat in Laudibus fieri plures Memorias	16 Sept 2027, Lauds	known	rub09 item 29; the versicle must be "Adjuvábit eam" (site Adducéntur, as the day's)
+pdf 1401	¶ Versiculi autem hoc ordine dicantur :	16 Sept 2027, Lauds	known	rub09 item 29; the versicle must be "Adjuvábit eam" (site Adducéntur, as the day's)
+pdf 1403	Pro j. Memoria dicatur Aña Ista est., ut	16 Sept 2027, Vespers	ok	rota2.py
+pdf 1404	Pro ij. Memoria dicatur Aña Veniénte Sponso., ut	none: never two or three Virgins together	none-in-range	rota2.py
+pdf 1404	Pro iij. Memoria dicatur Aña Média nocte., quæ	none: never two or three Virgins together	none-in-range	rota2.py
+pdf 1404	Omnia fiant ut in Communi unius Virginis et	all Virgins not Martyrs	ok	hymn of three strophes; all 28 days
+pdf 1407	¶ Hæc eadem Homilia dici potest in festo	none	none-in-range	no holy woman Martyr in the calendar
+pdf 1407	Lectiones Confitébor tibi Dómine rex., ut in Communi	none	none-in-range	no holy woman Martyr in the calendar
+pdf 1422	Omnia fiant ut in Communi Apostolorum Temporis Paschalis,	24 Apr V, 25 Apr 2027	BROKEN	see pdf 1192 (report A6). pdf 1422 image
+pdf 1423	Super Psalmos (nisi de Martyre Ordinis Prædicatorum fiat	15, 23 Apr, 11 May 2027; of the Order 9, 10, 21, 29 Apr	ok	tp.py: Tristítia vestra, psalms and versicle by weekday; Martyrs of the Order three antiphons
+pdf 1423	Tres Psalmi et X. (nisi de Martyre Ordinis	15, 23 Apr, 11 May 2027; of the Order 9, 10, 21, 29 Apr	ok	tp.py: Tristítia vestra, psalms and versicle by weekday; Martyrs of the Order three antiphons
+pdf 1426	Super Psalmos (nisi de pluribus Martyribus Ordinis Prædicatorum	none: no several Martyrs in Paschaltide 2027	none-in-range	calendar
+pdf 1426	Tres Psalmi et V. (nisi de pluribus Martyribus	none: no several Martyrs in Paschaltide 2027	none-in-range	calendar
+pdf 1427	¶ Tempore Resurrectionis : QUÆSUMUS Auctor ómnium, In	none: no several Martyrs in Paschaltide 2027	none-in-range	calendar
+pdf 1427	¶ Tempore Ascensionis : Tu esto nostrum gáudium,	none: no several Martyrs in Paschaltide 2027	none-in-range	calendar
+pdf 1428	¶ Si in aliquo die celebretur Officium alicujus	8, 19, 22 Apr 2027 (transferred)	BROKEN	as pdf 1374 (report A10). pdf 1428 image
+pdf 1429	Super Psalmos (nisi de Confessore Ordinis Prædicatorum fiat	8, 11, 14, 19, 22, 26, 28 Apr, 2, 9, 14 May 2027	ok	tp.py. (26 Apr has a versicle of its own: part09d A22)
+pdf 1429	Tres Psalmi et V. (nisi de Confessore Ordinis	8, 11, 14, 19, 22, 26, 28 Apr, 2, 9, 14 May 2027	ok	tp.py. (26 Apr has a versicle of its own: part09d A22)
+pdf 1430	¶ Tempore Resurrectionis :	4 Apr-15 May 2027	ok	H.py: right strophes before and after the Ascension
+pdf 1430	¶ Tempore Ascensionis :	4 Apr-15 May 2027	ok	H.py: right strophes before and after the Ascension
+pdf 1431	AD Memoriam unius vel plurium Martyrum, aut unius	Memoriae 4 Apr-15 May 2027	known	antiphons right except rub09 item 29 (27, 28 Apr)
+pdf 1431	T Ad Memoriam de Cruce, si occurrerit, Antiphona,	3, 4 Apr 2027	BROKEN	right there; missing 23 and 27 Apr Lauds (report A9)
+pdf 1431	Super Psalmos (nisi de una Virgine Ordinis Prædicatorum	16 Apr 2027; of the Order 13 Apr, 12 May	ok	tp.py
+pdf 1431	Tres Psalmi et V. (nisi de una Virgine	16 Apr 2027; of the Order 13 Apr, 12 May	ok	tp.py
+pdf 1432	¶ Si vero de Virgine non Martyre fiat	13, 16 Apr, 12 May 2027	ok	tp.py, H.py
+pdf 1432	¶ Tempore Resurrectionis : QUÆSUMUS Auctor ómnium, In	13, 16 Apr, 12 May 2027	ok	tp.py, H.py
+pdf 1432	¶ Tempore Ascensionis : Tu esto nostrum gáudium,	13, 16 Apr, 12 May 2027	ok	tp.py, H.py
+pdf 1433	Cetera fiant ut in Communi unius nec Virginis	none	none-in-range	no holy woman Martyr
+pdf 1433	Super Psalmos (nisi de una nec Virgine nec	4 May 2027 (17 Apr of the Order)	ok	tp.py, H.py; responsories "in præparatione" (known gap)
+pdf 1433	Tres Psalmi et V. (nisi de una nec	4 May 2027 (17 Apr of the Order)	ok	tp.py, H.py; responsories "in præparatione" (known gap)
+pdf 1434	¶ Tempore Resurrectionis : QUÆSUMUS Auctor ómnium, In	4 May 2027 (17 Apr of the Order)	ok	tp.py, H.py; responsories "in præparatione" (known gap)
+pdf 1434	¶ Tempore Ascensionis : Tu esto nostrum gáudium,	none: both days before the Ascension	none-in-range	calendar
+pdf 1434	IX Officiis Votivis (præterquam in Officio quotidiano beatæ	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1434	¶ Si in Feria secunda de S. Vincentio	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1434	¶ Si vero Feria sexta faciendum fuerit, Feria	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1435	T Quando hæc Oratio dicitur ad Memoriam, et	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1435	T Si vero Feria sexta fuerit, dicatur V.	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1435	Te Deum. dicatur, nisi infra Septuagesimam.	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1439	Deinde fiat Memoria de beato P. Francisco per	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1440	Te Deum. dicatur, nisi infra Septuagesimam.	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1441	Deinde fiat Memoria de beato P. Francisco per	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1441	T. Tempore Paschali ad Memoriam S. P. Francisci	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1445	Quando, propter aliquod impedimentum intermittitur hoc Officium in	22 Mar V, 23 Mar, 27 Apr, 20 July, 3 Aug 2027 L	ok	Magne Pater / Benedíctus Redémptor; twice on 23 Mar is rub09 item 27
+pdf 1446	Te Deum. dicatur, nisi infra Septuagesimam.	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1453	Te Deum. dicitur, nisi infra Septuagesimam.	17 Dec 2026	ok	Te Deum said
+pdf 1456	T Quando vero, propter impedimentum aliquod, hoc Officium	none: no free Thursday with only a Memoria	none-in-range	calendar
+pdf 1457	T Quando prædicta Oratio dicitur ad Memoriam, et	19 Dec 2026, 30 Jan 2027, Lauds	ok	last in place, so the long ending
+pdf 1457	T Quando fit Officium B. Virginis in Sabbato,		none-in-range	not on the site (Gradual Psalms)
+pdf 1458	¶ Tempore Resurrectionis, dicantur tantum tres primi Psalmi.	none: no votive Office of St Vincent, St Dominic or St Thomas falls free, none in Paschaltide	none-in-range	titles of all 426 days
+pdf 1458	¶ Hæc Oratio dicatur etiam ad Tertiam, Sextam	5 Dec 2026	ok	past day; the same prayer at all Hours
+pdf 1458	¶ Infra Septuagesimam omititur Allelúia.	30 Jan 2027, Lauds	ok	"nec habére sequéntem" without Allelúia
+pdf 1459	¶ Quando prædicta Oratio dicitur ad Memoriam, et	19 Dec 2026, 30 Jan 2027, Lauds	ok	last in place, so the long ending
+pdf 1459	¶ Prædicta Oratio Deus qui salútis ætérnæ. dicatur	5 Dec 2026	ok	past day; the same prayer at all Hours
+pdf 1459	¶ Hæc Oratio dicatur ad Tertiam, Sextam et	5 Dec 2026	ok	past day; the same prayer at all Hours
+pdf 1459	¶ Prædicta Oratio dicatur ad Tertiam, Sextam et	5 Dec 2026	ok	past day; the same prayer at all Hours
+pdf 1459	¶ Prædicta Oratio dicatur ad Tertiam, Sextam et	5 Dec 2026	ok	past day; the same prayer at all Hours
+pdf 1464	T Quando propter aliquod impédimentum intermittitur Officium beatæ	19 Dec 2026, 30 Jan, 15 May, 19, 26 June, 13 Nov 2027, Lauds	ok	antiphon of each season right
+pdf 1464	Hi quinque Psalmi dicantur sub uno Réquiem. :		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1465	T. A Septuagesima vero usque ad Pascha omisso		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1468	T Canticum Te Deumdicatur semper quando in aliis		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1470	Dicta Oratione pro l'empore, fiant sequentes Memoriæ in		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1470	T. Si in conventu fiat Officium votivum aut		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1478	Dicta Oratione pro Tempore, fiant sequentes Memoriæ in		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1478	T. Si in conventu fiat Officium votivum aut		none-in-range	not on the site (Gradual Psalms, daily Little Office of Our Lady)
+pdf 1480	Omisso V. Ave María., immediate post Benedicámus Dómino.		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1481	ter Officium diei Animarum, ad easdem Vigilias persolvendas.		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1481	¶ Si in Hora canonica immediate præcedenti factæ		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1481	¶ Si autem Prostrationes non fiant, inclinet Chorus		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1481	¶ Iste V. dicatur in fine singulorum Psalmorum		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1483	¶ Si Episcopus fuerit, aut Sacerdos,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1485	Postea dicatur Pater noster., nisi immediate dicendum fuerit		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1499	Postea dicatur Pater noster., nisi immediate dicendum fuerit		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1499	T Quando Officium ordinarium pro Fratribus, Sororibus, Familiaribus		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1504	Si in Capitulo culpæ fuerint audiendæ, dicantur Orationes		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1504	Et dicatur ab utroque Choro alternatim Psalmus Ad		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1505	morátio Fratrum.... et Requiéscant in pace., responsoque Amen.,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1505	T. Quando in Capitulo dicendum fuerit Pretiósa., si		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1505	T. Si autem extranei non debuerint interesse, dicto		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1506	Recepta Benedictione, vadat ad locum ubi facientes sermonem		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1507	Psalmus 50. Miserére mei Deus., pag. 195*; et		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1507	Si non sequitur aliqua Hora, dicatur :		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1507	Psalmus Miserére mei Deus., pag. 195*; et in		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1507	V. Dispérsit, et reliqua omnia dicantur quæ post		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1508	Psalmus Miserére mei Deus., pag. 195* : et		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1508	X. Dispérsit. et reliqua omnia dicantur quæ post		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1508	T Quando sedentibus ad refe- ctionem Fratribus auditum		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1508	Anno quo celebrandum fue- rit Capitulum generale, Feria		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1510	T. Si vero Magister præsens non fuerit, nihilominus		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1510	Completa Missa de Spiritu sancto in Conventu ubi		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1512	Prostratis Fratribus advenientibus in modum veniæ in Choro,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1512	Si Magister Ordinis de novo post susceptum magisterium		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1513	Quo facto, eat cum Fratribus sine processionis ordine		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1513	¶ Circa Benedictionem quoque Prioris Provincialis venientis observetur		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1513	¶ Idem etiam observetur circa Benedictionem Prioris Conventualis,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1514	in modum veniæ, Sacerdos, qui major est inter		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1514	Quo peracto, detur pax Fratribus a Magistro Ordinis,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1517	¶ Item intrantes ecclesiam quamcumque, flexis genibus debent		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1517	¶ Item intrantes domum quamcumque possunt dicere juxta		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1517	¶ Ad hæc possunt alias Orationes pro libito		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1517	¶ Si Pœnitens sit laicus, omittitur verbum suspensiónis.		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1541	¶ Litanias Sanctorum require pag. 156., Litanias autem		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1541	¶ Extra Tempus Paschale.		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1541	¶ Tempore Paschali.		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1543	Dum Sacerdos dicit Sequentia sancti. etc., signum Crucis		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1550	¶ Si anxiatur adhuc anima, dicantur hi Psalmi,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1550	¶ Si autem, expletis his omnibus, nondum obierit,		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1551	Deinde incipiat Sacerdos Añam Suscípiat. et Psalmum 113.		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1554	T. Porro, si Fratres refectionem intermiserant, redeant ad		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1555	Si competenter fieri potest, priusquam Frater sepeliatur, debet		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1555	¶ Officium vero sepulturæ fiat ut in Processionario		none-in-range	not on the site (Office of the Dead, Chapter, table, elections, blessings, journeys, litanies, the sick and the dead)
+pdf 1560	Solemnitas sanctissimi Nominis Jesu Dominica prima post Octavam	14-17 Jan 2027	BROKEN	15 Jan should be B. Francis de Capillas (Totum Duplex, Memoria of St Maurus), the Holy Name on Sunday 17 Jan (report Q1). pdf 1560, 1563 images; Ordos 1913, 1916
+pdf 1560	Die undecima Februarii, amandata in diem vigesimam Desponsatione	10-11 and 19-20 Feb 2027	BROKEN	11 Feb should be the Apparition of Our Lady, 20 Feb the Espousals (report Q1). pdf 1560, 1297 images; Ordos 1913, 1916
+pdf 1560	*Pag. 233*\*: col. 2. lin. 28. in Litaniis		none-in-range	not on the site (litany)
+pdf 1563	Omnia ut in j. parte die xv. Januarii	17 Jan 2027	BROKEN	Holy Name on the first Sunday after the octave of the Epiphany, without St Maurus (report Q1). pdf 1563 image
+pdf 1568	18.) Die 25. Octobris. Festum Gratiarum Actionis. Tot.		not-a-rubric	index of feasts of patrons
+pdf 772-1129 (24 pages) (added)	Homilia in Evangelium Sint lumbi. de Communi (and other Gospels)	2027-01-17, 19, 20, 30; 02-01, 08, 09, 12, 15, 25, 27; 03-01, 04, 06, 10, 11, 15, 17; 06-16, 25, 28; 11-29; 12-02, 16	BROKEN	the first Gospel of the Common is read (report A3); hom2.py; seen on pdf 912, 919, 920, 961, 971, 980, 1030, 1037
+pdf 770-1288 (added)	Homilia in Evangelium ... de Communi, the Gospel that stands first	25 other feasts	ok	hom2.py
+pdf 899 (added)	Si Dominica non fuerit dicantur Lectiones De Epistola prima ad Corinthios	2027-01-14	BROKEN	report A11
+pdf 948, 955, 957, 960, 969, 977, 979 (added)	Post Cineres, Lectiones ... de Communi	2027-01-27, 29, 30; 02-01, 03, 06, 08	BROKEN	before Lent the Scripture of the feria; site always the Common (report A11)
+pdf 780, 782, 788, 919 (added)	no Lectiones in the first Nocturn / Lectiones Fidelis sermo	2027-01-20; 12-03, 04, 07	BROKEN	report A11
+pdf 770-1291 (added)	Lectiones ... de Communi in the first Nocturn	all other feasts	ok	noct1.py against les1.py
+pdf 892, 897, 898 (added)	B. Gundisalvi: hymns, chapters, II Vespers ut in j. Vesperis	2027-01-11	BROKEN	report A1; also part09a A1
+pdf 912, 913, 916, 917 (added)	Cathedrae Romanae: In tribus Nocturnis Psalmi ... de Communi unius Confessoris	2027-01-17 V to 18 V	BROKEN	report A2
+pdf 931, 932, 935, 936, 937 (added)	S. Raymundi: hymns, chapters, versicle	2027-01-22 V, 23	BROKEN	report A4
+pdf 944, 945 (added)	In Conversione S. Pauli: Capitulum Saulus, Vade Anania, Et abiit	2027-01-25	BROKEN	report A4
+pdf 678 (added)	Oratio in Monte: Antiphona, Capitulum et Hymnus ut in j. Vesperis	2027-01-26 V	BROKEN	report A4
+pdf 949, 950, 954, 955 (added)	Translatio S. Thomae: hymns, chapters, versicle	2027-01-27 V, 28	BROKEN	report A4
+pdf 968, 969 (added)	Purificatio: Capitulum Ecce ego mitto, Ipse enim, Et colabit; V. Responsum accepit	2027-02-02	BROKEN	report A4
+pdf 992, 996, 997 (added)	S. Catharinae de Ricciis: hymns, chapters, versicle	2027-02-12 V, 13	BROKEN	report A4
+pdf 691 (added)	Commemoratio Passionis, II Vespers, Hymnus Maerentes oculi	2027-02-20 V	BROKEN	report A4
+pdf 734 (added)	Quinque Vulnerum, II Vespers, Hymnus Pange lingua ut in primis Vesperis	2027-03-05 V	BROKEN	report A4
+pdf 1044 (added)	S. Thomae, II Vespers, Hymnus Exsultet mentis jubilo et V. Ora pro nobis	2027-03-07 V	BROKEN	report A4
+pdf 1063 (added)	S. Joseph, II Vespers, Hymnus Te Joseph celebrent	2027-03-19 V	BROKEN	report A4
+pdf 759 (added)	Hae duae ultimae Strophae dicantur etiam ad Primam, Tertiam, Sextam et Nonam	2027-03-20	BROKEN	report A5
+pdf 762 (added)	Compassio, II Vespers, Hymnus Mentes juvet fidelium	2027-03-20 V	BROKEN	report A4
+pdf 1123 (added)	Praedictae tres ultimae Strophae Quaesumus ... in fine omnium Hymnorum	2027-04-05	BROKEN	report A5 (little Hours and the week: rub09 16)
+pdf 1124 (added)	V. Rorate caeli desuper ut in primis Vesperis; three short responsories	2027-04-05	BROKEN	report A5
+pdf 828 (added)	Exspectatio: Capitulum, Hymnus, et V. ut in j. Vesperis	2027-12-18 V	BROKEN	report A4
+pdf 1178, 1179, 1181 (added)	S. Agnetis Pol.: Sit laus honorque Domino; II Vespers ut in j. Vesperis	2027-04-19 V, 20, 27	BROKEN	report A4, A5
+pdf 1186 (added)	S. Georgii: Lectio j. et ij. de Scriptura currente	2027-04-23	known	"in praeparatione", known gap
+pdf 1187, 1166, 1167, 1175, 1243, 1247 (added)	Ad Pretiosa Evangelium	2027-04-09, 10, 15, 23; 05-07, 11, 14	BROKEN	report A8
+pdf 1203 (added)	S. Petri M., II Vespers, Hymnus Magnae dies laetitiae	2027-04-29 V	BROKEN	report A4 (the Vespers are not even of this feast: rub09 item 14)
+pdf 1222, 1225, 1238, 1239, 1241 (added)	Duae ultimae Strophae Tempore Resurrectionis / Ascensionis	2027-05-04 V, 05; 05-09 V, 10	BROKEN	report A5
+pdf 1228, 1230 (added)	In Octava S. Catharinae Senensis: ut in Festo	2027-05-07	BROKEN	report A12; also part09d A4
+pdf 1231-1233 (added)	In Apparitione S. Michaelis: psalms, antiphons, lessons	2027-05-08	BROKEN	report A13; also part09d A23
+pdf 1242 (added)	S. Antonini, II Vespers, Hymnus et V. ut in j. Vesperis	2027-05-10 V	BROKEN	report A4
+pdf 1286 (added)	Translatio S. Petri M., II Vespers, Hymnus Magnae dies laetitiae, V. Ora pro nobis	2027-06-15 V	BROKEN	report A4
+pdf 1251 (added)	Conversio S. Augustini, II Vespers, Hymnus Magne Pater, V. Ora pro nobis	2027-09-09 V	BROKEN	report A4
+pdf 937 (added)	Per octavam S. Raymundi, Ad Memoriam	2027-01-24 to 29	BROKEN	report B1
+pdf 958, 957 (added)	In octava S. Raymundi / S. Vincentii M., Ad Memoriam	2027-01-28 V to 30	BROKEN	report B1
+pdf 997, 1014 (added)	Per octavam et in octava S. Catharinae de Ricciis, Ad Memoriam	2027-02-14 to 20	BROKEN	report B1
+pdf 1054 (added)	In octava S. Thomae: Omnia ut in Festo	2027-03-14	BROKEN	report B1
+pdf 1161, 1162 (added)	In octava S. Vincentii Ferrerii, Ad Memoriam	2027-04-12 V, 13 V	BROKEN	report B1
+pdf 1182 (added)	Per octavam S. Agnetis Pol., Ad Memoriam in Laudibus Agnes Soror nostra	2027-04-21 to 26	BROKEN	report B1; also part09d A6
+pdf 778, 780 (added)	In octava S. Catharinae V. M., Ad Memoriam	2027-12-01 V, 02	BROKEN	report B1; also part09d A16-17
+pdf 1066, 1147 (added)	Per octavam: Memoriae of other octaves (Conception, St Stephen, St John, Innocents, Epiphany)	2026-12-21 to 2027-01-13	ok	mem.pkl, M.py
+pdf 1093 (added)	S. Gabrielis, I Vespers, Ad Magnificat Pro eo quod non credidisti	2027-04-06 V	BROKEN	no Memoria of him (report B4)
+pdf 1560 (added)	Mutanda et addenda: SS. Nominis, B. Francisci, Apparitio, Desponsatio, B. Zedislava	2027-01-14 to 17; 02-10, 11, 19, 20; 11-28	BROKEN	report Q1
