@@ -68,7 +68,7 @@
           rows.push(['Hour', h[1], h[0] + ' · the Office of today', 'office.html#' + h[0]]);
         });
         rows.push(['Page', 'Library', 'every chant, the psalm tones, the rubrics, the Cæremoniale', 'library.html'], ['Page', 'Booklets', 'print the choir, priest, people and readings booklets', 'booklet.html'],
-          ['Page', 'Daily Ordo', 'the day in short: the Mass, Gloria, Credo, Preface, commemorations; a week to print', 'ordo.html'], ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Holy Week set', 'the whole week in one printed booklet: choir, priest, people, readings', 'holyweek-set.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
+          ['Page', 'Daily Ordo', 'the day in short: the Mass, Gloria, Credo, Preface, commemorations; a week to print', 'ordo.html'], ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Other Sacraments + Rites', 'the Dominican rites of Penance and of the Anointing of the sick', 'rites.html'], ['Page', 'The Rite of Penance', 'absolution, confession, in danger of death, Jubilee; the general absolutions', 'rites.html#penance'], ['Page', 'The Anointing of a Sick Friar', 'Extreme Unction, last rites, the apostolic blessing at the hour of death; for a friar or a sister', 'rites.html#anointing'], ['Page', 'Holy Week set', 'the whole week in one printed booklet: choir, priest, people, readings', 'holyweek-set.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
         for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'in any of the psalm tones', 'psalms.html#ps=' + pn]);
         [['232', 'Magnificat'], ['231', 'Benedictus'], ['233', 'Nunc dimittis']].forEach(function (c) { rows.push(['Psalm tone', c[1], 'the canticle in any of the psalm tones', 'psalms.html#ps=' + c[0]]); });
         ok(rows);
@@ -299,7 +299,7 @@
   (function () {
     var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
     var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
-      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
+      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'rites.html': 'Rites', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
     var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
     var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});

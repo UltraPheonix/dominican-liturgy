@@ -663,7 +663,7 @@
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
+    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'rites.html': 'Sacraments + Rites', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   var VT = 'CSSViewTransitionRule' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
@@ -1011,8 +1011,9 @@
   // the prayers and the page about the site
   // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
   // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
+  // Other Sacraments + Rites in the main menu (Joseph, 21 Dec 2026: "its own page in the main menu"): on a phone the sixth tab, "Rites"
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
-    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
+    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html', 'Sacraments + Rites', /rites\.html$/, 'nav-rt', 'Rites'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
     ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about|status)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {
@@ -1020,6 +1021,7 @@
     Mass: '<path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/>',
     Office: '<path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
     'Holy Week': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 21V8M12 8c0-3 2-5 5-5-0 3-2 5-5 5zM12 12c0-3-2-5-5-5 0 3 2 5 5 5zM12 16c0-3 2-5 5-5 0 3-2 5-5 5z"/>',
+    'Sacraments + Rites': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v4.2C7.600 8.300 6 10.700 6 13.500V19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5.500c0-2.800-1.600-5.200-4-6.300V3M12 11.500v5.500M9.500 14h5"/>',
     Booklets: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/>',
     Library: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>'
   };
@@ -1035,6 +1037,7 @@
         var a = document.createElement('a'); a.href = n[0]; if (n[3]) a.className = n[3];
         a.innerHTML = '<svg class="nav-ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">' + (ICON[n[1]] || '') + '</svg>';
         var l = document.createElement('span'); l.className = 'nav-l'; l.textContent = n[1]; a.appendChild(l);
+        if (n[4]) { l.classList.add('nav-lg'); var sh = document.createElement('span'); sh.className = 'nav-l nav-sm'; sh.textContent = n[4]; a.appendChild(sh); }   // a short name for the phone's tab bar
         a.title = n[1];
         if (n[2].test(path)) { a.setAttribute('aria-current', 'page'); var mk = document.createElement('i'); mk.className = 'nav-mark'; mk.setAttribute('aria-hidden', 'true'); a.appendChild(mk); }
         nav.appendChild(a);
