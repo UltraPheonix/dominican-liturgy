@@ -50,11 +50,336 @@ index d50e5a45..45f1f6b8 100644
      def missing(self, hour, head, why, page=''):
          self.add(hour, '<h>%s</h>\n<n>%s: %s</n>' % (head, PREP, why), missing=True, cite=page)
  
+diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
+index f17a20b8..53542381 100644
+--- a/tools/office/b24/en24.json
++++ b/tools/office/b24/en24.json
+@@ -172194,6 +172194,33 @@
+    "la": "Qui prójicit avarítiam ex calúmnia, et éxcutit manus suas ab omni múnere, qui obtúrat aures suas ne áudiat sánguinem, et claudit óculos suos ne vídeat malum. Iste in excélsis habitábit, muniménta saxórum sublímitas ejus: panis ei datus est, aquæ ejus fidéles sunt. Regem in decóre suo vidébunt óculi ejus, cernent terram de longe. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+    "n": 1,
+    "src": "Isaias 33:15-17, Douay-Rheims (Challoner)"
++  },
++  "n|finita post canticum antiphona prosternant se omnes et dicto pater noster secreto conventus mediocri voce alternatim dicat psalmum miserere mei deus pag": {
++   "batch": "r54",
++   "en": "When the Antiphon after the Canticle is finished, let all prostrate, and when the Our Father has been said silently, let the Community say Psalm 50, Miserere mei Deus, alternately in a moderate voice.",
++   "first": "2027-03-26",
++   "kind": "AI",
++   "la": "<n>Finita post Canticum Antiphona, prosternant se omnes, et dicto Pater noster, secreto, Conventus mediocri voce alternatim dicat Psalmum 50 Miserére mei Deus, pag. 570.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|finita post canticum antiphona prosternant se omnes et dicto pater noster secreto conventus mediocri voce alternatim dicat psalmum miserere mei deus": {
++   "batch": "r54",
++   "en": "When the Antiphon after the Canticle is finished, let all prostrate, and when the Our Father has been said silently, let the Community say Psalm 50, Miserere mei Deus, alternately in a moderate voice.",
++   "first": "2027-03-26",
++   "kind": "AI",
++   "la": "<n>Finita post Canticum Antiphona, prosternant se omnes, et dicto Pater noster, secreto, Conventus mediocri voce alternatim dicat Psalmum 50 Miserére mei Deus.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|non subiungatur fidelium neque pater noster neque salve regina": {
++   "batch": "r54",
++   "en": "Neither the Fidelium, nor the Our Father, nor the Salve Regina is added.",
++   "first": "2027-03-27",
++   "kind": "AI",
++   "la": "<n>Non subjungatur Fidélium, neque Pater noster, neque Salve Regína.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
+   }
+  },
+  "unsure": {
+diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
+index 97c0492e..68df0754 100644
+--- a/tools/office/b24/finish24.py
++++ b/tools/office/b24/finish24.py
+@@ -500,6 +500,24 @@ def en_resp(M):
+     M = [(a, R + re.sub(r'[Aa]llelúia', lambda m: m.group(0).replace('ú', 'u'), a[len(R):])) if a.startswith(R) and re.match(r'^(?:alleluia ?)+$', plain(a)) else (a, e) for a, e in M]
+     return [(a, R + whole[plain(re.sub(r'^<r>[^<]*</r> ', '', a))]) if a.startswith(R) and PREP in e and whole.get(plain(re.sub(r'^<r>[^<]*</r> ', '', a))) else (a, e) for a, e in M]
+ PSEN = None
++def litany_alone(res):
++    """S. Mark's day and the Rogations: the Litany stands in the Office only for "qui non intersunt Choro" (p. 1242, pdf 1320; p. 651, pdf 729); "Litaniæ in Choro dicendæ sunt ante Missam conventualem"
++    (p. 1242): so its rubric always shows, the Litany itself with the Office said alone (⟦a⟧); the verses of its psalm are written out, since a reference cannot carry a flag. 22 Dec 2026, rev54b no. 2"""
++    on = False
++    for c in res:
++        if c[0] and c[0][0][0] == '<h>Litaniæ Sanctorum</h>': on = True
++        if not on: continue
++        N = []
++        for a, e in c[0]:
++            if a.startswith('§'):
++                P = lambda k: json.load(open(os.path.join(HERE, '..', '..', '..', 'data', 'office', 'psalter', k[1:3] + '.json'), encoding='utf-8'))[k[1:]].split('\n')
++                x, y = P(a), P(e); assert len(x) == len(y); N += [fl('a', z) for z in zip(x, y)]
++            elif a.startswith('<h>'): N.append((a, e))
++            elif 'qui non intersunt Choro' in a: N.append((re.sub(r'^⟦f⟧', '', a), re.sub(r'^⟦f⟧', '', e)))
++            elif a.startswith('⟦f⟧'): N.append((a, e))
++            else:
++                m = re.match(r'^⟦(\w+)⟧', a); k = m.end() if m else 0; N.append(fl('a' + (m.group(1) if m else ''), (a[k:], e[k:])))
++        c[0] = N
+ def ps_en(la):
+     """the English of a part of the Psalter (psalms24.json)"""
+     global PSEN
+@@ -894,6 +912,7 @@ def hour_(cells, hour, date, special, warn):
+             if any('Líbera me Dómine de morte ætérna, in die illa treménda: * Quando' in a for a, _ in c[0]):
+                 c[0] = [((R + 'Quando cæli movéndi sunt, et terra.'), re.sub(r',?(?: \*)? and [Tt]hou shalt come.*$|,? \* .*$', '.', e)) if re.match(re.escape(R + 'Quando cæli movéndi sunt, et terra:') + r'(?: \*)? Dum', a) else (a, e) for a, e in c[0]]
+     if Y54 and hour == 'Vespera': lent_vespers(res, date)
++    if Y54 and hour == 'Prima': litany_alone(res)
+     if Y54 and hour != 'Prima': figures(res)          # (the Gospel of the Pretiosa has a pass of its own)
+     # the rule of p. 386 stands once, at the end of the Hour
+     for L, cite in res:
+diff --git a/tools/office/b24/paschal24.py b/tools/office/b24/paschal24.py
+index 2f6b3793..941edb0b 100644
+--- a/tools/office/b24/paschal24.py
++++ b/tools/office/b24/paschal24.py
+@@ -58,9 +58,13 @@ def tpclean(t):
+     """the printed "T. P. Allelúia." -> "Allelúia."; "Extra T. P. ..." (the form of the other time) left out"""
+     t = re.sub(r'\s*Extra T\.? ?P\.?.*$', '', t)
+     return re.sub(r'\b(T\.? ?P\.?|P\. ?T\.?) ?(?=Allel)', '', t)
++def alst(t):
++    """a printed Allelúia before the comma of a cue or the colon of a verse has its own stop, and no second one: "Vita fuit, allelúia, Psalmus Dóminus regnávit" (3 May, p. 1260, pdf 1338);
++    "in ætérnum pérmanet, allelúia: V. A summo cælo" (13 May, R. ij, p. 671, pdf 749); both page images, 22 Dec 2026"""
++    return re.sub(r'(allel[uú][ij]a)\s*[,;:]$', r'\1.', t, flags=re.I)
+ def al1(t):
+     """one sentence (an antiphon, a versicle, a response) ending with Allelúia"""
+-    t = tpclean(t).strip()
++    t = alst(tpclean(t).strip())
+     return t if HASAL.search(t) else re.sub(r'\s*[.,;:]?$', '', t) + ', allelúia.'
+ def al_V(p):
+     t = re.sub(r'\s+', ' ', re.sub(r'^(X|℣)\.?\s', 'V. ', p['l'][0].strip()))
+@@ -71,14 +75,14 @@ def al_V(p):
+     return dict(p, l=[n], note=join(p.get('note'), None if tpclean(t) == n else S3))
+ def al_ant(p):
+     t = re.sub(r'\s+', ' ', p['l'][0].strip()); n = al1(t)
+-    return dict(p, l=[n], note=join(p.get('note'), None if tpclean(t) == n else S3))
++    return dict(p, l=[n], note=join(p.get('note'), None if alst(tpclean(t)) == n else S3))
+ def al_R(p, last=False):
+     """a responsory of Matins or Vespers: "addito semper Allelúia post R. in fine Responsorii. In tertio R. post Glória, omissa
+     resumptione, subditur statim Allelúia" (p. 129*, pdf 2027)"""
+     t = tpclean(re.sub(r'\s+', ' ', p['l'][0].strip()))
+     m = re.match(r'^(.*?)\s+(V\.\s.*)$', t)
+     if not m: raise SystemExit('responsory not read: %r' % t[:90])
+-    body, v = m.groups(); had = bool(HASAL.search(body))
++    body, v = m.groups(); body = alst(body); t = body + ' ' + v; had = bool(HASAL.search(body))
+     n = (body if had else re.sub(r'\s*[.,;:]?$', '', body) + ', allelúia.') + ' ' + v
+     if last:
+         if 'Glória' not in n: n = n.rstrip() + ' — Glória. — Allelúia.'
+@@ -202,7 +206,7 @@ def C9(fam):
+             st = st.strip()
+             if st.startswith(('¶', 'Duæ ultimæ')): break
+             out += [x.strip() for x in st.split('\n')]
+-        return out
++        return [re.sub(r'^(Vita dum præsens vegetávit ejus)\.$', r'\1', x) for x in out]          # no stop: Brev. 1924, p. 75* (pdf 1975, page image 22 Dec 2026)
+     def hymn(h):
+         ls = hy(h)
+         if syll8(' '.join(ls)): ls = ls + ['Deo Patri sit glória']          # the place of the doxology, for hy_tp()
+diff --git a/tools/office/b24/questions.json b/tools/office/b24/questions.json
+index 0ac6bb95..7a540684 100644
+--- a/tools/office/b24/questions.json
++++ b/tools/office/b24/questions.json
+@@ -1776,41 +1776,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-03-25",
+-  "hour": "Laudes",
+-  "slot": "Christus factus est",
+-  "question": "Lauds of the Triduum: the rite after the Benedictus (Kyrie eléison, Dómine miserére, Christus Dóminus factus est obédiens ..., the verses, Mortem autem crucis) is printed as rubrics with the sung words inside them; the site shows each block as printed, as a rubric line. Set the sung words out as text lines?",
+-  "page": "Brev. S.O.P. 1924, pp. 552-553, 574 (pdf 630-631, 652)"
+- },
+- {
+-  "date": "2027-03-25",
+-  "hour": "Matutinum",
+-  "slot": "Antiphonæ",
+-  "question": "In the Triduum the book prints each antiphon only after its psalm (e.g. p. 537, pdf 615: Psalmus 68 with no antiphon before it; \"Ant. Zelus domus tuæ\" after it, p. 538, pdf 616). By the ruling of 16 Dec 2026 (\"antiphons in full before and after\") it is shown before and after. Confirm for the Triduum.",
+-  "page": "Brev. S.O.P. 1924, pp. 537-538 (pdf 615-616)"
+- },
+- {
+-  "date": "2027-03-26",
+-  "hour": "Laudes",
+-  "slot": "Christus factus est",
+-  "question": "Lauds of the Triduum: the rite after the Benedictus (Kyrie eléison, Dómine miserére, Christus Dóminus factus est obédiens ..., the verses, Mortem autem crucis) is printed as rubrics with the sung words inside them; the site shows each block as printed, as a rubric line. Set the sung words out as text lines?",
+-  "page": "Brev. S.O.P. 1924, pp. 552-553, 574 (pdf 630-631, 652)"
+- },
+- {
+-  "date": "2027-03-26",
+-  "hour": "Matutinum",
+-  "slot": "Antiphonæ",
+-  "question": "In the Triduum the book prints each antiphon only after its psalm (e.g. p. 537, pdf 615: Psalmus 68 with no antiphon before it; \"Ant. Zelus domus tuæ\" after it, p. 538, pdf 616). By the ruling of 16 Dec 2026 (\"antiphons in full before and after\") it is shown before and after. Confirm for the Triduum.",
+-  "page": "Brev. S.O.P. 1924, pp. 537-538 (pdf 615-616)"
+- },
+- {
+-  "date": "2027-03-27",
+-  "hour": "Matutinum",
+-  "slot": "Antiphonæ",
+-  "question": "In the Triduum the book prints each antiphon only after its psalm (e.g. p. 537, pdf 615: Psalmus 68 with no antiphon before it; \"Ant. Zelus domus tuæ\" after it, p. 538, pdf 616). By the ruling of 16 Dec 2026 (\"antiphons in full before and after\") it is shown before and after. Confirm for the Triduum.",
+-  "page": "Brev. S.O.P. 1924, pp. 537-538 (pdf 615-616)"
+- },
+  {
+   "date": "2027-04-21",
+   "hour": "Matutinum",
+@@ -2503,24 +2468,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-05-24",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-05-24",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Dominici, Domínice, Domínici, Domínico, Domínicum, Domínicus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Domínicus, gen Domínici, dat Domínico, acc Domínicum, voc Domínice. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper pdf 1382",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-05-25",
+   "hour": "Completorium",
+@@ -3556,24 +3503,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-09-25",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-09-25",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Dominici, Domínice, Domínici, Domínico, Domínicum, Domínicus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Domínicus, gen Domínici, dat Domínico, acc Domínicum, voc Domínice. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1627 (pdf 1703)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-09-28",
+   "hour": "Completorium",
+@@ -6686,5 +6615,86 @@
+   "page": "Brev. S.O.P. 1924, Proper p. 1785 (pdf 1861)",
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-03-25",
++  "hour": "Laudes",
++  "slot": "Christus factus est",
++  "question": "Lauds of the Triduum: the rite after the Benedictus (Kyrie eléison, Dómine miserére, Christus Dóminus factus est obédiens ..., the verses, Mortem autem crucis) is printed as rubrics with the sung words inside them; the site shows each block as printed, as a rubric line. Set the sung words out as text lines?",
++  "page": "Brev. S.O.P. 1924, pp. 552-553, 574 (pdf 630-631, 652)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: shown as the book prints it (pp. 552-553, 574): the sung words stand inside the rubric that says who sings them, and the rubric cannot be split without rewording it (RULES: text follows the printed page)."
++ },
++ {
++  "date": "2027-03-25",
++  "hour": "Matutinum",
++  "slot": "Antiphonæ",
++  "question": "In the Triduum the book prints each antiphon only after its psalm (e.g. p. 537, pdf 615: Psalmus 68 with no antiphon before it; \"Ant. Zelus domus tuæ\" after it, p. 538, pdf 616). By the ruling of 16 Dec 2026 (\"antiphons in full before and after\") it is shown before and after. Confirm for the Triduum.",
++  "page": "Brev. S.O.P. 1924, pp. 537-538 (pdf 615-616)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: by the ruling of 16 Dec, in full before and after; the book prints each antiphon once, nothing in it is left out."
++ },
++ {
++  "date": "2027-03-26",
++  "hour": "Laudes",
++  "slot": "Christus factus est",
++  "question": "Lauds of the Triduum: the rite after the Benedictus (Kyrie eléison, Dómine miserére, Christus Dóminus factus est obédiens ..., the verses, Mortem autem crucis) is printed as rubrics with the sung words inside them; the site shows each block as printed, as a rubric line. Set the sung words out as text lines?",
++  "page": "Brev. S.O.P. 1924, pp. 552-553, 574 (pdf 630-631, 652)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: shown as the book prints it (pp. 552-553, 574): the sung words stand inside the rubric that says who sings them, and the rubric cannot be split without rewording it (RULES: text follows the printed page)."
++ },
++ {
++  "date": "2027-03-26",
++  "hour": "Matutinum",
++  "slot": "Antiphonæ",
++  "question": "In the Triduum the book prints each antiphon only after its psalm (e.g. p. 537, pdf 615: Psalmus 68 with no antiphon before it; \"Ant. Zelus domus tuæ\" after it, p. 538, pdf 616). By the ruling of 16 Dec 2026 (\"antiphons in full before and after\") it is shown before and after. Confirm for the Triduum.",
++  "page": "Brev. S.O.P. 1924, pp. 537-538 (pdf 615-616)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: by the ruling of 16 Dec, in full before and after; the book prints each antiphon once, nothing in it is left out."
++ },
++ {
++  "date": "2027-03-27",
++  "hour": "Matutinum",
++  "slot": "Antiphonæ",
++  "question": "In the Triduum the book prints each antiphon only after its psalm (e.g. p. 537, pdf 615: Psalmus 68 with no antiphon before it; \"Ant. Zelus domus tuæ\" after it, p. 538, pdf 616). By the ruling of 16 Dec 2026 (\"antiphons in full before and after\") it is shown before and after. Confirm for the Triduum.",
++  "page": "Brev. S.O.P. 1924, pp. 537-538 (pdf 615-616)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: by the ruling of 16 Dec, in full before and after; the book prints each antiphon once, nothing in it is left out."
++ },
++ {
++  "date": "2027-05-24",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-05-24",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Dominici, Domínice, Domínici, Domínico, Domínicum, Domínicus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Domínicus, gen Domínici, dat Domínico, acc Domínicum, voc Domínice. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper pdf 1382",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-09-25",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-09-25",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Dominici, Domínice, Domínici, Domínico, Domínicum, Domínicus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Domínicus, gen Domínici, dat Domínico, acc Domínicum, voc Domínice. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1627 (pdf 1703)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  }
+ ]
+\ No newline at end of file
 diff --git a/tools/office/b24/sancti24.py b/tools/office/b24/sancti24.py
-index 025ac383..39f86154 100644
+index 025ac383..3952a458 100644
 --- a/tools/office/b24/sancti24.py
 +++ b/tools/office/b24/sancti24.py
-@@ -3825,6 +3825,7 @@ def feria_sept(date, e, ash=None):
+@@ -939,7 +939,7 @@ def litany(day):
+     H = 'Prima'; J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'litany24.json'), encoding='utf-8'))
+     pg, rx = (1320, r'^Hodie qui non intersunt Choro privatim dicant Litanias') if w == 'marci' else (729, r'^¶ Triduo sequenti qui non intersunt Choro')
+     r = re.sub(r'\s+', ' ', A.first(blocks(pg, pg), rx)['t']).lstrip('¶ ')
+-    la, en = (re.sub(r', pag\. 169\*, etiam .*$', '.', r), 'To-day those who are not present in Choir say privately the Litany of the Saints with the Psalm, the ℣℣. and the Prayers.') if w == 'marci' else \
++    la, en = (re.sub(r', pag\. 169\*, etiam ', ', etiam ', r), 'To-day those who are not present in Choir say privately the Litany of the Saints with the Psalm, the ℣℣. and the Prayers, even if this Feast is transferred to another day.') if w == 'marci' else \
+              (re.sub(r'^Triduo sequenti', 'Hoc triduo', re.sub(r' pag\. 169\*,', ',', r)), 'On these three days those who are not present in Choir say privately the Litany with the Psalm, the ℣℣. and the Prayers, which may not be anticipated in the evening.')
+     n_ = '"%s" (%s); § XXXIX n. 2 (p. [47], pdf 67)' % (r, cite([pg], False))
+     two = lambda k: ('\n'.join(x[0] for x in J[k]), '\n'.join(x[1] for x in J[k]))
+@@ -2566,6 +2566,11 @@ def finish(day, date, e, O):
+         if 'et in et triumphávit' in day.b[r[0]]:          # 14 Sept.
+             import season24 as SZ
+             SZ.swap(day, 'Vespera', r, day.b[r[0]].replace('et in et triumphávit', 'et in te triumphávit'), day.k[r[0]] + ' (the book\'s misprint corrected: p. 1597 (pdf 1673) prints "et in et triumphávit"; the Antiphonarium S.O.P. 1933, pp. 933-934, has "et in te triumphávit"; both page images, 22 Dec 2026)')
++    for h in list(day.h):
++        for r in list(day.h[h]):
++            if 'pro tuo cœtum páuperum' in day.b[r[0]]:          # 24 May, 25 Sept.
++                import season24 as SZ
++                SZ.swap(day, h, r, day.b[r[0]].replace('pro tuo cœtum páuperum', 'pro tuo cœtu páuperum'), day.k[r[0]] + ' (the book\'s misprint corrected: p. 1475 (pdf 1551) prints "pro tuo cœtum páuperum"; pp. 1304-1305 (pdf 1382-1383) and p. 32 (pdf 110) have "pro tuo cœtu páuperum"; page images, 22 Dec 2026)', en=day.b[r[1]])
+     for r in day.h.get('Nona', []):
+         if '<r>℟.</r> Manus meæ stillavérunt myrrham, * Allelúia' in day.b[r[0]]: day.k[r[0]] += ' (the book\'s misprint corrected: p. 1678 (pdf 1754) prints "V. Manus meæ ... * Allelúia, allelúia" for "R."; the same page prints the short responsory of Sext with "R.")'
+     if date[5:] == '12-31':          # S. Silvester, p. 308 (pdf 386): "RR. ut in Officio Dominicæ secundum ordinem Feriarum, pag. 296 et seq."
+@@ -3825,6 +3830,7 @@ def feria_sept(date, e, ash=None):
      else: cant_add(day, H, 'B', P([bn['t']], [bn['pg']], note='"PER HEBDOMADAM QUANDO DE TEMPORE AGITUR" (p. 437, pdf 515)'))
      pr = A.blocks_between(SEC[('f2', 'laud2')], r'^MODUS DICENDI PRECES IN LAUDIBUS', r'^AB OCTAVA PASCH')
      pl_, pp = A.lines_of(pr[1:])
@@ -62,7 +387,7 @@ index 025ac383..39f86154 100644
      if e['preces']['laudes'] or not ash: add(day, H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if not l.startswith('Kyrie') else l for l in pl_), pp, note='Preces by the engine (§ XLII, pp. [47]-[48])')
      oratio_add(day, H, {'oratio': noted(col, anote)})
      for m in mem_list(e['laudes']['memoriae'], date, 'laud'): memoria_add(day, H, m)
-@@ -3901,7 +3902,9 @@ def feria_sept(date, e, ash=None):
+@@ -3901,7 +3907,9 @@ def feria_sept(date, e, ash=None):
          add(day, H, '\n'.join(A.vr(vb['t'])), [vb['pg']])
          kb = A.first(seg_, r'^Kyrie')
          if e['preces']['nona' if hk == 'non' else 'horae']:
@@ -74,7 +399,7 @@ index 025ac383..39f86154 100644
          A.conclusion(day, H)
          if ash and hk == 'non':
 diff --git a/tools/office/b24/season24.py b/tools/office/b24/season24.py
-index 38348a60..5729befa 100644
+index 38348a60..6d690b30 100644
 --- a/tools/office/b24/season24.py
 +++ b/tools/office/b24/season24.py
 @@ -383,6 +383,7 @@ def build_lent_feria(date, e):
@@ -85,3 +410,35 @@ index 38348a60..5729befa 100644
      if e['preces']['laudes']:
          pr = A.blocks_between(SEC[('f2', 'laud2')], r'^MODUS DICENDI PRECES IN LAUDIBUS', r'^AB OCTAVA PASCH')
          pl_, pp = A.lines_of(pr[1:])
+@@ -914,7 +915,7 @@ TRID = {'Quad6h': (614, 637, r'^FERIA V IN CENA DOMINI', r'^FERIA VI IN PARASCEV
+         'Quad6s': (654, 671, r'^SABBATO SANCTO', r'^IN DIE SANCTO PASCHÆ')}
+ TPART = [(r'^AD MATUTINUM', 'mat'), (r'^IN I NOCTURNO', 'n1'), (r'^IN II NOCTURNO', 'n2'), (r'^IN III NOCTURNO', 'n3'), (r'^AD LAUDES', 'laud'),
+          (r'^AD PRIMAM', 'prim'), (r'^AD PRETIOSA', 'pret'), (r'^AD TERTIAM,? SEXTAM ET NONAM', 'hor'), (r'^AD TERTIAM$', 'hor'), (r'^SEXTAM ET NONAM$', 'hor'), (r'^AD VESPERAS', 'vesp'), (r'^AD COMPLETORIUM', 'comp')]
+-RUBRX = re.compile(r'^(¶|Officium celebratur|Dicto |Dicta |Deinde|Item Fratres|Finita|Finito|Interim|Non dicatur|Non dicitur|Non additur|Capitulum non dicitur|Hic V\. Deus|Hic genuflectitur|Hodie|'
++RUBRX = re.compile(r'^(¶|Non subjungatur Fidélium|Officium celebratur|Dicto |Dicta |Deinde|Item Fratres|Finita|Finito|Interim|Non dicatur|Non dicitur|Non additur|Capitulum non dicitur|Hic V\. Deus|Hic genuflectitur|Hodie|'
+                    r'Completorium voce|distincteque|Absque|Benedictio non datur|Confíteor non dicatur|Pronuntiatis|logio pronuntianda|Super Psalmos|Sic Vesperæ|Ubi Vesperæ|'
+                    r'Si Vesperæ|Et ita|Hac die|Usque|Antiphonæ vero|nisi in Vesperis|Kyrie eléison\. Et Choro|mine miserére\. Et Chorus|Oratio absque Orémus|'
+                    r'et hoc etiam fiat|Omittatur|Prædicto|Facto signo|Fratres prostrati|Pater noster, secreto|Pater noster, et Credo in Deum, secreto|'
+@@ -983,14 +984,21 @@ def walk(day, H, bl, e, nogl, lesson_rule=None, ant_note=None, first=None):
+             for t_, p_ in pend_rub:      # a block that only continues the one before ("et Credo" | "in Deum, facto signo ...")
+                 if mg and t_[:1].islower(): mg[-1] = (join_blocks([{'t': mg[-1][0]}, {'t': t_}]), mg[-1][1] + [p_])
+                 else: mg.append((t_, [p_]))
++            x = re.match(r'^(.*dicat Psalmum 50 Miserére mei Deus, pag\. \d+\.) — (Deinde, absque),? (Dóminus vobíscum, et absque Orémus, dicatur)$', mg[-1][0])          # Good Friday, Vespers, p. 576 (pdf 654): one paragraph
++            if x: mg[-1:] = [(x.group(1), mg[-1][1]), (x.group(2) + ' ' + x.group(3), mg[-1][1])]
++            ps50 = [t_ for t_, _ in mg if re.search(r'dicat Psalmum 50\.? Miserére mei Deus, pag\. (\d+)', t_)]
++            # what follows the psalm stands after it: "... dicat Psalmum 50. Miserére mei Deus, pag. 548. Deinde, absque Dóminus vobíscum, et absque Orémus, dicatur. Oratio" (p. 553, pdf 631; pp.
++            # 554, 574, 576, 589, 590, pdf 632, 652, 654, 667, 668; page images 22 Dec 2026; rev54b no. 6)
++            after = mg[-1:] if ps50 and re.match(r'^Deinde, absque Dóminus vobíscum, et absque Orémus, dicatur\.?$', mg[-1][0]) else []
++            if after: mg = mg[:-1]
+             add(day, H, '\n'.join('<n>%s</n>' % t_ if RUBRX.match(t_) else t_ for t_, _ in mg), [p for _, ps in mg for p in ps])
+             last_rub[0] = mg[-1][0]
+-            ps50 = [t_ for t_, _ in mg if re.search(r'dicat Psalmum 50\.? Miserére mei Deus, pag\. (\d+)', t_)]
+             pend_rub.clear()
+             if ps50:
+                 pg_ = re.search(r'pag\. (\d+)', ps50[0]).group(1)
+                 la, en, pgs = PR24.prow(PR24.pkeys(50), None, None, nogloria=nogl, head='<r>Psalmus 50</r>')
+                 add(day, H, la, pgs, en=en, note='the psalm the rubric names ("dicat Psalmum 50 Miserére mei Deus, pag. %s"), said from the Psalter\'s text, without Glória Patri (p. 553, pdf 631: "nec Glória Patri in fine Psalmorum")' % pg_)
++            for t_, p_ in after: add(day, H, '<n>%s</n>' % t_, p_); last_rub[0] = t_
+     while i < len(bl):
+         b = bl[i]; t = b['t'].strip()
+         if re.match(r'^(Psalmus \d+|Cant\. |Canticum (Zachari|Ezechiæ|B\. Mariæ))', t) and not re.search(r'pag\.|cum ceteris', t):
