@@ -699,7 +699,12 @@ def hour_(cells, hour, date, special, warn):
         if Y54 and head == 'preces' and hour in ('Tertia', 'Sexta', 'Nona') and re.match(r'^Kyrie eléison\. Christe eléison\. Kyrie eléison\.? Pater noster\. Et ne nos\.', L[1][0]):
             out.append([[L[0], KYRIE, PN] + NENOS, cite]); i += 1; continue
         if head == 'preces' and hour in ('Laudes', 'Vespera') and 'kyrie' in j:
-            rub = [fl('f', x) for x in L if x[0].startswith('<n>')]
+            rub = []
+            for x in L:          # one rubric over two columns: "... in Feriis secundis, tertiis, quartis, | quintis et sextis de Feria agitur Officium ..." (p. 90, pdf 168, page image 22 Dec 2026)
+                if not x[0].startswith('<n>'): continue
+                if rub and re.match(r'^<n>[a-z]', x[0]) and rub[-1][0].endswith(',</n>'): rub[-1] = tuple(y[:-4] + ' ' + z[3:] if y.endswith('</n>') and z.startswith('<n>') else y for y, z in zip(rub[-1], x))
+                else: rub.append(x)
+            rub = [fl('f', x) for x in rub]
             out.append([[L[0]] + rub[:1] + [KYRIE, PN] + NENOS + rub[1:], cite]); i += 1; continue
         # the Pretiosa
         if head == 'ad pretiosa' and 'dirigere et sanctificare' in j and 'hic v deus' in j:

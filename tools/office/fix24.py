@@ -8,6 +8,22 @@ import glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 FIX = [
+ ('Dómino Jesu Christo. Tu autem Dómine miserére nostri. Tu autem Dómine miserére nostri.', 'Dómino Jesu Christo. Tu autem Dómine miserére nostri.', 'the ending had been added twice (p. 390, pdf 468: once at the end of each lesson; 22 Dec 2026)'),
+ ('quod décidéit:', 'quod décidit:', 'a slip of the reader corrected on the page image (pdf 822; 22 Dec 2026)'),
+ ('nomen ejus Sáuel:', 'nomen ejus Sámuel:', 'a slip of the reader corrected on the page image (pdf 830; 22 Dec 2026)'),
+ ('Idícrco jurávi', 'Idcírco jurávi', 'a slip of the reader corrected on the page image (pdf 832; 22 Dec 2026)'),
+ ('et egrésus est Israël', 'et egréssus est Israël', 'a slip of the reader corrected on the page image (pdf 833; 22 Dec 2026)'),
+ ('et ir cubículum', 'et in cubículum', 'misprint of the book corrected (pdf 1515): the page prints "ir"; 1909 (vol. 1 pdf 1030, seen) and the Vulgate (Cant. 3:4): "in"'),
+ ('semper com monére', 'semper commonére', 'a slip of the reader corrected on the page image (pdf 1557, 1560; 22 Dec 2026)'),
+ ('quem subvelámine', 'quem sub velámine', 'a slip of the reader corrected on the page image (pdf 1557, 1560; 22 Dec 2026)'),
+ ('codícibus áditum est', 'codícibus ádditum est', 'a slip of the reader corrected on the page image (pdf 1569; 22 Dec 2026)'),
+ ('dies factus eset', 'dies factus esset', 'a slip of the reader corrected on the page image (pdf 1615; 22 Dec 2026)'),
+ ('cétero córporo', 'cétero córpore', 'a slip of the reader corrected on the page image (pdf 1642; 22 Dec 2026)'),
+ ('et in et triumphávit', 'et in te triumphávit', 'misprint of the book corrected (pdf 1673): 1909 (vol. 2 pdf 866, seen): "in te"'),
+ ('Ad præséntem esse dúbitas', 'An præséntem esse dúbitas', 'misprint of the book corrected (pdf 1739): 1909 (vol. 2 pdf 929, seen): "An"'),
+ ('erémovivens', 'erémo vivens', 'a slip of the reader corrected on the page image (pdf 1758; 22 Dec 2026)'),
+ ('sæculi princi pibus', 'sæculi princípibus', 'a slip of the reader corrected on the page image (pdf 1778; 22 Dec 2026)'),
+ ('quas jam ut inhærérent', 'quasi jam ut inhærérent', 'a slip of the reader corrected on the page image (pdf 1036; 22 Dec 2026)'),
  ('descéndere dignántur, quia scílicet non coram occidénte se obmútuit', 'descéndere dignátur, qua scílicet non coram tondénte, sed coram occidénte se obmútuit',
   'misprint of 1924 (p. 374: "dignántur, quia scílicet non coram occidénte", a line left out) corrected from the Breviary of 1962, I, the same lesson (pdf 119)'),
  ('quo templum dedicátum est. Judæi solémniter', 'quo templum dedicátum est, Judæi solémniter', 'misprint of 1924 (p. 519: "est. Judæi") corrected from the Breviary of 1909 (vol. 1, pdf 495)'),
@@ -22,6 +38,9 @@ FIX = [
  ('In tribus Nocturnis Psalli, Antiphonæ', 'In tribus Nocturnis Psalmi, Antiphonæ', "the reader's slip corrected: Psal-mi divided at the line end (pdf 1820)"),
  ('Et laudamus nomen tuum in sæculum', 'Et laudámus nomen tuum in sæculum', "the reader's slip corrected: the accent of the Te Deum (p. 10, pdf 86, read on the page image 22 Dec 2026)"),          # the days built before 17 Dec. 2026; the others by b24/slips24.py
  ('quæ in fine Hora rum dici', 'quæ in fine Horarum dici', "the reader's slip corrected: a word divided at the line end (p. 1749)"),
+ ('Assúmpit Jesus Petrum', 'Assúmpsit Jesus Petrum', 'misprint of 1924 (p. 1490, pdf 1566, at Lauds: "Assúmpit", a letter lost) corrected from the same antiphon at Vespers, p. 1478 (pdf 1554): "Assúmpsit"'),
+ ('et in psálmis jubilémus ei', 'et in psalmis jubilémus ei', 'misprint of 1924 (p. 1, pdf 77: "psálmis", an accent on a word of two syllables) corrected from the same psalm on p. 56 (pdf 134)'),
+ ('Semper hi errant corde ipsi vero', 'Semper hi errant corde: ipsi vero', 'the sign after "corde" has not taken ink on p. 2 (pdf 78), its place is empty: the colon as the same psalm has it on pdf 509, 554 and 589 (p. 56, pdf 134, prints a semicolon)'),
 ]
 # the stop at the end of the line, left out on the page of 1924 or set as a comma (Joseph, 17 Dec 2026); the Breviary of 1909 has the stop in every one
 ENDS = {

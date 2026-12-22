@@ -812,5 +812,285 @@
 266
 ],
 "a space"
+],
+[
+"62:2",
+2,
+"inaquósa: * sic",
+"inaquósa: † sic",
+87,
+"the sign of the flex, read as a star"
+],
+[
+"62:2",
+2,
+"tibi, ut vidérem",
+"tibi, * ut vidérem",
+87,
+"the star is worn away on the page: its place is printed empty"
+],
+[
+"62:2",
+5,
+"exsultatiónis",
+"exultatiónis",
+87,
+"so printed on this page, without s"
+],
+[
+"118:129",
+0,
+"Ídeo",
+"ídeo",
+115,
+"a small letter after the star"
+],
+[
+"45:2",
+7,
+"Dómini, quæ",
+"Dómini, † quæ",
+191,
+"the sign of the flex, left out by the reader"
+],
+[
+"1:1",
+6,
+"impiórum, períbit",
+"impiórum períbit",
+80,
+"a blot below the line, read as a comma: the other printings of the verse have none"
+],
+[
+"3:2",
+4,
+"et exsurréxi, quia",
+"et exurréxi, quia",
+81,
+"so printed on this page, without s; after it stands a comma that has lost its tail (\"exurréxi. quia\")"
+],
+[
+"71:2",
+3,
+"pópuli, et salvos",
+"pópuli, † et salvos",
+225,
+"the sign of the flex, left out by the reader"
+],
+[
+"33:12",
+10,
+"justum; delínquent",
+"justum, delínquent",
+211,
+"a comma, after an m whose last stroke is broken"
+],
+[
+"106:1",
+1,
+"Dómino, quos",
+"Dómino, † quos",
+262,
+"the sign of the flex, left out by the reader"
+],
+[
+"150:1",
+4,
+"benesonántibus: * laudáte",
+"benesonántibus: † laudáte",
+266,
+"the sign of the flex, read as a star"
+],
+[
+"17:2",
+9,
+"ira ejus: et ignis",
+"ira ejus: † et ignis",
+139,
+"the sign of the flex, left out by the reader"
+],
+[
+"49:16",
+6,
+"ne quando",
+"ne quándo",
+194,
+"so printed on this page, with the accent"
+],
+[
+"C:canticum_b_mariae_v_lucae_i",
+0,
+"Magnificat",
+"Magníficat",
+125,
+"the accent is printed"
+],
+[
+"91:2#1",
+8,
+"Dómine, quóniam",
+"Dómine, † quóniam",
+268,
+"the sign of the flex, left out by the reader"
+],
+[
+"C:canticum_habacuc",
+13,
+"jurauénta",
+"juraménta",
+245,
+"the reader's slip: the m is battered in print, its strokes are still seen"
+],
+[
+"C:canticum_habacuc",
+19,
+"colum",
+"collum",
+246,
+"the reader's slip: \"col-lum\", divided at the end of the line"
+],
+[
+"118:129",
+2,
+"spíritum. *",
+"spíritum: *",
+115,
+"misprint: \"spíritum . *\", a colon whose upper point has not taken ink (a space stands before it, as before a colon and never before a stop); \"spíritum:\" in the same verse in the Breviary of 1909"
+],
+[
+"92:1",
+6,
+"sanctitúdo, Domine",
+"sanctitúdo, Dómine",
+87,
+"misprint: the page prints \"Do-mine\", without its accent; \"Dómine\" everywhere else"
+],
+[
+"C:canticum_trium_puerorum",
+1,
+"cœli, Dómino",
+"cæli, Dómino",
+88,
+"misprint: the page prints \"cœli\"; \"cæli\" in the other places of the book"
+],
+[
+"53:3",
+1,
+"oris mei",
+"oris mei.",
+105,
+"misprint: the page has no stop at the end of the verse; the same psalm has it on pdf 204, 642 and 660"
+],
+[
+"2:1",
+9,
+"erudímini. qui",
+"erudímini, qui",
+81,
+"misprint: the page shows \"erudímini. qui\", a comma that has lost its tail in the middle of the sentence (the other printings of the verse have no sign here)"
+],
+[
+"126:1",
+3,
+"véntris",
+"ventris",
+188,
+"misprint: the page prints \"véntris\"; a word of two syllables bears no accent"
+],
+[
+"93:1",
+5,
+"Viduam",
+"Víduam",
+272,
+"misprint: the page prints \"Viduam\"; \"Víduam\" in the same verse in the Breviary of 1909"
+],
+[
+"24:1",
+0,
+"meus. in te",
+"meus, in te",
+182,
+"misprint: the page shows \"meus. in te\", a comma that has lost its tail in the middle of the sentence; the antiphon of the same words on pdf 183 prints \"Deus meus, in te confído\""
+],
+[
+"102:13",
+3,
+"Misericórdía",
+"Misericórdia",
+285,
+"misprint: the page prints \"Misericórdía\", with two accents"
+],
+[
+"106:15",
+5,
+"Mísit",
+"Misit",
+262,
+"misprint: the page prints \"Mísit\"; a word of two syllables bears no accent"
+],
+[
+"36:1",
+1,
+"támquam",
+"tamquam",
+172,
+"misprint: the page prints \"támquam\"; \"tamquam\" in the rest of the Psalter"
+],
+[
+"135:10",
+2,
+"ejus,",
+"ejus.",
+230,
+"misprint: the page prints a comma at the end of the verse; the same words end every other verse of the psalm with a stop"
+],
+[
+"17:17",
+3,
+"vóluit me",
+"vóluit me.",
+139,
+"misprint: the page has no stop at the end of the verse; the Breviary of 1909 has it in both volumes (vol. 1 p. 12, pdf 98; vol. 2 pdf 94), as Joseph decided on 17 Dec 2026 for the stops left out at the end of a line (fix24.py, ENDS)"
+],
+[
+"50:3",
+13,
+"converténtur",
+"converténtur.",
+92,
+"misprint: the page has no stop at the end of the verse; the other printings of the psalm have it (pdf 145, 179)"
+],
+[
+"C:canticum_trium_puerorum#1",
+0,
+"glóriósus",
+"gloriósus",
+94,
+"misprint: the page prints \"gló-riósus\", with two accents"
+],
+[
+"C:canticum_ezechiae",
+7,
+"Attenúati",
+"Attenuáti",
+180,
+"misprint: the page prints \"Attenúati\"; \"Attenuáti\" in the same verse in the Breviary of 1909"
+],
+[
+"49:1#1",
+0,
+"terram,",
+"terram.",
+195,
+"misprint: the page prints a comma at the end of the verse; the same psalm has the stop on pdf 193"
+],
+[
+"50:3#2",
+10,
+"meis,",
+"meis.",
+179,
+"misprint: the page prints a comma at the end of the verse; the other printings of the psalm have the stop (pdf 92)"
 ]
 ]

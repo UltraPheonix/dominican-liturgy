@@ -20,8 +20,8 @@
   'use strict';
   var R = MissalRank(KAL, {});
   var DAY = 864e5;
-  // the corrected rubrics of "MUTANDA ET CORRIGENDA" (Brev. S.O.P. 1924, pdf 2129) on the Memoriæ of the Cross and of Our Lady and on the Athanasian Creed: built, switched off
-  var MUTANDA_ON = false;
+  // the corrected rubrics of "MUTANDA ET CORRIGENDA" (Brev. S.O.P. 1924, pdf 2129) on the Memoriæ of the Cross and of Our Lady and on the Athanasian Creed
+  var MUTANDA_ON = true;
   function addDays(d, n) { var r = new Date(d.getFullYear(), d.getMonth(), d.getDate()); r.setDate(r.getDate() + n); return r; }
   function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
   function mmdd(d) { return String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); }
@@ -330,7 +330,7 @@
     // deleas verba Solemnis et"; "§ XXVI - n. 4, legas sic: Quæcumque Octava Solemnis occurrens in Dominica... consideretur tamquam Octava Simplex": so on a
     // Sunday kept within a solemn octave the Cross and Our Lady have their Memoria, but not Our Lady within an octave of her own. The Sundays within the
     // privileged octaves are not "de simplici Dominica": Ordo 1944, 21 May "m. Ascens." only, 11 June "m. oct. et S. Barnabae", 18 June "m. SS. Cordis".
-    // BUILT BUT SWITCHED OFF (MUTANDA_ON, by the coordinator's word, until the checker knows the corrected rule): 17-18 Apr., 4 July, 7 Nov. 2027)
+    // Switched on (MUTANDA_ON) 22 Dec 2026, when the checker had the corrected rule: 17 Apr. (Vespers), 18 Apr., 4 July, 7 Nov. 2027)
     var sunSol = MUTANDA_ON && /^SUN/.test(cel.cls) && cel.inSolOct && !cel.inPrivOct;
     if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && (!cel.inSolOct || sunSol) &&
         !(d.getDay() === 0 && f !== 7 && out.some(function (x) { return x.order === 4 || x.order === 5; })))          // "Dominicis post Octavam Paschæ": not Low Sunday, which has it always (p. 619, pdf 697: "Postea fiat Memoria de Cruce")
@@ -466,6 +466,10 @@
     // § XLII.5: all the preces cease on ferias with a Memoria of a Totum Duplex communis or Duplex; with a Memoria of a
     // Semiduplex, Simplex or feast of three lessons, at Prime and Compline only
     var memD = mems.some(function (x) { return x.order === 4 || x.order === 5; }), memS = mems.some(function (x) { return x.order === 6 || x.order === 7 || x.order === 14; });
+    // but not on Ash Wednesday and Monday to Wednesday of Holy Week, whose own place says "Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria,
+    // non omittantur Preces ... ad Nonam" (p. 458, pdf 536; the Kyrie printed at Lauds, p. 457, pdf 535, and p. 531, pdf 609, with "Deinde dicantur Preces" at Prime); Ordo 1944, each day with a Duplex commemorated: 23 Feb., 3 and 4 Apr. "Preces et
+    // Prostr. ad omnes Horas", 5 Apr. "usque ad Nonam incl."; the coordinator's decision, 22 Dec 2026
+    if (cel.cls === 'FERP' && feria) memD = memS = false;
     // § XLII.1-3: at Vespers, Lauds and the little Hours "cum de Feria agitur", not in Paschaltide; not at None on Saturdays and on
     // the vigils of feasts of nine lessons, except in Lent
     if (feria && !pasch && !memD && !memS) {
@@ -494,6 +498,8 @@
     if (cel.key === 'Dec24') out.laudes = out.horae = out.nona = out.vesperae = out.prima = false;
     // the Vigil of the Epiphany "locum tenet Officii Dominicæ ... proinde gaudet omnibus privilegiis Dominicæ. Ideo non dicuntur
     // Preces" (Proper of the Time, p. 345, pdf 423; at Prime "Nullæ Preces", p. 346, pdf 424); lead's ruling 16 Dec 2026
+    // Wednesday of Holy Week, Vespers: "Non dicantur Preces." (p. 536, pdf 614); Ordo 1944, 5 Apr.: "Preces et Prostr. usque ad Nonam incl."
+    if (cel.key === 'Quad6w') out.vesperae = out.completorium = false;
     if (cel.key === 'Jan5a') out.laudes = out.horae = out.nona = out.vesperae = out.prima = out.completorium = false;
     return out;
   }
@@ -709,7 +715,7 @@
     if (pr.nona && !cel.quad && v.of === 'next' && (/^(TD1|TD2|TD|D|SD|S|SUN|SUN1|SUN2)$/.test(n.cel.cls) || (n.cel.cls === 'OCTD' && n.cel.grade !== 'trium'))) pr.nona = false;
     // Compline follows the Vespers' Office (DIFF above)
     var cp = preces(v.of === 'next' ? addDays(d, 1) : d, vcel, v.of === 'next' ? laudsMemoriae(addDays(d, 1), n.m, n.o, n.cel) : lauds, 'cur');
-    pr.completorium = d.getDay() !== 6 && cp.prima && !(v.of === 'next' && /^(SUN|SUN1|SUN2)$/.test(n.cel.cls));
+    pr.completorium = d.getDay() !== 6 && cp.prima && !(v.of !== 'next' && cel.key === 'Quad6w') && !(v.of === 'next' && /^(SUN|SUN1|SUN2)$/.test(n.cel.cls));
     var res = {
       date: iso(d), title: cel.title, rank: cel.rank, cls: cel.cls, key: cel.key, kind: cel.kind, grade: cel.grade || '', lessons: cel.lessons,
       octaveOf: cel.octOf, inSolemnOctave: !!cel.inSolOct, transferredFrom: b.m.office.transferredFrom || null,

@@ -6,8 +6,8 @@
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 42958,
-  "eye": 1919,
+  "machine": 42971,
+  "eye": 1922,
   "missing": 2
  },
  "o54_audit": {
@@ -43,7 +43,7 @@
   }
  },
  "o54_questions": {
-  "settled": 677,
+  "settled": 681,
   "open": 85
  },
  "o09_parts": {
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 632,
- "updated": "2026-12-22T18:19Z"
+ "version": 633,
+ "updated": "2026-12-22T21:33Z"
 }

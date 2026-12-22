@@ -723,8 +723,9 @@ def zach(): return next(k for k, r in PS.items() if r['head'].startswith('Cantic
 def magn(): return next(k for k, r in PS.items() if r['head'].startswith('Canticum B. Mari') and r['pages'][0] == 168)
 
 def oratio_add(day, H, O, dv=True):
-    o = O['oratio']
-    la = '<h>Oratio</h>\n' + ('<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' if dv else '') + subst(o['l'][0], O.get('names'))
+    o = O['oratio']; t = o['l'][0]
+    if dv: t = re.sub(r'^Orémus\.? (?=[A-ZÁÉÍÓÚÆ])', '', t)          # the page's own "Orémus     Oratio" read as one line with the prayer (Tuesday and Wednesday of Holy Week, pp. 534, 536, pdf 612, 614, page images 22 Dec 2026): said once
+    la = '<h>Oratio</h>\n' + ('<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' if dv else '') + subst(t, O.get('names'))
     add(day, H, la, o['pg'] + ([149] if dv else []), note=o.get('note'), eye=o.get('eye', False))
 
 def cap_add(day, H, cap, names=None):
@@ -3830,6 +3831,7 @@ def feria_sept(date, e, ash=None):
     else: cant_add(day, H, 'B', P([bn['t']], [bn['pg']], note='"PER HEBDOMADAM QUANDO DE TEMPORE AGITUR" (p. 437, pdf 515)'))
     pr = A.blocks_between(SEC[('f2', 'laud2')], r'^MODUS DICENDI PRECES IN LAUDIBUS', r'^AB OCTAVA PASCH')
     pl_, pp = A.lines_of(pr[1:])
+    day.preces_major(e)
     if e['preces']['laudes'] or not ash: add(day, H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if not l.startswith('Kyrie') else l for l in pl_), pp, note='Preces by the engine (§ XLII, pp. [47]-[48])')
     oratio_add(day, H, {'oratio': noted(col, anote)})
     for m in mem_list(e['laudes']['memoriae'], date, 'laud'): memoria_add(day, H, m)
@@ -3906,7 +3908,9 @@ def feria_sept(date, e, ash=None):
         add(day, H, '\n'.join(A.vr(vb['t'])), [vb['pg']])
         kb = A.first(seg_, r'^Kyrie')
         if e['preces']['nona' if hk == 'non' else 'horae']:
-            add(day, H, '<h>Preces</h>\n' + re.sub(r'\s*Dóminus vobíscum\. Orémus\. Oratio Dominicæ\.?$', '', kb['t']), [kb['pg']])
+            pk = re.sub(r'\s*Dóminus vobíscum\. Orémus\. Oratio Dominicæ\.?$', '', kb['t']); pn_ = None
+            if ash and re.match(r'^Kyrie eléison, et reliqua ut in Laudibus\.$', pk): pn_ = '"%s" (%s): as at Lauds, p. 457 (pdf 535)' % (pk, cite([kb['pg']], False)); pk = 'Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos.'
+            add(day, H, '<h>Preces</h>\n' + pk, [kb['pg']], note=pn_)
         oratio_add(day, H, {'oratio': noted(col, '"Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam" (p. 457, pdf 535)' if ash else 'the prayer of the Sunday, "Oratio Dominicæ" (%s)' % cite([kb['pg']], False))})
         A.conclusion(day, H)
         if ash and hk == 'non':

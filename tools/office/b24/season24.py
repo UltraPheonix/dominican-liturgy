@@ -383,6 +383,7 @@ def build_lent_feria(date, e):
         vs = A.first(LL, r'^V\. Scuto')
         v_add(day, H, P([vs['t']], [vs['pg']], note=nt))
     cant_add(day, H, 'B', piece_after(T, r'^Ad Benedictus'))
+    day.preces_major(e)
     if e['preces']['laudes']:
         pr = A.blocks_between(SEC[('f2', 'laud2')], r'^MODUS DICENDI PRECES IN LAUDIBUS', r'^AB OCTAVA PASCH')
         pl_, pp = A.lines_of(pr[1:])

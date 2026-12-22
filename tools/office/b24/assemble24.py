@@ -393,6 +393,14 @@ class Day:
         for r_ in RULINGS24:      # questions settled by close reading (rulings24.json)
             if 'status' not in kw and r_['slot'] == slot and text.startswith(r_['starts']): kw = dict(kw, status='settled', ruling=r_['ruling'])
         self.q.append(dict({'date': self.date, 'hour': hour, 'slot': slot, 'question': text, 'page': page}, **kw))
+    def preces_major(self, e):          # called by season24 and sancti24 where the Preces of these ferias are set
+        if not re.match(r'^(5aw|Quad6[mtw])$', e.get('key') or ''): return
+        self.question('Laudes', 'Preces of a major feria', 'Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?',
+                      'Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.', status='settled',
+                      ruling='Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) "omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis" gives way to the '
+                             'place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders "Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit '
+                             'Officium de Feria, non omittantur Preces ... ad Nonam"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime ("Deinde dicantur Preces") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. "Preces et Prostr. ad omnes Horas", '
+                             '5 Apr. "Preces et Prostr. usque ad Nonam incl."; so on the Wednesday of Holy Week none at Vespers ("Non dicantur Preces.", p. 536) and Compline.')
     def missing(self, hour, head, why, page=''):
         self.add(hour, '<h>%s</h>\n<n>%s: %s</n>' % (head, PREP, why), missing=True, cite=page)
 

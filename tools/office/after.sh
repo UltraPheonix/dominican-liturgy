@@ -4,5 +4,5 @@
 set -e; cd "$(dirname "$0")/../.."
 [ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py && python3 tools/office/pretiosa54.py   # the Gospel of the Pretiosa: Martyrologium 1925 pp. 338-395
 python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
-[ "$1" = 1909 ] && python3 tools/b09/en09.py
+[ "$1" = 1909 ] && python3 tools/b09/acc09.py && python3 tools/b09/en09.py      # acc09: the words of the texts said every day, as the page of 1909 has them
 python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"
