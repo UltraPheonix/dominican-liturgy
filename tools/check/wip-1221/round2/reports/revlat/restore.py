@@ -152,8 +152,32 @@ rec('1909',['2027-07-23'],None,None,'*Commemoration* At Rome','Commemoration. At
 # the five entries of 1954 which la_fixes cut in two: the English must be cut at the same place
 for f,a,b in (('09-27','Bishop and Confessor. At Paris, Saint Elzear','Bishop and Confessor.\nAt Paris, Saint Elzear'),('11-01','Bishop of that city. At Paris, the burial','Bishop of that city.\nAt Paris, the burial'),('11-24','Marcellus the Pope. At Corinth, Saint Alexander','Marcellus the Pope.\nAt Corinth, Saint Alexander'),('12-10','Ides of January. At Rome, on the Ostian Way','Ides of January.\nAt Rome, on the Ostian Way'),('12-16','several cities of Italy. Saint Eusebius','several cities of Italy.\nSaint Eusebius')):
     rec('1954',days('1954',f),None,None,a,b,M25,'(English only)','the English cut where the Latin is cut','now every line after this one stands beside the wrong Latin, and an empty line at the end makes the numbers equal: that empty line goes out')
+# ---------- 6. English of paragraphs which still stand as "English in preparation" because la_fixes changed their Latin: the English reader's text (reveng/en_final.json), fitted to the Latin as it now stands
+EF=json.load(open('/tmp/qc/out/reveng/en_final.json'))
+def ef(i,start):
+    r=[r for r in EF if r['i']==i and r['en'].startswith(start)]; assert len(r)==1,(i,start,len(r)); return r[0]['en']
+def cut(t,a,b):
+    assert t.count(a)==1,a; return t.replace(a,b)
+def prep(of,ds,t,book,note=''):
+    f='⟦c⟧' if t.startswith('⟦c⟧') else ''; rec(of,ds,None,None,'\n'+f+'English in preparation\n','\n'+t+'\n',book,'(English only)','English that was still missing',note)
+prep('1954',['2027-02-28'],ef(465,'At Taggia'),M25); prep('1954',['2027-08-19'],ef(131,'At Rome'),M25)
+t=ef(295,'In the Kingdom of Tonkin'); i=t.index(' On the Saturday before the second Sunday of November'); prep('1909',['2026-11-05','2027-11-05'],t[:i],M9)
+prep('1909',['2027-04-03'],ef(55,'At Milan'),M9); prep('1909',['2027-08-10'],ef(120,'The Octave'),M9)
+prep('1909',['2027-04-14'],cut(ef(128,'At Seville'),'the heavenly kingdom in place of the earthly. At Rome','the heavenly kingdom in place of the earthly. A double feast. At Rome'),M9)
+t=ef(65,'In the monastery of Passignano'); i=t.index(' In eastern Tonkin'); prep('1909',['2027-07-11'],t[:i]+' The Anniversary, etc.',M9)
+prep('1909',['2027-03-22','2027-06-01'],ef(38,'⟦c⟧Concerning the sick'),'Constitutiones O.P.')
+prep('1909',['2026-12-05'],'⟦c⟧But that no precept is contained in the Rule (except what of its own nature is a precept by reason of the three vows, or of the divine, or of the Ecclesiastical law), we will and declare. And the same in the Constitutions; except where a sentence of excommunication is laid down, or where it is formally expressed by the words, We command in virtue of holy obedience. And we will this same thing to be understood in the Ordinations, and in the words and letters of Prelates. The penalty of excommunication, and excommunication by sentence already passed, we understand in our Order by no words, whether in the Constitutions or outside them, except where the penalty of excommunication, and excommunication by sentence already passed, is expressed explicitly and in words. But thou, O Lord, have mercy upon us.','Constitutiones O.P.','my translation')
+prep('1909',['2026-12-19'],'⟦c⟧Moreover let all Prelates abstain from a multitude of precepts and ordinations, lest they cast a snare upon the souls of their subjects; nor, because of the fault of one or of a few, whom they dare not correct, let them involve the community. Also let nothing be ordained or forbidden by any power in our Order, in common or in particular, with this penalty, that one cannot be absolved from his sins. Priors, however, may reserve to themselves certain determined cases of mortal sin, as they shall see to be expedient for souls. And this book we have carefully written, in which we have marked two Distinctions. But thou, O Lord, have mercy upon us.','Constitutiones O.P.','my translation')
 # ---------- 5. the notes of four corrections made by la_fixes
 for ds,h,la,no,pg in ((['2027-05-23'],'Nona','cæli firmáti sunt','Breviary 1909, vol. 2, p. 170: "firmát sunt". Errata of the book (vol. 1 pdf 1559, vol. 2 pdf 1367): "In II. Parte. Pag. 170. col. 2. lin. 10. firmát sunt: firmáti sunt".','vol. 2 p. 170 (pdf 252)'),(['2027-07-08'],'Matutinum','in áera extólli videbátur','Breviary 1909, vol. 1, p. 1047: "videdátur". Errata of the book (vol. 1 pdf 1559, vol. 2 pdf 1367): "In I. Parte. Pag. 1047. col. 1. lin. penult. videdátur: videbátur".','vol. 1 p. 1047 (pdf 1133)'),(['2027-12-25'],'Matutinum','Ex Patre Patris Unice','Breviary 1909, vol. 1, p. 201: "Ex Patri Patris Unice". Errata of the book (vol. 1 pdf 1559, vol. 2 pdf 1367): "In I. Parte. Pag. 201. col. 2. lin. 7. Ex Patri: Ex Patre".','vol. 1 p. 201 (pdf 287)'),(['2027-11-07'],'Laudes','Dómine, nonne bonum','Breviary 1909, vol. 2, pdf 447: "Dómimine, nonne bonum" ("Dómi-|mine", divided at the end of the line). The same antiphon in vol. 1 (pdf 408): "Dómine, nonne bonum". Not in the Errata.','vol. 2 pdf 447; vol. 1 pdf 408')):
     R.append(dict(office='1909',dates=ds,hour=h,old=None,new=None,stands=la,misprint=True,en=[],en_old=None,en_new=None,book='Breviarium S.O.P. 1909',page=pg,verdict='note to a correction of la_fixes.json',seen=True,note=no))
+import glob
+SF={}
+for f in sorted(glob.glob('/tmp/wt-a/tools/b09/fix/mart1890*.json')):
+    j=json.load(open(f)); [SF.setdefault(k,[]).append('tools/b09/fix/%s /days/%s'%(f.split('/')[-1],k)) for k in (j.get('days') or {})]
+J5=json.load(open('/tmp/wt-a/tools/office/mart25/mart1925.json'))
+for r in R:
+    f=(datetime.date.fromisoformat(r['dates'][0])+datetime.timedelta(1)).strftime('%m-%d'); r['origin']='revlat'
+    r['src']=[] if r['hour']!='Prima' or 'Constit' in r['book'] else SF.get(f,[]) if r['office']=='1909' else ['tools/office/mart25/mart1925.json /%s'%f]*(f in J5)
 json.dump(R,open('la_restore.json','w'),ensure_ascii=False,indent=1); json.dump(AE,open('la_additions_en.json','w'),ensure_ascii=False,indent=1)
 print(len(R),'records;',len(AE),'English of additions')

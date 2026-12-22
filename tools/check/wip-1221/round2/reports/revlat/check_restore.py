@@ -38,4 +38,8 @@ for o,d,c in CE:
     a,e=c[0].split('\n'),c[1].split('\n')
     while e and e[-1]=='' : e.pop()
     if len(a)!=len(e): bad+=1; print('LINES',o,d,len(a),len(e))
+
+if len(sys.argv)>2:
+    for o,d,c in CE:
+        if d in sys.argv[2:]: print('##',o,d); print(*['%s\n   %s'%(x if len(x)<260 else x[:120]+' ... '+x[-120:],y if len(y)<260 else y[:120]+' ... '+y[-120:]) for x,y in zip(c[0].split('\n'),c[1].split('\n'))],sep='\n')
 print('%d records, %d places, %d cells, %d faults'%(len(J('la_restore.json')),n,len(CE),bad)); sys.exit(bad>0)

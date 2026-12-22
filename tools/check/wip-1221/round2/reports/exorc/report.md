@@ -31,3 +31,10 @@ build and check() pass; the built file is `job1/blessings.json`. Seen in the bro
 6. The English is mine (AI), no second reader yet; psalms and Scripture Douay-Rheims.
 
 **1 c) Breviary of 1924:** pp. 173*-214* gone through, and its whole machine text searched: it has no exorcism, nothing against storms, mice or locusts, and no blessing that the site does not have.
+
+## JOB 2: DONE
+`job2/inventory.tsv` (278 lines: book, title, page, pdf, on the site) and `job2/inventory.md` (the short list of what is not on the site, in seven groups; the site's own notes of things left out; method and limits).
+Largest gaps: visiting the sick; Third Order clothing and profession; child's habit; confraternities; visitation, elections, receptions; most processions (and the whole edition of 1930 of those that are there);
+preparation and thanksgiving of the Breviary; litanies of the Holy Name, Sacred Heart and St Joseph; the Angelus; the little Office; the votive Offices of 1909; the external absolution from excommunication.
+Also: NOW.md:80 still says that the exorcisms are left out; the lead should correct it when job 1 goes in.
+Not checked: whether any English on the site is milder than its Latin (only searched for the makers' own notes); the inventory is by machine text and headings, not a word-for-word comparison.

@@ -1,0 +1,18 @@
+# viat2: Viaticum and Commendation of the dying, corrected (22 Dec 2026; base: origin/main 8be41cbd)
+**Files.** viaticum.py, commendation.py (put into tools/rites/); rites_js_need.patch (js/rites.js and tools/rites/need.py; without it the lay form is not in order and its settings do not show); changes.tsv (every line changed, old and new); raw13q.txt, raw30q.txt (my reading of the questions, page by page).
+
+1. **The chapter for lay people** (1913 pp. 212-221, 1930 pp. 210-219): whole, Latin and English: the opening rubrics, Pax huic domui, all 20 questions and answers, Protestations, prayers in the agony, prayers to our Lady, the rubrics on the Passions, "Cum Infirmus evidentibus" and "Mox autem". New setting "Who is dying: a friar or a sister | a lay person". For a lay person the parts stand in the order of the chapter, then the Litany and all the rest ("ut supra").
+   For a friar or sister the book's rubric (1913 p. 178, 1930 p. 174) names the Protestations, the prayers and the Passions, not the questions: so the questions stand only with the lay person, and a note at that rubric says so and where they are. If they are wanted for a friar too, take `**LAY` off the part "que".
+2. **Protestations, prayers in the agony, prayers to our Lady**: shown by default. A "no" that a visitor's device kept from the old default is dropped once.
+3. **Short rubrics**: all of both files gone through against the full Latin and rewritten (91 changed). Words of ours taken out; tabella, Collectarium, camisia, feretrum are notes that begin "Our explanation".
+4. **Communion not as Viaticum** (1930 p. 161): everything as above; only the question of faith (and "Et responso Credo") is left out. What p. 161 itself gives otherwise is said in its place: Miserere or others by turns with the server; the server says the Confiteor and answers. The procession therefore stands there too, though the priest goes with one server: the book says no more.
+5. **English**: read whole against the Latin once more; 13 texts changed (drunkenness, fury, crimes, wrath, ought to, rent, faithless Jews ...); list in changes.tsv.
+6. **Notes**: sources, misprints and what the book prints elsewhere only.
+
+**Not given, because the books only name them:** the text of the Passions; the Psalter read by those who stay, and after the end.
+**Of our making (check):** "Soror carissima", "parata", "misera" for a woman (the book prints the questions for a man only; its rubric p. 178/174 changes the words for a woman); the English of the questions (five and the prayer follow emergency.html, put into thee/thou); "sanctorum Doctorum et Catholicorum" = "the holy Doctors and Catholics".
+**In the lay form not shown, and said so in a note:** the signal in the convent (p. 174-175 / 170-171), the rubric "si Frater vel Soror adhuc vixerit" (178 / 174), the habit in which a friar is buried (185 / 183).
+**Small words not in the text:** "et" between "Pater noster" and "Ave Maria" in the first prayer for the agony (1913 p. 216, 1930 p. 215).
+**Checked:** pp. 212-214 and 210-213 read twice on the images, and against the machine text; the end of the chapter (221 / 219) again on the image; all Latin of both rites compared by script with my page readings: only the known completions and misprints differ, every line has its right page; build.py passes; browser: 32 settings, no script error, no stray mark, no sideways scroll at 390 px, name in its case.
+**Not checked:** print, dark mode, English only. The other Latin pages were not read again on the images this time.
+**Seen elsewhere:** anointing.py has its own copies of some of these rubrics (pardon, Confiteor, Communion) with the older, shorter short rubrics.

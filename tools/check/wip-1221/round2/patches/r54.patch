@@ -1,8 +1,8 @@
 diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
-index 054d17a3..c2551b92 100644
+index 054d17a3..9f8b8dad 100644
 --- a/tools/office/b24/en24.json
 +++ b/tools/office/b24/en24.json
-@@ -172230,6 +172230,159 @@
+@@ -172230,6 +172230,231 @@
     "la": "<n>Omni tempore (exceptis septem diebus proximis ante Vigiliam Nativitatis Domini, et excepto tempore inter Cenam Domini et Octavam Trinitatis) quando in Feriis secundis, tertiis, quartis, quintis et sextis de Feria agitur Officium, post Antiphonam ad Magnificat, dicuntur Preces hoc modo:</n>",
     "n": 1,
     "src": "AI translation (round 2, 22 Dec 2026)"
@@ -159,9 +159,103 @@ index 054d17a3..c2551b92 100644
 +   "la": "<r>Canticum Ezechiæ Regis</r>",
 +   "n": 1,
 +   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|ab hac die et deinceps usque ad cenam domini exclusive orationes in singulis feriis ad laudes positae dicantur ad tertiam sextam et nonam cum de tempore agitur ad vesperas autem dicantur propriae per singulas ferias notatae": {
++   "batch": "r54",
++   "en": "From this day until the Lord's Supper exclusive, the Prayers set down for each weekday at Lauds are said at Terce, Sext and None, when the Office is of the Season; but at Vespers the proper ones marked for each weekday are said.",
++   "first": "2027-02-10",
++   "kind": "AI",
++   "la": "<n>Ab hac die et deinceps usque ad Cenam Domini exclusive, Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam, cum de Tempore agitur; ad Vesperas autem dicantur propriæ per singulas Ferias notatæ.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|ab hac die usque ad feriam iv ante cenam domini inclusive quando fit officium de feria non omittantur preces sc kyrie eleison christe eleison kyrie eleison pater noster ad nonam etiam in sabbato et in vigilia festi novem lectionum": {
++   "batch": "r54",
++   "en": "From this day until the Wednesday before the Lord's Supper inclusive, when the Office is of the weekday, the Preces (that is, Lord, have mercy. Christ, have mercy. Lord, have mercy. Our Father.) are not to be left out at None, even on Saturday and on the Vigil of a feast of nine Lessons.",
++   "first": "2027-02-10",
++   "kind": "AI",
++   "la": "<n>Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces (sc. Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.) ad Nonam, etiam in Sabbato et in Vigilia festi novem Lectionum.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|si vesperae de feria non fuerint fiet de ea memoria per ant thesaurizate dirigatur et orationem inclinantes se ut supra": {
++   "batch": "r54",
++   "en": "If Vespers are not of the weekday, a Commemoration of it is made with the Antiphon Lay up for yourselves, the ℣. O Lord, direct, and the Prayer Look graciously, as above.",
++   "first": "2027-02-10",
++   "kind": "AI",
++   "la": "<n>Si Vesperæ de Feria non fuerint, fiet de ea Memoria per Ant. Thesaurizáte, ℣. Dirigátur, et Orationem Inclinántes se, ut supra.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|non dicantur preces": {
++   "batch": "r54",
++   "en": "The Preces are not said.",
++   "first": "2027-03-24",
++   "kind": "AI",
++   "la": "<n>Non dicantur Preces.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|non fiat aliqua memoria": {
++   "batch": "r54",
++   "en": "No Commemoration is made.",
++   "first": "2027-03-24",
++   "kind": "AI",
++   "la": "<n>Non fiat aliqua Memoria.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|hodie et cras in completorio de feria finita ad nunc dimittis ant o rex gloriose dicantur preces": {
++   "batch": "r54",
++   "en": "To-day and to-morrow at Compline of the weekday, when the Antiphon O glorious King at the Nunc dimittis is ended, the Preces are said.",
++   "first": "2027-03-22",
++   "kind": "AI",
++   "la": "<n>Hodie et cras in Completorio de Feria, finita ad Nunc dimittis Ant. O Rex glorióse, dicantur Preces.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|triduo sequenti qui non intersunt choro privatim dicant litanias cum ps et orationibus quae anticipari nequeunt de sero": {
++   "batch": "r54",
++   "en": "On the three days following, those who are not present in Choir say privately the Litany with the Psalm, the ℣℣. and the Prayers, which may not be anticipated in the evening.",
++   "first": "2027-05-02",
++   "kind": "AI",
++   "la": "<n>Triduo sequenti qui non intersunt Choro, privatim dicant Litanias cum Ps. ℣℣. et Orationibus, quæ anticipari nequeunt de sero.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|feriae rogationum sunt maiores non privilegiatae": {
++   "batch": "r54",
++   "en": "The weekdays of the Rogations are greater, not privileged.",
++   "first": "2027-05-02",
++   "kind": "AI",
++   "la": "<n>Feriæ Rogationum sunt majores non privilegiatæ.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
    }
   },
   "unsure": {
+diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
+index da3baeea..7494400f 100644
+--- a/tools/office/b24/finish24.py
++++ b/tools/office/b24/finish24.py
+@@ -195,7 +195,7 @@ def ended(la, en, long_):
+ 
+ # ------------------------------------------------------------------ lines
+ REGULA = {}
+-RUB_KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad duos priores versus|Pater noster,? (?:et Credo in Deum, )?secreto|Orémus|Non fiant Prostr)')
++RUB_KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad duos priores versus|Pater noster,? (?:et Credo in Deum, )?secreto|Orémus|Non fiant Prostr|Non dicantur Preces\.|Non fiat aliqua Memoria\.)')
+ # the days whose rubrics are themselves the Office (the Triduum, Easter and its week, All Souls): shown, without the page numbers
+ RUB_DAYS = re.compile(r'^Feria V in C[eæ]na|Parasceve|Sabbat\w+ Sanct|Dominica Resurrectionis|infra (?:Hebdomadam|Octavam) Pasch|Commemoratio\w* Omnium Fidelium', re.I)
+ BOOKS = {'Gen': 'Genesis', 'Exod': 'Exodus', 'Ex': 'Exodus', 'Lev': 'Leviticus', 'Num': 'Numbers', 'Deut': 'Deuteronomy', 'Jos': 'Josue', 'Judic': 'Judges', 'Jud': 'Jude', 'Reg': 'Kings', 'Par': 'Paralipomenon', 'Tob': 'Tobias', 'Job': 'Job', 'Ps': 'Psalm', 'Prov': 'Proverbs', 'Eccle': 'Ecclesiastes', 'Cant': 'Canticle of Canticles', 'Sap': 'Wisdom', 'Eccli': 'Ecclesiasticus', 'Is': 'Isaias', 'Isa': 'Isaias', 'Jer': 'Jeremias', 'Thren': 'Lamentations', 'Bar': 'Baruch', 'Ezech': 'Ezechiel', 'Dan': 'Daniel', 'Osee': 'Osee', 'Joel': 'Joel', 'Amos': 'Amos', 'Jon': 'Jonas', 'Mich': 'Micheas', 'Hab': 'Habacuc', 'Habac': 'Habacuc', 'Soph': 'Sophonias', 'Zach': 'Zacharias', 'Mal': 'Malachias', 'Malach': 'Malachias', 'Mach': 'Machabees', 'Matth': 'Matthew', 'Marc': 'Mark', 'Luc': 'Luke', 'Joan': 'John', 'Act': 'Acts', 'Rom': 'Romans', 'Cor': 'Corinthians', 'Gal': 'Galatians', 'Ephes': 'Ephesians', 'Eph': 'Ephesians', 'Philipp': 'Philippians', 'Phil': 'Philippians', 'Colos': 'Colossians', 'Coloss': 'Colossians', 'Col': 'Colossians', 'Thess': 'Thessalonians', 'Tim': 'Timothy', 'Tit': 'Titus', 'Hebr': 'Hebrews', 'Heb': 'Hebrews', 'Jac': 'James', 'Petr': 'Peter', 'Petri': 'Peter', 'Apoc': 'Apocalypse', 'Judith': 'Judith', 'Esth': 'Esther', 'Agg': 'Aggeus', 'Abd': 'Abdias', 'Esdr': 'Esdras', 'Ruth': 'Ruth', 'Nah': 'Nahum'}
+@@ -513,7 +513,7 @@ def litany_alone(res):
+                 P = lambda k: json.load(open(os.path.join(HERE, '..', '..', '..', 'data', 'office', 'psalter', k[1:3] + '.json'), encoding='utf-8'))[k[1:]].split('\n')
+                 x, y = P(a), P(e); assert len(x) == len(y); N += [fl('a', z) for z in zip(x, y)]
+             elif a.startswith('<h>'): N.append((a, e))
+-            elif 'qui non intersunt Choro' in a: N.append((re.sub(r'^⟦f⟧', '', a), re.sub(r'^⟦f⟧', '', e)))
++            elif a.startswith('⟦f⟧<n>') and not a.startswith('⟦f⟧<n>Si Litaniæ occurrant'): N.append((re.sub(r'^⟦f⟧', '', a), re.sub(r'^⟦f⟧', '', e)))
+             elif a.startswith('⟦f⟧'): N.append((a, e))
+             else:
+                 m = re.match(r'^⟦(\w+)⟧', a); k = m.end() if m else 0; N.append(fl('a' + (m.group(1) if m else ''), (a[k:], e[k:])))
 diff --git a/tools/office/b24/fix/reading.json b/tools/office/b24/fix/reading.json
 index 9caa4450..4e8bb32c 100644
 --- a/tools/office/b24/fix/reading.json
@@ -297,10 +391,336 @@ index d5e60465..0acba573 100644
    },
    "11-17": {
 diff --git a/tools/office/b24/questions.json b/tools/office/b24/questions.json
-index 79fcf25b..9fe3d10e 100644
+index 79fcf25b..3e4d6056 100644
 --- a/tools/office/b24/questions.json
 +++ b/tools/office/b24/questions.json
-@@ -3147,15 +3147,6 @@
+@@ -1123,15 +1123,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-02-10",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-02-12",
+   "hour": "Completorium",
+@@ -1234,40 +1225,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-02-24",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-02-25",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-02-25",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-02-25 the day of the death of B. Constantii a Fabriano Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-02-25",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Constantii, Constántium, Constántius; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Constántius, gen Constántii, dat Constántio, acc Constántium, voc Constánti. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1124 (pdf 1200)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-03-04",
+   "hour": "Completorium",
+@@ -1293,31 +1250,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-03-06",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-03-06",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-03-06 the day of the death of B. Jordani a Pisis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-03-06",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Jordáni, Jordáno, Jordánum; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Jordánus, gen Jordáni, dat Jordáno, acc Jordánum, voc Jordáne. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1134 (pdf 1212)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-03-08",
+   "hour": "Completorium",
+@@ -1614,24 +1546,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-03-05",
+-  "hour": "Prima",
+-  "slot": "Preces",
+-  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
+-  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
+-  "status": "settled",
+-  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
+- },
+- {
+-  "date": "2027-03-05",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-03-07",
+   "hour": "Completorium",
+@@ -1731,24 +1645,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-03-22",
+-  "hour": "Prima",
+-  "slot": "Preces",
+-  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
+-  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
+-  "status": "settled",
+-  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
+- },
+- {
+-  "date": "2027-03-22",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-03-23",
+   "hour": "Prima",
+@@ -1767,15 +1663,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-03-24",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-03-25",
+   "hour": "Laudes",
+@@ -2130,15 +2017,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
+  },
+- {
+-  "date": "2027-07-27",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-09-03",
+   "hour": "Completorium",
+@@ -2776,40 +2654,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-07-02",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-03",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-03",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-07-03 the day of the death of S. Leonis II Papæ et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-07-03",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Leónem, Leo (pdf 1159); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Leo, gen Leónis, dat Leóni, acc Leónem, voc Leo. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1398 (pdf 1474)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-07-05",
+   "hour": "Completorium",
+@@ -2862,31 +2706,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-07-12",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-12",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-07-12 the day of the death of S. Joannis Gualberti Abbatis? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-07-12",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joannes, Joannis, Joánnes; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánnes, gen Joánnis, dat Joánni, acc Joánnem, voc Joánnes. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1420 (pdf 1496)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-07-16",
+   "hour": "Completorium",
+@@ -2932,49 +2751,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-07-23",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-23",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joánna, Joánnæ; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánna, gen Joánnæ, dat Joánnæ, acc Joánnam, voc Joánna. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1444 (pdf 1520)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+- {
+-  "date": "2027-07-24",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-24",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-07-24 the day of the death of B. Augustini de Bugella Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-07-24",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Augustíni, Augustínus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Augustínus, gen Augustíni, dat Augustíno, acc Augustínum, voc Augustíne. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1446 (pdf 1522)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-07-25",
+   "hour": "Completorium",
+@@ -3002,31 +2778,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-07-28",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-28",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-07-28 the day of the death of B. Antonii ab Ecclesia Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-07-28",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Antónii, Antónium, Antónius; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Antónius, gen Antónii, dat António, acc Antónium, voc Antóni. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1453 (pdf 1529)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-07-29",
+   "hour": "Completorium",
+@@ -3147,15 +2898,6 @@
    "status": "settled",
    "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
   },
@@ -316,10 +736,62 @@ index 79fcf25b..9fe3d10e 100644
   {
    "date": "2027-08-07",
    "hour": "Completorium",
-@@ -3488,31 +3479,6 @@
-   "status": "settled",
+@@ -3383,32 +3125,7 @@
    "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
   },
+  {
+-  "date": "2027-09-06",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-09-06",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-09-06 the day of the death of B. Bertrandi a Garriga Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-09-06",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Bertrándi, Bertrándo, Bertrándum, Bertrándus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Bertrándus, gen Bertrándi, dat Bertrándo, acc Bertrándum, voc Bertránde. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1571 (pdf 1647)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+- {
+-  "date": "2027-09-08",
++  "date": "2027-09-08",
+   "hour": "Completorium",
+   "slot": "Ad Nunc dimittis Ant. Salva nos",
+   "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+@@ -3470,49 +3187,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-09-17",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-09-17",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Francisci, Francísci, Francíscus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Francíscus, gen Francísci, dat Francísco, acc Francíscum, voc Francísce. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1611 (pdf 1687)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
 - {
 -  "date": "2027-09-18",
 -  "hour": "Completorium",
@@ -348,7 +820,64 @@ index 79fcf25b..9fe3d10e 100644
   {
    "date": "2027-09-22",
    "hour": "Completorium",
-@@ -5081,33 +5047,6 @@
+@@ -3963,31 +3637,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-11-05",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-11-05",
+-  "hour": "Matutinum",
+-  "slot": "Hymnus",
+-  "question": "Iste Conféssor: is 2027-11-05 the day of the death of B. Martini de Porres Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+- },
+- {
+-  "date": "2027-11-05",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Martíno, Martínum, Martínus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Martínus, gen Martíni, dat Martíno, acc Martínum, voc Martíne. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1753 (pdf 1829)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-11-06",
+   "hour": "Completorium",
+@@ -4527,24 +4176,6 @@
+   "status": "settled",
+   "ruling": "the book (rule quoted)"
+  },
+- {
+-  "date": "2027-11-10",
+-  "hour": "Prima",
+-  "slot": "Preces",
+-  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
+-  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
+-  "status": "settled",
+-  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
+- },
+- {
+-  "date": "2027-11-10",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-11-14",
+   "hour": "Completorium",
+@@ -5081,33 +4712,6 @@
    "status": "settled",
    "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
   },
@@ -382,7 +911,73 @@ index 79fcf25b..9fe3d10e 100644
   {
    "date": "2027-02-06",
    "hour": "Completorium",
-@@ -6428,24 +6367,6 @@
+@@ -5415,15 +5019,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-11-02",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-08-21",
+   "hour": "Completorium",
+@@ -6032,24 +5627,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-07-13",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-13",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Jacóbi, Jacóbo, Jacóbum, Jacóbus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Jacóbus, gen Jacóbi, dat Jacóbo, acc Jacóbum, voc Jacóbe. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1422 (pdf 1498)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-07-14",
+   "hour": "Completorium",
+@@ -6338,24 +5915,6 @@
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+- {
+-  "date": "2027-11-04",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-11-04",
+-  "hour": "Matutinum",
+-  "slot": "N.",
+-  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Cároli, Cárolus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Cárolus, gen Cároli, dat Cárolo, acc Cárolum, voc Cárole. Confirm.",
+-  "page": "Brev. S.O.P. 1924, Proper p. 1752 (pdf 1828)",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+- },
+  {
+   "date": "2027-11-19",
+   "hour": "Completorium",
+@@ -6428,24 +5987,6 @@
    "status": "settled",
    "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
   },
@@ -407,13 +1002,64 @@ index 79fcf25b..9fe3d10e 100644
   {
    "date": "2027-12-04",
    "hour": "Completorium",
-@@ -6722,5 +6643,77 @@
-   "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-   "status": "settled",
+@@ -6688,7 +6229,7 @@
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+  {
+-  "date": "2027-02-10",
++  "date": "2027-03-23",
+   "hour": "Laudes",
+   "slot": "Preces of a major feria",
+   "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
+@@ -6697,30 +6238,444 @@
    "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
+  },
+  {
+-  "date": "2027-03-22",
+-  "hour": "Laudes",
+-  "slot": "Preces of a major feria",
+-  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
+-  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "date": "2027-02-04",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+   "status": "settled",
+-  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+  {
+-  "date": "2027-03-23",
+-  "hour": "Laudes",
+-  "slot": "Preces of a major feria",
+-  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
+-  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "date": "2027-02-04",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Catharína, Catharínam, Catharínæ; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Catharína, gen Catharínæ, dat Catharínæ, acc Catharínam, voc Catharína. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 922 (pdf 1000)",
+   "status": "settled",
+-  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+  },
+  {
+-  "date": "2027-03-24",
++  "date": "2027-02-04",
+   "hour": "Laudes",
+-  "slot": "Preces of a major feria",
+-  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
+-  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "slot": "Memoriae",
++  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
++  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
+   "status": "settled",
+-  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
 + },
 + {
-+  "date": "2027-02-04",
++  "date": "2027-02-24",
 +  "hour": "Completorium",
 +  "slot": "Ad Nunc dimittis Ant. Salva nos",
 +  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
@@ -422,22 +1068,274 @@ index 79fcf25b..9fe3d10e 100644
 +  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
 + },
 + {
-+  "date": "2027-02-04",
++  "date": "2027-02-25",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-02-25",
 +  "hour": "Matutinum",
 +  "slot": "N.",
-+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Catharína, Catharínam, Catharínæ; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Catharína, gen Catharínæ, dat Catharínæ, acc Catharínam, voc Catharína. Confirm.",
-+  "page": "Brev. S.O.P. 1924, Proper p. 922 (pdf 1000)",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Constantii, Constántium, Constántius; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Constántius, gen Constántii, dat Constántio, acc Constántium, voc Constánti. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1124 (pdf 1200)",
 +  "status": "settled",
 +  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
 + },
 + {
-+  "date": "2027-02-04",
-+  "hour": "Laudes",
-+  "slot": "Memoriae",
-+  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
-+  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
++  "date": "2027-03-06",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
 +  "status": "settled",
-+  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-03-06",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Jordáni, Jordáno, Jordánum; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Jordánus, gen Jordáni, dat Jordáno, acc Jordánum, voc Jordáne. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1134 (pdf 1212)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-02",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-03",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-03",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Leónem, Leo (pdf 1159); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Leo, gen Leónis, dat Leóni, acc Leónem, voc Leo. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1398 (pdf 1474)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-12",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-12",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joannes, Joannis, Joánnes, Joánnes (pdf 300); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánnes, gen Joánnis, dat Joánni, acc Joánnem, voc Joánnes. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1420 (pdf 1496)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-13",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-13",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Jacóbi, Jacóbo, Jacóbum, Jacóbus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Jacóbus, gen Jacóbi, dat Jacóbo, acc Jacóbum, voc Jacóbe. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1422 (pdf 1498)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-23",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-23",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joánna, Joánnæ; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánna, gen Joánnæ, dat Joánnæ, acc Joánnam, voc Joánna. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1444 (pdf 1520)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-24",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-24",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Augustíni, Augustínus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Augustínus, gen Augustíni, dat Augustíno, acc Augustínum, voc Augustíne. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1446 (pdf 1522)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-27",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-28",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-28",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Antónii, Antónium, Antónius; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Antónius, gen Antónii, dat António, acc Antónium, voc Antóni. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1453 (pdf 1529)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-08-06",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-09-06",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-09-06",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Bertrándi, Bertrándo, Bertrándum, Bertrándus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Bertrándus, gen Bertrándi, dat Bertrándo, acc Bertrándum, voc Bertránde. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1571 (pdf 1647)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-09-17",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-09-17",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Francisci, Francísci, Francíscus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Francíscus, gen Francísci, dat Francísco, acc Francíscum, voc Francísce. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1611 (pdf 1687)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-09-18",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-09-18",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joannes, Joannis, Joánnem, Joánnes (pdf 300); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánnes, gen Joánnis, dat Joánni, acc Joánnem, voc Joánnes. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1614 (pdf 1690)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-11-02",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-11-04",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-11-04",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Cároli, Cárolus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Cárolus, gen Cároli, dat Cárolo, acc Cárolum, voc Cárole. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1752 (pdf 1828)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-11-05",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-11-05",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Martíno, Martínum, Martínus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Martínus, gen Martíni, dat Martíno, acc Martínum, voc Martíne. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1753 (pdf 1829)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
 + },
 + {
 +  "date": "2027-12-03",
@@ -458,7 +1356,16 @@ index 79fcf25b..9fe3d10e 100644
 +  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
 + },
 + {
-+  "date": "2027-08-06",
++  "date": "2027-03-05",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-05",
 +  "hour": "Completorium",
 +  "slot": "Ad Nunc dimittis Ant. Salva nos",
 +  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
@@ -467,7 +1374,16 @@ index 79fcf25b..9fe3d10e 100644
 +  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
 + },
 + {
-+  "date": "2027-09-18",
++  "date": "2027-11-10",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-11-10",
 +  "hour": "Completorium",
 +  "slot": "Ad Nunc dimittis Ant. Salva nos",
 +  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
@@ -476,18 +1392,90 @@ index 79fcf25b..9fe3d10e 100644
 +  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
 + },
 + {
-+  "date": "2027-09-18",
-+  "hour": "Matutinum",
-+  "slot": "N.",
-+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joannes, Joannis, Joánnem, Joánnes (pdf 300); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánnes, gen Joánnis, dat Joánni, acc Joánnem, voc Joánnes. Confirm.",
-+  "page": "Brev. S.O.P. 1924, Proper p. 1614 (pdf 1690)",
++  "date": "2027-02-10",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
 +  "status": "settled",
-+  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-02-10",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-02-10",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-03-22",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-03-22",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-22",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
   }
  ]
 \ No newline at end of file
 diff --git a/tools/office/b24/sancti24.py b/tools/office/b24/sancti24.py
-index 44584075..1e806263 100644
+index 44584075..2dab64c6 100644
 --- a/tools/office/b24/sancti24.py
 +++ b/tools/office/b24/sancti24.py
 @@ -642,7 +642,7 @@ def lesson_text(les, names=None):
@@ -499,7 +1487,40 @@ index 44584075..1e806263 100644
          lines[-1] = re.sub(r'\s*R\. Deo grátias\.?$', '', last); lines.append('<r>℟.</r> Deo grátias.')
          note = 'no "Tu autem": "nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc." (p. 390, pdf 468)'
      elif re.search(r'Tu autem Dómine miserére nostri\.?\s*R\. Deo grátias\.?$', last):
-@@ -2567,6 +2567,11 @@ def finish(day, date, e, O):
+@@ -940,11 +940,15 @@ def litany(day):
+     H = 'Prima'; J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'litany24.json'), encoding='utf-8'))
+     pg, rx = (1320, r'^Hodie qui non intersunt Choro privatim dicant Litanias') if w == 'marci' else (729, r'^¶ Triduo sequenti qui non intersunt Choro')
+     r = re.sub(r'\s+', ' ', A.first(blocks(pg, pg), rx)['t']).lstrip('¶ ')
+-    la, en = (re.sub(r', pag\. 169\*, etiam ', ', etiam ', r), 'To-day those who are not present in Choir say privately the Litany of the Saints with the Psalm, the ℣℣. and the Prayers, even if this Feast is transferred to another day.') if w == 'marci' else \
+-             (re.sub(r'^Triduo sequenti', 'Hoc triduo', re.sub(r' pag\. 169\*,', ',', r)), 'On these three days those who are not present in Choir say privately the Litany with the Psalm, the ℣℣. and the Prayers, which may not be anticipated in the evening.')
++    if w == 'marci':          # the three rubrics of the page (Joseph, 22 Dec 2026: nothing is left out)
++        o = [re.sub(r'\s+', ' ', A.first(blocks(1320, 1320), y)['t']) for y in (r'^Litaniæ in Choro dicendæ sunt', r'^Si Litaniæ occurrant in die Paschæ')]
++        la = '<n>%s</n>\n<n>%s</n>\n<n>%s</n>\n<n>%s</n>' % (re.sub(r', pag\. 169\*, etiam ', ', etiam ', r), o[0], J['rubric'][0], o[1])
++        en = '\n'.join('<n>%s</n>' % x for x in ('To-day those who are not present in Choir say privately the Litany of the Saints with the Psalm, the ℣℣. and the Prayers, even if this Feast is transferred to another day.',
++              'In Choir the Litany is to be said before the conventual Mass, whether of the Rogations or of the Feast, according to the Rubrics. Privately it cannot be anticipated in the evening.', J['rubric'][1], 'If the Litany falls on Easter day, it is transferred to the Tuesday following.'))
++    else: la, en = '<n>%s</n>' % J['rubric'][0], '<n>%s</n>' % J['rubric'][1]          # the rubric of p. 169*, for the Rogations too; "Triduo sequenti ..." stands where the book prints it, at the end of the Sunday (paschal24)
+     n_ = '"%s" (%s); § XXXIX n. 2 (p. [47], pdf 67)' % (r, cite([pg], False))
+     two = lambda k: ('\n'.join(x[0] for x in J[k]), '\n'.join(x[1] for x in J[k]))
+-    a, b = two('litany'); add(day, H, '<h>Litaniæ Sanctorum</h>\n<n>%s</n>\n<n>%s</n>\n%s' % (la, J['rubric'][0], a), [2067, 2068, 2069, 2070], eye=True, note=n_, en='<h>Litany of the Saints</h>\n<n>%s</n>\n<n>%s</n>\n%s' % (en, J['rubric'][1], b))
++    a, b = two('litany'); add(day, H, '<h>Litaniæ Sanctorum</h>\n%s\n%s' % (la, a), [2067, 2068, 2069, 2070], eye=True, note=n_, en='<h>Litany of the Saints</h>\n%s\n%s' % (en, b))
+     k = next(k for k, x in PS.items() if x.get('head') == 'Psalmus 69'); a, b, pp, _ = A.psalm_rows(k); add(day, H, a, [2070] + list(pp), en=b)
+     a, b = two('versicles'); add(day, H, a, [2070], eye=True, en=b)
+     a, b = two('prayers'); add(day, H, '<h>Oratio</h>\n' + a, [2070, 2071], eye=True, en='<h>Prayer</h>\n' + b)
+@@ -1612,6 +1616,13 @@ def natalis_day(day):
+     if anniversary_on(day.date):          # (called by every builder as it writes its day)
+         import souls24
+         souls24.anniversary_office(day)
++    import season24 as SZ
++    n = (datetime.date.fromisoformat(day.date) - SZ.easter(int(day.date[:4]))).days          # rubrics printed at the end of a day for the days that follow (Joseph, 22 Dec 2026: nothing is left out)
++    if n == 35 and not any('Triduo sequenti' in day.b[r[0]] for r in day.h['Vespera']):          # the fifth Sunday after Easter, p. 651 (pdf 729, page image)
++        add(day, 'Vespera', '<n>Triduo sequenti qui non intersunt Choro, privatim dicant Litanias cum Ps. ℣℣. et Orationibus, quæ anticipari nequeunt de sero.</n>\n<n>Feriæ Rogationum sunt majores non privilegiatæ.</n>', [729], eye=True)
++    if n == -6 and not any('Hodie et cras' in day.b[r[0]] for r in day.h['Completorium']):          # Monday of Holy Week, p. 532 (pdf 610, page image)
++        k = next(i for i, r in enumerate(day.h['Completorium']) if day.b[r[0]].startswith('<h>Preces</h>'))
++        add(day, 'Completorium', '<n>Hodie et cras in Completorio de Feria, finita ad Nunc dimittis Ant. O Rex glorióse, dicantur Preces.</n>', [610], eye=True); day.h['Completorium'].insert(k, day.h['Completorium'].pop())
+     e = day.e if 'vesperae' in day.e else eng(day.date) or day.e
+     nx = eng((datetime.date.fromisoformat(day.date) + datetime.timedelta(days=1)).isoformat()) if day.date[5:] != '12-31' else None
+     md = lambda x: (x['key'][1:3] + '-' + x['key'][3:5] if x.get('transferredFrom') and re.match(r'^S\d{4}', x.get('key') or '') else x['date'][5:]) if x and x.get('kind') in ('feast', 'tfeast', 'vigil') else None          # (B. Albert of Bergamo, 11 May, has the engine's key 0419b)
+@@ -2567,6 +2578,11 @@ def finish(day, date, e, O):
          if 'et in et triumphávit' in day.b[r[0]]:          # 14 Sept.
              import season24 as SZ
              SZ.swap(day, 'Vespera', r, day.b[r[0]].replace('et in et triumphávit', 'et in te triumphávit'), day.k[r[0]] + ' (the book\'s misprint corrected: p. 1597 (pdf 1673) prints "et in et triumphávit"; the Antiphonarium S.O.P. 1933, pp. 933-934, has "et in te triumphávit"; both page images, 22 Dec 2026)')
@@ -511,6 +1532,46 @@ index 44584075..1e806263 100644
      for h in list(day.h):
          for r in list(day.h[h]):
              if 'pro tuo cœtum páuperum' in day.b[r[0]]:          # 24 May, 25 Sept.
+@@ -3834,6 +3850,7 @@ def feria_sept(date, e, ash=None):
+     day.preces_major(e)
+     if e['preces']['laudes'] or not ash: add(day, H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if not l.startswith('Kyrie') else l for l in pl_), pp, note='Preces by the engine (§ XLII, pp. [47]-[48])')
+     oratio_add(day, H, {'oratio': noted(col, anote)})
++    if ash: add(day, H, '<n>Ab hac die et deinceps usque ad Cenam Domini exclusive, Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam, cum de Tempore agitur; ad Vesperas autem dicantur propriæ per singulas Ferias notatæ.</n>', [535], eye=True)
+     for m in mem_list(e['laudes']['memoriae'], date, 'laud'): memoria_add(day, H, m)
+     A.conclusion(day, H)
+     # Prime
+@@ -3911,6 +3928,7 @@ def feria_sept(date, e, ash=None):
+             pk = re.sub(r'\s*Dóminus vobíscum\. Orémus\. Oratio Dominicæ\.?$', '', kb['t']); pn_ = None
+             if ash and re.match(r'^Kyrie eléison, et reliqua ut in Laudibus\.$', pk): pn_ = '"%s" (%s): as at Lauds, p. 457 (pdf 535)' % (pk, cite([kb['pg']], False)); pk = 'Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos.'
+             add(day, H, '<h>Preces</h>\n' + pk, [kb['pg']], note=pn_)
++            if ash and hk == 'non': add(day, H, '<n>Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces (sc. Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.) ad Nonam, etiam in Sabbato et in Vigilia festi novem Lectionum.</n>', [536], eye=True)
+         oratio_add(day, H, {'oratio': noted(col, '"Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam" (p. 457, pdf 535)' if ash else 'the prayer of the Sunday, "Oratio Dominicæ" (%s)' % cite([kb['pg']], False))})
+         A.conclusion(day, H)
+         if ash and hk == 'non':
+@@ -3920,6 +3938,9 @@ def feria_sept(date, e, ash=None):
+         VESP = vesp_of(date, e)
+         if VESP[0] == 'big': vespers_big(day, e, VESP[1], VESP[2])
+         else: vespers(day, e, f, *VESP)
++        k = next((n for n, r in enumerate(day.h['Vespera']) if day.b[r[0]].startswith('<h>Memoria Feriæ')), None)
++        if k is None: raise SystemExit('%s Vespers: no Memoria of Ash Wednesday' % date)
++        add(day, 'Vespera', '<n>Si Vesperæ de Feria non fuerint, fiet de ea Memoria per Ant. Thesaurizáte, ℣. Dirigátur, et Orationem Inclinántes se, ut supra.</n>', [537], eye=True); day.h['Vespera'].insert(k, day.h['Vespera'].pop())
+         compline24(day, e, 'dom' if e['completorium']['psalms'] == 'dom' else f)
+         return finish(day, date, e, {'questions': []})
+     if ash:
+diff --git a/tools/office/b24/season24.py b/tools/office/b24/season24.py
+index 6d690b30..e01e2882 100644
+--- a/tools/office/b24/season24.py
++++ b/tools/office/b24/season24.py
+@@ -525,7 +525,9 @@ def build_lent_feria(date, e):
+         pl_, pp = A.lines_of(pv[1:])
+         add(day, H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if not l.startswith('Kyrie') else l for l in pl_), pp + [rp['pg']],
+             note='"%s" (%s); Preces by the engine (§ XLII, pp. [47]-[48])' % (rp['t'], cite([rp['pg']], False)))
++    if e['key'] == 'Quad6w': add(day, H, '<n>Non dicantur Preces.</n>', [614], eye=True)
+     oratio_add(day, H, {'oratio': noted(or_vesp, 'the Vespers prayer printed with the feria: "ad Vesperas autem dicantur propriæ per singulas Ferias notatæ" (p. 457, pdf 535)')})
++    if e['key'] == 'Quad6w': add(day, H, '<n>Non fiat aliqua Memoria.</n>', [614], eye=True)
+     for m in memoriae(date, ve['memoriae'], 'vesp'): memoria_add(day, H, m)
+     A.conclusion(day, H)
+     if not pas and d_(date) >= easter(int(date[:4])) - datetime.timedelta(days=29):
 diff --git a/tools/office/b24/souls24.py b/tools/office/b24/souls24.py
 index 16005021..3103ca52 100644
 --- a/tools/office/b24/souls24.py

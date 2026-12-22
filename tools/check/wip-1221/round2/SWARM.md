@@ -35,3 +35,6 @@ is LISTED in the report as missing, never passed over.
 
 ## THE ENGLISH AS HARSH AS THE LATIN (Joseph, 22 Dec 2026, 17:34)
 "If the prayer intended something as harsh, keep the English as harsh, it's not offensive, in Catholic theology it's ok." The English says exactly what the Latin says: not milder, and not harsher either. pérfidus / perfídia = perfidious, faithless / perfidy; hell is hell. Where a published English is milder than the Latin, it is corrected and no longer called the published one.
+
+## CHANT FOR EVERY SUNG TEXT (Joseph, 22 Dec 2026, 17:45)
+"Every bit of text needs its proper chant, and the propers do as well." Office, Mass propers, rites, processions. Only from the Order's books; never inferred; what no book has is listed as missing.

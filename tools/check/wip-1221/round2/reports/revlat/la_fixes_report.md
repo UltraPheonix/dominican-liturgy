@@ -60,3 +60,22 @@ Mostly lost accents, closing crosses, stops after the rank, drop capitals cut of
 - Of the 1909 Martyrology I read the entries named in the lists. The entries of April to December that no list names were only searched by pattern (split capitals, digits, stops, "Abbatis").
 - hand_ranks.tsv: print not seen for 9 Aug. and 2 Sept.
 - Where `src` names a file, the string was found there by program; I changed nothing outside this folder. For the 1954 Breviary the place is the list FIX of tools/office/fix24.py.
+
+## Nothing left out (restored, 22 Dec. 2026): la_restore.json, la_additions_en.json
+Order: la_fixes, la_additions, la_additions_en, la_restore. Proof: `python3 check_restore.py [tree] [dates to show]` (additions and restorations in memory; every old text stands once, Latin and English of every cell touched have the same number of lines): 166 records, 186 places, 159 cells, 0 faults on /tmp/wt-a. Builder: restore.py.
+- The four notices "Sabbato ante Dominicam ..." on their Saturdays: 7 Nov. 2026; 21 Aug., 11 Sept., 2 Oct., 13 Nov. 2027; taken out of 14 Aug., 7 and 30 Sept. 2027.
+- All side notes of the 1890 margin (39 entries). S. Roch (18 Aug.): the note has no star in the text. 3 Sept.: the star on the site is a pen mark and goes out.
+- Decrees, directions and Gospels of the slips and of the supplement; leap-year rubrics (23, 24 Feb.); "Sic semper terminatur Lectio Martyrologii".
+- 1954: S. Lawrence of Brindisi (end), S. Louis de Montfort (English), S. Prisca (18 Jan.; covered by a slip in 1925, text of 1890); 60 records of ranks printed in 1925 and not blotted out.
+- 1954, 7 May, S. Stanislaus: the site had "qui prídie hujus diéi", which is not on the page; the page has "qui sequénti die ... Festum Duplex."
+- 1954, 8, 10, 22, 27, 28 Nov. and 16 Dec. 2026: the English was that of another book, with years and remarks in brackets, and at S. Clement "Pope Nicholas I" against the Latin (Hadrian II). Text and English of 2027 put in.
+- Paragraphs still "English in preparation": filled (two of the Constitutions, 5 and 19 Dec. 2026, translated by me; the others from reveng/en_final.json).
+
+### Still missing, not filled
+- 1954 Martyrology: ranks covered with black ink in our copy of 1925, at least 76 places. In 47 one still reads "Festum [covered] I (II, III) classis"; in 28 the rank is covered and "Memoria" written by hand. The words under the ink cannot be read. 8 May: the sentence "Ipsius autem festum ..." of S. Stanislaus is erased. 7 Oct., S. Mark: "Memoria." struck through, not read with certainty. Ranks of the entries supplied from 1890 are not given.
+- 1909, 27 May: the decree slip on BB. Sanz and companions is cut off at the edge of the scan.
+- 1909 supplement: "In Indice Obituum ... Januario 8. Obitus venerábilis Fratris Joséphi Maríæ Larróca ...": the site has no list of the Deaths.
+- 1909: printed ranks which the hand changes replace (hand_ranks.tsv; Joseph's ruling of 9 Dec.), among them "Memoria." of S. Maria Magdalena de Pazzis and S. Praxedis.
+- 1909 Office of S. Joachim (22 Aug. 2027), Name of Mary (12 Sept.), Patrocinium B.M.V. (8 Nov. 2026, 14 Nov. 2027): announced in the Martyrology, but not in the titles of the days on the site.
+- 1909, 35 cells: the English gives the rank as "Feast: Totum Duplex" (Duplex, Simplex), elsewhere "A wholly double feast"; not changed.
+- The entries of the 1925 Martyrology that no list names were not read letter by letter by me; 7 May shows that mart25/sub25.json can hold words that are not on the page.
