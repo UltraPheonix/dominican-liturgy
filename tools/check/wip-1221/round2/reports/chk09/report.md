@@ -73,7 +73,7 @@ special cases printed on the page (Innocents, vigils, Vespers in the Christmas o
 | test (check09.py) | right | what it showed |
 |---|---|---|
 | CAL, the feast of each day | 314 of 344 | the 30 are rub09 item 8, 10; § 3 above has the final table |
-| VESP, whose Vespers | 349 | wrong only 30 Jan and 14 May (both known, still open in the builder) |
+| VESP, whose Vespers | 349 evenings compared | wrong only 30 Jan, 29 Apr and 14 May (rub09 14; still open in the builder). The other places it points at are vigils and octaves with a prayer of their own, looked at one by one |
 | MEM, Memoriae Lauds and Vespers | 540 evenings and mornings | known: rub09 9, 22, 23, 28, 31; part09a A7; part09d A1, A18; new: N7 |
 | GEN, Preces, Te Deum, Quicumque, number of lessons, double Alleluia | rebuild 2,809 | the builder now has rub09 items 2, 3; still open there: items 6, 13, 19, 20 (2 Feb); new: N3 |
 | COUNT, psalms, antiphons, versicles, lessons, responsories per Nocturn | 373 of 375 | 18 Apr (rub09 13); new: N5 |
@@ -89,6 +89,7 @@ special cases printed on the page (Innocents, vigils, Vespers in the Christmas o
 Which two Simplex feasts give up their day in 2027 (§ 3 above, choice A or B). The book says "deinde in festa Simplicia" and no more.
 
 ## 6. Not checked
+- Open by the rubrics: S. Philip Neri, 26 May 2027, has no Vespers at all (25 May: the Translation of S. Dominic, which has no other; 26 May: Corpus Christi). § XXV n. 3-4 wants one for each and cannot be kept for both; the site keeps the first, as n. 3 says.
 - The words letter by letter, the English, chant, choir notes. The order of the Memoriae at Vespers (only at Lauds). Matins of Paschaltide feasts piece by piece (only counts, order of lessons, pages).
 - The four moved feasts and B. Zedislava themselves (not built yet). S. Joachim, Holy Name of Mary, Patronage (not built yet).
 - Triduum, Easter and Pentecost weeks: pages and counts only. The Little Office, the Office of the Dead beyond its pieces.

@@ -51,7 +51,7 @@ def tests(base, new):
     def resp():
         import checkR; b, ok, u = checkR.run(base); return ['%s %s %s' % (k[1], k[0], y) for k, v in b.items() for y in v], ok
     def two(m, *a):
-        r = importlib.import_module(m).run(base, *a); return J(r[0]), (sum(r[1].values()) if hasattr(r[1], 'values') else r[1])
+        r = importlib.import_module(m).run(base, *a); return J(r[0]), (sum(v for k, v in r[1].items() if k != 'differs') if hasattr(r[1], 'values') else r[1])
     def count():
         import checkC; G = checkC.run(base); rare = [(s, v) for s, v in G.items() if len(v) <= 1]; return ['%s %s' % (v, ' '.join(s)) for s, v in rare], sum(map(len, G.values()))
     def scrip():
