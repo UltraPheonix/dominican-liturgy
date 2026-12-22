@@ -53,7 +53,6 @@ In 2027 S. Antony (17 Jan), B. Marcolinus (24), B. Margaret (26) and S. Peter No
 - New, not in any list: the movable feasts are never announced in the 1909 Martyrology at Prime. "Festa mobilia ... unumquodque post Kalendarum et Lunæ pronuntiationem immediate præponatur Lectioni Martyrologii illius diei" (Martyrologium 1890, pdf 8R; the list follows there). I can add it in the next delivery from the page images on the laptop.
 - 1954 Office, 1 Feb Vespers: the Prosa Invioláta stands only in the citation.
 - after.sh and en_in.py also change 39 days outside this delivery and common.json (English that v615 had not yet taken in, e.g. "Secúndum Joánnem" in the English column of 5 March); I put those back to HEAD, so as to deliver only what my corrections cause.
-- The portions of the Constitutions at the Pretiosa run on from delivery to delivery: 1 March repeats a portion until delivery 2 is in.
 ### Not checked
 The page in a browser; the English beyond the lines I added (61, AI, in r2_rules `_en`); chant ties (tools/chant/match_offices.py) for the changed texts.
 
@@ -61,3 +60,21 @@ The page in a browser; the English beyond the lines I added (61, AI, in r2_rules
 Two whole-year builds with different hash seeds: identical (445 files). after.sh 1909 and en_in.py 1909 run again: nothing changes. qc_office.py 1909: no kind of fault more, "in præparatione" 148 -> 126, English missing 2574 -> 2430 (whole year).
 check09.py --new against v615: every NEW explained above (CAL 1, MEM 15, PLACE 41, HOUR 3, NOCT 10, PSALM 1, CUES 30; VESP, GEN, COUNT, RESP, SCRIP 0). Gaps "in præparatione" left in these days: only the Office of the Dead on 4 February (left alone by order).
 Changed days: all 46, 14 January to 28 February; nothing else in data/. Difference to v615, 999 places: moved feasts 508 (15, 17 Jan, 11, 20, 27 Feb with their I Vespers and Compline); Terce to None 118; Matins lessons 61; Lauds and Vespers (hymn, chapter, versicle, endings) 61; choir notes that follow the text 61; Memoriae 54; Compline 52; Matins, other 51; Prime 33.
+
+## Delivery 1, corrected and handed back a second time (22 Dec, on v619): 11 January, 14 January to 28 February 2027
+Why the first copy lacked corrections its report claimed (chk09's A to D): the take-over compared the OLD build with the new one, line by line. Where the old build was already right but the live day was stale, no difference was seen and the live day stayed wrong. Now the finished DATA is compared with the finished build (every difference settled one by one), not only build with build.
+
+| finding | page [img] | where | days |
+|---|---|---|---|
+| A, H: "Amen." after the last strophe | pdf 962, 988, 1298, 1316; Holy Name pdf 901 | r2_rules `_bvm`, Apparition, Holy Name | 16, 17 Jan; 1, 2, 10, 11, 19, 20 Feb |
+| B: Summi largítor (monstrat; servórum; precámur Dómine), Jam Christe sol (dehíscant, Da, pœn-), Ecce jam noctis and Nocte surgéntes (noster, in omni ... mundo, stops) | pp. 2-3, 21 (pdf 88, 89, 107) | HYWORDS9 | 24, 31 Jan, 7, 10, 14, 21, 28 Feb |
+| J: Christe qui lux es: tenébras, réquies; the direction "Ad hunc Vers. genuflectatur" stood before the wrong strophe. posture.py has it at "Quos Sánguine mercátus es" | p. 152 (pdf 238); Completorium 1911 p. 53 | HYWORDS9; the line is gone | 13-28 Feb |
+| C, E, I: titles of the lessons | pdf 899, 910-911, 913-914, 919, 921-923, 926-928, 932-934, 940-943, 950-952, 960, 964-966, 969, 972-974, 977, 979, 992-995, 1003, 1017-1019, 1025-1027 | r2_rules `lesson_heads`, `homily7` | 14, 18, 20-23, 25, 28 Jan; 1-3, 5, 6, 8, 13, 17, 22, 24, 27 Feb |
+| D: "Memoria Oratiónis ..." (genitive) | heading of the site | finish09.py mem_title | 25 Jan V |
+| F: Seven Founders, ℣. Lætámini in Dómino | pdf 1008, 1011 | r2_rules | 17 Feb V |
+| machine note at the hymn removed (the hymn was read on the page) | pdf 940 | build | 24, 25 Jan |
+| 11 Jan: the Gospel at the Pretiosa (was "in præparatione"); title of the homily | p. 300 (pdf 386); pdf 895-896 | fill09.py; r2_rules | 11 Jan |
+| English: five talents; "palm tree *"; "Upon his head" for "Corónam de lápide pretióso" (Sext of Martyrs); "this parable:"; the latchet; 16 lines still empty though filed or short | | en_fix.json (rules marked 1909), en09.py `_en`, `_en_fill` | D1 days; the latchet 1 Jan (one line) |
+
+Note on chk09's "Corónam": at Terce and Vespers the two lines were right as a pair (the English had them in turned order); only at Sext and None the crown was lost. Changing the second line alone would have said the crown twice, so both lines now follow the Latin.
+The 1954 Office has the same English faults (five talents, palm tree, latchet): not touched here.

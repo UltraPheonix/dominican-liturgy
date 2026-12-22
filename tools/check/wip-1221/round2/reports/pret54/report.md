@@ -10,7 +10,7 @@ check54's PRETIOSA rules: pass on all; office_page.py (1954, both widths) on the
 Not done: orank_rules54 (no engine change), 1909 pages in the browser (not touched).
 Note: the bearing rubric "ad Evangelium stant" (665c) is missing on 31 Dec, 2, 3 Jan (heading "Evangelium", caerA's finding; posture.py, not mine).
 
-## P2 (1 Nov 2026 - 31 Dec 2027): READY, 22 Dec 2026, base v619 (origin/main 60d20f91), uncommitted in /tmp/wt-pret
+## P2 (1 Nov 2026 - 31 Dec 2027): READY, 22 Dec 2026, tested on v619, then put on v620 (origin/main 9e05376e): the same Pretiosa rows letter for letter; uncommitted in /tmp/wt-pret
 Files: tools/office/pretiosa54.py, tools/office/mart25/evangelia1925.json, 313 days of data/office. after.sh is unchanged (pretiosa54 already stands there, before posture.py).
 Lists for the independent reader: list.tsv (361 days with a Gospel: date, feast, Gospel, first words, book and page, the day's entry, what stood there before, how checked, note), list_rule.tsv (59 days with the Rule).
 Not finished in the old data, so not touched (all past): 8, 10, 22, 27, 28 Nov and 16 Dec 2026.
@@ -62,7 +62,7 @@ Witness: Ordo 1944, 24 Jan., 2 May (S. Athanasius, whose own Gospel the Breviary
 
 ### How the 187 Gospels and 398 entries were checked
 First reading from the page images; then every word against a separate machine reading of the same pages, every difference seen again enlarged; beginning and end of each against heading and "Tu autem"; every word and accent against the Vulgate, which found five misprints more (puérum, fuérat, constituérat, potius, Infirmos). All cross-references of the book lead to the Gospel and page they name. The 25 texts kept from the Breviary, and the 7 it prints that were added, compared with their images.
-The English is the Douay-Rheims from the project's own bible/ folder, cut as the Latin; no translation of mine.
+The English is the Douay-Rheims from the project's own bible/ folder, cut as the Latin; only the openings the Latin adds ("At that time: Jesus said to his disciples") are worded by me, as the III Nocturns of the site have them.
 
 ### Gate (22 Dec 2026, on the final files)
 - Line diff against v619: 313 days, 313 Latin and 308 English cells, all the one row of the Pretiosa lesson; its directions (Cær. n. 665) are the same.
