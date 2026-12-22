@@ -38,7 +38,7 @@ def core(X, given):
 fail = 0
 for rite, base in (('1954', 'data/office'), ('1909', 'data/office1909')):
     F = sorted(x for x in git('ls-tree', '-r', '--name-only', 'HEAD', base).decode().split('\n') if re.search(r'/20\d\d/[\d-]+\.json$', x)); now = sorted(os.path.relpath(x, W) for x in glob.glob(W + '/' + base + '/20??/*.json'))
-    C0 = json.loads(git('show', 'HEAD:%s/common.json' % base)) if rite == '1909' else {}; C1 = json.load(open('%s/%s/common.json' % (W, base), encoding='utf-8')) if rite == '1909' else {}
+    C0 = json.loads(git('show', 'HEAD:%s/common.json' % base)); C1 = json.load(open('%s/%s/common.json' % (W, base), encoding='utf-8'))      # in the 1954 Office only the six old days of 2026 use it
     ms0, ms1 = [], []; T = collections.Counter(); T0 = collections.Counter(); g0, g1 = collections.Counter(), collections.Counter(); wrong = []
     if F != now: wrong.append('the list of day files is not the same')
     for x, raw in head(F):
@@ -53,6 +53,6 @@ for rite, base in (('1954', 'data/office'), ('1909', 'data/office1909')):
             if rite == '1954' and len(X0[h]) == len(X1[h]):          # the sources under the pieces go with them
                 wrong += ['%s %s: source of a piece lost' % (day, h) for r0, r1 in zip(X0[h], X1[h]) if (o.get('k') or {}).get(r0[0]) != (w.get('k') or {}).get(r1[0]) and o.get('fin')]
     print('%s: %d days; direction lines %d -> %d; old English notes %d -> %d; lines given from the book: %s' % (rite, len(F), T0['directions'], T['directions'], T0['old English notes'], T['old English notes'], ', '.join('%s %+d' % (k, g1[k] - g0[k]) for k in sorted(g1 | g0) if g1[k] != g0[k]) or 'none new'))
-    if ms0 or ms1: print('   pieces named but not in the data (empty on the page): HEAD %d, now %d' % (len(ms0), len(ms1)))
+    if ms0 or ms1: print('   pieces named but not in the data: HEAD %d, now %d' % (len(ms0), len(ms1)))
     print('   other lines changed: %d' % len(wrong)); [print('     ', z[:400]) for z in wrong[:15]]; fail += len(wrong)
 sys.exit(1 if fail else 0)

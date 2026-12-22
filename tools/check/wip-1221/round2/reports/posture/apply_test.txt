@@ -3,16 +3,23 @@ posture 1909: 426 days, 103330 lines of bearing, 426 days changed
 posture 1954: 420 days, 101588 lines of bearing, 0 days changed
 posture 1909: 426 days, 103330 lines of bearing, 0 days changed
 (a) OK: the second run changed no file
-Traceback (most recent call last):
-  File "/tmp/qc/out/posture/proof.py", line 43, in <module>
-    X0, X1 = cells(o, C0), cells(w, C1)
-             ~~~~~^^^^^^^
-  File "/tmp/qc/out/posture/proof.py", line 20, in cells
-    return {h: [(r[0], g(r[0]).split('\n'), (g(r[1]) if len(r) > 1 and r[1] else g(r[0])).split('\n')) for r in rows] for h, rows in d['h'].items()}
-                       ~^^^^^^
-  File "/tmp/qc/out/posture/proof.py", line 19, in <lambda>
-    b = d.get('b') or {}; g = lambda x: b[x] if x in b else C[x]
-                                                            ~^^^
-KeyError: 'f6e9c602cd'
-(b) FAILED: see above
-exit 1
+1954: 426 days; direction lines 70447 -> 101588; old English notes 0 -> 0; lines given from the book: none new
+   other lines changed: 0
+1909: 426 days; direction lines 71582 -> 103330; old English notes 2108 -> 0; lines given from the book: Credo in Deum, secreto; deinde alte: +5, Pater noster, secreto. +5
+   other lines changed: 0
+(b) OK: against HEAD 73c0446e only direction lines differ
+changed: 848 files, uncommitted. To undo: git -C /tmp/claude-0/s/397270239298/scratchpad/t615 checkout -- data/office data/office1909 tools/office/posture.py
+exit 0
+== on the 1909 data now in wt-r09a
+posture 1954: 420 days, 101588 lines of bearing, 420 days changed
+posture 1909: 426 days, 103341 lines of bearing, 426 days changed
+posture 1954: 420 days, 101588 lines of bearing, 0 days changed
+posture 1909: 426 days, 103341 lines of bearing, 0 days changed
+(a) OK: the second run changed no file
+1954: 426 days; direction lines 70447 -> 101588; old English notes 0 -> 0; lines given from the book: none new
+   other lines changed: 0
+1909: 426 days; direction lines 71547 -> 103341; old English notes 2108 -> 0; lines given from the book: Credo in Deum, secreto; deinde alte: +6, Pater noster, secreto. +6
+   other lines changed: 0
+(b) OK: against HEAD c59ede34 only direction lines differ
+changed: 848 files, uncommitted. To undo: git -C /tmp/claude-0/s/397270239298/scratchpad/t615 checkout -- data/office data/office1909 tools/office/posture.py
+exit2 0

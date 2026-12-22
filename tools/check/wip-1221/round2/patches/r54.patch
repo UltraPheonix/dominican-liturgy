@@ -180,10 +180,10 @@ index 8cb9a47f..04b82539 100644
          if missing: c = (c + ' — ' if c else '') + PREP
          if c: self.k[li] = c
 diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
-index 27e9262a..fd26dcc4 100644
+index 27e9262a..b49ef0b8 100644
 --- a/tools/office/b24/en24.json
 +++ b/tools/office/b24/en24.json
-@@ -170925,6 +170925,276 @@
+@@ -170925,6 +170925,294 @@
     "la": "In illo témpore: Defúncto Heróde, ecce Angelus Dómini appáruit in somnis Joseph in Ægýpto, dicens. Surge, et áccipe púerum, et matrem ejus: et vade in terram Israël. Defúncti sunt enim: qui quærébant ánimam púeri. Tu autem Dómine miserére nostri.",
     "n": 1,
     "src": "Douay-Rheims, Matt. 2, 19-20, as at Matins of this day"
@@ -457,11 +457,29 @@ index 27e9262a..fd26dcc4 100644
 +   "la": "Et in conspéctu sedis tamquam mare vítreum símile crystállo: et in médio sedis, et in circúitu sedis quátuor animália plena óculis ante et retro. Et ánimal primum símile leóni, et secúndum ánimal símile vítulo, et tértium ánimal habens fáciem quasi hóminis, et quartum ánimal símile áquilæ volánti. Et quátuor animália, síngula eórum habébant alas senas: et in circúitu, et intus plena sunt óculis: et réquiem non habébant die ac nocte, dicéntia: Sanctus, Sanctus, Sanctus Dóminus Deus omnípotens, qui erat, et qui est, et qui ventúrus est. Tu autem Dómine miserére nostri.",
 +   "n": 1,
 +   "src": "Douay-Rheims, Apocalypse 4:6-8; closing line as in the Breviary"
++  },
++  "t|in illo tempore dixit iesus simoni petro simon ioannis diligis me plus his dicit ei etiam domine tu scis quia amo te dicit ei pasce agnos meos tu autem domine miserere nostri": {
++   "batch": "r54",
++   "en": "At that time: Jesus said to Simon Peter: Simon son of John, lovest thou me more than these? He saith to him: Yea, Lord, thou knowest that I love thee. He saith to him: Feed my lambs. But thou, O Lord, have mercy upon us.",
++   "first": "2027-09-03",
++   "kind": "published",
++   "la": "In illo témpore: Dixit Iesus Simóni Petro: Simon Ioánnis, díligis me plus his? Dicit ei: Etiam, Dómine, tu scis quia amo te. Dicit ei: Pasce agnos meos. Tu autem Dómine miserére nostri.",
++   "n": 1,
++   "src": "Douay-Rheims, John 21:15; closing line as in the Breviary"
++  },
++  "t|pius papa decimus cui nomen antea iosephus sarto in venetorum pago quem riese vocant natus est inter seminarii patavini alumnos adscriptus ac sacerdotio auctus in oppido tombolo primum qua vicarius cooperator dein salatiani qua parochus et tarvisii qua canonicus et curiae episcopalis cancellarius tanta sanctitate excelluit ut eum leo decimus tertius ecclesiae mantuanae praefecerit boni pastoris nullam partem deserens iuventuti in sortem domini vocatae rite instituendae maxime adlaboravit divini cultus decorem et piarum consociationum incrementa promovit pauperum inopiae effusa caritate prospexit tot suffragantibus meritis inter purpuratos patres adlectus et venetiarum patriarcha creatus est post leonis decimi tertii obitum frustra reluctans summum pontificatum ut crucem suscepit in petri cathedra constitutus nihil de pristina vitae ratione remisit humilitate praesertim simplicitate ac paupertate refulsit ecclesiam firmiter rexit et praeclarissimis ornavit institutis fidei vigilantissimus custos modernismum omnium haeresum summam damnavit ac protrivit ecclesiasticae libertatis vindex acerrimus iis qui eam labefactare conabantur fortiter obstitit solidae cleri institutioni providit leges ecclesiae in unum corpus redegit cultum erga eucharistiam et crebriorem eiusdem usum maxime provexit laboribus fractus et maerore confectus ob bellum europaeum tunc exortum die vicesima mensis augusti anni millesimi nongentesimi decimi quarti ad caelestem patriam evolavit eum pius duodecimus in sanctorum numerum retulit tu autem domine miserere nostri": {
++   "batch": "r54",
++   "en": "Pope Pius the Tenth, whose name was before Joseph Sarto, was born in a village of the Venetian country which they call Riese. Enrolled among the students of the seminary of Padua and raised to the priesthood, he was first curate in the town of Tombolo, then parish priest of Salzano, and at Treviso canon and chancellor of the Bishop's Curia; and he so excelled in holiness that Leo the Thirteenth set him over the Church of Mantua. Failing in no part of a good shepherd, he laboured above all in the right training of the young men called to the inheritance of the Lord; he furthered the beauty of divine worship and the growth of pious associations; he provided for the needs of the poor with overflowing charity. Commended by so many merits, he was received among the Cardinals and made Patriarch of Venice. After the death of Leo the Thirteenth, having struggled against it in vain, he took up the Supreme Pontificate as a cross. Set in the chair of Peter, he abated nothing of his former way of life. He shone above all in humility, simplicity and poverty. He ruled the Church firmly, and adorned her with most excellent institutions. A most watchful guardian of the faith, he condemned and crushed modernism, the sum of all heresies; a most vigorous defender of the liberty of the Church, he bravely withstood those who strove to overthrow it; he provided for the sound training of the clergy; he brought the laws of the Church together into one body; he greatly advanced devotion to the Eucharist and the more frequent receiving of it. Broken by labours and worn out with grief because of the European war that had then arisen, on the twentieth day of the month of August in the year one thousand nine hundred and fourteen, he took his flight to the heavenly country. Pius the Twelfth enrolled him in the number of the Saints. But thou, O Lord, have mercy upon us.",
++   "first": "2027-09-03",
++   "kind": "AI",
++   "la": "Pius Papa décimus, cui nomen ántea Ioséphus Sarto, in Venetórum pago, quem Riése vocant, natus est. Inter seminárii Patavíni alúmnos adscríptus ac sacerdótio auctus, in óppido Tómbolo primum qua vicárius cooperátor, dein Salatiáni qua párochus, et Tarvísii qua canónicus et Cúriæ episcopális cancellárius, tanta sanctitáte excélluit, ut eum Leo décimus tértius ecclésiæ Mantuánæ præfécerit. Boni pastóris nullam partem déserens, iuventúti in sortem Dómini vocátæ rite instituéndæ máxime adlaborávit; divíni cultus decórem et piárum consociatiónum increménta promóvit; páuperum inópiæ effúsa caritáte prospéxit. Tot suffragántibus méritis, inter purpurátos Patres adléctus et Venetiárum Patriárcha creátus est. Post Leónis décimi tértii óbitum, frustra relúctans, Summum Pontificátum ut crucem suscépit. In Petri cáthedra constitútus, nihil de prístina vitæ ratióne remísit. Humilitáte præsértim, simplicitáte ac paupertáte refúlsit. Ecclésiam fírmiter rexit et præclaríssimis ornávit institútis. Fídei vigilantíssimus custos, modernísmum, ómnium hǽresum summam, damnávit ac protrívit; ecclesiásticæ libertátis vindex acérrimus, iis qui eam labefactáre conabántur, fórtiter óbstitit; sólidæ cleri institutióni provídit; leges Ecclésiæ in unum corpus redégit; cultum erga Eucharístiam et crebriórem eiúsdem usum máxime provéxit. Labóribus fractus et mæróre conféctus ob bellum Europǽum tunc exórtum, die vicésima mensis augústi anni millésimi nongentésimi décimi quarti, ad cæléstem pátriam evolávit. Eum Pius duodécimus in Sanctórum númerum rétulit. Tu autem Dómine miserére nostri.",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
    }
   },
   "unsure": {
 diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
-index 698d3dd2..3ba9269b 100644
+index 698d3dd2..35dbf4f6 100644
 --- a/tools/office/b24/finish24.py
 +++ b/tools/office/b24/finish24.py
 @@ -18,7 +18,7 @@
@@ -473,10 +491,22 @@ index 698d3dd2..3ba9269b 100644
  HERE = os.path.dirname(os.path.abspath(__file__))
  sys.path.insert(0, HERE)
  import hymn24
-@@ -65,6 +65,30 @@ def no_gloria(L):
+@@ -65,6 +65,42 @@ def no_gloria(L):
          elif a.startswith('<r>Psalmus'): dan = False
          N.append((a, e))
      return N
++FIG1 = re.compile(r'(?<![A-Za-z])((?:Lib|Hom|Homil|Homilia|Homilía|Serm|Tract|Epist|cap|Cap|c|C|Thren)\.?|\(|anno \d{4}\.) (II|I)(?![A-Za-z])|(?<=^<r>\()(I)(?= in Evang)')
++def figures(C):
++    """the book's figure 1 has the form of a small capital I ("Lib. ı Comm. in Matth.", "Homil. ıı in Evang."), read by the machine as the Roman I and II: 1 and 11, in the sources of
++    the Homilies and the chapters (seen on the page images of 30 places 22 Dec 2026, as pdf 568, 1866, 2007, 2023, 1018, 1322; the English had "Homily 2" and "chapter 2" for the eleventh; gate54)"""
++    f = lambda m: '1' if m.group(3) else m.group(1) + ' ' + {'I': '1', 'II': '11'}[m.group(2)]
++    for L, cite in C:
++        for k, (a, e) in enumerate(L):
++            if not re.match(r'^(?:⟦\w*⟧)?<r>[^<]*</r>$', a): continue
++            x = FIG1.sub(f, a)
++            if x == a: continue
++            if '11' in x and '11' not in a: e = re.sub(r'\b([Hh]omily|[Cc]hapter) (?:2|II)\b', r'\1 11', e)
++            L[k] = (x, e)
 +def one_reprise(C):
 +    """the last responsory is begun again once, not twice. Outside Passiontide the cue after the last half ("— Glória. — Ecce vox. R. Ubi est Abel.", p. 435, pdf 513) is
 +    that repetition: "¶ Non dicatur Te Deum, usque ad Pascha, exceptis festis Duplicibus, et supra: sed ix. Responsorium repetatur usque ad V. exclusive" (ibid.); "¶ Non
@@ -504,7 +534,7 @@ index 698d3dd2..3ba9269b 100644
  CONF_P = ('Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.',
            'I confess to almighty God, to blessed Mary ever Virgin, to blessed Dominic our Father, to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I beseech you to pray for me.')
  MIS_T = ('Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.',
-@@ -159,7 +183,7 @@ def ended(la, en, long_):
+@@ -159,7 +195,7 @@ def ended(la, en, long_):
  
  # ------------------------------------------------------------------ lines
  REGULA = {}
@@ -513,7 +543,7 @@ index 698d3dd2..3ba9269b 100644
  # the days whose rubrics are themselves the Office (the Triduum, Easter and its week, All Souls): shown, without the page numbers
  RUB_DAYS = re.compile(r'^Feria V in C[eæ]na|Parasceve|Sabbat\w+ Sanct|Dominica Resurrectionis|infra (?:Hebdomadam|Octavam) Pasch|Commemoratio\w* Omnium Fidelium', re.I)
  BOOKS = {'Gen': 'Genesis', 'Exod': 'Exodus', 'Ex': 'Exodus', 'Lev': 'Leviticus', 'Num': 'Numbers', 'Deut': 'Deuteronomy', 'Jos': 'Josue', 'Judic': 'Judges', 'Jud': 'Jude', 'Reg': 'Kings', 'Par': 'Paralipomenon', 'Tob': 'Tobias', 'Job': 'Job', 'Ps': 'Psalm', 'Prov': 'Proverbs', 'Eccle': 'Ecclesiastes', 'Cant': 'Canticle of Canticles', 'Sap': 'Wisdom', 'Eccli': 'Ecclesiasticus', 'Is': 'Isaias', 'Isa': 'Isaias', 'Jer': 'Jeremias', 'Thren': 'Lamentations', 'Bar': 'Baruch', 'Ezech': 'Ezechiel', 'Dan': 'Daniel', 'Osee': 'Osee', 'Joel': 'Joel', 'Amos': 'Amos', 'Jon': 'Jonas', 'Mich': 'Micheas', 'Hab': 'Habacuc', 'Habac': 'Habacuc', 'Soph': 'Sophonias', 'Zach': 'Zacharias', 'Mal': 'Malachias', 'Malach': 'Malachias', 'Mach': 'Machabees', 'Matth': 'Matthew', 'Marc': 'Mark', 'Luc': 'Luke', 'Joan': 'John', 'Act': 'Acts', 'Rom': 'Romans', 'Cor': 'Corinthians', 'Gal': 'Galatians', 'Ephes': 'Ephesians', 'Eph': 'Ephesians', 'Philipp': 'Philippians', 'Phil': 'Philippians', 'Colos': 'Colossians', 'Coloss': 'Colossians', 'Col': 'Colossians', 'Thess': 'Thessalonians', 'Tim': 'Timothy', 'Tit': 'Titus', 'Hebr': 'Hebrews', 'Heb': 'Hebrews', 'Jac': 'James', 'Petr': 'Peter', 'Petri': 'Peter', 'Apoc': 'Apocalypse', 'Judith': 'Judith', 'Esth': 'Esther', 'Agg': 'Aggeus', 'Abd': 'Abdias', 'Esdr': 'Esdras', 'Ruth': 'Ruth', 'Nah': 'Nahum'}
-@@ -533,12 +557,13 @@ def is_pray(i, L):
+@@ -533,12 +569,13 @@ def is_pray(i, L):
      """line i of a cell is the text of a prayer (after Orémus, or in a cell headed Oratio)"""
      return i > 0 and plain(L[i - 1][0]) == 'oremus'
  
@@ -531,12 +561,13 @@ index 698d3dd2..3ba9269b 100644
      return (n == -1 and ev) or 0 <= n < 55 or (n == 55 and not ev)
  EN_FIX = {'venite exsultemus domino iubilemus deo salutari nostro': 'Come let us praise the Lord with joy: let us joyfully sing to God our Saviour.'}
  def hour_(cells, hour, date, special, warn):
-@@ -834,6 +859,8 @@ def hour_(cells, hour, date, special, warn):
+@@ -834,6 +871,9 @@ def hour_(cells, hour, date, special, warn):
                  else: N.append((a, e))
              L = N
          res.append([L, cite])
 +    if Y54 and hour == 'Matutinum': res = one_reprise(res)
 +    if Y54 and hour == 'Vespera': lent_vespers(res, date)
++    if Y54 and hour != 'Prima': figures(res)          # (the Gospel of the Pretiosa has a pass of its own)
      # the rule of p. 386 stands once, at the end of the Hour
      for L, cite in res:
          if L and L[0][0] == '<h>Conclusio</h>' and DVR not in L:

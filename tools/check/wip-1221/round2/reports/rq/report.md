@@ -39,4 +39,14 @@ from the St Dominic Missal; the other four prayers "AI translation". No Alleluia
 - 18 Feb 2028, optional Mass of Bl. Fra Angelico from the Common: the prayer still has "N.", as the Missal prints a Common.
 ### Not done / seen, not changed
 - 1960: the commemoration on 28 April is headed "B. Ludovici" (the 1939 title); in 1960 he is "S. Ludovici".
-- js/mrank60.js: the day's list of Memoriae for the whole Order contains 21 American ones ("in SFAS", e.g. 7 Jan 2027 S. Andreas Bessette) taken from the Ordo's lines; no page I opened shows them.
+- M39 was checked on its machine text on file (m39pages), not on an image: there is no copy of the book here or on the laptop.
+- Four booklets were opened after the change (priest, readings, choir on 29 Dec; people on 4 Jan), not every date.
+### Also corrected
+- js/mrank60.js: Memoriae the Ordo marks "in SFAS" (United States) are no longer listed for the whole Order (21 days in 2026-2028).
+- data/search.js: the three new Masses added to the search.
+- A3: not a fault. The priest's booklet of Holy Thursday 2027 is ready after 175 s when run alone (483 pages).
+### Checks
+- Engine sweep, 1,096 days x 2 calendars, old against new: only the days named above change; 0 days without a Mass, 0 errors (/tmp/qc/out/rq/t/diff.py).
+- The 70 corrected days from today to 2028, all five forms: 350 pages, 0 errors, 0 empty chants (rf0-4.json).
+- tools/check/mass_sweep.py: 224 cases, 0 flagged. tools/cal60/test60.js: same result as v615. ask_test 80/80.
+- Files: js/app.js, js/mrank60.js, data/{masses,orations,readings33,kalendar60,search}.js, data/r33/{adv,pent,s04,s09}.js, gabc/4933.gabc, tools/cal60/{m65_masses.py (new),kal60.json,keys60.py}.

@@ -56,3 +56,8 @@ In 2027 S. Antony (17 Jan), B. Marcolinus (24), B. Margaret (26) and S. Peter No
 - The portions of the Constitutions at the Pretiosa run on from delivery to delivery: 1 March repeats a portion until delivery 2 is in.
 ### Not checked
 The page in a browser; the English beyond the lines I added (61, AI, in r2_rules `_en`); chant ties (tools/chant/match_offices.py) for the changed texts.
+
+### Checks of delivery 1 (22 Dec)
+Two whole-year builds with different hash seeds: identical (445 files). after.sh 1909 and en_in.py 1909 run again: nothing changes. qc_office.py 1909: no kind of fault more, "in præparatione" 148 -> 126, English missing 2574 -> 2430 (whole year).
+check09.py --new against v615: every NEW explained above (CAL 1, MEM 15, PLACE 41, HOUR 3, NOCT 10, PSALM 1, CUES 30; VESP, GEN, COUNT, RESP, SCRIP 0). Gaps "in præparatione" left in these days: only the Office of the Dead on 4 February (left alone by order).
+Changed days: all 46, 14 January to 28 February; nothing else in data/. Difference to v615, 999 places: moved feasts 508 (15, 17 Jan, 11, 20, 27 Feb with their I Vespers and Compline); Terce to None 118; Matins lessons 61; Lauds and Vespers (hymn, chapter, versicle, endings) 61; choir notes that follow the text 61; Memoriae 54; Compline 52; Matins, other 51; Prime 33.

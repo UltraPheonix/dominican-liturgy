@@ -103,3 +103,6 @@ The small remarks of the review ("not wrong") are left as they were.
 
 ## Delivery
 `bash /tmp/qc/out/posture/apply.sh WORKTREE` (posture.py and proof.py beside it). Data must be committed in WORKTREE first. posture.py runs last, after every builder.
+Tested in a scratch clone of my own (removed): on v615, and on v615 with the 1909 data that stood in wt-r09a at 04:xx (read only): (a) and (b) OK both times; a prayer word changed on purpose is found, uncommitted data is refused.
+The proof lets pass, beside direction lines: the flags and order of the two Benedictio lines of Compline (never their words) and the silent Pater noster / Credo of the 1909 Preces of Compline.
+qc_office.py after the 7 changes: identical to v615, both Offices. office_page.py was not run again after them (only wording and notes changed).
