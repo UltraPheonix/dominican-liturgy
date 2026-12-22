@@ -6532,6 +6532,30 @@
 "criminbántur": [
 "criminabántur",
 487
+],
+"cogitaciónes": [
+"cogitatiónes",
+2057
+],
+"sucúrre": [
+"succúrre",
+2054
+],
+"ádefaultum": [
+"ádditum",
+980
+],
+"réliquia": [
+"réliqua",
+493
+],
+"milium": [
+"míllium",
+992
+],
+"dimittat": [
+"dimíttat",
+993
 ]
 },
 "ctx": [
@@ -11742,6 +11766,13 @@
 "Parisiénsi",
 "móribus",
 1422
+],
+[
+"consórtem",
+"consórtium",
+"beatitúdinis",
+"perveníre",
+2048
 ]
 ],
 "split": [
@@ -12174,6 +12205,11 @@
 "Quia peccávi tibi Sana.",
 "Quia peccávi tibi. Sana.",
 155
+],
+[
+"A spícite",
+"Aspícite",
+955
 ]
 ]
 }

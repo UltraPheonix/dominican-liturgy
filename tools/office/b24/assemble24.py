@@ -1170,6 +1170,8 @@ def title(e, date):
     return '%s infra Hebdomadam %s Adventus' % ({'f2': 'Feria II', 'f3': 'Feria III', 'f4': 'Feria IV', 'f5': 'Feria V', 'f6': 'Feria VI', 'sab': 'Sabbatum'}[f], ['I', 'II', 'III', 'IV'][week - 1])
 
 def write(day, to_data):
+    import sancti24
+    sancti24.natalis_day(day)
     t = title(day.e, day.date) + ' ~ ' + day.e['rank']
     out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
     if getattr(day, 'p', None): out['p'] = day.p          # SHARED (advent helper): the priest's rows of Hours kept as they were

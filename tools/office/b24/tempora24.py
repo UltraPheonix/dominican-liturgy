@@ -243,6 +243,7 @@ def s24():
         p = os.environ.get('B24_SANCTI') or os.path.join(HERE, 'sancti24.py')
         spec = importlib.util.spec_from_file_location('sancti24', p); m = importlib.util.module_from_spec(spec)
         sys.modules['sancti24'] = m; spec.loader.exec_module(m); _S24 = m
+        import proper24          # its list of the reader's slips stands from the first day built (else the note on a slip depended on the order of the days: 13 Sept., shuffled build of 22 Dec 2026)
     return _S24
 
 class NotHandled(Exception): pass
@@ -348,6 +349,30 @@ def gap(bl, what):
         if a in pgs and b in pgs:
             raise NotHandled('%s runs over %s, missing from the scan (pdf %d -> %d): the 1909 text is to be used, marked "1924 page missing from the scan" (RULES § 2); no code pulls the 1909 text yet' % (what, pp, a, b))
 
+HOMR = ('§ VII.1-4 (pp. [19]-[20], pdf 38-39): "Quando vero propter aliquod impedimentum dominicalis Homilia non legitur in Dominica, semper infra hebdomadam suam in aliqua die vacante est legenda"; "semper '
+        'dies minus solemnis eligatur"; "In Festis novem Lectionum erit tunc Lectio VII, VIII et IX de Homilia dominicali ... In Feriis, quæ propria Homilia careant, omnes tres Lectiones sunt de Homilia '
+        'dominicali translata"; "Homilia dominicalis transferenda semper dicatur cum suis propriis Responsoriis" (rub54 no. 7, 22 Dec 2026)')
+def displaced(date):
+    """the impeded Sunday after the Octave of Trinity whose Homily is read on this day of its week (js/orank.js, resumed), or None"""
+    d = D.fromisoformat(date) if isinstance(date, str) else date
+    k = engine(d.year)[d.isoformat()].get('resumedSunday'); s = sunday_on_or_before(d)
+    return s if k and trin_sundays(d.year)[0] <= s < advent1(d.year) and d.weekday() != 6 and not of_sunday(s) else None
+def displaced_homily(date):
+    """its Homily in three lessons with the responsories of the III Nocturn of its Historia, the ninth the Historia's own, also when "Honor, virtus" is said on the Sundays: that is said only "in
+    sequentibus Dominicis, quando de Dominica agitur" (p. 749, pdf 829; p. 858, pdf 938); Ordo S.O.P. 1944, 9 Aug.: "Hom. Dom. praec. cum RR. III Noct. Dom. 1-ae Aug. (R. IX. Verbum.)", 14 Nov.:
+    "(R. IX Laudabilis.)", 15 July: "(R. IX. Factum est.)" """
+    s = displaced(date)
+    if not s: return None
+    u = sunday_units(s); n = 'Dominica %s post Octavam Trinitatis; ' % ROM[trin_sundays(s.year).index(s) + 1] + HOMR
+    return [noted(u['L'][k], n if k == 7 else None) for k in (7, 8, 9)], {7: u['RR'][7], 8: u['RR'][8], 9: u['ix_own']}
+def historia_read(x):
+    """has the ninth responsory of the Historia been said in the week of the Sunday x? On the Sunday itself, unless it is within the octave of Corpus Christi or of the Sacred Heart, whose
+    responsories it has (13 June 2027: "Factum est", Ordo 1944, 25 June; part54c A11); or with its Homily on a day of the week: "Hoc R. ix. Laudábilis pópulus, semel lecto, loco illius in
+    sequentibus Dominicis dicatur" (p. 858, pdf 938; the like p. 836, pdf 916; both read on the page images 22 Dec 2026): Ordo 1944, 30 Oct. and 5 Nov., 3 and 8 Oct."""
+    e = engine(x.year)[x.isoformat()]
+    if of_sunday(x): return not any(m.get('kind') == 'octave' and re.search(r'Corp|Cor(d|$| )', str(m.get('title'))) for m in e['laudes']['memoriae'])
+    return any(displaced(x + datetime.timedelta(days=j)) for j in range(1, 7))
+
 def sunday_units(d):
     """the located pieces of a Sunday after the Octave of Trinity: lessons j-ix, RR j-ix, Bened., Magn., Oratio (pieces), notes"""
     T = s24(); U = units(); UB = ublocks()
@@ -372,7 +397,8 @@ def sunday_units(d):
         for j in range(3):
             if 3 * n + j + 1 not in R_: raise NotHandled('Historia pdf %d: R. %d not found' % (hpdf, 3 * n + j + 1))
             RR[3 * n + j + 1] = R_[3 * n + j + 1]
-    before = [x for x in ss if x < d and of_sunday(x)]
+    before = [x for x in ss if x < d and historia_read(x)]
+    ix_own = RR[9]
     if before: RR[9] = ix_alt(h)
     hnote = '%s (%s)' % (R[h][1], R[h][0])
     for k in RR: RR[k] = dict(RR[k], note='; '.join(x for x in (RR[k].get('note'), 'the Historia: "%s"' % hnote if k == 1 else None) if x) or None)
@@ -391,7 +417,7 @@ def sunday_units(d):
     ora = T.piece_oratio(np_['head'] + tail)
     if not (bened and magn and ora): raise NotHandled('Nocturn unit %s: Bened. %s, Magn. %s, Oratio %s' % (nu, bool(bened), bool(magn), bool(ora)))
     L = {1: L1[0], 2: L1[1], 3: L1[2], 4: L2[0], 5: L2[1], 6: L2[2], 7: L3[0], 8: L3[1], 9: L3[2]}
-    return dict(L=L, RR=RR, bened=bened, magn=magn, oratio=ora, why=why, notes=[n for _, n in notes], wu=wu, nu=nu, hist=h, ix=bool(before))
+    return dict(L=L, RR=RR, bened=bened, magn=magn, oratio=ora, why=why, notes=[n for _, n in notes], wu=wu, nu=nu, hist=h, ix=bool(before), ix_own=ix_own)
 
 MODEL_SUN = '"%s" (%s)' % (R['model_sun'][1], R['model_sun'][0])
 def noted(p, note): return dict(p, note='; '.join(x for x in (p.get('note'), note) if x))
@@ -530,6 +556,8 @@ def feria_day(date, e):
     if notes and notes[0][0] == 'nov_four': wu = (11, wu[1])                 # week_unit already gives the unit to read (R nov_four)
     vg = vigil(date) if e['cls'] == 'VIG' else None
     L = vg[0] if vg else fer_lessons(d, wu); RR = fer_rr(d)
+    dh = None if vg else displaced_homily(date)
+    if dh: L = dh[0]; RR = [dh[1][k] for k in (7, 8, 9)]
     vn = '"%s" (%s)' % (vg[1]['t'], T.cite([vg[1]['pg']], False)) if vg else None
     su = sunday_units(s)                                                     # the preceding Sunday's Oratio (R fer_oratio)
     col = dict(su['oratio'], note='; '.join(x for x in (su['oratio'].get('note'), 'the Oratio of the preceding Sunday: "%s" (%s)' % (R['fer_oratio'][1], R['fer_oratio'][0])) if x))
@@ -828,7 +856,7 @@ def DAY(date, e):
 
 def write(day, to_data, outdir):
     """dry file in OUTDIR/dry (default this directory), and with --data the site's file (the former one kept in orig/ once)"""
-    T = s24(); A = T.A
+    T = s24(); A = T.A; T.natalis_day(day)
     t = T.title(day.e, day.date) + ' ~ ' + day.e['rank']
     out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
     p = os.path.join(outdir, 'dry', day.date[:4], day.date[5:] + '.json')

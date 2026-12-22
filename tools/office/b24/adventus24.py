@@ -53,6 +53,8 @@ def mem_feria(date, hour):
         adv = blocks_between(V.psec24.sections()[('f2', 'laud2')], r'^IN ADVENTU', r'^AB OCTAVA'); vb = first(adv, r'^V\. Vox clamántis'); vt = re.sub(r'\s*Ad Benedictus.*$', '', vb['t'])
     else: vb = first(S.blocks(292, 292), r'^V\. Roráte'); vt = vb['t']
     own = first(bl, r'^Oratio$'); o = oratio(key)
+    if own is not None and hour == 'laud' and re.search('QUATUOR TEMP', bl[0]['t']):          # an Ember day (the Saturday's page has the Oratio of the Vespers of the Sunday too: not that): "¶ Hæc Oratio dicitur ad Laudes tantum. Ad alias autem Horas Oratio Dominicæ" (p. 235, pdf 313), § VI n. 3; Ordo 1944, 20 Dec.: "m. fer. (ant. Missus., Or. Festina.)" (rub54 no. 10, 22 Dec 2026)
+        k = bl.index(own); o = P([bl[k + 1]['t']], [bl[k + 1]['pg']], note='"Hæc Oratio dicitur ad Laudes tantum. Ad alias autem Horas Oratio Dominicæ" (p. 235, pdf 313)')
     return {'title': 'de Adventu', 'ant': P([V.ant_text(t)], pg), 'V': P([vt], [vb['pg']]), 'oratio': o, 'names': None, 'ember': own is not None,
             'note': 'p. 216 (pdf 294): "Oratio Dominicæ dicatur ... vel ad Memoriam Feriæ in Laudibus et Vesperis usque ad Vesperas Sabbati exclusive. Idem fiat per totum Adventum"'}
 def scripture(date):

@@ -22,7 +22,8 @@ LA = ('<h>Responsorium breve</h>\n<r>℟.</r> In manus tuas Dómine comméndo sp
       '<r>℣.</r> Redemísti me Dómine, Deus veritátis.\n<r>℟.</r> Allelúia, Allelúia.\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto.\n<r>℟.</r> In manus tuas Dómine comméndo spíritum meum, * Allelúia, Allelúia.')
 EN = ('<h>Short Responsory</h>\n<r>℟.</r> Into thy hands, O Lord, I commend my spirit, * Alleluia, alleluia.\n<r>℟.</r> Into thy hands, O Lord, I commend my spirit, * Alleluia, alleluia.\n'
       '<r>℣.</r> Thou hast redeemed me, O Lord, the God of truth.\n<r>℟.</r> Alleluia, Alleluia.\n<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost.\n<r>℟.</r> Into thy hands, O Lord, I commend my spirit, * Alleluia, alleluia.')
-FORM = 'Brev. S.O.P. 1924, p. 54 (pdf 132), and Antiphonarium S.O.P. 1933, p. 89 (pdf 93), "Idem Responsorium cum Allelúia", read on the page images; '
+FORM = 'Brev. S.O.P. 1924, p. 54 (pdf 132); Antiphonarium S.O.P. 1933, p. 89, pdf 93: "Idem Responsorium cum Allelúia", read on the page images; '
+OLDFORM = 'Brev. S.O.P. 1924, p. 54 (pdf 132), and Antiphonarium S.O.P. 1933, p. 89 (pdf 93), "Idem Responsorium cum Allelúia", read on the page images; '          # read as p. 89 of the Breviary (PAGE-CITE, gate of 22 Dec 2026)
 WHY = {'td': 'a Totum Duplex: "Responsoria Horarum, etiam extra tempus Paschale, dicuntur cum duplici Alleluia, præterquam a Septuagesima usque ad Pascha" (Rubr. gen. § XIX n. 2 and § XX n. 1, p. [27], pdf 47)',
        'oct': 'within a solemn octave: "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia; quod etiam servetur in Festis Duplicibus, et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus" (Rubr. gen. § XXVI n. 2, pdf 50)'}
 AP = '; In manus tuas "addito vel omisso Allelúia, juxta Rubricas" (Antiphonarium S.O.P. 1933, p. 88, pdf 92)'
@@ -41,6 +42,9 @@ def main():
     files = sorted(glob.glob(R + '/data/office/20??/*.json')); ys = sorted({int(f[-15:-11]) for f in files}); D = days(ys + [ys[-1] + 1]); n = []
     for f in files:
         x = f[-15:-5].replace('/', '-')
+        if OLDFORM in open(f, encoding='utf-8').read().replace('\\"', '"'):
+            d = json.load(open(f, encoding='utf-8')); d['k'] = {i: v.replace(OLDFORM, FORM) if isinstance(v, str) else v for i, v in d['k'].items()}
+            json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         if '12-24' <= x[5:] or x[5:] <= '01-13' or x not in D: continue
         o = D[x]; nx = (datetime.date.fromisoformat(x) + datetime.timedelta(1)).isoformat(); ev = D[nx] if o['vesperae']['of'] == 'next' else o
         # the evening before Septuagesima: "Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum" (p. 431, pdf 509), said after the Vespers of that Saturday

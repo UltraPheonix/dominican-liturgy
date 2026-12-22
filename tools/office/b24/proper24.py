@@ -543,7 +543,7 @@ def compline(day, ant, apg, nd_ant, nd_pg, nat_dox_on=True, cite_ant='', resp_ru
         if day.date[5:] == '12-24':
             c += ('; the Compline after the I Vespers is of the feast: its page, p. 253 (pdf 331), prints only the two antiphons, so the '
                   'Christmastide form (ruling 16 Dec 2026: p. 267\'s "Ab hac die" belongs to Christmas Day, whose Office begins at I Vespers)'
-                  '; Antiphonarium S.O.P. 1933, p. 98 (pdf 102), read on the page image, "Ad I Completorium Festi": "In manus tuas, cum Allelúia, quotidie dicatur usque ad Octavam diem Epiphaniæ inclusive, etiam in Festo et in Octava Sanctorum Innocentium Martyrum"')
+                  '; Antiphonarium S.O.P. 1933, p. 98, pdf 102, read on the page image, "Ad I Completorium Festi": "In manus tuas, cum Allelúia, quotidie dicatur usque ad Octavam diem Epiphaniæ inclusive, etiam in Festo et in Octava Sanctorum Innocentium Martyrum"')
         day.add(H, '<h>Responsorium breve</h>\n' + '\n'.join(short_resp(rb['t'])),
                 [rb['pg']] + ([resp_rub[1]] if resp_rub else []), eye=True, cite=c)
         day.question(H, 'Responsorium breve', 'Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?',
@@ -2411,6 +2411,8 @@ def build_innoc8(date, e):
 
 # ------------------------------------------------------------------ output
 def write(day, to_data, name=None, title=None):
+    import sancti24
+    sancti24.natalis_day(day)
     t = (title or A.title(day.e, day.date)) + ' ~ ' + day.e['rank']
     out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
     p = os.path.join(HERE, 'dry', day.date[:4], (name or day.date[5:]) + '.json')

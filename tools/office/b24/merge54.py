@@ -7,8 +7,17 @@ A heading that stands in Latin in the live English column gets its English. HELD
 import collections, difflib, glob, hashlib, json, os, re, sys, unicodedata
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]; PREP = 'English in preparation'
 HELD = {('2027-09-03', 'Prima'): 'Secúndum Ioánnem'}          # (date, Hour): words that mark the row.  S. Pius X, the Gospel of the Pretiosa: the live form (pretiosa54.py) is kept
+OLDNOTE = r'-None \(pdf|Antiphonarium S\.O\.P\. 1933, p\. 98 \(pdf 102\)'          # notes written better since: the second page number missing; a page of the Antiphonary in the form of a page of the Breviary
+ENNEW = [('If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, then follows the prayer:',
+          'If the Anniversary has been recited: after the psalm De profundis, ℣. From the gates of hell, The Lord be with you, Let us pray, there follows the Prayer:'),
+         ('O God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light.',
+          'O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light.')]
 def pl(s): return re.sub(r'[^a-z0-9]', '', ''.join(c for c in unicodedata.normalize('NFD', re.sub(r'<[^>]+>|⟦\w*⟧|⟨\w+⟩', '', s).lower().replace('æ', 'ae').replace('ǽ', 'ae').replace('œ', 'oe').replace('j', 'i')) if not unicodedata.combining(c)))
 def kind(s): return re.match(r'^(?:⟦\w*⟧)*(<\w>)?', s).group(0)
+def signs(old, new, en):          # the ℣. or ℟. of the Latin corrected ("℟. Quia Dóminus regnávit", p. 598, pdf 676): the kept English takes the same sign
+    f = lambda x: re.findall('[℣℟]', x)
+    if f(old) == f(new) or len(f(new)) != len(f(en)): return en
+    q = iter(f(new)); return re.sub('[℣℟]', lambda m: next(q), en)
 def load(p): return json.load(open(p, encoding='utf-8'))
 def main(a):
     live, new, out = a[:3]; only = set(a[3:]); C = load(live + '/common.json') if os.path.exists(live + '/common.json') else {}
@@ -53,10 +62,18 @@ def main(a):
                     for k, l in enumerate(ll):
                         s = next((m for m in range(len(ol)) if m not in used and ol[m] == l), None)
                         if s is None: s = next((m for m in range(len(ol)) if m not in used and pl(l) and pl(ol[m]) == pl(l) and kind(ol[m]) == kind(l)), None)
-                        if s is not None and PREP not in oe[s]: used.add(s); E.append(oe[s]); st['line kept'] += 1; continue
+                        if s is not None and PREP not in oe[s]: used.add(s); E.append(signs(ol[s], l, oe[s])); st['line kept'] += 1; continue
                         b = best(l); E.append(b if b else en[k]); st['line from the live days' if b else 'line new'] += 1
                     rows.append(place(R, N, B[j], la, '\n'.join(E))); st['row'] += 1
             if [go(r[0]) if r in A else 0 for r in rows] != ta or len(rows) != len(A): R['h'][h] = rows; ch = True
+        # a note whose page number was not found ("pp. 1088-None") takes the new build's; the English lines settled anew since the last build (their Latin is unchanged)
+        for i, k in list((R.get('k') or {}).items()):
+            if re.search(OLDNOTE, str(k)) and i in N.get('k', {}) and not re.search(OLDNOTE, N['k'][i]): R['k'][i] = N['k'][i]; ch = True; st['note'] += 1
+        for rs in R['h'].values():
+            for r in rs:
+                e = R['b'].get(r[1], '') if len(r) > 1 else ''; e2 = e
+                for x, y in ENNEW: e2 = e2.replace(x, y)
+                if e2 != e: r[1] = hid('en' + e2); R['b'][r[1]] = e2; ch = True; st['English corrected'] += 1
         # a heading whose live English is the Latin itself takes the English of the new build ("never Latin in the English column", RULES.md)
         hd = {}
         for rs in N['h'].values():

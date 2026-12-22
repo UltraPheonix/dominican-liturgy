@@ -286,6 +286,24 @@ def shard_of(r):
     """50-65 by tens of the psalm (as the Divinum Officium shards 00-15), 66 the canticles"""
     return 66 if (r['head'].startswith('Canticum') or r['psalm'] is None) else 50 + r['psalm'] // 10
 
+def quia_visitavit(P):
+    """the canticle of Zachary as it begins on 24 June: "Ultima verba hujus Antiphonæ, scilicet Benedíctus Dóminus Deus Israël, hodie omittuntur in
+    Cantico Zachariæ, quod, præmissa dicta Antiphona, sic debet incipere: Quia visitávit et fecit redemptiónem plebis suæ" (p. 1354, pdf 1430, seen
+    on the page image 22 Dec 2026)"""
+    k, r = next((k, r) for k, r in P.items() if r['head'].startswith('Canticum Zachari'))
+    v, e = r['verses'][0], r['en'][0]
+    if not v.startswith('Benedíctus Dóminus Deus Israël, * quia ') or '* because ' not in e: raise SystemExit('24 June: ' + v)
+    n = dict(r, verses=['Q' + v.split('* q', 1)[1]] + r['verses'][1:], en=['B' + e.split('* b', 1)[1]] + r['en'][1:], pages=[1430])
+    h = hashlib.blake2b('\n'.join(n['verses']).encode('utf-8'), digest_size=8).hexdigest()[:9]
+    n['la'], n['en_id'] = '66.%s0' % h, '66.%se' % h; P['C:canticum_zachariae_24_junii'] = n
+    return {n['la']: '\n'.join(n['verses']), n['en_id']: '\n'.join(n['en'])}
+
+def add_quia():
+    """--quia: that one part added to psalms24.json and to the shard 66 of the site, every other id left as it is"""
+    f, g = os.path.join(HERE, 'psalms24.json'), os.path.join(REPO, 'data', 'office', 'psalter', '66.json')
+    P = json.load(open(f, encoding='utf-8')); m = json.load(open(g, encoding='utf-8')); m.update(quia_visitavit(P))
+    json.dump(m, open(g, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); json.dump(P, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+
 def write_shards():
     """data/office/psalter/50.json ... 66.json: each 1924 part, Latin and English, verse by verse "<n>P:v</n> text"
     (Ps 94 with its printed rubrics as <n> lines); the ids go back into psalms24.json (la, en)"""
@@ -314,5 +332,6 @@ def write_shards():
     print('shards', sorted(out), sum(len(m) for m in out.values()) // 2, 'parts')
 
 if __name__ == '__main__':
+    if '--quia' in sys.argv: add_quia(); sys.exit()
     main()
     if '--shards' in sys.argv: write_shards()

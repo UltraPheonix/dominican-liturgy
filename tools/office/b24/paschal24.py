@@ -58,9 +58,13 @@ def tpclean(t):
     """the printed "T. P. Allelúia." -> "Allelúia."; "Extra T. P. ..." (the form of the other time) left out"""
     t = re.sub(r'\s*Extra T\.? ?P\.?.*$', '', t)
     return re.sub(r'\b(T\.? ?P\.?|P\. ?T\.?) ?(?=Allel)', '', t)
+def alst(t):
+    """a printed Allelúia before the comma of a cue or the colon of a verse has its own stop, and no second one: "Vita fuit, allelúia, Psalmus Dóminus regnávit" (3 May, p. 1260, pdf 1338);
+    "in ætérnum pérmanet, allelúia: V. A summo cælo" (13 May, R. ij, p. 671, pdf 749); both page images, 22 Dec 2026"""
+    return re.sub(r'(allel[uú][ij]a)\s*[,;:]$', r'\1.', t, flags=re.I)
 def al1(t):
     """one sentence (an antiphon, a versicle, a response) ending with Allelúia"""
-    t = tpclean(t).strip()
+    t = alst(tpclean(t).strip())
     return t if HASAL.search(t) else re.sub(r'\s*[.,;:]?$', '', t) + ', allelúia.'
 def al_V(p):
     t = re.sub(r'\s+', ' ', re.sub(r'^(X|℣)\.?\s', 'V. ', p['l'][0].strip()))
@@ -71,14 +75,14 @@ def al_V(p):
     return dict(p, l=[n], note=join(p.get('note'), None if tpclean(t) == n else S3))
 def al_ant(p):
     t = re.sub(r'\s+', ' ', p['l'][0].strip()); n = al1(t)
-    return dict(p, l=[n], note=join(p.get('note'), None if tpclean(t) == n else S3))
+    return dict(p, l=[n], note=join(p.get('note'), None if alst(tpclean(t)) == n else S3))
 def al_R(p, last=False):
     """a responsory of Matins or Vespers: "addito semper Allelúia post R. in fine Responsorii. In tertio R. post Glória, omissa
     resumptione, subditur statim Allelúia" (p. 129*, pdf 2027)"""
     t = tpclean(re.sub(r'\s+', ' ', p['l'][0].strip()))
     m = re.match(r'^(.*?)\s+(V\.\s.*)$', t)
     if not m: raise SystemExit('responsory not read: %r' % t[:90])
-    body, v = m.groups(); had = bool(HASAL.search(body))
+    body, v = m.groups(); body = alst(body); t = body + ' ' + v; had = bool(HASAL.search(body))
     n = (body if had else re.sub(r'\s*[.,;:]?$', '', body) + ', allelúia.') + ' ' + v
     if last:
         if 'Glória' not in n: n = n.rstrip() + ' — Glória. — Allelúia.'
@@ -202,7 +206,7 @@ def C9(fam):
             st = st.strip()
             if st.startswith(('¶', 'Duæ ultimæ')): break
             out += [x.strip() for x in st.split('\n')]
-        return out
+        return [re.sub(r'^(Vita dum præsens vegetávit ejus)\.$', r'\1', x) for x in out]          # no stop: Brev. 1924, p. 75* (pdf 1975, page image 22 Dec 2026)
     def hymn(h):
         ls = hy(h)
         if syll8(' '.join(ls)): ls = ls + ['Deo Patri sit glória']          # the place of the doxology, for hy_tp()
@@ -1063,6 +1067,8 @@ def mem_feast(m, date, hour, used):
                     if Z.plainl(v2['l'][0]) not in used: v = v2; break
     else: nh('Memoria of %s: quality %s' % (ttl, fam))
     if X and X.get('Vall') and hr != 'laud': v = X['Vall']
+    if X and X.get('lab') == '04-26' and hr != 'laud':          # BB. Dominic and Gregory: the V. of their own I Vespers (p. 1243, pdf 1321), "In utrisque Vesperis et ante Laudes" (Antiphonarium S.O.P. 1933, p. 777, pdf 784); both images, 22 Dec 2026
+        v = noted(own_v1(X)['V'], '"In utrisque Vesperis et ante Laudes V. Oráte pro nobis, beáti Domínice et Gregóri" (Antiphonarium S.O.P. 1933, p. 777)')
     a = dict(a, l=[Z.ant_of(a['l'][0]) if re.search(r'\bAnt\b', a['l'][0][:40]) else a['l'][0]])
     used.add(Z.plainl(a['l'][0])); used.add(Z.plainl(v['l'][0]))
     return Z.mem(title, a, v, o, names, join({'praecedentis': 'de præcedenti', 'sequentis': 'de sequenti'}.get(m['kind']), why))
@@ -1263,6 +1269,7 @@ def prime(day, O, e):
     pv = O.get('pretiosa')
     if pv == 'regula': A.pretiosa(day, H, A.lectio_regula)
     else: Z.pretiosa(day, {'pretiosa': pv}, e)
+    Z.litany(day)
 def prime_resp(date, O):
     ph = phase(date)
     b = A.first(S.blocks(700, 700), r'^R\. Jesu Christe Fili Dei vivi')
@@ -1404,7 +1411,11 @@ def vesp_vo(date, e):
             if x['cls'] != 'TD1': V_.pop('resp', None); V_['oratio'] = big_x('Asc', '', fx)['oratio']; V_['magn'] = noted(V_['magn'], OCTR)
             return V_
     if ve['of'] == 'cur' and e['key'] in BLX: return oct_(e, 'v2', date)
-    if ve['of'] != 'cur' and Z.eng(Z.next_date(date))['key'] in BLX: return oct_(Z.eng(Z.next_date(date)), 'v1', Z.next_date(date))
+    if ve['of'] != 'cur' and Z.eng(Z.next_date(date))['key'] in BLX:
+        nx_ = Z.eng(Z.next_date(date)); V_ = oct_(nx_, 'v1', Z.next_date(date))
+        if nx_['cls'] == 'OCTD' and ve['how'] == 'capitulo' and e['cls'] in ('D', 'SD', 'S', '3L', 'FER'):          # 12 May 2027: the psalms are of the Office of the day, that is of the feria
+            V_ = dict(V_, ps='feria', cap=noted(V_['cap'], Z.OCTV1)); V_.pop('resp', None)
+        return V_
     if ve['of'] == 'cur':
         if e['kind'] == 'temporal' and (e['cls'].startswith('SUN') or e['cls'] == 'FER'): return vo_season(date)
         if e['kind'] in ('feast', 'tfeast') and e['cls'] in ('D', 'SD', 'S'): return vo_saint(e, 'v2', date)

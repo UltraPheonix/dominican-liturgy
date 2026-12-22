@@ -73,7 +73,7 @@ def figures(C):
     for L, cite in C:
         for k, (a, e) in enumerate(L):
             if not re.match(r'^(?:⟦\w*⟧)?<r>[^<]*</r>$', a): continue
-            x = FIG1.sub(f, a)
+            x = re.sub(r'(?<=<r>Canticum Zachariæ\. Luc\. |>Canticum B\. Mariæ V\. Lucæ )I(?=</r>)', '1', FIG1.sub(f, a))          # "Canticum Zachariæ. Luc. 1", "Canticum B. Mariæ V. Lucæ 1" (pp. 72, 44, pdf 150, 122, page images 22 Dec 2026)
             if x == a: continue
             if '11' in x and '11' not in a: e = re.sub(r'\b([Hh]omily|[Cc]hapter) (?:2|II)\b', r'\1 11', e)
             L[k] = (x, e)
@@ -233,7 +233,7 @@ CUT = [(re.compile(r'^(<r>℟\.</r> Allelúia\.) Dicitur Canticum Te Deum\.$'), 
        (re.compile(r'^(<r>℟\.</r> Allelúia, allelúia\.) Ante I\. laudes V\. Emítte Spíritum tuum, et creabúntur, allelúia\.$'), 'next'),
        (re.compile(r'^(<r>℟\.</r> Accípite, et comédite\.) Ex Epístola sancti Cypriáni Epíscopi et Mártyris ad Cæcílium\.$'), ''),
        (re.compile(r'^(.* Per eúmdem Dóminum\.) Aliæ Memoriæ non fiant\.$'), '<n>Aliæ Memoriæ non fiant.</n>'),
-       (re.compile(r'^(<r>℟\.</r> Quando cæli), usque ad Dum véneris, exclusive\.$'), 'libera')]
+       (re.compile(r'^(<r>℟\.</r> Quando cæli), usque ad Dum véneris,? exclusive\.$'), 'libera')]
 def cut(L):
     out = []; skip = False
     for a, e in L:
@@ -325,6 +325,7 @@ def responsory(L):
             P, Q = cues(a, e)
             if all(re.match(GPC, p) or from_cue(body, p) for p in P):
                 seq += [('gp' if re.match(r'^Gl[oó]ria', p) else 'cue', p, q) for p, q in zip(P, Q)]; continue
+        if Y54 and s.group(1) == '℟' and seq and seq[-1][0] == 'v' and any(t == 'cue' for t, _, _ in seq): seq.append(('ans', a, e)); continue          # the ℟. of a versicle after the responsory: "V. Dícite in natiónibus, allelúia. R. Quia Dóminus regnávit a ligno, allelúia." (p. 598, pdf 676; 28-30 March 2027; rub54 no. 27)
         if s.group(1) == '℟':
             NOTE.append(('R-V', a[:120]))
             if len(words(a)) < 5 or 'usque ad' in a: return None
@@ -369,6 +370,7 @@ def responsory(L):
         if t == 'rub': out.append((p, q)); continue
         if t == 'gp': out.append((V + GLORIA[0], V + GLORIA[1])); continue
         if t == 'v': out.append((V + p, V + (q or PREP))); continue
+        if t == 'ans': out.append((R + p, R + (q or PREP))); continue
         f = from_cue(body, p)
         if not f: return None
         if PREP in ebody: e = PREP
@@ -498,6 +500,24 @@ def en_resp(M):
     M = [(a, R + re.sub(r'[Aa]llelúia', lambda m: m.group(0).replace('ú', 'u'), a[len(R):])) if a.startswith(R) and re.match(r'^(?:alleluia ?)+$', plain(a)) else (a, e) for a, e in M]
     return [(a, R + whole[plain(re.sub(r'^<r>[^<]*</r> ', '', a))]) if a.startswith(R) and PREP in e and whole.get(plain(re.sub(r'^<r>[^<]*</r> ', '', a))) else (a, e) for a, e in M]
 PSEN = None
+def litany_alone(res):
+    """S. Mark's day and the Rogations: the Litany stands in the Office only for "qui non intersunt Choro" (p. 1242, pdf 1320; p. 651, pdf 729); "Litaniæ in Choro dicendæ sunt ante Missam conventualem"
+    (p. 1242): so its rubric always shows, the Litany itself with the Office said alone (⟦a⟧); the verses of its psalm are written out, since a reference cannot carry a flag. 22 Dec 2026, rev54b no. 2"""
+    on = False
+    for c in res:
+        if c[0] and c[0][0][0] == '<h>Litaniæ Sanctorum</h>': on = True
+        if not on: continue
+        N = []
+        for a, e in c[0]:
+            if a.startswith('§'):
+                P = lambda k: json.load(open(os.path.join(HERE, '..', '..', '..', 'data', 'office', 'psalter', k[1:3] + '.json'), encoding='utf-8'))[k[1:]].split('\n')
+                x, y = P(a), P(e); assert len(x) == len(y); N += [fl('a', z) for z in zip(x, y)]
+            elif a.startswith('<h>'): N.append((a, e))
+            elif 'qui non intersunt Choro' in a: N.append((re.sub(r'^⟦f⟧', '', a), re.sub(r'^⟦f⟧', '', e)))
+            elif a.startswith('⟦f⟧'): N.append((a, e))
+            else:
+                m = re.match(r'^⟦(\w+)⟧', a); k = m.end() if m else 0; N.append(fl('a' + (m.group(1) if m else ''), (a[k:], e[k:])))
+        c[0] = N
 def ps_en(la):
     """the English of a part of the Psalter (psalms24.json)"""
     global PSEN
@@ -522,9 +542,9 @@ def finish(D, date, warnings=None, en_lines=None):
                 E = [E[0] if E[0].startswith('<h>') else '<h>%s</h>' % PREP if A[0].startswith('<h>') else PREP] + [x if x.startswith('§') else '' if not x.strip() else '<n>%s</n>' % PREP if x.startswith('<n>') else PREP for x in A[1:]]
                 warn('LINES', hour, A[0][:50], len(A))
             E = ['§' + (ps_en(x[1:]) or y[1:]) if x.startswith('§') and y.startswith('§') else y for x, y in zip(A, E)]
-            E = [(re.match(r'^(?:<r>(?:[℣℟]|Ant)\.</r> )?', x).group(0) + en24(x)) if PREP in y and not x.startswith(('<n>', '<h>', '§')) and not re.match(r'^<r>[^<]*</r>$', x) and en24(x) else y for x, y in zip(A, E)]
+            E = [(re.match(r'^(?:<r>(?:[℣℟]|Ant)\.</r> )?', x).group(0) + en24(x)) if PREP in y and not x.startswith(('<n>', '<h>', '§', '⟦')) and not re.match(r'^<r>[^<]*</r>$', x) and en24(x) else y for x, y in zip(A, E)]
             cells.append([[(x, y) for x, y in zip(A, E)], (D.get('k') or {}).get(r[0])])
-        cells = hour_(cells, hour, date, special, warn)
+        cells = hour_(cells, hour, date, special or hour == 'Defunctorum', warn)          # (the Office of the Dead on an Anniversary: its rubrics are shown, as on 2 November)
         R_ = []
         for L, cite in cells:
             L = [(x, y) for x, y in L]
@@ -629,8 +649,8 @@ def hour_(cells, hour, date, special, warn):
             M.append((a, e))
         C.append([M, cite])
     C = [[[(a, 'Let us pray.' if a == 'Orémus.' else e) for a, e in L_], c_] for L_, c_ in C]
-    for c in C:                                                     # the same rubric twice in one cell: once, where it last stands
-        c[0] = [x for k, x in enumerate(c[0]) if not (len(x[0]) > 60 and x[0].startswith('<n>') and x in c[0][k + 1:])]
+    for c in C:                                                     # the same rubric twice in one cell: once, where it last stands (not the parts of the Tenebræ Lauds sung twice: "Deinde duo Fratres in medio Chori stantes dicant: Dómine miserére. ...", pp. 552, 574, pdf 630, 652, page images 22 Dec 2026)
+        c[0] = [x for k, x in enumerate(c[0]) if not (len(x[0]) > 60 and x[0].startswith('<n>') and 'Chorus respondeat' not in x[0] and x in c[0][k + 1:])]
         c[0] = [y for x in c[0] for y in ([('Glória Patri, et Fílio, * et Spirítui Sancto.', 'Glory be to the Father, and to the Son, * and to the Holy Ghost.'), ('Sicut erat in princípio, et nunc, et semper, * et in sæcula sæculórum. Amen.', 'As it was in the beginning, is now, * and ever shall be, world without end. Amen.')] if x[0] == 'Glória Patri.' else [x])]
     # 2. the cells of the Ordinary, known by their first lines
     out = []; i = 0
@@ -674,7 +694,7 @@ def hour_(cells, hour, date, special, warn):
                 P += [(V + 'In pace in idípsum.', V + 'In peace in the selfsame.'), (R + 'Dórmiam et requiéscam.', R + 'I will sleep and I will rest.')] + CREDO + \
                      [(V + 'Dignáre Dómine nocte ista.', V + 'Vouchsafe, O Lord, this night.'), (R + 'Sine peccáto nos custodíre.', R + 'To keep us without sin.')]
             out.append([P, cite]); i += 1; continue
-        # the Little Hours: "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos. Dóminus vobíscum. Orémus." (p. 77, pdf 155) is a cue of what Lauds print in full (p. 70); the
+        # the Little Hours: "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos. Dóminus vobíscum. Orémus." (p. 77, pdf 155) is a cue of what Lauds print in full (p. 71, pdf 149); the
         # Dóminus vobíscum stands with the prayer that follows (posture report, no. 15, 22 Dec 2026)
         if Y54 and head == 'preces' and hour in ('Tertia', 'Sexta', 'Nona') and re.match(r'^Kyrie eléison\. Christe eléison\. Kyrie eléison\.? Pater noster\. Et ne nos\.', L[1][0]):
             out.append([[L[0], KYRIE, PN] + NENOS, cite]); i += 1; continue
@@ -709,7 +729,7 @@ def hour_(cells, hour, date, special, warn):
             i += 1; continue
         if ben is not None and len(ben) == 1 and nx and nx[0][0].startswith('<h>') and not nx[0][0].startswith('<h>Resp'):
             rub = [fl('f', x) for x in L if x[0].startswith('<n>')]
-            bl = (re.sub(r'^(?:<r>Benedictio\.?</r> )?', '<r>Benedictio.</r> ', ben[0][0]), re.sub(r'^(?:<r>Blessing\.?</r> )?', '<r>Blessing.</r> ', ben[0][1]))
+            bl = (re.sub(r'^(?:<r>Benedictio\.?</r> |Benedictio (?=[A-Z]))?', '<r>Benedictio.</r> ', ben[0][0]), re.sub(r'^(?:<r>Blessing\.?</r> |Blessing[.:]? (?=[A-Z]))?', '<r>Blessing.</r> ', ben[0][1]))
             C[i + 1] = [[nx[0]] + rub + JUBE + [bl, AM] + nx[1:], C[i + 1][1]]
             i += 1; continue
         # before the lessons: Pater noster
@@ -805,6 +825,12 @@ def hour_(cells, hour, date, special, warn):
             a, e = L[k]
             if (c, k) in LONG:
                 x = ended(a, e, LONG[(c, k)])
+                # the prayer of the octave of the Assumption, whose ending the book prints in full, as a Memoria before another: "Quando vero dicitur ad Memoriam, et eam sequitur alia
+                # Memoria, sic terminetur: génuit incarnátum: Qui tecum vivit et regnat per ómnia sæcula sæculórum. R. Amen." (p. 1517, pdf 1593, seen on the page image 22 Dec 2026)
+                if not x and not LONG[(c, k)] and re.search(r'génuit incarnátum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus,? per ómnia sæcula sæculórum\.$', a):
+                    m = re.search(r'\b([Ww]ho (?:liv\w+ and reign\w+) with .*?)[, ]+in the unity .*$', e); y_ = bool(m) and ' You' in m.group(1)
+                    if not m: warn('ENDEN', hour, e[-80:])
+                    x = (re.sub(r'in unitáte Spíritus Sancti Deus,? (?=per ómnia)', '', a), (e[:m.start()] + m.group(1) + (' forever and ever.' if y_ else ' for ever and ever.')) if m else e)
                 if x: N.append(x)
                 else: N.append((a, e))
                 last = N[-1][0]
@@ -876,7 +902,17 @@ def hour_(cells, hour, date, special, warn):
             L = N
         res.append([L, cite])
     if Y54 and hour == 'Matutinum': res = one_reprise(res)
+    if Y54 and hour in ('Matutinum', 'Defunctorum'):          # R. Líbera me Dómine, after V. j and V. iij: "— Quando cæli, usque ad Dum véneris, exclusive" (pdf 1824 and 2058, seen on the page images 22 Dec 2026)
+        for L, cite in res:          # Dominica I Adventus: "Finita resumptione post Glória Patri, R. Aspíciens reincipiatur usque ad V. j Quique terrígenæ exclusive" (p. 210, pdf 288, page image 22 Dec 2026)
+            if L and L[0][0] == '<h>Responsorium j</h>' and any(x[0].startswith(V + 'Quique terrígenæ') for x in L) and any(x[0].startswith(V + 'Glória Patri') for x in L):
+                r0 = next(x for x in L if x[0].startswith(R + 'Aspíciens a longe'))
+                if L[-1] != r0:
+                    L += [fl('f', (n_('Finita resumptione post Glória Patri, ℟. Aspíciens reincipiatur usque ad ℣. j Quique terrígenæ exclusive.'), n_('When the part after the Glory be to the Father has been repeated, the responsory Looking from afar is begun again, as far as the first verse exclusively.'))), r0]
+        for c in res:
+            if any('Líbera me Dómine de morte ætérna, in die illa treménda: * Quando' in a for a, _ in c[0]):
+                c[0] = [((R + 'Quando cæli movéndi sunt, et terra.'), re.sub(r',?(?: \*)? and [Tt]hou shalt come.*$|,? \* .*$', '.', e)) if re.match(re.escape(R + 'Quando cæli movéndi sunt, et terra:') + r'(?: \*)? Dum', a) else (a, e) for a, e in c[0]]
     if Y54 and hour == 'Vespera': lent_vespers(res, date)
+    if Y54 and hour == 'Prima': litany_alone(res)
     if Y54 and hour != 'Prima': figures(res)          # (the Gospel of the Pretiosa has a pass of its own)
     # the rule of p. 386 stands once, at the end of the Hour
     for L, cite in res:

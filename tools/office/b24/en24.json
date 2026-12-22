@@ -171288,12 +171288,12 @@
   },
   "t|deus indulgentiarum domine da animabus famulorum famularumque tuarum quorum anniversarium depositionis diem commemoramus refrigerii sedem quietis beatitudinem et luminis claritatem per christum dominum nostrum": {
    "batch": "r54",
-   "en": "O God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light. Through Christ our Lord.",
+   "en": "O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light. Through Christ our Lord.",
    "first": "2027-02-04",
    "kind": "AI",
    "la": "Deus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem. Per Christum Dóminum nostrum.",
    "n": 1,
-   "src": "AI translation (round 2, 22 Dec 2026)"
+   "src": "the 1959 St Dominic Missal, as on the site (data/orations.js), with the words of the Anniversary added"
   },
   "h|in anniversario defunctorum": {
    "batch": "r54",
@@ -171468,7 +171468,7 @@
   },
   "n|si recitatum fuerit anniversarium dicto ps de profundis v a porta inferi dominus vobiscum oremus sequitur oratio": {
    "batch": "r54",
-   "en": "If the Anniversary has been recited: after the psalm De profundis, ℣. From the gate of hell, The Lord be with you, Let us pray, there follows the Prayer:",
+   "en": "If the Anniversary has been recited: after the psalm De profundis, ℣. From the gates of hell, The Lord be with you, Let us pray, there follows the Prayer:",
    "first": "2027-02-04",
    "kind": "AI",
    "la": "<n>Si recitatum fuerit Anniversarium, dicto Ps. De profúndis, V. A porta ínferi, Dominus vobiscum, Oremus, sequitur Oratio:</n>",
@@ -171580,6 +171580,645 @@
    "first": "2027-10-09",
    "kind": "AI",
    "la": "<h>Memoria diei Octavæ SS. Rosarii B. M. V.</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|parce mihi domine nihil enim sunt dies mei quid est homo quia magnificas eum aut quid apponis erga eum cor tuum visitas eum diluculo et subito probas illum usquequo non parcis mihi nec dimittis me ut glutiam salivam meam pecavi quid faciam tibi o custos hominum quare posuisti me contrarium tibi et factus sum mihimetipsi gravis cur non tollis peccatum meum et quare non aufers iniquitatem meam ecce nunc in pulvere dormiam et si mane me quaesieris non subsistam": {
+   "batch": "r54",
+   "en": "Spare me, O Lord, for my days are nothing. What is a man that thou shouldst magnify him? or why dost thou set thy heart upon him? Thou visitest him early in the morning, and thou provest him suddenly. How long wilt thou not spare me, nor suffer me to swallow down my spittle? I have sinned: what shall I do to thee, O keeper of men? why hast thou set me opposite to thee, and I am become burdensome to myself? Why dost thou not remove my sin, and why dost thou not take away my iniquity? Behold now I shall sleep in the dust: and if thou seek me in the morning, I shall not be.",
+   "first": "2027-02-04",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "Parce mihi Dómine, nihil enim sunt dies mei. Quid est homo, quia magníficas eum? aut quid appónis erga eum cor tuum? Vísitas eum dilúculo, et súbito probas illum. Usquequo non parcis mihi, nec dimíttis me ut glútiam salívam meam? Pecávi, quid fáciam tibi o custos hóminum? Quare posuísti me contrárium tibi, et factus sum mihimetípsi gravis? Cur non tollis peccátum meum, et quare non aufers iniquitátem meam? Ecce, nunc in púlvere dórmiam: et si mane me quæsíeris, non subsístam.",
+   "n": 1,
+   "src": "Job 7:16-21, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|taedet animam meam vitae meae dimittam adversum me eloquium meum loquar in amaritudine animae meae dicam deo noli me condemnare indica mihi cur me ita iudices numquid bonum tibi videtur si calumnieris me et opprimas me opus manuum tuarum et consilium impiorum adiuves numquid oculi carnei tibi sunt aut sicut videt homo et tu videbis numquid sicut dies hominis dies tui et anni tui sicut humana sunt tempora ut quaeras iniquitatem meam et peccatum meum scruteris et scias quia nihil impium fecerim cum sit nemo qui de manu tua possit eruere": {
+   "batch": "r54",
+   "en": "My soul is weary of my life, I will let go my speech against myself, I will speak in the bitterness of my soul. I will say to God: Do not condemn me: tell me why thou judgest me so. Doth it seem good to thee that thou shouldst calumniate me, and oppress me, the work of thy own hands, and help the counsel of the wicked? Hast thou eyes of flesh: or, shalt thou see as man seeth? Are thy days as the days of man, and are thy years as the times of men: That thou shouldst inquire after my iniquity, and search after my sin? And shouldst know that I have done no wicked thing, whereas there is no man that can deliver out of thy hand.",
+   "first": "2027-02-04",
+   "kind": "published",
+   "la": "Tædet ánimam meam vitæ meæ, dimíttam advérsum me elóquium meum, loquar in amaritúdine ánimæ meæ. Dicam Deo: Noli me condemnáre: índica mihi cur me ita júdices. Numquid bonum tibi vidétur, si calumniéris me, et ópprimas me opus mánuum tuárum, et consílium impiórum ádjuves? Numquid óculi cárnei tibi sunt: aut sicut videt homo, et tu vidébis? Numquid sicut dies hóminis dies tui, et anni tui sicut humána sunt témpora, ut quæras iniquitátem meam, et peccátum meum scrutéris? Et scias quia nihil ímpium fécerim, cum sit nemo qui de manu tua possit erúere.",
+   "n": 1,
+   "src": "Job 10:1-7, Douay-Rheims (Challoner)"
+  },
+  "t|manus tuae domine fecerunt me et plasmaverunt me totum in circuitu et sic repente praecipitas me memento quaeso quod sicut lutum feceris me et in pulverem reduces me nonne sicut lac mulsisti me et sicut caseum me coagulasti pelle et carnibus vestisti me ossibus et nervis compegisti me vitam et misericordiam tribuisti mihi et visitatio tua custodivit spiritum meum": {
+   "batch": "r54",
+   "en": "Thy hands, O Lord, have made me, and fashioned me wholly round about, and dost thou thus cast me down headlong on a sudden? Remember, I beseech thee, that thou hast made me as the clay, and thou wilt bring me into dust again. Hast thou not milked me as milk, and curdled me like cheese? Thou hast clothed me with skin and flesh: thou hast put me together with bones and sinews: Thou hast granted me life and mercy, and thy visitation hath preserved my spirit.",
+   "first": "2027-02-04",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "Manus tuæ, Dómine, fecérunt me, et plasmavérunt me totum in circúitu: et sic repénte præcípitas me? Meménto quæso quod sicut lutum féceris me, et in púlverem redúces me. Nonne sicut lac mulsísti me, et sicut cáseum me coagulásti? Pelle et cárnibus vestísti me: óssibus et nervis compegísti me. Vitam et misericórdiam tribuísti mihi, et visitátio tua custodívit spíritum meum.",
+   "n": 1,
+   "src": "Job 10:8-12, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|responde mihi quantas habeo iniquitates et peccata scelera mea et delicta ostende mihi cur faciem tuam abscondis et arbitraris me inimicum tuum contra folium quod vento rapitur ostendis potentiam tuam et stipulam siccam persequeris scribis enim contra me amaritudines et consumere me vis peccatis adolescentiae meae posuisti in nervo pedem meum et observasti omnes semitas meas et vestigia pedum meorum considerasti qui quasi putredo consumendus sum et quasi vestimentum quod comeditur a tinea": {
+   "batch": "r54",
+   "en": "Answer me. How many are my iniquities and sins? make me know my crimes and offences. Why hidest thou thy face, and thinkest me thy enemy? Against a leaf, that is carried away with the wind, thou shewest thy power, and thou pursuest a dry straw. For thou writest bitter things against me, and wilt consume me for the sins of my youth. Thou hast put my feet in the stocks, and hast observed all my paths, and hast considered the steps of my feet: Who am to be consumed as rottenness, and as a garment that is moth-eaten.",
+   "first": "2027-02-04",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "Respónde mihi. Quantas hábeo iniquitátes et peccáta, scélera mea et delícta osténde mihi. Cur fáciem tuam abscóndis, et arbitráris me inimícum tuum? Contra fólium, quod vento rápitur, osténdis poténtiam tuam, et stípulam siccam perséqueris. Scribis enim contra me amaritúdines, et consúmere me vis peccátis adolescéntiæ meæ. Posuísti in nervo pedem meum, et observásti omnes sémitas meas, et vestígia pedum meórum considerásti: Qui quasi putrédo consuméndus sum, et quasi vestiméntum, quod coméditur a tínea.",
+   "n": 1,
+   "src": "Job 13:22-28, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|homo natus de muliere brevi vivens tempore repletur multis miseriis qui quasi flos egreditur et conteritur et fugit velut umbra et nunquam in eodem statu permanet et dignum ducis super huiuscemodi aperire oculos tuos et adducere eum tecum in iudicium quis potest facere mundum de immundo conceptum semine nonne tu qui solus es breves dies hominis sunt numerus mensium eius apud te est constituisti terminos eius qui praeteriri non poterunt recede paululum ab eo ut quiescat donec optata veniat sicut mercenarii dies eius": {
+   "batch": "r54",
+   "en": "Man born of a woman, living for a short time, is filled with many miseries. Who cometh forth like a flower, and is destroyed, and fleeth as a shadow, and never continueth in the same state. And dost thou think it meet to open thy eyes upon such an one, and to bring him into judgment with thee? Who can make him clean that is conceived of unclean seed? is it not thou who only art? The days of man are short, and the number of his months is with thee: thou hast appointed his bounds which cannot be passed. Depart a little from him, that he may rest, until his wished for day come, as that of the hireling.",
+   "first": "2027-02-04",
+   "kind": "published",
+   "la": "Homo natus de mulíere, brevi vivens témpore, replétur multis misériis. Qui quasi flos egréditur et contéritur, et fugit velut umbra, et nunquam in eódem statu pérmanet. Et dignum ducis super hujuscémodi aperíre óculos tuos, et addúcere eum tecum in judícium? Quis potest fácere mundum de immúndo concéptum sémine? Nonne tu qui solus es? Breves dies hóminis sunt, númerus ménsium ejus apud te est: constituísti términos ejus, qui præteríri non póterunt. Recéde páululum ab eo, ut quiéscat, donec optáta véniat, sicut mercenárii dies ejus.",
+   "n": 1,
+   "src": "Job 14:1-6, Douay-Rheims (Challoner)"
+  },
+  "t|quis mihi hoc tribuat ut in inferno protegas me et abscondas me donec pertranseat furor tuus et constituas mihi tempus in quo recorderis mei putasne mortuus homo rursum vivat cunctis diebus quibus nunc milito exspecto donec veniat immutatio mea vocabis me et ego respondebo tibi operi manuum tuarum porriges dexteram tu quidem gressus meos dinumerasti sed parce peccatis meis": {
+   "batch": "r54",
+   "en": "Who will grant me this, that thou mayst protect me in hell, and hide me till thy wrath pass, and appoint me a time when thou wilt remember me? Shall man that is dead, thinkest thou, live again? all the days in which I am now in warfare, I expect until my change come. Thou shalt call me, and I will answer thee: to the work of thy hands thou shalt reach out thy right hand. Thou indeed hast numbered my steps, but spare my sins.",
+   "first": "2027-02-04",
+   "kind": "published",
+   "la": "Quis mihi hoc tríbuat, ut in inférno prótegas me, et abscóndas me, donec pertránseat furor tuus, et constítuas mihi tempus, in quo recordéris mei? Putásne mórtuus homo rursum vivat? Cunctis diébus, quibus nunc mílito, exspécto donec véniat immutátio mea. Vocábis me, et ego respondébo tibi: óperi mánuum tuárum pórriges déxteram. Tu quidem gressus meos dinumerásti, sed parce peccátis meis.",
+   "n": 1,
+   "src": "Job 14:13-16, Douay-Rheims (Challoner)"
+  },
+  "t|spiritus meus attenuabitur dies mei breviabuntur et solum mihi superest sepulcrum non peccavi et in amaritudinibus moratur oculus meus libera me domine et pone me iuxta te et cuiuvis manus pugnet contra me dies mei transierunt cogitationes meae dissipatae sunt torquentes cor meum noctem verterunt in diem et rursum post tenebras spero lucem si sustinuero infernus domus mea est et in tenebris stravi lectulum meum putredini dixi pater meus es mater mea et soror mea vermibus ubi est ergo nunc praestolatio mea et patientia mea tu es domine deus meus": {
+   "batch": "r54",
+   "en": "My spirit shall be wasted, my days shall be shortened, and only the grave remaineth for me. I have not sinned, and my eye abideth in bitterness. Deliver me O Lord, and set me beside thee, and let any man's hand fight against me. My days have passed away, my thoughts are dissipated, tormenting my heart. They have turned night into day, and after darkness I hope for light again. If I wait hell is my house, and I have made my bed in darkness. If I have said to rottenness: Thou art my father; to worms, my mother and my sister. Where is now then my expectation, and my patience? Thou art it, O Lord my God.",
+   "first": "2027-02-04",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "Spíritus meus attenuábitur, dies mei breviabúntur, et solum mihi súperest sepúlcrum. Non peccávi, et in amaritudínibus morátur óculus meus. Líbera me Dómine, et pone me juxta te, et cujúvis manus pugnet contra me. Dies mei transiérunt, cogitatiónes meæ dissipátæ sunt, torquéntes cor meum. Noctem vertérunt in diem, et rursum post ténebras spero lucem. Si sustinúero, inférnus domus mea est, et in ténebris stravi léctulum meum. Putrédini dixi: Pater meus es, mater mea, et soror mea, vérmibus. Ubi est ergo nunc præstolátio mea, et patiéntia mea? Tu es, Dómine Deus meus.",
+   "n": 1,
+   "src": "Job 17:1-3, 11-15, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|pelli meae consumptis carnibus adhaesit os meum et derelicta sunt tantummodo labia circa dentes meos miseremini mei miseremini mei saltem vos amici mei quia manus domini tetigit me quare persequimini me sicut deus et carnibus meis saturamini quis mihi tribuat ut scribantur sermones mei quis mihi det ut exarentur in libro stylo ferreo et plumbi lamina vel celte sculpantur in silice scio enim quod redemptor meus vivit et in novissimo die de terra surrecturus sum et rursum circumdabor pelle mea et in carne mea videbo deum salvatorem meum quem visurus sum ego ipse et oculi mei conspecturi sunt et non alius reposita est haec spes mea in sinu meo": {
+   "batch": "r54",
+   "en": "My bone hath cleaved to my skin, the flesh being consumed, and nothing but lips are left about my teeth. Have pity on me, have pity on me, at least you my friends, because the hand of the Lord hath touched me. Why do you persecute me as God, and glut yourselves with my flesh? Who will grant me that my words may be written? Who will grant me that they may be marked down in a book? With an iron pen and in a plate of lead, or else be graven with an instrument in flint stone. For I know that my Redeemer liveth, and in the last day I shall rise out of the earth. And I shall be clothed again with my skin, and in my flesh I shall see God my Saviour. Whom I myself shall see, and my eyes shall behold, and not another: this my hope is laid up in my bosom.",
+   "first": "2027-02-04",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "Pelli meæ, consúmptis cárnibus, adhæsit os meum, et derelícta sunt tantúmmodo lábia circa dentes meos. Miserémini mei, miserémini mei, saltem vos amíci mei, quia manus Dómini tétigit me. Quare persequímini me sicut Deus, et cárnibus meis saturámini? Quis mihi tríbuat ut scribántur sermónes mei? Quis mihi det ut exaréntur in libro stylo férreo, et plumbi lámina, vel celte sculpántur in sílice? Scio enim quod Redémptor meus vivit, et in novíssimo die de terra surrectúrus sum: et rursum circúmdabor pelle mea, et in carne mea vidébo Deum Salvatórem meum. Quem visúrus sum ego ipse, et óculi mei conspectúri sunt, et non álius: repósita est hæc spes mea in sinu meo.",
+   "n": 1,
+   "src": "Job 19:20-27, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|quare de vulva eduxisti me qui utinam consumptus essem ne oculus me videret fuissem quasi non essem de utero translatus ad tumulum numquid non paucitas dierum meorum finietur brevi dimitte ergo me ut plangam paululum dolorem meum antequam vadam et non revertar ad terram tenebrosam et opertam mortis caligine terram miseriae et tenebrarum ubi umbra mortis et nullus ordo sed sempiternus horror inhabitat": {
+   "batch": "r54",
+   "en": "Why didst thou bring me forth out of the womb? O that I had been consumed that eye might not see me! I should have been as if I had not been, carried from the womb to the grave. Shall not the fewness of my days be ended shortly? suffer me, therefore, that I may lament my sorrow a little: Before I go, and return no more, to a land that is dark and covered with the mist of death: A land of misery and darkness, where the shadow of death, and no order, but everlasting horror dwelleth.",
+   "first": "2027-02-04",
+   "kind": "published",
+   "la": "Quare de vulva eduxísti me? qui útinam consúmptus essem ne óculus me vidéret. Fuíssem quasi non essem, de útero translátus ad túmulum. Numquid non páucitas diérum meórum finiétur brevi? Dimítte ergo me, ut plangam páululum dolórem meum: ántequam vadam et non revértar, ad terram tenebrósam, et opértam mortis calígine: terram misériæ et tenebrárum, ubi umbra mortis, et nullus ordo, sed sempitérnus horror inhábitat.",
+   "n": 1,
+   "src": "Job 10:18-22, Douay-Rheims (Challoner)"
+  },
+  "h|officium defunctorum": {
+   "batch": "r54",
+   "en": "The Office of the Dead",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<h>Officium Defunctorum</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|ad vesperas": {
+   "batch": "r54",
+   "en": "At Vespers",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<h>Ad Vesperas</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|ad matutinum": {
+   "batch": "r54",
+   "en": "At Matins",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<h>Ad Matutinum</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|ad laudes": {
+   "batch": "r54",
+   "en": "At Lauds",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<h>Ad Laudes</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|orationes": {
+   "batch": "r54",
+   "en": "Prayers",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<h>Orationes</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "r|oratio prima": {
+   "batch": "r54",
+   "en": "First prayer",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<r>Oratio prima</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "r|oratio secunda": {
+   "batch": "r54",
+   "en": "Second prayer",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<r>Oratio secunda</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "r|oratio tertia": {
+   "batch": "r54",
+   "en": "Third prayer",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<r>Oratio tertia</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|in omni anniversario": {
+   "batch": "r54",
+   "en": "On every Anniversary:",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>In omni Anniversario:</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|dici solet in choro in die depositionis item dicendum est choraliter in quatuor anniversariis ordinis pro quibus a choro absentes illud infra hebdomadam respectivam privatim licet in partes divisum recitare tenentur tale anniversarium quodlibet eo die quo positum est in kalendario debet celebrari nisi in illo die occurrerit dominica aut festum de praecepto vel totum duplex i aut ii classis vel feria vigilia et octava privilegiata quo in casu anniversarium transfertur in sequentem diem similiter non impeditam officium debet esse persolutum ante missam pro defunctis": {
+   "batch": "r54",
+   "en": "It is customarily said in choir on the day of a burial. It is likewise to be said in choir on the four Anniversaries of the Order; those absent from choir are bound to recite it for them privately within the week concerned, though it may be divided into parts. Every such Anniversary must be kept on the day on which it stands in the Calendar, unless on that day there falls a Sunday, or a feast of obligation, or a Totum Duplex of the first or second class, or a privileged feria, vigil or octave; in which case the Anniversary is transferred to the next day that is likewise not impeded. The Office must be completed before the Mass for the dead.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Dici solet in choro in die depositionis. Item dicendum est choraliter in quatuor Anniversariis Ordinis, pro quibus a choro absentes illud infra hebdomadam respectivam privatim, licet in partes divisum, recitare tenentur. Tale Anniversarium quodlibet eo die, quo positum est in Kalendario, debet celebrari: nisi in illo die occurrerit Dominica, aut Festum de præcepto, vel Totum Duplex I aut II classis, vel Feria, Vigilia et Octava privilegiata; quo in casu Anniversarium transfertur in sequentem diem similiter non impeditam. Officium debet esse persolutum ante Missam pro Defunctis.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|si in hora canonica immediate praecedenti factae sunt in choro prostrationes fiant quoque in officio defunctorum etiam si solemne fuerit finita post canticum magnificat in vesperis vel post canticum benedictus in laudibus antiphona fratres prostrati dicant secreto pater noster et voce mediocri psalmum lauda anima mea in vesperis in laudibus vero psalmum de profundis post primam orationem se erigant et ad pater noster post requiescant in pace iterum se prosternant": {
+   "batch": "r54",
+   "en": "If prostrations were made in choir in the canonical Hour immediately before, let them be made in the Office of the Dead also, even if it is solemn. When the antiphon after the canticle Magnificat at Vespers, or after the canticle Benedictus at Lauds, is finished, let the Friars, prostrate, say the Our Father silently, and in a moderate voice the psalm Praise the Lord, O my soul at Vespers, but at Lauds the psalm Out of the depths. After the first prayer let them rise, and at the Our Father after May they rest in peace let them prostrate again.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Si in Hora canonica immediate præcedenti factæ sunt in choro Prostrationes, fiant quoque in Officio Defunctorum, etiam si solemne fuerit. Finita post Canticum Magníficat in Vesperis, vel post Canticum Benedíctus in Laudibus Antiphona, Fratres prostrati dicant secreto Pater noster, et voce mediocri Psalmum Lauda ánima mea in Vesperis, in Laudibus vero Psalmum De profúndis. Post primam Orationem se erigant, et ad Pater noster post Requiéscant in pace iterum se prosternant.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|si autem prostrationes non fiant inclinet chorus contra chorum ad utrumque pater noster et ad primam orationem psalmus vero lauda anima mea et psalmus de profundis a fratribus erectis toti dicendi sunt": {
+   "batch": "r54",
+   "en": "But if prostrations are not made, let choir bow to choir at each Our Father and at the first prayer. The psalm Praise the Lord, O my soul and the psalm Out of the depths are to be said entirely by the Friars standing.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Si autem Prostrationes non fiant, inclinet Chorus contra Chorum ad utrumque Pater noster, et ad primam Orationem. Psalmus vero Lauda ánima mea et Psalmus De profúndis a Fratribus erectis toti dicendi sunt.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|postea dicatur pater noster nisi immediate dicendum fuerit matutinum defunctorum aut completorium diei": {
+   "batch": "r54",
+   "en": "Afterwards the Our Father is said, unless Matins of the Dead or Compline of the day is to be said immediately.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Postea dicatur Pater noster, nisi immediate dicendum fuerit Matutinum Defunctorum, aut Completorium diei.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|non dicatur pater noster neque credo neque domine labia mea aperies neque deus in adiutorium neque venite exsultemus sed absolute inchoetur": {
+   "batch": "r54",
+   "en": "The Our Father is not said, nor the Creed, nor O Lord, open thou my lips, nor O God, come to my assistance, nor Come, let us praise the Lord, but it is begun at once without them.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Non dicatur Pater noster, neque Credo, neque Dómine lábia mea apéries, neque Deus in adjutórium, neque Veníte exsultémus, sed absolute inchoëtur.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|sine benedictione et sine titulo legantur omnes sequentes lectiones": {
+   "batch": "r54",
+   "en": "All the following lessons are read without a blessing and without a title.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Sine benedictione, et sine titulo legantur omnes sequentes Lectiones.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|lectiones terminentur sine tu autem vel alia conclusione": {
+   "batch": "r54",
+   "en": "The lessons end without But thou, O Lord, or any other conclusion.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Lectiones terminentur sine Tu autem, vel alia conclusione.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|immediate inchoetur": {
+   "batch": "r54",
+   "en": "There is begun at once:",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Immediate inchoëtur:</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|deus indulgentiarum domine da animabus famulorum famularumque tuarum quorum anniversarium depositionis diem commemoramus refrigerii sedem quietis beatitudinem et luminis claritatem": {
+   "batch": "r54",
+   "en": "O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "Deus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.",
+   "n": 1,
+   "src": "the 1959 St Dominic Missal, as on the site (data/orations.js), with the words of the Anniversary added"
+  },
+  "t|deus veniae largitor et humanae salutis auctor quaesumus clementiam tuam ut nostrae congregationis fratres sorores familiares et benefactores qui ex hoc saeculo transierunt beata maria semper virgine intercedente cum omnibus sanctis tuis ad perpetuae beatitudinis consortium pervenire concedas": {
+   "batch": "r54",
+   "en": "O God, the giver of pardon, and the author of human salvation, we beseech Your clemency, that by the intercession of the blessed Mary ever-virgin, and of all Your saints, You would grant that the brethren, sisters, relatives and benefactors of our order who have passed out of this life, may partake of everlasting bliss.",
+   "first": "2027-02-04",
+   "kind": "published",
+   "la": "Deus, véniæ largítor et humánæ salútis auctor, quæsumus cleméntiam tuam: ut nostræ congregatiónis fratres, soróres, familiáres et benefactóres, qui ex hoc sæculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.",
+   "n": 1,
+   "src": "1959 St Dominic Missal, as on the site (data/addiv.js)"
+  },
+  "t|creator omnium rerum deus qui me de limo terrae formasti et mirabiliter proprio sanguine redemisti corpusque meum licet modo putrescat de sepulcro facies in die iudicii resuscitari exaudi exaudi me ut animam meam in sinu abrahae patriarchae tui iubeas collocari": {
+   "batch": "r54",
+   "en": "O God, Creator of all things, who didst form me from the slime of the earth, and didst wonderfully redeem me with thine own blood, and wilt make my body, though now it rot, to be raised up from the tomb on the day of judgment; hear me, hear me, that thou mayest command my soul to be placed in the bosom of Abraham thy Patriarch.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári: exáudi, exáudi me, ut ánimam meam in sinu Abrahæ patriárchæ tui júbeas collocári.",
+   "n": 1,
+   "src": "AI translation"
+  },
+  "n|quando officium in choro dicitur nocturnis continuentur semper laudes cum vacaverit quod si non vacaverit finito ultimo libera me cum versibus dicatur pater noster deinde dicat sacerdos et ne nos inducas in tentationem sed libera nos a malo a porta inferi erue domine animas eorum dominus vobiscum et cum spiritu tuo oremus oratio fidelium deus omnium ut supra requiescant in pace amen deinde pater noster secreto": {
+   "batch": "r54",
+   "en": "When the Office is said in choir, Lauds always follows the nocturns without a break, if there is time. If there is not time, when the last ℟. Deliver me with its verses is finished, the Our Father is said. Then the priest says: And lead us not into temptation. ℟. But deliver us from evil. ℣. From the gates of hell. ℟. Deliver their souls, O Lord. The Lord be with you. ℟. And with thy spirit. Let us pray. The prayer O God, the creator and redeemer of all the faithful, as above. May they rest in peace. ℟. Amen. Then the Our Father, silently.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Quando Officium in choro dicitur, Nocturnis continuentur semper Laudes, cum vacaverit. Quod si non vacaverit, finito ultimo ℟. Líbera me, cum Versibus, dicatur Pater noster. Deinde dicat Sacerdos: Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. A porta ínferi. ℟. Erue Dómine ánimas eórum. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus. Oratio Fidélium Deus ómnium, ut supra. Requiéscant in pace. ℟. Amen. Deinde Pater noster, secreto.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|puer autem samuel ministrabat domino coram heli et sermo domini erat pretiosus in diebus illis non erat visio manifesta factum est ergo in die quadam heli iacebat in loco suo et oculi eius caligaverant nec poterat videre lucerna dei antequam exstingueretur samuel dormiebat in templo domini ubi erat arca dei et vocavit dominus samuel qui respondens ait ecce ego tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "Now the child Samuel ministered to the Lord before Heli, and the word of the Lord was precious in those days, there was no manifest vision. And it came to pass one day when Heli lay in his place, and his eyes were grown dim, that he could not see: Before the lamp of God went out, Samuel slept in the temple of the Lord, where the ark of God was. And the Lord called Samuel. And he answered: Here am I. But thou, O Lord, have mercy upon us.",
+   "first": "2027-06-09",
+   "kind": "published",
+   "la": "Puer autem Sámuel ministrábat Dómino coram Heli, et sermo Dómini erat pretiósus in diébus illis, non erat vísio manifésta. Factum est ergo in die quadam, Heli jacébat in loco suo, et óculi ejus caligáverant, nec póterat vidére: lucérna Dei ántequam exstinguerétur, Sámuel dormiébat in templo Dómini, ubi erat arca Dei. Et vocávit Dóminus Sámuel. Qui respóndens, ait: Ecce ego. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "1 Kings 3:1-4, Douay-Rheims (Challoner)"
+  },
+  "t|et cucurrit ad heli et dixit ecce ego vocasti enim me qui dixit non vocavi revertere et dormi et abiit et dormivit et adiecit dominus rursum vocare samuelem consurgensque samuel abiit ad heli et dixit ecce ego quia vocasti me qui respondit non vocavi te fili mi revertere et dormi porro samuel necdum sciebat dominum neque revelatus fuerat ei sermo domini tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And he ran to Heli and said: Here am I: for thou didst call me. He said: I did not call: go back and sleep. And he went and slept. And the Lord called Samuel again. And Samuel arose and went to Heli, and said: Here am I: for thou calledst me. He answered: I did not call thee, my son: return and sleep. Now Samuel did not yet know the Lord, neither had the word of the Lord been revealed to him. But thou, O Lord, have mercy upon us.",
+   "first": "2027-06-09",
+   "kind": "published",
+   "la": "Et cucúrrit ad Heli, et dixit: Ecce ego: vocásti enim me. Qui dixit: Non vocávi: revértere et dormi. Et ábiit, et dormívit. Et adjécit Dóminus rursum vocáre Samuélem. Consurgénsque Sámuel, ábiit ad Heli, et dixit: Ecce ego: quia vocásti me. Qui respóndit: Non vocávi te fili mi: revértere et dormi. Porro Sámuel necdum sciébat Dóminum, neque revelátus fúerat ei sermo Dómini. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "1 Kings 3:5-7, Douay-Rheims (Challoner)"
+  },
+  "t|et adiecit dominus et vocavit adhuc samuelem tertio qui consurgens abiit ad heli et ait ecce ego quia vocasti me intellexit ergo heli quia dominus vocaret puerum et ait ad samuelem vade et dormi et si deinceps vocaverit te dices loquere domine quia audit servus tuus abiit ergo samuel et dormivit in loco suo et venit dominus et stetit et vocavit sicut vocaverat secundo samuel samuel tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And the Lord called Samuel again the third time. And he arose up and went to Heli. And said: Here am I: for thou didst call me. Then Heli understood that the Lord called the child, and he said to Samuel: Go, and sleep: and if he shall call thee any more, thou shalt say: Speak, Lord, for thy servant heareth. So Samuel went and slept in his place. And the Lord came and stood: and he called, as he had called the other times: Samuel, Samuel. But thou, O Lord, have mercy upon us.",
+   "first": "2027-06-09",
+   "kind": "published",
+   "la": "Et adjécit Dóminus, et vocávit adhuc Samuélem tértio. Qui consúrgens ábiit ad Heli, et ait: Ecce ego: quia vocásti me. Intelléxit ergo Heli quia Dóminus vocáret púerum: et ait ad Samuélem: Vade, et dormi: et si deínceps vocáverit te, dices: Lóquere Dómine, quia audit servus tuus. Abiit ergo Sámuel, et dormívit in loco suo. Et venit Dóminus, et stetit: et vocávit, sicut vocáverat secúndo, Sámuel, Sámuel. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "1 Kings 3:8-10, Douay-Rheims (Challoner)"
+  },
+  "t|factum est dum tolleret dominus eliam per turbinem in caelum elisaeus clamabat dicens pater mi pater mi currus israel et auriga eius": {
+   "batch": "r54",
+   "en": "It came to pass, when the Lord took up Elias by a whirlwind into heaven, that Eliseus cried out, saying: * My father, my father, the chariot of Israel, and the driver thereof.",
+   "first": "2027-06-13",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "<r>℟.</r> Factum est, dum tólleret Dóminus Elíam per túrbinem in cælum, Elisæus clamábat, dicens: * Pater mi, pater mi, currus Israël, et auríga ejus.",
+   "n": 1,
+   "src": "4 Kings 2:11-12, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|oro domine ut fiat spiritus tuus duplex in me at ille inquit si videris quando tollar a te erit quod petisti": {
+   "batch": "r54",
+   "en": "I beseech thee, my lord, that in me may be thy double spirit. And he said: If thou see me when I am taken from thee, thou shalt have what thou hast asked.",
+   "first": "2027-06-13",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "<r>℣.</r> Oro, Dómine, ut fiat spíritus tuus duplex in me. At ille inquit: Si víderis, quando tollar a te, erit quod petísti.",
+   "n": 1,
+   "src": "4 Kings 2:9-10, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|pater mi pater mi currus israel et auriga eius": {
+   "batch": "r54",
+   "en": "My father, my father, the chariot of Israel, and the driver thereof.",
+   "first": "2027-06-13",
+   "kind": "published",
+   "la": "<r>℟.</r> Pater mi, pater mi, currus Israël, et auríga ejus.",
+   "n": 1,
+   "src": "4 Kings 2:12, Douay-Rheims (Challoner)"
+  },
+  "t|et intellexit ionathas quod definitum esset a patre suo ut interficeret david surrexit ergo ionathas a mensa in ira furoris et non comedit in die calendarum secunda panem contristatus est enim super david eo quod confudisset eum pater suus cumque illuxisset mane venit ionathas in agrum iuxta placitum david et puer parvulus cum eo tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And Jonathan understood that it was determined by his father to kill David. So Jonathan rose from the table in great anger, and did not eat bread on the second day after the new moon. For he was grieved for David, because his father had put him to confusion. And when the morning came, Jonathan went into the field, according to the appointment with David, and a little boy with him. But thou, O Lord, have mercy upon us.",
+   "first": "2027-06-26",
+   "kind": "published",
+   "la": "Et intelléxit Jónathas quod definítum esset a patre suo, ut interfíceret David. Surréxit ergo Jónathas a mensa in ira furóris, et non comédit in die calendárum secúnda panem. Contristátus est enim super David, eo quod confudísset eum pater suus. Cumque illuxísset mane, venit Jónathas in agrum juxta plácitum David, et puer párvulus cum eo. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "1 Kings 20:33-35, Douay-Rheims (Challoner)"
+  },
+  "t|et ait ad puerum suum vade et affer mihi sagittas quas ego iacio cumque puer cucurrisset iecit aliam sagittam trans puerum venit itaque puer ad locum iaculi quod miserat ionathas et clamavit ionathas post tergum pueri et ait ecce ibi est sagitta porro ultra te clamavitque iterum ionathas post tergum pueri dicens festina velociter ne steteris tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And he said to his boy: Go, and fetch me the arrows which I shoot. And when the boy ran, he shot another arrow beyond the boy. The boy therefore came to the place of the arrow which Jonathan had shot: and Jonathan cried after the boy, and said: Behold the arrow is there further beyond thee. And Jonathan cried again after the boy, saying: Make haste speedily, stand not. But thou, O Lord, have mercy upon us.",
+   "first": "2027-06-26",
+   "kind": "published",
+   "la": "Et ait ad púerum suum: Vade, et affer mihi sagíttas, quas ego jácio. Cumque puer cucurrísset, jecit áliam sagíttam trans púerum. Venit ítaque puer ad locum jáculi, quod míserat Jónathas: et clamávit Jónathas post tergum púeri, et ait: Ecce ibi est ságitta porro ultra te. Clamavítque íterum Jónathas post tergum púeri, dicens: Festína velóciter, ne stéteris. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "1 Kings 20:36-38, Douay-Rheims (Challoner)"
+  },
+  "t|collegit autem puer ionathae sagittas et attulit ad dominum suum et quid ageretur penitus ignorabat tantummodo enim ionathas et david rem noverant dedit ergo ionathas arma sua puero et dixit ei vade et defer in civitatem cumque abiisset puer surrexit david de loco qui vergebat ad austrum et cadens pronus in terram adoravit tertio et osculantes se alterutrum fleverunt pariter tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And Jonathan's boy gathered up the arrows, and brought them to his master: And he knew not at all what was doing: for only Jonathan and David knew the matter. Jonathan therefore gave his arms to the boy, and said to him: Go, and carry them into the city. And when the boy was gone, David rose out of his place, which was towards the south, and falling on his face to the ground, adored thrice: and kissing one another, they wept together. But thou, O Lord, have mercy upon us.",
+   "first": "2027-06-26",
+   "kind": "published",
+   "la": "Collégit autem puer Jónathæ sagíttas, et áttulit ad dóminum suum: et quid agerétur, pénitus ignorábat: tantúmmodo enim Jónathas et David rem nóverant. Dedit ergo Jónathas arma sua púero, et dixit ei: Vade, et defer in civitátem. Cumque abiísset puer, surréxit David de loco, qui vergébat ad austrum, et cadens pronus in terram, adorávit tértio: et osculántes se altérutrum, flevérunt páriter. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "1 Kings 20:38-41, Douay-Rheims (Challoner)"
+  },
+  "t|in illo tempore dixit iesus ad quosdam qui in se confidebant tanquam iusti et aspernabantur ceteros parabolam istam duo homines ascenderunt in templum ut orarent unus pharisaeus et alter publicanus et reliqua": {
+   "batch": "r54",
+   "en": "At that time: To some who trusted in themselves as just, and despised others, Jesus spoke this parable: Two men went up into the temple to pray: the one a Pharisee, and the other a publican. And the rest.",
+   "first": "2027-07-28",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "In illo témpore: Dixit Jesus ad quosdam, qui in se confidébant tanquam justi, et aspernabántur céteros, parábolam istam: Duo hómines ascendérunt in templum ut orárent: unus Pharisæus, et alter Publicánus. Et réliqua.",
+   "n": 1,
+   "src": "Luke 18:9-10, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "r|serm de verbis domini circa med": {
+   "batch": "r54",
+   "en": "(Sermon 36 on the words of the Lord, about the middle)",
+   "first": "2027-07-28",
+   "kind": "AI",
+   "la": "<r>(Serm. 36 de verbis Domini, circa med.)</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|gratias tibi deus quia non sum sicut ceteri homines diceret saltem sicut multi homines quid est sicut ceteri homines nisi omnes praeter ipsum ego inquit iustus sum ceteri peccatores ieiuno bis in sabbato decimas do omnium quae possideo quid rogaverit deum quaere in verbis eius et nihil invenies ascendit orare noluit deum rogare sed se laudare parum est non deum rogare sed se laudare insuper et roganti insultare tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "O God, I give thee thanks that I am not as the rest of men. He might at least have said: As many men. What does As the rest of men mean, but all men except himself? I, he says, am just, the rest are sinners. I fast twice in the week: I give tithes of all that I possess. Look in his words for what he asked of God, and thou wilt find nothing. He went up to pray: yet he would not ask of God, but praise himself. It was a small thing not to ask of God, but to praise himself; he even mocked him who was asking. But thou, O Lord, have mercy upon us.",
+   "first": "2027-07-28",
+   "kind": "AI",
+   "la": "Grátias tibi Deus, quia non sum sicut céteri hómines. Díceret saltem, Sicut multi hómines. Quid est, Sicut céteri hómines, nisi omnes, præter ipsum? Ego, inquit, justus sum, céteri peccatóres. Jejúno bis in sábbato: décimas do ómnium, quæ possídeo. Quid rogáverit Deum, quære in verbis ejus, et nihil invénies. Ascéndit oráre: nóluit Deum rogáre, sed se laudáre. Parum est, non Deum rogáre, sed se laudáre; ínsuper et rogánti insultáre. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|publicanus de longinquo stabat et tamen deo ipse appropinquabat cordis conscientia eum removebat pietas applicabat publicanus autem de longinquo stabat sed dominus eum de propinquo attendebat excelsus enim dominus et humilia respicit excelsos autem qualis erat ille pharisaeus a longe cognoscit adhuc audi humilitatem publicani nec oculos suos ad caelum levabat ut respiceretur non aspiciebat premebat conscientia spes sublevabat tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "The publican stood afar off, and yet he was drawing near to God: the guilt he knew in his heart held him back, his devotion brought him close. The publican stood afar off, but the Lord regarded him from near at hand. For the Lord is high, and looketh on the low: but the high, such as that Pharisee was, he knoweth afar off. Hear yet more of the publican's humility: He would not so much as lift up his eyes towards heaven. That he might be looked upon, he did not look up: his conscience weighed him down, hope raised him up. But thou, O Lord, have mercy upon us.",
+   "first": "2027-07-28",
+   "kind": "AI",
+   "la": "Publicánus de longínquo stabat, et tamen Deo ipse appropinquábat: cordis consciéntia eum removébat, píetas applicábat. Publicánus autem de longínquo stabat, sed Dóminus eum de propínquo attendébat. Excélsus enim Dóminus, et humília réspicit: excélsos autem, qualis erat ille Pharisæus, a longe cognóscit. Adhuc audi humilitátem Publicáni: Nec óculos suos ad cælum levábat. Ut respicerétur, non aspiciébat: premébat consciéntia, spes sublevábat. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|et percutiebat pectus suum dicens deus propitius esto mihi peccatori ecce qui rogat quid miraris si deus ignoscit quando ipse se agnoscit denique de pharisaeo et publicano accepisti controversiam audi sententiam audisti superbum accusatorem audisti reum humilem audi nunc iudicem amen dico vobis descendit iustificatus publicanus ille de templo magis quam ille pharisaeus quaeris quare audi quare quia omnis qui se exaltat humiliabitur et qui se humiliat exaltabitur tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And he struck his breast, saying: O God, be merciful to me a sinner. Behold one who asks. Why dost thou wonder that God pardons, when he himself owns his sin? So thou hast heard the case between the Pharisee and the publican: hear the sentence. Thou hast heard the proud accuser, thou hast heard the humble defendant: now hear the judge. Amen I say to you, that publican went down from the temple justified rather than that Pharisee. Dost thou ask why? Hear why. Because every one that exalteth himself, shall be humbled: and he that humbleth himself, shall be exalted. But thou, O Lord, have mercy upon us.",
+   "first": "2027-07-28",
+   "kind": "AI",
+   "la": "Et percutiébat pectus suum, dicens: Deus propítius esto mihi peccatóri. Ecce qui rogat. Quid miráris, si Deus ignóscit, quando ipse se agnóscit? Dénique de Pharisæo et Publicáno accepísti controvérsiam: audi senténtiam. Audísti supérbum accusatórem, audísti reum húmilem: audi nunc júdicem. Amen dico vobis, descéndit justificátus Publicánus ille de templo magis quam ille Pharisæus. Quæris quare? Audi quare. Quia omnis, qui se exáltat, humiliábitur: et qui se humíliat, exaltábitur. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|in illo tempore cum iret iesus in ierusalem transibat per mediam samariam et galilaeam et cum ingrederetur quoddam castellum occurrerunt ei decem viri leprosi et reliqua": {
+   "batch": "r54",
+   "en": "At that time: As Jesus was going to Jerusalem, he passed through the midst of Samaria and Galilee. And as he entered into a certain town, there met him ten men that were lepers. And the rest.",
+   "first": "2027-08-18",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "In illo témpore: Cum iret Jesus in Jerúsalem, transíbat per médiam Samaríam, et Galilæam. Et cum ingrederétur quoddam castéllum, occurrérunt ei decem viri leprósi. Et réliqua.",
+   "n": 1,
+   "src": "Luke 17:11-12, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "r|lib quaest evang c": {
+   "batch": "r54",
+   "en": "(Book 2 of the Questions on the Gospels, chapter 40)",
+   "first": "2027-08-18",
+   "kind": "AI",
+   "la": "<r>(Lib. 2. Quæst. Evang. c. 40)</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|de decem leprosis quos dominus ita mundavit cum ait ite ostendite vos sacerdotibus quaeri potest cur eos ad sacerdotes miserit ut cum irent mundarentur nullum enim eorum quibus haec corporalia beneficia praestitit invenitur misisse ad sacerdotes nisi leprosos nam et illum a lepra mundaverat cui dixit vade ostende te sacerdotibus et offer pro te sacrificium quod praecepit moyses in testimonium illis quaerendum igitur est quid ipsa lepra significet non enim sanati sed mundati dicuntur qui ea caruerunt coloris quippe vitium est non valetudinis aut integritatis sensuum atque membrorum tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "Concerning the ten lepers, whom the Lord cleansed by saying, Go, shew yourselves to the priests, it may be asked why he sent them to the priests, that as they went they might be made clean. For of all those upon whom he bestowed these benefits of the body, he is found to have sent none to the priests but lepers. For he had cleansed from leprosy that man also to whom he said: Go, shew thyself to the priests, and offer for thyself the sacrifice which Moses commanded, for a testimony to them. We must therefore ask what leprosy itself signifies: for those who have been rid of it are not called healed, but cleansed. For it is a fault of the colour, not of the health, nor of the soundness of the senses and of the limbs. But thou, O Lord, have mercy upon us.",
+   "first": "2027-08-18",
+   "kind": "AI",
+   "la": "De decem leprósis, quos Dóminus ita mundávit, cum ait, Ite, osténdite vos sacerdótibus: quæri potest, cur eos ad sacerdótes míserit, ut cum irent, mundaréntur. Nullum enim eórum, quibus hæc corporália benefícia præstitit, invenítur misísse ad sacerdótes, nisi leprósos. Nam et illum a lepra mundáverat, cui dixit: Vade, osténde te sacerdótibus, et offer pro te sacrifícium, quod præcépit Móyses, in testimónium illis. Quæréndum ígitur est, quid ipsa lepra signíficet: non enim sanáti, sed mundáti dicúntur, qui ea caruérunt. Colóris quippe vítium est, non valetúdinis, aut integritátis sénsuum atque membrórum. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|leprosi ergo non absurde intelligi possunt qui scientiam verae fidei non habentes varias doctrinas profitentur erroris non enim abscondunt imperitiam suam sed pro summa peritia proferunt in lucem et iactantia sermonis ostentant nulla porro falsa doctrina est quae non aliqua vera intermisceat vera ergo falsis inordinate permista in una disputatione vel narratione hominis tamquam in unius corporis colore apparentia significant lepram tamquam veris falsisque colorum fucis humana corpora variantem atque maculantem tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "By lepers, then, may not unreasonably be understood those who, not having the knowledge of the true faith, profess various teachings of error. For they do not hide their ignorance, but bring it out into the light as if it were the highest learning, and parade it in boastful speech. Now there is no false teaching which does not mingle with itself some things that are true. True things, therefore, mixed without order with false, in one and the same discourse or account of a man, and showing as it were in the colour of one body, signify leprosy, which dapples and stains the bodies of men as though with true and false dyes of colour. But thou, O Lord, have mercy upon us.",
+   "first": "2027-08-18",
+   "kind": "AI",
+   "la": "Leprósi ergo non absúrde intélligi possunt, qui sciéntiam veræ fídei non habéntes, várias doctrínas profiténtur erróris. Non enim abscóndunt imperítiam suam, sed pro summa perítia próferunt in lucem, et jactántia sermónis osténtant. Nulla porro falsa doctrína est, quæ non áliqua vera intermísceat. Vera ergo falsis inordináte permísta, in una disputatióne vel narratióne hóminis, tamquam in uníus córporis colóre apparéntia, signíficant lepram, tamquam veris falsísque colórum fucis humána córpora variántem atque maculántem. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|hi autem tam vitandi sunt ecclesiae ut si fieri potest longius remoti magno clamore christum interpellent sicut isti decem steterunt a longe et levaverunt vocem dicentes iesu praeceptor miserere nostri nam et quod praeceptorem vocant quo nomine nescio utrum quisquam dominum interpellaverit pro medicina corporali satis puto significare lepram falsam esse doctrinam quam bonus praeceptor abstergit tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And these are so far to be shunned by the Church, that, if it can be, being put at a greater distance, they should cry to Christ with a loud voice: as these ten stood afar off, and lifted up their voice, saying: Jesus, master, have mercy on us. For that they call him master (a name by which I do not know whether any man besought the Lord for the healing of his body) shows clearly enough, I think, that leprosy is false teaching, which the good master washes away. But thou, O Lord, have mercy upon us.",
+   "first": "2027-08-18",
+   "kind": "AI",
+   "la": "Hi autem tam vitándi sunt Ecclésiæ, ut si fíeri potest, lóngius remóti, magno clamóre Christum interpéllent: sicut isti decem stetérunt a longe, et levavérunt vocem, dicéntes, Jesu præcéptor, miserére nostri. Nam et quod præceptórem vocant (quo nómine néscio utrum quisquam Dóminum interpelláverit pro medicína corporáli) satis puto significáre, lepram falsam esse doctrínam, quam bonus præcéptor abstérgit. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|ideo dico vobis ne solliciti sitis animae vestrae quid manducetis neque corpori vestro quid induamini in nonnullis codicibus additum est neque quid bibatis ergo quod omnibus natura tribuit et iumentis ac bestiis hominibusque commune est huius cura non penitus liberamur sed praecipitur nobis ne solliciti simus quid comedamus quia in sudore vultus praeparamus nobis panem labor exercendus est sollicitudo tollenda tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "Therefore I say to you, be not solicitous for your life, what you shall eat, nor for your body, what you shall put on. In some copies there is added: nor what you shall drink. So from the care of that which nature bestows on all, and which is common to cattle and beasts and men, we are not altogether set free. But we are commanded not to be solicitous what we shall eat: for in the sweat of our face we prepare bread for ourselves. Labour is to be undergone, solicitude to be put away. But thou, O Lord, have mercy upon us.",
+   "first": "2027-08-26",
+   "kind": "AI",
+   "la": "Ideo dico vobis, ne sollíciti sitis ánimæ vestræ quid manducétis, neque córpori vestro quid induámini. In nonnúllis codícibus ádditum est: neque quid bibátis. Ergo quod ómnibus natúra tríbuit, et juméntis, ac béstiis, hominibúsque commúne est, hujus cura non pénitus liberámur. Sed præcípitur nobis ne sollíciti simus quid comedámus: quia in sudóre vultus præparámus nobis panem. Labor exercéndus est, sollicitúdo tollénda. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|hoc quod dicitur ne solliciti sitis animae vestrae quid comedatis neque corpori vestro quid induamini de carnali cibo et vestimento accipiamus ceterum de spiritualibus cibis et vestimentis semper debemus esse solliciti nonne anima plus est quam esca quod dicit istiusmodi est qui maiora praestitit utique et minora praestabit quid si volatilia absque cura et aerumnis dei aluntur providentia quorum anima mortalis est quanto magis homines quibus aeternitas promittitur dei reguntur arbitrio tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "What is said, Be not solicitous for your life, what you shall eat, nor for your body, what you shall put on, let us take of the food and clothing of the flesh. But for spiritual food and clothing we ought always to be solicitous. Is not the life more than the meat? What he says comes to this: He who hath given the greater things, will surely give the lesser also. And if the birds, without care and toil, are fed by the providence of God, though their soul is mortal, how much more are men, to whom eternity is promised, governed by the will of God! But thou, O Lord, have mercy upon us.",
+   "first": "2027-08-26",
+   "kind": "AI",
+   "la": "Hoc, quod dícitur, Ne sollíciti sitis ánimæ vestræ quid comedátis, neque córpori vestro quid induámini: de carnáli cibo et vestiménto accipiámus. Céterum de spirituálibus cibis et vestiméntis semper debémus esse sollíciti. Nonne ánima plus est quam esca? Quod dicit, istiúsmodi est: Qui majóra præstitit, útique et minóra præstábit. Quid si volatília, absque cura et ærúmnis, Dei alúntur providéntia, quorum ánima mortális est: quanto magis hómines, quibus ætérnitas promíttitur, Dei regúntur arbítrio! Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|qui passus es coram virgine maria": {
+   "batch": "r54",
+   "en": "Thou who didst suffer in the sight of the Virgin Mary.",
+   "first": "2027-09-15",
+   "kind": "AI",
+   "la": "<r>℣.</r> Qui passus es coram Vírgine María.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|in illo tempore erat quidam regulus cuius filius infirmabatur capharnaum et reliqua": {
+   "batch": "r54",
+   "en": "At that time: There was a certain ruler, whose son was sick at Capharnaum. And the rest.",
+   "first": "2027-10-07",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "In illo témpore: Erat quidam régulus, cujus fílius infirmabátur Caphárnaum. Et réliqua.",
+   "n": 1,
+   "src": "John 4:46, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|hoc nobis solummodo fratres de sancti evangelii expositione video esse requirendum cur is qui ad salutem filio petendam venerat audivit nisi signa et prodigia videritis non creditis qui enim salutem quaerebat filio proculdubio credebat neque enim ab eo quaereret salutem quem non crederet salvatorem quare ergo ei dicitur nisi signa et prodigia videritis non creditis qui ante credidit quam signum videret tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "In the exposition of the holy Gospel, brethren, I see but one thing that we need ask: why he who had come to seek health for his son was told: Unless you see signs and wonders, you believe not. For he who sought health for his son without doubt believed: for he would not have sought health from one whom he did not believe to be the Saviour. Why then is it said, Unless you see signs and wonders, you believe not, to one who believed before he saw a sign? But thou, O Lord, have mercy upon us.",
+   "first": "2027-10-07",
+   "kind": "AI",
+   "la": "Hoc nobis solúmmodo, fratres, de sancti Evangélii expositióne vídeo esse requiréndum, cur is, qui ad salútem fílio peténdam vénerat, audívit: Nisi signa, et prodígia vidéritis, non créditis. Qui enim salútem quærébat fílio, proculdúbio credébat: neque enim ab eo quæreret salútem, quem non créderet Salvatórem. Quare ergo ei dícitur, Nisi signa, et prodígia vidéritis, non créditis: qui ante crédidit quam signum vidéret? Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|sed mementote quid petiit et aperte cognoscetis quia in fide dubitavit poposcit namque ut descenderet et sanaret filium eius corporalem ergo domini praesentiam quaerebat qui per spiritum nusquam deerat minus itaque in illum credidit quem non putavit salutem posse dare nisi praesens esset et corpore si enim perfecte credidisset proculdubio sciret quia non esset locus ubi non esset deus tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "But remember what he asked, and you will clearly see that he wavered in faith. For he begged him to come down and heal his son. He was seeking, then, the bodily presence of the Lord, who in spirit is absent from no place. He believed too little, therefore, in him whom he did not think able to give health unless he were present in body also. For if he had believed perfectly, he would without doubt have known that there was no place where God was not. But thou, O Lord, have mercy upon us.",
+   "first": "2027-10-07",
+   "kind": "AI",
+   "la": "Sed mementóte quid pétiit; et apérte cognoscétis, quia in fide dubitávit. Popóscit namque, ut descénderet, et sanáret fílium ejus. Corporálem ergo Dómini præséntiam quærébat, qui per spíritum nusquam déerat. Minus ítaque in illum crédidit, quem non putávit salútem posse dare, nisi præsens esset et córpore. Si enim perfécte credidísset, proculdúbio sciret, quia non esset locus ubi non esset Deus. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|ex magna ergo parte diffisus est qui virtutem non dedit maiestati sed praesentiae corporali salutem itaque filio petiit et tamen in fide dubitavit quia eum ad quem venerat et potentem ad curandum credidit et tamen morienti filio esse absentem putavit sed dominus qui rogatur ut vadat quia non desit ubi invitatur indicat solo iussu salutem reddidit qui voluntate omnia creavit tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "In great part, then, he was wanting in trust, who gave the power not to the majesty, but to the bodily presence. So he asked health for his son, and yet he wavered in faith: for him to whom he had come he believed to be mighty to cure, and yet he thought him absent from his dying son. But the Lord, who is asked to go, shows that he is not absent from the place to which he is bidden: by his command alone he gave back health, who by his will created all things. But thou, O Lord, have mercy upon us.",
+   "first": "2027-10-07",
+   "kind": "AI",
+   "la": "Ex magna ergo parte diffísus est, qui virtútem non dedit majestáti, sed præséntiæ corporáli. Salútem ítaque fílio pétiit, et tamen in fide dubitávit: quia eum, ad quem vénerat, et poténtem ad curándum crédidit, et tamen moriénti fílio esse abséntem putávit. Sed Dóminus, qui rogátur ut vadat, quia non desit ubi invitátur, índicat: solo jussu salútem réddidit, qui voluntáte ómnia creávit. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|in illo tempore dixit iesus discipulis suis parabolam hanc assimilatum est regnum caelorum homini regi qui voluit rationem ponere cum servis suis et reliqua": {
+   "batch": "r54",
+   "en": "At that time: Jesus spoke to his disciples this parable: The kingdom of heaven is likened to a king, who would take an account of his servants. And the rest.",
+   "first": "2027-10-12",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Assimilátum est regnum cælórum hómini regi, qui vóluit ratiónem pónere cum servis suis. Et réliqua.",
+   "n": 1,
+   "src": "Matthew 18:23, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "r|lib comm in cap matt": {
+   "batch": "r54",
+   "en": "(Book 2 of the Commentary on Matthew, chapter 18)",
+   "first": "2027-10-12",
+   "kind": "AI",
+   "la": "<r>(Lib. 2. Comm. in cap. 18. Matt.)</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|familiare est syris et maxime palaestinis ad omnem sermonem suum parabolas iungere ut quod per simplex praeceptum teneri ab auditoribus non potest per similitudinem exemplaque teneatur praecepit itaque dominus petro sub comparatione regis et domini et servi qui debitor decem millium talentorum a domino rogans veniam impetraverat ut ipse quoque dimittat conservis suis minora peccantibus tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "It is the custom of the Syrians, and especially of those of Palestine, to join parables to all their speech: so that what the hearers cannot keep hold of by a simple precept, they may keep by likeness and examples. And so the Lord, under the comparison of a king and lord, and of a servant who, owing ten thousand talents, had by his prayer obtained pardon from his lord, commanded Peter that he too should forgive his fellow servants who offended him in lesser things. But thou, O Lord, have mercy upon us.",
+   "first": "2027-10-12",
+   "kind": "AI",
+   "la": "Familiáre est Syris, et máxime Palæstínis ad omnem sermónem suum parábolas júngere: ut quod per simplex præcéptum tenéri ab auditóribus non potest, per similitúdinem exémplaque teneátur. Præcépit ítaque Dóminus Petro sub comparatióne regis et dómini, et servi, qui débitor decem míllium talentórum a dómino rogans véniam impetráverat, ut ipse quoque dimíttat consérvis suis minóra peccántibus. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|si enim ille rex et dominus servo debitori decem millia talentorum tam facile dimisit quanto magis servi conservis suis debent minora dimittere quod ut manifestius fiat dicamus sub exemplo si quis nostrum commiserit adulterium homicidium sacrilegium maiora crimina decem millium talentorum rogantibus dimittuntur si et ipsi dimittant minora peccantibus tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "For if that king and lord so readily forgave ten thousand talents to the servant who owed them, how much more ought servants to forgive lesser debts to their fellow servants? To make this plainer, let us put it by an example. If any of us have committed adultery, murder or sacrilege, these greater crimes, of ten thousand talents, are forgiven to those who ask, if they also forgive those who offend in lesser things. But thou, O Lord, have mercy upon us.",
+   "first": "2027-10-12",
+   "kind": "AI",
+   "la": "Si enim ille rex et dóminus servo debitóri decem míllia talentórum tam fácile dimísit, quanto magis servi consérvis suis debent minóra dimíttere? Quod ut maniféstius fiat, dicámus sub exémplo. Si quis nostrum commíserit adultérium, homicídium, sacrilégium, majóra crímina decem míllium talentórum rogántibus dimittúntur, si et ipsi dimíttant minóra peccántibus. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|sin autem ob factam contumeliam simus implacabiles et propter amarum verbum perpetes habeamus discordias nonne nobis videmur recte redigendi in carcerem et sub exemplo operis nostri hoc agere ut maiorum nobis delictorum venia non relaxetur sic et pater meus caelestis faciet vobis si non remiseritis unusquisque fratri suo de cordibus vestris formidolosa sententia tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "But if for an insult offered us we are implacable, and for a bitter word keep up quarrels without end, do we not judge ourselves that we are rightly to be cast into prison, and by the example of our own deed bring it about that the pardon of our greater offences be not granted us? So also shall my heavenly Father do to you, if you forgive not every one his brother from your hearts. A fearful sentence! But thou, O Lord, have mercy upon us.",
+   "first": "2027-10-12",
+   "kind": "AI",
+   "la": "Sin autem ob factam contuméliam simus implacábiles, et propter amárum verbum pérpetes habeámus discórdias, nonne nobis vidémur recte redigéndi in cárcerem, et sub exémplo óperis nostri hoc ágere, ut majórum nobis delictórum vénia non relaxétur? Sic et Pater meus cæléstis fáciet vobis, si non remiséritis unusquísque fratri suo de córdibus vestris. Formidolósa senténtia! Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|in illo tempore ascendente iesu in naviculam secuti sunt eum discipuli eius et ecce motus magnus factus est in mari ita ut navicula operiretur fluctibus ipse vero dormiebat et reliqua": {
+   "batch": "r54",
+   "en": "At that time: When Jesus entered into the boat, his disciples followed him: And behold a great tempest arose in the sea, so that the boat was covered with waves, but he was asleep. And the rest.",
+   "first": "2027-11-03",
+   "kind": "AI (from Douay-Rheims)",
+   "la": "In illo témpore: Ascendénte Jesu in navículam, secúti sunt eum discípuli ejus: et ecce motus magnus factus est in mari, ita ut navícula operirétur flúctibus, ipse vero dormiébat. Et réliqua.",
+   "n": 1,
+   "src": "Matthew 8:23-24, Douay-Rheims (Challoner), adapted to the Breviary's words"
+  },
+  "t|quintum signum fecit quando ascendens navim de capharnaum ventis imperavit et mari sextum quando in regione gerasenorum dedit potestatem daemonibus in porcos septimum quando ingrediens civitatem suam paralyticum secundum curavit in lectulo primus enim paralyticus est puer centurionis tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "The fifth sign he wrought when, going up into the ship from Capharnaum, he commanded the winds and the sea. The sixth, when in the country of the Gerasens he gave the devils power over the swine. The seventh, when, entering into his own city, he healed the second man sick of the palsy, on his bed. For the first man sick of the palsy is the centurion's servant. But thou, O Lord, have mercy upon us.",
+   "first": "2027-11-03",
+   "kind": "AI",
+   "la": "Quintum signum fecit, quando ascéndens navim de Caphárnaum, ventis imperávit, et mari. Sextum, quando in regióne Gerasenórum dedit potestátem dæmónibus in porcos. Séptimum, quando ingrédiens civitátem suam, paralyticum secúndum curávit in léctulo. Primus enim paralyticus, est puer centuriónis. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|ipse vero dormiebat et accesserunt ad eum et suscitaverunt eum dicentes domine salva nos huius signi typum in iona legimus quando ceteris periclitantibus ipse securus est et dormit et suscitatur et imperio ac sacramento passionis suae liberat suscitantes tunc surgens imperavit ventis et mari ex hoc loco intelligimus quod omnes creaturae sentiant creatorem quas enim increpavit et quibus imperavit sentiunt imperantem non errore haereticorum qui omnia putant animantia sed maiestate conditoris quae apud nos insensibilia illi sensibilia sunt tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "But he was asleep: and they came to him, and awaked him, saying: Lord, save us. The figure of this sign we read in Jonas, when, while the others are in danger, he is at ease, and sleeps, and is awakened, and by his command and by the mystery of his passion delivers those who awaken him. Then rising up he commanded the winds and the sea. From this place we understand that all creatures perceive their Creator. For those whom he rebuked and commanded perceive him who commands: not by the error of the heretics, who think all things to be living, but by the majesty of the Maker, to whom those things are able to feel which with us are without feeling. But thou, O Lord, have mercy upon us.",
+   "first": "2027-11-03",
+   "kind": "AI",
+   "la": "Ipse vero dormiébat: et accessérunt ad eum, et suscitavérunt eum, dicéntes: Dómine, salva nos. Hujus signi typum in Jona légimus, quando céteris periclitántibus, ipse secúrus est, et dormit, et suscitátur, et império ac sacraménto passiónis suæ líberat suscitántes. Tunc surgens imperávit ventis, et mari. Ex hoc loco intellígimus, quod omnes creatúræ séntiant Creatórem. Quas enim increpávit, et quibus imperávit, séntiunt imperántem: non erróre hæreticórum, qui ómnia putant animántia, sed majestáte Conditóris, quæ apud nos insensibília, illi sensibília sunt. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|porro homines mirati sunt dicentes qualis est hic quia venti et mare obediunt ei non discipuli sed nautae et ceteri qui in navi erant mirabantur sin autem quis contentiose voluerit eos qui mirabantur fuisse discipulos respondebimus recte homines appellatos qui necdum noverant potentiam salvatoris tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "But the men wondered, saying: What manner of man is this, for the winds and the sea obey him? It was not the disciples, but the sailors and the others who were in the ship, that wondered. But if any one will contentiously have it that those who wondered were the disciples, we shall answer that they are rightly called men, who did not yet know the power of the Saviour. But thou, O Lord, have mercy upon us.",
+   "first": "2027-11-03",
+   "kind": "AI",
+   "la": "Porro hómines miráti sunt, dicéntes: Qualis est hic, quia venti et mare obédiunt ei? Non discípuli, sed nautæ et céteri, qui in navi erant, mirabántur. Sin autem quis contentióse volúerit eos, qui mirabántur, fuísse discípulos: respondébimus, recte hómines appellátos, qui necdum nóverant poténtiam Salvatóris. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|aspicite in gentibus et videte admiramini et obstupescite quia opus factum est in diebus vestris quod nemo credet cum narrabitur quia ecce ego suscitabo chaldaeos gentem amaram et velocem ambulantem super latitudinem terrae ut possideat tabernacula non sua horribilis et terribilis est ex semetipsa iudicium et onus eius egredietur haec dicit dominus deus convertimini ad me et salvi eritis": {
+   "batch": "r54",
+   "en": "Behold ye among the nations, and see: wonder, and be astonished: for a work is done in your days, which no man will believe when it shall be told. For behold, I will raise up the Chaldeans, a bitter and swift nation, marching upon the breadth of the earth, to possess the dwelling places that are not their own. They are dreadful, and terrible: from themselves shall their judgment, and their burden proceed. Thus saith the Lord God: Be converted to me, and you shall be saved.",
+   "first": "2027-11-23",
+   "kind": "published",
+   "la": "Aspícite in géntibus, et vidéte: admirámini, et obstupéscite: quia opus factum est in diébus vestris, quod nemo credet cum narrábitur. Quia ecce ego suscitábo Chaldæos, gentem amáram, et velócem, ambulántem super latitúdinem terræ, ut possídeat tabernácula non sua. Horríbilis, et terríbilis est: ex semetípsa judícium, et onus ejus egrediétur. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+   "n": 1,
+   "src": "Habacuc 1:5-7, Douay-Rheims (Challoner)"
+  },
+  "t|in tua patientia possedisti animam tuam lucia sponsa christi odisti quae in mundo sunt et coruscas cum angelis sanguine proprio inimicum vicisti": {
+   "batch": "r54",
+   "en": "In thy patience thou didst possess thy soul, O Lucy, bride of Christ: thou didst hate the things that are in the world, and thou shinest with the Angels: by thine own blood thou didst overcome the enemy.",
+   "first": "2027-12-12",
+   "kind": "AI",
+   "la": "<r>Ant.</r> In tua patiéntia possedísti ánimam tuam Lucía sponsa Christi: odísti quæ in mundo sunt, et corúscas cum Angelis: sánguine próprio inimícum vicísti.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|qui proiicit avaritiam ex calumnia et excutit manus suas ab omni munere qui obturat aures suas ne audiat sanguinem et claudit oculos suos ne videat malum iste in excelsis habitabit munimenta saxorum sublimitas eius panis ei datus est aquae eius fideles sunt regem in decore suo videbunt oculi eius cernent terram de longe haec dicit dominus deus convertimini ad me et salvi eritis": {
+   "batch": "r54",
+   "en": "He that casteth away avarice by oppression, and shaketh his hands from all bribes, that stoppeth his ears lest he hear blood, and shutteth his eyes that he may see no evil. He shall dwell on high, the fortifications of rocks shall be his highness: bread is given him, his waters are sure. His eyes shall see the king in his beauty, they shall see the land far off. Thus saith the Lord God: Be converted to me, and you shall be saved.",
+   "first": "2027-12-13",
+   "kind": "published",
+   "la": "Qui prójicit avarítiam ex calúmnia, et éxcutit manus suas ab omni múnere, qui obtúrat aures suas ne áudiat sánguinem, et claudit óculos suos ne vídeat malum. Iste in excélsis habitábit, muniménta saxórum sublímitas ejus: panis ei datus est, aquæ ejus fidéles sunt. Regem in decóre suo vidébunt óculi ejus, cernent terram de longe. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+   "n": 1,
+   "src": "Isaias 33:15-17, Douay-Rheims (Challoner)"
+  },
+  "n|finita post canticum antiphona prosternant se omnes et dicto pater noster secreto conventus mediocri voce alternatim dicat psalmum miserere mei deus pag": {
+   "batch": "r54",
+   "en": "When the Antiphon after the Canticle is finished, let all prostrate, and when the Our Father has been said silently, let the Community say Psalm 50, Miserere mei Deus, alternately in a moderate voice.",
+   "first": "2027-03-26",
+   "kind": "AI",
+   "la": "<n>Finita post Canticum Antiphona, prosternant se omnes, et dicto Pater noster, secreto, Conventus mediocri voce alternatim dicat Psalmum 50 Miserére mei Deus, pag. 570.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|finita post canticum antiphona prosternant se omnes et dicto pater noster secreto conventus mediocri voce alternatim dicat psalmum miserere mei deus": {
+   "batch": "r54",
+   "en": "When the Antiphon after the Canticle is finished, let all prostrate, and when the Our Father has been said silently, let the Community say Psalm 50, Miserere mei Deus, alternately in a moderate voice.",
+   "first": "2027-03-26",
+   "kind": "AI",
+   "la": "<n>Finita post Canticum Antiphona, prosternant se omnes, et dicto Pater noster, secreto, Conventus mediocri voce alternatim dicat Psalmum 50 Miserére mei Deus.</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|non subiungatur fidelium neque pater noster neque salve regina": {
+   "batch": "r54",
+   "en": "Neither the Fidelium, nor the Our Father, nor the Salve Regina is added.",
+   "first": "2027-03-27",
+   "kind": "AI",
+   "la": "<n>Non subjungatur Fidélium, neque Pater noster, neque Salve Regína.</n>",
    "n": 1,
    "src": "AI translation (round 2, 22 Dec 2026)"
   }

@@ -115,3 +115,56 @@ def SE_hour(d, H, bl, keys, e):
         SE.add(d, H, '<h>Confiteor</h>\n' + '\n'.join(L), [rest[i]['pg']] + [b['pg'] for b in cb[1:]]); rest = rest[i + 1:]
     rest = [dict(x, t=re.sub(r'^Deinde (?=V\. A porta)', '', x['t'])) for x in rest]
     SE.walk(d, H, rest, e, None)
+
+# ------------------------------------------------------------------ the Office of the Dead on the four Anniversaries of the Order
+def pieces(bl, rx, n=1):
+    i = next(k for k, x in enumerate(bl) if re.match(rx, x['t'])); return SE.join_blocks(bl[i:i + n]), [x['pg'] for x in bl[i:i + n]]
+def tail3(d, H, D):
+    """"IN OMNI ANNIVERSARIO: Oratio prima Deus indulgentiárum ... Oratio secunda Deus véniæ, tertia Fidélium, ut supra" (p. 150*, pdf 2048): three prayers, one ending; and what follows them"""
+    B = blocks(2048, 2048); i = next(k for k, x in enumerate(B) if x['t'].startswith('IN OMNI ANNIVERSARIO')); o1 = next(x for x in B[i:] if x['t'].startswith('Deus indulgentiárum'))
+    if not B[i + 3]['t'].startswith('Oratio secunda Deus véniæ, tertia Fidélium'): raise SystemExit('p. 150*: ' + B[i + 3]['t'])
+    o2 = next(x for x in B if x['t'].startswith('Deus, véniæ largítor')); f = fidelium()
+    SE.add(d, H, '<h>Orationes</h>\n<n>In omni Anniversario:</n>\n<r>Oratio prima</r>\nOrémus.\n%s\n<r>Oratio secunda</r>\n%s\n<r>Oratio tertia</r>\n%s' % (o1['t'], o2['t'], re.sub(r'\s*R\. Amen\.$', '\n<r>℟.</r> Amen.', SE.join_blocks(f))),
+           [2048], note='"IN OMNI ANNIVERSARIO: Oratio prima Deus indulgentiárum ... Oratio secunda Deus véniæ, tertia Fidélium, ut supra" (p. 150*, pdf 2048, read on the page image 22 Dec 2026)')
+    Q = blocks(2049, 2049); q = next(x for x in Q if x['t'].startswith('Finita ultima Oratione')); z, zp = pieces(Q, r'^Postea dicatur Pater')
+    SE.add(d, H, '<n>%s</n>\nRequiéscant in pace.\n<r>℟.</r> Amen.\n<n>%s</n>' % (re.sub(r'\s*Requiéscant in pace\. R\. Amen\.$', '', q['t']).rstrip('.') + ':', z), [q['pg']] + zp)
+def anniversary_office(d):
+    """the Office of the Dead said on the Anniversary beside the Office of the day (Vespers, Matins of nine lessons, Lauds; pp. 146*-164*, pdf 2044-2062, every page read on its image 22 Dec
+    2026), as a section of its own, day.h['Defunctorum']: "dicendum est choraliter in quatuor Anniversariis Ordinis, pro quibus a choro absentes illud infra hebdomadam respectivam privatim,
+    licet in partes divisum, recitare tenentur ... Officium debet esse persolutum ante Missam pro Defunctis" (p. 146*); § XLIII (p. [48], pdf 68). The page gives it no rite ("ritu Duplici" is
+    printed only for All Souls, p. 1744): the antiphons are given as in every other Office of the site"""
+    H = 'Defunctorum'
+    if H in d.h: return
+    nogl = requiem(); D = fix(blocks(2044, 2062)); A._used.clear()
+    a, ap = pieces(D, r'^Dici solet in choro'); b, bp = pieces(D, r'^¶ Si in Hora canonica', 2); c, cp = pieces(D, r'^¶ Si autem Prostrationes non')
+    SE.add(d, H, '<h>Officium Defunctorum</h>\n<n>%s</n>\n⟦c⟧<n>%s</n>\n⟦c⟧<n>%s</n>' % (a, b.lstrip('¶ '), c.lstrip('¶ ')), ap + bp + cp, note='said beside the Office of the day; the day: p. 146* (pdf 2044), as in the rubric')
+    v = seg(D, r'^AD VESPERAS$', r'^Orationes vero hoc ordine'); SE.add(d, H, '<h>Ad Vesperas</h>\n<n>%s</n>' % v[0]['t'], [v[0]['pg']])
+    v = [dict(x, t=re.sub(r'\s*Orémus\.$', '', x['t'])) for x in v[1:]]
+    SE.walk(d, H, v, d.e, nogl, ant_note=AN); tail3(d, H, D)
+    m = seg(D, r'^AD MATUTINUM$', r'^IN I NOCTURNO'); SE.add(d, H, '<h>Ad Matutinum</h>\n<n>%s</n>' % SE.join_blocks(m), [x['pg'] for x in m])
+    for k, (x0, x1) in enumerate(((r'^IN I NOCTURNO$', r'^IN II NOCTURNO$'), (r'^IN II NOCTURNO$', r'^IN III NOCTURNO$'), (r'^IN III NOCTURNO$', r'^Immediate inchoëtur'))):
+        S = seg(D, x0, x1); S = [x for x in S if x['t'] != 'AD LAUDES']; i = next(n for n, x in enumerate(S) if x['t'].startswith('Pater noster. Et ne nos')); n0 = len(d.h[H])
+        SE.walk(d, H, S[:i], d.e, nogl, ant_note=AN)
+        r = d.h[H][n0]; t = d.b[r[0]]; SE.swap(d, H, r, '<h>Nocturnus %s</h>\n' % ('I', 'II', 'III')[k] + t, d.k[r[0]], en='<h>Nocturn %s</h>\n' % ('I', 'II', 'III')[k] + d.b[r[1]])
+        SE.add(d, H, '<n>Pater noster.</n>\n<r>℣.</r> Et ne nos indúcas in tentatiónem.\n<r>℟.</r> Sed líbera nos a malo.', [S[i]['pg']])
+        L = []
+        for x in S[i + 1:]:          # "Lectio iij | Job 10", the two ends of one line read apart (p. 154*, pdf 2052)
+            if L and re.match(r'^Lectio [ijvx]+$', L[-1]['t']) and re.match(r'^Job \d+$', x['t']): L[-1] = dict(L[-1], t=L[-1]['t'] + ' ' + x['t'])
+            else: L.append(x)
+        if k == 2:
+            j = next(n for n, x in enumerate(L) if x['t'].startswith('R. ix.')); SE.walk(d, H, L[:j], d.e, nogl, first=7); R = L[j:]
+            ls = ['<h>Responsorium ix</h>', '<r>℟.</r> ' + re.sub(r'^R\. ix\.\s*', '', R[0]['t'])]
+            for x in R[1:]:
+                t = re.sub(r'^V\. ', '', x['t']); y, _, z = t.partition(' — ')
+                y, _, z2 = y.partition(' R. ') if not z else (y, '', ''); ls += ['<r>℣.</r> ' + y] + (['<r>℟.</r> ' + (z or z2)] if z or z2 else [])
+            if len([x for x in ls if x.startswith('<r>℣')]) != 3: raise SystemExit('Officium Defunctorum: R. ix')
+            SE.add(d, H, '\n'.join(ls), [x['pg'] for x in R])
+        else: SE.walk(d, H, L, d.e, nogl, first=(1, 4)[k])
+    i = next(n for n, x in enumerate(D) if x['t'].startswith('Immediate inchoëtur')); j = next(n for n in range(i, len(D)) if D[n]['t'].startswith('¶ Quando Officium in choro')); D[i]
+    SE.add(d, H, '<h>Ad Laudes</h>\n<n>%s</n>' % D[i]['t'], [D[i]['pg']])
+    L = [dict(x, t=re.sub(r'\s*Orémus\.$', '', x['t'])) for x in D[i + 1:j] if not x['t'].startswith('Orationes dicantur ut in Vesperis')]
+    SE.walk(d, H, L, d.e, nogl, ant_note=AN); tail3(d, H, D)
+    e = next(n for n in range(j, len(D)) if D[n]['t'].startswith('R. Amen. Deinde Pater noster')); SE.add(d, H, '⟦c⟧<n>%s</n>' % re.sub(r'\b([RV])\. (?=[A-ZÁÉÍÓÚ])', lambda m: {'R': '℟. ', 'V': '℣. '}[m.group(1)], SE.join_blocks(D[j:e + 1]).lstrip('¶ ')), [x['pg'] for x in D[j:e + 1]])
+    for r in list(d.h[H]):
+        if d.b[r[0]].startswith('<n>¶ '): SE.swap(d, H, r, d.b[r[0]].replace('<n>¶ ', '<n>', 1), d.k[r[0]])
+    Z.en_final(d)

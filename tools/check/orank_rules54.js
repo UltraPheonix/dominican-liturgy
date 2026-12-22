@@ -97,7 +97,9 @@ for (var d = new Date(A[0], A[1] - 1, A[2]); d <= new Date(B[0], B[1] - 1, B[2])
   var bvm = L.some(function (x) { return /De B\. Maria/.test(x.title || '') && x.kind !== 'bvmSun'; });
   if (m >= '1226' || m <= '0112') rule('BVM-NAT', '§ XXXII.9, p. [42]', bvm === ((m >= '0102' && m <= '0112') && m !== '0105' && !/Nominis Jesu|^Epiphania|Familiæ|Familiae/.test(r.cls === 'INOCT' ? '' : r.title || '')), s, bvm ? 'has it' : 'lacks it');
   // the Cross in Paschaltide not within a solemn octave, even on a feast kept in it (§ XXXII.10, p. [43]; § XXVI.2, p. [30])
-  rule('CROSS', '§ XXXII.10, p. [43]', !(L.some(function (x) { return x.kind === 'cross'; }) && r.inSolemnOctave), s);
+  // (corrected by the book itself, "Mutanda et corrigenda", pdf 2129, page image, 22 Dec 2026: "In Rubricis de Memoria B. Mariæ V. et S. Crucis, Dominicis diebus ad
+  // utrasque Vesperas et Laudes facienda, deleas verba: exceptis Dominicis infra Octavas Solemnes": so on a Sunday within a solemn octave the Memoria is made)
+  rule('CROSS', '§ XXXII.10, p. [43]; Mutanda, pdf 2129', !(L.some(function (x) { return x.kind === 'cross'; }) && r.inSolemnOctave && !/^SUN/.test(r.cls)), s);
   // the Triduum: nothing of any feast (§ XXIX.5, p. [36]; § XVI.4, p. [26])
   if (/^Quad6[hfs]$/.test(r.key || '') || (r.cls === 'FERP' && r.lessons === 9)) rule('TRIDUUM', '§ XXIX.5, p. [36]', !L.length, s, L.map(ttl).join('; '));
   // no Memoria of the Sunday at the Saturday Vespers within the octaves of Christmas, the Epiphany, the Ascension, Corpus
@@ -132,8 +134,9 @@ for (var d = new Date(A[0], A[1] - 1, A[2]); d <= new Date(B[0], B[1] - 1, B[2])
   if (r.preces.nona) rule('NONA', '§ XLII.3, p. [47]; § XLI.1', !(dow === 6 || (v.of === 'next' && ninelessons(nxt))) || cur.quad, s, 'next: ' + (nxt.title || nxt.key));
   // no preces at Vespers from 17 Dec. (Brev. 1924 p. 238; Ordo 1944, 18 Dec. "exc. Vesp.")
   if (m >= '1217' && m <= '1223') rule('ADV17', 'Brev. 1924 p. 238; Ordo 1944, 18 Dec.', !r.preces.vesperae, s);
-  // the Athanasian Creed: not when a Totum Duplex communis, Duplex or solemn octave is commemorated (§ XXXIX.1, p. [46])
-  if (r.athanasian) rule('ATHAN', '§ XXXIX.1, p. [46]', !L.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || x.order === 9 || (x.order === 2 && /solemn/.test(x.grade || 'solemn')); }), s, L.map(function (x) { return x.order + ':' + ttl(x); }).join('; '));
+  // the Athanasian Creed: not when a Totum Duplex communis, a Duplex or the octave DAY of a solemn octave is commemorated (§ XXXIX.1, p. [46], with the
+  // Mutanda, pdf 2129: "et in fine diei Octavæ Solemnis pro Octavæ Solemnis"; 22 Dec 2026)
+  if (r.athanasian) rule('ATHAN', '§ XXXIX.1, p. [46]', !L.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || (x.order === 2 && /solemn/.test(x.grade || 'solemn')); }), s, L.map(function (x) { return x.order + ':' + ttl(x); }).join('; '));
   // the Advent and Lent feria is commemorated whenever a feast is kept (§ XXXII.4, p. [41]), the Office of Our Lady on Saturday
   // being a feast (§ XIII.1, p. [24]: "unum tandem Votivum, nempe B. Mariae V. in Sabbato")
   if (r.cls === 'BVM' && (r.season === 'adv')) rule('Q-BVM-FERIA', 'QUESTION, not a fix: § XXXII.4; § XIII.1', L.some(function (x) { return x.kind === 'feria'; }), s);

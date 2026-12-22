@@ -20,6 +20,8 @@
   'use strict';
   var R = MissalRank(KAL, {});
   var DAY = 864e5;
+  // the corrected rubrics of "MUTANDA ET CORRIGENDA" (Brev. S.O.P. 1924, pdf 2129) on the Memoriæ of the Cross and of Our Lady and on the Athanasian Creed: built, switched off
+  var MUTANDA_ON = false;
   function addDays(d, n) { var r = new Date(d.getFullYear(), d.getMonth(), d.getDate()); r.setDate(r.getDate() + n); return r; }
   function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
   function mmdd(d) { return String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); }
@@ -199,6 +201,21 @@
     return (md >= '1225' && md <= '1228') || (cel.cls !== 'INOCT' && /^(Jan1|Nat2|Epi|Epi1)$/.test(cel.key || '') && !/^Epi[2-6]/.test(cel.key || '')) ||
       /Nominis Jesu|Circumcisio|Familiæ|Familiae/.test(cel.title || '') || (cel.cls !== 'INOCT' && /^Epiphania Domini$/.test(cel.title || ''));
   }
+  // the day of the week on which the Homily of an impeded Sunday is read (§ VII.2, p. [20], pdf 39: "semper dies minus solemnis eligatur respectivæ hebdomadæ; in paritate die priore
+  // legatur"): the day js/mrank.js marks (o.resume), but its list NOT_VACANT has 3 Nov. in it by a slip of the reading: B. Simon Ballacchi, Semiduplex, has the Homily "ut in Communi
+  // unius Abbatis, pag. 98*" (p. 1752, pdf 1828, seen on the page image 22 Dec 2026), none of his own, so that he comes before S. Charles, Duplex (4 Nov. 2027; Ordo 1944, 30 Oct. and
+  // 14 Nov.: on a Semiduplex). Without effect once mrank.js is put right.
+  var VACANT = {'1103': 1}, HW = {FER: 0, INOCT: 1, '3L': 2, S: 3, SD: 4, D: 5, TD: 6};
+  function resumed(d) {
+    var r = base(d).o.resume || null, s = addDays(d, -d.getDay()), w = HW[base(d).cel.cls];
+    for (var j = 1; j < 7; j++) {
+      var x = addDays(s, j), i = Math.round((x - d) / DAY); if (!i) continue;
+      var y = base(x).o.resume, v = HW[base(x).cel.cls], first = i < 0;
+      if (r && !r.anticipated && VACANT[mmdd(x)] && v !== undefined && (v < w || (v === w && first))) return null;
+      if (!r && VACANT[mmdd(d)] && y && !y.anticipated && (w < v || (w === v && !first))) return y.key;
+    }
+    return r ? r.key : null;
+  }
   // the Sundays after the Octave of the Epiphany that Septuagesima cuts off and that find no place after the XXI Sunday after the Octave of the Trinity: "tunc
   // aliqua die hebdomadæ ante Septuagesimam, quæ juxta § VII num. 2 Rubricarum Generalium pro legenda Homilia Dominicali vacat, dicantur Oratio, Homilia et
   // Antiphonæ ad Benedictus et Magnificat Dominicæ, quæ resumi non potest, vel saltem fiat Memoria ejusdem Dominicæ, de qua lecta est Homilia" (p. 384, pdf 462, read
@@ -308,7 +325,14 @@
     // nor on the Sundays after the octave of Easter when a Totum Duplex communis or Duplex is commemorated
     var f = fromEaster(d);
     // ("diebus infra Octavam Solemnem": also on a feast kept within it, § XXVI.2 p. [30]; audit 16 Dec 2026)
-    if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && !cel.inSolOct &&
+    // ("MUTANDA ET CORRIGENDA", pdf 2129, read on the page image 22 Dec 2026: "In Rubricis de Memoria B. Mariæ V. et S. Crucis, Dominicis diebus ad utrasque
+    // Vesperas et Laudes facienda, deleas verba: exceptis Dominicis infra Octavas Solemnes, vel: omittitur infra Octavas Solemnes"; "§ XXXII - n. 9, linea 10,
+    // deleas verba Solemnis et"; "§ XXVI - n. 4, legas sic: Quæcumque Octava Solemnis occurrens in Dominica... consideretur tamquam Octava Simplex": so on a
+    // Sunday kept within a solemn octave the Cross and Our Lady have their Memoria, but not Our Lady within an octave of her own. The Sundays within the
+    // privileged octaves are not "de simplici Dominica": Ordo 1944, 21 May "m. Ascens." only, 11 June "m. oct. et S. Barnabae", 18 June "m. SS. Cordis".
+    // BUILT BUT SWITCHED OFF (MUTANDA_ON, by the coordinator's word, until the checker knows the corrected rule): 17-18 Apr., 4 July, 7 Nov. 2027)
+    var sunSol = MUTANDA_ON && /^SUN/.test(cel.cls) && cel.inSolOct && !cel.inPrivOct;
+    if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && (!cel.inSolOct || sunSol) &&
         !(d.getDay() === 0 && f !== 7 && out.some(function (x) { return x.order === 4 || x.order === 5; })))          // "Dominicis post Octavam Paschæ": not Low Sunday, which has it always (p. 619, pdf 697: "Postea fiat Memoria de Cruce")
       out.push({kind: 'cross', title: 'De Cruce', order: 18});
     // § XXXII.9 (p. [42]-[43]): Our Lady on Sundays when the Sunday is kept (not within solemn octaves and those of Our Lady and on
@@ -316,7 +340,8 @@
     // the I Vespers of the octave day of the Epiphany (not at Lauds of the Vigil of the Epiphany, nor on the Holy Name, the
     // Epiphany, the Holy Family)
     var md = mmdd(d);
-    if ((cel.cls === 'SUN' || cel.cls === 'SUN1' || cel.cls === 'SUN2') && !(cel.inSolOct) && !out.some(function (x) { return x.order === 4 || x.order === 5 || x.order === 3 || x.order === 9; }))
+    if ((cel.cls === 'SUN' || cel.cls === 'SUN1' || cel.cls === 'SUN2') && (!cel.inSolOct || sunSol) &&
+        !out.some(function (x) { return x.order === 4 || x.order === 5 || x.order === 3 || (x.order === 9 && (!MUTANDA_ON || isBVM(x.title || ''))); }))
       out.push({kind: 'bvmSun', title: 'De B. Maria V.', order: 19});
     // (from the octave day of St Stephen, 2 Jan., not from 27 Dec.: Ordo 1944, 29 and 31 Dec. without it, 3 Jan. "m. ... B.M.V.";
     // and on the days within the octave of the Epiphany, which are not the feast: Ordo 1944, 8 Jan. "m. B. V."; audit 16 Dec 2026)
@@ -378,7 +403,7 @@
       // divided; § XXXI.7-9 (p. [40]): Duplex, Semiduplex, Simplex of equal nobility, and a Duplex after a Semiduplex, Simplex or
       // a day within an octave: "a Capitulo" of the following, psalms of the feria
       // the I Vespers of an octave day begin at the chapter, without the responsory (§ XXV.2, p. [29]; § XXVI.1, p. [30]; Ordo 1944,
-      // 7 Nov.: "VF. a cap. (sine R.) seq."); those of the octave days of the Lord are left as they were (question in the audit)
+      // 7 Nov.: "VF. a cap. (sine R.) seq."); that of the Epiphany has its own page (LORD_OCTD)
       r.of = 'next'; r.how = /^(TD1|TD2|TD|SUN|SUN1|SUN2)$/.test(nxt.cls) || (nxt.cls === 'OCTD' && LORD_OCTD.test(nxt.key || '')) ? 'integral' : 'capitulo';
       r.cite = nn === nc ? '§ XXXI.2, 7 (pp. [39]-[40])' : '§ XXXI.2 (p. [39])';
       addMem(r, cur, 'prev');
@@ -395,7 +420,10 @@
     var t = c.title || '';
     return LORD.test(t) ? 7 : isBVM(t) ? 6 : ANGEL.test(t) ? 5 : /Joannis Bapt/.test(t) ? 4 : /Joseph/.test(t) ? 3 : /\bApp?\.|Apost/.test(t) ? 2 : /Evang/.test(t) ? 1 : 0;
   }
-  var LORD_OCTD = /^(Dec25|Epi|EpiOct|Asc|CorpusChristi|SCJ|Pasc0|Pent0)/;
+  // the octave days of the Ascension, of Corpus Christi and of the Sacred Heart begin at the chapter without the responsory as every other: "In primis Vesperis Octavæ diei, quæ a Capitulo sine
+  // Responsorio incipiunt" (§ XXV.2, p. [29], pdf 49; § XXVI.1); "Festa Tota Duplicia (exceptis diebus Octavis solemnibus) in I Vesperis semper habeant quinque Psalmos proprios" (§ XII.8, p.
+  // [23]); Ordo 1944, 24 May: "Vesp. ... a cap. (sine R.) seq. (ad Magn. ant. ut in I Vesp.)", 14 June: "Vesp. a cap. (sine R.) seq.", 22 June: "VF. a cap. (sine R.) seq."; 22 Dec 2026
+  var LORD_OCTD = /^(Dec25|Epi|EpiOct|Pasc0|Pent0)/;
   // the Memoria of the concurring Office (§ XXXII.1 a, c and 2 a, c, p. [41]; § XXXIII.2, p. [42]: it is always the first)
   function addMem(r, x, side) {
     var cur = (r.ctx || {}).cur || {}, curL = (r.ctx || {}).curL || [];
@@ -608,6 +636,9 @@
       vm = vm.concat(add.filter(function (x) { return !vm.some(function (y) { return y.title === x.title; }); })).sort(function (a, b) { return a.order - b.order || (a.fromPrev ? 1 : 0) - (b.fromPrev ? 1 : 0); });
     }
     v.memoriae = v.memoriae.concat(vm.filter(function (x) { return !v.memoriae.some(function (y) { return y.title === x.title; }); }));
+    // (a feria whose own Office was said that day is the concomitant Office too: "in Vesperis semper fit prima Memoria de Officio concomitanti, cujusvis ritus et dignitatis",
+    // § XXXIII.2, p. [43], pdf 63, page image 22 Dec 2026: Ash Wednesday 2027, before S. Scholastica impeded)
+    if (v.of === 'next' && /^FER/.test(cel.cls)) v.memoriae = v.memoriae.filter(function (x) { return x.kind === 'feria'; }).concat(v.memoriae.filter(function (x) { return x.kind !== 'feria'; }));
     // the II Vespers keep the Memoria of tomorrow's Offices impeded by tomorrow's Office (§ XXXII.1 c, 2 c, p. [40]-[41]: "De sequenti
     // Officio, etiam a nobiliore impedito, semper facienda est Memoria"; Tabella II "4. Totum de praecedenti, Memoria de
     // sequenti"; Ordo 1944, 18 Nov.: "Vesp. m. Dom. ... et S. Elisabeth Vid. (Dupl. imped.)", 13 Jan.: "Vesp. m. seq. et S.
@@ -691,10 +722,12 @@
       teDeum: teDeum(cel, b.o.t),
       // § XXXIX.1 (p. [46]): the Athanasian Creed at Prime on Trinity Sunday and on the Sundays after the Epiphany and after
       // Trinity when their Office is said; not when a Totum Duplex communis, Duplex or solemn octave is commemorated
+      // (with MUTANDA_ON: "§ XXXIX - n. 1, linea 2, legatur: et in Dominicis post Octavas Epiphaniæ et Trinitatis; et in fine diei Octavæ Solemnis pro Octavæ
+      // Solemnis", pdf 2129: only the octave day, not a day within a solemn octave, 22 Dec 2026)
       // ("vel Octavae solemnis": a day within a solemn octave too, and the solemnissimae, § XXVII p. [31]; audit 16 Dec 2026)
       athanasian: (fromEaster(d) === 56) || (cel.cls === 'SUN' && /^(Epi[2-6]r?|Pent([2-9]|1\d|2[0-4])|Epi[3-6]r)$/.test(b.o.t.key || '') &&
-                  !lauds.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || x.order === 9 || (x.order === 2 && /solemn/.test(x.grade || gradeOf({key: x.key, title: x.title}))); })),
-      resumedSunday: b.o.resume ? b.o.resume.key : null,
+                  !lauds.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || (x.order === 9 && !MUTANDA_ON) || (x.order === 2 && /solemn/.test(x.grade || gradeOf({key: x.key, title: x.title}))); })),
+      resumedSunday: resumed(d),
       season: b.o.t.season
     };
     return res;

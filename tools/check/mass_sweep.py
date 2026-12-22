@@ -15,7 +15,7 @@ JS = """()=>{const rs=[...document.querySelectorAll('#mass .o-rub')].map(e=>(e.q
  const heads=[...document.querySelectorAll('#mass .part-head h2')].map(e=>e.textContent);
  const empty=[...document.querySelectorAll('#mass section.ordo')].filter(s=>!s.querySelector('.o-line,.o-rub,.chant,.reading,.tone')).length;
  return {n:rs.length, dup:[...new Set(dup)], empty, hasCanon:heads.includes('Canon Missæ'), last:heads.slice(-2)}}"""
-async def worker(b, q, out):
+async def worker(b, q, out, patience=3.0):
     pg = await b.new_page(viewport={'width': 1000, 'height': 1000})
     errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
     reqs = []; pg.on('request', lambda rq: reqs.append(rq.url.split('://', 1)[-1].split('/', 1)[-1].split('?')[0].split('#')[0]) if ('localhost:%s' % PORT) in rq.url else None)
@@ -34,7 +34,7 @@ async def worker(b, q, out):
             try: await pg.wait_for_load_state('networkidle', timeout=3000)
             except Exception: pass
             r = await pg.evaluate(JS)
-            while loop.time() - t0 < 3.0:
+            while loop.time() - t0 < patience:
                 await pg.wait_for_timeout(300)
                 r2 = await pg.evaluate(JS)
                 if r2 == r and r['hasCanon']: break
@@ -49,6 +49,10 @@ async def m():
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
         q = list(CASES); out = []
         await asyncio.gather(*[worker(b, q, out) for _ in range(3)])
+        # a second look (22 Dec 2026): on a loaded machine a page may need more than 3 s, and was then judged half drawn (6 of 224 flagged, none of them real).
+        # What was flagged is loaded once more, one at a time and with up to 15 s; the judgement is the same, and what is still wrong stays flagged
+        if out:
+            first = [o[:4] for o in out]; print('second look:', len(first)); out = []; await worker(b, list(first), out, 15.0)
         for o in sorted(out, key=str): print(o)
         if DUMP is not None:
             import json; json.dump({'|'.join(c): DUMP[c] for c in DUMP}, open(os.environ['SWEEP_DUMP'], 'w'), sort_keys=True, ensure_ascii=False)

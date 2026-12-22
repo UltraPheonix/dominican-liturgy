@@ -1,0 +1,689 @@
+{
+"_about": "The Litany of the Saints said on 25 April and on the three Rogation days, \"dicantur etiam extra Chorum\" (Rubr. gen. § XXXIX n. 2, p. [47], pdf 67): Breviarium S.O.P. 1924, pp. 169*-173* (pdf 2067-2071), copied from the page images 22 Dec 2026; the responses printed \"etc.\" written out. The English is an AI translation (22 Dec 2026).",
+"rubric": [
+"In Festo S. Marci, et in diebus Rogationum Litaniæ (in Choro præmissis Ant. Exsúrge, ℣. et Oratione Parce) dicuntur cum Psalmo, ℣℣. et Orationibus ante Missam: extra Chorum vero pro temporis opportunitate. Sed neque in Choro neque extra Chorum anticipari possunt de sero. Dum dicitur Ant. et Ps., Chorus stet versus Chorum; in Litaniis, ℣℣. et Orationibus versus Crucem vel Altare. Ps., ℣℣. et Orationes cantantur ut in Mensa.",
+"On the Feast of Saint Mark, and on the Rogation days, the Litany (in Choir with the Antiphon Exsúrge, the ℣. and the Prayer Parce before it) is said with the Psalm, the ℣℣. and the Prayers before Mass: but outside the Choir as the time allows. Neither in Choir nor outside it may it be anticipated in the evening. While the Antiphon and the Psalm are said, the Choir stands facing the other Choir; in the Litany, the ℣℣. and the Prayers, facing the Cross or the Altar. The Psalm, the ℣℣. and the Prayers are sung as at table."
+],
+"litany": [
+[
+"Kyrie eléison. <r>℟.</r> Kyrie eléison.",
+"Lord, have mercy. <r>℟.</r> Lord, have mercy."
+],
+[
+"Christe eléison. <r>℟.</r> Christe eléison.",
+"Christ, have mercy. <r>℟.</r> Christ, have mercy."
+],
+[
+"Kyrie eléison. <r>℟.</r> Kyrie eléison.",
+"Lord, have mercy. <r>℟.</r> Lord, have mercy."
+],
+[
+"Christe audi nos. <r>℟.</r> Christe exáudi nos.",
+"Christ, hear us. <r>℟.</r> Christ, graciously hear us."
+],
+[
+"Pater de cælis Deus, miserére nobis.",
+"God the Father of heaven, have mercy on us."
+],
+[
+"<n>Repetatur a Choro:</n>",
+"<n>The Choir repeats:</n>"
+],
+[
+"Pater de cælis Deus, miserére nobis.",
+"God the Father of heaven, have mercy on us."
+],
+[
+"Fili Redémptor mundi Deus, miserére nobis. <r>℟.</r> Fili Redémptor mundi Deus, miserére nobis.",
+"God the Son, Redeemer of the world, have mercy on us. <r>℟.</r> God the Son, Redeemer of the world, have mercy on us."
+],
+[
+"Spíritus Sancte Deus, miserére nobis. <r>℟.</r> Spíritus Sancte Deus, miserére nobis.",
+"God the Holy Ghost, have mercy on us. <r>℟.</r> God the Holy Ghost, have mercy on us."
+],
+[
+"Sancta Trínitas unus Deus, miserére nobis. <r>℟.</r> Sancta Trínitas unus Deus, miserére nobis.",
+"Holy Trinity, one God, have mercy on us. <r>℟.</r> Holy Trinity, one God, have mercy on us."
+],
+[
+"Sancta María, <r>℟.</r> Ora pro nobis.",
+"Holy Mary, <r>℟.</r> Pray for us."
+],
+[
+"Sancta Dei Génitrix, ora.",
+"Holy Mother of God, pray for us."
+],
+[
+"Sancta Virgo vírginum, ora.",
+"Holy Virgin of virgins, pray for us."
+],
+[
+"Sancte Míchaël, ora.",
+"Saint Michael, pray for us."
+],
+[
+"Sancte Gábriel, ora.",
+"Saint Gabriel, pray for us."
+],
+[
+"Sancte Ráphaël, ora.",
+"Saint Raphael, pray for us."
+],
+[
+"Omnes sancti Angeli, et Archángeli, oráte pro nobis.",
+"All ye holy Angels and Archangels, pray for us."
+],
+[
+"Omnes sancti beatórum Spirítuum órdines, oráte.",
+"All ye holy orders of blessed Spirits, pray for us."
+],
+[
+"Sancte Joánnes Baptísta, ora.",
+"Saint John the Baptist, pray for us."
+],
+[
+"Sancte Joseph, ora.",
+"Saint Joseph, pray for us."
+],
+[
+"Omnes sancti Patriárchæ et Prophétæ, oráte.",
+"All ye holy Patriarchs and Prophets, pray for us."
+],
+[
+"Sancte Petre, ora.",
+"Saint Peter, pray for us."
+],
+[
+"Sancte Paule, ora.",
+"Saint Paul, pray for us."
+],
+[
+"Sancte Andréa, ora.",
+"Saint Andrew, pray for us."
+],
+[
+"Sancte Jacóbe, ora.",
+"Saint James, pray for us."
+],
+[
+"Sancte Joánnes, ora.",
+"Saint John, pray for us."
+],
+[
+"Sancte Thoma, ora.",
+"Saint Thomas, pray for us."
+],
+[
+"Sancte Jacóbe, ora.",
+"Saint James, pray for us."
+],
+[
+"Sancte Philíppe, ora.",
+"Saint Philip, pray for us."
+],
+[
+"Sancte Bartholomæe, ora.",
+"Saint Bartholomew, pray for us."
+],
+[
+"Sancte Matthæe, ora.",
+"Saint Matthew, pray for us."
+],
+[
+"Sancte Simon, ora.",
+"Saint Simon, pray for us."
+],
+[
+"Sancte Thaddæe, ora.",
+"Saint Thaddeus, pray for us."
+],
+[
+"Sancte Matthía, ora.",
+"Saint Matthias, pray for us."
+],
+[
+"Sancte Bárnaba, ora.",
+"Saint Barnabas, pray for us."
+],
+[
+"Sancte Marce, ora.",
+"Saint Mark, pray for us."
+],
+[
+"Sancte Luca, ora.",
+"Saint Luke, pray for us."
+],
+[
+"Omnes sancti Discípuli Dómini, oráte.",
+"All ye holy Disciples of the Lord, pray for us."
+],
+[
+"Omnes sancti Innocéntes, oráte.",
+"All ye holy Innocents, pray for us."
+],
+[
+"Sancte Stéphane, ora.",
+"Saint Stephen, pray for us."
+],
+[
+"Sancte Clemens, ora.",
+"Saint Clement, pray for us."
+],
+[
+"Sancte Cornéli, ora.",
+"Saint Cornelius, pray for us."
+],
+[
+"Sancte Cypriáne, ora.",
+"Saint Cyprian, pray for us."
+],
+[
+"Sancte Laurénti, ora.",
+"Saint Lawrence, pray for us."
+],
+[
+"Sancte Vincénti, ora.",
+"Saint Vincent, pray for us."
+],
+[
+"Sancte Dionysi cum Sóciis tuis, ora.",
+"Saint Denis with thy Companions, pray for us."
+],
+[
+"Sancte Mauríti cum Sóciis tuis, ora.",
+"Saint Maurice with thy Companions, pray for us."
+],
+[
+"Sancte Januári cum Sóciis tuis, ora.",
+"Saint Januarius with thy Companions, pray for us."
+],
+[
+"Sancti Fabiáne et Sebastiáne, oráte.",
+"Saints Fabian and Sebastian, pray for us."
+],
+[
+"Sancti Cosma et Damiáne, oráte.",
+"Saints Cosmas and Damian, pray for us."
+],
+[
+"Sancte Thoma, ora.",
+"Saint Thomas, pray for us."
+],
+[
+"Sancte Petre, ora.",
+"Saint Peter, pray for us."
+],
+[
+"Sancte Joánnes cum Sóciis tuis, ora.",
+"Saint John with thy Companions, pray for us."
+],
+[
+"Omnes sancti Mártyres, oráte.",
+"All ye holy Martyrs, pray for us."
+],
+[
+"Sancte Silvéster, ora.",
+"Saint Sylvester, pray for us."
+],
+[
+"Sancte Gregóri, ora.",
+"Saint Gregory, pray for us."
+],
+[
+"Sancte Pie, ora.",
+"Saint Pius, pray for us."
+],
+[
+"Sancte Ambrósi, ora.",
+"Saint Ambrose, pray for us."
+],
+[
+"Sancte Augustíne, ora.",
+"Saint Augustine, pray for us."
+],
+[
+"Sancte Hierónyme, ora.",
+"Saint Jerome, pray for us."
+],
+[
+"Sancte Hilári, ora.",
+"Saint Hilary, pray for us."
+],
+[
+"Sancte Martíne, ora.",
+"Saint Martin, pray for us."
+],
+[
+"Sancte Nicoláe, ora.",
+"Saint Nicholas, pray for us."
+],
+[
+"Sancte Antoníne, ora.",
+"Saint Antoninus, pray for us."
+],
+[
+"Sancte Pater Domínice, ora.",
+"Holy Father Dominic, pray for us."
+],
+[
+"Sancte Pater Domínice, ora.",
+"Holy Father Dominic, pray for us."
+],
+[
+"Sancte Thoma, ora.",
+"Saint Thomas, pray for us."
+],
+[
+"Sancte Vincénti, ora.",
+"Saint Vincent, pray for us."
+],
+[
+"Sancte Hyacínthe, ora.",
+"Saint Hyacinth, pray for us."
+],
+[
+"Sancte Raymúnde, ora.",
+"Saint Raymund, pray for us."
+],
+[
+"Sancte Ludovíce, ora.",
+"Saint Louis, pray for us."
+],
+[
+"Sancte Antóni, ora.",
+"Saint Antony, pray for us."
+],
+[
+"Sancte Benedícte, ora.",
+"Saint Benedict, pray for us."
+],
+[
+"Sancte Bernárde, ora.",
+"Saint Bernard, pray for us."
+],
+[
+"Sancte Francísce, ora.",
+"Saint Francis, pray for us."
+],
+[
+"Omnes sancti Confessóres, oráte.",
+"All ye holy Confessors, pray for us."
+],
+[
+"Sancta Anna, ora.",
+"Saint Anne, pray for us."
+],
+[
+"Sancta María Magdaléna, ora.",
+"Saint Mary Magdalen, pray for us."
+],
+[
+"Sancta Martha, ora.",
+"Saint Martha, pray for us."
+],
+[
+"Sancta Felícitas, ora.",
+"Saint Felicity, pray for us."
+],
+[
+"Sancta Perpétua, ora.",
+"Saint Perpetua, pray for us."
+],
+[
+"Sancta Agatha, ora.",
+"Saint Agatha, pray for us."
+],
+[
+"Sancta Lucía, ora.",
+"Saint Lucy, pray for us."
+],
+[
+"Sancta Agnes, ora.",
+"Saint Agnes, pray for us."
+],
+[
+"Sancta Cæcília, ora.",
+"Saint Cecilia, pray for us."
+],
+[
+"Sancta Catharína, ora.",
+"Saint Catherine, pray for us."
+],
+[
+"Sancta Margaríta, ora.",
+"Saint Margaret, pray for us."
+],
+[
+"Sancta Ursula cum Sodálibus tuis, ora.",
+"Saint Ursula with thy Companions, pray for us."
+],
+[
+"Sancta Catharína, ora.",
+"Saint Catherine, pray for us."
+],
+[
+"Sancta Rosa, ora.",
+"Saint Rose, pray for us."
+],
+[
+"Sancta Agnes, ora.",
+"Saint Agnes, pray for us."
+],
+[
+"Sancta Catharína, ora.",
+"Saint Catherine, pray for us."
+],
+[
+"Omnes sanctæ Vírgines et Víduæ, oráte.",
+"All ye holy Virgins and Widows, pray for us."
+],
+[
+"Omnes Sancti, oráte.",
+"All ye Saints, pray for us."
+],
+[
+"Propítius esto. <r>℟.</r> Parce nobis Dómine.",
+"Be merciful. <r>℟.</r> Spare us, O Lord."
+],
+[
+"Propítius esto. <r>℟.</r> Exáudi nos Dómine.",
+"Be merciful. <r>℟.</r> Graciously hear us, O Lord."
+],
+[
+"A damnatióne perpétua. <r>℟.</r> Líbera nos Dómine.",
+"From everlasting damnation. <r>℟.</r> Deliver us, O Lord."
+],
+[
+"A subitánea et improvísa morte, líbera.",
+"From a sudden and unprovided death, deliver us, O Lord."
+],
+[
+"Ab imminéntibus peccatórum nostrórum perículis, líbera nos Dómine.",
+"From the threatening dangers of our sins, deliver us, O Lord."
+],
+[
+"Ab infestatiónibus dæmonum, líbera.",
+"From the assaults of the demons, deliver us, O Lord."
+],
+[
+"Ab omni immundítia mentis et córporis, líbera.",
+"From all uncleanness of mind and body, deliver us, O Lord."
+],
+[
+"Ab ira, et ódio, et omni mala voluntáte, líbera.",
+"From anger, and hatred, and all ill will, deliver us, O Lord."
+],
+[
+"Ab immúndis cogitatiónibus, líbera.",
+"From unclean thoughts, deliver us, O Lord."
+],
+[
+"A cæcitáte cordis, líbera.",
+"From blindness of heart, deliver us, O Lord."
+],
+[
+"A fúlgure et tempestáte, líbera nos Dómine.",
+"From lightning and tempest, deliver us, O Lord."
+],
+[
+"A peste, fame et bello, líbera.",
+"From plague, famine and war, deliver us, O Lord."
+],
+[
+"A flagéllo terræmótus, líbera.",
+"From the scourge of earthquake, deliver us, O Lord."
+],
+[
+"Ab omni malo, líbera.",
+"From all evil, deliver us, O Lord."
+],
+[
+"Per mystérium sanctæ Incarnatiónis tuæ, líbera.",
+"Through the mystery of thy holy Incarnation, deliver us, O Lord."
+],
+[
+"Per Passiónem et Crucem tuam, líbera.",
+"Through thy Passion and Cross, deliver us, O Lord."
+],
+[
+"Per gloriósam Resurrectiónem tuam, líbera.",
+"Through thy glorious Resurrection, deliver us, O Lord."
+],
+[
+"Per admirábilem Ascensiónem tuam, líbera.",
+"Through thy wonderful Ascension, deliver us, O Lord."
+],
+[
+"Per grátiam Sancti Spíritus Parácliti, líbera.",
+"Through the grace of the Holy Ghost the Paraclete, deliver us, O Lord."
+],
+[
+"In die Judícii, líbera.",
+"In the day of Judgment, deliver us, O Lord."
+],
+[
+"Peccatóres, <r>℟.</r> Te rogámus, audi nos.",
+"We sinners, <r>℟.</r> We beseech thee, hear us."
+],
+[
+"Ut pacem nobis dones, te rogámus, audi nos.",
+"That thou give us peace, we beseech thee, hear us."
+],
+[
+"Ut misericórdia et píetas tua nos custódiat, te rogámus, audi nos.",
+"That thy mercy and loving-kindness keep us, we beseech thee, hear us."
+],
+[
+"Ut Ecclésiam tuam sanctam régere et conserváre dignéris, te rogámus.",
+"That thou vouchsafe to rule and preserve thy holy Church, we beseech thee, hear us."
+],
+[
+"Ut Domnum Apostólicum, et omnes gradus Ecclésiæ in sancta religióne conserváre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to preserve the Apostolic Lord, and all the orders of the Church in holy religion, we beseech thee, hear us."
+],
+[
+"Ut Epíscopos et Prælátos nostros et cunctas congregatiónes illis commíssas in tuo sancto servítio conserváre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to preserve our Bishops and Prelates, and all the congregations committed to them, in thy holy service, we beseech thee, hear us."
+],
+[
+"Ut inimícos sanctæ Ecclésiæ humiliáre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to humble the enemies of holy Church, we beseech thee, hear us."
+],
+[
+"Ut Régibus et Princípibus nostris pacem et veram concórdiam atque victóriam donáre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to give our Kings and Princes peace, and true concord, and victory, we beseech thee, hear us."
+],
+[
+"Ut cunctum pópulum christiánum pretióso Sánguine tuo redémptum conserváre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to preserve all the Christian people redeemed by thy precious Blood, we beseech thee, hear us."
+],
+[
+"Ut ómnibus benefactóribus nostris sempitérna bona retríbuas, te rogámus.",
+"That thou render to all our benefactors everlasting good things, we beseech thee, hear us."
+],
+[
+"Ut ánimas nostras et paréntum nostrórum ab ætérna damnatióne erípias, te rogámus, audi nos.",
+"That thou snatch our souls, and those of our parents, from everlasting damnation, we beseech thee, hear us."
+],
+[
+"Ut fructus terræ dare, et conserváre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to give and preserve the fruits of the earth, we beseech thee, hear us."
+],
+[
+"Ut óculos misericórdiæ tuæ super nos redúcere dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to turn the eyes of thy mercy again upon us, we beseech thee, hear us."
+],
+[
+"Ut obséquium servitútis nostræ rationábile fácias, te rogámus, audi nos.",
+"That thou make the obedience of our service reasonable, we beseech thee, hear us."
+],
+[
+"Ut mentes nostras ad cæléstia desidéria érigas, te rogámus, audi nos.",
+"That thou lift up our minds to heavenly desires, we beseech thee, hear us."
+],
+[
+"Ut misérias páuperum et captivórum intuéri et releváre dignéris, te rogámus.",
+"That thou vouchsafe to look upon and relieve the miseries of the poor and the captives, we beseech thee, hear us."
+],
+[
+"Ut loca nostra et omnes habitántes in eis visitáre et consolári dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to visit and comfort our houses and all who dwell in them, we beseech thee, hear us."
+],
+[
+"Ut civitátem istam et omnem pópulum ejus protégere et conserváre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to protect and preserve this city and all its people, we beseech thee, hear us."
+],
+[
+"Ut omnes fidéles navigántes et itinerántes ad portum salútis perdúcere dignéris, te rogámus.",
+"That thou vouchsafe to bring all the faithful who travel by sea and by land to the haven of safety, we beseech thee, hear us."
+],
+[
+"Ut reguláribus disciplínis nos instrúere dignéris, te rogámus, audi nos.",
+"That thou vouchsafe to instruct us in the disciplines of the Rule, we beseech thee, hear us."
+],
+[
+"Ut ómnibus Fidélibus defúnctis réquiem ætérnam dones, te rogámus, audi nos.",
+"That thou grant eternal rest to all the faithful departed, we beseech thee, hear us."
+],
+[
+"Ut nos exaudíre dignéris, te rogámus, audi nos.",
+"That thou vouchsafe graciously to hear us, we beseech thee, hear us."
+],
+[
+"Fili Dei, te rogámus.",
+"Son of God, we beseech thee, hear us."
+],
+[
+"Agnus Dei, qui tollis peccáta mundi. <r>℟.</r> Parce nobis Dómine.",
+"Lamb of God, who takest away the sins of the world. <r>℟.</r> Spare us, O Lord."
+],
+[
+"Agnus Dei, qui tollis peccáta mundi. <r>℟.</r> Exáudi nos Dómine.",
+"Lamb of God, who takest away the sins of the world. <r>℟.</r> Graciously hear us, O Lord."
+],
+[
+"Agnus Dei, qui tollis peccáta mundi. <r>℟.</r> Miserére nobis.",
+"Lamb of God, who takest away the sins of the world. <r>℟.</r> Have mercy on us."
+],
+[
+"Kyrie eléison. Christe eléison. Kyrie eléison.",
+"Lord, have mercy. Christ, have mercy. Lord, have mercy."
+],
+[
+"<n>Pater noster, secreto.</n>",
+"<n>Our Father, silently.</n>"
+],
+[
+"<r>℣.</r> Et ne nos indúcas in tentatiónem.",
+"<r>℣.</r> And lead us not into temptation."
+],
+[
+"<r>℟.</r> Sed líbera nos a malo.",
+"<r>℟.</r> But deliver us from evil."
+]
+],
+"versicles": [
+[
+"<r>℣.</r> Post partum Virgo invioláta permansísti.",
+"<r>℣.</r> After childbirth, O Virgin, thou didst remain inviolate."
+],
+[
+"<r>℟.</r> Dei Génitrix intercéde pro nobis.",
+"<r>℟.</r> Mother of God, intercede for us."
+],
+[
+"<r>℣.</r> Ora pro nobis beáte Pater Domínice.",
+"<r>℣.</r> Pray for us, blessed Father Dominic."
+],
+[
+"<r>℟.</r> Ut digni efficiámur promissiónibus Christi.",
+"<r>℟.</r> That we may be made worthy of the promises of Christ."
+],
+[
+"<r>℣.</r> Sapiéntiam Sanctórum narrent pópuli.",
+"<r>℣.</r> Let the peoples tell the wisdom of the Saints."
+],
+[
+"<r>℟.</r> Et laudem eórum núntiet ecclésia.",
+"<r>℟.</r> And let the Church declare their praise."
+],
+[
+"<r>℣.</r> Memor esto congregatiónis tuæ.",
+"<r>℣.</r> Remember thy congregation."
+],
+[
+"<r>℟.</r> Quam possedísti ab inítio.",
+"<r>℟.</r> Which thou hast possessed from the beginning."
+],
+[
+"<r>℣.</r> Salvos fac servos tuos et ancíllas tuas.",
+"<r>℣.</r> Save thy servants and thy handmaids."
+],
+[
+"<r>℟.</r> Deus meus, sperántes in te.",
+"<r>℟.</r> Who put their trust in thee, O my God."
+],
+[
+"<r>℣.</r> Esto nobis Dómine turris fortitúdinis.",
+"<r>℣.</r> Be unto us, O Lord, a tower of strength."
+],
+[
+"<r>℟.</r> A fácie inimíci.",
+"<r>℟.</r> From the face of the enemy."
+],
+[
+"<r>℣.</r> Fiat pax in virtúte tua.",
+"<r>℣.</r> Let peace be in thy strength."
+],
+[
+"<r>℟.</r> Et abundántia in túrribus tuis.",
+"<r>℟.</r> And abundance in thy towers."
+],
+[
+"<r>℣.</r> Dóminus vobíscum.",
+"<r>℣.</r> The Lord be with you."
+],
+[
+"<r>℟.</r> Et cum spíritu tuo.",
+"<r>℟.</r> And with thy spirit."
+]
+],
+"prayers": [
+[
+"Orémus.",
+"Let us pray."
+],
+[
+"Prótege Dómine fámulos tuos subsídiis pacis, et beátæ Maríæ semper Vírginis patrocíniis confidéntes a cunctis hóstibus redde secúros.",
+"Protect, O Lord, thy servants with the helps of peace: and make them, trusting in the patronage of blessed Mary ever Virgin, safe from all enemies."
+],
+[
+"Concéde, quæsumus omnípotens Deus: ut qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur.",
+"Grant, we beseech thee, almighty God: that we who are weighed down by the burden of our sins may be lifted up by the patronage of blessed Dominic thy Confessor, our Father."
+],
+[
+"Concéde, quæsumus omnípotens Deus: ut ad meliórem vitam Sanctórum Ordinis nostri exémpla nos próvocent; quátenus quorum memóriam ágimus étiam actus imitémur.",
+"Grant, we beseech thee, almighty God: that the examples of the Saints of our Order may move us to a better life; so that we may also imitate the deeds of those whose memory we keep."
+],
+[
+"Ineffábilem misericórdiam tuam Dómine nobis cleménter osténde: ut simul nos et a peccátis ómnibus éxuas, et a pœnis quas pro his merémur erípias.",
+"Mercifully shew us, O Lord, thine unspeakable mercy: that thou mayest at once strip us of all our sins, and deliver us from the punishments which we deserve for them."
+],
+[
+"Præténde Dómine fámulis et famulábus tuis déxteram cæléstis auxílii: ut te toto corde perquírant, et quæ digne póstulant assequántur.",
+"Stretch forth, O Lord, to thy servants and handmaids the right hand of heavenly help: that they may seek thee with their whole heart, and obtain what they worthily ask."
+],
+[
+"Ecclésiæ tuæ, quæsumus Dómine, preces placátus admítte: ut destrúctis adversitátibus et erróribus univérsis, secúra tibi sérviat libertáte.",
+"Graciously receive, we beseech thee, O Lord, the prayers of thy Church: that, all adversities and errors being destroyed, she may serve thee in secure freedom."
+],
+[
+"Deus, a quo sancta desidéria, recta consília, et justa sunt ópera: da servis tuis illam, quam mundus dare non potest, pacem: ut et corda nostra mandátis tuis dédita, et hóstium subláta formídine, témpora sint tua protectióne tranquílla. Per Christum Dóminum nostrum.",
+"O God, from whom are holy desires, right counsels, and just works: give to thy servants that peace which the world cannot give: that our hearts being given to thy commandments, and the fear of enemies being taken away, our times may by thy protection be peaceful. Through Christ our Lord."
+],
+[
+"<r>℟.</r> Amen.",
+"<r>℟.</r> Amen."
+]
+]
+}

@@ -746,13 +746,15 @@ def build_patroc(date, e):
     al = [B.t(i) for i in range(221, 226)]; ants = ants5(al); ap_ = [B.p(i) for i in range(221, 226)]
     bt, bp = B.j([236], r'^Ad Benedictus'); ot, op = P.j([5, 6], r'^Deus, qui sub beatíssimæ')
     T = S.blocks(323, 325)
-    fb = first(T[next(k for k, b in enumerate(T) if b['t'] == 'FERIA TERTIA'):], r'^Ad Benedictus Ant\.')
+    # the feria of the year: 22 December 2026 a Tuesday, 2027 a Wednesday ("Ponent Dómino glóriam", p. 247, pdf 325; rub54 no. 10, 22 Dec 2026)
+    wf = datetime.date.fromisoformat(date).weekday(); T = S.blocks(323, 326)
+    fb = first(T[next(k for k, b in enumerate(T) if b['t'].startswith('FERIA ' + ['SECUNDA', 'TERTIA', 'QUARTA', 'QUINTA', 'SEXTA'][wf])):], r'^Ad Benedictus Ant\.')
     lauds_feast(day, H, (B.t(218, r'^Ante Laudes'), B.p(218), 'machine'), None,
                 [(k, a, p + [rub['pg']], 'machine') for k, a, p in zip(keys, ants, ap_)],
                 (B.t(226).replace('Capitulum ', ''), re.sub(r'\s*R\. Deo grátias\.$', '', B.t(227))), B.p(226, 227), 'machine',
                 [B.t(i) for i in range(229, 235)], B.p(*range(229, 235)), 'machine', B.t(235, r'^V\. Elégit'), B.p(235), 'machine',
                 ant_text(bt), bp, 'machine', ot, op, 'machine',
-                [lambda: mem_adventu_laud(day, 'Laudes', ant_text(fb['t']), [fb['pg']], 'machine', 'the Benedictus antiphon of the feria, Feria III infra Hebd. IV Adventus')])
+                [lambda: mem_adventu_laud(day, 'Laudes', ant_text(fb['t']), [fb['pg']], 'machine', 'the Benedictus antiphon of the feria, Feria %s infra Hebd. IV Adventus' % ['II', 'III', 'IV', 'V', 'VI'][wf])])
     # ---------------- Prime, Hours
     if e['cls'] not in ('TD', 'TD1', 'TD2'): raise SystemExit('%s: the Patronage is not a Totum Duplex in the engine' % date)
     rt, rp = prime_resp_td('Qui natus es de Vírgine María.')

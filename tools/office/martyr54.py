@@ -51,8 +51,8 @@ def reading(d):
     L.append(('%s. Luna %s.' % (e['date_line'], ns['lunaw9'](age)), '%s. The %s day of the moon.' % (ns['mart_date_en9'](t), ns['_ORDEN'][age - 1])))
     for rx, la, eng, pg in MOV:
         if re.search(rx, tt): L.append((la, eng)); w.append('the movable feast, %s' % ('from the Martyrology of 1890, where this copy is erased' if pg == '1890' else 'p. ' + pg))
-    if d.year == 2027 and k == '03-25': P = P[1:]; w.append('the Annunciation is announced on the day before the feast is kept, 4 April (Cæremoniale, n. 1633)')
-    if (d.year, d.month, d.day) == (2027, 4, 4): L += [(T['03-25']['paras'][0], en(T['03-25']['paras'][0])), VENIA]
+    if d.year == 2027 and k == '03-25': P = P[1:]; w.append('the Annunciation is announced on the day before the feast is kept, 5 April (Cæremoniale, n. 1633, p. 481)')
+    if (d.year, d.month, d.day) == (2027, 4, 5): L += [(T['03-25']['paras'][0], en(T['03-25']['paras'][0])), VENIA]          # "tunc prædicta Lectio Martyrologii cum solemnitate pridie hujus diei erit transferenda" (Cæremoniale, n. 1633, p. 481, image 22 Dec 2026): the 1954 Office keeps the feast on Tuesday 6 April (5 April is S. Vincent Ferrer's)
     for i, p in enumerate(P):
         for q in re.split(r'(⟪.*?⟫)', p):
             q = q.strip()
