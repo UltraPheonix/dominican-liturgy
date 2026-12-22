@@ -1,0 +1,78 @@
+record (place in la_restore.json, from 0)	office	dates (Prime)	page	words	verdict	remark
+75	1954	2027-07-21	pdf 107 left, typewritten slip	us universalis Ecclesiae Doctorem declaravit.	right	Last words of the typewritten slip, right. They are of 1959 or later (John XXIII): whether they belong in the 1954 Office is for the lead.
+76	1954	2027-04-27	(English only)	in the diocese of Luçon, Saint Louis Mary Gri	right	Latin on the page: "sancti" and "Pius Duodecimus Sanctorum catalogo adscripsit" by hand (the letters partly worn), the rest printed; the English says exactly this.
+77	1954	2026-11-08	pdf of the day	rum et Confessórum, atque sanctárum Vírginum.	right	Read whole against 1925 p. 288. The rank is under ink ("Festum [ink] II classis."), not given.
+78	1954	2026-11-10	pdf of the day	rum et Confessórum, atque sanctárum Vírginum.	right	Read whole against 1925 p. 290. The rank is under ink ("Festum [ink] III cl." by hand), not given.
+79	1954	2026-11-22	pdf of the day	rum et Confessórum, atque sanctárum Vírginum.	wrong	Latin: the page (1925 p. 302, pdf 168 L) has "tum ipsum óppidum in eo loco paulátim exstrúctum."; the record drops "loco" (the old text had it). English: "gradually built up around it" -> "gradually built up in that place". The same fault stands on 2027-11-22 (tools/office/mart25/mart1925.json, 11-23), from where it was copied. All the rest right.
+80	1954	2026-11-27	pdf of the day	rum et Confessórum, atque sanctárum Vírginum.	wrong	Latin: the page (1925 p. 306, pdf 170 L) has "fastis adjúnxit"; the record has "adiúnxit". The same on 2027-11-27 (mart1925.json, 11-28). All the rest right, English right.
+81	1954	2026-11-28	pdf of the day	rum et Confessórum, atque sanctárum Vírginum.	wrong	The line "Domínica prima Advéntus Dómini nostri Jesu Christi." / "The first Sunday of the Advent of our Lord Jesus Christ." is not in the book: neither on 29 Nov. (pdf 170) nor in its list of the movable feasts (pp. xxi-xxiii, pdf 15 R, 16 L, 16 R); 2027-11-27, eve of Advent Sunday, rightly has none. It must go out. "Vigília sancti Andréæ Apóstoli." is under black ink in 1925 and comes from 1890: the source line of the day must say so (the day of 2026 has no source line, that of 2027 has). All the rest right.
+82	1954	2026-12-16	pdf of the day	rum et Confessórum, atque sanctárum Vírginum.	wrong	The page (1925 p. 323, pdf 178 R) prints the sign of a cross at the end: "recónditæ. ✠"; the record leaves it out, on 2027-12-16 also. It is the book's sign for a day on which the death of a Master of the Order is read after "Deo grátias" (p. 397; 17 Dec.: Fr. Hyacinth Mary Cormier, p. 406). All the rest right.
+83	1954	2027-01-13	pdf 23 L	t, clarus miráculis quiévit in pace. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+84	1954	2027-01-14	pdf 23 R	ter beatórum ágmina translátus fuit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+85	1954	2027-01-14	pdf 23 R	órum glória clarus, in pace quiévit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+86	1954	2027-01-15	pdf 24 L	útus amíctu cilícino, defúnctus est. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+87	1954	2027-01-22	pdf 26 R	lactánea, a Gentílibus lapidáta est. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+88	1954	2027-01-23	pdf 27 L	 ac paulo post obdormívit in Dómino. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+89	1954	2027-01-25	pdf 28 L	timo Kaléndas Mártii consecútus est. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+90	1954	2027-01-27	pdf 28 R	étis, Vírginis et Mártyris, secúndo. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+91	1954	2027-02-05	pdf 33 R	úxerat et mortálem vitam absólverat. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+92	1954	2027-02-13	pdf 36 R	 decollátus est, sub Cláudio Cǽsare. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+93	1954	2027-02-28	pdf 43 L	æclaríssimæ virtútis et sanctitátis. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+94	1954	2027-04-13	pdf 60 R	rátus est, donec spíritum exhaláret. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+95	1954	2027-05-02	pdf 69 R	xamináti, ad últimum decolláti sunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+96	1954	2027-05-09	pdf 73 L	m compléverat prídie Idus Decémbris. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+97	1954	2027-05-11	pdf 74 R	s obtruncatióne martýrium complévit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+98	1954	2027-05-18	pdf 77 R	 tandem de terris ad cælos migrávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+99	1954	2027-05-30	pdf 82 R	acraméntum accépit, emísit spíritum. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+100	1954	2027-06-01	pdf 84 L	asus Papa vérsibus póstea exornávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+101	1954	2027-06-07	pdf 87 L	subtrácti, simul in cælum migrárunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+102	1954	2027-06-08	pdf 87 R	te Cǽlio, honorífice collocáta sunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+103	1954	2027-06-11	pdf 89 L	ceráti, tandem cápite truncáti sunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+104	1954	2027-06-15	pdf 90 R	rsum obtruncatióne cápitis implévit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+105	1954	2027-06-17	pdf 91 R	martýrii ad sidérea regna migrárunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+106	1954	2027-07-01	pdf 97 R	io percússi, martýrio coronáti sunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+107	1954	2027-07-22	pdf 107 R	m, sub Vespasiáno Cǽsare, complévit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+108	1954	2027-07-23	pdf 108 L	æ et sagittárum infixióne complévit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+109	1954	2027-07-27	pdf 109 R	os in cárcere, gládio feríri jussit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+110	1954	2027-07-29	pdf 111 L	cæsi sunt, deínde gládio interfécti. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+111	1954	2027-07-30	pdf 111 R	ianórum hærésibus pénitus liberávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+112	1954	2027-07-31	pdf 112 L	ti Petri ad Víncula cónditæ fuérunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+113	1954	2027-08-02	pdf 113 L	átum est, Honórii Príncipis témpore. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+114	1954	2027-08-05	pdf 114 R	artus, ut scribit sanctus Cypriánus. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+115	1954	2027-08-06	pdf 115 L	s ad Ostia Tiberína translátum fuit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+116	1954	2027-08-07	pdf 115 R	Maríæ in via Lata fuérunt recóndita. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+117	1954	2027-08-10	pdf 117 L	e ibídem gládio animadvérti jubétur. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+118	1954	2027-08-13	pdf 118 L	io Callísti, via Appia, sepeliérunt. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+119	1954	2027-08-17	pdf 120 L	o ministrórum coronándus percútitur. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+120	1954	2027-08-21	pdf 122 L	 cæso cápite, martýrium consummávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+121	1954	2027-08-26	pdf 125 L	cum univérsa família baptizátus est. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+122	1954	2027-08-28	pdf 126 L	ercússa, martýrii palmam adépta est. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+123	1954	2027-08-29	pdf 126 R	sancto Felíci auctus sit ad corónam. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+124	1954	2027-09-03	pdf 130 L	t, incontaminátum spíritum réddidit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+125	1954	2027-09-15	pdf 135 L	, immaculátum spíritum Deo réddidit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+126	1954	2027-09-16	pdf 136 L	cæléstis perpétuo victúrus intrávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+127	1954	2027-10-01	pdf 143 R	 régiæ Theodoríci, intérfici jussit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+128	1954	2027-10-20	pdf 152 R	ima córpora fuérunt Colóniæ cóndita. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+129	1954	2027-10-24	pdf 154 R	n Pane et Perna honorífice tumuláta. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+130	1954	2027-10-30	pdf 156 R	te Angelo, invéntum est incorrúptum. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+131	1954	2026-11-03 2027-11-03	pdf 158 R	 ac sub sacris altáribus condidísse. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+132	1954	2026-11-07 2027-11-07	pdf 160 R	láta sunt, in Ecclésia perseverávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+133	1954	2026-11-08 2027-11-08	pdf 161 L	yssénus præcláro encómio celebrávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+134	1954	2026-11-10 2027-11-10	pdf 162 L	ultis post mortem miráculis cláruit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+135	1954	2026-11-23 2027-11-23	pdf 168 L	re projéctus, martýrium consummávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+136	1954	2026-12-03 2027-12-03	pdf 172 R	ménta, gládio martýrium consummávit. Memoria.	right	rank printed whole at the end of this entry; day heading seen; English right
+137	1954	2027-05-15	pdf 76 L	en Moldávam dejéctus, eméruit. Festum Duplex.	right	rank printed whole at the end of this entry; day heading seen; English right
+138	1954	2027-05-29	pdf 82 L	mo quadringentésimo primo. Festum Semiduplex.	right	rank printed whole at the end of this entry; day heading seen; English right
+139	1954	2027-06-04	pdf 85 R	m Ordine célebre réddidit. Festum Semiduplex.	right	rank printed whole at the end of this entry; day heading seen; English right
+140	1954	2027-06-11	pdf 89 L	ne, miraculísque refúlsit. Festum Semiduplex.	right	rank printed whole at the end of this entry; day heading seen; English right
+141	1954	2027-07-23	pdf 108 L	litátem Venétiis explévit. Festum Semiduplex.	right	rank printed whole at the end of this entry; day heading seen; English right
+142	1954	2027-05-06	pdf 71 R	rónam martýrii consecútus est. Festum Duplex.	right	Struck through, but read letter by letter: "Sancti Stanislái, Epíscopi Cracoviénsis et Mártyris; qui sequénti die corónam martýrii consecútus est. Festum Duplex."
+143	1954	2027-05-07	pdf 72 L	ti Michaélis Archángeli. Festum Totum Duplex.	right	"Festum Totum Duplex." struck through with a pen, legible.
+144	1954	2027-01-17	pdf 24 R; 1890 p. 11	ulta torménta martyrio coronáta est. Memoria.	right	Text as in 1890 pp. 11-12 (IA pdf 26, 27): "martyrio" without accent and "Memoria." printed there; place right (after the Chair of S. Peter, so that "Ibídem" is Rome). NOT YET in /tmp/wt-a. The source line of the day must name S. Prisca also ("the first entry" is not enough).
+147	1954	2027-09-26	(English only)	At Paris, Saint Elzear	right	the page begins a new paragraph here; Latin and English lines stand side by side on every day named (English breaks only)
+148	1954	2027-10-31	(English only)	At Paris, the burial	right	the page begins a new paragraph here; Latin and English lines stand side by side on every day named (English breaks only)
+149	1954	2026-11-23 2027-11-23	(English only)	At Corinth, Saint Alexander	right	the page begins a new paragraph here; Latin and English lines stand side by side on every day named (English breaks only)
+150	1954	2026-12-09 2027-12-09	(English only)	At Rome, on the Ostian Way	right	the page begins a new paragraph here; Latin and English lines stand side by side on every day named (English breaks only)
+151	1954	2026-12-15 2027-12-15	(English only)	Saint Eusebius	right	the page begins a new paragraph here; Latin and English lines stand side by side on every day named (English breaks only)
+152	1954	2027-02-28	(English only)	At Taggia, blessed Christopher of Milan, Conf	right	1925 pdf 43 L; "sua" half lost under a pen stroke, "sua" also in 1890.
+153	1954	2027-08-19	(English only)	At Rome, the burial of Saint Pius the Tenth, 	right	English right. The Latin of the slip has "fidei integritate"; the site has "integritátis": the note must stand (it does in tools/office/martyr54.py NOTE 08-20).

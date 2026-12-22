@@ -1,0 +1,117 @@
+record (R = la_restore.json, A = la_additions.json, E = la_additions_en.json; place in the file, from 0)	dates (Prime)	page	words	verdict	remark
+R0	2027-08-14	p. 175 (IA pdf 188)	Et álibi :	right	
+R1	2027-08-21	p. 175 (IA pdf 188)	Undécimo Kaléndas Septémbris : Luna vicésima. / <n>☞ Sabbato ante Domi	right	day right: 15 Aug. 2027 is itself a Sunday; Breviary 1909 vol. 1 pdf 58 read
+R2	2027-09-07	p. 197 (IA pdf 209)	Et álibi :	right	
+R3	2027-09-11	p. 197 (IA pdf 209)	Prídie Idus Septémbris : Luna undécima. / <n>☞ Sabbato ante Dominicam 	right	
+R4	2027-09-30	p. 215 (IA pdf 227)	Et álibi :	right	
+R5	2027-10-02	p. 215 (IA pdf 227)	Quinto Nonas Octóbris : Luna tértia. / <n>☞ Sabbato ante Dominicam pri	right	
+R6	2026-11-07	p. 243 (IA pdf 253)	Sexto Idus Novémbris : Luna vicésima octáva. / <n>☞ Sabbato ante Domin	right	
+R7	2027-11-13	p. 243 (IA pdf 253)	Décimo octávo Kaléndas Decémbris : Luna quinta décima. / <n>☞ Sabbato 	right	
+R8	2027-01-26	p. 19	<n>* Alias Reatrii.</n> / Et álibi :	right	
+R9	2027-01-28	p. 21	<n>* Ejus natalis est Lugduni quinto Kalendas Januarii.</n> / Et álibi	right	the note begins on p. 20 ("* Ejus") and goes on in the margin of p. 21
+R10	2027-01-30	p. 23	<n>* Obdormivit Octavo Kalendas Januarii.</n> / Et álibi :	right	
+R11	2027-02-02	p. 26	<n>* Suecos</n> / Et álibi :	right	
+R12	2027-02-07	p. 29	<n>* Quintæ</n> / Et álibi :	right	
+R13	2027-02-20	p. 39	<n>* Olim xvi Kal. Martii celebr.</n> / Et álibi :	right	
+R14	2027-02-24	p. 42	<n>* Alias Quarti.</n> / Et álibi :	right	
+R15	2027-03-03	p. 47	<n>* Alias in persecutione Valeriani.</n> / Et álibi :	right	
+R16	2027-03-08	p. 50	<n>* Alias in rigens stagnum missi.</n> / Et álibi :	right	
+R17	2027-03-17	p. 57	<n>* Alias Frigdiani.</n> / Et álibi :	right	
+R18	2027-03-24	p. 61	<n>* Pronuntiatis his verbis, prosternant se Fratres, et facto signo a	right	read to the end ("surgant.")
+R19	2027-03-30	p. 65	<n>* Hujus meminit Amos 7. 10.</n> / <n>* Ozias.</n> / Et álibi :	right	
+R20	2027-04-02	p. 67	<n>* Antea Kalend. Aprilis celebr.</n> / Et álibi :	right	
+R21	2027-04-15	p. 77	<n>* xviii Kalendas Maii antea celebr.</n> / Et álibi :	right	
+R22	2027-04-17	p. 79	<n>* Alias Messappiæ.</n> / Et álibi :	right	
+R23	2027-05-04	p. 93	<n>* Alias Leocátæ</n> / Et álibi :	right	
+R24	2027-05-10	p. 97-98	<n>* Natalis est Octavo Idus Maii.</n> / <n>* Alias restituit</n> / Et	right	
+R25	2027-05-18	p. 104	<n>* Filiæ S. Pudentis</n> / Et álibi :	right	
+R26	2027-05-21	p. 106	<n>* Ejus festum tertio Idus Maii antea celebr.</n> / Et álibi :	right	
+R27	2027-05-28	p. 112	<n>* In vita S. Ambrosii.</n> / Et álibi :	right	
+R28	2027-06-12	p. 124	<n>* Alias Tryphillii.</n> / Et álibi :	right	
+R29	2027-07-06	p. 141	<n>* Cujus fuit nonus Magister Generalis.</n> / Et álibi :	right	
+R30	2027-07-12	p. 146	<n>* Alias et infantuli.</n> / Et álibi :	right	
+R31	2027-07-15	p. 149	<n>* VII Idus Augusti</n> / Et álibi :	right	the margin has no star before "VII Idus Augusti"; the star is in the text
+R32	2027-07-16	p. 149	<n>* Alias Beturii.</n> / <n>* Alias Lætantii.</n> / <n>* Alias Bessiæ	right	
+R33	2027-07-23	p. 155	<n>* Ejus natalis fuit pridie idus Julii.</n> / Et álibi :	right	
+R34	2027-08-13	p. 174	<n>* Cujus natalis est nonis Augusti.</n> / Et álibi :	right	
+R35	2027-08-17	p. 177	<n>* Hujus dies natalis fuit decimoseptimo Kalendas Septembris.</n> / 	right	
+R36	2027-08-19	p. 179	<n>* Dies translationis.</n> / Et álibi :	right	
+R37	2027-09-06	p. 195	<n>* Cujus natalis fuit prid. nonas Septembris.</n> / Et álibi :	right	
+R38	2027-09-30	p. 214	<n>* Dies natalis est XII. Kalend. Octobr.</n> / Et álibi :	right	
+R39	2027-10-14	p. 226; p. 5 (IA pdf 444)	<n>* Natalis est Idibus Octobr. sed celebratur XVI. Kal. Novembris.</n	right	
+R40	2027-10-19	p. 229	<n>* Fuit Nonis Octobr.</n> / <n>* Horum natalis fuit Nonis Octobris.<	right	
+R41	2027-10-21	p. 231	<n>* Alias Antonino.</n> / Et álibi :	right	
+R42	2026-11-12 2027-11-12	p. 248	<n>* Natalis dies fuit heri.</n> / Et álibi :	right	
+R43	2026-11-26 2027-11-26	p. 260	<n>* Alias Rhegium in Gallia Narbonensi.</n> / Et álibi :	right	
+R44	2026-12-02 2027-12-02	p. 264	<n>* Natalis fuit IV. Nonas Decembris</n> / Et álibi :	right	
+R45	2026-12-14 2027-12-14	p. 273	<n>* Natalis dies est Kalendis Augusti.</n> / Et álibi :	right	
+R46	2026-12-28 2027-12-28	p. 284	<n>* Epist. ad Episcopos Galliæ ex 5. codice Archivii Arelatensis Romæ	right	"5." damaged in the clean copy, plain in Joseph's (pdf 119)
+R47	2027-07-12	p. 146 (IA pdf 159)	erant Lectóres * infántuli	right	star after "Lectóres", as on the page
+R48	2027-09-02	p. 192 (IA pdf 205)	Festum Duplex. Romæ	right	clean copy p. 192: no star
+R49	2027-02-16	p. 1 (IA pdf 440)	<n>Evang. Ecce nos relíquimus. pag. 333.</n> / Et álibi :	right	
+R50	2027-05-16	p. 6 (IA pdf 445)	<n>Evangelium. Secundum Lucam. In illo témpore : Dixit Jesus discípuli	right	
+R51	2027-05-22	p. 2 (IA pdf 441)	<n>Evang. Designávit Dóminus., pag. 333.</n> / Et álibi :	right	
+R52	2027-05-26	p. 2 (IA pdf 441)	<n>Temp. Paschali Evang. Ego sum vitis, vos pálmites., pag. 332. Post 	right	
+R53	2027-06-08	p. 3 (IA pdf 442)	<n>Evang. Símile erit regnum cælórum decem virgínibus., pag. 334.</n> 	right	
+R54	2027-06-21	p. 3 (IA pdf 442)	Décimo Kaléndas Júlii : Luna décima octáva. / <n>Omisso elogio Decem m	right	
+R55	2027-06-21	p. 3 (IA pdf 442)	<n>Evang. Homo péregre., pag. 333.</n> / Et álibi :	right	
+R56	2027-06-22	p. 3 (IA pdf 442)	Nono Kaléndas Júlii : Luna décima nona. / <n>Primo loco dicatur :</n>	right	
+R57	2027-06-22	p. 3 (IA pdf 442)	<n>Evang. Cum audiéritis prælia., pag. 331.</n> / Et álibi :	right	
+R58	2027-07-04	p. 3 (IA pdf 442)	Tértio Nonas Júlii : Luna prima. / <n>Primo loco dicatur :</n>	right	
+R59	2027-07-04	p. 4 (IA pdf 443)	<n>Evang. Secúndum Marcum. In illo témpore : dixit Jesus discípulis su	right	
+R60	2027-07-10	p. 145 (local pdf 45 right)	Quinto Idus Júlii : Luna séptima. / <n>Elogium Martyrologio Ord. Præd.	right	
+R61	2027-07-10	p. 145 (local pdf 45 right); p. 4 (IA pdf 443)	<n>(Ex Decreto S. Rit. Congr. d. d. 24 Novembris 1900).</n> / <n>Evang	right	
+R62	2027-10-04	p. 219 (local pdf 83 right); p. 4 (IA pdf 443)	Tértio Nonas Octóbris : Luna quinta. / <n>Elogium Martyrologio Ord. Pr	right	
+R63	2027-10-04	p. 219 (local pdf 83 right); p. 5 (IA pdf 444)	<n>(Ex Decret. S. Rit. Cong. die 24 Julii 1899).</n> / <n>Evang. Sint 	right	
+R64	2026-11-05	p. 242 (local pdf 97 left)	Octávo Idus Novémbris : Luna vicésima sexta. / <n>Elogium Martyrologio	right	
+R65	2027-11-05	p. 242 (local pdf 97 left)	Octávo Idus Novémbris : Luna séptima. / <n>Elogium Martyrologio Ordini	right	
+R66	2026-11-05 2027-11-05	p. 242 (local pdf 97 left)	<n>Evangelium Videns Jesus turbas. de Communi plurimorum Martyrum.</n>	right	
+R67	2026-11-14 2027-11-14	p. 5 (IA pdf 444)	<n>Post elogium beati Alberti Magni Confessoris, dicatur : Festum totu	right	
+R68	2026-12-01	p. 265 (local pdf 108 right)	Quarto Nonas Decémbris : Luna vicésima secúnda. / <n>Elogium Martyrolo	right	
+R69	2027-12-01	p. 265 (local pdf 108 right)	Quarto Nonas Decémbris : Luna quarta. / <n>Elogium Martyrologio insere	right	
+R70	2026-12-01 2027-12-01	p. 7 (IA pdf 446)	<n>Evangelium Sint lumbi., de Communi unius Confessoris.</n> / <n>In t	right	as on the clean p. 7; Joseph's slip has "Sint lumbi vestri."
+R71	2027-07-11	p. 145 (IA pdf 158)	Paterniáni Epíscopi. ✠ Anniversarium etc.	right	"Paterniáni Epíscopi. ✠ / Anniversarium etc."
+R72	2027-02-22	p. 40 (IA pdf 55)	Séptimo Kaléndas Mártii : Luna décima séptima. / <n>In anno Bissextili	right	in the book directly before "Favéntiæ" (23 February): place right
+R73	2027-02-23	p. 41 (IA pdf 56)	Sexto Kaléndas Mártii : Luna décima octáva. / <n>In anno Bissextili bi	right	Page cut at the left edge: "[id]est", "[fu]erit", "[C]ommemorátio" supplied; the room fits; not seen on a second copy (Joseph's begins at p. 64). In the book the rubric stands after the entry of 23 February, before the heading of 24 February.
+R74	2026-12-31 2027-12-31	p. 2 (IA pdf 17)	<r>℟.</r> Deo grátias. / <n>Sic semper terminatur Lectio Martyrologii<	right	
+R145	2026-11-02	(English only)	The third day before the Nones of November: the twenty-third day of th	right	
+R146	2027-07-23	(English only)	Commemoration. At Rome	right	"Memoria." = "Commemoration."
+R154	2026-11-05 2027-11-05	(English only)	In the Kingdom of Tonkin, the blessed Martyrs Jerome Hermosilla and Va	right	
+R155	2027-04-03	(English only)	At Milan, the burial of Saint Ambrose, Bishop and confessor, by whose 	wrong	English: "in the time of the Arian treachery" -> "in the time of the Arian perfidy" (perfídiæ; common rule of 22 Dec.: perfídia = perfidy). The rest right and complete.
+R156	2027-08-10	(English only)	The Octave of our holy Father Dominic. Solemn. At Rome, between the Tw	right	
+R157	2027-04-14	(English only)	At Seville in Spain, Saint Hermenegild, son of Leovigild, the Arian Ki	right	
+R158	2027-07-11	(English only)	In the monastery of Passignano near Florence, Saint John Gualbert, Abb	wrong	The page prints "Vallis umbrósæ. Festum Duplex." in both copies (p. 145, IA pdf 158; Joseph's copy pdf 45, no pen on it). The Latin of the site has lost "Festum" ("umbrósæ. Duplex."), and the new English follows it: "Double." -> "A double feast.". The rest right and complete.
+R159	2027-03-22 2027-06-01	(English only)	⟦c⟧Concerning the sick, let the Prelate beware of being negligent. For	right	
+R160	2026-12-05	(English only)	⟦c⟧But that no precept is contained in the Rule (except what of its ow	right	English right and complete. Remark: "excommunicatio latæ sententiæ" is here "by sentence already passed", three paragraphs before "incurred by the sentence itself": one English for the same words would be better.
+R161	2026-12-19	(English only)	⟦c⟧Moreover let all Prelates abstain from a multitude of precepts and 	right	
+R162	2027-05-23	vol. 2 p. 170 (pdf 252)	cæli firmáti sunt	right	page and Errata seen
+R163	2027-07-08	vol. 1 p. 1047 (pdf 1133)	in áera extólli videbátur	right	page and Errata seen
+R164	2027-12-25	vol. 1 p. 201 (pdf 287)	Ex Patre Patris Unice	right	page and Errata seen
+R165	2027-11-07	vol. 2 pdf 447; vol. 1 pdf 408	Dómine, nonne bonum	right	both places seen
+A0	2027-05-16	p. 6 (IA pdf 445)	Aquis Séxtiis in Província, beáti Andréæ Abellónii Confessóris Ordinis	right	Text right. Place not certain: the supplement goes on with "Pisis in Túscia sancti Torpétis", the Octave of S. Antoninus is not named there.
+A1	2027-05-22	p. 1-2 (IA pdf 440-441)	In pago sancti Lauréntii ad Séparam, diœcésis Lucionénsis : beáti Ludo	right	
+A2	2027-05-26	p. 2 (IA pdf 441)	Fo-cheu in urbe impérii Sinárum : Beatórum quinque Mártyrum Ordinis Pr	right	
+A3	2027-06-08	p. 2-3 (IA pdf 441-442)	Bononiæ in Æmília : Beátæ Diánæ de Andalò, Vírginis Ordinis Prædicatór	right	letters lost at the cut edge of p. 3 rightly supplied
+A4	2027-06-21	p. 3 (IA pdf 442)	Romæ : beáti Innocéntii Papæ Quinti, ántea Fratris Petri de Tarantásia	right	
+A5	2027-06-22	p. 3 (IA pdf 442)	In monte Ararath : pássio sanctórum mártyrum decem míllium crucifixóru	right	
+A6	2027-10-14	p. 5 (IA pdf 444)	observántiæ matris et magístræ. Festum totum Duplex. Romæ	right	
+A7	2026-11-14 2027-11-14	p. 5 (IA pdf 444)	cláruit miráculis. Festum totum Duplex. Eódem	right	
+A8	2026-12-01 2027-12-01	p. 7, "Die secunda Decembris" (IA pdf 446)	Apud Montem Pessulánum in Gállia Narbonénsi, natális beáti Joánnis Ver	right	
+A9	2026-12-01 2027-12-01	p. 7 (IA pdf 446)	donec rédderet spíritum. Memoria. In Africa	right	
+E0	2027-07-04	English of la_additions / la_fixes	At Cremona in Insubria, Saint Anthony Mary Zaccaria, Confessor, Founde	right	
+E1	2027-07-10	English of la_additions / la_fixes	In eastern Tonkin, the blessed Martyrs Ignatius Delgado and Dominic He	right	"our holy Father Dominic": the Latin has "sancti Patris Domínici" without "nostri" -> "the Third Order of the holy Father Dominic" (small)
+E2	2027-10-04	English of la_additions / la_fixes	At Nuremberg in Germany, blessed Raymund of Capua. Who was confessor t	right	
+E3	2027-05-16	English of la_additions / la_fixes	At Aix in Provence, blessed Andrew Abellon, Confessor, of the Order of	right	
+E4	2027-05-22	English of la_additions / la_fixes	In the village of Saint-Laurent-sur-Sèvre, in the diocese of Luçon, bl	right	
+E5	2027-05-26	English of la_additions / la_fixes	At Fuzhou, a city of the empire of the Chinese, five blessed Martyrs o	right	
+E6	2027-06-08	English of la_additions / la_fixes	At Bologna in Emilia, blessed Diana d'Andalò, Virgin, of the Order of 	right	
+E7	2027-06-22	English of la_additions / la_fixes	On Mount Ararat, the passion of ten thousand holy martyrs, who were cr	right	
+E8	2026-12-01	English of la_additions / la_fixes	At Montpellier in Gallia Narbonensis, the birthday of blessed John of 	right	"sacras disciplínas" is plural: "the sacred disciplines" would be closer (small)
+E9	2027-12-01	English of la_additions / la_fixes	At Montpellier in Gallia Narbonensis, the birthday of blessed John of 	right	as E8
+E10	2027-06-21	English of la_additions / la_fixes	At Rome, blessed Innocent the Fifth, Pope, formerly Brother Peter of T	right	
+E11	2027-10-14	English of la_additions / la_fixes	of the stricter observance. A wholly double feast. At Rome	right	
+E12	2026-11-14	English of la_additions / la_fixes	for various miracles. A wholly double feast. On the	right	
+E13	2027-11-14	English of la_additions / la_fixes	for various miracles. A wholly double feast. On the	right	
+E14	2026-12-01	English of la_additions / la_fixes	gave back her spirit. Commemoration. In Africa	right	
+E15	2027-12-01	English of la_additions / la_fixes	gave back her spirit. Commemoration. In Africa	right	
+E16	2027-10-04	English of la_additions / la_fixes	the pirate Manucha. Commemoration.	right	

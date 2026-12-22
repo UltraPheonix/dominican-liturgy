@@ -273,3 +273,48 @@ gaps09's 40 pieces for these months: my build had made its own; compared line by
 - 4 June (Sacred Heart): still marked "ex lectióne machinæ": not read by me.
 - 6 of 1185 kinds of test are not met, each looked at: the test, not the day, is wrong (Compline of the Annunciation has its own antiphons; one Allelúia on 15 May, v1 p. 558; and so on).
 - Ordos: only our transcriptions, the laptop is not reachable.
+
+---
+# Delivery 2, portion 1b (22 Dec, evening): 28 March to 30 June 2027 with rev09b's corrections. Folder /tmp/qc/out/r09a/D2p1b (replaces D2p1)
+
+All 119 rows of /tmp/qc/out/rev09b/fixes.tsv are in; row by row in D2p1b/changes.tsv (where it is done, page, remark). Each was looked at on the page first.
+
+## Where I did otherwise than proposed
+- Row 65 (27 May in the Martyrology): no gap. The page stands twice in our scan, once with the slip lifted (pdf 25); the covered words are read there. (revlat found the same; the texts are now identical.)
+- Rows 105-119: the notes of the margin are taken out of the text, not thrown away; they stand under the entry (apply_restore.py puts them).
+- Row 87 (14 May, after Compline): not only the direction but the whole text: Psalm 69, Kyrie, Pater noster, the seven versicles, the seven prayers (vol. 1 p. 159, pdf 245).
+- 30 June, Lauds ("doubtful"): "Qui vivis et regnas per omnia saecula saeculorum" IS the short ending of the prayer that begins its ending with "Qui vivis" (vol. 1 p. lxv, pdf 71); left.
+
+## Built besides, because the book has it and it stood on no day (Joseph, 22 Dec: nothing is left out)
+- The Litany of Our Lady every Saturday after the Salve Regina, with the Prose Inviolata (in Paschal time also Regina caeli), versicle and prayer: vol. 1 pp. 154-156, pdf 240-242 (tools/b09/lit09.py). 13 Saturdays here.
+- The Obits of the Masters of the Order at Prime: announcement before the Commemoratio Fratrum, Psalm 129, versicle, prayer (one, several, bishop): vol. 1 pp. xxxiv-xxxvj and 27, pdf 38-40, 113 (tools/b09/obitus09.py, all 62 days of the year). 12 days here.
+- Ready in the generator for the days to come: the Litany of the Saints with Psalm 69, Preces and Orations written out before every feria (pp. 156-159), "Ad Disciplinas" written out (p. 160, § XXXVIII n. 4).
+- Three directions that I had cut or put in my own words are the book's again: the direction of 2 November ("Sed dicto Pater noster ..."), the page numbers of Ash Wednesday, "Et tunc loco ejus, nonum Responsorium repetatur" (§ XIV n. 2), "Si recitatus fuerit Obitus ..." (p. 27).
+- Martyrology, found beside revlat's work: 25 May "incorruptum. Memoria." (p. 109, pdf 24), 24 June "aliique incendio" (p. 132, pdf 38).
+
+## Merged into the generator
+The changes of /tmp/wt-a (22 Dec, 18:17 and after): psalter words, small s in "Spiritui sancto", no asterisks in the Gloria of the Invitatory, revlat's Latin in fix/*.json and the Martyrology, acc09.py as a step of after.sh. The Martyrology is no longer touched by the accent list (its page prints fidei, filii, affixus without the accent).
+
+## Checks
+- Two builds (another hash seed, shuffled file lists): identical. 116 tests from fixes.tsv on the days (tb.py): 116 met, 0 not.
+- 7 changes of order or place in the Memoriae against D2p1: only 11, 12, 15 May and 5 May, as rev09b asks (§ XXXIII n. 1-2; Ordo 1913, 5 and 6 May).
+- No line newly without English. apply_la.py and apply_restore.py were tried on a copy of /tmp/wt-a with these 95 days: 130 of 171 corrections of revlat stood there already, the others were put by the scripts and are IN the delivered days; 4 cannot stand there (17 June Matins, 12 April and 1 June Prime have another lesson of the day now).
+- **apply_restore.py is not idempotent**: where the old words remain inside the new ones (all pasted slips and margin notes) a second run puts them a second time. tools/lead/apply_restore.py in the folder has one line more and changes nothing on a second run (tried). Use it, also over the other days.
+- tools/check/qc_office.py 1909 on the copy: no new kind of fault from me but "a psalm without its antiphon" (Psalm 129 at the Obits: right, vol. 1 p. 27).
+- In the browser (office_page.py, phone and wide): 28 March, 24 April, 11, 14, 26 May, 4, 5, 20, 25 June: 0 problems.
+
+## Not done
+- The English of 285 lines of these days is still "in preparation" in my tree (most are in /tmp/wt-a now). The English of lit09.py and obitus09.py is my own (AI), as is that of the strophes in fixes.tsv.
+- la_additions.json, 27 May: the slip prints "assequúti" (p. 111, pdf 25), the file has "assecúti". Left to its maker.
+- The same Litany, Obits and rubrics are missing on the live days of November to March: a script follows.
+
+---
+# Delivery 2, portion 2 (22 Dec, 23:10): July, August, September 2027. Folder /tmp/qc/out/r09a/D2p2 (92 days, all texts inside each day)
+
+Built with the generator of D2p1b (rev09b's corrections, /tmp/wt-a's changes, Litany of Our Lady, Obits of the Masters: 21 days here). table.tsv: every kind of change against origin/main d8be0e71, with page and dates.
+
+- What rev09b's findings change here: 1 July Vespers (S. John before the Latin Gate, octave day of S. John Baptist, Octave of the Apostles: Ordo 1916, 1 July) and 16 August Vespers (B. Aemilia, octave day of S. Lawrence, Octave of the Assumption: Ordo 1916, 16 August); the rest of the Memoriae stood right.
+- 885 tests from rub09, part09a, c, d: 882 met; the 3 others are 8 July (the feast has moved) and the two notes "Officium Defunctorum, in praeparatione" of 12 July and 6 September, which is the lead's own section.
+- Two builds identical. The two scripts of the lead run over the days: everything stands. 1 line newly without English (30 September, Martyrology, S. Eustace: three notes of the book stood inside the old text).
+- In the browser: 21 days earlier (1, 4, 5, 8, 10, 12, 17 July; 10, 11, 21, 22, 29 August; 4, 6, 9, 11-15 September; 4 February), 0 problems.
+- Not checked: the English of the days beyond lines of my own; the pages of the days that no finding names.

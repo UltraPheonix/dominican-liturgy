@@ -1,0 +1,370 @@
+[
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The prayers",
+  "old": "L('R', 'In receptione ad habitum.', 'At the reception to the habit.', F(78), sh='[[act=both|For the clothing:]]', **HAB),",
+  "new": "L('R', 'In receptione ad habitum.', 'At the reception to the habit.', F(78), sh='[[act=both|For the clothing:]]', **HAB), ore(F(78), **HAB),",
+  "why": "The book prints a second “Orémus.” here; it was left out.",
+  "page": "Form. p. 78"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The clothing",
+  "old": "L('R', 'Dicta Oratione *Præténde.*, Sacerdos cingit novitium, vel scapulare ei imponit.', 'When the prayer *Stretch forth* has been said, the priest girds the novice, or puts the scapular on him.', F(81), sh='', **HAB),",
+  "new": "L('R', 'In receptione ad habitum. Dicta Oratione *Præténde.*, Sacerdos cingit novitium, vel scapulare ei imponit.', 'At the reception to the habit. When the prayer *Stretch forth* has been said, the priest girds the novice, or puts the scapular on him.', F(81), sh=f4('The priest girds the novice, or puts the scapular on him.', 'The priest girds the novice, or puts the scapular on her.', 'The priest girds each novice, or puts the scapular on each.', 'The priest girds each novice, or puts the scapular on each.'), **HAB),",
+  "why": "The book’s heading was left out; and the short rubrics did not say that it is one or the other (girdle or scapular).",
+  "page": "Form. p. 81"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The clothing",
+  "old": "F(81), sh=n('The priest girds the novice, saying:', 'The priest girds each novice, saying:'), If='act=hab,both&give=cinct')",
+  "new": "F(81), sh=f4('While he girds him he says:', 'While he girds her he says:', 'While he girds each he says:', 'While he girds each he says:'), If='act=hab,both&give=cinct')",
+  "why": "Follows from the fix above (not said twice).",
+  "page": "Form. p. 81"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The clothing",
+  "old": "sh=n('The priest puts the scapular on the novice, saying:', 'The priest puts the scapular on each novice, saying:')",
+  "new": "sh=f4('While he puts the scapular on him he says:', 'While he puts the scapular on her he says:', 'While he puts the scapular on each he says:', 'While he puts the scapular on each he says:')",
+  "why": "Follows from the fix above.",
+  "page": "Form. p. 81"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The clothing, Accipe sancti Ordinis",
+  "old": "towards us; under her wings and her shoulder thou shalt have a shade from the heat, and against all dangers of body and of soul alike, in life and in death, a bulwark and a defence.'",
+  "new": "towards us, under whose wings and shoulder thou shalt have a shade from the heat, and against all dangers of body and of soul alike, in life and in death, a bulwark and a defence.'",
+  "why": "“sub cujus pennis”: the Latin does not decide for “her”; line for line “under whose”.",
+  "page": "Form. p. 81"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The profession",
+  "old": "L('R', 'Dicta Oratione *Præténde.*, Novitius, coram Sacerdote",
+  "new": "L('R', 'In receptione ad professionem. Dicta Oratione *Præténde.*, Novitius, coram Sacerdote",
+  "why": "The book’s heading was left out.",
+  "page": "Form. p. 81"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The profession",
+  "old": "'When the prayer *Stretch forth* has been said, let the novice, kneeling before the priest,",
+  "new": "'At the reception to profession. When the prayer *Stretch forth* has been said, let the novice, kneeling before the priest,",
+  "why": "The same heading in the English.",
+  "page": "Form. p. 81"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, private profession",
+  "old": "[[pub=no|These are the words for a private profession: the Master and the ' + g('Prior', 'Prioress') + ' are not named. If the one who receives is a delegate, *in the place of N.* is added.]]'",
+  "new": "[[pub=no|These are the words for a private profession: the Master and the ' + g('Prior', 'Prioress') + ' are not named. If the one who receives is a delegate, *in the place of N.* is added. (The book prints whole only the words before the Master and the ' + g('Prior', 'Prioress') + ', and gives these changes in a rubric; the words above are put together from it.)]]'",
+  "why": "The words were put together by the maker (his “For decision” 3) and the page did not say so.",
+  "page": "Form. p. 82"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "Te Deum, verse 1",
+  "old": "def tedeum(**o): return [L('T', a, b, F(p), fold='Te Deum', ve=1, **o) for a, b, p in zip(TD, TE_EN, TDP)]",
+  "new": "def tedeum(**o): return [L('T', a, b, F(p), fold='Te Deum', ve=1, **(o if i else dict(o, fix='The Formularium prints “confitemur” here without its accent.'))) for i, (a, b, p) in enumerate(zip(TD, TE_EN, TDP))]",
+  "why": "The page has “confitemur”; the accent was supplied without a word.",
+  "page": "Form. p. 82"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The blessing",
+  "old": "F(87), sh='The priest sprinkles ' + FM + ' with holy water, saying:', **HAB),\n      L('R', 'Postea Sacerdos noviter",
+  "new": "F(87), sh='[[act=hab|The priest sprinkles ' + FM + ' with holy water, saying:]][[act=both|The priest sprinkles the newly clothed with holy water, saying:]]', **HAB),\n      L('P', P['bdo'][0], P['bdo'][1], F(87), **HAB), am(F(87), **HAB),\n      L('R', 'Postea Sacerdos noviter",
+  "why": "When some are clothed and others professed, the rubric of p. 88 (the newly professed are sprinkled too) was left out. Now both stand, each with its words.",
+  "page": "Form. pp. 87-89"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1913, The blessing",
+  "old": "F(88), sh='The priest sprinkles ' + FM + ' with holy water, saying:', If='act=prof'),\n      L('P', P['bdo'][0], P['bdo'][1], F(87), **HAB), L('P', P['bdo'][0], P['bdo'][1], F(89), If='act=prof'), am(F(87), **HAB), am(F(89), If='act=prof'),",
+  "new": "F(88), sh='[[act=prof|The priest sprinkles ' + FM + ' with holy water, saying:]][[act=both|He sprinkles the newly professed with holy water also, saying:]]', **PROF),\n      L('P', P['bdo'][0], P['bdo'][1], F(89), **PROF), am(F(89), **PROF),",
+  "why": "The same.",
+  "page": "Form. pp. 88-89"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, note on the prayers",
+  "old": "JAN = 'The Cæremoniale prints only the first words, and sends for the rest to the Manual of the Third Order by Master Jandel, of which we have no copy. The rest stands here as the Formularium of 1913 has it.'",
+  "new": "JAN = 'The Cæremoniale prints only the first words. It takes this rite from the Manual of the Third Order by Master Jandel, of which we have no copy. The rest stands here as the Formularium of 1913 has it.'\nCUT = '(The Cæremoniale prints most of the texts by their first words only. The rest is supplied here from the Formularium of 1913.)'",
+  "why": "The book does not “send for the rest” to the Manual: its note 1 says that the rite is taken from it. CUT is the line which says plainly, on the page as it first opens, what is supplied.",
+  "page": "Cær. p. 541, note 1"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, The petition",
+  "old": "    pet = [\n      L('R', 'Quando in privato,",
+  "new": "    pet = [short(CUT, C(541)),\n      L('R', 'Quando in privato,",
+  "why": "What is supplied from another book was said only in “About this text”.",
+  "page": "Cær. pp. 541-543"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, The petition",
+  "old": "after='n. 1812; from the Manual of Master Alexander Vincent Jandel',",
+  "new": "after='n. 1812; note 1: Ex Manuali auctore R.mo Fr. Alex. V. Jandel Magistro Ordinis.', afteren='n. 1812; note 1: From the Manual by the most Reverend Brother Alexander Vincent Jandel, Master of the Order.',",
+  "why": "The book’s own footnote was given only in English, and that in the Latin column.",
+  "page": "Cær. p. 541, note 1"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, The petition",
+  "old": "after='n. 1816, at the end',",
+  "new": "after='n. 1816, in fine', afteren='n. 1816, at the end',",
+  "why": "English words stood in the Latin column.",
+  "page": "Cær. p. 544"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, The profession",
+  "old": "fix='The book prints “vice R.mi Matris N...” (“Mother”). “Reverendissimi” is said of a man, and the same book has “vice Reverendissimi Patris Fratris N. Magistri Ordinis” in the profession of a friar (p. 535): so “Patris” stands here.'",
+  "new": "fix='The book prints “vice R.mi Matris N...” (“of the most Reverend Mother N.”). “Patris” is our correction: “R.mi” is said of a man, and the same book has “vice Reverendissimi Patris Fratris N. Magistri Ordinis” in the profession of a friar (p. 535).'",
+  "why": "Said plainly as a correction of ours, not of the book.",
+  "page": "Cær. p. 543"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, The blessing",
+  "old": "C(543), sh='The priest sprinkles ' + FM + ' with holy water in the form of a cross, saying:'),",
+  "new": "C(543), sh='The priest sprinkles [[act=hab,prof|' + FM + ']][[act=both|each of those received]] with holy water in the form of a cross, saying:'),",
+  "why": "When some are clothed and others professed, “him” does not say who.",
+  "page": "Cær. p. 543"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, The blessing",
+  "old": "sh='[[act=hab,both|He gives ' + n('the novice', 'each novice') + ' a new name, and, if he wishes, adds]][[act=prof|If he wishes, he adds]] some words of exhortation. Then he turns to the altar and says:')",
+  "new": "sh='He gives ' + n('the novice', 'each novice') + ' a new name, and, if he wishes, adds some words of exhortation. Then he turns to the altar and says:')",
+  "why": "The book does not limit the new name to the clothing (it calls the one who makes profession “Novitius” too, n. 1815); the short rubric left it out at a profession.",
+  "page": "Cær. p. 543"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "third 1869, What the book shortens",
+  "old": "its accents left out as on the pages of 1869. The words of Master Jandel’s Manual, of which we have no copy, may have differed.']",
+  "new": "its accents left out as on the pages of 1869. With the rubrics in full, what is supplied stands in square brackets. The words of Master Jandel’s Manual, of which we have no copy, may have differed.']",
+  "why": "Goes with the change in js/rites.js.",
+  "page": "Cær. pp. 541-543"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child, Concéde (prayer of St Dominic)",
+  "old": "patrocínio sublevémur. Per Christum Dóminum nostrum. Amen.',",
+  "new": "patrocínio sublevémur. [+Per Christum Dóminum nostrum. Amen.]',",
+  "why": "On p. 147 of the Breviary the prayer ends with “sublevémur.”; the ending stands after a third prayer. It is supplied, and must be marked so.",
+  "page": "Brev. 1909 p. 147"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child, note on the two prayers",
+  "old": "PROT = ('The Formularium names these two prayers by their first words, and that of Saint Dominic without any words. They stand here as the Breviary of 1909 says them one after the other (p. 147); there the first is for several (“fámulos tuos ... confidéntes ... secúros”), and it is put here for one, as the Formularium directs (“fámulum tuum, vel fámulam tuam”).')",
+  "new": "PROT = ('The Formularium names the prayer of our Lady by its first words (“Prótege Dómine fámulum tuum (vel fámulam tuam)”), and gives no words for that of Saint Dominic. Both stand here from the Breviary of 1909, which has them one after the other (p. 147); there the first is for several (“fámulos tuos ... confidéntes ... secúros”), and it is put here for one. The ending “Per Christum” stands there only after a third prayer.')",
+  "why": "The note contradicted itself, and did not say that the ending is supplied.",
+  "page": "Form. p. 96; Brev. 1909 p. 147"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child 1913, the two prayers",
+  "old": "F(96),\n        sh='He may then say the prayer of our Lady and that of our Father Saint Dominic:', **ON),",
+  "new": "F(96),\n        sh='He may then say the prayer of our Lady and that of our Father Saint Dominic. (The book gives the first words of the one, and no words of the other; they stand here from the Breviary of 1909.)', **ON),",
+  "why": "Two texts from another book, said only in “About this text” (the maker’s “For decision” 2).",
+  "page": "Form. p. 96"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child 1869, the two prayers",
+  "old": "C(544), sh='He may then say the prayer of our Lady and that of our Father Saint Dominic:', **ON),",
+  "new": "C(544), sh='He may then say the prayer of our Lady and that of our Father Saint Dominic. (The book gives no words for them; these are from the Breviary of 1909.)', **ON),",
+  "why": "The same.",
+  "page": "Cær. p. 544"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child 1869, beginning of the clothing",
+  "old": "    on = [L('R', 'Sacerdos cum Stola, accedens ad Altare, astante",
+  "new": "    on = [short(CUT, C(544), **ON), L('R', 'Sacerdos cum Stola, accedens ad Altare, astante",
+  "why": "What is supplied from another book was said only in “About this text”.",
+  "page": "Cær. p. 544"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child 1869, beginning of the laying aside",
+  "old": "    off = [\n      L('R', 'Ordo ad exuendum puerum (vel puellam), cum per annum vel plus",
+  "new": "    off = [short(CUT, C(544), **OFF),\n      L('R', 'Ordo ad exuendum puerum (vel puellam), cum per annum vel plus",
+  "why": "The same.",
+  "page": "Cær. p. 544"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child 1869, last rubric",
+  "old": "after='(Missal, in its own place)',",
+  "new": "after='(Miss. loc. pr.)', afteren='(Missal, in its own place)',",
+  "why": "The Latin column had English words instead of the book’s own reference.",
+  "page": "Cær. p. 545"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "child 1869, What the book shortens",
+  "old": "the rest of each prayer is that of the Formularium of 1913, its accents left out as on the pages of 1869.']\nCHILD",
+  "new": "the rest of each prayer is that of the Formularium of 1913, its accents left out as on the pages of 1869. With the rubrics in full, what is supplied stands in square brackets. The Missal itself we have not compared.']\nCHILD",
+  "why": "The book sends to the Missal; that the Missal was not looked at must be said.",
+  "page": "Cær. pp. 544-545"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "tertiaries, the days",
+  "old": "sh='It can be given on Christmas, Easter,",
+  "new": "sh='The Tertiaries of the Order can gain a plenary indulgence by way of General Absolution on Christmas, Easter,",
+  "why": "The short rubric left out what is given: the plenary indulgence.",
+  "page": "Form. p. 89"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "tertiaries, Confíteor",
+  "old": "assert len(CONF) == 4, len(CONF)",
+  "new": "assert len(CONF) == 4, len(CONF)\nCONF[0]['note'] = 'The Formularium prints only “Confíteor etc., Misereátur etc., (Indulgéntiam,) Absolutiónem etc.”. The first two stand here as the Breviary of 1909 prints them at Prime, where they are said to the Prelate.'",
+  "why": "The note was borrowed from another rite and quoted that page, not this one.",
+  "page": "Form. p. 91"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "tertiaries, Confíteor",
+  "old": "and the priest answers with *Misereátur* and *Absolutiónem*:'",
+  "new": "and the priest answers with *Misereátur* and *(Indulgéntiam,) Absolutiónem*:'",
+  "why": "“(Indulgéntiam,)” was left out of the short rubric.",
+  "page": "Form. p. 91"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "Papal Blessing, notice of 1919",
+  "old": "sh='This blessing can no longer be given to the Tertiaries as it was before: the summary of their indulgences approved on 13 June 1906 does not mention it.'",
+  "new": "sh='This blessing with its plenary indulgence can no longer be given to the secular Tertiaries of the Order as it was before: the summary of their indulgences, privileges and indults, approved by the Congregation of Indulgences on 13 June 1906, does not mention it.'",
+  "why": "The short rubric left out “sæcularibus”, the indulgence and who approved the summary.",
+  "page": "Form. p. 131"
+ },
+ {
+  "file": "tools/rites/third.py",
+  "place": "Papal Blessing, first rubric",
+  "old": "sh='The book of 1913 allowed it twice a year,",
+  "new": "sh='Besides the general absolutions, the book of 1913 allowed it twice a year,",
+  "why": "“Præter Absolutiones generales” was left out.",
+  "page": "Form. p. 92"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "rosary 1869, declaration",
+  "old": "Queen of the most holy Rosary, and of blessed Dominic our Father, its author and founder,",
+  "new": "Queen of the most holy Rosary, and of blessed Dominic our Father, its author and inventor,",
+  "why": "“auctoris et inventoris”: inventor, not founder.",
+  "page": "Cær. p. 545"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "rosary 1869, title",
+  "old": "la='De forma instituendi Confraternitatem SS. Rosarii et recipiendi solemniter Christi fideles ad dictam societatem', about=[SACR]",
+  "new": "la='De forma instituendi Confraternitatem SS. Rosarii et recipiendi solemniter Christi fideles ad dictam societatem, aliasque Confraternitates Ordinis', about=[['What the book shortens', 'The Cæremoniale gives the versicles by their first words only; the rest stands here as in the Formularium of 1913, its accents left out. With the rubrics in full, what is supplied stands in square brackets.'], SACR]",
+  "why": "The title is given whole, as printed; and what is supplied is said.",
+  "page": "Cær. p. 545"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "confrat 1869, title",
+  "old": "la='De forma recipiendi solemniter Christi fideles ad alias Confraternitates Ordinis', about=[['Any confraternity', OTHN],",
+  "new": "la='De forma instituendi Confraternitatem SS. Rosarii et recipiendi solemniter Christi fideles ad dictam societatem, aliasque Confraternitates Ordinis', about=[['Any confraternity', OTHN], ['What the book shortens', 'The Cæremoniale gives the hymn, the Te Deum, the versicles and the prayers by their first words only. The rest stands here as in the Formularium of 1913. With the rubrics in full, what is supplied to the versicles and prayers stands in square brackets.'],",
+  "why": "A Latin title which the book does not print was made up from its words.",
+  "page": "Cær. p. 545"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "confrat 1869, beginning",
+  "old": "any69 = [\n",
+  "new": "any69 = [short(CUT, C(547)),\n",
+  "why": "What is supplied from another book was said only in “About this text”.",
+  "page": "Cær. p. 547"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "imports",
+  "old": "P as P3, SAL, B69, B13",
+  "new": "P as P3, SAL, B69, B13, CUT",
+  "why": "For the line above.",
+  "page": "-"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "benefits, The coming in",
+  "old": "ducat eam usque ad Prælatum, et tunc collocet eam Prælatus juxta se, si sibi visum fuerit. Porro in assurgendo Conventus imitetur Priorem, cujus discretio videat quando faciendum fuerit.',\n    'But if",
+  "new": "ducat eam usque ad Prælatum, et tunc collocet eam Prælatus juxta se, si sibi visum fuerit.',\n    'But if",
+  "why": "The rule on rising (“Porro ...”) is for every case; it stood only for a person of no special rank. It is now a line of its own (next fixes).",
+  "page": "Cær. p. 548"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "benefits, The coming in",
+  "old": "seat him beside himself, if he sees fit. And in rising let the community follow the Prior, to whose discretion it is left to see when it should be done.', C(548),\n    sh='The friar leads ' + PL + ' up to the Prelate, who may seat ' + PL + ' beside himself. The community rises only if the Prior does: it is left to his discretion.', **COM)]",
+  "new": "seat him beside himself, if he sees fit.', C(548),\n    sh='[[pers=subl|If it is not a person for whom one should rise, the]][[pers=com|The]] friar leads ' + PL + ' up to the Prelate, who seats ' + PL + ' beside himself, if he sees fit.', **BOOK),\n  L('R', 'Porro in assurgendo Conventus imitetur Priorem, cujus discretio videat quando faciendum fuerit.', 'And in rising let the community follow the Prior, to whose discretion it is left to see when it should be done.', C(548),\n    sh='In rising the community follows the Prior, to whose discretion it is left when it should be done.')]",
+  "why": "The same. And the book does not say that every person “of high rank” (sublimis) is one for whom the Prior rises (Bishop, King, “multum excellens”): so both rubrics stand there.",
+  "page": "Cær. p. 548"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "benefits, after the psalm",
+  "old": "sh='After the *Glória Patri* these are said:', **BOOK),",
+  "new": "sh='After the *Glória Patri* these are said (the book prints only their first words; the rest is supplied from the Breviary of 1909 and the Formularium of 1913):', **BOOK),",
+  "why": "What is supplied from other books was said only in “About this text”.",
+  "page": "Cær. pp. 548-549"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "benefits, the words of the Prior",
+  "old": "'I, by the charge granted to me in this convent, give you a share",
+  "new": "'I, for the part granted to me in this convent, give you a share",
+  "why": "“ex parte mihi concessa”: part, not charge.",
+  "page": "Cær. p. 549"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "benefits, first rubric",
+  "old": "after='n. 1824; the whole rite is from the Ordinarium',",
+  "new": "after='n. 1824',",
+  "why": "English words in the Latin column; the book’s own “(Ord.)” stands at the end of the rite (next fix).",
+  "page": "Cær. p. 547"
+ },
+ {
+  "file": "tools/rites/confrat.py",
+  "place": "benefits, last clause",
+  "old": "as is commonly wont to be done in our Order for one deceased friar. Given, etc.', C(550))]",
+  "new": "as is commonly wont to be done in our Order for one deceased friar. Given, etc.', C(550), after='(Ord.)', afteren='(From the Ordinarium: so the whole rite.)')]",
+  "why": "The book’s own reference, which was left out.",
+  "page": "Cær. p. 550"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "rosary, who may give it",
+  "old": "'rosary': dict(who='A priest delegated by the Master General', wear",
+  "new": "'rosary': dict(who='A priest who has the authority from the Master General', wear",
+  "why": "“delegatus” is said of the priest who erects the Confraternity; of the one who receives people the book says “Auctoritáte ... mihi a Reverendíssimo Patre Magístro Generáli ... trádita”.",
+  "page": "Form. p. 107; Cær. p. 546"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "rosary, who may erect it",
+  "old": "'rosary@rdo=erect': dict(have=",
+  "new": "'rosary@rdo=erect': dict(who='A priest delegated by the Master General', have=",
+  "why": "The same.",
+  "page": "Form. pp. 102-103"
+ },
+ {
+  "file": "js/rites.js",
+  "place": "txt(): the supplied words",
+  "old": "return out.replace(/\\[\\+([^\\]]*)\\]/g, '$1')",
+  "new": "return out.replace(/\\[\\+([^\\]]*)\\]/g, c.full && NEWR.test(c.t.file) ? '[$1]' : '$1')",
+  "why": "With the rubrics in full, the words which these books do not print stand in square brackets, only in these seven rites. Before, nothing on the page showed where the book stops and what is supplied begins.",
+  "page": "-"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "file": "tools/rites/commendation.py",
+  "place": "que, question 17 (postquam veniam), woman",
+  "old": "Doles quod, postquam véniam de peccátis tuis a Dómino Deo consecútus es, et recidívans revérsus es ad éadem, vel simília, vel majóra peccáta?",
+  "new": "Doles quod, postquam véniam de peccátis tuis a Dómino Deo {consecútus|consecúta|consecútus|consecúta} es, et recidívans {revérsus|revérsa|revérsus|revérsa} es ad éadem, vel simília, vel majóra peccáta?",
+  "why": "For a woman the masculine stood (\"consecútus ... revérsus\"); the book changes masculine words into feminine for a woman (1913 p. 178, 1930 p. 174), as was done for Soror, paráta, mísera.",
+  "page": "1913 p. 214 (pdf 230); 1930 p. 212 (pdf 119)"
+ },
+ {
+  "file": "tools/rites/commendation.py",
+  "place": "ago, third prayer (o3), English",
+  "old": "and save ' + HIS + ' soul in this hour of ' + HIS + ' departure into eternal glory. And thou,",
+  "new": "and save ' + HIS + ' soul, in this hour of ' + HIS + ' departure, in eternal glory: and thou,",
+  "why": "\"salva ánimam ejus in hac hora éxitus sui in glória ætérna: et tu\": saved in glory, not \"departure into glory\"; and the book has a colon.",
+  "page": "1913 pp. 217-218; 1930 p. 216"
+ },
+ {
+  "file": "tools/rites/viaticum.py",
+  "place": "ad, note on the camisia",
+  "old": "Our explanation: the camisia is a linen garment with narrow sleeves, the same as a rochet, as it seems (Cæremoniale 1869, n. 537). The stole for Communion outside Mass has the colour that agrees with the Mass of the day, and is never black (Cæremoniale 1869, n. 566).",
+  "new": "The Order’s Cæremoniale says that the camisia with narrow sleeves seems to be the same as the rochet (1869, n. 537). To give Communion outside Mass the stole is to have the colour that agrees with the Mass of the day, and never black (n. 566).",
+  "why": "It is the Cæremoniale that says it, not we; \"linen garment\" is not there.",
+  "page": "Cæremoniale 1869 pp. 149, 160 (pdf 176, 187)"
+ },
+ {
+  "file": "tools/rites/viaticum.py",
+  "place": "ven, \"vel si illud dicere nequiverit\", short, Communion not as Viaticum",
+  "old": "sh='Or, if ' + HE + ' cannot say it, ' + HE + ' {strikes",
+  "new": "sh=B('Or, if ' + HE + ' cannot say it, ' + HE, 'Or, if the ' + SICK + ' cannot say it, ' + HE) + ' {strikes",
+  "why": "Not as Viaticum, the line before speaks of the server, so \"if he cannot say it\" would be read of the server.",
+  "page": "1930 pp. 160-161 (pdf 93)"
+ },
+ {
+  "file": "tools/rites/viaticum.py",
+  "place": "ad, name of the fold, Communion not as Viaticum",
+  "old": "'[[via=ord|Or others: the fifteen Gradual Psalms]][[via=viat|%s]]' % GR",
+  "new": "'[[via=ord|Or others (“vel alia”): for example the fifteen Gradual Psalms]][[via=viat|%s]]' % GR",
+  "why": "The book says only \"vel alia\"; that these are the Gradual Psalms is our example.",
+  "page": "1930 p. 161 (pdf 93)"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "viaticum, not as Viaticum: what to wear",
+  "old": "'viaticum@via=ord,era=new': dict(who='A priest, with one server',",
+  "new": "'viaticum@via=ord,era=new': dict(wear=CAMISIA, who='A priest, with one server',",
+  "why": "Without this row the page says \"The candle-bearers: surplices\" beside \"with one server\": it contradicts itself. The book names one server only.",
+  "page": "1930 p. 161 (pdf 93)"
+ }
+]

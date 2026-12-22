@@ -1,0 +1,90 @@
+[
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "exsat, title",
+  "old": "| Satan and the apostate angels, published by order of Leo XIII |",
+  "new": "| Exorcism against Satan and the apostate angels, published by order of our most holy Lord Pope Leo XIII |",
+  "why": "The English title left out \"Exorcismus\" and \"SS. D. N. ... Papæ\", and read as if Satan had been published.",
+  "page": "Breviary 1909 vol. 1 p. 222* (pdf 1528)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, title",
+  "old": "| Against storms of lightning and hail | 224.0",
+  "new": "| Exorcism against storms of lightning and hail | 224.0",
+  "why": "The English title left out \"Exorcismus\".",
+  "page": "p. 224* (pdf 1530)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "exsat, first rubric, short",
+  "old": "a plenary indulgence once in the month, on a day of their own choice,",
+  "new": "a plenary indulgence of all their sins once in the month, on a day of their own choice,",
+  "why": "\"plenariam omnium peccatorum suorum Indulgentiam\": the short rubric had lost \"of all their sins\".",
+  "page": "p. 222* (pdf 1528)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "exsat, first note",
+  "old": "Where its words are not those of the Breviary, a note says so.",
+  "new": "Where the words of the prayers are not those of the Breviary, a note says so. Its title is “Exorcismus in Satanam et angelos apostaticos jussu Leonis XIII P. M. editus”; it writes “Ad S. Michaelem Archangelum Precatio”, and at the end “Et aspergatur locus aqua benedicta”.",
+  "why": "The note promised that every difference is named; these three were not.",
+  "page": "Formularium 1913 pp. 110, 111, 115 (pdf 58, 60)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Dómine Jesu Christe, English",
+  "old": "and didst bless the river Jordan, and will to be baptized in it;",
+  "new": "and didst bless the river Jordan, and wast pleased to be baptized in it;",
+  "why": "\"voluísti\"; \"and will to be baptized\" reads as a slip.",
+  "page": "p. 224* (pdf 1530)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Ad te Dómine clamántes, English",
+  "old": "and grant to us who beseech thee clear and tranquil skies:",
+  "new": "and grant fair weather to us who beseech thee:",
+  "why": "\"áeris serenitátem\": two words had been made of one; \"fair weather\" is the English the site already has for this prayer (Processions).",
+  "page": "p. 226* (pdf 1532)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Sub tuum",
+  "old": "sed a perículis cunctis líbera nos semper, Virgo benedícta.\n= We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin.\nR Cant. ",
+  "new": "sed a perículis cunctis líbera nos semper Virgo benedícta.\n= We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin.\n! The rubric names only the first words. The antiphon is printed on p. 23 of the Breviary (pdf 109).\nR Cant. ",
+  "why": "The Breviary's own page of this antiphon in the Office has no comma there; and the line carried only the page of the rubric.",
+  "page": "p. 23 (pdf 109)"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Salve Regína (after its English line)",
+  "old": "O clement, O loving, O sweet Virgin Mary.\n",
+  "new": "O clement, O loving, O sweet Virgin Mary.\n! The rubric names only the first words. The antiphon is printed on p. 151 of the Breviary (pdf 237).\n",
+  "why": "The line carried only the page of the rubric (225*), not the page where the text stands.",
+  "page": "p. 151 (pdf 237)"
+ },
+ {
+  "file": "tools/rites/blessings_form.txt",
+  "place": "mures, second prayer, English",
+  "old": "that of what we do, trusting in thy mercy, we may by thy grace obtain the full effect;",
+  "new": "that of what we do, trusting in thy mercy, we may by thy grace obtain the efficacious effect;",
+  "why": "\"efficácem ... efféctum\" is not \"full\".",
+  "page": "Formularium 1913 p. 25 (pdf 15)"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "exsat, what to wear",
+  "old": "'exsat': dict(who='Secular priests, with authority for it from the Ordinary of the place; priests of the Order, with authority for it from the Master of the Order'),",
+  "new": "'exsat': dict(wear='Violet stole', note='The stole: the Order’s Cæremoniale (1869, n. 567).', who='Secular priests, with authority for it from the Ordinary of the place; priests of the Order, with authority for it from the Master of the Order'),",
+  "why": "The Order's Cæremoniale: \"ad exorcismos faciendos ... Stola coloris violacei utendum est\". The Breviary does not name the vestment.",
+  "page": "Cæremoniale 1869 n. 567, p. 160 (pdf 187)"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "extem, what to wear",
+  "old": "         'mures': dict(who=",
+  "new": "         'extem': dict(wear='Violet stole', note='The stole: the Order’s Cæremoniale (1869, n. 567).'),   # (exorcism)\n         'mures': dict(who=",
+  "why": "The same.",
+  "page": "Cæremoniale 1869 n. 567, p. 160 (pdf 187)"
+ }
+]

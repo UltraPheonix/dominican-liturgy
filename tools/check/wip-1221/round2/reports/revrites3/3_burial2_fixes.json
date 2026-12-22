@@ -1,0 +1,138 @@
+[
+ {
+  "file": "tools/rites/burial.py",
+  "place": "del, order of the procession, short",
+  "old": "last the body, carried by four to whom the ",
+  "new": "last the body, carried by {four friars|four} to whom the ",
+  "why": "The book says \"a quatuor Fratribus\"; the short rubric had dropped the friars, also when a friar is buried. For a sister it stays \"four\", as the maker wanted.",
+  "page": "1913 p. 189; 1930 p. 187"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "abs, the four who carry, short",
+  "old": "sh='The four whom the Cantor has told, who are to carry the body,",
+  "new": "sh='The {four friars|four} whom the Cantor has told, who are to carry the body,",
+  "why": "\"quatuor Fratres\": the same.",
+  "page": "1913 p. 193; 1930 p. 191"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "pro, order of the procession, short",
+  "old": "last of all [[dead=rel|the four who carry the body; the",
+  "new": "last of all [[dead=rel|the {four friars|four} who carry the body; the",
+  "why": "\"quatuor Fratres\": the same.",
+  "page": "1913 p. 197; 1930 p. 196"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "vig, Provideat autem Prior, short",
+  "old": "some of the «friars» read the Psalter there. (The Psalter is the 150 psalms; they stand in the Office of this site.)'),",
+  "new": "some of the «friars» read the Psalter there.',\n          note='Our explanation: the Psalter is the 150 psalms; they stand in the Office of this site.'),",
+  "why": "Words of ours inside a rubric; they belong in a note.",
+  "page": "1913 p. 190; 1930 p. 188"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "vig, the sentence printed twice, note",
+  "old": "almost in the same words. The Psalter is the 150 psalms; they stand in the Office of this site.",
+  "new": "almost in the same words.",
+  "why": "Now said in the note at the first mention of the Psalter.",
+  "page": "1913 p. 190; 1930 p. 188"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "rec, Omnibus itaque, short",
+  "old": "into the church of the laity (the nave), and go to meet the body:",
+  "new": "into the church of the laity, and go to meet the body:",
+  "why": "\"the nave\" is not in the book (\"in Ecclesiam Laicorum\").",
+  "page": "1913 p. 221; 1930 p. 219"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "rec, Omnibus itaque, note (new)",
+  "old": "'cross a priest wearing a stole. All these, like the others, are in cappas.'),",
+  "new": "'cross a priest wearing a stole. All these, like the others, are in cappas.',\n          note='Our explanation: the church of the laity is the part of the church outside the choir; further on the book calls it “the outer church” (“in Ecclesia exteriori”).'),",
+  "why": "The explanation goes into a note.",
+  "page": "1913 pp. 221-222; 1930 pp. 219-220"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "pro, the psalm, short",
+  "old": "short('The Cantor begins the psalm, as it is noted in the book (on one note, the voice falling where the book marks it), and the community goes on with it:', B(197, 195))]",
+  "new": "short('The Cantor begins the psalm, as it is noted in the book, and the community goes on with it:', B(197, 195), note='Our explanation: the book sets it on one note, and the voice falls where it prints its sign.')]",
+  "why": "Words of ours inside a rubric.",
+  "page": "1913 pp. 197-198; 1930 pp. 195-196"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "red, Miserére, short",
+  "old": "the Cantor begins the psalm *Miserére,* as it is noted in the book (on one note, the voice falling where the book marks it); and the «friars»,",
+  "new": "the Cantor begins the psalm *Miserére,* as it is noted in the book; and the «friars»,",
+  "why": "The same.",
+  "page": "1913 pp. 209-210; 1930 pp. 207-208"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, De profúndis, short",
+  "old": "the Cantor begins the psalm *De profúndis,* as it is noted in the book (on one note, the voice '\n           'falling where the book marks it), and the «friars»",
+  "new": "the Cantor begins the psalm *De profúndis,* as it is noted in the book, '\n           'and the «friars»",
+  "why": "The same.",
+  "page": "1913 pp. 291-292; 1930 pp. 289-290"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, Cum faciendæ, English",
+  "old": "let the Sacristan cover the grave with a pall and light two candles,",
+  "new": "let the Sacristan cover the grave with a cloth and light two candles,",
+  "why": "\"panno aliquo\" = with some cloth.",
+  "page": "1913 p. 302; 1930 p. 300"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, Cum faciendæ, short",
+  "old": "The Sacristan covers the grave with a pall and lights two candles,",
+  "new": "The Sacristan covers the grave with a cloth and lights two candles,",
+  "why": "The same.",
+  "page": "1913 p. 302; 1930 p. 300"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, note on the prayers",
+  "old": "The heading of the book for these prayers is “In sepultura Extraneorum et in exsequiis super sepulcra Mortuorum in eorum Anniversario”.",
+  "new": "The heading of the book for these prayers is “In ‹Sepultura extraneorum et in Exequiis super sepulcra mortuorum¦sepultura Extraneorum et in exsequiis super sepulcra Mortuorum› in eorum Anniversario”.",
+  "why": "In 1913 the note quoted the spelling of 1930.",
+  "page": "1913 p. 290; 1930 p. 288"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "note on the sign †",
+  "old": "there the voice falls, when the prayer is sung as at the Hours.",
+  "new": "there the voice falls, when the prayer is said as at the Hours.",
+  "why": "The rubric has \"dicat ... eo modo quo dicuntur orationes ad horas\", not \"sung\".",
+  "page": "1913 pp. 189, 193; 1930 pp. 187, 191"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "sep, Cum ad tumulum, English",
+  "old": "And let the community take its place as the place and the weather allow.",
+  "new": "And let the community take its place as the place and the time allow.",
+  "why": "\"loci et temporis opportunitas\": temporis is time; \"weather\" is our reading.",
+  "page": "1913 p. 200; 1930 p. 198"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "sep, Cum ad tumulum, short",
+  "old": "The community takes its place as the place and the weather allow.",
+  "new": "The community takes its place as the place and the time allow.",
+  "why": "The same.",
+  "page": "1913 p. 200; 1930 p. 198"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "burial, have",
+  "old": "At the later exequies, also a pall for the grave",
+  "new": "At the later exequies, also a cloth for the grave",
+  "why": "\"panno aliquo\".",
+  "page": "1913 p. 302; 1930 p. 300"
+ }
+]

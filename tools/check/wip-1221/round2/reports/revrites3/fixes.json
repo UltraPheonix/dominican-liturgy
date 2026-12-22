@@ -1,0 +1,308 @@
+[
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "exsat, title",
+  "old": "| Satan and the apostate angels, published by order of Leo XIII |",
+  "new": "| Exorcism against Satan and the apostate angels, published by order of our most holy Lord Pope Leo XIII |",
+  "why": "The English title left out \"Exorcismus\" and \"SS. D. N. ... Papæ\", and read as if Satan had been published.",
+  "page": "Breviary 1909 vol. 1 p. 222* (pdf 1528)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, title",
+  "old": "| Against storms of lightning and hail | 224.0",
+  "new": "| Exorcism against storms of lightning and hail | 224.0",
+  "why": "The English title left out \"Exorcismus\".",
+  "page": "p. 224* (pdf 1530)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "exsat, first rubric, short",
+  "old": "a plenary indulgence once in the month, on a day of their own choice,",
+  "new": "a plenary indulgence of all their sins once in the month, on a day of their own choice,",
+  "why": "\"plenariam omnium peccatorum suorum Indulgentiam\": the short rubric had lost \"of all their sins\".",
+  "page": "p. 222* (pdf 1528)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "exsat, first note",
+  "old": "Where its words are not those of the Breviary, a note says so.",
+  "new": "Where the words of the prayers are not those of the Breviary, a note says so. Its title is “Exorcismus in Satanam et angelos apostaticos jussu Leonis XIII P. M. editus”; it writes “Ad S. Michaelem Archangelum Precatio”, and at the end “Et aspergatur locus aqua benedicta”.",
+  "why": "The note promised that every difference is named; these three were not.",
+  "page": "Formularium 1913 pp. 110, 111, 115 (pdf 58, 60)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Dómine Jesu Christe, English",
+  "old": "and didst bless the river Jordan, and will to be baptized in it;",
+  "new": "and didst bless the river Jordan, and wast pleased to be baptized in it;",
+  "why": "\"voluísti\"; \"and will to be baptized\" reads as a slip.",
+  "page": "p. 224* (pdf 1530)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Ad te Dómine clamántes, English",
+  "old": "and grant to us who beseech thee clear and tranquil skies:",
+  "new": "and grant fair weather to us who beseech thee:",
+  "why": "\"áeris serenitátem\": two words had been made of one; \"fair weather\" is the English the site already has for this prayer (Processions).",
+  "page": "p. 226* (pdf 1532)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Sub tuum",
+  "old": "sed a perículis cunctis líbera nos semper, Virgo benedícta.\n= We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin.\nR Cant. ",
+  "new": "sed a perículis cunctis líbera nos semper Virgo benedícta.\n= We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin.\n! The rubric names only the first words. The antiphon is printed on p. 23 of the Breviary (pdf 109).\nR Cant. ",
+  "why": "The Breviary's own page of this antiphon in the Office has no comma there; and the line carried only the page of the rubric.",
+  "page": "p. 23 (pdf 109)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_brev.txt",
+  "place": "extem, Salve Regína (after its English line)",
+  "old": "O clement, O loving, O sweet Virgin Mary.\n",
+  "new": "O clement, O loving, O sweet Virgin Mary.\n! The rubric names only the first words. The antiphon is printed on p. 151 of the Breviary (pdf 237).\n",
+  "why": "The line carried only the page of the rubric (225*), not the page where the text stands.",
+  "page": "p. 151 (pdf 237)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/blessings_form.txt",
+  "place": "mures, second prayer, English",
+  "old": "that of what we do, trusting in thy mercy, we may by thy grace obtain the full effect;",
+  "new": "that of what we do, trusting in thy mercy, we may by thy grace obtain the efficacious effect;",
+  "why": "\"efficácem ... efféctum\" is not \"full\".",
+  "page": "Formularium 1913 p. 25 (pdf 15)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "exsat, what to wear",
+  "old": "'exsat': dict(who='Secular priests, with authority for it from the Ordinary of the place; priests of the Order, with authority for it from the Master of the Order'),",
+  "new": "'exsat': dict(wear='Violet stole', note='The stole: the Order’s Cæremoniale (1869, n. 567).', who='Secular priests, with authority for it from the Ordinary of the place; priests of the Order, with authority for it from the Master of the Order'),",
+  "why": "The Order's Cæremoniale: \"ad exorcismos faciendos ... Stola coloris violacei utendum est\". The Breviary does not name the vestment.",
+  "page": "Cæremoniale 1869 n. 567, p. 160 (pdf 187)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "extem, what to wear",
+  "old": "         'mures': dict(who=",
+  "new": "         'extem': dict(wear='Violet stole', note='The stole: the Order’s Cæremoniale (1869, n. 567).'),   # (exorcism)\n         'mures': dict(who=",
+  "why": "The same.",
+  "page": "Cæremoniale 1869 n. 567, p. 160 (pdf 187)",
+  "job": "1"
+ },
+ {
+  "file": "tools/rites/commendation.py",
+  "place": "que, question 17 (postquam veniam), woman",
+  "old": "Doles quod, postquam véniam de peccátis tuis a Dómino Deo consecútus es, et recidívans revérsus es ad éadem, vel simília, vel majóra peccáta?",
+  "new": "Doles quod, postquam véniam de peccátis tuis a Dómino Deo {consecútus|consecúta|consecútus|consecúta} es, et recidívans {revérsus|revérsa|revérsus|revérsa} es ad éadem, vel simília, vel majóra peccáta?",
+  "why": "For a woman the masculine stood (\"consecútus ... revérsus\"); the book changes masculine words into feminine for a woman (1913 p. 178, 1930 p. 174), as was done for Soror, paráta, mísera.",
+  "page": "1913 p. 214 (pdf 230); 1930 p. 212 (pdf 119)",
+  "job": "2"
+ },
+ {
+  "file": "tools/rites/commendation.py",
+  "place": "ago, third prayer (o3), English",
+  "old": "and save ' + HIS + ' soul in this hour of ' + HIS + ' departure into eternal glory. And thou,",
+  "new": "and save ' + HIS + ' soul, in this hour of ' + HIS + ' departure, in eternal glory: and thou,",
+  "why": "\"salva ánimam ejus in hac hora éxitus sui in glória ætérna: et tu\": saved in glory, not \"departure into glory\"; and the book has a colon.",
+  "page": "1913 pp. 217-218; 1930 p. 216",
+  "job": "2"
+ },
+ {
+  "file": "tools/rites/viaticum.py",
+  "place": "ad, note on the camisia",
+  "old": "Our explanation: the camisia is a linen garment with narrow sleeves, the same as a rochet, as it seems (Cæremoniale 1869, n. 537). The stole for Communion outside Mass has the colour that agrees with the Mass of the day, and is never black (Cæremoniale 1869, n. 566).",
+  "new": "The Order’s Cæremoniale says that the camisia with narrow sleeves seems to be the same as the rochet (1869, n. 537). To give Communion outside Mass the stole is to have the colour that agrees with the Mass of the day, and never black (n. 566).",
+  "why": "It is the Cæremoniale that says it, not we; \"linen garment\" is not there.",
+  "page": "Cæremoniale 1869 pp. 149, 160 (pdf 176, 187)",
+  "job": "2"
+ },
+ {
+  "file": "tools/rites/viaticum.py",
+  "place": "ven, \"vel si illud dicere nequiverit\", short, Communion not as Viaticum",
+  "old": "sh='Or, if ' + HE + ' cannot say it, ' + HE + ' {strikes",
+  "new": "sh=B('Or, if ' + HE + ' cannot say it, ' + HE, 'Or, if the ' + SICK + ' cannot say it, ' + HE) + ' {strikes",
+  "why": "Not as Viaticum, the line before speaks of the server, so \"if he cannot say it\" would be read of the server.",
+  "page": "1930 pp. 160-161 (pdf 93)",
+  "job": "2"
+ },
+ {
+  "file": "tools/rites/viaticum.py",
+  "place": "ad, name of the fold, Communion not as Viaticum",
+  "old": "'[[via=ord|Or others: the fifteen Gradual Psalms]][[via=viat|%s]]' % GR",
+  "new": "'[[via=ord|Or others (“vel alia”): for example the fifteen Gradual Psalms]][[via=viat|%s]]' % GR",
+  "why": "The book says only \"vel alia\"; that these are the Gradual Psalms is our example.",
+  "page": "1930 p. 161 (pdf 93)",
+  "job": "2"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "viaticum, not as Viaticum: what to wear",
+  "old": "'viaticum@via=ord,era=new': dict(who='A priest, with one server',",
+  "new": "'viaticum@via=ord,era=new': dict(wear=CAMISIA, who='A priest, with one server',",
+  "why": "Without this row the page says \"The candle-bearers: surplices\" beside \"with one server\": it contradicts itself. The book names one server only.",
+  "page": "1930 p. 161 (pdf 93)",
+  "job": "2"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "del, order of the procession, short",
+  "old": "last the body, carried by four to whom the ",
+  "new": "last the body, carried by {four friars|four} to whom the ",
+  "why": "The book says \"a quatuor Fratribus\"; the short rubric had dropped the friars, also when a friar is buried. For a sister it stays \"four\", as the maker wanted.",
+  "page": "1913 p. 189; 1930 p. 187",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "abs, the four who carry, short",
+  "old": "sh='The four whom the Cantor has told, who are to carry the body,",
+  "new": "sh='The {four friars|four} whom the Cantor has told, who are to carry the body,",
+  "why": "\"quatuor Fratres\": the same.",
+  "page": "1913 p. 193; 1930 p. 191",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "pro, order of the procession, short",
+  "old": "last of all [[dead=rel|the four who carry the body; the",
+  "new": "last of all [[dead=rel|the {four friars|four} who carry the body; the",
+  "why": "\"quatuor Fratres\": the same.",
+  "page": "1913 p. 197; 1930 p. 196",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "vig, Provideat autem Prior, short",
+  "old": "some of the «friars» read the Psalter there. (The Psalter is the 150 psalms; they stand in the Office of this site.)'),",
+  "new": "some of the «friars» read the Psalter there.',\n          note='Our explanation: the Psalter is the 150 psalms; they stand in the Office of this site.'),",
+  "why": "Words of ours inside a rubric; they belong in a note.",
+  "page": "1913 p. 190; 1930 p. 188",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "vig, the sentence printed twice, note",
+  "old": "almost in the same words. The Psalter is the 150 psalms; they stand in the Office of this site.",
+  "new": "almost in the same words.",
+  "why": "Now said in the note at the first mention of the Psalter.",
+  "page": "1913 p. 190; 1930 p. 188",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "rec, Omnibus itaque, short",
+  "old": "into the church of the laity (the nave), and go to meet the body:",
+  "new": "into the church of the laity, and go to meet the body:",
+  "why": "\"the nave\" is not in the book (\"in Ecclesiam Laicorum\").",
+  "page": "1913 p. 221; 1930 p. 219",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "rec, Omnibus itaque, note (new)",
+  "old": "'cross a priest wearing a stole. All these, like the others, are in cappas.'),",
+  "new": "'cross a priest wearing a stole. All these, like the others, are in cappas.',\n          note='Our explanation: the church of the laity is the part of the church outside the choir; further on the book calls it “the outer church” (“in Ecclesia exteriori”).'),",
+  "why": "The explanation goes into a note.",
+  "page": "1913 pp. 221-222; 1930 pp. 219-220",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "pro, the psalm, short",
+  "old": "short('The Cantor begins the psalm, as it is noted in the book (on one note, the voice falling where the book marks it), and the community goes on with it:', B(197, 195))]",
+  "new": "short('The Cantor begins the psalm, as it is noted in the book, and the community goes on with it:', B(197, 195), note='Our explanation: the book sets it on one note, and the voice falls where it prints its sign.')]",
+  "why": "Words of ours inside a rubric.",
+  "page": "1913 pp. 197-198; 1930 pp. 195-196",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "red, Miserére, short",
+  "old": "the Cantor begins the psalm *Miserére,* as it is noted in the book (on one note, the voice falling where the book marks it); and the «friars»,",
+  "new": "the Cantor begins the psalm *Miserére,* as it is noted in the book; and the «friars»,",
+  "why": "The same.",
+  "page": "1913 pp. 209-210; 1930 pp. 207-208",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, De profúndis, short",
+  "old": "the Cantor begins the psalm *De profúndis,* as it is noted in the book (on one note, the voice '\n           'falling where the book marks it), and the «friars»",
+  "new": "the Cantor begins the psalm *De profúndis,* as it is noted in the book, '\n           'and the «friars»",
+  "why": "The same.",
+  "page": "1913 pp. 291-292; 1930 pp. 289-290",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, Cum faciendæ, English",
+  "old": "let the Sacristan cover the grave with a pall and light two candles,",
+  "new": "let the Sacristan cover the grave with a cloth and light two candles,",
+  "why": "\"panno aliquo\" = with some cloth.",
+  "page": "1913 p. 302; 1930 p. 300",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, Cum faciendæ, short",
+  "old": "The Sacristan covers the grave with a pall and lights two candles,",
+  "new": "The Sacristan covers the grave with a cloth and lights two candles,",
+  "why": "The same.",
+  "page": "1913 p. 302; 1930 p. 300",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "exs, note on the prayers",
+  "old": "The heading of the book for these prayers is “In sepultura Extraneorum et in exsequiis super sepulcra Mortuorum in eorum Anniversario”.",
+  "new": "The heading of the book for these prayers is “In ‹Sepultura extraneorum et in Exequiis super sepulcra mortuorum¦sepultura Extraneorum et in exsequiis super sepulcra Mortuorum› in eorum Anniversario”.",
+  "why": "In 1913 the note quoted the spelling of 1930.",
+  "page": "1913 p. 290; 1930 p. 288",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "note on the sign †",
+  "old": "there the voice falls, when the prayer is sung as at the Hours.",
+  "new": "there the voice falls, when the prayer is said as at the Hours.",
+  "why": "The rubric has \"dicat ... eo modo quo dicuntur orationes ad horas\", not \"sung\".",
+  "page": "1913 pp. 189, 193; 1930 pp. 187, 191",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "sep, Cum ad tumulum, English",
+  "old": "And let the community take its place as the place and the weather allow.",
+  "new": "And let the community take its place as the place and the time allow.",
+  "why": "\"loci et temporis opportunitas\": temporis is time; \"weather\" is our reading.",
+  "page": "1913 p. 200; 1930 p. 198",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/burial.py",
+  "place": "sep, Cum ad tumulum, short",
+  "old": "The community takes its place as the place and the weather allow.",
+  "new": "The community takes its place as the place and the time allow.",
+  "why": "The same.",
+  "page": "1913 p. 200; 1930 p. 198",
+  "job": "3"
+ },
+ {
+  "file": "tools/rites/need.py",
+  "place": "burial, have",
+  "old": "At the later exequies, also a pall for the grave",
+  "new": "At the later exequies, also a cloth for the grave",
+  "why": "\"panno aliquo\".",
+  "page": "1913 p. 302; 1930 p. 300",
+  "job": "3"
+ }
+]

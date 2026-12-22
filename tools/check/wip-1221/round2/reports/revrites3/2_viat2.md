@@ -1,0 +1,8 @@
+# 2. Viaticum and Commendation (viat2): MAY GO LIVE after 2_viat2_fixes.json (6 corrections)
+**Read on the page images:** the new chapter: 1913 pp. 212-214, 220 (end), 221; 1930 pp. 210-213, 219; the whole Viaticum: 1913 pp. 162-166, 1930 pp. 158-161; Caeremoniale 1869 nn. 335, 537, 566, 567; Breviary 1909 p. 201*.
+**The 20 questions, their answers, the rubrics, Pax huic domui:** letter for letter as the pages, in both editions; pages of the lines right.
+**Corrections:** (1) question 17 for a woman kept the masculine: now consecuta, reversa; (2) third prayer in the agony: "saved in glory", not "departure into glory"; (3) the note on the camisia called "our explanation" what the Caeremoniale says; (4) Communion not as Viaticum: "if he cannot say it" could be read of the server; (5) "Or others: the fifteen Gradual Psalms": the book says only "vel alia", so "for example"; (6) need.py: "candle-bearers" stood beside "with one server".
+**Short rubrics:** all of both files read against the full Latin: complete. **Notes:** no judgments left.
+**Latin of the rest:** compared by machine, word by word and in both directions, with the machine text of all pages: only reading errors of the machine; no words of the pages missing.
+**For Joseph / the lead:** the feminine forms Soror carissima, parata, misera, consecuta, reversa are made after the rubric of 1913 p. 178 / 1930 p. 174. In 1930 p. 161 the book does not say whether canopy and candle-bearers go when the priest has only one server: the full rubrics are shown "as above".
+**Not checked:** the other pages of the Commendation letter by letter on the image (their Latin was not changed); the browser; print.

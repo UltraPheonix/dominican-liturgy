@@ -1,0 +1,2 @@
+fixes.json = all 34 corrections (file, place, old, new, why, page, job). Order: job1.patch, rites_js_need.patch, viaticum.py + commendation.py + burial.py, js-patch.py, then: python3 apply.py ROOT_OF_SITE, then tools/rites/build.py.
+Tried in this order on a copy of origin/main 8be41cbd: all 34 go in, build.py and its check() pass (viaticum 411, commendation 1740, burial 1739, blessings 1492 lines), js/rites.js is sound for node. The fixes add no lines, so the line numbers of ties.tsv stay.
