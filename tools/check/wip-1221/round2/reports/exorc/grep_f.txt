@@ -1,0 +1,360 @@
+prayers.html:52: translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the
+prayers.html:78: e most sacred Body and Blood I have now received: vouchsafe to intercede with him for me, a wretched sinner, that whatever I have omitted or committed in this ineffable Sacrament through ignorance, negligence, irreverence or by accident, he may vouchsafe to forgive m
+RULES.md:49: Nocturns by weekday; a Homily takes the III Nocturn set). Vigils that have no text of their own in the book are left out.
+NOW.md:80: .py; every Latin line read against the page images by an independent second reader (13 corrections, each seen again on the page). Left out: exorcisms, the blessing against mice and locusts. Not there yet: visiting the sick (Form. pp. 53-63), unclothing a child (pp. 97
+NOW.md:198: - Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines (v524); December, 17-31 Dec
+TODO.md:9: e.g. `- [x] … (done 14 Dec 2026, v470)`. Never delete a task. If it is dropped, check it and say why.
+TODO.md:364: The switches Rubrics, Hymns and psalms, Another Hour, in choir / alone (1954) reachable in the Office's Settings (js/pages.js had dropped them) — done 17 Dec 2026, v542.
+TODO.md:374: mart25/mart1925.json) — done 17 Dec 2026, v546. Left out, because this copy is erased there and no other Dominican book gives the text: the announcements of the Solemnity of St Joseph
+RULINGS.md:81: - (17:10) Ash Wednesday 1960: the 1939 rite, plus the 1960 rule that the prayers at the foot of the altar are dropped after
+RULINGS.md:177: - Joseph asked on 22 Dec, 16:29, whether rules had been broken. Two had: v628 was pushed before the Mass check was clean, by leaving out the file that called for it (it was clean when run again); and the lists "Wear / Have ready" had been made and approved by the sa
+tools/cal60/kal60.py:92: # than three years is dropped (B. Hyacinth Cormier, 21 May, once in 2019; B. Pier Giorgio Frassati, moved after 2025);
+tools/cal60/build_js.py:120: # dioecesibus"): fixed days only; the feasts of a single house ("[In conventu ...]") and the movable days are left out
+tools/omrtools/groups.py:1: """groups.py PAGE : per staff, note groups (notes closer than G px join a group), in gabc letters, with x; bars dropped."""
+tools/omrtools/groups2.py:1: """groups.py PAGE : per staff, note groups (notes closer than G px join a group), in gabc letters, with x; bars dropped."""
+tools/b09/labels1909_ded.py:6: Paschal time, and the Common is used only there. Hymns are left out (the line breaks are not in the reading)."""
+tools/b09/labels1909.py:34: t = re.sub(r'(?<=[a-zà-ÿæœ])-(?=[a-zà-ÿæœ])', '', t)        # a word broken at a line end whose line break the reader dropped ('eru-pérunt')
+tools/b09/labels1909.py:81: # 04-29 .. 05-16 are left out on purpose: in Paschal time vol. 1 prints them in another form (one Nocturn) than the vol. 2
+tools/b09/outline.py:1: """Condensed outline of a page range of the 1909 Breviary: structure lines only (psalm verses skipped), accents restored.
+tools/b09/finish09.py:102: # and at the end, though Glória Patri is left out (Passiontide): 'Et omisso Glória Patri., reincipitur ℟. In manus.' (p. 153, pdf 239); 'Et de manu. ℟. Erue.' (p. 406, pdf 492)
+tools/b09/proper.py:328: if len(ch) > 60000: print(md, ti[:40], 'SKIPPED: chunk of %d characters holds several Offices (anchor missing)' % len(ch)); continue
+tools/b09/common_lessons.py:3: text ('src' vulgate/DO with a score >= 0.75) are kept; the rest are left out (the build shows 'in preparation').
+tools/b09/TEMPORA_EYEPASS.md:36: ENTRY (only what the page prints for THAT day; omit a field if not printed):
+tools/b09/acc09.py:4: reading often dropped them); it does not in headings and rubrics, nor in the Constitutions: a line is touched only when more of its long words bear an
+tools/b09/repair.py:41: only in gaps of <= 3 words (dropped by the OCR)."""
+tools/b09/repair.py:80: elif tag == 'insert':   # reference words not in the OCR: only short gaps (dropped by the OCR)
+tools/b09/witness.py:54: in the same place when that one is real; up to three small real words the re-OCR dropped between two agreeing words (the
+tools/b09/build.py:82: junk of 1-3 letters not in the dictionary is dropped (None)"""
+tools/b09/build.py:296: # DO numbers half-verses '92:1a', '92:1b' (50 psalms): before 2026-12-03 these lines were dropped (Ps 99 came out empty,
+tools/b09/build.py:311: # a verse the source of the psalms left out: Ps. 94, 6, printed on the Epiphany, In III. Nocturno (vol. 1 p. 252, pdf 338, read on the page):
+tools/b09/build.py:2179: def prunemem9(rows, omit=None, own=None):
+tools/b09/build.py:2181: 'omit': the Memoria a feast's rubric leaves out (Translatio Domus Lauretanæ, vol. 1 p. 717: 'Hodie in utrisque Vesperis et
+tools/b09/build.py:2188: if t in seen or (omit and omit in t) or (not t.startswith('Octava ') and _octgen9(t) in octday): continue
+tools/b09/build.py:3576: else: y['resp'] = None        # the short responsory's Paschal form is not printed here
+tools/b09/build.py:3584: E['mat'].pop('resp', None)     # 'Si de Virgine Martyre … tria Responsoria ex Communi unius Virginis Martyris alterius Temporis' (not printed here)
+tools/b09/build.py:3815: xparts = any(re.fullmatch(r'(v1|v2|laud|mat)\.\w+', k_) for k_ in X)      # the eye pass read this feast's antiphons: what it left out is the Common's
+tools/b09/build.py:4069: # omits it (§ XVI n. 2: 'in Prima dimittitur Symbolum S. Athanasii: excepto festo SS. Trinitatis')
+tools/b09/build.py:4779: Memoria') are left out here"""
+tools/b09/build.py:5337: # Ash Wednesday, after None (vol. 1 p. 355, pdf 441); the page's own numbers (193*, 198*) left out
+tools/b09/build.py:5347: Tuesday of Holy Week, with the Discipline, pp. 421, 423, pdf 507, 509; Ordo 1913, 4 Feb., 17-18 Mar.); the page's own references left out
+tools/b09/ocr_json/README.md:4: > dropped the old Internet Archive text layer (v1.json, v2.json at this level), the per-page copies (perfect/v1/, v2/) and
+tools/b09/latcount.py:41: junk of 1-3 letters not in the dictionary is dropped (None)"""
+tools/b09/fix/REPORTS.md:26: - Maggi: machine v1.magn/laud.ant/laud.bened/v2.magn belong to another Office (dropped: unverified machine text is not used).
+tools/b09/outline_psalter.txt:6491: dam dicénda notatur. Omit-
+tools/b09/commons1909.py:9: base: a Common whose parts fill what is not given ('Omnia ut in Communi ...')
+tools/friars/rubrics.md:247: those who do not, lie prostrate on the forms until the Communion is over. · both, with the friars' Communion (M65 p. l omits it: Q5)
+tools/friars/rubrics.md:360: Mass (§ VII, nn. 2004-2008), which concern a particular grave. nn. 1994-1997 (what is left out in Masses for the dead) are
+tools/rites/habit.py:137: 'If the one to be received is a lay brother, all the above may be done in the Chapter without chant, the procession being left out, unless perhaps, because of the high standing of the one to be received, the Prelate should at some time judge otherwise.',
+tools/rites/habit.py:179: L('R', '-', '-', src(150, 156), x='short', sh='The procession may be left out. ' + n('The novice prostrates himself', 'The novices prostrate themselves') + ' in the Chapter.', note='The book says that for a
+tools/rites/commendation.py:611: L('R', s[4], 'let them go out at once without the psalm, saying *I believe in God*, as above.', q1, fold=TB, sh='The psalm is left out. All go out at once, saying the Creed, as above.'),
+tools/rites/commendation.py:801: v'][4][0], u), L('A', X('Et clamor[+ meus] ad te véniat.', 'Et clamor meus ad te véniat.'), A['v'][4][1], u, **({'fix': 'The book leaves out “meus” here by a slip; it stands on its p. 183.'} if a else {}))] + dom(u) + [
+tools/rites/anointing.py:199: ended them in anything, and the priest answers for {the friars|the sisters|the friars|the sisters} that all is forgiven. (This is left out if it was done before Communion.)'),
+tools/rites/anointing.py:316: he crucifix. The community goes out, and the priest and the ministers return to the sacristy.')], enA='Conclusion, when Communion is not given now', **{'if': 'comm=no'})
+tools/rites/blessings_form.txt:653: second verse, *Sit nomen Dómini*. If there are only a few children, or the blessing is less solemn, the psalm and antiphon may be left out.
+tools/rites/blessings_form.txt:662: = This psalm with its antiphon may be left out, if the blessing is given to a few only, or less solemnly.
+tools/rites/need.py:11: 'Stole and holy water may be used or left out.': ('@rosf=short', {'note': 'The stole and the holy water may be left out.'})}
+tools/rites/names.py:4: books is left out (python3 tools/rites/names.py COUNTS lists them), and the page asks for its Latin instead of guessing.
+tools/rites/names.py:65: print({k: len(v) for k, v in O.items()}); print('left out (not in the books):', ', '.join(miss))
+tools/rites/viaticum.py:34: E['o1'] = '¶ In the Communion of the sick which is not given by way of Viaticum, let the priest with one server do everything as above, leaving out the questions.'
+tools/rites/viaticum.py:105: N = 'The book gives this form in three lines (p. 161): the priest does everything “as above”, leaves out the questions, and the server says the Confiteor and answers. It does not say whether the asking of pardon is kept when the commu
+tools/rites/viaticum.py:106: riest, in camisia, surplice and stole, gives it with one server. Everything is done as for Viaticum, but the question of faith is left out.'), **OR),
+tools/rites/blessings.py:4: # Nothing is left out (Joseph, 22 Dec 2026, 17:22-17:25): the exorcisms of Satan (Breviary 1909 pp. 222*-224*, Formularium pp. 110-115) and against sto
+tools/rites/blessings.py:219: # (a page mark inside the line left out still counts)
+tools/rites/burial.py:12: #   conf    a child: Psalm 137 with its prayer is said | left out;  aft: the exequies on the 7th or 30th day | an anniversary, of one | of several
+tools/rites/burial.py:21: dict(id='conf', label='Psalm 137 and its prayer', vals=[['yes', 'said'], ['no', 'left out']], dflt='yes'),
+tools/rites/burial.py:297: s,*› exclusive, quoties erit dicenda.', 'This repeat, ⁎ *When the heavens*, is said as far as ⁎⁎ *When thou shalt come*, which is left out, as often as it is to be said.', B(286, 283), c, ref=1, sh='', **o)
+tools/rites/burial.py:580: te. The versicles and prayers which the Breviary puts in after every five (‹1909, vol. 1, pp. 158*–159*¦1924, pp. 139*–140*›) are left out at a burial (Cæremoniale 1869, n. 335).'),
+tools/rites/burial.py:631: shed (or any other of those that follow, when it was fitting to add one), if the body has been covered with earth, let the priest leave out the rest and say the prayer *Fulfilling, after the custom*, as below, p. ‹207¦205›.', B((205, 206), 204),
+tools/rites/burial.py:632: o|As long as the grave is still being filled, the priest goes on with the prayers that follow. As soon as the body is covered, he leaves out those that remain, and says the last of them, *Débitum humáni:*]][[fill=yes|The body is already covered. The priest leaves out th
+tools/rites/burial.py:693: prayer *Débitum humáni* the Cantor begins, and the community goes on with it. The *Pater noster* and the versicles above are then left out.', **fc)] + clem(EF, **fc) + [
+tools/rites/burial.py:716: nam,* the community prostrates over the forms, and the priest and those with him over the steps of the presbytery. The *Kýrie* is left out. All say silently:'),
+tools/rites/burial.py:838: the Cantor, above all where there is no great number of people gathered for such exequies, the psalm *I will praise thee* may be left out with its antiphon, versicle and prayer; and when only the prayer *Almighty and merciful God*, etc., p. ‹226¦225›, has been said,
+tools/rites/burial.py:839: sh='[[conf=yes|The next psalm, with its antiphon, versicle and prayer, may be left out if the Prelate or the Cantor thinks fit, above all when few people are present.]][[conf=no|The psalm *Confitébor,* with its antip
+tools/rites/psalms_sick.txt:715: 113:4	Montes exsultavérunt ut aríetes: * et colles sicut agni óvium.	The mountains skipped like rams, and the hills like the lambs of the flock.
+tools/rites/psalms_sick.txt:717: 113:6	Montes, exsultástis sicut aríetes; * et colles sicut agni óvium?	Ye mountains, that ye skipped like rams, and ye hills, like lambs of the flock?
+tools/rites/psalms_sick.txt:743: 113:4	Montes exsultavérunt ut aríetes: * et colles sicut agni óvium.	The mountains skipped like rams, and the hills like the lambs of the flock.
+tools/rites/psalms_sick.txt:745: 113:6	Montes, exsultástis sicut aríetes; * et colles sicut agni óvium?	Ye mountains, that ye skipped like rams, and ye hills, like lambs of the flock?
+tools/rites/penance.py:25: E['lay'] = 'If the penitent is a layman, the word *suspension* is left out.'
+tools/rites/penance.py:31: E['om'] = '*May almighty God have mercy* may be left out, and it will be enough to say:'
+tools/rites/penance.py:68: E['leo2'] = '(If the Absolution is given to Sisters, or to lay brothers only, let the word *suspension* be left out.)'
+tools/rites/penance.py:99: i poterit ' + ('*Misereátur.*,' if o else '*Misereátur,*') + ' et satis erit dicere:', E['om'], B(1), sh='The *Misereátur* may be left out, and it is enough to say:'),
+tools/rites/blessings_brev.txt:103: iven when a friar has come very near to death: if they are at the beginning of the meal or in the middle, let all go out quickly, leaving out *But thou*, and hasten to the dying man, saying *I believe in God*, and let them go on with the whole of it loud enough to be hea
+tools/rites/blessings_brev.txt:338: At the blessing of a Prior Provincial on his coming, let that be observed too which has been said of the blessing of the Master, leaving out what has been said about leading him to the place prepared for him, or entering the Chapter, or visiting the cemetery or the sick
+tools/rites/blessings_brev.txt:339: ncial all is as for the Master, except that the Chapter, the visits to the cemetery and the sick, and the leading to his room are left out; he may do these too if he wishes.
+tools/rites/blessings_brev.txt:368: = When this is done, let the kiss of peace be given to the friars by the Master of the Order, leaving out the other things said above about entering the Chapter, and visiting the cemetery and the sick, unless something else is done at
+tools/rites/blessings_brev.txt:457: ulgence is to be granted to one person only, after sacramental absolution (and it can be given by any confessor), let the priest, leaving out the rest, say:
+tools/rites/blessings_brev.txt:524: ~ Stole and holy water may be used or left out.
+tools/rites/blessings_brev.txt:538: ~ Stole and holy water may be used or left out.
+tools/RESUME.md:64: orations (from M39). Footnotes 39623-39631 (Saturday BVM, votive BVM, Joseph/Peter-Paul/Dominic omitted from A cunctis).
+tools/ordo44/compare_engine_1944.txt:1: X 01-05 W | Ordo: V ig ilia E p ip h a n ia e (priv.). De Alb. ea. (Omit. Prec | engine: temporal  [] -> Jan5a
+tools/ordo44/parse2.py:3: day number and weekday near the previous date. Duplicated pages in the scan are skipped (first reading kept).
+tools/psalms/build_psalter.py:3: Vulgate (Gallican) psalter with its accents. The flex marks (†) and the sign of the cross (+) are left out: the flex is
+tools/proc/barfix.py:2: put between the same two notes; bars of the gabc that the page has not are dropped only if PAGEWINS=1, else listed.
+tools/proc/proc_data.py:452: may serve for all. Those who make only four stations sing the first three responsories with their Gospels, versicles and prayers, leave out the others, and at the last station begin the ℟. Libera me. Those who make more stations add as many of the said responsories, wi
+tools/ashes/check.py:53: # Confession, 1960 without (Missale O.P. 1965, p. 41); none when the Order of Mass is not shown
+tools/ashes/check.py:161: return f ? {conf: /Confíteor Deo/.test(f.innerText), p382: /1965[)], p[.] 382/.test(f.innerText), end: /Here ends what is left out/.test(f.innerText)} : null; }""")
+tools/ashes/build.js:124: // dicendo Versus"): the flexa sign (†), a mark for the psalm tone, is not shown; the words and the asterisk (the pause in
+tools/ashes/build.js:284: 'In the Mass that follows the solemn blessing and imposition of the ashes, the confession with the absolution is left out, together with the versicle that follows and the prayer *Aufer a nobis.* The priest therefore, having come to the altar and made
+tools/ashes/build.js:306: r: 'Today, after the solemn blessing and imposition of the ashes, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due r
+tools/ashes/build.js:314: r: 'After the blessing of candles and the procession, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due r
+tools/ashes/build.js:315: of candles and the procession, what follows, from the sign of the cross at the foot of the altar to the prayer Aufer a nobis, is left out: the priest goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Codex Rubricarum
+tools/ashes/build.js:316: end: 'Here ends what is left out after the procession.'};
+tools/complete.py:256: stats['roman_replaced'] = stats['roman_dropped'] = 0
+tools/complete.py:269: stats['roman_dropped'] += 1
+tools/complete.py:275: stats['roman_dropped'] += 1
+tools/m33/readings.py:126: out = []; en_vs = []; omitted = False
+tools/m33/readings.py:128: # the opening: the Missal's first words often differ a little from the Vulgate (a word left out), so match the words before the
+tools/m33/readings.py:155: if gv > 8 and go <= 3: omitted = True                               # verses left out by the Missal
+tools/m33/readings.py:156: elif go == 0: pass                                                   # words the Missal leaves out
+tools/m33/readings.py:172: return {'book': book, 'from': first_v, 'to': last_v, 'prefix': prefix, 'text': ' '.join(words), 'omitted': omitted,
+tools/m33/propers_apply.py:21: if p == 'lent_tr':   # Tract 'infra Septuagesimam' (the Alleluia is then dropped by the app)
+tools/m33/propers_apply.py:23: if p == 'pasch_al':   # the two Alleluias of Paschaltide (gradual dropped)
+tools/search/build_search.py:51: print('rubtext skipped:', e)
+tools/TODO.md:62: 30. UI clean-up (17 small fixes proposed 2026-11-26, dropped — re-propose).
+tools/resolve_m39.py:123: # "Officium X, ut in Comm. ..., pag. N*": the Mass, or the parts not printed here, are those of the Common
+tools/m39/k_build.py:13: # S0113 (13 Jan "Commemoratio Baptismatis", not in the 1939 Missal) was dropped from the site (RULINGS 27 Nov 23:00): the octave
+tools/passion/TONES.md:133: the book omits the rest of the text here)
+tools/rubrics/caer.py:17: # the parts on the page, in the book's order (the Mass parts, then Holy Week); files missing are skipped
+tools/rubrics/build_rubrics.py:262: 1939; the later supplements and the reforms of 1955 and after are not included.</p>''',
+tools/rubrics/ritus_modus.py:64: nues with hands joined before his breast; and at Papa he says the proper name of the Pope (when the See is vacant these words are left out). At Antistite the proper name of the Bishop is said, in his own diocese, and not that of any other superior; if he is dead, or w
+tools/rubrics/ritus_modus.py:98: ax tibi, et Ecclesiae sanctae Dei (except when Mass is celebrated for the dead; for then, and in the Triduum before Easter, it is omitted, as is the kiss).'),
+tools/rubrics/ritus_varia.py:48: ('IV', 'De his, quae omittuntur in Missa pro Defunctis', 'Of what is left out in Mass for the dead', [
+tools/STATUS.md:11: the St Dominic Missal prints the same prayer (27 dropped). Still to do: confirm each prayer belongs to the right
+tools/STATUS.md:13: saints and the dropped ones from the Missale O.P. 1939 scan (dl/m39cols, pages via ordo2026.json) or the DM.
+tools/push_files.sh:20: # the sweep would load exactly what it loaded last time and is skipped: as sure as running it, and some four minutes sooner
+tools/push_files.sh:35: echo "sweep: skipped (no file the Mass page loads was changed)"
+tools/build_masses.py:578: _TAIL = [r'\s*Offertory Prayers,?\s*p\.?.*$', r'\s*Kyrie,?\s*p\.\s*\d+.*$', r'\s*(Omit Gloria\.?\s*)?(The Lord be with you\.?\s*)?Let us pray\..*$',
+tools/build_masses.py:579: r'\s*Omit Gloria\..*$', r'\s*(Tract|Gradual|Alleluia|Sequence|Gospel|Epistle|Lesson|Postcommunion|Communion|Secret|Collect|Prayer|Preface)s
+tools/orat39/m39lin.txt:4360: functus fuerit, vel cum celebratur Poma, omit­
+tools/orat39/m39lin.txt:63736: Promit voces cor amarum,
+tools/orat39/dm1959/seg.py:19: RUB=re.compile(r'\bp\.\s*\d|^\s*(Creed|Kyrie|Gloria|Preface|Offertory Prayers|Omit|Mass:|Memory of the|Commemoration of the Feria)', re.I)
+tools/HANDOFF.md:92: prefix formula, omitted verses, insertions) → build_readings.py(readings33.json: type,ref,title,title_en,la,en,p33,flag,first) →
+tools/HANDOFF.md:114: data/readings33.js (394 masses, readings flagged 'weak' left out) -> js/app.js m33Readings() (pairs by Epistle/Gospel order, only when
+tools/HANDOFF.md:133: un.sh no longer reruns dpmap.py (hand anchors in dpmap.json kept; Jan1 = line 9859, p.73). readings.py: stray short runs far away dropped;
+tools/HANDOFF.md:138: Leftover weak/dropped (show Vulgate): Ecce sacerdos cento (C32s S0510 S0519 S0606 S1104 S1111 S1117 S0530b S0803b S1023b S1126b),
+tools/HANDOFF.md:223: Paschaltide; Tract dropped outside Lent when an Alleluia exists (SCJ); Sundays always solemn Preface (Trinity on ordinary Sundays,
+tools/HANDOFF.md:226: Office: tools/chant/office_audit.py (Antiphonarium 1933 replaces OMR/Roman melodies; Roman without OP source dropped; log
+tools/HANDOFF.md:356: - tools/b09/outline.py v1 86 246 → tools/b09/outline_psalter.txt: the psalter (vol. 1 pdf 86-245) with psalm verses skipped,
+tools/HANDOFF.md:423: - commune.py's automatic parse proved unreliable (responsories, Lauds antiphons, verses) → DROPPED for the office parts.
+tools/HANDOFF.md:466: Not started and not committed: the UI clean-up (17 small fixes proposed to Joe on 2026-11-26, then dropped), the Mass prayers
+tools/HANDOFF.md:547: SKIPPED (chunk > 60k chars = an anchor is missing inside): 12-07…12-15 (Dec 8 heading lost), 12-31…01-14, 03-24, 09-29, 10-29,
+tools/booklet/ref/choir.txt:2117: 0  662 G | Communio Gaudéte justi, Stephen Gensemer; Offertorium Mirábilis Deus, Andrew Hinkley (final Allelúia omitted, as the rubric directs outside Paschaltide);
+tools/booklet/ref/choir.txt:2119: s VIII) transcribed by Andrew Hinkley, collated with Grad. O. P. pp. 153*–158*, where the melody is identical; rhythmic signs are omitted, as in the
+tools/booklet/ref/choir_p.txt:317: éte, Allelúia Judicábunt and Communio Gaudéte justi, Stephen Gensemer; Offertorium Mirábilis Deus, Andrew Hinkley (final Allelúia omitted, as the rubric directs outside Paschaltide); Kyrie X and Ite X, Matthew Schellhorn; Credo I and the Modus respondendi, Anthony Va
+tools/omr/ant62/al62.py:94: # blocks torn off at the ends by foreign words between are dropped
+tools/omr/omr_words.py:326: # the book's thin line through the whole staff between words, where the text has no stop: left out, as
+tools/orations.py:141: dropped=[]
+tools/orations.py:147: dropped.append((k,c)); del out[k][c]
+tools/orations.py:149: print('dropped (not in the St Dominic Missal):',len(dropped),dropped)
+tools/office/fix54.py:7: 1. Empty rows ['', ''] (DO prints an empty row where Domine labia / Deus in adjutorium are omitted: All Souls, the Triduum,
+tools/office/fix54.py:8: Easter week) are dropped; the priest's variants 'p.i' are re-indexed.
+tools/office/fix54.py:9: 2. Psalm headings carry Divinum Officium's half-verse letters ('Psalmus 44(2a-10b)'): the letters are dropped
+tools/office/martyr54.py:8: This copy was brought up to date by hand about 1960: ranks blotted out, so they are left out; its blotted or erased entries are supplied from
+tools/office/mart25/read25.py:90: # a short line (often the last of a paragraph) that Vision left out: Tesseract's line at that place
+tools/office/mart25/join25.py:121: # the rank of the feast, blotted out or written over on most pages of this copy (after 1960), is left out everywhere
+tools/office/mart25/join25.py:133: # an accent left out by the reader: the word stands with its accent elsewhere in the book (not in the slips typed without accents)
+tools/office/mart25/join25.py:149: print(len(D), 'days', sum(len(x['paras']) for x in D.values()), 'paragraphs', len(S.doubt), 'doubtful words; lines left out', len(drop))
+tools/office/compare_ordo44.py:85: 'rank "Dupl. I cl." and OCR-damaged rank tokens are skipped when the class cannot be read']
+tools/office/rubrics/brevrub.py:89: # leaves no doubt (letters dropped or run together); still to be confirmed on the page like the rest.
+tools/office/posture.py:25: ompile(r'infra (?:Octavam|Hebdomadam) (?:Pasch|Pentec)|Cena|Parasceve|Sabbato Sancto|Vigilia Epiph')    # Vigil of the Epiphany: "Omit. Preces et Prostr." (Ordo 1944, 5 Jan.)
+tools/office/posture.py:51: # the feria's Vespers after a feast of three lessons, and Compline after them: the prostrations are left out "in Vesperis festi trium Lectionum usque ad Nonam sequentis
+tools/office/posture.py:154: in Cena Domini exclusive, omisso Allelúia, dicitur:</n>', '⟦f⟧<n>But from Septuagesima until Holy Thursday exclusive, Alleluia is omitted and there is said:</n>')] + L[j:]
+tools/office/posture.py:320: d head.startswith('Capitulum') and hour in LITTLE: after = first(r'^℟\. Deo grátias')           # Passiontide: ℟. Jesu Christe is left out at Prime, and the versicle stands under the chapter
+tools/office/b24/season24.py:55: """the prayers printed in full in a unit, in order ("Oratio" | text, or "Oratio text"); references ("ut in Laudibus") skipped"""
+tools/office/b24/season24.py:274: r the last verse "bis ex integro": the whole Invitatory after the verse Quadragínta annis (pp. 56-57) and once more, Glória Patri left out; as set out p. 511 (pdf 589)')
+tools/office/b24/season24.py:537: if n_ - len(day.h[H]) != 3 or x is None: raise SystemExit('%s: Compline without the Salve Regina: %d rows left out' % (date, n_ - len(day.h[H])))
+tools/office/b24/season24.py:567: Ant. Regáli, V. Ora pro nobis, R. Ut digni, Oratio Prótege; "T. P. Allelúia" (printed after each) left out outside Paschaltide"""
+tools/office/b24/season24.py:576: note='"%s %s" (%s); "T. P. Allelúia" printed after the antiphon, V. and R. left out outside Paschaltide' % (hd['t'], rb['t'][:150] + '...', cite([hd['pg']], False)))
+tools/office/b24/season24.py:580: read "T P. Allelúia") left out outside Paschaltide as sancti24 already does for the V."""
+tools/office/b24/season24.py:583: a['note'] = (a.get('note') + '; ' if a.get('note') else '') + '"T. P. Allelúia" of the antiphon omitted outside Paschaltide'
+tools/office/b24/season24.py:588: sancti24.bvm_sun_v() already does for its V. ("T. P. Allelúia" omitted outside Paschaltide)"""
+tools/office/b24/season24.py:593: swap(day, H, r, '\n'.join(ls), day.k[r[0]] + '; "T. P. Allelúia" of the antiphon omitted outside Paschaltide')
+tools/office/b24/season24.py:1701: """build each date; a date the module cannot build is reported (with the reason) and skipped, the others still built"""
+tools/office/b24/season24.py:1708: skipped = []
+tools/office/b24/season24.py:1716: skipped.append((date, str(ex))); print('%s NOT BUILT: %s' % (date, ex)); continue
+tools/office/b24/season24.py:1724: if skipped: print('not built: %d' % len(skipped))
+tools/office/b24/paschal24.py:58: """the printed "T. P. Allelúia." -> "Allelúia."; "Extra T. P. ..." (the form of the other time) left out"""
+tools/office/b24/assemble24.py:80: ('Qæsívit lanam', 'Quæsívit lanam', 'pdf 2020 prints "Qæsívit" (the u left out; Prov. 31, 13)'),
+tools/office/b24/assemble24.py:83: ('nihil vitále demóstrant', 'nihil vitále demónstrant', 'pdf 505 prints "demóstrant" (the n left out)'),
+tools/office/b24/assemble24.py:149: #      English and is never taken. A line with no English is not given the Latin: it gets EN_NONE.
+tools/office/b24/psalter24.py:5: Read from the raw page readings (stream24: the reader's blocks in reading order, the worse second scans pdf 89-90 left out),
+tools/office/b24/psalter24.py:237: if jj != j: probs.append('witness verse(s) %s not printed here' % ', '.join('%d:%d' % (P, wit[q][1]) for q in range(j, jj)))
+tools/office/b24/psalter24.py:253: probs.append('left out after the psalm (no asterisk, not in the witness): %s' % p['v'][-1][:40])
+tools/office/b24/notes/handoff_s3.md:28: * Easter octave: MAT-HYMN/LAUDS-CAP/LAUDS-HYMN/VESP-CAP/VESP-HYMN: the book omits them ("Hac die, et per totam Hebdomadam ... nullus
+tools/office/b24/notes/handoff_f1b.md:7: 1. English: STOPPED (Joseph 23:15). The en_corpus work was dropped (nothing written). `assemble24.en_guard()` (no Latin in the
+tools/office/b24/build54.py:298: # a vigil's homily is dropped on a nine-lesson Office (§ XXXVII.2, p. [46]); the Scripture of the feria is not in
+tools/office/b24/labels24.py:12: before a small letter) and markdown marks (**, leading #) are dropped. Nothing is filled in: a feast is left out (and the reason
+tools/office/b24/stream24.py:5: - running heads and pictures are left out;
+tools/office/b24/stream24.py:6: - pdf 89 and 90 are second, worse scans of book pp. 13 and 12 (pdf 91 and 88): left out;
+tools/office/b24/finish24.py:470: # SHARED (numbers, 17 Dec 2026): the en24 key leaves out the digits, so "Cap. 11." and "Cap. 13." find the same English, filed with the
+tools/office/b24/finish24.py:768: # (in choir: "Si sit alius, omisso super vos, dicat: super nos"; alone the blessing is left out, Joseph 10 Dec 2026)
+tools/office/b24/finish24.py:879: if m: N += [(n_(m.group(1)), n_('Then, the Glory be to the Father being left out, there is added:')), KYRIE, PN] + NENOS; continue
+tools/office/b24/slips24.py:181: """the words before and after (the markup and the signs left out)"""
+tools/office/b24/slips24.py:273: re.compile(r'(\n<r>[℣℟]\.</r> [^\n]*?)(?<=[a-zæœáéíóúýǽ])\.? R\. ([A-ZÆŒ][^.\n]{2,45}\.)(?=\n|$)')             # Lent: "Glória... omitted, R. Ubi est Abel." : the responsory begun again (pdf 513 ff.)
+tools/office/b24/slips24.py:299: L[n:] = x; out.append('the V. the reader left out')
+tools/office/b24/slips24.py:337: -- rubrics the book prints at the end of a piece, read into the piece itself (17 Dec 2026). They are not part of the prayed text: left out of it
+tools/office/b24/rubricae_generales.txt:713: Laudibus commemoretur. lu Totis Duplicibus I et II classis omit-
+tools/office/b24/rubricae_generales.txt:1709: prias Orationes, quæ dicendæ sunt ad primas Vesperas. Omit-
+tools/office/b24/proper24.py:724: # no chapter: the slot headed with what is left out, not "Capitulum" alone (Day.add answers every chapter with Deo grátias)
+tools/office/b24/merge_eve.py:16: - p['Vespera'] and p['Completorium'] (the priest's variants of the former rows, by row number) are dropped: they belong to
+tools/office/b24/merge_eve.py:18: - the b and k entries that only the former two Hours used are dropped (no row refers to them any more).
+tools/office/b24/merge_eve.py:78: print('merge_eve: %s: Vespera %d rows, Completorium %d rows from %s; %d former blocks dropped' % (
+tools/office/b24/sancti24.py:26: # pdf 1088-1089 are second scans of pp. 1012-1013 (pdf 1086-1087): left out
+tools/office/b24/sancti24.py:367: return noted(dict(p, l=[t + ' — Glória. — Quia cecidérunt caténæ.'] + p['l'][1:]), '"— Glória. — Quia cecidérunt caténæ." is not printed here: supplied from the same responsory on p. 1463 (pdf 1539), where it stands')
+tools/office/b24/sancti24.py:789: inde, nisi Preces dicendæ fuerint, subditur a Prælato" (p. 32, pdf 108); the Confíteor said by the brother alone (p. 33, pdf 109) not shown')
+tools/office/b24/sancti24.py:1963: return mem('de S. Maria', P([at_], [a['pg']], note='"T. P. Allelúia" omitted outside Paschaltide' if at_ != a['t'] else None), P([vt], [v['pg']], note='"T. P. Allelúia" omitted outside Paschaltide'), P([o['
+tools/office/b24/sancti24.py:2281: trip('.') if m.group(1) else '') + '.', la), day.k.get(r[0], '') + '; "(Infra Septuagesimam non dicitur allelúia.)": the Allelúia left out')
+tools/office/b24/sancti24.py:2418: ti múnera has no doxology; its last strophe is the prayer "Te nunc Redémptor". The octave\'s strophes are given after it, nothing left out. Is that right?', cite([OCTMARK[k][1]], False))
+tools/office/b24/sancti24.py:2951: return noted(dict(x, l=l), '"T. P. Allelúia" omitted outside Paschaltide') if l != x['l'] else x
+tools/office/b24/sancti24.py:4288: es reges terræ, Allelúia, allelúia. Adorábunt. V.', 'omnes reges terræ, * Allelúia, allelúia. Adorábunt. V.')          # the star left out by the book (pdf 2144, seen)
+tools/office/b24/sancti24.py:4289: if noct and t.startswith('Fecit nos regnum et sacerdótes Deo et Patri suo: *'): t = 'R. ' + t          # the sign left out by the reader (pdf 2139)
+tools/office/b24/sancti24.py:4933: 'feast added after 1924, text from the 1962 Breviary (Joseph\'s ruling); printed there on 8 May with the Allelúia of Paschaltide, left out after Trinity'),
+tools/office/b24/src24.py:3: - words broken at a line end joined (labels24.clean), markdown marks dropped;
+tools/office/b24/advent24.py:916: notes = ['"(vel %s si Dominica fuerit)" left out: today is not a Sunday' % LN[k + 6]] if k == 0 else ['"(vel %s)" left out: today is not a Sunday' % LN[k + 6]]
+tools/office/b24/advent24.py:921: add(day, H, '<h>Responsorium %s</h>\n' % num + '\n'.join(resp_lines('R. ' + rt)), rp, 'eye' if k == 0 else 'machine', '"(vel %s)" left out: today is not a Sunday' % LN[k + 6])
+tools/office/fix24.py:12: 'misprint of 1924 (p. 374: "dignántur, quia scílicet non coram occidénte", a line left out) corrected from the Breviary of 1962, I, the same lesson (pdf 119)'),
+tools/office/fix24.py:26: # the stop at the end of the line, left out on the page of 1924 or set as a comma (Joseph, 17 Dec 2026); the Breviary of 1909 has the stop in every one
+tools/office/fix24.py:107: if pg: w = z; why.append(OWN24.get(tuple(pg)) or 'the stop at the end of the line, left out on the page (pdf %s), as in the Breviary of 1909' % ', '.join(pg)); n['final stop'] = n.get('final stop', 0) + 1
+tools/sources/m39pages/329.txt:99: Promit voces cor amarum,
+tools/sources/m39pages/18.txt:84: functus fuerit, vel cum celebratur Poma, omit­
+tools/chant/hw_office_chant.py:13: The melody is copied (notes only, header dropped) to data/chant/op/<id>.gabc, as tools/gregobase/build_chant.py does, and
+tools/chant/groups.py:1: """groups.py PAGE : per staff, note groups (notes closer than G px join a group), in gabc letters, with x; bars dropped."""
+tools/chant/abl/build.py:158: # syllables of the span the OCR skipped entirely get a place between their neighbours
+tools/chant/nocturnale/fit.py:3: added, left out or has other syllables nothing is made up."""
+tools/chant/nocturnale/build.py:4: The short intonations before the psalms are left out (the whole antiphon stands after the psalm); the cue "Veníte" after an
+tools/chant/hs59/patch_thu.py:19: 0 may be added, the antiphon being repeated after each psalm, or after every one or two verses of each psalm; the Glória Patri is omitted today. (Cantus Gregoriani … Hebdomadae Sanctae O.P. instauratum, Rome 1959, pp. 19–25.)'}]
+tools/chant/groups2.py:1: """groups.py PAGE : per staff, note groups (notes closer than G px join a group), in gabc letters, with x; bars dropped."""
+tools/chant/office_audit.py:4: 2. melodies from Roman books (Liber Usualis = source 3/48, RC-*) without a Dominican equivalent are dropped (the text is then
+tools/chant/office_audit.py:6: 3. OMR transcriptions (Ta*, OP33-*) whose words differ from the text (truncated, other verse) are dropped.
+tools/chant/ten/gen_h.py:148: 'The antiphons *Salve Regína* and *Pie Pater Domínice,* with the Versicles and Prayers usually said at the end of the Hours, are left out until Easter exclusive.')
+tools/chant/ten/gen_h.py:173: 'Here the ℣. *Deus, in adjutórium* with the ℟. *Dómine, ad adjuvándum* is said three times. Then, the *Glória Patri* being left out, is added:')
+tools/chant/ten/gen_h.py:189: R('Deinde, omisso *Glória Patri,* sequitur:', 'Then, the *Glória Patri* being left out, there follows:')
+tools/chant/ten/gen_compl_h.py:34: '*Qui tecum,* *Amen,* *Benedicámus* and *Fidélium* are not added, but only the *Pater noster* and the *Credo.* The Blessing is not given, the Antiphon *Salve, Regína* is left out, and Holy Water is not sprinkled.')
+tools/chant/ten/build.py:158: # syllables of the span the OCR skipped entirely get a place between their neighbours
+tools/hymns/build_aquinas.py:24: refrain: the first syllables of a refrain sung after a stanza in that edition (not in the hymn), left out"""
+tools/hymns/build_aquinas.py:81: # short_drop (a repeated pitch) is left out, as the Roman books print these stanzas (GregoBase 7655)
+tools/prayers/build_prayers.py:85: translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the
+tools/prayers/prayers_data.py:88: e most sacred Body and Blood I have now received: vouchsafe to intercede with him for me, a wretched sinner, that whatever I have omitted or committed in this ineffable Sacrament through ignorance, negligence, irreverence or by accident, he may vouchsafe to forgive m
+tools/prayers/prayers_published.py:3: # Words in [square brackets] are ours: they supply what the published version, made for the laity, leaves out or changes.
+tools/handoff/W-B6.md:15: - The English begins "Jesus went forth…"; "When Jesus had said these things" was dropped.
+tools/handoff/W-B6.md:27: - On Thu/Sat the "Pax tibi" / pax lines are dropped (pp. 163, 190).
+tools/handoff/W-E3.md:6: skipped if the field already ends with `new`. This makes it idempotent (run twice: "0 tail fixes"). A pair that
+tools/handoff/F.md:17: - **W4: verified, not a bug.** The Missal, Ritus "De his quae omittuntur in Missa pro Defunctis" (m39lin ~5190), omits
+tools/handoff/F.md:90: - Simplex memoriae are dropped within the Ascension octave.
+tools/handoff/README.md:29: (SFAS dioceses from the 2027 Ordo; convent-only and movable days left out).
+tools/handoff/README.md:132: - C1s dropped from the Commons menu (Joseph, 27 Nov 21:40: the 1939 Missal has no Commune Apostolorum);
+tools/handoff/README.md:390: - Holy Saturday ordo: the Pax/no-Agnus rubric comes after the priest's communion, and it mentions an Offertory the Missal omits.
+tools/handoff/README.md:482: 6. The "*" in lucas_parts.txt para 15 ("…de ore ejus. * C Et surgens") is dropped: find what the Missal means by it.
+tools/handoff/qc_ui.md:133: - Fix: check against the Missal's ceremonial for the deacon in a Requiem. If it is omitted, filter it out when `R.requiem`.
+tools/handoff/qc_ui.md:298: em] Then, having said the Collect, the Epistle and the Responsory with the Tract, he goes to the Gospel corner…". The Sequence is omitted.
+tools/handoff/RULINGS.md:67: he rulings above: S0113 (13 Jan "Commemoratio Baptismatis", not in the 1939 Missal, duplicates EpiOct, unused by the calendar) is dropped like C1s; Gospel English gets "At that time Jesus said to his disciples" etc. wherever the Latin has the incipit (follow the Lati
+tools/handoff/RULINGS.md:70: EmbSatSeptS ("Sabbato IV Temporum, forma brevior", from the 1959 Missal; the 1939 Missal pp. 291-296 prints only the full Mass): dropped from the menu.
+tools/handoff/RULINGS.md:78: - S0428 (duplicate of S0428b) dropped from the menu. Red rubrics printed inside a reading (S0503 Phil 2, p. 428 "Hic genuflectitur :") are shown as rubric lines inside
+tools/handoff/RULINGS.md:226: 2. Praying alone: OMIT the Compline blessing.
+tools/handoff/qc_hw.md:67: - **The Passion English drops the opening phrase.** The English begins "Now the feast of the pasch…" and leaves out "At that time" (Latin "In illo témpore"). Wednesday ("Now the feast of unleavened bread…") is the same.
+tools/handoff/W-B5.md:66: that the book omits "Per"); it is sung "Per Dominum".
+tools/handoff/ordo44_diff.md:82: | 03-12 Lent Sunday 3 | "2-a Or. S. Gregorii, 3-a Pro Papa" | none | Sundays are not "Festa I classis"; 3rd omitted by VIII.1 (pro Papa: see H) |
+tools/handoff/state/caer.md:13: - Conventions: the book's line-initial continuation guillemets are dropped (opening « and closing » kept); æ/œ kept as printed;
+tools/handoff/state/caer.md:186: n. 1272 "acesserat Deinde" (= accesserat; no full stop), n. 1258 "ususque" (= usque), n. 1253 "Memento « etiam" (stray guillemet dropped).
+tools/handoff/state/caer.md:217: in the English); line-initial » continuing a quotation dropped at nn. 1987-1993, 2000, 2001b-e, 2007. Not closed: nn. 1977,
+tools/handoff/state/graduale_masses.md:40: Wiring: tools/g28/wire_masses.py (Pent0s: al = the six, alEach, gr 6986 and grAt dropped; D.chants + D.trans records;
+tools/handoff/state/graduale_masses.md:41: D.chants[id].norep on al1-4). js/booklet.js l. ~302: the "After the verse the Allelúia is repeated" rubric is skipped
+tools/handoff/state/year_check.md:11: appended by moreText() -> "Your Son; through our Lord Jesus Christ, Your Son, who lives…". Partial dropped (mark kept);
+tools/handoff/state/hw_qc.md:40: - Mass labels: "Missa: ..." prefixes dropped; Thursday/Saturday Collect, Postcommunion, Epistle and Gospel labels now in the
+tools/handoff/state/hw_qc.md:93: "Ad fontem:/Benedictio fontis:" prefixes dropped (the section head says it), f4's doubled "(tonus solemnis
+tools/handoff/state/massD.md:49: Conventual Mass, with the Ritus rubric "The ministers answer in a low voice" skipped there.
+tools/handoff/state/massfix.md:58: Also: weekly votives dropped when the Anniversary is the one conventual Mass (V.1); votivePA Mass prayers by votive rite.
+tools/handoff/state/ashes_pope.md:165: Mass page: both forms (the rubric, then the prayers marked "left out after the procession"; ash60 'c'); 1960 booklets:
+tools/handoff/state/ashes_pope.md:166: left out when the extra proc-purificatio is ticked ('cx'), else as usual. Ash Wednesday booklets likewise: the Confession
+tools/handoff/state/ashes_pope.md:167: is left out only when the extra 'pr' (the ashes) is ticked.
+tools/handoff/state/ashes_pope.md:177: as printed: the book omits some, e.g. sagittæ, infixæ, altare, vitulos, sacrificium (50:21), sæculum; the fi ligature
+tools/handoff/state/ashes_pope.md:250: 3. 1960 = Missale O.P. 1965: its p. 41 rubric (Confiteor, Aufer a nobis omitted in the Mass after the blessing) and the
+tools/handoff/state/office.md:31: 'O mundi lampas' and Vespers 'In diébus illis' on 07-23 p. 618 and 07-29 pp. 630-632); Assumption omits the Memoria of
+tools/handoff/state/office.md:136: - NEW LIVE BUG FIXED: build.py psalm_lines dropped DO half-verse lines ('92:1a'): 50 psalms short, Ps 99 empty. Fixed
+tools/handoff/state/office.md:169: responsories, TP short propers, san_oratio, commemoration antiphons; day_lessons dropped when a lesson number repeats).
+tools/handoff/state/office1954.md:18: 1. 164 "missing" = empty rows ['', ''] (DO's omitted Domine labia / Deus in adjutorium on All Souls, Triduum, Easter week).
+tools/handoff/state/office1954.md:41: * 164 empty rows dropped (p.i re-indexed; verified: the Hours' row sequences, both with and without priest, are unchanged).
+tools/handoff/state/office1954.md:78: Semiduplex blesseds dropped in 1962, 38 days of suppressed octaves, BVM Saturdays, moved feasts: Rosary on the 1st Sunday
+tools/handoff/state/office1954.md:129: * Rules added in build54.py: a vigil's homily is dropped on 9-lesson Offices (§ XXXVII.2, p. [46]); per-lesson heading
+tools/handoff/state/office1954.md:150: - Eye-read but NOT wired (keys starting '_' are skipped by the builder):
+tools/handoff/state/office1954.md:211: also keep a 1962 Office (blesseds dropped in 1962, suppressed octaves). May I rebuild the 1954 Office from the Breviarium
+tools/handoff/qc_mass.md:156: S0603) should be Justorum animae. S0428b and S0610b have no Paschaltide Alleluias. For the Holy Innocents (S1228), "Laus tua" is dropped on weekdays.
+tools/hw39/gen_quad6.js:9: //                whose G: line is already there is skipped; only G: lines are added, nothing else is changed)
+tools/check/check54.py:150: Nunc dimittis left out).  A bare 'Psalmus N' beside numbered divisions of N gets its division from its neighbours."""
+tools/check/check54.py:380: skipped when a printed rubric of the Hour matches r['unless'] (e.g. 'Non dicatur ... Hymnus')"""
+tools/check/rubric_spec54_coverage.md:30: | p. 389 Venite with every Invitatory; p. 389 hymn (omitted only where a rubric says so) | INVIT-VENITE, MAT-HYMN | error |
+tools/check/year2027_report.md:40: prayer that is not last). Dropped the partial words, kept the 1959 mark ":" (RULINGS E1: "the 1959 body and its own
+tools/check/year2027_report.md:58: `g = !violet` used the season; now the Gloria is omitted only for a violet Mass of the day (vigil, Ember day,
+tools/check/year2027_report.md:59: Litaniis, 24 Dec.). M65 R. 393 a (Gloria where the Te Deum was said at Matins: every feast) and 394 b (omitted only
+tools/check/rubric_audit.md:67: | tit-ix-1 | 51 | OK (rubric) / WRONG (text) | Introit: Gloria Patri omitted Passiontide de Tempore (2027-03-15 Quad5m OK) and in Requiems | Text bug found in passing: the said Introit text shows "in s'aecu
+tools/check/rubric_audit.md:122: Sunday Mass outside choir; resumed-Sunday day: no Sunday memoria at private Masses); IV.2, IV.3, IV.4, VIII.2 (private/Low Masses omit the commemorations reserved to private Masses: one bug in memoriasOf); V.1 (St Thomas Wednesday votive missing); IX.1 text ("s'ae
+tools/check/rubric_audit.md:184: | modus-xiii-1 | 35 | OK | rAg.adv[0], communion.adv[0-4]; pax and kiss dropped in Requiems (if !req; app.js drawOrdo) and on Quad6h/Quad6s (drawOrdo filter, pp. 163, 190) |  |
+tools/check/rubric_audit.md:407: OK 0, WRONG 0, NOT IMPL. 1 (IX.4: the ablutions at the 1st and 2nd Masses of Christmas, with the Missal's own rubric of pp. 19-20 not shown), N.A. 78.
+tools/check/rubric_audit.md:670: defunctorum I classis" (All Souls, funeral): the funeral Mass must have it; b) "omitti potest" in II-IV class. The Tract is never omitted in Requiems (R. 353 is for votive Masses only). Proposed: `var R4 = cal60() && state.date && !isRequiem(state.key) ? rubrics60(..
+tools/check/rubric_audit.md:737: | 430 (469) | 20 | WRONG (= 363) | as n. 363: the Tract of Requiems dropped | "Post Epistolam, dicitur responsorium, Alleluia cum suis versibus, aut tractus, prout in Missali suo loco indicatur" |
+tools/check/rubric_audit.md:741: | 434 (473) | 20 | N.A. |  | sung Mass: celebrant omits what the ministers sing; incense at sung Mass; homily |
+tools/check/rubric_audit.md:742: | 435 (426) | 20 | N.A. |  | sung Mass: celebrant omits what the ministers sing; incense at sung Mass; homily |
+tools/check/rubric_audit.md:743: | 436 |  | N.A. |  | OCR gap. sung Mass: celebrant omits what the ministers sing; incense at sung Mass; homily |
+tools/check/office.py:63: """Latin text of a block as read: one-letter initials joined to their word, tags dropped"""
+tools/check/office_rubric_audit_1954.md:53: | XIV.2 | WRONG (fixed) | laudsMemoriae TD1/TD2; 2026-11-08/09 St Theodore | omitted in TD I cl.; in TD II cl. at Lauds only (Ordo 1944, 8-9 Nov.) |
+tools/check/office_rubric_audit_1954.md:83: XXIX.9 | WRONG (open) | 2027-08-22 | the Immaculate Heart (TD II) and the octave day of the Assumption, the same Person: § XXIX.9 omits the Memoria; data/kalendar39.js notes "Octava Assumptionis then commemorated" (supplement). Q1 |
+tools/check/office_rubric_audit_1954.md:177: Rubricae omit the Memoria of the same Person; data/kalendar39.js says the supplement keeps it. Which page of the supplement?
+tools/check/office_rubric_audit_1909.md:45: - It was left out on every Duplex and Totum Duplex from Septuagesima to Passiontide, 34 days (§ XV n. 1 "semper dicitur").
+tools/check/office_rubric_audit_1909.md:50: - I-Vespers Memoriae were dropped whenever the Vespers were II Vespers of the day: 8 Jun "SS. Primi", 11 Jun "SS. Basilidis" (Ordo 1913).
+tools/check/office_rubric_audit_1909.md:74: im Sundays: Patrocinium S. Joseph 18 Apr, Purissimum Cor 6 Jun, Rosary 3 Oct 2027 (the psalter of the Sunday is shown; § XVI n. 2 omits it) |
+tools/check/office_rubric_audit_1909.md:114: | XII 2 | xliij | question | | omitted where three-lesson feasts cannot be kept: Q2 (Ordo 1913 conflicts) |
+tools/check/office_rubric_audit_1909.md:133: | XVI 2 | xlv | OK / NOT IMPL. (interim) | Quicumque omitted on TD Sundays (2027-04-11); Trinity has it (2027-05-23); Alleluia of the Hours: note ALLE2_9 (2026-11-11) | interim Sundays: see
+tools/check/office_rubric_audit_1909.md:269: de supradictis Memoria non fit"; § XIII n. 7 and § XII n. 2 (omitted "usque ad eorum Octavas inclusive"). But the Ordo 1913, 19 May
+tools/check/year_check.py:11: Resumable: days already in the .jsonl are skipped. tools/check/year_report.py turns them into a raw findings list
+processions.html:468: may serve for all. Those who make only four stations sing the first three responsories with their Gospels, versicles and prayers, leave out the others, and at the last station begin the ℟. Libera me. Those who make more stations add as many of the said responsories, wi
+js/mtones.js:313: // the Missal prints the conclusions shortened; they are sung whole (p. 406). "ejúsdem" when the prayer names the Holy
+js/orank.js:278: // three lessons and "solius Memoriæ" are omitted with their Memoria "in diebus Ascensionis, Pentecostes, Trinitatis, et Corporis
+js/orank.js:291: // Memoriae" omitted (audit 16 Dec 2026: 13 and 15 were kept)
+js/orank.js:296: x.order === 9 || x.order === 10) return;                             // § XXV.4, XXVI.5 (p. [30]): within a non-privileged octave omitted
+js/orank.js:646: // Duplex I or II classis, which also omit the Memoriae (§ XV.4-5); three lessons and Our Lady's Saturday only after a
+js/shell.js:128: // little words left out when there are others (mass for christmas; st thomas: "S. Thomæ"); "st" and "saint" ask for a saint
+js/shell.js:1197: // propers"); off, the Order of Mass and the sung Ordinary are left out and the page has the Proper alone
+js/app.js:401: // printed ending replaces the last words and the Alleluia; at other times it is left out (1939; as etp() above)
+js/app.js:403: // "sedéntes, allelúia : et repléti") is left out too, with its notes; the division before it stays
+js/app.js:441: // one clef at the head of the chant; repeated identical clefs and doubled double bars are dropped
+js/app.js:585: // drawn ever higher on later lines, over the line above (iPhone, 2 Dec 2026). The copy is dropped
+js/app.js:700: // with Te Deum and Gloria, on a day of the octave, not on a feria; XIII.6 omits the Alleluia "in Feriis")
+js/app.js:706: parts.al = [];                                  // on ferias the Alleluia is omitted entirely (XIII, 6; XVII)
+js/app.js:762: // and Communion of Paschaltide; the Sequence omitted where the page says so
+js/app.js:1323: 'Votive Masses of the Blesseds only in the triduum within a year of the beatification (R. 279). The Sequence is omitted (R. 288).' + (v.oneMass ? ' In a church with one Mass only, no votive Mass today: ' + v.oneMass + ' (R. 293 b).' : '')]);
+js/app.js:1972: // their copy under "Infra Canonem" in the propers is then left out
+js/app.js:2571: {line: 'Te ígitur', at: 'una cum fámulo', en: 'together with thy servant', r: 'At the first N. he names the Pope (left out when the See is vacant); at the second, the Bishop of the diocese:'},
+js/app.js:2790: // line (a proper Canon text, Holy Week) is left out, so nothing is ever cut in the wrong place.
+js/app.js:3451: // Our Lady commemorated on a Saturday: A cunctis is left out; the 3rd prayer is at the priest's choice through the
+js/app.js:4014: // data/readings33.js; shown in red, left out of the sung tone, kept as plain words elsewhere
+js/ui.js:1055: // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
+js/introit.js:22: // a file that ends with the antiphon's incipit written out again (Nos autem, GregoBase 6834): it is dropped here, the
+js/mrank60.js:39: vigsun: {label: 'A vigil on a Sunday', options: [['ordo', 'Commemorated (Ordos 2024, 2026)'], ['rubric', 'Omitted (R. 33)']]},
+js/mrank60.js:281: // R. 33: a vigil of the II or III class is left out on a Sunday or a feast of the I class
+js/mrank60.js:361: // the II class, left out if a privileged one is due; other II class days: one; III and IV class: two
+js/chant.js:30: // the optional Paschal Alleluia ("T. P.") is left out outside Paschaltide
+js/chant.js:109: // that invisible copy made the line unmeasurable and its frame wrong (lines over one another on the iPhone): it is dropped
+js/chant.js:398: // must have as many sung syllables as the same line of the first, a vowel (or vowel + m) before a vowel being left out as in
+js/chant.js:404: var elide = function (a, n) {                                   // n vowels to leave out
+js/booklet.js:10: // tr=facing|below|none (the people's English), paper=a4|letter, skip=<ids> (the day's special rites left out)
+js/booklet.js:367: // [Latin, English, Latin with the ⟦rubrics⟧ printed inside the reading left out: the text that is sung]
+js/booklet.js:436: //              procession after Compline pp. 89-95 (every day, so left out unless chosen)
+js/booklet.js:439: //              (Tenebrae, Lauds, the little Hours, Compline) are offered but left out unless chosen
+js/booklet.js:567: // what the choir sings: a heading over nothing it sings (the priest's prayers, the Passion) is left out
+js/booklet.js:1163: // * Solemnitáte."): the word of the day's feast in its place, the others left out (the sheet is read, not sung)
+js/booklet.js:1179: // the Graduale's directions to the singers, which a sheet to read leaves out: the Alleluias marked "T. P." kept in
+js/booklet.js:1180: // Paschaltide (from Easter to the Saturday after Pentecost) and left out at other times; "Repet.", "Semel dicitur.",
+js/booklet.js:1181: // "Chorus:" and the choir's kneeling at the Veni Sancte Spiritus left out (the words themselves are kept)
+js/booklet.js:1593: // nicely"): rather than leave a large gap at the foot of a column, (1) a picture in the group is left out, then
+js/booklet.js:1776: // leave out what was not chosen: the chants before Mass (Ash Wednesday's ashes; at Candlemas they are in the procession,
+js/booklet.js:1777: // pp. 66-72, unless it could not be read), and the rites of Holy Week left out
+js/office.js:228: '<h>Psalms</h>\n<n>Jube domne, the blessing, the lesson, Adjutorium, Confiteor, Converte nos and Deus in adjutorium are omitted. When the Friars, bowing profoundly, have said the Pater noster silently, at a sign from the Prior all stand, turn to the altar a
+js/office.js:234: var after = E2 ? '<n>Amen is not answered; Dominus vobiscum, Benedicamus Domino and the blessing are omitted; the Salve Regina is not sung and there is no sprinkling with holy water. Bowing profoundly, the Friars say the Pater noster and
+js/office.js:398: // again, as some antiphons still are, is left out
+js/entone.js:16: // a word not in the data: vowel groups, a silent final e dropped; the stress on the first syllable of two, else
+js/rites.js:356: the prayers and psalms.'], ['#dying', 'Blessing at the hour of death', 'The Apostolic Blessing with plenary indulgence, whole or shortened.'],
+js/rites.js:468: shortens.</b> Where it prints only the first words of a versicle or of an ending (“Adjutórium nostrum, etc.”, “Per Christum”), or leaves out the answer, the rest stands here in full, as the Order’s books print it elsewhere.');
+js/pages.js:299: // psalms in notes, the next Hour and the full rubrics had been left out of the sentence.
+js/pages.js:325: var nxRow = pair('Ending of the Hour', d.getElementById('nextHr'), 'Said', 'Left out');
+js/library.js:55: // the first words of the English, as a title for the chant in English (the alleluias before the verse left out)
+js/library.js:130: var SMALL = ['of', 'the', 'in', 'on', 'for', 'and', 'at', 'to'];   // in a query of several words, these are left out

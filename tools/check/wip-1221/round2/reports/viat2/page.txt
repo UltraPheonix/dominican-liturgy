@@ -1,0 +1,57 @@
+viaticum ('old', 'm', 'one', 'viat', 'short') 193 0 Holy Communion for a Sick Friar, as Viaticum  []
+    The signal and the procession | In the sickroom | The asking of pardon, and the Confiteor | Holy Communion | Conclusion
+viaticum ('old', 'm', 'one', 'viat', 'full') 194 0 Holy Communion for a Sick Friar, as Viaticum  []
+viaticum ('old', 'm', 'more', 'viat', 'short') 193 0 Holy Communion for Sick Friars, as Viaticum  []
+    The signal and the procession | In the sickroom | The asking of pardon, and the Confiteor | Holy Communion | Conclusion
+viaticum ('old', 'm', 'more', 'viat', 'full') 194 0 Holy Communion for Sick Friars, as Viaticum  []
+viaticum ('new', 'm', 'one', 'viat', 'short') 193 0 Holy Communion for a Sick Friar, as Viaticum  []
+    The signal and the procession | In the sickroom | The asking of pardon, and the Confiteor | Holy Communion | Conclusion
+viaticum ('new', 'm', 'one', 'viat', 'full') 194 0 Holy Communion for a Sick Friar, as Viaticum  []
+viaticum ('new', 'm', 'one', 'ord', 'short') 215 0 Holy Communion for a Sick Friar  []
+    The signal and the procession | In the sickroom | The asking of pardon, and the Confiteor | Holy Communion | Conclusion
+viaticum ('new', 'm', 'one', 'ord', 'full') 216 0 Holy Communion for a Sick Friar  []
+viaticum ('new', 'm', 'more', 'viat', 'short') 193 0 Holy Communion for Sick Friars, as Viaticum  []
+    The signal and the procession | In the sickroom | The asking of pardon, and the Confiteor | Holy Communion | Conclusion
+viaticum ('new', 'm', 'more', 'viat', 'full') 194 0 Holy Communion for Sick Friars, as Viaticum  []
+viaticum ('new', 'm', 'more', 'ord', 'short') 215 0 Holy Communion for Sick Friars  []
+    The signal and the procession | In the sickroom | The asking of pardon, and the Confiteor | Holy Communion | Conclusion
+viaticum ('new', 'm', 'more', 'ord', 'full') 216 0 Holy Communion for Sick Friars  []
+commendation ('old', 'm', 'rel', 'no', 'short') 759 0 The Commendation of the Soul of a Dying Friar  []
+    The signal, and the gathering of the community | The Litany | The prayers after the Litany | The Commendation of the soul | If the agony lasts | When the soul has departed | Psalm 113, and the prayer | Psalms 114 to 118 | The last prayers
+commendation ('old', 'm', 'rel', 'no', 'full') 762 0 The Commendation of the Soul of a Dying Friar  []
+commendation ('old', 'm', 'rel', 'yes', 'short') 805 0 The Commendation of the Soul of a Dying Friar  []
+    The signal, and the gathering of the community | The Litany | The prayers after the Litany | The Protestations of the dying | The prayers for one in agony | The prayers to the blessed and glorious Virgin Mary, Mother of God | The Commendation of the soul | If the agony lasts | When the soul has departed | Psalm 113, and the prayer | Psalms 114 to 118 | The last prayers
+commendation ('old', 'm', 'rel', 'yes', 'full') 814 0 The Commendation of the Soul of a Dying Friar  []
+commendation ('old', 'm', 'sec', 'yes', 'short') 832 0 The Commendation of the Soul of a Dying Lay Person  []
+    The friars at the bedside, and the questions to the dying | The Protestations of the dying | The prayers for one in agony | The prayers to the blessed and glorious Virgin Mary, Mother of God | The Litany | The prayers after the Litany | The Commendation of the soul | If the agony lasts | When the soul has departed | Psalm 113, and the prayer | Psalms 114 to 118 | The last prayers
+commendation ('old', 'm', 'sec', 'yes', 'full') 842 0 The Commendation of the Soul of a Dying Lay Person  []
+commendation ('old', 'f', 'rel', 'yes', 'short') 805 0 The Commendation of the Soul of a Dying Sister  []
+commendation ('old', 'f', 'rel', 'yes', 'full') 814 0 The Commendation of the Soul of a Dying Sister  []
+commendation ('old', 'f', 'sec', 'yes', 'short') 832 0 The Commendation of the Soul of a Dying Lay Person  []
+commendation ('old', 'f', 'sec', 'yes', 'full') 842 0 The Commendation of the Soul of a Dying Lay Person  []
+commendation ('new', 'm', 'rel', 'no', 'short') 763 0 The Commendation of the Soul of a Dying Friar  []
+    The signal, and the gathering of the community | The Litany | The prayers after the Litany | The Commendation of the soul | If the agony lasts | When the soul has departed | Psalm 113, and the prayer | Psalms 114 to 118 | The last prayers
+commendation ('new', 'm', 'rel', 'no', 'full') 768 0 The Commendation of the Soul of a Dying Friar  []
+commendation ('new', 'm', 'rel', 'yes', 'short') 809 0 The Commendation of the Soul of a Dying Friar  []
+    The signal, and the gathering of the community | The Litany | The prayers after the Litany | The Protestations of the dying | The prayers for one in agony | The prayers to the blessed and glorious Virgin Mary, Mother of God | The Commendation of the soul | If the agony lasts | When the soul has departed | Psalm 113, and the prayer | Psalms 114 to 118 | The last prayers
+commendation ('new', 'm', 'rel', 'yes', 'full') 820 0 The Commendation of the Soul of a Dying Friar  []
+commendation ('new', 'm', 'sec', 'yes', 'short') 836 0 The Commendation of the Soul of a Dying Lay Person  []
+    The friars at the bedside, and the questions to the dying | The Protestations of the dying | The prayers for one in agony | The prayers to the blessed and glorious Virgin Mary, Mother of God | The Litany | The prayers after the Litany | The Commendation of the soul | If the agony lasts | When the soul has departed | Psalm 113, and the prayer | Psalms 114 to 118 | The last prayers
+commendation ('new', 'm', 'sec', 'yes', 'full') 848 0 The Commendation of the Soul of a Dying Lay Person  []
+commendation ('new', 'f', 'rel', 'yes', 'short') 809 0 The Commendation of the Soul of a Dying Sister  []
+commendation ('new', 'f', 'rel', 'yes', 'full') 820 0 The Commendation of the Soul of a Dying Sister  []
+commendation ('new', 'f', 'sec', 'yes', 'short') 836 0 The Commendation of the Soul of a Dying Lay Person  []
+commendation ('new', 'f', 'sec', 'yes', 'full') 848 0 The Commendation of the Soul of a Dying Lay Person  []
+errors []
+v1 [1200, 1200]
+v2 [390, 390]
+v3 [390, 390]
+c1 [1200, 1200]
+c2 [390, 390]
+c3 [390, 390]
+c4 [1200, 1200]
+c5 [1200, 1200]
+old saved no: True
+names: ['Catharína', 'Catherine', 'Catharínam', 'Catherine', 'Catharínæ', 'Catherine', 'Catharínæ', 'Catherine']
+head: ['The Commendation of the Soul of a Dying Lay Person', 'SettingsA lay person, a woman', 'WearA violet stole; after death, a black oneHave readyA cross and holy water. After death, also the thurible and candles, and a bier']
+rc 0

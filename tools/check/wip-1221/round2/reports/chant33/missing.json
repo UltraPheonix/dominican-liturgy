@@ -2107,22 +2107,12 @@
 {
 "office": "office",
 "kind": "antiphons",
-"key": "omagnumpietatisopusmorsmortuatuncestinlignoquandomortuavitafuitalleluiaalleluia",
-"la": "O magnum pietátis opus! Mors mórtua tunc est, in ligno quando mórtua Vita fuit, allelúia, allelúia.",
-"places": 4,
-"hours": [
-"Laudes",
-"Prima"
-],
-"first": "/2027/05-03.json"
-},
-{
-"office": "office",
-"kind": "antiphons",
 "key": "omagnumpietatisopusmorsmortuatuncestinlignoquandomortuavitafuitalleluia",
 "la": "O magnum pietátis opus! Mors mórtua tunc est, in ligno quando mórtua Vita fuit, allelúia.",
-"places": 2,
+"places": 6,
 "hours": [
+"Laudes",
+"Prima",
 "Vespera"
 ],
 "first": "/2027/05-03.json"
@@ -4661,7 +4651,7 @@
 "kind": "Matins responsories",
 "key": "respeciosafactaesetsuavis",
 "la": "Speciósa facta es, et suávis, * Allelúia, allelúia.",
-"places": 15,
+"places": 13,
 "hours": [
 "Nona"
 ],
@@ -4760,7 +4750,7 @@
 "kind": "short responsories",
 "key": "rbdiffusaestgratiainlabiistuisalleluiaalleluia",
 "la": "Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia.",
-"places": 13,
+"places": 14,
 "hours": [
 "Tertia"
 ],
@@ -4793,7 +4783,7 @@
 "kind": "antiphons",
 "key": "inmandatiseiuscupitnimis",
 "la": "In mandátis ejus cupit nimis.",
-"places": 26,
+"places": 24,
 "hours": [
 "Vespera"
 ],
@@ -5634,13 +5624,24 @@
 {
 "office": "office1909",
 "kind": "antiphons",
+"key": "laetabituriustusindominoetsperabitineoetlaudabunturomnesrecticorde",
+"la": "Lætábitur justus in Dómino, et sperábit in eo, et laudabúntur omnes recti corde.",
+"places": 2,
+"hours": [
+"Vespera"
+],
+"first": "/2027/01-14.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
 "key": "memoreseruntnoministuidomineinomnigenerationeetgenerationem",
 "la": "Mémores erunt nóminis tui Dómine, in omni generatióne et generatiónem.",
 "places": 2,
 "hours": [
 "Matutinum"
 ],
-"first": "/2027/01-15.json"
+"first": "/2027/01-17.json"
 },
 {
 "office": "office1909",
@@ -5651,7 +5652,7 @@
 "hours": [
 "Matutinum"
 ],
-"first": "/2027/01-15.json"
+"first": "/2027/01-17.json"
 },
 {
 "office": "office1909",
@@ -5662,7 +5663,29 @@
 "hours": [
 "Matutinum"
 ],
-"first": "/2027/01-15.json"
+"first": "/2027/01-17.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "cumautemdescendissetiesusdemonteecceleprosusveniensadorabateumdicensdominesivispotesmemundareetextendensmanumtetigiteumdicensvolomundare",
+"la": "Cum autem descendísset Jesus de monte, ecce leprósus véniens adorábat eum dicens: Dómine, si vis, potes me mundáre. Et exténdens manum, tétigit eum dicens: Volo. Mundáre.",
+"places": 1,
+"hours": [
+"Laudes"
+],
+"first": "/2027/01-19.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "dominesivispotesmemundareetaitiesusvolomundare",
+"la": "Dómine, si vis, potes me mundáre. Et ait Jesus: Volo. Mundáre.",
+"places": 1,
+"hours": [
+"Vespera"
+],
+"first": "/2027/01-19.json"
 },
 {
 "office": "office1909",
@@ -5787,6 +5810,17 @@
 },
 {
 "office": "office1909",
+"kind": "hymns",
+"key": "hypulchraquaemundusperiturapanditfortiterspernensinhiansquecaelopraedicatorumiubilansadivitclaustraraymundus",
+"la": "Pulchra, quæ mundus peritúra pandit, Fórtiter spernens, inhiánsque cælo, Prædicatórum júbilans adívit Claustra Raymúndus.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/01-23.json"
+},
+{
+"office": "office1909",
 "kind": "antiphons",
 "key": "deduxiteumdominusiniustitiasuaerudiviteumscientiaetviamprudentiaeostenditei",
 "la": "Dedúxit eum Dóminus in justítia sua: erudívit eum sciéntia, et viam prudéntiæ osténdit ei.",
@@ -5842,6 +5876,28 @@
 },
 {
 "office": "office1909",
+"kind": "antiphons",
+"key": "ovirgoodoctorovigilreconciliationisministerprecesnostrasbenignesuscipeetindignationemiudicisanobisaverte",
+"la": "O Virgo, o Doctor, o vigil reconciliatiónis miníster, preces nostras benígne súscipe, et indignatiónem Júdicis a nobis avérte.",
+"places": 6,
+"hours": [
+"Laudes"
+],
+"first": "/2027/01-24.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "piisraymundiprecibuseducnosdominededomoservitutispeccatiinlibertatemgloriaefiliorumtuorum",
+"la": "Piis Raymúndi précibus, educ nos Dómine de domo servitútis peccáti, in libertátem glóriæ filiórum tuórum.",
+"places": 5,
+"hours": [
+"Vespera"
+],
+"first": "/2027/01-24.json"
+},
+{
+"office": "office1909",
 "kind": "Matins responsories",
 "key": "resaulusadhucspiransminarumetcaedisindiscipulosdominiabiitadprincipemsacerdotumetpetiitabillo",
 "la": "Saulus adhuc spirans minárum, et cædis in discípulos Dómini, ábiit ad Príncipem sacerdótum, et pétiit ab illo, * Ut ubicúmque inveníret hujus viæ viros, vinctos perdúceret in Jerúsalem.",
@@ -5886,6 +5942,17 @@
 },
 {
 "office": "office1909",
+"kind": "antiphons",
+"key": "positisgenibusorabatdicenspatersivistransfercalicemistumameverumtamennonmeavoluntassedtuafiat",
+"la": "Pósitis génibus orábat dicens: Pater, si vis, transfer cálicem istum a me: verúmtamen non mea volúntas, sed tua fiat.",
+"places": 1,
+"hours": [
+"Vespera"
+],
+"first": "/2027/01-25.json"
+},
+{
+"office": "office1909",
 "kind": "invitatories",
 "key": "ivchristumiesuminmonteolivarumorantemveniteadoremus",
 "la": "Christum Jesum in monte Olivárum orántem * Veníte adorémus.",
@@ -5900,9 +5967,10 @@
 "kind": "hymns",
 "key": "hyaspiceutverbumpatrisasupernissedibusclemensetamoreflagransperditisculpagenitismederipergitadami",
 "la": "Aspice ut Verbum Patris a supérnis Sédibus clemens et amóre flagrans Pérditis culpa génitis medéri Pergit Adámi.",
-"places": 1,
+"places": 2,
 "hours": [
-"Matutinum"
+"Matutinum",
+"Vespera"
 ],
 "first": "/2027/01-26.json"
 },
@@ -6009,7 +6077,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "resimonsimoneccesatanasexpetivitvosutcribraretsicuttriticum",
-"la": "Simon, Simon, ecce Sátanas expetivit vos ut cribráret sicut tríticum: * Ego autem rogávi pro te ut non defíciat fides tua.",
+"la": "Simon, Simon, ecce Sátanas expetívit vos ut cribráret sicut tríticum: * Ego autem rogávi pro te ut non defíciat fides tua.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6020,7 +6088,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reoratiohumiliantissenubespenetrabit",
-"la": "Orátio humíliántis se nubes penetrábit: * Et donec propínquet, non consolábitur.",
+"la": "Orátio humiliántis se nubes penetrábit: * Et donec propínquet, non consolábitur.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6064,7 +6132,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "adhaesitpavimentoanimameavivificamesecundumverbumtuum",
-"la": "Adhæsit paviménto ánima mea: vivifica me secúndum verbum tuum.",
+"la": "Adhæsit paviménto ánima mea: vivífica me secúndum verbum tuum.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -6086,7 +6154,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reintretinconspectutuooratiomea",
-"la": "Intret in conspéctu tuo orátio mea: * Inclina aurem tuam ad precem meam.",
+"la": "Intret in conspéctu tuo orátio mea: * Inclína aurem tuam ad precem meam.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6098,10 +6166,11 @@
 "kind": "antiphons",
 "key": "venitiesuscumdiscipulissuisinvillamquaediciturgethsemanietdixitillissedetehicdonecvadamillucetorem",
 "la": "Venit Jesus cum discípulis suis in villam, quæ dícitur Gethsémani, et dixit illis: Sedéte hic, donec vadam illuc et orem.",
-"places": 4,
+"places": 6,
 "hours": [
 "Laudes",
-"Prima"
+"Prima",
+"Vespera"
 ],
 "first": "/2027/01-26.json"
 },
@@ -6133,7 +6202,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "etprogressuspusillumprociditinfaciemsuamoransetdicenspatermisipossibileesttranseatamecalixiste",
-"la": "Et progréssus pusillum, prócidit in fáciem suam, orans, et dicens: Pater mi, si possíbile est, tránseat a me calix iste.",
+"la": "Et progréssus pusíllum, prócidit in fáciem suam, orans, et dicens: Pater mi, si possíbile est, tránseat a me calix iste.",
 "places": 2,
 "hours": [
 "Laudes"
@@ -6242,6 +6311,17 @@
 },
 {
 "office": "office1909",
+"kind": "hymns",
+"key": "hythomasinsignisgenereclaramducensoriginemsubitaetatisteneraepraedicatorumordinem",
+"la": "Thomas insígnis génere, Claram ducens oríginem, Subit ætátis téneræ Prædicatórum Ordinem.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/01-28.json"
+},
+{
+"office": "office1909",
 "kind": "antiphons",
 "key": "omunusdeigratiaevincensquodvismiraculumpestiferaesuperbiaenunquampersensitstimulum",
 "la": "O munus Dei grátiæ, vincens quodvis miráculum! pestíferæ supérbiæ nunquam persénsit stímulum.",
@@ -6277,7 +6357,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "immortalilaudecatharinavirgosenensisestefferendaquandoquidemsuaesanctitatispraestantiauniversogenerihumanoinnotuit",
-"la": "Immortáli laude Catharina Virgo Senénsis est efferénda: quandóquidem suæ sanctitátis præstántia univérso géneri humáno innótuit.",
+"la": "Immortáli laude Catharína Virgo Senénsis est efferénda: quandóquidem suæ sanctitátis præstántia univérso géneri humáno innótuit.",
 "places": 2,
 "hours": [
 "Vespera"
@@ -6309,30 +6389,8 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "resummisestenimvigocatharinaefferendalaudibus",
-"la": "Summis est enim Vígo Catharína efferénda láudibus: * Quóniam sanctíssimum vivéndi modum virginibus osténdit.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-04.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "mirificamvirginiscatharinaecaritatemquisnonadmireturquaenihilpraeterchristumamarepotuit",
-"la": "Mirificam Vírginis Catharínæ caritátem quis non admirétur, quæ nihil præter Christum amáre pótuit?",
-"places": 4,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-04.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "vulnerumenimsuiaeternisponsisimulacraincorporosuoferremeruit",
-"la": "Vúlnerum enim sui ætérni Sponsi simulácra in córporo suo ferre méruit.",
+"key": "resummisestenimvirgocatharinaefferendalaudibus",
+"la": "Summis est enim Virgo Catharína efferénda láudibus: * Quóniam sanctíssimum vivéndi modum virgínibus osténdit.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -6342,8 +6400,30 @@
 {
 "office": "office1909",
 "kind": "antiphons",
+"key": "mirificamvirginiscatharinaecaritatemquisnonadmireturquaenihilpraeterchristumamarepotuit",
+"la": "Miríficam Vírginis Catharínæ caritátem quis non admirétur, quæ nihil præter Christum amáre pótuit?",
+"places": 4,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-04.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "vulnerumenimsuiaeternisponsisimulacraincorporesuoferremeruit",
+"la": "Vúlnerum enim sui ætérni Sponsi simulácra in córpore suo ferre méruit.",
+"places": 4,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-04.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
 "key": "perpetuaelaudihaecpraemiavirginisanctaeproculdubioeruntfietsiquidemposteritatinotior",
-"la": "Perpétuæ laudi hæc præmia Vírgini sanctæ procul dubio erunt: fiet síquidem posteritáti nótior.",
+"la": "Perpétuæ laudi hæc præmia Vírgini sanctæ procul dúbio erunt: fiet síquidem posteritáti nótior.",
 "places": 4,
 "hours": [
 "Matutinum"
@@ -6387,7 +6467,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "nullaunquamdelebitobliviobeneficiaquaesuntergahominescatharinae",
-"la": "Nulla unquam delébit oblívio beneficia, quæ sunt erga hómines, Catharínæ.",
+"la": "Nulla unquam delébit oblívio benefícia, quæ sunt erga hómines, Catharínæ.",
 "places": 4,
 "hours": [
 "Matutinum"
@@ -6418,18 +6498,6 @@
 },
 {
 "office": "office1909",
-"kind": "antiphons",
-"key": "divinisnamqueoblectatarebusdiunoctuqueorationibusatquevigiliisoperamdabit",
-"la": "Divinis namque oblectáta rebus, diu noctúque orationibus atque vigíliis óperam dabit.",
-"places": 4,
-"hours": [
-"Laudes",
-"Sexta"
-],
-"first": "/2027/02-04.json"
-},
-{
-"office": "office1909",
 "kind": "Matins responsories",
 "key": "revidistidomineetspectastiagonemmeumquomodopugnaviinstadiosedquianoluiobediremandatisprincipum",
 "la": "Vidísti Dómine, et spectásti agónem meum, quómodo pugnávi in stádio: sed quia nólui obedíre mandátis príncipum, * Jussa sum in mamílla torquéri.",
@@ -6455,6 +6523,17 @@
 "kind": "antiphons",
 "key": "nisidiligenterperfeceriscorpusmeumacarnificibusattrectarinonpotestanimameainparadisumdominicumpalmaintraremartyrii",
 "la": "Nisi diligénter perféceris corpus meum a carnifícibus attrectári, non potest ánima mea in Paradísum Dómini cum palma intráre martyrii.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-05.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "vidistidomineetspectastiagonemmeumquomodopugnaviinstadiosedquianoluiobediremandatisprincipumiussasuminmamillatorqueri",
+"la": "Vidísti Dómine, et spectásti agónem meum, quómodo pugnávi in stádio: sed quia nólui obedíre mandátis príncipum, jussa sum in mamílla torquéri.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -6507,20 +6586,42 @@
 },
 {
 "office": "office1909",
+"kind": "invitatories",
+"key": "ivimmaculatamvirginisconceptionemcelebremuschristumeiusfiliumadoremusdominum",
+"la": "Immaculátam Vírginis Conceptiónem celebrémus. * Christum ejus Fílium adorémus Dóminum.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "hymns",
+"key": "hytedicimuspraeconiointactamaternuminisnostrisbenignalaudibustuamrependegratiam",
+"la": "Te dícimus præcónio, Intácta Mater Núminis, Nostris benígna láudibus Tuam repénde grátiam.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
 "kind": "antiphons",
-"key": "beatissimaevirginismariaedesponsationemdevotissimecelebremusutipsapronobisintercedataddominumiesumchristum",
-"la": "Beatíssimæ Vírginis Maríæ Desponsatiónem devotíssime celebrémus: ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.",
+"key": "avegratiaplenadominustecum",
+"la": "Ave grátia plena: Dóminus tecum.",
 "places": 2,
 "hours": [
-"Vespera"
+"Matutinum"
 ],
-"first": "/2027/02-10.json"
+"first": "/2027/02-11.json"
 },
 {
 "office": "office1909",
-"kind": "invitatories",
-"key": "ivdesponsationemvirginismariaecelebremuschristumeiusfiliumadoremusdominum",
-"la": "Desponsatiónem Vírginis Maríæ celebrémus * Christum ejus Fílium adorémus Dóminum.",
+"kind": "Matins responsories",
+"key": "resapientiaquaeattingitafineusqueadfinemfortiteretdisponitomniasuaviteraedificavitsibidomum",
+"la": "Sapiéntia, quæ attíngit a fine usque ad finem fórtiter et dispónit ómnia suáviter, ædificávit sibi domum. * Ecce tabernáculum Dei cum homínibus.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6530,8 +6631,8 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "rehodiedesponsataestbeatavirgomariaexprogeniedavidperquamsalusmundicredentibusapparuit",
-"la": "Hódie desponsáta est beáta Virgo María ex progénie David, per quam salus mundi credéntibus appáruit: * Cujus vita gloriósa lucem dedit sæculo.",
+"key": "requasiarcusrefulgensinternebulasetquasiflosrosarumindiebusvernisetquasililiaintransituaquae",
+"la": "Quasi arcus refúlgens inter nébulas, et quasi flos rosárum in diébus vernis, et quasi lília in tránsitu aquæ, * Sic fulget Virgo immaculáta.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6541,30 +6642,8 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "regloriosaevirginismariaedesponsationemdignissimamrecolamus",
-"la": "Gloriósæ Vírginis Maríæ Desponsatiónem digníssimam recolámus: * Cujus Dóminus humilitátem respéxit: quæ Angelo nuntiánte concépit Redemptórem mundi.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-11.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "redesponsatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid",
-"la": "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David: * Cujus vita ínclyta cunctas illústrat Ecclésias.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-11.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "redesponsatiotuadeigenitrixvirgogaudiumannuntiavituniversomundo",
-"la": "Desponsátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: * Ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
+"key": "resurgeamicameaspeciosameaetvenicolumbamea",
+"la": "Surge, amíca mea, speciósa mea, et veni: colúmba mea, * Osténde mihi fáciem tuam, sonet vox tua in áuribus meis.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6574,47 +6653,143 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "desponsatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid",
-"la": "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David.",
-"places": 6,
+"key": "sanctificavittabernaculumsuumaltissimusdeusinmedioeiusnoncommovebitur",
+"la": "Sanctificávit tabernáculum suum Altíssimus: Deus in médio ejus: non commovébitur.",
+"places": 2,
 "hours": [
-"Laudes",
-"Prima",
-"Vespera"
+"Matutinum"
 ],
 "first": "/2027/02-11.json"
 },
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "desponsatioesthodiesanctaemariaevirginiscuiusvitainclytacunctasillustratecclesias",
-"la": "Desponsátio est hódie sanctæ Maríæ Vírginis, cujus vita ínclyta cunctas illústrat ecclésias.",
-"places": 4,
+"key": "dominusposseditteininitioviarumsuarumetincaritateperpetuadilexitte",
+"la": "Dóminus possédit te in inítio viárum suárum: et in caritáte perpétua diléxit te.",
+"places": 2,
 "hours": [
-"Laudes",
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "requaeestistaquaeprogrediturquasiauroraconsurgens",
+"la": "Quæ est ista, quæ progréditur quasi auróra consúrgens, * Pulchra ut luna, elécta ut sol?",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reeritinnovissimisdiebusmonspraeparatusvirginimariaeinverticemontiumetelevabitursupercaelosetibuntpopulimultietdicent",
+"la": "Erit in novíssimis diébus mons præparátus Vírgini Maríæ in vértice móntium, et elevábitur super cælos, et ibunt pópuli multi et dicent: * Veníte, et ascendámus ad montem.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "repraevenistieamdomineinbenedictionibusdulcedinisposuistiincapiteeius",
+"la": "Prævenísti eam Dómine in benedictiónibus dulcédinis, posuísti in cápite ejus * Corónam de lápide pretióso.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "manusdominiconfortavitteetideoerisbenedictainaeternum",
+"la": "Manus Dómini confortávit te, et ídeo eris benedícta in ætérnum.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "nolimetuerenonenimprotesedproomnibushaeclexconstitutaest",
+"la": "Noli metúere: non enim pro te, sed pro ómnibus hæc lex constitúta est.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "benedixittedominusinvirtutesuaquiaperteadnihilumredegitinimicosnostros",
+"la": "Benedíxit te Dóminus in virtúte sua, quia per te ad níhilum redégit inimícos nostros.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "retuergoinvocadominumloquereregipronobis",
+"la": "Tu ergo ínvoca Dóminum, lóquere regi pro nobis, * Et líbera nos de morte.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "replantavitdominusdeusparadisumvoluptatisproduxitquelignumvitaeinmedioeius",
+"la": "Plantávit Dóminus Deus paradísum voluptátis, produxítque lignum vitæ in médio ejus. * Et flúvius egrediebátur de loco voluptátis.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-11.json"
+},
+{
+"office": "office1909",
+"kind": "short responsories",
+"key": "rbquaeestistaquaeascenditdedesertodeliciisaffluens",
+"la": "Quæ est ista quæ ascéndit de desérto * Delíciis áffluens?",
+"places": 1,
+"hours": [
 "Tertia"
 ],
 "first": "/2027/02-11.json"
 },
 {
 "office": "office1909",
-"kind": "antiphons",
-"key": "desponsationemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessit",
-"la": "Desponsatiónem hodiérnam perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit.",
-"places": 2,
+"kind": "short responsories",
+"key": "rbegomaterpulchraedilectionis",
+"la": "Ego Mater * Pulchræ dilectiónis.",
+"places": 1,
 "hours": [
-"Laudes"
+"Sexta"
 ],
 "first": "/2027/02-11.json"
 },
 {
 "office": "office1909",
-"kind": "antiphons",
-"key": "desponsatiotuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam",
-"la": "Desponsátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
-"places": 2,
+"kind": "short responsories",
+"key": "rbquimeinveneritinvenietvitam",
+"la": "Qui me invénerit, * Invéniet vitam.",
+"places": 1,
 "hours": [
-"Vespera"
+"Nona"
 ],
 "first": "/2027/02-11.json"
 },
@@ -6623,6 +6798,17 @@
 "kind": "invitatories",
 "key": "ivregisponsovirginumexsultemussponsaevirginicatharinaeiubilemus",
 "la": "Regi Sponso Vírginum exsultémus: * Sponsæ Vírgini Catharínæ jubilémus.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-13.json"
+},
+{
+"office": "office1909",
+"kind": "hymns",
+"key": "hyovirgocuipraecordiasanctusperussitspiritusraptoquecordecarneodeditsupernovivere",
+"la": "O Virgo, cui præcórdia Sanctus perússit Spíritus, Raptóque corde cárneo, Dedit supérno vívere!",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6666,7 +6852,7 @@
 "office": "office1909",
 "kind": "hymns",
 "key": "hysummilargitorpraemiispesquiesunicamundiprecesintendeservorumadtedevoteclamantium",
-"la": "Summi largítor præmii, Spes qui es única mundi, Preces inténde servórum, Ad te devóte clamántium.",
+"la": "Summi largítor præmii, Spes qui es única mundi, Preces inténde servórum Ad te devóte clamántium.",
 "places": 3,
 "hours": [
 "Matutinum"
@@ -6688,7 +6874,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reunusmilitumlancealatuseiusaperuit",
-"la": "Unus mílitum láncea latus ejus apéruit, * Et contínuo exivit sanguis, et aqua.",
+"la": "Unus mílitum láncea latus ejus apéruit, * Et contínuo exívit sanguis, et aqua.",
 "places": 2,
 "hours": [
 "Matutinum",
@@ -6700,8 +6886,8 @@
 "office": "office1909",
 "kind": "hymns",
 "key": "hyquaenamlinguatibiolanceadebitasgratespromeritoestaptarependerechristivivificumnamqueaperislatusundeecclesianascitur",
-"la": "Quænam lingua tibi o Láncea débitas Grates pro mérito est apta repéndere? Christi vivificum namque áperis latus, Unde Ecclésia náscitur.",
-"places": 2,
+"la": "Quænam lingua tibi o Láncea débitas Grates pro mérito est apta repéndere? Christi vivíficum namque áperis latus, Unde Ecclésia náscitur.",
+"places": 1,
 "hours": [
 "Vespera"
 ],
@@ -6722,7 +6908,7 @@
 "office": "office1909",
 "kind": "invitatories",
 "key": "ivchristumlanceaetclavisvulneratumveniteadoremus",
-"la": "Christum Láncea et Clavis vulnerátum * Venite adorémus.",
+"la": "Christum Láncea et Clavis vulnerátum * Veníte adorémus.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6733,7 +6919,7 @@
 "office": "office1909",
 "kind": "hymns",
 "key": "hysalveteclavietlanceasqualorenuperobsitaquaemersachristicorporialmorubetissanguine",
-"la": "Salvete Clavi et Láncea, Squalóre nuper óbsita, Quæ mersa Christi córpori, Almo rubétis sánguine.",
+"la": "Salvéte Clavi et Láncea, Squalóre nuper óbsita, Quæ mersa Christi córpori, Almo rubétis sánguine.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6744,7 +6930,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "adiesumautemcumvenissentnonfregerunteiuscrurasedunusmilitumlancealatuseiusaperuit",
-"la": "Ad Jesum autem cum veníssent, non fregérunt ejus crura: sed unus militum láncea latus ejus apéruit.",
+"la": "Ad Jesum autem cum veníssent, non fregérunt ejus crura: sed unus mílitum láncea latus ejus apéruit.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -6777,7 +6963,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "readiesumautemcumvenissentutviderunteumiammortuumnonfregerunteiuscrura",
-"la": "Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura, * Sed unus militum láncea latus ejus apéruit.",
+"la": "Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura, * Sed unus mílitum láncea latus ejus apéruit.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6788,7 +6974,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reindieillaeritfonspatensdomuidavidethabitantibusierusalem",
-"la": "In die illa erit fons patens dómui David, et habitántibus Jerúsalem * In ablutionem peccatóris, et menstruátæ.",
+"la": "In die illa erit fons patens dómui David, et habitántibus Jerúsalem * In ablutiónem peccatóris, et menstruátæ.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -6958,9 +7144,20 @@
 {
 "office": "office1909",
 "kind": "antiphons",
+"key": "beatissimaevirginismariaedesponsationemdevotissimecelebremusutipsapronobisintercedataddominumiesumchristum",
+"la": "Beatíssimæ Vírginis Maríæ Desponsatiónem devotíssime celebrémus: ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.",
+"places": 2,
+"hours": [
+"Vespera"
+],
+"first": "/2027/02-19.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
 "key": "verelanguoresnostrosipsetulitetdoloresnostrosipseportavitetnosputavimuseumquasileprosumetpercussumadeoethumiliatum",
 "la": "Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: et nos putávimus eum quasi leprósum, et percússum a Deo, et humiliátum.",
-"places": 2,
+"places": 1,
 "hours": [
 "Vespera"
 ],
@@ -7035,19 +7232,8 @@
 {
 "office": "office1909",
 "kind": "invitatories",
-"key": "ivchristumregemcrucifixumveniteadoremus",
-"la": "Christum Regem crucifixum * Veníte adorémus.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "hymns",
-"key": "hyaspiceinfamideusipselignopendeteffusomadiduscruoreaspiceimmitimanusalmaclavofindituralte",
-"la": "Aspice, infámi Deus ipse ligno Pendet, effúso mádidus cruóre: Aspice, immíti manus alma clavo Fínditur alte.",
+"key": "ivdesponsationemvirginismariaecelebremuschristumeiusfiliumadoremusdominum",
+"la": "Desponsatiónem Vírginis Maríæ celebrémus * Christum ejus Fílium adorémus Dóminum.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7057,8 +7243,8 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "revineameaelectaegoteplantavidicitdominusettufactaesmihinimisamara",
-"la": "Vinea mea elécta, ego te plantávi, dicit Dóminus, et tu facta es mihi nimis amára: * Quia parásti crucem Salvatóri tuo.",
+"key": "rehodiedesponsataestbeatavirgomariaexprogeniedavidperquamsalusmundicredentibusapparuit",
+"la": "Hódie desponsáta est beáta Virgo María ex progénie David, per quam salus mundi credéntibus appáruit: * Cujus vita gloriósa lucem dedit sæculo.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7068,8 +7254,8 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "reegoeduxitedeaegyptodemersopharaoneinmarerubrumetantetepraeiviincolumnanubis",
-"la": "Ego edúxi te de Ægypto, demérso Pharaóne in Mare rubrum, et ante te præívi in colúmna nubis: * Et tu me tradidísti Princípibus sacerdótum, et me duxísti ad prætórium Piláti.",
+"key": "regloriosaevirginismariaedesponsationemdignissimamrecolamus",
+"la": "Gloriósæ Vírginis Maríæ Desponsatiónem digníssimam recolámus: * Cujus Dóminus humilitátem respéxit: quæ Angelo nuntiánte concépit Redemptórem mundi.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7079,8 +7265,19 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "reegopropterteflagellaviaegyptumcumprimogenitissuis",
-"la": "Ego propter te flagellávi Ægyptum cum primogénitis suis: * Et tu me flagellátum tradidísti, Qui tamquam agnus coram tondénte se obmútui, et non apérui os meum.",
+"key": "redesponsatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid",
+"la": "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David: * Cujus vita ínclyta cunctas illústrat Ecclésias.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/02-20.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "redesponsatiotuadeigenitrixvirgogaudiumannuntiavituniversomundo",
+"la": "Desponsátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: * Ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7090,118 +7287,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "inimicimeidixeruntmalamihiquandomorieturetperibitnomeneius",
-"la": "Inimíci mei dixérunt mala mihi: Quando moriétur, et períbit nomen ejus?",
-"places": 2,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "alieniinsurrexeruntinmeetfortesquaesieruntanimammeam",
-"la": "Aliéni insurrexérunt in me, et fortes quæsiérunt ánimam meam.",
-"places": 4,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "conculcaveruntmeinimicimeitotadieadversummeomnescogitationeseoruminmalum",
-"la": "Conculcavérunt me inimici mei tota die: advérsum me omnes cogitationes eórum, in malum.",
-"places": 2,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reegoproptertechananaeorumregespercussietdeditibisceptrumregale",
-"la": "Ego propter te Chananæórum reges percússi, et dedi tibi sceptrum regále: * Et tu dedísti cápiti meo spíneam corónam, et percussísti arúndine caput meum.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reegoduxiteperdesertumquadragintaannisetmannacibavite",
-"la": "Ego duxi te per desértum quadraginta annis, et manna cibávi te: * Et tu me cecidísti álapis et flagéllis.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reegoexaltavitemagnavirtute",
-"la": "Ego exaltávi te magna virtúte: * Et tu me suspendísti in patíbulo crucis, In qua expándi manus meas ad pópulum non credéntem, et contradicéntem.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "filiihominumdenteseorumarmaetsagittaeetlinguaeorumgladiusacutus",
-"la": "Fílii hóminum dentes eórum arma et sagittæ: et lingua eórum gládius acútus.",
-"places": 2,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reegotepotaviaquasalutisdepetra",
-"la": "Ego te potávi aqua salútis de petra: * Et tu me potásti felle et acéto.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reegoanteteaperuimare",
-"la": "Ego ante te apérui mare: * Et tu aperuísti láncea latus Salvatóri tuo, qui redémit mundum in sánguine suo.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reegoplantavitevineammeamelectamettuconversaesinamaritudinem",
-"la": "Ego plantávi te víneam meam eléctam: et tu convérsa es in amaritúdinem, * Ut me crucifígeres, et Barábbam dimítteres.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "fuiflagellatustotadieetcastigatiomeainmatutinis",
-"la": "Fui flagellátus tota die, et castigátio mea in matutínis.",
+"key": "desponsatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid",
+"la": "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David.",
 "places": 6,
 "hours": [
 "Laudes",
@@ -7213,8 +7300,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "veniadmontemmyrrhaeetadcollemthuristamquamagnusadoccisionemductusobmutuietnonaperuiosmeum",
-"la": "Veni ad montem myrrhæ, et ad collem thuris: tamquam agnus ad occisiónem ductus obmútui, et non apérui os meum.",
+"key": "desponsatioesthodiesanctaemariaevirginiscuiusvitainclytacunctasillustratecclesias",
+"la": "Desponsátio est hódie sanctæ Maríæ Vírginis, cujus vita ínclyta cunctas illústrat ecclésias.",
 "places": 4,
 "hours": [
 "Laudes",
@@ -7225,8 +7312,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "consolantemmequaesivietnoninvenidederuntinescammeamfeletinsitimeapotaveruntmeaceto",
-"la": "Consolántem me quæsivi, et non invéni: dedérunt in escam meam fel, et in siti mea potavérunt me acéto.",
+"key": "desponsationemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessit",
+"la": "Desponsatiónem hodiérnam perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit.",
 "places": 2,
 "hours": [
 "Laudes"
@@ -7236,100 +7323,11 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "cumaccepissetiesusacetumdixitconsummatumestetinclinatocapiteemisitspiritum",
-"la": "Cum accepísset Jesus acétum, dixit: Consummátum est. Et inclináto cápite emísit spíritum.",
-"places": 4,
-"hours": [
-"Laudes",
-"Nona"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "hymns",
-"key": "hysaevodolorumturbineiactaturatrisobrutuspoenisacerbasustinensredemptoraffixuscruci",
-"la": "Sævo dolórum túrbine Jactátur, atris óbrutus Pœnis, acérba sústinens Redémptor affixus cruci.",
-"places": 1,
-"hours": [
-"Laudes"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "deponensiosephcorpusiesuinvolvitsindoneetposuiteuminmonumentoexcisofuitplanctusmagnusinilladiemulieresautemsedentescontrasepulcrumdolebantsicutdolerisoletinmorteprimogeniti",
-"la": "Depónens Joseph corpus Jesu invólvit síndone, et pósuit eum in monuménto excíso. Fuit planctus magnus in illa die. Mulíeres autem sedéntes contra sepúlcrum dolébant, sicut doléri solet in morte primogéniti.",
+"key": "desponsatiotuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam",
+"la": "Desponsátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
 "places": 2,
 "hours": [
 "Vespera"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "short responsories",
-"key": "rboblatusestquiaipsevoluit",
-"la": "Oblátus est, * Quia ipse vóluit.",
-"places": 1,
-"hours": [
-"Tertia"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "reoblatusest",
-"la": "Oblátus est, * Quia ipse vóluit.",
-"places": 1,
-"hours": [
-"Tertia"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "short responsories",
-"key": "rbpropriofiliosuononpepercitdeus",
-"la": "Próprio Fílio suo * Non pepércit Deus.",
-"places": 1,
-"hours": [
-"Sexta"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "repropriofiliosuo",
-"la": "Próprio Fílio suo * Non pepércit Deus.",
-"places": 1,
-"hours": [
-"Sexta"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "short responsories",
-"key": "rbfactusestobediensusqueadmortem",
-"la": "Factus est obédiens * Usque ad mortem.",
-"places": 1,
-"hours": [
-"Nona"
-],
-"first": "/2027/02-20.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "refactusestobediens",
-"la": "Factus est obédiens * Usque ad mortem.",
-"places": 1,
-"hours": [
-"Nona"
 ],
 "first": "/2027/02-20.json"
 },
@@ -7372,7 +7370,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reacceptodominicorporeiosephinvolvitilludinsindonemundaetposuitilludinmonumentosuonovo",
-"la": "Accépto Dómini córpore, Joseph invólvit illud in sindone munda, et pósuit illud in monuménto suo novo, * Quod excíderat in petra.",
+"la": "Accépto Dómini córpore, Joseph invólvit illud in síndone munda, et pósuit illud in monuménto suo novo, * Quod excíderat in petra.",
 "places": 2,
 "hours": [
 "Matutinum",
@@ -7384,7 +7382,7 @@
 "office": "office1909",
 "kind": "hymns",
 "key": "hygloriamsacraecelebremusomnessindonislaetisrecolamushymnisetpiisvotismonumentanostraecertasalutis",
-"la": "Gloriam sacræ celebrémus omnes Síndonis: lætis recolámus hymnis Et piis votis monuménta nostræ Certa salútis:",
+"la": "Glóriam sacræ celebrémus omnes Síndonis: lætis recolámus hymnis Et piis votis monuménta nostræ Certa salútis:",
 "places": 2,
 "hours": [
 "Vespera"
@@ -7395,7 +7393,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "iosephvirbonusetiustusaccessitadpilatumetpetiitcorpusiesuquoacceptoinvolvitilludinsindonemunda",
-"la": "Joseph, vir bonus et justus, accéssit ad Pilátum, et pétiit corpus Jesu: quo accépto, invólvit illud in sindone munda.",
+"la": "Joseph, vir bonus et justus, accéssit ad Pilátum, et pétiit corpus Jesu: quo accépto, invólvit illud in síndone munda.",
 "places": 2,
 "hours": [
 "Vespera"
@@ -7406,7 +7404,7 @@
 "office": "office1909",
 "kind": "invitatories",
 "key": "ivchristumdominumquipassionissuaememoriaminsacrasindonerenovatveniteadoremus",
-"la": "Christum Dóminum, qui Passiónis suæ memóriam in sacra Síndone rénovat, *Veníte adorémus.",
+"la": "Christum Dóminum, qui Passiónis suæ memóriam in sacra Síndone rénovat, * Veníte adorémus.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7417,7 +7415,7 @@
 "office": "office1909",
 "kind": "hymns",
 "key": "hymysteriummirabilehaclucenobispanditurverusdeicumfiliusmortemcruentamsustinet",
-"la": "Mysterium mirábile Hac luce nobis pánditur, Verus Dei cum Fílius Mortem cruéntam sústinet.",
+"la": "Mystérium mirábile Hac luce nobis pánditur, Verus Dei cum Fílius Mortem cruéntam sústinet.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7427,8 +7425,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "rubrumestindumenttumtuumetvestimentatuasicutcalcantiumintorculari",
-"la": "Rubrum est induménttum tuum, et vestiménta tua sicut calcántium in torculári.",
+"key": "rubrumestindumentumtuumetvestimentatuasicutcalcantiumintorculari",
+"la": "Rubrum est induméntum tuum, et vestiménta tua sicut calcántium in torculári.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -7494,7 +7492,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "tradiditinmortemanimamsuametipsepeccatamultorumtulit",
-"la": "Trádidit in mortem animam suam: et ipse peccáta multórum tulit.",
+"la": "Trádidit in mortem ánimam suam: et ipse peccáta multórum tulit.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -7516,7 +7514,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "retulerunttunicamiosephfratreseiusetinsanguinehaediquemoccideranttinxeruntmittentesquiferrentadpatremetdicerent",
-"la": "Tulérunt túnicam Joseph fratres ejus, et in sánguine hædi, quem occíderant, tinxérunt: mitténtes qui ferrent ad patrem, et dicerent: * Hanc invénimus: vide num túnica filii tui sit, an non.",
+"la": "Tulérunt túnicam Joseph fratres ejus, et in sánguine hædi, quem occíderant, tinxérunt: mitténtes qui ferrent ad patrem, et dícerent: * Hanc invénimus: vide num túnica fílii tui sit, an non.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7527,7 +7525,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "rechristuspassusestpronobisvobisrelinquensexemplumutsequaminivestigiaeius",
-"la": "Christus passus est pro nobis, vobis relinquens exemplum ut sequámini vestígia ejus: * Qui peccátum non fecit, nec invéntus est dolus in ore ejus.",
+"la": "Christus passus est pro nobis, vobis relínquens exémplum ut sequámini vestígia ejus: * Qui peccátum non fecit, nec invéntus est dolus in ore ejus.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7538,7 +7536,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "caromearequiescetinspequianondabissanctumtuumviderecorruptionem",
-"la": "Caro mea requiéscet in spe: quia non dabis sanctum tuum vidére corruptionem.",
+"la": "Caro mea requiéscet in spe: quia non dabis sanctum tuum vidére corruptiónem.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -7548,8 +7546,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "convertistiplanctummeumingaudiummihiconsidistisaccummeumetcircumdedistimelaetitia",
-"la": "Convertísti planctum meum in gáudium mihi: considísti saccum meum, et circumdedísti me lætítia.",
+"key": "convertistiplanctummeumingaudiummihiconscidistisaccummeumetcircumdedistimelaetitia",
+"la": "Convertísti planctum meum in gáudium mihi: conscidísti saccum meum, et circumdedísti me lætítia.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -7582,7 +7580,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "hicaudacterintroivitadpilatumetpetiitcorpusiesu",
-"la": "Hic audácter introivit ad Pilátum, et pétiit corpus Jesu.",
+"la": "Hic audácter introívit ad Pilátum, et pétiit corpus Jesu.",
 "places": 4,
 "hours": [
 "Laudes",
@@ -7754,7 +7752,7 @@
 "kind": "hymns",
 "key": "hypangelinguagloriosiproeliumcertaminisetsupercrucistrophaeumdictriumphumnobilemqualiterredemptororbisimmolatusvicerit",
 "la": "Pange lingua gloriósi Prœlium certáminis, Et super crucis trophæum Dic triúmphum nóbilem, Quáliter Redémptor orbis Immolátus vícerit.",
-"places": 2,
+"places": 8,
 "hours": [
 "Matutinum",
 "Vespera"
@@ -7764,8 +7762,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "dumincrucependeretunigenitusdeifiliusetabomnibussubsanareturmatereiusvirgomariaipsumverumdeumethominemcondolensvenerabatur",
-"la": "Dum in cruce pendéret unigénitus Dei Fílius, et ab ómnibus subsanarétur, Mater ejus Virgo María ipsum verum Deum et hóminem cóndolens venerabátur.",
+"key": "dumincrucependeretunigenitusdeifiliusetabomnibussubsannareturmatereiusvirgomariaipsumverumdeumethominemcondolensvenerabatur",
+"la": "Dum in cruce pendéret unigénitus Dei Fílius, et ab ómnibus subsannarétur, Mater ejus Virgo María ipsum verum Deum et hóminem cóndolens venerabátur.",
 "places": 2,
 "hours": [
 "Vespera"
@@ -7831,7 +7829,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reinprimogenitoexmortuiscomplacuitomnemplenitudinemdivinitatisinhabitareetpereumreconciliareomniainipsum",
-"la": "In primogénito ex mórtuis complácuit omnem plenitúdinem divinitátis inhabitáre: et per eum reconciliáre ómnia in ipsum, * Pacíhcans per sánguinem crucis ejus, sive quæ in cælis, sive quæ in terris sunt.",
+"la": "In primogénito ex mórtuis complácuit omnem plenitúdinem divinitátis inhabitáre: et per eum reconciliáre ómnia in ipsum, * Pacíficans per sánguinem crucis ejus, sive quæ in cælis, sive quæ in terris sunt.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7863,8 +7861,8 @@
 {
 "office": "office1909",
 "kind": "Matins responsories",
-"key": "repermortemdextruxitiesuseumquimortishabebatimperium",
-"la": "Per mortem dextrúxit Jesus eum, qui mortis habébat impérium: * Ut liberáret eos, qui timóre mortis obnóxii erant servitúti.",
+"key": "repermortemdestruxitiesuseumquimortishabebatimperium",
+"la": "Per mortem destrúxit Jesus eum, qui mortis habébat impérium: * Ut liberáret eos, qui timóre mortis obnóxii erant servitúti.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7919,7 +7917,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "remanifestataestgratiadeiperilluminationemsalvatorisnostriiesuchristi",
-"la": "Manifestáta est grátia Dei per illuminatiónem Salvatoris nostri Jesu Christi, * Qui destrúxit mortem, illuminávit autem vitam in incorruptiónem.",
+"la": "Manifestáta est grátia Dei per illuminatiónem Salvatóris nostri Jesu Christi, * Qui destrúxit mortem, illuminávit autem vitam in incorruptiónem.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -7954,7 +7952,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "omnisquitransibitstupebitsuperomnesplagaseius",
-"la": "Omnis, quí transíbit, stupébit super omnes plagas ejus.",
+"la": "Omnis, qui transíbit, stupébit super omnes plagas ejus.",
 "places": 2,
 "hours": [
 "Laudes"
@@ -7964,8 +7962,8 @@
 {
 "office": "office1909",
 "kind": "antiphons",
-"key": "egosumvestraredemptiomanusmeaequaevosfeceruntclavisconfixaesuntproptervosflageliscaesussumspiniscoronatussumaquampetiipendensetacetumporrexeruntinescammeamfeldederuntetinlatuslanceammortuusetsepultusresurrexivobiscumsumetvivoinaeternum",
-"la": "Ego sum vestra redémptio: manus meæ, quæ vos fecérunt, clavis confixæ sunt: propter vos flagélis cæsus sum, spinis coronatus sum: aquam pétii pendens, et acétum porrexérunt: in escam meam fel dedérunt, et in latus lánceam: mórtuus et sepúltus resurréxi: vobíscum sum, et vivo in ætérnum.",
+"key": "egosumvestraredemptiomanusmeaequaevosfeceruntclavisconfixaesuntproptervosflagelliscaesussumspiniscoronatussumaquampetiipendensetacetumporrexeruntinescammeamfeldederuntetinlatuslanceammortuusetsepultusresurrexivobiscumsumetvivoinaeternum",
+"la": "Ego sum vestra redémptio: manus meæ, quæ vos fecérunt, clavis confíxæ sunt: propter vos flagéllis cæsus sum, spinis coronátus sum: aquam pétii pendens, et acétum porrexérunt: in escam meam fel dedérunt, et in latus lánceam: mórtuus et sepúltus resurréxi: vobíscum sum, et vivo in ætérnum.",
 "places": 2,
 "hours": [
 "Vespera"
@@ -7996,17 +7994,6 @@
 },
 {
 "office": "office1909",
-"kind": "hymns",
-"key": "hythomasinsignisgenereclaramducensoriginemsubitaetatisteneraepraedicatorumordinem",
-"la": "Thomas insígnis génere, Claram ducens oríginem, Subit ætátis téneræ Prædicatórum Ordinem.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/03-07.json"
-},
-{
-"office": "office1909",
 "kind": "Matins responsories",
 "key": "regaudeamusomnesindominodiemfestumcelebrantessubhonorebeataefranciscae",
 "la": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Francíscæ * De cujus solemnitáte gaudent ángeli, et colláudant Fílium Dei.",
@@ -8020,7 +8007,7 @@
 "office": "office1909",
 "kind": "hymns",
 "key": "hyiraiustaconditorisimbreaquarumvindicecriminosummersitorbemnoeinarcasospitemiratandemvisamorislavitorbemsanguine",
-"la": "Ira justa Conditóris Imbre aquárum vindice Criminósum mersit orbem, Noe in arca sóspite: Mira tandem vis amóris Lavit orbem Sanguine.",
+"la": "Ira justa Conditóris Imbre aquárum víndice Criminósum mersit orbem, Noe in arca sóspite: Mira tandem vis amóris Lavit orbem Sanguine.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -8053,7 +8040,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "utviderunteumiammortuumnonfregerunteiuscrurasedunusmilitumlancealatuseiusaperuitetcontinuoexivitsanguisetaqua",
-"la": "Ut vidérunt eum jam mórtuum, non fregérunt ejus crura, sed unus militum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua.",
+"la": "Ut vidérunt eum jam mórtuum, non fregérunt ejus crura, sed unus mílitum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua.",
 "places": 2,
 "hours": [
 "Matutinum"
@@ -8139,10 +8126,10 @@
 },
 {
 "office": "office1909",
-"kind": "hymns",
-"key": "hypangelinguagloriosiproeliumcertaminisetsupercrucistrophaeodictriumphumnobilemqualiterredemptororbisimmolatusvicerit",
-"la": "Pange, lingua, gloriósi Prœlium certáminis, Et super Crucis trophæo Dic triúmphum nóbilem, Quáliter Redémptor orbis Immolátus vícerit.",
-"places": 5,
+"kind": "antiphons",
+"key": "magisterdicittempusmeumpropeestapudtefaciopaschacumdiscipulismeis",
+"la": "Magíster dicit: Tempus meum prope est: apud te fácio Pascha cum discípulis meis.",
+"places": 4,
 "hours": [
 "Matutinum"
 ],
@@ -8150,14 +8137,316 @@
 },
 {
 "office": "office1909",
+"kind": "Matins responsories",
+"key": "revineameaelectaegoteplantavidicitdominusettufactaesmihinimisamara",
+"la": "Vínea mea elécta, ego te plantávi, dicit Dóminus: et tu facta es mihi nimis amára, * Quia parásti crucem Salvatóri tuo.",
+"places": 2,
+"hours": [
+"Matutinum",
+"Vespera"
+],
+"first": "/2027/03-14.json"
+},
+{
+"office": "office1909",
+"kind": "hymns",
+"key": "hymaerentesoculispargitelacrimasetlucturesonentintimacordiumillatasreferonuminiabimpiispoenasetferavulnera",
+"la": "Mærentes óculi spárgite lácrimas, Et luctu résonent íntima córdium: Illátas réfero Númini ab ímpiis Pœnas et fera vúlnera.",
+"places": 2,
+"hours": [
+"Vespera"
+],
+"first": "/2027/03-14.json"
+},
+{
+"office": "office1909",
+"kind": "invitatories",
+"key": "ivchristumregemcrucifixumveniteadoremus",
+"la": "Christum Regem crucifíxum * Veníte adorémus.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "hymns",
+"key": "hyaspiceinfamideusipselignopendeteffusomadiduscruoreaspiceimmitimanusalmaclavofindituralte",
+"la": "Aspice, infámi Deus ipse ligno Pendet, effúso mádidus cruóre: Aspice, immíti manus alma clavo Fínditur alte.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegoeduxitedeaegyptodemersopharaoneinmarerubrumetantetepraeiviincolumnanubis",
+"la": "Ego edúxi te de Ægypto, demérso Pharaóne in Mare rubrum, et ante te præívi in colúmna nubis: * Et tu me tradidísti Princípibus sacerdótum, et me duxísti ad prætórium Piláti.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegopropterteflagellaviaegyptumcumprimogenitissuis",
+"la": "Ego propter te flagellávi Ægyptum cum primogénitis suis: * Et tu me flagellátum tradidísti, Qui tamquam agnus coram tondénte se obmútui, et non apérui os meum.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
 "kind": "antiphons",
-"key": "magisterdicitpag",
-"la": "Magíster dicit., pag. 15.",
+"key": "inimicimeidixeruntmalamihiquandomorieturetperibitnomeneius",
+"la": "Inimíci mei dixérunt mala mihi: Quando moriétur, et períbit nomen ejus?",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "alieniinsurrexeruntinmeetfortesquaesieruntanimammeam",
+"la": "Aliéni insurrexérunt in me, et fortes quæsiérunt ánimam meam.",
 "places": 4,
 "hours": [
 "Matutinum"
 ],
-"first": "/2027/03-14.json"
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "conculcaveruntmeinimicimeitotadieadversummeomnescogitationeseoruminmalum",
+"la": "Conculcavérunt me inimíci mei tota die: advérsum me omnes cogitatiónes eórum, in malum.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegoproptertechananaeorumregespercussietdeditibisceptrumregale",
+"la": "Ego propter te Chananæórum reges percússi, et dedi tibi sceptrum regále: * Et tu dedísti cápiti meo spíneam corónam, et percussísti arúndine caput meum.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegoduxiteperdesertumquadragintaannisetmannacibavite",
+"la": "Ego duxi te per desértum quadragínta annis, et manna cibávi te: * Et tu me cecidísti álapis et flagéllis.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegoexaltavitemagnavirtute",
+"la": "Ego exaltávi te magna virtúte: * Et tu me suspendísti in patíbulo crucis, In qua expándi manus meas ad pópulum non credéntem, et contradicéntem.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "filiihominumdenteseorumarmaetsagittaeetlinguaeorumgladiusacutus",
+"la": "Fílii hóminum dentes eórum arma et sagíttæ: et lingua eórum gládius acútus.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegotepotaviaquasalutisdepetra",
+"la": "Ego te potávi aqua salútis de petra: * Et tu me potásti felle et acéto.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegoanteteaperuimare",
+"la": "Ego ante te apérui mare: * Et tu aperuísti láncea latus Salvatóri tuo, qui redémit mundum in sánguine suo.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reegoplantavitevineammeamelectamettuconversaesinamaritudinem",
+"la": "Ego plantávi te víneam meam eléctam: et tu convérsa es in amaritúdinem, * Ut me crucifígeres, et Barábbam dimítteres.",
+"places": 1,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "fuiflagellatustotadieetcastigatiomeainmatutinis",
+"la": "Fui flagellátus tota die, et castigátio mea in matutínis.",
+"places": 6,
+"hours": [
+"Laudes",
+"Prima",
+"Vespera"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "veniadmontemmyrrhaeetadcollemthuristamquamagnusadoccisionemductusobmutuietnonaperuiosmeum",
+"la": "Veni ad montem myrrhæ, et ad collem thuris: tamquam agnus ad occisiónem ductus obmútui, et non apérui os meum.",
+"places": 4,
+"hours": [
+"Laudes",
+"Tertia"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "consolantemmequaesivietnoninvenidederuntinescammeamfeletinsitimeapotaveruntmeaceto",
+"la": "Consolántem me quæsívi, et non invéni: dedérunt in escam meam fel, et in siti mea potavérunt me acéto.",
+"places": 2,
+"hours": [
+"Laudes"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "cumaccepissetiesusacetumdixitconsummatumestetinclinatocapiteemisitspiritum",
+"la": "Cum accepísset Jesus acétum, dixit: Consummátum est. Et inclináto cápite emísit spíritum.",
+"places": 4,
+"hours": [
+"Laudes",
+"Nona"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "hymns",
+"key": "hysaevodolorumturbineiactaturatrisobrutuspoenisacerbasustinensredemptoraffixuscruci",
+"la": "Sævo dolórum túrbine Jactátur, atris óbrutus Pœnis, acérba sústinens Redémptor affíxus cruci.",
+"places": 1,
+"hours": [
+"Laudes"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "deponensiosephcorpusiesuinvolvitsindoneetposuiteuminmonumentoexcisofuitplanctusmagnusinilladiemulieresautemsedentescontrasepulcrumdolebantsicutdolerisoletinmorteprimogeniti",
+"la": "Depónens Joseph corpus Jesu invólvit síndone, et pósuit eum in monuménto excíso. Fuit planctus magnus in illa die. Mulíeres autem sedéntes contra sepúlcrum dolébant, sicut doléri solet in morte primogéniti.",
+"places": 2,
+"hours": [
+"Vespera"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "short responsories",
+"key": "rboblatusestquiaipsevoluit",
+"la": "Oblátus est, * Quia ipse vóluit.",
+"places": 1,
+"hours": [
+"Tertia"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "reoblatusest",
+"la": "Oblátus est, * Quia ipse vóluit.",
+"places": 1,
+"hours": [
+"Tertia"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "short responsories",
+"key": "rbpropriofiliosuononpepercitdeus",
+"la": "Próprio Fílio suo * Non pepércit Deus.",
+"places": 1,
+"hours": [
+"Sexta"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "repropriofiliosuo",
+"la": "Próprio Fílio suo * Non pepércit Deus.",
+"places": 1,
+"hours": [
+"Sexta"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "short responsories",
+"key": "rbfactusestobediensusqueadmortem",
+"la": "Factus est obédiens * Usque ad mortem.",
+"places": 1,
+"hours": [
+"Nona"
+],
+"first": "/2027/03-15.json"
+},
+{
+"office": "office1909",
+"kind": "Matins responsories",
+"key": "refactusestobediens",
+"la": "Factus est obédiens * Usque ad mortem.",
+"places": 1,
+"hours": [
+"Nona"
+],
+"first": "/2027/03-15.json"
 },
 {
 "office": "office1909",
@@ -8174,7 +8463,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "beatissimaevirginismariaecompassionempioanimorecolamusutipsapronobisintercedatadfiliumcrucifixum",
-"la": "Beatíssimæ Vírginis Maríæ Compassiónem pio ánimo recolámus, ut ipsa pro nobis intercédat ad Fílium crucifixum.",
+"la": "Beatíssimæ Vírginis Maríæ Compassiónem pio ánimo recolámus, ut ipsa pro nobis intercédat ad Fílium crucifíxum.",
 "places": 1,
 "hours": [
 "Vespera"
@@ -8197,9 +8486,10 @@
 "kind": "hymns",
 "key": "hymentesiuvetfideliumplanctummariaeplangeremorividetdumfiliumtotocruentumcorpore",
 "la": "Mentes juvet fidélium Planctum Maríæ plángere, Mori videt dum Fílium Toto cruéntum córpore.",
-"places": 1,
+"places": 2,
 "hours": [
-"Matutinum"
+"Matutinum",
+"Vespera"
 ],
 "first": "/2027/03-20.json"
 },
@@ -8227,6 +8517,17 @@
 },
 {
 "office": "office1909",
+"kind": "antiphons",
+"key": "defecitindolorevitameaetannimeiingemitibus",
+"la": "Defécit in dolóre vita mea: et anni mei in gemítibus.",
+"places": 2,
+"hours": [
+"Matutinum"
+],
+"first": "/2027/03-20.json"
+},
+{
+"office": "office1909",
 "kind": "Matins responsories",
 "key": "reabiectosubterunamarboremfilioabiitagarseditqueeregioneproculetdixitnonvidebomorientempuerum",
 "la": "Abjécto subter unam árborem fílio, ábiit Agar, sedítque e regióne procul, et dixit: Non vidébo moriéntem púerum: * Levavitque vocem suam et flevit.",
@@ -8240,7 +8541,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "recumessetinitinerisdiversoriomoysesvolebateumoccideredominusobfiliisuipraeputiumquodubiacutissimapetracircumcidittetigitpedeseiussephoradicens",
-"la": "Cum esset in itineris diversório Móyses, volébat eum occidere Dóminus, ob filií sui præpútium: quod ubi acutíssima petra circumcídit, tétigit pedes ejus Séphora, dicens: * Sponsus sánguinum tu mihi es.",
+"la": "Cum esset in itíneris diversório Móyses, volébat eum occídere Dóminus, ob fílii sui præpútium: quod ubi acutíssima petra circumcídit, tétigit pedes ejus Séphora, dicens: * Sponsus sánguinum tu mihi es.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -8306,7 +8607,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reresphacrucifixisduobusfiliissuisinmontecoramdominociliciumsubstravitsibisuprapetrametnondimisitbestiaslacerareeos",
-"la": "Respha, crucifixis duóbus filiis suis in monte coram Dómino, cilícium substrávit sibi supra petram: et non dimisit béstias laceráre eos * Per diem et noctem.",
+"la": "Respha, crucifíxis duóbus fíliis suis in monte coram Dómino, cilícium substrávit sibi supra petram: et non dimísit béstias laceráre eos * Per diem et noctem.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -8361,7 +8662,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "reeccehicpositusestinruinametresurrectionemmultorumetinsignumcuicontradicetur",
-"la": "Ecce hic pósitus est in ruínam, et resurrectionem multórum: et in signum, cui contradicétur: * Et tuam ipsíus ánimam dolóris gládius pertransíbit.",
+"la": "Ecce hic pósitus est in ruínam, et resurrectiónem multórum: et in signum, cui contradicétur: * Et tuam ipsíus ánimam dolóris gládius pertransíbit.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -8372,7 +8673,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "rechristobaiulantecrucemmulieressequebanturflentesadquasconversusait",
-"la": "Christo bajulánte crucem, mulíeres sequebántur flentes: ad quas convérsus ait: * Nolíte flere super me, sed flete super vos, et super filios vestros.",
+"la": "Christo bajulánte crucem, mulíeres sequebántur flentes: ad quas convérsus ait: * Nolíte flere super me, sed flete super vos, et super fílios vestros.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -8383,7 +8684,7 @@
 "office": "office1909",
 "kind": "Matins responsories",
 "key": "recumvidissetiesusmatremetdiscipulumquemdiligebatstantesiuxtacrucemdixitmatrisuaemuliereccefiliustuusdeindediscipulo",
-"la": "Cum vidisset Jesus Matrem, et discípulum, quem diligébat, stantes juxta crucem, dixit Matri suæ: Múlier, ecce filius tuus; deínde discípulo: * Ecce Mater tua.",
+"la": "Cum vidísset Jesus Matrem, et discípulum, quem diligébat, stantes juxta crucem, dixit Matri suæ: Múlier, ecce fílius tuus; deínde discípulo: * Ecce Mater tua.",
 "places": 1,
 "hours": [
 "Matutinum"
@@ -8394,7 +8695,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "horruitvirginisauditusblasphemosaudiendoexpaviteiusaspectusparricidasvidendo",
-"la": "Hórruit Vírginis auditus blasphémos audiéndo: expávit ejus aspéctus parricídas vidéndo.",
+"la": "Hórruit Vírginis audítus blasphémos audiéndo: expávit ejus aspéctus parricídas vidéndo.",
 "places": 4,
 "hours": [
 "Laudes",
@@ -8417,7 +8718,7 @@
 "office": "office1909",
 "kind": "antiphons",
 "key": "plangameumquasiunigenitumquiainnocensfiliusoccisusest",
-"la": "Plangam eum quasi unigénitum, quia innocens Fílius occísus est.",
+"la": "Plangam eum quasi unigénitum, quia ínnocens Fílius occísus est.",
 "places": 4,
 "hours": [
 "Laudes",
@@ -8444,6 +8745,17 @@
 "places": 2,
 "hours": [
 "Vespera"
+],
+"first": "/2027/03-20.json"
+},
+{
+"office": "office1909",
+"kind": "antiphons",
+"key": "virgomarianonestullasimilempassadoloremintermulieresdumcrucifixumcernismorifiliumorapronobispiadeigenitrix",
+"la": "Virgo María, non est ulla símilem passa dolórem inter mulíeres, dum crucifíxum cernis mori Filium. Ora pro nobis pia Dei Génitrix.",
+"places": 2,
+"hours": [
+"Completorium"
 ],
 "first": "/2027/03-20.json"
 },
@@ -10048,28 +10360,6 @@
 "Vespera"
 ],
 "first": "/2027/07-02.json"
-},
-{
-"office": "office1909",
-"kind": "Matins responsories",
-"key": "resummisestenimvirgocatharinaefferendalaudibus",
-"la": "Summis est enim Virgo Catharína efferénda láudibus: * Quóniam sanctíssimum vivéndi modum virgínibus osténdit.",
-"places": 1,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/07-08.json"
-},
-{
-"office": "office1909",
-"kind": "antiphons",
-"key": "vulnerumenimsuiaeternisponsisimulacraincorporesuoferremeruit",
-"la": "Vúlnerum enim sui ætérni Sponsi simulácra in córpore suo ferre méruit.",
-"places": 2,
-"hours": [
-"Matutinum"
-],
-"first": "/2027/07-08.json"
 },
 {
 "office": "office1909",

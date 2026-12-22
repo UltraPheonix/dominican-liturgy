@@ -1,0 +1,1582 @@
+{
+"Processionarium 1913": {
+"6": [
+"anointing:ps",
+"burial:sep"
+],
+"7": [
+"anointing:ps",
+"burial:sep"
+],
+"8": [
+"anointing:ps",
+"burial:sep"
+],
+"9": [
+"anointing:ps",
+"burial:sep"
+],
+"10": [
+"anointing:ps",
+"burial:sep"
+],
+"11": [
+"anointing:ps",
+"burial:sep"
+],
+"12": [
+"anointing:ps",
+"burial:sep"
+],
+"13": [
+"anointing:mort",
+"anointing:or",
+"anointing:ps",
+"burial:sep"
+],
+"120": [
+"habit:pax"
+],
+"121": [
+"habit:pax"
+],
+"122": [
+"habit:pax"
+],
+"123": [
+"habit:pax"
+],
+"146": [
+"habit:cap",
+"profession:cap"
+],
+"147": [
+"habit:cap",
+"profession:cap"
+],
+"148": [
+"habit:cap",
+"habit:ves",
+"profession:cap"
+],
+"149": [
+"habit:ecc",
+"habit:ves"
+],
+"150": [
+"habit:cap",
+"habit:ecc",
+"habit:pax",
+"habit:pro"
+],
+"151": [
+"profession:cap",
+"profession:sca",
+"profession:vow"
+],
+"152": [
+"profession:fin",
+"profession:sca",
+"veiling:call"
+],
+"153": [
+"veiling:call",
+"veiling:psal"
+],
+"154": [
+"veiling:psal"
+],
+"155": [
+"veiling:pre",
+"veiling:psal"
+],
+"156": [
+"veiling:pre"
+],
+"157": [
+"veiling:imp",
+"veiling:vel"
+],
+"158": [
+"veiling:amo",
+"veiling:imp"
+],
+"159": [
+"veiling:amo"
+],
+"160": [
+"veiling:amo",
+"veiling:red"
+],
+"161": [
+"veiling:red"
+],
+"162": [
+"anointing:ad",
+"veiling:mis",
+"veiling:red",
+"viaticum:ad"
+],
+"163": [
+"anointing:ad",
+"viaticum:ad",
+"viaticum:in"
+],
+"164": [
+"anointing:com",
+"anointing:fin",
+"anointing:in",
+"anointing:mort",
+"anointing:or",
+"anointing:ven",
+"habit:ecc",
+"viaticum:fin",
+"viaticum:in",
+"viaticum:ven"
+],
+"165": [
+"anointing:com",
+"anointing:fin",
+"anointing:mort",
+"anointing:ven",
+"penance:leo",
+"viaticum:com",
+"viaticum:fin",
+"viaticum:ven"
+],
+"166": [
+"anointing:ad",
+"anointing:com",
+"anointing:fin",
+"anointing:in",
+"viaticum:fin"
+],
+"167": [
+"anointing:in",
+"anointing:ps",
+"anointing:un",
+"anointing:ven"
+],
+"168": [
+"anointing:un"
+],
+"169": [
+"anointing:or",
+"anointing:un"
+],
+"170": [
+"anointing:or"
+],
+"171": [
+"anointing:abs",
+"anointing:mort",
+"anointing:or"
+],
+"172": [
+"anointing:mort"
+],
+"173": [
+"anointing:com",
+"anointing:fin",
+"anointing:mort"
+],
+"174": [
+"anointing:com",
+"anointing:obit",
+"commendation:sig"
+],
+"175": [
+"commendation:lit",
+"commendation:sig"
+],
+"176": [
+"commendation:lit"
+],
+"177": [
+"commendation:lit",
+"commendation:lor"
+],
+"178": [
+"commendation:lor",
+"commendation:pro"
+],
+"179": [
+"commendation:pro"
+],
+"180": [
+"commendation:pro"
+],
+"181": [
+"commendation:pro"
+],
+"182": [
+"commendation:anx",
+"commendation:pro",
+"commendation:sub"
+],
+"183": [
+"commendation:lor",
+"commendation:sub",
+"commendation:ult"
+],
+"184": [
+"commendation:exi",
+"commendation:sub"
+],
+"185": [
+"commendation:exi"
+],
+"186": [
+"commendation:cho",
+"commendation:exi"
+],
+"187": [
+"commendation:cho",
+"commendation:ult"
+],
+"188": [
+"burial:del",
+"commendation:ult"
+],
+"189": [
+"burial:del"
+],
+"190": [
+"burial:del",
+"burial:vig"
+],
+"191": [
+"burial:mis",
+"burial:vig"
+],
+"192": [
+"burial:abs",
+"burial:mis"
+],
+"193": [
+"burial:abs"
+],
+"194": [
+"burial:abs",
+"burial:par"
+],
+"195": [
+"burial:abs"
+],
+"196": [
+"burial:abs"
+],
+"197": [
+"burial:abs",
+"burial:exa",
+"burial:pro",
+"burial:rec"
+],
+"198": [
+"burial:pro"
+],
+"199": [
+"burial:pro"
+],
+"200": [
+"burial:pro",
+"burial:sep"
+],
+"201": [
+"burial:sep"
+],
+"202": [
+"burial:sep"
+],
+"203": [
+"burial:sep"
+],
+"204": [
+"burial:sep"
+],
+"205": [
+"burial:sep"
+],
+"206": [
+"burial:sep"
+],
+"207": [
+"burial:cle",
+"burial:sep"
+],
+"208": [
+"burial:cle"
+],
+"209": [
+"burial:cle",
+"burial:exa",
+"burial:exs",
+"burial:red"
+],
+"210": [
+"burial:red"
+],
+"211": [
+"burial:abs",
+"burial:cle",
+"burial:red"
+],
+"214": [
+"commendation:prot"
+],
+"215": [
+"commendation:prot"
+],
+"216": [
+"commendation:ago",
+"commendation:prot"
+],
+"217": [
+"commendation:ago"
+],
+"218": [
+"commendation:ago",
+"commendation:bmv"
+],
+"219": [
+"commendation:bmv"
+],
+"220": [
+"commendation:bmv"
+],
+"221": [
+"burial:rec",
+"commendation:bmv"
+],
+"222": [
+"burial:exa",
+"burial:rec"
+],
+"223": [
+"burial:exa"
+],
+"224": [
+"burial:exa"
+],
+"225": [
+"burial:par"
+],
+"226": [
+"burial:par"
+],
+"227": [
+"burial:par"
+],
+"228": [
+"burial:par"
+],
+"230": [
+"burial:exa",
+"burial:exs",
+"burial:par",
+"burial:red"
+],
+"232": [
+"burial:exs",
+"burial:par",
+"burial:red"
+],
+"233": [
+"burial:par"
+],
+"264": [
+"burial:exs",
+"burial:red"
+],
+"265": [
+"burial:exs",
+"burial:red"
+],
+"269": [
+"burial:exa",
+"burial:par"
+],
+"270": [
+"burial:exa",
+"burial:par"
+],
+"271": [
+"burial:par"
+],
+"285": [
+"burial:del",
+"burial:exa",
+"burial:exs",
+"burial:rec"
+],
+"286": [
+"burial:del",
+"burial:exa",
+"burial:exs",
+"burial:rec"
+],
+"287": [
+"burial:del",
+"burial:exs"
+],
+"288": [
+"burial:del",
+"burial:exa",
+"burial:exs"
+],
+"289": [
+"burial:exa",
+"burial:exs"
+],
+"290": [
+"burial:exs"
+],
+"291": [
+"burial:exs"
+],
+"292": [
+"burial:exs"
+],
+"302": [
+"burial:exs"
+],
+"303": [
+"burial:exs"
+],
+"441": [
+"habit:cap"
+],
+"442": [
+"habit:cap"
+],
+"443": [
+"habit:cap",
+"habit:pro"
+]
+},
+"Breviarium 1909, vol. 1": {
+"1": [
+"anointing:or",
+"anointing:ps",
+"burial:abs",
+"burial:cle",
+"burial:exa",
+"burial:exs",
+"burial:par",
+"burial:red",
+"commendation:sig",
+"viaticum:ad"
+],
+"18": [
+"blessings:extem"
+],
+"19": [
+"blessings:extem"
+],
+"23": [
+"blessings:itin",
+"blessings:via"
+],
+"24": [
+"commendation:anx",
+"commendation:cho"
+],
+"25": [
+"commendation:anx",
+"commendation:cho"
+],
+"26": [
+"commendation:sig"
+],
+"28": [
+"commendation:anx",
+"commendation:cho"
+],
+"29": [
+"blessings:extem",
+"commendation:anx",
+"commendation:cho"
+],
+"30": [
+"blessings:extem",
+"commendation:anx",
+"commendation:cho"
+],
+"31": [
+"anointing:mort",
+"anointing:ven",
+"commendation:anx",
+"commendation:cho",
+"viaticum:ven"
+],
+"32": [
+"commendation:anx",
+"commendation:cho",
+"penance:elf",
+"penance:els",
+"penance:genf",
+"penance:gens",
+"penance:leo"
+],
+"33": [
+"commendation:anx",
+"commendation:cho"
+],
+"34": [
+"commendation:anx",
+"commendation:cho"
+],
+"35": [
+"commendation:anx",
+"commendation:cho"
+],
+"36": [
+"commendation:anx",
+"commendation:cho"
+],
+"37": [
+"commendation:anx",
+"commendation:cho"
+],
+"38": [
+"commendation:anx",
+"commendation:cho"
+],
+"39": [
+"commendation:anx",
+"commendation:cho"
+],
+"40": [
+"commendation:anx",
+"commendation:cho"
+],
+"41": [
+"commendation:anx",
+"commendation:cho"
+],
+"42": [
+"commendation:anx",
+"commendation:cho"
+],
+"43": [
+"commendation:anx",
+"commendation:cho"
+],
+"44": [
+"commendation:anx",
+"commendation:cho"
+],
+"45": [
+"commendation:anx",
+"commendation:cho"
+],
+"130": [
+"commendation:cho"
+],
+"131": [
+"commendation:cho"
+],
+"165*": [
+"viaticum:ad"
+],
+"166*": [
+"viaticum:ad"
+],
+"167*": [
+"viaticum:ad"
+],
+"168*": [
+"viaticum:ad"
+],
+"169*": [
+"viaticum:ad"
+],
+"170*": [
+"viaticum:ad"
+],
+"173*": [
+"viaticum:ad"
+],
+"174*": [
+"viaticum:ad"
+],
+"195*": [
+"blessings:mensa"
+],
+"197*": [
+"blessings:prel",
+"blessings:via"
+],
+"199*": [
+"blessings:conc"
+],
+"200*": [
+"blessings:conc",
+"blessings:mensa"
+],
+"201*": [
+"blessings:mensa",
+"commendation:sig"
+],
+"202*": [
+"blessings:adv",
+"blessings:coll",
+"blessings:mensa",
+"blessings:prel"
+],
+"203*": [
+"habit:ecc"
+],
+"205*": [
+"blessings:exit",
+"blessings:prel"
+],
+"206*": [
+"blessings:adv",
+"blessings:exit",
+"blessings:prel"
+],
+"207*": [
+"blessings:prel"
+],
+"208*": [
+"blessings:itin",
+"blessings:prel"
+],
+"209*": [
+"blessings:itin"
+],
+"210*": [
+"blessings:itin",
+"blessings:via"
+],
+"211*": [
+"blessings:via",
+"penance:brevior",
+"penance:com"
+],
+"212*": [
+"penance:brevior",
+"penance:genf",
+"penance:jub",
+"penance:mortis",
+"penance:not"
+],
+"213*": [
+"blessings:tert",
+"penance:genf",
+"penance:gens"
+],
+"214*": [
+"blessings:papa",
+"blessings:tert"
+],
+"215*": [
+"blessings:papa"
+],
+"216*": [
+"blessings:rosar"
+],
+"217*": [
+"blessings:candros",
+"blessings:rosae",
+"blessings:rosar"
+],
+"218*": [
+"blessings:candros",
+"blessings:cing",
+"blessings:vestim"
+],
+"219*": [
+"blessings:aqpet",
+"blessings:oliv",
+"blessings:palm"
+],
+"220*": [
+"blessings:aqvinc",
+"blessings:orvinc",
+"blessings:palm"
+],
+"221*": [
+"blessings:aqvinc",
+"blessings:omnis"
+],
+"222*": [
+"blessings:exsat"
+],
+"223*": [
+"blessings:exsat"
+],
+"224*": [
+"blessings:exsat",
+"blessings:extem"
+],
+"225*": [
+"blessings:extem"
+],
+"226*": [
+"blessings:extem"
+]
+},
+"Processionarium 1930": {
+"6": [
+"anointing:ps",
+"burial:sep"
+],
+"7": [
+"anointing:ps",
+"burial:sep"
+],
+"8": [
+"anointing:ps",
+"burial:sep"
+],
+"9": [
+"anointing:ps",
+"burial:sep",
+"viaticum:ad"
+],
+"10": [
+"anointing:ps",
+"burial:sep",
+"viaticum:ad"
+],
+"11": [
+"anointing:ps",
+"burial:sep"
+],
+"12": [
+"anointing:ps",
+"burial:sep"
+],
+"13": [
+"anointing:mort",
+"anointing:or",
+"anointing:ps",
+"burial:sep"
+],
+"120": [
+"habit:pax"
+],
+"121": [
+"habit:pax"
+],
+"122": [
+"habit:pax"
+],
+"123": [
+"habit:pax"
+],
+"124": [
+"habit:pax"
+],
+"149": [
+"habit:cap",
+"profession:cap"
+],
+"150": [
+"habit:cap",
+"profession:cap"
+],
+"151": [
+"habit:cap",
+"profession:cap"
+],
+"152": [
+"habit:cap"
+],
+"153": [
+"habit:cap",
+"habit:ves"
+],
+"154": [
+"habit:ecc",
+"habit:pax",
+"habit:ves"
+],
+"155": [
+"habit:pax",
+"habit:pro"
+],
+"156": [
+"habit:cap",
+"habit:ecc",
+"habit:pro",
+"profession:cap",
+"profession:vow"
+],
+"157": [
+"profession:cap",
+"profession:fin",
+"profession:sca",
+"profession:vow"
+],
+"158": [
+"anointing:ad",
+"profession:fin",
+"profession:vow",
+"viaticum:ad"
+],
+"159": [
+"anointing:in",
+"anointing:mort",
+"anointing:or",
+"habit:ecc",
+"viaticum:ad",
+"viaticum:in"
+],
+"160": [
+"anointing:mort",
+"anointing:ven",
+"viaticum:in",
+"viaticum:ven"
+],
+"161": [
+"anointing:com",
+"anointing:fin",
+"anointing:ven",
+"viaticum:ad",
+"viaticum:com",
+"viaticum:fin",
+"viaticum:ven"
+],
+"162": [
+"anointing:ad",
+"anointing:in"
+],
+"163": [
+"anointing:in",
+"anointing:ps",
+"anointing:un",
+"anointing:ven"
+],
+"164": [
+"anointing:un"
+],
+"165": [
+"anointing:or",
+"anointing:un"
+],
+"166": [
+"anointing:or"
+],
+"167": [
+"anointing:abs",
+"anointing:mort"
+],
+"168": [
+"anointing:mort"
+],
+"169": [
+"anointing:fin",
+"anointing:mort"
+],
+"170": [
+"anointing:com",
+"anointing:fin",
+"anointing:obit",
+"commendation:sig"
+],
+"171": [
+"commendation:lit",
+"commendation:sig"
+],
+"172": [
+"commendation:lit"
+],
+"173": [
+"commendation:lit"
+],
+"174": [
+"commendation:lor",
+"commendation:pro"
+],
+"175": [
+"commendation:pro"
+],
+"176": [
+"commendation:pro"
+],
+"177": [
+"commendation:pro"
+],
+"178": [
+"commendation:pro"
+],
+"179": [
+"commendation:pro"
+],
+"180": [
+"commendation:anx",
+"commendation:lor",
+"commendation:sub",
+"commendation:ult"
+],
+"181": [
+"commendation:sub"
+],
+"182": [
+"commendation:exi"
+],
+"183": [
+"commendation:exi"
+],
+"184": [
+"commendation:cho",
+"commendation:exi"
+],
+"185": [
+"commendation:cho",
+"commendation:ult"
+],
+"186": [
+"burial:del",
+"commendation:ult"
+],
+"187": [
+"burial:del"
+],
+"188": [
+"burial:del",
+"burial:vig"
+],
+"189": [
+"burial:mis",
+"burial:vig"
+],
+"190": [
+"burial:abs",
+"burial:mis"
+],
+"191": [
+"burial:abs"
+],
+"192": [
+"burial:abs",
+"burial:par"
+],
+"193": [
+"burial:abs"
+],
+"194": [
+"burial:abs"
+],
+"195": [
+"burial:abs",
+"burial:exa",
+"burial:pro",
+"burial:rec"
+],
+"196": [
+"burial:pro"
+],
+"197": [
+"burial:pro"
+],
+"198": [
+"burial:sep"
+],
+"199": [
+"burial:sep"
+],
+"200": [
+"burial:sep"
+],
+"201": [
+"burial:sep"
+],
+"202": [
+"burial:sep"
+],
+"203": [
+"burial:sep"
+],
+"204": [
+"burial:sep"
+],
+"205": [
+"burial:cle",
+"burial:sep"
+],
+"206": [
+"burial:cle"
+],
+"207": [
+"burial:cle",
+"burial:exa",
+"burial:exs",
+"burial:red"
+],
+"208": [
+"burial:red"
+],
+"209": [
+"burial:abs",
+"burial:cle",
+"burial:red"
+],
+"213": [
+"commendation:prot"
+],
+"214": [
+"commendation:prot"
+],
+"215": [
+"commendation:ago",
+"commendation:prot"
+],
+"216": [
+"commendation:ago",
+"commendation:bmv"
+],
+"217": [
+"commendation:bmv"
+],
+"218": [
+"commendation:bmv"
+],
+"219": [
+"burial:rec",
+"commendation:bmv"
+],
+"220": [
+"burial:exa",
+"burial:rec"
+],
+"221": [
+"burial:exa",
+"burial:rec"
+],
+"222": [
+"burial:exa"
+],
+"223": [
+"burial:exa",
+"burial:par"
+],
+"224": [
+"burial:par"
+],
+"225": [
+"burial:par"
+],
+"226": [
+"burial:par"
+],
+"227": [
+"burial:par"
+],
+"229": [
+"burial:exa",
+"burial:exs",
+"burial:par",
+"burial:red"
+],
+"230": [
+"burial:exs",
+"burial:par",
+"burial:red"
+],
+"231": [
+"burial:exs",
+"burial:par",
+"burial:red"
+],
+"232": [
+"burial:par"
+],
+"263": [
+"burial:exs",
+"burial:red"
+],
+"264": [
+"burial:exs",
+"burial:red"
+],
+"268": [
+"burial:exa",
+"burial:par"
+],
+"283": [
+"burial:del",
+"burial:exa",
+"burial:exs",
+"burial:rec"
+],
+"284": [
+"burial:del",
+"burial:exa",
+"burial:exs"
+],
+"285": [
+"burial:exa",
+"burial:exs"
+],
+"286": [
+"burial:exa",
+"burial:exs"
+],
+"287": [
+"burial:exs"
+],
+"288": [
+"burial:exs"
+],
+"289": [
+"burial:exs"
+],
+"290": [
+"burial:exs"
+],
+"300": [
+"burial:exs"
+],
+"301": [
+"burial:exs",
+"burial:suf"
+],
+"302": [
+"burial:suf"
+]
+},
+"Breviarium 1924": {
+"1": [
+"anointing:or",
+"anointing:ps",
+"burial:abs",
+"burial:cle",
+"burial:exa",
+"burial:exs",
+"burial:par",
+"burial:red",
+"commendation:sig",
+"viaticum:ad"
+],
+"13": [
+"burial:exa"
+],
+"21": [
+"commendation:sig"
+],
+"23": [
+"commendation:anx",
+"commendation:cho"
+],
+"24": [
+"commendation:anx",
+"commendation:cho"
+],
+"25": [
+"commendation:anx",
+"commendation:cho"
+],
+"26": [
+"commendation:anx",
+"commendation:cho"
+],
+"27": [
+"commendation:anx",
+"commendation:cho"
+],
+"28": [
+"commendation:anx",
+"commendation:cho"
+],
+"29": [
+"commendation:anx",
+"commendation:cho"
+],
+"30": [
+"anointing:mort",
+"anointing:ven",
+"commendation:anx",
+"commendation:cho",
+"viaticum:ven"
+],
+"31": [
+"commendation:anx",
+"commendation:cho"
+],
+"32": [
+"commendation:anx",
+"commendation:cho"
+],
+"33": [
+"commendation:anx",
+"commendation:cho"
+],
+"34": [
+"commendation:anx",
+"commendation:cho"
+],
+"35": [
+"commendation:anx",
+"commendation:cho"
+],
+"36": [
+"commendation:anx",
+"commendation:cho"
+],
+"37": [
+"commendation:anx",
+"commendation:cho"
+],
+"38": [
+"commendation:anx",
+"commendation:cho"
+],
+"50": [
+"viaticum:ad"
+],
+"67": [
+"commendation:cho"
+],
+"85": [
+"commendation:cho"
+],
+"86": [
+"commendation:cho",
+"viaticum:ad"
+],
+"109": [
+"viaticum:ad"
+],
+"110": [
+"viaticum:ad"
+],
+"131": [
+"viaticum:ad"
+],
+"132": [
+"viaticum:ad"
+],
+"152": [
+"viaticum:ad"
+],
+"163*": [
+"blessings:itin"
+],
+"166*": [
+"blessings:mensa"
+],
+"174*": [
+"blessings:mensa"
+],
+"175*": [
+"blessings:mensa",
+"commendation:sig"
+],
+"176*": [
+"blessings:mensa",
+"commendation:sig"
+],
+"177*": [
+"blessings:coll",
+"habit:ecc"
+],
+"178*": [
+"blessings:itin"
+],
+"179*": [
+"blessings:itin"
+],
+"180*": [
+"blessings:itin",
+"penance:brevior",
+"penance:com"
+],
+"181*": [
+"blessings:tert",
+"penance:jub",
+"penance:mortis",
+"penance:not"
+],
+"183*": [
+"blessings:rosar"
+],
+"184*": [
+"blessings:rosae",
+"blessings:rosar"
+],
+"185*": [
+"blessings:candros",
+"blessings:rosae",
+"blessings:vestim"
+],
+"186*": [
+"blessings:aqpet",
+"blessings:cing"
+],
+"187*": [
+"blessings:aqpet",
+"blessings:oliv",
+"blessings:palm"
+],
+"188*": [
+"blessings:aqvinc",
+"blessings:orvinc"
+],
+"189*": [
+"blessings:aqvinc",
+"blessings:omnis"
+]
+},
+"Formularium": {
+"3": [
+"blessings:agnus",
+"blessings:agri",
+"blessings:aqua",
+"blessings:blas",
+"blessings:candex",
+"blessings:carn",
+"blessings:comest",
+"blessings:corpor",
+"blessings:crux",
+"blessings:domalio",
+"blessings:domnova",
+"blessings:equi",
+"blessings:fruct",
+"blessings:icon",
+"blessings:imago",
+"blessings:incens",
+"blessings:infans",
+"blessings:lapis",
+"blessings:lintea",
+"blessings:locus",
+"blessings:mappa",
+"blessings:oleum",
+"blessings:omnia",
+"blessings:osten",
+"blessings:ova",
+"blessings:panis",
+"blessings:param",
+"blessings:pueri",
+"blessings:puteus",
+"blessings:tabern",
+"blessings:thal",
+"blessings:velum",
+"blessings:vestbmv"
+],
+"4": [
+"blessings:aqua"
+],
+"5": [
+"blessings:aqua"
+],
+"9": [
+"blessings:candex"
+],
+"14": [
+"blessings:agri"
+],
+"15": [
+"blessings:agri"
+],
+"16": [
+"blessings:agri"
+],
+"17": [
+"blessings:agri"
+],
+"18": [
+"blessings:agri"
+],
+"19": [
+"blessings:agri"
+],
+"20": [
+"blessings:agri"
+],
+"21": [
+"blessings:agri"
+],
+"23": [
+"blessings:aqvinc"
+],
+"24": [
+"blessings:mures",
+"blessings:terr"
+],
+"25": [
+"blessings:mures"
+],
+"26": [
+"blessings:mures"
+],
+"27": [
+"blessings:equi"
+],
+"28": [
+"blessings:domnova",
+"blessings:locus"
+],
+"29": [
+"blessings:domnova",
+"blessings:dompasc"
+],
+"30": [
+"blessings:domalio",
+"blessings:dompasc"
+],
+"31": [
+"blessings:domalio",
+"blessings:thal"
+],
+"32": [
+"blessings:agnus",
+"blessings:thal"
+],
+"33": [
+"blessings:agnus",
+"blessings:carn",
+"blessings:ova"
+],
+"34": [
+"blessings:ova",
+"blessings:panis"
+],
+"35": [
+"blessings:comest",
+"blessings:fruct",
+"blessings:panis"
+],
+"36": [
+"blessings:comest",
+"blessings:oleum"
+],
+"37": [
+"blessings:oleum",
+"blessings:puteus"
+],
+"38": [
+"blessings:incens"
+],
+"39": [
+"blessings:lapis",
+"blessings:omnia"
+],
+"40": [
+"blessings:vestbmv"
+],
+"41": [
+"blessings:lintea",
+"blessings:pecora"
+],
+"42": [
+"blessings:pecora"
+],
+"43": [
+"blessings:mulier",
+"blessings:velum"
+],
+"44": [
+"blessings:mulier"
+],
+"45": [
+"blessings:mulier"
+],
+"46": [
+"blessings:corpor",
+"blessings:mappa",
+"blessings:mulier",
+"blessings:param",
+"blessings:tabern"
+],
+"47": [
+"blessings:param"
+],
+"48": [
+"blessings:mappa",
+"blessings:param"
+],
+"49": [
+"blessings:corpor",
+"blessings:mappa"
+],
+"50": [
+"blessings:corpor",
+"blessings:crux",
+"blessings:icon",
+"blessings:imago",
+"blessings:tabern"
+],
+"51": [
+"blessings:icon",
+"blessings:imago"
+],
+"52": [
+"blessings:crux",
+"blessings:imago"
+],
+"53": [
+"blessings:crux"
+],
+"67": [
+"penance:leo"
+],
+"68": [
+"penance:leo"
+],
+"69": [
+"penance:leo"
+],
+"70": [
+"penance:elf",
+"penance:leo"
+],
+"71": [
+"penance:elf"
+],
+"72": [
+"penance:elf",
+"penance:els"
+],
+"73": [
+"penance:els"
+],
+"74": [
+"penance:els"
+],
+"98": [
+"blessings:infans"
+],
+"99": [
+"blessings:infans",
+"blessings:pueri"
+],
+"100": [
+"blessings:pueri"
+],
+"101": [
+"blessings:pueri"
+],
+"102": [
+"blessings:pueri"
+],
+"121": [
+"penance:frep"
+],
+"123": [
+"penance:leo"
+],
+"128": [
+"blessings:blas",
+"blessings:rosar"
+],
+"129": [
+"blessings:blas"
+],
+"130": [
+"blessings:blas",
+"blessings:osten"
+],
+"131": [
+"penance:leo"
+]
+},
+"Cæremoniale 1869": {
+"86": [
+"viaticum:ad"
+]
+}
+}

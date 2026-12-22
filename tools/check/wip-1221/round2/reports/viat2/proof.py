@@ -1,11 +1,11 @@
 # compares the Latin of the two rites, line by line, with the raw readings of the pages (the words, their order, their punctuation, and the page of each line)
 import sys,re,difflib
-sys.path.insert(0,'/tmp/qc/out/viat/test/tools/rites')
+sys.path.insert(0,'/tmp/wt-viat2/tools/rites')
 import viaticum, commendation
 def rawtok(f):
     """[(word, page)]"""
     out=[]; pg=None; carry=None
-    for l in open('/tmp/qc/out/viat/'+f,encoding='utf-8').read().split('\n'):
+    for l in open('/tmp/qc/out/viat2/'+f,encoding='utf-8').read().split('\n'):
         m=re.match(r'## (\d+)$',l)
         if m: pg=int(m.group(1)); continue
         l=re.sub(r'℣ seq|¶','',l) if 0 else l
@@ -52,7 +52,9 @@ def cmp(name,R,ed,raw,sel):
             for l,pgs,seen in cur.values():
                 if not seen<=set(range(pgs[0],pgs[-1]+1)): print('  PAGE',l['la'][:50],pgs,seen); pe+=1
         else: print('  ',op,' '.join(a[max(0,i-2):i]),'| page:',' '.join(a[i:j])[:160],'| rite:',' '.join(b[k:m])[:160])
-no=lambda l:l.get('if')!='prot=yes'; ye=lambda l:l.get('if')=='prot=yes'
-cmp('viaticum',viaticum,'1913','raw13a.txt',lambda l:1); cmp('viaticum',viaticum,'1930','raw30a.txt',lambda l:1)
+no=lambda l:l.get('if') in (None,'dyp=rel'); ye=lambda l:l.get('if') in ('prot=yes','dyp=rel&prot=yes'); qu=lambda l:l.get('if')=='dyp=sec'
+vi=lambda l:l.get('if') in (None,'via=viat')
+cmp('viaticum',viaticum,'1913','raw13a.txt',vi); cmp('viaticum',viaticum,'1930','raw30a.txt',lambda l:1)
 cmp('commendation',commendation,'1913','raw13.txt',no); cmp('commendation',commendation,'1930','raw30.txt',no)
 cmp('prot',commendation,'1913','raw13p.txt',ye); cmp('prot',commendation,'1930','raw30p.txt',ye)
+cmp('questions',commendation,'1913','raw13q.txt',qu); cmp('questions',commendation,'1930','raw30q.txt',qu)

@@ -32,3 +32,6 @@ The browser only under `flock -w 600 /tmp/browser.lock`, for at most 2-3 minutes
 So: every text and every rubric of the book is given, whole, in the book's words, however harsh, long, old or restricted it is. No helper and no lead leaves out, shortens, softens or hides anything, and none
 translates it milder than the Latin is. What the book reserves (to Prelates, to those with faculty, to the Ordinary's leave) is said with the book's own rule beside it. What cannot be read or is not done yet
 is LISTED in the report as missing, never passed over.
+
+## THE ENGLISH AS HARSH AS THE LATIN (Joseph, 22 Dec 2026, 17:34)
+"If the prayer intended something as harsh, keep the English as harsh, it's not offensive, in Catholic theology it's ok." The English says exactly what the Latin says: not milder, and not harsher either. pérfidus / perfídia = perfidious, faithless / perfidy; hell is hell. Where a published English is milder than the Latin, it is corrected and no longer called the published one.

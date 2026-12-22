@@ -1,0 +1,1565 @@
+P13	1	203	60	caer:60 off24:1 off09:1
+P13	2	170	62	caer:57 rites:6 off09:5 hw:5 off24:5
+P13	3	55	53	off24:49 off09:45 rites:40 ashes:40 hw:36
+P13	4	55	75	rites:67 off24:49 off09:45 ashes:31 hw:27
+P13	5	128	30	rites:27 off24:14 off09:13 hw:12 rubrics:7
+P13	6	202	75	ashes:69 caer:38 off09:31 off24:31 rites:27
+P13	7	204	89	off24:89 off09:89 rites:70 ashes:69 hw:0
+P13	8	235	89	off09:89 off24:89 rites:70 ashes:70 library:7
+P13	9	189	82	off24:82 off09:82 rites:65 ashes:64 hw:42
+P13	10	207	93	off09:93 off24:93 rites:70 ashes:70 hw:59
+P13	11	191	91	off24:87 off09:87 ashes:67 rites:66 hw:3
+P13	12	196	78	off24:78 off09:78 rites:61 ashes:61 library:6
+P13	13	220	80	ashes:67 off24:60 off09:58 rites:55 hw:34
+P13	14	184	70	ashes:68 hw:49 caer:34 rites:22 proc:10
+P13	15	151	66	ashes:66 off24:11 off09:8 hw:7 library:3
+P13	16	59	46	ashes:34 off24:32 hw:32 off09:32 library:10
+P13	17	59	44	ashes:41 off24:39 off09:39 rites:27 hw:20
+P13	18	99	67	ashes:66 caer:43 off24:1 off09:1 mass:1
+P13	19	146	42	ashes:38 caer:37 rubrics:5 hw:5 off09:5
+P13	20	209	72	hw:69 caer:26 proc:10 off24:6 off09:6
+P13	21	203	68	hw:68 off09:8 off24:8 rites:6 caer:4
+P13	22	120	48	caer:35 hw:16 off09:13 off24:13 proc:8
+P13	23	199	78	hw:73 off24:21 off09:20 caer:17 mass:4
+P13	24	116	49	hw:48 caer:20 proc:11 off24:9 off09:9
+P13	25	46	80	hw:80 off09:7 off24:7 rubrics:2 proc:2
+P13	26	143	94	hw:94 caer:69 proc:67 off24:4 off09:3
+P13	27	41	51	hw:51 off09:5 off24:5 rubrics:2 proc:2
+P13	28	78	63	hw:63 caer:27 proc:5 off09:3 off24:3
+P13	29	93	69	hw:69 caer:39 rubrics:1 off09:1 proc:1
+P13	30	103	60	hw:60 caer:33 off09:6 off24:6 mass:3
+P13	31	53	66	hw:66 rubrics:2 off09:2 proc:2 off24:2
+P13	32	77	43	hw:43 caer:17 off24:4 proc:3 rubrics:1
+P13	33	190	47	hw:45 off09:20 off24:19 proc:16 caer:15
+P13	34	104	33	caer:33 rubrics:1
+P13	35	53	4	off24:4 off09:4 library:2
+P13	36	59	76	off24:76 off09:76
+P13	37	58	74	off24:74 off09:74 rubrics:5 caer:5 library:2
+P13	38	61	70	off24:70 off09:70
+P13	39	57	72	off24:72 off09:72 library:2
+P13	40	52	71	off24:71 off09:46 library:4
+P13	41	57	79	off24:79 off09:79 rubrics:2 caer:2
+P13	42	157	54	caer:34 off24:20 off09:20 mass:13 hw:4
+P13	43	88	42	off09:25 off24:25 caer:18 library:2 rubrics:1
+P13	44	121	47	off24:27 off09:27 caer:20 hw:20 mass:17
+P13	45	100	46	off24:40 off09:33 proc:20 mass:18 caer:13
+P13	46	118	46	proc:46 caer:25 hw:23 off24:4 off09:4
+P13	47	161	71	proc:68 caer:52 hw:52 off24:5 off09:5
+P13	48	61	38	proc:34 off24:25 off09:25 caer:10 library:7
+P13	49	90	61	proc:60 caer:33 off24:13 off09:13 hw:11
+P13	50	107	51	proc:49 off24:19 off09:19 caer:12 hw:7
+P13	51	129	71	proc:70 caer:29 off24:15 off09:14 rubrics:9
+P13	52	50	30	proc:30 off24:24 off09:24 hw:22 caer:6
+P13	53	54	41	proc:41 off24:31 off09:31 mass:9 caer:4
+P13	54	90	34	proc:33 off24:31 off09:31 hw:19 mass:17
+P13	55	75	68	proc:67 off24:33 off09:32 hw:31 caer:25
+P13	56	110	85	proc:85 hw:83 off09:80 off24:80 library:4
+P13	57	67	75	proc:75 off09:72 off24:69 hw:13 rubrics:3
+P13	58	54	83	proc:83 off24:80 off09:80 rubrics:4 caer:4
+P13	59	59	71	proc:71 off24:68 off09:68 library:7 rubrics:3
+P13	60	63	87	proc:87 off24:84 off09:84 rubrics:3 caer:3
+P13	61	66	67	proc:67 off24:9 off09:9 caer:5 rubrics:3
+P13	62	59	76	proc:75 caer:5 rubrics:3
+P13	63	71	80	proc:80 rubrics:3 caer:3 off24:1 off09:1
+P13	64	70	74	proc:74 rubrics:3 caer:3
+P13	65	71	63	proc:63 off24:8 off09:8 library:4 rubrics:3
+P13	66	126	57	proc:54 caer:42 hw:18 rubrics:6 ashes:4
+P13	67	141	61	proc:61 caer:14 off09:13 off24:13 hw:11
+P13	68	124	76	proc:65 caer:44 hw:18 off24:17 off09:17
+P13	69	61	59	proc:56 caer:13 off24:10 off09:8 hw:3
+P13	70	45	84	proc:84 rubrics:2 caer:2 off24:2 off09:2
+P13	71	97	80	proc:79 off24:28 off09:27 caer:20 hw:12
+P13	72	109	62	proc:62 off24:27 off09:27 caer:12 hw:12
+P13	73	78	22	proc:10 caer:9 off24:8 off09:8 library:5
+P13	74	63	33	off24:25 off09:25 library:6 proc:5 caer:3
+P13	75	68	34	off24:31 off09:31 caer:7 rubrics:4 hw:4
+P13	76	87	45	off24:34 off09:33 hw:30 mass:22 proc:15
+P13	77	126	27	proc:17 caer:17 off24:8 hw:7 off09:7
+P13	78	61	33	off24:31 off09:31 library:7 caer:2
+P13	79	50	28	off24:26 off09:26 caer:2 library:2
+P13	80	111	44	proc:32 caer:21 hw:11 off24:9 off09:8
+P13	81	119	43	off24:25 off09:25 mass:20 proc:19 hw:15
+P13	82	72	10	off24:8 off09:8 library:3 rubrics:1 caer:1
+P13	83	67	30	off09:28 off24:28 rites:7 rubrics:6 caer:6
+P13	84	110	82	off24:82 off09:82 library:3
+P13	85	139	74	off24:72 off09:72 rites:11 library:11 rubrics:6
+P13	86	63	59	off24:59 library:13 off09:11
+P13	87	51	16	off24:16 off09:16
+P13	88	57	40	off24:40 off09:40 library:7
+P13	89	65	46	proc:46 off09:32 rites:32 off24:32 booklet:5
+P13	90	72	46	proc:40 off24:39 off09:33 rites:22 library:4
+P13	91	171	54	proc:53 off24:17 off09:16 mass:11 rites:9
+P13	92	152	39	proc:33 off24:14 hw:10 rites:7 off09:7
+P13	93	155	30	off24:20 off09:18 proc:11 mass:3 hw:2
+P13	94	61	67	off24:67 proc:67 off09:67
+P13	95	158	56	proc:55 off09:25 off24:23 hw:17 rites:16
+P13	96	220	69	caer:69 proc:9 hw:4 rubrics:2 rites:1
+P13	97	119	66	off09:66 off24:66 hw:11 mass:9 rubrics:4
+P13	98	126	68	off24:65 off09:57 hw:17 mass:15 caer:4
+P13	99	148	74	off24:72 off09:72 hw:17 mass:14 rubrics:2
+P13	100	153	73	off24:71 off09:70 hw:8 caer:7 mass:7
+P13	101	153	72	off24:71 off09:71 hw:13 mass:11 rubrics:5
+P13	102	152	53	off09:52 off24:51 hw:22 mass:19 library:2
+P13	103	146	86	off24:86 caer:1 library:1
+P13	104	156	69	off24:68 off09:33 hw:19 rites:19 mass:15
+P13	105	146	55	off09:55 off24:54 hw:20 mass:16 library:1
+P13	106	135	68	off09:67 off24:64 hw:24 mass:21 rites:4
+P13	107	132	73	off09:70 off24:67 caer:2 hw:2 rubrics:1
+P13	108	146	69	off24:68 off09:68 hw:27 mass:23 library:2
+P13	109	152	73	off24:70 off09:64 hw:24 mass:24 caer:1
+P13	110	131	76	off24:74 off09:73 hw:21 mass:18 caer:2
+P13	111	154	38	caer:33 off24:5 off09:4 proc:2 library:2
+P13	112	62	44	off24:44 off09:44 hw:21 library:3
+P13	113	48	25	off24:25 off09:25
+P13	114	62	34	off24:34 off09:32 library:8 rites:2
+P13	115	57	44	off24:44 off09:44 library:11 mass:2
+P13	116	57	19	off24:19 off09:19
+P13	117	74	23	off24:23 off09:23 rites:9 mass:9 library:7
+P13	118	57	44	off09:44 off24:42 library:16
+P13	119	67	24	off24:24 off09:24
+P13	120	58	55	off09:55 off24:55 rites:33 mass:14 library:3
+P13	121	58	74	off24:74 off09:74 rites:40 hw:2
+P13	122	67	48	off24:48 off09:46 rites:27 hw:4 library:1
+P13	123	102	31	off24:30 off09:29 rites:24 hw:7 mass:4
+P13	124	130	73	proc:66 caer:32 off09:17 off24:17 rites:15
+P13	125	176	68	proc:63 hw:26 caer:23 off24:16 off09:14
+P13	126	104	33	proc:26 off24:20 hw:17 rites:10 caer:5
+P13	127	184	16	off24:16 rites:2 proc:2 hw:2
+P13	128	173	38	off24:36 hw:20 proc:16 rites:5 off09:2
+P13	129	196	74	hw:67 off24:62 proc:55 rites:8 mass:2
+P13	130	131	79	off24:76 hw:66 proc:56 rites:14 mass:8
+P13	131	156	71	proc:71 hw:10 rites:10 off09:8 off24:8
+P13	132	182	63	proc:63 off24:42 off09:27 mass:19 hw:9
+P13	133	179	49	proc:49 rites:12 off09:9 off24:8 hw:8
+P13	134	170	63	proc:63 off24:11 off09:11 rites:2 hw:1
+P13	135	203	5	proc:4 off24:3 off09:3 caer:2 library:1
+P13	136	117	9	off09:6 off24:6 caer:5 hw:3 proc:3
+P13	137	143	9	rubrics:6 off24:5 off09:5 caer:5 hw:3
+P13	138	199	1	rites:1
+P13	139	92	2	rubrics:2 off24:2
+P13	140	118	7	off09:7 off24:7 rites:6 proc:3 hw:2
+P13	141	158	5	off09:5 off24:5 library:2 rubrics:1 hw:1
+P13	142	116	18	off24:18 off09:17 rites:8 proc:6 rubrics:3
+P13	143	223	7	caer:6 rubrics:0
+P13	144	205	38	caer:23 rites:17 off24:16 off09:15 mass:11
+P13	145	209	47	caer:37 off09:10 off24:9 rites:4 rubrics:4
+P13	146	210	61	rites:54 caer:9 off09:5 off24:4 hw:3
+P13	147	272	89	rites:89
+P13	148	197	73	rites:73 off24:8 off09:7 library:2 caer:1
+P13	149	212	58	rites:54 off24:33 off09:30 mass:9 hw:3
+P13	150	268	84	rites:83 caer:1 rubrics:1 off24:1 library:1
+P13	151	227	64	rites:64 hw:2 off09:2 proc:2 off24:2
+P13	152	181	80	rites:80 caer:3 hw:2 proc:1 ashes:1
+P13	153	189	84	rites:70 off09:56 off24:55 hw:7 library:6
+P13	154	182	92	off09:91 off24:91 rites:69 library:10 hw:3
+P13	155	202	71	rites:58 off24:51 off09:50 library:5 hw:5
+P13	156	212	46	rites:45 off09:12 off24:12 rubrics:7 caer:6
+P13	157	162	59	rites:59 off09:10 off24:10 hw:6 library:4
+P13	158	143	67	rites:66 off09:24 off24:24 caer:6 rubrics:6
+P13	159	142	49	rites:49 off09:6 off24:6 proc:3 ashes:2
+P13	160	126	53	rites:53 off09:20 off24:20 library:6 caer:4
+P13	161	106	49	rites:49 off09:19 off24:19 library:7 caer:2
+P13	162	148	56	rites:55 caer:7 off24:6 off09:5 hw:4
+P13	163	237	77	rites:76 caer:13 rubrics:1 off09:0 off24:0
+P13	164	194	51	rites:46 off09:13 off24:13 hw:9 ashes:8
+P13	165	218	67	rites:66 off09:4 off24:4 caer:3 rubrics:2
+P13	166	188	74	rites:73 caer:3 hw:2 rubrics:2 ashes:1
+P13	167	246	76	rites:76 caer:3 off09:2 rubrics:2 hw:2
+P13	168	174	74	rites:74
+P13	169	192	57	rites:56 off24:7 off09:6 prayers:5 proc:4
+P13	170	186	48	rites:48 off09:4 off24:4 hw:4 rubrics:3
+P13	171	212	74	rites:73 caer:11 mass:8 off24:8 off09:8
+P13	172	222	56	rites:53 off09:15 off24:15 hw:10 caer:7
+P13	173	191	47	rites:45 caer:5 prayers:5 rubrics:5 hw:3
+P13	174	220	64	rites:64 caer:6
+P13	175	205	13	rites:9 off24:6 proc:2 hw:2 off09:0
+P13	176	211	20	off24:18 rites:8 hw:6 proc:5
+P13	177	218	47	rites:36 hw:22 off24:21 proc:15 off09:11
+P13	178	232	71	rites:71 off24:3 off09:3 mass:2 rubrics:2
+P13	179	269	83	rites:83 off09:15 off24:13 library:1 prayers:0
+P13	180	242	58	rites:57 off09:1 off24:1 proc:1 library:0
+P13	181	262	73	rites:73 off24:4 off09:3 library:0 hw:0
+P13	182	209	74	rites:74 off09:8 off24:8 rubrics:2 caer:2
+P13	183	212	66	rites:64 off24:16 off09:15 hw:11 caer:10
+P13	184	195	82	off09:69 off24:69 rites:62 library:2
+P13	185	213	84	rites:69 off09:58 off24:58 hw:2 library:2
+P13	186	243	73	rites:73 off24:5 off09:4 hw:3 mass:3
+P13	187	198	60	rites:58 off09:14 off24:14 hw:9 rubrics:6
+P13	188	167	56	rites:55 mass:14 off09:13 off24:13 proc:9
+P13	189	228	70	rites:69 caer:5 proc:4 rubrics:3 off24:3
+P13	190	220	58	rites:58 mass:2 caer:2 off24:1 off09:1
+P13	191	265	74	rites:74 caer:2
+P13	192	219	75	rites:75 caer:1 rubrics:0 hw:0
+P13	193	241	71	rites:71 caer:5 hw:1 rubrics:1 off24:1
+P13	194	75	43	rites:43 rubrics:3 hw:3 off09:3 proc:3
+P13	195	150	75	rites:73 off09:5 off24:5 proc:3 mass:2
+P13	196	132	48	rites:42 off24:15 proc:14 off09:12 hw:8
+P13	197	202	59	rites:59 mass:1 rubrics:0 off24:0 caer:0
+P13	198	140	66	off09:66 off24:65 rites:52 library:11 rubrics:6
+P13	199	218	58	off09:58 off24:58 rites:48 library:14 hw:14
+P13	200	227	71	rites:69 off09:22 off24:22 hw:6 caer:1
+P13	201	202	82	off24:72 off09:71 rites:66 hw:3 library:2
+P13	202	218	78	rites:69 off09:36 off24:36 proc:0 hw:0
+P13	203	194	74	rites:60 off09:48 off24:48 mass:5 library:2
+P13	204	223	91	rites:75 off09:70 off24:70 hw:3 library:1
+P13	205	231	80	rites:68 off09:57 off24:57 mass:2 library:1
+P13	206	219	81	rites:78 mass:5 proc:2 rubrics:2 hw:2
+P13	207	208	65	rites:65 off09:5 off24:5 caer:3 rubrics:2
+P13	208	57	37	rites:37
+P13	209	164	62	rites:60 proc:48 off24:8 off09:8 mass:8
+P13	210	245	71	rites:67 proc:11 off24:10 caer:9 off09:9
+P13	211	196	70	rites:69 caer:9 off09:6 off24:6 hw:5
+P13	212	203	8	prayers:7 rites:1 rubrics:0 library:0 hw:0
+P13	213	269	35	prayers:34 off24:1 off09:1 mass:1 hw:1
+P13	214	252	51	rites:30 prayers:21 off24:2 library:2 off09:2
+P13	215	222	82	rites:82
+P13	216	237	81	rites:80 caer:1 hw:0 off09:0 proc:0
+P13	217	260	84	rites:81 off09:9 off24:9 mass:9 prayers:7
+P13	218	244	74	rites:73 mass:6 off09:5 off24:5 hw:5
+P13	219	235	82	rites:82
+P13	220	242	83	rites:83 off09:1 off24:1 prayers:0 hw:0
+P13	221	211	83	rites:83 caer:2 off09:1 off24:1 library:0
+P13	222	234	65	rites:63 off24:3 caer:3 rubrics:2 off09:2
+P13	223	201	56	rites:53 off24:5 off09:4 ashes:4 rubrics:3
+P13	224	207	53	rites:52 caer:5 rubrics:3 off24:3 hw:2
+P13	225	158	78	rites:75 off09:15 off24:15 caer:7 hw:7
+P13	226	202	59	rites:52 off09:32 off24:31 hw:3 rubrics:3
+P13	227	210	53	rites:50 off24:21 off09:20 hw:14 mass:13
+P13	228	209	69	caer:39 rites:36 proc:15 rubrics:2 off09:2
+P13	229	195	21	off09:15 off24:15 rites:10 caer:6 library:2
+P13	230	152	70	off24:70 off09:68 rites:52 hw:31 library:8
+P13	231	108	69	off09:69 off24:69 rites:52 library:10 hw:3
+P13	232	125	72	off09:72 off24:72 rites:54 ashes:43 library:15
+P13	233	158	84	off09:84 off24:84 rites:43 hw:21 library:12
+P13	234	152	85	off24:85 off09:85 hw:18 library:8 rites:3
+P13	235	129	55	off09:45 rites:36 off24:26 proc:24 mass:22
+P13	236	162	41	rites:37 mass:24 off24:22 off09:15 proc:9
+P13	237	170	58	off09:50 mass:35 rites:34 proc:34 off24:24
+P13	238	109	6	library:6 off24:6 off09:6 rubrics:2 caer:2
+P13	239	59	86	off24:86 off09:86 library:7 rubrics:5 caer:5
+P13	240	55	69	off24:69 off09:69 library:2
+P13	241	98	57	off24:56 off09:56 rites:7 library:5 mass:4
+P13	242	152	73	off24:73 off09:73 library:9 rites:9 ashes:7
+P13	243	182	84	off09:84 off24:83 rites:48 ashes:46 library:7
+P13	244	179	92	off24:92 off09:92 library:2 rites:1 ashes:1
+P13	245	173	22	off24:12 caer:11 off09:8 library:1 rites:1
+P13	246	117	9	off24:9 proc:9 off09:9
+P13	247	114	13	off24:13 off09:13 proc:11 hw:5 rites:5
+P13	248	69	17	off09:17 off24:17 hw:13 proc:4 library:4
+P13	249	179	80	off24:80 off09:80 hw:31 library:4 rites:2
+P13	250	173	97	off24:97 off09:97 rites:3 library:2 hw:2
+P13	251	144	83	off24:83 off09:83 hw:3 rites:1 library:1
+P13	252	165	60	off24:60 off09:60 library:8 rites:3 hw:2
+P13	253	95	13	off24:13 proc:13 off09:13 rites:5 ashes:5
+P13	254	145	4	prayers:2 off24:2 proc:2 off09:2
+P13	255	83	18	off24:18 proc:18 off09:18 library:8
+P13	256	136	81	off24:81 off09:81 mass:12 proc:1 library:1
+P13	257	179	94	off24:94 off09:94 hw:8 mass:7 library:3
+P13	258	164	81	off24:81 off09:81 proc:9 hw:7 library:4
+P13	259	154	84	off24:82 off09:82 rites:54 hw:19 library:5
+P13	260	121	86	off09:86 off24:86 rites:58 hw:18 proc:7
+P13	261	138	14	off09:13 off24:13 proc:12 hw:4 library:1
+P13	262	169	18	off24:18 off09:16 proc:15 library:2 hw:1
+P13	263	231	45	off09:41 off24:39 proc:38 rites:29 library:2
+P13	264	194	68	off24:66 off09:65 hw:48 rites:48 ashes:47
+P13	265	170	84	off24:84 off09:84 rites:45 ashes:44 hw:44
+P13	266	155	73	off24:73 off09:73 hw:12 library:5 mass:1
+P13	267	196	82	off09:82 off24:81 hw:44 library:11
+P13	268	212	76	off24:76 off09:76 rites:1 library:1 ashes:0
+P13	269	147	84	off24:84 off09:84 rites:61 hw:61 library:15
+P13	270	179	87	off24:87 off09:87 rites:66 hw:31 library:7
+P13	271	131	70	off24:70 off09:70 hw:52 rites:52 library:6
+P13	272	109	44	off24:43 off09:43 proc:22 rites:14 hw:14
+P13	273	170	15	caer:9 rubrics:8 mass:5 off09:4 proc:4
+P13	274	76	26	off09:24 off24:24 library:7 caer:3 rites:1
+P13	275	55	4	mass:4
+P13	276	40	2	off24:2 off09:2
+P13	277	42	5	off24:5 hw:5 off09:5
+P13	278	52	10	off24:10 rites:10 hw:10 off09:10
+P13	279	85	20	caer:15 rubrics:8 mass:6 off24:4 rites:4
+P13	280	60	0	
+P13	281	63	0	
+P13	282	49	0	
+P13	283	71	1	prayers:1
+P13	284	62	48	mass:48 off24:31 off09:23 rites:21 hw:18
+P13	285	61	41	rites:38 off09:23 off24:23 proc:21 library:7
+P13	286	77	60	proc:60 off09:44 off24:44 rites:32
+P13	287	67	46	off24:46 proc:46 off09:46 rites:31
+P13	288	85	41	rites:36 proc:21 off09:14 off24:14 caer:8
+P13	289	104	60	proc:54 rites:46 off24:32 off09:27 mass:20
+P13	290	173	50	rites:47 proc:40 mass:23 off09:17 off24:10
+P13	291	209	55	rites:52 proc:30 mass:13 caer:10 off24:8
+P13	292	156	79	proc:74 caer:55 rites:19 off09:6 off24:6
+P13	293	252	85	proc:85 caer:65 hw:4 rubrics:1 off09:0
+P13	294	169	64	proc:63 caer:43 off24:10 off09:9 hw:7
+P13	295	228	68	proc:66 off09:25 rites:16 caer:14 off24:14
+P13	296	214	57	proc:53 off09:28 rites:21 off24:19 hw:12
+P13	297	224	80	proc:79 off24:25 off09:24 library:5 hw:3
+P13	298	239	67	proc:66 off24:30 off09:28 mass:7 hw:6
+P13	299	224	64	proc:61 off24:12 off09:11 rites:10 hw:6
+P13	300	195	46	proc:32 caer:17 off24:15 off09:11 prayers:7
+P13	301	239	32	caer:31 off24:1 rubrics:1 hw:1 proc:1
+P13	302	181	40	caer:27 rites:23 off24:7 off09:7 proc:7
+P13	303	183	71	rites:69 caer:60 proc:1 ashes:1 off09:1
+P13	304	189	66	caer:66 rubrics:1 off24:1 off09:1 rites:1
+P13	305	202	74	caer:55 off24:21 off09:20 hw:20 mass:16
+P13	306	93	65	caer:39 off24:26 off09:26 library:1
+P13	307	65	52	off24:49 off09:49 library:5 caer:3
+P13	308	70	56	off24:53 off09:53 caer:3 library:1
+P13	309	61	80	off24:77 off09:77 library:7 caer:3
+P13	310	80	49	off24:46 off09:45 caer:5 rubrics:1
+P13	311	69	62	off24:59 off09:59 caer:7 rubrics:4
+P13	312	64	56	off24:53 off09:53 rites:17 caer:3 library:3
+P13	313	72	38	off24:35 off09:35 library:4 caer:3
+P13	314	74	43	off24:41 off09:41 caer:3 library:1
+P13	315	61	75	off24:74 off09:74 library:7 caer:2
+P13	316	79	42	off24:39 off09:38 caer:4 library:4
+P13	317	63	84	off24:81 off09:81 caer:11 rubrics:8
+P13	318	61	69	off24:66 off09:66 caer:8 rubrics:5
+P13	319	106	51	off09:48 off24:48 hw:14 rites:12 mass:12
+P13	320	183	78	caer:78 hw:1 rubrics:1 ashes:1
+P13	321	219	50	caer:48 off24:2 hw:2 off09:2
+P13	322	220	53	caer:41 off24:14 hw:14 off09:14 proc:14
+P13	323	213	67	caer:66 proc:2 off24:2 off09:2 rubrics:1
+P13	324	170	15	off24:12 off09:12 caer:6 rites:4 ashes:4
+P13	325	148	60	off09:59 off24:53 hw:45 rites:9 library:9
+P13	326	119	44	off09:44 off24:35 hw:22 mass:10 prayers:1
+P13	327	68	41	off09:41 off24:41 hw:25 mass:24 rites:12
+P13	328	173	0	
+P13	329	258	0	caer:0
+P13	330	329	0	
+P13	331	324	0	
+P13	332	313	0	
+P13	333	392	0	
+P13	334	346	0	
+P13	335	379	0	
+P13	336	451	0	
+P13	337	357	0	off24:0 off09:0
+P13	338	211	2	off24:2 off09:2 hw:1 library:0
+P13	339	411	0	
+P13	340	290	0	
+P13	341	300	0	
+P13	342	336	3	caer:2 rubrics:1 off24:1 off09:1 mass:0
+P13	343	396	1	off24:1 off09:1
+P13	344	347	0	
+P13	345	413	1	off24:0 off09:0 caer:0
+P13	346	352	36	caer:35 off09:1
+P13	347	332	0	off24:0 off09:0
+P13	348	215	1	off24:1 caer:1 rubrics:0
+P13	349	276	1	off24:1 off09:1 library:0 rubrics:0 hw:0
+P13	350	223	0	off24:0 off09:0
+P13	351	188	3	off24:2 off09:2 rites:1 rubrics:1 ashes:1
+P13	352	155	3	off24:3 off09:3
+P13	353	122	2	rites:2 off09:2 off24:2
+P13	354	144	12	off24:12 off09:12 hw:9 library:8 rites:1
+P13	355	208	5	off24:5 off09:5 library:1 mass:1 hw:0
+P13	356	251	1	rites:1 off09:1 off24:1
+P13	357	121	2	off09:2 off24:2 rites:1
+P13	358	64	28	off24:28 off09:28 hw:23 rites:16 library:8
+P13	359	129	2	off24:2 off09:2 library:1
+P13	360	171	1	rites:1 off24:1 ashes:1 off09:1 rubrics:1
+P13	361	192	2	off24:2 off09:2 rites:1
+P13	362	179	1	off09:1 off24:1 rites:1 library:1
+P13	363	282	1	off24:1 off09:1
+P13	364	107	3	off24:3 off09:3
+P13	365	153	2	off24:2 hw:2 off09:2 library:1 rites:1
+P13	366	197	2	off24:2 off09:2 rites:1
+P13	367	82	2	off24:2 off09:2 rites:1
+P13	368	160	1	off24:1 off09:1
+P13	369	188	2	off09:2 off24:2 rites:1
+P13	370	177	2	off09:2 off24:2 rites:1 library:1 hw:1
+P13	371	70	24	off24:24 off09:24 hw:14 library:11
+P13	372	266	1	off24:1 library:1 off09:1 mass:1
+P13	373	198	3	off24:3 off09:3
+P13	374	82	12	off24:12 off09:12 hw:6 library:5 rites:1
+P13	375	222	1	off09:1 off24:1 rites:0
+P13	376	82	6	off09:6 off24:6 rites:2 library:2 hw:2
+P13	377	121	3	off24:3 off09:3 library:1
+P13	378	109	1	off24:1 rites:1 ashes:1 off09:1
+P13	379	249	2	off24:2 off09:2 rites:1
+P13	380	108	4	off09:4 off24:4 rites:2
+P13	381	85	20	off24:20 off09:20 hw:12 library:8 rites:4
+P13	382	239	1	off24:1 library:1 off09:1 mass:1 rites:0
+P13	383	115	4	off09:4 off24:4 rites:3
+P13	384	293	3	off24:3 off09:3 rites:2 hw:1
+P13	385	102	5	off09:5 off24:5 rites:1
+P13	386	95	18	off09:18 off24:17 hw:14 library:12 rites:2
+P13	387	120	6	off09:5 rites:4 off24:4 caer:1
+P13	388	105	12	off09:8 off24:7 rites:6 caer:6 library:5
+P13	389	66	24	off09:24 off24:23 rites:18 hw:14 ashes:12
+P13	390	59	24	off09:24 off24:24 hw:17 rites:15 ashes:15
+P13	391	38	13	rubrics:13 hw:13 off09:13 rites:13 off24:13
+P13	392	61	56	off24:52 off09:51 rites:51 ashes:51 hw:41
+P13	393	69	67	off09:67 rites:65 off24:65 ashes:65 hw:52
+P13	394	66	68	off09:68 rites:68 off24:68 ashes:68 hw:59
+P13	395	112	15	off24:13 off09:11 library:9 rubrics:4 caer:4
+P13	396	67	16	off24:16 off09:15 library:7 rites:4 mass:4
+P13	397	78	28	off24:27 off09:24 rubrics:13 rites:12 caer:12
+P13	398	68	34	off09:24 off24:22 caer:15 rubrics:9 rites:9
+P13	399	54	9	off24:7 caer:6 rubrics:4 off09:2 mass:2
+P13	400	169	18	caer:13 rubrics:9 off24:8 mass:3 off09:2
+P13	401	60	3	off24:3
+P13	402	262	2	off24:2 library:1 off09:1
+P13	403	60	37	off24:37 off09:37 library:2
+P13	404	72	38	off24:32 off09:31 library:6 hw:3 caer:3
+P13	405	161	11	off24:7 mass:6 proc:5 off09:5 caer:4
+P13	406	63	46	off24:43 off09:43 mass:41 caer:40 rubrics:38
+P13	407	62	56	off24:47 off09:42 proc:42 mass:40 caer:11
+P13	408	63	25	caer:24 mass:24 rubrics:22 hw:22 off09:22
+P13	409	134	7	off24:5 off09:4 library:1 caer:1
+P13	410	90	2	off24:2 hw:1 off09:1
+P13	411	129	5	off24:5 off09:5 library:2
+P13	412	126	14	off24:14 off09:14 hw:13
+P13	413	60	20	off09:18 off24:18 caer:17 rubrics:15 hw:5
+P13	414	126	2	caer:1 off24:1 off09:1
+P13	415	91	2	off24:2 off09:2
+P13	416	92	5	off24:4 off09:4 proc:1
+P13	417	93	3	off24:3 off09:2 rubrics:1 hw:1 caer:1
+P13	418	134	4	off24:4 off09:3 rubrics:1 caer:1
+P13	419	87	11	off24:8 off09:8 mass:6 hw:5 rites:2
+P13	420	59	2	off24:2 off09:2
+P13	421	55	45	off24:44 off09:44 library:22
+P13	422	73	55	off24:55 off09:55
+P13	423	50	4	off24:4 off09:4 hw:2
+P13	424	81	25	off24:19 off09:16 proc:12 caer:5 rubrics:4
+P13	425	63	11	hw:8 off09:8 off24:8 proc:3 library:2
+P13	426	57	11	off24:11 off09:11 hw:2 proc:2 mass:2
+P13	427	69	51	off24:51 off09:33 library:4 hw:1 proc:1
+P13	428	64	50	off24:50 off09:50 library:17 mass:6 hw:5
+P13	429	65	28	off24:28 off09:15 library:2 mass:2
+P13	430	59	37	off24:37 off09:24 hw:3 proc:3 mass:3
+P13	431	71	58	off24:58 off09:54 library:1
+P13	432	58	2	off24:2 off09:2
+P13	433	56	39	off24:39 off09:30 hw:5 mass:5 proc:2
+P13	434	60	20	off09:20 library:12 off24:10
+P13	435	82	6	hw:5 rites:4 off09:4 off24:4 prayers:2
+P13	436	91	3	hw:3 off24:1 off09:1 mass:1
+P13	437	70	6	hw:6 off24:3 library:3 off09:3
+P13	438	41	20	hw:20 off24:10 off09:10
+P13	439	94	19	hw:19 off24:13 off09:13
+P13	440	33	52	hw:52 off24:18 off09:18 library:3
+P13	441	191	79	rites:79
+P13	442	266	85	rites:85 off24:2 off09:2 caer:1
+P13	443	123	76	rites:76
+P30	0	190	75	caer:75 off24:3 off09:3
+P30	2	233	68	caer:54 off24:13 rites:13 off09:12 hw:11
+P30	4	183	46	rites:38 off24:25 off09:23 hw:17 mass:13
+P30	6	426	88	ashes:72 off09:66 off24:66 rites:52 caer:20
+P30	8	406	94	off24:93 off09:93 rites:73 ashes:72 hw:19
+P30	10	393	93	off09:91 off24:91 rites:70 ashes:69 hw:35
+P30	12	419	87	off24:78 off09:77 ashes:70 rites:63 hw:18
+P30	14	342	75	ashes:73 hw:33 caer:21 rites:14 off24:9
+P30	16	126	48	ashes:41 off09:37 off24:36 hw:33 rites:11
+P30	18	263	76	ashes:71 caer:54 off24:6 hw:6 off09:5
+P30	20	426	84	hw:81 caer:16 off24:8 off09:7 proc:5
+P30	22	348	74	hw:59 caer:26 off09:19 off24:19 proc:5
+P30	24	144	78	hw:77 proc:31 caer:28 off24:8 off09:6
+P30	26	208	77	hw:77 caer:53 proc:47 off09:1 off24:1
+P30	28	202	66	hw:66 caer:43 off09:3 proc:3 off24:3
+P30	30	161	56	hw:56 caer:19 proc:3 off24:2 rubrics:1
+P30	32	282	55	hw:39 caer:28 proc:17 off09:13 off24:13
+P30	34	115	48	off09:48 off24:47 library:3 caer:1
+P30	36	115	63	off09:63 off24:63 rubrics:3 caer:3 library:1
+P30	38	104	71	off24:71 off09:56 library:1
+P30	40	162	64	off24:49 off09:49 caer:17 mass:8 rubrics:6
+P30	42	258	64	caer:43 off24:23 off09:23 hw:11 mass:8
+P30	44	230	57	proc:47 caer:34 hw:20 off24:15 off09:11
+P30	46	206	72	proc:68 caer:49 hw:47 off24:13 off09:13
+P30	48	179	58	proc:56 caer:27 off24:21 off09:21 hw:13
+P30	50	233	61	proc:60 caer:22 hw:12 off24:11 off09:10
+P30	52	118	43	proc:39 off09:34 off24:32 library:8 caer:6
+P30	54	208	70	proc:70 off09:55 off24:55 hw:54 caer:12
+P30	56	135	83	proc:81 off09:80 off24:78 hw:24 caer:3
+P30	58	130	69	proc:69 off24:66 off09:66 rubrics:3 caer:3
+P30	60	108	73	proc:72 off24:12 off09:12 caer:5 rubrics:3
+P30	62	141	83	proc:83 rubrics:2 caer:2 off24:1 off09:1
+P30	64	163	80	proc:76 caer:28 hw:11 off24:10 off09:9
+P30	66	243	75	proc:68 caer:28 hw:19 off09:17 off24:17
+P30	68	177	82	proc:81 caer:32 off24:6 off09:6 hw:2
+P30	70	164	77	proc:76 off24:37 off09:36 caer:15 library:11
+P30	72	175	41	proc:27 caer:11 off09:10 off24:10 hw:7
+P30	74	118	30	off24:23 off09:23 caer:7 proc:3 rubrics:3
+P30	76	218	46	proc:28 off24:22 off09:21 hw:18 caer:18
+P30	78	109	24	off24:24 off09:22 library:3 mass:2
+P30	80	238	46	proc:24 off09:22 off24:22 caer:15 mass:15
+P30	82	118	25	off09:25 off24:23 library:8 rites:3 rubrics:1
+P30	84	250	79	off09:78 off24:78 rubrics:4 caer:4 rites:2
+P30	86	91	34	off24:34 off09:15 library:7 rites:3
+P30	88	100	12	off24:12 off09:12 library:2
+P30	90	186	49	proc:43 off24:37 off09:33 rites:20 mass:6
+P30	92	286	33	proc:29 off24:10 off09:6 rites:6 hw:5
+P30	94	233	58	proc:53 off24:36 off09:27 mass:13 hw:12
+P30	96	354	79	caer:56 off09:22 off24:22 proc:13 hw:7
+P30	98	267	76	off24:72 off09:67 hw:17 mass:14 rubrics:4
+P30	100	313	71	off09:69 off24:69 hw:17 mass:16 caer:5
+P30	102	284	75	off24:73 off09:47 hw:16 mass:14 caer:3
+P30	104	267	76	off24:74 off09:33 hw:20 mass:18 rites:9
+P30	106	297	67	off09:64 off24:63 hw:11 mass:9 caer:3
+P30	108	323	68	off24:66 off09:60 hw:18 mass:16 caer:2
+P30	110	300	73	off09:44 off24:44 caer:29 hw:20 mass:19
+P30	112	120	42	off24:42 off09:41 hw:12 library:7
+P30	114	102	56	off24:56 off09:56 library:12 rites:1
+P30	116	103	37	off24:35 off09:34 library:6
+P30	118	118	38	off24:38 off09:38 rites:19 library:13 mass:3
+P30	120	120	58	off24:58 off09:58 rites:24 mass:7 library:5
+P30	122	109	81	off24:81 off09:81 rites:45 hw:4 library:1
+P30	124	227	60	proc:41 off24:26 off09:25 caer:21 rites:19
+P30	126	285	59	proc:51 hw:25 off24:21 caer:18 off09:14
+P30	128	352	33	off24:25 hw:16 proc:8 rites:4 off09:2
+P30	130	330	79	hw:72 off24:63 proc:58 rites:9 mass:4
+P30	132	349	58	off24:57 off09:34 proc:25 hw:24 rites:23
+P30	134	341	70	proc:69 off24:28 off09:18 rites:11 hw:10
+P30	136	344	62	proc:62 off09:10 off24:9 rites:7 mass:5
+P30	138	333	11	off24:8 off09:8 proc:4 caer:4 rubrics:2
+P30	140	407	4	off24:2 rubrics:2 rites:2 hw:2 off09:2
+P30	142	202	6	off09:6 off24:6 rites:5 hw:3 rubrics:2
+P30	144	241	15	off24:15 off09:13 rites:5 rubrics:3 hw:3
+P30	146	436	25	caer:17 rites:8 off24:8 off09:8 mass:5
+P30	148	407	53	caer:28 rites:23 off09:7 off24:7 hw:4
+P30	150	563	92	rites:92 off24:1 off09:1 caer:0
+P30	152	478	90	rites:88 off24:11 off09:11 library:1 caer:0
+P30	154	494	81	rites:80 off24:13 off09:12 mass:5 hw:1
+P30	156	420	70	rites:68 off24:4 off09:3 hw:3 rubrics:2
+P30	158	429	74	rites:73 caer:12 off09:4 off24:4 hw:4
+P30	160	419	74	rites:73 off24:9 off09:9 hw:3 caer:2
+P30	162	455	77	rites:77 caer:3 rubrics:1 hw:1 off09:1
+P30	164	369	59	rites:59 off24:4 off09:3 prayers:2 hw:2
+P30	166	427	62	rites:62 mass:7 off24:6 off09:6 hw:5
+P30	168	419	62	rites:59 prayers:14 off09:10 off24:10 hw:9
+P30	170	399	70	rites:63 off24:10 hw:6 caer:4 proc:4
+P30	172	404	71	off24:54 hw:28 rites:23 proc:17 mass:2
+P30	174	464	78	rites:75 off24:7 off09:6 proc:4 ashes:4
+P30	176	451	73	rites:73 off09:10 off24:8 library:1 proc:0
+P30	178	469	77	rites:77 off24:6 off09:5 mass:1 hw:1
+P30	180	413	68	rites:67 off24:6 off09:6 caer:4 hw:4
+P30	182	413	89	rites:71 off09:62 off24:62 library:2 hw:1
+P30	184	437	76	rites:74 off24:9 off09:8 hw:6 mass:5
+P30	186	415	70	rites:68 off24:8 off09:7 mass:7 proc:6
+P30	188	479	86	rites:86 caer:1 rubrics:0 proc:0 off09:0
+P30	190	466	83	rites:83 caer:4 hw:1 rubrics:1 off24:1
+P30	192	219	73	rites:71 off09:5 off24:5 proc:4 mass:3
+P30	194	315	64	rites:63 caer:6 proc:5 off24:3 off09:3
+P30	196	375	83	off24:78 off09:78 rites:65 library:13 hw:12
+P30	198	451	85	rites:76 off24:44 off09:44 hw:6 library:2
+P30	200	387	81	rites:68 off09:43 off24:43 mass:3 library:1
+P30	202	455	87	rites:74 off09:65 off24:65 hw:2 library:1
+P30	204	443	80	rites:78 mass:3 off09:2 off24:2 caer:1
+P30	206	213	54	rites:53 proc:38 hw:7 off09:6 off24:6
+P30	208	452	74	rites:73 caer:9 proc:8 off24:8 off09:7
+P30	210	403	26	prayers:25 rites:1 rubrics:0 library:0 hw:0
+P30	212	462	53	rites:42 prayers:11 off24:2 off09:2 library:2
+P30	214	477	86	rites:85 mass:2 off09:2 off24:2 hw:1
+P30	216	506	80	rites:78 mass:5 off09:5 off24:5 prayers:4
+P30	218	479	85	rites:85 off09:1 off24:1 caer:1 prayers:0
+P30	220	441	66	rites:66 off09:3 off24:3 caer:3 rubrics:2
+P30	222	349	63	rites:60 caer:4 hw:3 mass:2 rubrics:2
+P30	224	338	73	rites:66 off09:30 off24:30 rubrics:5 caer:5
+P30	226	405	54	rites:43 caer:14 off09:13 off24:12 proc:10
+P30	228	326	47	off24:41 off09:41 rites:29 hw:11 library:7
+P30	230	283	75	off09:75 off24:75 rites:57 ashes:19 library:11
+P30	232	296	85	off24:85 off09:84 hw:20 rites:17 library:13
+P30	234	297	45	rites:41 mass:26 off09:22 proc:19 off24:16
+P30	236	298	39	off09:33 proc:19 mass:19 rites:18 off24:16
+P30	238	111	72	off24:72 off09:72 rubrics:3 caer:3 library:2
+P30	240	228	81	off09:79 off24:79 library:10 rites:4 proc:4
+P30	242	334	89	off09:89 off24:89 rites:31 ashes:30 library:5
+P30	244	252	46	off24:37 off09:34 proc:11 caer:10 library:4
+P30	246	229	16	off24:16 off09:16 proc:16 rites:6 hw:2
+P30	248	346	88	off24:88 off09:88 hw:21 library:5 rites:3
+P30	250	354	72	off24:72 off09:72 library:6 rites:3 hw:2
+P30	252	192	17	off24:15 proc:15 off09:15 library:5 rites:4
+P30	254	270	56	off24:56 off09:56 mass:11 proc:5 library:2
+P30	256	346	92	off24:92 off09:92 hw:10 proc:5 mass:5
+P30	258	350	61	off24:60 off09:60 rites:44 hw:13 library:4
+P30	260	256	27	off24:27 off09:23 proc:22 library:5 hw:4
+P30	262	388	55	off09:53 off24:50 rites:40 proc:28 hw:19
+P30	264	309	88	off09:88 off24:88 hw:31 rites:31 ashes:30
+P30	266	376	85	off24:85 off09:85 hw:28 library:8 proc:1
+P30	268	313	68	off09:67 off24:67 hw:44 rites:44 proc:9
+P30	270	255	22	caer:11 off09:10 off24:9 rubrics:5 library:4
+P30	272	107	19	mass:10 off09:7 off24:7 rites:6 proc:2
+P30	274	80	11	hw:11 off24:9 off09:9 rites:4
+P30	276	137	11	off24:5 rites:5 hw:5 off09:5 rubrics:5
+P30	278	122	1	rubrics:1
+P30	280	114	11	mass:11 off24:7 off09:7 rites:4 prayers:1
+P30	282	114	54	rites:44 proc:32 off24:32 off09:26 mass:18
+P30	284	174	49	proc:38 rites:34 off09:33 off24:33 library:2
+P30	286	205	58	proc:54 rites:48 off09:31 mass:26 off24:18
+P30	288	330	62	rites:57 proc:28 mass:15 off24:14 caer:7
+P30	290	430	82	proc:81 caer:62 rites:5 hw:3 rubrics:2
+P30	292	439	76	proc:74 caer:23 off09:21 rites:18 off24:14
+P30	294	469	77	proc:74 off09:33 off24:31 mass:8 hw:7
+P30	296	434	72	proc:69 off24:28 off09:26 hw:9 rites:8
+P30	298	386	46	caer:28 proc:18 off24:9 off09:8 prayers:5
+P30	300	443	69	rites:59 caer:44 off09:11 off24:10 proc:10
+P30	302	326	64	caer:36 rites:28 off24:7 off09:6 proc:5
+P30	304	334	74	caer:55 off24:20 off09:19 hw:10 mass:8
+P30	306	141	56	off24:54 off09:54 caer:2 library:2
+P30	308	138	58	off24:55 off09:54 caer:4 library:3
+P30	310	116	63	off24:59 off09:59 rites:10 caer:9 rubrics:5
+P30	312	117	60	off24:56 off09:56 caer:3 library:3
+P30	314	129	64	off24:60 off09:60 caer:3 library:3
+P30	316	137	57	off24:54 off09:53 caer:7 rubrics:4 library:2
+P30	318	122	61	off24:57 off09:57 caer:8 rites:6 rubrics:5
+P30	320	428	59	caer:55 off09:4 off24:4 hw:3 mass:2
+P30	322	464	29	caer:23 hw:8 off24:8 off09:7 proc:6
+P30	324	382	41	caer:36 off24:7 off09:7 proc:2 rites:2
+P30	326	281	52	off09:51 off24:44 hw:33 mass:7 rites:7
+P30	328	186	11	off24:10 off09:10 hw:8 mass:8 caer:2
+P30	330	431	0	caer:0
+P30	332	561	0	
+P30	334	561	0	
+P30	336	610	0	
+P30	338	624	0	
+P30	340	634	0	off24:0 off09:0
+P30	342	530	1	off24:1 off09:1 hw:0 library:0
+P30	344	461	0	
+P30	346	557	2	caer:1 off24:1 off09:1 rubrics:1 mass:0
+P30	348	603	0	off24:0 off09:0
+P30	350	477	33	caer:33 off09:1
+P30	352	489	0	off24:0 off09:0
+P30	354	432	1	caer:1 off24:1 rubrics:0 off09:0 library:0
+P30	356	318	2	off24:1 off09:1 rites:1 rubrics:1 ashes:0
+P30	358	292	2	off24:2 off09:2 rites:0
+P30	360	276	7	off09:7 off24:7 hw:5 library:4 rites:1
+P30	362	410	3	off24:3 off09:3 library:1 mass:0 rites:0
+P30	364	189	9	off09:9 off24:9 rites:6 hw:6 library:1
+P30	366	276	1	off24:1 off09:1 rites:1 library:0 ashes:0
+P30	368	341	2	off24:2 off09:2 rites:1 library:0
+P30	370	417	2	off24:1 off09:1 caer:0
+P30	372	258	5	off24:5 off09:5 hw:3 library:2 rites:0
+P30	374	259	3	off09:3 off24:3 rites:2
+P30	376	319	1	off24:1 off09:1 rites:0
+P30	378	223	10	off09:10 off24:9 hw:5 library:4 rites:1
+P30	380	315	2	off24:2 off09:2 library:1 hw:1 mass:1
+P30	382	263	8	off24:8 off09:8 hw:2 library:2 rites:1
+P30	384	281	1	off24:1 off09:1 rites:1
+P30	386	189	5	off24:5 off09:5 library:2 hw:1 rites:1
+P30	388	350	1	off24:1 off09:1 rites:1
+P30	390	160	18	off24:18 off09:18 hw:8 library:6 rites:4
+P30	392	391	2	off24:2 off09:2 rites:1 library:1 mass:1
+P30	394	352	3	off09:3 off24:3 rites:2 hw:1
+P30	396	244	7	off24:6 off09:6 hw:4 library:4 rites:1
+P30	398	156	22	off09:19 off24:19 rites:17 caer:4 library:3
+P30	400	108	32	off09:32 off24:31 rites:21 hw:21 ashes:19
+P30	402	95	37	off09:35 rites:34 off24:34 ashes:34 hw:31
+P30	404	119	61	off09:61 off24:61 rites:61 ashes:61 hw:50
+P30	406	165	25	off24:23 off09:21 rites:13 library:10 hw:9
+P30	408	165	32	off24:27 off09:23 caer:10 rubrics:10 library:8
+P30	410	109	28	off24:16 caer:13 rubrics:11 off09:9 hw:5
+P30	412	149	23	caer:15 rubrics:12 off24:11 mass:5 off09:5
+P30	414	308	14	off24:14 off09:14 library:1
+P30	416	188	34	off24:27 off09:24 library:6 caer:5 rubrics:3
+P30	418	137	49	off24:39 off09:39 mass:36 caer:30 proc:27
+P30	420	135	28	off24:27 off09:27 mass:23 proc:17 caer:8
+P30	422	229	7	off24:7 off09:3 library:2 hw:1 caer:1
+P30	424	230	10	off24:10 off09:10 hw:6 library:1 rubrics:1
+P30	426	201	5	off09:5 off24:5 caer:4 rubrics:3 hw:0
+P30	428	212	3	off24:3 off09:3 proc:0
+P30	430	195	4	off24:4 off09:3 rubrics:1 caer:1 hw:1
+P30	432	141	11	off24:9 off09:9 mass:6 hw:4 rites:1
+P30	434	129	66	off24:64 off09:64 library:7 hw:3 mass:2
+P30	436	140	19	off24:14 off09:14 proc:9 caer:3 hw:3
+P30	438	128	34	off24:33 off09:20 hw:5 proc:3 mass:3
+P30	440	141	52	off24:52 off09:45 library:11 mass:5 hw:4
+P30	442	130	61	off24:61 off09:48 hw:5 mass:5 proc:3
+P30	444	121	31	off24:31 off09:24 hw:4 mass:4 proc:2
+P30	446	154	10	off09:8 off24:6 library:5 rites:3 hw:3
+P30	448	164	5	hw:5 off24:2 off09:2 library:1 mass:1
+P30	450	128	20	hw:20 off24:12 off09:12
+P30	452	157	66	prayers:54 hw:12 off24:4 off09:4 library:1
+P30	454	119	55	prayers:29 hw:27 off09:27 proc:27 off24:27
+P30	456	96	71	off09:69 off24:66 rites:64 proc:49 hw:15
+P30	458	134	13	off24:12 off09:12 hw:6 rites:6 caer:3
+P30	460	400	12	rites:7 off09:6 off24:6 caer:5 ashes:4
+P30	462	272	14	caer:10 rubrics:4 off24:3 proc:3 hw:2
+F13	3	145	39	rites:39 hw:7 off09:5 off24:5 proc:3
+F13	4	165	74	rites:74 hw:6 off09:5 off24:5 proc:4
+F13	5	131	79	rites:74 hw:8 off24:4 mass:2 prayers:2
+F13	6	161	69	rites:66 off24:9 hw:7 off09:7 rubrics:6
+F13	7	152	79	rites:78 mass:1 rubrics:1 caer:1
+F13	8	128	72	rites:72 mass:4 off09:3 hw:2 off24:2
+F13	9	120	65	rites:62 rubrics:5 caer:5 library:4 off09:4
+F13	10	133	73	rites:73 off09:3 proc:2 rubrics:2 hw:2
+F13	11	139	65	rites:63 rubrics:5 mass:4 off09:4 off24:4
+F13	12	142	23	rites:22 rubrics:1 caer:1 prayers:1 hw:1
+F13	13	133	65	rites:62 mass:9 hw:8 off24:7 prayers:7
+F13	14	128	28	rites:28 off09:10 off24:10 hw:5 rubrics:4
+F13	15	144	74	rites:69 off09:18 off24:13 hw:8 rubrics:6
+F13	16	149	83	rites:83
+F13	17	168	85	rites:85 prayers:1
+F13	18	145	79	rites:76 off24:27 off09:24 hw:22 mass:14
+F13	19	141	94	off09:94 off24:94 rites:67 library:5
+F13	20	133	68	rites:62 off24:51 off09:50 library:23 proc:4
+F13	21	153	67	rites:65 off09:16 off24:16 hw:12 rubrics:10
+F13	22	179	81	rites:81 hw:2 off09:1 off24:1
+F13	23	121	70	rites:66 off09:37 off24:31 hw:31 mass:21
+F13	24	126	57	rites:53 off09:13 off24:13 proc:11 hw:6
+F13	25	152	76	rites:76 off09:11 off24:11 mass:7 rubrics:5
+F13	26	140	29	rites:29 hw:4 off24:2 off09:2 rubrics:1
+F13	27	143	63	rites:60 off24:21 off09:20 mass:11 hw:10
+F13	28	143	65	rites:64 off24:4 off09:3 rubrics:3 caer:3
+F13	29	145	77	rites:74 mass:19 off09:12 off24:12 hw:8
+F13	30	141	72	rites:69 off24:11 hw:9 off09:9 proc:6
+F13	31	122	64	rites:57 off24:22 off09:19 hw:18 ashes:14
+F13	32	137	56	rites:52 off24:13 off09:11 rubrics:10 hw:10
+F13	33	136	51	rites:48 off24:11 rubrics:7 hw:7 off09:7
+F13	34	121	62	rites:60 hw:9 off09:8 off24:8 mass:8
+F13	35	127	65	rites:65 off24:9 mass:9 rubrics:8 hw:8
+F13	36	148	64	rites:61 off24:22 off09:21 hw:16 rubrics:9
+F13	37	145	78	rites:77 off24:2 proc:1 rubrics:1 off09:1
+F13	38	113	62	rites:61 proc:2 rubrics:1 caer:1
+F13	39	125	58	rites:57 mass:2 rubrics:1 caer:1 off24:1
+F13	40	137	64	rites:64 hw:3 ashes:1 rubrics:1 off09:1
+F13	41	137	68	rites:66 rubrics:4 caer:4 off24:4 off09:4
+F13	42	128	61	rites:59 rubrics:15 caer:15 hw:13 off24:1
+F13	43	136	79	rites:79 mass:1
+F13	44	138	41	off09:40 off24:39 rites:29 hw:16 library:5
+F13	45	143	56	rites:54 off24:22 off09:20 hw:12 ashes:10
+F13	46	123	67	rites:65 off24:7 off09:7 hw:7 rubrics:6
+F13	47	160	76	rites:76 mass:1
+F13	48	143	65	rites:62 off24:3 rubrics:3 caer:3 off09:1
+F13	49	140	64	rites:63 mass:24 hw:21 prayers:19 off09:19
+F13	50	131	54	rites:53 mass:10 hw:9 off09:8 off24:8
+F13	51	158	58	rites:58 off09:2 off24:2 mass:2 proc:2
+F13	52	148	61	rites:58 off24:16 hw:13 off09:13 rubrics:11
+F13	53	143	54	rites:53 prayers:6 hw:6 mass:6 off09:5
+F13	54	149	1	off24:1 off09:1 mass:1
+F13	55	156	74	off24:74 off09:73 rites:55 ashes:51 library:4
+F13	56	151	22	off24:18 off09:17 caer:11 rubrics:9 library:5
+F13	57	156	51	off09:39 off24:39 rites:14 proc:2 ashes:2
+F13	58	167	71	off24:70 off09:70 rites:14 hw:13 rubrics:7
+F13	59	136	27	rites:21 off09:20 off24:20 mass:14 proc:10
+F13	60	164	38	off09:23 off24:22 rites:20 proc:6 mass:5
+F13	61	167	40	off24:37 off09:35 library:5 hw:5 rubrics:4
+F13	62	150	56	off24:39 off09:39 rites:23 rubrics:6 library:5
+F13	63	158	32	rites:26 off09:12 off24:11 rubrics:9 caer:7
+F13	64	148	28	rites:27 mass:5 off09:4 hw:4 off24:4
+F13	65	153	37	rites:33 off24:20 off09:18 hw:13 rubrics:10
+F13	66	166	51	rites:50 prayers:9 caer:6 off09:5 off24:5
+F13	67	142	59	rites:58 prayers:5 rubrics:3 caer:3 hw:2
+F13	68	130	82	rites:82 off09:11 off24:11 ashes:8 hw:8
+F13	69	139	65	rites:61 off24:35 off09:22 mass:17 hw:12
+F13	70	163	72	rites:72 rubrics:7 caer:7 off09:2 off24:2
+F13	71	170	67	rites:67 off09:12 off24:12 rubrics:1
+F13	72	161	74	rites:74 caer:11 rubrics:9 hw:5 ashes:3
+F13	73	169	71	rites:71 rubrics:7 caer:7 hw:3 prayers:2
+F13	74	149	6	rites:5 caer:3
+F13	75	157	27	rites:24 off24:6 hw:4 off09:4 proc:4
+F13	76	142	1	caer:1
+F13	77	131	18	off09:15 off24:15 rites:13 hw:13 rubrics:8
+F13	78	141	18	off24:15 rites:14 mass:13 off09:13 proc:2
+F13	79	138	4	off24:2 rites:2 mass:2 off09:1 proc:1
+F13	80	144	5	off24:4 rites:4 mass:3 off09:1
+F13	81	152	1	off09:1 mass:1
+F13	82	153	18	off09:15 off24:15 rites:10 rubrics:2 prayers:1
+F13	83	129	78	off24:78 off09:78 rites:46 mass:6 library:2
+F13	84	130	47	off24:45 off09:42 rites:29 hw:12 proc:5
+F13	85	150	1	caer:1 mass:1
+F13	86	160	0	
+F13	87	142	12	rubrics:9 off09:9 rites:9 off24:9 caer:8
+F13	88	148	1	rites:1 rubrics:1 hw:1 off09:1 proc:1
+F13	89	141	28	rites:21 off24:13 rubrics:11 off09:11 caer:7
+F13	90	157	57	rites:54 off24:22 hw:18 ashes:15 off09:10
+F13	91	151	63	rites:62 off09:15 off24:14 hw:11 mass:11
+F13	92	143	36	rites:35 rubrics:5 off09:5 off24:5 caer:5
+F13	93	125	45	rites:42 off24:13 off09:10 rubrics:6 caer:6
+F13	94	148	15	rites:11 off24:7 rubrics:7 off09:6 hw:5
+F13	95	136	7	off09:6 off24:6 prayers:4 rubrics:4 hw:4
+F13	96	166	25	rites:18 off24:13 off09:11 proc:7 rubrics:7
+F13	97	143	27	off24:24 off09:22 hw:17 rubrics:14 rites:13
+F13	98	159	28	off24:24 rubrics:22 off09:22 rites:21 caer:19
+F13	99	145	71	rites:70 rubrics:14 off09:14 off24:14 caer:12
+F13	100	137	70	rites:55 off09:52 off24:52 rubrics:7 caer:7
+F13	101	160	70	rites:68 off24:11 off09:9 library:5 rubrics:4
+F13	102	142	65	rites:65 off09:23 mass:22 off24:21 prayers:6
+F13	103	156	2	rites:1 off09:1 off24:1 rubrics:1 caer:1
+F13	104	153	7	rites:7 off09:6 off24:6 library:3 prayers:2
+F13	105	139	1	rubrics:1 hw:1 off09:1 rites:1 proc:1
+F13	106	157	10	off24:9 off09:7 rites:7 rubrics:6 hw:6
+F13	107	154	3	off24:3 off09:3 rites:2 prayers:1 rubrics:1
+F13	108	146	3	rubrics:2 caer:1 hw:1 off09:1 rites:1
+F13	109	151	34	rites:30 hw:5 off09:5 off24:5 prayers:5
+F13	110	145	49	rites:49 prayers:1 rubrics:1 hw:1 off09:1
+F13	111	156	71	rites:71 off24:8 hw:5 prayers:4 rubrics:4
+F13	112	154	62	rites:62 off09:20 off24:20 mass:1 library:1
+F13	113	180	52	rites:52 off24:6 off09:5 mass:3 hw:3
+F13	114	173	69	rites:68 off24:12 off09:11 rubrics:3 hw:3
+F13	115	160	29	rites:26 off24:5 hw:4 proc:4 caer:3
+F13	116	149	19	proc:17 rites:17 off24:9 off09:7 hw:6
+F13	117	137	38	rites:37 proc:18 rubrics:2 hw:2 off24:2
+F13	118	144	29	rites:28 off09:6 off24:6 rubrics:4 caer:3
+F13	119	167	22	rites:21 rubrics:2 caer:2 prayers:1 off09:1
+F13	120	155	61	rites:56 off09:26 off24:26 caer:17 rubrics:15
+F13	121	159	53	rites:52 caer:12 rubrics:11 hw:8 prayers:8
+F13	122	154	36	rites:34 caer:32 rubrics:19 off24:8 hw:7
+F13	123	158	29	rites:25 off24:12 rubrics:10 off09:10 caer:9
+F13	124	82	9	rites:7 rubrics:5 caer:5 prayers:2 hw:2
+F13	125	107	14	rites:14 rubrics:1
+F13	126	125	14	rites:12 library:1 mass:1 rubrics:1 caer:1
+F13	127	114	8	rites:8 caer:1
+F13	128	103	49	rites:46 off24:10 caer:9 hw:8 rubrics:7
+F13	129	165	92	rites:91 off24:14 mass:13 off09:12 rubrics:11
+F13	130	121	80	rites:80 prayers:9 hw:9 off09:8 off24:8
+F13	131	77	34	rites:32 rubrics:3 caer:3 off24:3 off09:1
+B09.1*	1	311	78	off24:77 off09:67 library:10 mass:7 caer:3
+B09.1*	2	321	92	off09:92 off24:92 library:12 hw:5 proc:3
+B09.1*	3	358	87	off24:87 off09:87 rites:27 hw:16 library:15
+B09.1*	4	348	86	off09:86 off24:85 rites:22 library:14 hw:4
+B09.1*	5	320	94	off09:94 off24:94 rites:29 library:12 mass:8
+B09.1*	6	349	78	off24:78 off09:31 library:5 proc:2 rites:1
+B09.1*	7	376	82	off24:81 off09:62 library:8 rites:2 prayers:1
+B09.1*	8	328	86	off09:86 off24:86 library:12 rites:2 hw:2
+B09.1*	9	363	80	off24:80 off09:78 library:9 mass:7 proc:2
+B09.1*	10	329	70	off24:69 off09:66 mass:8 library:6 caer:3
+B09.1*	11	285	46	off24:29 off09:20 caer:18 library:4 proc:1
+B09.1*	12	304	70	off24:54 off09:50 caer:15 rubrics:12 library:6
+B09.1*	13	334	88	off24:88 off09:87 rites:29 hw:17 library:15
+B09.1*	14	343	83	off24:82 off09:60 library:10 mass:2 hw:2
+B09.1*	15	361	87	off24:86 off09:57 library:7 mass:3 rites:2
+B09.1*	16	337	85	off24:85 off09:72 rites:32 library:12 mass:8
+B09.1*	17	376	83	off24:82 off09:43 hw:17 library:7 rites:3
+B09.1*	18	321	92	off24:91 off09:91 hw:26 mass:9 library:9
+B09.1*	19	345	83	off24:83 off09:70 library:11 hw:1 rites:1
+B09.1*	20	338	73	off24:71 off09:68 library:14 hw:5 rubrics:1
+B09.1*	21	341	71	off24:70 off09:69 rites:34 hw:19 library:11
+B09.1*	22	323	88	off24:88 off09:85 hw:20 rites:17 library:5
+B09.1*	23	340	25	off24:24 off09:16 library:3 caer:1 rubrics:1
+B09.1*	24	326	47	off24:46 off09:5 caer:1 prayers:0 hw:0
+B09.1*	25	315	58	off24:34 caer:23 off09:3 hw:2 rubrics:1
+B09.1*	26	272	72	off24:71 off09:68 library:11 hw:7 caer:1
+B09.1*	27	359	84	off24:84 off09:84 library:13 hw:7 rites:5
+B09.1*	28	332	96	off24:96 off09:96 rites:8 library:8 mass:5
+B09.1*	29	365	87	off09:87 off24:86 rites:46 library:13 hw:6
+B09.1*	30	291	92	off09:92 off24:91 hw:21 library:9 proc:1
+B09.1*	31	343	82	off09:81 off24:81 hw:29 library:13 rites:1
+B09.1*	32	350	80	off24:80 off09:79 library:15 hw:4 mass:4
+B09.1*	33	329	65	off24:63 off09:61 library:12 hw:7 rites:5
+B09.1*	34	314	95	off24:95 off09:95 rites:50 hw:22 library:10
+B09.1*	35	359	88	off24:88 off09:87 rites:62 hw:5 library:4
+B09.1*	36	333	69	off24:67 off09:64 hw:13 library:11 caer:1
+B09.1*	37	327	63	off24:63 off09:59 library:10 rites:5 hw:3
+B09.1*	38	288	81	off24:76 off09:76 mass:14 library:11 hw:6
+B09.1*	39	348	74	off24:72 off09:69 library:8 mass:3 hw:2
+B09.1*	40	377	84	off09:84 off24:84 library:10 hw:4 rites:1
+B09.1*	41	328	90	off09:90 off24:88 hw:26 library:8 mass:2
+B09.1*	42	343	55	off09:55 off24:54 library:11 hw:3 rites:1
+B09.1*	43	326	71	off09:71 off24:68 library:9 rites:0
+B09.1*	44	345	92	off09:92 off24:66 library:7 hw:1 proc:1
+B09.1*	45	375	82	off09:79 off24:33 library:8 hw:1 rites:1
+B09.1*	46	345	57	off24:55 off09:49 library:10 hw:4 mass:1
+B09.1*	47	312	96	off24:95 off09:95 rites:28 library:8 hw:8
+B09.1*	48	319	62	off24:58 off09:57 rites:27 hw:16 library:10
+B09.1*	49	317	64	off24:62 off09:59 mass:11 hw:6 rites:1
+B09.1*	50	356	60	off24:59 off09:59 hw:2 proc:2 library:2
+B09.1*	51	348	88	off24:88 off09:83 mass:5 hw:5 proc:2
+B09.1*	52	303	69	off24:68 off09:30 library:5 hw:3 mass:3
+B09.1*	53	318	62	off24:59 off09:56 mass:16 hw:9 library:7
+B09.1*	54	318	93	off09:92 off24:87 library:8 mass:3 rites:0
+B09.1*	55	355	81	off09:81 off24:78 library:8 hw:2 rites:1
+B09.1*	56	329	95	off09:95 off24:89 rites:16 library:8 hw:7
+B09.1*	57	345	83	off24:79 off09:43 rites:12 hw:10 library:10
+B09.1*	58	326	92	off09:92 off24:91 rites:8 library:4 hw:2
+B09.1*	59	322	98	off24:98 off09:98 library:7 mass:3 rites:1
+B09.1*	60	365	80	off09:79 off24:77 library:10 mass:2 hw:1
+B09.1*	61	312	59	off09:54 off24:51 library:13 hw:4 rites:3
+B09.1*	62	326	82	off09:82 off24:81 rites:27 hw:11 library:9
+B09.1*	63	332	86	off24:86 off09:84 hw:46 rites:22 library:5
+B09.1*	64	327	29	off24:28 off09:27 library:5 hw:2 rites:2
+B09.1*	65	330	82	off24:82 off09:38 proc:1 mass:1 hw:0
+B09.1*	66	335	90	off24:90 off09:89 mass:1 hw:1 proc:1
+B09.1*	67	240	86	off24:85 off09:84 library:4 caer:1 rubrics:0
+B09.1*	68	337	55	off24:50 off09:41 mass:17 library:9 hw:5
+B09.1*	69	347	94	off24:94 off09:94 library:10 mass:3 hw:1
+B09.1*	70	363	82	off09:82 off24:82 library:6 hw:5 rites:1
+B09.1*	71	329	94	off24:94 off09:93 hw:22 library:10 mass:2
+B09.1*	72	349	68	off24:68 off09:44 library:7 hw:5 rites:1
+B09.1*	73	342	90	off09:90 off24:89 library:8 rites:4 hw:4
+B09.1*	74	337	89	off09:89 off24:88 rites:31 hw:16 library:14
+B09.1*	75	341	74	off24:74 off09:72 library:8 hw:1 rites:1
+B09.1*	76	354	58	off24:57 off09:54 library:14 hw:2 mass:0
+B09.1*	77	328	95	off24:95 off09:95 rites:48 hw:21 library:8
+B09.1*	78	318	57	off24:57 off09:52 library:8 rites:4 hw:3
+B09.1*	79	347	86	off24:85 off09:82 mass:7 hw:6 caer:1
+B09.1*	80	352	25	off24:24 off09:24 hw:2 mass:1 proc:1
+B09.1*	81	347	90	off09:84 off24:82 mass:12 caer:1 rites:1
+B09.1*	82	350	65	off09:65 off24:64 hw:1 proc:0 mass:0
+B09.1*	83	354	88	off24:88 off09:88 hw:1 mass:1 library:1
+B09.1*	84	341	89	off24:89 off09:89 mass:7 proc:1 hw:1
+B09.1*	85	323	74	off24:72 off09:69 mass:7 caer:3 rubrics:1
+B09.1*	86	301	86	off24:85 off09:85 library:8 mass:3 rites:3
+B09.1*	87	321	57	off24:55 off09:50 mass:14 rites:12 hw:12
+B09.1*	88	334	94	off09:93 off24:91 library:13 hw:8 rites:4
+B09.1*	89	370	86	off09:86 off24:86 rites:28 hw:14 library:11
+B09.1*	90	341	91	off09:91 off24:90 rites:56 library:14 hw:8
+B09.1*	91	322	87	off09:87 off24:70 library:11 mass:7 rites:1
+B09.1*	92	333	72	off09:72 off24:55 library:9 rites:8 mass:0
+B09.1*	93	311	89	off09:88 off24:87 library:14 rites:2 hw:2
+B09.1*	94	380	88	off24:88 off09:88 library:5 rites:2 hw:1
+B09.1*	95	344	64	off24:60 off09:60 library:12 rites:9 mass:2
+B09.1*	96	338	70	off09:68 off24:68 rites:18 library:11 hw:5
+B09.1*	97	340	84	off24:84 off09:82 rites:37 hw:19 library:4
+B09.1*	98	309	67	off24:65 off09:59 library:9 mass:7 hw:7
+B09.1*	99	377	85	off24:84 off09:68 rites:12 library:6 hw:2
+B09.1*	100	354	83	off24:83 off09:70 library:8 rites:5 hw:1
+B09.1*	101	338	63	off24:60 off09:57 mass:12 library:7 rites:4
+B09.1*	102	378	34	off09:34 off24:34 mass:5 library:4 rites:2
+B09.1*	103	401	88	off09:88 off24:88 library:5 rites:2 mass:2
+B09.1*	104	296	53	off24:51 off09:44 library:7 mass:4 caer:2
+B09.1*	105	331	82	off09:80 off24:79 library:16 hw:15 mass:9
+B09.1*	106	345	91	off24:91 off09:91 rites:29 hw:17 library:12
+B09.1*	107	365	86	off09:86 off24:84 rites:33 library:13 hw:6
+B09.1*	108	321	96	off09:96 off24:96 rites:28 library:13 mass:7
+B09.1*	109	348	20	off24:20 off09:20 library:4 rites:4 hw:2
+B09.1*	110	336	91	off09:91 off24:90 library:13 rites:4 mass:1
+B09.1*	111	362	88	off24:88 off09:88 library:8 hw:2 mass:2
+B09.1*	112	361	72	off24:71 off09:69 library:13 rites:4 hw:3
+B09.1*	113	254	61	off24:60 off09:53 library:13 rites:2 caer:1
+B09.1*	114	340	66	off24:65 off09:64 library:10 hw:5 caer:2
+B09.1*	115	320	68	off24:68 off09:63 library:15 hw:5 rites:3
+B09.1*	116	265	58	off24:56 off09:52 library:12 rites:2 mass:2
+B09.1*	117	330	52	off24:52 off09:49 library:7 caer:2 hw:2
+B09.1*	118	352	60	off24:55 off09:54 library:10 hw:3 mass:1
+B09.1*	119	251	67	off24:66 off09:59 library:11 mass:2 caer:1
+B09.1*	120	320	30	off24:28 off09:25 library:7 hw:4 rites:3
+B09.1*	121	334	67	off24:66 off09:66 library:10 mass:5 hw:2
+B09.1*	122	262	74	off24:73 off09:63 library:5 caer:3 rubrics:2
+B09.1*	123	348	42	off24:39 off09:38 library:7 caer:1 mass:1
+B09.1*	124	336	64	off24:63 off09:59 library:11 caer:2 rubrics:2
+B09.1*	125	307	30	off24:29 off09:6 library:3 caer:2 mass:1
+B09.1*	126	335	48	off24:47 off09:44 library:8 rites:5 mass:4
+B09.1*	127	304	21	off24:20 off09:7 mass:4 library:3 caer:1
+B09.1*	128	280	32	off24:30 off09:25 caer:5 rubrics:4 mass:2
+B09.1*	129	358	58	off24:51 off09:51 rites:18 hw:15 mass:11
+B09.1*	130	297	16	off09:8 off24:8 caer:5 mass:2 rubrics:1
+B09.1*	131	327	1	off24:1 off09:1
+B09.1*	132	317	6	rubrics:5 off24:0 off09:0
+B09.1*	133	311	73	off09:72 off24:71 mass:17 hw:12 rites:6
+B09.1*	134	327	64	off24:62 off09:61 library:11 rites:3 hw:2
+B09.1*	135	344	31	off24:29 off09:28 library:6 caer:1 rubrics:0
+B09.1*	136	331	1	off24:1 off09:1
+B09.1*	137	323	1	off24:1 off09:1
+B09.1*	138	327	1	off24:1 off09:1
+B09.1*	139	327	14	off24:11 off09:10 caer:3 rubrics:3 hw:3
+B09.1*	140	314	64	off24:58 off09:58 hw:13 mass:11 library:9
+B09.1*	141	312	29	off24:21 off09:21 caer:7 rubrics:6 mass:2
+B09.1*	142	323	71	off24:69 off09:20 rubrics:1
+B09.1*	143	339	90	off24:49 off09:41
+B09.1*	144	312	91	off09:91 off24:25 hw:24 proc:17 library:1
+B09.1*	145	292	66	off09:65 off24:63 proc:38 hw:29 mass:10
+B09.1*	146	299	60	off09:58 off24:57 proc:46 mass:6 library:4
+B09.1*	147	315	56	off24:53 off09:50 proc:26 library:10 hw:6
+B09.1*	148	330	76	off09:76 off24:74 hw:5 prayers:0 rubrics:0
+B09.1*	149	309	73	off24:73 off09:72 hw:1 rubrics:1 caer:1
+B09.1*	150	308	43	off24:41 off09:30 mass:9 caer:4 library:4
+B09.1*	151	341	71	off24:62 off09:41 library:12 mass:10 caer:9
+B09.1*	152	333	59	off09:49 off24:44 library:11 mass:8 rites:6
+B09.1*	153	343	61	off24:59 off09:48 proc:12 mass:10 library:8
+B09.1*	154	330	62	off09:61 off24:57 library:7 hw:2 rites:2
+B09.1*	155	357	28	off24:28 off09:3 library:1 rites:1 proc:0
+B09.1*	156	358	25	off24:25 off09:1
+B09.1*	157	334	61	off24:61 off09:42
+B09.1*	158	336	56	off24:39 off09:22 rites:17 proc:12 caer:11
+B09.1*	159	350	53	off24:46 off09:40 rites:16 rubrics:14 hw:12
+B09.1*	160	332	88	off24:88 off09:88 library:10 hw:5 rubrics:2
+B09.1*	161	350	81	off24:81 off09:80 rites:33 hw:20 library:12
+B09.1*	162	327	57	off09:56 off24:51 rites:16 library:7 mass:2
+B09.1*	163	327	80	off24:79 off09:76 rites:23 mass:10 hw:6
+B09.1*	164	337	53	off24:51 off09:46 mass:18 proc:12 hw:11
+B09.1*	165	331	69	off24:63 off09:50 rites:33 hw:20 proc:13
+B09.1*	166	323	79	off24:78 off09:75 rites:41 proc:14 mass:9
+B09.1*	167	307	79	off24:78 off09:77 rites:48 library:6 hw:5
+B09.1*	168	298	79	off24:78 off09:74 rites:37 mass:22 hw:9
+B09.1*	169	314	74	off09:68 off24:68 rites:42 hw:11 library:8
+B09.1*	170	337	68	off24:66 off09:64 rites:26 library:11 ashes:11
+B09.1*	171	318	73	off24:69 off09:58 mass:18 proc:12 library:5
+B09.1*	172	349	50	off24:42 off09:30 rites:23 proc:16 mass:14
+B09.1*	173	317	79	off24:78 off09:78 rites:56 library:6 hw:3
+B09.1*	174	322	66	off24:41 off09:39 caer:23 rites:19 library:11
+B09.1*	175	330	52	off24:42 off09:42 rites:31 hw:12 caer:7
+B09.1*	176	315	92	off24:92 off09:91 rites:70 ashes:18 library:12
+B09.1*	177	313	83	off24:77 off09:76 hw:20 rites:15 library:14
+B09.1*	178	306	69	rites:56 off09:44 mass:44 proc:41 off24:20
+B09.1*	179	330	84	off09:83 off24:82 rites:24 ashes:15 mass:8
+B09.1*	180	336	85	off24:85 off09:84 rites:17 ashes:15 library:5
+B09.1*	181	396	36	off24:34 off09:32 proc:20 hw:10 rites:5
+B09.1*	182	319	94	off24:94 off09:94 hw:13 library:7 rites:3
+B09.1*	183	370	70	off24:70 off09:70 proc:10 library:6 rites:5
+B09.1*	184	349	53	off09:52 off24:52 proc:15 mass:8 library:5
+B09.1*	185	333	97	off24:97 off09:96 hw:9 mass:6 proc:5
+B09.1*	186	375	67	off09:66 off24:66 rites:44 hw:15 proc:7
+B09.1*	187	380	51	off24:49 off09:48 proc:39 rites:32 hw:7
+B09.1*	188	338	97	off24:97 off09:96 rites:45 hw:44 ashes:44
+B09.1*	189	326	92	off24:92 off09:91 hw:38 library:10 caer:0
+B09.1*	190	333	94	off24:94 off09:94 rites:43 hw:32 library:12
+B09.1*	191	327	90	off09:90 off24:90 rites:62 hw:46 library:9
+B09.1*	192	312	71	rites:62 off09:42 off24:37 mass:29 proc:22
+B09.1*	193	293	60	off09:52 rites:36 off24:32 proc:31 mass:26
+B09.1*	194	337	97	off09:97 off24:97 rites:75 ashes:73 library:5
+B09.1*	195	358	97	off24:97 off09:96 rites:74 ashes:73 hw:30
+B09.1*	196	335	99	off24:97 off09:96 rites:73 ashes:72 hw:32
+B09.1*	197	342	96	off24:94 off09:94 rites:75 ashes:75 hw:10
+B09.1*	198	368	43	hw:25 ashes:24 off24:21 rites:18 off09:18
+B09.1*	199	337	41	rites:31 hw:20 caer:19 off24:17 off09:15
+B09.1*	200	331	63	rites:60 off24:31 off09:31 hw:22 caer:14
+B09.1*	201	334	54	rites:49 off24:33 off09:32 hw:14 rubrics:13
+B09.1*	202	340	69	rites:54 off24:22 off09:21 caer:14 rubrics:5
+B09.1*	203	327	69	off24:52 off09:50 rites:44 caer:15 hw:10
+B09.1*	204	360	55	caer:46 rites:11 off24:10 off09:9 mass:7
+B09.1*	205	340	64	rites:42 off24:34 off09:34 caer:19 hw:7
+B09.1*	206	358	71	rites:68 off24:13 caer:11 hw:10 off09:10
+B09.1*	207	369	81	rites:76 off09:17 proc:17 mass:13 off24:10
+B09.1*	208	340	72	rites:70 off24:30 off09:29 hw:18 library:11
+B09.1*	209	369	68	rites:66 off24:25 off09:20 mass:12 hw:11
+B09.1*	210	339	71	rites:67 off24:27 off09:22 proc:21 mass:17
+B09.1*	211	360	82	rites:81 off24:19 off09:18 rubrics:12 caer:12
+B09.1*	212	328	85	rites:85 caer:27 rubrics:18 prayers:11 hw:8
+B09.1*	213	339	73	rites:70 hw:14 caer:13 off24:12 rubrics:12
+B09.1*	214	334	90	rites:90 off24:19 off09:14 hw:10 mass:10
+B09.1*	215	333	68	rites:66 off24:11 off09:10 hw:6 rubrics:5
+B09.1*	216	349	61	rites:57 off24:18 off09:17 hw:13 rubrics:13
+B09.1*	217	353	89	rites:87 off24:10 off09:9 hw:9 mass:8
+B09.1*	218	335	77	rites:72 off24:15 off09:13 hw:10 rubrics:9
+B09.1*	219	331	80	rites:76 off09:8 off24:8 rubrics:7 hw:6
+B09.1*	220	332	76	rites:70 off24:16 off09:14 rubrics:11 hw:11
+B09.1*	221	346	83	rites:81 hw:17 off09:16 off24:15 mass:9
+B09.1*	222	331	86	rites:86 off24:16 off09:14 hw:3 prayers:2
+B09.1*	223	375	91	rites:90 off24:10 off09:9 hw:6 rubrics:2
+B09.1*	224	352	76	rites:73 off24:17 off09:13 hw:9 caer:7
+B09.1*	225	379	81	rites:79 off24:19 off09:18 hw:11 mass:7
+B09.1*	226	321	49	rites:44 off24:20 off09:18 hw:10 proc:10
+B09.1*	227	369	60	prayers:43 off24:21 off09:21 mass:21 rites:14
+B09.1*	228	370	17	prayers:14 off09:4 off24:4 rites:4 hw:3
+B09.1*	229	290	42	prayers:39 rubrics:37 caer:33 off09:5 off24:5
+B09.1*	230	336	74	prayers:46 off24:26 off09:24 mass:15 hw:15
+B09.1*	231	316	72	prayers:71 off24:3 off09:3 rites:3 hw:2
+B09.1*	232	319	13	off24:12 hw:11 off09:5 proc:5 rites:4
+B09.1*	233	312	13	off24:9 proc:8 hw:7 rites:6 mass:5
+B09.1*	234	334	19	off24:19 hw:15 off09:9 mass:7 proc:6
+B09.1*	235	363	36	off24:29 off09:22 mass:19 rites:17 proc:16
+B09.1*	236	331	12	off24:11 off09:8 rites:6 hw:4 mass:3
+B09.1*	237	392	48	off24:40 off09:39 rites:8 caer:4 rubrics:4
+B09.1*	238	362	48	off24:36 off09:36 rites:33 mass:22 hw:18
+B09.1*	239	391	52	off24:45 off09:44 rites:10 rubrics:5 library:5
+B09.1*	240	282	83	off24:80 rites:20 hw:19 proc:17 off09:2
+B09.1*	241	343	67	off24:46 rites:38 hw:20 proc:19 off09:6
+B09.1*	242	356	84	rites:84 off09:4 off24:3 mass:1 rubrics:1
+B09.1*	243	375	67	rites:67 off09:10 off24:10 library:1 proc:1
+B09.1*	244	373	75	rites:75 off24:8 off09:7 caer:2 hw:1
+B09.1*	245	354	63	rites:61 off24:11 off09:10 hw:7 caer:6
+B09.1*	246	378	71	rites:68 off24:11 off09:10 hw:7 rubrics:5
+B09.1*	247	340	71	rites:69 off24:23 off09:22 proc:16 mass:15
+B09.1*	248	361	71	rites:70 off09:18 off24:18 proc:17 caer:5
+B09.1*	249	355	87	rites:87 caer:1 off09:0 off24:0
+B09.1*	250	414	11	rites:9 off24:2 mass:1 rubrics:1 off09:0
+B09.1*	251	440	8	off24:5 mass:4 library:2 caer:2 rites:1
+B09.1*	252	140	5	rubrics:3 caer:2 prayers:1
+B09.1*	253	104	0	
+B09.1*	254	294	15	off24:14 hw:12 proc:7 rites:5 rubrics:2
+B09.1*	255	79	76	off24:73 mass:52 off09:44 hw:43 proc:28
+B09.1*	256	0	0	
+B09.2*	1	310	78	off24:77 off09:66 library:10 mass:7 caer:3
+B09.2*	2	321	91	off09:91 off24:90 library:12 hw:5 proc:3
+B09.2*	3	349	89	off24:89 off09:89 rites:28 hw:16 library:15
+B09.2*	4	347	85	off09:85 off24:84 rites:22 library:12 hw:4
+B09.2*	5	320	94	off09:94 off24:94 rites:29 library:12 mass:7
+B09.2*	6	349	81	off24:81 off09:31 library:5 proc:2 rites:1
+B09.2*	7	343	93	off24:92 off09:70 library:9 rites:2 prayers:1
+B09.2*	8	326	89	off09:89 off24:89 library:12 rites:2 hw:2
+B09.2*	9	363	81	off24:81 off09:79 library:9 mass:7 proc:2
+B09.2*	10	329	72	off24:71 off09:67 library:8 mass:8 caer:3
+B09.2*	11	281	49	off24:31 off09:22 caer:20 library:5 proc:1
+B09.2*	12	304	67	off24:51 off09:47 caer:15 rubrics:12 hw:6
+B09.2*	13	334	87	off24:87 off09:86 rites:29 hw:17 library:15
+B09.2*	14	344	81	off24:80 off09:58 library:9 mass:2 hw:2
+B09.2*	15	361	84	off24:84 off09:56 library:7 mass:3 rites:2
+B09.2*	16	337	85	off24:85 off09:72 rites:32 library:12 mass:8
+B09.2*	17	376	84	off24:83 off09:44 hw:18 library:7 rites:3
+B09.2*	18	321	93	off24:93 off09:92 hw:26 mass:9 library:9
+B09.2*	19	346	81	off24:81 off09:69 library:11 hw:1 rites:1
+B09.2*	20	339	72	off24:70 off09:67 library:14 hw:5 rubrics:1
+B09.2*	21	341	72	off24:71 off09:70 rites:34 hw:19 library:11
+B09.2*	22	323	91	off24:91 off09:89 hw:20 rites:19 library:5
+B09.2*	23	340	25	off24:24 off09:16 library:3 caer:1 rubrics:1
+B09.2*	24	326	47	off24:46 off09:5 caer:1 prayers:0 hw:0
+B09.2*	25	319	53	off24:32 caer:21 off09:3 hw:2 rubrics:1
+B09.2*	26	272	75	off24:73 off09:70 library:11 hw:10 caer:1
+B09.2*	27	359	84	off24:84 off09:84 library:13 hw:7 rites:5
+B09.2*	28	332	92	off24:92 off09:92 rites:8 library:7 mass:5
+B09.2*	29	365	85	off09:84 off24:84 rites:44 library:13 hw:6
+B09.2*	30	291	94	off09:94 off24:94 hw:21 library:9 proc:1
+B09.2*	31	343	81	off09:81 off24:80 hw:28 library:14 rites:1
+B09.2*	32	350	81	off24:81 off09:80 library:15 hw:4 mass:4
+B09.2*	33	328	63	off24:62 off09:59 library:12 hw:7 rites:5
+B09.2*	34	314	95	off24:95 off09:95 rites:50 hw:22 library:10
+B09.2*	35	359	86	off24:86 off09:85 rites:60 hw:5 library:4
+B09.2*	36	331	70	off24:69 off09:65 hw:13 library:11 caer:1
+B09.2*	37	327	62	off24:62 off09:57 library:10 rites:5 hw:3
+B09.2*	38	287	80	off24:75 off09:75 mass:14 library:10 hw:6
+B09.2*	39	348	72	off24:70 off09:68 library:8 mass:3 hw:2
+B09.2*	40	370	84	off09:84 off24:84 library:11 hw:4 rites:1
+B09.2*	41	331	89	off09:89 off24:87 hw:25 library:8 mass:2
+B09.2*	42	342	55	off09:55 off24:54 library:11 hw:3 rites:1
+B09.2*	43	326	72	off09:72 off24:69 library:9 rites:0
+B09.2*	44	345	91	off09:91 off24:65 library:7 hw:1 proc:1
+B09.2*	45	375	82	off09:79 off24:33 library:8 hw:1 rites:1
+B09.2*	46	344	58	off24:57 off09:49 library:11 hw:4 mass:1
+B09.2*	47	316	93	off24:93 off09:93 rites:27 library:8 hw:7
+B09.2*	48	319	61	off09:58 off24:57 rites:27 hw:16 library:10
+B09.2*	49	316	64	off24:61 off09:58 mass:11 hw:6 rites:2
+B09.2*	50	356	60	off24:59 off09:59 hw:2 proc:2 library:2
+B09.2*	51	348	87	off24:87 off09:82 mass:5 hw:5 proc:2
+B09.2*	52	302	72	off24:71 off09:31 library:5 hw:3 mass:3
+B09.2*	53	319	60	off24:57 off09:54 mass:15 hw:8 library:7
+B09.2*	54	318	92	off09:91 off24:86 library:8 mass:3 rites:0
+B09.2*	55	360	80	off09:80 off24:78 library:8 hw:2 rites:1
+B09.2*	56	329	94	off09:94 off24:88 rites:16 library:8 hw:7
+B09.2*	57	345	82	off24:78 off09:42 rites:12 hw:10 library:10
+B09.2*	58	326	91	off09:91 off24:90 rites:8 library:4 hw:2
+B09.2*	59	322	98	off24:98 off09:98 library:7 mass:3 rites:1
+B09.2*	60	365	81	off09:80 off24:78 library:10 mass:2 hw:1
+B09.2*	61	312	59	off09:54 off24:51 library:13 hw:4 rites:3
+B09.2*	62	326	83	off09:83 off24:82 rites:27 hw:11 library:9
+B09.2*	63	331	85	off24:85 off09:84 hw:46 rites:22 library:5
+B09.2*	64	326	30	off24:30 off09:29 library:5 hw:2 rites:2
+B09.2*	65	331	83	off24:83 off09:39 proc:1 mass:1 hw:0
+B09.2*	66	334	88	off24:88 off09:87 mass:1 hw:1 proc:1
+B09.2*	67	240	84	off24:83 off09:82 library:4 caer:1 rubrics:0
+B09.2*	68	330	54	off24:49 off09:41 mass:18 library:9 hw:6
+B09.2*	69	347	93	off24:93 off09:93 library:10 mass:3 hw:1
+B09.2*	70	363	82	off09:82 off24:81 library:6 hw:5 rites:1
+B09.2*	71	329	91	off24:91 off09:91 hw:22 library:10 mass:2
+B09.2*	72	350	70	off24:69 off09:44 library:7 hw:5 rites:1
+B09.2*	73	342	86	off09:85 off24:85 library:8 rites:4 hw:4
+B09.2*	74	337	89	off09:88 off24:87 rites:31 hw:16 library:14
+B09.2*	75	344	75	off24:74 off09:73 library:9 hw:1 rites:1
+B09.2*	76	353	57	off24:57 off09:53 library:14 hw:2 mass:0
+B09.2*	77	325	94	off24:94 off09:94 rites:48 hw:21 library:8
+B09.2*	78	316	59	off24:59 off09:55 library:8 rites:4 hw:3
+B09.2*	79	347	89	off24:88 off09:85 mass:7 hw:6 caer:1
+B09.2*	80	352	25	off24:24 off09:24 hw:2 mass:1 proc:1
+B09.2*	81	349	88	off24:81 off09:81 mass:11 caer:1 rites:1
+B09.2*	82	350	62	off09:62 off24:61 hw:1 proc:0 mass:0
+B09.2*	83	354	92	off24:92 off09:92 hw:1 mass:1 library:1
+B09.2*	84	341	89	off24:89 off09:89 mass:7 proc:1 hw:1
+B09.2*	85	322	74	off24:71 off09:69 mass:7 caer:3 rubrics:1
+B09.2*	86	301	88	off24:87 off09:86 library:8 mass:3 rites:3
+B09.2*	87	316	60	off24:57 off09:53 mass:15 rites:12 hw:12
+B09.2*	88	333	94	off09:94 off24:92 library:13 hw:8 rites:4
+B09.2*	89	370	86	off09:85 off24:85 rites:28 hw:14 library:11
+B09.2*	90	341	93	off09:93 off24:92 rites:57 library:14 hw:8
+B09.2*	91	322	89	off09:89 off24:72 library:11 mass:7 rites:1
+B09.2*	92	333	69	off09:69 off24:52 library:9 rites:8 mass:0
+B09.2*	93	311	87	off09:87 off24:86 library:13 rites:2 hw:2
+B09.2*	94	380	92	off24:92 off09:92 library:5 rites:2 hw:1
+B09.2*	95	344	64	off24:60 off09:60 library:12 rites:9 mass:2
+B09.2*	96	337	69	off09:67 off24:67 rites:18 library:11 hw:5
+B09.2*	97	340	85	off24:85 off09:82 rites:37 hw:19 library:4
+B09.2*	98	309	66	off24:64 off09:57 library:8 mass:7 hw:7
+B09.2*	99	377	80	off24:80 off09:64 rites:11 library:5 hw:2
+B09.2*	100	354	83	off24:83 off09:70 library:8 rites:5 hw:1
+B09.2*	101	338	62	off24:59 off09:56 mass:12 library:7 rites:4
+B09.2*	102	379	34	off09:34 off24:34 mass:5 library:4 rites:2
+B09.2*	103	401	88	off09:88 off24:88 library:5 rites:2 mass:2
+B09.2*	104	296	55	off24:53 off09:44 library:7 mass:4 caer:2
+B09.2*	105	330	82	off09:80 off24:79 library:16 hw:15 mass:9
+B09.2*	106	345	90	off24:90 off09:90 rites:28 hw:17 library:12
+B09.2*	107	365	86	off09:86 off24:84 rites:33 library:13 hw:6
+B09.2*	108	321	96	off09:96 off24:96 rites:28 library:13 mass:7
+B09.2*	109	350	19	off24:19 off09:19 library:4 rites:4 hw:2
+B09.2*	110	335	91	off09:91 off24:90 library:13 rites:4 mass:1
+B09.2*	111	362	88	off24:88 off09:88 library:8 hw:2 mass:2
+B09.2*	112	359	70	off24:69 off09:67 library:13 rites:4 hw:3
+B09.2*	113	254	62	off24:60 off09:53 library:13 rites:2 caer:1
+B09.2*	114	338	65	off24:64 off09:63 library:10 hw:5 caer:2
+B09.2*	115	319	67	off24:66 off09:62 library:14 hw:5 rites:3
+B09.2*	116	270	54	off24:53 off09:46 library:11 rites:2 caer:1
+B09.2*	117	330	51	off24:51 off09:48 library:7 caer:2 hw:2
+B09.2*	118	352	61	off24:56 off09:55 library:10 hw:3 mass:1
+B09.2*	119	251	66	off24:65 off09:58 library:10 mass:2 caer:1
+B09.2*	120	320	30	off24:28 off09:25 library:7 hw:4 rites:3
+B09.2*	121	333	68	off09:67 off24:67 library:10 mass:5 hw:2
+B09.2*	122	262	76	off24:74 off09:65 library:5 caer:3 rubrics:2
+B09.2*	123	348	43	off24:40 off09:39 library:7 caer:1 mass:1
+B09.2*	124	336	64	off24:63 off09:59 library:11 caer:2 rubrics:2
+B09.2*	125	304	30	off24:30 off09:6 library:3 caer:2 mass:1
+B09.2*	126	335	49	off24:47 off09:44 library:8 rites:5 mass:4
+B09.2*	127	304	21	off24:20 off09:7 mass:4 library:3 caer:1
+B09.2*	128	280	32	off24:31 off09:25 caer:5 rubrics:4 mass:2
+B09.2*	129	351	60	off09:53 off24:52 rites:19 hw:16 mass:12
+B09.2*	130	297	16	off09:8 off24:8 caer:5 mass:2 rubrics:1
+B09.2*	131	327	1	off24:1 off09:1
+B09.2*	132	316	6	rubrics:5 off24:0 off09:0
+B09.2*	133	309	72	off09:71 off24:70 mass:17 hw:12 rites:6
+B09.2*	134	340	56	off24:54 off09:53 library:9 rites:3 caer:2
+B09.2*	135	348	28	off24:26 off09:26 library:5 caer:1 rubrics:0
+B09.2*	136	331	1	off24:1 off09:1
+B09.2*	137	323	1	off24:1 off09:1
+B09.2*	138	327	1	off24:1 off09:1
+B09.2*	139	323	15	off24:12 off09:11 hw:4 caer:3 rubrics:3
+B09.2*	140	327	56	off09:51 off24:50 hw:12 mass:11 library:8
+B09.2*	141	311	29	off24:22 off09:21 caer:7 rubrics:6 mass:2
+B09.2*	142	323	72	off24:70 off09:20 rubrics:1
+B09.2*	143	338	89	off24:48 off09:41
+B09.2*	144	314	90	off09:90 off24:25 hw:24 proc:17 library:1
+B09.2*	145	290	67	off09:66 off24:63 proc:38 hw:30 mass:10
+B09.2*	146	298	61	off09:59 off24:59 proc:47 mass:6 library:4
+B09.2*	147	315	57	off24:54 off09:53 proc:29 library:10 hw:6
+B09.2*	148	330	76	off09:76 off24:74 hw:5 prayers:0 rubrics:0
+B09.2*	149	309	73	off24:73 off09:72 hw:1 rubrics:1 caer:1
+B09.2*	150	307	43	off24:41 off09:30 mass:9 caer:4 library:4
+B09.2*	151	338	72	off24:64 off09:42 library:12 mass:10 caer:9
+B09.2*	152	333	62	off09:52 off24:47 library:12 mass:8 rites:6
+B09.2*	153	343	63	off24:60 off09:48 proc:12 mass:10 library:8
+B09.2*	154	330	61	off09:60 off24:56 library:7 hw:2 rites:2
+B09.2*	155	357	29	off24:29 off09:3 library:1 rites:1 proc:0
+B09.2*	156	358	25	off24:25 off09:1
+B09.2*	157	334	60	off24:60 off09:42
+B09.2*	158	333	56	off24:40 off09:23 rites:16 proc:11 caer:11
+B09.2*	159	351	54	off24:47 off09:40 rites:16 rubrics:14 hw:12
+B09.2*	160	332	88	off24:88 off09:88 library:10 hw:5 rubrics:2
+B09.2*	161	348	80	off24:80 off09:79 rites:33 hw:20 library:12
+B09.2*	162	327	57	off09:56 off24:51 rites:16 library:7 mass:2
+B09.2*	163	328	81	off24:80 off09:77 rites:23 mass:10 library:7
+B09.2*	164	336	54	off24:51 off09:46 mass:18 proc:12 hw:11
+B09.2*	165	333	70	off24:63 off09:50 rites:35 hw:20 proc:13
+B09.2*	166	323	79	off24:78 off09:75 rites:41 proc:14 mass:9
+B09.2*	167	307	80	off24:79 off09:79 rites:49 library:6 hw:5
+B09.2*	168	298	77	off24:76 off09:74 rites:37 mass:22 hw:9
+B09.2*	169	313	76	off09:70 off24:70 rites:43 hw:11 library:9
+B09.2*	170	339	69	off24:67 off09:64 rites:26 library:11 ashes:11
+B09.2*	171	322	78	off24:74 off09:65 mass:19 proc:13 library:6
+B09.2*	172	341	57	off24:45 off09:31 rites:28 proc:14 mass:14
+B09.2*	173	317	79	off24:77 off09:77 rites:56 library:6 hw:3
+B09.2*	174	323	66	off24:42 off09:41 caer:21 rites:20 hw:12
+B09.2*	175	330	51	off24:41 off09:41 rites:29 hw:10 caer:7
+B09.2*	176	315	92	off24:92 off09:91 rites:70 ashes:18 library:12
+B09.2*	177	313	82	off24:75 off09:74 hw:20 rites:15 library:14
+B09.2*	178	306	68	rites:54 off09:44 mass:42 proc:40 off24:19
+B09.2*	179	330	85	off09:85 off24:83 rites:24 ashes:15 mass:10
+B09.2*	180	336	86	off24:86 off09:86 rites:17 ashes:15 library:5
+B09.2*	181	395	36	off24:34 off09:32 proc:20 hw:10 rites:5
+B09.2*	182	321	91	off24:91 off09:90 hw:13 library:7 rites:2
+B09.2*	183	370	71	off09:71 off24:71 proc:11 library:6 rites:5
+B09.2*	184	349	53	off09:52 off24:52 proc:15 mass:8 library:5
+B09.2*	185	333	97	off24:97 off09:96 hw:9 mass:6 proc:5
+B09.2*	186	374	66	off09:66 off24:66 rites:44 hw:15 proc:6
+B09.2*	187	380	51	off24:49 off09:48 proc:39 rites:32 hw:7
+B09.2*	188	338	98	off24:98 off09:98 rites:45 hw:44 ashes:44
+B09.2*	189	326	92	off24:92 off09:91 hw:38 library:10 caer:0
+B09.2*	190	333	93	off24:93 off09:93 rites:42 hw:32 library:12
+B09.2*	191	327	89	off09:88 off24:88 rites:61 hw:46 library:9
+B09.2*	192	309	71	rites:62 off09:43 off24:38 mass:30 proc:22
+B09.2*	193	293	60	off09:52 rites:36 off24:33 proc:31 mass:26
+B09.2*	194	337	98	off09:98 off24:98 rites:76 ashes:74 library:5
+B09.2*	195	358	97	off24:97 off09:96 rites:74 ashes:73 hw:30
+B09.2*	196	335	99	off24:97 off09:96 rites:73 ashes:72 hw:32
+B09.2*	197	342	95	off24:93 off09:93 rites:74 ashes:74 hw:10
+B09.2*	198	367	43	hw:25 ashes:24 off24:21 off09:19 rites:19
+B09.2*	199	337	41	rites:31 hw:20 caer:19 off24:17 off09:15
+B09.2*	200	331	63	rites:60 off24:31 off09:31 hw:22 caer:14
+B09.2*	201	334	54	rites:49 off24:33 off09:32 hw:14 rubrics:13
+B09.2*	202	340	71	rites:56 off24:22 off09:21 caer:15 rubrics:5
+B09.2*	203	327	69	off24:52 off09:50 rites:45 caer:15 mass:10
+B09.2*	204	359	55	caer:46 rites:11 off24:10 off09:10 mass:7
+B09.2*	205	339	62	rites:41 off24:33 off09:32 caer:18 hw:7
+B09.2*	206	356	71	rites:68 off24:13 hw:11 off09:11 caer:11
+B09.2*	207	369	80	rites:76 off09:17 proc:17 mass:13 off24:10
+B09.2*	208	339	73	rites:71 off24:30 off09:29 hw:18 library:11
+B09.2*	209	370	68	rites:65 off24:25 off09:20 mass:12 hw:11
+B09.2*	210	339	70	rites:65 off24:27 off09:22 proc:21 mass:17
+B09.2*	211	355	83	rites:82 off24:19 off09:19 rubrics:12 caer:11
+B09.2*	212	328	86	rites:86 caer:27 rubrics:19 prayers:11 hw:8
+B09.2*	213	338	74	rites:72 hw:14 caer:13 rubrics:11 ashes:11
+B09.2*	214	334	90	rites:90 off24:19 off09:14 hw:10 mass:10
+B09.2*	215	332	61	rites:61 off09:9 off24:9 hw:6 rubrics:5
+B09.2*	216	349	61	rites:56 off24:18 off09:17 hw:13 rubrics:13
+B09.2*	217	350	85	rites:83 off24:10 off09:9 hw:9 mass:9
+B09.2*	218	335	76	rites:71 off24:15 off09:13 hw:10 rubrics:9
+B09.2*	219	331	79	rites:76 off24:8 off09:8 rubrics:7 hw:6
+B09.2*	220	332	74	rites:69 off24:16 off09:14 rubrics:11 hw:11
+B09.2*	221	345	79	rites:77 hw:17 off09:17 off24:15 mass:9
+B09.2*	222	331	86	rites:86 off24:16 off09:14 hw:3 prayers:2
+B09.2*	223	374	94	rites:92 off24:10 off09:9 hw:6 rubrics:2
+B09.2*	224	352	77	rites:74 off24:17 off09:13 hw:9 caer:7
+B09.2*	225	380	80	rites:78 off24:19 off09:18 hw:11 mass:7
+B09.2*	226	321	51	rites:46 off24:21 off09:20 proc:12 hw:11
+B09.2*	227	369	60	prayers:43 off24:21 off09:21 mass:21 rites:14
+B09.2*	228	370	17	prayers:14 off09:4 off24:4 rites:4 hw:3
+B09.2*	229	289	43	prayers:39 rubrics:37 caer:34 off24:5 off09:5
+B09.2*	230	336	74	prayers:46 off24:26 off09:24 mass:15 hw:15
+B09.2*	231	316	73	prayers:72 off24:3 off09:3 rites:3 hw:2
+B09.2*	232	319	13	off24:12 hw:11 off09:5 proc:5 rites:4
+B09.2*	233	312	13	off24:9 proc:8 hw:7 rites:6 mass:5
+B09.2*	234	333	21	off24:20 hw:15 off09:11 mass:8 proc:6
+B09.2*	235	363	36	off24:29 off09:22 mass:19 rites:17 proc:16
+B09.2*	236	331	12	off24:11 off09:8 rites:6 hw:4 mass:3
+B09.2*	237	393	47	off24:39 off09:39 rites:8 caer:4 rubrics:4
+B09.2*	238	362	47	off24:35 off09:34 rites:32 mass:22 proc:18
+B09.2*	239	390	52	off24:44 off09:44 rites:11 rubrics:5 library:5
+B09.2*	240	279	86	off24:82 rites:20 hw:19 proc:17 off09:2
+B09.2*	241	343	67	off24:46 rites:38 hw:20 proc:19 off09:6
+B09.2*	242	356	87	rites:87 off09:4 off24:3 mass:1 rubrics:1
+B09.2*	243	375	69	rites:68 off09:10 off24:10 library:1 proc:1
+B09.2*	244	373	75	rites:74 off24:8 off09:7 caer:2 hw:1
+B09.2*	245	354	62	rites:60 off24:11 off09:10 hw:7 caer:6
+B09.2*	246	378	69	rites:66 off24:11 off09:10 hw:7 rubrics:5
+B09.2*	247	340	68	rites:66 off24:20 off09:20 proc:15 mass:13
+B09.2*	248	361	71	rites:70 off09:18 off24:18 proc:17 caer:5
+B09.2*	249	355	88	rites:88 caer:1 off09:0 off24:0
+B09.2*	250	414	11	rites:9 off24:2 mass:1 rubrics:1 off09:0
+B09.2*	251	440	8	off24:5 mass:4 library:2 caer:2 rites:1
+B09.2*	252	140	5	rubrics:3 caer:2 prayers:1
+B09.2*	253	230	0	
+B09.2*	254	294	15	off24:14 hw:12 proc:7 rites:5 rubrics:2
+B09.2*	255	79	76	off24:73 mass:52 off09:44 hw:43 proc:28
+B24*	1	302	74	off09:69 off24:15 library:3 hw:1 caer:1
+B24*	2	245	73	off09:69 off24:19 library:3 caer:2 proc:1
+B24*	3	244	80	off24:79 off09:74 mass:9 library:8 hw:2
+B24*	4	298	92	off24:91 off09:83 library:10 caer:5 hw:3
+B24*	5	320	97	off24:97 off09:97 rites:30 hw:20 library:17
+B24*	6	329	82	off09:82 off24:82 library:12 rubrics:1 caer:1
+B24*	7	310	91	off09:91 off24:91 rites:55 library:12 hw:5
+B24*	8	298	89	off24:89 off09:66 library:12 mass:8 rites:1
+B24*	9	332	84	off24:84 off09:28 library:5 mass:2 proc:2
+B24*	10	309	96	off24:96 off09:96 library:12 rites:2 hw:0
+B24*	11	309	85	off09:85 off24:85 library:10 mass:5 proc:2
+B24*	12	322	81	off24:80 off09:79 library:10 mass:4 proc:2
+B24*	13	295	74	off24:73 off09:65 mass:9 library:7 rites:3
+B24*	14	284	51	off24:32 off09:23 caer:20 library:5 proc:1
+B24*	15	280	69	off24:64 off09:61 library:9 hw:6 caer:3
+B24*	16	291	88	off24:87 off09:86 rites:33 hw:20 library:14
+B24*	17	314	88	off24:88 off09:67 library:10 mass:2 hw:2
+B24*	18	338	85	off24:84 off09:47 library:7 rites:1 mass:1
+B24*	19	313	93	off24:93 off09:93 rites:36 library:12 mass:11
+B24*	20	338	81	off24:80 off09:24 library:6 prayers:1 mass:0
+B24*	21	317	80	off24:79 off09:79 hw:42 mass:9 library:8
+B24*	22	312	86	off24:86 off09:85 library:12 rites:1 mass:1
+B24*	23	329	77	off24:76 off09:59 library:11 rubrics:1 caer:1
+B24*	24	305	70	off24:68 off09:64 library:12 hw:6
+B24*	25	293	82	off24:81 off09:81 rites:53 hw:23 library:9
+B24*	26	294	93	off24:93 off09:88 hw:21 rites:7 library:6
+B24*	27	304	29	off24:28 off09:21 mass:11 library:3 rubrics:1
+B24*	28	304	36	off24:36 off09:4 prayers:0
+B24*	29	319	63	off24:55 caer:8 off09:3 hw:2 rubrics:1
+B24*	30	262	27	off24:20 caer:9 rubrics:7 off09:6 rites:4
+B24*	31	295	95	off24:95 off09:94 rites:23 hw:9 library:4
+B24*	32	293	87	off24:86 off09:85 hw:27 library:5
+B24*	33	326	79	off24:79 off09:79 library:14 hw:2 rubrics:2
+B24*	34	310	91	off09:91 off24:91 hw:11 rites:11 library:10
+B24*	35	316	96	off24:96 off09:96 rites:29 library:10 mass:5
+B24*	36	323	83	off09:83 off24:82 rites:25 hw:17 library:12
+B24*	37	289	86	off24:86 off09:86 library:15 hw:6 rites:2
+B24*	38	309	87	off09:87 off24:86 hw:32 library:10 mass:1
+B24*	39	313	80	off24:80 off09:78 library:15 hw:4 mass:4
+B24*	40	280	78	off24:76 off09:73 library:10 hw:8 mass:1
+B24*	41	256	70	off09:69 off24:68 library:12 rites:10 caer:2
+B24*	42	295	93	off09:93 off24:93 rites:70 hw:23 library:7
+B24*	43	326	89	off24:89 off09:88 rites:49 hw:5 library:4
+B24*	44	253	69	off24:64 off09:64 mass:16 library:9 hw:7
+B24*	45	325	78	off24:76 off09:73 library:9 mass:3 hw:2
+B24*	46	334	89	off09:88 off24:88 library:9 hw:4 rites:1
+B24*	47	318	88	off09:88 off24:86 hw:27 library:10 mass:2
+B24*	48	314	73	off09:72 off24:71 library:10 hw:4 rites:2
+B24*	49	307	55	off09:55 off24:52 library:9 rites:1 mass:1
+B24*	50	324	91	off09:91 off24:91 library:10 hw:2 proc:1
+B24*	51	344	90	off09:90 off24:30 library:3
+B24*	52	303	62	off09:57 off24:41 library:11 hw:1 rites:1
+B24*	53	304	70	off24:69 off09:61 library:14 hw:5 mass:1
+B24*	54	296	95	off24:95 off09:95 rites:51 hw:23 library:7
+B24*	55	310	65	off24:58 off09:41 mass:11 hw:8 library:8
+B24*	56	321	74	off09:74 off24:74 library:7 hw:3 mass:0
+B24*	57	307	42	off24:41 off09:41 hw:3 proc:2 mass:2
+B24*	58	331	83	off24:82 off09:82 library:6 hw:2 mass:2
+B24*	59	345	84	off24:84 off09:55 mass:4 hw:3 proc:1
+B24*	60	283	60	off24:58 off09:44 library:9 mass:3 hw:3
+B24*	61	287	66	off24:62 off09:59 mass:16 hw:10 rites:7
+B24*	62	319	89	off09:88 off24:83 library:9 mass:4 rites:0
+B24*	63	333	86	off09:86 off24:84 library:8 hw:2 rites:2
+B24*	64	319	87	off09:87 off24:80 library:7 hw:2 rites:1
+B24*	65	303	87	off24:82 off09:62 rites:31 hw:18 library:12
+B24*	66	302	87	off24:86 off09:69 library:5 rites:2 hw:2
+B24*	67	327	98	off09:98 off24:98 rites:6 library:6 mass:3
+B24*	68	299	86	off09:86 off24:83 library:9 mass:2 hw:1
+B24*	69	296	77	off09:75 off24:69 library:14 mass:1 rites:1
+B24*	70	319	54	off24:53 off09:51 library:9 mass:4 hw:3
+B24*	71	285	93	off24:93 off09:93 rites:48 hw:22 library:8
+B24*	72	321	76	off24:75 off09:72 hw:39 library:9 rites:7
+B24*	73	304	39	off24:38 off09:24 library:1 caer:1 rubrics:1
+B24*	74	319	86	off24:86 off09:32 library:8 mass:1 hw:0
+B24*	75	313	88	off24:88 off09:86 mass:2 proc:1 hw:1
+B24*	76	310	87	off24:87 off09:86 library:8 mass:0
+B24*	77	235	80	off24:77 off09:68 library:7 caer:3 rubrics:2
+B24*	78	307	65	off24:61 off09:55 mass:20 library:7 hw:5
+B24*	79	325	91	off24:91 off09:91 library:13 mass:3 hw:2
+B24*	80	319	84	off09:84 off24:84 library:5 hw:2 rites:2
+B24*	81	292	97	off09:97 off24:97 hw:27 library:8 mass:2
+B24*	82	301	86	off24:86 off09:57 library:12 hw:4 rites:0
+B24*	83	302	71	off24:70 off09:69 library:10 hw:3 rites:2
+B24*	84	302	91	off24:90 off09:90 rites:35 hw:20 library:13
+B24*	85	324	86	off24:86 off09:84 library:5 rites:3 hw:2
+B24*	86	306	61	off24:60 off09:55 library:13 hw:1 caer:1
+B24*	87	300	71	off24:71 off09:67 library:13 hw:1 rites:1
+B24*	88	286	95	off09:94 off24:94 rites:59 hw:24 library:6
+B24*	89	298	66	off24:65 off09:44 library:9 hw:4 caer:2
+B24*	90	311	83	off24:81 off09:78 mass:7 hw:7 library:3
+B24*	91	343	79	off09:79 off24:78 library:5 rites:1 hw:1
+B24*	92	312	25	off24:25 off09:24 hw:2 mass:2 proc:1
+B24*	93	318	86	off24:86 off09:83 library:4 rites:3 hw:2
+B24*	94	333	84	off09:80 off24:76 mass:12 library:5 rites:2
+B24*	95	279	57	off24:57 off09:57 hw:1 proc:0 mass:0
+B24*	96	348	86	off24:86 off09:84 library:5 hw:3 rites:2
+B24*	97	322	88	off24:88 off09:88 library:4 rites:3 hw:2
+B24*	98	292	82	off24:82 off09:82 mass:7 library:4 hw:4
+B24*	99	293	83	off24:81 off09:75 mass:7 caer:2 proc:0
+B24*	100	338	87	off24:87 off09:87 library:6 hw:3 rites:3
+B24*	101	248	76	off24:75 off09:75 library:10 rites:7 mass:3
+B24*	102	309	62	off24:59 off09:54 mass:14 hw:11 library:10
+B24*	103	312	96	off09:96 off24:94 rites:21 library:15 hw:11
+B24*	104	350	83	off09:83 off24:83 rites:16 hw:11 library:9
+B24*	105	314	90	off09:90 off24:89 rites:62 library:13 hw:8
+B24*	106	297	85	off09:85 off24:68 library:12 mass:8 rites:1
+B24*	107	304	64	off09:64 off24:45 library:9 rites:8 mass:0
+B24*	108	295	94	off24:94 off09:94 library:14 rites:2 hw:1
+B24*	109	314	89	off09:87 off24:87 library:5 hw:2 mass:2
+B24*	110	317	81	off09:79 off24:77 library:12 rites:8 mass:2
+B24*	111	312	50	off24:49 off09:47 library:10 rites:9 hw:4
+B24*	112	286	89	off24:89 off09:88 rites:43 library:7 proc:2
+B24*	113	290	73	off24:73 off09:68 hw:23 rites:21 library:7
+B24*	114	226	78	off24:76 off09:50 mass:8 hw:7 caer:4
+B24*	115	321	82	off24:82 off09:81 rites:12 library:7 hw:3
+B24*	116	312	84	off24:84 off09:50 library:8 rites:8 hw:2
+B24*	117	320	79	off24:79 off09:78 library:7 rites:4 mass:2
+B24*	118	281	47	off24:44 off09:40 mass:11 library:6 hw:2
+B24*	119	335	50	off24:50 off09:50 mass:6 library:4 rites:2
+B24*	120	346	81	off24:80 off09:79 library:6 rites:3 mass:3
+B24*	121	248	59	off24:57 off09:49 library:5 mass:4 caer:2
+B24*	122	291	74	off24:70 off09:69 library:15 hw:14 mass:11
+B24*	123	334	72	off24:70 off09:70 library:13 rites:13 mass:4
+B24*	124	323	25	off09:25 off24:25 library:6 rites:5 hw:2
+B24*	125	328	85	off24:85 off09:85 library:6 mass:2 hw:2
+B24*	126	291	69	off24:67 off09:65 library:15 rites:4 hw:3
+B24*	127	253	51	off24:49 off09:36 library:10 rubrics:2 caer:2
+B24*	128	253	66	off24:64 off09:26 caer:8 rubrics:3 library:2
+B24*	129	268	61	off24:59 off09:47 library:5 hw:2 rites:2
+B24*	130	298	79	off24:79 off09:41 mass:19 proc:9 library:6
+B24*	131	315	70	off24:67 off09:54 library:10 caer:8 rites:8
+B24*	132	298	79	off24:79 off09:41 mass:19 proc:9 library:6
+B24*	133	315	70	off24:67 off09:54 library:10 caer:8 rites:8
+B24*	134	287	71	off24:69 off09:68 library:8 rites:5 hw:4
+B24*	135	288	36	off24:36 off09:4 library:1 rites:1 proc:0
+B24*	136	281	6	off24:6 off09:1
+B24*	137	305	23	off24:23 off09:1
+B24*	138	303	86	off24:86 off09:57
+B24*	139	326	39	off24:25 rites:22 proc:15 off09:15 caer:14
+B24*	140	290	64	off24:53 off09:49 mass:22 rites:19 hw:12
+B24*	141	291	60	off24:52 off09:37 proc:18 rites:18 library:6
+B24*	142	311	39	off09:33 off24:29 rites:14 library:13 mass:5
+B24*	143	311	32	off24:31 off09:25 library:8 proc:4 rites:3
+B24*	144	277	55	off09:52 off24:47 proc:13 mass:10 library:7
+B24*	145	294	59	off24:58 off09:49 mass:11 library:10 rites:9
+B24*	146	311	51	off24:41 off09:36 rubrics:8 library:5 caer:5
+B24*	147	290	67	off24:64 off09:64 rites:46 hw:17 library:10
+B24*	148	289	88	off09:88 off24:88 rites:62 ashes:20 library:12
+B24*	149	288	84	off24:78 off09:75 hw:20 rites:16 library:12
+B24*	150	255	67	rites:60 mass:45 off09:38 proc:34 off24:21
+B24*	151	275	82	off09:81 off24:70 proc:17 mass:17 rites:16
+B24*	152	303	95	off24:95 off09:94 rites:34 ashes:33 library:8
+B24*	153	344	44	off24:43 off09:40 proc:11 caer:3 library:3
+B24*	154	317	69	off24:68 off09:68 hw:23 proc:15 library:8
+B24*	155	304	97	off24:97 off09:96 library:2 rites:2 hw:2
+B24*	156	347	44	off24:44 off09:44 proc:13 library:7 rites:5
+B24*	157	335	76	off09:76 off24:76 proc:13 mass:10 library:4
+B24*	158	307	93	off24:93 off09:93 hw:16 rites:10 library:7
+B24*	159	353	63	off09:63 off24:63 rites:39 proc:13 hw:11
+B24*	160	347	52	off24:50 off09:49 proc:39 rites:35 library:7
+B24*	161	304	98	off24:98 off09:98 rites:50 hw:49 ashes:49
+B24*	162	311	94	off24:93 off09:93 hw:35 library:9 rites:0
+B24*	163	307	93	off24:92 off09:92 rites:47 hw:47 library:8
+B24*	164	311	71	off24:70 off09:67 rites:42 ashes:36 proc:14
+B24*	165	304	95	off24:95 off09:95 rites:75 ashes:75 hw:4
+B24*	166	324	99	off24:99 off09:99 rites:77 ashes:76 hw:29
+B24*	167	303	97	off24:96 off09:95 rites:73 ashes:72 hw:40
+B24*	168	310	96	off09:96 off24:95 rites:73 ashes:71 library:6
+B24*	169	314	61	off24:59 rites:31 off09:26 hw:24 ashes:23
+B24*	170	286	94	off24:94 hw:23 proc:21 rites:13 off09:1
+B24*	171	325	95	off24:95 hw:74 proc:67 rites:19 mass:4
+B24*	172	278	75	off24:75 off09:52 hw:36 rites:34 proc:21
+B24*	173	307	47	off24:36 proc:25 off09:19 rites:11 caer:9
+B24*	174	296	46	rites:40 off24:34 off09:33 hw:17 mass:15
+B24*	175	292	55	rites:53 off24:28 off09:28 hw:18 rubrics:13
+B24*	176	332	67	rites:62 off24:23 off09:23 rubrics:11 caer:11
+B24*	177	289	67	off24:43 off09:40 rites:39 caer:18 mass:9
+B24*	178	328	66	rites:63 off09:34 off24:34 hw:16 library:12
+B24*	179	300	81	rites:78 off24:40 off09:29 mass:26 hw:19
+B24*	180	291	85	rites:85 off09:21 off24:21 rubrics:17 caer:16
+B24*	181	265	83	rites:83 caer:28 rubrics:18 prayers:13 hw:12
+B24*	182	333	62	rites:59 off24:14 off09:14 hw:11 ashes:8
+B24*	183	274	69	rites:65 prayers:23 off24:15 off09:14 hw:13
+B24*	184	316	85	rites:84 off24:12 off09:11 hw:11 rubrics:10
+B24*	185	268	78	rites:74 off24:11 off09:10 hw:8 rubrics:7
+B24*	186	306	75	rites:72 off24:9 off09:8 rubrics:7 hw:6
+B24*	187	291	83	rites:79 off24:11 off09:11 rubrics:10 hw:8
+B24*	188	316	77	rites:73 off24:13 off09:11 hw:8 rubrics:7
+B24*	189	292	64	rites:59 hw:23 off09:21 off24:18 mass:10
+B24*	190	294	41	off24:27 off09:25 mass:19 rites:16 prayers:16
+B24*	191	340	41	prayers:40 off09:7 off24:7 mass:6 rites:6
+B24*	192	315	14	prayers:8 rites:6 off24:6 off09:6 hw:5
+B24*	193	256	59	rubrics:48 prayers:46 caer:44 off09:14 off24:14
+B24*	194	289	76	prayers:54 off24:20 off09:18 mass:15 hw:12
+B24*	195	279	71	prayers:71 off24:2 off09:2 rites:1 mass:1
+B24*	196	296	18	off24:15 hw:14 off09:8 proc:7 rites:6
+B24*	197	268	5	proc:3 off24:2 hw:2 rites:2 off09:1
+B24*	198	287	30	off24:28 hw:23 mass:14 off09:14 proc:13
+B24*	199	292	17	off24:14 hw:12 mass:8 rites:7 proc:7
+B24*	200	285	41	off24:37 off09:20 hw:20 rites:18 mass:14
+B24*	201	274	24	off24:22 off09:22 mass:15 proc:13 rites:8
+B24*	202	353	14	off24:12 off09:10 caer:7 rubrics:6 hw:5
+B24*	203	322	68	off24:60 off09:59 rites:19 hw:9 proc:7
+B24*	204	300	44	rites:29 off24:28 off09:27 mass:21 proc:15
+B24*	205	344	52	off24:46 off09:45 rites:8 library:6 rubrics:3
+B24*	206	269	83	off24:78 rites:22 hw:19 proc:17 off09:2
+B24*	207	294	74	off24:60 rites:33 hw:22 proc:22 mass:5
+B24*	208	313	77	rites:75 off24:7 off09:6 rubrics:3 hw:3
+B24*	209	345	90	rites:90 off09:13 off24:11 library:1 proc:1
+B24*	210	343	64	rites:64 off24:3 off09:3 library:0 hw:0
+B24*	211	309	68	rites:68 off24:6 off09:5 caer:2 mass:1
+B24*	212	322	63	rites:61 off24:11 off09:10 hw:7 caer:6
+B24*	213	327	72	rites:71 off24:5 off09:4 hw:3 mass:3
+B24*	214	195	61	rites:54 off24:34 off09:34 mass:28 hw:18
+B24*	215	411	11	rites:7 off24:3 mass:2 library:2 rubrics:0
+B24*	216	357	7	off24:4 caer:2 rubrics:2 mass:2 library:1
+B24*	217	219	9	caer:5 off09:5 off24:4 hw:2 rubrics:2
+B24*	218	227	2	off09:2 off24:1
+B24*	219	237	2	off09:2 off24:1
+B24*	220	215	1	library:1 mass:1 off09:1
+B24*	221	747	3	off24:3 off09:3 hw:2 library:1 rites:1
+B24*	222	659	2	off24:2 off09:2 rites:1 library:1 hw:1
+B24*	223	756	3	off09:3 off24:3 hw:1 library:1 rites:1
+B24*	224	286	5	off24:5 off09:5 hw:3 rites:2 ashes:1
+B24*	225	839	3	off09:2 mass:2 off24:2 library:1 caer:0
+B24*	226	704	3	off09:2 mass:2 off24:2 library:1 caer:1
+B24*	227	778	5	mass:4 library:3 off24:3 off09:2 rubrics:0
+B24*	228	750	3	off24:2 off09:1 mass:1 caer:0 rubrics:0
+B24*	229	777	5	off09:2 mass:2 off24:2 library:2 rubrics:1
+B24*	230	315	1	mass:1 library:1 off09:1 off24:0 caer:0
+B24*	231	158	13	off24:8 caer:6 rubrics:4
+B24*	232	0	0	
+B24*	233	267	80	off24:79 off09:26 library:8 caer:3 mass:3
+B24*	234	297	85	off24:84 off09:49 mass:7 library:6 caer:1
+B24*	235	291	88	off24:88 off09:86 rites:34 hw:25 library:19
+B24*	236	381	90	off24:90 off09:70 library:3 mass:0 rites:0
+B24*	237	308	90	off24:89 off09:73 rites:29 library:7 hw:4
+B24*	238	297	89	off24:89 off09:68 rites:31 hw:22 library:10
+B24*	239	345	92	off24:92 off09:3 hw:1 library:1
+B24*	240	354	94	off24:94 prayers:0
+B24*	241	318	95	off24:94 off09:68 hw:50 library:5 mass:2
+B24*	242	316	95	off24:95 off09:94 hw:8 library:2 mass:1
+B24*	243	299	97	off24:97 off09:96 mass:12 library:3
+B24*	244	323	89	off24:89 off09:22 hw:16 library:2 rites:1
+B24*	245	321	80	off24:80 off09:17 library:10 hw:3 mass:3
+B24*	246	310	68	off24:68 off09:24 mass:9 library:7 hw:4
+B24*	247	335	76	off24:76 off09:69 library:8 mass:5 hw:1
+B24*	248	298	81	off24:81 off09:81 library:3
+B24*	249	27	0	
+B24*	250	27	0	
