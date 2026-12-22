@@ -20,7 +20,7 @@ File: `commendation.py` (1644 lines, check() passes); it still needs `sick_psalm
 **For Joseph:** the third and fourth prayer to our Lady speak of the Jews in harsh words ("pérfidi Judǽi", "a Judǽis crudelíssimis"; 1913 p. 219, 1930 pp. 217-218). They are exactly the book's, optional, and hidden until "Protestations and prayers" is chosen. If he has not answered, leave those two out and say so on the page; the rest can go live.
 **Open:** the books give the same Commendation for a LAY person too, with questions before it (1913 pp. 212-214, 1930 pp. 210-213). A priest at a deathbed will most often need that. It is not on the site; the page speaks only of a friar or a sister.
 
-## 3. Burial: friar, sister and child READY TO GO LIVE (with my file burial.py); two questions for Joseph, neither stops it
+## 3. Burial: READY TO GO LIVE (with my file burial.py); two questions for Joseph, both on the 1930 edition, both told in notes on the page
 File: `burial.py` (1308 lines, check() passes). `burial-js-patch.py`: see "To put them in".
 
 **Read:** every Latin line on the page images, both editions: 1913 pp. 188-211, 221-228, 230, 232-233, 264-265, 269-271, 285-292, 302-303; 1930 pp. 186-209, 219-227, 230-232, 263-264, 268, 283-290, 300-302; Ps. 148 of 1930 in the Breviary of 1924, p. 13. No wrong word in the Latin. The English of the psalms compared by script with the site's Douay-Rheims: all the same.
@@ -49,6 +49,9 @@ So 1930 changed the Lauds, corrected the rubric for the child by half, and left 
 - `js-patch.py` of the burial stops with an error after `rites_js.patch` of viat: both change the same line of js/rites.js. `burial-js-patch.py` here is the same script made to run after it (tried on js/rites.js as it stood at 13:20).
 - anointing.py, section obit, still says that the Commendation "is not on this site yet".
 
+## In the browser
+My three files with both patches, 30 pages at phone width (sister only; both editions, short and full rubrics, every kind of burial): no script error, no empty line, nothing wider than the screen, no mark left over. (`page.txt` calls 12 burial pages BAD: that is only the sign ** for the second repeat of the Líbera me, which is meant.)
+
 ## Not checked
+- The other settings in the browser (friar, priest, bishop, prayers b and c, anniversaries).
 - The makers' `rites_js.patch` as code; print, dark mode, English-only view; the chant tables (chants.md).
-- Cæremoniale n. 563 only in the site's text, not on the page.

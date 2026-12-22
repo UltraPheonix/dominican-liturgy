@@ -1,5 +1,5 @@
 diff --git a/js/orank.js b/js/orank.js
-index bf4568f0..70412ae9 100644
+index bf4568f0..2bec9dd7 100644
 --- a/js/orank.js
 +++ b/js/orank.js
 @@ -20,8 +20,8 @@
@@ -27,7 +27,7 @@ index bf4568f0..70412ae9 100644
      // Semiduplex, Simplex or feast of three lessons, at Prime and Compline only
      var memD = mems.some(function (x) { return x.order === 4 || x.order === 5; }), memS = mems.some(function (x) { return x.order === 6 || x.order === 7 || x.order === 14; });
 +    // but not on Ash Wednesday and Monday to Wednesday of Holy Week, whose own place says "Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria,
-+    // non omittantur Preces ... ad Nonam" (p. 458, pdf 536; the Kyrie printed at Lauds, p. 457, pdf 535); Ordo 1944, each day with a Duplex commemorated: 23 Feb., 3 and 4 Apr. "Preces et
++    // non omittantur Preces ... ad Nonam" (p. 458, pdf 536; the Kyrie printed at Lauds, p. 457, pdf 535, and p. 531, pdf 609, with "Deinde dicantur Preces" at Prime); Ordo 1944, each day with a Duplex commemorated: 23 Feb., 3 and 4 Apr. "Preces et
 +    // Prostr. ad omnes Horas", 5 Apr. "usque ad Nonam incl."; the coordinator's decision, 22 Dec 2026
 +    if (cel.cls === 'FERP' && feria) memD = memS = false;
      // § XLII.1-3: at Vespers, Lauds and the little Hours "cum de Feria agitur", not in Paschaltide; not at None on Saturdays and on
@@ -52,7 +52,7 @@ index bf4568f0..70412ae9 100644
        date: iso(d), title: cel.title, rank: cel.rank, cls: cel.cls, key: cel.key, kind: cel.kind, grade: cel.grade || '', lessons: cel.lessons,
        octaveOf: cel.octOf, inSolemnOctave: !!cel.inSolOct, transferredFrom: b.m.office.transferredFrom || null,
 diff --git a/tools/office/b24/assemble24.py b/tools/office/b24/assemble24.py
-index d50e5a45..45f1f6b8 100644
+index d50e5a45..d3cc3fcb 100644
 --- a/tools/office/b24/assemble24.py
 +++ b/tools/office/b24/assemble24.py
 @@ -393,6 +393,14 @@ class Day:
@@ -62,19 +62,19 @@ index d50e5a45..45f1f6b8 100644
 +    def preces_major(self, e):          # called by season24 and sancti24 where the Preces of these ferias are set
 +        if not re.match(r'^(5aw|Quad6[mtw])$', e.get('key') or ''): return
 +        self.question('Laudes', 'Preces of a major feria', 'Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?',
-+                      'Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.', status='settled',
++                      'Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.', status='settled',
 +                      ruling='Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) "omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis" gives way to the '
 +                             'place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders "Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit '
-+                             'Officium de Feria, non omittantur Preces ... ad Nonam". The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. "Preces et Prostr. ad omnes Horas", '
++                             'Officium de Feria, non omittantur Preces ... ad Nonam"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime ("Deinde dicantur Preces") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. "Preces et Prostr. ad omnes Horas", '
 +                             '5 Apr. "Preces et Prostr. usque ad Nonam incl."; so on the Wednesday of Holy Week none at Vespers ("Non dicantur Preces.", p. 536) and Compline.')
      def missing(self, hour, head, why, page=''):
          self.add(hour, '<h>%s</h>\n<n>%s: %s</n>' % (head, PREP, why), missing=True, cite=page)
  
 diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
-index f17a20b8..53542381 100644
+index f17a20b8..054d17a3 100644
 --- a/tools/office/b24/en24.json
 +++ b/tools/office/b24/en24.json
-@@ -172194,6 +172194,33 @@
+@@ -172194,6 +172194,42 @@
     "la": "Qui prójicit avarítiam ex calúmnia, et éxcutit manus suas ab omni múnere, qui obtúrat aures suas ne áudiat sánguinem, et claudit óculos suos ne vídeat malum. Iste in excélsis habitábit, muniménta saxórum sublímitas ejus: panis ei datus est, aquæ ejus fidéles sunt. Regem in decóre suo vidébunt óculi ejus, cernent terram de longe. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
     "n": 1,
     "src": "Isaias 33:15-17, Douay-Rheims (Challoner)"
@@ -105,11 +105,20 @@ index f17a20b8..53542381 100644
 +   "la": "<n>Non subjungatur Fidélium, neque Pater noster, neque Salve Regína.</n>",
 +   "n": 1,
 +   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|omni tempore exceptis septem diebus proximis ante vigiliam nativitatis domini et excepto tempore inter cenam domini et octavam trinitatis quando in feriis secundis tertiis quartis quintis et sextis de feria agitur officium post antiphonam ad magnificat dicuntur preces hoc modo": {
++   "batch": "r54",
++   "en": "At all times (except the seven days next before the Vigil of the Nativity of the Lord, and except the time between the Lord's Supper and the Octave of Trinity), when on Mondays, Tuesdays, Wednesdays, Thursdays and Fridays the Office is of the weekday, after the Antiphon at the Magnificat the Prayers are said in this manner:",
++   "first": "2027-02-26",
++   "kind": "AI",
++   "la": "<n>Omni tempore (exceptis septem diebus proximis ante Vigiliam Nativitatis Domini, et excepto tempore inter Cenam Domini et Octavam Trinitatis) quando in Feriis secundis, tertiis, quartis, quintis et sextis de Feria agitur Officium, post Antiphonam ad Magnificat, dicuntur Preces hoc modo:</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
    }
   },
   "unsure": {
 diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
-index 97c0492e..68df0754 100644
+index 97c0492e..da3baeea 100644
 --- a/tools/office/b24/finish24.py
 +++ b/tools/office/b24/finish24.py
 @@ -500,6 +500,24 @@ def en_resp(M):
@@ -137,7 +146,21 @@ index 97c0492e..68df0754 100644
  def ps_en(la):
      """the English of a part of the Psalter (psalms24.json)"""
      global PSEN
-@@ -894,6 +912,7 @@ def hour_(cells, hour, date, special, warn):
+@@ -681,7 +699,12 @@ def hour_(cells, hour, date, special, warn):
+         if Y54 and head == 'preces' and hour in ('Tertia', 'Sexta', 'Nona') and re.match(r'^Kyrie eléison\. Christe eléison\. Kyrie eléison\.? Pater noster\. Et ne nos\.', L[1][0]):
+             out.append([[L[0], KYRIE, PN] + NENOS, cite]); i += 1; continue
+         if head == 'preces' and hour in ('Laudes', 'Vespera') and 'kyrie' in j:
+-            rub = [fl('f', x) for x in L if x[0].startswith('<n>')]
++            rub = []
++            for x in L:          # one rubric over two columns: "... in Feriis secundis, tertiis, quartis, | quintis et sextis de Feria agitur Officium ..." (p. 90, pdf 168, page image 22 Dec 2026)
++                if not x[0].startswith('<n>'): continue
++                if rub and re.match(r'^<n>[a-z]', x[0]) and rub[-1][0].endswith(',</n>'): rub[-1] = tuple(y[:-4] + ' ' + z[3:] if y.endswith('</n>') and z.startswith('<n>') else y for y, z in zip(rub[-1], x))
++                else: rub.append(x)
++            rub = [fl('f', x) for x in rub]
+             out.append([[L[0]] + rub[:1] + [KYRIE, PN] + NENOS + rub[1:], cite]); i += 1; continue
+         # the Pretiosa
+         if head == 'ad pretiosa' and 'dirigere et sanctificare' in j and 'hic v deus' in j:
+@@ -894,6 +917,7 @@ def hour_(cells, hour, date, special, warn):
              if any('Líbera me Dómine de morte ætérna, in die illa treménda: * Quando' in a for a, _ in c[0]):
                  c[0] = [((R + 'Quando cæli movéndi sunt, et terra.'), re.sub(r',?(?: \*)? and [Tt]hou shalt come.*$|,? \* .*$', '.', e)) if re.match(re.escape(R + 'Quando cæli movéndi sunt, et terra:') + r'(?: \*)? Dum', a) else (a, e) for a, e in c[0]]
      if Y54 and hour == 'Vespera': lent_vespers(res, date)
@@ -191,10 +214,44 @@ index 2f6b3793..941edb0b 100644
          ls = hy(h)
          if syll8(' '.join(ls)): ls = ls + ['Deo Patri sit glória']          # the place of the doxology, for hy_tp()
 diff --git a/tools/office/b24/questions.json b/tools/office/b24/questions.json
-index 0ac6bb95..342d1418 100644
+index 0ac6bb95..093dea37 100644
 --- a/tools/office/b24/questions.json
 +++ b/tools/office/b24/questions.json
-@@ -4232,22 +4232,6 @@
+@@ -1749,33 +1749,6 @@
+   "status": "settled",
+   "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+  },
+- {
+-  "date": "2027-03-23",
+-  "hour": "Prima",
+-  "slot": "Preces",
+-  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
+-  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
+-  "status": "settled",
+-  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
+- },
+- {
+-  "date": "2027-03-23",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-03-24",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+  {
+   "date": "2027-03-25",
+   "hour": "Laudes",
+@@ -4232,22 +4205,6 @@
    "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
    "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
   },
@@ -217,7 +274,7 @@ index 0ac6bb95..342d1418 100644
   {
    "date": "2027-07-08",
    "hour": "Prima",
-@@ -4493,40 +4477,6 @@
+@@ -4493,40 +4450,6 @@
    "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
    "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
   },
@@ -258,7 +315,7 @@ index 0ac6bb95..342d1418 100644
   {
    "date": "2027-11-10",
    "hour": "Prima",
-@@ -6686,5 +6636,59 @@
+@@ -6686,5 +6609,113 @@
    "page": "Brev. S.O.P. 1924, Proper p. 1785 (pdf 1861)",
    "status": "settled",
    "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
@@ -316,14 +373,80 @@ index 0ac6bb95..342d1418 100644
 +  "page": "Brev. S.O.P. 1924, p. 862, pdf 942",
 +  "status": "settled",
 +  "ruling": "the book (rule quoted)"
++ },
++ {
++  "date": "2027-03-23",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-03-23",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-23",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
   }
  ]
 \ No newline at end of file
 diff --git a/tools/office/b24/sancti24.py b/tools/office/b24/sancti24.py
-index 025ac383..3952a458 100644
+index 025ac383..44584075 100644
 --- a/tools/office/b24/sancti24.py
 +++ b/tools/office/b24/sancti24.py
-@@ -939,7 +939,7 @@ def litany(day):
+@@ -723,8 +723,9 @@ def zach(): return next(k for k, r in PS.items() if r['head'].startswith('Cantic
+ def magn(): return next(k for k, r in PS.items() if r['head'].startswith('Canticum B. Mari') and r['pages'][0] == 168)
+ 
+ def oratio_add(day, H, O, dv=True):
+-    o = O['oratio']
+-    la = '<h>Oratio</h>\n' + ('<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' if dv else '') + subst(o['l'][0], O.get('names'))
++    o = O['oratio']; t = o['l'][0]
++    if dv: t = re.sub(r'^Orémus\.? (?=[A-ZÁÉÍÓÚÆ])', '', t)          # the page's own "Orémus     Oratio" read as one line with the prayer (Tuesday and Wednesday of Holy Week, pp. 534, 536, pdf 612, 614, page images 22 Dec 2026): said once
++    la = '<h>Oratio</h>\n' + ('<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n' if dv else '') + subst(t, O.get('names'))
+     add(day, H, la, o['pg'] + ([149] if dv else []), note=o.get('note'), eye=o.get('eye', False))
+ 
+ def cap_add(day, H, cap, names=None):
+@@ -939,7 +940,7 @@ def litany(day):
      H = 'Prima'; J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'litany24.json'), encoding='utf-8'))
      pg, rx = (1320, r'^Hodie qui non intersunt Choro privatim dicant Litanias') if w == 'marci' else (729, r'^¶ Triduo sequenti qui non intersunt Choro')
      r = re.sub(r'\s+', ' ', A.first(blocks(pg, pg), rx)['t']).lstrip('¶ ')
@@ -332,7 +455,7 @@ index 025ac383..3952a458 100644
               (re.sub(r'^Triduo sequenti', 'Hoc triduo', re.sub(r' pag\. 169\*,', ',', r)), 'On these three days those who are not present in Choir say privately the Litany with the Psalm, the ℣℣. and the Prayers, which may not be anticipated in the evening.')
      n_ = '"%s" (%s); § XXXIX n. 2 (p. [47], pdf 67)' % (r, cite([pg], False))
      two = lambda k: ('\n'.join(x[0] for x in J[k]), '\n'.join(x[1] for x in J[k]))
-@@ -2566,6 +2566,11 @@ def finish(day, date, e, O):
+@@ -2566,6 +2567,11 @@ def finish(day, date, e, O):
          if 'et in et triumphávit' in day.b[r[0]]:          # 14 Sept.
              import season24 as SZ
              SZ.swap(day, 'Vespera', r, day.b[r[0]].replace('et in et triumphávit', 'et in te triumphávit'), day.k[r[0]] + ' (the book\'s misprint corrected: p. 1597 (pdf 1673) prints "et in et triumphávit"; the Antiphonarium S.O.P. 1933, pp. 933-934, has "et in te triumphávit"; both page images, 22 Dec 2026)')
@@ -344,7 +467,7 @@ index 025ac383..3952a458 100644
      for r in day.h.get('Nona', []):
          if '<r>℟.</r> Manus meæ stillavérunt myrrham, * Allelúia' in day.b[r[0]]: day.k[r[0]] += ' (the book\'s misprint corrected: p. 1678 (pdf 1754) prints "V. Manus meæ ... * Allelúia, allelúia" for "R."; the same page prints the short responsory of Sext with "R.")'
      if date[5:] == '12-31':          # S. Silvester, p. 308 (pdf 386): "RR. ut in Officio Dominicæ secundum ordinem Feriarum, pag. 296 et seq."
-@@ -3825,6 +3830,7 @@ def feria_sept(date, e, ash=None):
+@@ -3825,6 +3831,7 @@ def feria_sept(date, e, ash=None):
      else: cant_add(day, H, 'B', P([bn['t']], [bn['pg']], note='"PER HEBDOMADAM QUANDO DE TEMPORE AGITUR" (p. 437, pdf 515)'))
      pr = A.blocks_between(SEC[('f2', 'laud2')], r'^MODUS DICENDI PRECES IN LAUDIBUS', r'^AB OCTAVA PASCH')
      pl_, pp = A.lines_of(pr[1:])
@@ -352,7 +475,7 @@ index 025ac383..3952a458 100644
      if e['preces']['laudes'] or not ash: add(day, H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if not l.startswith('Kyrie') else l for l in pl_), pp, note='Preces by the engine (§ XLII, pp. [47]-[48])')
      oratio_add(day, H, {'oratio': noted(col, anote)})
      for m in mem_list(e['laudes']['memoriae'], date, 'laud'): memoria_add(day, H, m)
-@@ -3901,7 +3907,9 @@ def feria_sept(date, e, ash=None):
+@@ -3901,7 +3908,9 @@ def feria_sept(date, e, ash=None):
          add(day, H, '\n'.join(A.vr(vb['t'])), [vb['pg']])
          kb = A.first(seg_, r'^Kyrie')
          if e['preces']['nona' if hk == 'non' else 'horae']:

@@ -13,4 +13,4 @@ BURIAL = dict(
        'To carry the body to the church, or to receive a lay person: a stole. For the exequies on a later day: a black cope'),   # P13 188-189, 221-222, 303; P30 186-187, 219-221, 300-301
  have=('Holy water, a thurible, the cross, two candles; the Processional, and stoles for the priests of the community. '   # P13 189-190, 192-193; P30 187-188, 190-191
        'For the exequies: a pall over the grave, two candles, the cross, holy water, a thurible'),   # P13 302-303, P30 300-301
- note='The burial names no colour for the stole. After the death the book of 1930 has a black one, and for the exequies of the dead the Cæremoniale (n. 563) asks for black.')   # P30 180; Caer 1869, n. 563 (text of caeremoniale.html; the page image not seen)
+ note='The burial names no colour for the stole. After the death the book of 1930 has a black one, and for the exequies of the dead the Cæremoniale (n. 563) asks for black.')   # P30 180; Caer 1869, n. 563, p. 159 (pdf 186)

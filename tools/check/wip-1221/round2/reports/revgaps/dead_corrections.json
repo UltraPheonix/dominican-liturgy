@@ -1,0 +1,159 @@
+{
+ "_about": "Rows of gaps09/defunctorum09.json to be replaced (\"row\" = index in its \"rows\", counted from 0). Everything not named here was compared with the page (vol. 1 pp. 174*-193*, pdf 1480-1499) and is right. Two faults of the psalter itself, which this Office uses by reference, are in live_errors.md (Ps. 24, 1; Ps. 26, 3).",
+ "rows": [
+  {
+   "row": 4,
+   "la": "<r>Ant.</r> Placébo Dómino in regióne vivórum.",
+   "en": "<r>Ant.</r> I will please the Lord in the land of the living.",
+   "changed": "English",
+   "why": "English: \"Placébo\" (Ps. 114, 9, Douay)."
+  },
+  {
+   "row": 13,
+   "la": "<r>Ant.</r> Si iniquitátes observáveris Dómine: Dómine quis sustinébit?",
+   "en": "<r>Ant.</r> If thou, O Lord, wilt mark iniquities: Lord, who shall stand it?",
+   "changed": "English",
+   "why": "English: question mark wanting; Ps. 129, 3, Douay."
+  },
+  {
+   "row": 16,
+   "la": "<r>Ant.</r> Opera mánuum tuárum Dómine ne despícias.",
+   "en": "<r>Ant.</r> O Lord, despise not the works of thy hands.",
+   "changed": "English",
+   "why": "English: \"ne despícias\" is despise, not forsake (Ps. 137, 8, Douay)."
+  },
+  {
+   "row": 23,
+   "la": "<h>Oratio</h>\n⟦cf⟧<n>Versiculum, Dóminus vobíscum et Orationem dicit Prior alta voce, in stallo suo. ⟨1685⟩</n>\n<r>℣.</r> A porta ínferi.\n<r>℟.</r> Erue Dómine ánimas eórum.\n⟦s⟧<r>℣.</r> Dóminus vobíscum.\n⟦s⟧<r>℟.</r> Et cum spíritu tuo.\n⟦l⟧<r>℣.</r> Dómine exáudi oratiónem meam.\n⟦l⟧<r>℟.</r> Et clamor meus ad te véniat.\nOrémus.\nDeus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.\nDeus, véniæ largítor et humánæ salútis auctor, quæsumus cleméntiam tuam: ut nostræ congregatiónis fratres, soróres, familiáres et benefactóres, qui ex hoc sæculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.\nFidélium Deus ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas cum Deo Patre in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+   "en": "<h>Prayer</h>\n⟦cf⟧<n>The Prior says the versicle, Dóminus vobíscum and the prayer aloud, in his stall. ⟨1685⟩</n>\n<r>℣.</r> From the gates of hell.\n<r>℟.</r> Deliver their souls, O Lord.\n⟦s⟧<r>℣.</r> The Lord be with you.\n⟦s⟧<r>℟.</r> And with thy spirit.\n⟦l⟧<r>℣.</r> O Lord, hear my prayer.\n⟦l⟧<r>℟.</r> And let my cry come unto thee.\nLet us pray.\nO God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light.\nO God, the giver of pardon and author of the salvation of men, we beseech thy mercy: that thou wouldst grant the brethren, sisters, friends and benefactors of our congregation, who have passed out of this world, by the intercession of blessed Mary ever Virgin with all thy Saints, to come to the fellowship of everlasting blessedness.\nO God, the creator and redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins: that through pious supplications they may obtain the pardon which they have always desired. Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end.\n<r>℟.</r> Amen.",
+   "changed": "Latin English",
+   "why": "English of the third prayer: \"famulárum\" left out, \"Your\" among thee/thou, \"live and reign\". Dóminus vobíscum: for one who is neither priest nor deacon \"Dómine exáudi\" (vol. 1 p. 291, pdf 377: \"Si is, qui loquitur, non fuerit Sacerdos, vel Diaconus\"), as at the other Hours of the site (2 November, too, has it plain)."
+  },
+  {
+   "row": 31,
+   "la": "<r>Ant.</r> Convértere Dómine, et éripe ánimam meam, quóniam non est in morte qui memor sit tui.",
+   "en": "<r>Ant.</r> Turn to me, O Lord, and deliver my soul: for there is no one in death, that is mindful of thee.",
+   "changed": "English",
+   "why": "English: the filed one is of another verse and garbled; Ps. 6, 5-6, Douay."
+  },
+  {
+   "row": 37,
+   "la": "<h>Lectio j</h>\n⟦c⟧<n>Ad lectiones sedent; Lector incipit absque Jube domne et absque titulo, in medio chori. ⟨1978b⟩</n>\n<r>Job 7.</r>\nParce mihi Dómine, nihil enim sunt dies mei. Quid est homo, quia magníficas eum? aut quid appónis erga eum cor tuum? Vísitas eum dilúculo, et súbito probas illum. Usquequo non parcis mihi, nec dimíttis me ut glútiam salívam meam? Peccávi, quid fáciam tibi o custos hóminum? Quare posuísti me contrárium tibi, et factus sum mihimetípsi gravis? Cur non tollis peccátum meum, et quare non aufers iniquitátem meam? Ecce, nunc in púlvere dórmiam: et si mane me quæsíeris, non subsístam.",
+   "en": "<h>Lesson i</h>\n⟦c⟧<n>All sit for the lessons; the reader begins without Jube domne and without a title, in the middle of the choir. ⟨1978b⟩</n>\n<r>Job 7</r>\nSpare me, O Lord, for my days are nothing. What is a man that thou shouldst magnify him? or why dost thou set thy heart upon him? Thou visitest him early in the morning, and thou provest him suddenly. How long wilt thou not spare me, nor suffer me to swallow down my spittle? I have sinned: what shall I do to thee, O keeper of men? why hast thou set me opposite to thee, and I am become burdensome to myself? Why dost thou not remove my sin, and why dost thou not take away my iniquity? Behold now I shall sleep in the dust: and if thou seek me in the morning, I shall not be.",
+   "changed": "Latin ",
+   "why": "Latin: the page (p. 181*, pdf 1487) has the accent: \"magníficas\"."
+  },
+  {
+   "row": 40,
+   "la": "<h>Responsorium ij</h>\n<r>℟.</r> Qui Lázarum resuscitásti a monuménto fœtidum: * Tu eis Dómine dona réquiem, et locum indulgéntiæ.\n<r>℣.</r> Qui ventúrus es judicáre vivos et mórtuos, et sæculum per ignem.\n<r>℟.</r> Tu eis Dómine dona réquiem, et locum indulgéntiæ.",
+   "en": "<h>Responsory ii</h>\n<r>℟.</r> Thou who didst raise Lazarus, already stinking, from the tomb: * Do thou, O Lord, give them rest, and a place of pardon.\n<r>℣.</r> Thou who shalt come to judge the living and the dead, and the world by fire.\n<r>℟.</r> Do thou, O Lord, give them rest, and a place of pardon.",
+   "changed": "English",
+   "why": "English: full stop wanting."
+  },
+  {
+   "row": 42,
+   "la": "<h>Responsorium iij</h>\n<r>℟.</r> Dómine, quando véneris judicáre terram, ubi me abscóndam a vultu iræ tuæ: * Quia peccávi nimis in vita mea?\n<r>℣.</r> Commíssa mea pavésco, et ante te erubésco: dum véneris judicáre, noli me condemnáre.\n<r>℟.</r> Quia peccávi nimis in vita mea?",
+   "en": "<h>Responsory iii</h>\n<r>℟.</r> O Lord, when thou shalt come to judge the earth, where shall I hide myself from the face of thy wrath: * For I have sinned exceedingly in my life?\n<r>℣.</r> I am in dread of my misdeeds, and I blush before thee: when thou comest to judge, condemn me not.\n<r>℟.</r> For I have sinned exceedingly in my life?",
+   "changed": "English",
+   "why": "English: a loose rhyme stood for the verse; AI."
+  },
+  {
+   "row": 45,
+   "la": "<r>Ant.</r> In loco páscuæ ibi me collocávit.",
+   "en": "<r>Ant.</r> He hath set me in a place of pasture.",
+   "changed": "English",
+   "why": "English: Ps. 22, 2, Douay."
+  },
+  {
+   "row": 48,
+   "la": "<r>Ant.</r> Delícta juventútis meæ, et ignorántias meas ne memíneris Dómine.",
+   "en": "<r>Ant.</r> The sins of my youth and my ignorances do not remember, O Lord.",
+   "changed": "English",
+   "why": "English: \"ignorántias\" is ignorances, not transgressions (Ps. 24, 7, Douay)."
+  },
+  {
+   "row": 51,
+   "la": "<r>Ant.</r> Credo vidére bona Dómini in terra vivéntium.",
+   "en": "<r>Ant.</r> I believe to see the good things of the Lord in the land of the living.",
+   "changed": "English",
+   "why": "English: Ps. 26, 13, Douay."
+  },
+  {
+   "row": 57,
+   "la": "<h>Responsorium v</h>\n<r>℟.</r> Ne recordéris peccáta mea, Dómine: * Dum véneris judicáre sæculum per ignem.\n<r>℣.</r> Dírige Dómine Deus meus in conspéctu tuo viam meam.\n<r>℟.</r> Dum véneris judicáre sæculum per ignem.",
+   "en": "<h>Responsory v</h>\n<r>℟.</r> Remember not my sins, O Lord: * When thou shalt come to judge the world by fire.\n<r>℣.</r> Make my way straight before thy face, O Lord my God.\n<r>℟.</r> When thou shalt come to judge the world by fire.",
+   "changed": "Latin ",
+   "why": "Latin: p. 184* (pdf 1490) prints \"Ne recordéris peccáta mea, Dómine : *\", with the comma (the page of 2 November, vol. 2, has none)."
+  },
+  {
+   "row": 62,
+   "la": "<r>Ant.</r> Compláceat tibi Dómine ut erípias me: Dómine, ad adjuvándum me réspice.",
+   "en": "<r>Ant.</r> Be pleased, O Lord, to deliver me: O Lord, look upon me to help me.",
+   "changed": "English",
+   "why": "English: stop wanting between the two halves."
+  },
+  {
+   "row": 68,
+   "la": "<r>Ant.</r> Sitívit ánima mea ad Deum vivum: quando véniam et apparébo ante fáciem Dómini?",
+   "en": "<r>Ant.</r> My soul hath thirsted after the living God: when shall I come and appear before the face of the Lord?",
+   "changed": "English",
+   "why": "English: \"Sitívit\", \"ante fáciem Dómini\"."
+  },
+  {
+   "row": 72,
+   "la": "<h>Responsorium vij</h>\n<r>℟.</r> Peccántem me quotídie, et non me pœniténtem, timor mortis contúrbat me: * Quia in inférno nulla est redémptio, miserére mei Deus, et salva me.\n<r>℣.</r> Deus in nómine tuo salvum me fac, et in virtúte tua líbera me.\n<r>℟.</r> Quia in inférno nulla est redémptio, miserére mei Deus, et salva me.",
+   "en": "<h>Responsory vii</h>\n<r>℟.</r> Sinning daily, and not repenting, the fear of death troubleth me: * For in hell there is no redemption, have mercy on me, O God, and save me.\n<r>℣.</r> Save me, O God, by thy name, and in thy strength deliver me.\n<r>℟.</r> For in hell there is no redemption, have mercy on me, O God, and save me.",
+   "changed": "English",
+   "why": "English: the responsory has \"líbera me\", not \"júdica me\"."
+  },
+  {
+   "row": 73,
+   "la": "<h>Lectio viij</h>\n<r>Job 19.</r>\nPelli meæ, consúmptis cárnibus, adhæsit os meum, et derelícta sunt tantúmmodo lábia circa dentes meos. Miserémini mei, miserémini mei, saltem vos amíci mei, quia manus Dómini tétigit me. Quare persequímini me sicut Deus, et cárnibus meis saturámini? Quis mihi tríbuat ut scribántur sermónes mei? Quis mihi det ut exaréntur in libro stylo férreo, et plumbi lámina, vel celte sculpántur in sílice? Scio enim quod Redémptor meus vivit, et in novíssimo die de terra surrectúrus sum: et rursum circúmdabor pelle mea, et in carne mea vidébo Deum Salvatórem meum. Quem visúrus sum ego ipse, et óculi mei conspectúri sunt, et non álius: repósita est hæc spes mea in sinu meo.",
+   "en": "<h>Lesson viii</h>\n<r>Job 19</r>\nThe flesh being consumed, my bone hath cleaved to my skin, and nothing but lips are left about my teeth. Have pity on me, have pity on me, at least you my friends, because the hand of the Lord hath touched me. Why do you persecute me as God, and glut yourselves with my flesh? Who will grant me that my words may be written? Who will grant me that they may be marked down in a book, with an iron pen and in a plate of lead, or else be graven with an instrument in flint stone? For I know that my Redeemer liveth, and in the last day I shall rise out of the earth. And I shall be clothed again with my skin, and in my flesh I shall see God my Saviour. Whom I myself shall see, and my eyes shall behold, and not another: this my hope is laid up in my bosom.",
+   "changed": "English",
+   "why": "English: the book reads \"Deum Salvatórem meum\"; one question, as in the Latin."
+  },
+  {
+   "row": 76,
+   "la": "<h>Responsorium ix</h>\n<r>℟.</r> Líbera me Dómine de morte ætérna, in die illa treménda: * Quando cæli movéndi sunt, et terra: Dum véneris judicáre sæculum per ignem.\n<r>℣.</r> Dies illa dies iræ, calamitátis et misériæ, dies magna et amára valde.\n<r>℟.</r> Quando cæli movéndi sunt, et terra.\n<r>℣.</r> Tremens factus sum ego, et tímeo, dum discússio vénerit, atque ventúra ira.\n<r>℟.</r> Dum véneris judicáre sæculum per ignem.\n⟦c⟧<n>Surgunt ad ℣. Creátor, et stant usque ad finem responsorii; ad mentionem pretiosi Sanguinis caput detegunt et inclinant. ⟨1978d⟩</n>\n<r>℣.</r> Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári: exáudi, exáudi me, ut ánimam meam in sinu Abrahæ patriárchæ tui júbeas collocári.\n<r>℟.</r> Líbera me Dómine de morte ætérna, in die illa treménda, Quando cæli movéndi sunt et terra, Dum véneris judicáre sæculum per ignem.",
+   "en": "<h>Responsory ix</h>\n<r>℟.</r> Deliver me, O Lord, from eternal death in that awful day: * When the heavens and the earth shall be shaken: when thou shalt come to judge the world by fire.\n<r>℣.</r> That day, a day of wrath, of calamity and misery, a great day and exceeding bitter.\n<r>℟.</r> When the heavens and the earth shall be shaken.\n<r>℣.</r> I am made to tremble, and I fear, when the judgment shall come, and the wrath to come.\n<r>℟.</r> When thou shalt come to judge the world by fire.\n⟦c⟧<n>All rise at ℣. Creátor and stand to the end of the responsory; where the precious Blood is named they uncover and bow the head. ⟨1978d⟩</n>\n<r>℣.</r> O God, Creator of all things, who didst form me from the slime of the earth, and didst wonderfully redeem me with thine own blood, and wilt make my body, though now it rot, to be raised up from the tomb on the day of judgment; hear me, hear me, that thou mayest command my soul to be placed in the bosom of Abraham thy Patriarch.\n<r>℟.</r> Deliver me, O Lord, from eternal death in that awful day, when the heavens and the earth shall be shaken: when thou shalt come to judge the world by fire.",
+   "changed": "English",
+   "why": "English: \"calamitátis et misériæ\"."
+  },
+  {
+   "row": 80,
+   "la": "<r>Ant.</r> Exsultábunt Dómino ossa humiliáta.",
+   "en": "<r>Ant.</r> The bones that have been humbled shall rejoice unto the Lord.",
+   "changed": "English",
+   "why": "English: \"Exsultábunt Dómino ossa humiliáta\"."
+  },
+  {
+   "row": 84,
+   "la": "<r>Psalmus 62</r>\n§06.L62\n<n>Hic non dicitur Réquiem.</n>\n<r>Psalmus 66</r>\n§06.L66",
+   "en": "<r>Psalm 62</r>\n§06.E62\n<n>Here Réquiem is not said.</n>\n<r>Psalm 66</r>\n§06.E66",
+   "changed": "Latin English",
+   "why": "The printed rubric after Psalm 62 was left out (p. 189*, pdf 1495)."
+  },
+  {
+   "row": 90,
+   "la": "⟦c⟧<n>Ad hunc psalmum et duos sequentes stant omnes. ⟨652⟩</n>\n<r>Psalmus 148</r>\n§14.L148\n<n>Hic non dicitur Réquiem.</n>\n<r>Psalmus 149</r>\n§14.L149\n<n>Hic non dicitur Réquiem.</n>\n<r>Psalmus 150</r>\n§15.L150",
+   "en": "⟦c⟧<n>At this psalm and the two that follow all stand. ⟨652⟩</n>\n<r>Psalm 148</r>\n§14.E148\n<n>Here Réquiem is not said.</n>\n<r>Psalm 149</r>\n§14.E149\n<n>Here Réquiem is not said.</n>\n<r>Psalm 150</r>\n§15.E150",
+   "changed": "Latin English",
+   "why": "The printed rubric after Psalms 148 and 149 was left out (pp. 190*-191*, pdf 1496-1497)."
+  },
+  {
+   "row": 95,
+   "la": "<r>Ant.</r> Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis, qui vivit et credit in me, non moriétur in ætérnum.",
+   "en": "<r>Ant.</r> I am the resurrection and the life: he that believeth in me, although he be dead, shall live: and every one that liveth, and believeth in me, shall not die for ever.",
+   "changed": "English",
+   "why": "English: John 11, 25-26, Douay."
+  },
+  {
+   "row": 99,
+   "la": "<h>Oratio</h>\n⟦cf⟧<n>Versiculum, Dóminus vobíscum et Orationem dicit Prior alta voce, in stallo suo. ⟨1685⟩</n>\n<r>℣.</r> A porta ínferi.\n<r>℟.</r> Erue Dómine ánimas eórum.\n⟦s⟧<r>℣.</r> Dóminus vobíscum.\n⟦s⟧<r>℟.</r> Et cum spíritu tuo.\n⟦l⟧<r>℣.</r> Dómine exáudi oratiónem meam.\n⟦l⟧<r>℟.</r> Et clamor meus ad te véniat.\nOrémus.\nDeus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.\nDeus, véniæ largítor et humánæ salútis auctor, quæsumus cleméntiam tuam: ut nostræ congregatiónis fratres, soróres, familiáres et benefactóres, qui ex hoc sæculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.\nFidélium Deus ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas cum Deo Patre in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum.\n<r>℟.</r> Amen.",
+   "en": "<h>Prayer</h>\n⟦cf⟧<n>The Prior says the versicle, Dóminus vobíscum and the prayer aloud, in his stall. ⟨1685⟩</n>\n<r>℣.</r> From the gates of hell.\n<r>℟.</r> Deliver their souls, O Lord.\n⟦s⟧<r>℣.</r> The Lord be with you.\n⟦s⟧<r>℟.</r> And with thy spirit.\n⟦l⟧<r>℣.</r> O Lord, hear my prayer.\n⟦l⟧<r>℟.</r> And let my cry come unto thee.\nLet us pray.\nO God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light.\nO God, the giver of pardon and author of the salvation of men, we beseech thy mercy: that thou wouldst grant the brethren, sisters, friends and benefactors of our congregation, who have passed out of this world, by the intercession of blessed Mary ever Virgin with all thy Saints, to come to the fellowship of everlasting blessedness.\nO God, the creator and redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins: that through pious supplications they may obtain the pardon which they have always desired. Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end.\n<r>℟.</r> Amen.",
+   "changed": "Latin English",
+   "why": "English of the third prayer: \"famulárum\" left out, \"Your\" among thee/thou, \"live and reign\". Dóminus vobíscum: for one who is neither priest nor deacon \"Dómine exáudi\" (vol. 1 p. 291, pdf 377: \"Si is, qui loquitur, non fuerit Sacerdos, vel Diaconus\"), as at the other Hours of the site (2 November, too, has it plain)."
+  }
+ ]
+}
