@@ -1,0 +1,18 @@
+posture 1954: 420 days, 101588 lines of bearing, 420 days changed
+posture 1909: 426 days, 103330 lines of bearing, 426 days changed
+posture 1954: 420 days, 101588 lines of bearing, 0 days changed
+posture 1909: 426 days, 103330 lines of bearing, 0 days changed
+(a) OK: the second run changed no file
+Traceback (most recent call last):
+  File "/tmp/qc/out/posture/proof.py", line 43, in <module>
+    X0, X1 = cells(o, C0), cells(w, C1)
+             ~~~~~^^^^^^^
+  File "/tmp/qc/out/posture/proof.py", line 20, in cells
+    return {h: [(r[0], g(r[0]).split('\n'), (g(r[1]) if len(r) > 1 and r[1] else g(r[0])).split('\n')) for r in rows] for h, rows in d['h'].items()}
+                       ~^^^^^^
+  File "/tmp/qc/out/posture/proof.py", line 19, in <lambda>
+    b = d.get('b') or {}; g = lambda x: b[x] if x in b else C[x]
+                                                            ~^^^
+KeyError: 'f6e9c602cd'
+(b) FAILED: see above
+exit 1

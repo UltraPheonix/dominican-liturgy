@@ -32,3 +32,27 @@ and `fix/fills_r2.json` (the hand fills by FEAST and piece instead of by date, s
 | part09a B4: the seven Penitential Psalms | v1 p. 355, pdf 441 [img] | PSPEN9 (note in the choir view) | 10 Feb None |
 | chk09 N3: Preces at Compline of a Simplex on a Saturday | § XIV n. 4, § III n. 1; Ordo 4 Jan 1913 | ordpost9 | 30 Jan (19, 26 June: delivery 3) |
 
+Also in delivery 1: the Martyrology at Prime on the days the Mutanda move (rulings of 9, 12 and 21 Dec): the slip of B. Francis for 15 Jan, the Holy Name announced for 17 Jan, the slip of Lourdes for 11 Feb, the slip of the Espousals first for 20 Feb (mart9, r2_rules `_mart`; Martyrologium 1890, pdf 13R, 14R, 25R, 29L from the notes of the reading, not looked at again).
+
+### Transfers of 2027 (rub09 item 10) and where I differ from chk09
+27 Feb S. Antony, 3 Mar B. Marcolinus, 11 Mar B. Margaret of Hungary, 13 Mar S. Peter Nolasco, 15 Mar Commemoration of the Passion, 16 Mar S. Andrew Corsini.
+chk09 puts the Passion first (27 Feb), S. Antony 3 Mar, and so on. The rubric (§ XXIV n. 2, v1 pdf 56 [img]) says of the feasts of the Passion: "transferenda sunt eo ordine, quo venerunt, dummodo infra Quadragesimam hæc translatio fiat"; order of arrival, then, as long as it stays in Lent.
+The Ordos bear it out: 1890, Comm. Passionis of 11 Feb. on 27 Feb., AFTER B. Bernardus of 9 Feb.; 1884, SS. Lanceæ of 7 March after B. Henricus of 2 March; 1913, Pret. Sanguinis of 7 March on 11 March, before S. Agatha of 5 Feb., because no later feria of Lent was left.
+In 2027 S. Antony (17 Jan), B. Marcolinus (24), B. Margaret (26) and S. Peter Nolasco (31) came before the Passion (2 Feb), and the fifth free feria, 15 March, is still in Lent. chk09 checked its engine on 1913 only, where both readings give the same day.
+
+### The checker chk09 (check09.py --ref v615 --new), what it calls NEW, and why each stands
+- CAL 27 Feb: the transfer above. MEM 19 Jan L V "superfluous Sunday": the Sunday that has no other place (v1 pp. 289-290; rub09 26; Ordo 13 Jan 1913), which its table does not know.
+- MEM 15-20 Feb: only the name of the octave (it knew the old antiphon). MEM 20 Feb order S. Joseph, octave, feria: Ordo 20 Feb 1913, "In L. m. Jos. oct. Cath. et fer."
+- PLACE, NOCT, PSALM, CUES of 15, 17 Jan, 11, 20 Feb: it reads the page of the OLD day (Holy Name on 15 Jan, Espousals on 11 Feb). HOUR 27 Feb: "Iste Conféssor ... Sóbrius, castus" is the form for a day that is not the day of death (Ordo 7 Dec 1916).
+- PLACE 28, 29 Jan: S. Paul the Hermit from the Common of a Confessor, as p. 869 says. PLACE 6 Feb: Genesis 11 is printed for that Saturday (pdf 432). CUES 26 Jan "Cálicem salutáris": a verse of Psalm 115.
+
+### For Joseph
+- Ash Wednesday, Lauds (10 Feb), and 23-24 March: "fiat Memoria de Officio votivo in Feriis quartis celebrari solito" (v1 p. 354, pdf 440). Which votive Office is said on Wednesdays in the house the site follows (S. Thomas, or a Saint of the Order)? Left out until he says.
+- chk09's question (which two Simplex feasts yield in 2027; four Duplex feasts without a free feria): open, delivery 3.
+### For the coordinator
+- New, not in any list: the movable feasts are never announced in the 1909 Martyrology at Prime. "Festa mobilia ... unumquodque post Kalendarum et Lunæ pronuntiationem immediate præponatur Lectioni Martyrologii illius diei" (Martyrologium 1890, pdf 8R; the list follows there). I can add it in the next delivery from the page images on the laptop.
+- 1954 Office, 1 Feb Vespers: the Prosa Invioláta stands only in the citation.
+- after.sh and en_in.py also change 39 days outside this delivery and common.json (English that v615 had not yet taken in, e.g. "Secúndum Joánnem" in the English column of 5 March); I put those back to HEAD, so as to deliver only what my corrections cause.
+- The portions of the Constitutions at the Pretiosa run on from delivery to delivery: 1 March repeats a portion until delivery 2 is in.
+### Not checked
+The page in a browser; the English beyond the lines I added (61, AI, in r2_rules `_en`); chant ties (tools/chant/match_offices.py) for the changed texts.

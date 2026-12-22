@@ -84,3 +84,22 @@ Not settled by the book, left: Ps. 149 and 150 on Saturdays in 1954 (33 days): n
 - Read as in choir, Basic and Full, and as one alone: feria 18 Feb, Sunday 24 Jan, 4 Aug, 10 Feb, Triduum, 28 Mar, 13 Jan, 2 Nov; not every Hour of each in both Offices.
 - Not checked: how the longer Full pages look on a phone; booklets of the Office.
 For the publisher: 1954 day files grow about 8 %, office1909/common.json 14.2 -> 15.4 MB (3.65 -> 3.85 MB gzipped).
+
+## After the review (review.md): the 7 changes, each paragraph looked at again on the page
+| # | Done | Places 1954 / 1909 |
+|---|---|---|
+| 1 | ⟨1433⟩ ⟨1480⟩: "... et sic manent ad psalmum Miserére et orationem; dicto ultimo Pater noster, facto signo a Prælato surgunt." (p. 419, two signs; p. 432) | - / 3 + 10 |
+| 2 | ⟨666⟩ Compline with ℣. Ne projícias: "Stant versi ad invicem." (pp. 189, 409, 186); the 1909 follows of itself when the ℣. is there | 6 / - |
+| 3 | "Ad lectiones sedent." Lectio j, iv, vij 25-27 Mar; iv, vij 2 Nov ⟨1978b⟩ (p. 602). In the Triduum with ⟨665c⟩, not ⟨665b⟩: on p. 189 "Ad Lectiones autem sedeant omnes" is the third part of n. 665; the second (b) is the bow at the blessing, which is not given these days | 9 + 4 / 9 + 4 |
+| 4 | ⟨869⟩ in Paschaltide on Sundays, Wednesdays, Saturdays and solemn feasts (pp. 251-252), solemn() | 18 / 21 |
+| 5 | ⟨792⟩ "omnes veniam faciunt" (pp. 224-225, 481). For martyr54.py line 65: `VENIA = C('792', 'Omnes veniam faciunt, donec Prior signum fecerit.', 'All make the venia, stretched on the ground on the right side, until the Prior gives the sign.')` | martyr54 / 1 |
+| 6 | ⟨748⟩ "Qui privatim recitat" (p. 212; p. 209) | 3325 / 3373 |
+| 7 | ⟨646⟩ 1909 Matins "Surgunt" (pp. 180, 182) | - / 421 |
+
+**Not followed, with the page:** in 4 the reviewer counts the days of solemn octaves and every Totum Duplex as solemn feasts. The book defines them: n. 575, p. 163, "In Festis Solemnibus, in his scilicet quæ correspondent
+Duplicibus primæ aut secundæ classis", and n. 576 sets "Totis Duplicibus et Duplicibus ordinariis, necnon et infra Octavas Solemnes" apart; n. 133, p. 35, lists the second class (Apostles, Saints of our Order ...), n. 134 the common ones.
+So ⟨867⟩ stays on 1954: 15, 16, 19 Apr, 13 May; 1909: 8 Apr (S. Ambrose, common), 7 May (octave day of S. Catherine).
+The small remarks of the review ("not wrong") are left as they were.
+
+## Delivery
+`bash /tmp/qc/out/posture/apply.sh WORKTREE` (posture.py and proof.py beside it). Data must be committed in WORKTREE first. posture.py runs last, after every builder.
