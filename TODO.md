@@ -418,7 +418,12 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Rites: Communion of the sick, commendation of the dying, burial (Processionarium 1913 pp. 162-221, 1930 pp. 158-219; v630, 22 Dec 2026; every Latin line read a second time on the pages of both editions)
 - [x] Rites: "Wear / Have ready / Who may give it" read by a second reader (v631)
 - [ ] Hymns: the site keeps one tone for each hymn whatever the rank; the Antiphonary of 1933 gives tones by rank (e.g. pp. 46*-49*, 107*): Pia mater, Hujus obténtu, Quæ vox, Vírginis proles, Sanctórum méritis
-- [ ] Rites: the commendation of a dying lay person (1913 pp. 212-214)
+- [ ] Rites: everything of the books that is not on the site yet (Joseph, 22 Dec 2026, 17:41-17:51), being written now, by part:
+      Third Order clothing and profession, a child clothed by devotion or vow, Rosary Confraternity and the others, reception to the benefits of the Order (Cæremoniale 1869 pp. 535-550, Formularium 1913);
+      receptions of a convent, legates, princes, elections, the Pontiff's visitation (Processionarium 1913 pp. 135-145, 1930 appendix); chapters, daily chapter, mastership of theology, nuptial blessing, blessing of the preacher, visiting the sick, vesting prayers (Cæremoniale Pars III)
+- [ ] Rites: the twenty questions to a dying lay person whole, also on emergency.html (1913 pp. 212-214, 1930 pp. 210-213); the exorcisms (Breviary 1909 pp. 222*-226*), the blessing against mice, locusts and worms (Formularium pp. 24-26): written, being read a second time
+- [ ] Processions page: what is missing (1913): general rules 1, sprinkling 2-5, Easter 37-45, St Dominic 73-76, Assumption 77-81, chants of Our Lady 82-88, Saints of the Order 96-110, other Saints 111-117, time of war 118, Te Deum 119-123, weekly procession for the dead 300-302, monthly processions 304-324, prayers on the Passion 324-327; notes of the All Souls' procession
+- [ ] Chant for every sung text (Joseph, 22 Dec 2026, 17:45): list every sung text of the Office, the Mass and the rites that has no notes; fill it from the Order's books; what no book has stays listed
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
 - [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which
 - [x] Rites: reception of novices to the habit and the profession of a friar (1913 pp. 146-152, 441-443; 1930 pp. 149-158), read by a second reader against every page (v623, 22 Dec 2026)

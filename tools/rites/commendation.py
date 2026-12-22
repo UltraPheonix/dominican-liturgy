@@ -478,7 +478,7 @@ E['m1'] = ('Mediatrix between God and men, and fountain of mercy, unceasingly po
 E['m2'] = ('Helper with God and men, and savour of everlasting peace, O Mary: I call upon thee, most beautiful Queen of Heaven, by that sorrowful anguish which thou hadst in thy most kind heart, because thou hadst lost thy most loving Son for three days: to ask him that, for the sake of that same anguish of thine, he would vouchsafe '
   'to give to ' + m('this thy servant', 'this thy handmaid') + ' full knowledge, perfect contrition, a pure confession, firm hope, sure confidence of never being parted from God, and a love so perfect and true that by that love ' + HE + ' may be found worthy to gain as great a reward in heaven as if ' + HE + ' had served '
   'more diligently for many years in the perfection of a most holy life. Amen.')
-E['m3'] = ('Restorer of the weak, and most powerful medicine of the wounded soul, O Mary: I beg thee, glorious Lady, by that anguish which thou hadst in thy most merciful heart, because the unbelieving Jews took and held captive the desired only Son of thy womb, of whom thou knewest in spirit that he was willing, and was bound, '
+E['m3'] = ('Restorer of the weak, and most powerful medicine of the wounded soul, O Mary: I beg thee, glorious Lady, by that anguish which thou hadst in thy most merciful heart, because the faithless Jews took and held captive the desired only Son of thy womb, of whom thou knewest in spirit that he was willing, and was bound, '
   'to suffer for the salvation of the human race: to entreat the same thy Son, the propitiation for the world, that for the sake of that same anguish of thine he may mercifully rescue ' + m('thy servant', 'thy handmaid') + ' from all captivity, and from all tribulation of body, and from the anguish and dangers of the soul, '
   'and from the temptations of the devils, and keep ' + HIM + ' from all evils for ever. Amen.')
 E['m4'] = ('Light of the blind, and lamp of saving grace, O Mary: I entreat thee, most sweet and good Mother of God, by that anguish which thou hadst in thy most loving heart, because thy most beloved Son was fastened in thy sight, with the sharpest nails and without any pity, to the gibbet of the life-giving Cross '
@@ -682,7 +682,7 @@ def rite(a):
              sh='If ' + HE + ' is still alive, these prayers to our Lady are added, each with a Hail Mary:', **YES),
       L('H', 'Orationes ad beatam gloriosamque Dei Genitricem Virginem Mariam' + X('.', ''), 'Prayers to the blessed and glorious Virgin Mary, Mother of God', b0, x='full', **YES)]
     hp = X((218, 218, 219, 219, 220), (216, 217, 217, 218, 218)); ap = X((218, 219, 219, 220, 220), (217, 217, 217, 218, 219))
-    nn = {3: {'note': 'The words of the book are “%s”, that is, the unbelieving Jews.' % X('pérfidi Judæi', 'pérfidi Judǽi')}}
+    nn = {}
     for i, (la, en) in enumerate((('Prima', 'First'), ('Secunda', 'Second'), ('Tertia', 'Third'), ('Quarta', 'Fourth'), ('Quinta', 'Fifth'))):
         av = X(AVE13 if i < 3 else AVE13.replace('Ave María', 'Ave, María'), AVE30)
         bmv += [L('H2', la + ' Oratio' + X('.', ''), en + ' Prayer', hp[i], **YES), t('m%d' % (i + 1), **dict(nn.get(i + 1, {}), **YES)), L('T', av, AVEEN, ap[i], **YES)]

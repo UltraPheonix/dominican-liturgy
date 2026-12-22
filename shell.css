@@ -416,6 +416,7 @@ body.pg-today .content > .inner.td { max-width: 1000px; display: flex; flex-dire
 .td-cal { font-size: 14px; color: var(--muted); margin: 0; text-align: center; }
 .td-cal a { color: var(--muted); }
 /* support note at the foot of Today (16 Dec 2026, Joseph): quiet, under a hairline, a small Support pill (Buy Me a Coffee link) centred under it, in the footer pill style */
+.td-about { order: 98; margin: 2px 0 0; text-align: center; font-size: 15px; } .td-about a { display: inline-block; padding: 11px 12px; color: var(--ink); text-decoration: underline; text-decoration-color: var(--rubric); text-underline-offset: 3px; }   /* (Joseph, 22 Dec 2026: "Can you put a link to about on the today page") */
 .td-support { order: 99; margin: 6px auto 0; max-width: 560px; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; }
 .td-support p { margin: 0 0 12px; font-size: 14px; line-height: 1.5; font-style: italic; color: var(--muted); }
 .td-support .coffee-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 1px solid var(--rubric); border-radius: 999px;
