@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..c0c0bc62 100644
+index a28a89d0..d9d00816 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -339,7 +339,30 @@ def pstitle(num, lang):
@@ -678,7 +678,19 @@ index a28a89d0..c0c0bc62 100644
  
  # ======================= Votive Offices on weekdays (Rubr. gen. § XVII, vol. 1 pdf 51-52) =======================
  # § XVII n. 2 (pdf 51-52): 'In omnibus tertiis Feriis per totum annum, præterquam in Feria tertia proxime Vigiliam Nativitatis Domini
-@@ -4897,7 +5200,7 @@ def main():
+@@ -4823,7 +5126,10 @@ def ordpost9(d, H, rkname, vnext):
+         if r[0] == const and gospel9(d, rkname):
+             pr[i] = P9(ordt9('pretiosa_lectio_evang').replace('{GOSPEL}', '⟦c⟧' + ph9('Lectio de Evangelio')))
+     dn = d + datetime.timedelta(days=1)
+-    if preces9(dn if vnext else d) and not (vnext and (dn.weekday() + 1) % 7 == 0):
++    # before a Sunday the Saturday's Office rules: 'in Completorio utriusque diei' (the Simplex, § XIV n. 4, vol. 1 pdf 50), for the Sunday is kept only from Matins
++    # (§ III n. 1) and 'nisi in Dominica die' (§ XXXIX n. 4) does not reach the evening before (Ordo 1913, 4 Jan., a Saturday: 'In Comp. Preces')
++    sun_ = vnext and dn.weekday() == 6
++    if (preces9(d) and vpair9(d) not in ('v1', 'split') and not eve9(d)) if sun_ else preces9(dn if vnext else d):
+         C = H.get('Completorium') or []
+         i = next((k for k, r in enumerate(C) if r[0] == vis or COMMON[r[0]].startswith('<h>Oratio')), None)
+         if i is not None and any(r[0] == ord_row('compl_concl')[0] for r in C): C.insert(i, ord_row('compl_preces'))
+@@ -4897,7 +5203,7 @@ def main():
              H['Matutinum'] = omat9(d, fs, w, E9, FX) if FX.get('oct') else fmat9(d, fs, w, E9)
              hi_, lo_ = hi_lo9(others(d, fe['title']))     # § XXXII n. 1-2, § XXXIII: Duplex Memoriae, then the Sunday's or the feria's, then the lesser
              ownm_ = (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('commem')     # Memoriae the feast's page prints (B. Gundisalvi, vol. 1 pp. 805-812: 'Memoria de Octava Epiphaniæ')
@@ -687,7 +699,7 @@ index a28a89d0..c0c0bc62 100644
              for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = flittle9(d, fs, E9, h)
              H['Completorium'] = compline(d, fs, w) if not (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('hymn_dox') else compl9(d, fs, w, {}, inpace=w in (0, 6) and fs != 'pass', dox=dox9(d))
              if (o or {}).get('machine') or (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('machine'):   # (Joseph, 12 Dec 2026: "Live now, marked"); fix/s_machine09.json
-@@ -4945,6 +5248,7 @@ def main():
+@@ -4945,6 +5251,7 @@ def main():
          rt, rn = day_rank(d), day_rank(dn)
          if vesp_plan9(d, s, w, FX, H):
              if vpair9(d) in ('v1', 'split'): vnext9 = True     # tomorrow's Vespers: its Compline's Preces are tomorrow's (ordpost9)
@@ -695,7 +707,7 @@ index a28a89d0..c0c0bc62 100644
          elif TX and TX['fe']['rank'] != 'Memoria' and (rn > rt or (rn == rt and not FX)):
              vnext9 = True
              cmv = comm_eye9(([dict(FX['fe'], _d=d)] if FX else []) + others(d, FX['fe']['title'] if FX else '') + v1_memoriae(dn, TX['fe']['title']), 'Vespera')
-@@ -5018,14 +5322,14 @@ def main():
+@@ -5018,14 +5325,14 @@ def main():
          if not H9 and not eve9(d): v1mem_post9(d, H)
          if not H9 and not eve9(d): octeve9(d, s, w, FX, TX, vnext9, H)
          for h_ in ('Laudes', 'Vespera'):
