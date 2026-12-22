@@ -135,3 +135,27 @@ posture.py, en09.py, en_fix.py, apply_pairs.py: a second run changes nothing.
 - English that after.sh 1909 changes outside 11 January - 31 March: /tmp/qc/out/r09a/en_outside.tsv, 77 different lines, 1,550 places on 251 days (249 places filled that were empty; 1,301 reworded). NOT in the folder.
 - Left as in the live version: about 30 long rubric notes of 25-27 March ("Full rubrics") stand in Latin in the English column.
 - Noted for delivery 2 (coordinator, 22 Dec): S. Vincent's monthly Office, S. Thomas on Wednesdays from April (§ XVII n. 4: a feast of three Lessons that cannot be moved within fifteen days is kept, with a Memoria of S. Thomas); octave day of the Ascension, 13 May: the Sunday homily, lessons j-ij, Pretiosa John 15; r09b's note: the paragraphs "Sabbato ante Dominicam ..." of the Martyrology.
+
+## Delivery 1c (22 Dec, on v621): the reviewer's F1-F8, days 14 January to 31 March 2027. Folder /tmp/r09a/D1cfinal (replaces D1bfinal)
+Table of every changed line: /tmp/qc/out/r09a/d1c_table.tsv (date, Hour, column, old, new, page, finding).
+
+| Finding | Page seen | File and function | What stands there now |
+|---|---|---|---|
+| F1 a Memoria joined to a feast moves with it | § XII n. 3, v1 p. xliij, pdf 49 [img]; pdf 938, 946, 1015 [img]; Ordo 1913, 2-3 March | build.py annex9, tr9, _calendar9, mov_ents9 | S. Timothy: gone from 23 Jan V and 24 Jan L, stands 2 March V and 3 March L, last. S. Polycarp: gone from 25 Jan V and 26 Jan L, stands 10 March V and 11 March L, last. S. Valentine: gone from 20 Feb V and 21 Feb L; goes with B. Aimo, who by the present list of transfers falls on 22 April (not 16 June): V 21 and L 22 April. Prayer endings follow. Later months: S. Pudentiana to 10-11 Sept., S. Petronilla to 30 Nov.-1 Dec., SS. Marcellinus and Peter to 10-11 Dec. |
+| F2 Octave of S. Vincent, 24 Jan L | § XIX n. 2, pdf 53 [img] | none | NOT changed, see below |
+| F3 Psalm 94 | pdf 87, 133, 417, 457, 488 [img] | build.py invit_row | the words that are the Invitatory itself are left out of the Psalm, the table no longer goes by the weekday: 24, 31 Jan, 7 Feb the short verse; 14, 21, 28 Feb, 14, 21, 22, 23 March the whole one; 21 Feb second verse "Quóniam non repéllet"; 14 March fourth verse "Sicut in exacerbatióne"; the English with them. Also 4 April and the Sundays of Advent |
+| F4 14 March V | § XXII n. 5, pdf 55 [img]; Ordos 1884, 1890, 1913 | build.py sunsimp9, _mprio9 | Memoria Dominicæ, then the octave day of S. Thomas (long ending). Also 12 Dec V (octave of the Conception) |
+| F5 15 Jan, Pretiosa | the English of Matins vij | r2_rules.json _en | English in the English column; the same line stood in Latin on 1 February too, now right |
+| F6 strophes run together | pdf 88, 89, 107 [img] | the days 14 Jan-28 Feb are now taken whole from the build, no longer line by line | blank lines stand in all 13 places (11 days) named |
+| F7 28-30 March V | p. 485, pdf 571 [img] | build.py easter9 | "℟. Quia Dóminus regnávit a ligno, allelúia." |
+| F8 headings | p. 420, pdf 506 ("Ad Memoriam de S. P. N. Dominico") | build.py VOTM9 | "Memoria de S. Thoma Aquináte", "Memoria de B. Maria Virgine" (and, for later months, "de S. P. N. Domínico", "de Córpore Christi") |
+| Small: "Pacíficans." | pp. 640-641, pdf 726-727 [img] | acc09.py, r2_rules.json _words | written out twice, with its English |
+| Small: accents | words with i are not to be told from the dot in the scan; put right by the book's own way with the same words | new file acc09.py, table _accents | 154 lines (among them all the reviewer names), no letter changed |
+| Small: English halves | | r2_rules.json _en | Matins ix and Sext of 14 March (Sext also 21 March), Sext "With thy comeliness * And thy beauty" |
+| Small: De Vestitu | Mart. 1890, Constitutiones p. 13 [img]: the stop is lost at the end of the line, the capital follows | _words | "Fratres nostri. Ubi vero" |
+
+**F2: why it was left.** § XIX n. 2 lets the octave of sola Memoria give way to "festa Duplicia, et supra, aut Octavæ Solemnes, et supra"; it does not name the Sunday. The other octave of sola Memoria, S. Andrew's, is kept in
+Lauds on Sundays by the Ordos: 1916, 3 Dec. ("In L. m. S. Andreae et B. M. V."); 1913, 7 Dec. ("In L. m. VI. And. et BVM"); 1884, 7 Dec. ("m. Ambr. Andr. et BVM"). Against it stands only Ordo 1913, 26 Jan. (Raymund and Our Lady,
+no Vincent). So 24 January keeps "Memoria de Octava S. Vincentii Mart." The Ordos were read in our transcriptions, not on the image: the laptop was not connected. To take it out would be one word in oct_entries9.
+
+Not changed though named: the Invitatory said once before the first verse (whole site, may wait).
