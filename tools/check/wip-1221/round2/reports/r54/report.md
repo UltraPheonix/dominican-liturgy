@@ -1,4 +1,4 @@
-# r54: corrections of the 1954 Office, second round (worktree /tmp/wt-r54, now on origin/main = v619, 60d20f91)
+# r54: corrections of the 1954 Office, second round (worktree /tmp/wt-r54, now on origin/main = 9e05376e, one commit after v619)
 Each line: finding -> § and page (pdf) -> file and function -> dates. "image" = I saw the page itself on 22 Dec 2026.
 Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, montage mon.py); on the laptop ~/Desktop/overnight/qc1221/r54 (par.py builds the year in 4 minutes, fin.py checks and finishes).
 
@@ -62,6 +62,19 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 - The titles "Canticum Zachariæ. Luc. I" and "Canticum B. Mariæ V. Lucæ I" (every Lauds and Vespers) print the figure 1, not a Roman I (pdf 150, 122, images). The English already says "Luke 1". One more case of no. 25; for D2, because it changes all 380 days.
 - 24 Dec. Prime, Pretiosa: "Secúndum Matthæum. Cap. I" (figure 1 as above): of the Pretiosa helper.
 - Citation notes with a page number not read, "pp. 1088-None (pdf 1164-1165)" (45 notes, live too): assemble24's page numbers; D2.
+
+## Delivery 1: files and checks (22 Dec, 09:10; XX = still running)
+- Final day files: /tmp/wt-r54/data/office (200 days differ from origin/main 9e05376e), the same 200 files in /tmp/qc/out/r54/D1/data/office; dates in D1/dates.txt; every place in d1_table.tsv (424 lines); tools and js: D1/tools_js.patch and D1/merge54.py.
+- Made with: dry days -> finish24.py -> after.sh 1954 (posture.py, pretiosa54.py, martyr54.py of 9e05376e) -> en_in.py -> merge54.py against the day files of 9e05376e -> after.sh and en_in.py again; a further run changes nothing.
+- Line diff against origin/main (60d20f91 and again 9e05376e): 507 places on 193 days in the Latin (424 lines of the table), each one of the numbers above; 26 headings in the English; no other English under an unchanged Latin line; no new line without English (239 -> 238 places).
+- check54.py (unchanged) on all 380 built days: no error but EN-LATIN (69, false alarms: "Canticum B. Mariæ V. Lucæ I" and the like, put right by finish24.py) and PAGE-CITE on 24 Dec. 2026 and 2027 Compline (Antiphonarium p. 98, refuted by gate54).
+  Warnings: NOCT-GLORIA 7 (the finished text has the Glória; 2 Nov. has none), DOUBLED-WORD 2 ("Heu heu heu", as printed), PSALM-LABEL 73, PRETIOSA-GOSPEL 235 (the Pretiosa helper's).
+- orank_rules54.js (unchanged): total failures 0.
+- qc_office.py 1954 against origin/main: new are only 4 x "a psalm without its antiphon" and 4 x "without Glória Patri": Psalm 129 at the Pretiosa of the four Anniversaries, which the book orders "cum versu Réquiem ætérnam" (p. 21, pdf 99, image).
+- Two builds of all 380 days: SHUF
+- office_page.py: PAGE
+- Seen again beside the page today: 20 Jan. Lectiones viij, ix (pdf 486-487), Prosa (pdf 1140), lists of the Memoriae (pdf 1976, 1984, 1987, 2000), Vespers responsory of 3 Feb. (pdf 1272), rubric of p. 459 (pdf 537), Psalm 129 (pdf 99). The other places were seen when they were built
+  (each number above names its page). NOT seen one by one: the 72 Preces and the 40 rubrics "ante prandium", which are one text each.
 
 ## Held for D2/D3, ready
 - /tmp/qc/out/r54/orank_mutanda_D2.patch: the Mutanda (pdf 2129) in the engine: the Memoriae of the Cross and of Our Lady on Sundays within a solemn octave (17 Apr. Vespers, 18 Apr., 4 July Lauds, 7 Nov. Lauds) and the Athanasian Creed (4 July, 7 Nov.).

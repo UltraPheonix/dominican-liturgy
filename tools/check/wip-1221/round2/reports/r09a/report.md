@@ -85,6 +85,9 @@ The 1954 Office has the same English faults (five talents, palm tree, latchet): 
 - posture.py over the result: 0 days change. after.sh 1909 and en_in.py 1909 a second time: nothing changes.
 - check09.py --new against v619: the same 101 NEW lines that chk09 went through on 22 Dec (none an error), no other. qc_office.py 1909 (whole year): no kind of fault more; "in præparatione" 148 -> 125, English missing 2574 -> 2382.
 - r09b's words: apply_pairs.py run on a COPY of this data: a second run changes nothing, 4 February is then right, and nothing of this delivery is undone. It must still be run on the merged data: it also sets right "Ságuinis", "Clympo" in the hymn of the Prayer in the Garden, which delivery 1 now shows at Vespers of 26 January too.
+- office_page.py (1909, all eight Hours, 390 and 1300 px) on all 48 days: problems 0. Four places looked at on the page itself (27 Feb Matins, 15 Feb Compline, 25 Jan and 17 Jan Vespers).
+- Copy for the merge: /tmp/r09a/D1final (48 day files, to lie on v619's common.json; 9 tool files, fill09.py among them: the Gospel at the Pretiosa without accent and large initial, as on the other days). v619 plus this folder is the worktree, byte for byte.
+- The `lesson_heads`, `homily7` and Gospel at the Pretiosa of 11 January and one English line of 1 January are the only changes before 14 January.
 ### Still marked or open after delivery 1
 - The note "Partes própriæ ... ex lectióne machinæ" on 26 Jan, 4, 19, 26 Feb; the Office of the Dead of 4 Feb.
 - 472 places on these days without English (664 before): mostly the Martyrology and the Offices of 26 Jan, 4, 19, 26 Feb; four of them are Martyrology entries whose Latin this delivery changes (read on 14, 16 Jan, 10, 19 Feb).
