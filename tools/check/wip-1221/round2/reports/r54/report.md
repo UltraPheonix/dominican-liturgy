@@ -129,3 +129,20 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 62. Reading errors in the newly appearing texts, each seen on its page: "ádditum est" (pdf 980), "Et réliqua" (493), "Aspícite" (955), "Oránte sancto Cleménte" (1883), "decem míllium" (992), "cogitatiónes" (2057), "succúrre" (2054), "consórtium" (2048) -> fix/reading.json, slips24.py. All new Latin was also compared by program with the second reading of its page (newtext.py).
 63. 18 Aug.: the Pretiosa's Gospel follows the Homily (Luke 17, the ten lepers): the Breviary begins "Cum iret Jesus" (p. 898, pdf 978), the Martyrology "Dum iret Jesus" (p. 356): the words that mark it shortened -> mart25/evangelia1925.json tr11.
 64. Gate note on Compline (156 days): the Antiphonary of 1933, p. 89 (pdf 93), was cited in the form of a page of the Breviary -> allel24.py; the like p. 98 (24 Dec.) -> proper24.py. The page number itself was right (image).
+
+# DELIVERY 2, PART 1: 1 March to 31 May 2027 (handed back first; folder /tmp/qc/out/r54/D2p1, table d2_table.tsv)
+Base: main f4e70f98 (v624). The days before 1 March carry only the two words of the whole year (52, 57), the citation of the Compline note (64) and, on 10 February, the order of the Memoriae (59).
+
+## The Preces when a Duplex is commemorated: the texts, nothing built (rev54 no. 4; the coordinator decides, or Joseph)
+Against the Preces:
+- § XLII n. 5, p. [48] (pdf 68, image): "Item omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis. Quando vero facta fuerit Memoria Festi Semiduplicis, Simplicis vel trium Lectionum, dicuntur Preces ad Primam et Completorium tantum."
+- § XLI n. 1 (same pages): the Prostrations also "Intermittuntur ... quando in Officio facta fuerit Memoria Festi trium Lectionum et supra".
+For the Preces, the particular places:
+- Ash Wednesday, Lauds, p. 457 (pdf 535, image): "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. secreto. Et ne nos ..." is printed in the day itself; p. 458 (pdf 536, image): Prime "Capitulum Pacem, Preces et Oratio Dómine Deus omnípotens", Terce, Sext, None "Kyrie eléison, et reliqua ut in Laudibus"; then "¶ Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces (sc. Kyrie eléison ...) ad Nonam, etiam in Sabbato et in Vigilia festi novem Lectionum."
+- Ordo 1944, 23 Feb. (Ash Wednesday, S. Peter Damian, Duplex, commemorated): "(Preces et Prostr. ad omnes Horas)"; 3 and 4 Apr. (Monday and Tuesday of Holy Week; S. Isidore, Duplex, impeded, commemorated on 4 Apr.): "(Preces et Prostr. ad omnes Horas)"; 5 Apr. (Wednesday): "(Preces et Prostr. usque ad Nonam incl.)".
+In 2027 four days are concerned; the site follows § XLII n. 5 as before: 10 February (Memoria of S. Scholastica) and 24 March (S. Gabriel) have no Preces at any Hour; 22 March (B. Isnard) and 23 March (B. Sibyllina) have them at Prime and Compline only. By the particular places they would stand at every Hour on 10 Feb., 22 and 23 March, and to None inclusive on 24 March.
+
+## Left as they are, for this part
+- The Mutanda for the Memoria of the Cross and of Our Lady and for the Athanasian Creed (pdf 2129): built, switched off: js/orank.js, `MUTANDA_ON = false`. Switched on it changes 17 Apr. (Vespers), 18 Apr., 4 July, 7 Nov. The checker's rules must first read: CROSS (§ XXXII.10): except only the privileged octaves and those of Our Lady; ATHAN (§ XXXIX.1): "et in fine diei Octavæ Solemnis", i.e. only the octave DAY (order 2), not a day within (order 9).
+- part54a C16, the Memoria of the Cross on 3-4 Apr.: not settled by the book.
+- Joseph's answer of 13 May (RULINGS.md l. 154) is about the 1909 Office; in 1954 the Sunday after the Ascension stands on 9 May.
