@@ -5,16 +5,17 @@ from load import loader, days; from book import *; from place09 import key, na; 
 HR = [(r'^(IN |AD )?(I|J|PRIMAS|PRIMIS|UTRASQUE|UTRISQUE)?[. ]*(ET IJ[. ]*)?VESPER', 'V1'), (r'^(IN |AD )?(II|IJ|SECUNDAS|SECUNDIS)[. ]*VESPER', 'V2'), (r'COMPLETOR', 'C'), (r'MATUTIN', 'M'), (r'NOCTURN', 'M'), (r'^AD LAUDES|^LAUDES|^IN LAUDIBUS', 'L'), (r'^AD PRIMAM', 'P'), (r'^AD TERTIAM', 'T'), (r'^AD SEXTAM', 'S'), (r'^AD NONAM', 'N'),
       (r'OCTAVA|PER HEBD|^INFRA|TEMPORE|^SI ', 'O')]
 RUB = re.compile(r'\bpag\b|dica(n)?tur|ut in|\bfiat\b|fiunt|omitt|Memoria[m ]|evenerit|legantur|sumantur|servat|celebr\w+ fuerit|ut supra|cum ceteris|cum reliquis|\bMissa\b|Rubric|contigerit|repetatur', re.I)
-def segs():
+MOV = [(1, 667, 678, 'Olivet'), (1, 678, 692, 'Passio'), (1, 692, 700, 'TrCath'), (1, 700, 711, 'Lancea'), (1, 711, 723, 'Sindon'), (1, 723, 734, 'Vulnera'), (1, 734, 748, 'Sanguis'), (1, 748, 763, 'Compassio'), (2, 457, 470, 'Cor'), (2, 470, 477, 'CorBMV'), (1, 356, 367, 'Inventio'), (2, 906, 922, 'F10-01')]
+def segs(only=None):
     out = []
-    for v, a, b in ((1, 771, 1311), (2, 478, 1116), (1, 1563, 1577)):
-        cur = None; hour = None
+    for v, a, b, zz in [(1, 771, 1311, None), (2, 478, 1116, None), (1, 1563, 1577, None)] + MOV:
+        cur = zz; hour = 'V1' if zz else None
         for n, L in pages(v, a, b):
             for x in L:
                 if x.get('category') in ('Page-header', 'Page-footer', 'Picture', 'Caption'): continue
                 raw = re.sub(r'-\n', '', x.get('text') or '').replace('\n', ' '); t = na(raw).strip(); u = re.sub(r'^[#\s*]+', '', t)
                 m = re.match(r'(?:EADEM )?DIE ([IVXLCJivxlcj]+)\.?(?: VEL [IVX]+\.)?(?: \(ANNO[^)]*\))? *([A-Z]{3,10})', u)
-                if m and (MO.get(m.group(2)[:4]) or m.group(2)[:2] == 'MA'):
+                if not zz and m and (MO.get(m.group(2)[:4]) or m.group(2)[:2] == 'MA'):
                     if not (cur and 'OCTAV' in u): pass
                     cur = 'F%02d-%02d' % (MO.get(m.group(2)[:4], 5), rom(m.group(1))); hour = 'V1'
                     if re.search('OCTAVA', u[:60]): hour = 'O'

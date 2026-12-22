@@ -34,7 +34,7 @@ for rite in rites:
             for (x,y),v in (a-b).items(): add[(x,y)]+=v; exa.setdefault(('+',x),[]).append(dt+' '+h)
             for (x,y),v in (b-a).items(): rem[(x,y)]+=v; exa.setdefault(('-',x),[]).append(dt+' '+h)
     print('=====',rite,'WORDS (not directions) changed:'); 
-    for k,v in bad.most_common(20): print('  ',k,v,ex[k][:3])
+    for k,v in bad.most_common(60): print('  ',k,v,ex[k][:3])
     if 'v' in sys.argv:
         print('-- added'); 
         for (x,y),v in sorted(add.items(),key=lambda t:-t[1]): print('  +%5d %s || %s   %s'%(v,x[:230],re.sub(r'^⟦\w*⟧<n>','',y)[:60],exa[('+',x)][:2]))

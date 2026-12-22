@@ -43,3 +43,56 @@ Both: 16 Oct BB. Petrus Sanz; 20 Oct B. Maria Bartholomaea; 25 Oct BB. Guillelmu
 Why: with the moves four Duplex feasts have no free feria in 2027 (S. Norbert, B. Massias, B. Licius, B. Zedislava). § XXIV n. 17: "transferri debent primo in dies Octavas Simplices, deinde in festa Simplicia". There are just two such octave days without a feast (27 Apr, 1 July); the book does not say
 which Simplex feasts. **For Joseph** (or the lead): A or B. The Simplex that yields has a Memoria (§ XXXII n. 3) unless a free feria follows within fifteen days (§ XIV n. 6): none does.
 Also: § XXIV n. 16 gives the homily of an impeded Sunday the first claim on a free feria; the Ordos of 1913 (16, 18, 19, 22 Apr, 17 July) and 1916 give the feria to the waiting feast. I followed the Ordos, as the site does.
+
+**N4. Second Vespers: the hymn (and twice the versicle) of the Common instead of the feast's, volume 2. A, CONFIRMED [img].** (part09c A4 named some of these days "book not opened"; 22 July is new.) Rubric each time "Hymnus ... ut in j. Vesperis". (checkV2.py)
+| Vespers of | book | site | page (v2) |
+|---|---|---|---|
+| 4 June 2027, Sacred Heart | Quicúmque certum quǽritis (printed out) | Deus tuórum mílitum | pdf 470, p. 388 |
+| 9 July, SS. John and Companions | Mártyrum virtus; ℣. Ora pro nobis beáte Joánnes | Sanctórum méritis; ℣. Lætámini | pdf 676, p. 594 |
+| 22 July, S. Mary Magdalen | Lauda mater Ecclésia | Hujus obténtu, Deus alme | pdf 700, p. 618 |
+| 16 Aug, S. Hyacinth | In hoc Hyacínthi júbilo | Iste Conféssor | pdf 787, p. 705 |
+| 28 Aug, S. Augustine | Magne Pater Augustíne | Iste Conféssor | pdf 815, p. 733 |
+| 30 Aug, S. Rose | Tellúris omnes íncolæ | Virginis Proles | pdf 825, p. 743 |
+| 10 Oct, S. Louis Bertrand | Dum Ludovíci glória; ℣. Ora pro nobis | Iste Conféssor; ℣. Amávit eum | pdf 962, p. 880 |
+| 15 Oct, S. Teresa | Regis supérni núntia | Virginis Proles | pdf 974, p. 892 |
+| 25 Nov, S. Catherine V.M. | Catharínæ collaudémus | Virginis Proles | pdf 1095, p. 1013 |
+
+**N3. Preces missing at Compline of three Saturdays: 30 Jan, 19 June, 26 June 2027. A, CONFIRMED** (rub09 had it as SUSPECTED). A Simplex has Preces "in Completorio utriusque diei" (§ XIV n. 4); the solemnity of Sunday begins only at Matins (§ III n. 1), so § XXXIX n. 4
+("nisi in Dominica die") does not reach the Saturday evening; Ordo 4 Jan 1913, a Saturday of three lessons before a Sunday: "In Comp. Preces". The site itself does it rightly on Saturday 2 Jan 2027. (checkG.py)
+
+**N5. 20 March 2027, Compassion of Our Lady, first Nocturn: the third psalm is missing. A, CONFIRMED [img].** Site: Psalms 6 and 12 only (eight psalms in all). Book: Psalms 6, 12, **30** with the antiphon "Defécit in dolóre vita mea: et anni mei in gemítibus" (v1 pdf 750-751, pp. 664-665). (checkC.py: the only nine-lesson Office of the whole year with fewer than nine psalms.)
+
+**N6. 9 June 2027 Vespers, Memoria of BB. Diana, Caecilia and Amata:** ℣. "Diffúsa est grátia"; should be "Ora pro nobis beáta Diána cum Sodálibus tuis": "Prædictus ℣. dicatur etiam ante Laudes et in ij. Vesperis" (v2 pdf 601, p. 519 [img]). B, CONFIRMED.
+
+**N7. 3 July 2027 Vespers (B. Mark of Modena, Duplex, Saturday in the solemn octave of SS. Peter and Paul): the Memoria of the octave of the Apostles is missing;** the site has only the Sunday and the Visitation. It stands on 2 and 4 July, and at Lauds of 3 July.
+§ XXXII n. 3 ("Memoria de Octava Solemni ..., si de ipsis non fiat Officium"), before the Sunday (§ XXXIII n. 1). Ordo 1 July 1916, the same evening: "V. seq. m. pr., oct. d. S. Joan. Bapt., Apost. et Dom." A, CONFIRMED (rule and Ordo). (mem09.py)
+
+## 4. What passed (live site v615; "rebuild" = the builder of origin/main through the whole pipeline)
+**22 Dec 2026 to 13 Jan 2027: no error left by any of the twelve tests.** Every place they point at was looked at: 1 January's texts from the lost pages (known; its ℟. i-iii also stand on v1 pdf 326-327, the vigil on a Sunday, which prints ℟. iv-ix word for word as the Circumcision has them),
+special cases printed on the page (Innocents, vigils, Vespers in the Christmas octave as in the Ordo of 1913).
+| test (check09.py) | right | what it showed |
+|---|---|---|
+| CAL, the feast of each day | 314 of 344 | the 30 are rub09 item 8, 10; § 3 above has the final table |
+| VESP, whose Vespers | 349 | wrong only 30 Jan and 14 May (both known, still open in the builder) |
+| MEM, Memoriae Lauds and Vespers | 540 evenings and mornings | known: rub09 9, 22, 23, 28, 31; part09a A7; part09d A1, A18; new: N7 |
+| GEN, Preces, Te Deum, Quicumque, number of lessons, double Alleluia | rebuild 2,809 | the builder now has rub09 items 2, 3; still open there: items 6, 13, 19, 20 (2 Feb); new: N3 |
+| COUNT, psalms, antiphons, versicles, lessons, responsories per Nocturn | 373 of 375 | 18 Apr (rub09 13); new: N5 |
+| PLACE, 85,899 pieces on their pages | all but the known | no piece of a wrong feast, Common or week beyond part09c A1, A2, A4, A6, part09d A4, A5, A23 |
+| HOUR, 14,415 pieces under their Hour | all | nothing |
+| NOCT, 675 printed Nocturn antiphons | | new: N1; known: 1 July, 11 Oct |
+| PSALM, 235 psalms printed on feasts' pages | | new: N2 |
+| RESP, 2,754 responsories with their printed number | all | the 31 pointed at are misread numbers or the numbers of the votive Office |
+| CUES, 985 chapters, hymns, versicles, antiphons named by the page | | known: part09c A1, A2, A4; new: N4 |
+| SCRIP, Scripture of the day | 14 read, all of the right week and day | the 64 days of rub09 item 39 read the Common; scripture_2027.txt gives what is due each day, with the page |
+
+## 5. For Joseph
+Which two Simplex feasts give up their day in 2027 (§ 3 above, choice A or B). The book says "deinde in festa Simplicia" and no more.
+
+## 6. Not checked
+- The words letter by letter, the English, chant, choir notes. The order of the Memoriae at Vespers (only at Lauds). Matins of Paschaltide feasts piece by piece (only counts, order of lessons, pages).
+- The four moved feasts and B. Zedislava themselves (not built yet). S. Joachim, Holy Name of Mary, Patronage (not built yet).
+- Triduum, Easter and Pentecost weeks: pages and counts only. The Little Office, the Office of the Dead beyond its pieces.
+- Which feasts are not on the day of death (part09c A10).
+
+## 7. How to run it again after a correction
+`python3 /tmp/qc/out/chk09/check09.py FOLDER --ref /tmp/wt-live/data/office1909` (1 min 40 s): per test the faults GONE and NEW; the lines in /tmp/chk09/check09_*.txt. With `--new` when the four feasts are moved.

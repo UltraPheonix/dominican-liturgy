@@ -41,7 +41,7 @@ def run(base, a='2026-12-22', b='2027-12-30'):
         p = K[d - T(1)] if d - T(1) in K else ('F', 0); me = K[d]
         if p[0] == 'TD':
             if me[1] >= 4 and me[1] > p[1] or me[1] >= 4 and p[1] < 4: return True
-            if me[1] == p[1] >= 4 : return False
+            if me[1] == p[1] >= 4: q = K.get(d + T(1), ('F', 0)); return q[0] == 'TD' and q[1] > me[1]      # n. 6: S. Peter Martyr, S. Catherine, SS. Philip and James: first Vespers for each of the two
             if p[1] > me[1]: return False
             # ordinary after ordinary: first Vespers only if a greater one follows the chain
             e = d
@@ -63,7 +63,7 @@ def run(base, a='2026-12-22', b='2027-12-30'):
         elif ka == 'OS': e = 'A'; why = '§ XXII n. 10: after the octave day only a Memoria'
         elif kb == 'OS': e = 'B'; why = '§ XXII n. 10: the octave day from the Chapter'
         elif ka == 'D' and kb == 'D':
-            f1, s2 = D_imp_first(d), D_imp_second(d + T(1)); chain = K.get(d - T(1), ('F', 0))[0] == 'D' or K.get(d + T(2), ('F', 0))[0] == 'D'
+            f1, s2 = D_imp_first(d), D_imp_second(d + T(1)); chain = K.get(d - T(1), ('F', 0))[0] in ('D', 'DOM') or K.get(d + T(2), ('F', 0))[0] == 'D'      # n. 10, 12
             if d.weekday() == 5: e = 'A'; why = 'n. 12 Saturday'
             elif chain and not s2: e = 'A'; why = 'n. 10, three or more'
             elif s2: e = 'B'; why = 'n. 10, last of the row'

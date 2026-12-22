@@ -1,8 +1,20 @@
 diff --git a/tools/office/posture.py b/tools/office/posture.py
-index f24bca8a..6d9b0156 100644
+index f24bca8a..c7467739 100644
 --- a/tools/office/posture.py
 +++ b/tools/office/posture.py
-@@ -39,35 +39,45 @@ def confit(L, hour):
+@@ -6,7 +6,10 @@ p2c2a4.txt. For 1954 the later books print the same: Matutinum O.P. 1936 pp. 2-3
+ (Compline), the Ordo of 1944 ("Preces et Prostr." on ferias). Each line names its paragraph: "⟨642⟩" at its end (js/office.js
+ makes it a link to the Cæremoniale with Full rubrics, and leaves it out otherwise). Every line is for the choir (⟦c⟧): "acta reverentiales
+ ... intelliguntur esse faciendi in Choro et non extra Chorum" (n. 737). A line stands only where the bearing changes.
+-A line for Full rubrics only (who sings or begins a part) is ⟦cf⟧.
++A line for Full rubrics only (who sings or begins a part) is ⟦cf⟧; the one bearing ordered outside choir also, the bow of the head (n. 748), is ⟦a⟧.
++22 Dec 2026: gone over against the book, every paragraph that a rule stands on seen on its page (pdf page = page + 27 in 1869_Caeremoniale_juxta_ritum_OP_IA_Google_copy2.pdf);
++the proper ceremonies of the seasons from Pars IV, Cap. I (nn. 1334-1687), the readers from n. 867, the Salve from nn. 1755-1766. The page and number stand
++with each rule below; the table of the corrections, with the findings they answer, in the commit. A line keeps its own paragraph: one number to a line.
+ Prostrations (nn. 781-786; Brev. S.O.P. 1924 § XLI, p. [47]; Brev. 1909 § XXXVIII.6, p. liv: "Prostrationes super formas faciendæ tantum
+ sunt quando Officium fit de Feria extra tempus Paschale"): they go with the ferial Preces of Lauds, Vespers and the little Hours ("Intermittuntur
+ etiam Preces in Nona, quandocumque in eadem intermittuntur prostrationes", § XLII.3), which both builders give by the book's rules, so an
+@@ -39,35 +42,45 @@ def confit(L, hour):
          elif re.match(r'^Confíteor Deo', t) and x[0].startswith('⟦a'): out.append((SOLUS[0] % ('Completorium' if hour == 'Completorium' else 'Primam, vel Completorium'), SOLUS[1] % ('Compline' if hour == 'Completorium' else 'Prime, or Compline')))
          out.append(x)
      return out
@@ -57,7 +69,7 @@ index f24bca8a..6d9b0156 100644
      if hour != 'Matutinum' or -3 <= f <= -1 or any('Réquiem ætérnam dona eis' in a for L in cells for a, _ in L): return cells
      out = []
      for L in cells:
-@@ -78,30 +88,74 @@ def book09(date, hour, cells):
+@@ -78,30 +91,74 @@ def book09(date, hour, cells):
              else: out.append([PN] + ENE)
          out.append(L)
      return out
@@ -86,7 +98,7 @@ index f24bca8a..6d9b0156 100644
 +    return r0, v, g, short and hour not in ('Matutinum', 'Vespera')
 +KNEEL = [('O Crux ave spes', 'O Crux ave'), ('Veni Creátor', 'Veni Creátor'), ('Ave maris stella', 'Ave maris stella'), ('Tantum ergo Sacr', 'Tantum ergo'), ('Adsumus et nos cérnui', 'Adsumus et nos cérnui'),
 +         ('Quos Sánguine mercátus es', 'Quos Sánguine mercátus es')]             # n. 770, p. 219, "Item ad verba ... et ad illa: Quos sanguine mercatus es"; n. 1392, p. 408; Completorium 1911, p. 53
-+VERS = re.compile(r'^℣\. (?!Glória Patri|Dómine,? exáudi|Dóminus vob|Convérte|Deus,? in adjut|Et ne nos|Benedicámus|Fidélium|Ne projícias|Jube)')     # "Glória et honóre coronásti", "Glóriam et magnum decórem" and, at Lauds, "Adjutórium nostrum" are versicles
++VERS = re.compile(r'^℣\. (?!Glória Patri|Dómine,? exáudi|Dóminus vob|Convérte|Deus,? in adjut|Et ne nos|Benedicámus Dómino|Fidélium|Ne projícias|Jube)')     # "Glória et honóre coronásti", "Glóriam et magnum decórem" and, at Lauds, "Adjutórium nostrum" are versicles
  def day_(date, hour, cells, pr, rite):
      """cells: [[(la, en)...]]; returns them with the lines of bearing"""
 +    d = datetime.date.fromisoformat(date); f = (d - easter(d.year)).days; tri = -3 <= f <= -1; md = date[5:]; little = hour in ('Tertia', 'Sexta', 'Nona')
@@ -142,7 +154,7 @@ index f24bca8a..6d9b0156 100644
              if hour == 'Completorium':
                  j = first(r'^℣\. Jube')
                  if j is not None: at(j, 'Versicularius dicit Jube domne, et Hebdomadarius, versus ad chorum, benedictionem; Lectionem brevem legit Versicularius.', 'The versicularian says Jube domne, and the Hebdomadarian, turned to the choir, the blessing; the versicularian reads the short lesson.', '643', 'cf')
-@@ -112,125 +166,274 @@ def day_(date, hour, cells, pr, rite):
+@@ -112,125 +169,275 @@ def day_(date, hour, cells, pr, rite):
                  j = first(r'^℣\. Convérte')
                  if j is not None: at(j, 'Surgunt, versi ad altare.', 'All rise, facing the altar.', '645'); at(j, 'Hebdomadarius inchoat Convérte nos, et deinde Deus in adjutórium.', 'The Hebdomadarian begins Convérte nos, and then Deus in adjutórium.', '645', 'cf')
              elif k is not None: at(k, bow[0] + ', detecto capite.', bow[1] + ', heads uncovered.', '642')
@@ -229,7 +241,7 @@ index f24bca8a..6d9b0156 100644
 +                at(k, 'Qui legit vel inchoat aliquid, detecto capite id facit.', 'He who reads or begins anything does so with head uncovered.', '742', 'cf')          # p. 211
 +                at(k, 'Qui inchoavit, caput inclinat; Hebdomadarius etiam ad verba Dóminum nostrum Jesum Christum.', 'He who has begun it bows the head; the Hebdomadarian also at the words Dóminum nostrum Jesum Christum.', '750', 'cf')          # p. 213 (one number to a line: the button of the page opens one paragraph)
 +                if hour == 'Matutinum' and md == '01-06' and ant is not None and P[ant].startswith('Ant. Affért'): at(k, 'Antiphonam inchoat qui facit Officium.', 'He who does the Office begins the antiphon.', '1369b', 'cf')
-+                if gps: at(k, 'Qui ad Glória Patri primi psalmi non adfuerit, veniam facit.', 'He who was not there at the Glória Patri of the first psalm makes the venia.', '797', 'cf')
++                if gps: at(k, 'Qui ad Glória Patri primi psalmi non adfuerit, veniam facit.', 'He who was not there at the Glória Patri of the first psalm makes the venia, stretched on the ground on his right side.', '797', 'cf')
 +            j = first(r'^Psalmus 148\b')
 +            if hour == 'Laudes' and j is not None:                        # "usque ad Ps. Laudate Dominum de Cœlis cum duobus sequentibus, ad quos manemus erecti" (n. 652, p. 184); in the Psalter of 1924 it mostly stands alone
 +                two = first(r'^Psalmus 149\b', j) is not None or any(x.startswith('Psalmus 149') for x in [plain(a) for a, _ in (cells[c + 1] if c + 1 < len(cells) else [])])
@@ -244,7 +256,7 @@ index f24bca8a..6d9b0156 100644
          if j is not None: at(j, 'Ad hunc psalmum stant omnes.', 'At this psalm all stand.', '652')
 +        for j in [k for k, x in enumerate(P) if re.match(r'^Ant\. Sub tuum præs[íi]dium', x)]: at(j, 'Ad totam antiphonam Sub tuum genua flectunt.', 'For the whole antiphon Sub tuum all kneel.', '771')       # p. 219; Completorium 1911, p. 20, "Hic genuflectitur"
 +        if hour == 'Vespera' and '12-17' <= md <= '12-23' and not O_:     # pp. 392-393
-+            j = first(r'^Ant\. O (?:Sapi|Adon|Radix|Clavis|Oriens|Rex|Emm)')
++            j = first(r'(?i)^Ant\. O (?:Sapi|Ad[oó]n|Radix|Clavis|Oriens|Rex|Emm)')
 +            if j is not None: O_ = True; at(j, 'Antiphonam O inchoat Frater cui Cantor imposuerit, incipiendo a majoribus.', 'The antiphon O is begun by the friar to whom the cantor gives it, beginning with the seniors.', '1339', 'cf')
          if hour == 'Matutinum' and not head.startswith('Incipit') and head != 'Ante Matutinum':
 -            j = first(r'^Pater noster\b.*secreto')
@@ -323,6 +335,7 @@ index f24bca8a..6d9b0156 100644
 +        chapter = chapter or head.startswith(('Capitulum', 'Responsori')); ok = hour in ('Matutinum', 'Laudes', 'Vespera', 'Completorium') or chapter
 +        if not vers and ok and not head.startswith(('Incipit', 'Versus', 'Ante', 'Memoria', 'Confiteor', 'Lectio', 'Oratio', 'Preces', 'Conclusio', 'Evang', 'Genea')) and not (resp and not endr):
 +            after = first(r'^Amen\.?$') if first(r'^Hymnus$') is not None or head == 'Hymnus' else endr
++            if after is None and head.startswith('Capitulum') and hour in LITTLE: after = first(r'^℟\. Deo grátias')           # Passiontide: ℟. Jesu Christe is left out at Prime, and the versicle stands under the chapter
 +            j = next((k for k in range(after or 0, len(P)) if VERS.match(P[k]) and not (hour in ('Prima', 'Completorium') and P[k].startswith('℣. Adjutórium'))), None) if not h or after is not None else None
              if j is not None and j + 1 < len(P) and P[j + 1].startswith('℟.'):
 -                vers = True; at(j, 'Versiculum in Duplicibus et Totis Duplicibus dicunt duo, in medio chori; alias Versicularius, in loco suo.', 'On Duplex and Totum Duplex feasts two say the versicle, in the middle of the choir; otherwise the versicularian, in his place.', '664', 'cf')
@@ -488,7 +501,7 @@ index f24bca8a..6d9b0156 100644
  def dead_(date, hour, cells, rite):
      """All Souls (2 Nov.) and the Vespers of the Dead after Vespers of All Saints: the Cæremoniale's own rules for this Office (nn. 1685-1686,
      1976-1978; Joseph, 17 Dec 2026). "No prostrations are made" on this day (n. 1685), so the bows are those of the time of bows"""
-@@ -239,33 +442,42 @@ def dead_(date, hour, cells, rite):
+@@ -239,33 +446,42 @@ def dead_(date, hour, cells, rite):
      else: return cells
      if a0 is None or not any(re.match(r'(?:℣\. )?Réquiem ætérnam dona', plain(a)) for L in cells[a0:] for a, _ in L): return cells
      out = cells[:a0]; psalms = lesson = False; after = False; resp = False

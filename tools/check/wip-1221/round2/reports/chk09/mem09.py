@@ -98,6 +98,51 @@ def run(base, a, b):
             return None
         r = [rank(g) for g in got if rank(g) is not None]
         if r != sorted(r): out.append((str(d), 'L', X[d][0][:34], 'ORDER', got, r))
+    # ---- Vespers
+    def hold(d):
+        def orat(h, H):
+            from place09 import pieces
+            for m, k, x in pieces(h.get(H, [])):
+                if not m and k == 'or' and len(key(x)) > 25: return key(x)[:60]
+        n = d + T(1); v, p, q = orat(X[d][1], 'Vespera'), orat(X[d][1], 'Laudes'), orat(X[n][1], 'Laudes')
+        if v == p != q: return 'A'
+        if v == q != p: return 'B'
+        kb = K[n][0]; return 'B' if kb == 'TD' or kb == 'OS' and K[d][0] not in ('TD',) else 'A'
+    okv = 0
+    for d in sorted(X):
+        n = d + T(1)
+        if not a <= str(d) <= b or n not in X or D(2026, 12, 24) <= d <= D(2027, 1, 13) or d >= D(2027, 12, 24) or W(-8) <= d <= W(6) or W(47) <= d <= W(54): continue
+        h = hold(d); ka, kb = K[d][0], K[n][0]; need = c.OrderedDict(); kk = lambda x: {'TD': 'D', 'D': 'D', 'S': 'S', 'O1': 'S', 'OS': 'sol!'}.get(x)
+        me, ot = (d, n) if h == 'A' else (n, d)
+        nk = n.strftime('%m-%d')
+        if K[ot][0] in ('TD', 'D', 'S') and Z[ot]:
+            if not (ot == n and False): need[Z[ot]] = kk(K[ot][0])
+        blockn = W(39) <= n <= W(46) or W(49) <= n <= W(68)
+        opt = set()
+        for t, r in [(t, r) for t, r in C.get(nk, []) if r in ('Memoria', 'Tres Lectiones') and not t.startswith('Octava')]:
+            z = feast(t)[0][0] if feast(t)[0] else '?' + t
+            if z == Z[n] and r == 'Tres Lectiones': continue
+            if not blockn: (need.__setitem__(z, 'L3') if r == 'Tres Lectiones' else opt.add(z))
+        if d.weekday() == 5 and kb not in ('DOM', 'IO') and not n in (W(42),): need['DOM'] = 'DOM'
+        if d.weekday() == 5 and kb == 'DOM' and h == 'A': need['DOM'] = 'DOM'
+        if d.weekday() == 6 and (ka != 'DOM' or h == 'B') and d not in (W(56), W(63)): need['DOM'] = 'DOM'
+        if season(d) and d.weekday() not in (5, 6) and not (ka == 'F' and h == 'A') and d != W(38): need['FER'] = 'FER'
+        run_ = {z: (q, last) for z, q, last in inoct(d)}; nxt = {z: (q, last) for z, q, last in inoct(n)}
+        for z in list(run_) + [z for z in nxt if z not in run_]:
+            q, last = run_.get(z) or nxt[z]
+            if z not in run_ and z[2:] == Z[d] : continue                         # the feast itself: its own II Vespers or Memoria
+            if h == 'A' and K[d][0] in ('OS', 'O1', 'IO') and 'O:' + Z[d] == z: continue
+            if h == 'B' and K[n][0] in ('OS', 'O1', 'IO') and 'O:' + Z[n] == z: continue
+            if K[d][0] in ('O1', 'OS') and z in run_ and run_[z][1] and re.search('Octava', X[d][0]) and Z[d] and h == 'B': need[z] = q + '!'; continue
+            if q == 'mem' and (last and z in run_ or K[me][0] in ('TD', 'D') or any(y[0] == 'sol' for y in list(run_.values()) + list(nxt.values()))): continue
+            if q in ('sim', 'mem') and (me == W(39) or Z[me] == 'F08-15' and K[me][0] == 'TD'): continue
+            if n == W(47) and False: continue
+            need[z] = q + ('!' if z in run_ and run_[z][1] else '')
+        got = [tok(x) for x in heads_(X[d][1].get('Vespera', []))]
+        miss = [x for x in need if x not in got]; sup = [g for g in got if g not in need and g not in opt and g not in ('BMV', 'CRUX') and not g.startswith('?Memoria O')]; dup = [g for g, m in c.Counter(got).items() if m > 1 and g[0] != 'F']
+        if miss or sup or dup: out.append((str(d), 'V', X[d][0][:30], 'of ' + h, 'missing', miss, 'superfluous', sup, 'twice', dup, 'site', got))
+        else: okv += 1
+    print('Vespers without fault', okv)
     return out, ok
 if __name__ == '__main__':
     A = [x for x in sys.argv[2:] if x[0] == '2']; a, b = A if len(A) == 2 else ('2026-12-22', '2027-12-23')

@@ -5,14 +5,15 @@ from load import loader, days; from book import *; from place09 import key, na; 
 def printed():
     """zone -> {nocturn: [(antiphon, page)]}"""
     O = collections.defaultdict(lambda: collections.defaultdict(list))
-    for v, a, b in ((1, 667, 770), (1, 771, 1311), (2, 449, 1116), (1, 1563, 1577)):
-        cur = None; noc = 0; mat = False
+    MOV = [(1, 667, 678, 'Olivet'), (1, 678, 692, 'Passio'), (1, 692, 700, 'TrCath'), (1, 700, 711, 'Lancea'), (1, 711, 723, 'Sindon'), (1, 723, 734, 'Vulnera'), (1, 734, 748, 'Sanguis'), (1, 748, 763, 'Compassio'), (2, 457, 470, 'Cor'), (2, 470, 477, 'CorBMV'), (1, 356, 367, 'Inventio'), (2, 906, 922, 'F10-01'), (2, 848, 855, 'F09-09')]
+    for v, a, b, zz in [(1, 771, 1311, None), (2, 478, 1116, None), (1, 1563, 1577, None)] + MOV:
+        cur = (v, zz) if zz else None; noc = 0; mat = False
         for n, L in pages(v, a, b):
             for x in L:
                 if x.get('category') in ('Page-header', 'Page-footer', 'Picture', 'Caption'): continue
                 raw = re.sub(r'-\n', '', x.get('text') or '').replace('\n', ' '); u = re.sub(r'^[#\s*]+', '', na(raw)).strip()
                 m = re.match(r'(?:EADEM )?DIE ([IVXLCJivxlcj]+)\.?(?: VEL [IVX]+\.)?(?: \(ANNO[^)]*\))? *([A-Z]{3,10})', u)
-                if m and (MO.get(m.group(2)[:4]) or m.group(2)[:2] == 'MA'):
+                if not zz and m and (MO.get(m.group(2)[:4]) or m.group(2)[:2] == 'MA'):
                     cur = (v, 'F%02d-%02d' % (MO.get(m.group(2)[:4], 5), rom(m.group(1)))); mat = False; noc = 0
                     if re.search('OCTAVA', u[:70]): cur = (v, cur[1] + 'o')
                     continue
