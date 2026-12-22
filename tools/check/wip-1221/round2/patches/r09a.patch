@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..8256a855 100644
+index a28a89d0..1e009b5e 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -42,8 +42,8 @@ index a28a89d0..8256a855 100644
 +    (r'octe surgéntes', [(r'réboat per omnem', 'réboat in omni'), (r'Glória mundum', 'Glória mundo'), (r'páriter canéntes,', 'páriter canéntes')]),                  # p. 2, pdf 88
 +    (r'ummi largítor', [(r'offend[ií]sse monstrat?\b', 'offendísse monstrat'), (r'precámur,? Dómine', 'precámur Dómine')]),                                              # pp. 2-3, pdf 88-89
 +    (r'ange,? lingua gloriósi\W+(?:<br>)?\s*[Pp]r', [(r'[Cc]rucis troph[æǽ]o', 'crucis trophæum'), (r'Atque ventre', 'Ac de ventre'), (r'Carne amíctus', 'Caro factus'), (r'Usqueqáque', 'Usquequáque')]),      # p. 3, pdf 89
-+    (r'ustr(?:is|a) sex', [(r'Sputa, clavi', 'Spina, clavi'), (r'Usqueqáque', 'Usquequáque')]),                          # p. 22, pdf 108
-+    (r'exílla Regis', [(r'In hac triúmphi glória', 'Hoc Passiónis témpore'), (r'Sequens stropha dicitur flexis genibus\.', 'Hic genuflectitur usque ad Te summa.'), (r'fidéli cármine,', 'fidéli cármine'), (r'est patibulo\b', 'est patíbulo')]),     # p. 128, pdf 214
++    (r'ustr(?:is|a) sex', [(r'Sputa, clavi', 'Spina, clavi'), (r'Usqueqáque', 'Usquequáque'), (r'implens córporis(?!,)', 'implens córporis,'), (r'Et rigor, lent', 'Et rigor lent')]),                          # p. 22, pdf 108
++    (r'exílla Regis', [(r'In hac triúmphi glória', 'Hoc Passiónis témpore'), (r'Sequens stropha dicitur flexis genibus\.', 'Hic genuflectitur usque ad Te summa.'), (r'fidéli cármine,', 'fidéli cármine'), (r'est patibulo\b', 'est patíbulo'), (r'Fulget Crucis', 'Fulget crucis')]),     # p. 128, pdf 214
 +    (r'ox clara', [(r'Ab [æǽ]thre', 'Ab æthere'), (r'Sed nos pius', 'Sed pius nos'), (r'In sæculórum sæcula', 'In sempitérna sæcula')]),     # pp. 20-21, pdf 106-107
 +    (r'ónditor alme', [(r'hágie', 'ágie'), (r'In sæculórum sæcula', 'In sempitérna sæcula')]),                           # p. 127, pdf 213
 +    (r'd cenam Agni', [(r'Et Paradísum réserans', 'Et réserans Paradísum'), (r'Cuius', 'Cujus')]),                      # p. 129, pdf 215
@@ -152,6 +152,24 @@ index a28a89d0..8256a855 100644
      sa = sv(P['HOUR_ANT'][hour], s) if s != 'cin' else P['HOUR_ANT'][hour]['pe']
      a = sa[0 if w == 0 else 1] if sa else None
      la5 = TP(d, 'laudes') if w == 0 else None
+@@ -741,7 +787,7 @@ def little(d, s, w, hour):
+         v9 = res9(H9_['vr'], 'vr') if H9_.get('vr') else (c[5], c[6]) if c[2] is not None else None
+         if r9 is None and c[2] is not None:
+             r1, r2, rv = c[2], c[3], c[4]; gl = '' if s == 'pass' else '\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. %s' % r1.rstrip(',:')
+-            r9 = '<r>℟.br.</r> %s * %s %s\n<r>℣.</r> %s %s%s' % (r1, r2, r1.rstrip(',:') if s != 'pass' else r1.split()[0].rstrip(',:') + '.', rv, r2.split()[0].rstrip(',.:') + '.', gl)
++            r9 = ('<r>℟.br.</r> %s * %s %s' % (r1, r2, r1.rstrip(',:') if s not in ('quad', 'pass') else '')).rstrip() + '\n<r>℣.</r> %s %s%s' % (rv, r2.split()[0].rstrip(',.:') + '.', gl)
+         rows.append(P9('<h>Capitulum Responsorium Versus</h>\n' + ('<r>%s</r>\n%s\n<r>℟.</r> Deo grátias.' % (c9[0], cf9(c9[1])) if c9 else ph9('Capitulum')) + '\n\n' + (r9 or ph9('Responsorium breve')) + '\n\n' + (VR(v9, 'la') if v9 else ph9('Versus'))))
+         rows.append(oratio_row(ferial_preces=bool(w) and s != 'pasch', text=week_oratio(d, s)))
+         rows.append(lib_row('conclusio'))
+@@ -753,7 +799,7 @@ def little(d, s, w, hour):
+     else:
+         r1, r2, rv, v, r = c[2:]; inc = r1.split()[0].rstrip(',:')
+         gl = '' if s == 'pass' else '\n<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. %s' % r1.rstrip(',:')
+-        la += '<r>℟.br.</r> %s * %s %s\n<r>℣.</r> %s %s%s\n\n%s' % (r1, r2, r1.rstrip(',:') if s != 'pass' else inc + '.', rv, r2.split()[0].rstrip(',.:') + '.', gl, VR([v, r], 'la'))
++        la += ('<r>℟.br.</r> %s * %s %s' % (r1, r2, r1.rstrip(',:') if s not in ('quad', 'pass') else '')).rstrip() + '\n<r>℣.</r> %s %s%s\n\n%s' % (rv, r2.split()[0].rstrip(',.:') + '.', gl, VR([v, r], 'la'))
+         en_ += '<r>℟.br.</r> %s * %s\n<r>℣.</r> %s\n\n%s' % (ant_en(r1 + ' ' + r2), '', ant_en(rv), VR([v, r], 'en'))
+     rows.append(put(la, en_))
+     rows.append(oratio_row(ferial_preces=bool(w) and s != 'pasch', text=week_oratio(d, s)))
 @@ -765,7 +811,8 @@ def vespers(d, s, w):
      groups, ants = P['VESP'][str(w)]
      dn = d + datetime.timedelta(days=1)
@@ -802,6 +820,15 @@ index a28a89d0..8256a855 100644
      H['Completorium'] = rows
      return H
  def easter9(d, kk, e):
+@@ -2908,7 +3144,7 @@ def easter9(d, kk, e):
+     a5 = g9(T0, 'laud', 'ants')
+     for h in ('Prima', 'Tertia', 'Sexta', 'Nona'):
+         X = e.get(HSEC9[h]) or {}
+-        rows = [lib_row('incipit')]
++        rows = [ord_row('incipit_prime' if h == 'Prima' else 'incipit')]      # 'Ad Primam. Dicto Pater noster., Credo. et ℣. Deus in adjutórium.' (vol. 1 pp. 483, 489, pdf 569, 575)
+         a = X.get('ant') or (a5[{'Prima': 0, 'Tertia': 1, 'Sexta': 2, 'Nona': 4}[h]] if n == 0 else La.get('ant'))
+         groups = P['PRIME_PS'] if h == 'Prima' else P['HOUR_PS'][h]
+         rows += psalm_rows(groups, None, single=a) if a else psalm_rows(groups, [None] + [False] * (len(groups) - 1))
 @@ -2988,7 +3224,7 @@ def comms_ord9(lst, s, w):
      out = []
      for c in lst or []:
