@@ -60,7 +60,7 @@ The English of the two paragraphs 22 Apr (Azades) and 13 Dec (St Lucy) is "Engli
 **For the lead:** one entry in three still had a slip after the first check; the other 324 entries were not read by me and should be read the same way.
 
 ## (b2) The same fault in the rest of the year, 14 Jan - 31 Dec 2027 (found while proving b)
-1. **"In princípio" in place of the day's Gospel: 232 more days** (all kinds: 27 Sundays, 73 Tota Duplicia, 70 Duplicia, 42 Semiduplicia, 11 Simplicia, 2 days within and 7 octave days). 245 days in all from 22 Dec 2026. Every one has its Gospel in the Martyrology pp. 338-395. List: pretiosa_fallback.txt. CONFIRMED by the rule (b); I have not compared the 232 Gospels one by one.
+1. **"In princípio" in place of the day's Gospel: 232 more days** (all kinds: 27 Sundays, 73 Tota Duplicia, 70 Duplicia, 42 Semiduplicia, 11 Simplicia, 2 days within and 7 octave days). 245 days in all from 21 Dec 2026. Every one has its Gospel in the Martyrology pp. 338-395. List: pretiosa_fallback.txt. CONFIRMED by the rule (b); I have not compared the 232 Gospels one by one.
 2. **33 days say "Léctio sancti Evangélii secúndum N. Cap. x"** at the Pretiosa (10 Feb, Sundays of Lent, 28 Mar-4 Apr, 6, 11, 18 Apr, 2, 6, 9, 13, 15-22, 25 May, 9, 10, 14 Dec). Martyrology p. 338 (pdf 186): "Cum de Evangelio legitur, simpliciter dicatur: Secúndum Matthǽum, vel Marcum, etc." So also Brev. 1924 p. 395, p. 658. B, CONFIRMED.
 3. **17 of them end "Et réliqua. Tu autem ..."** (10, 14, 21, 28 Feb, 7, 14 Mar, 28 Mar-3 Apr, 25 May, 9, 10, 14 Dec): "Et réliqua" belongs to Matins only; the Martyrology prints the Gospel to its end and "Tu autem." A, CONFIRMED (p. 361 for 8 Dec and its octave, p. 395 of the Breviary).
 4. **Wrong Gospel although one is printed:**
@@ -88,7 +88,7 @@ The English of the two paragraphs 22 Apr (Azades) and 13 Dec (St Lucy) is "Engli
 | PRETIOSA-GOSPEL | true: see (b), (b2) |
 | EN-LATIN "Canticum B. Mariæ V. Lucæ I" etc. | false alarm: only before finishing; on the live days the heading is "Canticle: Magnificat" |
 | EN-LATIN 8 Mar "In word, in life, in doctrine, in writings.", 4 Oct "Within the Octave of the Holy Rosary ..." | false alarm: it is English |
-| BENEDICAMUS 23 Jan Vespers (double Allelúia outside Paschaltide) | refuted: p. 431 (pdf 509, seen) prints it, the eve of Septuagesima |
+| BENEDICAMUS 23 Jan Vespers (double Allelúia outside Paschaltide) | open: p. 431 (pdf 509, seen) prints it for the I Vespers of Septuagesima; in 2027 the evening is of S. Raymund (rub54 no. 28) |
 | LESSON-END 25-27 Mar | refuted: "Jube domne, et Tu autem, non dicantur" in the Triduum (pdf 618, 639, 656) |
 | DOUBLED-WORD 29, 30 July "Heu heu heu dómine mi" | refuted: so p. 783 (pdf 863, seen) |
 | NOCT-GLORIA 19 June, 22 July | refuted: the finished text has the Glória (p. 131*; pdf 1518 seen) |
@@ -104,3 +104,21 @@ Latin: **326 days the same line for line; 26 days differ** (one line each; list 
 - 23 Jan Vespers: the rebuild has "Benedicámus Dómino, allelúia, allelúia", the site plain. P. 431 (pdf 509, seen) prints the double Allelúia for the I Vespers of Septuagesima; in 2027 that evening is the II Vespers of S. Raymund with a Memoria of the Sunday. The book does not settle it: left (rub54 no. 28; question).
 **English: the rebuild does not give back the live English on 316 days** (about 5,150 lines, 1,900 kinds): the builder takes the older English of the former site (assemble24.english(): orig/ and an index that changes with the data) before en24.json, and nothing in the finishing puts the newer one back; 21 lines even fall back to "English in preparation" (the Alleluia of 17 and 20 May). Whoever rebuilds must carry the live English over, or it is lost.
 
+### (b3) Does the rule "the Gospel of the III Nocturn" hold for the year? (machine reading of the Martyrology pp. 360-391 against the site's Matins, mismatches looked at one by one)
+On every day of 2027 that keeps its own Office outside Lent and the Easter octave the Gospel named by the Martyrology is the one read at Matins (83 by first words, some 30 more by the text), except **S. Cæcilia, 22 Nov** (Matins "thesáuro", Mart. p. 390 "decem virgínibus"; the rule of p. 395 "quod lectum est in Matutinis" prefers "thesáuro": to be looked at).
+In Lent the Homily is of the feria, so its Gospel is read (Mart. p. 360), not the Saint's. Offices without a Gospel at Matins take it from the Martyrology: All Saints and octave "Videns Jesus turbas" (p. 393), 2 Nov p. 389 f., the Sacred Heart and octave "Sicut diléxit me Pater" (p. 359), S. Vincent Ferrer "Vos estis sal terræ" (p. 394), and the one-Nocturn Offices of Paschaltide.
+
+### Two rebuilds (unchanged builders, 352 days each)
+Pass A: here, in the order of built_days.txt. Pass S: on the laptop (Python 3.14), 4 clones of v615 (all 2,431 + 7,633 source files checked by sha256), runs and dates shuffled, 9 dates a process, another PYTHONHASHSEED for each process, glob and os.listdir shuffled. Also 17 days each built alone through build_year54.py --dry.
+(build_year54.py has no builder for Sundays, ferias, octave days: those were built by their own builder of built_days.txt, --dry.)
+- 344 byte-identical; 7 differ only in the order of the words inside one citation (Te Deum: "herditáti → hereditáti; a sign or a line end": a set printed unsorted): 29 Apr, 2, 4, 10, 24 May, 8 Aug, 9 Oct (also 5, 30 Jun when built alone). C: sort it.
+- **3 Sept, S. Pius X: the TEXT depends on what was built before it. The live site has the wrong one.** Built alone or after another date he has his own lesson; built after 2 Sept in the same run (as in built_days.txt, and so on the site) he loses it. Reproduce: `sancti24.py 2027-09-03` against `sancti24.py 2027-09-02 2027-09-03`.
+  Site now: Lectio iv "Ad sancti ac beatíssimi Patris nostri Pii" (Common), hymn "Hódie lætus méruit secréta", Pretiosa "In princípio". Right: Lectio iv "Pius Papa décimus, cui nomen ántea Ioséphus Sarto ..." (Brev. 1962 II p. 735, pdf 402, seen; Joseph's ruling, RULINGS.md l. 129), v and vj the first two of the Common; hymn "Iste Conféssor Dómini sacrátus / Sóbrius" (he died 20 Aug; p. 75*);
+  Pretiosa "Secúndum Joánnem Cap. 21 ... Dixit Jesus Simóni Petro" (p. 736, pdf 403, seen). A.
+  Cause: sancti24.py build_day: the 2 Sept run puts S0903 into the tables (_auto), and the line `if k in BIG and date[5:] == BIG[k]['md']` (or its twin for F) then takes the day before `if auto_ok(e): return auto_day(date, e)` (line 2043), so lessons62() (line 4262) never runs. No other day is touched by it (lessons62 has only S0903).
+- orank_rules54.js: total failures 0.
+- check54 on all 352 days: 63,778 checks; 46 "error" lines, all refuted or left open above (45 false alarms; 1 the open 23 Jan question); warnings: PRETIOSA-GOSPEL 219 (true; 232 with the 13 days it cannot see), PSALM-LABEL 70 (true, C), NOCT-GLORIA 8 (1 true, 29 June), LESSON-END 4, DOUBLED-WORD 2.
+  NOCT-GLORIA on 6 Feb, 11 Sep, 16 Oct, 27 Nov is as 19 June (finished text right); 2 Nov: "terminentur Lectiones sine Tu autem, et sine alia conclusione" (pdf 1821), no Glória in the Office of the Dead.
+
+## NOT checked
+The Latin of the 352 days word by word against the pages (only what v607/v608 changed, and what is named here); the English; the 324 unchanged entries of the Martyrology; the 232 Pretiosa Gospels one by one; the other Mutanda; the browser check. The laptop folder ~/Desktop/overnight/qc1221/gate54 (1.4 GB, clones) may be thrown away; nothing of mine is running.

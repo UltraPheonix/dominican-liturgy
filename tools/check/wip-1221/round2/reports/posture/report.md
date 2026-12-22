@@ -70,3 +70,17 @@ Not settled by the book, left: Ps. 149 and 150 on Saturdays in 1954 (33 days): n
 18. Prime, both: Fidélium after "Si non sequatur aliqua Hora" has no flag n (417, 423 days).
 19. en09.py is not at rest on v615: `after.sh 1909` changes 194 English lines on 51 days (en09_dates.txt; "English in preparation" and Latin left in the English get their English). Not mine; I ran posture.py alone on the 1909 data so that only directions differ.
 20. js/office.js: the tunes of Benedicámus and of the hymns (caerA 19).
+
+## A slip of mine
+03:12: I stopped my own check with `pkill -f "tools/check/qc_office.py 1954"`, a pattern for the whole machine, not my process id. It stopped my own run; I found no trace of another helper's, but whoever had
+`qc_office.py 1954` running at 03:12 and got an empty or short output should run it again.
+
+## Checks on the final data (03:2x)
+- posture.py a second time: 0 days changed, both Offices. `after.sh` twice (03:0x): posture 0 changed; 1909 see builders' item 19, so the final 1909 data is v615 + posture.py alone.
+- cmp.py against v615, all days, all Hours, Latin and English: apart from direction lines only (1) the flags and order of the two Benedictio lines of Compline (418, 423), words the same; (2) on 5 Complines
+  of 1909 (2, 4, 7, 8, 12 Jan 2027) the lines "Pater noster, secreto." and "Credo in Deum, secreto; deinde alte:" added. cmp_final.txt lists every kind with counts.
+- qc_office.py 1954 and 1909: output identical to v615's (no new fault). ver.py: every note on its line, none twice.
+- office_page.py, 10 dates (24, 25 Dec, 6 Jan, 10, 18 Feb, 25, 26, 28 Mar, 4 Aug, 2 Nov 2027), both Offices, two widths: page.txt (0 problems) and again on the final data page2.txt.
+- Read as in choir, Basic and Full, and as one alone: feria 18 Feb, Sunday 24 Jan, 4 Aug, 10 Feb, Triduum, 28 Mar, 13 Jan, 2 Nov; not every Hour of each in both Offices.
+- Not checked: how the longer Full pages look on a phone; booklets of the Office.
+For the publisher: 1954 day files grow about 8 %, office1909/common.json 14.2 -> 15.4 MB (3.65 -> 3.85 MB gzipped).

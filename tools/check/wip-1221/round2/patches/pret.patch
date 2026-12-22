@@ -1,0 +1,13 @@
+diff --git a/tools/office/after.sh b/tools/office/after.sh
+index cc49ed80..73fd129a 100755
+--- a/tools/office/after.sh
++++ b/tools/office/after.sh
+@@ -2,7 +2,7 @@
+ # after finish24.py (1954) or finish09.py (1909): the corrections settled on the page images, the numbers of the English, the rubrics of bearing.
+ # en_fix.py: the English corrected by the Latin line (tools/office/en_fix.json).  Every step may be run again: a second run changes nothing.   tools/office/after.sh 1954|1909
+ set -e; cd "$(dirname "$0")/../.."
+-[ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py
++[ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py && python3 tools/office/pretiosa54.py   # the Gospel of the Pretiosa: Martyrologium 1925 pp. 338-395
+ python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
+ [ "$1" = 1909 ] && python3 tools/b09/en09.py
+ python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"

@@ -26,3 +26,6 @@
 ## 21 Dec 22:4x: v607 push = f54 D1 + js fixes. f54 now doing part54a A1,A2 (uncommitted in wt-f54). f09 D1 nearly ready (gates, justify). en_fix (fen) ready, not merged; needs sample review; en24.json must be merged with f54's.
 ## caerA, caerB DONE (reports in out/caerA, out/caerB): posture.py fixes = own delivery (one fixer for both rites): wrong/missing choir notes; 1909 Ps 94 opening lost on 15 days from 24 Jan (A); 24 Dec 1909 Martyrology prostration only in Full; 1954 Terce "Sana." 13 ferias; obits of Masters at Pretiosa; "super vos" only Prelate n.222.
 ## part54c, part09c DONE. 1924 "Mutanda et corrigenda" pdf 2129 unknown to project -> read whole.
+## 22 Dec, second round
+- chk09 DONE (1909 right text/day/Hour): no new error to 13 Jan; N1-N.. to r09a. Rebuild 1909 x3 identical. FOR JOSEPH: 4 Duplex feasts without free feria after the Mutanda moves (§ XXIV n. 17): which two Simplex yield (20 July + 3 Aug, or 22 + 27 Sept)?
+- gate54 DONE: check54 on 352 days: only 23 Jan Benedicamus open; 3 Sept build-order bug; Pretiosa SETTLED by me on the images: Brev. 1924 p. 395 (the feast's Gospel), p. 21 only "si in promptu non habuerint"; Mart. 1925 pp. 338-395 prints all. -> pret54 (wt-pret), new pass pretiosa54.py. Martyrology 1925: 15 of 41 entries still with slips -> mart25 (wt-mart).
