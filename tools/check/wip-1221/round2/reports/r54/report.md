@@ -63,7 +63,7 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 - 24 Dec. Prime, Pretiosa: "Secúndum Matthæum. Cap. I" (figure 1 as above): of the Pretiosa helper.
 - Citation notes with a page number not read, "pp. 1088-None (pdf 1164-1165)" (45 notes, live too): assemble24's page numbers; D2.
 
-## Delivery 1: files and checks (22 Dec, 09:10; XX = still running)
+## Delivery 1: files and checks (22 Dec)
 - Final day files: /tmp/wt-r54/data/office (200 days differ from origin/main 9e05376e), the same 200 files in /tmp/qc/out/r54/D1/data/office; dates in D1/dates.txt; every place in d1_table.tsv (424 lines); tools and js: D1/tools_js.patch and D1/merge54.py.
 - Made with: dry days -> finish24.py -> after.sh 1954 (posture.py, pretiosa54.py, martyr54.py of 9e05376e) -> en_in.py -> merge54.py against the day files of 9e05376e -> after.sh and en_in.py again; a further run changes nothing.
 - Line diff against origin/main (60d20f91 and again 9e05376e): 507 places on 193 days in the Latin (424 lines of the table), each one of the numbers above; 26 headings in the English; no other English under an unchanged Latin line; no new line without English (239 -> 238 places).
@@ -71,8 +71,9 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
   Warnings: NOCT-GLORIA 7 (the finished text has the Glória; 2 Nov. has none), DOUBLED-WORD 2 ("Heu heu heu", as printed), PSALM-LABEL 73, PRETIOSA-GOSPEL 235 (the Pretiosa helper's).
 - orank_rules54.js (unchanged): total failures 0.
 - qc_office.py 1954 against origin/main: new are only 4 x "a psalm without its antiphon" and 4 x "without Glória Patri": Psalm 129 at the Pretiosa of the four Anniversaries, which the book orders "cum versu Réquiem ætérnam" (p. 21, pdf 99, image).
-- Two builds of all 380 days: SHUF
-- office_page.py: PAGE
+- Two builds of all 380 days (384 files with the evening pieces): the second with builders, dates, glob and listdir in shuffled order and other hash seeds: byte for byte the same. The first is the year built on the Mac with 18 days rebuilt here after the last
+  changes of the code. After the second build only en24.json, finish24.py and merge54.py changed (English headings); four days built again with them give the same final files. The Mac did not answer today; its own second build (outH) could not be read.
+- office_page.py, 1954, all 200 changed days, 8 Hours, two widths (3200 pages): 0 problems. The first 14 groups of 8 days were looked at before the 39 Prime files of 9e05376e came in.
 - Seen again beside the page today: 20 Jan. Lectiones viij, ix (pdf 486-487), Prosa (pdf 1140), lists of the Memoriae (pdf 1976, 1984, 1987, 2000), Vespers responsory of 3 Feb. (pdf 1272), rubric of p. 459 (pdf 537), Psalm 129 (pdf 99). The other places were seen when they were built
   (each number above names its page). NOT seen one by one: the 72 Preces and the 40 rubrics "ante prandium", which are one text each.
 
