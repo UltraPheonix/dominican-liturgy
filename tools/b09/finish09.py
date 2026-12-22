@@ -22,6 +22,7 @@ def from_cue(resp, cue):
     if w == c or (len(w) == len(c) and w[:-1] == c[:-1] and w[-1].startswith(c[-1])): return r
     return r if len(w) == len(c) and all(difflib.SequenceMatcher(None, x, y).ratio() > .8 for x, y in zip(w, c)) else None
 F.from_cue = from_cue
+F.GLORIA = (F.GLORIA[0].replace('Spirítui Sancto', 'Spirítui sancto'), F.GLORIA[1])      # a small s in the Breviary of 1909 (vol. 1 pp. 1, 2, 17, 148)
 # words after a large initial: the book prints them in capitals, without accents
 CAPS = {'Confiteor': 'Confíteor', 'Misereatur': 'Misereátur', 'Concede': 'Concéde', 'Protege': 'Prótege', 'Ecclesiæ': 'Ecclésiæ', 'Dirigere': 'Dirígere', 'Visita': 'Vísita', 'Oremus': 'Orémus', 'Alleluia': 'Allelúia', 'Gloria': 'Glória', 'Actiones': 'Actiónes', 'Domine': 'Dómine', 'Venite': 'Veníte'}
 def decap(l):
@@ -47,8 +48,8 @@ def cell(L, hour, warn):
         b = house(decap(b)); g = re.sub(r'<([ch])>([A-Z])</\1>', r'\2', g)
         if re.match(r'^Iam ', b): b = 'J' + b[1:]
         if same: g = ''                                            # the Latin again is no English
-        if re.match(r'^<r>℣\.</r> ?(Glória Patri|Sicut)[^*]* \* ', b) or re.match(r'^<r>℟\.</r> ?Sicut erat[^*]* \* ', b): b = re.sub(r'^<r>[℣℟]\.</r> ?', '', b); g = re.sub(r'^<r>[℣℟]\.</r> ?', '', g)
-        b = re.sub(r'(Spirítui) sancto\b', r'\1 Sancto', b)
+        if re.match(r'^<r>℣\.</r> ?(Glória Patri|Sicut)[^*]* \* ', b) or re.match(r'^<r>℟\.</r> ?Sicut erat[^*]* \* ', b) or re.match(r'^<r>℣\.</r> ?Glória Patri[^*]*\. Sicut erat', b): b = re.sub(r'^<r>[℣℟]\.</r> ?', '', b); g = re.sub(r'^<r>[℣℟]\.</r> ?', '', g)
+        b = re.sub(r'(Spirítui) Sancto\b', r'\1 sancto', b)      # so the book prints it everywhere (fix/psalter_words09.json)
         m = re.match(r'^<n>(.*)</n>( Amen\.)?$', b)
         if m:
             t = m.group(1)

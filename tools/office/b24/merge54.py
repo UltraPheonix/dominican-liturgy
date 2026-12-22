@@ -12,6 +12,7 @@ ENNEW = [('If the Anniversary has been recited, there is said the psalm De profu
           'If the Anniversary has been recited: after the psalm De profundis, ℣. From the gates of hell, The Lord be with you, Let us pray, there follows the Prayer:'),
          ('O God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light.',
           'O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light.')]
+ENL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'en54_lines.json'), encoding='utf-8'))
 def pl(s): return re.sub(r'[^a-z0-9]', '', ''.join(c for c in unicodedata.normalize('NFD', re.sub(r'<[^>]+>|⟦\w*⟧|⟨\w+⟩', '', s).lower().replace('æ', 'ae').replace('ǽ', 'ae').replace('œ', 'oe').replace('j', 'i')) if not unicodedata.combining(c)))
 def kind(s): return re.match(r'^(?:⟦\w*⟧)*(<\w>)?', s).group(0)
 def signs(old, new, en):          # the ℣. or ℟. of the Latin corrected ("℟. Quia Dóminus regnávit", p. 598, pdf 676): the kept English takes the same sign
@@ -74,6 +75,14 @@ def main(a):
                 e = R['b'].get(r[1], '') if len(r) > 1 else ''; e2 = e
                 for x, y in ENNEW: e2 = e2.replace(x, y)
                 if e2 != e: r[1] = hid('en' + e2); R['b'][r[1]] = e2; ch = True; st['English corrected'] += 1
+        for rs in R['h'].values():          # the English that did not say what its Latin says (en54_lines.json)
+            for r in rs:
+                if len(r) < 2: continue
+                x, y = (R['b'].get(r[0]) or C.get(r[0], '')).split('\n'), (R['b'].get(r[1]) or C.get(r[1], '')).split('\n')
+                if len(x) != len(y): continue
+                z = [ENL['line'].get(p_, q_) for p_, q_ in zip(x, y)]
+                for w_, o_, n_ in ENL['sub']: z = [q_.replace(o_, n_) if w_ in p_ else q_ for p_, q_ in zip(x, z)]
+                if z != y: e2 = '\n'.join(z); r[1] = hid('en' + e2); R['b'][r[1]] = e2; ch = True; st['English corrected'] += 1
         # a heading whose live English is the Latin itself takes the English of the new build ("never Latin in the English column", RULES.md)
         hd = {}
         for rs in N['h'].values():

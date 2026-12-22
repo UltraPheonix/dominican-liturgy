@@ -119,13 +119,23 @@ def SE_hour(d, H, bl, keys, e):
 # ------------------------------------------------------------------ the Office of the Dead on the four Anniversaries of the Order
 def pieces(bl, rx, n=1):
     i = next(k for k, x in enumerate(bl) if re.match(rx, x['t'])); return SE.join_blocks(bl[i:i + n]), [x['pg'] for x in bl[i:i + n]]
-def tail3(d, H, D):
+def tail3(d, H, D, lauds=False):
     """"IN OMNI ANNIVERSARIO: Oratio prima Deus indulgentiárum ... Oratio secunda Deus véniæ, tertia Fidélium, ut supra" (p. 150*, pdf 2048): three prayers, one ending; and what follows them"""
     B = blocks(2048, 2048); i = next(k for k, x in enumerate(B) if x['t'].startswith('IN OMNI ANNIVERSARIO')); o1 = next(x for x in B[i:] if x['t'].startswith('Deus indulgentiárum'))
     if not B[i + 3]['t'].startswith('Oratio secunda Deus véniæ, tertia Fidélium'): raise SystemExit('p. 150*: ' + B[i + 3]['t'])
     o2 = next(x for x in B if x['t'].startswith('Deus, véniæ largítor')); f = fidelium()
-    SE.add(d, H, '<h>Orationes</h>\n<n>In omni Anniversario:</n>\n<r>Oratio prima</r>\nOrémus.\n%s\n<r>Oratio secunda</r>\n%s\n<r>Oratio tertia</r>\n%s' % (o1['t'], o2['t'], re.sub(r'\s*R\. Amen\.$', '\n<r>℟.</r> Amen.', SE.join_blocks(f))),
-           [2048], note='"IN OMNI ANNIVERSARIO: Oratio prima Deus indulgentiárum ... Oratio secunda Deus véniæ, tertia Fidélium, ut supra" (p. 150*, pdf 2048, read on the page image 22 Dec 2026)')
+    fi = re.sub(r'\s*R\. Amen\.$', '\n<r>℟.</r> Amen.', SE.join_blocks(f)); an = '<n>In omni Anniversario:</n>\n<r>Oratio prima</r>\nOrémus.\n%s\n<r>Oratio secunda</r>\n%s\n<r>Oratio tertia</r>\n%s' % (o1['t'], o2['t'], fi)
+    if lauds: SE.add(d, H, '<h>Orationes</h>\n<n>Orationes dicantur ut in Vesperis.</n>\n' + an, [2062, 2048], note='p. 164* (pdf 2062); the prayers of p. 150* (pdf 2048), read on the page images 22 Dec 2026')
+    else:          # the whole list of the page, in its order (Joseph, 22 Dec 2026: nothing is left out): what is for another day or another person with the Full rubrics, the Anniversary always
+        G = lambda n, rx: next(re.sub(r'(?<=[a-zéó])-(?=[a-z])', '', x['t']) for x in blocks(n, n) if re.match(rx, x['t'])); ff = lambda t: '\n'.join('⟦f⟧' + l for l in t.split('\n')); us = '<n>Oratio secunda Deus, véniæ, tertia Fidélium, ut supra.</n>'
+        ps = SE.join_blocks([x for x in blocks(2048, 2049) if x['t'].startswith(('tuis, ad perpétuæ', 'Deus, véniæ largítor'))][1:])
+        import difflib
+        if difflib.SequenceMatcher(None, ps, o2['t'], autojunk=False).ratio() < .97: raise SystemExit('p. 150*-151*: ' + ps)
+        ps = o2['t']          # the same prayer printed twice, two letters read otherwise the second time; both seen on the page images
+        SE.add(d, H, '<h>Orationes</h>\n<n>Orationes vero hoc ordine dicantur:</n>\n' + ff('<r>Pro præsenti sive pro uno Defuncto</r>\n<n>Si Episcopus fuerit aut Sacerdos,</n>\n<r>Oratio prima</r>\n' + G(2047, 'Deus, qui inter apost') +
+               '\n<r>Oratio secunda</r>\n' + o2['t'] + '\n<r>Oratio tertia</r>\n' + fi + '\n<n>Si alius quicumque Vir fuerit,</n>\n<r>Oratio prima</r>\n' + G(2048, 'Inclína Dómine') + '\n' + us + '\n<n>Si vero Femina fuerit</n>\n<r>Oratio prima</r>\n' +
+               G(2048, 'Quæsumus Dómine') + '\n' + us) + '\n' + an + '\n<n>%s</n>\n' % G(2048, '¶ Si simul eveniant').lstrip('¶ ') + ff('<r>Pro Defunctis Fratribus, Sororibus, Familiaribus et Benefactoribus</r>\n<r>Oratio</r>\n' + ps +
+               '\n<r>Oratio secunda</r>\n' + G(2049, 'Deus, qui nos patrem') + '\n<r>Oratio tertia</r>\n' + fi), [2047, 2048, 2049], note='the prayers in the order of the page, pp. 149*-151* (pdf 2047-2049), read on the page images 22 Dec 2026')
     Q = blocks(2049, 2049); q = next(x for x in Q if x['t'].startswith('Finita ultima Oratione')); z, zp = pieces(Q, r'^Postea dicatur Pater')
     SE.add(d, H, '<n>%s</n>\nRequiéscant in pace.\n<r>℟.</r> Amen.\n<n>%s</n>' % (re.sub(r'\s*Requiéscant in pace\. R\. Amen\.$', '', q['t']).rstrip('.') + ':', z), [q['pg']] + zp)
 def anniversary_office(d):
@@ -163,8 +173,16 @@ def anniversary_office(d):
     i = next(n for n, x in enumerate(D) if x['t'].startswith('Immediate inchoëtur')); j = next(n for n in range(i, len(D)) if D[n]['t'].startswith('¶ Quando Officium in choro')); D[i]
     SE.add(d, H, '<h>Ad Laudes</h>\n<n>%s</n>' % D[i]['t'], [D[i]['pg']])
     L = [dict(x, t=re.sub(r'\s*Orémus\.$', '', x['t'])) for x in D[i + 1:j] if not x['t'].startswith('Orationes dicantur ut in Vesperis')]
-    SE.walk(d, H, L, d.e, nogl, ant_note=AN); tail3(d, H, D)
+    SE.walk(d, H, L, d.e, nogl, ant_note=AN); tail3(d, H, D, True)
     e = next(n for n in range(j, len(D)) if D[n]['t'].startswith('R. Amen. Deinde Pater noster')); SE.add(d, H, '⟦c⟧<n>%s</n>' % re.sub(r'\b([RV])\. (?=[A-ZÁÉÍÓÚ])', lambda m: {'R': '℟. ', 'V': '℣. '}[m.group(1)], SE.join_blocks(D[j:e + 1]).lstrip('¶ ')), [x['pg'] for x in D[j:e + 1]])
+    for r in list(d.h[H]):          # the small rubrics and the titles as this place prints them: p. 147* (pdf 2045), after the first psalm; p. 148* (2046), p. 163* (2061), p. 162* (2060), page images 22 Dec 2026
+        la, en = d.b[r[0]], d.b[r[1]]; rq = '\nRéquiem ætérnam dona eis Dómine: * et lux perpétua lúceat eis.'
+        if '<r>Psalmus 114</r>' in la:
+            L, E = la.split('\n'), en.split('\n'); k = next(n for n, x in enumerate(L) if x == rq[1:]); L.insert(k + 1, '<n>Iste ℣. dicatur in fine singulorum Psalmorum et Canticorum, nisi aliter notatum fuerit.</n>'); E.insert(k + 1, '<n>%s</n>' % A.EN_PREP); la, en = '\n'.join(L), '\n'.join(E)
+        elif la.startswith(('<h>Canticum: Magnificat</h>', '<h>Canticum: Benedictus</h>')):
+            la = la.replace('</h>\n', '</h>\n<n>Immediate sequitur</n>\n', 1).replace('Canticum B. Mariæ V. Lucæ I<', 'Canticum B. Mariæ V. Luc. 1<').replace('Canticum Zachariæ. Luc. I<', 'Canticum Zachariæ. Lucæ 1<'); en = en.replace('</h>\n', '</h>\n<n>%s</n>\n' % A.EN_PREP, 1)
+        elif '<r>Canticum Ezechiæ</r>\n<r>Is. 38, 10-20</r>' in la: la = la.replace('<r>Canticum Ezechiæ</r>\n<r>Is. 38, 10-20</r>', '<r>Canticum Ezechiæ Regis</r>\n<r>Isaiæ 38</r>')
+        if la != d.b[r[0]]: SE.swap(d, H, r, la, d.k[r[0]], en=en)
     for r in list(d.h[H]):
         if d.b[r[0]].startswith('<n>¶ '): SE.swap(d, H, r, d.b[r[0]].replace('<n>¶ ', '<n>', 1), d.k[r[0]])
     Z.en_final(d)

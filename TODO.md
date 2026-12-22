@@ -348,6 +348,11 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] The Office page says that its English is partly AI (v610, 21 Dec 2026).
 - [ ] Mark each AI line of the English itself (tools/office/b24/en24.json has the kind of every line); look through the published English in Joseph's Drive first (the Office Book for Dominican Sisters, 1941).
 - [ ] 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
+- [x] 1 September - 31 December 2027 corrected from the pages, second reader; the Office of the Dead on the four Anniversaries as a section after Compline — done 23 Dec 2026, v636.
+- [ ] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before.
+- [ ] js/mrank.js NOT_VACANT: take 1103 out (B. Simon's Homily is the Common's, p. 1752), then compare 3 and 4 November on the Mass page with the Ordo.
+- [ ] About 410 rubrics with the sign ¶ that stand on no day (wip r54/rubrics_not_given.tsv): put in what tells the friar what to do.
+
 ## 7. Chant for both Offices
 - [x] Chant tied to the words for both Offices (tools/chant/match_offices.py): about 1,200 more texts have their Dominican chant (antiphons outside Matins 1,550 of 1,698;
       hymns 218 of 248; short responsories 382 of 405); 45 letter slips of GregoBase corrected; 35 words that differ in the Antiphonary noted — done 17 Dec 2026, v539.
@@ -398,6 +403,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Mass prayers from the 1933 Missal that need page images (verify).
 - [ ] S0915: notate the Sequence's added "Alleluia".
 - [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
+
+- [ ] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted.
+- [ ] English of the Mass exact (work begun: wip massen); five prayers have the English of another prayer (Quad6w collect; 3 and 29 August postcommunions; S. Agnes secundo; S. Quentin).
 
 ## 9. Booklets and printing
 - [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).

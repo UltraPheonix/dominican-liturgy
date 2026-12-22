@@ -379,7 +379,7 @@ def put(la, en_):
         if mk: t = re.sub('[\ue000-\ue0ff]', '', t); MROWS9.setdefault(i, set()).update(mk)     # a machine reading (labels1909.json 'commons')
         COMMON[i] = t; ids.append(i)
     return ids
-GP = {'la': '<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.',
+GP = {'la': '<r>℣.</r> Glória Patri, et Fílio, * et Spirítui sancto.\n<r>℟.</r> Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.',
       'en': '<r>℣.</r> Glory be to the Father, and to the Son, * and to the Holy Ghost.\n<r>℟.</r> As it was in the beginning, is now, * and ever shall be, world without end. Amen.'}
 NOGP = {210, 62}   # no Gloria after the Benedicite; Ps 62 joined to 66
 PROPER = {'la': '<n>De Proprio de Tempore (in præparatione).</n>', 'en': '<n>From the Proper of Time (in preparation).</n>'}
@@ -687,9 +687,9 @@ def invit_row(ant, w, passio=False, stop=False):
     first = {'veniteexsultemusdominoiubilemusdeosalutarinostro': 'Præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.',
              'veniteexsultemusdomino': 'Jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.',
              'iubilemusdeosalutarinostro': 'Præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.',
-             'praeoccupemusfaciemdominietinpsalmisiubilemusei': 'Veníte, exsultémus Dómino: jubilémus Deo salutári nostro.'}.get(k_, 'Veníte, exsultémus Dómino, jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.')
+             'praeoccupemusfaciemdominietinpsalmisiubilemusei': 'Veníte, exsultémus Dómino: jubilémus Deo salutári nostro.'}.get(k_, 'Veníte, exsultémus Dómino: jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.')
     vs = [first, 'Quóniam Deus magnus Dóminus, et Rex magnus super omnes deos: quóniam non repéllet Dóminus plebem suam: quia in manu ejus sunt omnes fines terræ, et altitúdines móntium ipse cónspicit.',
-          'Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus ejus: <n>(genuflectitur)</n> veníte, adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos: quia ipse est Dóminus Deus noster: nos autem pópulus ejus, et oves páscuæ ejus.',
+          'Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus ejus: <n>(genuflectitur)</n> veníte adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos: quia ipse est Dóminus Deus noster: nos autem pópulus ejus, et oves páscuæ ejus.',
           'Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra, sicut in exacerbatióne secúndum diem tentatiónis in desérto: ubi tentavérunt me patres vestri, probavérunt, et vidérunt ópera mea.',
           'Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde: ipsi vero non cognovérunt vias meas: quibus jurávi in ira mea: Si introíbunt in réquiem meam.']
     # 'Quóniam Deus magnus Dóminus, * Et Rex magnus super omnes deos' (II Lent, p. 371, pdf 457): after the first verse and the Invitatory, 'Quo dicto sequitur : ℣. Quóniam non repéllet'
@@ -701,7 +701,8 @@ def invit_row(ant, w, passio=False, stop=False):
     for i, v in enumerate(vs):
         out += ['<r>℣.</r> ' + v, '<r>Ant.</r> ' + (full if i % 2 == 0 else half)]
     if passio: out += ['<r>Ant.</r> ' + full]      # the last verse is already followed by the whole Invitatory: said a second time
-    else: out += [GP['la'].split('\n')[0] + ' ' + GP['la'].split('\n')[1].replace('<r>℟.</r> ', ''), '<r>Ant.</r> ' + half, '<r>Ant.</r> ' + full]
+    else: out += [GP['la'].split('\n')[0].replace(' * ', ' ') + ' ' + GP['la'].split('\n')[1].replace('<r>℟.</r> ', '').replace(' * ', ' '),      # no asterisks here (vol. 1 p. 2, pdf 88)
+                  '<r>Ant.</r> ' + half, '<r>Ant.</r> ' + full]
     la = '\n'.join(out).replace('<r>Ant.</r> ' + full + '\n<r>℣.</r> ' + vs[0], '<n>Quo dicto, séquitur:</n>\n<r>℣.</r> ' + vs[0], 1)
     e = ant_en(full)
     en_ = '<h>Invitatory</h>\n<r>Ant.</r> %s\n<n>Psalm 94 (Venite), the antiphon repeated after each verse, whole or in part, as in the Latin.</n>' % e

@@ -37,6 +37,7 @@ def main():
             if days and not days.search(date): continue
             n += 1; special = bool(re.search(r'in C[eæ]na|Parasceve|Sabbat\w+ Sanct|Resurrect|infra (?:Hebdomadam|Octavam) Pasch|Omnium Fidelium', ' '.join(D.get('t') or []), re.I)) or date[5:] == '11-02'
             for h, rows in D['h'].items():
+                if h == 'Defunctorum': continue          # the Office of the Dead on the Anniversaries: no Glória Patri, three prayers with one ending, its rubrics always shown
                 T = []
                 for r in rows:
                     la = D['b'].get(r[0]); la = com.get(r[0], '') if la is None else la

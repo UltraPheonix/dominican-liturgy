@@ -508,6 +508,12 @@ def main():
         nx = D.get((datetime.date.fromisoformat(date) + datetime.timedelta(1)).isoformat()); B = d.get('b') or {}; b2 = {}; k2 = {}; before = json.dumps(d, ensure_ascii=False, sort_keys=True)
         d0h = dict(d['h'])
         for hour, rows in d0h.items():
+            if hour == 'Defunctorum':          # the Office of the Dead on the Anniversaries: its own rubrics (pp. 146*-164*); the general notes of the choir (n. 661) are against n. 1978 there
+                for r in rows:
+                    for i in r:
+                        if i in B: b2[i] = B[i]
+                        if i in (d.get('k') or {}): k2[i] = d['k'][i]
+                continue
             cells = []; text = lambda h_: '\n'.join(B.get(r_[0], C.get(r_[0], '')) for r_ in d0h.get(h_, []))
             for r in rows:
                 a = B.get(r[0], C.get(r[0], '')); e = B.get(r[1], C.get(r[1], '')) if len(r) > 1 and r[1] else a

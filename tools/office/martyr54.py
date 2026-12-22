@@ -64,7 +64,7 @@ def reading(d):
             elif q.startswith('⟪'): L.append(('⟦c⟧<n>%s</n>' % q[1:-1], '⟦c⟧<n>Here in a higher voice, but in the same tone of the lesson, is said:</n>'))
             else: L.append((q, en(q)))
         if k == '03-25' and d.year != 2027 and i == 0: L.append(VENIA)
-    L.append(('Et álibi: aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.', 'And elsewhere, many other holy Martyrs and Confessors, and holy Virgins.')); L.append(('<r>℟.</r> Deo grátias.', '<r>℟.</r> Thanks be to God.'))
+    L.append(('Et álibi: aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.', 'And elsewhere, very many other holy Martyrs and Confessors, and holy Virgins.')); L.append(('<r>℟.</r> Deo grátias.', '<r>℟.</r> Thanks be to God.'))
     n = NOTE.get(t.strftime('%m-%d')); return L, 'Martyrologium O.P. 1925, %s%s%s' % (t.strftime('%-d %B'), ('; ' + '; '.join(w) if w else '') + ('; ' + n if n else ''), '; %s supplied from the Martyrology of 1890, where this copy is blotted out' % SUP[k] if k in SUP else '')
 VENIA = C('792', 'Omnes veniam faciunt, donec Prior signum fecerit.', 'All make the venia, stretched on the ground on the right side, until the Prior gives the sign.')
 def main():

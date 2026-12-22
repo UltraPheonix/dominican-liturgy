@@ -525,7 +525,9 @@ def build_lent_feria(date, e):
         pl_, pp = A.lines_of(pv[1:])
         add(day, H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if not l.startswith('Kyrie') else l for l in pl_), pp + [rp['pg']],
             note='"%s" (%s); Preces by the engine (§ XLII, pp. [47]-[48])' % (rp['t'], cite([rp['pg']], False)))
+    if e['key'] == 'Quad6w': add(day, H, '<n>Non dicantur Preces.</n>', [614], eye=True)
     oratio_add(day, H, {'oratio': noted(or_vesp, 'the Vespers prayer printed with the feria: "ad Vesperas autem dicantur propriæ per singulas Ferias notatæ" (p. 457, pdf 535)')})
+    if e['key'] == 'Quad6w': add(day, H, '<n>Non fiat aliqua Memoria.</n>', [614], eye=True)
     for m in memoriae(date, ve['memoriae'], 'vesp'): memoria_add(day, H, m)
     A.conclusion(day, H)
     if not pas and d_(date) >= easter(int(date[:4])) - datetime.timedelta(days=29):

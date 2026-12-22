@@ -22,6 +22,8 @@ def english(x, y):
     if t in U and 'English in preparation' in y: return a + U[t] + z
     m = re.match(r'^Secúndum (Matth[æǽ]um|Marcum|Lucam|Joánnem)\. Cap\. (\d+)\.$', t)
     if m and re.search(r'Sec[uú]ndum|English in prep', y): return '%sAccording to %s. Chapter %s%s' % (a, EV[m.group(1)], m.group(2), z)
+    m = re.match(r'^(Martyrologium Ordinis Prædicatorum, 1890|Constitutiones, in Martyrologio O\.P\. 1890)([:,] (?:IA copy )?pdf .*)$', t)          # the source line under the Martyrology and the Constitutions
+    if m: return a + ('Martyrology of the Order of Preachers, 1890' if m.group(1)[0] == 'M' else 'Constitutions, in the Martyrology O.P. 1890') + m.group(2) + z
     if t == 'Deo grátias.' and y == x: return a + 'Thanks be to God.' + z
     return y
 def main():

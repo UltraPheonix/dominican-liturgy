@@ -195,7 +195,7 @@ def ended(la, en, long_):
 
 # ------------------------------------------------------------------ lines
 REGULA = {}
-RUB_KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad duos priores versus|Pater noster,? (?:et Credo in Deum, )?secreto|Orémus|Non fiant Prostr)')
+RUB_KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad duos priores versus|Pater noster,? (?:et Credo in Deum, )?secreto|Orémus|Non fiant Prostr|Non dicantur Preces\.|Non fiat aliqua Memoria\.)')
 # the days whose rubrics are themselves the Office (the Triduum, Easter and its week, All Souls): shown, without the page numbers
 RUB_DAYS = re.compile(r'^Feria V in C[eæ]na|Parasceve|Sabbat\w+ Sanct|Dominica Resurrectionis|infra (?:Hebdomadam|Octavam) Pasch|Commemoratio\w* Omnium Fidelium', re.I)
 BOOKS = {'Gen': 'Genesis', 'Exod': 'Exodus', 'Ex': 'Exodus', 'Lev': 'Leviticus', 'Num': 'Numbers', 'Deut': 'Deuteronomy', 'Jos': 'Josue', 'Judic': 'Judges', 'Jud': 'Jude', 'Reg': 'Kings', 'Par': 'Paralipomenon', 'Tob': 'Tobias', 'Job': 'Job', 'Ps': 'Psalm', 'Prov': 'Proverbs', 'Eccle': 'Ecclesiastes', 'Cant': 'Canticle of Canticles', 'Sap': 'Wisdom', 'Eccli': 'Ecclesiasticus', 'Is': 'Isaias', 'Isa': 'Isaias', 'Jer': 'Jeremias', 'Thren': 'Lamentations', 'Bar': 'Baruch', 'Ezech': 'Ezechiel', 'Dan': 'Daniel', 'Osee': 'Osee', 'Joel': 'Joel', 'Amos': 'Amos', 'Jon': 'Jonas', 'Mich': 'Micheas', 'Hab': 'Habacuc', 'Habac': 'Habacuc', 'Soph': 'Sophonias', 'Zach': 'Zacharias', 'Mal': 'Malachias', 'Malach': 'Malachias', 'Mach': 'Machabees', 'Matth': 'Matthew', 'Marc': 'Mark', 'Luc': 'Luke', 'Joan': 'John', 'Act': 'Acts', 'Rom': 'Romans', 'Cor': 'Corinthians', 'Gal': 'Galatians', 'Ephes': 'Ephesians', 'Eph': 'Ephesians', 'Philipp': 'Philippians', 'Phil': 'Philippians', 'Colos': 'Colossians', 'Coloss': 'Colossians', 'Col': 'Colossians', 'Thess': 'Thessalonians', 'Tim': 'Timothy', 'Tit': 'Titus', 'Hebr': 'Hebrews', 'Heb': 'Hebrews', 'Jac': 'James', 'Petr': 'Peter', 'Petri': 'Peter', 'Apoc': 'Apocalypse', 'Judith': 'Judith', 'Esth': 'Esther', 'Agg': 'Aggeus', 'Abd': 'Abdias', 'Esdr': 'Esdras', 'Ruth': 'Ruth', 'Nah': 'Nahum'}
@@ -513,7 +513,7 @@ def litany_alone(res):
                 P = lambda k: json.load(open(os.path.join(HERE, '..', '..', '..', 'data', 'office', 'psalter', k[1:3] + '.json'), encoding='utf-8'))[k[1:]].split('\n')
                 x, y = P(a), P(e); assert len(x) == len(y); N += [fl('a', z) for z in zip(x, y)]
             elif a.startswith('<h>'): N.append((a, e))
-            elif 'qui non intersunt Choro' in a: N.append((re.sub(r'^⟦f⟧', '', a), re.sub(r'^⟦f⟧', '', e)))
+            elif a.startswith('⟦f⟧<n>') and not a.startswith('⟦f⟧<n>Si Litaniæ occurrant'): N.append((re.sub(r'^⟦f⟧', '', a), re.sub(r'^⟦f⟧', '', e)))
             elif a.startswith('⟦f⟧'): N.append((a, e))
             else:
                 m = re.match(r'^⟦(\w+)⟧', a); k = m.end() if m else 0; N.append(fl('a' + (m.group(1) if m else ''), (a[k:], e[k:])))

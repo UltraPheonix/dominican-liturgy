@@ -3,6 +3,7 @@
 # printed in each), the letters checked beside the Psalter of 1924. Where the two volumes differ, the reading that agrees with
 # 1924 is kept; a word that stands alone against the others is taken for a slip of the reader.
 #   python3 tools/b09/psalter09.py READINGS [--write] [-v]        (READINGS: the folder with breviarium_1909_v1 and _v2)
+#   python3 tools/b09/psalter09.py --words                        (only the last step: the words settled on the page images, fix/psalter_words09.json)
 import difflib, glob, json, os, re, sys, unicodedata, collections
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 PAGES = {1: (86, 235), 2: (80, 232)}
@@ -70,7 +71,20 @@ def form(letters, model):
         if a in letters.lower() and b in model.lower(): return re.sub(b, a, model, flags=re.I)
         if b in letters.lower() and a in model.lower(): return re.sub(a, b, model, flags=re.I)
     return None
+def words():
+    """the words, stops and flexes settled on the page images of both volumes, each with its pages: fix/psalter_words09.json, [text, line from 0, reading, what the page
+    prints, pages, (note)], as psalter_fix.py does for 1924; it changes nothing when the text is already right"""
+    S = {}; n = same = 0; D = R + '/data/office1909/psalter/%s.json'
+    for k, i, a, b, *_ in json.load(open(R + '/tools/b09/fix/psalter_words09.json', encoding='utf-8'))['psalter']:
+        s = k[:2]; J = S.setdefault(s, None) or json.load(open(D % s, encoding='utf-8')); S[s] = J; L = J[k].split('\n'); v = L[i]
+        if a in v and not (b in v and a in b): L[i] = v.replace(a, b, 1); J[k] = '\n'.join(L); n += 1
+        elif b in v: same += 1
+        else: raise SystemExit('%s line %d: %r not found in %r' % (k, i, a, v))
+    if n:
+        for s, J in S.items(): json.dump(J, open(D % s, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('psalter09: %d words set right from the page, %d right already' % (n, same))
 def main():
+    if '--words' in sys.argv: return words()
     d = sys.argv[1]; write = '--write' in sys.argv; verb = '-v' in sys.argv
     V = {}
     for v in (1, 2):
@@ -144,6 +158,7 @@ def main():
             if t != J[k]: S['English parts cleaned'] += 1; ch = True; J[k] = t
         if write and ch: json.dump(J, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(dict(S))
+    if write: words()
     if verb:
         C = collections.Counter(r[0] for r in rep); print(C)
         for kd in C:

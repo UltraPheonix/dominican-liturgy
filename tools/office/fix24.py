@@ -41,6 +41,13 @@ FIX = [
  ('Assúmpit Jesus Petrum', 'Assúmpsit Jesus Petrum', 'misprint of 1924 (p. 1490, pdf 1566, at Lauds: "Assúmpit", a letter lost) corrected from the same antiphon at Vespers, p. 1478 (pdf 1554): "Assúmpsit"'),
  ('et in psálmis jubilémus ei', 'et in psalmis jubilémus ei', 'misprint of 1924 (p. 1, pdf 77: "psálmis", an accent on a word of two syllables) corrected from the same psalm on p. 56 (pdf 134)'),
  ('Semper hi errant corde ipsi vero', 'Semper hi errant corde: ipsi vero', 'the sign after "corde" has not taken ink on p. 2 (pdf 78), its place is empty: the colon as the same psalm has it on pdf 509, 554 and 589 (p. 56, pdf 134, prints a semicolon)'),
+ # second reading of September to December (22 Dec 2026), each seen on the page image
+ ('eídem in Epicopátu succéssit', 'eídem in Episcopátu succéssit', 'misprint of the book corrected (p. 1751, pdf 1827: "Epicopátu", a letter lost)'),
+ ('⟦f⟧quæsumus Dómine, pro tua pietáte miserére', '⟦f⟧Quæsumus Dómine, pro tua pietáte miserére', 'the capital of the page (p. 150*, pdf 2048)'),
+ ('neque Fidélium, sed tantum:', 'neque Fidélium, sed tantum.', 'the stop of the page (p. 151*, pdf 2049)'),
+ ('etiam in Sábbato', 'etiam in Sabbato', 'the page has no accent in the rubric (p. 458, pdf 536)'),
+ ('Psalmus 50: Misérére', 'Psalmus 50: Miserére', "the reader's slip corrected: one accent (p. 126, pdf 204)"),
+ ('Lectio sancti Evangélii secúndum', 'Léctio sancti Evangélii secúndum', "the reader's slip corrected: the accent of the page (as pp. 1595, 1692, 1698, 1790)"),
 ]
 # the stop at the end of the line, left out on the page of 1924 or set as a comma (Joseph, 17 Dec 2026); the Breviary of 1909 has the stop in every one
 ENDS = {
@@ -104,12 +111,62 @@ def lines(a, e):
             X += [(x[:i], y1), ('<r>℟.</r>' + x[i:], '<r>℟.</r> ' + re.sub(r'^<r>[^<]*</r> ', '', y2))]; why.append(f[2]); continue
         X.append((x, y))
     return '\n'.join(x for x, _ in X), '\n'.join(y for _, y in X), why
+# the title of the book before the first lesson, where the page prints it and the day had only the chapter (second reading, 22 Dec 2026; each seen on the page image):
+# (the chapter, the first words of the lesson, the title, its English, the page)
+CC = ('<r>Incípiunt Cántica Canticórum</r>', '<r>Here beginneth the Canticle of Canticles</r>')
+TITLES = [('<r>Cap. 14</r>', 'Prope est ut véniat tempus ejus', '<r>De Isaía Prophéta</r>', '<r>From Isaias the Prophet</r>', 'p. 220 (pdf 298)'),
+          ('<r>Cap. 30</r>', 'Hæc dicit Dóminus Deus sanctus Israël: Si revertámini', '<r>De Isaía Prophéta</r>', '<r>From Isaias the Prophet</r>', 'p. 228 (pdf 306)'),
+          ('<r>Cap. 1</r>', 'Osculétur me ósculo oris sui', CC[0], CC[1], 'p. 4* (pdf 1904); p. 1573 (pdf 1649)'),
+          ('<r>Cap. 1</r>', 'Parábolæ Salomónis, fílii David', '<r>Incípiunt Parábolæ Salomónis</r>', '<r>Here begin the Parables of Solomon</r>', 'p. 789 (pdf 869)')]
+def pairs54(d):
+    """what is set right in the Latin and the English line together; returns the number of changes"""
+    B, K, n = d['b'], d.setdefault('k', {}), 0
+    def put(r, a, e, why):
+        i, j = hid(a), hid('en' + e); q = K.get(r[0]); B[i], B[j] = a, e; K[i] = '; '.join(([q] if isinstance(q, str) else []) + [why]); r[0], r[1] = i, j
+    for r in d['h'].get('Matutinum', []):
+        A, E = B.get(r[0], '').split('\n'), (B.get(r[1], '') if len(r) > 1 else '').split('\n')
+        if len(A) != len(E): continue
+        if A[0] == '<h>Lectio j</h>':
+            for c, w, la, en, p in TITLES:
+                k = next((k for k in range(1, len(A) - 1) if A[k] == c and A[k + 1].startswith(w)), None)
+                if k and A[k - 1].lower() != la.lower() and not re.match(r'<r>(De|In[cC]ip)', A[k - 1]):
+                    la = la.replace('Cántica Canticórum', 'Cántica canticórum') if 'p. 1573' in str(K.get(r[0])) or 'pp. 1573' in str(K.get(r[0])) else la          # (small c on p. 1573)
+                    A.insert(k, la); E.insert(k, en); put(r, '\n'.join(A), '\n'.join(E), 'the title of the lesson as the page prints it, ' + p); n += 1; break
+        k = next((k for k, x in enumerate(A) if x == '<r>(Ex S. Gregorio Naz. et S. Hieronymo)</r> Tu autem Dómine miserére nostri.'), None)          # 16 September: the source of lesson v stood at the end of lesson iv too
+        if k and A[k - 1].endswith('annos círciter duos.'):
+            A[k - 1:k + 1] = [A[k - 1] + ' Tu autem Dómine miserére nostri.']; E[k - 1:k + 1] = [E[k - 1] + ' But thou, O Lord, have mercy upon us.']
+            put(r, '\n'.join(A), '\n'.join(E), 'the source printed under this lesson belongs to lesson v (p. 1611, pdf 1687)'); n += 1
+    v = d['h'].get('Vespera', []); la, en = '<n>Non fiant Prostrationes.</n>', '<n>Prostrations are not made.</n>'          # Wednesday of Holy Week: the first rubric of its Vespers (p. 536, pdf 614, page image)
+    if any(B.get(r[0]) == '<n>Non dicantur Preces.</n>' and 'p. 536 (pdf 614)' in str(K.get(r[0])) for r in v) and not any(la in B.get(r[0], '') for r in v):
+        i, j = hid(la), hid('en' + en); B[i], B[j] = la, en; K[i] = 'Brev. S.O.P. 1924, p. 536 (pdf 614)'; v.insert(1, [i, j]); n += 1
+    return n
+def hymn54(d, date, D):
+    """p. 75* (pdf 1975): the hymn of a Confessor whose feast is not the day of his death; two the first pass had missed: their own lessons give the date in words"""
+    P = {'09-22': ('Vespera',), '09-23': ('Matutinum',), '11-26': ('Matutinum', 'Vespera')}
+    W = {'09': ('p. 1625 (pdf 1701)', 'mensis Septémbris die vigésima prima', '21 September'), '11': ('p. 1815 (pdf 1891)', 'óbiit die décima nona Novémbris', '19 November')}
+    if date[5:] not in P or date[5:] != '09-22' and not re.search('Marci|Jacobi', ' '.join(d.get('t') or [])): return 0          # (22 Sept., SS. Maurice and Companions, Martyrs: its Vespers are of B. Mark)
+    s = D.get('2027-09-18')
+    if not s: return 0
+    q = next((r for r in s['h']['Matutinum'] if 'Iste Conféssor Dómini sacrátus<br> Sóbrius, castus' in s['b'][r[0]]), None); n = 0
+    if not q: return 0
+    for h in P[date[5:]]:
+        for r in d['h'][h]:
+            a = d['b'].get(r[0], '')
+            if 'Iste Conféssor Dómini sacrátus,<br> Festa plebs' in a:
+                d['b'][q[0]], d['b'][q[1]] = s['b'][q[0]], s['b'][q[1]]; r[0], r[1] = q[0], q[1]; w = W[date[5:7]]
+                d.setdefault('k', {})[q[0]] = 'Brev. S.O.P. 1924, p. 75* (pdf 1975) — machine reading, not yet checked against the book; "Si in aliquo die celebretur Officium alicujus Confessoris, et non sit natalis ipsius, præfatus Hymnus ita inchoetur" (p. 75*, read on the page image); not the day of his death: Brev. S.O.P. 1924, his own lesson, %s: "%s" (%s)' % w; n += 1
+    return n
 def main():
-    n = {}
+    n = {}; ALL = {}
     for f in sorted(glob.glob(R + '/data/office/20??/*.json')):
         d = json.load(open(f, encoding='utf-8'))
         if not d.get('fin'): continue
-        B, K, ch = d['b'], d.get('k') or {}, False
+        date = f[-15:-5].replace('/', '-')
+        if date[5:] in ('09-22', '09-23', '11-26'):
+            g = R + '/data/office/2027/09-18.json'; ALL = ALL or ({'2027-09-18': json.load(open(g, encoding='utf-8'))} if os.path.exists(g) else {})
+        m = pairs54(d) + hymn54(d, date, ALL)
+        if m: n['titles, sources, the hymn of a Confessor'] = n.get('titles, sources, the hymn of a Confessor', 0) + m
+        B, K, ch = d['b'], d.get('k') or {}, bool(m)
         for rows in d['h'].values():
             for r in rows:
                 a = B.get(r[0], '')

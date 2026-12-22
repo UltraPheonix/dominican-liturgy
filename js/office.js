@@ -11,6 +11,10 @@
     ['Tertia', 'Ad Tertiam', 'Terce'], ['Sexta', 'Ad Sextam', 'Sext'], ['Nona', 'Ad Nonam', 'None'],
     ['Vespera', 'Ad Vesperas', 'Vespers'], ['Completorium', 'Ad Completorium', 'Compline']
   ];
+  // the Office of the Dead on the Anniversaries of the Order (4 Feb., 12 July, 6 Sept., 10 Nov., or the next free day): a section of its own after
+  // Compline, only on the days whose text has it (DEAD_ON: set when the day is read)
+  var DEAD = ['Defunctorum', 'Officium Defunctorum', 'Office of the Dead'], DEAD_ON = {};
+  function hoursOf(d) { return d && DEAD_ON[state.rite + iso(d)] ? HOURS.concat([DEAD]) : HOURS; }
   var $ = function (s) { return document.querySelector(s); };
   var cache = {}, common = null, shards = {}, range = null;
   var state = {date: null, hour: null, lang: 'both', priest: false, chant: false, rite: '1954', alone: false, full: false, next: false};
@@ -953,7 +957,9 @@
       .then(function (day) {
         if (iso(state.date) !== key) return;
         loading(false);
-        var hour = state.hour, h = HOURS.filter(function (x) { return x[0] === hour; })[0];
+        var dk = state.rite + key, dn = !!(day.h && day.h.Defunctorum), dw = !!DEAD_ON[dk]; DEAD_ON[dk] = dn; if (dn !== dw || document.querySelectorAll('#hours button').length !== hoursOf(state.date).length) drawHours();
+        if (state.hour === 'Defunctorum' && !dn) { state.hour = 'Vespera'; drawHours(); }
+        var hour = state.hour, h = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0];
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
         if (state.rite === '1909' && /§/.test(t[1] || '')) $('#dayRank').innerHTML = rubLinks(esc(t[1]), '1909'); else $('#dayRank').textContent = t[1] || '';
@@ -978,8 +984,8 @@
         document.title = h[2] + ' — ' + t[0];
         // at the foot of the Hour, the next one, so the Office reads on like a book (11 Dec 2026)
         (function () {
-          var i = 0; HOURS.forEach(function (x, k) { if (x[0] === state.hour) i = k; });
-          var nx = HOURS[(i + 1) % HOURS.length], nd = i + 1 >= HOURS.length;
+          var hs = hoursOf(state.date), i = 0; hs.forEach(function (x, k) { if (x[0] === state.hour) i = k; });
+          var nx = hs[(i + 1) % hs.length], nd = i + 1 >= hs.length;
           var a = document.createElement('button'); a.type = 'button'; a.className = 'o-next hide-print';
           a.innerHTML = '<small>' + (nd ? 'Tomorrow' : 'Next') + '</small><b>' + nx[2] + '</b><span aria-hidden="true">›</span>';
           a.addEventListener('click', function () { step(1); });
@@ -1006,7 +1012,7 @@
   }
 
   function drawHours() {
-    $('#hours').innerHTML = HOURS.map(function (h) {
+    $('#hours').innerHTML = hoursOf(state.date).map(function (h) {
       var on = h[0] === state.hour;
       return '<button type="button" role="tab" data-h="' + h[0] + '" aria-selected="' + on + '" class="sbtn' + (on ? ' on' : '') + '">' + h[2] + '</button>';
     }).join('');
@@ -1053,10 +1059,10 @@
   // scrolls sideways, nor from the screen's edges (Safari's own back and forward), nor while text is being selected.
   var swipeDir = 0;
   function step(dir) {
-    var i = 0; HOURS.forEach(function (h, k) { if (h[0] === state.hour) i = k; });
+    var hs = hoursOf(state.date), i = 0; hs.forEach(function (h, k) { if (h[0] === state.hour) i = k; });
     var j = i + dir;
-    if (j >= HOURS.length) { j = 0; state.date = addDays(state.date, 1); } else if (j < 0) { j = HOURS.length - 1; state.date = addDays(state.date, -1); }
-    state.hour = HOURS[j][0]; swipeDir = dir; go();
+    if (j >= hs.length) { j = 0; state.date = addDays(state.date, 1); } else if (j < 0) { j = HOURS.length - 1; state.date = addDays(state.date, -1); }
+    state.hour = (hs[j] || HOURS[j])[0]; swipeDir = dir; go();
   }
   function swipes(box) {
     var x0 = 0, y0 = 0, t0 = 0, on = false;
@@ -1078,7 +1084,7 @@
 
   function readHash() {
     var m = /^#(\w+)(?:&d=(\d{4}-\d\d-\d\d))?/.exec(location.hash);
-    state.hour = m && HOURS.some(function (h) { return h[0] === m[1]; }) ? m[1] : hourNow();
+    state.hour = m && HOURS.concat([DEAD]).some(function (h) { return h[0] === m[1]; }) ? m[1] : hourNow();
     state.date = (m && parseIso(m[2])) || new Date((window.OPPlace ? OPPlace.now() : new Date()).setHours(0, 0, 0, 0));
   }
 
@@ -1169,7 +1175,7 @@
   };
   function hourData(key, hour, o) {
     o = o || {};
-    var rite = o.rite === '1909' ? '1909' : '1954', h = HOURS.filter(function (x) { return x[0] === hour; })[0];
+    var rite = o.rite === '1909' ? '1909' : '1954', h = HOURS.concat([DEAD]).filter(function (x) { return x[0] === hour; })[0];
     if (!h) return Promise.reject(new Error('no Hour ' + hour));
     if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
     var base = BASE, set = function () { state.date = parseIso(key); state.priest = !!o.priest; state.chant = !!o.chant; state.lang = 'both'; if (o.full != null) state.full = !!o.full; };
