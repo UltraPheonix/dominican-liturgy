@@ -26,3 +26,9 @@ The browser only under `flock -w 600 /tmp/browser.lock`, for at most 2-3 minutes
 
 **Save as you go** (your files are copied to a safe place every 15 minutes) and keep /tmp/qc/out/<your name>/report.md up to date: what is done, page by page, what is open.
 **Final message:** at most 250 words: what is ready and in which file, how you checked it, what is open or doubtful, what you did not check.
+
+## NOTHING IS LEFT OUT (Joseph, 22 Dec 2026, 17:24-17:25)
+"Yes, stop doing that it's offensive to me that you removed that stuff." "Do not leave anything out at all, you do not know better than the authors of that book."
+So: every text and every rubric of the book is given, whole, in the book's words, however harsh, long, old or restricted it is. No helper and no lead leaves out, shortens, softens or hides anything, and none
+translates it milder than the Latin is. What the book reserves (to Prelates, to those with faculty, to the Ordinary's leave) is said with the book's own rule beside it. What cannot be read or is not done yet
+is LISTED in the report as missing, never passed over.

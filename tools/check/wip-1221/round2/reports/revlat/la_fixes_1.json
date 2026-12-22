@@ -1,0 +1,973 @@
+[
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-27",
+   "2026-12-22",
+   "2027-06-17",
+   "2027-07-26",
+   "2027-08-02",
+   "2027-08-21",
+   "2027-10-08",
+   "2027-11-27",
+   "2027-12-22"
+  ],
+  "hour": "Matutinum",
+  "old": "terrénis rebus símilc dícitur",
+  "new": "terrénis rebus símile dícitur",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 1225 (also 1208)",
+  "seen": true,
+  "origin": [
+   "en1 line 2"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/pairs/line_pairs.json /la/3/0",
+   "tools/b09/pairs/line_pairs.json /la/306/0",
+   "tools/b09/fix/fills_r2.json /B. Joánnæ de Aza Matris S. P. N. Domínic/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /B. Margarítæ de Sabáudia Vid. O.P.|Matut/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /B. Maríæ Mancíni Víduæ O.P.|Matutinum|Le/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /B. Villánæ de Bottis Vid. O.P.|Matutinum/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /S. Annæ Matris B. Maríæ Virg.|Matutinum|/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /S. Birgíttæ Víduæ|Matutinum|Lectio vij|1/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /S. Francíscæ Románæ Vid.|Matutinum|Lecti/gaps/0/0/3",
+   "tools/b09/fix/fills_r2.json /S. Joánnæ Francíscæ Frémiot de Chantal V/gaps/0/0/3",
+   "tools/b09/fix/commune1909_eyepass.json /commons/Commune unius nec Virginis nec Martyris/mat/homily7",
+   "tools/b09/fix/gaps09_fill.json /2026-11-27|Matutinum|31|6/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-01"
+  ],
+  "hour": "Prima",
+  "old": "Tres Lectiones, Romæ",
+  "new": "Tres Lectiones. Romæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 2 (IA pdf 17)",
+  "seen": true,
+  "origin": [
+   "en1 line 39"
+  ],
+  "verdict": "right correction",
+  "note": "the stop has a worn tail; a new entry begins",
+  "src": [
+   "tools/b09/fix/fills_r2.json /01-01|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890.json /days/01-02/text",
+   "tools/b09/fix/gaps09_fill.json /2027-01-01|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "dicant Officiu beata",
+  "new": "dicant Officium de beata",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 3"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "et o alias Horas",
+  "new": "et omnes alias Horas",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 3"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "nisi cum aliq Praelatus",
+  "new": "nisi cum aliquibus Praelatus",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 4"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "quam n in Ecclesia",
+  "new": "quam noctis, in Ecclesia",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 4"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "Fratres devoti amittant",
+  "new": "Fratres devotionem amittant",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 5"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "Quod ita dicimus faciendum",
+  "new": "Quod ita dicimus esse faciendum",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 6"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "servetur ; protrahendo",
+  "new": "servetur ; non protrahendo",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 7"
+  ],
+  "verdict": "right correction",
+  "note": "the lost \"non\" turned the sense round",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "sicut di est,",
+  "new": "sicut dictum est,",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 8"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "magis et minus tempore",
+  "new": "magis et minus : pro tempore",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 9"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "ante Completoriu Ecclesia",
+  "new": "ante Completorium in Ecclesia",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 10"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "et dicto Co torio",
+  "new": "et dicto Completorio",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 11"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "Aquam as benedictam",
+  "new": "Aquam aspergat benedictam",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 12"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "quod fieri debet ante Primam",
+  "new": "quod etiam fieri debet ante Primam",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 13"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "secundum correcti et",
+  "new": "secundum correctionem et",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 14"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "Magistri Or nostri",
+  "new": "Magistri Ordinis nostri",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 15"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "omnibus observari quod nulli",
+  "new": "omnibus observari : ita quod nulli",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 16"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "nostri non ha in domibus",
+  "new": "nostri non habeant in domibus",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 17"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "Solus H madarius",
+  "new": "Solus Hebdomadarius",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 18"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "cappa serica utat",
+  "new": "cappa serica utatur.",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8 (IA pdf 351)",
+  "seen": true,
+  "origin": [
+   "en1 line 19"
+  ],
+  "verdict": "right correction",
+  "note": "before \"Tu autem\"",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/3/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-02"
+  ],
+  "hour": "Prima",
+  "old": "Germáno ; Antisiodorénsi",
+  "new": "Germáno, Antisiodorénsi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 3 (IA pdf 18)",
+  "seen": true,
+  "origin": [
+   "en1 line 40"
+  ],
+  "verdict": "other correction",
+  "note": "the clean copy prints a comma",
+  "src": [
+   "tools/b09/fix/mart1890.json /days/01-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-03"
+  ],
+  "hour": "Matutinum",
+  "old": "fervéntius prosiliret, íterum",
+  "new": "fervéntius prosilíret, íterum",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 792-793 (pdf 878-879)",
+  "seen": true,
+  "origin": [
+   "en1 line 54"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/tempora_nat4.json /days/nat-0103-dom/mat/lessons/9"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-03"
+  ],
+  "hour": "Matutinum",
+  "old": "me de vobis disposuisse.",
+  "new": "me de vobis disposuísse.",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 792-793 (pdf 878-879)",
+  "seen": true,
+  "origin": [
+   "en1 line 55"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/tempora_nat4.json /days/nat-0103-dom/mat/lessons/9"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "in chorum ven inclinent",
+  "new": "in chorum venerint, inclinent",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 20"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "suas venerint : signo a",
+  "new": "suas venerint : facto signo a",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 21"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "vel inc profunde",
+  "new": "vel inclinati profunde",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 22"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "in Deum. It facto signo",
+  "new": "in Deum. Iterum facto signo",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 23"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "se signo Cr et ad",
+  "new": "se signo Crucis; et ad",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 24"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "vel pro nant se",
+  "new": "vel prosternant se",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 25"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "faciendum est, qu Pater",
+  "new": "faciendum est, quoties Pater",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 26"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "et ante Lecti et in",
+  "new": "et ante Lectiones, et in",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 27"
+  ],
+  "verdict": "right correction",
+  "note": "the lone bracket after \"actione\" is printed so",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-04"
+  ],
+  "hour": "Prima",
+  "old": "ad utrumque A noster",
+  "new": "ad utrumque Pater noster",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 8-9 (IA pdf 351-352)",
+  "seen": true,
+  "origin": [
+   "en1 line 28"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/4/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-01-19"
+  ],
+  "hour": "Prima",
+  "old": "sancti Mauri Epíscopi scopi,",
+  "new": "sancti Mauri Epíscopi,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 13-14 (IA pdf 28-29)",
+  "seen": true,
+  "origin": [
+   "en1 line 29"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890.json /days/01-20/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-02-17"
+  ],
+  "hour": "Prima",
+  "old": "Hjerosólymis natális",
+  "new": "Hierosólymis natális",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 43 (pdf 38 right)",
+  "seen": true,
+  "origin": [
+   "en1 line 30"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /02-18/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-02-18"
+  ],
+  "hour": "Vespera",
+  "old": "áditus sígnaque que Lánceæ",
+  "new": "áditus sígnaque Lánceæ",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "vol. 1 p. 614 (pdf 700)",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en1 line 50"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "\"que\" is printed twice at the turn of the line; the metre asks for one",
+  "src": [
+   "tools/b09/fix/s_machine09.json /SS. Lanceæ et Clavorum D. N. J. C./v1.hymn/3"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-02-28"
+  ],
+  "hour": "Prima",
+  "old": "qui a prædicatióne multos",
+  "new": "qui sua prædicatióne multos",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 51-52 (pdf 43 left)",
+  "seen": true,
+  "origin": [
+   "en1 line 36"
+  ],
+  "verdict": "right correction",
+  "note": "in this copy a hand has struck the line out and the letters \"su\" are lost; \"a prædicatióne\" is seen; \"sua prædicatióne multos\" is printed for the same saint in the Martyrology of 1890, p. 44 (IA pdf 59, seen)",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-01/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-01"
+  ],
+  "hour": "Prima",
+  "old": "Confessóris ) Ordinis",
+  "new": "Confessóris Ordinis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 53 (pdf 43 right)",
+  "seen": true,
+  "origin": [
+   "en1 line 31"
+  ],
+  "verdict": "right correction",
+  "note": "a pen stroke in the margin",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-02/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-01"
+  ],
+  "hour": "Prima",
+  "old": "Roma, via Latína",
+  "new": "Romæ, via Latína",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 53 (pdf 43 right)",
+  "seen": true,
+  "origin": [
+   "en1 line 32"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-02/paras/1"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-03-06"
+  ],
+  "hour": "Matutinum",
+  "old": "éxstitit Multis annis",
+  "new": "éxstitit. Multis annis",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "vol. 1 p. 951 (pdf 1037)",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en1 line 51"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the stop is missing on the page; the like lesson of 1924 (pdf 1212) has it",
+  "src": [
+   "tools/b09/propers1909.json /03-06|B. Jordáni a Pisis Conf. O.P./lessons/0/la",
+   "tools/b09/offices1909.json /S:03-06:2/lessons/0/gospel",
+   "tools/b09/ocr_json/site_ready/sanctorale.json /feasts/03-06|B. Jordáni a Pisis Conf. O.P./hours/nocturn2",
+   "tools/b09/ocr_json/site_ready/sanctorale.json /feasts/03-06|B. Jordáni a Pisis Conf. O.P./text",
+   "tools/b09/fix/s_marapr.json /B. Jordáni a Pisis Conf. O.P./lessons/4"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-07"
+  ],
+  "hour": "Prima",
+  "old": "a misericórdia in páuperes",
+  "new": "ac misericórdia in páuperes",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 58 (pdf 46 left)",
+  "seen": true,
+  "origin": [
+   "en1 line 34"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-08/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-13"
+  ],
+  "hour": "Prima",
+  "old": "Roma, in agro Veráno",
+  "new": "Romæ, in agro Veráno",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 48 left",
+  "seen": true,
+  "origin": [
+   "en1 line 33"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-14/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-19"
+  ],
+  "hour": "Prima",
+  "old": "Deus, in Túscia, beáti Ambrósii",
+  "new": "Senis, in Túscia, beáti Ambrósii",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 67 (pdf 50 right)",
+  "seen": true,
+  "origin": [
+   "en1 line 35"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-20/paras/0",
+   "tools/office/b24/natalis24.json /days/03-20/note"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-03-20"
+  ],
+  "hour": "Nona",
+  "old": "quia decorávit me sol",
+  "new": "quia decolorávit me sol",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 674 (pdf 760)",
+  "seen": true,
+  "origin": [
+   "en2 line 2"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Compassio B. Mariæ/non/cap/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-21"
+  ],
+  "hour": "Prima",
+  "old": "Narbóne. in Gállia",
+  "new": "Narbóne, in Gállia",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 51 right",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en2 line 3"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the page has a stop",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-22/paras/1"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-03-22",
+   "2027-06-01"
+  ],
+  "hour": "Prima",
+  "old": "enim procurandi sint infirmi",
+  "new": "enim procurandi sunt infirmi",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 12 (IA pdf 355)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "found while comparing the whole of the Constitutions with the machine text of the clean copy",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/10/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-03-22"
+  ],
+  "hour": "Prima",
+  "old": "orbata, artior reddita",
+  "new": "orbata, aptior reddita",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 52 left (typewritten slip)",
+  "seen": true,
+  "origin": [
+   "en2 line 4"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /03-23/paras/0",
+   "tools/office/mart25/fix25.json /52L928"
+  ]
+ }
+]

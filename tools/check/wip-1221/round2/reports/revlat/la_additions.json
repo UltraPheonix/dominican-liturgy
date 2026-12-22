@@ -1,0 +1,155 @@
+[
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-16"
+  ],
+  "hour": "Prima",
+  "old": "Octava sancti Antoníni Epíscopi. Simplex. Pisis",
+  "new": "Aquis Séxtiis in Província, beáti Andréæ Abellónii Confessóris Ordinis Prædicatórum, divíni verbi præcónio et reguláris disciplínæ stúdio insígnis : qui post mortem miráculis cláruit. Festum Duplex. Octava sancti Antoníni Epíscopi. Simplex. Pisis",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 6 (IA pdf 445)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "the supplement joins it to \"Pisis in Túscia sancti Torpétis\"; whether before or after the Octave of S. Antoninus it does not say"
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-22"
+  ],
+  "hour": "Prima",
+  "old": "Apud Língonas in Gállia",
+  "new": "In pago sancti Lauréntii ad Séparam, diœcésis Lucionénsis : beáti Ludovíci Maríæ Grignon de Montfort, Confessóris Tértii Ordinis de Pœniténtia sancti Domínici ; géminæ Congregatiónis Missionariórum Societátis Maríæ et Puellárum a Sapiéntia nuncupatárum fundatóris : quem virtútibus et miráculis clarum Leo Papa Décimus Tértius albo Beatórum accénsuit. Festum Duplex. Apud Língonas in Gállia",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 1-2 (IA pdf 440-441)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": ""
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-26"
+  ],
+  "hour": "Prima",
+  "old": "Natalis sancti Joánnis Papæ",
+  "new": "Fo-cheu in urbe impérii Sinárum : Beatórum quinque Mártyrum Ordinis Prædicatórum, Petri Sanz, Epíscopi Mauricastrénsis et Provínciæ Fo-chiénsis Vicárii Apostólici, Francísci Serráno, Epíscopi elécti Tipasitáni, Joánnis Alcober, Joachími Royo et Francísci Diaz. Post ingéntes ad fidem propagándam ac tuéndam exantlátos labóres ; post diutúrnum cárcerem atque innúmera díraque torménta : Petrus abscísso cápite, céteri vero fáucibus occlúsis vel constríctis, triúmphi palmam sunt assecúti. Festum Duplex. Natalis sancti Joánnis Papæ",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 2 (IA pdf 441)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": ""
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-08"
+  ],
+  "hour": "Prima",
+  "old": "Romæ in monte Cœlio",
+  "new": "Bononiæ in Æmília : Beátæ Diánæ de Andalò, Vírginis Ordinis Prædicatórum. Quæ adhuc in sæculo exsístens in mánibus sancti Patriárchæ Domínici virginitátis et religiónis votum fecit ; eóque defúncto, gravíssimis domesticórum oppugnatiónibus fórtiter superátis, Monastérium Sanctæ Agnétis apud eam urbem fundávit, in quo trédecim annos sanctíssime vixit : et post mortem miráculis cláruit. Ibídem : Beatárum ejúsdem Ordinis Vírginum Cæcíliæ et Amátæ. Quæ in Románo Monastério Sancti Xysti ab ipso sancto Domínico ad hábitum et professiónem recéptæ ; póstea vero ab Honório Papa Tértio Bonóniam missæ : quemádmodum ibi sóciæ et adjutríces exstitérunt beátæ Diánæ in Monastério Sanctæ Agnétis rite sanctéque ordinándo, ita étiam post óbitum, sócio cum ipsa sepúlcro, glorióse requievérunt. Festum Duplex. Romæ in monte Cœlio",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 2-3 (IA pdf 441-442)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "a few letters at the left edge of p. 3 are cut (profes|sionem, B|ononiam, adjut|rices, A|gnetis, F|estum)"
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-21"
+  ],
+  "hour": "Prima",
+  "old": "In monte Ararath : pássio sanctórum mártyrum decem míllium crucifixórum. Festum Duplex. Apud Nolam",
+  "new": "Romæ : beáti Innocéntii Papæ Quinti, ántea Fratris Petri de Tarantásia Ordinis Prædicatórum : doctrína et sanctitáte præcelléntis. Qui Lugdúni Archiepíscopus, dein Cardinális Epíscopus Ostiénsis ; demum Póntifex Máximus : ad tuéndam Ecclésiæ libertátem et Christianórum concórdiam suávi prudéntia adlaborávit. Multis in vita et post mortem miráculis cláruit. Festum Duplex. Apud Nolam",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 3 (IA pdf 442)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "\"22. Omisso elogio Decem millium crucifixorum, primo loco dicatur\"; this elogium takes the place of that of the Ten Thousand, which goes to 23 June"
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-22"
+  ],
+  "hour": "Prima",
+  "old": "Vigilia sancti Joánnis Baptístæ. Romæ",
+  "new": "In monte Ararath : pássio sanctórum mártyrum decem míllium crucifixórum. Festum Duplex. Vigilia sancti Joánnis Baptístæ. Romæ",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 3 (IA pdf 442)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "\"23. Primo loco dicatur\""
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-14"
+  ],
+  "hour": "Prima",
+  "old": "observántiæ matris et magístræ. Festum Duplex. Romæ",
+  "new": "observántiæ matris et magístræ. Festum totum Duplex. Romæ",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 5 (IA pdf 444)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "\"15. Post elogium sanctae Teresiae, dicatur: Festum totum Duplex.\""
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-14",
+   "2027-11-14"
+  ],
+  "hour": "Prima",
+  "old": "cláruit miráculis. Festum Duplex. Eódem",
+  "new": "cláruit miráculis. Festum totum Duplex. Eódem",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 5 (IA pdf 444)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "\"15. Post elogium beati Alberti Magni Confessoris, dicatur: Festum totum Duplex.\""
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-01",
+   "2027-12-01"
+  ],
+  "hour": "Prima",
+  "old": "Romæ : pássio sanctæ Bibiánæ vírginis.",
+  "new": "Apud Montem Pessulánum in Gállia Narbonénsi, natális beáti Joánnis Vercellénsis, sexti Magístri Ordinis Prædicatórum : doctrína et virtútibus insígnis. Qui et sacras disciplínas in suis ascetériis instaurávit : et árbiter pacis, Románi Pontíficis nómine et auctoritáte, régibus et civitátibus reconciliándis indeféssus adlaborávit. Festum Duplex. Romæ : pássio sanctæ Bibiánæ vírginis.",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 7, \"Die secunda Decembris\" (IA pdf 446)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "the same slip lies in Joseph's copy, p. 265"
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-01",
+   "2027-12-01"
+  ],
+  "hour": "Prima",
+  "old": "donec rédderet spíritum. Festum Simplex. In Africa",
+  "new": "donec rédderet spíritum. Memoria. In Africa",
+  "book": "Elogia recentiora Ordinis Fratrum Prædicatorum Martyrologio addenda (bound with the Martyrology of 1890, clean copy)",
+  "page": "p. 7 (IA pdf 446)",
+  "verdict": "missing on the site: printed supplement; the Calendar of the Breviary 1909 has the same feast, day and rank",
+  "seen": true,
+  "apply": "after la_fixes.json, if the lead takes the supplement (as he did for 17 Feb.)",
+  "note": "the rank of S. Bibiana in the same supplement: \"Memoria.\""
+ }
+]

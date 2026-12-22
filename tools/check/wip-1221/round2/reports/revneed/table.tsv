@@ -1,0 +1,159 @@
+id	row	now	verdict	corrected wording	rubric	page
+anointing	wear	Surplice and violet stole	no	Surplice and violet stole; the two candle-bearers: surplices	indutus Superpelliceo cum Stola violacea … duobus Ceroferariis in Superpelliceis	1913 p. 166; 1930 p. 162
+anointing	have	The holy Oil, six balls of cotton wool or linen, holy water, a cross, candles, a lantern; salt, bread and water for washing the fingers	no	The holy Oil, six balls of cotton wool or linen in a vessel, holy water, a cross without its staff, two candles, a lantern; for washing the fingers: salt, bread, water in a clean vessel, and a towel	Aquam benedictam, cereos, laternam cum lumine, et Crucem sine hasta … in aliquo vase bombacium … in sex globulos distinctum; vel tot particulas panni linei … cum sale et pane, et abluat digitos aqua in vase mundo, tergatque manutergio ad hoc ibidem a Sacrista præparato	1913 pp. 166, 169; 1930 pp. 162, 165
+anointing	who	(nothing)	no	The Prelate, or the priest charged with it	Prælatus, vel ille cui injunctum fuerit (the same words as for Viaticum, where the list has them)	1913 p. 166; 1930 p. 162
+anointing@num=more	have	(as for one)	no	… six balls of cotton wool or linen for each …	mutentur globuli bombacii, seu gossypii, vel panni in qualibet detersione (the book speaks of one sick person; six for each follows from it)	1913 p. 168; 1930 pp. 163-164
+anointing@comm=yes	have	(nothing on Communion)	no	add: For Communion: another priest to bring it, two candle-bearers, a small bell, a vessel for washing the fingers, a purificator	exeat Sacerdos aliquis … cum duobus Ceroferariis et aliquibus Fratribus, uno ex eis deferente nolam, adferat Communionem; abluat digitos in vas ad hoc præparatum, eosque Purificatorio tergat	1913 pp. 173, 165; 1930 pp. 170, 161
+anointing@death=yes	who	(nothing on the faculty)	no	The Prelate, or the priest charged with it; for the blessing at the hour of death he needs the faculty from the Apostolic See	ab iis qui facultatem habent a Sede apostolica; 1930 has it only in the formula: facultáte mihi ab Apostólica Sede tribúta	1913 p. 171; 1930 p. 169
+dying	have	Holy water	no	Holy water (Processionarium of 1930)	Mox Infirmum et lectum ejus et cubiculum aspergat Aqua benedicta. The book of 1913 has no sprinkling in this rite; in 1930 only the whole rite has it, not the shortened forms	1930 p. 167; 1913 pp. 171-173
+dying	wear	(nothing)	no	A stole (Cæremoniale 1869, n. 543)	Neither Processionarium names a vestment. Cærem.: [Stola] Item ad Benedictiones, excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 p. 152, n. 543
+dying	who	A priest who has the faculty for it from the Apostolic See	yes		ab iis qui facultatem habent a Sede apostolica (rubric of 1913 only; 1930: in the formula)	1913 p. 171; 1930 p. 169
+confession	wear	In the church, a violet stole and the cappa	yes		n. 543 ad ministrandum Sacramentum Pœnitentiæ in Ecclesia; n. 567 Stola coloris violacei; n. 571 Item dum audiunt confessiones in Ecclesia (Cappam)	Cæremoniale 1869 pp. 152, 160, 161
+general@occ=leo	who	(nothing)	no	The Superiors of the Order, or religious deputed by them; to sisters, their confessor, or another priest delegated by the Ordinary	a Superioribus Ordinis vel ab aliis Religiosis ab ipsis deputatis. (Sorores ab earum Confessario, vel ab alio Sacerdote … ab Ordinario tamen delegato). The short rubric leaves out who gives it to the friars	Formularium 1913 p. 67
+general	who	(setting: Given by)	yes		dicat Prælatus; before an election: qui præest	Brev. 1909 pp. 212*-213*; Form. p. 71
+viaticum	wear	Camisia, surplice and stole; to carry the Blessed Sacrament, the long veil on the shoulders	no	Camisia, surplice and stole (the colour of the Mass of the day, never black: Cæremoniale 1869, n. 566); to carry the Blessed Sacrament, the long veil on the shoulders. The candle-bearers: surplices	indutus Camisia et Superpelliceo cum Stola … præcedentibus Ceroferariis indutis superpelliceis … imposito sibi prius super humeros oblongo velo decenti; n. 566: stola coloris convenientis cum Missa diei, numquam autem colore nigro	1913 p. 163; 1930 p. 158; Cæremoniale 1869 p. 160
+viaticum	have	A pyx with its lid, or a chalice and paten, and a clean cloth; the canopy, candles, a lantern and a small bell; holy water; cruets of wine and water. In the sickroom: a table with a clean cloth and a corporal, two candles and a crucifix, a vessel for washing the fingers, a purificator	yes		in Pyxide … cooperta proprio suo cooperculo (vel Calice cooperto patena) et mappula munda; Umbella, seu Baldachino; laternam … nolam; Aquam benedictam et ampullas cum vino et aqua; Corporale … mensam coopertam linteo mundo … duo candelabra … Crucifixi; vas ad hoc præparatum, Purificatorio	1913 pp. 163-165; 1930 pp. 158-161
+viaticum	who	The Prelate, or the priest charged with it	yes		Prælatus, vel ille cui injunctum fuerit	1913 p. 163; 1930 p. 158
+viaticum@via=ord	have	A pyx with its lid, or a chalice and paten, and a clean cloth; the canopy, candles, a lantern and a small bell; holy water; cruets of wine and water. In the sickroom: a table with a clean cloth and a corporal, two candles and a crucifix, a vessel for washing the fingers, a purificator	no	A pyx with its lid, or a chalice and paten, and a clean cloth; a light and a small bell, carried by the server. In the sickroom: holy water, a vessel for washing the fingers, a purificator, a table with a clean cloth and a corporal, two candles and a crucifix	Sacerdos cum uno acolytho omnia peragat, ut supra … Acolytho, qui portet lumen et nolam … Aqua benedicta et vas pro ablutione in cella Infirmi præparentur. (The page itself leaves out the canopy and the procession here)	1930 p. 161
+viaticum@via=ord	who	The Prelate, or the priest charged with it	no	A priest, with one server	Sacerdos cum uno acolytho	1930 p. 161
+viaticum@via=ord	wear	Camisia, surplice and stole; to carry the Blessed Sacrament, the long veil on the shoulders	no	Camisia, surplice and stole (the colour of the Mass of the day, never black: Cæremoniale 1869, n. 566); to carry the Blessed Sacrament, the long veil on the shoulders	omnia peragat, ut supra (no candle-bearers: one server only)	1930 p. 161; Cæremoniale 1869 p. 160
+commendation	wear	A violet stole; after death, a black one	yes		1930: Stolam violaceam; Sacerdote cum Stola nigra. 1913: “Stolam”, “cum Stola”, no colour; violet: Cærem. n. 567; black for the dead: n. 563	1930 pp. 171, 180; 1913 pp. 174, 182; Cæremoniale 1869 pp. 159-160
+commendation	note	(nothing)	no	The book of 1913 says only “a stole”. The colours are those of the book of 1930; the Cæremoniale of 1869 (nn. 563, 567) has them too.	1913: a Sacerdote cum Stola incipiente; 1930: cum Stola nigra incipiente	1913 pp. 174, 182; 1930 pp. 171, 180
+commendation	have	A cross and holy water; after death, also the thurible and candles	no	A cross and holy water. After death, also the thurible and candles, the habit for the body, and a bier	Est autem sepeliendus Frater cum Tunicella, Caligis, Soccis, Tunica, Cingulo, Scapulari, Cappa, et Caputio … Est etiam habendum proprium Feretrum … Sacrista vero provideat de Thuribulo et Cereis	1913 pp. 174, 185-186; 1930 pp. 171, 183
+burial	wear	The priest, the deacon and the subdeacon: albs, stoles and maniples; the candle-bearers: surplices. To carry the body to the church, or to receive a lay person: a stole	no	To carry the body to the church, a stole. At the burial, the priest and the deacon: alb, stole and maniple; the subdeacon: alb and maniple; the candle-bearers: surplices; the four who carry the body: albs; the other priests: stoles. At the later exequies, a black cope	Sacerdos et Diaconus ferens Libellum, et Subdiaconus induti Albis cum Stolis et Manipulis … quatuor Fratres … induti Albis sine Stolis et Manipulis … Stolas cum Libellis Processionalibus Sacerdotibus distribuere; Cappam, seu Pluviale nigrum. Cærem. gives the maniple to all three (n. 541), the stole to priest and deacon only (nn. 543, 544); cappas in toto Officio sepulturæ (n. 570)	1913 pp. 188-193, 303; 1930 pp. 186-191, 301; Cæremoniale 1869 pp. 152-153, 161
+burial@dead=extf	wear	The priest, the deacon and the subdeacon: albs, stoles and maniples; the candle-bearers: surplices. To carry the body to the church, or to receive a lay person: a stole	no	To receive the body, a stole. At the burial, the priest and the deacon: alb, stole and maniple; the subdeacon: alb and maniple; the candle-bearers: surplices; the other priests: stoles. At the later exequies, a black cope	as for a friar, excepto quod ad eorum Corpora deferenda non ponantur Fratres	1913 pp. 211, 221; 1930 pp. 209, 219
+burial@dead=ext	wear	The priest, the deacon and the subdeacon: albs, stoles and maniples; the candle-bearers: surplices. To carry the body to the church, or to receive a lay person: a stole	no	To receive the body, a stole. For the burial itself the book names no vestments. At the later exequies, a black cope	aliquis Sacerdos habens stolam; in the Office itself only “Sacerdos”: no albs, no deacon	1913 pp. 221-224; 1930 pp. 219-223
+burial@dead=chi	wear	The priest, the deacon and the subdeacon: albs, stoles and maniples; the candle-bearers: surplices. To carry the body to the church, or to receive a lay person: a stole	no	The book names no vestments	Hebdomadarius … dicat; nothing on what he wears, no deacon, no later exequies	1913 pp. 225-228; 1930 pp. 223-227
+burial	have	Holy water, a thurible, the cross and two candles	no	Holy water, a thurible, the cross and two candles; the Processionals. At the later exequies, also a pall for the grave	Aqua benedicta, Thuriferarius, Ceroferarii, Crux; Stolas cum Libellis Processionalibus; tumulum Defuncti panno aliquo cooperiat, et duos cereos … Crucem et Aquam benedictam	1913 pp. 189-192, 302-303; 1930 pp. 187-190, 300-301
+burial@dead=chi	have	Holy water, a thurible, the cross and two candles	yes		Corpus aspergat et thurificet … præcedente Cruce, et … Acolythis (keep the old wording: no later exequies here)	1913 pp. 226-228; 1930 pp. 225-227
+habit	have	The clothes of the Order; holy water	yes		Vestiarius portans vestes præparatas … aspergat eum Aqua benedicta, Sacrista ei aspersorium deferente	1913 pp. 148, 150; 1930 pp. 153-155
+habit	wear	(nothing)	no	The cappa: the one who receives, and the one who is received (Cæremoniale 1869, n. 571)	Item, tam qui recipiendus est ad habitum vel professionem, quam qui recipit, Cappam deferant (the Processionarium names no vestment)	Cæremoniale 1869 p. 161
+profession	have	The book of the Constitutions; holy water (+ “The new scapular” in 1913 and for temporary vows)	yes		liber Constitutionum super manus utriusque ponatur … benedicat Scapulare novum … aspergatur Aqua benedicta; solemn, 1930: excepto quod non benedicitur Scapulare	1913 pp. 151-152; 1930 pp. 156-157
+profession	wear	(nothing)	no	The cappa: the one who receives, and the one who is professed (Cæremoniale 1869, n. 571)	Item, tam qui recipiendus est ad habitum vel professionem, quam qui recipit, Cappam deferant	Cæremoniale 1869 p. 161
+veil	have	The veil, candles, and a cushion before the altar	yes		Ceroferariis … duabus Sororibus … deferentes Cereos accensos … super aliquo pulvinari a Sacrista præparato. No holy water in this rite; no vestment named	1913 pp. 153, 157
+aqua	wear	Violet stole	yes		Sacerdos utitur Stola violacea.	Form. p. 3
+aqua	have	Water and salt	yes		Hic ter mittat sal in aquam in modum crucis, dicendo semel:	Form. p. 5
+terr	wear	(nothing)	yes		the book names no vestment here	
+locus	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+locus	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 28
+domnova	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+domnova	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 29
+dompasc	wear	Surplice and white stole	yes		Parochus, seu alius Sacerdos ab ipso facultatem habens, superpelliceo, et stola alba indutus, cum ministro def	Form. p. 29
+dompasc	have	Water from the blessing of the font, taken before the chrism was poured in	yes		Parochus, seu alius Sacerdos ab ipso facultatem habens, superpelliceo, et stola alba indutus, cum ministro def … Repetitur Aña: *Vidi aquam;* deinde dicit:	Form. p. 29
+dompasc	who	(nothing)	no	The parish priest, or another priest who has the faculty from him	Parochus, seu alius Sacerdos ab ipso facultatem habens	Form. p. 29
+domalio	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+domalio	have	Holy water	yes		Parochus, seu alius Sacerdos volens aliquam particularem domum, vel generaliter domos fidelium alio tempore in	Form. p. 30
+thal	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+thal	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 32
+puteus	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+puteus	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 37
+lapis	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+mensa	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+coll	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+agnus	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+agnus	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 32, Form. p. 33
+carn	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+carn	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 33
+ova	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+ova	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 34
+panis	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+panis	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 34, Form. p. 35
+fruct	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+fruct	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 35
+comest	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+comest	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 36
+oleum	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+oleum	have	Holy water	yes		Aspergat oleum aqua benedicta.	Form. p. 37
+rosar	wear	Stole	yes		Sacerdos stolam deferens dicat: … Stola et aqua benedicta adhiberi possunt ad libitum.	Brev. 1909 p. 216*, Form. p. 128; Brev. 1924 p. 183*, Brev. 1924 p. 184*
+rosar	have	Holy water	yes		Aspergantur aqua benedicta. … Stola et aqua benedicta adhiberi possunt ad libitum.	Brev. 1909 p. 217*, Form. p. 128; Brev. 1924 p. 184*
+rosar	note	The stole and the holy water may be left out.	no	In the shorter form the stole and the holy water may be left out.	Stola et aqua benedicta adhiberi possunt ad libitum: only after the Formula brevior; the longer form has Sacerdos stolam deferens … Aspergantur aqua benedicta	Form. p. 128; Brev. 1924 p. 184*; Brev. 1909 pp. 216*-217*
+rosae	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 217*; Brev. 1924 p. 184*
+rosae	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 217*; Brev. 1924 p. 185*
+candros	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 217*; Brev. 1924 p. 185*
+candros	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 218*; Brev. 1924 p. 185*
+candex	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+candex	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 9
+icon	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+icon	have	Holy water	yes		Postea aspergatur aqua benedicta.	Form. p. 51
+icon	who	Any priest, privately	yes		Hanc et alias duas sequentes benedictiones potest quilibet Sacerdos privatim impertiri.	Form. p. 50
+imago	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+imago	have	Holy water	yes		Ultimo aspergat imaginem aqua benedicta.	Form. p. 52
+imago	who	Any priest, privately	yes		Hanc et alias duas sequentes benedictiones potest quilibet Sacerdos privatim impertiri.	Form. p. 50
+crux	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+crux	have	Holy water	yes		Quæ publice exponitur in angulis viarum, cœmeteriis etc. (S. R. C. 7. Aug. 1628). Si in Cruce adsit etiam Imag … Hic aspergat Crucem aqua benedicta.	Form. p. 52, Form. p. 53
+crux	who	Any priest, privately	yes		Hanc et alias duas sequentes benedictiones potest quilibet Sacerdos privatim impertiri.	Form. p. 50
+vestim	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 218*; Brev. 1924 p. 185*
+vestim	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 218*; Brev. 1924 p. 185*
+vestim	who	(nothing)	no	Prelates, and those who have faculty from them	Hæc et subsequens benedictio sunt juris Prælatorum, vel ab iis facultatem habentium (footnote of the blessing of the habit and of the small scapular of St Dominic; “subsequens” is the veil). Not in the Breviary: say so, as for the water of St Vincent	Form. p. 42 (image seen)
+cing	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 218*; Brev. 1924 p. 186*
+cing	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 218*; Brev. 1924 p. 186*
+vestbmv	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+vestbmv	have	Holy water	yes		Aspergatur vestis aqua benedicta. … Aspergatur cingulum aqua benedicta.	Form. p. 40
+velum	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+velum	have	Holy water	yes		Postea aspergatur aqua benedicta.	Form. p. 43
+velum	who	Prelates, and priests with faculty from them	no	Prelates, and those who have faculty from them	Hæc et subsequens benedictio sunt juris Prælatorum, vel ab iis facultatem habentium (the note stands on p. 42, not 43 as the data says)	Form. p. 42 (image seen)
+aqpet	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 219*; Brev. 1924 p. 186*
+aqpet	have	The water, and the relics of Saint Peter Martyr	yes		Benedictio aquæ cum Reliquiis S. Petri Martyris	Brev. 1909 p. 219*; Brev. 1924 p. 186* (the title); 
+oliv	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 219*; Brev. 1924 p. 187*
+oliv	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 219*; Brev. 1924 p. 187*
+palm	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 219*; Brev. 1924 p. 187*
+palm	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 220*; Brev. 1924 p. 187*
+orvinc	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 220*; Brev. 1924 p. 188*
+orvinc	have	Holy water	yes		Aspergantur aqua benedicta.	Brev. 1909 p. 220*; Brev. 1924 p. 188*
+aqvinc	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 220*; Brev. 1924 p. 188*
+aqvinc	have	The water, and a relic or an image of Saint Vincent	yes		Tangens Sacerdos vas aquæ Reliquia vel Imagine sancti Vincentii dicat: … Quatuor Cruces in hac Oratione præsignatæ fieri debent cum Reliquia vel Imagine.	Brev. 1909 p. 221*; Brev. 1924 p. 189*
+aqvinc	who	Priests of the Order; other priests with leave from the Master of the Order	yes		Hac formula uti valent tantum Sacerdotes Ordinis Prædicatorum. S. R. C. 30 Jan. 1873 appr. a Pio IX. Cum licen	Form. p. 23; Form. p. 23
+conc	wear	(nothing)	yes		the book names no vestment here	
+conc	who	(nothing)	yes	may add: The one who presides at the Chapter (Form. p. 42: a Prælato danda)	qui tenet Capitulum (the first rubric already says it)	Brev. 1909 p. 199*
+exit	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+exit	have	Holy water	yes		Sacerdos postmodum ipsos erectos aspergat aqua benedicta.	Brev. 1909 p. 206*
+exit	who	(nothing)	yes	may add: The Prelate, or another priest	a Prælato, aut ab aliquo Sacerdote (the first rubric already says it)	Brev. 1909 p. 205*
+adv	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+adv	have	Holy water	yes		Sacerdos postmodum ipsos erectos aspergat aqua benedicta.	Brev. 1909 p. 206*
+adv	who	(nothing)	yes	may add: The Prelate, or another priest	a Prælato aut ab aliquo Sacerdote (the first rubric already says it)	Brev. 1909 p. 206*
+itin	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+via	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+prel	wear	(nothing)	yes		no stole: excepta Benedictione Itinerantium et Mensæ	Cæremoniale 1869 n. 543
+prel	have	Holy water	yes		Sacerdos postmodum ipsos erectos aspergat aqua benedicta.	Brev. 1909 p. 207*
+prel	who	(nothing)	yes	may add: The highest priest of the house	Sacerdos, qui major est inter Fratres domus (the first rubric already says it)	Brev. 1909 p. 206*
+tert	wear	(nothing)	yes		the book names no vestment here	
+tert	who	(nothing)	yes	may add: To one person, after sacramental absolution: any confessor	potest dari a quolibet Confessario (the first rubric already says it)	Brev. 1909 p. 213*
+papa	wear	Surplice and stole	yes		Postquam statutis die et hora populus ad Ecclesiam convenerit, lectis alta voce litteris Apostolicis quibus In	Brev. 1909 pp. 214*-215*
+papa	have	(nothing)	no	The letters of the Holy See that grant the indulgence and the power to give this blessing, and their translation	litteris Apostolicis … et in vulgarem sermonem conversis	Brev. 1909 p. 214*
+papa	who	(nothing)	no	A priest to whom letters of the Holy See give the power	lectis alta voce litteris Apostolicis quibus Indulgentia conceditur una cum potestate Benedictionem Apostolicam super populum effundendi (the short rubric leaves the power out)	Brev. 1909 p. 214* (image seen)
+mulier	wear	Surplice and white stole	yes		Si qua puerpera post partum, juxta piam ac laudabilem consuetudinem, ad Ecclesiam venire voluerit, pro incolum	Form. pp. 43-44
+mulier	have	Holy water; a lighted candle for the mother	yes		Si qua puerpera post partum, juxta piam ac laudabilem consuetudinem, ad Ecclesiam venire voluerit, pro incolum … Deinde illam aspergit iterum aqua benedicta in modum Crucis, dicens:	Form. pp. 43-44, Form. p. 46
+infans	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+infans	have	Holy water	yes		Deinde infantem aspergat aqua benedicta in modum crucis, dicens:	Form. p. 99
+pueri	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+pueri	have	Holy water	yes		Deinde aspergat pueros aqua benedicta per modum crucis.	Form. p. 102
+blas	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+blas	have	The candles, holy water	yes		Aspergantur aqua benedicta. … Deinde Sacerdos terminata Missa, deposita casula et manipulo, accensis duobus cereis, ac in modum crucis aptat	Form. p. 129, Form. p. 130
+lintea	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+lintea	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 41
+agri	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+agri	have	Holy water; a blessed image of Saint Vincent	yes		Deinde aspergat aqua benedicta, dicens: … Completa benedictione, affigatur imago benedicta S. Vincentii, ita ut sit in conspectu totius agri, et servetu	Form. p. 18, Form. p. 21
+equi	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+equi	have	Holy water	yes		Deinde aspergantur aqua benedicta.	Form. p. 27
+pecora	wear	Violet stole	yes		Sacerdos utitur Stola violacea.	Form. p. 41
+pecora	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 42
+incens	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+incens	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 38
+param	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+param	have	Holy water	yes		Deinde aspergat ea aqua benedicta: et facto signo Crucis dicat:	Form. p. 48
+param	who	Bishops, Prelates (those of an Order only for their own churches), and priests with the faculty	no	Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty	Benedictiones, quæ sequuntur ab Episcopis, Prælatis, vel aliis facultatem habentibus impertiendæ sunt. * Prælati regulares possunt tantummodo pro servitio propriarum Ecclesiarum (“aliis”: the book does not say “priests”)	Form. p. 46
+mappa	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+mappa	have	Holy water	yes		Deinde aspergantur aqua benedicta.	Form. p. 49
+mappa	who	Bishops, Prelates (those of an Order only for their own churches), and priests with the faculty	no	Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty	Benedictiones, quæ sequuntur ab Episcopis, Prælatis, vel aliis facultatem habentibus impertiendæ sunt. * Prælati regulares possunt tantummodo pro servitio propriarum Ecclesiarum (“aliis”: the book does not say “priests”)	Form. p. 46
+corpor	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+corpor	have	Holy water	yes		Aspergantur aqua benedicta.	Form. p. 50
+corpor	who	Bishops, Prelates (those of an Order only for their own churches), and priests with the faculty	no	Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty	Benedictiones, quæ sequuntur ab Episcopis, Prælatis, vel aliis facultatem habentibus impertiendæ sunt. * Prælati regulares possunt tantummodo pro servitio propriarum Ecclesiarum (“aliis”: the book does not say “priests”)	Form. p. 46
+tabern	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+tabern	have	Holy water	yes		Deinde aspergatur aqua benedicta.	Form. p. 50
+tabern	who	Bishops, Prelates (those of an Order only for their own churches), and priests with the faculty	no	Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty	Benedictiones, quæ sequuntur ab Episcopis, Prælatis, vel aliis facultatem habentibus impertiendæ sunt. * Prælati regulares possunt tantummodo pro servitio propriarum Ecclesiarum (“aliis”: the book does not say “priests”)	Form. p. 46
+osten	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+osten	have	Holy water	yes		Aspergatur aqua benedicta.	Form. p. 130
+omnis	wear	Stole	yes		Sacerdos stolam deferens dicat:	Brev. 1909 p. 221*; Brev. 1924 p. 189*
+omnis	have	Holy water	yes		Aspergatur aqua benedicta.	Brev. 1909 p. 221*; Brev. 1924 p. 189*
+omnia	wear	Stole	yes		In omni benedictione, sacerdos semper stola utatur.	Form. p. 3
+omnia	have	Holy water	yes		Deinde illam (vel illas) aspergat aqua benedicta.	Form. p. 39

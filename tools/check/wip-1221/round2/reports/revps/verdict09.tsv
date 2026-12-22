@@ -1,0 +1,203 @@
+row in fixes.tsv	psalm	verse	stands	proposed	book page (vol. 1)	pdf vol. 1	pdf vol. 2	verdict	applied	remark
+1	Ps. 118n	118:111	Hæreditáte	Hereditáte	vol. 1 p. 41	127	123	yes	yes	
+2	Glória Patri, everywhere		Sancto	sancto	vol. 1 pp. 1, 2, 17, 148	87	83	yes	yes	small s at 7 places in both volumes: pp. 1, 2, 17, 148, 27*, 159*, pdf 376 / 286. Also outside the Glória Patri, seen: Ant. Glória laudis (pdf 128; vol. 2 pdf 124, 251), Sit laus Deo Patri (pdf 789, 984, 1298; vol. 2 pdf 648, 1115, 1285), Visum est enim (vol. 2 pdf 282): changed there too (41, 14 and 1 places)
+3	Ps. 116 at Prime	v. 1	Laudate	Laudáte	vol. 1 p. 26	112	108	yes	yes	the page has LAUDATE in capitals, which bear no accent; the word has it at Vespers (p. 131) and in every other psalm of the site
+4	Invitatory (Ps. 94)	Quóniam ipsíus	veníte,	veníte	vol. 1 p. 1; p. 27*	87	83	yes	yes	seen on pdf 87, 1333; vol. 2 pdf 83, 1141
+5	Invitatory, Glória Patri		(two asterisks)	(none)	vol. 1 p. 2; p. 27*	88	84	yes	yes	seen on pdf 88, 1333; vol. 2 pdf 84, 1141. The page also prints "℣." before it, which the site leaves out: not changed (as in the 1954 Office)
+6	Invitatory (Ps. 94)	Veníte	Dómino,	Dómino:	vol. 1 p. 26*	1332	1140	yes	yes	colon on pdf 1332 (vol. 2 pdf 1140), and in the Invitatory itself pp. 1-2. The comma of p. 159* is that of the DAILY Office of our Lady (Officium quotidianum), not of her Saturday Office: no day of the site uses it, so all 403 places take the colon
+7	Te Deum	v. 3	Tibi omnes Angeli, * tibi Cæli, et univérsæ Potestátes:	Tibi omnes Angeli, * tibi cæli, et univérsæ Potestátes.	vol. 1 p. 16	102	98	yes	yes	
+8	Te Deum	v. 4	Tibi Chérubim et Séraphim * incessábili	Tibi Chérubim et Séraphim, * incessábili	vol. 1 p. 16	102	98	yes	yes	
+9	Te Deum	v. 10	sancta confitétur Ecclésia,	sancta confitétur Ecclésia:	vol. 1 p. 16	102	98	yes	yes	
+10	Te Deum	v. 11	Patrem * imménsæ majestátis;	Patrem * imménsæ majestátis,	vol. 1 p. 16	102	98	yes	yes	
+11	Te Deum	v. 12	et únicum Fílium;	et únicum Fílium,	vol. 1 p. 16	102	98	yes	yes	
+12	Te Deum	v. 16	susceptúrus hóminem: * non	susceptúrus hóminem, * non	vol. 1 p. 16	102	98	yes	yes	
+13	Te Deum	v. 20	tuis fámulis súbveni, * quos	tuis fámulis súbveni: * quos	vol. 1 p. 16	102	98	yes	yes	
+14	Te Deum	v. 21	Ætérna fac cum Sanctis tuis	Ætérna fac cum sanctis tuis	vol. 1 p. 16	102	98	yes	yes	
+15	Te Deum	v. 22	Salvum fac pópulum tuum, Dómine, *	Salvum fac pópulum tuum Dómine, *	vol. 1 p. 16	102	98	yes	yes	
+16	Te Deum	v. 27	Miserére nostri, Dómine, * miserére	Miserére nostri, Dómine: * miserére	vol. 1 p. 16	102	98	yes	yes	
+17	Ps. 23	23:8	prælio.	prœlio.	vol. 1 p. 35	121	117	yes	yes	
+18	Ps. 44	44:11	Audi,	Audi	vol. 1 p. 65	151	147	yes	yes	
+19	Ps. 116	116:1	pópuli.	pópuli:	vol. 1 p. 131	217	213	yes	yes	
+20	Ps. 146	146:8	fænum:	fœnum:	vol. 1 p. 143	229	225	yes	yes	
+21	Symb. Quicúmque	word 8	est,	est	vol. 1 p. 29	115	111	yes	yes	
+22	Symb. Quicúmque	word 12	fidem:	fidem.	vol. 1 p. 29	115	111	yes	yes	
+23	Symb. Quicúmque	word 54	Sancti:	sancti.	vol. 1 p. 29	115	111	yes	yes	
+24	Symb. Quicúmque	word 61	Sancti	sancti	vol. 1 p. 29	115	111	yes	yes	
+25	Symb. Quicúmque	word 64	divínitas,	divínitas:	vol. 1 p. 29	115	111	yes	yes	
+26	Symb. Quicúmque	word 75	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+27	Symb. Quicúmque	word 82	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+28	Symb. Quicúmque	word 89	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+29	Symb. Quicúmque	word 96	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+30	Symb. Quicúmque	word 125	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+31	Symb. Quicúmque	word 141	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+32	Symb. Quicúmque	word 158	Sanctus.	sanctus.	vol. 1 p. 29	115	111	yes	yes	
+33	Symb. Quicúmque	word 168	Quia,	Quia	vol. 1 p. 29	115	111	yes	yes	
+34	Symb. Quicúmque	word 210	Sanctus	sanctus	vol. 1 p. 30	116	112	yes	yes	
+35	Symb. Quicúmque	word 228	Patres:	Patres: †	vol. 1 p. 30	116	112	yes	yes	
+36	Symb. Quicúmque	word 236	Sanctus,	sanctus,	vol. 1 p. 30	116	112	yes	yes	
+37	Symb. Quicúmque	word 240	Sancti.	sancti.	vol. 1 p. 30	116	112	yes	yes	
+38	Symb. Quicúmque	word 248	postérius,	postérius, †	vol. 1 p. 30	116	112	yes	yes	
+39	Symb. Quicúmque	word 259	sunt	sunt,	vol. 1 p. 30	116	112	yes	yes	
+40	Symb. Quicúmque	word 308	recta	recta,	vol. 1 p. 30	116	112	yes	yes	
+41	Symb. Quicúmque	word 330	sǽcula	sæcula	vol. 1 p. 30	116	112	yes	yes	
+42	Symb. Quicúmque	word 339	sǽculo	sæculo	vol. 1 p. 30	116	112	yes	yes	
+43	Symb. Quicúmque	word 347	rationáli	rationáli,	vol. 1 p. 30	116	112	yes	yes	
+44	Symb. Quicúmque	word 360	Qui	Qui,	vol. 1 p. 30	116	112	yes	yes	
+45	Symb. Quicúmque	word 379	carnem,	carnem:	vol. 1 p. 30	116	112	yes	yes	
+46	Symb. Quicúmque	word 414	nostra:	nostra: †	vol. 1 p. 30	116	112	yes	yes	
+47	Symb. Quicúmque	word 425	cælos,	cælos, †	vol. 1 p. 30	116	112	yes	yes	
+48	Symb. Quicúmque	word 448	suis;	suis:	vol. 1 p. 30	116	112	yes	yes	
+49	Symb. Quicúmque	word 459	egérunt,	egérunt	vol. 1 p. 30	116	112	yes	yes	
+50	Symb. Quicúmque	word 466	mala,	mala	vol. 1 p. 30	116	112	yes	yes	
+51	Ps. 139	139:2	me,	me	vol. 1 p. 140	226	222	yes	yes	
+52	Ps. 139	139:2	Dómine,	Dómine	vol. 1 p. 140	226	222	yes	yes	
+53	Ps. 139	139:3	prælia.	prœlia.	vol. 1 p. 140	226	222	yes	yes	
+54	Ps. 32	32:15	sigillátim	singillátim	vol. 1 p. 51	137	133	yes	yes	
+55	Ps. 32	32:22	tua,	tua	vol. 1 p. 51	137	133	yes	yes	
+56	Ps. 32	32:22	Dómine,	Dómine	vol. 1 p. 51	137	133	yes	yes	
+57	Ps. 32	32:22	nos,	nos:	vol. 1 p. 51	137	133	yes	yes	
+58	Ps. 12	12:1	obliviscéris	oblivísceris	vol. 1 p. 8	94	90	yes	yes	
+59	Ps. 17	17:12	áëris.	áeris.	vol. 1 p. 12	98	94	yes	yes	
+60	Ps. 17	17:35	prælium:	prœlium:	vol. 1 p. 12	98	94	yes	yes	
+61	Ps. 71	71:16	fænum	fœnum	vol. 1 p. 88	174	170	yes	yes	
+62	Ps. 129	129:1	te,	te	vol. 1 p. 135	221	217	yes	yes	
+63	Ps. 129	129:1	Dómine,	Dómine	vol. 1 p. 135	221	217	yes	yes	
+64	Ps. 129	129:3	observáveris,	observáveris	vol. 1 p. 135	221	217	yes	yes	
+65	Ps. 129	129:3	Dómine,	Dómine	vol. 1 p. 135	221	217	yes	yes	
+66	Ps. 129	129:4	te,	te	vol. 1 p. 135	221	217	yes	yes	
+67	Ps. 24	24:1	te,	te	vol. 1 p. 35	121	117	yes	yes	
+68	Ps. 24	24:1	Dómine,	Dómine	vol. 1 p. 35	121	117	yes	yes	
+69	Ps. 24	24:1	meus.	meus	vol. 1 p. 35	121	117	yes	yes	
+70	Ps. 24	24:1	erubéscam.	erubéscam:	vol. 1 p. 35	121	117	yes	yes	
+71	Ps. 131	131:1	Meménto,	Meménto	vol. 1 p. 135	221	217	yes	yes	
+72	Ps. 131	131:1	Dómine,	Dómine	vol. 1 p. 135	221	217	yes	yes	
+73	Ps. 21	21:10	útero:	útero: †	vol. 1 p. 33	119	115	yes	yes	
+74	Ps. 21	21:11	De	de	vol. 1 p. 33	119	115	yes	yes	
+75	Ps. 80	80:4	Buccináte	Bucináte	vol. 1 p. 99	185	181	yes	yes	
+76	Ps. 80	80:4	vestræ.	vestræ:	vol. 1 p. 99	185	181	yes	yes	
+77	Ps. 102	102:14	fænum	fœnum	vol. 1 p. 113	199	195	yes	yes	
+78	Ps. 103	103:14	fænum	fœnum	vol. 1 p. 114	200	196	yes	yes	
+79	Ps. 26	26:3	prælium,	prœlium,	vol. 1 p. 47	133	129	yes	yes	
+80	Ps. 88	88:51	quod	(quod	vol. 1 p. 104	190	186	yes	yes	
+81	Ps. 88	88:51	meo	meo)	vol. 1 p. 104	190	186	yes	yes	
+82	Ps. 91	91:8	fænum:	fœnum:	vol. 1 p. 121	207	203	yes	yes	
+83	Ps. 27	27:9	tuum,	tuum	vol. 1 p. 48	134	130	yes	yes	
+84	Ps. 27	27:9	hæreditáti	hereditáti	vol. 1 p. 48	134	130	yes	yes	
+85	Ps. 37	37:2	Dómine,	Dómine	vol. 1 p. 55	141	137	yes	yes	
+86	Ps. 58	58:15	vésperam:	vésperam,	vol. 1 p. 76	162	158	yes	yes	verse 15, not verse 7, where the same words have "vésperam: ... canes," on the page: both looked at
+87	Ps. 58	58:15	canes,	canes:	vol. 1 p. 76	162	158	yes	yes	verse 15, not verse 7, where the same words have "vésperam: ... canes," on the page: both looked at
+88	Ps. 76	76:17	aquæ,	aquæ	vol. 1 p. 92	178	174	yes	yes	
+89	Ps. 76	76:17	Deus,	Deus, †	vol. 1 p. 92	178	174	yes	yes	
+90	Ps. 143	143:1	prælium,	prœlium,	vol. 1 p. 141	227	223	yes	yes	
+91	Ps. 143	143:13	fœtósæ,	fetósæ,	vol. 1 p. 142	228	224	yes	yes	
+92	Ps. 72	72:2	pæne	pene	vol. 1 p. 89	175	171	yes	yes	
+93	Ps. 72	72:2	pæne	pene	vol. 1 p. 89	175	171	yes	yes	
+94	Ps. 36	36:2	fænum	fœnum	vol. 1 p. 54	140	136	yes	yes	
+95	Ps. 51	51:8	timébunt,	timébunt, †	vol. 1 p. 69	155	151	yes	yes	
+96	Ps. 77	77:25	homo,	homo:	vol. 1 p. 93	179	175	yes	yes	
+97	Ps. 77	77:28	eórum:	suórum:	vol. 1 p. 93	179	175	yes	yes	both volumes print it clearly; kept as printed, with a note in the file of corrections (lead)
+98	Ps. 77	77:50	non	et non	vol. 1 p. 93	179	175	yes	yes	
+99	Ps. 77	77:70	fœtántes	fetántes	vol. 1 p. 94	180	176	yes	yes	
+100	Ps. 82	82:6	unanímiter:	unanímiter,	vol. 1 p. 100	186	182	yes	yes	
+101	Ps. 82	82:6	Ismahelítæ:	Ismaelítæ:	vol. 1 p. 100	186	182	yes	yes	
+102	Ps. 82	82:12	Zébee,	Zebee,	vol. 1 p. 100	186	182	yes	yes	
+103	Ps. 94	94:1	Jubilémus	jubilémus	vol. 1 p. 105	191	187	yes	yes	
+104	Ps. 94	94:1	nostro.	nostro:	vol. 1 p. 105	191	187	yes	yes	
+105	Ps. 94	94:3	Rex	rex	vol. 1 p. 105	191	187	yes	yes	
+106	Ps. 101	101:5	fænum,	fœnum,	vol. 1 p. 111	197	193	yes	yes	
+107	Ps. 101	101:12	fænum	fœnum	vol. 1 p. 112	198	194	yes	yes	
+108	Ps. 104	104:35	fænum	fœnum	vol. 1 p. 115	201	197	yes	yes	
+109	Ps. 105	105:20	fænum.	fœnum.	vol. 1 p. 116	202	198	yes	yes	
+110	Ps. 106	106:26	cælos,	cælos, †	vol. 1 p. 118	204	200	yes	yes	
+111	Ps. 107	107:3	psaltérium	psaltérium,	vol. 1 p. 119	205	201	yes	yes	
+112	Ps. 107	107:7	tua,	tua:	vol. 1 p. 119	205	201	yes	yes	
+113	Ps. 108	108:11	fænerátor	fenerátor	vol. 1 p. 119	205	201	yes	yes	
+114	Ps. 128	128:6	evellátur,	evellátur	vol. 1 p. 135	221	217	yes	yes	
+115	Ps. 130	130:1	Dómine,	Dómine	vol. 1 p. 135	221	217	yes	yes	
+116	Ps. 134	134:15	argéntum,	argéntum	vol. 1 p. 137	223	219	yes	yes	
+117	Ps. 134	134:18	omnes	omnes,	vol. 1 p. 137	223	219	yes	yes	
+118	Cant. Confitébor (Isa 12)	12:4	Salvatóris:	salvatóris:	vol. 1 p. 59	145	141	yes	yes	
+119	Cant. Confitébor (Isa 12)	12:4	die	illa	vol. 1 p. 59	145	141	yes	yes	the page: "et dicétis in illa die: Confitémini"
+120	Cant. Confitébor (Isa 12)	12:4	illa:	die:	vol. 1 p. 59	145	141	yes	yes	the page: "et dicétis in illa die: Confitémini"
+121	Cant. Cantémus Dómino (Exod 15)	15:2	Dóminus:	Dóminus,	vol. 1 p. 97	183	179	yes	yes	
+122	Cant. Cantémus Dómino (Exod 15)	15:2	salútem.	salútem:	vol. 1 p. 97	183	179	yes	yes	
+123	Cant. Cantémus Dómino (Exod 15)	15:5	abyssi	Abyssi	vol. 1 p. 97	183	179	yes	yes	
+124	Cant. Audíte cæli (Deut 32)	32:38	lactántem	lacténtem	vol. 1 p. 123	209	205	yes	yes	
+125	Cant. Audíte cæli (Deut 32)	32:64	Gentes,	gentes	vol. 1 p. 124	210	206	yes	yes	
+126	Cant. Audíte cæli (Deut 32)	32:29	ait:	ait: †	vol. 1 p. 123	209	205	yes	yes	
+127	Cant. Audíte cæli (Deut 32)	32:53	manus,	manus, †	vol. 1 p. 123	209	205	yes	yes	
+128	Cant. Audíte cæli (Deut 32)	32:58	fáciam:	fáciam: †	vol. 1 p. 123	209	205	yes	yes	
+129	Ps. 148	148:14	Israël,	Israel,	vol. 1 p. 59	145	141	yes	yes	seen on the image
+130	Ps. 149	149:2	Israël	Israel	vol. 1 p. 20	106	102	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+131	Cant. Benedíctus	1:68	Israël,	Israel,	vol. 1 p. 23	109	105	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+132	Cant. Nunc dimíttis	2:32	Israël.	Israel.	vol. 1 p. 150	236	232	yes	yes	seen on the image
+133	Cant. Magníficat	1:54	Israël	Israel	vol. 1 p. 147	233	229	yes	yes	seen on the image
+134	Cant. Benedícite (Dan 3)	3:71	Israël	Israel	vol. 1 p. 19	105	101	yes	yes	seen on the image
+135	Cant. Benedícite (Dan 3)	3:74	Mísaël	Mísael	vol. 1 p. 19	105	101	yes	yes	seen on the image
+136	Ps. 147	147:8	Israël.	Israel.	vol. 1 p. 146	232	225	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+137	Ps. 97	97:3	Israël.	Israel.	vol. 1 p. 110	196	192	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+138	Ps. 121	121:4	Israël	Israel	vol. 1 p. 133	219	215	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+139	Ps. 13	13:7	Israël?	Israel?	vol. 1 p. 9	95	91	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+140	Ps. 13	13:7	Israël.	Israel.	vol. 1 p. 9	95	91	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+141	Ps. 71	71:18	Israël,	Israel,	vol. 1 p. 88	174	170	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+142	Ps. 129	129:6	Israël	Israel	vol. 1 p. 135	221	217	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+143	Ps. 129	129:8	Israël,	Israel,	vol. 1 p. 135	221	217	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+144	Ps. 24	24:22	Israël,	Israel,	vol. 1 p. 35	121	117	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+145	Ps. 113	113:1	Israël	Israel	vol. 1 p. 126	212	208	yes	yes	seen on the image
+146	Ps. 113	113:2	Israël	Israel	vol. 1 p. 126	212	208	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+147	Ps. 113	113:17	Israël	Israel	vol. 1 p. 126	212	208	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+148	Ps. 113	113:20	Israël:	Israel:	vol. 1 p. 126	212	208	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+149	Ps. 21	21:4	Israël.	Israel.	vol. 1 p. 33	119	115	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+150	Ps. 21	21:25	Israël:	Israel:	vol. 1 p. 34	120	116	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+151	Ps. 80	80:5	Israël	Israel	vol. 1 p. 99	185	181	yes	yes	seen on the image
+152	Ps. 80	80:9	Israël	Israel	vol. 1 p. 99	185	181	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+153	Ps. 80	80:12	Israël	Israel	vol. 1 p. 99	185	181	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+154	Ps. 80	80:14	Israël	Israel	vol. 1 p. 99	185	181	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+155	Ps. 67	67:9	Israël.	Israel.	vol. 1 p. 79	165	161	yes	yes	seen on the image
+156	Ps. 67	67:27	Israël.	Israel.	vol. 1 p. 80	166	162	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+157	Ps. 67	67:34	Israël,	Israel,	vol. 1 p. 80	166	162	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+158	Ps. 67	67:36	Israël	Israel	vol. 1 p. 80	166	162	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+159	Ps. 102	102:7	Israël	Israel	vol. 1 p. 112	198	194	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+160	Ps. 127	127:6	Israël.	Israel.	vol. 1 p. 134	220	216	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+161	Ps. 117	117:2	Israël	Israel	vol. 1 p. 24	110	106	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+162	Ps. 75	75:2	Israël	Israel	vol. 1 p. 91	177	173	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+163	Ps. 88	88:19	Israël	Israel	vol. 1 p. 103	189	185	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+164	Ps. 40	40:14	Israël	Israel	vol. 1 p. 63	149	145	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+165	Ps. 120	120:4	Israël.	Israel.	vol. 1 p. 131	217	213	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+166	Ps. 58	58:6	Israël,	Israel,	vol. 1 p. 76	162	158	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+167	Ps. 68	68:7	Israël.	Israel.	vol. 1 p. 85	171	167	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+168	Ps. 49	49:7	Israël,	Israel,	vol. 1 p. 68	154	150	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+169	Ps. 52	52:7	Israël?	Israel?	vol. 1 p. 74	160	156	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+170	Ps. 52	52:7	Israël.	Israel.	vol. 1 p. 74	160	156	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+171	Ps. 70	70:22	Israël.	Israel.	vol. 1 p. 88	174	170	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+172	Ps. 72	72:1	Israël	Israel	vol. 1 p. 89	175	171	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+173	Ps. 77	77:5	Israël.	Israel.	vol. 1 p. 92	178	174	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+174	Ps. 77	77:21	Israël:	Israel:	vol. 1 p. 93	179	175	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+175	Ps. 77	77:31	Israël	Israel	vol. 1 p. 93	179	175	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+176	Ps. 77	77:41	Israël	Israel	vol. 1 p. 93	179	175	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+177	Ps. 77	77:55	Israël.	Israel.	vol. 1 p. 94	180	176	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+178	Ps. 77	77:59	Israël.	Israel.	vol. 1 p. 94	180	176	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+179	Ps. 77	77:71	Israël	Israel	vol. 1 p. 94	180	176	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+180	Ps. 79	79:2	Israël	Israel	vol. 1 p. 95	181	177	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+181	Ps. 82	82:5	Israël	Israel	vol. 1 p. 100	186	182	yes	yes	seen on the image
+182	Ps. 104	104:10	Israël	Israel	vol. 1 p. 115	201	197	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+183	Ps. 104	104:23	Israël	Israel	vol. 1 p. 115	201	197	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+184	Ps. 105	105:48	Israël	Israel	vol. 1 p. 117	203	199	yes	yes	seen on the image
+185	Ps. 123	123:1	Israël:	Israel:	vol. 1 p. 133	219	215	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+186	Ps. 124	124:5	Israël.	Israel.	vol. 1 p. 134	220	216	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+187	Ps. 128	128:1	Israël:	Israel:	vol. 1 p. 135	221	217	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+188	Ps. 130	130:3	Israël	Israel	vol. 1 p. 135	221	217	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+189	Ps. 134	134:4	Israël	Israel	vol. 1 p. 136	222	218	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+190	Ps. 134	134:12	Israël	Israel	vol. 1 p. 137	223	219	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+191	Ps. 134	134:19	Israël	Israel	vol. 1 p. 137	223	219	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+192	Ps. 135	135:11	Israël	Israel	vol. 1 p. 137	223	219	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+193	Ps. 135	135:14	Israël	Israel	vol. 1 p. 137	223	219	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+194	Ps. 135	135:22	Israël	Israel	vol. 1 p. 138	224	220	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+195	Cant. Confitébor (Isa 12)	12:7	Israël.	Israel.	vol. 1 p. 59	145	141	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+196	Cant. Cantémus Dómino (Exod 15)	15:22	Israël	Israel	vol. 1 p. 98	184	180	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
+197	Cant. Audíte cæli (Deut 32)	32:11	Israël.	Israel.	vol. 1 p. 122	208	204	yes	yes	by the rule: both machine readings have Israel here, and no diaeresis stands at the 10 places looked at in both volumes (Pss. 67, 80, 82, 105, 113, 148, Magníficat, Nunc dimíttis, Benedícite twice), pp. 19-150
++1	Cant. Magníficat	1:54	suæ.	suæ,	vol. 1 p. 147	233	229	yes	yes	as decided; p. 129 prints "suæ."
++2	Ps. 150	150:4	chordis, et	chordis et	vol. 1 p. 20	106	102	yes	yes	as decided: the Sunday printing
++3	Ps. 67	67:31	volunt: vénient	volunt: † vénient	vol. 1 pp. 80-81	167	163	yes	yes	NEW, missed by the first reader: the flex stands at the head of the page, after the turn
++4	Ant. In Israel; Ant. Speret; Ant. Veni Dómine; Cap. In diébus illis	4 day-texts, 15 places	Israël	Israel	vol. 1 pp. 91, 135, 188, 42	177, 221, 274, 128	217, 124	yes	yes	seen on the images
++5	1 Jan 2027, Matins, Lectio ij	Josue 5	Israël (twice)	Israel	missing pages 232-233			no	no	the site says that this lesson is taken from the Breviary of 1924 (pdf 392), which has "Israël": left until the page of 1909 is found

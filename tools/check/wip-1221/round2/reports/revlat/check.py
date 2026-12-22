@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """check la_fixes.json against the data: python3 check.py [ROOT]   (ROOT = /tmp/wt-push2)
 Every `old` must stand in the Latin of the Hour on each date named, once in its text; `new` must not stand there already; the replacements of one text must not touch each other."""
-import json,sys,glob
-W=sys.argv[1] if len(sys.argv)>1 else '/tmp/wt-push2'; F=json.load(open('/tmp/qc/out/revlat/la_fixes.json')); C={}; bad=0; n=0; done=0; use={}
+import json,sys,glob,functools
+W=sys.argv[1] if len(sys.argv)>1 else '/tmp/wt-push2';F=json.load(open(sys.argv[2] if len(sys.argv)>2 else '/tmp/qc/out/revlat/la_fixes.json')); C={}; bad=0; n=0; done=0; use={}
+@functools.lru_cache(60)
+def day(b,d): return json.load(open('%s/data/%s/%s/%s.json'%(W,b,d[:4],d[5:])))
 DIR={'1954':'office','1909':'office1909'}
 for r in F:
     b=DIR[r['office']]; C.setdefault(b,json.load(open('%s/data/%s/common.json'%(W,b))))
     if not r['dates']: print('NO DATE',r['old'][:60]); bad+=1
     for d in r['dates']:
-        D=json.load(open('%s/data/%s/%s/%s.json'%(W,b,d[:4],d[5:]))); T=[]
+        D=day(b,d); T=[]
         for h,rows in D['h'].items():
             if r['hour'] in (h,'*'):
                 for x in rows:

@@ -1,0 +1,83 @@
+{
+ "anointing": {
+  "wear": "Surplice and violet stole; the two candle-bearers: surplices",
+  "have": "The holy Oil, six balls of cotton wool or linen in a vessel, holy water, a cross without its staff, two candles, a lantern; for washing the fingers: salt, bread, water in a clean vessel, and a towel",
+  "who": "The Prelate, or the priest charged with it"
+ },
+ "anointing@num=more": {
+  "have": "… six balls of cotton wool or linen for each …"
+ },
+ "anointing@comm=yes": {
+  "have": "add: For Communion: another priest to bring it, two candle-bearers, a small bell, a vessel for washing the fingers, a purificator"
+ },
+ "anointing@death=yes": {
+  "who": "The Prelate, or the priest charged with it; for the blessing at the hour of death he needs the faculty from the Apostolic See"
+ },
+ "dying": {
+  "have": "Holy water (Processionarium of 1930)",
+  "wear": "A stole (Cæremoniale 1869, n. 543)"
+ },
+ "general@occ=leo": {
+  "who": "The Superiors of the Order, or religious deputed by them; to sisters, their confessor, or another priest delegated by the Ordinary"
+ },
+ "viaticum": {
+  "wear": "Camisia, surplice and stole (the colour of the Mass of the day, never black: Cæremoniale 1869, n. 566); to carry the Blessed Sacrament, the long veil on the shoulders. The candle-bearers: surplices"
+ },
+ "viaticum@via=ord": {
+  "have": "A pyx with its lid, or a chalice and paten, and a clean cloth; a light and a small bell, carried by the server. In the sickroom: holy water, a vessel for washing the fingers, a purificator, a table with a clean cloth and a corporal, two candles and a crucifix",
+  "who": "A priest, with one server",
+  "wear": "Camisia, surplice and stole (the colour of the Mass of the day, never black: Cæremoniale 1869, n. 566); to carry the Blessed Sacrament, the long veil on the shoulders"
+ },
+ "commendation": {
+  "note": "The book of 1913 says only “a stole”. The colours are those of the book of 1930; the Cæremoniale of 1869 (nn. 563, 567) has them too.",
+  "have": "A cross and holy water. After death, also the thurible and candles, the habit for the body, and a bier"
+ },
+ "burial": {
+  "wear": "To carry the body to the church, a stole. At the burial, the priest and the deacon: alb, stole and maniple; the subdeacon: alb and maniple; the candle-bearers: surplices; the four who carry the body: albs; the other priests: stoles. At the later exequies, a black cope",
+  "have": "Holy water, a thurible, the cross and two candles; the Processionals. At the later exequies, also a pall for the grave"
+ },
+ "burial@dead=extf": {
+  "wear": "To receive the body, a stole. At the burial, the priest and the deacon: alb, stole and maniple; the subdeacon: alb and maniple; the candle-bearers: surplices; the other priests: stoles. At the later exequies, a black cope"
+ },
+ "burial@dead=ext": {
+  "wear": "To receive the body, a stole. For the burial itself the book names no vestments. At the later exequies, a black cope"
+ },
+ "burial@dead=chi": {
+  "wear": "The book names no vestments",
+  "have": "Holy water, a thurible, the cross and two candles"
+ },
+ "habit": {
+  "wear": "The cappa: the one who receives, and the one who is received (Cæremoniale 1869, n. 571)"
+ },
+ "profession": {
+  "wear": "The cappa: the one who receives, and the one who is professed (Cæremoniale 1869, n. 571)"
+ },
+ "dompasc": {
+  "who": "The parish priest, or another priest who has the faculty from him"
+ },
+ "rosar": {
+  "note": "In the shorter form the stole and the holy water may be left out."
+ },
+ "vestim": {
+  "who": "Prelates, and those who have faculty from them"
+ },
+ "velum": {
+  "who": "Prelates, and those who have faculty from them"
+ },
+ "papa": {
+  "have": "The letters of the Holy See that grant the indulgence and the power to give this blessing, and their translation",
+  "who": "A priest to whom letters of the Holy See give the power"
+ },
+ "param": {
+  "who": "Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty"
+ },
+ "mappa": {
+  "who": "Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty"
+ },
+ "corpor": {
+  "who": "Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty"
+ },
+ "tabern": {
+  "who": "Bishops, Prelates (those of an Order only for their own churches), and others who have the faculty"
+ }
+}

@@ -1,0 +1,79 @@
+file	yes / no	what is wrong / remark	corrected gabc
+A33-107s-pia-mater	yes	Notes and words right. BUT the tone is for feasts of II class only (page 107*): see ties_verdict.tsv	
+A33-109s-gratia-super-gratiam	yes		
+A33-121-virgo-maria-non-est-ulla	yes		
+A33-137s-rb-ora-pro-nobis	yes	Right. The sign of the verse is not on the page (the header says so)	
+A33-14s-nativitas-gloriosae	yes	"Right. The page prints only ""Ant."" without the mode: ""mode VIII"" is from GregoBase 4909, not from p. 14*; say so in the commentary"	
+A33-14ss-o-beata-virgo	yes	"Right. ""Vírgo"" with accent is so on the page"	
+A33-15s-nativitas-tua	yes		
+A33-15s-praesentatio-tua	yes		
+A33-15s-solemnitas-tua	yes		
+A33-15s-visitatio-tua	yes		
+A33-29s-estote-fortes-dicit-dominus	yes	"Right. The page has an asterisk before ""dicit"" (place of the change for Septuagesima); left out in the file: no fault for singing"	
+A33-2ss-en-ut-superba	yes		
+A33-5ss-alleluia-haurietis	yes	"yes, WITH A NOTE. All else sure. Third ""allelúia"", -lú-, last sign: head on h with a long stroke left and a short right stroke that ends in a hook to the left; no second head printed. The page is in the pdf twice (1212 and 1214): both scans show the same, so it is the print, not dirt. The plica of this book (8 seen: pdf 126, 625, 632, 912, 926 twice, 1219 twice) has no hook; the hook is the neck of the small two-note sign (as on the first ""lú"", one line above) without its second head. So ""hg~"" with the second head not printed is the likelier, ""h>"" is what stands on the paper: cannot be decided. Keep h> (nothing added) and say so in the commentary: ""third allelúia, -lú-: the second head of the last sign is not printed; it may be g"""	
+A33-620-et-ipse-jesus-erat	yes		
+A33-677-laetare-et-gaude	yes		
+A33-6s-beatissimae-nativitatem	yes		
+A33-6s-beatissimae-praesentationem	yes		
+A33-6s-beatissimae-solemnitatem	yes		
+A33-6s-beatissimae-visitationem	yes		
+A33-7ss-fili-praebe	yes		
+A33-806-o-magnum-pietatis-opus	yes	Right (one allelúia on the page)	
+A33-8ss-cor-arca-legem	yes		
+A33-993-ego-sum-raphael-alleluia	yes	"Right. Page ""Ráphael"" without the two points"	
+A33-9s-nativitatem-hodiernam	yes		
+A33-9s-solemnitatem-hodiernam	yes		
+4796	no	"accent: the page prints ""Ma-rí-æ"", the file ""Mariæ"" (notes, bars, clef right); corrected file: revchant/gabc/4796.gabc"	(f3) Be(f)a(fe)tís(f)si(h)mæ(gf) (::) Vír(h)gi(i)nis(ghfg) Ma(gf)rí(ef)æ(f) (;3) Com(f)pas(fhg)si(hi)ó(ij)nem(i) (;) pi(f)o(hg) á(fg)ni(f)mo(fe) (;4) re(hg)co(hiHG)lá(f)mus,(f) (:) ut(f) i(fg)psa(g) pro(f) no(ef)bis(e) (;) in(h)ter(g)cé(fiih)dat(gf) ad(fg) Fí(g)li(fe)um(e) (;1) cru(gf!gh)ci(g)fí(f)xum.(f) (::)
+4826	yes		
+4888	yes		
+4996	yes		
+5022	yes		
+5220	yes		
+5232	yes		
+5275	yes		
+5295	yes		
+5309	yes	"Right. The page has no full stop after the first ""eum"" (before T. P.); the file has one: of no weight"	
+5358	yes		
+5386	yes	"Right. In strophes 4-7 the flat at ""Mater"", ""vel"", ""præcónium"", ""dolórem"" is not printed again (the flat earlier on the same staff holds); the file repeats it because our lines break elsewhere"	
+5422	yes		
+5435	yes		
+5446	yes		
+5450	yes		
+5487	yes		
+5513	yes		
+5519	yes		
+5586	yes		
+5635	yes		
+5672	yes		
+5681	yes		
+5717	yes		
+5752	yes		
+5806	yes		
+5945	yes		
+5954	yes		
+5984	yes		
+6060	yes	"Right as printed. The last cue ""Fortis est."" stands on h h h, though the responsory begins f f f: probably a misprint of the book; left as printed, a note would be good"	
+6165	yes		
+6274	yes		
+6275	yes		
+6364	yes		
+6464	yes		
+6468	yes		
+6512	yes		
+6524	yes	"Right. The page prints only ""Ant."" without the mode (mode I is GregoBase's)"	
+6532	yes		
+6635	yes		
+6639	yes	"Right; words read on pdf 925-926. Page ""ob dormívit"" in two words"	
+6652	yes		
+6697	yes		
+6721	yes		
+6784	no	"a letter lost: the page prints ""con-vál-li-um"", the file ""conválium"" (notes, bars, clef right); corrected file: revchant/gabc/6784.gabc"	(c3) Spe(d)ci(ef)ó(fvEDe)sa(d) (::) fa(d!fh)cta(gxigh) est(h) (;3) et(hi/jkJIH) su(g)á(hihh)vis(f) (;) in(h) de(h)lí(i!jk)ci(ih)is(h) (;3) vir(h>)gi(f)ni(gxg)tá(fvEDe)tis(f) (;) san(h)cta(de) De(g)i(fef) Gé(hfg)ni(ed)trix:(d) (:) quam(h) vi(i)dén(gxhg~)tes(fef) (;3) fí(hiHGh)li(f)æ(d) Si(efED)on(d) (;) ver(d)nán(ef)tem(f) in(fe) fló(gf)ri(ed)bus(d) (;1) ro(df)sá(gxhiHGFg)rum(h) (;) et(h) lí(i!jk)li(ih)is(h) (;3) con(hiHF)vál(gvFED)li(e)um,(f) (;) be(h)a(h)tís(i!jk)si(ih)mam(h) (;3) præ(h)di(ih)ca(gxgf)vé(ghg)runt,(h) (;) et(f) re(h)gí(i)næ(g) lau(h)da(gvFE)vé(f)runt(h) (;3) e(gvFE/fd)am.(d) (::)
+6915	yes		
+6973	yes		
+6981	yes		
+7000	yes		
+7002	no	"the asterisk before the second ""Allelúia..."" is on the page (as in the other short responsories) and was left out (notes, bars, clef right); corrected file: revchant/gabc/7002.gabc"	(c4) Ver(f)bo(f) Dó(g)mi(f)ni(f) (;1) cæ(f)li(f) fir(e)má(g)ti(g) sunt,(h) *(;) Al(h)le(hg)lú(g>)ia,(f) (;1) al(d)le(fg)lú(g>)ia.(f) <sp>V/</sp>.(::) Et(f) Spí(f)ri(f)tu(f) o(f)ris(f) e(g)jus,(f) (;1) o(f)mnis(f) vir(f)tus(f) e(e)ó(g)rum.(h) *(::) Al(h)le(hg)lú(g>)ia...(f) (::) Gló(f)ri(f)a.(e) (::) Ver(f)bo.(f) (::)
+7110	yes		
+7137	yes		
+9994	yes		

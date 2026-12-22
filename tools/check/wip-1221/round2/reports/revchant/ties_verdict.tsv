@@ -1,0 +1,86 @@
+class	key	score	make the tie?	words the same?	mode right?	remark
+ready	solemnitatemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessitalleluia	A33-9s-solemnitatem-hodiernam	yes	yes	yes	
+ready	nativitatemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessitalleluia	A33-9s-nativitatem-hodiernam	yes	yes	yes	
+ready	nativitasgloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	A33-14s-nativitas-gloriosae	yes	yes	yes	
+ready	beatissimaevirginismariaesolemnitatemdevotissimecelebremusutipsapronobisintercedataddominumiesumchristum	A33-6s-beatissimae-solemnitatem	yes	yes	yes	
+ready	beatissimaevirginismariaenativitatemdevotissimecelebremusutipsapronobisintercedataddominumiesumchristum	A33-6s-beatissimae-nativitatem	yes	yes	yes	
+ready	beatissimaevirginismariaevisitationemdevotissimecelebremusutipsapronobisintercedataddominumiesumchristum	A33-6s-beatissimae-visitationem	yes	yes	yes	
+ready	beatissimaevirginismariaepraesentationemdevotissimecelebremusutipsapronobisintercedataddominumiesumchristum	A33-6s-beatissimae-praesentationem	yes	yes	yes	
+ready	solemnitastuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam	A33-15s-solemnitas-tua	yes	yes	yes	
+ready	nativitastuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam	A33-15s-nativitas-tua	yes	yes	yes	
+ready	visitatiotuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam	A33-15s-visitatio-tua	yes	yes	yes	
+ready	praesentatiotuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam	A33-15s-praesentatio-tua	yes	yes	yes	
+ready	etipseiesuseratincipiensquasiannorumtrigintautputabaturfiliusiosephalleluia	A33-620-et-ipse-jesus-erat	yes	yes	yes	
+ready	etipseiesuseratincipiensquasiannorumtrigintautputabaturfiliusioseph	A33-620-et-ipse-jesus-erat	no	see note	yes	"The Office lacks an allelúia that its book has (18 April 2027, 1909 vol. 1 p. 680): mend the text (text_errors.tsv, no. 9). Then the 1954 key ""...ioseph alleluia"" ties it"
+ready	laetareetgaudebarcinonensisecclesiasedtumagisplaudepraedicatorumfamiliaquiahodieincaelesticuriabinaraymunduscoronaturgloria	A33-677-laetare-et-gaude	yes	yes	yes	
+ready	estotefortesinbelloetpugnatecumantiquoserpenteetaccipietisregnumaeternumdicitdominus	A33-29s-estote-fortes-dicit-dominus	yes	yes	yes	
+ready	filipraebemihicortuumetoculituicustodiantviasmeas	A33-7ss-fili-praebe	yes	yes	yes	
+ready	hyenutsuperbacriminumetsaevanostrorumcohorscorsauciavitinnocensmerentishaudtaledei	A33-2ss-en-ut-superba	yes	yes	yes	
+ready	alleluiahaurietisingaudioalleluiadefontibussalvatorisalleluiaalleluia	A33-5ss-alleluia-haurietis	yes	yes	yes	with the note of verdict.tsv
+ready	hycorarcalegemcontinensnonservitutisveterissedgratiaesedveniaesedetmisericordiae	A33-8ss-cor-arca-legem	yes	yes	yes	
+ready	obeatavirgomariatugratiaematertuspesmundiexaudinosfiliostuosclamantesadte	A33-14ss-o-beata-virgo	yes	yes	yes	
+ready	hypiamaterethumilisnaturaememorfragilisinhuiusvitaefluctibusnosregetuisprecibus	A33-107s-pia-mater	no	yes	yes	"WRONG DAY for most of its 25 places. Page 107*: ""Tonus Hymni pro qualitate diei ut in I Vesperis unius Martyris, pag. 46*-49*. In Festis II classis adhibetur sequens"". Right only on 22 and 26 July (1954: Tot. Dup. II cl.; the 1909 calls these only Totum Duplex: to be decided). Wrong on 22 Dec (1909, Duplex), 23 Dec (1954, Semiduplex), 30 Jan, 9 March, 17 April, 4 May, 21 Aug, 8 Oct, 19 Nov ... Tones for those: pdf 1111 (p. 48*) Totum Duplex commune; pdf 1112 (p. 49*) Duplex, and Semiduplex/Simplex. Do not add under the plain key"
+ready	gratiasupergratiammuliersanctaetpudorataomnisautemponderationonestdignacontinentisanimaealleluia	A33-109s-gratia-super-gratiam	yes	yes	yes	
+ready	virgomarianonestullasimilempassadoloremintermulieresdumcrucifixumcernismorifiliumorapronobispiadeigenitrix	A33-121-virgo-maria-non-est-ulla	yes	yes	yes	
+ready	omagnumpietatisopusmorsmortuatuncestinlignoquandomortuavitafuitalleluiaalleluia	A33-806-o-magnum-pietatis-opus	no	no: one allelúia too many	yes	"The Office has ""allelúia, allelúia"" against Breviary p. 1260 and the chant: mend the text (no. 3); the other key then ties it"
+ready	omagnumpietatisopusmorsmortuatuncestinlignoquandomortuavitafuitalleluia	A33-806-o-magnum-pietatis-opus	yes	yes	yes	
+ready	egosumraphaelangelusquiastoantedominumvosautembenedicitedeumetnarrateomniamirabiliaeiusalleluia	A33-993-ego-sum-raphael-alleluia	yes	yes	yes	
+ready	rborapronobissanctadeigenetrix	A33-137s-rb-ora-pro-nobis	yes	yes (Génetrix / Génitrix)	yes	spelling only; verse the same
+ready	hyhuiusobtentudeusalmenostrisparceiamculpisvitiaremittensquotibipuriresonemusalmumpectorishymnum	5042!k.291.94	only by rank	yes	yes	"Strophe and cut compared by me with pdf 1153: right. But this is the tone ""In Festo Toto Duplici"" (p. 89*). For Duplex p. 91* (GregoBase 5525), for Semiduplex and below p. 92* (GregoBase 5214) order other tones: most of the places (from 22 Dec on) are Duplex or lower. The site already has the same fault for ""Vírginis proles"" itself"
+ready	hyquaevoxquaepoteritlinguaretexerequaetumartyribusmunerapraeparasrubrinamfluidosanguinelaureisditanturbenefulgidis	5015!k.443.116	only by rank	yes	yes	"Strophe and cut compared by me with pdf 1124-1125: right. But this is the tone ""In omni Festo Toto Duplici"" (p. 60*). ""In Festo Duplici et infra"" p. 62* orders mode II (GregoBase 6588). Right on 28 Dec 1954 (Tot. Dup. II cl.); wrong on 28 Dec 1909 (Simplex), 4 Jan, 19 Jan, 1954 20 Jan ... Same fault on the site for ""Sanctórum méritis"""
+ready	horruitvirginisauditusblasphemosaudiendoexpaviteiusaspectusparricidasvidendo	5519	yes	yes	yes	
+ready	plangameumquasiunigenitumquiainnocensfiliusoccisusest	6721	yes	yes	yes	
+ready	immortalilaudecatharinavirgosenensisestefferendaquandoquidemsuaesanctitatispraestantiauniversogenerihumanoinnotuit	5984	yes	yes	yes	
+ready	faciesmeaintumuitafletuetpalpebraemeaecaligaverunt	5435	yes	yes	yes	
+ready	antethronumtrinitatismiserorummiseratapiamaterpietatissispronobisadvocataquaesuperpoeniscunctistuinatietaerumnisatqueeiusinfamiisnecnonculpatuaegentisinimmensumesafflictanesimiliasintnobismodoquocumquenoxiameritotuidolorisdaoptataremedia	5450	yes	yes	yes	
+ready	cumautemdescendissetiesusdemonteecceleprosusveniensadorabateumdicensdominesivispotesmemundareetextendensmanumtetigiteumdicensvolomundare	5635	yes	yes	yes	
+ready	dominesivispotesmemundareetaitiesusvolomundare	5446	yes	yes	yes	
+ready	beatissimaevirginismariaecompassionempioanimorecolamusutipsapronobisintercedatadfiliumcrucifixum	4796	yes	yes	yes	
+ready	hymentesiuvetfideliumplanctummariaeplangeremorividetdumfiliumtotocruentumcorpore	5386	yes	yes	yes	all strophes compared with the Office
+ready	hydumcrimenadaesolviturfluorechristisanguinishevaevoluptaspenditurfletumariaevirginis	5681	yes	yes	yes	
+ready	rbsanctadeigenitrixvirgodulcisatquepia	5275	yes	yes	yes	verse the same
+ready	rbvirgomaterchristiiuxtacrucemastitisti	7137	yes	yes	yes	verse the same
+ready	rbvirgotuumfiliumincruceelevatum	6364	yes	yes	yes	verse the same
+ready	confessordominiisnardeastantemplebemcorroborasanctaintercessioneutquivitiorumponderepremimurbeatitudinistuaegloriasublevemuretteduceaeternapraemiaconsequamur	7239~Isnárde	yes	yes	yes	"""N."" of the book = Isnárde, as the site does for the other Confessors; notes compared by me with pdf 1142-1143: right"
+ready	rbdiffusaestgratiainlabiistuisalleluiaalleluia	6981	yes	yes	yes	verse the same
+ready	gabrielarchangeluslocutusestadmariamdicensavegratiaplenadominustecumbenedictatuintermulieresalleluia	5358	yes	yes	yes	
+ready	disciteamequiamitissumethumiliscordeetinvenietisrequiemanimabusvestris	6524	yes	yes	yes	
+ready	hyolivaebinaepietatisunicaefidedevotossperobustosmaximefonterepletoscaritatisgeminaepostmortemcarnisimpetratevivere	5016!k.233.113	yes	yes	yes	Strophe and cut compared by me with pdf 846-847: right
+ready	factaestcumgabrielearchangelomultitudocaelestisexercituslaudantiumetdicentiumgloriainaltissimisdeoalleluia	6532	yes	yes	yes	
+ready	dumiesusfactusinagoniaprolixiusoraretapparuiteidecaeloangelusconfortanseumalleluia	5309	yes	yes	yes	
+ready	missusestangelusgabrieladeoincivitatemgalilaeaecuinomennazarethadvirginemdesponsatamvirocuinomeneratioseph	6697	no	see note	yes	The Office lacks an allelúia that its book has (18 April 2027, 1909 vol. 1 p. 680): mend the text (text_errors.tsv, no. 9). Then the key with allelúia, already on the site, ties it
+ready	ascenditautemiosephagalilaeadecivitatenazarethiniudaeamincivitatemdavidquaevocaturbethlehem	6915	no	see note	yes	The Office lacks an allelúia that its book has (18 April 2027, 1909 vol. 1 p. 680): mend the text (text_errors.tsv, no. 9). Then the key with allelúia, already on the site, ties it
+ready	suavisestdominusetinaeternummisericordiaeius	5806	yes	yes	yes	
+ready	sitivitinteanimameaquiameliorestmisericordiatuasupervitas	6652	yes	yes	yes	
+ready	beneplacitumestdominoinpopulosuoetexaltabitmansuetosinsalutem	7110	yes	yes	yes	
+ready	rbbeatiquihabitantindomotuadomine	5954	yes	yes	yes	verse the same
+ready	eccevirgoconcipietetparietfiliumetvocabiturnomeneiusemmanuelalleluiaalleluia	4888	yes	yes	yes	
+ready	hygabrielemveneremursummiregisnuntiumperquemdeusdelegavitsuumministeriummundolapsonuntiandoiesumdeifilium	4826	yes	yes	yes	all strophes compared with the Office
+ready	netimeasmariaaitangelusadvirgineminvenistigratiamapuddominumalleluia	9994	yes	yes	yes	
+ready	gabrielarchangelequiantedeumsemperassistisadmitteprecesnostrasintrasacrariumexauditionisetreportanobisantidotumdivinaereconciliationisalleluia	5717	yes	yes	yes	
+ready	archangeligabrielisintercessionesuffultitedominedeprecamurutquemhonoreprosequimurcontingamusetmentealleluia	5487	yes	yes	yes	
+ready	etveneruntfestinantesetinveneruntmariametiosephetinfantemposituminpraesepio	6973	no	see note	yes	The Office lacks an allelúia that its book has (18 April 2027, 1909 vol. 1 p. 680): mend the text (text_errors.tsv, no. 9). Then the key with allelúia, already on the site, ties it
+ready	sanctiethumilescordebenedicitedominolaudateetsuperexaltateeuminsaecula	5586	yes	yes	yes	
+ready	speciosafactaestetsuavisindeliciisvirginitatisanctadeigenitrixquamvidentesfiliaesionvernanteminfloribusrosarumetliliisconvalliumbeatissimampraedicaveruntetreginaelaudaverunteam	6784	no	no: one word	yes	"Not exact: Office ""virginitáti"", chant and Breviary ""virginitátis"". Mend the text (text_errors.tsv, no. 7): the right key is already in office.json. Do not add the key with the fault"
+ready	hyoroburdominilucidegabrielquemdeprincipibussignatemmanuelaquopromeruitdisceredanielhirciprodigiumferi	6635	yes	yes	yes	
+ready	rbtuamcoronamadoramusdominealleluiaalleluia	5672	yes	yes	yes	"verse in the Office ends ""triúmphum, allelúia"", on the page ""triúmphum."""
+ready	hyquicumquecertumquaeritisrebuslevamenasperisseuculpamordetanxiaseupoenavospremitcomes	6468	yes	yes (pœna / pæna)	yes	all six strophes compared with the Office
+ready	rbmisericordiatuadomineplenaestterraalleluiaalleluia	5752	yes	yes	yes	verse the same
+ready	rbsecundummisericordiamtuamvivificamedominealleluiaalleluia	6165	yes	yes	yes	verse the same
+ready	rbfaccumservotuosecundummisericordiamtuamalleluiaalleluia	4996	yes	yes	yes	verse the same
+ready	hysummiparentisfiliopatrifuturisaeculipacisbeataeprincipipromamusorecanticum	7000	yes	yes	yes	
+ready	rbanimamealiquefactaestalleluiaalleluia	6464	yes	yes	yes	verse the same
+ready	rbfortisestutmorsdilectioalleluiaalleluia	6060	yes	yes	yes	verse the same
+ready	rbegodilectomeoalleluiaalleluia	5295	yes	yes	yes	verse the same
+ready	sanctiangelicustodesnostridefenditenosinproelioutnonpereamusintremendoiudicio	5422	yes	yes (prœlio / prælio)	yes	
+ready	rbposuitmesibiquasiinsignumalleluiaalleluia	5220	yes	yes	yes	verse the same
+ready	rbsagittaetuaeinfixaesuntmihialleluiaalleluia	5022	yes	yes	yes	verse the same
+ready	rbmanusmeaestillaveruntmyrrhamalleluiaalleluia	6274	yes	yes	yes	verse the same
+B a word differs	exsultavitanimameaindeomeoquiainduitmevestimentoiustitiaequasisponsamornatammonilibussuis	5513	with note	no	yes	words differ as said; file right: for variants.json with the note
+B a word differs	detcatharinafruinosveroluminechristietsocietsuperisvirgobeatachorisalleluia	6275	with note	no	yes	"""ac sóciet"" on the page; file right"
+B a word differs	factumestcumdanielvisionemvideretetquaereretintelligentiamangeluseigabrielutdemonstraretapparuitalleluia	5945	with note	no	yes	"""Factum est autem cum"" on the page; file right"
+B a word differs	indiebuseiusobsessaestcivitashipponensisabexercitubarbaroruminterquaemalafueruntaugustinolacrimaesuaepanesdieacnocteatquesubhoceventuobdormivitinpace	6639	with note	no	yes	four words more on the page; file right
+C exact after a correction of the text	divinisnamqueoblectatarebusdiunoctuqueorationibusatquevigiliisoperamdabit	6512	after the text is mended	after mending	yes	after the text is mended (no. 4)
+C exact after a correction of the text	vocataesthodieagnesadnuptiasagniaccumbitiniucunditatecumsponsosuoalleluia	5232	after the text is mended	after mending	yes	after the text is mended (no. 2)
+C exact after a correction of the text	rbverbodominicaelifirmatsuntalleluiaalleluia	7002	after the text is mended	after mending	yes	after the text is mended (no. 6), with the corrected file (asterisk)
+C exact after a correction of the text	domiminenonnebonumsemenseminastiinagrotuoundeergohabetzizaniaetaitillishocfecitinimicushomo	6040	after the text is mended	after mending	yes	after the text is mended with a note (no. 8); 6040 compared by me with pdf 398: right

@@ -1,0 +1,991 @@
+diff --git a/tools/b09/acc09.py b/tools/b09/acc09.py
+index 7d0168b6..4068f9a3 100644
+--- a/tools/b09/acc09.py
++++ b/tools/b09/acc09.py
+@@ -1,10 +1,12 @@
+ """Words of the 1909 texts set right as the page has them, for texts that stand in other people's files: tables '_words' ([old, new, page], an exact phrase) and
+ '_accents' ({form without its accent: form}) of fix/r2_rules.json.  acc(t) is used by build.py (put), fill09.py, fills09.py and for the keys of en09.py.
+ The book accents every word of three syllables and more in its lessons, verses and hymns (the i-accents are hardly to be told from the dot in the scan, so the
+-reading often dropped them); it does not in headings and rubrics, nor in the Constitutions: a line is touched only when more of its long words bear an accent than do not."""
+-import json, os, re
++reading often dropped them); it does not in headings and rubrics, nor in the Constitutions: a line is touched only when more of its long words bear an accent than do not.
++The phrases of the texts said every day (Te Deum, Glória Patri, the Invitatory ...) are in 'texts' of fix/psalter_words09.json, with their pages.
++  python3 tools/b09/acc09.py     the exact phrases put into the finished days (tools/office/after.sh 1909; a second run changes nothing)"""
++import glob, hashlib, json, os, re
+ _R = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 'r2_rules.json'), encoding='utf-8'))
+-WORDS = [(a, b) for a, b, *_ in _R.get('_words', []) if a]; ACC = {k: v for k, v in _R.get('_accents', {}).items() if k != '_about'}
++WORDS = [(a, b) for a, b, *_ in _R.get('_words', []) + json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 'psalter_words09.json'), encoding='utf-8'))['texts'] if a]; ACC = {k: v for k, v in _R.get('_accents', {}).items() if k != '_about'}
+ _RX = re.compile(r'(?<![\wáéíóúýǽ])(%s)(?![\wáéíóúýǽ])' % '|'.join(sorted(map(re.escape, ACC), key=len, reverse=True))) if ACC else None
+ _CAP = [(re.compile(r'<c>%s</c>%s(?![\wáéíóúýǽ])' % (k[0], k[1:])), '<c>%s</c>%s' % (v[0], v[1:])) for k, v in ACC.items() if k[0].isupper()]      # the first word of a piece, its initial large
+ _TAG = re.compile(r'(<[nr]>.*?</[nr]>|<h>[^<]{2,}</h>)')
+@@ -21,3 +23,32 @@ def acc(t):
+     for a, b in WORDS:
+         if a in t: t = t.replace(a, b)
+     return '\n'.join(_line(x) for x in t.split('\n')) if _RX else t
++def main():
++    base = os.environ.get('D9') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'office1909'); cp = base + '/common.json'
++    C = json.load(open(cp, encoding='utf-8')); new = {}; use = set(); n = days = 0; done = {}      # new: {id that stood in common.json: the id now}
++    for f in sorted(glob.glob(base + '/20??/*.json')):
++        d = json.load(open(f, encoding='utf-8')); B = d.get('b') or {}; ch = {}
++        for rows in d['h'].values():
++            for r in rows:
++                a = B.get(r[0]) or C.get(r[0], ''); w = done.get(a)
++                if w is None:
++                    w = a
++                    for x, y in WORDS: w = w.replace(x, y) if x in w else w
++                    done[a] = w
++                if w != a:
++                    i = hashlib.sha1(w.encode('utf-8')).hexdigest()[:10]; ch[r[0]] = i; n += 1
++                    if r[0] not in B: new[r[0]] = i; C[i] = w
++                    else: B[i] = w
++                    if len(r) > 1 and r[1] == r[0]: r[1] = i
++                    r[0] = i
++        ids = {x for rows in d['h'].values() for r in rows for x in r if x}; use |= ids
++        if ch:
++            for k in ch:
++                if k in B and k not in ids: del B[k]
++            days += 1; json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
++    if new:
++        for k in new:
++            if k not in use: C.pop(k, None)
++        json.dump(C, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
++    print('acc09: %d pieces, %d days' % (n, days))
++if __name__ == '__main__': main()
+diff --git a/tools/b09/build.py b/tools/b09/build.py
+index beb33a2a..d5897aee 100644
+--- a/tools/b09/build.py
++++ b/tools/b09/build.py
+@@ -379,7 +379,7 @@ def put(la, en_):
+         if mk: t = re.sub('[\ue000-\ue0ff]', '', t); MROWS9.setdefault(i, set()).update(mk)     # a machine reading (labels1909.json 'commons')
+         COMMON[i] = t; ids.append(i)
+     return ids
+-GP = {'la': '<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.',
++GP = {'la': '<r>℣.</r> Glória Patri, et Fílio, * et Spirítui sancto.\n<r>℟.</r> Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.',
+       'en': '<r>℣.</r> Glory be to the Father, and to the Son, * and to the Holy Ghost.\n<r>℟.</r> As it was in the beginning, is now, * and ever shall be, world without end. Amen.'}
+ NOGP = {210, 62}   # no Gloria after the Benedicite; Ps 62 joined to 66
+ PROPER = {'la': '<n>De Proprio de Tempore (in præparatione).</n>', 'en': '<n>From the Proper of Time (in preparation).</n>'}
+@@ -687,9 +687,9 @@ def invit_row(ant, w, passio=False, stop=False):
+     first = {'veniteexsultemusdominoiubilemusdeosalutarinostro': 'Præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.',
+              'veniteexsultemusdomino': 'Jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.',
+              'iubilemusdeosalutarinostro': 'Præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.',
+-             'praeoccupemusfaciemdominietinpsalmisiubilemusei': 'Veníte, exsultémus Dómino: jubilémus Deo salutári nostro.'}.get(k_, 'Veníte, exsultémus Dómino, jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.')
++             'praeoccupemusfaciemdominietinpsalmisiubilemusei': 'Veníte, exsultémus Dómino: jubilémus Deo salutári nostro.'}.get(k_, 'Veníte, exsultémus Dómino: jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.')
+     vs = [first, 'Quóniam Deus magnus Dóminus, et Rex magnus super omnes deos: quóniam non repéllet Dóminus plebem suam: quia in manu ejus sunt omnes fines terræ, et altitúdines móntium ipse cónspicit.',
+-          'Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus ejus: <n>(genuflectitur)</n> veníte, adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos: quia ipse est Dóminus Deus noster: nos autem pópulus ejus, et oves páscuæ ejus.',
++          'Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus ejus: <n>(genuflectitur)</n> veníte adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos: quia ipse est Dóminus Deus noster: nos autem pópulus ejus, et oves páscuæ ejus.',
+           'Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra, sicut in exacerbatióne secúndum diem tentatiónis in desérto: ubi tentavérunt me patres vestri, probavérunt, et vidérunt ópera mea.',
+           'Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde: ipsi vero non cognovérunt vias meas: quibus jurávi in ira mea: Si introíbunt in réquiem meam.']
+     # 'Quóniam Deus magnus Dóminus, * Et Rex magnus super omnes deos' (II Lent, p. 371, pdf 457): after the first verse and the Invitatory, 'Quo dicto sequitur : ℣. Quóniam non repéllet'
+@@ -701,7 +701,8 @@ def invit_row(ant, w, passio=False, stop=False):
+     for i, v in enumerate(vs):
+         out += ['<r>℣.</r> ' + v, '<r>Ant.</r> ' + (full if i % 2 == 0 else half)]
+     if passio: out += ['<r>Ant.</r> ' + full]      # the last verse is already followed by the whole Invitatory: said a second time
+-    else: out += [GP['la'].split('\n')[0] + ' ' + GP['la'].split('\n')[1].replace('<r>℟.</r> ', ''), '<r>Ant.</r> ' + half, '<r>Ant.</r> ' + full]
++    else: out += [GP['la'].split('\n')[0].replace(' * ', ' ') + ' ' + GP['la'].split('\n')[1].replace('<r>℟.</r> ', '').replace(' * ', ' '),      # no asterisks here (vol. 1 p. 2, pdf 88)
++                  '<r>Ant.</r> ' + half, '<r>Ant.</r> ' + full]
+     la = '\n'.join(out).replace('<r>Ant.</r> ' + full + '\n<r>℣.</r> ' + vs[0], '<n>Quo dicto, séquitur:</n>\n<r>℣.</r> ' + vs[0], 1)
+     e = ant_en(full)
+     en_ = '<h>Invitatory</h>\n<r>Ant.</r> %s\n<n>Psalm 94 (Venite), the antiphon repeated after each verse, whole or in part, as in the Latin.</n>' % e
+diff --git a/tools/b09/finish09.py b/tools/b09/finish09.py
+index 19e1e180..81c0c7d4 100644
+--- a/tools/b09/finish09.py
++++ b/tools/b09/finish09.py
+@@ -22,6 +22,7 @@ def from_cue(resp, cue):
+     if w == c or (len(w) == len(c) and w[:-1] == c[:-1] and w[-1].startswith(c[-1])): return r
+     return r if len(w) == len(c) and all(difflib.SequenceMatcher(None, x, y).ratio() > .8 for x, y in zip(w, c)) else None
+ F.from_cue = from_cue
++F.GLORIA = (F.GLORIA[0].replace('Spirítui Sancto', 'Spirítui sancto'), F.GLORIA[1])      # a small s in the Breviary of 1909 (vol. 1 pp. 1, 2, 17, 148)
+ # words after a large initial: the book prints them in capitals, without accents
+ CAPS = {'Confiteor': 'Confíteor', 'Misereatur': 'Misereátur', 'Concede': 'Concéde', 'Protege': 'Prótege', 'Ecclesiæ': 'Ecclésiæ', 'Dirigere': 'Dirígere', 'Visita': 'Vísita', 'Oremus': 'Orémus', 'Alleluia': 'Allelúia', 'Gloria': 'Glória', 'Actiones': 'Actiónes', 'Domine': 'Dómine', 'Venite': 'Veníte'}
+ def decap(l):
+@@ -47,8 +48,8 @@ def cell(L, hour, warn):
+         b = house(decap(b)); g = re.sub(r'<([ch])>([A-Z])</\1>', r'\2', g)
+         if re.match(r'^Iam ', b): b = 'J' + b[1:]
+         if same: g = ''                                            # the Latin again is no English
+-        if re.match(r'^<r>℣\.</r> ?(Glória Patri|Sicut)[^*]* \* ', b) or re.match(r'^<r>℟\.</r> ?Sicut erat[^*]* \* ', b): b = re.sub(r'^<r>[℣℟]\.</r> ?', '', b); g = re.sub(r'^<r>[℣℟]\.</r> ?', '', g)
+-        b = re.sub(r'(Spirítui) sancto\b', r'\1 Sancto', b)
++        if re.match(r'^<r>℣\.</r> ?(Glória Patri|Sicut)[^*]* \* ', b) or re.match(r'^<r>℟\.</r> ?Sicut erat[^*]* \* ', b) or re.match(r'^<r>℣\.</r> ?Glória Patri[^*]*\. Sicut erat', b): b = re.sub(r'^<r>[℣℟]\.</r> ?', '', b); g = re.sub(r'^<r>[℣℟]\.</r> ?', '', g)
++        b = re.sub(r'(Spirítui) Sancto\b', r'\1 sancto', b)      # so the book prints it everywhere (fix/psalter_words09.json)
+         m = re.match(r'^<n>(.*)</n>( Amen\.)?$', b)
+         if m:
+             t = m.group(1)
+diff --git a/tools/b09/fix/psalter_words09.json b/tools/b09/fix/psalter_words09.json
+new file mode 100644
+index 00000000..9a4c2fb1
+--- /dev/null
++++ b/tools/b09/fix/psalter_words09.json
+@@ -0,0 +1,212 @@
++{
++ "_about": "Words and stops of the 1909 Psalter and of the texts said every day, set right as both volumes print them: found by the reading of the whole Psalter on the page images, each row seen again on both volumes by a second reader (22 Dec 2026). \"psalter\": [text of data/office1909/psalter, line from 0, reading, what the page prints, pages, (note)], applied by psalter09.py (its last step, or alone with --words). \"texts\": [exact phrase, as the page has it, pages], in the texts of the days: applied by acc09.py, in build.py, fill09.py and fills09.py, and on the finished days (after.sh 1909).",
++ "psalter": [
++  ["01.L12", 0, "obliviscéris", "oblivísceris", "vol. 1 p. 8 (pdf 94); vol. 2 p. 8 (pdf 90)"],
++  ["01.L13", 10, "Israël?", "Israel?", "vol. 1 p. 9 (pdf 95); vol. 2 p. 9 (pdf 91)", "the book prints no diaeresis"],
++  ["01.L13", 10, "Israël.", "Israel.", "vol. 1 p. 9 (pdf 95); vol. 2 p. 9 (pdf 91)", "the book prints no diaeresis"],
++  ["01.L17", 12, "áëris.", "áeris.", "vol. 1 p. 12 (pdf 98); vol. 2 p. 12 (pdf 94)"],
++  ["01.L17", 36, "prælium:", "prœlium:", "vol. 1 p. 12 (pdf 98); vol. 2 p. 12 (pdf 94)"],
++  ["02.L21", 2, "Israël.", "Israel.", "vol. 1 p. 33 (pdf 119); vol. 2 p. 33 (pdf 115)", "the book prints no diaeresis"],
++  ["02.L21", 8, " In te projéctus sum ex útero:", "", "vol. 1 p. 33 (pdf 119); vol. 2 p. 33 (pdf 115)", "these words begin verse 11 on the page"],
++  ["02.L21", 9, "De ventre", "In te projéctus sum ex útero: † de ventre", "vol. 1 p. 33 (pdf 119); vol. 2 p. 33 (pdf 115)", "the verse begins at \"In te projéctus\" on the page"],
++  ["02.L21", 24, "Israël:", "Israel:", "vol. 1 p. 34 (pdf 120); vol. 2 p. 34 (pdf 116)", "the book prints no diaeresis"],
++  ["02.L23", 7, "prælio.", "prœlio.", "vol. 1 p. 35 (pdf 121); vol. 2 p. 35 (pdf 117)"],
++  ["02.L24", 0, "te, Dómine,", "te Dómine", "vol. 1 p. 35 (pdf 121); vol. 2 p. 35 (pdf 117)"],
++  ["02.L24", 0, "meus.", "meus", "vol. 1 p. 35 (pdf 121); vol. 2 p. 35 (pdf 117)"],
++  ["02.L24", 0, "erubéscam.", "erubéscam:", "vol. 1 p. 35 (pdf 121); vol. 2 p. 35 (pdf 117)"],
++  ["02.L24", 0, "Deus meus, in", "Deus meus in", "vol. 1 p. 35 (pdf 121); vol. 2 p. 35 (pdf 117)", "no sign here; the comma is that of 1924"],
++  ["02.L24", 22, "Israël,", "Israel,", "vol. 1 p. 35 (pdf 121); vol. 2 p. 35 (pdf 117)", "the book prints no diaeresis"],
++  ["02.L26", 5, "prælium,", "prœlium,", "vol. 1 p. 47 (pdf 133); vol. 2 p. 47 (pdf 129)"],
++  ["02.L27", 11, "tuum,", "tuum", "vol. 1 p. 48 (pdf 134); vol. 2 p. 48 (pdf 130)"],
++  ["02.L27", 11, "hæreditáti", "hereditáti", "vol. 1 p. 48 (pdf 134); vol. 2 p. 48 (pdf 130)"],
++  ["03.L32", 14, "sigillátim", "singillátim", "vol. 1 p. 51 (pdf 137); vol. 2 p. 51 (pdf 133)"],
++  ["03.L32", 21, "tua, Dómine,", "tua Dómine", "vol. 1 p. 51 (pdf 137); vol. 2 p. 51 (pdf 133)"],
++  ["03.L32", 21, "nos,", "nos:", "vol. 1 p. 51 (pdf 137); vol. 2 p. 51 (pdf 133)"],
++  ["03.L36", 1, "fænum", "fœnum", "vol. 1 p. 54 (pdf 140); vol. 2 p. 54 (pdf 136)"],
++  ["03.L37", 0, "Dómine,", "Dómine", "vol. 1 p. 55 (pdf 141); vol. 2 p. 55 (pdf 137)"],
++  ["04.L40", 13, "Israël", "Israel", "vol. 1 p. 63 (pdf 149); vol. 2 p. 63 (pdf 145)", "the book prints no diaeresis"],
++  ["04.L44", 11, "Audi,", "Audi", "vol. 1 p. 65 (pdf 151); vol. 2 p. 65 (pdf 147)"],
++  ["04.L49", 7, "Israël,", "Israel,", "vol. 1 p. 68 (pdf 154); vol. 2 p. 68 (pdf 150)", "the book prints no diaeresis"],
++  ["05.L51", 5, "timébunt, et", "timébunt, † et", "vol. 1 p. 69 (pdf 155); vol. 2 p. 69 (pdf 151)", "the sign of the flex"],
++  ["05.L52", 7, "Israël?", "Israel?", "vol. 1 p. 74 (pdf 160); vol. 2 p. 74 (pdf 156)", "the book prints no diaeresis"],
++  ["05.L52", 7, "Israël.", "Israel.", "vol. 1 p. 74 (pdf 160); vol. 2 p. 74 (pdf 156)", "the book prints no diaeresis"],
++  ["05.L58", 4, "Israël,", "Israel,", "vol. 1 p. 76 (pdf 162); vol. 2 p. 76 (pdf 158)", "the book prints no diaeresis"],
++  ["05.L58", 15, "vésperam:", "vésperam,", "vol. 1 p. 76 (pdf 162); vol. 2 p. 76 (pdf 158)"],
++  ["05.L58", 15, "canes,", "canes:", "vol. 1 p. 76 (pdf 162); vol. 2 p. 76 (pdf 158)"],
++  ["06.L67", 8, "Israël.", "Israel.", "vol. 1 p. 79 (pdf 165); vol. 2 p. 79 (pdf 161)", "the book prints no diaeresis"],
++  ["06.L67", 27, "Israël.", "Israel.", "vol. 1 p. 80 (pdf 166); vol. 2 p. 80 (pdf 162)", "the book prints no diaeresis"],
++  ["06.L67", 36, "Israël,", "Israel,", "vol. 1 p. 80 (pdf 166); vol. 2 p. 80 (pdf 162)", "the book prints no diaeresis"],
++  ["06.L67", 37, "Israël", "Israel", "vol. 1 p. 80 (pdf 166); vol. 2 p. 80 (pdf 162)", "the book prints no diaeresis"],
++  ["06.L68", 8, "Israël.", "Israel.", "vol. 1 p. 85 (pdf 171); vol. 2 p. 85 (pdf 167)", "the book prints no diaeresis"],
++  ["07.L70", 23, "Israël.", "Israel.", "vol. 1 p. 88 (pdf 174); vol. 2 p. 88 (pdf 170)", "the book prints no diaeresis"],
++  ["07.L71", 15, "fænum", "fœnum", "vol. 1 p. 88 (pdf 174); vol. 2 p. 88 (pdf 170)"],
++  ["07.L71", 18, "Israël,", "Israel,", "vol. 1 p. 88 (pdf 174); vol. 2 p. 88 (pdf 170)", "the book prints no diaeresis"],
++  ["07.L72", 0, "Israël", "Israel", "vol. 1 p. 89 (pdf 175); vol. 2 p. 89 (pdf 171)", "the book prints no diaeresis"],
++  ["07.L72", 1, "pæne moti", "pene moti", "vol. 1 p. 89 (pdf 175); vol. 2 p. 89 (pdf 171)"],
++  ["07.L72", 1, "pæne", "pene", "vol. 1 p. 89 (pdf 175); vol. 2 p. 89 (pdf 171)"],
++  ["07.L75", 0, "Israël", "Israel", "vol. 1 p. 91 (pdf 177); vol. 2 p. 91 (pdf 173)", "the book prints no diaeresis"],
++  ["07.L76", 14, "aquæ,", "aquæ", "vol. 1 p. 92 (pdf 178); vol. 2 p. 92 (pdf 174)"],
++  ["07.L76", 14, "Deus, vidérunt", "Deus, † vidérunt", "vol. 1 p. 92 (pdf 178); vol. 2 p. 92 (pdf 174)", "the sign of the flex"],
++  ["07.L77", 5, "Israël.", "Israel.", "vol. 1 p. 92 (pdf 178); vol. 2 p. 92 (pdf 174)", "the book prints no diaeresis"],
++  ["07.L77", 24, "Israël:", "Israel:", "vol. 1 p. 93 (pdf 179); vol. 2 p. 93 (pdf 175)", "the book prints no diaeresis"],
++  ["07.L77", 28, "homo,", "homo:", "vol. 1 p. 93 (pdf 179); vol. 2 p. 93 (pdf 175)"],
++  ["07.L77", 31, "eórum:", "suórum:", "vol. 1 p. 93 (pdf 179); vol. 2 p. 93 (pdf 175)"],
++  ["07.L77", 34, "Israël", "Israel", "vol. 1 p. 93 (pdf 179); vol. 2 p. 93 (pdf 175)", "the book prints no diaeresis"],
++  ["07.L77", 45, "Israël", "Israel", "vol. 1 p. 93 (pdf 179); vol. 2 p. 93 (pdf 175)", "the book prints no diaeresis"],
++  ["07.L77", 54, "† non", "† et non", "vol. 1 p. 93 (pdf 179); vol. 2 p. 93 (pdf 175)"],
++  ["07.L77", 60, "Israël.", "Israel.", "vol. 1 p. 94 (pdf 180); vol. 2 p. 94 (pdf 176)", "the book prints no diaeresis"],
++  ["07.L77", 64, "Israël.", "Israel.", "vol. 1 p. 94 (pdf 180); vol. 2 p. 94 (pdf 176)", "the book prints no diaeresis"],
++  ["07.L77", 75, "fœtántes", "fetántes", "vol. 1 p. 94 (pdf 180); vol. 2 p. 94 (pdf 176)"],
++  ["07.L77", 76, "Israël", "Israel", "vol. 1 p. 94 (pdf 180); vol. 2 p. 94 (pdf 176)", "the book prints no diaeresis"],
++  ["07.L79", 0, "Israël", "Israel", "vol. 1 p. 95 (pdf 181); vol. 2 p. 95 (pdf 177)", "the book prints no diaeresis"],
++  ["08.L80", 2, "Buccináte", "Bucináte", "vol. 1 p. 99 (pdf 185); vol. 2 p. 99 (pdf 181)"],
++  ["08.L80", 2, "vestræ.", "vestræ:", "vol. 1 p. 99 (pdf 185); vol. 2 p. 99 (pdf 181)"],
++  ["08.L80", 3, "Israël", "Israel", "vol. 1 p. 99 (pdf 185); vol. 2 p. 99 (pdf 181)", "the book prints no diaeresis"],
++  ["08.L80", 7, "Israël", "Israel", "vol. 1 p. 99 (pdf 185); vol. 2 p. 99 (pdf 181)", "the book prints no diaeresis"],
++  ["08.L80", 9, "Israël", "Israel", "vol. 1 p. 99 (pdf 185); vol. 2 p. 99 (pdf 181)", "the book prints no diaeresis"],
++  ["08.L80", 11, "Israël", "Israel", "vol. 1 p. 99 (pdf 185); vol. 2 p. 99 (pdf 181)", "the book prints no diaeresis"],
++  ["08.L82", 3, "Israël", "Israel", "vol. 1 p. 100 (pdf 186); vol. 2 p. 100 (pdf 182)", "the book prints no diaeresis"],
++  ["08.L82", 4, "unanímiter:", "unanímiter,", "vol. 1 p. 100 (pdf 186); vol. 2 p. 100 (pdf 182)"],
++  ["08.L82", 4, "Ismahelítæ:", "Ismaelítæ:", "vol. 1 p. 100 (pdf 186); vol. 2 p. 100 (pdf 182)"],
++  ["08.L82", 9, "Zébee,", "Zebee,", "vol. 1 p. 100 (pdf 186); vol. 2 p. 100 (pdf 182)"],
++  ["08.L88", 17, "Israël", "Israel", "vol. 1 p. 103 (pdf 189); vol. 2 p. 103 (pdf 185)", "the book prints no diaeresis"],
++  ["08.L88", 48, "quod", "(quod", "vol. 1 p. 104 (pdf 190); vol. 2 p. 104 (pdf 186)", "the clause stands in round brackets on the page"],
++  ["08.L88", 48, "meo", "meo)", "vol. 1 p. 104 (pdf 190); vol. 2 p. 104 (pdf 186)"],
++  ["09.L91", 6, "fænum:", "fœnum:", "vol. 1 p. 121 (pdf 207); vol. 2 p. 121 (pdf 203)"],
++  ["09.L94", 0, "Jubilémus", "jubilémus", "vol. 1 p. 105 (pdf 191); vol. 2 p. 105 (pdf 187)"],
++  ["09.L94", 0, "nostro.", "nostro:", "vol. 1 p. 105 (pdf 191); vol. 2 p. 105 (pdf 187)"],
++  ["09.L94", 2, "Rex", "rex", "vol. 1 p. 105 (pdf 191); vol. 2 p. 105 (pdf 187)"],
++  ["09.L97", 3, "Israël.", "Israel.", "vol. 1 p. 110 (pdf 196); vol. 2 p. 110 (pdf 192)", "the book prints no diaeresis"],
++  ["10.L101", 4, "fænum,", "fœnum,", "vol. 1 p. 111 (pdf 197); vol. 2 p. 111 (pdf 193)"],
++  ["10.L101", 11, "fænum", "fœnum", "vol. 1 p. 112 (pdf 198); vol. 2 p. 112 (pdf 194)"],
++  ["10.L102", 6, "Israël", "Israel", "vol. 1 p. 112 (pdf 198); vol. 2 p. 112 (pdf 194)", "the book prints no diaeresis"],
++  ["10.L102", 13, "fænum", "fœnum", "vol. 1 p. 113 (pdf 199); vol. 2 p. 113 (pdf 195)"],
++  ["10.L103", 14, "fænum", "fœnum", "vol. 1 p. 114 (pdf 200); vol. 2 p. 114 (pdf 196)"],
++  ["10.L104", 9, "Israël", "Israel", "vol. 1 p. 115 (pdf 201); vol. 2 p. 115 (pdf 197)", "the book prints no diaeresis"],
++  ["10.L104", 21, "Israël", "Israel", "vol. 1 p. 115 (pdf 201); vol. 2 p. 115 (pdf 197)", "the book prints no diaeresis"],
++  ["10.L104", 33, "fænum", "fœnum", "vol. 1 p. 115 (pdf 201); vol. 2 p. 115 (pdf 197)"],
++  ["10.L105", 20, "fænum.", "fœnum.", "vol. 1 p. 116 (pdf 202); vol. 2 p. 116 (pdf 198)"],
++  ["10.L105", 46, "Israël", "Israel", "vol. 1 p. 117 (pdf 203); vol. 2 p. 117 (pdf 199)", "the book prints no diaeresis"],
++  ["10.L106", 25, "cælos, et", "cælos, † et", "vol. 1 p. 118 (pdf 204); vol. 2 p. 118 (pdf 200)", "the sign of the flex"],
++  ["10.L107", 1, "psaltérium", "psaltérium,", "vol. 1 p. 119 (pdf 205); vol. 2 p. 119 (pdf 201)"],
++  ["10.L107", 5, "tua,", "tua:", "vol. 1 p. 119 (pdf 205); vol. 2 p. 119 (pdf 201)"],
++  ["10.L108", 9, "fænerátor", "fenerátor", "vol. 1 p. 119 (pdf 205); vol. 2 p. 119 (pdf 201)"],
++  ["11.L113", 0, "Israël", "Israel", "vol. 1 p. 126 (pdf 212); vol. 2 p. 126 (pdf 208)", "the book prints no diaeresis"],
++  ["11.L113", 1, "Israël", "Israel", "vol. 1 p. 126 (pdf 212); vol. 2 p. 126 (pdf 208)", "the book prints no diaeresis"],
++  ["11.L113", 16, "Israël", "Israel", "vol. 1 p. 126 (pdf 212); vol. 2 p. 126 (pdf 208)", "the book prints no diaeresis"],
++  ["11.L113", 20, "Israël:", "Israel:", "vol. 1 p. 126 (pdf 212); vol. 2 p. 126 (pdf 208)", "the book prints no diaeresis"],
++  ["11.L116", 0, "pópuli.", "pópuli:", "vol. 1 p. 131 (pdf 217); vol. 2 p. 131 (pdf 213)"],
++  ["11.L117", 1, "Israël", "Israel", "vol. 1 p. 24 (pdf 110); vol. 2 p. 24 (pdf 106)", "the book prints no diaeresis"],
++  ["11.L118n", 6, "Hæreditáte", "Hereditáte", "vol. 1 p. 41 (pdf 127); vol. 2 p. 41 (pdf 123)"],
++  ["12.L120", 3, "Israël.", "Israel.", "vol. 1 p. 131 (pdf 217); vol. 2 p. 131 (pdf 213)", "the book prints no diaeresis"],
++  ["12.L121", 3, "Israël", "Israel", "vol. 1 p. 133 (pdf 219); vol. 2 p. 133 (pdf 215)", "the book prints no diaeresis"],
++  ["12.L123", 0, "Israël:", "Israel:", "vol. 1 p. 133 (pdf 219); vol. 2 p. 133 (pdf 215)", "the book prints no diaeresis"],
++  ["12.L124", 4, "Israël.", "Israel.", "vol. 1 p. 134 (pdf 220); vol. 2 p. 134 (pdf 216)", "the book prints no diaeresis"],
++  ["12.L127", 6, "Israël.", "Israel.", "vol. 1 p. 134 (pdf 220); vol. 2 p. 134 (pdf 216)", "the book prints no diaeresis"],
++  ["12.L128", 0, "Israël:", "Israel:", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)", "the book prints no diaeresis"],
++  ["12.L128", 4, "evellátur,", "evellátur", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["12.L129", 0, "te,", "te", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["12.L129", 0, "Dómine,", "Dómine", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["12.L129", 2, "observáveris,", "observáveris", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["12.L129", 2, "Dómine,", "Dómine", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["12.L129", 3, "te,", "te", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["12.L129", 5, "Israël", "Israel", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)", "the book prints no diaeresis"],
++  ["12.L129", 7, "Israël,", "Israel,", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)", "the book prints no diaeresis"],
++  ["13.L130", 0, "Dómine,", "Dómine", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["13.L130", 4, "Israël", "Israel", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)", "the book prints no diaeresis"],
++  ["13.L131", 0, "Meménto, Dómine,", "Meménto Dómine", "vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["13.L134", 3, "Israël", "Israel", "vol. 1 p. 136 (pdf 222); vol. 2 p. 136 (pdf 218)", "the book prints no diaeresis"],
++  ["13.L134", 11, "Israël", "Israel", "vol. 1 p. 137 (pdf 223); vol. 2 p. 137 (pdf 219)", "the book prints no diaeresis"],
++  ["13.L134", 14, "argéntum,", "argéntum", "vol. 1 p. 137 (pdf 223); vol. 2 p. 137 (pdf 219)"],
++  ["13.L134", 17, "omnes", "omnes,", "vol. 1 p. 137 (pdf 223); vol. 2 p. 137 (pdf 219)"],
++  ["13.L134", 18, "Israël", "Israel", "vol. 1 p. 137 (pdf 223); vol. 2 p. 137 (pdf 219)", "the book prints no diaeresis"],
++  ["13.L135", 10, "Israël", "Israel", "vol. 1 p. 137 (pdf 223); vol. 2 p. 137 (pdf 219)", "the book prints no diaeresis"],
++  ["13.L135", 13, "Israël", "Israel", "vol. 1 p. 137 (pdf 223); vol. 2 p. 137 (pdf 219)", "the book prints no diaeresis"],
++  ["13.L135", 21, "Israël", "Israel", "vol. 1 p. 138 (pdf 224); vol. 2 p. 138 (pdf 220)", "the book prints no diaeresis"],
++  ["13.L139", 0, "me, Dómine,", "me Dómine", "vol. 1 p. 140 (pdf 226); vol. 2 p. 140 (pdf 222)"],
++  ["13.L139", 1, "prælia.", "prœlia.", "vol. 1 p. 140 (pdf 226); vol. 2 p. 140 (pdf 222)"],
++  ["14.L143", 0, "prælium,", "prœlium,", "vol. 1 p. 141 (pdf 227); vol. 2 p. 141 (pdf 223)"],
++  ["14.L143", 15, "fœtósæ,", "fetósæ,", "vol. 1 p. 142 (pdf 228); vol. 2 p. 142 (pdf 224)"],
++  ["14.L146", 8, "fænum:", "fœnum:", "vol. 1 p. 143 (pdf 229); vol. 2 p. 143 (pdf 225)"],
++  ["14.L147", 7, "Israël.", "Israel.", "vol. 1 p. 146 (pdf 232); vol. 2 p. 143 (pdf 225)", "the book prints no diaeresis"],
++  ["14.L148", 13, "Israël,", "Israel,", "vol. 1 p. 59 (pdf 145); vol. 2 p. 59 (pdf 141)", "the book prints no diaeresis"],
++  ["14.L149", 1, "Israël", "Israel", "vol. 1 p. 20 (pdf 106); vol. 2 p. 20 (pdf 102)", "the book prints no diaeresis"],
++  ["21.L210", 14, "Israël", "Israel", "vol. 1 p. 19 (pdf 105); vol. 2 p. 19 (pdf 101)", "the book prints no diaeresis"],
++  ["21.L210", 17, "Mísaël", "Mísael", "vol. 1 p. 19 (pdf 105); vol. 2 p. 19 (pdf 101)", "the book prints no diaeresis"],
++  ["22.L221", 3, "Salvatóris:", "salvatóris:", "vol. 1 p. 59 (pdf 145); vol. 2 p. 59 (pdf 141)"],
++  ["22.L221", 3, "die illa:", "illa die:", "vol. 1 p. 59 (pdf 145); vol. 2 p. 59 (pdf 141)"],
++  ["22.L221", 6, "Israël.", "Israel.", "vol. 1 p. 59 (pdf 145); vol. 2 p. 59 (pdf 141)", "the book prints no diaeresis"],
++  ["22.L224", 1, "Dóminus:", "Dóminus,", "vol. 1 p. 97 (pdf 183); vol. 2 p. 97 (pdf 179)"],
++  ["22.L224", 1, "salútem.", "salútem:", "vol. 1 p. 97 (pdf 183); vol. 2 p. 97 (pdf 179)"],
++  ["22.L224", 4, "abyssi", "Abyssi", "vol. 1 p. 97 (pdf 183); vol. 2 p. 97 (pdf 179)"],
++  ["22.L224", 21, "Israël", "Israel", "vol. 1 p. 98 (pdf 184); vol. 2 p. 98 (pdf 180)", "the book prints no diaeresis"],
++  ["22.L226", 10, "Israël.", "Israel.", "vol. 1 p. 122 (pdf 208); vol. 2 p. 122 (pdf 204)", "the book prints no diaeresis"],
++  ["22.L226", 28, "ait: Abscóndam", "ait: † Abscóndam", "vol. 1 p. 123 (pdf 209); vol. 2 p. 123 (pdf 205)", "the sign of the flex"],
++  ["22.L226", 37, "lactántem", "lacténtem", "vol. 1 p. 123 (pdf 209); vol. 2 p. 123 (pdf 205)"],
++  ["22.L226", 52, "manus, et", "manus, † et", "vol. 1 p. 123 (pdf 209); vol. 2 p. 123 (pdf 205)", "the sign of the flex"],
++  ["22.L226", 57, "fáciam: percútiam,", "fáciam: † percútiam,", "vol. 1 p. 123 (pdf 209); vol. 2 p. 123 (pdf 205)", "the sign of the flex"],
++  ["22.L226", 63, "Gentes,", "gentes", "vol. 1 p. 124 (pdf 210); vol. 2 p. 124 (pdf 206)"],
++  ["23.L231", 0, "Israël,", "Israel,", "vol. 1 p. 23 (pdf 109); vol. 2 p. 23 (pdf 105)", "the book prints no diaeresis"],
++  ["23.L232", 8, "Israël", "Israel", "vol. 1 p. 147 (pdf 233); vol. 2 p. 147 (pdf 229)", "the book prints no diaeresis"],
++  ["23.L232", 8, "suæ.", "suæ,", "vol. 1 p. 147 (pdf 233); vol. 2 p. 147 (pdf 229)", "the full Magníficat of p. 147, to which the Common sends (\"pag. 146\"); p. 129 (Feria secunda ad Vesperas) prints \"suæ.\""],
++  ["23.L233", 3, "Israël.", "Israel.", "vol. 1 p. 150 (pdf 236); vol. 2 p. 150 (pdf 232)", "the book prints no diaeresis"],
++  ["23.L234", 0, "est,", "est", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 0, "fidem:", "fidem.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 4, "Sancti:", "sancti.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 5, "Sancti", "sancti", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 5, "divínitas,", "divínitas:", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 6, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 7, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 8, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 9, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 12, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 14, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 16, "Sanctus.", "sanctus.", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 18, "Quia,", "Quia", "vol. 1 p. 29 (pdf 115); vol. 2 p. 29 (pdf 111)"],
++  ["23.L234", 21, "Sanctus", "sanctus", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 22, "Patres: unus", "Patres: † unus", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)", "the sign of the flex"],
++  ["23.L234", 22, "Sanctus,", "sanctus,", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 22, "Sancti.", "sancti.", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 23, "postérius, nihil", "postérius, † nihil", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)", "the sign of the flex"],
++  ["23.L234", 23, "sunt", "sunt,", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 27, "recta", "recta,", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 28, "sǽcula", "sæcula", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 28, "sǽculo", "sæculo", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 29, "rationáli", "rationáli,", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 31, "Qui", "Qui,", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 32, "carnem,", "carnem:", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 35, "nostra: descéndit", "nostra: † descéndit", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)", "the sign of the flex"],
++  ["23.L234", 36, "cælos, sedet", "cælos, † sedet", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)", "the sign of the flex"],
++  ["23.L234", 37, "suis;", "suis:", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 38, "egérunt,", "egérunt", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["23.L234", 38, "mala,", "mala", "vol. 1 p. 30 (pdf 116); vol. 2 p. 30 (pdf 112)"],
++  ["02.E21", 8, " I was cast upon thee from the womb.", "", "vol. 1 p. 33 (pdf 119); vol. 2 p. 33 (pdf 115)", "the English follows its Latin to verse 11"],
++  ["02.E21", 9, "From my mother’s womb", "I was cast upon thee from the womb. † From my mother’s womb", "vol. 1 p. 33 (pdf 119); vol. 2 p. 33 (pdf 115)", "the English follows its Latin"],
++  ["15.L150", 3, "chordis,", "chordis", "vol. 1 p. 20 (pdf 106); vol. 2 p. 20 (pdf 102)"],
++  ["06.L67", 33, "volunt: vénient", "volunt: † vénient", "vol. 1 pp. 80-81 (pdf 166-167); vol. 2 pp. 80-81 (pdf 162-163)", "the sign of the flex"],
++  ["06.L67", 33, "Gentes, quæ", "gentes, quæ", "vol. 1 pp. 80-81 (pdf 166-167); vol. 2 pp. 80-81 (pdf 162-163)", "a small letter; the capital is that of 1924"]
++ ],
++ "texts": [
++  ["Spirítui Sancto", "Spirítui sancto", "a small s in every place where the words stand in the two volumes; seen on the image: vol. 1 pp. 1, 2, 17, 148, 27*, 159* (pdf 87, 88, 103, 234, 1333, 1465), pdf 128, 248, 376, 789, 961, 984, 1298; vol. 2 pdf 83, 84, 99, 124, 230, 251, 282, 286, 648, 1115, 1141, 1273, 1285"],
++  ["Glória Patri, et Fílio, * et Spirítui sancto. Sicut erat in princípio, et nunc, et semper, * et in s", "Glória Patri, et Fílio, et Spirítui sancto. Sicut erat in princípio, et nunc, et semper, et in s", "the Glória Patri of the Invitatory, printed in one, without asterisks: vol. 1 pp. 2, 27* (pdf 88, 1333); vol. 2 pdf 84, 1141"],
++  ["Veníte, exsultémus Dómino, jubilémus Deo", "Veníte, exsultémus Dómino: jubilémus Deo", "Psalm 94 of the Invitatory, vol. 1 p. 26* (pdf 1332), so also pp. 1, 2 (pdf 87, 88); vol. 2 pdf 1140 (the comma is that of the daily Office of our Lady alone, p. 159*)"],
++  ["manus ejus: veníte, adorémus, et procidámus", "manus ejus: veníte adorémus, et procidámus", "Psalm 94 of the Invitatory, vol. 1 pp. 1, 27* (pdf 87, 1333); vol. 2 p. 1 (pdf 83)"],
++  ["manus ejus: <n>(genuflectitur)</n> veníte, adorémus, et procidámus", "manus ejus: <n>(genuflectitur)</n> veníte adorémus, et procidámus", "the same, as build.py writes it"],
++  ["* tibi Cæli, et univérsæ Potestátes:", "* tibi cæli, et univérsæ Potestátes.", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["Tibi Chérubim et Séraphim * incessábili", "Tibi Chérubim et Séraphim, * incessábili", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["* sancta confitétur Ecclésia,", "* sancta confitétur Ecclésia:", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["Patrem * imménsæ majestátis;", "Patrem * imménsæ majestátis,", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["* et únicum Fílium;", "* et únicum Fílium,", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["susceptúrus hóminem: * non horruísti", "susceptúrus hóminem, * non horruísti", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["tuis fámulis súbveni, * quos", "tuis fámulis súbveni: * quos", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["Ætérna fac cum Sanctis tuis *", "Ætérna fac cum sanctis tuis *", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["Salvum fac pópulum tuum, Dómine, * et", "Salvum fac pópulum tuum Dómine, * et", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["Miserére nostri, Dómine, * miserére nostri", "Miserére nostri, Dómine: * miserére nostri", "Te Deum, vol. 1 p. 16 (pdf 102); vol. 2 p. 16 (pdf 98)"],
++  ["<c>L</c>audate Dóminum omnes gentes: *", "<c>L</c>audáte Dóminum omnes gentes: *", "Psalm 116 of Prime, vol. 1 p. 26 (pdf 112); vol. 2 p. 26 (pdf 108): LAUDATE in capitals, which bear no accent; the word has it as in Psalm 116 at Vespers (p. 131)"],
++  ["Laudate Dóminum omnes gentes: *", "Laudáte Dóminum omnes gentes: *", "the same"],
++  ["In Israël magnum nomen ejus", "In Israel magnum nomen ejus", "the book prints no diaeresis: vol. 1 p. 91 (pdf 177)"],
++  ["Speret Israël in Dómino", "Speret Israel in Dómino", "the book prints no diaeresis: vol. 1 p. 135 (pdf 221); vol. 2 p. 135 (pdf 217)"],
++  ["facínora plebis tuæ Israël", "facínora plebis tuæ Israel", "the book prints no diaeresis: vol. 1 p. 188 (pdf 274)"],
++  ["salvábitur Juda, et Israël habitábit", "salvábitur Juda, et Israel habitábit", "the book prints no diaeresis: vol. 1 p. 42 (pdf 128); vol. 2 p. 42 (pdf 124)"]
++ ]
++}
+diff --git a/tools/b09/psalter09.py b/tools/b09/psalter09.py
+index 0c0a69f0..4efec3e2 100644
+--- a/tools/b09/psalter09.py
++++ b/tools/b09/psalter09.py
+@@ -3,6 +3,7 @@
+ # printed in each), the letters checked beside the Psalter of 1924. Where the two volumes differ, the reading that agrees with
+ # 1924 is kept; a word that stands alone against the others is taken for a slip of the reader.
+ #   python3 tools/b09/psalter09.py READINGS [--write] [-v]        (READINGS: the folder with breviarium_1909_v1 and _v2)
++#   python3 tools/b09/psalter09.py --words                        (only the last step: the words settled on the page images, fix/psalter_words09.json)
+ import difflib, glob, json, os, re, sys, unicodedata, collections
+ R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+ PAGES = {1: (86, 235), 2: (80, 232)}
+@@ -70,7 +71,20 @@ def form(letters, model):
+         if a in letters.lower() and b in model.lower(): return re.sub(b, a, model, flags=re.I)
+         if b in letters.lower() and a in model.lower(): return re.sub(a, b, model, flags=re.I)
+     return None
++def words():
++    """the words, stops and flexes settled on the page images of both volumes, each with its pages: fix/psalter_words09.json, [text, line from 0, reading, what the page
++    prints, pages, (note)], as psalter_fix.py does for 1924; it changes nothing when the text is already right"""
++    S = {}; n = same = 0; D = R + '/data/office1909/psalter/%s.json'
++    for k, i, a, b, *_ in json.load(open(R + '/tools/b09/fix/psalter_words09.json', encoding='utf-8'))['psalter']:
++        s = k[:2]; J = S.setdefault(s, None) or json.load(open(D % s, encoding='utf-8')); S[s] = J; L = J[k].split('\n'); v = L[i]
++        if a in v and not (b in v and a in b): L[i] = v.replace(a, b, 1); J[k] = '\n'.join(L); n += 1
++        elif b in v: same += 1
++        else: raise SystemExit('%s line %d: %r not found in %r' % (k, i, a, v))
++    if n:
++        for s, J in S.items(): json.dump(J, open(D % s, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
++    print('psalter09: %d words set right from the page, %d right already' % (n, same))
+ def main():
++    if '--words' in sys.argv: return words()
+     d = sys.argv[1]; write = '--write' in sys.argv; verb = '-v' in sys.argv
+     V = {}
+     for v in (1, 2):
+@@ -144,6 +158,7 @@ def main():
+             if t != J[k]: S['English parts cleaned'] += 1; ch = True; J[k] = t
+         if write and ch: json.dump(J, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+     print(dict(S))
++    if write: words()
+     if verb:
+         C = collections.Counter(r[0] for r in rep); print(C)
+         for kd in C:
+diff --git a/tools/office/after.sh b/tools/office/after.sh
+index 73fd129a..49c54048 100755
+--- a/tools/office/after.sh
++++ b/tools/office/after.sh
+@@ -4,5 +4,5 @@
+ set -e; cd "$(dirname "$0")/../.."
+ [ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py && python3 tools/office/pretiosa54.py   # the Gospel of the Pretiosa: Martyrologium 1925 pp. 338-395
+ python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
+-[ "$1" = 1909 ] && python3 tools/b09/en09.py
++[ "$1" = 1909 ] && python3 tools/b09/acc09.py && python3 tools/b09/en09.py      # acc09: the words of the texts said every day, as the page of 1909 has them
+ python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"
+diff --git a/tools/office/b24/fix/psalter_words2.json b/tools/office/b24/fix/psalter_words2.json
+index c16df5dd..6dad7345 100644
+--- a/tools/office/b24/fix/psalter_words2.json
++++ b/tools/office/b24/fix/psalter_words2.json
+@@ -812,5 +812,285 @@
+ 266
+ ],
+ "a space"
++],
++[
++"62:2",
++2,
++"inaquósa: * sic",
++"inaquósa: † sic",
++87,
++"the sign of the flex, read as a star"
++],
++[
++"62:2",
++2,
++"tibi, ut vidérem",
++"tibi, * ut vidérem",
++87,
++"the star is worn away on the page: its place is printed empty"
++],
++[
++"62:2",
++5,
++"exsultatiónis",
++"exultatiónis",
++87,
++"so printed on this page, without s"
++],
++[
++"118:129",
++0,
++"Ídeo",
++"ídeo",
++115,
++"a small letter after the star"
++],
++[
++"45:2",
++7,
++"Dómini, quæ",
++"Dómini, † quæ",
++191,
++"the sign of the flex, left out by the reader"
++],
++[
++"1:1",
++6,
++"impiórum, períbit",
++"impiórum períbit",
++80,
++"a blot below the line, read as a comma: the other printings of the verse have none"
++],
++[
++"3:2",
++4,
++"et exsurréxi, quia",
++"et exurréxi, quia",
++81,
++"so printed on this page, without s; after it stands a comma that has lost its tail (\"exurréxi. quia\")"
++],
++[
++"71:2",
++3,
++"pópuli, et salvos",
++"pópuli, † et salvos",
++225,
++"the sign of the flex, left out by the reader"
++],
++[
++"33:12",
++10,
++"justum; delínquent",
++"justum, delínquent",
++211,
++"a comma, after an m whose last stroke is broken"
++],
++[
++"106:1",
++1,
++"Dómino, quos",
++"Dómino, † quos",
++262,
++"the sign of the flex, left out by the reader"
++],
++[
++"150:1",
++4,
++"benesonántibus: * laudáte",
++"benesonántibus: † laudáte",
++266,
++"the sign of the flex, read as a star"
++],
++[
++"17:2",
++9,
++"ira ejus: et ignis",
++"ira ejus: † et ignis",
++139,
++"the sign of the flex, left out by the reader"
++],
++[
++"49:16",
++6,
++"ne quando",
++"ne quándo",
++194,
++"so printed on this page, with the accent"
++],
++[
++"C:canticum_b_mariae_v_lucae_i",
++0,
++"Magnificat",
++"Magníficat",
++125,
++"the accent is printed"
++],
++[
++"91:2#1",
++8,
++"Dómine, quóniam",
++"Dómine, † quóniam",
++268,
++"the sign of the flex, left out by the reader"
++],
++[
++"C:canticum_habacuc",
++13,
++"jurauénta",
++"juraménta",
++245,
++"the reader's slip: the m is battered in print, its strokes are still seen"
++],
++[
++"C:canticum_habacuc",
++19,
++"colum",
++"collum",
++246,
++"the reader's slip: \"col-lum\", divided at the end of the line"
++],
++[
++"118:129",
++2,
++"spíritum. *",
++"spíritum: *",
++115,
++"misprint: \"spíritum . *\", a colon whose upper point has not taken ink (a space stands before it, as before a colon and never before a stop); \"spíritum:\" in the same verse in the Breviary of 1909"
++],
++[
++"92:1",
++6,
++"sanctitúdo, Domine",
++"sanctitúdo, Dómine",
++87,
++"misprint: the page prints \"Do-mine\", without its accent; \"Dómine\" everywhere else"
++],
++[
++"C:canticum_trium_puerorum",
++1,
++"cœli, Dómino",
++"cæli, Dómino",
++88,
++"misprint: the page prints \"cœli\"; \"cæli\" in the other places of the book"
++],
++[
++"53:3",
++1,
++"oris mei",
++"oris mei.",
++105,
++"misprint: the page has no stop at the end of the verse; the same psalm has it on pdf 204, 642 and 660"
++],
++[
++"2:1",
++9,
++"erudímini. qui",
++"erudímini, qui",
++81,
++"misprint: the page shows \"erudímini. qui\", a comma that has lost its tail in the middle of the sentence (the other printings of the verse have no sign here)"
++],
++[
++"126:1",
++3,
++"véntris",
++"ventris",
++188,
++"misprint: the page prints \"véntris\"; a word of two syllables bears no accent"
++],
++[
++"93:1",
++5,
++"Viduam",
++"Víduam",
++272,
++"misprint: the page prints \"Viduam\"; \"Víduam\" in the same verse in the Breviary of 1909"
++],
++[
++"24:1",
++0,
++"meus. in te",
++"meus, in te",
++182,
++"misprint: the page shows \"meus. in te\", a comma that has lost its tail in the middle of the sentence; the antiphon of the same words on pdf 183 prints \"Deus meus, in te confído\""
++],
++[
++"102:13",
++3,
++"Misericórdía",
++"Misericórdia",
++285,
++"misprint: the page prints \"Misericórdía\", with two accents"
++],
++[
++"106:15",
++5,
++"Mísit",
++"Misit",
++262,
++"misprint: the page prints \"Mísit\"; a word of two syllables bears no accent"
++],
++[
++"36:1",
++1,
++"támquam",
++"tamquam",
++172,
++"misprint: the page prints \"támquam\"; \"tamquam\" in the rest of the Psalter"
++],
++[
++"135:10",
++2,
++"ejus,",
++"ejus.",
++230,
++"misprint: the page prints a comma at the end of the verse; the same words end every other verse of the psalm with a stop"
++],
++[
++"17:17",
++3,
++"vóluit me",
++"vóluit me.",
++139,
++"misprint: the page has no stop at the end of the verse; the Breviary of 1909 has it in both volumes (vol. 1 p. 12, pdf 98; vol. 2 pdf 94), as Joseph decided on 17 Dec 2026 for the stops left out at the end of a line (fix24.py, ENDS)"
++],
++[
++"50:3",
++13,
++"converténtur",
++"converténtur.",
++92,
++"misprint: the page has no stop at the end of the verse; the other printings of the psalm have it (pdf 145, 179)"
++],
++[
++"C:canticum_trium_puerorum#1",
++0,
++"glóriósus",
++"gloriósus",
++94,
++"misprint: the page prints \"gló-riósus\", with two accents"
++],
++[
++"C:canticum_ezechiae",
++7,
++"Attenúati",
++"Attenuáti",
++180,
++"misprint: the page prints \"Attenúati\"; \"Attenuáti\" in the same verse in the Breviary of 1909"
++],
++[
++"49:1#1",
++0,
++"terram,",
++"terram.",
++195,
++"misprint: the page prints a comma at the end of the verse; the same psalm has the stop on pdf 193"
++],
++[
++"50:3#2",
++10,
++"meis,",
++"meis.",
++179,
++"misprint: the page prints a comma at the end of the verse; the other printings of the psalm have the stop (pdf 92)"
+ ]
+ ]
+\ No newline at end of file
+diff --git a/tools/office/b24/psalms24.json b/tools/office/b24/psalms24.json
+index b9fd6961..d47c7358 100644
+--- a/tools/office/b24/psalms24.json
++++ b/tools/office/b24/psalms24.json
+@@ -20,7 +20,7 @@
+ "Et fólium ejus non défluet: * et ómnia quæcúmque fáciet, prosperabúntur.",
+ "Non sic ímpii, non sic: * sed tamquam pulvis, quem prójicit ventus a fácie terræ.",
+ "Ideo non resúrgent ímpii in judício: * neque peccatóres in concílio justórum.",
+-"Quóniam novit Dóminus viam justórum: * et iter impiórum, períbit."
++"Quóniam novit Dóminus viam justórum: * et iter impiórum períbit."
+ ],
+ "en": [
+ "Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners, * nor sat in the chair of pestilence.",
+@@ -70,7 +70,7 @@
+ "Dóminus dixit ad me: * Fílius meus es tu, ego hódie génui te.",
+ "Póstula a me, et dabo tibi Gentes hæreditátem tuam, * et possessiónem tuam términos terræ.",
+ "Reges eos in virga férrea, * et tamquam vas fíguli confrínges eos.",
+-"Et nunc, reges, intellígite: * erudímini. qui judicátis terram.",
++"Et nunc, reges, intellígite: * erudímini, qui judicátis terram.",
+ "Servíte Dómino in timóre: * et exultáte ei cum tremóre.",
+ "Apprehéndite disciplínam, nequándo irascátur Dóminus, * et pereátis de via justa.",
+ "Cum exárserit in brevi ira ejus, * beáti omnes qui confídunt in eo."
+@@ -121,7 +121,7 @@
+ "Multi dicunt ánimæ meæ: * Non est salus ipsi in Deo ejus.",
+ "Tu autem, Dómine, suscéptor meus es, * glória mea, et exáltans caput meum.",
+ "Voce mea ad Dóminum clamávi: * et exaudívit me de monte sancto suo.",
+-"Ego dormívi, et soporátus sum: * et exsurréxi, quia Dóminus suscépit me.",
++"Ego dormívi, et soporátus sum: * et exurréxi, quia Dóminus suscépit me.",
+ "Non timébo míllia pópuli circumdántis me: * exsúrge, Dómine, salvum me fac, Deus meus.",
+ "Quóniam tu percussísti omnes adversántes mihi sine causa: * dentes peccatórum contrivísti.",
+ "Dómini est salus: * et super pópulum tuum benedíctio tua."
+@@ -565,10 +565,10 @@
+ "verses": [
+ "Deus, Deus meus, * ad te de luce vígilo.",
+ "Sitívit in te ánima mea, * quam multiplíciter tibi caro mea.",
+-"In terra desérta, et ínvia, et inaquósa: * sic in sancto appárui tibi, ut vidérem virtútem tuam, et glóriam tuam.",
++"In terra desérta, et ínvia, et inaquósa: † sic in sancto appárui tibi, * ut vidérem virtútem tuam, et glóriam tuam.",
+ "Quóniam mélior est misericórdia tua super vitas: * lábia mea laudábunt te.",
+ "Sic benedícam te in vita mea: * et in nómine tuo levábo manus meas.",
+-"Sicut ádipe et pinguédine repleátur ánima mea: * et lábiis exsultatiónis laudábit os meum.",
++"Sicut ádipe et pinguédine repleátur ánima mea: * et lábiis exultatiónis laudábit os meum.",
+ "Si memor fui tui super stratum meum, † in matutínis meditábor in te: * quia fuísti adjútor meus.",
+ "Et in velaménto alárum tuárum exsultábo, † adhæsit ánima mea post te: * me suscépit déxtera tua.",
+ "Ipsi vero in vanum quæsiérunt ánimam meam, † introíbunt in inferióra terræ: * tradéntur in manus gládii, partes vúlpium erunt.",
+@@ -792,7 +792,7 @@ null
+ "Cor mundum crea in me, Deus: * et spíritum rectum ínnova in viscéribus meis.",
+ "Ne projícias me a fácie tua: * et spíritum sanctum tuum ne áuferas a me.",
+ "Redde mihi lætítiam salutáris tui: * et spíritu principáli confírma me.",
+-"Docébo iníquos vias tuas: * et ímpii ad te converténtur",
++"Docébo iníquos vias tuas: * et ímpii ad te converténtur.",
+ "Líbera me de sanguínibus, Deus, Deus salútis meæ: * et exsultábit lingua mea justítiam tuam.",
+ "Dómine, lábia mea apéries: * et os meum annuntiábit laudem tuam.",
+ "Quóniam si voluísses sacrifícium, dedíssem útique: * holocáustis non delectáberis.",
+@@ -1006,7 +1006,7 @@ null
+ 58
+ ],
+ "verses": [
+-"Benedíctus es, Dómine, Deus patrum nostrórum: * et laudábilis, et glóriósus, et superexaltátus in sæcula.",
++"Benedíctus es, Dómine, Deus patrum nostrórum: * et laudábilis, et gloriósus, et superexaltátus in sæcula.",
+ "Et benedíctum nomen glóriæ tuæ sanctum: * et laudábile, et superexaltátum in ómnibus sæculis.",
+ "Benedíctus es in templo sancto glóriæ tuæ: * et superlaudábilis, et supergloriósus in sæcula.",
+ "Benedíctus es in throno regni tui: * et superlaudábilis, et superexaltátus in sæcula.",
+@@ -1348,7 +1348,7 @@ null
+ "Remove from me reproach and contempt: * because I have sought after thy testimonies.",
+ "For princes sat, and spoke against me: * but thy servant was employed in thy justifications.",
+ "For thy testimonies are my meditation: * and thy justifications my counsel.",
+-"English in preparation",
++"My soul hath cleaved to the pavement: * quicken thou me according to thy word.",
+ "I have declared my ways, and thou hast heard me: * teach me thy justifications.",
+ "Make me to understand the way of thy justifications: * and I shall be exercised in thy wondrous works.",
+ "My soul hath slumbered through heaviness: * strengthen thou me in thy words.",
+@@ -1568,7 +1568,7 @@ null
+ "Remove from me reproach and contempt: * because I have sought after thy testimonies.",
+ "For princes sat, and spoke against me: * but thy servant was employed in thy justifications.",
+ "For thy testimonies are my meditation: * and thy justifications my counsel.",
+-"English in preparation",
++"My soul hath cleaved to the pavement: * quicken thou me according to thy word.",
+ "I have declared my ways, and thou hast heard me: * teach me thy justifications.",
+ "Make me to understand the way of thy justifications: * and I shall be exercised in thy wondrous works.",
+ "My soul hath slumbered through heaviness: * strengthen thou me in thy words.",
+@@ -1602,7 +1602,7 @@ null
+ ],
+ "verses": [
+ "Deus, in nómine tuo salvum me fac: * et in virtúte tua júdica me.",
+-"Deus, exáudi oratiónem meam: * áuribus pércipe verba oris mei",
++"Deus, exáudi oratiónem meam: * áuribus pércipe verba oris mei.",
+ "Quóniam aliéni insurrexérunt advérsum me, et fortes quæsiérunt ánimam meam: * et non proposuérunt Deum ante conspéctum suum.",
+ "Ecce enim Deus ádjuvat me: * et Dóminus suscéptor est ánimæ meæ.",
+ "Avérte mala inimícis meis: * et in veritáte tua dispérde illos.",
+@@ -1747,7 +1747,7 @@ null
+ "Remove from me reproach and contempt: * because I have sought after thy testimonies.",
+ "For princes sat, and spoke against me: * but thy servant was employed in thy justifications.",
+ "For thy testimonies are my meditation: * and thy justifications my counsel.",
+-"English in preparation",
++"My soul hath cleaved to the pavement: * quicken thou me according to thy word.",
+ "I have declared my ways, and thou hast heard me: * teach me thy justifications.",
+ "Make me to understand the way of thy justifications: * and I shall be exercised in thy wondrous works.",
+ "My soul hath slumbered through heaviness: * strengthen thou me in thy words.",
+@@ -2201,9 +2201,9 @@ null
+ 144
+ ],
+ "verses": [
+-"Mirabília testimónia tua: * Ídeo scrutáta est ea ánima mea.",
++"Mirabília testimónia tua: * ídeo scrutáta est ea ánima mea.",
+ "Declarátio sermónum tuórum illúminat: * et intelléctum dat párvulis.",
+-"Os meum apérui, et attráxi spíritum. * quia mandáta tua desiderábam.",
++"Os meum apérui, et attráxi spíritum: * quia mandáta tua desiderábam.",
+ "Aspice in me, et miserére mei, * secúndum judícium diligéntium nomen tuum.",
+ "Gressus meos dírige secúndum elóquium tuum: * et non dominétur mei omnis injustítia.",
+ "Rédime me a calúmniis hóminum: * ut custódiam mandáta tua.",
+@@ -2658,7 +2658,7 @@ null
+ "The Lord hath been mindful of us, * and hath blessed us.",
+ "He hath blessed the house of Israel: * he hath blessed the house of Aaron.",
+ "He hath blessed all that fear the Lord, * both little and great.",
+-"English in preparation",
++"May the Lord add blessings upon you: * upon you, and upon your children.",
+ "Blessed be you of the Lord, * who made heaven and earth.",
+ "The heaven of heaven is the Lord’s: * but the earth he has given to the children of men.",
+ "The dead shall not praise thee, O Lord: * nor any of them that go down to hell.",
+@@ -2966,7 +2966,7 @@ null
+ 55
+ ],
+ "verses": [
+-"Magnificat * ánima mea Dóminum:",
++"Magníficat * ánima mea Dóminum:",
+ "Et exultávit spíritus meus * in Deo salutári meo.",
+ "Quia respéxit humilitátem ancíllæ suæ: * ecce enim ex hoc beátam me dicent omnes generatiónes.",
+ "Quia fecit mihi magna qui potens est: * et sanctum nomen ejus.",
+@@ -3484,7 +3484,7 @@ null
+ "In tribulatióne mea invocávi Dóminum, * et ad Deum meum clamávi:",
+ "Et exaudívit de templo sancto suo vocem meam: * et clamor meus in conspéctu ejus, introívit in aures ejus.",
+ "Commóta est, et contrémuit terra: † fundaménta móntium conturbáta sunt, et commóta sunt, * quóniam irátus est eis.",
+-"Ascéndit fumus in ira ejus: et ignis a fácie ejus exársit: * carbónes succénsi sunt ab eo.",
++"Ascéndit fumus in ira ejus: † et ignis a fácie ejus exársit: * carbónes succénsi sunt ab eo.",
+ "Inclinávit cælos, et descéndit: * et calígo sub pédibus ejus.",
+ "Et ascéndit super Chérubim, et volávit: * volávit super pennas ventórum.",
+ "Et pósuit ténebras latíbulum suum, in circúitu ejus tabernáculum ejus: * tenebrósa aqua in núbibus áëris.",
+@@ -3554,7 +3554,7 @@ null
+ "Misit de summo, et accépit me: * et assúmpsit me de aquis multis.",
+ "Erípuit me de inimícis meis fortíssimis, et ab his qui odérunt me: * quóniam confortáti sunt super me.",
+ "Prævenérunt me in die afflictiónis meæ: * et factus est Dóminus protéctor meus.",
+-"Et edúxit me in latitúdinem: * salvum me fecit, quóniam vóluit me",
++"Et edúxit me in latitúdinem: * salvum me fecit, quóniam vóluit me.",
+ "Et retríbuet mihi Dóminus secúndum justítiam meam, * et secúndum puritátem mánuum meárum retríbuet mihi:",
+ "Quia custodívi vias Dómini, * nec ímpie gessi a Deo meo.",
+ "Quóniam ómnia judícia ejus in conspéctu meo: * et justítias ejus non répuli a me.",
+@@ -5618,7 +5618,7 @@ null
+ ],
+ "verses": [
+ "Noli æmulári in malignántibus: * neque zeláveris faciéntes iniquitátem.",
+-"Quóniam támquam fœnum velóciter aréscent: * et quemádmodum ólera herbárum cito décident.",
++"Quóniam tamquam fœnum velóciter aréscent: * et quemádmodum ólera herbárum cito décident.",
+ "Spera in Dómino, et fac bonitátem: * et inhábita terram, et pascéris in divítiis ejus.",
+ "Delectáre in Dómino: * et dabit tibi petitiónes cordis tui.",
+ "Revéla Dómino viam tuam, et spera in eo: * et ipse fáciet.",
+@@ -6279,7 +6279,7 @@ null
+ "Aspérges me hyssópo, et mundábor: * lavábis me, et super nivem dealbábor.",
+ "Audítui meo dabis gáudium et lætítiam: * et exsultábunt ossa humiliáta.",
+ "Avérte fáciem tuam a peccátis meis: * et omnes iniquitátes meas dele.",
+-"Cor mundum crea in me, Deus: * et spíritum rectum ínnova in viscéribus meis,",
++"Cor mundum crea in me, Deus: * et spíritum rectum ínnova in viscéribus meis.",
+ "Ne projícias me a fácie tua: * et spíritum sanctum tuum ne áuferas a me.",
+ "Redde mihi lætítiam salutáris tui: * et spíritu principáli confírma me.",
+ "Docébo iníquos vias tuas: * et ímpii ad te converténtur.",
+@@ -6429,7 +6429,7 @@ null
+ "Præcísa est velut a texénte, vita mea: † dum adhuc ordírer, succídit me: * de mane usque ad vésperam fínies me.",
+ "Sperábam usque ad mane, * quasi leo sic contrívit ómnia ossa mea:",
+ "De mane usque ad vésperam fínies me: * sicut pullus hirúndinis sic clamábo, meditábor ut colúmba:",
+-"Attenúati sunt óculi mei, * suspiciéntes in excélsum:",
++"Attenuáti sunt óculi mei, * suspiciéntes in excélsum:",
+ "Dómine, vim pátior, † respónde pro me. * Quid dicam, aut quid respondébit mihi, cum ipse fécerit?",
+ "Recogitábo tibi omnes annos meos * in amaritúdine ánimæ meæ.",
+ "Dómine, si sic vívitur, et in tálibus vita spíritus mei, † corrípies me, et vivificábis me. * Ecce in pace amaritúdo mea amaríssima:",
+@@ -6564,7 +6564,7 @@ null
+ 7
+ ],
+ "verses": [
+-"Ad te, Dómine, levávi ánimam meam: * Deus meus. in te confído, non erubéscam.",
++"Ad te, Dómine, levávi ánimam meam: * Deus meus, in te confído, non erubéscam.",
+ "Neque irrídeant me inimíci mei: * étenim univérsi, qui sústinent te, non confundéntur.",
+ "Confundántur omnes iníqua agéntes * supervácue.",
+ "Vias tuas, Dómine, demónstra mihi: * et sémitas tuas édoce me.",
+@@ -7282,7 +7282,7 @@ null
+ "Nisi Dóminus ædificáverit domum, * in vanum laboravérunt qui ædíficant eam.",
+ "Nisi Dóminus custodíerit civitátem, * frustra vígilat qui custódit eam.",
+ "Vanum est vobis ante lucem súrgere: * súrgite postquam sedéritis, qui manducátis panem dolóris.",
+-"Cum déderit diléctis suis somnum: * ecce hæréditas Dómini fílii: merces, fructus véntris.",
++"Cum déderit diléctis suis somnum: * ecce hæréditas Dómini fílii: merces, fructus ventris.",
+ "Sicut sagíttæ in manu poténtis: * ita fílii excussórum.",
+ "Beátus vir qui implévit desidérium suum ex ipsis: * non confundétur cum loquétur inimícis suis in porta."
+ ],
+@@ -7571,7 +7571,7 @@ null
+ "Deus in médio ejus, non commovébitur: * adjuvábit eam Deus mane dilúculo.",
+ "Conturbátæ sunt Gentes, et inclináta sunt regna: * dedit vocem suam, mota est terra.",
+ "Dóminus virtútum nobíscum: * suscéptor noster Deus Jacob.",
+-"Veníte, et vidéte ópera Dómini, quæ pósuit prodígia super terram: * áuferens bella usque ad finem terræ.",
++"Veníte, et vidéte ópera Dómini, † quæ pósuit prodígia super terram: * áuferens bella usque ad finem terræ.",
+ "Arcum cónteret, et confrínget arma: * et scuta combúret igni.",
+ "Vacáte, et vidéte quóniam ego sum Deus: * exaltábor in Géntibus, et exaltábor in terra.",
+ "Dóminus virtútum nobíscum: * suscéptor noster Deus Jacob."
+@@ -7852,7 +7852,7 @@ null
+ "Os tuum abundávit malítia: * et lingua tua concinnábat dolos.",
+ "Sedens advérsus fratrem tuum loquebáris, † et advérsus fílium matris tuæ ponébas scándalum: * hæc fecísti, et tácui.",
+ "Existimásti, iníque, quod ero tui símilis: * árguam te, et státuam contra fáciem tuam.",
+-"Intellígite hæc, qui obliviscímini Deum: * ne quando rápiat, et non sit qui erípiat.",
++"Intellígite hæc, qui obliviscímini Deum: * ne quándo rápiat, et non sit qui erípiat.",
+ "Sacrifícium laudis honorificábit me: * et illic iter, quo osténdam illi salutáre Dei."
+ ],
+ "en": [
+@@ -7970,7 +7970,7 @@ null
+ 6
+ ],
+ "verses": [
+-"Deus deórum, Dóminus locútus est: * et vocávit terram,",
++"Deus deórum, Dóminus locútus est: * et vocávit terram.",
+ "A solis ortu usque ad occásum: * ex Sion spécies decóris ejus.",
+ "Deus maniféste véniet: * Deus noster et non silébit.",
+ "Ignis in conspéctu ejus exardéscet: * et in circúitu ejus tempéstas válida.",
+@@ -9632,7 +9632,7 @@ null
+ "Juxta est Dóminus iis, qui tribuláto sunt corde: * et húmiles spíritu salvábit.",
+ "Multæ tribulatiónes justórum: * et de ómnibus his liberábit eos Dóminus.",
+ "Custódit Dóminus ómnia ossa eórum: * unum ex his non conterétur.",
+-"Mors peccatórum péssima: * et qui odérunt justum; delínquent.",
++"Mors peccatórum péssima: * et qui odérunt justum, delínquent.",
+ "Rédimet Dóminus ánimas servórum suórum: * et non delínquent omnes qui sperant in eo."
+ ],
+ "en": [
+@@ -10934,7 +10934,7 @@ null
+ "Deus, judícium tuum regi da: * et justítiam tuam fílio regis:",
+ "Judicáre pópulum tuum in justítia, * et páuperes tuos in judício.",
+ "Suscípiant montes pacem pópulo: * et colles justítiam.",
+-"Judicábit páuperes pópuli, et salvos fáciet fílios páuperum: * et humiliábit calumniatórem.",
++"Judicábit páuperes pópuli, † et salvos fáciet fílios páuperum: * et humiliábit calumniatórem.",
+ "Et permanébit cum sole, et ante lunam, * in generatióne et generatiónem.",
+ "Descéndet sicut plúvia in vellus: * et sicut stillicídia stillántia super terram.",
+ "Oriétur in diébus ejus justítia, et abundántia pacis: * donec auferátur luna.",
+@@ -11535,7 +11535,7 @@ null
+ "verses": [
+ "Qui percússit Ægyptum cum primogénitis eórum: * quóniam in ætérnum misericórdia ejus.",
+ "Qui edúxit Israël de médio eórum: * quóniam in ætérnum misericórdia ejus.",
+-"In manu poténti, et bráchio excélso: * quóniam in ætérnum misericórdia ejus,",
++"In manu poténti, et bráchio excélso: * quóniam in ætérnum misericórdia ejus.",
+ "Qui divísit Mare Rubrum in divisiónes: * quóniam in ætérnum misericórdia ejus.",
+ "Et edúxit Israël per médium ejus: * quóniam in ætérnum misericórdia ejus.",
+ "Et excússit Pharaónem, et virtútem ejus in Mari Rubro: * quóniam in ætérnum misericórdia ejus.",
+@@ -12959,13 +12959,13 @@ null
+ "Pro iniquitáte vidi tentória Æthiópiæ, * turbabúntur pelles terræ Mádian.",
+ "Numquid in flumínibus irátus es, Dómine? † aut in flumínibus furor tuus? * vel in mari indignátio tua?",
+ "Qui ascéndes super equos tuos: * et quadrígæ tuæ salvátio.",
+-"Súscitans suscitábis arcum tuum: * jurauénta tríbubus quæ locútus es.",
++"Súscitans suscitábis arcum tuum: * juraménta tríbubus quæ locútus es.",
+ "Flúvios scindes terræ: † vidérunt te, et doluérunt montes: * gurges aquárum tránsiit.",
+ "Dedit abyssus vocem suam: * altitúdo manus suas levávit.",
+ "Sol, et luna stetérunt in habitáculo suo, * in luce sagittárum tuárum, ibunt in splendóre fulgurántis hastæ tuæ.",
+ "In frémitu conculcábis terram: * et in furóre obstupefácies Gentes.",
+ "Egréssus es in salútem pópuli tui: * in salútem cum Christo tuo.",
+-"Percussísti caput de domo ímpii: * denudásti fundaméntum ejus usque ad colum.",
++"Percussísti caput de domo ímpii: * denudásti fundaméntum ejus usque ad collum.",
+ "Maledixísti sceptris ejus, † cápiti bellatórum ejus, * veniéntibus ut turbo ad dispergéndum me.",
+ "Exsultátio eórum * sicut ejus, qui dévorat páuperem in abscóndito.",
+ "Viam fecísti in mari equis tuis, * in luto aquárum multárum.",
+@@ -14580,7 +14580,7 @@ null
+ ],
+ "verses": [
+ "Confitémini Dómino quóniam bonus: * quóniam in sæculum misericórdia ejus.",
+-"Dicant qui redémpti sunt a Dómino, quos redémit de manu inimíci: * et de regiónibus congregávit eos:",
++"Dicant qui redémpti sunt a Dómino, † quos redémit de manu inimíci: * et de regiónibus congregávit eos:",
+ "A solis ortu, et occásu: * ab aquilóne, et mari.",
+ "Erravérunt in solitúdine in inaquóso: * viam civitátis habitáculi non invenérunt.",
+ "Esuriéntes, et sitiéntes: * ánima eórum in ipsis defécit.",
+@@ -14648,7 +14648,7 @@ null
+ "Suscépit eos de via iniquitátis eórum: * propter injustítias enim suas humiliáti sunt.",
+ "Omnem escam abomináta est ánima eórum: * et appropinquavérunt usque ad portas mortis.",
+ "Et clamavérunt ad Dóminum cum tribularéntur: * et de necessitátibus eórum liberávit eos.",
+-"Mísit verbum suum, et sanávit eos: * et erípuit eos de interitiónibus eórum.",
++"Misit verbum suum, et sanávit eos: * et erípuit eos de interitiónibus eórum.",
+ "Confiteántur Dómino misericórdiæ ejus: * et mirabília ejus fíliis hóminum.",
+ "Et sacríficent sacrifícium laudis: * et annúntient ópera ejus in exsultatióne.",
+ "Qui descéndunt mare in návibus, * faciéntes operatiónem in aquis multis.",
+@@ -14999,7 +14999,7 @@ null
+ "Laudáte eum in virtútibus ejus: * laudáte eum secúndum multitúdinem magnitúdinis ejus.",
+ "Laudáte eum in sono tubæ: * laudáte eum in psaltério, et cíthara.",
+ "Laudáte eum in tympano, et choro: * laudáte eum in chordis, et órgano.",
+-"Laudáte eum in cymbalis benesonántibus: * laudáte eum in cymbalis jubilatiónis: * omnis spíritus laudet Dóminum."
++"Laudáte eum in cymbalis benesonántibus: † laudáte eum in cymbalis jubilatiónis: * omnis spíritus laudet Dóminum."
+ ],
+ "en": [
+ "Praise ye the Lord in his holy places: * praise ye him in the firmament of his power.",
+@@ -15128,7 +15128,7 @@ null
+ "Vir insípiens non cognóscet: * et stultus non intélliget hæc.",
+ "Cum exórti fúerint peccatóres sicut fœnum: * et apparúerint omnes, qui operántur iniquitátem.",
+ "Ut intéreant in sæculum sæculi: * tu autem Altíssimus in ætérnum, Dómine.",
+-"Quóniam ecce inimíci tui, Dómine, quóniam ecce inimíci tui períbunt: * et dispergéntur omnes, qui operántur iniquitátem.",
++"Quóniam ecce inimíci tui, Dómine, † quóniam ecce inimíci tui períbunt: * et dispergéntur omnes, qui operántur iniquitátem.",
+ "Et exaltábitur sicut unicórnis cornu meum: * et senéctus mea in misericórdia úberi.",
+ "Et despéxit óculus meus inimícos meos: * et in insurgéntibus in me malignántibus áudiet auris mea.",
+ "Justus, ut palma florébit: * sicut cedrus Líbani multiplicábitur.",
+@@ -15493,7 +15493,7 @@ null
+ "Usquequo peccatóres, Dómine, * úsquequo peccatóres gloriabúntur:",
+ "Effabúntur, et loquéntur iniquitátem: * loquéntur omnes, qui operántur injustítiam?",
+ "Pópulum tuum, Dómine, humiliavérunt: * et hæreditátem tuam vexavérunt.",
+-"Viduam, et ádvenam interfecérunt: * et pupíllos occidérunt.",
++"Víduam, et ádvenam interfecérunt: * et pupíllos occidérunt.",
+ "Et dixérunt: Non vidébit Dóminus, * nec intélliget Deus Jacob.",
+ "Intellígite, insipiéntes in pópulo: * et stulti, aliquándo sápite.",
+ "Qui plantávit aurem, non áudiet? * aut qui finxit óculum, non consíderat?",
+diff --git a/tools/office/fix24.py b/tools/office/fix24.py
+index 2e4ea3e8..c48bcb2a 100644
+--- a/tools/office/fix24.py
++++ b/tools/office/fix24.py
+@@ -22,6 +22,8 @@ FIX = [
+  ('In tribus Nocturnis Psalli, Antiphonæ', 'In tribus Nocturnis Psalmi, Antiphonæ', "the reader's slip corrected: Psal-mi divided at the line end (pdf 1820)"),
+  ('Et laudamus nomen tuum in sæculum', 'Et laudámus nomen tuum in sæculum', "the reader's slip corrected: the accent of the Te Deum (p. 10, pdf 86, read on the page image 22 Dec 2026)"),          # the days built before 17 Dec. 2026; the others by b24/slips24.py
+  ('quæ in fine Hora rum dici', 'quæ in fine Horarum dici', "the reader's slip corrected: a word divided at the line end (p. 1749)"),
++ ('et in psálmis jubilémus ei', 'et in psalmis jubilémus ei', 'misprint of 1924 (p. 1, pdf 77: "psálmis", an accent on a word of two syllables) corrected from the same psalm on p. 56 (pdf 134)'),
++ ('Semper hi errant corde ipsi vero', 'Semper hi errant corde: ipsi vero', 'the sign after "corde" has not taken ink on p. 2 (pdf 78), its place is empty: the colon as the same psalm has it on pdf 509, 554 and 589 (p. 56, pdf 134, prints a semicolon)'),
+ ]
+ # the stop at the end of the line, left out on the page of 1924 or set as a comma (Joseph, 17 Dec 2026); the Breviary of 1909 has the stop in every one
+ ENDS = {

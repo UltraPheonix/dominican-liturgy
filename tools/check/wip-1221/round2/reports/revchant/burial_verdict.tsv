@@ -1,0 +1,27 @@
+file	yes / no	what is wrong / remark	change
+bur-antequam13	yes	Right	
+bur-antequam30	yes		
+bur-aperite13	yes	"Right. But the rubric (p. 197) says the priest begins it ""alte, sine nota"": the four equal notes are a monotone, not a melody"	
+bur-aperite30	yes	"Right. The same rubric, ""alte, sine nota"" (pdf 110)"	
+bur-aporta13	yes		
+bur-aporta30	yes		
+bur-clementissime13	yes		
+bur-clementissime30	yes		
+bur-deprofundis13	yes	"Right. Under ""ex-"" there is a dark spot at f on the scan: dirt, not a note (1930 has none)"	
+bur-deprofundis30	yes		
+bur-etne	yes		
+bur-inconspectu	yes		
+bur-kyrie113	yes		
+bur-kyrie130	yes		
+bur-kyrie213	yes		
+bur-kyrie230	yes		
+bur-libera13	yes	"Right. The sign before ""Dum véneris"" is a cross in both books, the file has an asterisk"	
+bur-libera30	no	"a flat left out: 1930 p. 285 prints it again at the head of the new staff, before the second group of ""júbeas"" (1913 has the whole on one staff with one flat). Pitches unchanged. The same in chant_burial.json burlibera30.3; corrected file: gabc_burial/bur-libera30.gabc. The sign before ""Dum véneris"" is a cross in the book, the file has an asterisk"	(;) (ij/ki/jvIHGF) (;)  ->  (;) (kxij/ki/jvIHGF) (;)
+bur-miserere	yes		
+bur-omnis	yes	Right; also compared with 1913 p. 271 and 1930 p. 268: the same	
+bur-pater	yes		
+bur-requiescant	yes		
+bur-sitnomen13	yes		
+bur-sitnomen30	yes		
+bur-subvenite13	no	"accent: 1913 p. 194 prints ""col-lo-cet"" without accent (looked at enlarged); 1930 has ""cól-lo-cet"". The same in chant_burial.json bursubvenite13.1 and in the site's 1913 text (abs, line 10); corrected file: gabc_burial/bur-subvenite13.gabc"	cól(hghGF)lo  ->  col(hghGF)lo
+bur-subvenite30	yes		

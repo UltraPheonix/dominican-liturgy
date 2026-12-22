@@ -238,3 +238,38 @@ Not changed though named: the Invitatory said once before the first verse (whole
 - 2027-03-28: F7 versicle after Christus resurgens (Vespera)
 - 2027-03-29: accents (Prima); F7 versicle after Christus resurgens (Vespera)
 - 2027-03-30: accents (Prima); F7 versicle after Christus resurgens (Vespera)
+
+# D2p1: April to June 2027 (22 Dec 2026) — folder /tmp/qc/out/r09a/D2p1
+Base: origin/main d8be0e71 (its data/office1909 is that of D1c but for psalter/08.json). `data/office1909/2027/*.json`: 95 day files, 28 March to 30 June (dates.txt); **common.json is not changed**: every day carries its new texts itself, so the files are only copied over. `tools/` (5 files) and `tools.patch` (against origin/main). `table.tsv`: 648 changes, each with its page and all its dates and Hours. `inv09.py` + `data_live/`: see "Invitatory".
+Two builds (one with another hash seed and shuffled lists) identical. After them two texts were set right in rule and day file alike and the stretch 3-25 April built again: "Audístis" (12 April), and one Memoria of an octave too many at Vespers of 11 and 12 April (the octave of a moved feast stood twice, as the day within it and as its octave day).
+
+## Which Office on which day (calendar § XXIV n. 10, 13, 17)
+7 Apr. S. Romuald; 8 S. Scholastica; 12 octave day of the Annunciation; 16 B. Nicholas; 19 B. Alvarus; 22 B. Aimo (with the Memoria of S. Valentine printed under him: § XII n. 3, "transferatur simul et Memoria"); 27 B. Villana; 7 June S. Gregory the Great; 15 S. Benedict; 16 B. Ambrose Sansedoni; 17 S. Gabriel; 21 S. Francis of Paula; 25 Stigmata of S. Catherine; 28 S. Ambrose. 26 May (S. Philip): II Vespers with his Memoria only (Ordos 1890, 1913, 1916).
+
+## Kinds of change and their reason
+- **Allelúia of Paschal time** on antiphons, versicles, short responsories, Benedicámus, and on Salve Regína and Pie Pater after the Hours (28 March to 22 May): § II; v1 p. 508, pdf 594.
+- **Double Allelúia of the short responsories** outside Paschal time: § XVI n. 2, § XX, § XXII n. 2; Completorium 1911 pp. 7, 40.
+- **Strophes at Prime to None and Compline** of the season and of Our Lady: v1 pdf 594, 1108, 1124.
+- **Compline**: of Our Lady 4-12 April; antiphon of the Ascension 5 May, of Pentecost 15 May (v1 p. 154, pdf 240); common Compline from the eve of Trinity (v2 pdf 258).
+- **Memoriae**: feasts of three lessons at the eve's Vespers and at Lauds only (§ XIII n. 6); Martyrs and Confessors in Paschal time by v1 p. 125*, pdf 1431; Rogation days v1 pp. 534-535; 30 June v2 pp. 560-562; octave of Trinity.
+- **First Nocturn**: feasts of nine lessons moved into June read the feria's Scripture; on Sundays S. Paul (13 June S. Anthony, Hebrews 4: § X n. 6, v1 p. xlij, pdf 46).
+- **Patronage of S. Joseph, 18 April**: one Nocturn, its own Paschal form (v1 pp. 678-681, pdf 764-767).
+- **Gospel at the Pretiosa**: v1 p. 300, pdf 386 (the Gospel of Matins); 28 May to 2 June "Caro mea".
+- **English**: "From the chapter, of the following: ..." instead of the Latin; 285 lines still in preparation in these months (536 before), none of them new.
+
+## The Invitatory, said whole once before the first verse
+v1 p. 1, pdf 87 (crop: D2p1/invitatory_v1_p1_pdf87.png): "Invitatorium. Veníte, exsultémus Dómino : * Jubilémus Deo salutári nostro. **Quo dicto sequitur** ℣. Præoccupémus ... **Deinde repetitur** : Veníte". Again v2 p. 207, pdf 289. Cæremoniale 1869 n. 225: "primo semel dicitur Invitatorium integrum, deinde primus Versus Psalmi, et iterum totum Invitatorium". The site began with the verse. Sure. A day on the page: D2p1/invitatory_page_2027-05-10.png.
+`python3 inv09.py TREE/data/office1909 2026-11-01 2027-03-27 --write` brings it into the live days (142 with April-June already copied: only those that lack it; run twice it changes nothing; tried on a copy of origin/main, its Invitatory is the rebuild's in every day). `data_live/`: the same 144 days as my build has them, with the Invitatory and with corrected English lines besides (47 kinds, no Latin word else): instead of the script, if wanted. July to December get it with their own deliveries.
+1924, only for information: the machine text of its Psalter pp. 1-2 has the same order (page not seen); the live 1954 Office shows the Invitatory twice before the first verse (3 Nov 2026). Not touched.
+
+## Findings of others, April to June
+gaps09's 40 pieces for these months: my build had made its own; compared line by line: same Latin, but for the feasts that moved (S. Scholastica lesson j, B. Nicholas, B. Alvarus), the 12 April pieces that fall away, and "nequítia" without comma at Vespers of 7 May. The faults named by revgaps no. 7 (8 and 12 April) are corrected. No piece is left "in præparatione" from 28 March to 30 June.
+"Vita dum præsens vegetávit ejus." : v1 p. 122*, pdf 1428, prints the stop once, the same words on that page and on pp. 67*, 68* (pdf 1373-1374) without: taken as a slip of the press, corrected by r2 `_words`.
+25 June, lesson iv "videdátur": the letter is cut off at the edge of pdf 1133; the same words whole on p. 1051, pdf 1137: "videbátur".
+
+## For Joseph / not checked
+- S. Michael, 8 May: built by the page (v1 pdf 1231-1233); his answer of 18 December was given for vol. 2.
+- Where lesson v is divided when nine lessons are read as three (S. Scholastica, BB. Nicholas, Alvarus): the book does not say.
+- 4 June (Sacred Heart): still marked "ex lectióne machinæ": not read by me.
+- 6 of 1185 kinds of test are not met, each looked at: the test, not the day, is wrong (Compline of the Annunciation has its own antiphons; one Allelúia on 15 May, v1 p. 558; and so on).
+- Ordos: only our transcriptions, the laptop is not reachable.

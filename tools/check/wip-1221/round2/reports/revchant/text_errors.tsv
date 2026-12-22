@@ -1,0 +1,19 @@
+no	date	office	hour	old	new	page	seen
+1	2027-03-14	1909	Matutinum	Magíster dicit., pag. 15.	Magíster dicit: Tempus meum prope est: apud te fácio Pascha cum discípulis meis.	vol. 1 p. 15 (pdf 101)	yes, on the image, every word
+1	2027-03-21	1909	Matutinum	Magister dicit., pag. 15.	Magíster dicit: Tempus meum prope est: apud te fácio Pascha cum discípulis meis.	vol. 1 p. 15 (pdf 101)	yes, on the image, every word (on this day the site also lacks the accent). No other antiphon of the 1909 data is a page reference (searched)
+2	2027-04-19	1909	Vespera	Vocáta est hódie Agnes ad núptias Agni: accúmbit in jucunditáte cum Sponso suo, allelúia.	Vocáta est hódie Agnes ad núptias Agni, allelúia: accúmbit in jucunditáte cum Sponso suo, allelúia.	vol. 1 pdf 1178	yes, on the image
+3	2027-05-03	1954	Laudes, Prima	Vita fuit, allelúia, allelúia.	Vita fuit, allelúia.	Breviarium 1924 p. 1260 (pdf 1338)	"yes, on the image: ""Vita fuit, allelúia, Psalmus Dóminus regnávit""; at Vespers the site has it right"
+4	2027-02-04	1909	Laudes, Sexta	Divinis namque oblectáta rebus, diu noctúque orationibus atque vigíliis óperam dabit.	Divínis namque oblectáta rebus, diu noctúque oratiónibus atque vigíliis óperam dabat.	vol. 1 p. 613 (pdf 699)	"yes, on the image: ""da-bat""; the accent of ""oratióni-bus"" too; that of ""Divínis"" is faint, the Antiphonary has it"
+4	2027-02-04	1909	Matutinum	in córporo suo ferre méruit	in córpore suo ferre méruit	vol. 1 pdf 695	yes, on the image
+5	2027-02-26	1909	Matutinum	Rubrum est induménttum tuum	Rubrum est induméntum tuum	vol. 1 p. 627 (pdf 713)	"yes, on the image (""indumén-tum"")"
+5	2027-02-26	1909	Matutinum	considísti saccum meum	conscidísti saccum meum	vol. 1 pdf 718	"yes, on the image (""con-scidísti"")"
+6	2027-05-23	1909	Nona	Verbo Dómini cæli firmát sunt	Verbo Dómini cæli firmáti sunt	vol. 2 pdf 252	"yes: the page itself prints ""firmát"" at the end of the line; the versicle just above has ""firmáti sunt"". Fault of the print, to be mended with a note. It stands twice in the Hour (responsory and repeat)"
+7	2027-10-02	1909	Vespera	in delíciis virginitáti sancta Dei Génitrix	in delíciis virginitátis sancta Dei Génitrix	vol. 2 pdf 909	yes, on the image
+8	2027-11-07	1909	Laudes	Dómimine, nonne bonum semen	Dómine, nonne bonum semen	vol. 2 pdf 447	"yes: the page itself prints ""Dómi-mine"": misprint of the book, to be mended with a note"
+9	2027-04-17	1909	Vespera	Jacob autem génuit Joseph virum Maríæ, de qua natus est Jesus, qui vocátur Christus.	Jacob autem génuit Joseph virum Maríæ, de qua natus est Jesus, qui vocátur Christus, allelúia.	vol. 1 p. 677 (pdf 763)	NEW. yes, on the image. The site has the wording of vol. 2 p. 372 (outside Eastertide)
+9	2027-04-18	1909	Laudes, Prima	Jacob autem génuit Joseph virum Maríæ, de qua natus est Jesus, qui vocátur Christus.	Jacob autem génuit Joseph virum Maríæ, de qua natus est Jesus, qui vocátur Christus, allelúia.	vol. 1 p. 680 (pdf 766)	NEW. yes, on the image
+9	2027-04-18	1909	Vespera	Jacob autem génuit Joseph virum Maríæ, de qua natus est Jesus, qui vocátur Christus.	Jacob autem génuit Joseph virum Maríæ, de qua natus est Jesus, qui vocátur Christus, allelúia.	vol. 1 p. 681 (pdf 767)	NEW. machine text of the page only
+9	2027-04-18	1909	Laudes, Tertia	Missus est Angelus Gábriel ... cui nomen erat Joseph.	... cui nomen erat Joseph, allelúia.	vol. 1 p. 680 (pdf 766)	NEW. yes, on the image
+9	2027-04-18	1909	Laudes, Sexta	Ascéndit autem Joseph ... quæ vocátur Béthlehem.	... quæ vocátur Béthlehem, allelúia.	vol. 1 p. 680 (pdf 766)	NEW. yes, on the image
+9	2027-04-18	1909	Laudes	Et venérunt festinántes ... pósitum in præsépio.	... pósitum in præsépio, allelúia.	vol. 1 p. 680 (pdf 766)	NEW. yes, on the image
+9	2027-04-18	1909	Laudes, Nona	Et ipse Jesus erat ... fílius Joseph.	... fílius Joseph, allelúia.	vol. 1 p. 680 (pdf 766)	NEW. yes, on the image

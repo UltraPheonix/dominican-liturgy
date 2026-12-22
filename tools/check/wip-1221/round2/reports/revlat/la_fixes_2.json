@@ -1,0 +1,7483 @@
+[
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-02"
+  ],
+  "hour": "Prima",
+  "old": "Commemoratio* impressiónis",
+  "new": "Commemoratio * impressiónis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 67-68 (IA pdf 82-83)",
+  "seen": true,
+  "origin": [
+   "en2 line 9"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-02"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex, T auroménii",
+  "new": "Festum Duplex. Tauroménii",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 67-68 (IA pdf 82-83)",
+  "seen": true,
+  "origin": [
+   "en2 line 9"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-02"
+  ],
+  "hour": "Prima",
+  "old": "Pancrátii EpíscoAntea Kalend. Aprilis celebr. pi. Qui",
+  "new": "Pancrátii Epíscopi. Qui",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 67-68 (IA pdf 82-83)",
+  "seen": true,
+  "origin": [
+   "en2 line 9"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* Antea Kalend. Aprilis celebr.\" run into the text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-03"
+  ],
+  "hour": "Prima",
+  "old": "Thessalónicæ ; sanctórum mártyrum",
+  "new": "Thessalónicæ : sanctórum mártyrum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 68 (IA pdf 83)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-03"
+  ],
+  "hour": "Prima",
+  "old": "octávo Idus Aprílis celebrátu.",
+  "new": "octávo Idus Aprílis celebrátur.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 68 (IA pdf 83)",
+  "seen": true,
+  "origin": [
+   "en2 line 10"
+  ],
+  "verdict": "other correction",
+  "note": "the clean copy prints \"celebrátur.\" (en2: \"the page itself prints celebrátu.\")",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-05"
+  ],
+  "hour": "Prima",
+  "old": "Guliélmi Abbatis",
+  "new": "Guliélmi Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 70 (IA pdf 85)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-06/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-06"
+  ],
+  "hour": "Prima",
+  "old": "aliórum trédecim Synope",
+  "new": "aliórum trédecim. Synope",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 70 (IA pdf 85)",
+  "seen": true,
+  "origin": [
+   "en2 line 12"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-07/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-04-06"
+  ],
+  "hour": "Prima",
+  "old": "torménta,. cápite",
+  "new": "torménta, cápite",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 58 left",
+  "seen": true,
+  "origin": [
+   "en2 line 11"
+  ],
+  "verdict": "right correction",
+  "note": "a speck after the comma",
+  "src": [
+   "tools/office/mart25/mart1925.json /04-07/paras/4"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-04-08"
+  ],
+  "hour": "Prima",
+  "old": "Richerásii, in Subalpínis",
+  "new": "Bricherásii, in Subalpínis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 58 right",
+  "seen": true,
+  "origin": [
+   "en2 line 13"
+  ],
+  "verdict": "right correction",
+  "note": "initial not read",
+  "src": [
+   "tools/office/mart25/mart1925.json /04-09/paras/0",
+   "tools/office/mart25/fix25.json /58R868"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-04-08"
+  ],
+  "hour": "Prima",
+  "old": "transáctam,(candidáto",
+  "new": "transáctam, candidáto",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 58 right",
+  "seen": true,
+  "origin": [
+   "en2 line 14"
+  ],
+  "verdict": "right correction",
+  "note": "a pen stroke",
+  "src": [
+   "tools/office/mart25/mart1925.json /04-09/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-09"
+  ],
+  "hour": "Prima",
+  "old": "translátum. Festum Semiduplex, Ezechiélis",
+  "new": "translátum. Festum Duplex. Ezechiélis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 73 (IA pdf 88; Joseph's copy, local pdf 5 right)",
+  "seen": true,
+  "apply": false,
+  "origin": [
+   "en2 line 15"
+  ],
+  "verdict": "printed text; the site follows the handwriting",
+  "note": "\"Duplex\" is printed, struck by hand, \"semiduplex\" written above. Breviary 1909: Calendar (vol. 1 pdf 28) and Proper (p. 1080) \"Duplex\". Picture: hand/2027-04-09.png",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-09"
+  ],
+  "hour": "Prima",
+  "old": "In Africa : sanctorum mártyrum",
+  "new": "In Africa : sanctórum mártyrum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 73 (IA pdf 88)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-10"
+  ],
+  "hour": "Prima",
+  "old": "S alónæ in Dalmátia",
+  "new": "Salónæ in Dalmátia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 73-74 (IA pdf 88-89)",
+  "seen": true,
+  "origin": [
+   "en2 line 16"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-10"
+  ],
+  "hour": "Prima",
+  "old": "A pud Gazam",
+  "new": "Apud Gazam",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 73-74 (IA pdf 88-89)",
+  "seen": true,
+  "origin": [
+   "en2 line 16"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-11"
+  ],
+  "hour": "Prima",
+  "old": "P rídie idus Aprílis",
+  "new": "Prídie Idus Aprílis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 74 (IA pdf 89)",
+  "seen": true,
+  "origin": [
+   "en2 line 17"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-12/date_line"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-11"
+  ],
+  "hour": "Prima",
+  "old": "A pud Vapíngum",
+  "new": "Apud Vapíngum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 74 (IA pdf 89)",
+  "seen": true,
+  "origin": [
+   "en2 line 18"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-11"
+  ],
+  "hour": "Prima",
+  "old": "Constantíni Epíscopi et confessóris.",
+  "new": "Constantíni Epíscopi et confessóris. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 74 (IA pdf 89)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-12"
+  ],
+  "hour": "Prima",
+  "old": "ad beneMARTYROLOG. PRÆD. b Fer. Fer. ficia Ordinis",
+  "new": "ad beneficia Ordinis",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 9-10 (IA pdf 352-353)",
+  "seen": true,
+  "origin": [
+   "en2 line 19"
+  ],
+  "verdict": "right correction",
+  "note": "signature line of the sheet read as text",
+  "src": [
+   "only in the data of this day: portion 6 of tools/b09/fix/constitutions1890.json is clean"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-13"
+  ],
+  "hour": "Prima",
+  "old": "Frontónis Abbatis",
+  "new": "Frontónis Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 76 (IA pdf 91)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-14/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-14"
+  ],
+  "hour": "Prima",
+  "old": "percússus idibus Aprílis",
+  "new": "percússus Idibus Aprílis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 76 (IA pdf 91)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-14"
+  ],
+  "hour": "Prima",
+  "old": "et Victoríni : Qui primo",
+  "new": "et Victoríni. Qui primo",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 76 (IA pdf 91)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-14"
+  ],
+  "hour": "Prima",
+  "old": "donec emítterent spíritum. Et calibi aliorum et",
+  "new": "donec emítterent spíritum.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 76 (IA pdf 91)",
+  "seen": true,
+  "origin": [
+   "en2 line 21"
+  ],
+  "verdict": "right correction",
+  "note": "a note written by hand in the other copy",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-14"
+  ],
+  "hour": "Prima",
+  "old": "martyr intrávit. Festum Romæ",
+  "new": "martyr intrávit. Festum Duplex. Romæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 76 (IA pdf 91)",
+  "seen": true,
+  "origin": [
+   "en2 line 20"
+  ],
+  "verdict": "right correction",
+  "note": "the rank was lost. Printed: \"Festum Duplex.\"; \"Semiduplex\" is written by hand in the other copy. Calendar of the Breviary 1909, 15 April: Duplex. If Joseph's ruling of 9 Dec on hand changes stands, it is \"Festum Semiduplex.\"",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-15"
+  ],
+  "hour": "Prima",
+  "old": "mártyrum Ti xvi Kalendas Maii antea celebr. búrtii",
+  "new": "mártyrum Tibúrtii",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 77-78 (IA pdf 92-93)",
+  "seen": true,
+  "origin": [
+   "en2 line 22"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* XVIII Kalendas Maii antea celebr.\" run into the text; the star before \"sanctórum\" is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-15"
+  ],
+  "hour": "Prima",
+  "old": "et aliorum quátuor",
+  "new": "et aliórum quátuor",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 77-78 (IA pdf 92-93)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-15"
+  ],
+  "hour": "Prima",
+  "old": "Drogónis confessóris. xu B",
+  "new": "Drogónis confessóris.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 77-78 (IA pdf 92-93)",
+  "seen": true,
+  "origin": [
+   "en2 line 23"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-16"
+  ],
+  "hour": "Prima",
+  "old": "sancti Domi nici",
+  "new": "sancti Domínici",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78 (IA pdf 93)",
+  "seen": true,
+  "origin": [
+   "en2 line 24"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-16"
+  ],
+  "hour": "Prima",
+  "old": "ejúsdem civitáti,",
+  "new": "ejúsdem civitátis,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78 (IA pdf 93)",
+  "seen": true,
+  "origin": [
+   "en2 line 24"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-16"
+  ],
+  "hour": "Prima",
+  "old": "Stéphani Abbatis.",
+  "new": "Stéphani Abbátis.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78 (IA pdf 93)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "sub Commodo príncipe",
+  "new": "sub Cómmodo príncipe",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "Perénnio præfecto,",
+  "new": "Perénnio præfécto,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "insigne volúmen",
+  "new": "insígne volúmen",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "M essánæ : * natális sanctórum mártyrum* Alias Eleuthérii",
+  "new": "Messánæ : * natális sanctórum mártyrum Eleuthérii",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "en2 line 25"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* Alias Messappiæ.\" run into the text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "I bídem : sancti Corébi",
+  "new": "Ibídem : sancti Corébi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "en2 line 25"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "B ríxiæ :",
+  "new": "Bríxiæ :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "en2 line 25"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "gloriosum confessiónis",
+  "new": "gloriósum confessiónis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-17"
+  ],
+  "hour": "Prima",
+  "old": "M edioláni :",
+  "new": "Medioláni :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 78-79 (IA pdf 93-94)",
+  "seen": true,
+  "origin": [
+   "en2 line 25"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-18"
+  ],
+  "hour": "Prima",
+  "old": "T ertiodécimo Kaléndas",
+  "new": "Tertiodécimo Kaléndas",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 79-80 (IA pdf 94-95)",
+  "seen": true,
+  "origin": [
+   "en2 line 26"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-19/date_line"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-18"
+  ],
+  "hour": "Prima",
+  "old": "M elitínæ in Arménia",
+  "new": "Melitínæ in Arménia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 79-80 (IA pdf 94-95)",
+  "seen": true,
+  "origin": [
+   "en2 line 27"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-18"
+  ],
+  "hour": "Prima",
+  "old": "R omæ : sancti Leónis",
+  "new": "Romæ : sancti Leónis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 79-80 (IA pdf 94-95)",
+  "seen": true,
+  "origin": [
+   "en2 line 27"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-20"
+  ],
+  "hour": "Prima",
+  "old": "sed per cum ad pœniténtiam",
+  "new": "sed per eum ad pœniténtiam",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 81 (IA pdf 96)",
+  "seen": true,
+  "origin": [
+   "en2 line 28"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-21/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-20"
+  ],
+  "hour": "Prima",
+  "old": "qui erat annuus Domínicæ",
+  "new": "qui erat ánnuus Domínicæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 81 (IA pdf 96)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-21/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-21"
+  ],
+  "hour": "Prima",
+  "old": "Papæ et martyris. I bídem :",
+  "new": "Papæ et mártyris. Ibídem :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 82 (IA pdf 97)",
+  "seen": true,
+  "origin": [
+   "en2 line 31"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-21"
+  ],
+  "hour": "Prima",
+  "old": "E ódem die : sanctórum plurimórum",
+  "new": "Eódem die : sanctórum plurimórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 82 (IA pdf 97)",
+  "seen": true,
+  "origin": [
+   "en2 line 31"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-21"
+  ],
+  "hour": "Prima",
+  "old": "A nastasiópoli :",
+  "new": "Anastasiópoli :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 82 (IA pdf 97)",
+  "seen": true,
+  "origin": [
+   "en2 line 31"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-25"
+  ],
+  "hour": "Prima",
+  "old": "ejúsdem civitáti Epíscopi",
+  "new": "ejúsdem civitátis Epíscopi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 85 (Joseph's copy, local pdf 11 right)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-26/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-26"
+  ],
+  "hour": "Prima",
+  "old": "Ooctava beátæ Agnétis",
+  "new": "Octava beátæ Agnétis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 85-86 (Joseph's copy, local pdf 11 right; IA pdf 100)",
+  "seen": true,
+  "origin": [
+   "en2 line 32"
+  ],
+  "verdict": "other correction",
+  "note": "small capitals, no accent (en2: \"Octáva\"); so on the other octave days",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-27/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-26"
+  ],
+  "hour": "Prima",
+  "old": "sancti Joánnis Abbatis, qui",
+  "new": "sancti Joánnis Abbátis, qui",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 85-86 (Joseph's copy, local pdf 11 right; IA pdf 100)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-27/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-27"
+  ],
+  "hour": "Prima",
+  "old": "obdormívit in Dómino. Memoria. Ravénnæ",
+  "new": "obdormívit in Dómino. Festum Duplex. Ravénnæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 86 (IA pdf 100; Joseph's copy, local pdf 12 left)",
+  "seen": true,
+  "apply": false,
+  "origin": [
+   "en2 line 33"
+  ],
+  "verdict": "printed text; the site follows the handwriting",
+  "note": "\"Duplex\" is printed, struck by hand, \"Memoria\" written beside it. Breviary 1909: Calendar (vol. 1 pdf 28) and Proper (p. 1112) \"Duplex\". Picture: hand/2027-04-27.png",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-27"
+  ],
+  "hour": "Prima",
+  "old": "patris sancto rum",
+  "new": "patris sanctórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 86 (IA pdf 100)",
+  "seen": true,
+  "origin": [
+   "en2 line 34"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-27"
+  ],
+  "hour": "Prima",
+  "old": "Memoria, Medioláni",
+  "new": "Memoria. Medioláni",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 86 (IA pdf 100)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-28"
+  ],
+  "hour": "Prima",
+  "old": "Festum totum Duplex, Apud",
+  "new": "Festum totum Duplex. Apud",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 87-88 (IA pdf 101-102)",
+  "seen": true,
+  "origin": [
+   "en2 line 36"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-28"
+  ],
+  "hour": "Prima",
+  "old": "apud præfatam urbem",
+  "new": "apud præfátam urbem",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 87-88 (IA pdf 101-102)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-28"
+  ],
+  "hour": "Prima",
+  "old": "Hugónis Abbatis.",
+  "new": "Hugónis Abbátis.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 87-88 (IA pdf 101-102)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-28"
+  ],
+  "hour": "Prima",
+  "old": "Robérti Abbatis Cistértii",
+  "new": "Robérti Abbátis Cistértii",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 87-88 (IA pdf 101-102)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/04-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-30"
+  ],
+  "hour": "Prima",
+  "old": "Atalis beatórum",
+  "new": "Natalis beatórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 89 (IA pdf 103)",
+  "seen": true,
+  "origin": [
+   "en2 line 37"
+  ],
+  "verdict": "right correction",
+  "note": "the ornamental N of the page was not read; the word is in small capitals, without accent, as on the other days",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-04-30"
+  ],
+  "hour": "Prima",
+  "old": "Christi convertisset,",
+  "new": "Christi convertísset,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 89 (IA pdf 103)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-04"
+  ],
+  "hour": "Prima",
+  "old": "hac die baptizávit. Alias Leocátæ",
+  "new": "hac die baptizávit.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 93 (IA pdf 107)",
+  "seen": true,
+  "origin": [
+   "en2 line 38"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* Alias Leocátæ\" to \"Panórmi *\" run into the text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-08"
+  ],
+  "hour": "Prima",
+  "old": "dicétes: Quis, puta, major",
+  "new": "dicéntes: Quis, putas, major",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "pdf 1234",
+  "seen": true,
+  "origin": [
+   "en2 line 39"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/read09/pretiosa1909.json /65/g/2"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-10"
+  ],
+  "hour": "Prima",
+  "old": "natális* sancti Stanislái",
+  "new": "natális * sancti Stanislái",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 97-98 (IA pdf 111-112)",
+  "seen": true,
+  "origin": [
+   "en2 line 40"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-10"
+  ],
+  "hour": "Prima",
+  "old": "necátus est. Natalis est Festum Duplex. Romæ",
+  "new": "necátus est. Festum Duplex. Romæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 97-98 (IA pdf 111-112)",
+  "seen": true,
+  "origin": [
+   "en2 line 40"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* Natalis est Octavo Idus Maii.\" run into the text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-10"
+  ],
+  "hour": "Prima",
+  "old": "insígnia, Idus Maii. in persecutióne",
+  "new": "insígnia, in persecutióne",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 97-98 (IA pdf 111-112)",
+  "seen": true,
+  "origin": [
+   "en2 line 40"
+  ],
+  "verdict": "right correction",
+  "note": "second half of the same side-note",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-10"
+  ],
+  "hour": "Prima",
+  "old": "triduánas Litanías in ea urbe piens comprobávit",
+  "new": "triduánas Litanías in ea urbe instítuit : * quem ritum póstea universális Ecclésia recípiens comprobávit",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 97-98 (IA pdf 111-112)",
+  "seen": true,
+  "origin": [
+   "en2 line 41"
+  ],
+  "verdict": "right correction",
+  "note": "a line was missing; the star is printed (side-note \"* Alias restituit\"); the English must have the line too",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-10"
+  ],
+  "hour": "Prima",
+  "old": "Maióli Abbatis Cluniacénsis",
+  "new": "Maióli Abbátis Cluniacénsis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 97-98 (IA pdf 111-112)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-13"
+  ],
+  "hour": "Prima",
+  "old": "Pachómii Abbatis",
+  "new": "Pachómii Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 115)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-14/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-05-15"
+  ],
+  "hour": "Prima",
+  "old": "Brendáni. Presbýteri",
+  "new": "Brendáni, Presbýteri",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 76 left",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en2 line 42"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the page has a stop",
+  "src": [
+   "tools/office/mart25/mart1925.json /05-16/paras/10"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-05-15"
+  ],
+  "hour": "Prima",
+  "old": "virtútibus. in pace",
+  "new": "virtútibus, in pace",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 76 left",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en2 line 43"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the page has a stop",
+  "src": [
+   "tools/office/mart25/mart1925.json /05-16/paras/12"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-05-16"
+  ],
+  "hour": "Prima",
+  "old": "Abellónii Confessóri Ordinis",
+  "new": "Abellónii Confessóris Ordinis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 76 right",
+  "seen": true,
+  "origin": [
+   "en2 line 44"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /05-17/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-17"
+  ],
+  "hour": "Matutinum",
+  "old": "Ultimo festivitáti die",
+  "new": "Ultimo festivitátis die",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 572 (pdf 658)",
+  "seen": true,
+  "origin": [
+   "en2 line 45"
+  ],
+  "verdict": "right correction",
+  "note": "only here: \"festivitáti die vigésima nona Januárii\" of 29 January is printed so (p. 870, pdf 956, seen) and is right",
+  "src": [
+   "tools/b09/fix/tempora_pasch.json /days/pent50/mat/resp/3/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-17"
+  ],
+  "hour": "Prima",
+  "old": "Potamiónis Epíscopi. pi. Qui",
+  "new": "Potamiónis Epíscopi. Qui",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 103-104 (IA pdf 117-118)",
+  "seen": true,
+  "origin": [
+   "en2 line 46"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /05-17|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/05-18/text",
+   "tools/b09/fix/gaps09_fill.json /2027-05-17|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-17"
+  ],
+  "hour": "Prima",
+  "old": "a præ side,",
+  "new": "a præside,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 103-104 (IA pdf 117-118)",
+  "seen": true,
+  "origin": [
+   "en2 line 46"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /05-17|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/05-18/text",
+   "tools/b09/fix/gaps09_fill.json /2027-05-17|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-20"
+  ],
+  "hour": "Matutinum",
+  "old": "induméntum quodam",
+  "new": "induméntum quoddam",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 576-577 (pdf 662-663)",
+  "seen": true,
+  "origin": [
+   "en2 line 47"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/tempora_pasch.json /days/pent53/mat/lessons/1"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-20"
+  ],
+  "hour": "Matutinum",
+  "old": "recéptis apostolica prædicationis vestigii, auferántur",
+  "new": "recéptis apostólicæ prædicatiónis vestígiis, auferántur",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 576-577 (pdf 662-663)",
+  "seen": true,
+  "origin": [
+   "en2 line 48"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/tempora_pasch.json /days/pent53/mat/lessons/2"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-05-20"
+  ],
+  "hour": "Prima",
+  "old": "Polyéucti. Victórii",
+  "new": "Polyéucti, Victórii",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 78",
+  "seen": true,
+  "origin": [
+   "en2 line 49"
+  ],
+  "verdict": "right correction",
+  "note": "the comma is broken on the page",
+  "src": [
+   "tools/office/mart25/mart1925.json /05-21/paras/3"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-23"
+  ],
+  "hour": "Nona",
+  "old": "<r>℟.br.</r> Verbo Dómini cæli firmát sunt",
+  "new": "<r>℟.br.</r> Verbo Dómini cæli firmáti sunt",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "p. 170 (pdf 252)",
+  "seen": true,
+  "origin": [
+   "en2 line 50"
+  ],
+  "verdict": "right correction",
+  "note": "misprint of the page, corrected by the book's own Errata (vol. 1 pdf 1559, seen)",
+  "src": [
+   "tools/b09/fix/tempora_pasch.json /days/pent56/none/resp/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-23"
+  ],
+  "hour": "Nona",
+  "old": "<r>℟.</r> Verbo Dómini cæli firmát sunt, * Allelúia, allelúia.\n<r>℣.</r> Et spíritu",
+  "new": "<r>℟.</r> Verbo Dómini cæli firmáti sunt, * Allelúia, allelúia.\n<r>℣.</r> Et spíritu",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "p. 170 (pdf 252)",
+  "seen": true,
+  "origin": [
+   "en2 line 50"
+  ],
+  "verdict": "right correction",
+  "note": "the same, second time",
+  "src": [
+   "tools/b09/fix/tempora_pasch.json /days/pent56/none/resp/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-23"
+  ],
+  "hour": "Nona",
+  "old": "et Spirítui Sancto.\n<r>℟.</r> Verbo Dómini cæli firmát sunt",
+  "new": "et Spirítui Sancto.\n<r>℟.</r> Verbo Dómini cæli firmáti sunt",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "p. 170 (pdf 252)",
+  "seen": true,
+  "origin": [
+   "en2 line 50"
+  ],
+  "verdict": "right correction",
+  "note": "the same, third time",
+  "src": [
+   "tools/b09/fix/tempora_pasch.json /days/pent56/none/resp/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-23"
+  ],
+  "hour": "Prima",
+  "old": "laniáti. deínde",
+  "new": "laniáti, deínde",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 108 (IA pdf 122)",
+  "seen": true,
+  "origin": [
+   "en2 line 51"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-24/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-25"
+  ],
+  "hour": "Prima",
+  "old": "dono insígnis. Festum Duplex. Item Romæ",
+  "new": "dono insígnis. Festum totum Duplex. Item Romæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 110 (IA pdf 124; Joseph's copy, local pdf 25 left)",
+  "seen": true,
+  "apply": false,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "printed text; the site follows the handwriting",
+  "note": "\"totum\" is printed, struck by hand. Breviary 1909: Calendar (vol. 1 pdf 29) and Proper (p. 1186) \"Totum Duplex\". Picture: hand/2027-05-25.png",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-26/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-25"
+  ],
+  "hour": "Prima",
+  "old": "virginitáti et prophetíæ",
+  "new": "virginitátis et prophetíæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 110 (IA pdf 124)",
+  "seen": true,
+  "origin": [
+   "en2 line 53"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-26/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-25"
+  ],
+  "hour": "Prima",
+  "old": "Fuga tium",
+  "new": "Fugátium",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 110 (IA pdf 124)",
+  "seen": true,
+  "origin": [
+   "en2 line 53"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-26/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-05-25"
+  ],
+  "hour": "Prima",
+  "old": "misit, qui-Lúcium",
+  "new": "misit, qui Lúcium",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 80",
+  "seen": true,
+  "origin": [
+   "en2 line 52"
+  ],
+  "verdict": "right correction",
+  "note": "a pen stroke",
+  "src": [
+   "tools/office/mart25/mart1925.json /05-26/paras/1"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-26"
+  ],
+  "hour": "Prima",
+  "old": "Joánnis Papæ et mártyri rico Itáliæ rege Ariáno Ravénnam tissimum Dominum Nostrum nec non Elogium Martyrologium honorem benigne appra me infrascripto Cardinali San Ponente in Ordinariis Sacrae subsignata die coadunatis, ut Patres Sacris tuendis Ritibus ac audito R. P. D. Augustin bendum censuerunt : Pro gratia Quare propositi Officii meipso Cardinali una cum gregatio, ea prouti huic pr utriusque sexus Ordinis Pra Martyris Sanz et Sociorum recolendo adhiberi permisit. † CAI. CARD. A Pro propter Orthodóxam",
+  "new": "Joánnis Papæ et mártyris. Qui a Theodoríco Itáliæ rege Ariáno Ravénnam evocátus ; ibídem propter Orthodóxam",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 110-111 (IA pdf 124-125)",
+  "seen": true,
+  "origin": [
+   "en2 line 54"
+  ],
+  "verdict": "right correction",
+  "note": "a slip pasted in the other copy read as text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-27/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-27"
+  ],
+  "hour": "Prima",
+  "old": "cruciátibu tentáta",
+  "new": "cruciátibus tentáta",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 111-112 (IA pdf 125-126)",
+  "seen": true,
+  "origin": [
+   "en2 line 55"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-27"
+  ],
+  "hour": "Prima",
+  "old": "Item. : pássio",
+  "new": "Item : pássio",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 111-112 (IA pdf 125-126)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-27"
+  ],
+  "hour": "Prima",
+  "old": "sacras relíquiæ áccolæ",
+  "new": "sacras relíquias áccolæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 111-112 (IA pdf 125-126)",
+  "seen": true,
+  "origin": [
+   "en2 line 55"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-28"
+  ],
+  "hour": "Prima",
+  "old": "Honórii im* In vita S. Ambrosii. peratóris",
+  "new": "Honórii imperatóris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 112 (IA pdf 126)",
+  "seen": true,
+  "origin": [
+   "en2 line 56"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* In vita S. Ambrosii.\" run into the text; the star before \"beátus\" is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-29"
+  ],
+  "hour": "Prima",
+  "old": "martyrio coronatus est",
+  "new": "martyrio coronátus est",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 113 (IA pdf 127)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-30/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-30"
+  ],
+  "hour": "Prima",
+  "old": "Vvenetiis :",
+  "new": "Venetiis :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 113-114 (IA pdf 127-128)",
+  "seen": true,
+  "origin": [
+   "en2 line 59"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-31/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-30"
+  ],
+  "hour": "Prima",
+  "old": "Memoria. xxvn E",
+  "new": "Memoria.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 113-114 (IA pdf 127-128)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/05-31/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-05-30"
+  ],
+  "hour": "Prima",
+  "old": "sancti Francísci; accipiéndam corónam",
+  "new": "sancti Francísci; quæ fuit Institútrix Societátis Vírginum sanctæ Ursulæ, et ad accipiéndam corónam",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 82 right",
+  "seen": true,
+  "origin": [
+   "en2 line 58"
+  ],
+  "verdict": "right correction",
+  "note": "a line was missing; the English must have it too",
+  "src": [
+   "tools/office/mart25/mart1925.json /05-31/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-31"
+  ],
+  "hour": "Prima",
+  "old": "ad annum mille simum",
+  "new": "ad annum millésimum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 114-115 (IA pdf 128-129)",
+  "seen": true,
+  "origin": [
+   "en2 line 60"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-31"
+  ],
+  "hour": "Prima",
+  "old": "admirándæ sanctitatis",
+  "new": "admirándæ sanctitátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 114-115 (IA pdf 128-129)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-05-31"
+  ],
+  "hour": "Prima",
+  "old": "Caprásii Abbatis.",
+  "new": "Caprásii Abbátis.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 114-115 (IA pdf 128-129)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-01"
+  ],
+  "hour": "Prima",
+  "old": "fústibus graviter mactátus",
+  "new": "fústibus gráviter mactátus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 116 (IA pdf 130)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-02/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-01"
+  ],
+  "hour": "Prima",
+  "old": "confessóris. XXIV. 25. G",
+  "new": "confessóris.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 116 (IA pdf 130)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-02/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-01"
+  ],
+  "hour": "Prima",
+  "old": "Roma natális sanctórum",
+  "new": "Romæ natális sanctórum",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 84",
+  "seen": true,
+  "origin": [
+   "en2 line 61"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /06-02/paras/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-01"
+  ],
+  "hour": "Prima",
+  "old": "decolláti sunt in qui dicebátur",
+  "new": "decolláti sunt in loco qui dicebátur",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 84",
+  "seen": true,
+  "origin": [
+   "en2 line 61"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /06-02/paras/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-01"
+  ],
+  "hour": "Prima",
+  "old": "Vétii epagáthi",
+  "new": "Vétii epágathi",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 84",
+  "seen": true,
+  "origin": [
+   "en2 line 62"
+  ],
+  "verdict": "right correction",
+  "note": "small e as printed",
+  "src": [
+   "tools/office/mart25/mart1925.json /06-02/paras/3"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-02"
+  ],
+  "hour": "Prima",
+  "old": "dira supplicia toleráta",
+  "new": "dira supplícia toleráta",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 116-117 (IA pdf 130-131)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-02"
+  ],
+  "hour": "Prima",
+  "old": "gládio cæsi sunt, Constantinópoli",
+  "new": "gládio cæsi sunt. Constantinópoli",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 116-117 (IA pdf 130-131)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-02"
+  ],
+  "hour": "Prima",
+  "old": "Lucillian, et quátuor",
+  "new": "Lucilliáni, et quátuor",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 116-117 (IA pdf 130-131)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-02"
+  ],
+  "hour": "Prima",
+  "old": "Davíni. confessóris",
+  "new": "Davíni confessóris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 116-117 (IA pdf 130-131)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-03"
+  ],
+  "hour": "Prima",
+  "old": "Ordinis Prædicatórum. Festum Duplex. Romæ : sanctórum",
+  "new": "Ordinis Prædicatórum. Festum totum Duplex. Romæ : sanctórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 117 (IA pdf 131; Joseph's copy, local pdf 29 right)",
+  "seen": true,
+  "apply": false,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "printed text; the site follows the handwriting",
+  "note": "\"totum\" is printed, struck by hand. Breviary 1909: Calendar (vol. 1 pdf 29) and Proper (p. 1196) \"Totum Duplex\". Picture: hand/2027-06-03.png",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-03"
+  ],
+  "hour": "Prima",
+  "old": "sanctitáte conspícui. B",
+  "new": "sanctitáte conspícui.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 118 (IA pdf 132)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-04/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-03"
+  ],
+  "hour": "Matutinum",
+  "old": "quod décidéit:",
+  "new": "quod décidit:",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 822",
+  "seen": true,
+  "origin": [
+   "en2 line 65"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-03"
+  ],
+  "hour": "Prima",
+  "old": "sub Galério Præsidæ",
+  "new": "sub Galério Prǽside",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 85 right",
+  "seen": true,
+  "origin": [
+   "en2 line 66"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /06-04/paras/2"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-04"
+  ],
+  "hour": "Nona",
+  "old": "<r>Psa1m. 68.</r>",
+  "new": "<r>Psalm. 68.</r>",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 468",
+  "seen": true,
+  "origin": [
+   "en2 line 69"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Festum SS. Cordis Jesu/non/cap/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-05"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex, Cæsareæ",
+  "new": "Festum Duplex. Cæsareæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 133)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "stop with a worn tail",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-06/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-06"
+  ],
+  "hour": "Matutinum",
+  "old": "Quo ábii diléctus",
+  "new": "Quo ábiit diléctus",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 472",
+  "seen": true,
+  "origin": [
+   "en3 line 2"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_whole.json /Purissimi Cordis B. Mariæ V./lessons/3"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-06"
+  ],
+  "hour": "Matutinum",
+  "old": "ad agnitió-nem divinitátis",
+  "new": "ad agnitiónem divinitátis",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 474",
+  "seen": true,
+  "origin": [
+   "en3 line 3"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_whole.json /Purissimi Cordis B. Mariæ V./lessons/7"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-06"
+  ],
+  "hour": "Prima",
+  "old": "ejúsdem civitáti Epíscopi",
+  "new": "ejúsdem civitátis Epíscopi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 119-120 (IA pdf 133-134)",
+  "seen": true,
+  "origin": [
+   "en3 line 4"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-06"
+  ],
+  "hour": "Prima",
+  "old": "cæléstia regua migrávit",
+  "new": "cæléstia regna migrávit",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 119-120 (IA pdf 133-134)",
+  "seen": true,
+  "origin": [
+   "en3 line 4"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-06"
+  ],
+  "hour": "Prima",
+  "old": "Diáconi, Sabiniani,",
+  "new": "Diáconi, Sabiniáni,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 119-120 (IA pdf 133-134)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-06"
+  ],
+  "hour": "Prima",
+  "old": "Robérti Abbatis Ordinis",
+  "new": "Robérti Abbátis Ordinis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 119-120 (IA pdf 133-134)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-07"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Aquis in",
+  "new": "Festum Duplex. Aquis in",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 134)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-08/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-07"
+  ],
+  "hour": "Matutinum",
+  "old": "nomen ejus Sáuel:",
+  "new": "nomen ejus Sámuel:",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 830",
+  "seen": true,
+  "origin": [
+   "en3 line 5"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-08"
+  ],
+  "hour": "Prima",
+  "old": "Tres Læctione.",
+  "new": "Tres Lectiones.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 121 (IA pdf 135)",
+  "seen": true,
+  "origin": [
+   "en3 line 6"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-09/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-09"
+  ],
+  "hour": "Prima",
+  "old": "<c>a</c> b c d é f g h i k l m n p q r s t u B UDÆ :",
+  "new": "Budæ :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 121-122 (IA pdf 135-136)",
+  "seen": true,
+  "origin": [
+   "en3 line 8"
+  ],
+  "verdict": "right correction",
+  "note": "letters of the moon table",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-09"
+  ],
+  "hour": "Prima",
+  "old": "Margarítæ reginæ,",
+  "new": "Margarítæ regínæ,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 121-122 (IA pdf 135-136)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-09"
+  ],
+  "hour": "Prima",
+  "old": "célebris. XVI. A",
+  "new": "célebris.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 121-122 (IA pdf 135-136)",
+  "seen": true,
+  "origin": [
+   "en3 line 8"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-10/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-09"
+  ],
+  "hour": "Prima",
+  "old": "Sidæ natális beáti",
+  "new": "Budæ natális beáti",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 142 (pdf 88 left)",
+  "seen": true,
+  "origin": [
+   "en3 line 7"
+  ],
+  "verdict": "right correction",
+  "note": "initial misread",
+  "src": [
+   "tools/office/mart25/mart1925.json /06-10/paras/0",
+   "tools/office/b24/natalis24.json /days/06-10/note"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-10"
+  ],
+  "hour": "Prima",
+  "old": "Festum totum Duplex Aquiléiæ",
+  "new": "Festum totum Duplex. Aquiléiæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 122 (IA pdf 136)",
+  "seen": true,
+  "origin": [
+   "en3 line 10"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-10"
+  ],
+  "hour": "Prima",
+  "old": "Ordinis Camaldulénsis.",
+  "new": "Ordinis Camaldulénsis. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 122 (IA pdf 136)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-11/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-10"
+  ],
+  "hour": "Matutinum",
+  "old": "Idícrco jurávi",
+  "new": "Idcírco jurávi",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 832",
+  "seen": true,
+  "origin": [
+   "en3 line 9"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-06-11"
+  ],
+  "hour": "Matutinum",
+  "old": "et egrésus est Israël",
+  "new": "et egréssus est Israël",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 833",
+  "seen": true,
+  "origin": [
+   "en3 line 11"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-12"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Romæ via",
+  "new": "Festum Duplex. Romæ via",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 123-124 (IA pdf 137-138)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-12"
+  ],
+  "hour": "Prima",
+  "old": "emítteret spíritũ ;",
+  "new": "emítteret spíritum ;",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 123-124 (IA pdf 137-138)",
+  "seen": true,
+  "origin": [
+   "en3 line 12"
+  ],
+  "verdict": "right correction",
+  "note": "the page has \"spíritū\", the mark of abbreviation for m at the end of the line, not a letter of its own",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-12"
+  ],
+  "hour": "Prima",
+  "old": "* Epíscopi. XIII. D",
+  "new": "* Epíscopi. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 123-124 (IA pdf 137-138)",
+  "seen": true,
+  "origin": [
+   "en3 line 12"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day; the closing cross is printed; side-note to the star: \"* Alias Tryphyllii.\"",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-13"
+  ],
+  "hour": "Prima",
+  "old": "ordinátus Episcopus :",
+  "new": "ordinátus Epíscopus :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 124 (IA pdf 138)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-14/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-13"
+  ],
+  "hour": "Prima",
+  "old": "Quinctiáni Epíscopi,",
+  "new": "Quinctiáni Epíscopi.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 124 (IA pdf 138)",
+  "seen": true,
+  "origin": [
+   "en3 line 13"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-14/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-14"
+  ],
+  "hour": "Prima",
+  "old": "Landelíni Abbatis",
+  "new": "Landelíni Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 139)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-17"
+  ],
+  "hour": "Prima",
+  "old": "sanctórum martyrum Cyríaci",
+  "new": "sanctórum mártyrum Cyríaci",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 127 (IA pdf 141)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-17"
+  ],
+  "hour": "Prima",
+  "old": "Sconáu- : sanctæ",
+  "new": "Sconáugiæ : sanctæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 127 (IA pdf 141)",
+  "seen": true,
+  "origin": [
+   "en3 line 14"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-19"
+  ],
+  "hour": "Prima",
+  "old": "quartodécimo Kaléndas Júlii........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................ confrácto cápite martyr tandem occúbuit. Apud Tungrénses : sancti Martíni Epíscopi. In pago Ebroicénsi : sancti Leutfrídi Abbatis.",
+  "new": "quartodécimo Kaléndas Júlii. Tres Lectiones. Natális sancti Silvérii Papæ et mártyris. Qui cum Antimum Epíscopum hæréticum, ab Agápito prædecessóre suo depósitum, restitúere noluísset ; agénte ímpia Theodóra Augústa, a Bellisário in exsílium pulsus ad ínsulam Póntiam : ibídem pro fide Cathólica multis ærúmnis conféctus defécit. Romæ : deposítio sancti Nováti, filii beáti Pudéntis senatóris, et fratris sancti Timóthei Presbyteri, et sanctárum Christi vírginum Pudentiánæ et Praxédis, qui ab Apóstolis erudíti sunt in fide. Horum domus in ecclésiam commutáta : Pastóris títulus appellátur. Tomis in Ponto : sanctórum mártyrum Pauli et Cyríaci. Petræ in Palæstína : sancti Macárii Epíscopi. Qui ab Ariánis multa passus, in Africam relegátus : quiévit in Dómino. Híspali in Hispánia : sanctæ Florentínæ vírginis, soróris sanctórum Leándri et Isidóri Episcopórum. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 128-129 (IA pdf 142-143)",
+  "seen": true,
+  "origin": [
+   "en3 line 15"
+  ],
+  "verdict": "right correction",
+  "note": "a run of dots and the end of 21 June stood here; read whole on the page, equal to en3's la_book. lat09's text lacks four accents (restitúere, deposítio, Nováti, Episcopórum) and has noluisset, Hispáli wrong",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-21"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Apud Nolam",
+  "new": "Festum Duplex. Apud Nolam",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 130 (IA pdf 144)",
+  "seen": true,
+  "origin": [
+   "en3 line 17"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-22"
+  ],
+  "hour": "Prima",
+  "old": "úndecim post ánnis",
+  "new": "úndecim post annis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 131 (IA pdf 145)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-23/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-25"
+  ],
+  "hour": "Prima",
+  "old": "bárbaris hominibus",
+  "new": "bárbaris homínibus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 133 (IA pdf 147)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-26/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-25"
+  ],
+  "hour": "Prima",
+  "old": "imbre percússus. pro",
+  "new": "imbre percússus : pro",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 133 (IA pdf 147)",
+  "seen": true,
+  "origin": [
+   "en3 line 19"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-26/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-06-27"
+  ],
+  "hour": "Prima",
+  "old": "Heraclídis catechúmeni. Herónis",
+  "new": "Heraclídis catechúmeni, Herónis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 135 (IA pdf 149)",
+  "seen": true,
+  "origin": [
+   "en3 line 20"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/06-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-01"
+  ],
+  "hour": "Prima",
+  "old": "Felícíssimi,",
+  "new": "Felicíssimi,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 138 (IA pdf 151)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-02/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-03"
+  ],
+  "hour": "Prima",
+  "old": "A ugústæ in Rhétia",
+  "new": "Augústæ in Rhétia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 139-140 (IA pdf 152-153)",
+  "seen": true,
+  "origin": [
+   "en3 line 22"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-03"
+  ],
+  "hour": "Prima",
+  "old": "Portugálliæ reginæ,",
+  "new": "Portugálliæ regínæ,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 139-140 (IA pdf 152-153)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-04"
+  ],
+  "hour": "Prima",
+  "old": "Romæ : sanctæ Zoæ mártyris, uxóris",
+  "new": "Cremónæ in Insúbria : sancti Antónii Maríæ Zaccária Confessóris ; Clericórum regulárium Sancti Pauli et Angelicárum vírginum institutóris : quem virtútibus ómnibus et miráculis insígnem Leo Décimus tértius inter Sanctos adscrípsit. Ejus corpus Medioláni in ecclésia Sancti Bárnabæ cólitur. Festum Duplex. Romæ : sanctæ Zoæ mártyris, uxóris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "supplement \"Elogia recentiora\", p. 3-4 (IA pdf 442-443)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "moved to its day",
+  "note": "\"Julio 5. Primo loco dicatur\". Pieces of this slip stand now in the entry of 6 July and go out there. Text of the printed supplement (ae written æ, as the site does for 17 Feb.); Calendar 1909, 5 July: Duplex. New English needed",
+  "src": [
+   "tools/b09/pairs/line_pairs.json /en/14/0",
+   "tools/b09/fix/mart1890_c.json /days/07-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-05"
+  ],
+  "hour": "Prima",
+  "old": "sub pidátus, sancti RónApóstoli. Mariae Zaceária Confessóris, Clericórum : rédiens Regulárium Sancti Pauli et Angelicárum nátus est Vírginum Institutóris, quem virtútibus ómnibus et miráculis insígnem Leo Décimus tértius inter Sanctos adscrípsit. Ejus corpus Medioláni in Ecclésia Sancti Bárnabæ cólitur. Festum duplex. F xx Nonis Junii. LUNA PERUSII : beáti Benedícti Undécimi Tarvisíni, ex Ordine Prædicatórum. * Qui brevi Pontificátus sui spátio : Ecclésiæ pacem, disciplínæ restaurationem, religiónis increméntum mirífice promóvit. Festum Duplex. Romæ : sanctórum mártyrum Cláudii commentariénsis, Nicóstrati primiscrínii, Castórii, Victoríni, et Symphoriáni. Quos sanctus Sebastiánus ad fidem Christi perdúxit : et beátus Polycárpus Présbyter baptizávit. Eósdem in perquiréndis sanctórum mártyrum corpóribus occupátos Fabiánus judex comprehéndi jussit ; et per decem dies minis et blandítiis exágitans, cum in nullo pénitus posset Ulyssipóne : sanctæ Elízabeth víduæ, Portugálliæ reginæ, quam virtútibus et miráculis claram Urbanus Octávus in sanctórum númerum rétulit.",
+  "new": "sub Diocletiáno imperatóre a Pagánis tentus et lapidátus, martyrium consummávit. Fésulis in Túscia : sancti Rómuli Epíscopi et mártyris, discípuli beáti Petri Apóstoli. Qui ab eódem missus ad prædicándum Evangélium, cum in multis Itáliæ locis Christum annuntiásset : rédiens Fésulas, sub Domitiáno príncipe martyrio coronátus est cum áliis sóciis. In Campánia : sanctæ Domínicæ vírginis et mártyris. Quæ sub Diocletiáno imperatóre, cum fregísset idóla, ad béstias damnáta, sed ab illis nil læsa : demum cápite obtruncáta migrávit ad Dóminum. Cujus corpus Tropéæ in Calábria : summa veneratióne asservátur. In pago Trevirénsi : sancti Góaris Presbyteri et confessóris. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 141 (IA pdf 154)",
+  "seen": true,
+  "origin": [
+   "en3 line 23"
+  ],
+  "verdict": "right correction",
+  "note": "parts of the slip of S. Antonius Maria Zaccaria (5 July) and of the entries of 5 and 7 July run in; the English must be that of this text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-06/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-06"
+  ],
+  "hour": "Prima",
+  "old": "posset Cujus fuit non nus Magister Génera lis. commovére",
+  "new": "posset commovére",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 141-142 (IA pdf 154-155)",
+  "seen": true,
+  "origin": [
+   "en3 line 26"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* Cujus fuit nonus Magister Generalis.\" run into the text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-06"
+  ],
+  "hour": "Prima",
+  "old": "In Anglia. sanctæ",
+  "new": "In Anglia : sanctæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 141-142 (IA pdf 154-155)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-07/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-06"
+  ],
+  "hour": "Prima",
+  "old": "fidem Christi ' perdúxit",
+  "new": "fidem Christi perdúxit",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 99",
+  "seen": true,
+  "origin": [
+   "en3 line 25"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-07/paras/2"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-07"
+  ],
+  "hour": "Prima",
+  "old": "Lusitanórum Regínæ; quæ ad",
+  "new": "Sanctæ Elísabeth Víduæ, Lusitanórum Regínæ; quæ ad",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 100 left",
+  "seen": true,
+  "origin": [
+   "en3 line 27"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-08/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-07"
+  ],
+  "hour": "Prima",
+  "old": "Ecclésias-Orientáles",
+  "new": "Ecclésias Orientáles",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 100 left",
+  "seen": true,
+  "origin": [
+   "en3 line 28"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-08/paras/6"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-08"
+  ],
+  "hour": "Matutinum",
+  "old": "extólli videdátur",
+  "new": "extólli videbátur",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 1047 (pdf 1133)",
+  "seen": true,
+  "origin": [
+   "en3 line 29"
+  ],
+  "verdict": "other correction",
+  "note": "misprint of the page, corrected by the book's own Errata (vol. 1 pdf 1559, seen)",
+  "src": [
+   "tools/b09/propers1909_dots.json /04-03|Impréssio sacrórum Stigmatum S. Ca/lessons/3/la",
+   "tools/b09/fix/s_marapr.json /Impréssio sacrórum Stigmatum S. Catharín/lessons/4"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-10"
+  ],
+  "hour": "Prima",
+  "old": "Romæ : beáti Pii Papæ et mártyris, qui",
+  "new": "In Tunquíno orientáli : beatórum Mártyrum Ignátii Delgádo et Domínici Henáres Episcopórum Ordinis Prædicatórum. Qui persecutiónem movénte Minh-Manh tyránno, cápite damnáti sunt : prior tamen priúsquam ad extrémum supplícium traherétur, ægritúdine ac moléstiis conféctus exspirávit. Passi sunt in eádem persecutióne Mártyres álii vigínti quátuor : ex quibus novem Fratrum Prædicatórum Institútum, octo vero Tértium sancti Patris Domínici Ordinem profitebántur. Festum Duplex. Romæ : beáti Pii Papæ et mártyris, qui",
+  "book": "Martyrologium O.P. 1890",
+  "page": "supplement \"Elogia recentiora\", p. 4 (IA pdf 443)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "moved to its day",
+  "note": "from Prime of 11 July, see there. The English of the slip goes with it",
+  "src": [
+   "tools/b09/pairs/line_pairs.json /en/15/0",
+   "tools/b09/fix/mart1890_c.json /days/07-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-10"
+  ],
+  "hour": "Prima",
+  "old": "sanctórum martyrum Januárii et",
+  "new": "sanctórum mártyrum Januárii et",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 144 (IA pdf 157)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-10"
+  ],
+  "hour": "Prima",
+  "old": "Procópii Abbatis",
+  "new": "Procópii Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 144 (Joseph's copy, local pdf 45 left)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-11/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-10"
+  ],
+  "hour": "Prima",
+  "old": "persæcutiónem",
+  "new": "persecutiónem",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 101 right",
+  "seen": true,
+  "origin": [
+   "en3 line 30"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-11/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-11"
+  ],
+  "hour": "Prima",
+  "old": "Joánnis Gualbérti Abbatis,",
+  "new": "Joánnis Gualbérti Abbátis,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 145 (IA pdf 158)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-11"
+  ],
+  "hour": "Prima",
+  "old": "cum Fortunáto. Diácono",
+  "new": "cum Fortunáto Diácono",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 145 (IA pdf 158)",
+  "seen": true,
+  "origin": [
+   "en3 line 32"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-11"
+  ],
+  "hour": "Prima",
+  "old": "ordinátus : sub ELOGIUM MARTYROLOGIO ORD. PRÆD. INSERENDUM IN Tunquíno orientáli, beatórum Mártyrum Ignátii Delgádo et Domínici Henáres Episcopórum Ordinis Prædicatórum ; qui persecutiónem movénte Minh-Manh tyránno, cápite damnáti sunt : prior tamen, priúsquam ad extrémum supplícium traherétur, ægritúdine ac moléstiis conféctus cxspirávit. Passi sunt in eádem persecutióne Mártyres álii vigínti quátuor ; ex quibus novem Fratrum Prædicatórum Institútum, octo vero Tértium sancti Patris Domínici Ordinem profitebántur. Festum Duplex. (Ex Decreto S. Rit. Congr. d. d. 24 Novembris 1900).",
+  "new": "ordinátus : sub Neróne ad radíces montis Pisáni post multos agónes martyrium suum cum áliis sóciis consummávit. Toléti : sanctæ Marciánæ vírginis et mártyris. Quæ pro fide Christi béstiis objécta, atque tauro discérpta : martyrio coronátur. Bonóniæ : sancti Paterniáni Epíscopi. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 145 (IA pdf 158)",
+  "seen": true,
+  "origin": [
+   "en3 line 34"
+  ],
+  "verdict": "other correction",
+  "note": "the slip pasted over the end of this entry in Joseph's copy belongs to 11 July: the page marks its place with a star and a V at the first letter of 11 July, the printed supplement of the clean copy (\"Elogia recentiora\", p. 4) puts it at \"Julio 11.\", the Calendar of 1909 has the feast on 11 July. So it is read at Prime of 10 July, and goes there with the next correction",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-12/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-11"
+  ],
+  "hour": "Prima",
+  "old": "Laud, in Insúbria",
+  "new": "Laudæ, in Insúbria",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 102 left",
+  "seen": true,
+  "origin": [
+   "en3 line 31"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-12/paras/1"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-12"
+  ],
+  "hour": "Prima",
+  "old": "innocéntiæ viri. 24",
+  "new": "innocéntiæ viri.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 146 (IA pdf 159)",
+  "seen": true,
+  "origin": [
+   "en3 line 35"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-15"
+  ],
+  "hour": "Prima",
+  "old": "sanctórum martyrum Athenógenis",
+  "new": "sanctórum mártyrum Athenógenis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 148-149 (IA pdf 161-162)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-15"
+  ],
+  "hour": "Prima",
+  "old": "trans látum est",
+  "new": "translátum est",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 148-149 (IA pdf 161-162)",
+  "seen": true,
+  "origin": [
+   "en3 line 36"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-15"
+  ],
+  "hour": "Prima",
+  "old": "Simplex. VII Idus Augusti",
+  "new": "Simplex.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 148-149 (IA pdf 161-162)",
+  "seen": true,
+  "origin": [
+   "en3 line 36"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* VII Idus Augusti\" to the star after \"sumpsit.\"",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-16"
+  ],
+  "hour": "Prima",
+  "old": "post óbitum. et voce",
+  "new": "post óbitum, et voce",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 149 (IA pdf 162)",
+  "seen": true,
+  "origin": [
+   "en3 line 37"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-17"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex. Tibure :",
+  "new": "Festum Duplex. Tíbure :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 150-151 (IA pdf 163-164)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-17"
+  ],
+  "hour": "Prima",
+  "old": "ejúsdem civitáti Epíscopi",
+  "new": "ejúsdem civitátis Epíscopi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 150-151 (IA pdf 163-164)",
+  "seen": true,
+  "origin": [
+   "en3 line 38"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-18"
+  ],
+  "hour": "Prima",
+  "old": "Vincéntii à Paulo",
+  "new": "Vincéntii a Paulo",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 151-152 (IA pdf 164-165)",
+  "seen": true,
+  "origin": [
+   "en3 line 39"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-18"
+  ],
+  "hour": "Prima",
+  "old": "et funda toris",
+  "new": "et fundatóris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 151-152 (IA pdf 164-165)",
+  "seen": true,
+  "origin": [
+   "en3 line 39"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-18"
+  ],
+  "hour": "Prima",
+  "old": "et variis torsionibus",
+  "new": "et váriis torsiónibus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 151-152 (IA pdf 164-165)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-18"
+  ],
+  "hour": "Prima",
+  "old": "A pud Scetim",
+  "new": "Apud Scetim",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 151-152 (IA pdf 164-165)",
+  "seen": true,
+  "origin": [
+   "en3 line 39"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-19"
+  ],
+  "hour": "Prima",
+  "old": "vírginis et martyris. Festum",
+  "new": "vírginis et mártyris. Festum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 152-153 (IA pdf 165-166)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-19"
+  ],
+  "hour": "Prima",
+  "old": "E ódem die : natális beáti Joseph",
+  "new": "Eódem die : natális beáti Joseph",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 152-153 (IA pdf 165-166)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-19"
+  ],
+  "hour": "Prima",
+  "old": "Vulmári Abbatis,",
+  "new": "Vulmári Abbátis,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 152-153 (IA pdf 165-166)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-22"
+  ],
+  "hour": "Prima",
+  "old": "confessóris. *Memoria* Romæ",
+  "new": "confessóris. Memoria. Romæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 154-155 (IA pdf 167-168)",
+  "seen": true,
+  "origin": [
+   "en3 line 43"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /07-22|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/07-23/text",
+   "tools/b09/fix/gaps09_fill.json /2027-07-22|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-22"
+  ],
+  "hour": "Prima",
+  "old": "Fódem die :",
+  "new": "Eódem die :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 154-155 (IA pdf 167-168)",
+  "seen": true,
+  "origin": [
+   "en3 line 43"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /07-22|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/07-23/text",
+   "tools/b09/fix/gaps09_fill.json /2027-07-22|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-22"
+  ],
+  "hour": "Matutinum",
+  "old": "et ir cubículum",
+  "new": "et in cubículum",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1515",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en3 line 42"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the page prints \"ir\"; 1909 (vol. 1 pdf 1030, seen) and the Vulgate (Cant. 3:4): \"in\"",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-23"
+  ],
+  "hour": "Prima",
+  "old": "complévit. *Memoria* Romæ",
+  "new": "complévit. Memoria. Romæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 155 (IA pdf 168)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "not in the makers' lists",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-24/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-23"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex, Vigília sancti",
+  "new": "Festum Duplex. Vigília sancti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 155 (IA pdf 168)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-24/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-26"
+  ],
+  "hour": "Prima",
+  "old": "ab eódem Maximiáno. capitáli",
+  "new": "ab eódem Maximiáno : capitáli",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 157-158 (IA pdf 170-171)",
+  "seen": true,
+  "origin": [
+   "en3 line 45"
+  ],
+  "verdict": "other correction",
+  "note": "the page has a colon, its upper point worn; en3 left the sign out",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-27/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-26"
+  ],
+  "hour": "Prima",
+  "old": "et osculo Dómini",
+  "new": "et ósculo Dómini",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 157-158 (IA pdf 170-171)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-27/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-27"
+  ],
+  "hour": "Prima",
+  "old": "ac Dei opc servátus",
+  "new": "ac Dei ope servátus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 159 (IA pdf 172)",
+  "seen": true,
+  "origin": [
+   "en3 line 46"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-28/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-28"
+  ],
+  "hour": "Prima",
+  "old": "repértum et sub altári",
+  "new": "repértum est sub altári",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 187 (pdf 110 right)",
+  "seen": true,
+  "origin": [
+   "en3 line 47"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-29/paras/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-28"
+  ],
+  "hour": "Prima",
+  "old": "Mártyrum Marci Marcelljáni et",
+  "new": "Mártyrum Marci, Marcelliáni et",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 187 (pdf 110 right)",
+  "seen": true,
+  "origin": [
+   "en3 line 47"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-29/paras/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-28"
+  ],
+  "hour": "Prima",
+  "old": "Kaléndas Augústi, cum eis",
+  "new": "Kaléndas Augústi, simul cum eis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 187 (pdf 110 right)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-29/paras/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-07-28"
+  ],
+  "hour": "Prima",
+  "old": "Guliélmi; Epíscopi",
+  "new": "Guliélmi, Epíscopi",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "p. 187 (pdf 110 right)",
+  "seen": true,
+  "origin": [
+   "en3 line 48"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /07-29/paras/8"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-29"
+  ],
+  "hour": "Prima",
+  "old": "Tértio Kalendas Augústi",
+  "new": "Tértio Kaléndas Augústi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 161 (IA pdf 174)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-30/date_line"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-29"
+  ],
+  "hour": "Prima",
+  "old": "primum plumbátis verbis cæsi",
+  "new": "primum plumbátis cæsi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 161 (IA pdf 174)",
+  "seen": true,
+  "origin": [
+   "en3 line 50"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-30/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-29"
+  ],
+  "hour": "Prima",
+  "old": "C æsaréæ in Cappadócia",
+  "new": "Cæsaréæ in Cappadócia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 161 (IA pdf 174)",
+  "seen": true,
+  "origin": [
+   "en3 line 50"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/07-30/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-31"
+  ],
+  "hour": "Prima",
+  "old": "V i énnæ :",
+  "new": "Viénnæ :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 163 (IA pdf 176)",
+  "seen": true,
+  "origin": [
+   "en3 line 51"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /07-31|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/08-01/text",
+   "tools/b09/fix/gaps09_fill.json /2027-07-31|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-07-31"
+  ],
+  "hour": "Prima",
+  "old": "Ethelwóldi Epíscopi.",
+  "new": "Ethelwóldi Epíscopi. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 163 (IA pdf 176)",
+  "seen": true,
+  "origin": [
+   "en3 line 51"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/fills_r2.json /07-31|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/08-01/text",
+   "tools/b09/fix/gaps09_fill.json /2027-07-31|Prima|10|2/la",
+   "tools/office/mart25/mart1925.json /08-01/paras/11"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-03"
+  ],
+  "hour": "Prima",
+  "old": "tres mortuos suscitávit",
+  "new": "tres mórtuos suscitávit",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 165-166 (IA pdf 178-179)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-03"
+  ],
+  "hour": "Prima",
+  "old": "eódem Apostolo Thessalonicénsium",
+  "new": "eódem Apóstolo Thessalonicénsium",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 165-166 (IA pdf 178-179)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-03"
+  ],
+  "hour": "Prima",
+  "old": "post longos agones sub",
+  "new": "post longos agónes sub",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 165-166 (IA pdf 178-179)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-03"
+  ],
+  "hour": "Prima",
+  "old": "sanctárum mártyrum læ et sociárum",
+  "new": "sanctárum mártyrum Iæ et sociárum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 165-166 (IA pdf 178-179)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-04/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-03"
+  ],
+  "hour": "Prima",
+  "old": "ae tandem bonórum",
+  "new": "ac tandem bonórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 165-166 (IA pdf 178-179)",
+  "seen": true,
+  "origin": [
+   "en3 line 53"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-04/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-03"
+  ],
+  "hour": "Prima",
+  "old": "Confessóris. Funda:tóris",
+  "new": "Confessóris, Fundatóris",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 113 right",
+  "seen": true,
+  "origin": [
+   "en3 line 52"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-04/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-04"
+  ],
+  "hour": "Prima",
+  "old": "sanctæ María ad Nives",
+  "new": "sanctæ Maríæ ad Nives",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 166 (IA pdf 179)",
+  "seen": true,
+  "origin": [
+   "en3 line 54"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-05"
+  ],
+  "hour": "Prima",
+  "old": "Passus est. étiam",
+  "new": "Passus est étiam",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 167 (IA pdf 180)",
+  "seen": true,
+  "origin": [
+   "en3 line 56"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-06/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-05"
+  ],
+  "hour": "Prima",
+  "old": "spontè ad martyrium",
+  "new": "sponte ad martyrium",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 167 (IA pdf 180)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-06/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-05"
+  ],
+  "hour": "Prima",
+  "old": "interfécti sunt. atque",
+  "new": "interfécti sunt, atque",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 114",
+  "seen": true,
+  "origin": [
+   "en3 line 55"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-06/paras/4"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Prima",
+  "old": "gladio percússus martyrium",
+  "new": "gládio percússus martyrium",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 168 (IA pdf 181)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Prima",
+  "old": "Memoria, Romæ :",
+  "new": "Memoria. Romæ :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 168 (IA pdf 181)",
+  "seen": true,
+  "origin": [
+   "en3 line 59"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Prima",
+  "old": "Aurélio Cónmodo",
+  "new": "Aurélio Cómmodo",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 168 (IA pdf 181)",
+  "seen": true,
+  "origin": [
+   "en3 line 59"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Prima",
+  "old": "cæcitate percússo",
+  "new": "cæcitáte percússo",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 168 (IA pdf 181)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-07/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Prima",
+  "old": "Ordinis Carmelitárum, miráculis clari",
+  "new": "Ordinis Carmelitárum, miráculis clari. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 168 (IA pdf 181)",
+  "seen": true,
+  "origin": [
+   "en3 line 59"
+  ],
+  "verdict": "right correction",
+  "note": "stop and closing cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-07/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Matutinum",
+  "old": "semper com monére",
+  "new": "semper commonére",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1557, 1560",
+  "seen": true,
+  "origin": [
+   "en3 line 57"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-06"
+  ],
+  "hour": "Matutinum",
+  "old": "quem subvelámine",
+  "new": "quem sub velámine",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1557, 1560",
+  "seen": true,
+  "origin": [
+   "en3 line 58"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-07"
+  ],
+  "hour": "Prima",
+  "old": "Or - dinis sancti",
+  "new": "Ordinis sancti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 169 (IA pdf 182)",
+  "seen": true,
+  "origin": [
+   "en3 line 61"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-08/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-07"
+  ],
+  "hour": "Prima",
+  "old": "patientia, et misericórdia",
+  "new": "patiéntia, et misericórdia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 169 (IA pdf 182)",
+  "seen": true,
+  "origin": [
+   "en3 line 61"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-08/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-07"
+  ],
+  "hour": "Prima",
+  "old": "sancti Emiliáni Epíscopi",
+  "new": "sancti Æmiliáni Epíscopi",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 169 (IA pdf 182)",
+  "seen": true,
+  "origin": [
+   "en3 line 61"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-08/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-07"
+  ],
+  "hour": "Prima",
+  "old": "fidem Christi convértit.",
+  "new": "fidem Christi convértit. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 169 (IA pdf 182)",
+  "seen": true,
+  "origin": [
+   "en3 line 61"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/fills_r2.json /02-23|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/08-08/text",
+   "tools/b09/fix/gaps09_fill.json /2027-02-23|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-07"
+  ],
+  "hour": "Matutinum",
+  "old": "codícibus áditum est",
+  "new": "codícibus ádditum est",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1569",
+  "seen": true,
+  "origin": [
+   "en3 line 60"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-09"
+  ],
+  "hour": "Prima",
+  "old": "persecutióne Valeriani post",
+  "new": "persecutióne Valeriáni post",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171 (IA pdf 184)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-09"
+  ],
+  "hour": "Prima",
+  "old": "in agro Ve ráno",
+  "new": "in agro Veráno",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171 (IA pdf 184)",
+  "seen": true,
+  "origin": [
+   "en3 line 62"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-09"
+  ],
+  "hour": "Prima",
+  "old": "paupéribus erogábat.",
+  "new": "paupéribus erogábat. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171 (IA pdf 184)",
+  "seen": true,
+  "origin": [
+   "en3 line 62"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-10/text",
+   "tools/office/mart25/mart1925.json /08-10/paras/6"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-10"
+  ],
+  "hour": "Prima",
+  "old": "confiterétur constantia :",
+  "new": "confiterétur constántia :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171-172 (IA pdf 184-185)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-10"
+  ],
+  "hour": "Prima",
+  "old": "Christiánæ humilitáti sciéntiam",
+  "new": "Christiánæ humilitátis sciéntiam",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171-172 (IA pdf 184-185)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-10"
+  ],
+  "hour": "Prima",
+  "old": "martyrio fuit illustris.",
+  "new": "martyrio fuit illústris.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171-172 (IA pdf 184-185)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-10"
+  ],
+  "hour": "Prima",
+  "old": "A pud Ebroicénses",
+  "new": "Apud Ebroicénses",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171-172 (IA pdf 184-185)",
+  "seen": true,
+  "origin": [
+   "en3 line 63"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-10"
+  ],
+  "hour": "Prima",
+  "old": "illíus civitáti Epíscopus",
+  "new": "illíus civitátis Epíscopus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 171-172 (IA pdf 184-185)",
+  "seen": true,
+  "origin": [
+   "en3 line 63"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-11/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-12"
+  ],
+  "hour": "Prima",
+  "old": "Promæ : beáti",
+  "new": "Romæ : beáti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 173 (IA pdf 186)",
+  "seen": true,
+  "origin": [
+   "en3 line 65"
+  ],
+  "verdict": "right correction",
+  "note": "drop capital read twice",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-12"
+  ],
+  "hour": "Prima",
+  "old": "decolláti sunt et una cum eo",
+  "new": "decolláti sunt : et una cum eo",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 173 (IA pdf 186)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-12"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Apud Forum",
+  "new": "Festum Duplex. Apud Forum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 173 (IA pdf 186)",
+  "seen": true,
+  "origin": [
+   "en3 line 65"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-13/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-12"
+  ],
+  "hour": "Prima",
+  "old": "ligátis pédibus a colla",
+  "new": "ligátis pédibus ad colla",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 117 right",
+  "seen": true,
+  "origin": [
+   "en3 line 64"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-13/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-16"
+  ],
+  "hour": "Prima",
+  "old": "Liberáti Abbatis",
+  "new": "Liberáti Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 189)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-17/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-18"
+  ],
+  "hour": "Prima",
+  "old": "Ordinis nostri: quæ,",
+  "new": "Ordinis nostri; quæ,",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 120 left",
+  "seen": true,
+  "origin": [
+   "en3 line 67"
+  ],
+  "verdict": "other correction",
+  "note": "en3 had a comma; the page has a semicolon",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-19/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-18"
+  ],
+  "hour": "Prima",
+  "old": "experiúndi die flagrávit",
+  "new": "experiúndi flagrávit",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 120 left",
+  "seen": true,
+  "origin": [
+   "en3 line 67"
+  ],
+  "verdict": "right correction",
+  "note": "\"die\" is from the note written in the margin",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-19/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-19"
+  ],
+  "hour": "Prima",
+  "old": "in cárceem conjécti",
+  "new": "in cárcerem conjécti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 179 (IA pdf 192)",
+  "seen": true,
+  "origin": [
+   "en3 line 69"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-19"
+  ],
+  "hour": "Prima",
+  "old": "fidem Christi convértit. translationis.",
+  "new": "fidem Christi convértit.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 179 (IA pdf 192)",
+  "seen": true,
+  "origin": [
+   "en3 line 69"
+  ],
+  "verdict": "right correction",
+  "note": "end of the side-note \"* Dies translationis.\"",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-20/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-19"
+  ],
+  "hour": "Prima",
+  "old": "fídei integritáte et ecclesiasticae",
+  "new": "fídei integritátis et ecclesiasticae",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 121 (typewritten slip at the foot)",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en3 line 68"
+  ],
+  "verdict": "misprint of the slip: only with a note",
+  "note": "the slip has \"integritate\"; \"propugnatóris\" asks for the genitive",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-20/paras/5"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-21"
+  ],
+  "hour": "Prima",
+  "old": "sóciis eórum : Nicomedíæ",
+  "new": "sóciis eórum. Nicomedíæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 181 (IA pdf 194)",
+  "seen": true,
+  "origin": [
+   "en3 line 70"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-21"
+  ],
+  "hour": "Prima",
+  "old": "Maximiáno ímpera tóre",
+  "new": "Maximiáno imperatóre",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 181 (IA pdf 194)",
+  "seen": true,
+  "origin": [
+   "en3 line 70"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-24"
+  ],
+  "hour": "Prima",
+  "old": "Vincéntii. et Peregríni",
+  "new": "Vincéntii, et Peregríni",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 184 (IA pdf 197)",
+  "seen": true,
+  "origin": [
+   "en3 line 72"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-25/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-24"
+  ],
+  "hour": "Prima",
+  "old": "si millies occídar",
+  "new": "si míllies occídar",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 184 (IA pdf 197)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-25/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-24"
+  ],
+  "hour": "Prima",
+  "old": "Tarracone : sancti",
+  "new": "Tarracóne : sancti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 184 (IA pdf 197)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-25/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-24"
+  ],
+  "hour": "Matutinum",
+  "old": "dies factus eset",
+  "new": "dies factus esset",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1615",
+  "seen": true,
+  "origin": [
+   "en3 line 71"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-25"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Romæ : sancti",
+  "new": "Festum Duplex. Romæ : sancti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 198)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-26/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-28"
+  ],
+  "hour": "Prima",
+  "old": "miráculis gloriósæ. ✶",
+  "new": "miráculis gloriósæ.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 188 (IA pdf 201)",
+  "seen": true,
+  "origin": [
+   "en3 line 73"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-08-29"
+  ],
+  "hour": "Prima",
+  "old": "Abbátis。 ✠",
+  "new": "Abbátis. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 189 (IA pdf 202)",
+  "seen": true,
+  "origin": [
+   "en3 line 74"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/08-30/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-08-30"
+  ],
+  "hour": "Prima",
+  "old": "cujus die: natális",
+  "new": "cujus dies natális",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 127 left",
+  "seen": true,
+  "origin": [
+   "en3 line 75"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /08-31/paras/0",
+   "tools/office/b24/natalis24.json /days/08-31/note"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-02"
+  ],
+  "hour": "Prima",
+  "old": "Aigúlphi Abbatis",
+  "new": "Aigúlphi Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 205)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-03/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-02"
+  ],
+  "hour": "Matutinum",
+  "old": "cétero córporo",
+  "new": "cétero córpore",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1642",
+  "seen": true,
+  "origin": [
+   "en3 line 76"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-03"
+  ],
+  "hour": "Prima",
+  "old": "Roma sancti Bonifátii",
+  "new": "Romæ sancti Bonifátii",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 130 left",
+  "seen": true,
+  "origin": [
+   "en3 line 77"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-04/paras/10"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-03"
+  ],
+  "hour": "Prima",
+  "old": "natális sancta Rosáliæ",
+  "new": "natális sanctæ Rosáliæ",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 130 left",
+  "seen": true,
+  "origin": [
+   "en3 line 78"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-04/paras/12"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-04"
+  ],
+  "hour": "Prima",
+  "old": "Bertíni Abbatis. Anniversarium",
+  "new": "Bertíni Abbátis. ✠ Anniversarium",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 194 (IA pdf 206)",
+  "seen": true,
+  "origin": [
+   "en3 line 79"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-05"
+  ],
+  "hour": "Prima",
+  "old": "Festum Semiduplex Zacharíæ",
+  "new": "Festum Semiduplex. Zacharíæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 194 (IA pdf 206)",
+  "seen": true,
+  "origin": [
+   "en3 line 81"
+  ],
+  "verdict": "right correction",
+  "note": "stop. The rank is by hand; printed \"Festum Duplex.\" (see the report)",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-06/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-05"
+  ],
+  "hour": "Prima",
+  "old": "Eleuthérii Abbatis",
+  "new": "Eleuthérii Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 207)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-06/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-05"
+  ],
+  "hour": "Prima",
+  "old": "post mortem. miraculórum",
+  "new": "post mortem miraculórum",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 130 right",
+  "seen": true,
+  "origin": [
+   "en3 line 80"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-06/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-08"
+  ],
+  "hour": "Prima",
+  "old": "Queráni Abbatis",
+  "new": "Queráni Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 210)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-09/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-09"
+  ],
+  "hour": "Prima",
+  "old": "Frontone præside",
+  "new": "Frontóne præside",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 198-199 (IA pdf 210-211)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-09"
+  ],
+  "hour": "Prima",
+  "old": "miraculórnm grátia",
+  "new": "miraculórum grátia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 198-199 (IA pdf 210-211)",
+  "seen": true,
+  "origin": [
+   "en3 line 82"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-09"
+  ],
+  "hour": "Prima",
+  "old": "miráculis. cláruit In civitáte",
+  "new": "miráculis cláruit. In civitáte",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 198-199 (IA pdf 210-211)",
+  "seen": true,
+  "origin": [
+   "en3 line 82"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-10/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-12"
+  ],
+  "hour": "Prima",
+  "old": "præfectúrae Ægypti",
+  "new": "præfectúræ Ægypti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 200 (IA pdf 212)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-13/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-12"
+  ],
+  "hour": "Prima",
+  "old": "Eugéniæ Vírginis Hic,",
+  "new": "Eugéniæ Vírginis. Hic,",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 133 right",
+  "seen": true,
+  "origin": [
+   "en3 line 83"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-13/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-14"
+  ],
+  "hour": "Prima",
+  "old": "Septem Dolórum beatíssima Vírginis",
+  "new": "Septem Dolórum beatíssimæ Vírginis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 134 right",
+  "seen": true,
+  "origin": [
+   "en3 line 84"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-15/paras/1"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-14"
+  ],
+  "hour": "Vespera",
+  "old": "et in et triumphávit",
+  "new": "et in te triumphávit",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1673",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en3 line 85"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "1909 (vol. 2 pdf 866, seen): \"in te\"",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-16"
+  ],
+  "hour": "Prima",
+  "old": "qui bus sanctus Francíscus",
+  "new": "quibus sanctus Francíscus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 203 (IA pdf 215)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-17/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-17"
+  ],
+  "hour": "Prima",
+  "old": "Ibis, in América",
+  "new": "Limæ, in América",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 136 left",
+  "seen": true,
+  "origin": [
+   "en3 line 87"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-18/paras/0",
+   "tools/office/b24/natalis24.json /days/09-18/note"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-20"
+  ],
+  "hour": "Prima",
+  "old": "sub Antonínno imperatóre",
+  "new": "sub Antoníno imperatóre",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 207 (IA pdf 219)",
+  "seen": true,
+  "origin": [
+   "en3 line 88"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-21/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-21"
+  ],
+  "hour": "Prima",
+  "old": "Salabérgæ Abbatíssæ. G",
+  "new": "Salabérgæ Abbatíssæ. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 208 (IA pdf 220)",
+  "seen": true,
+  "origin": [
+   "en3 line 89"
+  ],
+  "verdict": "right correction",
+  "note": "head of the next day",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-22"
+  ],
+  "hour": "Prima",
+  "old": "Piconii in Lycaónia",
+  "new": "Iconii in Lycaónia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 208 (IA pdf 220)",
+  "seen": true,
+  "origin": [
+   "en3 line 90"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-23/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-23"
+  ],
+  "hour": "Prima",
+  "old": "Afestum beátæ",
+  "new": "Festum beátæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 209 (IA pdf 221)",
+  "seen": true,
+  "origin": [
+   "en3 line 91"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-24/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-23"
+  ],
+  "hour": "Prima",
+  "old": "spontè præfécto",
+  "new": "sponte præfécto",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 209 (IA pdf 221)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-24/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-25"
+  ],
+  "hour": "Prima",
+  "old": "Nili Abbatis",
+  "new": "Nili Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 211 (IA pdf 223)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-26/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-09-26"
+  ],
+  "hour": "Prima",
+  "old": "Epíscopi et Confessóris. Lutétiæ Parisiórum sancti Elzeárii",
+  "new": "Epíscopi et Confessóris.\nLutétiæ Parisiórum sancti Elzeárii",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 141 right",
+  "seen": true,
+  "origin": [
+   "en3 line 92"
+  ],
+  "verdict": "right correction",
+  "note": "two entries, each on its own line; the English must be cut at the same place",
+  "src": [
+   "tools/office/mart25/mart1925.json /09-27/paras/8"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-27"
+  ],
+  "hour": "Prima",
+  "old": "Joséphi a Cupertino",
+  "new": "Joséphi a Cupertíno",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 212 (IA pdf 224)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-27"
+  ],
+  "hour": "Prima",
+  "old": "(Festum tot. c. Duplex.",
+  "new": "Festum Duplex.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 212 (IA pdf 224)",
+  "seen": true,
+  "origin": [
+   "en3 line 93"
+  ],
+  "verdict": "right correction",
+  "note": "\"tot. c.\" is a hand note of the other copy",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-29"
+  ],
+  "hour": "Prima",
+  "old": "ómnium studia litterárum",
+  "new": "ómnium stúdia litterárum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 213-214 (IA pdf 225-226)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-30/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-29"
+  ],
+  "hour": "Prima",
+  "old": "probatórum Monachorum",
+  "new": "probatórum Monachórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 213-214 (IA pdf 225-226)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-30/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-29"
+  ],
+  "hour": "Prima",
+  "old": "Spei, et Caritáti.",
+  "new": "Spei, et Caritátis.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 213-214 (IA pdf 225-226)",
+  "seen": true,
+  "origin": [
+   "en3 line 95"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/09-30/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-09-30"
+  ],
+  "hour": "Prima",
+  "old": "virtúte conspíta en nu cuus decéssit",
+  "new": "virtúte conspícuus decéssit",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 214-215 (IA pdf 226-227)",
+  "seen": true,
+  "origin": [
+   "en3 line 96"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-02"
+  ],
+  "hour": "Prima",
+  "old": "Gerárdi Abbatis",
+  "new": "Gerárdi Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 217 (Joseph's copy, local pdf 82 right)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-02",
+   "2027-10-03"
+  ],
+  "hour": "Vespera",
+  "old": "<r>?</r>\nEccli. 39. OBAUDITE me",
+  "new": "<r>Eccli. 39.</r>\nObaudite me",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 908-909",
+  "seen": true,
+  "origin": [
+   "en3 line 98"
+  ],
+  "verdict": "right correction",
+  "note": "small capitals on the page, no accent; as at Lauds of 3 October",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Festivitas SS. Rosarii B. Mariæ Virg. (chapter of Vespers)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-02"
+  ],
+  "hour": "Vespera",
+  "old": "<h>Canticum: Magnificat</h>\n<r>Ant.</r> Speciósa facta est et suávis in delíciis virginitáti sancta",
+  "new": "<h>Canticum: Magnificat</h>\n<r>Ant.</r> Speciósa facta est et suávis in delíciis virginitátis sancta",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 909",
+  "seen": true,
+  "origin": [
+   "en3 line 99"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Festivitas SS. Rosarii B. Mariæ Virg./v1.magn"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-02"
+  ],
+  "hour": "Vespera",
+  "old": "sæculórum. Amen.\n<r>Ant.</r> Speciósa facta est et suávis in delíciis virginitáti sancta",
+  "new": "sæculórum. Amen.\n<r>Ant.</r> Speciósa facta est et suávis in delíciis virginitátis sancta",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 909",
+  "seen": true,
+  "origin": [
+   "en3 line 99"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Festivitas SS. Rosarii B. Mariæ Virg./v1.magn"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-02"
+  ],
+  "hour": "Matutinum",
+  "old": "Ad præséntem esse dúbitas",
+  "new": "An præséntem esse dúbitas",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1739",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "1909 (vol. 2 pdf 929, seen): \"An\"",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-03"
+  ],
+  "hour": "*",
+  "old": "<r>Ecc1i. 39.</r>",
+  "new": "<r>Eccli. 39.</r>",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 917-918",
+  "seen": true,
+  "origin": [
+   "en3 line 100"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Festivitas SS. Rosarii B. Mariæ Virg./laud.cap/0, tert/cap/0, sext/cap/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-03"
+  ],
+  "hour": "*",
+  "old": "<r>Ecc1i. 24.</r>",
+  "new": "<r>Eccli. 24.</r>",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 917-918",
+  "seen": true,
+  "origin": [
+   "en3 line 101"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/s_machine09.json /Festivitas SS. Rosarii B. Mariæ Virg./non/cap/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-04"
+  ],
+  "hour": "Prima",
+  "old": "Messanæ in Sicília : natális sanctórum",
+  "new": "Nurimbérgæ in Germánia : beáti Raymúndi a Cápua. Qui sanctæ Catharínæ Senénsi a confessiónibus fuit : mox vero Generális Ordinis Magíster factus, in instaurándam religiósam disciplínam inter suos, et Apostólicam tuéndam auctoritátem, ad mortem usque omni stúdio incúbuit. Festum Duplex. Messanæ in Sicília : natális sanctórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "supplement \"Elogia recentiora\", p. 4-5 (IA pdf 443-444)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "moved to its day",
+  "note": "\"Octobri 5. Primo loco dicatur\". The slip stands now in the entry of 6 October and goes out there. Calendar 1909, 5 Oct.: Duplex. The English of the slip goes with it",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-04"
+  ],
+  "hour": "Prima",
+  "old": "fide necáti sunt. Festum Simplex. Eódem",
+  "new": "fide necáti sunt. Memoria. Eódem",
+  "book": "Martyrologium O.P. 1890",
+  "page": "supplement \"Elogia recentiora\", p. 4-5 (IA pdf 443-444)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "printed change of rank",
+  "note": "printed supplement, p. 5: \"Plácidi.... necáti sunt. Memoria. Eódem die\"; Calendar 1909: Memoria",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-04"
+  ],
+  "hour": "Prima",
+  "old": "Benedícti Abbatis",
+  "new": "Benedícti Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 218 (IA pdf 230)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-05"
+  ],
+  "hour": "Prima",
+  "old": "P rídie Nonas Octóbris",
+  "new": "Prídie Nonas Octóbris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 218-219 (IA pdf 230-231)",
+  "seen": true,
+  "origin": [
+   "en3 line 102"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-06/date_line"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-05"
+  ],
+  "hour": "Prima",
+  "old": "natális sanctórum nínì. Agénni in mártyris ; cujus t animátus : agóris : commemoqui in persecueside ob Christi pitérgii : sancti equiéscit. Item : plex. ELOGIUM MARTYROLOGIO ORD. PRÆD. INSERENDUM Tertio Nonas Octobris NURIMBÉRGÆ in Germánia, beáti Raymúndi a Cápua, qui sanctæ Catharínæ Senénsi a confessiónibus fuit : mox vero Generális Ordinis Magíster factus, in instaurándam religiósam disciplínam inter suos, et Apostólicam tuéndam auctoritátem, ad mortem usque omni stúdio incúbuit. Festum Duplex. (Ex Decret. S. Rit. Cong. die 24 Julii 1899). Gxvi VIGLEVANI in Insúbria : beáti Matthæi Carrérii Mantuáni, confessóris Ordinis Prædicatórum. Festum Duplex. Apud Augústam Euphratésiam : sanctæ Júliæ vírginis, quæ sub Marciáno præside martyrium consummávit. Patávii : sanctæ Justínæ vírginis et mártyris. Quæ a beáto Prosdócimo sancti Petri discípulo baptizáta, cum in fide Christi constánter persísteret : Máximi præsidis jussu, gládio transverberáta migrávit ad Dóminum. Apud Bitúricas : sancti Augústi Presbyteri et confessóris. In pago Rheménsi : sancti Heláni Presbyteri.",
+  "new": "natális sanctórum mártyrum Marcélli, Casti, Æmílii, Saturníni. Agénni in Gállia : natális sanctæ Fídei vírginis et mártyris ; cujus exémplo beátus Caprásius ad martyrium animátus : agónem suum felíciter consummávit. Tréviris : commemorátio innumerabílium pæne Mártyrum, qui in persecutióne Diocletiáni sub Ríctio Varo præside ob Christi fidem vário mortis génere necáti sunt. Opitérgii : sancti Magni Epíscopi, cujus corpus Venétiis requiéscit. Item : Octáva sancti Michaélis Archángeli. Simplex.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 218-219 (IA pdf 230-231)",
+  "seen": true,
+  "origin": [
+   "en3 line 103"
+  ],
+  "verdict": "right correction",
+  "note": "the slip of B. Raymund (3 Nonas = 5 Oct.) and the whole entry of 7 October run in",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-06/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-06"
+  ],
+  "hour": "Matutinum",
+  "old": "erémovivens",
+  "new": "erémo vivens",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1758",
+  "seen": true,
+  "origin": [
+   "en3 line 105"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-07"
+  ],
+  "hour": "Prima",
+  "old": "multas sanctórumlocórum",
+  "new": "multas sanctórum locórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 219-220 (IA pdf 231-232)",
+  "seen": true,
+  "origin": [
+   "en3 line 106"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-08/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-08"
+  ],
+  "hour": "Prima",
+  "old": "et gráviter objurgáta",
+  "new": "et gráviter objurgáta ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 221 (IA pdf 233)",
+  "seen": true,
+  "origin": [
+   "en3 line 107"
+  ],
+  "verdict": "right correction",
+  "note": "cross; no stop is printed before it",
+  "src": [
+   "tools/b09/fix/fills_r2.json /10-08|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/10-09/text",
+   "tools/b09/fix/gaps09_fill.json /2027-10-08|Prima|10|2/la",
+   "tools/office/mart25/mart1925.json /10-09/paras/7"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-08"
+  ],
+  "hour": "Prima",
+  "old": "ab Apóstolo Páulo baptizátus",
+  "new": "ab Apóstolo Paulo baptizátus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 220 (IA pdf 232)",
+  "seen": true,
+  "origin": [
+   "en3 line 107"
+  ],
+  "verdict": "other correction",
+  "note": "the page has \"Paulo\" without accent (en3: \"so printed\")",
+  "src": [
+   "tools/b09/fix/fills_r2.json /10-08|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/10-09/text",
+   "tools/b09/fix/gaps09_fill.json /2027-10-08|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-09"
+  ],
+  "hour": "Prima",
+  "old": "Bertrándi die Ordinis",
+  "new": "Bertrándi Ordinis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 147 right",
+  "seen": true,
+  "origin": [
+   "en3 line 108"
+  ],
+  "verdict": "right correction",
+  "note": "\"die\" is from the note written in the margin",
+  "src": [
+   "tools/office/mart25/mart1925.json /10-10/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-11"
+  ],
+  "hour": "Prima",
+  "old": "Cathólicæ veritáti, in",
+  "new": "Cathólicæ veritátis, in",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 223 (IA pdf 235)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-11"
+  ],
+  "hour": "Prima",
+  "old": "M edioláni : sancti Monæ",
+  "new": "Medioláni : sancti Monæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 223 (IA pdf 235)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-13"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Romæ via Aurélia",
+  "new": "Festum Duplex. Romæ via Aurélia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 225 (Joseph's copy, local pdf 87 right; the page is not in the IA copy)",
+  "seen": true,
+  "origin": [
+   "en3 line 112"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-14/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-13"
+  ],
+  "hour": "Prima",
+  "old": "proméruit. Memoria Cæsaréæ",
+  "new": "proméruit. Memoria. Cæsaréæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 225 (Joseph's copy, local pdf 87 right; the page is not in the IA copy)",
+  "seen": true,
+  "origin": [
+   "en3 line 112"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-14/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-14"
+  ],
+  "hour": "Prima",
+  "old": "pedibúsque præ císis",
+  "new": "pedibúsque præcísis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 226 (IA pdf 237)",
+  "seen": true,
+  "origin": [
+   "en3 line 114"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /10-14|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/10-15/text",
+   "tools/b09/fix/gaps09_fill.json /2027-10-14|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-14"
+  ],
+  "hour": "Prima",
+  "old": "confessóris Cracóviæ",
+  "new": "confessóris. Cracóviæ",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 226 (IA pdf 237)",
+  "seen": true,
+  "origin": [
+   "en3 line 114"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /10-14|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/10-15/text",
+   "tools/b09/fix/gaps09_fill.json /2027-10-14|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-14"
+  ],
+  "hour": "Prima",
+  "old": "adscrípsit In Germánia",
+  "new": "adscrípsit. In Germánia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 226 (IA pdf 237)",
+  "seen": true,
+  "origin": [
+   "en3 line 114"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/fills_r2.json /10-14|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/10-15/text",
+   "tools/b09/fix/gaps09_fill.json /2027-10-14|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-14"
+  ],
+  "hour": "Prima",
+  "old": "A, in Hispánia, sanctæ Terésiæ",
+  "new": "Albæ, in Hispánia, sanctæ Terésiæ",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 149 right",
+  "seen": true,
+  "origin": [
+   "en3 line 113"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /10-15/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-15"
+  ],
+  "hour": "Prima",
+  "old": "Berchárii Abbatis",
+  "new": "Berchárii Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 227 (Joseph's copy, local pdf 88 right)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-15"
+  ],
+  "hour": "Prima",
+  "old": "Galli Abbatis",
+  "new": "Galli Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 227 (Joseph's copy, local pdf 88 right)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-16/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-15"
+  ],
+  "hour": "Matutinum",
+  "old": "sæculi princi pibus",
+  "new": "sæculi princípibus",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1778",
+  "seen": true,
+  "origin": [
+   "en3 line 115"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-16"
+  ],
+  "hour": "Prima",
+  "old": "áltero pede reddidit",
+  "new": "áltero pede réddidit",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 227-228 (IA pdf 238)",
+  "seen": true,
+  "origin": [
+   "en3 line 116"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-16"
+  ],
+  "hour": "Prima",
+  "old": "Epíscopi, eruditíone",
+  "new": "Epíscopi, eruditióne",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 227-228 (IA pdf 238)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-16"
+  ],
+  "hour": "Prima",
+  "old": "Antiochía : natális",
+  "new": "Antiochíæ : natális",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 227 (Joseph's copy, local pdf 88 right; the page is not in the IA copy)",
+  "seen": true,
+  "origin": [
+   "en3 line 116"
+  ],
+  "verdict": "right correction",
+  "note": "the last letter is worn away on the only page I have; the grammar asks for æ",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-17/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-18"
+  ],
+  "hour": "Prima",
+  "old": "sub Marco Antonino.",
+  "new": "sub Marco Antoníno.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229 (IA pdf 239)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-19/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-18"
+  ],
+  "hour": "Prima",
+  "old": "Ethbíni Abbatis.",
+  "new": "Ethbíni Abbátis.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229 (IA pdf 239)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-19/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-18"
+  ],
+  "hour": "Prima",
+  "old": "de Alcántara. Sacerdótis",
+  "new": "de Alcántara, Sacerdótis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 151 left",
+  "seen": true,
+  "origin": [
+   "en3 line 117"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /10-19/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-19"
+  ],
+  "hour": "Prima",
+  "old": "deposítio* sancti Marci",
+  "new": "deposítio * sancti Marci",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229-230 (IA pdf 239-240)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-19"
+  ],
+  "hour": "Prima",
+  "old": "et Apuléii * Memoria.",
+  "new": "et Apuléii. * Memoria.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229-230 (IA pdf 239-240)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-19"
+  ],
+  "hour": "Prima",
+  "old": "equúleo suspensus,",
+  "new": "equúleo suspénsus,",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229-230 (IA pdf 239-240)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-19"
+  ],
+  "hour": "Prima",
+  "old": "loco præ cipitátus",
+  "new": "loco præcipitátus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229-230 (IA pdf 239-240)",
+  "seen": true,
+  "origin": [
+   "en3 line 118"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-19"
+  ],
+  "hour": "Prima",
+  "old": "Caprásii * Fuit Nonis Octobr. * Horum natalis fuit Nonis Octobris. mártyris",
+  "new": "Caprásii mártyris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 229-230 (IA pdf 239-240)",
+  "seen": true,
+  "origin": [
+   "en3 line 118"
+  ],
+  "verdict": "right correction",
+  "note": "two side-notes run into the text; their stars stand after \"deposítio\" and \"Apuléii.\"",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-20/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-21"
+  ],
+  "hour": "Prima",
+  "old": "Hilariónis Abbatis",
+  "new": "Hilariónis Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 231 (IA pdf 241)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-21"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex In Cypro",
+  "new": "Festum Duplex. In Cypro",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 231 (IA pdf 241)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-21"
+  ],
+  "hour": "Prima",
+  "old": "Memoria Hierosólymis",
+  "new": "Memoria. Hierosólymis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 231 (IA pdf 241)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-22/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-23"
+  ],
+  "hour": "Prima",
+  "old": "Martíni Abbatis",
+  "new": "Martíni Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 243)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-24/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-27"
+  ],
+  "hour": "Prima",
+  "old": "cum innumeram gentis",
+  "new": "cum innúmeram gentis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 236 (IA pdf 246)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-27"
+  ],
+  "hour": "Prima",
+  "old": "únguibus, dénitibus",
+  "new": "únguibus, déntibus",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 236 (IA pdf 246)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-28/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-28"
+  ],
+  "hour": "Prima",
+  "old": "Theodóri Abbatis",
+  "new": "Theodóri Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 237 (IA pdf 247)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-10-30"
+  ],
+  "hour": "Prima",
+  "old": "Pvigilia ómnium",
+  "new": "Vigilia ómnium",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 236-237 (IA pdf 248)",
+  "seen": true,
+  "origin": [
+   "en3 line 121"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/10-31/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-30"
+  ],
+  "hour": "Prima",
+  "old": "Máximus. Sanctórum fastis",
+  "new": "Máximus, Sanctórum fastis",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 156 right",
+  "seen": true,
+  "origin": [
+   "en3 line 120"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /10-31/paras/6"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-10-31"
+  ],
+  "hour": "Prima",
+  "old": "civitátis Epíscopus. Lutétiæ",
+  "new": "civitátis Epíscopus.\nLutétiæ",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 157",
+  "seen": true,
+  "origin": [
+   "en3 line 122"
+  ],
+  "verdict": "right correction",
+  "note": "two entries, each on its own line; the English must be cut at the same place",
+  "src": [
+   "tools/office/mart25/mart1925.json /11-01/paras/7"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-01",
+   "2027-11-01"
+  ],
+  "hour": "Prima",
+  "old": "Novem Lectiones, Eódem",
+  "new": "Novem Lectiones. Eódem",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 250)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-02/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-03",
+   "2027-11-03"
+  ],
+  "hour": "Prima",
+  "old": "Joannícii Abbatis",
+  "new": "Joannícii Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 242 (IA pdf 252)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-04/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-11-03",
+   "2027-11-03"
+  ],
+  "hour": "Matutinum",
+  "old": "in Epicopátu succéssit",
+  "new": "in Episcopátu succéssit",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1827",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en3 line 123"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the 1909 (vol. 2 pdf 1028, seen) has the same misprint; the site corrected it there",
+  "src": [
+   "tools/office/b24/fix/sancti_11.json /S1103b/l4"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-11-03",
+   "2027-11-03"
+  ],
+  "hour": "Prima",
+  "old": "Agrícolæ;. quorum",
+  "new": "Agrícolæ; quorum",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 158 left",
+  "seen": true,
+  "origin": [
+   "en3 line 124"
+  ],
+  "verdict": "right correction",
+  "note": "a speck",
+  "src": [
+   "tools/office/mart25/mart1925.json /11-04/paras/1"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-05",
+   "2027-11-05"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex. — Thiníssæ in Africa : Natális... Evangelium Videns Jesus turbas. de Communi plurimorum Martyrum. N A B C D LIMÆ in AmérTertiárii Orlémniter nuncuppœniténtia ita scmortem clarésce Zacharíæ Sacerdous et Prophetæ : patris beati Joannis Baptístæ. Item sanctæ Elísabeth : ejúsdem sanctíssimi Præcursóris matris. Tarracínæ in Campánia : natális sanctórum mártyrum Felícis Presbyteri, et Eusébii Mónachi. Qui cum sepelísset sanctos mártyres Juliánum et Cæsárium ; et multos convérteret ad fidem Christi, quos sanctus Felix Présbyter baptizábat : una cum eo tentus est, et ambo ad forum Júdicis ducti, nec superáti ; inde in cárcerem inclúsi : nocte eádem, cum sacrificáre noluíssent, decolláti sunt. Emesæ in Phœnícia : sanctórum mártyrum Galatiónis, et Epistémis cónjugis. Qui in persecutióne Décii flagris cæsi ; mánibus pedibúsque et lingua ínsuper mutiláti : dénique truncáto cápite martyrium consummárunt. Bríxiæ : sancti Dominatóris Epíscopi. Aureliánis in Gállia : sancti Læti Presbyteri et confessóris.",
+  "new": "Festum Duplex. Thinissæ in Africa : natális sancti Felícis mártyris. Qui conféssus, et ad torménta dilátus : álio die (ut refert sanctus Augustínus, Psalmum in ejus festivitáte ad pópulum expónens) invéntus est in cárcere exánimis. Theópoli : sanctórum decem Mártyrum, qui a Saracénis passi legúntur. Barcinóne : sancti Sevéri Epíscopi et mártyris, qui ob fidem Cathólicam clavo cápite confósso martyrii corónam accépit. Apud Bergas : deposítio sancti Winóci Abbátis. Qui virtútibus et miráculis clarus : frátribus étiam sibi súbditis multo témpore ministrávit. Fundis in Látio : sancti Felícis Mónachi. Lemóvicis in Aquitánia : sancti Leonárdi confessóris, discípuli beáti Remígii Epíscopi. Qui nóbili génere ortus, solitáriam vitam déligens, sanctitáte et miráculis cláruit : ac præcípue in liberándis captívis ejus virtus enítuit.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 243 (IA pdf 253)",
+  "seen": true,
+  "origin": [
+   "en3 line 126"
+  ],
+  "verdict": "right correction",
+  "note": "parts of the slip and the entry of 5 November run in. The page prints after the entry the notice of the Patrocinium B.M.V. for the Saturday before the second Sunday of November (\"Sabbato ante Dominicam II. Novembris ... legitur\"): it does not belong to this day and is left out here",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-06/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-11-06",
+   "2027-11-06"
+  ],
+  "hour": "Prima",
+  "old": "et præ. sértim zelo",
+  "new": "et præsértim zelo",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 160",
+  "seen": true,
+  "origin": [
+   "en3 line 127"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /11-07/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-11-07"
+  ],
+  "hour": "Laudes",
+  "old": "Dómimine, nonne bonum",
+  "new": "Dómine, nonne bonum",
+  "book": "Breviarium S.O.P. 1909, vol. 2",
+  "page": "pdf 447",
+  "seen": true,
+  "origin": [
+   "en3 line 128"
+  ],
+  "verdict": "right correction",
+  "note": "misprint of the page (\"Dómi-|mine\", the syllable twice at the turn of the line); vol. 1 pdf 408 prints \"Dómine\" for the same antiphon",
+  "src": [
+   "tools/b09/ocr_json/site_ready/temporale.json /blocks/658/text",
+   "tools/b09/ocr_json/site_ready/temporale.json /blocks/658/hours/heading",
+   "tools/b09/fix/tempora_t2.json /days/res-pe4-0/laud/bened",
+   "tools/b09/fix/fills_r2.json /B. Petri de Rúffia Mart. O.P.|Laudes|Mem/gaps/0/0/0",
+   "tools/b09/fix/gaps09_fill.json /2027-11-07|Laudes|12|1/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-08",
+   "2027-11-08"
+  ],
+  "hour": "Prima",
+  "old": "ígnibus comburéntráditur",
+  "new": "ígnibus comburéndus tráditur",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 245 (IA pdf 255)",
+  "seen": true,
+  "origin": [
+   "en3 line 129"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-09/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-11",
+   "2027-11-11"
+  ],
+  "hour": "Prima",
+  "old": "Nili Abbatis",
+  "new": "Nili Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 248 (IA pdf 258)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-12/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-12",
+   "2027-11-12"
+  ],
+  "hour": "Prima",
+  "old": "Epíscopi. Memoria Toléti",
+  "new": "Epíscopi. Memoria. Toléti",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 249 (IA pdf 259)",
+  "seen": true,
+  "origin": [
+   "en3 line 130"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-13/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-14",
+   "2027-11-14"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex, Eódem die",
+  "new": "Festum Duplex. Eódem die",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 250 (IA pdf 260)",
+  "seen": true,
+  "origin": [
+   "en3 line 132"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-14",
+   "2027-11-14"
+  ],
+  "hour": "Prima",
+  "old": "E déssæ in Syria",
+  "new": "Edéssæ in Syria",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 250 (IA pdf 260)",
+  "seen": true,
+  "origin": [
+   "en3 line 132"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-15/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-15",
+   "2027-11-15"
+  ],
+  "hour": "Prima",
+  "old": "Festum uplex.",
+  "new": "Festum Duplex.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 251 (IA pdf 261)",
+  "seen": true,
+  "origin": [
+   "en3 line 133"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-15",
+   "2027-11-15"
+  ],
+  "hour": "Prima",
+  "old": "Othmári Abbatis.",
+  "new": "Othmári Abbátis. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 251 (IA pdf 261)",
+  "seen": true,
+  "origin": [
+   "en3 line 133"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-16/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-17",
+   "2027-11-17"
+  ],
+  "hour": "Prima",
+  "old": "Hesychii. mártyris",
+  "new": "Hesychii mártyris",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 263)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-18/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-20",
+   "2027-11-20"
+  ],
+  "hour": "Prima",
+  "old": "Columbáni Abbatis",
+  "new": "Columbáni Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 265)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-21/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-11-21",
+   "2027-11-21"
+  ],
+  "hour": "Prima",
+  "old": "cæléstem Sponsum próprio",
+  "new": "cæléstem Sponsum, próprio",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 167 left",
+  "seen": true,
+  "origin": [
+   "en3 line 134"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /11-22/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-11-23",
+   "2027-11-23"
+  ],
+  "hour": "Prima",
+  "old": "memorátur.Apud Corínthum",
+  "new": "memorátur.\nApud Corínthum",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 168 left",
+  "seen": true,
+  "origin": [
+   "en3 line 135"
+  ],
+  "verdict": "right correction",
+  "note": "two entries, each on its own line; the English must be cut at the same place",
+  "src": [
+   "tools/office/mart25/mart1925.json /11-24/paras/2"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-26",
+   "2027-11-26"
+  ],
+  "hour": "Prima",
+  "old": "conscrípsit. Rhegium in Gallia Narbonensi.",
+  "new": "conscrípsit.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 260 (IA pdf 270)",
+  "seen": true,
+  "origin": [
+   "en3 line 136"
+  ],
+  "verdict": "right correction",
+  "note": "side-note \"* Alias Rhegium in Gallia Narbonensi.\" run into the text",
+  "src": [
+   "tools/b09/fix/fills_r2.json /11-26|Prima|Martyrologium|1/gaps/0/0/0",
+   "tools/b09/fix/mart1890_c.json /days/11-27/text",
+   "tools/b09/fix/gaps09_fill.json /2026-11-26|Prima|10|2/la",
+   "tools/b09/fix/gaps09_fill.json /2027-11-26|Prima|10|2/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-28",
+   "2027-11-28"
+  ],
+  "hour": "Prima",
+  "old": "deínde cis flammas",
+  "new": "deínde eis flammas",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 261-262 (IA pdf 271-272)",
+  "seen": true,
+  "origin": [
+   "en3 line 138"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-29/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-28",
+   "2027-11-28"
+  ],
+  "hour": "Prima",
+  "old": "confixo, martyrium consummávit.",
+  "new": "confixo, martyrium consummávit. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 261-262 (IA pdf 271-272)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/11-29/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-11-29",
+   "2027-11-28"
+  ],
+  "hour": "Matutinum",
+  "old": "Jesu Christo. Tu autem Dómine miserére nostri. Tu autem Dómine miserére nostri.",
+  "new": "Jesu Christo. Tu autem Dómine miserére nostri.",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "First Sunday of Advent (book not needed: the ending stands twice)",
+  "seen": false,
+  "origin": [
+   "en3 line 137"
+  ],
+  "verdict": "right correction",
+  "note": "the ending is written twice; not looked at on the page",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2027-11-29"
+  ],
+  "hour": "Matutinum",
+  "old": "quas jam ut inhærérent",
+  "new": "quasi jam ut inhærérent",
+  "book": "Breviarium S.O.P. 1924",
+  "page": "pdf 1036",
+  "seen": true,
+  "origin": [
+   "en3 line 139"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/fix24.py, list FIX (a new pair; the reading of the page itself is outside the repository)"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-30",
+   "2027-11-30"
+  ],
+  "hour": "Prima",
+  "old": "quiescéntis. Ro - mæ :",
+  "new": "quiescéntis. Romæ :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 263 (IA pdf 273)",
+  "seen": true,
+  "origin": [
+   "en3 line 140"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-30",
+   "2027-11-30"
+  ],
+  "hour": "Prima",
+  "old": "Ecclésiæ perturbaióne",
+  "new": "Ecclésiæ perturbatióne",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 263 (IA pdf 273)",
+  "seen": true,
+  "origin": [
+   "en3 line 140"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-01/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-11-30",
+   "2027-11-30"
+  ],
+  "hour": "Prima",
+  "old": "ibídem in pace quiévit.",
+  "new": "ibídem in pace quiévit. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 263 (IA pdf 273)",
+  "seen": true,
+  "origin": [
+   "en3 line 140"
+  ],
+  "verdict": "right correction",
+  "note": "cross",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-01/text",
+   "tools/office/mart25/mart1925.json /12-01/paras/13"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-01",
+   "2027-12-01"
+  ],
+  "hour": "Prima",
+  "old": "Romæ : pássio sancto imperatóre s bátis cæsa est : done In Africa : natális san Januárii, et Victor sunt. Aquiléiæ : sa ris. Apud Forum C natis, cognoménto célebris. Edéssæ : sa Pelágia Pœnitens a Phrygia : sancti Sil Octáva sanctæ Catl XVIII A Tértio IN Sanciáno Sinárum ínsula : sancti Francísci Xavérii, * Nata lis fuit IV. Nonas Decembris Societátis Jesu, Indiárum Apóstoli. * Festum Duplex. In Judæa : sancti Sophoníæ Prophétæ. Romæ : sanctórum mártyrum Cláudii tribúni, et uxóris ejus Hiláriæ, ac filiórum Jásonis et Mauri, cum septuagínta milítibus. Ex quibus Cláudium jussit Numeriánus imperátor ingénti saxo alligátum in flumen præcipitem dari : mílites vero, et filios ipsíus Cláudii, capitáli senténtia puníri. Beáta autem Hilária, cum filiórum córpora sepelísset, ad eórum sepúlcrum orans ; paulo post a Pagánis tenta : migrávit ad Dóminum. Tingi in Mauritánia : pássio sancti Cassiáni mártyris. Qui exceptóris diu gerens officium : tandem cælitus inspirátus, exsecrábile duxit Christianórum neci deservíre ; unde renúntians eídem officio : sub Christiána confessióne triúmphum méruit obtinére martyrii. Medioláni : sancti Miroclétis Epíscopi et confessóris, cujus aliquándo sanctus Ambrósius méminit. In Anglia : sancti Biríni primi Epíscopi Dorcestriénsis. Cúriæ in Germánia : sancti Lúcii Britannórum regis ; qui primus ex iis régibus Christi fidem suscépit : témpore Eleuthérii Papæ. Senis in Túscia : sancti Galgáni Eremítæ. ✠",
+  "new": "Romæ : pássio sanctæ Bibiánæ vírginis. Quæ sub Juliáno imperatóre sacrílego, ob Christum támdiu plumbátis cæsa est : donec rédderet spíritum. Festum Simplex. In Africa : natális sanctórum mártyrum Sevéri, Secúri, Januárii, et Victoríni, qui ibídem martyrio coronáti sunt. Aquiléiæ : sancti Chromátii Epíscopi et confessóris. Apud Forum Cornélii : sancti Petri Epíscopi Ravennátis, cognoménto Chrysólogi, doctrína et sanctitáte célebris. Edéssæ : sancti Nonni Epíscopi, cujus précibus Pelágia Pœnitens ad Christum convérsa est. Tróade in Phrygia : sancti Silváni Epíscopi, miráculis clari. Item : Octáva sanctæ Catharínæ vírginis et mártyris. Simplex.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 264 (IA pdf 274)",
+  "seen": true,
+  "origin": [
+   "en3 line 141"
+  ],
+  "verdict": "right correction",
+  "note": "words cut off by a slip and the whole entry of 3 December run in",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-02/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-02",
+   "2027-12-02"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex. Natalis fuit IV. Nonas Decembris In Judæa",
+  "new": "Festum Duplex. In Judæa",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 264-265 (IA pdf 274; Joseph's copy, local pdf 109 right)",
+  "seen": true,
+  "origin": [
+   "en3 line 143"
+  ],
+  "verdict": "right correction",
+  "note": "side-note run into the text",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-02",
+   "2027-12-02"
+  ],
+  "hour": "Prima",
+  "old": "confessóris. ELOGIUM MARTYROLOGIO INSERENDUM DIE SECUNDA DECEMBRIS.",
+  "new": "confessóris, cujus aliquándo sanctus Ambrósius méminit. In Anglia : sancti Biríni primi Epíscopi Dorcestriénsis. Cúriæ in Germánia : sancti Lúcii Britannórum regis ; qui primus ex iis régibus Christi fidem suscépit : témpore Eleuthérii Papæ. Senis in Túscia : sancti Galgáni Eremítæ. ✠",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 264-265 (IA pdf 274; Joseph's copy, local pdf 109 right)",
+  "seen": true,
+  "origin": [
+   "en3 line 144"
+  ],
+  "verdict": "right correction",
+  "note": "the title of a slip had replaced the end of the entry",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-03/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-03",
+   "2027-12-03"
+  ],
+  "hour": "Prima",
+  "old": "atque ália to ménta :",
+  "new": "atque ália torménta :",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 265 (Joseph's copy, local pdf 109 right; the page is not in the IA copy)",
+  "seen": true,
+  "origin": [
+   "en3 line 146"
+  ],
+  "verdict": "right correction",
+  "note": "the letters \"r\" are worn on the page",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-04/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-12-03",
+   "2027-12-03"
+  ],
+  "hour": "Prima",
+  "old": "civitátis Epíscopi. ex Ordine",
+  "new": "civitátis Epíscopi, ex Ordine",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 172",
+  "seen": true,
+  "misprint": true,
+  "origin": [
+   "en3 line 145"
+  ],
+  "verdict": "misprint of the book: only with a note",
+  "note": "the page has a stop",
+  "src": [
+   "tools/office/mart25/mart1925.json /12-04/paras/8"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-04",
+   "2027-12-04"
+  ],
+  "hour": "Prima",
+  "old": "Pmutale in Cappadócia",
+  "new": "Mutale in Cappadócia",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 266 (IA pdf 275)",
+  "seen": true,
+  "origin": [
+   "en3 line 147"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-04",
+   "2027-12-04"
+  ],
+  "hour": "Prima",
+  "old": "sancti Sabæ Abbatis.",
+  "new": "sancti Sabæ Abbátis.",
+  "book": "Martyrologium O.P. 1890",
+  "page": "p. 266 (IA pdf 275)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-05/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-09",
+   "2027-12-06"
+  ],
+  "hour": "Matutinum",
+  "old": "In Palestinam proféctus",
+  "new": "In Palæstínam proféctus",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "pdf 785",
+  "seen": true,
+  "origin": [
+   "en3 line 148"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/gaps09_machine.json /2026-12-09|Matutinum|23|5/la",
+   "tools/b09/fix/gaps09_machine.json /2027-12-06|Matutinum|23|5/la",
+   "tools/b09/fix/gaps09_fill.json /2026-12-09|Matutinum|23|5/la",
+   "tools/b09/fix/gaps09_fill.json /2027-12-06|Matutinum|23|5/la"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-07",
+   "2027-12-07"
+  ],
+  "hour": "Prima",
+  "old": "Romaríci Abbatis",
+  "new": "Romaríci Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 278)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-08/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-08",
+   "2027-12-08"
+  ],
+  "hour": "Prima",
+  "old": "Cypriáni Abbatis",
+  "new": "Cypriáni Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 278)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-09/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-12-09",
+   "2027-12-09"
+  ],
+  "hour": "Prima",
+  "old": "Idus Januárii Romæ, via Ostiénsi",
+  "new": "Idus Januárii.\nRomæ, via Ostiénsi",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 175 left",
+  "seen": true,
+  "origin": [
+   "en3 line 149"
+  ],
+  "verdict": "right correction",
+  "note": "two entries, each on its own line; the English must be cut at the same place",
+  "src": [
+   "tools/office/mart25/mart1925.json /12-10/paras/0"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-13",
+   "2027-12-13"
+  ],
+  "hour": "Prima",
+  "old": "Agnélli Abbatis",
+  "new": "Agnélli Abbátis",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 282)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the accent is printed",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-14/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "hour": "Prima",
+  "old": "Festum Duplex Trium puerórum",
+  "new": "Festum Duplex. Trium puerórum",
+  "book": "Martyrologium O.P. 1890",
+  "page": "(IA pdf 283)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/mart1890_c.json /days/12-16/text"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-12-15",
+   "2027-12-15"
+  ],
+  "hour": "Prima",
+  "old": "confirmávit. sancti Eusébii",
+  "new": "confirmávit.\nSancti Eusébii",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 177 right, 178 left",
+  "seen": true,
+  "origin": [
+   "en3 line 151"
+  ],
+  "verdict": "right correction",
+  "note": "two entries, each on its own line; the English must be cut at the same place. In this copy a hand numbers S. Eusebius first",
+  "src": [
+   "tools/office/mart25/mart1925.json /12-16/paras/0"
+  ]
+ },
+ {
+  "office": "1954",
+  "dates": [
+   "2026-12-18",
+   "2027-12-18"
+  ],
+  "hour": "Prima",
+  "old": "dirépta-fuit",
+  "new": "dirépta fuit",
+  "book": "Martyrologium S.O.P. 1925",
+  "page": "pdf 179 left",
+  "seen": true,
+  "origin": [
+   "en3 line 152"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/office/mart25/mart1925.json /12-19/paras/5"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2027-12-25"
+  ],
+  "hour": "Matutinum",
+  "old": "Ex Patri Patris Unice",
+  "new": "Ex Patre Patris Unice",
+  "book": "Breviarium S.O.P. 1909, vol. 1",
+  "page": "p. 201 (pdf 287)",
+  "seen": true,
+  "origin": [
+   "en3 line 153"
+  ],
+  "verdict": "right correction",
+  "note": "misprint of the page, corrected by the book's own Errata (vol. 1 pdf 1559, seen)",
+  "src": [
+   "tools/b09/ocr_json/site_ready/sanctorale.json /feasts/12-25|Natívitas D. N. Jesu Christi/hours/matins",
+   "tools/b09/ocr_json/site_ready/sanctorale.json /feasts/12-25|Natívitas D. N. Jesu Christi/text",
+   "tools/b09/ocr_json/site_ready/temporale.json /blocks/36/text",
+   "tools/b09/ocr_json/site_ready/temporale.json /blocks/36/hours/matins",
+   "tools/b09/fix/tempora_nat.json /days/nat-1225/note"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-05"
+  ],
+  "hour": "Prima",
+  "old": "nulla verba, tam in ConstituPrologus. tionibus,",
+  "new": "nulla verba, tam in Constitutionibus,",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 6 (IA pdf 349)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "running head of the page read as text",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/0/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-19"
+  ],
+  "hour": "Prima",
+  "old": "audent corrigere, IN Quod agenda dum, quidqu defluam Ad habeat quae impedi saluter hoc de utiles Ut ig mus, t culpam Poenis gravior nibus, nication Praelat facti, v Prae trium et decl excom in virt latorum et exco communitatem involvant",
+  "new": "audent corrigere, communitatem involvant",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 7-8 (IA pdf 350-351)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "the beginnings of the lines of p. 6 read as text",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/2/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-19"
+  ],
+  "hour": "Prima",
+  "old": "in Ordine nost communi vel",
+  "new": "in Ordine nostro in communi vel",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 7-8 (IA pdf 350-351)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/2/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-19"
+  ],
+  "hour": "Prima",
+  "old": "cum poena , quod",
+  "new": "cum hac poena , quod",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 7-8 (IA pdf 350-351)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/2/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-19"
+  ],
+  "hour": "Prima",
+  "old": "Priores tamen po aliquos",
+  "new": "Priores tamen possunt aliquos",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 7-8 (IA pdf 350-351)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/2/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-19"
+  ],
+  "hour": "Prima",
+  "old": "ut vio expedire",
+  "new": "ut viderint expedire",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 7-8 (IA pdf 350-351)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/2/text"
+  ]
+ },
+ {
+  "office": "1909",
+  "dates": [
+   "2026-12-19"
+  ],
+  "hour": "Prima",
+  "old": "in duas Distinctiones",
+  "new": "in quo duas Distinctiones",
+  "book": "Martyrologium O.P. 1890, Constitutiones",
+  "page": "p. 7-8 (IA pdf 350-351)",
+  "seen": true,
+  "origin": [
+   "revlat (not in the makers' lists)"
+  ],
+  "verdict": "right correction",
+  "note": "",
+  "src": [
+   "tools/b09/fix/constitutions1890.json /portions/2/text"
+  ]
+ }
+]

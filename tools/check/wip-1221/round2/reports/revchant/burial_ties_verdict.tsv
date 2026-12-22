@@ -1,0 +1,184 @@
+edition	part	line (from 0)	text begins	piece.verse	class	make the tie?	remark
+1913	del	9	Líbera me Dómine de morte ætérna in die 	burlibera13.0	A	yes	
+1913	del	10	Dies illa, dies iræ, calamitátis et misé	burlibera13.1	A	yes	
+1913	del	12	Tremens factus sum ego, et tímeo, dum di	burlibera13.2	A	yes	
+1913	del	13	Creátor ómnium rerum Deus, qui me de lim	burlibera13.3	A	yes	
+1913	del	17	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	rec	8	Líbera me Dómine de morte ætérna in die 	burlibera13.0	A	yes	
+1913	rec	9	Dies illa, dies iræ, calamitátis et misé	burlibera13.1	A	yes	
+1913	rec	13	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	abs	9	Subveníte, Sancti Dei, occúrrite, Angeli	bursubvenite13.0	A	yes	
+1913	abs	10	Chorus Angelórum eam suscípiat, et in si	bursubvenite13.1	A	yes	with the corrected accent (collocet)
+1913	abs	12	Kyrie eléison. Christe, eléison. Kyrie e	burkyrie113.0	A	yes	
+1913	abs	18	Antequam náscerer, novísti me; ad imágin	burantequam13.0	A	yes	
+1913	abs	19	Commíssa mea pavésco, et ante te erubésc	burantequam13.1	A	yes	
+1913	abs	21	Kyrie eléison. Christe, eléison. Kyrie e	burkyrie113.0	A	yes	
+1913	abs	29	Et ne nos indúcas in tentatiónem.	buretne.0	A	yes	
+1913	abs	30	Sed líbera nos a malo.	buretne.1	B	yes	sign of the fall seen on this page
+1913	abs	31	A porta ínferi.	buraporta13.0	A	yes	
+1913	pro	3	Aperíte.	buraperite13.0	A	yes	"the rubric before it: ""alte, sine nota"" (monotone)"
+1913	pro	6	Confitémini Dómino quóniam bonus † ⁎ quó	buraperite13.1	A	yes	
+1913	pro	34	Confitémini Dómino quóniam bonus † ⁎ quó	buraperite13.1	B	yes	sign of the fall seen on this page
+1913	cle	1	Clementíssime Dómine, qui pro nostra mis	burclementissime13.0	A	yes	
+1913	cle	3	Ut dum corpúsculum púlveri tráditur,	burclementissime13.1	A	yes	
+1913	cle	5	Ad æternitátem perdúcant.	burclementissime13.2	A	yes	
+1913	cle	7	Dómine miserére super {peccatóre|peccatr	burclementissime13.3	A	yes	
+1913	cle	9	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	cle	10	Erue, Dómine, ánimas eórum.	buraporta13.1	B	yes	sign of the fall seen on this page
+1913	cle	21	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	cle	22	Sed líbera nos a malo.	buretne.1	B	yes	sign of the fall seen on this page
+1913	cle	23	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	cle	33	Clementíssime Dómine, qui pro nostra mis	burclementissime13.0	A	yes	
+1913	cle	35	Ut dum corpúsculum púlveri tráditur,	burclementissime13.1	A	yes	
+1913	cle	37	Ad æternitátem perdúcant.	burclementissime13.2	A	yes	
+1913	cle	39	Dómine miserére super {peccatóre|peccatr	burclementissime13.3	A	yes	
+1913	cle	41	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	cle	42	Erue, Dómine, ánimas eórum.	buraporta13.1	B	yes	sign of the fall seen on this page
+1913	red	3	Miserére mei Deus, ⁎ secúndum magnam mis	burmiserere.0	A	yes	
+1913	red	26	De profúndis clamávi ad te Dómine: ⁎ Dóm	burdeprofundis13.0	B	not proved	"no sign of the fall and no reference: p. 232 / 230 is the psalm in the Vespers of the Dead. The notes (1913 p. 292, 1930 pp. 289-290) are given ""hoc modo"" for another occasion, the return after the procession. Leave without notes, or decide and say whence they come. Here the psalm follows Miserére, whose notes (p. 209 / 207) have the same shape; p. 292 says of Miserére ""eodem modo"""
+1913	red	39	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	red	40	Sed líbera nos a malo.	buretne.1	B	yes	sign of the fall seen on this page
+1913	red	50	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1913	red	51	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1913	exa	5	Líbera me Dómine de morte ætérna in die 	burlibera13.0	A	yes	
+1913	exa	6	Dies illa, dies iræ, calamitátis et misé	burlibera13.1	A	yes	
+1913	exa	8	Tremens factus sum ego, et tímeo, dum di	burlibera13.2	A	yes	
+1913	exa	10	Réquiem ætérnam dona eis, Dómine: et lux	burlibera13.4	A	yes	
+1913	exa	13	Kyrie eléison. Christe eléison. Kyrie el	burkyrie213.0	A	yes	"the page says only ""dicto Kyrie eléison"", without a reference; the notes are the same at both places of the book, only the bar after ""Christe"" differs"
+1913	exa	17	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	exa	18	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1913	exa	19	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	exa	71	Omnis spíritus laudet Dóminum.	buromnis.0	A	yes	
+1913	exa	73	Kyrie eléison. Christe eléison. Kyrie el	burkyrie213.0	A	yes	"the page says only ""dicto Kyrie eléison"", without a reference; the notes are the same at both places of the book, only the bar after ""Christe"" differs"
+1913	exa	77	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	exa	78	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1913	exa	79	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	exa	89	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1913	exa	90	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1913	par	4	Sit nomen.	bursitnomen13.1	A	yes	
+1913	par	15	Sit nomen Dómini benedíctum in sæcula.	bursitnomen13.0	A	yes	
+1913	par	18	Kyrie eléison. Christe, eléison. Kyrie e	burkyrie113.0	A	yes	
+1913	par	22	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	par	23	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1913	par	35	In conspéctu.	burinconspectu.1	A	yes	
+1913	par	47	In conspéctu Angelórum psallam tibi, Deu	burinconspectu.0	A	yes	
+1913	par	49	Kyrie eléison. Christe, eléison. Kyrie e	burkyrie113.0	A	yes	
+1913	par	53	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	par	54	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1913	par	97	Omnis spíritus laudet Dóminum.	buromnis.0	A	yes	
+1913	par	99	Kyrie eléison. Christe, eléison. Kyrie e	burkyrie113.0	A	yes	
+1913	par	103	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1913	par	104	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1913	par	105	A porta ínferi.	buraporta13.0	B	yes	sign of the fall seen on this page
+1913	par	112	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1913	par	113	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1913	par	116	De profúndis clamávi ad te Dómine: ⁎ Dóm	burdeprofundis13.0	B	not proved	"no sign of the fall and no reference: p. 232 / 230 is the psalm in the Vespers of the Dead. The notes (1913 p. 292, 1930 pp. 289-290) are given ""hoc modo"" for another occasion, the return after the procession. Leave without notes, or decide and say whence they come"
+1913	exs	2	Líbera me Dómine de morte ætérna in die 	burlibera13.0	A	yes	
+1913	exs	5	Dies illa, dies iræ, calamitátis et misé	burlibera13.1	A	yes	
+1913	exs	7	Tremens factus sum ego, et tímeo, dum di	burlibera13.2	A	yes	
+1913	exs	9	Réquiem ætérnam dona eis, Dómine: et lux	burlibera13.4	A	yes	
+1913	exs	11	Creátor ómnium rerum Deus, qui me de lim	burlibera13.3	A	yes	
+1913	exs	15	Kyrie eléison. Christe eléison. Kyrie el	burkyrie213.0	A	yes	
+1913	exs	19	Et ne nos indúcas in tentatiónem.	buretne.0	A	yes	
+1913	exs	20	Sed líbera nos a malo.	buretne.1	A	yes	
+1913	exs	21	A porta ínferi.	buraporta13.0	A	yes	
+1913	exs	22	Erue Dómine ánimas eórum.	buraporta13.1	A	yes	
+1913	exs	40	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1913	exs	41	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1913	exs	44	De profúndis clamávi ad te Dómine: ⁎ Dóm	burdeprofundis13.0	A	yes	
+1913	exs	56	Miserére mei Deus, ⁎ secúndum magnam mis	burmiserere.0	A	yes	
+1930	del	9	Líbera me, Dómine, de morte ætérna in di	burlibera30.0	A	yes	
+1930	del	10	Dies illa, dies iræ, calamitátis et misé	burlibera30.1	A	yes	
+1930	del	12	Tremens factus sum ego, et tímeo, dum di	burlibera30.2	A	yes	
+1930	del	15	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	rec	8	Líbera me, Dómine, de morte ætérna in di	burlibera30.0	A	yes	
+1930	rec	9	Dies illa, dies iræ, calamitátis et misé	burlibera30.1	A	yes	
+1930	rec	13	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	abs	9	Subveníte, Sancti Dei, occúrrite, Angeli	bursubvenite30.0	A	yes	
+1930	abs	10	Chorus Angelórum eam suscípiat, et in si	bursubvenite30.1	A	yes	
+1930	abs	12	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie130.0	A	yes	
+1930	abs	18	Antequam náscerer, novísti me; ad imágin	burantequam30.0	A	yes	
+1930	abs	19	Commíssa mea pavésco, et ante te erubésc	burantequam30.1	A	yes	
+1930	abs	21	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie130.0	A	yes	
+1930	abs	29	Et ne nos indúcas in tentatiónem.	buretne.0	A	yes	
+1930	abs	30	Sed líbera nos a malo.	buretne.1	B	yes	sign of the fall seen on this page
+1930	abs	31	A porta ínferi.	buraporta30.0	A	yes	
+1930	pro	3	Aperíte.	buraperite30.0	A	yes	"the rubric before it: ""alte, sine nota"" (monotone)"
+1930	pro	6	Confitémini Dómino quóniam bonus † ⁎ quó	buraperite30.1	A	yes	
+1930	pro	34	Confitémini Dómino quóniam bonus † ⁎ quó	buraperite30.1	B	yes	sign of the fall seen on this page
+1930	cle	1	Clementíssime Dómine, qui pro nostra mis	burclementissime30.0	A	yes	
+1930	cle	3	Ut dum corpúsculum púlveri tráditur,	burclementissime30.1	A	yes	
+1930	cle	5	Ad æternitátem perdúcant.	burclementissime30.2	A	yes	
+1930	cle	7	Dómine, miserére super {peccatóre|peccat	burclementissime30.3	A	yes	
+1930	cle	9	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	cle	10	Erue, Dómine, ánimas eórum.	buraporta30.1	B	yes	sign of the fall seen on this page
+1930	cle	21	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	cle	22	Sed líbera nos a malo.	buretne.1	B	yes	sign of the fall seen on this page
+1930	cle	23	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	cle	33	Clementíssime Dómine, qui pro nostra mis	burclementissime30.0	A	yes	
+1930	cle	35	Ut dum corpúsculum púlveri tráditur,	burclementissime30.1	A	yes	
+1930	cle	37	Ad æternitátem perdúcant.	burclementissime30.2	A	yes	
+1930	cle	39	Dómine, miserére super {peccatóre|peccat	burclementissime30.3	A	yes	
+1930	cle	41	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	cle	42	Erue, Dómine, ánimas eórum.	buraporta30.1	B	yes	sign of the fall seen on this page
+1930	red	3	Miserére mei Deus, ⁎ secúndum magnam mis	burmiserere.0	A	yes	
+1930	red	26	De profúndis clamávi ad te, Dómine: ⁎ Dó	burdeprofundis30.0	B	not proved	"no sign of the fall and no reference: p. 232 / 230 is the psalm in the Vespers of the Dead. The notes (1913 p. 292, 1930 pp. 289-290) are given ""hoc modo"" for another occasion, the return after the procession. Leave without notes, or decide and say whence they come. Here the psalm follows Miserére, whose notes (p. 209 / 207) have the same shape; p. 292 says of Miserére ""eodem modo"""
+1930	red	39	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	red	40	Sed líbera nos a malo.	buretne.1	B	yes	sign of the fall seen on this page
+1930	red	50	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1930	red	51	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1930	exa	5	Líbera me, Dómine, de morte ætérna in di	burlibera30.0	A	yes	
+1930	exa	6	Dies illa, dies iræ, calamitátis et misé	burlibera30.1	A	yes	
+1930	exa	8	Tremens factus sum ego, et tímeo, dum di	burlibera30.2	A	yes	
+1930	exa	10	Réquiem ætérnam dona eis, Dómine: et lux	burlibera30.4	A	yes	
+1930	exa	13	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie230.0	A	yes	"the page says only ""dicto Kyrie eléison"", without a reference; the notes are the same at both places of the book, only the bar after ""Christe"" differs"
+1930	exa	17	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	exa	18	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1930	exa	19	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	exa	62	Omnis spíritus laudet Dóminum.	buromnis.0	A	yes	
+1930	exa	64	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie230.0	A	yes	"the page says only ""dicto Kyrie eléison"", without a reference; the notes are the same at both places of the book, only the bar after ""Christe"" differs"
+1930	exa	68	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	exa	69	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1930	exa	70	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	exa	80	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1930	exa	81	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1930	par	4	Sit nomen.	bursitnomen30.1	A	yes	
+1930	par	15	Sit nomen Dómini benedíctum in sǽcula.	bursitnomen30.0	A	yes	
+1930	par	18	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie130.0	A	yes	
+1930	par	22	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	par	23	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1930	par	35	In conspéctu.	burinconspectu.1	A	yes	
+1930	par	47	In conspéctu Angelórum psallam tibi, Deu	burinconspectu.0	A	yes	
+1930	par	49	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie130.0	A	yes	
+1930	par	53	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	par	54	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1930	par	72	Omnis spíritus laudet Dóminum.	buromnis.0	A	yes	
+1930	par	74	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie130.0	A	yes	
+1930	par	78	Et ne nos indúcas in tentatiónem.	buretne.0	B	yes	sign of the fall seen on this page
+1930	par	79	Sed líbera [+nos a malo].	buretne.1	B	yes	"the page prints ""Sed líbera..."" only, without the sign; elsewhere in the book the whole answer has the sign, and notes"
+1930	par	80	A porta ínferi.	buraporta30.0	B	yes	sign of the fall seen on this page
+1930	par	81	Erue, Dómine, ánimas eórum.	buraporta30.1	B	yes	sign of the fall seen on this page
+1930	par	87	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1930	par	88	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1930	par	91	De profúndis clamávi ad te, Dómine: ⁎ Dó	burdeprofundis30.0	B	not proved	"no sign of the fall and no reference: p. 232 / 230 is the psalm in the Vespers of the Dead. The notes (1913 p. 292, 1930 pp. 289-290) are given ""hoc modo"" for another occasion, the return after the procession. Leave without notes, or decide and say whence they come"
+1930	suf	1	Líbera me, Dómine, de morte ætérna, in d	burlibera30.0	A	yes	
+1930	suf	2	Dies illa dies iræ, calamitátis et misér	burlibera30.1	A	yes	
+1930	suf	3	Tremens factus sum ego, et tímeo, dum di	burlibera30.2	A	yes	
+1930	suf	5	Líbera me[+, Dómine, de morte ætérna, in	burlibera30.0	A	yes	
+1930	suf	7	A porta ínferi.	buraporta30.0	C	no	"1930 p. 302: no notes and no sign at these words, though ""Dóminus vobíscum"" and ""Orémus"" on the same page have the sign; p. 301 sends to notes for the responsory only (""Cantus hujus R. habetur pag. 283"")"
+1930	suf	21	Requiéscant in pace.	burrequiescant.0	C	no	"1930 p. 302: no notes and no sign at these words, though ""Dóminus vobíscum"" and ""Orémus"" on the same page have the sign; p. 301 sends to notes for the responsory only (""Cantus hujus R. habetur pag. 283"")"
+1930	suf	22	Amen.	burrequiescant.1	C	no	"1930 p. 302: no notes and no sign at these words, though ""Dóminus vobíscum"" and ""Orémus"" on the same page have the sign; p. 301 sends to notes for the responsory only (""Cantus hujus R. habetur pag. 283"")"
+1930	exs	2	Líbera me, Dómine, de morte ætérna in di	burlibera30.0	A	yes	
+1930	exs	5	Dies illa, dies iræ, calamitátis et misé	burlibera30.1	A	yes	
+1930	exs	7	Tremens factus sum ego, et tímeo, dum di	burlibera30.2	A	yes	
+1930	exs	9	Réquiem ætérnam dona eis, Dómine: et lux	burlibera30.4	A	yes	
+1930	exs	11	Creátor ómnium rerum Deus, qui me de lim	burlibera30.3	A	yes	with the corrected flat
+1930	exs	15	Kýrie, eléison. Christe, eléison. Kýrie,	burkyrie230.0	A	yes	
+1930	exs	19	Et ne nos indúcas in tentatiónem.	buretne.0	A	yes	
+1930	exs	20	Sed líbera nos a malo.	buretne.1	A	yes	
+1930	exs	21	A porta ínferi.	buraporta30.0	A	yes	
+1930	exs	22	Erue, Dómine, ánimas eórum.	buraporta30.1	A	yes	
+1930	exs	40	Requiéscant in pace.	burrequiescant.0	B	yes	sign of the fall seen on this page
+1930	exs	41	Amen.	burrequiescant.1	B	yes	"""Amen"" stands after the versicle as on the page with the notes"
+1930	exs	44	De profúndis clamávi ad te, Dómine: ⁎ Dó	burdeprofundis30.0	A	yes	
+1930	exs	56	Miserére mei Deus, ⁎ secúndum magnam mis	burmiserere.0	A	yes	

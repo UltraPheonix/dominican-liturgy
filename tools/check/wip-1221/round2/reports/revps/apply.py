@@ -80,6 +80,7 @@ patch('tools/b09/acc09.py', [
 ])
 patch('tools/b09/finish09.py', [
  ("        b = re.sub(r'(Spirítui) sancto\\b', r'\\1 Sancto', b)\n", "        b = re.sub(r'(Spirítui) Sancto\\b', r'\\1 sancto', b)      # so the book prints it everywhere (fix/psalter_words09.json)\n"),
+ ("or re.match(r'^<r>℟\\.</r> ?Sicut erat[^*]* \\* ', b): b = re.sub(", "or re.match(r'^<r>℟\\.</r> ?Sicut erat[^*]* \\* ', b) or re.match(r'^<r>℣\\.</r> ?Glória Patri[^*]*\\. Sicut erat', b): b = re.sub("),      # the Glória Patri of the Invitatory, which has no asterisks
  ("F.from_cue = from_cue\n", "F.from_cue = from_cue\nF.GLORIA = (F.GLORIA[0].replace('Spirítui Sancto', 'Spirítui sancto'), F.GLORIA[1])      # a small s in the Breviary of 1909 (vol. 1 pp. 1, 2, 17, 148)\n"),
 ])
 patch('tools/b09/build.py', [
