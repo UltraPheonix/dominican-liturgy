@@ -70,4 +70,29 @@ RITE = {
  # (the cappa: Cæremoniale 1869, n. 571)
  'habit': dict(wear='The cappa: the one who receives, and the one who is received', have='The clothes of the Order; holy water'),
  'profession': dict(wear='The cappa: the one who receives, and the one who is professed', have='The book of the Constitutions; holy water'),
- 'veil': dict(have='The veil, candles, and a cushion before the altar')}
+ 'veil': dict(have='The veil, candles, and a cushion before the altar'),
+ # (Formularium 1913, pp. 74, 76, 81-82; Cæremoniale 1869, nn. 1812-1815)
+ 'third': dict(who='A priest who has faculty from the Master General or the Provincial', wear='The cappa of the Order and a stole', have='The habit, laid at the Epistle side; two candles lighted on the altar, a candle and holy water carried by the server; where it is the custom, a lighted candle for each one received'),
+ 'third@act=prof': dict(have='Two candles lighted on the altar, a candle and holy water carried by the server; where it is the custom, a lighted candle and the book of the Rule for each one professed; the book of professions, and the document for each'),
+ 'third@act=both': dict(have='The habit, laid at the Epistle side; two candles lighted on the altar, a candle and holy water carried by the server; where it is the custom, a lighted candle for each, and the book of the Rule for each one professed; the book of professions, and the document for each'),
+ 'third@era=old': dict(wear='The cappa of the Order and a stole of the fitting colour', have='The habit, laid at the Epistle side; two candles lighted on the altar, a candle and holy water carried by the server; a lighted candle for the one received'),
+ 'third@era=old,act=prof': dict(have='Two candles lighted on the altar, a candle and holy water carried by the server; a lighted candle for the one professed; the book of professions, and the document'),
+ 'third@era=old,act=both': dict(have='The habit, laid at the Epistle side; two candles lighted on the altar, a candle and holy water carried by the server; a lighted candle for each; the book of professions, and the document for each'),
+ # (1913, pp. 94-97; 1869, nn. 1817-1819)
+ 'child': dict(who='A priest', wear='Stole', have='The tunic, girdle, scapular and cappa for the child; holy water; a candle'),
+ 'child@on=no': dict(have='Holy water'),
+ # (1913, pp. 89, 91-93)
+ 'tertiaries@tdo=one': dict(who='Any confessor'),
+ 'tertiaries@tdo=papal': dict(wear='The cappa of the Order and a white stole; a secular priest: surplice and stole'),
+ # (1913, pp. 102-108; 1869, nn. 1820-1822)
+ 'rosary': dict(who='A priest who has the authority from the Master General', wear='A white stole', have='A rosary and a candle for each one received; holy water; the register'),
+ 'rosary@rdo=erect': dict(who='A priest delegated by the Master General', have='The Master General’s letters of faculty; a rosary and a candle for each one received; holy water; the register; two copies of the record of the erection'),
+ 'rosary@era=old,rdo=erect': dict(who='A friar with authority from the Prior of the convent in whose district the church stands, acting in the name of the Master General', wear='A stole; to receive the faithful, a white stole', have='A rosary and a candle for each one received; holy water; the register'),
+ # (1913, p. 108; 1869, n. 1823)
+ 'confrat': dict(who='A priest duly delegated', wear='Surplice, or the cappa of the Order, and a stole', have='A lighted candle for each one received'),
+ 'confrat@era=old': dict(wear='Surplice and stole', have='A lighted candle for each one received; the register'),
+ # (1913, pp. 109-110)
+ 'imelda': dict(who='A priest to whom the faculties are entrusted', have='The medal of Blessed Imelda; holy water; the sheet which attests the enrolment'),
+ # (1869, nn. 1824-1829)
+ 'benefits': dict(who='The Prior, or one who holds his place; the Provincial for his Province, the Master for the whole Order', have='The book of the Rule and Constitutions, made ready by the Sacristan'),
+ 'benefits@pers=high': dict(have='')}

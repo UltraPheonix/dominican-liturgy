@@ -137,6 +137,9 @@ def dress(v, line):
         x0, n0 = w[0]; w[0] = (q[0] + x0[1:], n0); x1, n1 = w[-1]; w[-1] = (re.sub(r'[,;:.!?]+$', '', x1) + (re.search(r'[,;:.!?]*$', q).group(0)), n1)
     assert k == len(W1), (k, W1)
     return head + write(ws)
+# the Third Order and the Confraternities: the Formularium (1913) and the Cæremoniale (1869) print the hymn and the Te Deum, or their first words, without notes; the notes are those of the Processionary of 1913, with the words and stops of the Formularium
+FORM = ('third', 'rosary', 'confrat')
+CH['veniF'] = dict(CH['veni13'], v=list(CH['veni13']['v'])); CH['tdF'] = dict(CH['td13'], v=list(CH['td13']['v']))
 def tie(rite):
     """the lines of a rite get their notes: g = the notes stand for the Latin; s = the notes are offered below it"""
     n = 0
@@ -147,13 +150,15 @@ def tie(rite):
                 if l.get('ch'): q = 'vel' + l.pop('ch'); l['g'] = '%s.%d' % (q, seen.get(q, 0) % len(CH[q]['v'])); seen[q] = seen.get(q, 0) + 1
                 if rite['id'] == 'habit' and l.get('hy'): l['g'] = 'veni%s.%d' % (ed[2:], hy); hy += 1
                 elif rite['id'] == 'habit' and l.get('fold') == 'Te Deum' and l.get('ve'): l['g'] = 'td%s.%d' % (ed[2:], td); td += 1
+                elif rite['id'] in FORM and l.get('hy'): l['g'] = 'veniF.%d' % hy; hy += 1
+                elif rite['id'] in FORM and l.get('fold') == 'Te Deum' and l.get('ve'): l['g'] = 'tdF.%d' % td; td += 1
                 elif rite['id'] == 'blessings':
                     for a, k in SING.items():
                         if re.sub(r'^\*[^*]*\* ', '', l['la']).startswith(a): l['s'] = k
                 k = l.get('g') or l.get('s')
                 if not k: continue
                 n += 1; k, i = (k.split('.') + ['0'])[:2]
-                if l.get('g') and not k.startswith('vel'): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'])
+                if l.get('g') and not k.startswith('vel'): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
                 a, b = say(CH[k]['v'][int(i)]), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
                 assert a == b, (rite['id'], p['id'], k, i, a, b)
             assert hy in (0, 7) and td in (0, 29), (hy, td)
