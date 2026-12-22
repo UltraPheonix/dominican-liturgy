@@ -110,3 +110,10 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 44. rub54 23: 1 March lesson vij "Cap. 4" -> p. 492 (pdf 570, image) -> season24.lent_week. Found with it: 6 Aug. lesson vij, the initial read twice ("I. In illo témpore") -> p. 1488 (pdf 1564, image) -> sancti24.page.
 45. rub54 27c, part54c C1: 18 Aug. Lauds, Veneránda nobis as a middle Memoria with the short ending -> p. 1517 (pdf 1593, image) -> finish24.
 (17 Sept., lesson vij: the page itself prints "Cap. 15", pdf 1690, image; the passage is Matth. 16. Left as printed.)
+46. part54c B1: 24 June Lauds, the canticle begins "Quia visitávit, et fecit redemptiónem plebis suæ" -> p. 1354 (pdf 1430, image) -> psalter24.quia_visitavit (new part 66.a1cc8e6d40 in data/office/psalter/66.json), sancti24.finish.
+47. part54c B4: 7, 9 Aug. Lauds, Memoria of the octave of S. Dominic, V. "Justus ut palma" -> p. 1477 (pdf 1553, image) -> sancti24.oct_mem.
+48. part54c B5: 23 May II Vespers, Memoria of the Translation of S. Dominic without Alleluia -> p. 1306 (pdf 1382, image) -> sancti24.auto_mem_own.
+49. part54c B6: 25, 26 Apr. Vespers, V. "Oráte pro nobis beáti Domínice et Gregóri" -> p. 1243 (pdf 1321, image); both Vespers by the Antiphonarium 1933 p. 777 (pdf 784, image) -> paschal24.mem_feast.
+50. part54c C2: 14 Sept. Vespers, the book's misprint "in et triumphávit" -> Antiphonarium 1933 pp. 933-934 (image) "in te" -> sancti24.finish.
+51. rev54 1, 6: Iste Conféssor on a day not the natalis -> p. 75* (pdf 1975); Martyrology 1925 pp. 204, 310 (pdf 119, 172, images); Brev. 1924 p. 1286 (pdf 1364, image: B. Albert "Nonis Maii") -> natalis24.json, sancti24.natalis_day -> 16 Aug., 2-3 Dec., 11 May. Settled as natalis: 26, 28 Apr., 14 May, 30 Sept., 11, 15 Nov., 6, 31 Dec.
+52. rev54 5: Te Deum "Et laudámus nomen tuum" -> pdf 86 (image) -> fix/reading.json -> every Te Deum.
