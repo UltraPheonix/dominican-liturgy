@@ -59,3 +59,40 @@ Misprints of the book put right without a note (RULES § 2 wants a note): 12 Feb
 The English of the two paragraphs 22 Apr (Azades) and 13 Dec (St Lucy) is "English in preparation"; en24.json is keyed by the Latin line, so check that each corrected line keeps or gets its English.
 **For the lead:** one entry in three still had a slip after the first check; the other 324 entries were not read by me and should be read the same way.
 
+## (b2) The same fault in the rest of the year, 14 Jan - 31 Dec 2027 (found while proving b)
+1. **"In princípio" in place of the day's Gospel: 232 more days** (all kinds: 27 Sundays, 73 Tota Duplicia, 70 Duplicia, 42 Semiduplicia, 11 Simplicia, 2 days within and 7 octave days). 245 days in all from 22 Dec 2026. Every one has its Gospel in the Martyrology pp. 338-395. List: pretiosa_fallback.txt. CONFIRMED by the rule (b); I have not compared the 232 Gospels one by one.
+2. **33 days say "Léctio sancti Evangélii secúndum N. Cap. x"** at the Pretiosa (10 Feb, Sundays of Lent, 28 Mar-4 Apr, 6, 11, 18 Apr, 2, 6, 9, 13, 15-22, 25 May, 9, 10, 14 Dec). Martyrology p. 338 (pdf 186): "Cum de Evangelio legitur, simpliciter dicatur: Secúndum Matthǽum, vel Marcum, etc." So also Brev. 1924 p. 395, p. 658. B, CONFIRMED.
+3. **17 of them end "Et réliqua. Tu autem ..."** (10, 14, 21, 28 Feb, 7, 14 Mar, 28 Mar-3 Apr, 25 May, 9, 10, 14 Dec): "Et réliqua" belongs to Matins only; the Martyrology prints the Gospel to its end and "Tu autem." A, CONFIRMED (p. 361 for 8 Dec and its octave, p. 395 of the Breviary).
+4. **Wrong Gospel although one is printed:**
+   - 26 Apr, BB. Dominici et Gregorii: site "Respóndens Jesus dixit: Confíteor tibi Pater" (Matt. 11). Matins of that day read the Homily of the impeded Sunday (Joann. 16), so "in Pretiósa legatur illud Evangelium quod lectum est in Matutinis" (Brev. p. 395), "quando in Matutino lecta fuerit Homilia Dominicalis, ejus Evangelium legatur etiam in Pretiósa" (Mart. p. 360); Ordo 1944, 2 May: "Lect. I de Hom. Dom. praec. ... In Pret. Ev. Dom.".
+     Right (Mart. p. 351, pdf 192 R, Dominica III): Secúndum Joánnem. In illo témpore: Dixit Jesus discípulis suis. Vado ad eum, qui misit me: et nemo ex vobis intérrogat me, Quo vadis? Sed quia hæc locútus sum vobis: tristítia implévit cor vestrum. A.
+   - 4 May, S. Monicæ (Rogation Tuesday): site "Ibat Jesus in civitátem, quæ vocátur Naim" (Luc. 7). Matins read the Homily of the Rogations (Luc. 11), and she has no Homily of her own. Right (Mart. p. 352, pdf 193 L, "Feria II vel III in Rogationibus"): Secúndum Lucam. In illo témpore: Dixit Jesus discípulis suis. Quis vestrum habébit amícum, et ibit ad illum média nocte, et dicet illi, Amíce,
+     cómmoda mihi tres panes, quóniam amícus meus venit de via ad me, et non hábeo quod ponam ante illum; et ille de intus respóndens dicat, Noli mihi moléstus esse, jam óstium clausum est, et púeri mei mecum sunt in cubíli, non possum súrgere, et dare tibi? A.
+   - 19 Jan, S. Margaritæ ab Hungaria: site Matt. 13 "Símile est regnum cælórum thesáuro" from the Breviary of 1962, with "Iesus" spelled with I; Matins read Matt. 25; Mart. p. 364 (pdf 199 L): "B. Margaritæ ab Hungaria Virginis. Evangelium Símile erit regnum cælórum decem virgínibus". Right: that Gospel (p. 395). A.
+5. 26 Apr and 11 May: "Secúndum Matthæum C. **II**"; the page has the figures "C. 11" (pdf 1322, 1364). C.
+
+## (a) Found on the way (the live text of the year against the page)
+1. **"Léctio sancti Evangélii secúndum N." is missing before the Gospel at Matins on 4 days**: 4 Mar (secúndum Lucam, pdf 574, p. 496, which prints "santi"), 6 Mar (secúndum Joánnem; "Cap. 8" missing too, pdf 576), 14 Aug (secúndum Lucam, pdf 1585, p. 1507), 12 Dec (secúndum Joánnem, pdf 308, p. 230). Pages seen. A, CONFIRMED. All other days with "Et réliqua" at Matins have it.
+2. The figure 11 read as Roman II: "(Homil. II in Evang.)" / "(Hom. II ...)" on 30 Jan, 26 Jul, 21 Aug, 8 Oct, 23 Dec, 22 Nov, 2 and 13 Dec 2027 (pages: "Homil. 11", pdf 2017, 2023 seen; pdf 2007 the same homily), "cap. II Lucæ" 28 Feb (pdf 568: Luc. 11); likely also "cap. II" 17 Nov (Marc. 11) and "c. II" 21 Apr (not looked at). C.
+3. Compline's R. In manus tuas with or without the double Allelúia: recomputed from §§ XIX, XX, XXIV, XXVI, XXVII for 344 evenings (14 Jan - 23 Dec): 334 agree with the site, 9 have no such responsory (Triduum, Easter week), 1 differs: **25 May, the eve of St Philip Neri inside the octave of the Trinity: the site has none**, § XXVI n. 2 "quod etiam servetur in Festis Duplicibus ... infra Octavas Solemnes
+   occurrentibus" orders the double Allelúia (allel24.py leaves it open by a note). Terce-None, the same rule: 1032 Hours, no error (30 differences are Easter week, 2 Nov, and the two Sundays inside octaves whose RR. are of the octave).
+4. What v607/v608 changed in the Latin of the 352 days, sorted (137 kinds): no Glória Patri after Benedícite 138; Compline Allelúia 124; Rule blessing 48; Virgins' hymn 13 Matins + 9 Vespers; "Qui apparuísti hódie," verse 7; St John Sext, Innocents R. vij, Christmas Lauds rubric, 24 Dec bows; Martyrology 41; 69 kinds are only a space before ":" ";" "!" taken out. Pages seen for the
+   text changes (pdf 88, 1999, 2012, 371, 362, 797): **all right**.
+
+5. **"Mutanda et corrigenda" (pdf 2129, seen), IV: "Pag. 9* et 74* et 96* titulum Homiliæ sic legas Homilía sancti Bedæ Venerábilis Presbyteri."** The site still has "Homilía venerábilis Bedæ Presbyteri" from those pages on 11 days: 22 Dec 2026, 28 Jan, 26 Jun, 16 Jul, 5 Aug, 10 Sep, 24 Sep, 9 Oct, 19 Oct, 20 Nov, 22 Dec 2027. B, CONFIRMED. ("Nos solve", p. 50*, is right on the site.) The other Mutanda (§§ XXVI, XXXII, XXXIII, XXXIX, Psalter) I did not test one by one.
+6. 29 June, Matins, R. vj "Surge Petre": no Glória Patri. So p. 1367 (pdf 1443, seen); but the same responsory on 1 Aug has "— Glória. — Quia cecidérunt caténæ." (pdf 1539, seen), and so has the 1909 Breviary in both places (witness); every last responsory of a Nocturn has it (pp. 390-394). An omission of the printer: to be supplied with a note (RULES § 2). B.
+
+### Kinds of check54 on the rebuilt days (unchanged checker, dry files): proved or refuted
+| kind | verdict |
+|---|---|
+| PRETIOSA-GOSPEL | true: see (b), (b2) |
+| EN-LATIN "Canticum B. Mariæ V. Lucæ I" etc. | false alarm: only before finishing; on the live days the heading is "Canticle: Magnificat" |
+| EN-LATIN 8 Mar "In word, in life, in doctrine, in writings.", 4 Oct "Within the Octave of the Holy Rosary ..." | false alarm: it is English |
+| BENEDICAMUS 23 Jan Vespers (double Allelúia outside Paschaltide) | refuted: p. 431 (pdf 509, seen) prints it, the eve of Septuagesima |
+| LESSON-END 25-27 Mar | refuted: "Jube domne, et Tu autem, non dicantur" in the Triduum (pdf 618, 639, 656) |
+| DOUBLED-WORD 29, 30 July "Heu heu heu dómine mi" | refuted: so p. 783 (pdf 863, seen) |
+| NOCT-GLORIA 19 June, 22 July | refuted: the finished text has the Glória (p. 131*; pdf 1518 seen) |
+| NOCT-GLORIA 29 June | true: item 6 |
+| PAGE-CITE 24 Dec "p. 98 (pdf 102)" | refuted: it is the page of the Antiphonarium 1933 |
+| PSALM-LABEL "Psalmus 101" (Saturday Terce), "Psalmus 9" (Sunday Matins, first and FOURTH division) | true, C: the first division should be headed "101, j" and "9, j", the fourth "9, iv" (the site calls it again "Psalmus 9"). The number is faded in the scan (pdf 82, 84, 273 seen: "Psalmus 101," with the comma, nothing after); every other divided psalm is numbered in full |
+

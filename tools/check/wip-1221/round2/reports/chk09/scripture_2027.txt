@@ -1,0 +1,353 @@
+293 days in the table; not 3 lessons: [(('adv', 3, 0), 2), (('adv', 3, 1), 2), (('adv', 3, 4), 2), (('adv', 4, 4), 2), (('adv', 4, 5), 4), (('epi', 1, 1), 2), (('epi', 1, 5), 2), (('epi', 1, 6), 6), (('epi', 2, 6), 6), (('epi', 3, 6), 6), (('epi', 4, 6), 6), (('epi', 5, 1), 1), (('pas', 1, 6), 6), (('pas', 3, 1), 2), (('tri', 1, 5), 4), (('tri', 1, 6), 8), (('tri', 3, 2), 2), (('tri', 4, 4), 2), (('tri', 5, 1), 2), (('tri', 6, 0), 2), (('tri', 6, 3), 1), (('tri', 6, 5), 1), (('tri', 6, 6), 6), (('tri', 7, 6), 6), (('tri', 9, 2), 2), ((10, 4, 1), 2), ((10, 4, 4), 2), ((10, 5, 0), 2), ((11, 2, 2), 2), ((11, 4, 3), 2), ((11, 4, 4), 2), ((11, 5, 4), 2), ((11, 5, 6), 1)]
+2027-01-14 Thu ('epi', 1, 4) DE spirituálibus autem @392 | UNICUIQUE autem datur  @393 | HÆC autem ómnia operát @393
+2027-01-15 Fri ('epi', 1, 5) CARITAS pátiens est, b @394 | EX parte enim cognósci @394
+2027-01-16 Sat ('epi', 1, 6) FRATRES, Nolíte púeri  @394 | SI ergo convéniat univ @394 | QUID ergo est, fratres @395
+2027-01-17 Sun ('epi', 1, 0) DE iis autem, quæ idól @381 | NAM etsi sunt qui dicá @381 | NEQUE enim si manducav @382
+2027-01-18 Mon ('epi', 1, 1) NESCITIS quod ii, qui  @389 | HÆC autem in figúra fa @389
+2027-01-19 Tue ('epi', 1, 2) CARISSIMI mihi, fúgite @391 | QUID ergo? dico quod i @391 | OMNIA mihi licent, sed @391
+2027-01-20 Wed ('epi', 1, 3) IMITATORES mei estóte, @392 | NAM si non velátur múl @392 | VERUMTAMEN neque vir s @392
+2027-01-21 Thu ('epi', 1, 4) DE spirituálibus autem @392 | UNICUIQUE autem datur  @393 | HÆC autem ómnia operát @393
+2027-01-22 Fri ('epi', 1, 5) CARITAS pátiens est, b @394 | EX parte enim cognósci @394
+2027-01-23 Sat ('epi', 1, 6) FRATRES, Nolíte púeri  @394 | SI ergo convéniat univ @394 | QUID ergo est, fratres @395
+2027-01-24 Sun ('sep', 1, 0) IN princípio creávit D @418 | DIXIT vero Deus : Cong @418 | DIXIT autem Deus : Fia @418
+2027-01-25 Mon ('sep', 1, 1) IGITUR perfécti sunt c @422 | NON enim plúerat Dómin @423 | PRODUXITQUE Dóminus De @423
+2027-01-26 Tue ('sep', 1, 2) TULIT ergo Dóminus Deu @423 | FORMATIS ígitur, Dómin @423 | IMMISIT ergo Dóminus D @423
+2027-01-27 Wed ('sep', 1, 3) SED et serpens erat ca @424 | DIXIT autem serpens ad @424 | CUMQUE cognovíssent se @424
+2027-01-28 Thu ('sep', 1, 4) ET ait Dóminus Deus ad @424 | ADÆ vero dixit : Quia  @424 | ET vocávit Adam nomen  @424
+2027-01-29 Fri ('sep', 1, 5) FACTUM est autem post  @425 | DIXITQUE Dóminus ad eu @425 | ET ait Dóminus ad Cain @425
+2027-01-30 Sat ('sep', 1, 6) DIXITQUE Cain ad Dómin @425 | EGRESSUSQUE Cain a fác @425 | HIC est liber generati @425
+2027-01-31 Sun ('sep', 2, 0) CUMQUE cœpíssent hómin @426 | VIDENS autem Deus quod @426 | HÆ sunt generatiónes N @426
+2027-02-01 Mon ('sep', 2, 1) FECIT ergo Noe ómnia,  @430 | CUMQUE transíssent sep @430 | IN artículo diéi illíu @430
+2027-02-02 Tue ('sep', 2, 2) FACTUMQUE est dilúvium @431 | QUINDECIM cúbitis álti @431 | ET delévit omnem subst @431
+2027-02-03 Wed ('sep', 2, 3) CUMQUE transíssent qua @431 | EXSPECTATIS autem ultr @431 | ET apériens Noe tectum @431
+2027-02-04 Thu ('sep', 2, 4) EGRESSUS est ergo Noe, @431 | ODORATUSQUE est Dóminu @432 | BENEDIXITQUE Deus Noe  @432
+2027-02-05 Fri ('sep', 2, 5) DIXITQUE Deus: Hoc sig @432 | ERITQUE arcus in núbib @432 | CEPITQUE Noe vir agríc @432
+2027-02-06 Sat ('sep', 2, 6) ERAT autem terra lábii @432 | DESCENDIT autem Dóminu @433 | ATQUE ita divísit eos  @433
+2027-02-07 Sun ('sep', 3, 0) DIXIT autem Dóminus ad @433 | SEPTUAGINTA quinque an @434 | APPARUIT autem Dóminus @434
+2027-02-08 Mon ('sep', 3, 1) ASCENDIT ergo Abram de @437 | SED et Lot qui erat cu @438 | DIXIT ergo Abram ad Lo @438
+2027-02-09 Tue ('sep', 3, 2) FACTUS est sermo Dómin @438 | STATIMQUE sermo Dómini @438 | DICTUMQUE est ad eum : @438
+2027-02-10 Wed None 
+2027-02-11 Thu None 
+2027-02-12 Fri None 
+2027-02-13 Sat None 
+2027-02-14 Sun None 
+2027-02-15 Mon None 
+2027-02-16 Tue None 
+2027-02-17 Wed None 
+2027-02-18 Thu None 
+2027-02-19 Fri None 
+2027-02-20 Sat None 
+2027-02-21 Sun None 
+2027-02-22 Mon None 
+2027-02-23 Tue None 
+2027-02-24 Wed None 
+2027-02-25 Thu None 
+2027-02-26 Fri None 
+2027-02-27 Sat None 
+2027-02-28 Sun None 
+2027-03-01 Mon None 
+2027-03-02 Tue None 
+2027-03-03 Wed None 
+2027-03-04 Thu None 
+2027-03-05 Fri None 
+2027-03-06 Sat None 
+2027-03-07 Sun None 
+2027-03-08 Mon None 
+2027-03-09 Tue None 
+2027-03-10 Wed None 
+2027-03-11 Thu None 
+2027-03-12 Fri None 
+2027-03-13 Sat None 
+2027-03-14 Sun None 
+2027-03-15 Mon None 
+2027-03-16 Tue None 
+2027-03-17 Wed None 
+2027-03-18 Thu None 
+2027-03-19 Fri None 
+2027-03-20 Sat None 
+2027-03-21 Sun None 
+2027-03-22 Mon None 
+2027-03-23 Tue None 
+2027-03-24 Wed None 
+2027-03-25 Thu None 
+2027-03-26 Fri None 
+2027-03-27 Sat None 
+2027-03-28 Sun None 
+2027-03-29 Mon None 
+2027-03-30 Tue None 
+2027-03-31 Wed None 
+2027-04-01 Thu None 
+2027-04-02 Fri None 
+2027-04-03 Sat None 
+2027-04-04 Sun ('pas', 0, 0) 
+2027-04-05 Mon ('pas', 0, 1) APOCALYPsis Jesu Chris @595 | JOANNES septem ecclési @596 | ECCE venit cum núbibus @596
+2027-04-06 Tue ('pas', 0, 2) ANGELO Ephesi ecclésiæ @596 | ET Angelo Smyrnæ ecclé @597 | ET Angelo Pérgami eccl @597
+2027-04-07 Wed ('pas', 0, 3) ANGELO Thyatíræ ecclés @597 | VOBIS autem dico, et c @597 | ET Angelo ecclésiæ Sar @598
+2027-04-08 Thu ('pas', 0, 4) ET Angelo Philadelphíæ @598 | ECCE fáciam illos ut v @598 | QUI habet aurem, áudia @598
+2027-04-09 Fri ('pas', 0, 5) POST hæc vidi : et ecc @599 | ET in circúitu sedis s @599 | ET ánimal primum símil @599
+2027-04-10 Sat ('pas', 0, 6) ET vidi in déxtera sed @599 | ET unus de senióribus  @599 | ET cum aperuisset libr @600
+2027-04-11 Sun ('pas', 1, 0) IN illo témpore : Dixi @602 | FECIT quod mónuit : os @602 | SED cum incomparabilit @602
+2027-04-12 Mon ('pas', 1, 1) ET vidi quod aperuisse @603 | ET exivit álius equus  @604 | ET cum aperuisset sigí @604
+2027-04-13 Tue ('pas', 1, 2) ET vidi septem Angelos @604 | ET accépit Angelus thu @604 | ET tértia pars terræ c @604
+2027-04-14 Wed ('pas', 1, 3) ET vidi álium Angelum  @604 | ET cum locúta fuíssent @605 | SED in diébus vocis sé @605
+2027-04-15 Thu ('pas', 1, 4) ET datus est mihi cála @605 | ET dabo duóbus téstibu @605 | HI habent potestátem c @605
+2027-04-16 Fri ('pas', 1, 5) ET apértum est templum @606 | ET visum est áliud sig @606 | ET péperit filium másc @606
+2027-04-17 Sat ('pas', 1, 6) ET vidi de mari béstia @606 | ET vidi unum de capíti @606 | ET apéruit os suum in  @606
+2027-04-18 Sun ('pas', 2, 0) 
+2027-04-19 Mon ('pas', 2, 1) VIDI álium Angelum des @608 | ET audivi àliam vocem  @608 | QUANTUM glorificávit s @608
+2027-04-20 Tue ('pas', 2, 2) AUDIVI quasi vocem tur @608 | ET cecidérunt senióres @609 | ET audívi quasi vocem  @609
+2027-04-21 Wed ('pas', 2, 3) ET vidi Angelum descen @609 | ET vidi sedes, et sedé @609 | CETERI mortuórum non v @609
+2027-04-22 Thu ('pas', 2, 4) ET vidi cælum novum, e @609 | ET ipsi pópulus ejus e @610 | ET dixit mihi : Scribe @610
+2027-04-23 Fri ('pas', 2, 5) ET sústulit me in spír @610 | ET erat structúra muri @610 | ET duódecim portæ, duó @610
+2027-04-24 Sat ('pas', 2, 6) ET dixit mihi : Hæc ve @611 | ET dixit mihi : Vide n @611 | ECCE vénio cito, et me @611
+2027-04-25 Sun ('pas', 3, 0) IN illo témpore : Dixi @611 | QUA (cena) perácta, se @612 | SED quid ágimus de fid @612
+2027-04-26 Mon ('pas', 3, 1) JACOBUS, Dei et Dómini @613 | GLORIETUR autem frater @614
+2027-04-27 Tue ('pas', 3, 2) NOLITE plures magístri @614 | ECCE et naves, cum mag @614 | LINGUA constitúitur in @614
+2027-04-28 Wed ('pas', 3, 3) CARISSIMI, óbsecro vos @614 | SUBJECTI ígitur estóte @615 | OMNES honoráte : frate @615
+2027-04-29 Thu ('pas', 3, 4) CHRISTUS semel pro pec @615 | QUOD et vos nunc símil @615 | CHRISTO ígitur passo i @616
+2027-04-30 Fri ('pas', 3, 5) VIDETE qualem caritáte @616 | OMNIS, qui facit peccá @616 | QUI facit peccátum, ex @616
+2027-05-01 Sat ('pas', 3, 6) CARISSIMI, nolíte omni @616 | VOS ex Deo estis filío @616 | CARISSIMI, diligámus n @617
+2027-05-02 Sun ('pas', 4, 0) IN illo témpore : Dixi @617 | UNDE, qui hoc sentit d @617 | ITA sane intelligéndum @618
+2027-05-03 Mon ('pas', 4, 1) IN illo témpore : Dixi @619 | PETITE, inquit, et dáb @619 | NEQUE áliquid prodest  @619
+2027-05-04 Tue ('pas', 4, 2) 
+2027-05-05 Wed ('pas', 4, 3) 
+2027-05-06 Thu None 
+2027-05-07 Fri None 
+2027-05-08 Sat None 
+2027-05-09 Sun None 
+2027-05-10 Mon None 
+2027-05-11 Tue None 
+2027-05-12 Wed None 
+2027-05-13 Thu None 
+2027-05-14 Fri None 
+2027-05-15 Sat None 
+2027-05-16 Sun None 
+2027-05-17 Mon None 
+2027-05-18 Tue None 
+2027-05-19 Wed None 
+2027-05-20 Thu None 
+2027-05-21 Fri None 
+2027-05-22 Sat None 
+2027-05-23 Sun None 
+2027-05-24 Mon None 
+2027-05-25 Tue None 
+2027-05-26 Wed None 
+2027-05-27 Thu None 
+2027-05-28 Fri None 
+2027-05-29 Sat None 
+2027-05-30 Sun None 
+2027-05-31 Mon None 
+2027-06-01 Tue None 
+2027-06-02 Wed None 
+2027-06-03 Thu None 
+2027-06-04 Fri None 
+2027-06-05 Sat ('tri', 0, 6) 
+2027-06-06 Sun ('tri', 1, 0) 
+2027-06-07 Mon ('tri', 1, 1) ET factum est post cír @297 | ET ait ei Elcana vir s @298 | PUER autem erat adhuc  @298
+2027-06-08 Tue ('tri', 1, 2) PORRO filii Heli, fili @299 | SIC faciébant univérso @299 | QUI respondens aiébat  @300
+2027-06-09 Wed ('tri', 1, 3) PUER autem Sámuel mini @300 | ET cucúrrit ad Heli, e @300 | ET adjécit Dóminus, et @300
+2027-06-10 Thu ('tri', 1, 4) ET dixit Dóminus ad Sa @301 | INDIRCO jurávi dómui H @301 | ET interrogávit eum :  @301
+2027-06-11 Fri ('tri', 1, 5) HOC autem factum est p @285 | ET factum est in diébu @302 | ET revérsus est pópulu @302
+2027-06-12 Sat ('tri', 1, 6) TENTAVERUNT autem quid @285 | ET insíliens in eos ho @285 | MULTI autem ex eis, qu @285
+2027-06-13 Sun ('tri', 2, 0) VENERUNT ergo viri Car @303 | AIT autem Sámuel ad un @303 | DIXIT autem Sámuel : C @304
+2027-06-14 Mon ('tri', 2, 1) CUM senuisset Sámuel,  @304 | DISPLICUIT sermo in óc @304 | JUXTA ómnia ópera sua, @304
+2027-06-15 Tue ('tri', 2, 2) NOLUIT autem pópulus a @304 | DIXIT autem Dóminus ad @305 | PERIERANT autem ásinæ  @305
+2027-06-16 Wed ('tri', 2, 3) ACCESSIT autem Saul ad @305 | RESPONDENS autem Saul, @305 | DIXITQUE Sámuel coco : @305
+2027-06-17 Thu ('tri', 2, 4) TULIT autem Sámuel len @305 | CUMQUE abieris inde, e @306 | POST hæc vénies in col @306
+2027-06-18 Fri ('tri', 2, 5) ASCENDIT Naas Ammoníte @306 | ET dixérunt ad eum sen @306 | ET ecce Saul veniébat, @306
+2027-06-19 Sat ('tri', 2, 6) AIT autem Sámuel ad Sa @306 | QUARE ergo non audísti @306 | ET ait Sámuel : Numqui @307
+2027-06-20 Sun ('tri', 3, 0) DIXITQUE Dóminus ad Sa @307 | FECIT ergo Sámuel, sic @307 | ET dixit Dóminus ad Sa @307
+2027-06-21 Mon ('tri', 3, 1) SPIRITUS autem Dómini  @308 | ET ait Saul ad servos  @308 | TULIT ítaque Isai ásin @308
+2027-06-22 Tue ('tri', 3, 2) SURREXIT ítaque David  @308 | DERELINQUENS ergo Davi @308
+2027-06-23 Wed ('tri', 3, 3) AUDITA sunt autem verb @308 | DIXITQUE David ad Saul @309 | ERIT ígitur et Philist @309
+2027-06-24 Thu ('tri', 3, 4) ET tulit (David) bácul @309 | CUMQUE inspexisset Phi @309 | DIXIT autem David ad P @309
+2027-06-25 Fri ('tri', 3, 5) PORRO cum reverterétur @309 | NON rectis ergo óculis @310 | ET tímuit Saul David,  @310
+2027-06-26 Sat ('tri', 3, 6) ET intelléxit Jónathas @310 | ET ait ad púerum suum  @310 | COLLEGIT autem puer Jó @310
+2027-06-27 Sun ('tri', 4, 0) FACTUM est autem, post @311 | ET dixit ad eum David  @311 | CUI cum respondíssem : @311
+2027-06-28 Mon ('tri', 4, 1) IGITUR post hæc consúl @311 | VENERUNTQUE viri Juda, @311 | ET nunc retríbuet vobi @311
+2027-06-29 Tue ('tri', 4, 2) ET venérunt universæ t @312 | UNXERUNTQUE David in r @312 | DICTUMQUE est David ab @312
+2027-06-30 Wed ('tri', 4, 3) CONGREGAVIT autem rurs @312 | OZA autem, et Ahio fil @312 | POSTQUAM autem venérun @312
+2027-07-01 Thu ('tri', 4, 4) ET David saltábat toti @313 | ET introduxérunt arcam @313
+2027-07-02 Fri ('tri', 4, 5) FACTUM est autem cum s @313 | FACTUM est autem in il @313 | NUMQUID loquens locútu @313
+2027-07-03 Sat ('tri', 4, 6) FACTUM est autem post  @313 | ET percússit David Adá @314 | VENIT quoque Syria Dam @314
+2027-07-04 Sun ('tri', 5, 0) FACTUM est autem, vert @314 | MISIT ergo rex, et req @314 | MISITQUE Joab Uríam ad @314
+2027-07-05 Mon ('tri', 5, 1) MANSIT Urías in Jerúsa @315 | IGITUR cum Joab obsidé @315
+2027-07-06 Tue ('tri', 5, 2) MISIT ergo Dóminus Nat @315 | CUM autem peregrínus q @315 | DIXIT autem Nathan ad  @315
+2027-07-07 Wed ('tri', 5, 3) IGITUR post hæc fecit  @316 | RESPONDEBATQUE ei Absa @316 | FACIEBATQUE hoc omni I @316
+2027-07-08 Thu ('tri', 5, 4) ACCERSIVIT quoque Absa @316 | FESTINATE égredi, ne f @316 | EGRESSUSQUE rex et omn @316
+2027-07-09 Fri ('tri', 5, 5) IGITUR consideráto Dav @317 | ET respóndit pópulus : @317 | EGREDIEBATURQUE pópulu @317
+2027-07-10 Sat ('tri', 5, 6) ACCIDIT autem ut occúr @317 | ET ait Joab viro, qui  @317 | SED et si fecíssem con @317
+2027-07-11 Sun ('tri', 6, 0) ERAT autem puélla pulc @318 | SADOC vero sacérdos, e @318
+2027-07-12 Mon ('tri', 6, 1) DIXIT Nathan : Dómine  @318 | NUMQUID a dómino meo r @318 | DIXIT quoque rex David @319
+2027-07-13 Tue ('tri', 6, 2) DESCENDIT ergo Sadoc s @319 | AUDIVIT autem Adonias, @319 | RESPONDITQUE Jónathas  @319
+2027-07-14 Wed ('tri', 6, 3) APPROPINQUAVERUNT aute @319
+2027-07-15 Thu ('tri', 6, 4) 
+2027-07-16 Fri ('tri', 6, 5) APPARUIT autem Dóminus @321
+2027-07-17 Sat ('tri', 6, 6) FACTUM est autem cum p @321 | TU quoque si ambuláver @321 | SI autem aversióne avé @321
+2027-07-18 Sun ('tri', 7, 0) 
+2027-07-19 Mon ('tri', 7, 1) ERAT autem pondus auri @322 | FECIT quoque rex Sálom @322 | ET súmmitas throni rot @322
+2027-07-20 Tue ('tri', 7, 2) MAGNIFICATUS est ergo  @322 | CONGREGAVITQUE Sálomon @323 | ET educebántur equi Sa @323
+2027-07-21 Wed ('tri', 7, 3) REX autem Sálomon adam @323 | HIS ítaque copulátus e @323 | SED colébat Sálomon As @323
+2027-07-22 Thu ('tri', 7, 4) FACTUM est ígitur in t @323 | PORRO una tribus reman @324 | NEC áuferam omne regnu @324
+2027-07-23 Fri ('tri', 7, 5) DORMIVITQUE Sálomon cu @324 | VENIT ergo Jeróboam, e @324 | CUMQUE abiísset pópulu @324
+2027-07-24 Sat ('tri', 7, 6) VENIT ergo Jeróboam, e @324 | ET non acquiévit rex p @324 | ET ábiit Israel in tab @325
+2027-07-25 Sun ('tri', 8, 0) 
+2027-07-26 Mon ('tri', 8, 1) ITERUM misit príncipem @326 | LOCUTUS est autem Ange @326 | MORTUUS est ergo juxta @326
+2027-07-27 Tue ('tri', 8, 2) FACTUM est autem, cum  @326 | DIXIT autem Elías ad E @326 | DIXIT autem ei Elías:  @326
+2027-07-28 Wed ('tri', 8, 3) TULITQUE Elías pállium @327 | QUI respóndit : Rem di @327 | ET non vidit eum ámpli @327
+2027-07-29 Thu ('tri', 8, 4) DIXERUNT autem filii p @327 | CUMQUE veníssent ad Jo @327 | REX autem Syriæ pugnáb @327
+2027-07-30 Fri ('tri', 8, 5) CONSURGENS autem dilúc @328 | ET apéruit Dóminus ócu @328 | DUXIT ergo eos in Samá @328
+2027-07-31 Sat ('tri', 8, 6) ELISEUS autem locútus  @328 | CUMQUE finíti essent a @328 | DIXITQUE Gíezi : Dómin @328
+2027-08-01 Sun (8, 1, 0) PARABOLÆ Salomónis, fi @333 | TIMOR Dómini princípiu @333 | OMNEM pretiósam substá @333
+2027-08-02 Mon (8, 1, 1) SEX sunt, quæ odit Dóm @334 | LIGA ea in corde tuo j @334 | NON grandis est culpa, @335
+2027-08-03 Tue (8, 1, 2) SAPIENTIA ædificávit s @335 | RELINQUITE infántiam,  @335 | DOCE justum, et festin @335
+2027-08-04 Wed (8, 1, 3) HOMINIS est ánimam præ @335 | INITIUM viæ bonæ, fáce @335 | COR hóminis dispónit v @335
+2027-08-05 Thu (8, 1, 4) OCCASIONES quærit qui  @336 | ACCIPERE persónam ímpi @336 | QUI mollis et dissolút @336
+2027-08-06 Fri (8, 1, 5) MELIUS est nomen bonum @336 | ARMA et gládii in via  @336 | QUI pronus est ad mise @336
+2027-08-07 Sat (8, 1, 6) AUDI fili mi, et esto  @337 | VERITATEM eme, et noli @337 | INSIDIATUR in via quas @337
+2027-08-08 Sun (8, 2, 0) VERBA Ecclesiástæ, fil @337 | OMNIA flúmina intrant  @337 | NON est priórum memóri @337
+2027-08-09 Mon (8, 2, 1) VIDI afflictiónem, qua @338 | OMNIS enim homo, qui c @338 | VIDI sub sole in loco  @338
+2027-08-10 Tue (8, 2, 2) MELIOR est puer pauper @338 | INFINITUS númerus est  @338 | NE témere quid loquári @338
+2027-08-11 Wed (8, 2, 3) QUID necésse est hómin @339 | MELIUS est ire ad domu @339 | MELIUS est a sapiénte  @339
+2027-08-12 Thu (8, 2, 4) SUNT justi atque sapié @339 | SICUT bonus, sic et pe @339 | MELIOR est canis vivus @339
+2027-08-13 Fri (8, 2, 5) VÆ tibi terra, cujus r @339 | IN cogitatione tua reg @340 | SI replétæ fúerint nub @340
+2027-08-14 Sat (8, 2, 6) MEMENTO Creatóris tui  @340 | ET cludent óstia in pl @340 | ANTEQUAM rumpátur funí @340
+2027-08-15 Sun (8, 3, 0) DILIGITE justítiam, qu @340 | SPIRITUS enim sanctus  @341 | PROPTER hoc qui lóquit @341
+2027-08-16 Mon (8, 3, 1) DIXERUNT (ímpii) cogit @341 | ET transíbit vita nost @341 | VENITE ergo, et fruámu @341
+2027-08-17 Tue (8, 3, 2) MITTE (sapiéntiam) de  @341 | QUIS enim hóminum póte @342 | ET difficile æstimámus @342
+2027-08-18 Wed (8, 3, 3) PER sapiéntiam sanáti  @342 | HÆC et in consénsu neq @342 | SAPIENTIAM enim præter @342
+2027-08-19 Thu (8, 3, 4) HÆC pópulum justum, et @342 | TRANSTULIT illos per M @343 | QUONIAM sapiéntia apér @343
+2027-08-20 Fri (8, 3, 5) OMNIA in mensúra, et n @343 | DILIGIS enim ómnia quæ @343 | QUAM bonus et suávis e @343
+2027-08-21 Sat (8, 3, 6) TU es enim, Dómine, qu @343 | QUOD enim mirábile era @343 | ET quodam témpore in a @344
+2027-08-22 Sun (8, 4, 0) OMNIS sapiéntia a Dómi @344 | RADIX sapiéntiæ cui re @344 | ET effúdit illam super @344
+2027-08-23 Mon (8, 4, 1) RADIX sapiéntiæ est ti @344 | USQUE in tempus sustin @344 | SAPIENTIA enim et disc @345
+2027-08-24 Tue (8, 4, 2) METUENTES Dóminum sust @345 | RESPICITE filii natión @345 | VÆ dúplici corde, et l @345
+2027-08-25 Wed (8, 4, 3) FILII sapiéntiæ, ecclé @345 | ET sicut qui thesauriz @345 | IN ópere et sermóne, e @345
+2027-08-26 Thu (8, 4, 4) COR durum habébit male @346 | COR sapiéntis intellig @346 | FILI eleemósynam páupe @346
+2027-08-27 Fri (8, 4, 5) SAPIENTIA filiis suis  @346 | QUI audit illam, judic @346 | ET firmábit illum, et  @346
+2027-08-28 Sat (8, 4, 6) NOLI atténdere ad poss @347 | DE propitiáto peccáto  @347 | NOLI ánxius esse in di @347
+2027-08-29 Sun (9, 1, 0) VIR erat in terra Hus, @347 | ET ibant filii ejus, e @348 | QUADAM autem die cum v @348
+2027-08-30 Mon (9, 1, 1) FACTUM est autem cum q @349 | CUI respóndens Satan,  @349 | EGRESSUS ígitur Satan  @349
+2027-08-31 Tue (9, 1, 2) POST hæc apéruit Job o @350 | NOCTEM illam tenebrósu @350 | QUARE non in vulva mór @350
+2027-09-01 Wed (9, 1, 3) RESPONDENS autem Eliph @350 | UBI est timor tuus, fo @350 | RUGITUS leónis, et vox @350
+2027-09-02 Thu (9, 1, 4) RESPONDENS autem Job,  @350 | NUMQUID rúgiet ónager  @351 | QUIS det ut véniat pet @351
+2027-09-03 Fri (9, 1, 5) MILITIA est vita hómin @351 | INDUTA est caro mea pu @351 | SICUT consúmitur nubes @351
+2027-09-04 Sat (9, 1, 6) ET respóndens Job, ait @351 | QUI cómmovet terram de @351 | SI vénerit ad me, non  @352
+2027-09-05 Sun (9, 2, 0) ADDIDIT quoque Job, as @352 | JUSTIFICATIONEM meam,  @352 | DOCEBO vos per manum D @352
+2027-09-06 Mon (9, 2, 1) RESPONDENS autem Dómin @352 | SUPER quo bases illius @353 | CIRCUMDEDI illud térmi @353
+2027-09-07 Tue (9, 2, 2) NUMQUID nosti tempus p @353 | QUIS dimisit ónagrum l @353 | NUMQUID volet rhinócer @353
+2027-09-08 Wed (9, 2, 3) NUMQUID præbébis equo  @353 | FERVENS et fremens sor @353 | IN petris manet, et in @354
+2027-09-09 Thu (9, 2, 4) RESPONDENS autem Dómin @354 | DISPERGE supérbos in f @354 | AN extráhere póteris L @354
+2027-09-10 Fri (9, 2, 5) RESPONDENS autem Job D @354 | POSTQUAM autem locútus @354 | JOB autem servus meus  @354
+2027-09-11 Sat (9, 2, 6) DOMINUS quoque convérs @355 | ET dedérunt ei unusquí @355 | NON sunt autem invéntæ @355
+2027-09-12 Sun (9, 3, 0) TOBIAS ex tribu, et ci @355 | DENIQUE cum irent omne @356 | CUM vero factus esset  @356
+2027-09-13 Mon (9, 3, 1) POST hæc vero, cum ess @357 | CUMQUE occultásset cor @357 | SED Tobías plus timens @357
+2027-09-14 Tue (9, 3, 2) IGITUR cum Tobías putá @357 | CUM autem et ipsa comp @358 | QUOMODO potúeris, ita  @358
+2027-09-15 Wed (9, 3, 3) IN illo témpore: Respó @358 | QUOD autem dictum est, @358 | ET dixit illis : Hoc g @359
+2027-09-16 Thu (9, 3, 4) PROFECTUS est autem To @359 | QUOD cum fecisset, att @359 | TUNC interrogávit Tobí @359
+2027-09-17 Fri (9, 3, 5) IN illo témpore : Rogá @359 | QUEM vero peccátrix mú @360 | SED secus pedes Jesu m @360
+2027-09-18 Sat (9, 3, 6) IN illo témpore : Dicé @360 | VENIT ante Legem : qui @361 | JEJUNIUM, quod nobis s @361
+2027-09-19 Sun (9, 4, 0) ARPHAXAD ítaque, rex M @361 | ANNO ígitur duodécimo  @361 | VOCAVITQUE omnes majór @362
+2027-09-20 Mon (9, 4, 1) PRÆCEPERAT (Holoférni) @362 | TUNC audiéntes hæc fil @362 | ET clamávit omnis pópu @362
+2027-09-21 Tue (9, 4, 2) HOLOFERNES autem álter @362 | FILII autem Israel ut  @362 | PORRO Holoférnes, dum  @363
+2027-09-22 Wed (9, 4, 3) ERAT autem Judith reli @363 | HÆC ítaque cum audísse @363 | NON est iste sermo, qu @363
+2027-09-23 Thu (9, 4, 4) FACTUM est autem, cum  @363 | INDUITQUE sandália péd @364 | IMPOSUIT ítaque abræ s @364
+2027-09-24 Fri (9, 4, 5) FACTUM est autem, cum  @364 | HAC de causa cogitávi  @364 | ET dixérunt ad eam : C @364
+2027-09-25 Sat (9, 4, 6) ERATQUE Judith sola in @364 | ET cum hæc dixisset, a @365 | ET post pusillum exívi @365
+2027-09-26 Sun (9, 5, 0) IN diébus Assuéri, qui @365 | VASTHI quoque regina f @365 | QUÆ rénuit, et ad regi @365
+2027-09-27 Mon (9, 5, 1) HIS ita gestis, postqu @365 | ERAT vir Judæus in Sus @366 | MORTUISQUE patre ejus  @366
+2027-09-28 Tue (9, 5, 2) EVOLUTO autem témpore  @366 | DUCTA est ítaque ad cu @366 | EO ígitur témpore, quo @366
+2027-09-29 Wed (9, 5, 3) POST hæc rex Assuérus  @366 | CUMQUE hoc crébrius dí @367 | AUDIERAT enim quod ess @367
+2027-09-30 Thu (9, 5, 4) DIE autem tértio indút @367 | DIXITQUE ad eam rex :  @367 | DIXITQUE ei rex, postq @367
+2027-10-01 Fri (9, 5, 5) NOCTEM illam duxit rex @367 | STATIMQUE rex, Quis es @368 | COGITANS autem in cord @368
+2027-10-02 Sat (9, 5, 6) INTRAVIT itaque rex et @368 | TRADITI enim sumus ego @368 | DIXITQUE Hárbona, unus @368
+2027-10-03 Sun (10, 1, 0) ET factum est, postqua @369 | ET congregávit virtúte @369 | ET obtinuérunt púeri e @369
+2027-10-04 Mon (10, 1, 1) ET parátum est regnum  @370 | ET comprehéndit civitá @370 | ET accépit altáre áure @370
+2027-10-05 Tue (10, 1, 2) ET post duos annos dié @371 | ET captívas duxérunt m @371 | ET factum est hoc ad i @371
+2027-10-06 Wed (10, 1, 3) ET misit rex libros pe @371 | ET jussit ædificári ar @371 | SECUNDUM ómnia verba h @371
+2027-10-07 Thu (10, 1, 4) IN diébus illis surréx @372 | HI vidérunt mala, quæ  @372 | VASA glóríæ ejus captí @372
+2027-10-08 Fri (10, 1, 5) ET respondéntes qui mi @372 | ET respóndit Mathathía @372 | NON audiémus verba reg @372
+2027-10-09 Sat (10, 1, 6) TUNC descendérunt mult @373 | ET statim perrexérunt  @373 | ET concitavérunt advér @373
+2027-10-10 Sun (10, 2, 0) TUNC congregáta est ad @373 | ET circuívit Mathathía @373 | ET appropinquavérunt d @373
+2027-10-11 Mon (10, 2, 1) ET benedíxit eos (Math @374 | ET dilatávit glóriam p @374 | ET repúlsi sunt inimíc @374
+2027-10-12 Tue (10, 2, 2) ET congregávit Apollón @374 | ET audívit Seron princ @374 | ET appropinquavérunt u @374
+2027-10-13 Wed (10, 2, 3) ET congregátus est con @375 | ET congregáti sunt, et @375 | ET attulérunt ornamént @375
+2027-10-14 Thu (10, 2, 4) CONGREGAVIT Lysias vir @375 | CONCLUDE exércitum ist @375 | VIDENS autem Lysias fu @375
+2027-10-15 Fri (10, 2, 5) TUNC ordinávit Judas v @376 | ET íncidit illis consí @376 | ET ædificavérunt sanct @376
+2027-10-16 Sat (10, 2, 6) OBTULERUNT sacrifícium @376 | ET fecérunt dedicatión @376 | ET státuit Judas, et f @376
+2027-10-17 Sun (10, 3, 0) FRATRIBUS, qui sunt pe @377 | REGNANTE Demétrio, ann @377 | ANNO centésimo octogés @377
+2027-10-18 Mon (10, 3, 1) ORATIONEM autem faciéb @377 | CONGREGA dispersiónem  @377 | CUM autem consumptum e @378
+2027-10-19 Tue (10, 3, 2) INVENITUR autem in des @378 | ERAT autem in ipsa scr @378 | ET accessérunt quidam  @378
+2027-10-20 Wed (10, 3, 3) IGITUR cum sancta civi @378 | SIMON autem de tribu B @378 | CUMQUE retulisset ad r @379
+2027-10-21 Thu (10, 3, 4) CONSTITUTA autem die i @379 | CIRCUMFUSA enim erat m @379 | SED et vírgines, quæ c @379
+2027-10-22 Fri (10, 3, 5) HELIODORUS autem, quod @379 | APPARUIT enim illis qu @379 | SUBITO autem Heliodóru @380
+2027-10-23 Sat (10, 3, 6) EODEM témpore Antíochu @380 | QUAPROPTER omnes rogáb @380 | ET principátum quidem  @380
+2027-10-24 Sun (10, 4, 0) SED non post multum té @380 | ALTARE étiam plenum er @381 | DECRETUM autem éxiit i @381
+2027-10-25 Mon (10, 4, 1) IGITUR Eleázarus unus  @381 | AT ille cogitáre cœpit @381
+2027-10-26 Tue (10, 4, 2) CONTIGIT autem et sept @381 | ET, cum jam per ómnia  @382 | MORTUO ítaque illo pri @382
+2027-10-27 Wed (10, 4, 3) POST hunc tértius illú @382 | ET hoc ita defúncto, q @382 | POST hunc ducébant sex @382
+2027-10-28 Thu (10, 4, 4) ANTIOCHUS autem, conté @383 | CUM autem multis eam v @383
+2027-10-29 Fri (10, 4, 5) JUDAS vero Machabæus,  @383 | AT Machabæus, congregá @383 | VIDENS autem Philíppus @384
+2027-10-30 Sat (10, 4, 6) CONVOCATIS autem Macha @384 | ADMONUIT autem eos et  @384 | AD hoc étiam ab Esdra  @384
+2027-10-31 Sun (11, 1, 0) ET factum est in trigé @388 | ET in médio ejus simil @389 | NON revertebántur cum  @389
+2027-11-01 Mon (11, 1, 1) ET vidi, et cécidi in  @390 | IPSI et patres eórum p @390 | TU ergo fili hóminis n @390
+2027-11-02 Tue (11, 1, 2) ET dixit ad me : Fili  @390 | ET dixit ad me : Fili  @390 | OMNIS quippe domus Isr @391
+2027-11-03 Wed (11, 1, 3) ET assúmpsit me spírit @391 | ET veni ad transmigrat @391 | SI dicénte me ad ímpiu @391
+2027-11-04 Thu (11, 1, 4) ET tu fili hóminis sum @391 | ET tu dórmies super la @392 | ET cum compléveris hæc @392
+2027-11-05 Fri (11, 1, 5) ET tu fili hóminis sum @392 | ET sumes inde parvum n @392 | JUDICIA enim mea proje @392
+2027-11-06 Sat (11, 1, 6) ET factus est sermo Dó @393 | ET dabo cadávera filió @393 | ET cadet interféctus i @393
+2027-11-07 Sun (11, 2, 0) ET factus est sermo Dó @393 | HÆC dicit Dóminus Deus @394 | ET non parcet óculus m @394
+2027-11-08 Mon (11, 2, 1) ET factum est in anno  @394 | ET emíssa similitúdo m @394 | ET dixit ad me : Fili  @394
+2027-11-09 Tue (11, 2, 2) ET dixit ad me : Certe @395 | ET dixit ad me : Certe @395
+2027-11-10 Wed (11, 2, 3) ET clamávit in áuribus @395 | ET glória Dómini Israe @395 | ET illis dixit, audién @395
+2027-11-11 Thu (11, 2, 4) ET factus est sermo Dó @396 | NON ascendístis ex adv @396 | PROPTEREA hæc dicit Dó @396
+2027-11-12 Fri (11, 2, 5) ET venérunt ad me viri @396 | PROPTER hoc lóquere ei @396 | PROPTEREA dic ad domum @397
+2027-11-13 Sat (11, 2, 6) ET factus est sermo Dó @397 | QUOD si et béstias pés @397 | VEL si gládium indúxer @397
+2027-11-14 Sun (11, 3, 0) ANNO tértio regni Jóak @397 | ET constituit eis rex  @398 | PROPOSUIT autem Dániel @398
+2027-11-15 Mon (11, 3, 1) ANNO primo Báltassar r @398 | PRIMA quasi leaena, et @398 | POST hæc aspiciébam, e @398
+2027-11-16 Tue (11, 3, 2) ASPICIEBAM ergo in vis @398 | HORRUIT spíritus meus, @399 | SUSCIPIENT autem regnu @399
+2027-11-17 Wed (11, 3, 3) ANNO tértio regni Bált @399 | POSTEA vidi aríetem có @399 | PORRO hircus habébat c @399
+2027-11-18 Thu (11, 3, 4) CUMQUE adhuc lóquerer, @399 | AB exórdio precum tuár @400 | SCITO ergo, et animadv @400
+2027-11-19 Fri (11, 3, 5) ANNO tértio Cyri regis @400 | DIE autem vigésima et  @400 | VIDI autem ego Dániel  @400
+2027-11-20 Sat (11, 3, 6) IN témpore autem illo  @400 | QUI autem docti fúerin @401 | ET díxi viro, qui erat @401
+2027-11-21 Sun (11, 4, 0) VERBUM Dómini, quod fa @401 | ET dixit Dóminus ad eu @401 | ET dómui Juda miserébo @401
+2027-11-22 Mon (11, 4, 1) DICITE frátribus vestr @402 | ET filiórum illíus non @402 | ET sequétur amatóres s @402
+2027-11-23 Tue (11, 4, 2) AUDITE verbum Dómini f @402 | VERUMTAMEN unusquisque @402 | SECUNDUM multitúdinem  @403
+2027-11-24 Wed (11, 4, 3) EXPERGISCIMINI ébrii,  @403 | PLANGE quasi virgo acc @403
+2027-11-25 Thu (11, 4, 4) HÆC dicit Dóminus : Su @404 | HÆC dicit Dóminus : Su @404
+2027-11-26 Fri (11, 4, 5) VISIO Abdíæ. Hæc dicit @404 | QUI dicis in corde tuo @404 | QUOMODO scrutáti sunt  @404
+2027-11-27 Sat (11, 4, 6) ET præparávit Dóminus  @404 | ET factum est verbum D @405 | ET credidérunt viri Ni @405
+2027-11-28 Sun ('adv', 1, 0) 
+2027-11-29 Mon ('adv', 1, 1) VERBUM, quod vidit Isa @252 | ET judicábit gentes, e @252 | REPLETA est terra argé @252
+2027-11-30 Tue ('adv', 1, 2) ECCE enim dominátor Dó @253 | ET dabo púeros príncip @253 | RESPONDEBIT in die ill @253
+2027-12-01 Wed ('adv', 1, 3) CANTABO dilécto meo cá @253 | QUID est quod débui ul @253 | VINEA enim Dómini exer @254
+2027-12-02 Thu ('adv', 1, 4) PROPTEREA captívus duc @254 | ET exaltábitur Dóminus @254 | QUI dícitis : Festínet @254
+2027-12-03 Fri ('adv', 1, 5) IN anno, quo mórtuus e @254 | ET commóta sunt superl @254 | ET tétigit os meum, et @255
+2027-12-04 Sat ('adv', 1, 6) ET egrediétur virga de @255 | ET percútiet terram vi @255 | ET delectábitur infans @255
+2027-12-05 Sun ('adv', 2, 0) PROPE est ut véniat te @256 | ET erit in die illa :  @256 | QUOMODO cecidísti de c @256
+2027-12-06 Mon ('adv', 2, 1) EMITTE Agnum Dómine do @259 | FINITUS est enim pulvi @259 | IDCIRCO ululábit Moab  @260
+2027-12-07 Tue ('adv', 2, 2) ONUS Ægypti. Ecce Dómi @260 | ET dirumpétur spíritus @260 | STULTI príncipes Táneo @260
+2027-12-08 Wed ('adv', 2, 3) DOMINE Deus meus es tu @260 | SPIRITUS enim robustór @261 | ET præcipitábit in mon @261
+2027-12-09 Thu ('adv', 2, 4) IN die illa cantábitur @261 | QUIA incurvábit habitá @261 | ANIMA mea desiderávit  @261
+2027-12-10 Fri ('adv', 2, 5) SICUT quæ cóncipit, cu @262 | VADE pópulus meus, int @262 | IN die illa visitábit  @262
+2027-12-11 Sat ('adv', 2, 6) IN die illa erit Dómin @262 | OMNES enim mensæ replé @262 | CUI dixit : Hæc est ré @262
+2027-12-12 Sun ('adv', 3, 0) HÆC dicit Dóminus Deus @263 | PROPTEREA exspéctat Dó @263
+2027-12-13 Mon ('adv', 3, 1) ET erit fides in tempó @267 | QUI prójicit avarítiam @267
+2027-12-14 Tue ('adv', 3, 2) ECCE servus meus, susc @267 | HÆC dicit Dóminus Deus @267 | CANTATE Dómino cánticu @267
+2027-12-15 Wed ('adv', 3, 3) IN illo témpore : Miss @268 | ET ingréssus ad eam An @268 | TANTI namque mandáti m @268
+2027-12-16 Thu ('adv', 3, 4) ET nunc hæc dicit Dómi @269 | ET omnem, qui invocat  @270
+2027-12-17 Fri ('adv', 3, 5) IN illo témpore : Exsú @270 | QUO enim jam Deo plena @270 | DISCITE vírgines non c @270
+2027-12-18 Sat ('adv', 3, 6) ANNO quintodécimo impé @271 | QUIA autem Gentílitas  @271 | APTE quoque non solum  @272
+2027-12-19 Sun ('adv', 4, 0) AUDITE me qui sequimin @274 | ATTENDITE ad me pópule @275 | AUDITE me qui scitis j @275
+2027-12-20 Mon ('adv', 4, 1) LAUDA stérilis quæ non @278 | NOLI timére quia non c @278 | AD punctum in módico d @278
+2027-12-21 Tue ('adv', 4, 2) UTINAM dirúmperes cælo @279 | OCCURRISTI lætánti, et @279 | ABSCONDISTI fáciem tua @279
+2027-12-22 Wed ('adv', 4, 3) VOS, qui dereliquístis @279 | ECCE servi mei lætabún @279 | ECCE enim ego creo cæl @280
+2027-12-23 Thu ('adv', 4, 4) HÆC dicit Dóminus : Cæ @280 | AUDITE vérbum Dómini,  @280
+2027-12-24 Fri ('adv', 4, 5) LÆTAMINI cum Jerúsalem @280 | AD úbera portabímini,  @281 | QUIA sicut cæli novi,  @281
+2027-12-25 Sat ('adv', 4, 6) 
+2027-12-26 Sun ('adv', 5, 0) 
+2027-12-27 Mon ('adv', 5, 1) 
+2027-12-28 Tue ('adv', 5, 2) 
+2027-12-29 Wed ('adv', 5, 3) 
+2027-12-30 Thu ('adv', 5, 4) 
+2027-12-31 Fri ('adv', 5, 5) 

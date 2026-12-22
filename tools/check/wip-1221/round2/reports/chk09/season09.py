@@ -24,7 +24,7 @@ def info(d):
     if d >= a1:
         n = (su - a1).days // 7 + 1
         x = '(DOMINICA|HEBD) %s ADVENTUS' % R[n]
-        if md >= (12, 16): x += '|VII ANTIPHONAE|ANAE SUP|HEBD I[IV]+ ADVENTUS'
+        if md >= (12, 16): x += '|VII ANTIPHONAE|ANAE SUP|HEBD I[IV]+ ADVENTUS|VIGILIA NATIV'
         return x, 'Adv. %d' % n
     ep = sun_on_or_after(D(y, 1, 14))
     if d < W(-64):

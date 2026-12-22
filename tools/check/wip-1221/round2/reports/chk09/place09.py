@@ -44,6 +44,8 @@ def zones():
         for i, h in enumerate(H):
             e = H[i + 1][1] if i + 1 < len(H) else b
             rng(v, h[1], e, 'F%02d-%02d' % (h[2], h[3]))
+    for v, a, b, z in ((1, 997, 998, 'F02-14'), (1, 1025, 1028, 'F02-24'), (1, 1028, 1030, 'F02-25'), (1, 1030, 1032, 'F02-28'), (1, 1169, 1170, 'F04-12'), (1, 1175, 1176, 'F04-16'), (2, 801, 804, 'F08-24'), (2, 804, 806, 'F08-25'),
+                       (2, 806, 807, 'F08-26'), (2, 875, 877, 'F09-18'), (2, 973, 977, 'F10-18'), (2, 973, 974, 'F10-17')): rng(v, a, b, z)      # headings the machine text has in another form
     # movable feasts (Festa mobilia, p. xx)
     for v, a, b, z in ((1, 667, 678, 'Olivet'), (1, 678, 692, 'Passio'), (1, 692, 700, 'TrCath'), (1, 700, 711, 'Lancea'), (1, 711, 723, 'Sindon'), (1, 723, 734, 'Vulnera'), (1, 734, 748, 'Sanguis'), (1, 748, 763, 'Compassio'), (1, 763, 770, 'PatrJos'),
                        (2, 449, 456, 'PatrJos'), (2, 457, 470, 'Cor'), (2, 470, 477, 'CorBMV'), (1, 356, 367, 'Inventio'), (1, 666, 667, 'Dedic')): rng(v, a, b, z)
@@ -53,9 +55,9 @@ def zones():
         last = None
         for n, L in pages(v, a, b):
             h = ' '.join(na(x.get('text') or '').replace('\n', ' ') for x in L if x.get('category') == 'Page-header'); h = re.sub(r'[^A-Za-z ]', '', h); h = re.sub(r'\s+', ' ', h).strip()
-            h = re.sub(r'HEBDOM\w*|HEED|HERD|HERDOM\w*|HEEDOM\w*|HEBD', 'HEBD', h); last = h or last
+            h = h.replace('Ae', 'AE').replace('IX  ', 'IX '); h = re.sub(r'HEBDOM\w*|HEED|HERD|HERDOM\w*|HEEDOM\w*|HEBD', 'HEBD', h); last = h or last
             Z.setdefault((v, n), set()).add('T'); Z[v, n].add('T:' + (last or ''))
-    for v, a, b in ((1, 1312, 1558), (2, 1130, 1330)):
+    for v, a, b in ((1, 1311, 1558), (2, 1116, 1366)):
         for n, L in pages(v, a, b):
             h = ' '.join(na(x.get('text') or '').replace('\n', ' ') for x in L if x.get('category') == 'Page-header'); h = re.sub(r'\s+', ' ', re.sub(r'[^A-Z ]', '', h.upper())).strip()
             Z.setdefault((v, n), set()).add('C:' + (h or 'x'))

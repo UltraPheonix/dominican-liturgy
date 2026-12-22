@@ -1,0 +1,366 @@
+# day | office | rank | native day | Simplex octave day | solemn octave (True = its last day)
+2027-01-01|Fri|Circumcisio Dómini|Totum Duplex|||
+2027-01-02|Sat|-||||
+2027-01-03|Sun|-||||
+2027-01-04|Mon|-||||
+2027-01-05|Tue|-||||
+2027-01-06|Wed|Epiphanía Dómini|Totum Duplex|||
+2027-01-07|Thu|-||||
+2027-01-08|Fri|-||||
+2027-01-09|Sat|-||||
+2027-01-10|Sun|Invéntio D. N. J. C. in médio Doctórum|Totum Duplex|||
+2027-01-11|Mon|B. Gundisálvi Conf. O.P.|Totum Duplex|01-10||
+2027-01-12|Tue|-||||
+2027-01-13|Wed|-|||Octava Epiphaníæ|
+2027-01-14|Thu|S. Hilárii Ep., Conf. et Eccl. Doct.|Duplex|||
+2027-01-15|Fri|B. Francísci de Capíllas Mart. O.P.|Totum Duplex|||
+2027-01-16|Sat|B. Stéphanæ de Quinzánis V. O.P.|Duplex|||
+2027-01-17|Sun|SS. Nóminis Jesu|Totum Duplex|||
+2027-01-18|Mon|Cáthedra Romána S. Petri|Duplex|||
+2027-01-19|Tue|B. Andréæ a Peschiéra Conf. O.P.|Duplex|||
+2027-01-20|Wed|SS. Fabiáni Papæ et Sebastiáni MM.|Totum Duplex|||
+2027-01-21|Thu|S. Agnétis Virg. et Mart.|Totum Duplex|||
+2027-01-22|Fri|S. Vincéntii Mart.|Totum Duplex|||
+2027-01-23|Sat|S. Raymúndi Conf. O.P.|Totum Duplex|||
+2027-01-24|Sun|-||||
+2027-01-25|Mon|Convérsio S. Pauli Apóst.|Totum Duplex|||
+2027-01-26|Tue|Orátio D. N. J. C. in monte Olivéti|Totum Duplex|||
+2027-01-27|Wed|S. Joánnis Chrysóstomi Ep. Conf. et Eccl. Doct.|Duplex|||
+2027-01-28|Thu|Translátio S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.|Totum Duplex|||
+2027-01-29|Fri|S. Francísci Salésii Ep. Conf. et Eccl. Doct.|Duplex|||
+2027-01-30|Sat|S. Martínæ Virg. et Mart.|Simplex||Octava S. Raymúndi Conf. O.P.|
+2027-01-31|Sun|-||||
+2027-02-01|Mon|S. Ignátii Ep. et Mart.|Duplex|||
+2027-02-02|Tue|Purificátio B. Maríæ Virg.|Totum Duplex|||
+2027-02-03|Wed|S. Blásii Ep. et Mart.|Simplex|||
+2027-02-04|Thu|Translátio S. Catharínæ Senénsis|Totum Duplex|||
+2027-02-05|Fri|S. Ágathæ Virg. et Mart.|Duplex|||
+2027-02-06|Sat|S. Dorothéæ Virg. et Mart.|Duplex|||
+2027-02-07|Sun|-||||
+2027-02-08|Mon|S. Joánnis de Matha Conf.|Duplex|||
+2027-02-09|Tue|B. Bernárdi Scammácca Conf. O.P.|Duplex|||
+2027-02-10|Wed|-||||
+2027-02-11|Thu|Apparítio B. Maríæ Virg. Immaculátæ|Totum Duplex|||
+2027-02-12|Fri|B. Reginaldi Conf. O.P.|Duplex|||
+2027-02-13|Sat|S. Catharínæ de Ríciis V. O.P.|Totum Duplex|||
+2027-02-14|Sun|-||||
+2027-02-15|Mon|B. Jordáni Saxónis Conf. O.P.|Duplex|||
+2027-02-16|Tue|B. Gregórii Papæ X Conf.|Duplex|||
+2027-02-17|Wed|Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum|Duplex|||
+2027-02-18|Thu|B. Lauréntii a Ripafrácta Conf. O.P.|Duplex|||
+2027-02-19|Fri|SS. Lánceæ et Clavórum|Totum Duplex|||
+2027-02-20|Sat|Desponsátio B. Maríæ Virg.|Totum Duplex||Octava S. Catharínæ de Ríciis Virg. O.P.|
+2027-02-21|Sun|-||||
+2027-02-22|Mon|Cáthedra Antiochéna S. Petri|Duplex|||
+2027-02-23|Tue|S. Petri Damiáni Ep. Conf. et Eccl. Doct.|Duplex|||
+2027-02-24|Wed|S. Matthíæ Apóstoli|Totum Duplex|||
+2027-02-25|Thu|B. Constántii a Fabriáno Conf. O.P.|Duplex|||
+2027-02-26|Fri|SS. Síndonis|Totum Duplex|||
+2027-02-27|Sat|Commemorátio Passiónis D. N. J. C.|Totum Duplex|02-02||
+2027-02-28|Sun|-||||
+2027-03-01|Mon|B. Christóphori a Mediolano Conf. O.P.|Duplex|||
+2027-03-02|Tue|B. Henríci Susónis Conf. O.P.|Duplex|||
+2027-03-03|Wed|S. Antónii Abbátis|Totum Duplex|01-17||
+2027-03-04|Thu|S. Casimíri Conf.|Duplex|||
+2027-03-05|Fri|SS. Quinque Vúlnerum|Totum Duplex|||
+2027-03-06|Sat|B. Jordáni a Pisis Conf. O.P.|Duplex|||
+2027-03-07|Sun|S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.|Totum Duplex|||
+2027-03-08|Mon|S. Joánnis de Deo Conf.|Duplex|||S. Thomæ Aq. False
+2027-03-09|Tue|S. Francíscæ Románæ Vid.|Duplex|||S. Thomæ Aq. False
+2027-03-10|Wed|B. Petri de Jeremía Conf. O.P.|Duplex|||S. Thomæ Aq. False
+2027-03-11|Thu|B. Marcolíni Conf. O.P.|Duplex|01-24||S. Thomæ Aq. False
+2027-03-12|Fri|Pretiosíssimi Sánguinis|Totum Duplex|||S. Thomæ Aq. False
+2027-03-13|Sat|B. Margarítæ de Hungária Virg. O.P.|Duplex|01-26||S. Thomæ Aq. False
+2027-03-14|Sun|-||||S. Thomæ Aq. True
+2027-03-15|Mon|S. Petri Nolásco Conf.|Duplex|01-31||
+2027-03-16|Tue|S. Andréæ Corsíni Ep. et Conf.|Duplex|02-04||
+2027-03-17|Wed|S. Patrítii Ep. Conf.|Duplex|||
+2027-03-18|Thu|B. Sibyllínæ de Biscóssis Virg. O.P.|Duplex|||
+2027-03-19|Fri|S. Joseph Conf. Sponsi B. Maríæ Virg.|Totum Duplex|||
+2027-03-20|Sat|Compássio B. Maríæ|Totum Duplex|03-19||S. Joseph False
+2027-03-21|Sun|-||||S. Joseph False
+2027-03-22|Mon|-||||S. Joseph False
+2027-03-23|Tue|-||||S. Joseph False
+2027-03-24|Wed|-||||S. Joseph False
+2027-03-25|Thu|-||||S. Joseph False
+2027-03-26|Fri|-||||S. Joseph True
+2027-03-27|Sat|-||||
+2027-03-28|Sun|-||||
+2027-03-29|Mon|-||||
+2027-03-30|Tue|-||||
+2027-03-31|Wed|-||||
+2027-04-01|Thu|-||||
+2027-04-02|Fri|-||||
+2027-04-03|Sat|-||||
+2027-04-04|Sun|-||||
+2027-04-05|Mon|Annuntiátio B. M. Virg.|Totum Duplex|03-25||
+2027-04-06|Tue|S. Vincéntii Ferrérii Conf. O.P.|Totum Duplex|04-05||Annuntiátio False
+2027-04-07|Wed|S. Romuáldi Abbátis|Duplex|02-07||Annuntiátio False
+2027-04-08|Thu|S. Scholásticæ Virg.|Duplex|02-10||Annuntiátio False
+2027-04-09|Fri|B. Antónii Pavónii Mart. O.P.|Duplex|||Annuntiátio False
+2027-04-10|Sat|B. Antónii Neyrot Mart. O.P.|Duplex|||Annuntiátio False
+2027-04-11|Sun|S. Leónis Magni Papæ, Conf. et Eccl. Doct.|Totum Duplex|||Annuntiátio False
+2027-04-12|Mon|-|||Octava S. Vincéntii O.P.|Annuntiátio True
+2027-04-13|Tue|B. Margarítæ de Castéllo Virg. O.P.|Duplex||Octava S. Vincéntii Ferrérii Conf. O.P.|
+2027-04-14|Wed|B. Petri Gonzalez Conf. O.P.|Duplex|||
+2027-04-15|Thu|S. Hermenegíldi Mart.|Duplex|||
+2027-04-16|Fri|B. Nicolái Páleæ Conf. O.P.|Duplex|02-14||
+2027-04-17|Sat|B. Claræ Gambacúrtæ Vid. O.P.|Duplex|||
+2027-04-18|Sun|Patrocínium S. Joseph|Totum Duplex|||
+2027-04-19|Mon|B. Álvari Cordubénsis Conf. O.P.|Duplex|02-19||
+2027-04-20|Tue|S. Agnétis de Monte Politiáno Virg. O.P.|Totum Duplex|||
+2027-04-21|Wed|B. Bartholomǽi Mart. O.P.|Duplex|||
+2027-04-22|Thu|B. Aimónis Taparélli Conf. O.P.|Duplex|02-21||
+2027-04-23|Fri|S. Geórgii Mart.|Simplex|||
+2027-04-24|Sat|SS. Corónæ spíneæ Dómini|Totum Duplex|||
+2027-04-25|Sun|S. Marci Evangelístæ|Totum Duplex|||
+2027-04-26|Mon|BB. Domínici et Gregórii Confessórum O.P.|Duplex|||
+2027-04-27|Tue|B. Villánæ de Bottis Vid. O.P.|Duplex|02-28|Octava S. Agnétis Virg. O.P.|
+2027-04-28|Wed|S. Pauli a Cruce Conf.|Duplex|||
+2027-04-29|Thu|S. Petri Mártyris O.P.|Totum Duplex|||
+2027-04-30|Fri|S. Catharínæ Senénsis Virg. O.P.|Totum Duplex|||
+2027-05-01|Sat|SS. Philíppi et Jacóbi Apostolórum|Totum Duplex|||S. Catharínæ Sen. False
+2027-05-02|Sun|S. Athanásii Ep. Conf. et Eccl. Doct.|Duplex|||S. Catharínæ Sen. False
+2027-05-03|Mon|Invéntio sanctæ Crucis|Totum Duplex|||S. Catharínæ Sen. False
+2027-05-04|Tue|S. Mónicæ Vid.|Duplex|||S. Catharínæ Sen. False
+2027-05-05|Wed|S. Pii Quinti Papæ et Conf. O.P.|Totum Duplex|||S. Catharínæ Sen. False
+2027-05-06|Thu|-|||Octava S. Petri Mart. O.P.|S. Catharínæ Sen. False
+2027-05-07|Fri|-||||Ascénsio False;S. Catharínæ Sen. True
+2027-05-08|Sat|Apparítio S. Michaélis Archángeli|Totum Duplex|||Ascénsio False
+2027-05-09|Sun|S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct.|Duplex|||Ascénsio False
+2027-05-10|Mon|S. Antoníni Ep. Conf. O.P.|Totum Duplex|||Ascénsio False
+2027-05-11|Tue|S. Stanislái Ep. Mart.|Duplex|||Ascénsio False
+2027-05-12|Wed|B. Joánnæ de Lusitánia Virg. O.P.|Duplex||Octava S. Pii Quinti O.P.|Ascénsio False
+2027-05-13|Thu|-||||Ascénsio True
+2027-05-14|Fri|B. Ægídii Conf. O.P.|Duplex|||
+2027-05-15|Sat|-||||
+2027-05-16|Sun|-||||
+2027-05-17|Mon|-|||Octava S. Antoníni O.P.|
+2027-05-18|Tue|-||||
+2027-05-19|Wed|-||||
+2027-05-20|Thu|-||||
+2027-05-21|Fri|-||||
+2027-05-22|Sat|-||||
+2027-05-23|Sun|-||||
+2027-05-24|Mon|B. Maríæ Virg., título Auxílium Christianórum|Totum Duplex|||SS. Trínitas False
+2027-05-25|Tue|Translátio S. P. N. Domínici Conf.|Totum Duplex|||SS. Trínitas False
+2027-05-26|Wed|S. Philíppi Néri Conf.|Totum Duplex|||SS. Trínitas False
+2027-05-27|Thu|-||||SS. Trínitas False
+2027-05-28|Fri|-||||SS. Trínitas False
+2027-05-29|Sat|-||||SS. Trínitas False
+2027-05-30|Sun|-||||SS. Trínitas True
+2027-05-31|Mon|-||||
+2027-06-01|Tue|-||||
+2027-06-02|Wed|-||||
+2027-06-03|Thu|-||||
+2027-06-04|Fri|SS. Cordis Jesu|Totum Duplex|||
+2027-06-05|Sat|S. Francísci Caracciolo Conf.|Duplex|||
+2027-06-06|Sun|Puríssimi Cordis B. Maríæ|Totum Duplex|||
+2027-06-07|Mon|S. Gregórii Magni Papæ, Conf. et Eccl. Doct.|Totum Duplex|03-12||
+2027-06-08|Tue|S. Angelæ Meríciæ Virg.|Duplex|||
+2027-06-09|Wed|BB. Dianæ, Cæcíliæ et Amátæ Vírginum O.P.|Duplex|||
+2027-06-10|Thu|B. Joánnis Domínici Ep. et Conf. O.P.|Duplex|||
+2027-06-11|Fri|S. Bárnabæ Apóstoli|Totum Duplex|||
+2027-06-12|Sat|B. Stéphani Bandélli Conf. O.P.|Duplex|||
+2027-06-13|Sun|S. Antónii de Pádua Conf.|Duplex|||
+2027-06-14|Mon|S. Basílii Ep. et Conf. et Eccl. Doct.|Duplex|||
+2027-06-15|Tue|S. Benedícti Abbátis|Duplex|03-21||
+2027-06-16|Wed|B. Ambrósii Sansedónii Conf. O.P.|Duplex|03-22||
+2027-06-17|Thu|S. Gabriélis Archángeli|Totum Duplex|03-24||
+2027-06-18|Fri|B. Osánnæ Mantuánæ Virg. O.P.|Duplex|||
+2027-06-19|Sat|SS. Gervásii et Protásii MM.|Simplex|||
+2027-06-20|Sun|-||||
+2027-06-21|Mon|S. Francísci de Paula Conf.|Duplex|04-02||
+2027-06-22|Tue|B. Innocéntii Quinti Papæ et Conf. O.P.|Duplex|||
+2027-06-23|Wed|Decem míllium Mártyrum|Duplex|||
+2027-06-24|Thu|Natívitas S. Joánnis Baptístæ|Totum Duplex|||
+2027-06-25|Fri|Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.|Duplex|04-03||
+2027-06-26|Sat|SS. Joánnis et Pauli MM.|Simplex|||
+2027-06-27|Sun|-||||
+2027-06-28|Mon|S. Ambrósii Ep. Conf. et Eccl. Doct.|Totum Duplex|04-04||
+2027-06-29|Tue|SS. Petri et Pauli Apostolórum|Totum Duplex|||
+2027-06-30|Wed|Commemorátio S. Pauli Apóstoli|Duplex|||SS. Petri et Pauli False
+2027-07-01|Thu|S. Joánnis ante Portam Latínam|Duplex|05-06|Octava S. Joánnis Baptístæ|SS. Petri et Pauli False
+2027-07-02|Fri|Visitátio B. Maríæ V.|Totum Duplex|||SS. Petri et Pauli False
+2027-07-03|Sat|B. Marci Mutinénsis Conf. O.P.|Duplex|||SS. Petri et Pauli False
+2027-07-04|Sun|-||||SS. Petri et Pauli False
+2027-07-05|Mon|S. Antónii Maríæ Zaccaría Conf.|Duplex|||SS. Petri et Pauli False
+2027-07-06|Tue|-||||SS. Petri et Pauli True
+2027-07-07|Wed|B. Benedícti Undécimi Papæ et Conf. O.P.|Duplex|||
+2027-07-08|Thu|B. Alberti a Bérgomo Conf. O.P.|Duplex|05-13||
+2027-07-09|Fri|SS. Joánnis O.P. et Sociórum MM.|Totum Duplex||Octava Visitatiónis B. Maríæ Virg.|
+2027-07-10|Sat|Convérsio S. Augustíni Ep. Conf. et Eccl. Doct.|Duplex|05-15||
+2027-07-11|Sun|BB. Ignátii Delgado, Domínici Henares O.P. et Sociórum MM.|Duplex|||
+2027-07-12|Mon|S. Joánnis Gualbérti Abbátis|Duplex|||
+2027-07-13|Tue|B. Jacóbi a Varágine Ep. et Conf. O.P.|Duplex|||
+2027-07-14|Wed|S. Bonaventúræ Ep. Conf. et Eccl. Doct.|Totum Duplex|||
+2027-07-15|Thu|S. Henríci Imperatóris Conf.|Duplex|||
+2027-07-16|Fri|Commemorátio B. Maríæ Virg. de Monte Carmélo|Totum Duplex||Octava SS. Joánnis et Sociórum MM.|
+2027-07-17|Sat|S. Joánnis Nepomucéni Mart.|Duplex|05-16||
+2027-07-18|Sun|B. Ceslái Conf. O.P.|Duplex|||
+2027-07-19|Mon|S. Vincéntii a Paulo Conf.|Duplex|||
+2027-07-20|Tue|B. Andréæ Abellónii Conf. O.P.|Duplex|05-17||
+2027-07-21|Wed|S. Hierónymi Æmiliáni Conf.|Duplex|||
+2027-07-22|Thu|S. Maríæ Magdalénæ|Totum Duplex|||
+2027-07-23|Fri|B. Joánnæ Urbevetánæ Virg. O.P.|Duplex|||
+2027-07-24|Sat|S. Camílli de Lellis Conf.|Duplex|||
+2027-07-25|Sun|S. Jacóbi Apóstoli|Totum Duplex|||
+2027-07-26|Mon|S. Annæ Matris B. Maríæ Virg.|Totum Duplex|||
+2027-07-27|Tue|B. Augustíni de Bugélla Conf. O.P.|Duplex|||
+2027-07-28|Wed|B. Antónii ab Ecclésia Conf. O.P.|Duplex|||
+2027-07-29|Thu|S. Marthæ Virg.|Duplex||Octava S. Maríæ Magdalénæ|
+2027-07-30|Fri|B. Mannis Conf. O.P.|Duplex|||
+2027-07-31|Sat|S. Ignátii Conf.|Duplex|||
+2027-08-01|Sun|S. Petri Apóstoli ad Víncula|Duplex|||
+2027-08-02|Mon|B. Joánnæ de Aza Matris S. P. N. Domínici|Duplex|||
+2027-08-03|Tue|S. Petri Cælestíni Papæ et Conf.|Duplex|05-19||
+2027-08-04|Wed|S. P. N. Domínici Conf.|Totum Duplex|||
+2027-08-05|Thu|S. Maríæ ad Nives|Duplex|||S. Domínici False
+2027-08-06|Fri|Transfigurátio Dómini|Totum Duplex|||S. Domínici False
+2027-08-07|Sat|S. Cajetáni Conf.|Duplex|||S. Domínici False
+2027-08-08|Sun|B. Augustíni Luceríni Ep. et Conf. O.P.|Duplex|||S. Domínici False
+2027-08-09|Mon|B. Joánnis de Salérno Conf. O.P.|Duplex|||S. Domínici False
+2027-08-10|Tue|S. Lauréntii Mart.|Totum Duplex|||S. Domínici False
+2027-08-11|Wed|-||||S. Domínici True
+2027-08-12|Thu|S. Claræ Virg.|Duplex|||
+2027-08-13|Fri|SS. Hippólyti et Sociórum MM.|Duplex|||
+2027-08-14|Sat|S. Emýgdii Ep. et Mart.|Duplex|||
+2027-08-15|Sun|Assúmptio B. Maríæ Virg.|Totum Duplex|||
+2027-08-16|Mon|S. Hyacínthi Conf. O.P.|Totum Duplex|||Assúmptio False
+2027-08-17|Tue|B. Æmíliæ Bicchiéri Virg. O.P.|Duplex||Octava S. Lauréntii|Assúmptio False
+2027-08-18|Wed|S. Rochi Conf.|Duplex|||Assúmptio False
+2027-08-19|Thu|S. Alphónsi Maríæ de Ligório Ep. Conf. et Eccl. Doct.|Duplex|||Assúmptio False
+2027-08-20|Fri|S. Bernárdi Abbátis et Eccl. Doct.|Duplex|||Assúmptio False
+2027-08-21|Sat|S. Joánnæ Francíscæ Frémiot de Chantal Vid.|Duplex|||Assúmptio False
+2027-08-22|Sun|S. Jóachim|Totum Duplex|||Assúmptio True
+2027-08-23|Mon|B. Jacóbi a Mevánia Conf. O.P.|Duplex||Octava S. Hyacínthi O.P.|
+2027-08-24|Tue|S. Bartholomǽi Apóstoli|Totum Duplex|||
+2027-08-25|Wed|S. Ludovíci Gálliæ Regis Conf.|Duplex|||
+2027-08-26|Thu|S. Philíppi Benítii Conf.|Duplex|||
+2027-08-27|Fri|S. Joséphi Calasánctii Conf.|Duplex|||
+2027-08-28|Sat|S. Augustíni Ep. Conf. et Eccl. Doct.|Totum Duplex|||
+2027-08-29|Sun|Decollátio S. Joánnis Baptístæ|Duplex|||S. Augustíni False
+2027-08-30|Mon|S. Rosæ a Lima Virg. O.P.|Totum Duplex|||S. Augustíni False
+2027-08-31|Tue|S. Raymúndi Nonnáti Conf.|Duplex|||S. Augustíni False
+2027-09-01|Wed|S. Philuménæ Virg. et Mart.|Duplex|||S. Augustíni False
+2027-09-02|Thu|S. Stéphani Hungáriæ Regis Conf.|Duplex|||S. Augustíni False
+2027-09-03|Fri|B. Gualæ Ep. et Conf. O.P.|Duplex|||S. Augustíni False
+2027-09-04|Sat|-||||S. Augustíni True
+2027-09-05|Sun|B. Catharínæ a Raconísio Virg. O.P.|Duplex|||
+2027-09-06|Mon|B. Bertrándi a Garrígua Conf. O.P.|Duplex||Octava S. Rosæ a Lima O.P.|
+2027-09-07|Tue|S. Rosæ a Vitérbio Virg.|Duplex|||
+2027-09-08|Wed|Natívitas B. Maríæ Virg.|Totum Duplex|||
+2027-09-09|Thu|B. Colúmbæ Virg. O.P.|Duplex|05-20||
+2027-09-10|Fri|S. Nicolái a Tolentíno Conf.|Duplex|||
+2027-09-11|Sat|S. Servátii Ep. et Conf.|Totum Duplex|05-22||
+2027-09-12|Sun|Nóminis B. Maríæ|Totum Duplex|||
+2027-09-13|Mon|B. Ludovíci Maríæ Grignon de Montfort Conf. O.P.|Duplex|05-23||
+2027-09-14|Tue|Exaltátio sanctæ Crucis|Totum Duplex|||
+2027-09-15|Wed|Commemorátio S. P. N. Domínici Conf. in Suriáno|Totum Duplex||Octava Nativitátis B. Maríæ Virg.|
+2027-09-16|Thu|B. Imeldæ Virg. O.P.|Duplex|||
+2027-09-17|Fri|Impréssio Stigmatum S. Francísci|Duplex|||
+2027-09-18|Sat|SS. Cornélii Papæ et Cypriáni Ep. MM.|Duplex|||
+2027-09-19|Sun|SS. Januárii Ep. et Sociórum MM.|Duplex|||
+2027-09-20|Mon|B. Francísci de Possádas Conf. O.P.|Duplex|||
+2027-09-21|Tue|S. Matthǽi Apóstoli et Evangelístæ|Totum Duplex|||
+2027-09-22|Wed|SS. Mauritii et Sociórum MM.|Simplex|||
+2027-09-23|Thu|S. Theclæ Virg. feminárum Protomártyris|Duplex|||
+2027-09-24|Fri|B. Maríæ Virg. de Mercéde|Totum Duplex|||
+2027-09-25|Sat|S. Thomæ de Villanova Ep. et Conf.|Duplex|||
+2027-09-26|Sun|B. Dalmátii Monérii Conf. O.P.|Duplex|||
+2027-09-27|Mon|SS. Cosmæ et Damiáni MM.|Simplex|||
+2027-09-28|Tue|S. Joséphi a Cupertíno Conf.|Duplex|||
+2027-09-29|Wed|S. Michaélis Archángeli|Totum Duplex|||
+2027-09-30|Thu|S. Hierónymi Presbyteri, Conf. et Eccl. Doct.|Totum Duplex|||
+2027-10-01|Fri|SS. Eustáchii et Sociórum MM.|Duplex|||
+2027-10-02|Sat|SS. Angelórum Custódum|Totum Duplex|||
+2027-10-03|Sun|SS. Rosárii B. Maríæ|Totum Duplex|||
+2027-10-04|Mon|S. P. N. Francísci Conf.|Totum Duplex|||Rosárium False
+2027-10-05|Tue|B. Raymúndi a Cápua Conf. O.P.|Duplex|||Rosárium False;S. Francísci False
+2027-10-06|Wed|S. Brunónis Conf.|Duplex||Octava S. Michaélis|Rosárium False;S. Francísci False
+2027-10-07|Thu|B. Matthǽi Carrérii Conf. O.P.|Duplex|||Rosárium False;S. Francísci False
+2027-10-08|Fri|S. Birgíttæ Víduæ|Simplex|||Rosárium False;S. Francísci False
+2027-10-09|Sat|SS. Dionýsii Ep. et Sociórum MM.|Totum Duplex|||Rosárium False;S. Francísci False
+2027-10-10|Sun|S. Ludovíci Bertrándi Conf. O.P.|Totum Duplex|||Rosárium True;S. Francísci False
+2027-10-11|Mon|-||||S. Francísci True
+2027-10-12|Tue|B. Jacóbi ab Ulma Conf. O.P.|Duplex|||
+2027-10-13|Wed|S. Eduárdi Regis et Conf.|Duplex|||
+2027-10-14|Thu|B. Magdalénæ de Panatériis Virg. O.P.|Duplex|||
+2027-10-15|Fri|S. Terésiæ Virg.|Totum Duplex|||
+2027-10-16|Sat|BB. Petri Sanz Ep. et Sociórum MM. O.P.|Duplex|05-27||
+2027-10-17|Sun|-|||Octava S. Ludovíci Bertrándi|
+2027-10-18|Mon|S. Lucæ Evangelístæ|Totum Duplex|||
+2027-10-19|Tue|S. Petri ab Alcántara Conf.|Simplex|||
+2027-10-20|Wed|B. Maríæ Bartholomǽæ Virg. O.P.|Duplex|05-28||
+2027-10-21|Thu|SS. Ursulæ et Sociárum VV. et MM.|Totum Duplex|||
+2027-10-22|Fri|B. Petri a Tiferno Conf. O.P.|Duplex|||
+2027-10-23|Sat|B. Bartholomǽi de Bregántia Ep. et Conf. O.P.|Duplex|||
+2027-10-24|Sun|S. Raphaélis Archángeli|Totum Duplex|||
+2027-10-25|Mon|BB. Guillélmi O.P. et Sociórum MM.|Duplex|05-29||
+2027-10-26|Tue|B. Damiáni a Finário Conf. O.P.|Duplex|||
+2027-10-27|Wed|B. Jacóbi Salomónii Conf. O.P.|Duplex|05-31||
+2027-10-28|Thu|SS. Simónis et Judæ Apostolórum|Totum Duplex|||
+2027-10-29|Fri|B. Benvenútæ Bojáni Virg. O.P.|Duplex|||
+2027-10-30|Sat|Commemorátio Sanctórum, quorum Relíquiæ in Ecclésiis nostris asservántur|Totum Duplex|||
+2027-10-31|Sun|-||||
+2027-11-01|Mon|Festívitas Ómnium Sanctórum|Totum Duplex|||
+2027-11-02|Tue|-||||Omn. Sanctorum False
+2027-11-03|Wed|B. Simónis Ballácchii Conf. O.P.|Duplex|||Omn. Sanctorum False
+2027-11-04|Thu|S. Cároli Ep. et Conf.|Duplex|||Omn. Sanctorum False
+2027-11-05|Fri|B. Martíni de Porres Conf. O.P.|Duplex|||Omn. Sanctorum False
+2027-11-06|Sat|BB. Hierónymi, Valentíni, Francísci, Hyacínthi et Sociórum MM. O.P.|Duplex|||Omn. Sanctorum False
+2027-11-07|Sun|B. Petri de Rúffia Mart. O.P.|Duplex|||Omn. Sanctorum False
+2027-11-08|Mon|-||||Omn. Sanctorum True
+2027-11-09|Tue|Festívitas Ómnium Sanctórum Ordinis Prædicatórum|Totum Duplex|||
+2027-11-10|Wed|BB. Alphónsi Navarréte O.P. et Sociórum MM.|Duplex|06-01||
+2027-11-11|Thu|S. Martíni Ep. et Conf.|Totum Duplex|||
+2027-11-12|Fri|Dedicátio Basílicæ SS. Salvatóris|Duplex|||
+2027-11-13|Sat|S. Dídaci Conf.|Simplex|||
+2027-11-14|Sun|Patrocínium B. Maríæ|Totum Duplex|||
+2027-11-15|Mon|B. Alberti Magni Ep. et Conf. O.P.|Totum Duplex|||
+2027-11-16|Tue|B. Lúciæ a Nárnia Virg. O.P.|Duplex|||
+2027-11-17|Wed|S. Gregórii Thaumatúrgi Ep. et Conf.|Duplex|||
+2027-11-18|Thu|Dedicátio Basilicárum SS. Petri et Pauli Apostolórum|Duplex||Octava S. Martíni|
+2027-11-19|Fri|S. Elísabeth Víduæ|Duplex|||
+2027-11-20|Sat|S. Felícis de Valois Conf.|Duplex|||
+2027-11-21|Sun|Præsentátio B. Maríæ Virg.|Totum Duplex|||
+2027-11-22|Mon|S. Cæcíliæ Virg. et Mart.|Duplex|||
+2027-11-23|Tue|S. Cleméntis Papæ et Mart.|Duplex|||
+2027-11-24|Wed|S. Joánnis a Cruce Conf.|Duplex|||
+2027-11-25|Thu|S. Catharínæ Virg. et Mart.|Totum Duplex|||
+2027-11-26|Fri|S. Andréæ Avellíni Conf.|Duplex|||
+2027-11-27|Sat|B. Margarítæ de Sabáudia Vid. O.P.|Duplex|||
+2027-11-28|Sun|-||||
+2027-11-29|Mon|B. Jacóbi de Benefáctis Ep. et Conf. O.P.|Duplex|||
+2027-11-30|Tue|S. Andréæ Apóstoli|Totum Duplex|||
+2027-12-01|Wed|BB. Sadoc et Sociórum MM. O.P.|Duplex|06-02||
+2027-12-02|Thu|B. Joánnis a Vercéllis Conf. O.P.|Duplex||Octava S. Catharínæ Virg. et Mart.|
+2027-12-03|Fri|S. Francísci Xavérii Conf.|Duplex|||
+2027-12-04|Sat|S. Bárbaræ Virg. et Mart.|Duplex|||
+2027-12-05|Sun|-||||
+2027-12-06|Mon|S. Nicolái Ep. et Conf.|Totum Duplex|||
+2027-12-07|Tue|Ordinátio S. Ambrósii Ep. Conf. et Eccl. Doct.|Duplex|||
+2027-12-08|Wed|Concéptio immaculáta B. Maríæ Virg.|Totum Duplex|||
+2027-12-09|Thu|Translátio S. Petri Mart. O.P.|Totum Duplex|06-04||Concéptio False
+2027-12-10|Fri|Translátio almæ Domus Lauretánæ|Totum Duplex|||Concéptio False
+2027-12-11|Sat|S. Norbérti Ep. et Conf.|Duplex|06-06||Concéptio False
+2027-12-12|Sun|-||||Concéptio False
+2027-12-13|Mon|S. Lúciæ Virg. et Mart.|Totum Duplex|||Concéptio False
+2027-12-14|Tue|B. Joánnis Massías Conf. O.P.|Duplex|10-03||Concéptio False
+2027-12-15|Wed|-||||Concéptio True
+2027-12-16|Thu|B. Sebastiáni Maggi Conf. O.P.|Duplex|||
+2027-12-17|Fri|B. Joánnis Lícii Conf. O.P.|Duplex|11-14||
+2027-12-18|Sat|Exspectátio partus B. Maríæ Virg.|Totum Duplex|||
+2027-12-19|Sun|-||||
+2027-12-20|Mon|S. Domínici Sylénsis Abbátis|Duplex|||
+2027-12-21|Tue|S. Thomæ Apóstoli|Totum Duplex|||
+2027-12-22|Wed|B. Maríæ Mancíni Víduæ O.P.|Duplex|||
+2027-12-23|Thu|B. Zedislávæ Vid. O.P.|Duplex|11-28||
+2027-12-24|Fri|-||||
+2027-12-25|Sat|Natívitas D. N. Jesu Christi|Totum Duplex|||
+2027-12-26|Sun|S. Stéphani Protomártyris|Totum Duplex|||
+2027-12-27|Mon|S. Joánnis Apóstoli et Evangelístæ|Totum Duplex|||
+2027-12-28|Tue|SS. Innocéntium MM.|Simplex|||
+2027-12-29|Wed|S. Thomæ Ep. et Mart.|Simplex|||
+2027-12-30|Thu|-||||
+2027-12-31|Fri|S. Silvéstri Papæ et Conf.|Simplex|||
