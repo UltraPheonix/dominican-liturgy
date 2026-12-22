@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..ffeae379 100644
+index a28a89d0..ce9b9fb7 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -2222,7 +2222,7 @@ index a28a89d0..ffeae379 100644
              cix = [i for i, r in enumerate(H['Vespera']) if _ctitle9(r)]
              pos = len(H['Vespera']) - 1
              if cix:
-@@ -4850,9 +5729,29 @@ def v1mem_post9(d, H):
+@@ -4850,9 +5729,44 @@ def v1mem_post9(d, H):
                      if re.sub(r'\s*\(translatum\)', '', _ctitle9(H['Vespera'][i])) in hi_t or _ctitle9(H['Vespera'][i]) in hi_t: pos = i + 1
                      else: break
              for k_, r_ in enumerate(sm): H['Vespera'].insert(pos + k_, r_)
@@ -2230,7 +2230,23 @@ index a28a89d0..ffeae379 100644
 +    tw_ = feast_day(dn); tw_ = tw_['fe']['title'] if tw_ and not tw_.get('oct') else ''
 +    add = [c for c in v1_memoriae(dn, tw_) if c['title'] not in have]
      if votday9(dn): add += [dict(c, _d=dn, _v1=True) for c in ECAL.get(dn, []) if c['rank'] == 'Tres Lectiones' and c['title'] not in have]     # § XIII n. 6, 9
-     for mem in comm_eye9(add, 'Vespera'): H['Vespera'].insert(len(H['Vespera']) - 1, mem)
+-    for mem in comm_eye9(add, 'Vespera'): H['Vespera'].insert(len(H['Vespera']) - 1, mem)
++    # each in the place that § XXXIII n. 1-2 gives it among the Memoriae that stand already: the octave day of S. Pius before the Octaves of the Ascension and of S. Antoninus (11 May; Ordo 1913, 5 May: 'In V. m. sequ. oct. Petri,
++    # Asc. et Cath.'; vol. 1 pdf 68)
++    pr_ = {}
++    for d_ in (d, dn):
++        for c in ECAL.get(d_, []): pr_.setdefault(re.sub(r'\s*\(translatum\)', '', c['title']), _mprio9(dict(c, _d=d_)))
++    def rp_(r):
++        t = re.sub(r'\s*\(translatum\)', '', _ctitle9(r) or '')
++        if t and t == re.sub(r'\s*\(translatum\)', '', tw_): return -1      # 'prima Memoria fiat de eo, de quo fiet Officium die sequenti' (n. 2)
++        return pr_[t] if t in pr_ else 0.9 if t.startswith('Dominica') else 3.5 if t.startswith(('Feria', 'De Feria', 'Sabbat')) else None
++    for c in add:
++        for mem in comm_eye9([c], 'Vespera'):
++            cx_ = [i for i, r in enumerate(H['Vespera']) if _ctitle9(r)]; p_ = _mprio9(c); pos = len(H['Vespera']) - 1
++            for i in cx_:
++                q_ = rp_(H['Vespera'][i])
++                if q_ is not None and q_ > p_: pos = i; break
++            H['Vespera'].insert(pos, mem)
 +    # the Memoria of tomorrow's impeded votive Office (§ XVII n. 6, § XXXII n. 7: 'Intermittitur ... in festis Duplicibus, et supra'): at the Vespers before, as Holy Week prints it: Monday 'Ad
 +    # Vesperas. ... Ad Memoriam de S. P. N. Dominico' (p. 420, pdf 506), Tuesday Vespers and Wednesday Lauds 'Fiat Memoria de Officio votivo in Feriis quartis celebrari solito' (pp. 423, 425,
 +    # pdf 509, 511; Ordo 1913, 18 and 19 Mar, 'In V. m. ... Leop. S. Thom.'; Ordo 1916, 18 Apr). Joseph, 12 Dec 2026, no. 5: 'look it up and decide by the books'
@@ -2253,7 +2269,7 @@ index a28a89d0..ffeae379 100644
  def memorder9(rows):
      """Rubr. gen. § XXXIII n. 3 (vol. 1 p. lxij): 'Memoria de Cruce, Paschali tempore, fiat post omnes prænotatas Memorias. Memoria vero de
      beata Virgine, quæ fit Dominicis diebus, fit quovis tempore post omnes Memorias: sicut et Memoria de beata Virgine, quæ fit ab Octava
-@@ -4895,11 +5794,11 @@ def main():
+@@ -4895,11 +5809,11 @@ def main():
              fe, F, o, rk = FX['fe'], FX['F'], FX['o'], FX['rk']; fs = office_season(d, s); NF += 1
              E9 = EX9(d, FX)      # the Common and the feast's own pieces read by eye
              H['Matutinum'] = omat9(d, fs, w, E9, FX) if FX.get('oct') else fmat9(d, fs, w, E9)
@@ -2268,7 +2284,7 @@ index a28a89d0..ffeae379 100644
              if (o or {}).get('machine') or (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('machine'):   # (Joseph, 12 Dec 2026: "Live now, marked"); fix/s_machine09.json
                  mn = note_row('Partes própriæ hujus Officii ex lectióne machinæ sumptæ sunt, nondum cum libro collátæ.',
                                'The proper parts of this Office are a machine reading of the 1909 Breviary, not yet checked against the book.')
-@@ -4945,6 +5844,7 @@ def main():
+@@ -4945,6 +5859,7 @@ def main():
          rt, rn = day_rank(d), day_rank(dn)
          if vesp_plan9(d, s, w, FX, H):
              if vpair9(d) in ('v1', 'split'): vnext9 = True     # tomorrow's Vespers: its Compline's Preces are tomorrow's (ordpost9)
@@ -2276,7 +2292,7 @@ index a28a89d0..ffeae379 100644
          elif TX and TX['fe']['rank'] != 'Memoria' and (rn > rt or (rn == rt and not FX)):
              vnext9 = True
              cmv = comm_eye9(([dict(FX['fe'], _d=d)] if FX else []) + others(d, FX['fe']['title'] if FX else '') + v1_memoriae(dn, TX['fe']['title']), 'Vespera')
-@@ -4964,10 +5864,16 @@ def main():
+@@ -4964,10 +5879,16 @@ def main():
              # occurrerint ante diem Octavam, Officium diei Octavæ Solemnis incipiet a Capitulo' - the day's psalms, the octave day's Office
              # (Proper of Time, not built yet) from the Chapter, the Memoria of the day's feast; no Memoria of the Cross after the Ascension
              # (§ XXXII n. 9, p. lxj: 'usque ad Vigiliam Ascensionis exclusive')
@@ -2294,7 +2310,7 @@ index a28a89d0..ffeae379 100644
          if animarum9(d):     # All Souls (vol. 2 pp. 938-943; the Office of the Dead, vol. 1 pp. 174*-193*: fix/eyepass_grok.json)
              c0 = ECAL[d][0]; t = '%s ~ %s' % (c0['title'], c0['rank']); rank = None
              HA = animae9(d, w); P0 = H.get('Prima') or []
-@@ -4996,7 +5902,7 @@ def main():
+@@ -4996,7 +5917,7 @@ def main():
              H = HA
          if animarum9(d + datetime.timedelta(days=1)) and d.weekday() != 5 and H.get('Vespera'):     # All Saints, II Vespers (vol. 2 p. 937):
              # 'Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.'
@@ -2303,7 +2319,7 @@ index a28a89d0..ffeae379 100644
          if not FX and not prop and not animarum9(d) and sat_bvm9(d):      # the Office of Our Lady on Saturday
              H.update(satbvm9(d, s, w, H)); t = 'Officium B. Mariæ Virginis in Sabbato ~ Tres Lectiones'; rank = None
          vk9 = votday9(d) if not FX and not prop else None
-@@ -5015,20 +5921,36 @@ def main():
+@@ -5015,20 +5936,36 @@ def main():
          elif eve9(d):       # I Vespers of tomorrow's proper day
              vnext9 = True
              H['Vespera'], H['Completorium'] = vespers_compl9(d, ss9(d), key9(d) or '', ent9(d) or {}, w)

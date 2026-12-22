@@ -454,7 +454,7 @@ index d5e60465..0acba573 100644
    },
    "11-17": {
 diff --git a/tools/office/b24/questions.json b/tools/office/b24/questions.json
-index 79fcf25b..3e4d6056 100644
+index 79fcf25b..cef73675 100644
 --- a/tools/office/b24/questions.json
 +++ b/tools/office/b24/questions.json
 @@ -1123,15 +1123,6 @@
@@ -1083,7 +1083,7 @@ index 79fcf25b..3e4d6056 100644
 -  "slot": "Preces of a major feria",
 -  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
 -  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-+  "date": "2027-02-04",
++  "date": "2027-02-24",
 +  "hour": "Completorium",
 +  "slot": "Ad Nunc dimittis Ant. Salva nos",
 +  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
@@ -1098,54 +1098,28 @@ index 79fcf25b..3e4d6056 100644
 -  "slot": "Preces of a major feria",
 -  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
 -  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-+  "date": "2027-02-04",
-+  "hour": "Matutinum",
-+  "slot": "N.",
-+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Catharína, Catharínam, Catharínæ; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Catharína, gen Catharínæ, dat Catharínæ, acc Catharínam, voc Catharína. Confirm.",
-+  "page": "Brev. S.O.P. 1924, Proper p. 922 (pdf 1000)",
-   "status": "settled",
--  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
-+  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
-  },
-  {
--  "date": "2027-03-24",
-+  "date": "2027-02-04",
-   "hour": "Laudes",
--  "slot": "Preces of a major feria",
--  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
--  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-+  "slot": "Memoriae",
-+  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
-+  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
-   "status": "settled",
--  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
-+  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
-+ },
-+ {
-+  "date": "2027-02-24",
-+  "hour": "Completorium",
-+  "slot": "Ad Nunc dimittis Ant. Salva nos",
-+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
-+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
 +  "date": "2027-02-25",
 +  "hour": "Completorium",
 +  "slot": "Ad Nunc dimittis Ant. Salva nos",
 +  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
 +  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
+   "status": "settled",
+-  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
 +  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
+  },
+  {
+-  "date": "2027-03-24",
+-  "hour": "Laudes",
+-  "slot": "Preces of a major feria",
+-  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
+-  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
 +  "date": "2027-02-25",
 +  "hour": "Matutinum",
 +  "slot": "N.",
 +  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Constantii, Constántium, Constántius; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Constántius, gen Constántii, dat Constántio, acc Constántium, voc Constánti. Confirm.",
 +  "page": "Brev. S.O.P. 1924, Proper p. 1124 (pdf 1200)",
-+  "status": "settled",
+   "status": "settled",
+-  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
 +  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
 + },
 + {
@@ -1190,24 +1164,6 @@ index 79fcf25b..3e4d6056 100644
 +  "slot": "N.",
 +  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Leónem, Leo (pdf 1159); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Leo, gen Leónis, dat Leóni, acc Leónem, voc Leo. Confirm.",
 +  "page": "Brev. S.O.P. 1924, Proper p. 1398 (pdf 1474)",
-+  "status": "settled",
-+  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
-+ },
-+ {
-+  "date": "2027-07-12",
-+  "hour": "Completorium",
-+  "slot": "Ad Nunc dimittis Ant. Salva nos",
-+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
-+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
-+  "date": "2027-07-12",
-+  "hour": "Matutinum",
-+  "slot": "N.",
-+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joannes, Joannis, Joánnes, Joánnes (pdf 300); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánnes, gen Joánnis, dat Joánni, acc Joánnem, voc Joánnes. Confirm.",
-+  "page": "Brev. S.O.P. 1924, Proper p. 1420 (pdf 1496)",
 +  "status": "settled",
 +  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
 + },
@@ -1300,24 +1256,6 @@ index 79fcf25b..3e4d6056 100644
 +  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
 +  "status": "settled",
 +  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
-+  "date": "2027-09-06",
-+  "hour": "Completorium",
-+  "slot": "Ad Nunc dimittis Ant. Salva nos",
-+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
-+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
-+  "date": "2027-09-06",
-+  "hour": "Matutinum",
-+  "slot": "N.",
-+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Bertrándi, Bertrándo, Bertrándum, Bertrándus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Bertrándus, gen Bertrándi, dat Bertrándo, acc Bertrándum, voc Bertránde. Confirm.",
-+  "page": "Brev. S.O.P. 1924, Proper p. 1571 (pdf 1647)",
-+  "status": "settled",
-+  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
 + },
 + {
 +  "date": "2027-09-17",
@@ -1437,6 +1375,150 @@ index 79fcf25b..3e4d6056 100644
 +  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
 + },
 + {
++  "date": "2027-02-10",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-02-10",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-02-10",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-03-22",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-03-22",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-22",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Laudes",
++  "slot": "Preces of a major feria",
++  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
++  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
++  "status": "settled",
++  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2027-03-24",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-02-04",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-02-04",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Catharína, Catharínam, Catharínæ; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Catharína, gen Catharínæ, dat Catharínæ, acc Catharínam, voc Catharína. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 922 (pdf 1000)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-02-04",
++  "hour": "Laudes",
++  "slot": "Memoriae",
++  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
++  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
++  "status": "settled",
++  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
++ },
++ {
++  "date": "2027-07-12",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-12",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Joannes, Joannis, Joánnes, Joánnes (pdf 300); the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Joánnes, gen Joánnis, dat Joánni, acc Joánnem, voc Joánnes. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1420 (pdf 1496)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-09-06",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-09-06",
++  "hour": "Matutinum",
++  "slot": "N.",
++  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks. Printed in the entry: Bertrándi, Bertrándo, Bertrándum, Bertrándus; the other cases formed from these by ordinary Latin grammar, with the accent the book prints (Lead's ruling of 17 Dec 2026): nom Bertrándus, gen Bertrándi, dat Bertrándo, acc Bertrándum, voc Bertránde. Confirm.",
++  "page": "Brev. S.O.P. 1924, Proper p. 1571 (pdf 1647)",
++  "status": "settled",
++  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
 +  "date": "2027-11-10",
 +  "hour": "Prima",
 +  "slot": "Preces",
@@ -1447,87 +1529,6 @@ index 79fcf25b..3e4d6056 100644
 + },
 + {
 +  "date": "2027-11-10",
-+  "hour": "Completorium",
-+  "slot": "Ad Nunc dimittis Ant. Salva nos",
-+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
-+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
-+  "date": "2027-02-10",
-+  "hour": "Laudes",
-+  "slot": "Preces of a major feria",
-+  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
-+  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-+  "status": "settled",
-+  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
-+ },
-+ {
-+  "date": "2027-02-10",
-+  "hour": "Prima",
-+  "slot": "Preces",
-+  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
-+  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
-+  "status": "settled",
-+  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
-+ },
-+ {
-+  "date": "2027-02-10",
-+  "hour": "Completorium",
-+  "slot": "Ad Nunc dimittis Ant. Salva nos",
-+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
-+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
-+  "date": "2027-03-22",
-+  "hour": "Laudes",
-+  "slot": "Preces of a major feria",
-+  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
-+  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-+  "status": "settled",
-+  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
-+ },
-+ {
-+  "date": "2027-03-22",
-+  "hour": "Prima",
-+  "slot": "Preces",
-+  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
-+  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
-+  "status": "settled",
-+  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
-+ },
-+ {
-+  "date": "2027-03-22",
-+  "hour": "Completorium",
-+  "slot": "Ad Nunc dimittis Ant. Salva nos",
-+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
-+  "status": "settled",
-+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
-+ },
-+ {
-+  "date": "2027-03-24",
-+  "hour": "Laudes",
-+  "slot": "Preces of a major feria",
-+  "question": "Ash Wednesday and Monday to Wednesday of Holy Week with the Memoria of a Duplex or of another feast: are the Preces said?",
-+  "page": "Brev. S.O.P. 1924, § XLII n. 5, p. [48] (pdf 68); p. 457 (pdf 535); p. 458 (pdf 536); p. 531 (pdf 609); p. 536 (pdf 614); Ordo S.O.P. 1944, 23 Feb., 3-5 Apr.",
-+  "status": "settled",
-+  "ruling": "Yes, decided by the coordinator, 22 Dec 2026. The general rule (§ XLII n. 5) \"omnes Preces cessant in Feriis, in quibus fieri debet Memoria Totius Duplicis communis vel Duplicis\" gives way to the place of the day itself: the Kyrie eléison and Pater noster are printed at Lauds of Ash Wednesday (p. 457), and p. 458 orders \"Ab hac die usque ad Feriam iv ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces ... ad Nonam\"; Monday of Holy Week, whose order is kept to None of the Wednesday (p. 532), prints the Preces at Lauds and orders them at Prime (\"Deinde dicantur Preces\") and at the Little Hours (p. 531, pdf 609). The Ordo of the Order for 1944, each day with a Duplex commemorated or impeded: 23 Feb., 3 and 4 Apr. \"Preces et Prostr. ad omnes Horas\", 5 Apr. \"Preces et Prostr. usque ad Nonam incl.\"; so on the Wednesday of Holy Week none at Vespers (\"Non dicantur Preces.\", p. 536) and Compline."
-+ },
-+ {
-+  "date": "2027-03-24",
-+  "hour": "Prima",
-+  "slot": "Preces",
-+  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
-+  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
-+  "status": "settled",
-+  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
-+ },
-+ {
-+  "date": "2027-03-24",
 +  "hour": "Completorium",
 +  "slot": "Ad Nunc dimittis Ant. Salva nos",
 +  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
