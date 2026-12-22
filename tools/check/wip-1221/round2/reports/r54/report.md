@@ -92,3 +92,15 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 
 ## For Joseph
 - Preces on Ash Wednesday and Monday to Wednesday of Holy Week when a Duplex is commemorated. The ending of the Holy Name collect.
+
+## Delivery 2, under way (22 Dec, 10:00-): what is built, in the order of the work
+32. rub54 1, 5, 22; part54a B9-B12, B14; part54c A10, A12, B2 (from the copy W0): Little Hours of the feria 24 May, 25 Sept., 11 Nov.; Vespers of 12 May, 10 June; R. ix of 17, 20 March; Compline and Invitatory of Passiontide; Easter-week Compline; Litany of the Saints; first Lauds antiphon at II Vespers 8 March, 13 Nov. (pages in the comments of the code).
+33. rub54 3, 4; part54c A3, A5, A6: II Vespers -> § XII.4, 6; pp. 1804, 1807, 980 (pdf 1880, 1883, 1054, images) -> sancti24.py vesp_of -> 30 Sept., 22, 23 Nov., 3, 6 Dec.
+34. part54c A15: Memoria with the feast's own Magnificat antiphon -> § XXXII.7; pp. 975, 995 (pdf 1049, 1069, images) -> sancti24.auto_mem -> 5, 12 Dec.
+35. part54c A14: I Vespers of S. James -> p. 1448 (pdf 1524, image) -> sancti24.big_fp -> 24 July.
+36. part54c A2: Homily of S. Cecilia -> p. 1803 (pdf 1879) -> sancti24.homily_ref -> 22 Nov.
+37. rub54 7: the Homily of an impeded Sunday on a day of its week, with the RR. of the III Nocturn, R. ix the Historia's own -> § VII.1-4; Ordo 1944, 9 Aug., 30 Oct., 14 Nov. -> tempora24.displaced_homily, js/orank.js resumed -> 28 July, 18, 26 Aug., 7, 12 Oct., 3 Nov.
+    (js/mrank.js, NOT_VACANT, has 3 Nov. by a slip of the reading: B. Simon's Homily is the Common's, p. 1752, pdf 1828, image; the Mass engine therefore still puts the Sunday Mass "in choir" on 4 Nov.: take 1103 out of that list; not my file.)
+38. rub54 7 (end), 9; part54c A11: R. ix -> p. 749 (pdf 829), p. 836 (pdf 916), p. 858 (pdf 938), images: "Hoc R. ix. ... semel lecto, loco illius in sequentibus Dominicis dicatur" -> tempora24.historia_read -> 13 June "Factum est"; 17 Oct., 7 Nov. "Honor, virtus".
+39. rub54 8; part54c A18: Ember Saturday 18 Sept. -> § VIII.1, XII.5; Ordo 1944, 23 Sept. -> sancti24.feast_office.
+40. part54c A4, A7, A8, A9 and two not found before (S. Lucy, 13 Dec.; S. Albert, 15 Nov.): I Nocturn -> p. 961 (pdf 1035), § XII.5, pp. 1356, 1805, 1788, 995 (images) -> sancti24.n1_scripture -> 9, 26 June, 15, 23 Nov., 3, 13 Dec. (9 June judged on p. 961: "Omnia de Communi" does not take the Scripture away in the feasts of three lessons either.)
