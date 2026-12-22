@@ -360,7 +360,7 @@ date	Hour	what changed	§ and page	lines out	lines in	other lines (English, bear
 2027-03-09	Compline	word corrected by r09b, approved by rev09b (pair 215)	/tmp/qc/out/r09b/review.md, part A	0	1	0
 2027-03-09	Compline	word corrected by r09b, approved by rev09b (pair 286)	/tmp/qc/out/r09b/review.md, part A	2	0	0
 2027-03-09	Compline	antiphon Média vita as printed, with its ℣. Ne projícias	v1 pp. 152-153, pdf 238-239	0	4	0
-2027-03-10	Matins	homily named on the page: Sint lumbi vestri, Luke 12	v1 pdf 1050	6	6	0
+2027-03-10	Matins	homily named on the page: Sint lumbi vestri, Luke 12	v1 pdf 1051	6	6	0
 2027-03-10	Lauds	English of an unchanged Latin line corrected or filled	English filed on the site for the same Latin; Douay-Rheims; else own translation (AI)	0	0	4
 2027-03-10	Prime	Gospel at the Pretiosa: that of the homily of the day	v1 p. 300, pdf 386	2	2	0
 2027-03-10	Terce	English of an unchanged Latin line corrected or filled	English filed on the site for the same Latin; Douay-Rheims; else own translation (AI)	0	0	3
@@ -787,62 +787,62 @@ date	Hour	what changed	§ and page	lines out	lines in	other lines (English, bear
 2027-03-24	Compline	words of the hymn Christe qui lux es; the direction before the wrong strophe removed	v1 p. 152, pdf 238; Completorium 1911, p. 53	3	1	0
 2027-03-24	Compline	word corrected by r09b, approved by rev09b (pair 215)	/tmp/qc/out/r09b/review.md, part A	0	1	0
 2027-03-24	Compline	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	7
-2027-03-25	Matins	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	4	0
+2027-03-25	Matins	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	4	0
 2027-03-25	Matins	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	6
 2027-03-25	Matins	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	3	8	0
 2027-03-25	Matins	word corrected by r09b, approved by rev09b (pair 261)	/tmp/qc/out/r09b/review.md, part A	0	1	0
 2027-03-25	Lauds	Kyrie and verses after Benedictus written out as said	v1 pdf 527-528, 548-549, 562-563 (pp. 441-442, 462-463, 476-477)	0	40	0
 2027-03-25	Lauds	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-25	Lauds	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	1	0
-2027-03-25	Prime	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	1	0
+2027-03-25	Lauds	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	1	0
+2027-03-25	Prime	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	1	0
 2027-03-25	Prime	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
 2027-03-25	Prime	Prime of the three days: the Martyrology with Luna, the Pretiosa written out without Glória Patri, the lesson of the day (John 13, the Constitutions, Matthew 28), without Fidélium	v1 pdf 529, 549, 563-564 (pp. 443, 463, 477-478)	16	56	0
 2027-03-25	Prime	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	2
-2027-03-25	Terce	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-25	Terce	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-25	Terce	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-25	Sext	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-25	Sext	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-25	Sext	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-25	None	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-25	None	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-25	None	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-25	Vespers	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-25	Vespers	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-25	Vespers	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-25	Compline	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-25	Compline	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-25	Compline	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-26	Matins	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	4	0
+2027-03-26	Matins	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	4	0
 2027-03-26	Matins	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	6
 2027-03-26	Matins	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	3	9	0
 2027-03-26	Lauds	Kyrie and verses after Benedictus written out as said	v1 pdf 527-528, 548-549, 562-563 (pp. 441-442, 462-463, 476-477)	0	40	0
 2027-03-26	Lauds	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-26	Lauds	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	1	0
-2027-03-26	Prime	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-26	Lauds	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	1	0
+2027-03-26	Prime	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-26	Prime	Prime of the three days: the Martyrology with Luna, the Pretiosa written out without Glória Patri, the lesson of the day (John 13, the Constitutions, Matthew 28), without Fidélium	v1 pdf 529, 549, 563-564 (pp. 443, 463, 477-478)	1	63	0
 2027-03-26	Prime	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	6
-2027-03-26	Terce	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-26	Terce	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-26	Terce	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-26	Sext	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-26	Sext	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-26	Sext	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-26	None	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-26	None	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-26	None	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-26	Vespers	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-26	Vespers	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-26	Vespers	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-26	Compline	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-26	Compline	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-26	Compline	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-27	Matins	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	4	0
+2027-03-27	Matins	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	4	0
 2027-03-27	Matins	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	6
 2027-03-27	Matins	word corrected by r09b, approved by rev09b (pair 399)	/tmp/qc/out/r09b/review.md, part A	1	1	0
 2027-03-27	Matins	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	3	9	0
 2027-03-27	Matins	word corrected by r09b, approved by rev09b (pair 400)	/tmp/qc/out/r09b/review.md, part A	1	1	0
 2027-03-27	Lauds	Kyrie and verses after Benedictus written out as said	v1 pdf 527-528, 548-549, 562-563 (pp. 441-442, 462-463, 476-477)	0	40	0
 2027-03-27	Lauds	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-27	Lauds	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	1	0
-2027-03-27	Prime	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	2	0
+2027-03-27	Lauds	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	1	0
+2027-03-27	Prime	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	2	0
 2027-03-27	Prime	Prime of the three days: the Martyrology with Luna, the Pretiosa written out without Glória Patri, the lesson of the day (John 13, the Constitutions, Matthew 28), without Fidélium	v1 pdf 529, 549, 563-564 (pp. 443, 463, 477-478)	3	56	0
 2027-03-27	Prime	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	6
-2027-03-27	Terce	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-27	Terce	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-27	Terce	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-27	Sext	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-27	Sext	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-27	Sext	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
-2027-03-27	None	Pater noster (and Credo) in secret where the page orders it	v1 pdf 522, 528, 531-533, 543, 549, 557, 563 (pp. 436, 442, 445-447, 457, 463, 471, 477)	0	3	0
+2027-03-27	None	Pater noster (and Credo) in secret where the page orders it	v1 pdf 528, 530, 533, 536, 549, 550, 552, 563, 564 (pp. 442, 444, 447, 450, 463, 464, 466, 477, 478)	0	3	0
 2027-03-27	None	no Amen after Réspice: "Non dicatur Qui tecum., neque Amen."	v1 pdf 528 (p. 442); pp. 447, 477	1	0	0
 2027-03-27	Vespers	Vespers of Holy Saturday end at Deo grátias, allelúia: no Fidélium, Pater noster, Salve Regína	v1 pdf 565 (p. 479); § XXXIX n. 5, pdf 70	23	1	0
 2027-03-27	Vespers	directions of bearing made anew by tools/office/posture.py for the pieces of the day	Cæremoniale 1869, paragraph named at the end of each line	0	0	3

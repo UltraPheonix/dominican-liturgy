@@ -93,3 +93,41 @@ The 1954 Office has the same English faults (five talents, palm tree, latchet): 
 - 472 places on these days without English (664 before): mostly the Martyrology and the Offices of 26 Jan, 4, 19, 26 Feb; four of them are Martyrology entries whose Latin this delivery changes (read on 14, 16 Jan, 10, 19 Feb).
 - UNTIL DELIVERY 2 IS IN: B. Marcolinus (live 27 Feb) and the Commemoration of the Passion (live 20 Feb) have no day in 2027. Their days are 3 and 15 March, and with them move B. Margaret of Hungary (11 March), S. Peter Nolasco (13 March) and S. Andrew Corsini (16 March).
 - after.sh 1909 over the merged data will also correct English on days outside this delivery (the en_fix rules and `_en` hold for the whole year); those lines were not reviewed for the other days.
+
+## Delivery 1b (22 Dec, on v621): 11 January to 31 March 2027. Folder /tmp/r09a/D1bfinal (replaces D1final)
+Every changed line stands under its finding in /tmp/qc/out/r09a/d1b_table.tsv (1-31 March against the live version, 11 January - 28 February against D1final). Pages marked [img] were looked at as images.
+| finding | rule and page | where in the code | days |
+|---|---|---|---|
+| rub09 10: the feasts of March in their order | § XXIV n. 13 [img pdf 58-59] | next_transfer9 | 3 B. Marcolinus, 11 B. Margaret, 13 S. Peter Nolasco, 15 Commemoration of the Passion, 16 S. Andrew Corsini |
+| rub09 13: homily named on the page | pdf 1033, 1036, 1037, 1051, 960, 971, 1055 [img] | _hom | 1, 4, 6, 10, 13, 16, 17 March |
+| rub09 11, 41: hymns of Passiontide and II Vespers of the feasts | pp. 3, 22, 128 (pdf 89, 108, 214), 648, 958, 977, 676 [img] | r2_rules.json, tempora_hymni.json (r09b's file, copied), HYWORDS9 | 5, 7, 14, 19-24 March |
+| rub09 17, part09a A5: Compline of Lent and Passiontide | p. 152-153 (pdf 238-239), p. 401 (pdf 487) [img] | COMPR9, compl9, nonrep9 | In pace to 12 March, In manus and O Rex gloriose from 13 March |
+| part09a A8: Invitatory | pp. 402, 412, 419, 421, 423 [img] | invit_row(passio, stop) | 14, 21-24 March |
+| part09a A4: double ending; rub09 36: cues, "Magíster dicit., pag. 15" | pp. 9, 15, 401 (pdf 95, 101, 487) [img] | mat_lessons9, matins | 14, 21-24 March |
+| blessings of ferias by the weekday | p. 295 (pdf 381) [img], pp. 421, 424 | lessons_mix9 | 23, 24 March |
+| part09a A6, rub09 19: Preces, Pretiosa of Constitutions, 24 March Vespers and Compline | pp. 420-426 (pdf 506-512) [img] | preces9, gospel9, vespers, ordpost9 (COMPLEND9) | 22-24 March |
+| rub09 27: Memoria said twice | pp. 417, 418, 422 [img] | comms_ord9, main | 21, 23 March |
+| Wednesday's votive Office, S. Thomas (part09a A7) | § XVII n. 4-7, § XXXII n. 7 (pdf 52, 67) [img]; pp. 354, 423, 425; Joseph 12 Dec no. 5, 6; Ordo 1913 5 Feb., 18-19 Mar.; 1916 3 Feb., 8 Mar., 18-19 Apr. | VOT_EXTRA9, votmem9, v1mem_post9 | Memoria: 3 Feb Lauds, 10 Feb Lauds, 23 March Vespers, 24 March Lauds. No Wednesday, Monday or Friday is free for the Office itself (S. Vincent: no day free, so no Memoria either, n. 7) |
+| octave day of S. Thomas under Passion Sunday | pp. 952, 958, 967-968 (pdf 1038, 1044, 1053-1054) [img] | v1_memoriae, r2_rules.json | 13, 14 March |
+| Sunday's Memoria first on the Saturday before | § XXXIII n. 2 (pdf 68) [img]; Ordo 1913, 8 March | sunfirst9 | 13, 20 March |
+| Triduum: no Amen after Réspice; Pater noster; Kyrie and verses after Benedictus; Martyrology and Pretiosa in full; Holy Saturday Vespers and Compline (rub09 45, part09a A8, B5, B6) | pp. 441-447, 457-465, 472-479 (pdf 527-533, 543-551, 558-565) [img of the places changed] | triduum9, pret_tri9, kyrie_tri9, pater9 | 25-27 March |
+| Easter week, Prime: Pater noster and Credo | pp. 483, 489 (pdf 569, 575) [img] | easter9 | 28-31 March |
+| Litany of the Saints and Discipline (choir) | § XXXVIII (pdf 69-70), p. 156 (pdf 242), pp. 418, 421, 423 [img] | litany9 | 9 Feb, 21-23 March |
+| movable feasts in the Martyrology (new finding: none was announced) | Martyrologium 1890, pp. xj-xij (IA copy pdf 14-15) [img] | mart9, r2_rules.json _festmob | 23, 25 Jan, 3, 9, 18, 25 Feb, 4, 11, 14, 19, 20, 24, 28 March |
+| B. Isnard's slip | Joseph, 12 Dec no. 4 | mart9, _festmob slip | 19 March (for the 20th) |
+| titles of lessons and Gospels | each feast's page [img] | r2_rules.json lesson_heads, homily7 | 2, 6, 7, 8, 9, 19, 20 March |
+| words: 305 pairs of r09b approved by rev09b, and pair 256 as "Aríum" | /tmp/qc/out/r09b/review.md | day files only | 11 Jan - 31 March |
+
+### Checks of delivery 1b
+Two whole-year builds (the second with shuffled reading order and another hash seed) identical. November to February of the new build against the accepted one: only the 8 places of D1 days named above, Cónditor alme (4 Saturdays of Advent 2027, r09b's file) and the Litany note of 18 Dec 2026.
+qc_office.py 1909: 6 kinds of fault (live 9), none new; English missing 2505 (live 2574), in præparatione 123 (live 148). check09.py --new: what is NEW in March was looked at: its own order of transfers (settled in D1), names filled into versicles of the Common, the Constitutions (not in its book), the Memoria of S. Thomas.
+posture.py, en09.py, en_fix.py, apply_pairs.py: a second run changes nothing.
+
+### Doubtful, for the coordinator
+- 14 March Vespers: octave day of S. Thomas before the Sunday, by the letter of § XXXIII n. 1; the Ordo of 1913 (9 March) puts the Sunday first in the like case.
+- 20 March Vespers (Compassion): the Memoria of the octave of S. Joseph is kept; the page (p. 978) ends it "in Laudibus ac Vesperis Dominicæ", which could be read of this evening.
+- B. Isnard: the slip gives two ranks ("Festum Duplex.", under it smaller "Festum semiduple[x]"); the first is kept. I read the slip in the transcription of mart1890_b.json, not on the image.
+- Salve Regína and Pie Pater after the Hours in Paschaltide stand without Allelúia (part09a B3): the general rule of p. 508 would add it, p. 147 does not print it. Not changed.
+- The running cycle of the Constitutions now has four more days in March (22, 23, 24, 26); 12 April (live) repeats a portion until delivery 2 comes.
+- S. Gregory the Great (live 13 March) and S. Romuald (live 16 March) have no day until delivery 2: in the new build they fall on 7 June and 7 April.
+- The Office of the Commemoration of the Passion stands largely without English, as before (live: 20 Feb.).

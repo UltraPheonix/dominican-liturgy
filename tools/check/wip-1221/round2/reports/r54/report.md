@@ -52,7 +52,7 @@ Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, monta
 ### Third part (22 Dec, 04:20 and 07:45-), on the base v619
 29. Posture report, for the builders, 2: Terce "Quia peccávi tibi Sana." -> p. 77 (pdf 155, image: "R. Sana ánimam meam, * Quia peccávi tibi Sana. V. Ego dixi: Dómine miserére mei. Quia. Glória. Sana."): the last word is the cue of the
     beginning, not part of the answer -> b24/fix/reading.json (split) -> 26 Jan., 16, 17, 21, 23 June, 8 July, 14, 26 Aug., 7, 13 Sept., 12, 20 Oct., 10 Nov.
-30. Posture report 15: Preces of Terce, Sext, None: the cue "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos." (pp. 77-84, pdf 155-162) is written out as Lauds print it (p. 70, pdf 148) -> b24/finish24.py
+30. Posture report 15: Preces of Terce, Sext, None: the cue "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos." (pp. 77-84, pdf 155-162) is written out as Lauds print it (p. 71, pdf 149) -> b24/finish24.py
     -> the ferias with Preces (72 Hours, 29 days).
 31. Headings of 12 Memoriae that stood in Latin in the English column (S. Hyacinth, the octaves of the Trinity, of Corpus Christi, of S. John, etc.): English filed in en24.json (batch r54, AI); finish24.py; merge54.py
     -> 27 Apr., 24, 25, 28, 30 May, 4, 25, 26, 28, 30 June, 27 July, 16 Aug., 2, 3 Sept., 9, 10 Oct. (Latin unchanged).
@@ -112,8 +112,16 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 (17 Sept., lesson vij: the page itself prints "Cap. 15", pdf 1690, image; the passage is Matth. 16. Left as printed.)
 46. part54c B1: 24 June Lauds, the canticle begins "Quia visitávit, et fecit redemptiónem plebis suæ" -> p. 1354 (pdf 1430, image) -> psalter24.quia_visitavit (new part 66.a1cc8e6d40 in data/office/psalter/66.json), sancti24.finish.
 47. part54c B4: 7, 9 Aug. Lauds, Memoria of the octave of S. Dominic, V. "Justus ut palma" -> p. 1477 (pdf 1553, image) -> sancti24.oct_mem.
-48. part54c B5: 23 May II Vespers, Memoria of the Translation of S. Dominic without Alleluia -> p. 1306 (pdf 1382, image) -> sancti24.auto_mem_own.
+48. part54c B5: 23 May II Vespers, Memoria of the Translation of S. Dominic without Alleluia -> p. 1304 (pdf 1382, image) -> sancti24.auto_mem_own.
 49. part54c B6: 25, 26 Apr. Vespers, V. "Oráte pro nobis beáti Domínice et Gregóri" -> p. 1243 (pdf 1321, image); both Vespers by the Antiphonarium 1933 p. 777 (pdf 784, image) -> paschal24.mem_feast.
 50. part54c C2: 14 Sept. Vespers, the book's misprint "in et triumphávit" -> Antiphonarium 1933 pp. 933-934 (image) "in te" -> sancti24.finish.
 51. rev54 1, 6: Iste Conféssor on a day not the natalis -> p. 75* (pdf 1975); Martyrology 1925 pp. 204, 310 (pdf 119, 172, images); Brev. 1924 p. 1286 (pdf 1364, image: B. Albert "Nonis Maii") -> natalis24.json, sancti24.natalis_day -> 16 Aug., 2-3 Dec., 11 May. Settled as natalis: 26, 28 Apr., 14 May, 30 Sept., 11, 15 Nov., 6, 31 Dec.
 52. rev54 5: Te Deum "Et laudámus nomen tuum" -> pdf 86 (image) -> fix/reading.json -> every Te Deum.
+53. posture, For the builders 4: Lauds of 25, 26 March, "Deinde duo Fratres ... Dómine miserére. ... Christus Dóminus" after the third Christe eléison (lost as a repeated rubric) -> pp. 552, 574 (pdf 630, 652, images); Cærem. n. 1432 -> finish24.
+54. posture 5: 2 Nov. Matins, R. ix Líbera me, after V. j and V. iij "Quando cæli, usque ad Dum véneris, exclusive" -> pdf 1824, 2058 (images) -> finish24.
+55. posture 6: 28 Nov. Matins, R. j Aspíciens begun again after the Glória Patri -> p. 210 (pdf 288, image: "Finita resumptione post Glória Patri, R. Aspíciens reincipiatur usque ad V. j Quique terrígenæ exclusive") -> finish24.
+56. posture 10: Martyrology, the Annunciation (1954: kept Tuesday 6 April 2027) announced on 5 April, not 4 April -> Cæremoniale n. 1633, p. 481 (image) -> martyr54.py.
+57. The canticle titles "Luc. 1", "Lucæ 1" (figure 1, not Roman I) -> pp. 72, 44 (pdf 150, 122, images) -> finish24.figures -> Lauds and Vespers of every day.
+58. Citations "pp. 1088-None" (45 notes): the second page number from the running heads on both sides -> sancti24.page_between.
+59. rev54 4: 10 Feb. (Ash Wednesday) Vespers: the Memoria of the Feria before S. Scholastica -> § XXXIII n. 2, p. [43] (pdf 63, image): "in Vesperis semper fit prima Memoria de Officio concomitanti, cujusvis ritus et dignitatis"; the Office of the day was the Feria -> js/orank.js. No other day of 2026-2027 changes.
+60. rub54 29: 8 June Vespers, the psalms and antiphon of the Sacred Heart to the Chapter -> § XII n. 3 (p. [22]); Ordo 1944, 19 and 21 June: "Vesp. (Ps. et ant. de SS. Corde) a cap. seq." -> sancti24.vesp_of.
