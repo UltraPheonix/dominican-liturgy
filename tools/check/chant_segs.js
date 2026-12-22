@@ -1,0 +1,10 @@
+// segs.js PORT OUT RITE : every chant segment of every day and Hour, as js/office.js makes them from the data at PORT (js always from 8791)
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const [,,port,out,rite,modes]=process.argv;const b=await chromium.launch();const c=await b.newContext();
+await c.addInitScript(r=>{localStorage.setItem('officeChant','1');localStorage.setItem('officeRite',r)},rite);const p=await c.newPage();
+const src=fs.readFileSync(process.env.JS||'/tmp/wt-push2/js/office.js','utf8').replace('  var toneCtx = null, curDay = null;',"  var toneCtx = null, curDay = null;\n  window.__T = function (day, date) { var o = {}; state.date = date; curDay = day; Object.keys(day.h).forEach(function (h) { state.hour = h; toneCtx = makeToneCtx(day, h); o[h] = []; day.h[h].forEach(function (r, ri) { try { var la = cell(r[0], day); chantSegs(la.lines, la.head).forEach(function (g) { o[h].push((g.kind || '') + ':' + String(g.key || g.file || '').slice(0, 60) + ':' + (g.file || '')); }); } catch (e) { o[h].push('ERR ' + e.message); } }); }); return o; };");
+await p.route('**/js/office.js*',r=>r.fulfill({body:src,contentType:'text/javascript'}));
+await p.goto('http://127.0.0.1:'+port+'/office.html#Laudes&d=2027-01-17');await p.waitForTimeout(7000);
+const base=rite==='1909'?'data/office1909/':'data/office/';const R={};
+for(let d=new Date(Date.UTC(2026,10,1));d<=new Date(Date.UTC(2027,11,31));d.setUTCDate(d.getUTCDate()+1)){const s=d.toISOString().slice(0,10);
+R[s]=await p.evaluate(async([u,y,m,dd])=>{const r=await fetch(u);if(!r.ok)return null;const j=await r.json();return window.__T(j,new Date(y,m,dd))},[base+s.slice(0,4)+'/'+s.slice(5)+'.json',d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()]);}
+fs.writeFileSync(out,JSON.stringify(R));console.log(rite,port,Object.keys(R).length,Object.values(R).reduce((a,x)=>a+(x?Object.values(x).reduce((q,z)=>q+z.length,0):0),0),Object.values(R).filter(x=>x&&JSON.stringify(x).includes('ERR')).length);await b.close();})();

@@ -165,11 +165,17 @@
       var l = lines[i], t = body(l);
       if (/^<r>Commemoratio/.test(l)) { inComm = true; continue; }
       // Prime, in chapter: Deus in adjutorium three times, then Gloria Patri (the formula of the opening of the Hours)
+      // (a rubric of bearing may stand before the Gloria Patri, "Ad Glória Patri inclinant": it stays as text between the two scores)
       if (isV(l) && /^Deus ?✠? ?in ad[ij]utórium/.test(t) && i + 6 < n && isR(lines[i + 1]) && /^Deus ?✠? ?in ad[ij]utórium/.test(body(lines[i + 2])) &&
-          /^Deus ?✠? ?in ad[ij]utórium/.test(body(lines[i + 4])) && /^Glória Patri/.test(body(lines[i + 6]))) {
-        var gi = FIXED.deus.indexOf('Gló(h)'), vr = FIXED.deus.slice(0, gi).replace(/^\(f3\) /, ''), ge = /Sicut erat/.test(plain(lines[i + 6])) ? i + 7 : i + 8;
-        segs.push({s: i, e: ge, kind: 'inc', gabc: '(f3) ' + vr + vr + vr + FIXED.deus.slice(gi).replace(/A\(h\)men\.\(g\) \(::\)$/, 'A(h)men.(g) (::)')});
-        i = ge - 1; continue;
+          /^Deus ?✠? ?in ad[ij]utórium/.test(body(lines[i + 4]))) {
+        var gk = i + 6; while (gk < n && /^<n>/.test(lines[gk])) gk++;
+        if (gk < n && /^Glória Patri/.test(body(lines[gk]))) {
+          var gi = FIXED.deus.indexOf('Gló(h)'), vr = FIXED.deus.slice(0, gi).replace(/^\(f3\) /, ''), ge = /Sicut erat/.test(plain(lines[gk])) ? gk + 1 : gk + 2;
+          var gp = FIXED.deus.slice(gi).replace(/A\(h\)men\.\(g\) \(::\)$/, 'A(h)men.(g) (::)');
+          if (gk === i + 6) segs.push({s: i, e: ge, kind: 'inc', gabc: '(f3) ' + vr + vr + vr + gp});
+          else { segs.push({s: i, e: i + 6, kind: 'inc', gabc: '(f3) ' + vr + vr + vr}); segs.push({s: gk, e: ge, kind: 'inc', gabc: '(f3) ' + gp}); }
+          i = ge - 1; continue;
+        }
       }
       // Kyrie of the chapter office of Prime (as in the Preces, C49 p. 19)
       if (/^K[yý]rie,? eléison\. Christe,? eléison\. K[yý]rie,? eléison\.$/.test(t)) { segs.push({s: i, e: i + 1, kind: 'vs', gabc: FIXED.kyrieC}); continue; }

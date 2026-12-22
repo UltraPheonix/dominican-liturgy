@@ -75,7 +75,7 @@ def pieces():
                         elif l.startswith('<r>Ant.</r>'): put(K(p[4:]), 'an', K(p[4:]), p[5:], h, fl)
                         elif re.match(r'^<[rh]>Hymnus</[rh]>$', l.strip()):
                             j = i + 1
-                            while j < len(L) and (not L[j].strip() or re.match(r'^<n>.*</n>$', L[j].strip())): j += 1
+                            while j < len(L) and (not L[j].strip() or re.match(r'^(?:⟦\w*⟧)?<n>.*</n>$', L[j].strip())): j += 1
                             if j < len(L): e = next((n for n in range(j, len(L)) if re.match(r'^Amen\.?$', plain(L[n])) or L[n].startswith('<r>℣')), len(L)); put('hy' + K(plain(L[j])), 'hy', K(' '.join(plain(x) for x in L[j:e] if not x.startswith('<n>'))), p and plain(L[j]), h, fl)
                         elif l.startswith('<r>℟.br.</r>'): vr('rb' + K(p[5:]), L, i); put('rb' + K(p[5:]), 'rb', K(p[5:]), p[6:], h, fl)
                         elif re.match(r'^<r>℟\.</r>.* \* ', l) and i + 1 < len(L) and re.match(r'<r>[℣℟]\.</r>', L[i + 1]): vr('re' + K(p[2:].split('*')[0]), L, i); put('re' + K(p[2:].split('*')[0]), 're', K(p[2:]), p[3:], h, fl)
