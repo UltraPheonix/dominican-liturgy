@@ -516,6 +516,8 @@ VIG = {'06-23': (1423, 1425, r'^IN VIGILIA S\. JOANNIS', r'^Die 24 Junii', 'In V
 def vigil(date):
     T = s24(); a, b, st, en, tt = VIG[date[5:]]
     bl = T.seg(a, b, st, en); r = next(x for x in bl if x['t'].startswith('Ad Nocturnum vero in Feria'))
+    # "IN NOCTURNO" and the title of the Gospel under it read as one heading (p. 1509, pdf 1585, seen on the page image 22 Dec 2026): 14 Aug. had lost the title
+    bl = [y for x in bl for y in ([dict(x, t='IN NOCTURNO'), dict(x, t=x['t'][12:])] if x['t'].startswith('IN NOCTURNO Léctio sancti Evang') else [x])]
     return T.nlessons(bl, 1), r, tt
 def feria_day(date, e):
     """the Office of a feria per annum after the Octave of Trinity (adapted from H2's sancti24.feria_sept, the Septuagesima feria)"""
@@ -648,7 +650,7 @@ def feria_day(date, e):
     ol, op = A.lines_of(ob[2:])
     add(day, H, '<h>Oratio</h>\nOrémus.\n' + ' '.join(ol), op + [ob[0]['pg']])
     A.conclusion(day, H, terminandi=False)
-    A.pretiosa(day, H, A.lectio_regula)
+    A.pretiosa(day, H, A.lectio_regula); T.anniversary(day)
     # Terce, Sext, None
     HS = {'tert': (('f2', 'tert'), 0), 'sext': (('f2', 'sext'), 0), 'non': (('f2', 'sext'), 1)}
     for H, hk in T.HOURS:

@@ -354,6 +354,7 @@ def cross(hour):
                note='"%s" (p. 622, pdf 700)' % re.sub(r'\s+', ' ', r['t'].lstrip('¶ ')))
 def bvm_sun(hour):
     m = Z.bvm_sun() if hour == 'laud' else Z.bvm_sun_v()
+    m = dict(m, V=dict(m['V'], l=[Z.v_full(m['V'])]))          # the response stands on a line of its own at Vespers (p. 45, pdf 123)
     return tp_mem(m)
 def tp_mem(m):
     a = dict(m['ant'], l=[Z.ant_of(m['ant']['l'][0]) if 'Ant' in m['ant']['l'][0][:40] else m['ant']['l'][0]])

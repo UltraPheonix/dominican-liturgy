@@ -171186,6 +171186,402 @@
    "la": "Apud Ephesum natális sancti Joánnis, Apóstoli et Evangelístæ; qui, post Evangélii scriptiónem, post exsílii relegatiónem et Apocalýpsim divínam, usque ad Trajáni Príncipis témpora persevérans, totíus Asiæ fundávit rexítque Ecclésias, ac tandem, conféctus sénio, sexagésimo octávo post passiónem Dómini anno mórtuus est, et juxta eámdem urbem sepúltus.",
    "n": 1,
    "src": "AI translation"
+  },
+  "h|prosa": {
+   "batch": "r54",
+   "en": "Prose",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "<h>Prosa</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|omissa resumptione statim dicatur ab utroque choro alternatim prosa sequens": {
+   "batch": "r54",
+   "en": "The repetition is left out, and the following Prose is said at once by the two choirs alternately:",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "<n>Omissa resumptione, statim dicatur ab utroque choro alternatim Prosa sequens:</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|inviolata intacta et casta es maria": {
+   "batch": "r54",
+   "en": "Inviolate, spotless and chaste art thou, O Mary,",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Invioláta, intácta et casta es María,",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|quae es effecta fulgida caeli porta": {
+   "batch": "r54",
+   "en": "Who art made the shining gate of heaven.",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Quæ es effécta fúlgida cæli porta.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|o mater alma christi carissima": {
+   "batch": "r54",
+   "en": "O gracious Mother, most dear to Christ,",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "O Mater alma Christi caríssima",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|suscipe pia laudum praeconia": {
+   "batch": "r54",
+   "en": "Receive the loving homage of our praises.",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Súscipe pia laudum præcónia.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|nostra ut pura pectora sint et corpora": {
+   "batch": "r54",
+   "en": "That our hearts and our bodies may be pure,",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Nostra ut pura péctora sint et córpora",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|te nunc flagitant devota corda et ora": {
+   "batch": "r54",
+   "en": "Devout hearts and lips now beseech thee.",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Te nunc flágitant devóta corda et ora.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|tua per precata dulcisona": {
+   "batch": "r54",
+   "en": "Through thy sweet-sounding prayers",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Tua per precáta dulcísona",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|nobis concedas veniam per saecula": {
+   "batch": "r54",
+   "en": "Obtain for us pardon for evermore,",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "Nobis concédas véniam per sæcula,",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|o benigna quae sola inviolata permansisti": {
+   "batch": "r54",
+   "en": "O merciful one, who alone hast remained inviolate.",
+   "first": "2027-02-01",
+   "kind": "AI",
+   "la": "O benígna, quæ sola invioláta permansísti.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|deus indulgentiarum domine da animabus famulorum famularumque tuarum quorum anniversarium depositionis diem commemoramus refrigerii sedem quietis beatitudinem et luminis claritatem per christum dominum nostrum": {
+   "batch": "r54",
+   "en": "O God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light. Through Christ our Lord.",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "Deus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem. Per Christum Dóminum nostrum.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|in anniversario defunctorum": {
+   "batch": "r54",
+   "en": "On the Anniversary of the Dead",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<h>In Anniversario Defunctorum</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|in illo tempore cum descendisset iesus de monte secutae sunt eum turbae multae et ecce leprosus veniens adorabat eum et reliqua": {
+   "batch": "r54",
+   "en": "At that time: When Jesus was come down from the mountain, great multitudes followed him: And behold a leper came and adored him. And the rest.",
+   "first": "2027-01-20",
+   "kind": "published",
+   "la": "In illo témpore: Cum descendísset Jesus de monte, secútæ sunt eum turbæ multæ: et ecce leprósus véniens, adorábat eum. Et réliqua.",
+   "n": 1,
+   "src": "Douay-Rheims, Matthew 8:1-2"
+  },
+  "r|lib comment in c matth": {
+   "batch": "r54",
+   "en": "(Book 1 of the Commentary on chapter 8 of Matthew)",
+   "first": "2027-01-20",
+   "kind": "AI",
+   "la": "<r>(Lib. 1 Comment. in c. 8 Matth.)</r>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|de monte domino descendente occurrunt turbae quia ad altiora ascendere non valuerunt et primus ei occurrit leprosus necdum enim poterat cum lepra tam multiplicem in monte salvatoris audire sermonem et notandum quod hic primus specialiter curatus sit secundo puer centurionis tertio socrus petri febriens in capharnaum quarto loco qui oblati sunt ei a daemonio vexati quorum spiritus verbo eiiciebat quando et omnes male habentes curavit tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "When the Lord was come down from the mountain, great multitudes followed Him. They were not able to follow Him when He went up. And first there came a leper. This poor creature's disease had prevented him from hearing the Saviour's long sermon on the Mount. Let it be noted that he is the first person specially named as being healed. The second was the Centurion's servant; the third was Peter's wife's mother, who was sick of a fever at Capernaum; the fourth were they who were brought unto Christ as being troubled with evil spirits, from whom He by His word cast out the evil spirits, at the same time that He healed all that were sick. But thou, O Lord, have mercy upon us.",
+   "first": "2027-01-20",
+   "kind": "published",
+   "la": "De monte Dómino descendénte, occúrrunt turbæ: quia ad altióra ascéndere non valuérunt. Et primus ei occúrrit leprósus: necdum enim póterat cum lepra tam multíplicem in monte Salvatóris audíre sermónem. Et notándum, quod hic primus speciáliter curátus sit: secúndo, puer centuriónis: tértio, socrus Petri fébriens in Caphárnaum: quarto loco, qui obláti sunt ei a dæmónio vexáti: quorum spíritus verbo ejiciébat, quando et omnes male habéntes curávit. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "Divinum Officium (Tempora/Epi3-0), as in tools/b09/offices1909.json; closing line as in the Breviary"
+  },
+  "t|et ecce leprosus veniens adorabat eum dicens recte post praedicationem atque doctrinam signi offertur occasio ut per virtutem miraculi praeteritus apud audientes sermo firmetur domine si vis potes me mundare qui voluntatem rogat de virtute non dubitat et exstendens iesus manum tetigit eum dicens volo mundare extendente manum domino statim lepra fugit simulque considera quam humilis et sine iactantia responsio tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And behold a leper came and adored him, saying. Fittingly, after the preaching and the teaching, occasion is given for a sign, that by the power of the miracle the discourse that went before may be made firm in them that heard it. Lord, if thou wilt, thou canst make me clean. He that asketh of the will, doubteth not of the power. And Jesus stretching forth his hand, touched him, saying: I will. Be thou made clean. As the Lord stretched forth his hand, the leprosy at once fled away. And consider withal how lowly, and how free from boasting, is the answer. But thou, O Lord, have mercy upon us.",
+   "first": "2027-01-20",
+   "kind": "AI",
+   "la": "Et ecce leprósus véniens adorábat eum, dicens. Recte post prædicatiónem atque doctrínam, signi offértur occásio, ut per virtútem miráculi prætéritus apud audiéntes sermo firmétur. Dómine, si vis, potes me mundáre. Qui voluntátem rogat, de virtúte non dúbitat. Et exsténdens Jesus manum, tétigit eum, dicens: Volo. Mundáre. Extendénte manum Dómino, statim lepra fugit. Simúlque consídera, quam húmilis, et sine jactántia respónsio. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|ille dixerat si vis dominus respondit volo ille praemiserat potes me mundare dominus iungit et dicit mundare non ergo ut plerique latinorum putant iungendum est et legendum volo mundare sed separatim ut primum dicat volo deinde imperet mundare et ait illi iesus vide nemini dixeris et revera quid erat necesse ut sermone iactaret quod corpore praeferebat sed vade ostende te sacerdoti mittit eum ad sacerdotem primum propter humilitatem ut sacerdotibus deferre honorem videatur erat enim lege praeceptum ut qui mundati fuerant a lepra offerrent munera sacerdotibus deinde ut mundatum videntes leprosum aut crederent salvatori aut non crederent si crederent salvarentur si non crederent inexcusabiles forent et simul ne quod in eo saepissime criminabantur legem videretur infringere tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "He had said, If thou wilt: the Lord answered, I will. He had said before, Thou canst make me clean: the Lord addeth, and saith, Be thou made clean. The words therefore are not to be joined, as most of the Latins think, and read, I will to make clean: but apart, so that he first saith, I will: and then commandeth, Be thou made clean. And Jesus saith to him: See thou tell no man. And in truth what need was there that he should noise abroad in speech that which he shewed openly in his body? But go, shew thyself to the priest. He sendeth him to the priest: first, for the sake of humility, that he may be seen to give honour to the priests. For it was commanded in the law, that they who had been cleansed from leprosy should offer gifts to the priests. Next, that when they saw the leper cleansed, they might either believe the Saviour, or not believe: if they believed, they should be saved: if they believed not, they should be without excuse. And withal, that he might not seem to break the law (which they very often laid to his charge). But thou, O Lord, have mercy upon us.",
+   "first": "2027-01-20",
+   "kind": "AI",
+   "la": "Ille díxerat, Si vis: Dóminus respóndit, Volo. Ille præmíserat, Potes me mundáre: Dóminus jungit, et dicit, Mundáre. Non ergo, ut pleríque Latinórum putant, jungéndum est, et legéndum, Volo mundáre: sed separátim, ut primum dicat, Volo: déinde ímperet, Mundáre. Et ait illi Jesus: Vide, némini díxeris. Et revéra quid erat necésse ut sermóne jactáret, quod córpore præferébat? Sed vade, osténde te sacerdóti. Mittit eum ad sacerdótem: primum propter humilitátem, ut sacerdótibus deférre honórem videátur. Erat enim lege præcéptum, ut qui mundáti fúerant a lepra, offérrent múnera sacerdótibus. Deínde, ut mundátum vidéntes leprósum, aut créderent Salvatóri, aut non créderent: si créderent, salvaréntur: si non créderent, inexcusábiles forent. Et simul, ne (quod in eo sæpíssime criminabántur) legem viderétur infríngere. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|cum autem descendisset iesus de monte ecce leprosus veniens adorabat eum dicens domine si vis potes me mundare et extendens manum tetigit eum dicens volo mundare": {
+   "batch": "r54",
+   "en": "Now when Jesus was come down from the mountain, behold a leper came and adored him, saying: Lord, if thou wilt, thou canst make me clean. And stretching forth his hand, he touched him, saying: I will. Be thou made clean.",
+   "first": "2027-01-20",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Cum autem descendísset Jesus de monte, ecce leprósus véniens adorábat eum dicens: Dómine, si vis, potes me mundáre. Et exténdens manum, tétigit eum dicens: Volo. Mundáre.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|domine si vis potes me mundare et ait iesus volo mundare": {
+   "batch": "r54",
+   "en": "Lord, if thou wilt, thou canst make me clean. And Jesus saith: I will. Be thou made clean.",
+   "first": "2027-01-20",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Dómine, si vis, potes me mundáre. Et ait Jesus: Volo. Mundáre.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|omnipotens sempiterne deus infirmitatem nostram propitius respice atque ad protegendum nos dexteram tuae maiestatis extende per dominum nostrum iesum christum filium tuum qui tecum vivit et regnat in unitate spiritus sancti deus per omnia saecula saeculorum": {
+   "batch": "r54",
+   "en": "Almighty and eternal God, graciously look upon our weakness and stretch forth the right hand of Your majesty to our protection: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+   "first": "2027-01-20",
+   "kind": "published",
+   "la": "Omnípotens sempitérne Deus, infirmitátem nostram propítius réspice; atque ad protegéndum nos déxteram tuæ majestátis exténde. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.",
+   "n": 1,
+   "src": "1959 St Dominic Missal, as on the site's orations (Epi3, collect)"
+  },
+  "h|memoria dominicae ii post octavam epiphaniae": {
+   "batch": "r54",
+   "en": "Commemoration of the Second Sunday after the Octave of the Epiphany",
+   "first": "2027-01-20",
+   "kind": "AI",
+   "la": "<h>Memoria Dominicæ II post Octavam Epiphaniæ</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|confessor domini christophore astantem plebem corrobora sancta intercessione ut qui vitiorum pondere premimur beatitudinis tuae gloria sublevemur et te duce aeterna praemia consequamur": {
+   "batch": "r54",
+   "en": "O Confessor of the Lord, Christopher, strengthen by thy holy intercession the people standing here: that we who are weighed down by the burden of our vices may be lifted up by the glory of thy blessedness, and under thy leading may attain eternal rewards.",
+   "first": "2027-02-28",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Conféssor Dómini Christóphore astántem plebem corróbora sancta intercessióne: ut qui vitiórum póndere prémimur, beatitúdinis tuæ glória sublevémur, et te duce ætérna præmia consequámur.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|confessor domini isnarde astantem plebem corrobora sancta intercessione ut qui vitiorum pondere premimur beatitudinis tuae gloria sublevemur et te duce aeterna praemia consequamur": {
+   "batch": "r54",
+   "en": "O Confessor of the Lord, Isnard, strengthen by thy holy intercession the people standing here: that we who are weighed down by the burden of our vices may be lifted up by the glory of thy blessedness, and under thy leading may attain eternal rewards.",
+   "first": "2027-03-21",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Conféssor Dómini Isnárde astántem plebem corróbora sancta intercessióne: ut qui vitiórum póndere prémimur, beatitúdinis tuæ glória sublevémur, et te duce ætérna præmia consequámur.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|confessor domini basili astantem plebem corrobora sancta intercessione ut qui vitiorum pondere premimur beatitudinis tuae gloria sublevemur et te duce aeterna praemia consequamur": {
+   "batch": "r54",
+   "en": "O Confessor of the Lord, Basil, strengthen by thy holy intercession the people standing here: that we who are weighed down by the burden of our vices may be lifted up by the glory of thy blessedness, and under thy leading may attain eternal rewards.",
+   "first": "2027-06-13",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Conféssor Dómini Basíli astántem plebem corróbora sancta intercessióne: ut qui vitiórum póndere prémimur, beatitúdinis tuæ glória sublevémur, et te duce ætérna præmia consequámur.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|confessor domini camille astantem plebem corrobora sancta intercessione ut qui vitiorum pondere premimur beatitudinis tuae gloria sublevemur et te duce aeterna praemia consequamur": {
+   "batch": "r54",
+   "en": "O Confessor of the Lord, Camillus, strengthen by thy holy intercession the people standing here: that we who are weighed down by the burden of our vices may be lifted up by the glory of thy blessedness, and under thy leading may attain eternal rewards.",
+   "first": "2027-07-17",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Conféssor Dómini Camílle astántem plebem corróbora sancta intercessióne: ut qui vitiórum póndere prémimur, beatitúdinis tuæ glória sublevémur, et te duce ætérna præmia consequámur.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|sub tuum praesidium confugimus sancta dei genitrix nostras deprecationes ne despicias in necessitatibus sed a periculis cunctis libera nos semper virgo benedicta alleluia": {
+   "batch": "r54",
+   "en": "We fly to thy protection, O holy Mother of God: despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin, alleluia.",
+   "first": "2027-04-18",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Sub tuum præsídium confúgimus sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus, sed a perículis cunctis líbera nos semper Virgo benedícta, allelúia.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|regali ex progenie maria exorta refulget cuius precibus nos adiuvari mente et spiritu devotissime poscimus alleluia": {
+   "batch": "r54",
+   "en": "Mary was a maiden of illustrious birth, the daughter of a Kingly race. We earnestly entreat her to help our minds and souls by her prayers, alleluia.",
+   "first": "2027-04-18",
+   "kind": "AI",
+   "la": "<r>Ant.</r> Regáli ex progénie María exórta refúlget: cujus précibus nos adjuvári mente et spíritu devotíssime póscimus, allelúia.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "t|et in conspectu sedis tamquam mare vitreum simile crystallo et in medio sedis et in circuitu sedis quatuor animalia plena oculis ante et retro et animal primum simile leoni et secundum animal simile vitulo et tertium animal habens faciem quasi hominis et quartum animal simile aquilae volanti et quatuor animalia singula eorum habebant alas senas et in circuitu et intus plena sunt oculis et requiem non habebant die ac nocte dicentia sanctus sanctus sanctus dominus deus omnipotens qui erat et qui est et qui venturus est tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "And in the sight of the throne was, as it were, a sea of glass like to crystal; and in the midst of the throne, and round about the throne, were four living creatures, full of eyes before and behind. And the first living creature was like a lion: and the second living creature like a calf: and the third living creature, having the face, as it were, of a man: and the fourth living creature was like an eagle flying. And the four living creatures had each of them six wings; and round about and within they are full of eyes. And they rested not day and night, saying: Holy, holy, holy, Lord God Almighty, who was, and who is, and who is to come. But thou, O Lord, have mercy upon us.",
+   "first": "2027-04-25",
+   "kind": "published",
+   "la": "Et in conspéctu sedis tamquam mare vítreum símile crystállo: et in médio sedis, et in circúitu sedis quátuor animália plena óculis ante et retro. Et ánimal primum símile leóni, et secúndum ánimal símile vítulo, et tértium ánimal habens fáciem quasi hóminis, et quartum ánimal símile áquilæ volánti. Et quátuor animália, síngula eórum habébant alas senas: et in circúitu, et intus plena sunt óculis: et réquiem non habébant die ac nocte, dicéntia: Sanctus, Sanctus, Sanctus Dóminus Deus omnípotens, qui erat, et qui est, et qui ventúrus est. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "Douay-Rheims, Apocalypse 4:6-8; closing line as in the Breviary"
+  },
+  "t|in illo tempore dixit iesus simoni petro simon ioannis diligis me plus his dicit ei etiam domine tu scis quia amo te dicit ei pasce agnos meos tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "At that time: Jesus said to Simon Peter: Simon son of John, lovest thou me more than these? He saith to him: Yea, Lord, thou knowest that I love thee. He saith to him: Feed my lambs. But thou, O Lord, have mercy upon us.",
+   "first": "2027-09-03",
+   "kind": "published",
+   "la": "In illo témpore: Dixit Iesus Simóni Petro: Simon Ioánnis, díligis me plus his? Dicit ei: Etiam, Dómine, tu scis quia amo te. Dicit ei: Pasce agnos meos. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "Douay-Rheims, John 21:15; closing line as in the Breviary"
+  },
+  "t|pius papa decimus cui nomen antea iosephus sarto in venetorum pago quem riese vocant natus est inter seminarii patavini alumnos adscriptus ac sacerdotio auctus in oppido tombolo primum qua vicarius cooperator dein salatiani qua parochus et tarvisii qua canonicus et curiae episcopalis cancellarius tanta sanctitate excelluit ut eum leo decimus tertius ecclesiae mantuanae praefecerit boni pastoris nullam partem deserens iuventuti in sortem domini vocatae rite instituendae maxime adlaboravit divini cultus decorem et piarum consociationum incrementa promovit pauperum inopiae effusa caritate prospexit tot suffragantibus meritis inter purpuratos patres adlectus et venetiarum patriarcha creatus est post leonis decimi tertii obitum frustra reluctans summum pontificatum ut crucem suscepit in petri cathedra constitutus nihil de pristina vitae ratione remisit humilitate praesertim simplicitate ac paupertate refulsit ecclesiam firmiter rexit et praeclarissimis ornavit institutis fidei vigilantissimus custos modernismum omnium haeresum summam damnavit ac protrivit ecclesiasticae libertatis vindex acerrimus iis qui eam labefactare conabantur fortiter obstitit solidae cleri institutioni providit leges ecclesiae in unum corpus redegit cultum erga eucharistiam et crebriorem eiusdem usum maxime provexit laboribus fractus et maerore confectus ob bellum europaeum tunc exortum die vicesima mensis augusti anni millesimi nongentesimi decimi quarti ad caelestem patriam evolavit eum pius duodecimus in sanctorum numerum retulit tu autem domine miserere nostri": {
+   "batch": "r54",
+   "en": "Pope Pius the Tenth, whose name was before Joseph Sarto, was born in a village of the Venetian country which they call Riese. Enrolled among the students of the seminary of Padua and raised to the priesthood, he was first curate in the town of Tombolo, then parish priest of Salzano, and at Treviso canon and chancellor of the Bishop's Curia; and he so excelled in holiness that Leo the Thirteenth set him over the Church of Mantua. Failing in no part of a good shepherd, he laboured above all in the right training of the young men called to the inheritance of the Lord; he furthered the beauty of divine worship and the growth of pious associations; he provided for the needs of the poor with overflowing charity. Commended by so many merits, he was received among the Cardinals and made Patriarch of Venice. After the death of Leo the Thirteenth, having struggled against it in vain, he took up the Supreme Pontificate as a cross. Set in the chair of Peter, he abated nothing of his former way of life. He shone above all in humility, simplicity and poverty. He ruled the Church firmly, and adorned her with most excellent institutions. A most watchful guardian of the faith, he condemned and crushed modernism, the sum of all heresies; a most vigorous defender of the liberty of the Church, he bravely withstood those who strove to overthrow it; he provided for the sound training of the clergy; he brought the laws of the Church together into one body; he greatly advanced devotion to the Eucharist and the more frequent receiving of it. Broken by labours and worn out with grief because of the European war that had then arisen, on the twentieth day of the month of August in the year one thousand nine hundred and fourteen, he took his flight to the heavenly country. Pius the Twelfth enrolled him in the number of the Saints. But thou, O Lord, have mercy upon us.",
+   "first": "2027-09-03",
+   "kind": "AI",
+   "la": "Pius Papa décimus, cui nomen ántea Ioséphus Sarto, in Venetórum pago, quem Riése vocant, natus est. Inter seminárii Patavíni alúmnos adscríptus ac sacerdótio auctus, in óppido Tómbolo primum qua vicárius cooperátor, dein Salatiáni qua párochus, et Tarvísii qua canónicus et Cúriæ episcopális cancellárius, tanta sanctitáte excélluit, ut eum Leo décimus tértius ecclésiæ Mantuánæ præfécerit. Boni pastóris nullam partem déserens, iuventúti in sortem Dómini vocátæ rite instituéndæ máxime adlaborávit; divíni cultus decórem et piárum consociatiónum increménta promóvit; páuperum inópiæ effúsa caritáte prospéxit. Tot suffragántibus méritis, inter purpurátos Patres adléctus et Venetiárum Patriárcha creátus est. Post Leónis décimi tértii óbitum, frustra relúctans, Summum Pontificátum ut crucem suscépit. In Petri cáthedra constitútus, nihil de prístina vitæ ratióne remísit. Humilitáte præsértim, simplicitáte ac paupertáte refúlsit. Ecclésiam fírmiter rexit et præclaríssimis ornávit institútis. Fídei vigilantíssimus custos, modernísmum, ómnium hǽresum summam, damnávit ac protrívit; ecclesiásticæ libertátis vindex acérrimus, iis qui eam labefactáre conabántur, fórtiter óbstitit; sólidæ cleri institutióni provídit; leges Ecclésiæ in unum corpus redégit; cultum erga Eucharístiam et crebriórem eiúsdem usum máxime provéxit. Labóribus fractus et mæróre conféctus ob bellum Europǽum tunc exórtum, die vicésima mensis augústi anni millésimi nongentésimi décimi quarti, ad cæléstem pátriam evolávit. Eum Pius duodécimus in Sanctórum númerum rétulit. Tu autem Dómine miserére nostri.",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "n|si recitatum fuerit anniversarium dicto ps de profundis v a porta inferi dominus vobiscum oremus sequitur oratio": {
+   "batch": "r54",
+   "en": "If the Anniversary has been recited: after the psalm De profundis, ℣. From the gate of hell, The Lord be with you, Let us pray, there follows the Prayer:",
+   "first": "2027-02-04",
+   "kind": "AI",
+   "la": "<n>Si recitatum fuerit Anniversarium, dicto Ps. De profúndis, V. A porta ínferi, Dominus vobiscum, Oremus, sequitur Oratio:</n>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria b hosannae de catharo virginis o p": {
+   "batch": "r54",
+   "en": "Commemoration of Blessed Hosanna of Cattaro, Virgin, O. P.",
+   "first": "2027-04-27",
+   "kind": "AI",
+   "la": "<h>Memoria B. Hosannæ de Catharo Virginis O. P.</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria de octava ss trinitatis": {
+   "batch": "r54",
+   "en": "Commemoration of the Octave of the Most Holy Trinity",
+   "first": "2027-05-24",
+   "kind": "AI",
+   "la": "<h>Memoria de Octava SS. Trinitatis</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria de octava ss corporis christi": {
+   "batch": "r54",
+   "en": "Commemoration of the Octave of Corpus Christi",
+   "first": "2027-05-30",
+   "kind": "AI",
+   "la": "<h>Memoria de Octava SS. Corporis Christi</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria s francisci caracciolo confessoris": {
+   "batch": "r54",
+   "en": "Commemoration of Saint Francis Caracciolo, Confessor",
+   "first": "2027-06-04",
+   "kind": "AI",
+   "la": "<h>Memoria S. Francisci Caracciolo Confessoris</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria de octava nativitatis s ioannis baptistae": {
+   "batch": "r54",
+   "en": "Commemoration of the Octave of the Nativity of Saint John the Baptist",
+   "first": "2027-06-25",
+   "kind": "AI",
+   "la": "<h>Memoria de Octava Nativitatis S. Joannis Baptistæ</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria s ioannis": {
+   "batch": "r54",
+   "en": "Commemoration of Saint John",
+   "first": "2027-06-28",
+   "kind": "AI",
+   "la": "<h>Memoria S. Joannis</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria s petri apostoli": {
+   "batch": "r54",
+   "en": "Commemoration of Saint Peter, Apostle",
+   "first": "2027-06-30",
+   "kind": "AI",
+   "la": "<h>Memoria S. Petri Apostoli</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria s ioannis baptistae": {
+   "batch": "r54",
+   "en": "Commemoration of Saint John the Baptist",
+   "first": "2027-06-30",
+   "kind": "AI",
+   "la": "<h>Memoria S. Joannis Baptistæ</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria b antonii ab ecclesia confessoris": {
+   "batch": "r54",
+   "en": "Commemoration of Blessed Anthony della Chiesa, Confessor",
+   "first": "2027-07-27",
+   "kind": "AI",
+   "la": "<h>Memoria B. Antonii ab Ecclesia Confessoris</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria s hyacinthi confessoris": {
+   "batch": "r54",
+   "en": "Commemoration of Saint Hyacinth, Confessor",
+   "first": "2027-08-16",
+   "kind": "AI",
+   "la": "<h>Memoria S. Hyacinthi Confessoris</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria b gualae episcopi et confessoris": {
+   "batch": "r54",
+   "en": "Commemoration of Blessed Guala, Bishop and Confessor",
+   "first": "2027-09-02",
+   "kind": "AI",
+   "la": "<h>Memoria B. Gualæ Episcopi et Confessoris</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
+  },
+  "h|memoria diei octavae ss rosarii b m v": {
+   "batch": "r54",
+   "en": "Commemoration of the Octave Day of the Most Holy Rosary of the Blessed Virgin Mary",
+   "first": "2027-10-09",
+   "kind": "AI",
+   "la": "<h>Memoria diei Octavæ SS. Rosarii B. M. V.</h>",
+   "n": 1,
+   "src": "AI translation (round 2, 22 Dec 2026)"
   }
  },
  "unsure": {

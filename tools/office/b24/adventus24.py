@@ -109,7 +109,7 @@ def sunday(date, e):
         if not vb['t'].startswith('V.'): raise SystemExit('%s: the Advent V. of Nocturn %d not found' % (date, nn + 1))
         noct.append(([(k, a, [apg], 'machine') for k, a, apg in pss[nn * 3:nn * 3 + 3]], (vb['t'], [vb['pg']], 'machine')))
     for k, b in enumerate(T):          # the title of the Homily set as a heading after the Gospel (pdf 308): part of Lectio vij, not the end of it
-        if b['cat'].startswith('Sect') and re.match(r'^Homil[ií]a s', b['t']): T[k] = dict(b, cat='Text')
+        if b['cat'].startswith('Sect') and re.match(r'^(Homil[ií]a s|Léctio sancti Evang)', b['t']): T[k] = dict(b, cat='Text')          # (and the title of the Gospel, p. 230, pdf 308: 12 Dec. 2027 had lost it; 22 Dec 2026)
     T = [b for b in T if not b['t'].startswith('¶ Et ita per clausulam')]          # p. 210 (pdf 288): a rubric on the ending of the lessons of Isaias, kept in the note of Lectio j
     LS = V.lessons_T(T); RS = resps(T, key)
     les = [(LS[n][0], LS[n][1], LS[n][2], 'machine', ['p. 210 (pdf 288): "per clausulam Hæc dicit Dóminus Deus, loco clausulæ Tu autem Dómine, terminentur deinceps omnes Lectiones de Propheta Isaia, usque ad Matutinum Nativitatis Domini inclusive"'] if n == 'j' and key == 'Adv1' else []) for n in LN]; resp = [(RS[n][0], RS[n][1], 'machine', RS[n][2] if len(RS[n]) > 2 else '') for n in LN]

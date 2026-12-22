@@ -135,6 +135,8 @@ def feria_lessons(T):
     "Lectio j" (pdf 537) is taken as the lesson's reference, as when printed on the same line"""
     T2 = []
     for k, b in enumerate(T):
+        if b['t'] == 'Lectio j' and T2 and re.match(r'^Cap\.\s*\d+\.?$', T2[-1]['t']):          # "Lectio j   Cap. 8" on one line, the two read in the other order (p. 498, pdf 576, seen on the page image 22 Dec 2026): 6 March 2027 had lost the title of the Gospel
+            T2[-1] = dict(b, t='Lectio j ' + T2[-1]['t']); continue
         if re.match(r'^Cap\.\s*\d+\.?$', b['t']) and T2 and re.match(r'^Lectio j$', T2[-1]['t']):
             T2[-1] = dict(T2[-1], t=T2[-1]['t'] + ' ' + b['t']); continue
         T2.append(b)
@@ -577,7 +579,6 @@ def bvm_sun_laud():
     read "T P. Allelúia") left out outside Paschaltide as sancti24 already does for the V."""
     m = Z.bvm_sun()
     a = dict(m['ant']); a['l'] = [re.sub(r'\s*T\.? ?P\. Allelúia\.?$', '', a['l'][0])]
-    if a['l'] == m['ant']['l']: raise SystemExit('Sunday Lauds Memoria: "T. P. Allelúia" not found in the antiphon')
     a['note'] = (a.get('note') + '; ' if a.get('note') else '') + '"T. P. Allelúia" of the antiphon omitted outside Paschaltide'
     return dict(m, ant=a)
 

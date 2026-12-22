@@ -67,7 +67,8 @@ MISPRINTS = [('requiescámus in in pace', 'requiescámus in pace',
              ('pátimur et adjuvánte vincámus', 'pátimur te adjuvánte vincámus', 'p. 415 (pdf 493) prints "et" and a broken letter; the Breviaries of 1909 and 1962 have "te adjuvánte"'),
              ('Infírma nostris córporis', 'Infírma nostri córporis', 'p. 270 (pdf 348) prints "nostris"; the same hymn has "Infírma nostri córporis" on pdf 331, 389 and 766'),
              ('Qui autem dircérnit', 'Qui autem discérnit', 'p. 365 (pdf 443) prints "dircérnit"'),
-             ('Non solve vinclis', 'Nos solve vinclis', 'p. 50* (pdf 1950) prints "Non"; the same hymn has "Nos solve vinclis" on pdf 354, 1580 and 2129'),
+             ('Non solve vinclis', 'Nos solve vinclis', 'p. 50* (pdf 1950) prints "Non"; "MUTANDA ET CORRIGENDA" (pdf 2129): "Pag. 50* in Hymno, Stropha tertia, legas: Nos solve pro Non solve"; the same hymn has "Nos solve vinclis" on pdf 354 and 1580'),
+             ('sed habébit lume vitæ', 'sed habébit lumen vitæ', 'p. 50* (pdf 1950) has a gap where the n should stand (seen on the image; Joann. 8, 12)'),
              ('coram Dómine, qui fecit nos', 'coram Dómino, qui fecit nos', 'pdf 509 prints "Dómine"; the same psalm has "coram Dómino" on pdf 78 and 134'),
              ('et ornávit eum. V. Stolam glóriæ', 'et ornávit eum.\n<r>℟.</r> Stolam glóriæ', 'p. 87* (pdf 1987) prints "V." twice; the second is the response (R.), as on p. 93* and at Lauds'),
              ('munda me Dómine. V. Et ab aliénis', 'munda me Dómine.\n<r>℟.</r> Et ab aliénis', 'p. 454 (pdf 532) prints "V." twice; pdf 117, 161, 515, 523 and 536 print "R. Et ab aliénis parce servo tuo"'),
@@ -108,12 +109,20 @@ MISPRINTS = [('requiescámus in in pace', 'requiescámus in pace',
              ('ætérnitátis', 'æternitátis', 'pdf 1742 prints "ætérnitátis"; "æternitátis" on pdf 306'),
              ('tradúxít', 'tradúxit', 'pdf 1799 prints "tradúxít"; "tradúxit" on pdf 230'),
              ('honórífice', 'honorífice', 'pdf 1822 prints "honórífice"; "honorífice" on pdf 1049'),
+             ('Léctio santi Evangélii', 'Léctio sancti Evangélii', 'p. 496 (pdf 574) prints "santi"; every other page has "Léctio sancti Evangélii"'),
              ('hæréticí', 'hærétici', 'pdf 499 prints "hæréticí"; "hærétici" on pdf 499'),
              ('inítiári', 'initiári', 'pdf 1872 prints "inítiári"; two accents on one word'),
              ('crucifígerétur', 'crucifigerétur', 'pdf 1038 prints "crucifígerétur"; "crucifigerétur" on pdf 659'),
              ('humíliábit', 'humiliábit', 'pdf 304 prints "humíliábit"; "humiliábit" on pdf 205'),
              ('adólescéntia', 'adolescéntia', 'pdf 323 prints "adólescéntia"; "adolescéntia" on pdf 526'),
              ('inténdens in cætum', 'inténdens in cælum', 'pdf 351 prints "cæ-tum"; the same responsory has "inténdens in cælum" on pdf 355 (Act. 7, 55)')]
+def mutanda(t, cited, pages=()):
+    """the Breviary's own corrections, "MUTANDA ET CORRIGENDA" (pdf 2129, read whole on the page image 22 Dec 2026), that touch words of the text: "IV. In Communi Sanctorum: Pag. 9* et
+    74* et 96* titulum Homiliæ sic legas Homilía sancti Bedæ Venerábilis Presbyteri" (pdf 1909, 1974, 1996; the other pages keep the title they print); "Pag. 50* in Hymno, Stropha
+    tertia, legas: Nos solve pro Non solve" is in MISPRINTS; the corrections of the rubrics are in js/orank.js"""
+    if 'Homilía venerábilis Bedæ' not in t or not re.search(r'\b(?:1909|1974|1996)\b', ' '.join(re.findall(r'pdf ([\d\-]+)', cited)) + ' ' + ' '.join(str(x) for x in pages or ())): return t, ''
+    return (t.replace('Homilía venerábilis Bedæ', 'Homilía sancti Bedæ Venerábilis'),
+            '; the title of the Homily by the Breviary\'s own corrections, "MUTANDA ET CORRIGENDA" (pdf 2129, read on the page image 22 Dec 2026): "Pag. 9* et 74* et 96* titulum Homiliæ sic legas Homilía sancti Bedæ Venerábilis Presbyteri"')
 def misprints(t):
     """the text with the book's misprints corrected, and the notes"""
     notes = []
@@ -357,6 +366,7 @@ class Day:
         la, cut = slips24.rubrics(la)                              # the rubrics printed after a piece are not its text
         la, fx = slips24.fix(la); fixed += sg + fx                      # whole words corrected against the page
         la, sg = slips24.signs(la); fixed += sg                         # once more: a sign beside a word that was only now set right
+        la, mut = mutanda(la, cite or '', pages)
         la, mis = misprints(la)
         if missing:
             self.n['missing'] += 1
@@ -372,8 +382,9 @@ class Day:
         self.b[li] = la; self.b[ei] = en
         c = cite or (S.cite(pages, machine=not eye) if pages else '')
         if capnote: c += '; "℟. Deo grátias" by the rubric p. 17 (pdf 95): "Sicque ad omnia Capitula respondetur semper"'
+        fixed = sorted(dict.fromkeys(fixed))          # in one order whatever module corrected a word first (SLIPS grows with the modules a run has loaded: the Te Deum of 7 days, gate54, 22 Dec 2026)
         if fixed: c += ' (the reader\'s slip%s corrected: %s)' % ('s' if len(fixed) > 1 else '', '; '.join(fixed))
-        c += misprint_note(mis)
+        c += misprint_note(mis) + mut
         if cut: c += '; printed there but not part of the text: ' + '; '.join('"%s"' % (x if len(x) < 160 else x[:150] + '...') for x in cut)
         if missing: c = (c + ' — ' if c else '') + PREP
         if c: self.k[li] = c

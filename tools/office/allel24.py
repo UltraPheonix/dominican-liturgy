@@ -26,7 +26,7 @@ FORM = 'Brev. S.O.P. 1924, p. 54 (pdf 132), and Antiphonarium S.O.P. 1933, p. 89
 WHY = {'td': 'a Totum Duplex: "Responsoria Horarum, etiam extra tempus Paschale, dicuntur cum duplici Alleluia, præterquam a Septuagesima usque ad Pascha" (Rubr. gen. § XIX n. 2 and § XX n. 1, p. [27], pdf 47)',
        'oct': 'within a solemn octave: "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia; quod etiam servetur in Festis Duplicibus, et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus" (Rubr. gen. § XXVI n. 2, pdf 50)'}
 AP = '; In manus tuas "addito vel omisso Allelúia, juxta Rubricas" (Antiphonarium S.O.P. 1933, p. 88, pdf 92)'
-OPEN = {'2027-05-25'}          # not settled (coordinator, 21 Dec 2026), left as it was: the eve of S. Philip Neri, a Duplex within the octave of the Trinity. The evenings of 30 May and 6 June 2027 too: Sundays, so without
+OPEN = set()          # 25 May 2027, the eve of S. Philip Neri, a Duplex within the solemn octave of the Trinity, is settled by § XXVI n. 2 itself: "quod etiam servetur in Festis Duplicibus ... infra Octavas Solemnes occurrentibus" (gate54, 22 Dec 2026). The evenings of 30 May and 6 June 2027: Sundays, so without
 def rule(o):
     """'td' | 'oct' | None for the Office o (a day of tools/office/orank_dump.js)"""
     if o['season'] in ('sept', 'quad', 'pass', 'pasch') or o['cls'] in ('SUN', 'SUN1', 'SUN2'): return None

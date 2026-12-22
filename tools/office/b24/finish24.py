@@ -18,7 +18,7 @@
 #   the hymns                the verses and strophes by capitals and metre (hymn24.py)
 # A line may begin with role flags, as in the 1909 Ordinarium: ⟦c⟧ in choir, ⟦a⟧ alone, ⟦s⟧ a priest or deacon presides, ⟦l⟧ not
 # in sacred orders, ⟦f⟧ only with Full rubrics, ⟦n⟧ when no other Hour follows at once (js/office.js roleOk).
-import hashlib, json, os, re, sys, unicodedata
+import datetime, hashlib, json, os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import hymn24
@@ -65,6 +65,42 @@ def no_gloria(L):
         elif a.startswith('<r>Psalmus'): dan = False
         N.append((a, e))
     return N
+FIG1 = re.compile(r'(?<![A-Za-z])((?:Lib|Hom|Homil|Homilia|Homilía|Serm|Tract|Epist|cap|Cap|c|C|Thren)\.?|\(|anno \d{4}\.) (II|I)(?![A-Za-z])|(?<=^<r>\()(I)(?= in Evang)')
+def figures(C):
+    """the book's figure 1 has the form of a small capital I ("Lib. ı Comm. in Matth.", "Homil. ıı in Evang."), read by the machine as the Roman I and II: 1 and 11, in the sources of
+    the Homilies and the chapters (seen on the page images of 27 places 22 Dec 2026, as pdf 568, 1866, 2007, 2023, 1018, 1322; the English had "Homily 2" and "chapter 2" for the eleventh; gate54)"""
+    f = lambda m: '1' if m.group(3) else m.group(1) + ' ' + {'I': '1', 'II': '11'}[m.group(2)]
+    for L, cite in C:
+        for k, (a, e) in enumerate(L):
+            if not re.match(r'^(?:⟦\w*⟧)?<r>[^<]*</r>$', a): continue
+            x = FIG1.sub(f, a)
+            if x == a: continue
+            if '11' in x and '11' not in a: e = re.sub(r'\b([Hh]omily|[Cc]hapter) (?:2|II)\b', r'\1 11', e)
+            L[k] = (x, e)
+def one_reprise(C):
+    """the last responsory is begun again once, not twice. Outside Passiontide the cue after the last half ("— Glória. — Ecce vox. R. Ubi est Abel.", p. 435, pdf 513) is
+    that repetition: "¶ Non dicatur Te Deum, usque ad Pascha, exceptis festis Duplicibus, et supra: sed ix. Responsorium repetatur usque ad V. exclusive" (ibid.); "¶ Non
+    dicitur Te Deum, per totum Adventum ...; sed nonum R. usque ad V. exclusive in omnibus Dominicis repetatur" (p. 213, pdf 291): it stands under that rubric, so the
+    responsory itself ends with the half after the Glória Patri. And as the third of a feria, or of the I Nocturn of a feast, it is not begun again: "Cum de Feria, vel
+    Vigilia communi aut festo trium Lectionum agitur, nunquam dicitur Te Deum, nec ultimum R. resumitur" (p. 399, pdf 477). All read on the page images
+    22 Dec 2026. In Passiontide the whole responsory is said in place of the Glória Patri (p. 510, pdf 588): left as printed"""
+    w = lambda x: re.sub(r'\s*\*\s*', ' ', re.sub(r'^⟦\w*⟧', '', x)).strip()
+    for i, (L, cite) in enumerate(C):
+        m = re.match(r'^<h>Responsorium (\w+)</h>', L[0][0]) if L else None
+        if not m: continue
+        r = [k for k, x in enumerate(L) if x[0].startswith(R)]
+        if len(r) < 2 or r[-1] != len(L) - 1 or w(L[r[-1]][0]) != w(L[r[0]][0]) or not any(x[0].startswith(V + 'Glória Patri') for x in L): continue
+        nx = C[i + 1][0] if i + 1 < len(C) else []
+        if m.group(1) in ('iij', 'vj') or any(x[0].startswith(R) and w(x[0]) == w(L[r[0]][0]) for x in nx): C[i][0] = L[:-1]
+    return C
+LENTV = ('Hac die et deinceps usque ad Sabbatum sanctum inclusive dicantur Vesperæ ante prandium, exceptis Dominicis diebus.', 'On this day, and from now on until Holy Saturday inclusive, Vespers are said before the midday meal, except on Sundays.')
+def lent_vespers(C, date):
+    """the rubric printed before the Vespers of Ash Wednesday (p. 459, pdf 537, read on the page image 22 Dec 2026), shown with Full rubrics at the beginning of the Vespers of every weekday to
+    Holy Saturday; after the first day without its opening words "Hac die et deinceps" """
+    d = datetime.date.fromisoformat(date); f = (d - easter(d.year)).days
+    if not -46 <= f <= -1 or d.weekday() == 6 or not C or not C[0][0]: return
+    la, en = LENTV if f == -46 else ('Usque ad Sabbatum sanctum inclusive dicantur Vesperæ ante prandium, exceptis Dominicis diebus.', 'Until Holy Saturday inclusive, Vespers are said before the midday meal, except on Sundays.')
+    C[0][0].insert(1 if C[0][0][0][0].startswith('<h>') else 0, fl('f', (n_(la), n_(en))))
 CONF_P = ('Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.',
           'I confess to almighty God, to blessed Mary ever Virgin, to blessed Dominic our Father, to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I beseech you to pray for me.')
 MIS_T = ('Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.',
@@ -498,7 +534,7 @@ def finish(D, date, warnings=None, en_lines=None):
             M = []
             for x, y in L:
                 y = re.sub(r'\b([Aa])llel[uú][ij]{1,2}a\b', r'\1lleluia', y)
-                if PREP in y or (not y.strip() and x.strip()):
+                if PREP in y or (not y.strip() and x.strip()) or (x == y and x.startswith('<h>')):          # a heading left in Latin in the English column (22 Dec 2026)
                     e = en24(x)
                     if e:
                         y = (re.match(r'^(?:⟦\w*⟧)?(?:<r>[℣℟]\.</r> |<r>Ant\.</r> )?', x).group(0) + e) if not re.match(r'^(?:⟦\w*⟧)?<[nh]>', x) else re.match(r'^(?:⟦\w*⟧)?', x).group(0) + '<%s>%s</%s>' % (x[x.index('<') + 1], e, x[x.index('<') + 1])
@@ -533,12 +569,13 @@ def is_pray(i, L):
     """line i of a cell is the text of a prayer (after Orémus, or in a cell headed Oratio)"""
     return i > 0 and plain(L[i - 1][0]) == 'oremus'
 
+def easter(y):
+    a = y % 19; b, c = divmod(y, 100); d_, e = divmod(b, 4); g = (8 * b + 13) // 25; h = (19 * a + b - d_ - g + 15) % 30
+    i, k = divmod(c, 4); l = (32 + 2 * e + 2 * i - h - k) % 7; mm = (a + 11 * h + 19 * l) // 433; mo = (h + l - 7 * mm + 90) // 25; da = (h + l - 7 * mm + 33 * mo + 19) % 32
+    return datetime.date(y, mo, da)
 def paschal(date, hour):
     """Paschaltide: from the Vespers of Holy Saturday to the I Vespers of Trinity exclusive (p. [18])"""
-    import datetime
-    y, m, d = map(int, date.split('-')); a = y % 19; b, c = divmod(y, 100); d_, e = divmod(b, 4); g = (8 * b + 13) // 25; h = (19 * a + b - d_ - g + 15) % 30
-    i, k = divmod(c, 4); l = (32 + 2 * e + 2 * i - h - k) % 7; mm = (a + 11 * h + 19 * l) // 433; mo = (h + l - 7 * mm + 90) // 25; da = (h + l - 7 * mm + 33 * mo + 19) % 32
-    n = (datetime.date(y, m, d) - datetime.date(y, mo, da)).days; ev = hour in ('Vespera', 'Completorium')
+    d = datetime.date.fromisoformat(date); n = (d - easter(d.year)).days; ev = hour in ('Vespera', 'Completorium')
     return (n == -1 and ev) or 0 <= n < 55 or (n == 55 and not ev)
 EN_FIX = {'venite exsultemus domino iubilemus deo salutari nostro': 'Come let us praise the Lord with joy: let us joyfully sing to God our Saviour.'}
 def hour_(cells, hour, date, special, warn):
@@ -637,6 +674,10 @@ def hour_(cells, hour, date, special, warn):
                 P += [(V + 'In pace in idípsum.', V + 'In peace in the selfsame.'), (R + 'Dórmiam et requiéscam.', R + 'I will sleep and I will rest.')] + CREDO + \
                      [(V + 'Dignáre Dómine nocte ista.', V + 'Vouchsafe, O Lord, this night.'), (R + 'Sine peccáto nos custodíre.', R + 'To keep us without sin.')]
             out.append([P, cite]); i += 1; continue
+        # the Little Hours: "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos. Dóminus vobíscum. Orémus." (p. 77, pdf 155) is a cue of what Lauds print in full (p. 70); the
+        # Dóminus vobíscum stands with the prayer that follows (posture report, no. 15, 22 Dec 2026)
+        if Y54 and head == 'preces' and hour in ('Tertia', 'Sexta', 'Nona') and re.match(r'^Kyrie eléison\. Christe eléison\. Kyrie eléison\.? Pater noster\. Et ne nos\.', L[1][0]):
+            out.append([[L[0], KYRIE, PN] + NENOS, cite]); i += 1; continue
         if head == 'preces' and hour in ('Laudes', 'Vespera') and 'kyrie' in j:
             rub = [fl('f', x) for x in L if x[0].startswith('<n>')]
             out.append([[L[0]] + rub[:1] + [KYRIE, PN] + NENOS + rub[1:], cite]); i += 1; continue
@@ -834,6 +875,9 @@ def hour_(cells, hour, date, special, warn):
                 else: N.append((a, e))
             L = N
         res.append([L, cite])
+    if Y54 and hour == 'Matutinum': res = one_reprise(res)
+    if Y54 and hour == 'Vespera': lent_vespers(res, date)
+    if Y54 and hour != 'Prima': figures(res)          # (the Gospel of the Pretiosa has a pass of its own)
     # the rule of p. 386 stands once, at the end of the Hour
     for L, cite in res:
         if L and L[0][0] == '<h>Conclusio</h>' and DVR not in L:

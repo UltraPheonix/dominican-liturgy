@@ -365,7 +365,7 @@ TAILS = [re.compile(x) for x in (
     r' In Vesperis Ant\. (?=Omnis, qui petit)' + _END,    # pdf 730
     r' RR?\. de (?:I{1,3} Nocturno|Feria)' + _END, r' Vesperæ de sequenti sine' + _END, r' Ad Horas,? Ant(?:iphonæ|\.) et Psalmi de' + _END,
     r' Psalmus Dixit(?: Dóminus)?\.?(?=\n|$)', r' Si die 30 Decembris fiat Officium' + _END, r'\s*RR\. ut in Officio Dominicæ secundum ordinem Feriarum' + _END, r'\n?Hæc Stropha Sit Trinitáti, dicitur tantum' + _END, r' Ad Horas,? Antiphonæ et Psalmi Feriæ' + _END, r' Oratio Præsta, quæsumus Dómine, sic nos ab épulis' + _END,
-    r' Et fit Memoria Dominicæ occurrentis' + _END, r' ?Omissa resumptione, statim' + _END, r' Dominicæ post Octavam Trinitatis usque ad Adventum' + _END,
+    r' Et fit Memoria Dominicæ occurrentis' + _END, r'(?<!>) ?Omissa resumptione, statim' + _END, r' Dominicæ post Octavam Trinitatis usque ad Adventum' + _END,
     r' Si fuerint plures Dominicæ post Octavam' + _END, r' Ultima verba hujus Antiphonæ' + _END,
     r'(?<=R\. Amen\.) (?:Sermo|Homilía|Ex libro|Ex Tractátu|De Sermóne|Léctio) sancti [^\n]*(?=\n|$)',            # the heading of the next lesson, read with the blessing
     r' Ad Laudes Psalmi de Dominica' + _END, r' Ad Horas Antiphonæ et Psalmi de' + _END, r' Post tres Psalmos feriales additur' + _END,

@@ -160,3 +160,6 @@
 - Language of the whole site, 08:50: "Add an option to the entire website to have the english on top and the latin on the bottom. It should be latin only, latin on top, english on top, english". Choice shown in the site's own row of buttons: "That option picker on top looks horrible, please do a UI check of everything before you push" (four buttons in two rows), "That language picker does not fit the UI design langugae" (a menu).
 - **Before every push that touches the look: a check of every page, phone and computer, light and dark.**
 - Rites, 09:06: "Can you put blessings on there before the next rites and stuff": blessings first, then the veiling of nuns, Communion of the sick, commendation, burial.
+- Blessings, 09:30: "Make a note for the English at the top of the blessings page that it is not to be used for blessings." "The Latin can be used but especially here the English is not allowed to be used." The note stands on the list, on every blessing and on what is printed.
+- Names in the rites, 09:56: "Convert the english name to latin automatically": the Latin comes from a list (tools/rites/names.py), each name found in the Order's books; a name not found there is asked for, never guessed.
+- Rites, 10:00: "Make sure that the rites that need chant have chant."
