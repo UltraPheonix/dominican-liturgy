@@ -104,3 +104,9 @@ Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April an
 38. rub54 7 (end), 9; part54c A11: R. ix -> p. 749 (pdf 829), p. 836 (pdf 916), p. 858 (pdf 938), images: "Hoc R. ix. ... semel lecto, loco illius in sequentibus Dominicis dicatur" -> tempora24.historia_read -> 13 June "Factum est"; 17 Oct., 7 Nov. "Honor, virtus".
 39. rub54 8; part54c A18: Ember Saturday 18 Sept. -> § VIII.1, XII.5; Ordo 1944, 23 Sept. -> sancti24.feast_office.
 40. part54c A4, A7, A8, A9 and two not found before (S. Lucy, 13 Dec.; S. Albert, 15 Nov.): I Nocturn -> p. 961 (pdf 1035), § XII.5, pp. 1356, 1805, 1788, 995 (images) -> sancti24.n1_scripture -> 9, 26 June, 15, 23 Nov., 3, 13 Dec. (9 June judged on p. 961: "Omnia de Communi" does not take the Scripture away in the feasts of three lessons either.)
+41. rub54 20: 31 Oct. Vespers, Memoria of All Saints that begins -> p. 1731 (pdf 1807, image) -> sancti24.oct_mem.
+42. rub54 10: 15 Dec. Lauds "Festína" -> pp. 234-235 (pdf 312-313, image), § VI n. 3; 22 Dec. Lauds "Ponent Dómino" -> p. 247 (pdf 325, image) -> adventus24.mem_feria, advent24.py.
+43. part54c: Our Lady of Sorrows -> pp. 1599, 1609, 1610 (pdf 1675, 1685, 1686, images) -> sancti24.dolores -> 14, 15 Sept. (Compline; hymns of the Little Hours with "Pii Maríæ sérvuli / Sit summa Christo"; Prime V. "Qui passus es coram Vírgine María").
+44. rub54 23: 1 March lesson vij "Cap. 4" -> p. 492 (pdf 570, image) -> season24.lent_week. Found with it: 6 Aug. lesson vij, the initial read twice ("I. In illo témpore") -> p. 1488 (pdf 1564, image) -> sancti24.page.
+45. rub54 27c, part54c C1: 18 Aug. Lauds, Veneránda nobis as a middle Memoria with the short ending -> p. 1517 (pdf 1593, image) -> finish24.
+(17 Sept., lesson vij: the page itself prints "Cap. 15", pdf 1690, image; the passage is Matth. 16. Left as printed.)
