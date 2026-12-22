@@ -6,7 +6,7 @@ from m39app import staves
 from PIL import Image,ImageDraw,ImageFont
 G='/tmp/wt-p/tools/proc/gabc/'
 def page(pp):
-    for d in('/tmp/qc/out/proc2/gt/','/tmp/qc/out/proc1/work/gt/'):
+    for d in('/tmp/qc/out/revproc/tmp/','/tmp/qc/out/proc2/gt/','/tmp/qc/out/proc1/work/gt/'):
         f=d+'proc_%d.npy'%(pp+16)
         if os.path.exists(f): return np.load(f,mmap_mode='r').astype(np.uint8)
     sys.exit('no page %d'%pp)
@@ -37,7 +37,10 @@ def run(name,pages,specs,Z=.5,sel=None):
             hs=[(x,p if isinstance(p,str) else chr(100+p),v) for x,p,w,v in hs]
             nx=[x for x,l,v in hs if l[0] not in ',;:']
             x0=nx[0] if nx else 0
-            hs=[h for h in hs if h[0]>x0+s*.7]
+            row=(g[int(L[0])-3:int(L[0])+4]<128).any(0); xs=np.where(row)[0]; xe=xs[-1]
+            # the staff's end: last x where three of the four lines are dark
+            m=sum((g[int(y)-4:int(y)+5]<128).any(0).astype(int) for y in L)>=3; k=np.convolve(m,np.ones(60),'same')>45; xe=np.where(k)[0][-1]
+            hs=[h for h in hs if h[0]>x0+s*.7 and not (h[0]>xe-28 and (h[1][0] in ',;:' and h[1][:2]!='::'))]
             for x,l,v in hs: got.append((l,ci,x,v))
             y0=max(0,int(L[0]-1.55*s)); y1=min(g.shape[0],int(L[3]+2.75*s))
             crops.append((g[y0:y1].copy(),L,y0,s,pp,si))
@@ -51,7 +54,17 @@ def run(name,pages,specs,Z=.5,sel=None):
         if op in('equal','replace'):
             for d in range(j2-j1): pos[w[j1+d][0]]=(got[i1+d][1],got[i1+d][2],op=='equal')
         if op!='equal': bad.append((op,'%d:%d@%d'%(crops[got[min(i1,len(got)-1)][1]][4:6]+(got[min(i1,len(got)-1)][2],)),' '.join(a[i1:i2]),'|',' '.join(b[j1:j2])))
-    # x for unplaced: after previous
+    for k,(i,l) in enumerate(w):
+        if l[0] in ',;:' and i in pos:
+            pass
+    K=[]
+    for op,i1,i2,j1,j2 in H.align(a,b):
+        if op=='equal':
+            for d in range(i2-i1):
+                if a[i1+d]=='|' and got[i1+d][0][:2]!=w[j1+d][1] and not(got[i1+d][0][0]==':'==w[j1+d][1][0]):
+                    c=crops[got[i1+d][1]]; prev=[t[2] for t in want[:w[j1+d][0]] if t[2]][-3:]
+                    K.append('BAR %d:%d@%d page %s gabc %s after %s'%(c[4],c[5],got[i1+d][2]//2,got[i1+d][0],w[j1+d][1],' '.join(prev)))
+    for x in K: print(x)
     F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',13); FS=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',12)
     ims=[]; xa=int(min(np.where((c[int(L[0]-y0)-3:int(L[0]-y0)+4]<128).any(0))[0][0] for c,L,y0,s,_,_ in crops)); xa=max(0,xa-60)
     for c,L,y0,s,pp,si in crops:

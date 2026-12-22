@@ -318,3 +318,18 @@ Built with the generator of D2p1b (rev09b's corrections, /tmp/wt-a's changes, Li
 - Two builds identical. The two scripts of the lead run over the days: everything stands. 1 line newly without English (30 September, Martyrology, S. Eustace: three notes of the book stood inside the old text).
 - In the browser: 21 days earlier (1, 4, 5, 8, 10, 12, 17 July; 10, 11, 21, 22, 29 August; 4, 6, 9, 11-15 September; 4 February), 0 problems.
 - Not checked: the English of the days beyond lines of my own; the pages of the days that no finding names.
+
+---
+# D2p1b and live0, second round (22 Dec, 23:40): rev09b's fixes2.tsv, all 22 rows (D2p1b/changes2.tsv: where each is done)
+
+- The Obits and the Anniversaries stand at Prime of the day before, with the Martyrology of their date: "Si vero illo die mensis qui pronuntiatus est in Martyrologio, aliquis Magister Ordinis obierit, vel Anniversarium fuerit" (Caeremoniale 1869 n. 298, p. 76, read in the site's text; rev09b saw the image). My mistake. 12 days in D2p1b, 24 in live0.
+- The Litany of Our Lady: short ending of Gratiam tuam; the form of Paschal time from 27 March to 15 May; its own directions of the choir (n. 1764, n. 772) through tools/office/posture.py, which is why that file is in both folders. These pieces, the Litany of the Saints, "Ad Disciplinas" and the Obits now pass finish09.py untouched, with the English of lit09.py.
+- "Ad Disciplinas" never on Saturday. perfidia = perfidy (3 and 6 April, also 24 April and the lesson of S. Hermenegild). S. Pius V: "for the crushing of the enemies of thy Church" on all his days. "Familiars". The English sentence in the Latin column at the Pretiosa is out (every day).
+- The chant reader's places: 17 and 18 April had the alleluia already in D2p1b; 19 April "ad nuptias Agni, alleluia: accumbit" is in now; 23 May "firmati sunt" stands (the page prints "firmat", vol. 2 pdf 252: a misprint, corrected; no note on the page).
+- Checks: two builds identical; 116 tests of the first list and 8,189 of the second on D2p1b, 12,900 on a copy of the live days: met, but for "gates of hell" on 2 November, which belongs to the Office of the Dead. add09.py: 57 days and 129 with the Pretiosa sentence, nothing unplaced, a second run changes nothing.
+
+---
+# D2p2, second round (23 Dec, 00:15): 92 days, 1 July to 30 September, with the generator of D2p1b's second round
+- Obits and Anniversaries at Prime of the day before (27 days); Litany of Our Lady as corrected; English of rev09b's rows.
+- New find: "Lectio sancti Evangelii secundum ... Cap. ..." was missing over the Gospel of lesson vij on 31 days of the year (feasts whose proper pages gave the Gospel without its heading). The page has it each time (machine text of both volumes, page by page; the 25 Gospels with their pages stand in build.py, GHEAD9). Here: 1, 2, 5, 6, 9-12, 17 July, 12, 17 September. In April to June: 24 May, 7, 11, 14, 24, 25, 26, 29, 30 June: see D2p1b/headings.
+- Two builds identical; 885 tests, 3 not met (as before); 8,239 checks of fixes2.tsv's kind: all met; 90 Gospels, none without heading.
