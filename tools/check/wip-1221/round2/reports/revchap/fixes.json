@@ -1,0 +1,560 @@
+[
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#chapter, @pre",
+  "old": "~ The Chapter is held after Matins, or sometimes after Prime. By the declarations of the General Chapters it may even be left out, lest study be hindered.\n",
+  "new": "~ The Chapter is held after Matins, or sometimes after Prime. By the declarations of the General Chapters it may even be left out, lest study be hindered.\n%B27.22\n?ed=1924 R ¶ Si Matutinæ in sero vel ante mediam noctem absolvantur, *Pretiósa* dicatur immediate post Primam.\n= ¶ If Matins are finished in the evening or before midnight, let the *Pretiosa* be said immediately after Prime.\n~ When Matins are finished in the evening or before midnight, the *Pretiosa* is said at once after Prime.\n%C1847.555\n",
+  "why": "a rubric of the Breviary of 1924 was left out",
+  "page": "Br. 1924 p. 22"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#chapter, @lec",
+  "old": "T *Secúndum Joánnem.* In",
+  "new": "T *Secúndum Joánnem. Cap. 1.* In",
+  "why": "the page has “Cap. 1.”",
+  "page": "Br. 1909 p. 26, 1924 p. 21"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#chapter, @lec",
+  "old": "= *According to John.* In",
+  "new": "= *According to John. Chapter 1.* In",
+  "why": "the same",
+  "page": "Br. 1909 p. 26, 1924 p. 21"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#chapter, @com",
+  "old": "V <capbened.1> Benedícite.\n= Bless ye.\n?cap=culp,serm,sols A",
+  "new": "V Benedícite.\n= Bless ye.\n?cap=culp,serm,sols A",
+  "why": "the notes of “Benedícite” are printed for the table only; no book gives them for the Chapter",
+  "page": "Proc. 1913 p. 409"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer.py",
+  "place": "tone()",
+  "old": "'Dominus sit', 'Reguláribus')",
+  "new": "'Dominus sit', 'Reguláribus', 'Benedícite')",
+  "why": "the same: else the versicle tone would be put there",
+  "page": "Proc. 1913 p. 409"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer.py",
+  "place": "V",
+  "old": "V = 'aeiouyáéíóúýæœǽ'; HEB",
+  "new": "V = 'aeiouyáéíóúýæœǽë'; HEB",
+  "why": "“Israël” (1924) was cut into two syllables, and the fall of the voice stood one syllable too early",
+  "page": "Proc. 1913 p. 388, 1930 p. 399"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#chapter, @cul",
+  "old": "! Venia: the prostration of the friars, lying on the right side. How it is made: Cæremoniale, pp. 224-225.\n",
+  "new": "! Venia: the prostration of the friars, lying on the right side. How it is made: Cæremoniale, pp. 224-225.\n%S199.174\n?cap=culp R Terminatis Orationibus, Prælatus audiat culpas, quibus auditis, surgentibus omnibus, dicat ℣. *Adjutórium nostrum in nómine Dómini.* ℟. *Qui fecit cælum et terram.*\n= When the Prayers are ended, let the Prelate hear the faults; when they have been heard, all rising, let him say the ℣. *Our help is in the name of the Lord.* ℟. *Who made heaven and earth.*\n~ By the Breviaries, when this Chapter is held apart from the Pretiosa, all rise after the faults and the Prelate says only *Adjutórium nostrum*, and it is ended.\n?ed=1909&cap=culp R ¶ Si tamen quæ supra scripta sunt simul cum *Pretiósa* peragenda fuerint, dicto *Commemorátio Fratrum* et *Requiéscant in pace,* responsoque *Amen,* ut pag. 26, subdatur *Benedícite,* recitentur beneficia, fiant commendationes, et dicantur ℣℣. cum Orationibus pro Domino Papa et benefactoribus, ut supra; deinde auditis culpis, dicatur Psalmus *Laudáte Dóminum omnes gentes.* ℣. *Osténde nobis, Dóminus vobíscum. Orémus. Actiónes nostras,* et ℣. *Adjutórium nostrum,* uti pag. 26 pariter notatum est.\n= ¶ But if what is written above is to be done together with the *Pretiosa*, when *The commemoration of the Brethren* and *May they rest in peace* have been said, and *Amen* answered, as on p. 26, let *Bless ye* be added, let the benefits be recited, let the commendations be made, and let the versicles be said with the Prayers for the Lord Pope and the benefactors, as above; then, when the faults have been heard, let the Psalm *Praise the Lord, all ye nations* be said, the ℣. *Show us*, *The Lord be with you. Let us pray. Prevent our actions*, and the ℣. *Our help*, as is likewise noted on p. 26.\n~ Joined with the Pretiosa, as here, it goes on with the Psalm *Laudáte* and what follows below.\n?ed=1924&cap=culp R ¶ Si tamen quæ supra scripta sunt simul cum *Pretiósa* peragenda fuerint, dicto *Commemorátio Fratrum* et *Requiéscant in pace,* responsoque *Amen,* ut pag. 21, subdatur *Benedícite,* recitentur beneficia, fiant commendationes, et dicantur ℣℣. cum Orationibus pro Domino Papa et benefactoribus, ut supra; deinde auditis culpis, dicatur Psalmus *Laudáte Dóminum omnes gentes.* ℣. *Osténde nobis, Dóminus vobíscum. Orémus. Actiónes nostras,* et ℣. *Adjutórium nostrum,* uti pag. 21 pariter notatum est.\n= ¶ But if what is written above is to be done together with the *Pretiosa*, when *The commemoration of the Brethren* and *May they rest in peace* have been said, and *Amen* answered, as on p. 21, let *Bless ye* be added, let the benefits be recited, let the commendations be made, and let the versicles be said with the Prayers for the Lord Pope and the benefactors, as above; then, when the faults have been heard, let the Psalm *Praise the Lord, all ye nations* be said, the ℣. *Show us*, *The Lord be with you. Let us pray. Prevent our actions*, and the ℣. *Our help*, as is likewise noted on p. 21.\n~ Joined with the Pretiosa, as here, it goes on with the Psalm *Laudáte* and what follows below.\n",
+  "why": "the Breviaries’ rule for a Chapter of faults held apart from the Pretiosa was left out",
+  "page": "Br. 1909 p. 199*, 1924 p. 174*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#election, @pos",
+  "old": "= From thy temple, which is in Jerusalem.",
+  "new": "= From thy holy temple, which is in Jerusalem.",
+  "why": "“sancto” was not translated",
+  "page": "Br. 1909 p. 205*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#excom, @abs",
+  "old": "for such a cause: namely for laying violent hands",
+  "new": "for such a cause: for instance for laying violent hands",
+  "why": "“puta” = for instance",
+  "page": "Cær. p. 559"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#visit, @pro",
+  "old": "fruitful charity, and lasting health.",
+  "new": "fruitful charity, and everlasting health.",
+  "why": "“sempitérna” = everlasting",
+  "page": "Br. 1909 p. 236*, 1924 p. 202*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer.py",
+  "place": "read(), put()",
+  "old": "l['la'] = blessings.new(l['la'])\n",
+  "new": "l['la'] = blessings.new(l['la']).replace('factum est nihil, quod factum est', 'factum est nihil. Quod factum est')   # (1924, p. 205*: a full stop)\n",
+  "why": "#visit: 1924 has a full stop and “Quod” with a capital in the Gospel of St John",
+  "page": "Br. 1924 p. 205*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#refectory, @ant",
+  "old": "The Reader goes to his place, and when they are seated begins to read.",
+  "new": "The Reader goes to his place, and when they are in their places begins to read.",
+  "why": "“collocatis”: the book does not say that they sit",
+  "page": "Cær. p. 562"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#refectory, @pos",
+  "old": "~ The Prelate says *Fidélium*. The friars, bowing",
+  "new": "~ [[tri=no|The Prelate says *Fidélium*. ]]The friars, bowing",
+  "why": "on Maundy Thursday and Good Friday “Fidélium” is not said",
+  "page": "Br. 1909 p. 201*, 1924 p. 176*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#refectory, @pos",
+  "old": "?meal=dinner,supper {BP mensa Fidélium ánimæ 2}\n",
+  "new": "%S201.176\n?meal=fast R ¶ Feria tamen quinta in Cena Domini et Feria sexta in Parasceve non dicitur *Glória Patri,* neque *Fidélium ánimæ.*\n= ¶ But on Maundy Thursday and on Good Friday *Glory be to the Father* is not said, nor *May the souls of the faithful*.\n~ On Maundy Thursday and Good Friday neither *Glória Patri* nor *Fidélium ánimæ* is said.\n?meal=dinner,supper {BP mensa Fidélium ánimæ 2}\n",
+  "why": "the rubric was left out",
+  "page": "Br. 1909 p. 201*, 1924 p. 176*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#rules, @itn",
+  "old": "! The whole blessing stands under Blessings: “Friars setting out” and “Friars coming home”.",
+  "new": "! The whole blessing stands under Blessings: “Friars setting out” and “Friars coming home”. There too, in the words of the Breviaries, stand the blessing of the Master of the Order and of other superiors (Cæremoniale, nn. 1877-1881), the prayers of friars on a journey (nn. 1883-1885) and the blessing before a sermon (n. 1888).",
+  "why": "these numbers are passed over without a word",
+  "page": "Cær. pp. 566-569"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#nuptial, @pro (not live)",
+  "old": "joined to one bed, may she flee unlawful embraces:",
+  "new": "joined to one bed, may she flee unlawful contacts:",
+  "why": "“contáctus illícitos”: the English was milder",
+  "page": "Missal 1939 p. 96* (machine text only)"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#nuptial, @fin (not live)",
+  "old": "R (V. n° 362.)\n= (See n. 362.)\n",
+  "new": "R Missæ pro Sponso et Sponsa prohibentur « a Dominica I. Adventus usque in diem Epiphaniæ, et a Feria IV. Cinerum usque in Octavam Paschatis inclusive ». (*Miss. in principio.*) Quibus temporibus neque addi potest pro eis Oratio in Missa currenti, neque Preces pro Benedictione Nuptiarum recitandæ. (*S. R. C.* 31 *Aug.* 1839.)\n= Masses for bridegroom and bride are forbidden « from the first Sunday of Advent until the day of the Epiphany, and from Ash Wednesday until the Octave of Easter inclusive ». (*Missal, at the beginning.*) At these times neither can a Prayer for them be added in the Mass of the day, nor are the prayers for the Blessing of the marriage to be recited. (*Sacred Congregation of Rites, 31 August 1839.*)\n",
+  "why": "n. 362 stood only in the short rubric, and only in part",
+  "page": "Cær. n. 362, p. 94"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#nuptial, @fin (not live)",
+  "old": "and from Ash Wednesday until the Octave day of Easter inclusive (Cæremoniale, n. 362).",
+  "new": "and from Ash Wednesday until the Octave day of Easter inclusive. At these times no prayer for them is added in the Mass of the day either, and the prayers of this blessing are not said (Cæremoniale, n. 362).",
+  "why": "the short rubric said less than n. 362",
+  "page": "Cær. n. 362, p. 94"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#nuptial, @fin (not live)",
+  "old": "%C1886.568\nR",
+  "new": "%C362.94\nR",
+  "why": "the page of n. 362",
+  "page": "Cær. n. 362, p. 94"
+ },
+ {
+  "tree": "chap",
+  "file": "js/rites.js",
+  "place": "CAE.refectory",
+  "old": "NY, 'meal=dinner']]};",
+  "new": "NY, 'meal=dinner,fast']]};",
+  "why": "on a fast day of that time (the Vigil of Pentecost) “Regína cæli” could not be chosen",
+  "page": "Cær. nn. 1870, 1872, p. 564"
+ },
+ {
+  "tree": "chap",
+  "file": "js/rites.js",
+  "place": "setCae()",
+  "old": "if (c && S[c[0]] !== c[1]) S",
+  "new": "if (c && c[1].split(',').indexOf(S[c[0]]) < 0) S",
+  "why": "the same",
+  "page": "Cær. p. 564"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/prayers/prayers_brev.py",
+  "place": "praeparatio, end",
+  "old": "so thou wouldst make us serve at thy holy altars with cleanness of heart and innocence of works, that we may this day worthily receive the most holy Body and Blood of thy Son, and in the world to come may deserve to have an everlasting reward. Through the same Christ our Lord. Amen.')])]),\n",
+  "new": "so thou wouldst make us serve at thy holy altars with cleanness of heart and innocence of works, that we may this day worthily receive the most holy Body and Blood of thy Son, and in the world to come may deserve to have an everlasting reward. Through the same Christ our Lord. Amen.')]),\n  ('Orationes dicendæ cum Sacerdos induitur sacris vestibus', 'The prayers when the priest puts on the sacred vestments', None, [\n   ('Da Dómine virtútem mánibus meis, etc.', 'Give virtue, O Lord, to my hands, etc. (All seven, at the washing of the hands, the amice, the alb, the girdle, the maniple, the stole and the chasuble, stand whole above on this page, in the same words.)')])]),\n",
+  "why": "the vesting prayers were left out of the Breviary’s preparation without a word",
+  "page": "Br. 1909 p. 229*, 1924 p. 193*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/prayers/prayers_brev.py",
+  "place": "gratiarum",
+  "old": "(Whole above on this page, among the prayers of the Missal after Mass.)",
+  "new": "(Whole above on this page, among the prayers of the Missal after Mass. The Breviaries read “concupiscéntiæ ac libídinis”, “spiritálium” and “firma adhæsio”, where the Missal has “et”, “spirituálium” and “firmíssima”.)",
+  "why": "the text above is not that of the Breviary word for word",
+  "page": "Br. 1909 p. 230*, 1924 p. 194*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/prayers/prayers_brev.py",
+  "place": "gratiarum",
+  "old": "hidden Godhead, etc. (Whole above on this page.)",
+  "new": "hidden Godhead, etc. (Whole above on this page. The Breviaries read “Visus, gustus, tactus” and “Pellicáne”, where the Missal has “Visus, tactus, gustus” and “Pelicáne”; the Breviary of 1924 misprints “Ne immúndum” for “Me immúndum”.)",
+  "why": "the same",
+  "page": "Br. 1909 pp. 230*-231*, 1924 pp. 194*-195*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/prayers/prayers_brev.py",
+  "place": "gratiarum",
+  "old": "Most holy Soul of Christ, sanctify me, etc. (Whole above on this page.)",
+  "new": "Most holy Soul of Christ, sanctify me, etc. (Whole above on this page. The Breviaries read “In hora mortis meæ”, where the Missal has “In hora mortis”.)",
+  "why": "the same",
+  "page": "Br. 1909 p. 231*, 1924 p. 195*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/prayers/prayers_brev.py",
+  "place": "gratiarum",
+  "old": "Virgin Mary, etc. (Whole above on this page.)",
+  "new": "Virgin Mary, etc. (Whole above on this page. The Breviaries read “tuo sanctíssimo útero” without “in”.)",
+  "why": "the same",
+  "page": "Br. 1909 p. 231*, 1924 p. 195*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer.py",
+  "place": "psalm(), Psalm 50",
+  "old": "50: ('ps50', 'S195.166')",
+  "new": "50: ('ps50', 'S195-196.166-167')",
+  "why": "the psalm runs over two pages",
+  "page": "Br. 1909 pp. 195*-196*, 1924 pp. 166*-167*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#visit, @bnd",
+  "old": "P Benedíctio Dei omnipoténtis, Patris ✠, et Fílii, et Spíritus sancti,",
+  "new": "%S239.205-206\nP Benedíctio Dei omnipoténtis, Patris ✠, et Fílii, et Spíritus sancti,",
+  "why": "page of 1924",
+  "page": "Br. 1924 pp. 205*-206*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#visit, @bnd",
+  "old": "?vis=whole R Deinde aspergat infirmum Aqua benedicta.",
+  "new": "%S239.206\n?vis=whole R Deinde aspergat infirmum Aqua benedicta.",
+  "why": "page of 1924",
+  "page": "Br. 1924 p. 206*"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#chapter, @obi",
+  "old": "?obit=ann R ¶ Si recitatum fuerit",
+  "new": "%B27.22\n?obit=ann R ¶ Si recitatum fuerit",
+  "why": "page of 1924",
+  "page": "Br. 1924 p. 22"
+ },
+ {
+  "tree": "chap",
+  "file": "tools/rites/caer_text.txt",
+  "place": "#excom, @pre",
+  "old": "{ETV}\n%F123\n",
+  "new": "%F123\n{ETV}\n",
+  "why": "the whole words are those of the Formularium",
+  "page": "Form. p. 123"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/chant_rec.txt",
+  "place": "recsi (before it)",
+  "old": "= recsi | 8 |",
+  "new": "= recpret13 |  | Processionarium 1913, p. 388 (the tone of the psalms at the Pretiosa; the verses are set to it by the rule of that page)\n(f3) Lau(h)dá(h)te(h) Dó(h)mi(h)num(h) om(h)nes(h) gen(h)tes:(f) (:) lau(h)dá(h)te(h) e(h)um(h) om(h)nes(h) pó(h)pu(f)li:(f) (::)\n(f3) Quó(h)ni(h)am(h) con(h)fir(h)má(h)ta(h) est(h) su(h)per(h) nos(h) mi(h)se(h)ri(h)cór(h)di(h)a(h) e(h)jus:(f) (:) et(h) vé(h)ri(h)tas(h) Dó(h)mi(h)ni(h) ma(h)net(h) in(h) æ(h)tér(h)num.(f) (::)\n(f3) Gló(h)ri(h)a(h) Pa(h)tri,(h) et(h) Fí(h)li(f)o,(f) (:) et(h) Spi(h)rí(h)tu(h)i(h) san(h)cto.(f) (::) Si(h)cut(h) e(h)rat(h) in(h) prin(h)cí(h)pi(h)o,(h) et(h) nunc,(h) et(h) sem(h)per,(f) (:) et(h) in(h) sæ(h)cu(h)la(h) sæ(h)cu(h)ló(h)rum.(g) A(f)men.(h) (::)\n= recpret30 |  | Processionarium 1930, p. 399 (the tone of the psalms at the Pretiosa; the verses are set to it by the rule of that page)\n(f3) Lau(h)dá(h)te(h) Dó(h)mi(h)num,(h) om(h)nes(h) Gen(h)tes:(f) (:) lau(h)dá(h)te(h) e(h)um,(h) om(h)nes(h) pó(h)pu(f)li:(f) (::)\n(f3) Quó(h)ni(h)am(h) con(h)fir(h)má(h)ta(h) est(h) su(h)per(h) nos(h) mi(h)se(h)ri(h)cór(h)di(h)a(h) e(h)jus:(f) (:) et(h) vé(h)ri(h)tas(h) Dó(h)mi(h)ni(h) ma(h)net(h) in(h) æ(h)tér(h)num.(f) (::)\n(f3) Gló(h)ri(h)a(h) Pa(h)tri,(h) et(h) Fí(h)li(f)o,(f) (:) et(h) Spi(h)rí(h)tu(h)i(h) San(h)cto.(f) (::) Si(h)cut(h) e(h)rat(h) in(h) prin(h)cí(h)pi(h)o,(h) et(h) nunc,(h) et(h) sem(h)per,(f) (:) et(h) in(h) sæ(h)cu(h)la(h) sæ(h)cu(h)ló(h)rum.(g) A(f)men.(h) (::)\n= recsi | 8 |",
+  "why": "both books print the tone “ad Pretiósa”",
+  "page": "Proc. 1913 p. 388, 1930 p. 399"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/chant_rec.txt",
+  "place": "rectua13",
+  "old": "= rectua13 | 5 |",
+  "new": "= rectua13 | 2 |",
+  "why": "the page has “toni ij.”",
+  "page": "Proc. 1913 p. 141"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/elections.py",
+  "place": "NOTONE",
+  "old": "NOTONE = 'The books name this tone but do not print its notes, and it has not been found in any book used for this site.'\n",
+  "new": "",
+  "why": "untrue: the tone is printed",
+  "page": "Proc. 1913 p. 388, 1930 p. 399"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/elections.py",
+  "place": "prior()",
+  "old": ", note=NOTONE, **P),",
+  "new": ", **P),",
+  "why": "the same",
+  "page": "Proc. 1913 p. 388, 1930 p. 399"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/elections.py",
+  "place": "prior()",
+  "old": "    q = psalm(ed, 116, '')[1:]\n    for l in q: l.pop('fold'); l.pop('help'); l['ref'] = 1\n    P2 += q + [L('T', 'Glória Patri[+, et Fílio, et Spirítui ‹sancto¦Sancto›. ⁎ Sicut",
+  "new": "    GL = lambda **o: L('T', 'Glória Patri[+, et Fílio, et Spirítui ‹sancto¦Sancto›. ⁎ Sicut",
+  "why": "the psalm twice: with notes for a Provincial, read for a Conventual Prior",
+  "page": "Proc. 1913 pp. 145-146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/elections.py",
+  "place": "prior()",
+  "old": "world without end. Amen.', (145, 148), ve=1),\n",
+  "new": "world without end. Amen.', (145, 148), ve=1, **o)\n    for c, g in ((P, 'recpret%s.' % ed[2:]), (C, '')):   # sung for a Provincial, in the tone of the Pretiosa (1913, p. 388; 1930, p. 399); read for a Conventual Prior\n        q = [dict(l, ref=1, **c) for l in psalm(ed, 116, '')[1:]]\n        for l in q: l.pop('fold'); l.pop('help')\n        q.append(GL(**c))\n        if g:\n            for i, l in enumerate(q): l['g'] = g + str(i)\n        P2 += q\n    P2 += [\n",
+  "why": "the same",
+  "page": "Proc. 1913 pp. 145-146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/elections.py",
+  "place": "prior(), n. 1844",
+  "old": "et fiat in Capitulo invocatio Spiritus Sancti.',",
+  "new": "et fiat in Capitulo invocatio Spiritus Sancti sicut supra de electione Magistri Ordinis dictum est.',",
+  "why": "cut short without a sign",
+  "page": "Cær. n. 1844, p. 555"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/elections.py",
+  "place": "prior(), n. 1844",
+  "old": "let the invocation of the Holy Ghost be made in the Chapter.',",
+  "new": "let the invocation of the Holy Ghost be made in the Chapter, as was said above of the election of the Master of the Order.',",
+  "why": "the same",
+  "page": "Cær. n. 1844, p. 555"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "L('R', 'Si vero fuerit Rex, vel",
+  "new": "L('R', '¶ Si vero fuerit Rex, vel",
+  "why": "the page has ¶",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "'But if he be a King, or",
+  "new": "'¶ But if he be a King, or",
+  "why": "the same",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "L('R', 'Si vero fuerit Regina, vel",
+  "new": "L('R', '¶ Si vero fuerit Regina, vel",
+  "why": "the page has ¶",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "'But if she be a Queen, or",
+  "new": "'¶ But if she be a Queen, or",
+  "why": "the same",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "L('R', 'Si Episcopus civitatis, vel",
+  "new": "L('R', '¶ Si Episcopus civitatis, vel",
+  "why": "the page has ¶",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "'If the Bishop of the city, or another, be present, he",
+  "new": "'¶ If the Bishop of the city, or another, be present, he",
+  "why": "the same",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "L('R', 'Si vero solemnitas major, vel",
+  "new": "L('R', '¶ Si vero solemnitas major, vel",
+  "why": "the page has ¶",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "'But if greater solemnity or",
+  "new": "'¶ But if greater solemnity or",
+  "why": "the same",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "L('R', 'Ad hoc sciendum est, quod",
+  "new": "L('R', '¶ Ad hoc sciendum est, quod",
+  "why": "the page has ¶",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "'To this it is to be known, that",
+  "new": "'¶ To this it is to be known, that",
+  "why": "the same",
+  "page": "Proc. 1913 pp. 142-143, 1930 p. 146"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "L('R', 'Si vero Pontifex ad visitandas",
+  "new": "L('R', '¶ Si vero Pontifex ad visitandas",
+  "why": "the page has ¶",
+  "page": "Proc. 1930 p. 461"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "the sign ¶",
+  "old": "'But if a Pontiff has come",
+  "new": "'¶ But if a Pontiff has come",
+  "why": "the same",
+  "page": "Proc. 1930 p. 461"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "legate(), n. 1782",
+  "old": "moveatur Processio.', 'And as the responsory is begun again, let the procession be moved.'",
+  "new": "moveatur Processio et intret Chorum.', 'And as the responsory is begun again, let the procession be moved and enter the choir.'",
+  "why": "cut short without a sign",
+  "page": "Cær. n. 1782, p. 529"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "prelate()",
+  "old": "that the brethren, sisters, kinsfolk and benefactors",
+  "new": "that the brethren, sisters, familiars and benefactors",
+  "why": "“familiáres” are not kinsfolk (burial.py has the same English)",
+  "page": "Proc. 1930 pp. 234-236"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "prelate()",
+  "old": "and at the end he blesses the new vestments and ornaments.', 462,",
+  "new": "and at the end he blesses the new ornaments.', 462,",
+  "why": "“nova ornamenta”",
+  "page": "Proc. 1930 p. 462"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "prelate(), short",
+  "old": "the sacristy and the cemetery, and at the end he blesses the new vestments and ornaments.'",
+  "new": "the sacristy and the cemetery, and at the end he blesses the new ornaments.'",
+  "why": "the same",
+  "page": "Proc. 1930 p. 462"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/receptions.py",
+  "place": "prelate(), short",
+  "old": "The Pontiff, wearing the mitre, goes last and says",
+  "new": "The Pontiff, wearing the mitre, follows them and says",
+  "why": "the book says only that they go before him",
+  "page": "Proc. 1930 p. 461"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/need.py",
+  "place": "convent",
+  "old": "have='Holy water, the cross, and the Processionals'",
+  "new": "have='Holy water and the cross'",
+  "why": "the book names no Processionals",
+  "page": "Proc. 1913 pp. 135-137"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/need.py",
+  "place": "legate",
+  "old": "'legate': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another Bishop is present",
+  "new": "'legate': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another is present",
+  "why": "“vel alius”",
+  "page": "Proc. 1913 p. 143"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/need.py",
+  "place": "prince",
+  "old": "'prince': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another Bishop is present",
+  "new": "'prince': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another is present",
+  "why": "“vel alius”",
+  "page": "Proc. 1913 p. 143"
+ },
+ {
+  "tree": "proc3",
+  "file": "tools/rites/need.py",
+  "place": "prelate@vis=yes",
+  "old": "the new vestments and ornaments to be blessed",
+  "new": "the new ornaments to be blessed",
+  "why": "“nova ornamenta”",
+  "page": "Proc. 1930 p. 462"
+ },
+ {
+  "tree": "proc3",
+  "file": "js/rites.js",
+  "place": "settings()",
+  "old": "if (t.id !== 'prior') add(row('chant', 'What is sung'",
+  "new": "if (t.id !== 'prior' || S.pri === 'prov') add(row('chant', 'What is sung'",
+  "why": "the psalm for a Provincial now has its notes",
+  "page": "Proc. 1913 p. 145"
+ },
+ {
+  "tree": "proc3",
+  "file": "js/rites.js",
+  "place": "About this text",
+  "old": "      if (t.id !== 'prior') add('<b>Chant.</b>",
+  "new": "      if (t.id === 'prior') add('<b>Chant.</b> The psalm after the election of a Provincial is set to the tone of the psalms at the Pretiosa, by the rule the Processionaries print for it (1913, p. 388; 1930, p. 399). All the rest is read.');\n      if (t.id !== 'prior') add('<b>Chant.</b>",
+  "why": "says how the notes were made",
+  "page": "Proc. 1913 p. 388, 1930 p. 399"
+ }
+]

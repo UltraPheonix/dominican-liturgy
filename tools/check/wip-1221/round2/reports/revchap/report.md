@@ -30,3 +30,7 @@ For my temporary pictures I used the folder scratchpad/w (/tmp/claude-0/s/397270
 - #prelate: Latin agrees with 1930 pp. 459-462 and with the pages it names (231, 234-236, 283-286, 289, 297; script, and pp. 459-462 by eye). English: "kinsfolk" for "familiares" is wrong (familiars); "vestments and ornaments" for "ornamenta" says more than the Latin. The pointing of Libera (pp. 283-286) and Psalms 50 and 129 were not read again: they are the burial's.
 - need.py: "Processionals" (Convent) is not in the book; "another Bishop" where the book says only "vel alius".
 - A second slip: in my scratch copy gabc/ was at first a link to /tmp/wt-c/gabc and /tmp/wt-proc3/gabc, and build.py writes two files there. So gabc/op13-tedeum.gabc and gabc/op-hyf-o7240.gabc were written again in both worktrees, with the same content (git shows no difference); only their dates changed. The links are gone; the scratch copies are real copies.
+- 57 fixes written and tried on scratch copies of both trees: tools/rites/build.py passes in both, js/rites.js passes node --check, build_prayers.py runs. Then every Cæremoniale and Breviary line of the nine rites (11,748 words, both editions) was compared by script with the machine text: what differed was machine faults, or a line standing on the next page.
+
+Finished: verdict.md (yes/no for each rite, how to join the elections, what was not checked), fixes.json and fixes.tsv (62).
+Files of mine left in scratchpad/: pp.py, crop.py, dump.py, i.py, cmpw.py, p1.py-p4.py (small).

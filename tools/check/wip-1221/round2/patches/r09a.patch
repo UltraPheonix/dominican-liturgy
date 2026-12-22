@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..b0649d47 100644
+index a28a89d0..80bd48a7 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -539,7 +539,13 @@ index a28a89d0..b0649d47 100644
  
  # ---------- 1909 Commune Sanctorum -> whole feast Offices ----------
  import commons1909 as CM
-@@ -1180,6 +1407,8 @@ def feast_common(d, t):
+@@ -1175,11 +1402,13 @@ def common_of(t):
+     return None
+ def feast_common(d, t):
+     """the Common of a calendar entry; an octave day takes the Common of its feast"""
+-    if re.sub(r'\s*\(translatum\)', '', t) in MOVT9 and not (PFIX.get(re.sub(r'\s*\(translatum\)', '', t)) or {}).get('common'): return None      # the movable feasts print their own Office: no Common in its place until it is read (fix/s_whole.json)
++    if re.sub(r'\s*\(translatum\)', '', t) in MOVT9 and not ((PFIX.get(re.sub(r'\s*\(translatum\)', '', t)) or {}).get('common') or (PFIX.get(t) or {}).get('ut_in_festo')): return None      # the movable feasts print their own Office: no Common in its place until it is read (fix/s_whole.json)
+     m = re.match(r'(?:Dies )?Octava (.+)$', t)
      if m:
          uf = (PFIX.get(t) or {}).get('ut_in_festo') if isinstance(PFIX.get(t), dict) else None
          if uf: return common_of(uf)     # an octave day read by eye 'ut in Festo' (fix/s_proper.json): its feast's Common (Octava Assumptionis, vol. 2 p. 715)
