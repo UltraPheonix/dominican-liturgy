@@ -183,3 +183,5 @@
 - 17:41, "Are there any other rites in the books on my Google Drive that need to be added in?": the list (Processionarium 1913/1930, Cæremoniale 1869) stands in TODO.md, Rites.
 - About page (22 Dec, 18:02): the sentence "All of the work has been human verified" is out, it was not true. "That wording is right": "The Latin is taken from the Order's printed books and is being checked against them page by page. Most of the English is AI and hasn't been read by a Dominican yet." Change it only when it is no longer so, and ask him.
 - 17:51: "Can you start work on the rest of those rites that you mentioned" (the list is in TODO.md).
+- 21:47: "do perfidious": Good Friday's "pro pérfidis Judǽis" is "the perfidious Jews", "Judáicam perfídiam" "the perfidy of the Jews" (the St Andrew Missal of 1927 and Callan-McHugh have "perfidious"); the same word in the Commendation.
+- 21:47-21:48: "Lets limit to 4 helpers"; "Dont shut one down, but when its finished just go back to 4": never more than 4 helpers at a time.

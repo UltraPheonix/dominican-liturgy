@@ -1,18 +1,20 @@
 # The Commendation of the soul of a dying friar or sister, and what is said when the soul has departed: the text of both editions, line by line (read by tools/rites/build.py).
 # The Latin was read on the page images: Processionarium of 1913, pp. 174-188 (pdf = page + 16), and of 1930, pp. 170-186 (double pages, pdf = (even page + 26) / 2);
-# the Protestations and the prayers which the books let the priest read to a dying friar or sister (1913 p. 178, 1930 p. 174) from their chapter for seculars: 1913 pp. 214-221, 1930 pp. 213-219.
+# the chapter for seculars, whole: 1913 pp. 212-221, 1930 pp. 210-219 (its Protestations and prayers may be read to a dying friar or sister too: 1913 p. 178, 1930 p. 174).
 # It ends where the books say "Et hic Commendationis finitur Officium"; the carrying of the body to the church follows there (the burial).
-# The marks and keys are those explained in anointing.py. More: prot = the Protestations and the long prayers, yes or no; {N} the name in the accusative, {Ng} in the genitive, {Nn} in the nominative (all of the dying person);
-#   ⁎ = the middle of a psalm verse. The rite is for one person: the words have two forms, written {friar|sister|friar|sister}.
+# The marks and keys are those explained in anointing.py. More: dyp = who is dying, rel (a friar or a sister) | sec (a lay person: the books' chapter "De Commendatione Animæ pro sæcularibus personis");
+#   prot = the Protestations and the long prayers, yes or no; {N} the name in the accusative, {Ng} in the genitive, {Nn} in the nominative (all of the dying person); ⁎ = the middle of a psalm verse.
+#   The rite is for one person: a token has the forms {friar|sister|lay man|lay woman}. For a lay person js/rites.js puts the parts in the order of the book's chapter: que, prot, ago, bmv, then lit, lor, pro ... ("ut supra").
 # The psalms are in psalms_sick.txt (sick_psalms.py): Psalm 113 as the Processionals print it; Psalms 114-118, which they only name, from the Breviary of the same edition.
 import re
 from anointing import E as A, PER_EN, EN_DOM
 from sick_psalms import PS, psalm, star
 
-SW = [dict(id='prot', label='Protestations and prayers', vals=[['no', 'not read'], ['yes', 'read']], dflt='no')]
+SW = [dict(id='dyp', label='The dying person is', vals=[['rel', 'a friar or a sister'], ['sec', 'a lay person']], dflt='rel'),
+      dict(id='prot', label='Protestations and prayers', vals=[['no', 'not read'], ['yes', 'read']], dflt='yes')]
 def m(a, b): return '{%s|%s|%s|%s}' % (a, b, a, b)
-FR, HE, HIM, HIS, FRS = m('friar', 'sister'), m('he', 'she'), m('him', 'her'), m('his', 'her'), m('friars', 'sisters')
-CHE, PRI = m('He', 'She'), m('the Prior', 'the Prioress')
+FR, HE, HIM, HIS = '{friar|sister|man|woman}', m('he', 'she'), m('him', 'her'), m('his', 'her')
+FRS, PRI = '{friars|sisters|friars|friars}', '{the Prior|the Prioress|the Prior|the Prior}'   # the community: of a lay person, the friars
 
 # ---------------------------------------------------------------- the long Latin texts, each edition by itself: key: (page or pages, text)
 T13 = {
@@ -392,13 +394,68 @@ T30 = {
    'regratiári váleat in sǽcula sæculórum. Amen.')),
 }
 
+# ---------------------------------------------------------------- the chapter for seculars: its first rubrics (1913 p. 212, 1930 p. 210), and the questions: (page 1913, page 1930, Latin, English, the answer, English)
+SEC = [
+ ('Solent frequenter a Personis sæcularibus ex devotione advocari Fratres, ut assistant morientibus. Ideoque Fratres taliter advocati poterunt in tali tempore infrascriptam formam servare, vel aliam, ut eis visum fuerit.',
+  'The friars are often called in by lay people, out of devotion, to assist the dying. Friars so called may therefore at such a time keep the form written below, or another, as shall seem good to them.',
+  'Lay people often call in the friars, out of devotion, to assist the dying. Friars so called may at such a time keep this form, or another, as seems good to them.'),
+ ('Et primo ingredientes cameram Infirmi, dicant:', 'And first, as they enter the room of the sick man, let them say:', 'First, as they enter the room of the sick ' + FR + ', they say:'),
+ ('Postea accedentes ad Infirmum, eum benigne salutent et consolentur.', 'Then, going up to the sick man, let them greet him kindly and comfort him.', 'Then they go up to the sick ' + FR + ', greet ' + HIM + ' kindly and comfort ' + HIM + '.'),
+ ('Et si viderint eum morti proximum, si adhuc sit capax rationis, hortentur eum ad plenam subjectionem sui ipsius divinæ bonitati et voluntati.',
+  'And if they see that he is near to death, and he is still capable of reason, let them exhort him to submit himself fully to the goodness and the will of God.',
+  'If they see that ' + HE + ' is near to death, and ' + HE + ' is still capable of reason, they exhort ' + HIM + ' to submit ' + m('himself', 'herself') + ' fully to the goodness and the will of God.'),
+ ('Et cum viderint eum paratum ad moriendum, unus eorum, qui fuerit Sacerdos, petat ab eo infrascriptas petitiones per ordinem, morose et distincte, ut eas Infirmus percipere possit; videlicet, dicat Sacerdos:',
+  'And when they see that he is ready to die, let one of them who is a priest ask him the questions written below, in their order, slowly and distinctly, so that the sick man can take them in; that is, let the priest say:',
+  'When they see that ' + HE + ' is ready to die, one of them who is a priest asks ' + HIM + ' these questions in their order, slowly and distinctly, so that ' + HE + ' can take them in. The priest says:')]
+QU = [
+ (212, 210, 'Credis, {Frater charíssime|Soror charíssima|Frater charíssime|Soror charíssima}, omnes artículos Fídei et totam sacram Scriptúram secúndum expositiónem sanctórum Doctórum et Catholicórum?',
+  'Dost thou believe, {dearest Brother|dearest Sister|dearest Brother|dearest Sister}, all the articles of the Faith, and the whole of holy Scripture according to the exposition of the holy Doctors and Catholics?', 'Credo.', 'I believe.'),
+ (212, 210, 'Detestáris tu et réprobas omnes hæreses et superstitiónes a sancta Matre Ecclésia Cathólica damnátas et reprobátas?',
+  'Dost thou detest and reject all the heresies and superstitions condemned and rejected by our holy Mother the Catholic Church?', 'Réprobo.', 'I reject them.'),
+ (212, 210, 'Gaudes mori in Fide Dómini nostri Jesu Christi?', 'Art thou glad to die in the Faith of our Lord Jesus Christ?', 'Gáudeo.', 'I am glad.'),
+ (212, 210, 'Cognóscis te multum offendísse Dóminum Deum Creatórem tuum, a quo tanta benefícia recepísti, et a quo habes quidquid boni habes?',
+  'Dost thou acknowledge that thou hast greatly offended the Lord God thy Creator, from whom thou hast received such great benefits, and from whom thou hast whatever good thou hast?', 'Cognósco.', 'I acknowledge it.'),
+ (212, 211, 'Doles ex corde de omni offénsa contra Dóminum Deum, et teípsum, et próximum tuum qualitercúmque commíssa?',
+  'Art thou sorry from thy heart for every offence in any way committed against the Lord God, against thyself, and against thy neighbour?', 'Dóleo.', 'I am sorry.'),
+ ((212, 213), 211, 'Doles de omni negligéntia et omissióne bene operándi, et de contémptu gratiárum a Dómino Deo tibi datárum?',
+  'Art thou sorry for all thy negligence, and for leaving good undone, and for thy contempt of the graces given to thee by the Lord God?', 'Dóleo.', 'I am sorry.'),
+ (213, 211, 'Doles de hoc, non timóre mortis, vel cujuscúmque pœnæ, sed solum ex consideratióne offénsæ divínæ Bonitátis, quam offendísti?',
+  'Art thou sorry for this, not from fear of death or of any punishment, but only at the thought of the offence against the divine Goodness, which thou hast offended?', 'Dóleo.', 'I am sorry.'),
+ (213, 211, 'Desíderas recordári ómnium peccatórum tuórum oblitórum, ut de ipsis habére possis speciálem contritiónem, dolórem et pœniténtiam?',
+  'Dost thou desire to remember all the sins which thou hast forgotten, that thou mayest have a special contrition, sorrow and repentance for them?', 'Desídero.', 'I desire it.'),
+ (213, 211, 'Propónis de cétero, si Deo placúerit te de hac ægritúdine sanáre, deínceps toto témpore vitæ tuæ cavére a peccátis mortálibus et vitam tuam mutáre; et pótius quodcúmque damnum temporále et corporálem mortem sustinére, quam de cétero Deum per peccátum mortále offéndere?',
+  'Dost thou resolve, if it please God to heal thee of this sickness, to keep from mortal sins from then on for all the rest of thy life, and to change thy life; and to suffer any temporal loss whatever, and the death of the body, rather than offend God again by mortal sin?', 'Propóno.', 'I do so resolve.'),
+ (213, 211, 'Rogas Deum, ut te in hoc sancto propósito consérvet?', 'Dost thou ask God to keep thee in this holy resolve?', 'Rogo.', 'I ask it.'),
+ (213, 211, 'Parcis ómnibus inimícis tuis, qui verbo, vel facto tibi, vel tuis in áliquo nocuérunt, amóre Dei tui, a quo étiam tu véniam tuórum peccatórum petis; et hoc non solum verbo, sed corde et firma voluntáte?',
+  'Dost thou forgive all thine enemies, who by word or deed have harmed thee or thine in anything, for the love of thy God, from whom thou too askest pardon for thy sins; and this not in word only, but with thy heart and a firm will?', 'Parco.', 'I forgive.'),
+ (213, 211, 'Vis ómnia íntegre restitúere illis a quibus acquisivísses, recepísses, vel habuísses, per te, vel per álios injúste et indébito modo: et pro hoc totam facultátem tuam, si áliter satisfácere non posses, expónere, et eídem renuntiáre?',
+  'Wilt thou restore everything in full to those from whom thou hast acquired, received or had it, by thyself or through others, unjustly and in an undue way: and for this, if thou couldst not otherwise make satisfaction, lay out all thy substance, and renounce it?',
+  'Volo, et {parátus|paráta|parátus|paráta} sum.', 'I will, and I am ready.'),
+ (213, 212, 'Credis, non própriis méritis, sed Passiónis Dómini nostri Jesu Christi virtúte et mérito, ad glóriam perveníre?',
+  'Dost thou believe that thou comest to glory, not by thine own merits, but by the power and the merit of the Passion of our Lord Jesus Christ?', 'Credo.', 'I believe.'),
+ (213, 212, 'Credis quod Dóminus noster Jesus Christus pro nostra salúte mórtuus sit; et quod ex própriis méritis, vel álio modo nullus possit salvári, nisi in mérito Passiónis ejus?',
+  'Dost thou believe that our Lord Jesus Christ died for our salvation; and that by his own merits, or in any other way, no man can be saved, except in the merit of his Passion?', 'Credo.', 'I believe.'),
+ (213, 212, 'Redde ei grátias toto corde, quantum potes, et te ipsíus Passióni recomménda; et ipsam corde cógita, et ore, quantum potes, nómina.',
+  'Give him thanks with thy whole heart, as much as thou canst, and commend thyself to his Passion; and think of it in thy heart, and name it with thy lips, as much as thou canst.', 'Reddo.', 'I give him thanks.'),
+ ((213, 214), 212, 'Doles quod non potes recordári de ómnibus peccátis tuis, quibus Deum offendísti in quocúmque loco et cum qualicúmque persóna: quæ, si recordaréris, confiteréris integráliter?',
+  'Art thou sorry that thou canst not remember all thy sins, by which thou hast offended God in any place whatever and with any person whatever: which, if thou didst remember them, thou wouldst confess in full?', 'Dóleo.', 'I am sorry.'),
+ (214, 212, 'Doles quod, postquam véniam de peccátis tuis a Dómino Deo {consecútus|consecúta|consecútus|consecúta} es, et recidívans {revérsus|revérsa|revérsus|revérsa} es ad éadem, vel simília, vel majóra peccáta?',
+  'Art thou sorry that, after thou hadst obtained pardon of thy sins from the Lord God, thou didst fall back and return to the same sins, or to like ones, or to greater?', 'Dóleo.', 'I am sorry.'),
+ (214, 212, 'Si occúrrerit tibi Diábolus, ei semper oppóne mérita Passiónis Christi.', 'If the Devil comes to meet thee, always set against him the merits of the Passion of Christ.', 'Oppónam.', 'I will set them against him.'),
+ (214, 212, 'Si te tentáverit de Fide, dicas: te ómnia crédere et confitéri, quæ credit et confitétur Sancta, Cathólica et Apostólica Ecclésia.',
+  'If he tempts thee concerning the Faith, say that thou believest and confessest all things which the Holy, Catholic and Apostolic Church believeth and confesseth.', 'Dicam.', 'I will say it.'),
+ (214, (212, 213), 'Si Dóminus Deus volúerit te secúndum tua peccáta judicáre, dicas: Dómine Deus, ego pono mortem Dómini mei Jesu Christi inter me et judícium tuum; et quamvis merúerim ætérnam mortem propter peccáta mea, interpóno tamen méritum Passiónis ejúsdem loco mériti, quod ego {miser|mísera|miser|mísera} debérem habére et non hábeo. '
+  'Item: Dómine, pono eámdem Passiónem et mortem Dómini mei Jesu Christi inter me et iram tuam, et in manus tuas, Dómine, comméndo spíritum meum.',
+  'If the Lord God wills to judge thee according to thy sins, say: Lord God, I set the death of my Lord Jesus Christ between me and thy judgment; and though I have deserved eternal death for my sins, yet I set the merit of the same Passion in the place of the merit which I, poor wretch, ought to have, and have not. '
+  'Likewise: Lord, I set the same Passion and death of my Lord Jesus Christ between me and thy wrath, and into thy hands, O Lord, I commend my spirit.', 'Dicam.', 'I will say it.')]
+
 # ---------------------------------------------------------------- the English (the same for both editions; what only one has is in E13 or E30)
 E = {}
 HISO = m('his', 'her')
-E['conserv'] = ('Almighty everlasting God, preserver of souls, who dost chastise those whom thou lovest, and dost lovingly correct unto amendment those whom thou receivest: we call upon thee, O Lord, that thou wouldst vouchsafe to bestow thy grace upon thy '
+E['conserv'] = ('Almighty everlasting God, preserver of souls, who dost chastise those whom thou lovest, and dost lovingly constrain unto amendment those whom thou receivest: we call upon thee, O Lord, that thou wouldst vouchsafe to bestow thy grace upon thy '
   + m('servant, who', 'handmaid, who') + ' suffereth weakness of the members in ' + HIS + ' body: that in the hour of ' + HIS + ' departure from the body, ' + HIS + ' soul may be found worthy to be presented, without stain of mortal sin, to thee, its own Giver, by the hands of thy holy Angels. ' + PER_EN)
-E['miser'] = ('O merciful God, O gracious God, O God, who according to the multitude of thy mercies dost blot out the sins of the penitent, and dost take away the guilt of past offences by the grace of forgiveness: look favourably upon ' + m('this thy servant', 'this thy handmaid')
-  + ' {N}, and in thy mercy hear ' + HIM + ', who with the confession of ' + HIS + ' whole heart asketh forgiveness of all ' + HIS + ' sins. Renew in ' + HIM + ', O most loving Father, whatever hath been corrupted by earthly frailty, or profaned by the deceit of the devil: and join ' + HIM
+E['miser'] = ('O merciful God, O gracious God, O God, who according to the multitude of thy mercies dost blot out the sins of the penitent, and by the pardon of thy forgiveness dost make void the guilt of past crimes: look favourably upon ' + m('this thy servant', 'this thy handmaid')
+  + ' {N}, and, being entreated, hear ' + HIM + ', who with the confession of ' + HIS + ' whole heart asketh remission of all ' + HIS + ' sins. Renew in ' + HIM + ', O most loving Father, whatever hath been corrupted by earthly frailty, or violated by the deceit of the devil: and join ' + HIM
   + ' to the unity of the body of the Church as a member redeemed. Have pity, O Lord, on ' + HIS + ' groans, have pity on ' + HIS + ' tears; and as ' + HE + ' hath no trust but in thy mercy, admit ' + HIM + ' to the sacrament of thy reconciliation. ' + PER_EN)
 COMM = ['I commend thee to almighty God, ' + m('dearest Brother', 'dearest Sister') + ', and entrust thee to him whose creature thou art: that, when by the coming of death thou hast paid the debt of mankind, thou mayest return to thy Maker, who had formed thee from the slime of the earth. '
   'As thy soul goeth forth from the body, may the shining company of the Angels come to meet thee: may the court of the Apostles, thy judges, come to thee: may the triumphant army of white-robed Martyrs go out to thee: may the lily-bearing throng of shining Confessors surround thee: '
@@ -412,8 +469,8 @@ COMM = ['I commend thee to almighty God, ' + m('dearest Brother', 'dearest Siste
   'And so, set among the companies of the blessed, mayest thou enjoy the sweetness of the contemplation of God for ever and ever.']
 E['susc'] = 'Receive, O Lord, thy ' + m('servant', 'handmaid') + ' into the place of salvation, which ' + HE + ' may hope for from thy mercy.'
 E['comtibi'] = ('We commend to thee, O Lord, the soul of thy ' + m('servant', 'handmaid') + ' {Ng}, and we pray thee, O Lord Jesus Christ, Saviour of the world, that thou wouldst not refuse to place in the bosom of thy Patriarchs the soul for which in thy mercy thou didst come down to earth. '
-  'Acknowledge, O Lord, thy creature, not made by strange gods, but by thee, the only living and true God: for there is no other God beside thee, and there is none according to thy works. Gladden, O Lord, ' + HIS + ' soul in thy presence, and remember not the iniquities and excesses '
-  'which passion, or the heat of evil desire, hath stirred up. For though ' + HE + ' hath sinned, yet ' + HE + ' hath not denied the Father, and the Son, and the Holy Ghost, but hath believed, and hath had in ' + m('him', 'her') + ' a zeal for God, and hath faithfully adored God, who made all things.')
+  'Acknowledge, O Lord, thy creature, not made by strange gods, but by thee, the only living and true God: for there is no other God beside thee, and there is none according to thy works. Gladden, O Lord, ' + HIS + ' soul in thy presence, and remember not the iniquities and the drunkenness '
+  'which the fury, or the heat, of evil desire hath stirred up. For though ' + HE + ' hath sinned, yet ' + HE + ' hath not denied the Father, and the Son, and the Holy Ghost, but hath believed, and hath had in ' + m('him', 'her') + ' a zeal for God, and hath faithfully adored God, who made all things.')
 E['del'] = ('Remember not, we beseech thee, O Lord, the sins of ' + HIS + ' youth and ' + HIS + ' ignorances, but according to thy great mercy be mindful of ' + HIM + ' in the glory of thy brightness. May the heavens be opened to ' + HIM + ', may the Angels rejoice with ' + HIM + '. Receive, O Lord, thy '
   + m('servant', 'handmaid') + ' into thy kingdom. May Saint Michael, the Archangel of God, who was found worthy to be the leader of the heavenly host, receive ' + HIM + '. May the holy Angels of God come to meet ' + HIM + ', and bring ' + HIM + ' into the heavenly city Jerusalem. May blessed Peter the Apostle, '
   'to whom God gave the keys of the kingdom of heaven, receive ' + HIM + '. May Saint Paul the Apostle, who was worthy to be a vessel of election, help ' + HIM + '. May Saint John, the chosen Apostle of God, to whom the secrets of heaven were revealed, intercede for ' + HIM + '. '
@@ -424,19 +481,19 @@ E['clem'] = ('May the most merciful Virgin Mary, Mother of God, most loving comf
 E['conf'] = ('To thee I flee, Saint Joseph, Patron of the dying, and to thee, at whose blessed passing Jesus and Mary stood watching, I earnestly commend, by both those dearest pledges, the soul of this ' + m('servant', 'handmaid') + ' {Ng}, labouring in the last agony: that under thy protection '
   'it may be delivered from the snares of the devil and from everlasting death, and be found worthy to come to eternal joys. Through the same Christ our Lord.')
 E['tibi'] = ('To thee, O Lord, we commend the soul of thy ' + m('servant', 'handmaid') + ', that, dead to the world, ' + HE + ' may live to thee: and whatever sins ' + HE + ' hath committed through the frailty of ' + HIS + ' life among men, do thou wipe away by the pardon of thy most merciful goodness. ' + PER_EN)
-E['mtuam'] = ('Moved by brotherly love we are constrained, O holy Lord, almighty Father, eternal God, to ask thy mercy for others, who are in no way sufficient to make supplication for our own sins; yet, trusting in thy free goodness and thy wonted kindness, we beg thy clemency, that thou wouldst receive with pity '
+E['mtuam'] = ('By the affection of pity we are constrained, O holy Lord, almighty Father, eternal God, to ask thy mercy for others, we who are in no way sufficient to make supplication for our own sins; yet, trusting in thy free goodness and thy wonted kindness, we beg thy clemency, that thou wouldst receive with pity '
   'the soul of thy ' + m('servant', 'handmaid') + ', returning to thee. May Michael, the Angel of thy covenant, be with ' + HIM + '; and vouchsafe to place ' + HIS + ' soul, by the hands of the holy Angels, among thy Saints and Elect in the bosom of Abraham, Isaac and Jacob, thy Patriarchs: that, delivered from the princes of darkness '
-  'and from the places of punishment, it may no longer be confounded by any faults of its first birth, or of ignorance, or of its own iniquity or frailty; but rather may be acknowledged by thine own, and enjoy the rest of holy blessedness: and when the day of the great judgment shall come, ' + HE + ' may be raised up '
+  'and from the places of punishment, it may no longer be confounded by any errors of its first birth, or of ignorance, or of its own iniquity or frailty; but rather may be acknowledged by thine own, and enjoy the rest of holy blessedness: and when the day of the great judgment shall come, ' + HE + ' may be raised up '
   'among thy Saints and Elect, and be filled for ever with the glory of the open vision of thee. ' + PER_EN)
 E['omnh'] = ('Almighty everlasting God, who didst vouchsafe to breathe into the human body a soul after thy likeness: while at thy bidding dust returneth to dust, do thou command that thine image be joined with thy Saints and Elect in the everlasting dwellings; and as it returneth to thee from the land of Egypt, receive it gently and tenderly; '
   'and vouchsafe to send thy holy Angels to meet it, and to show it the way of justice, and to open the gates of thy glory. Drive away from it, we beseech thee, O Lord, all the princes of darkness, and acknowledge the %s which is thine: receive, O Lord, thy creature, not made by strange gods, but by thee, the only living and true God; '
-  'for there is no other God beside thee, O Lord, and there is none according to thy works. Gladden, O most merciful God, the soul of thy ' + m('servant', 'handmaid') + ', and glorify it in the multitude of thy mercy: remember not, we beseech thee, ' + HIS + ' former iniquities, nor ' + HIS + ' excesses, which the passion of evil desire hath stirred up: '
+  'for there is no other God beside thee, O Lord, and there is none according to thy works. Gladden, O most merciful God, the soul of thy ' + m('servant', 'handmaid') + ', and glorify it in the multitude of thy mercy: remember not, we beseech thee, ' + HIS + ' former iniquities, nor ' + HIS + ' drunkenness, which the fury of evil desire hath stirred up: '
   'for though ' + HE + ' hath sinned, yet ' + HE + ' hath not denied thee, but, marked with the sign of Faith, hath faithfully adored thee, who hast made all things, and ' + HIM + ' among them all: Who livest and reignest, God, world without end.')
 E['diri'] = ('Struck by the newness of this cruel wound, and as it were pierced to the heart, we implore thy mercy with tearful voices, O Redeemer of the world, that thou wouldst gently and tenderly receive the soul of our ' + m('Brother', 'Sister') + ' as it returneth to thy clemency, who art the fountain of pity; and whatever stains it hath '
   'contracted from its dwelling in the flesh, do thou, O God, with thy wonted kindness, mercifully blot out, lovingly forgive, and give over to everlasting forgetfulness; and command that this soul, which is to give thee praise with the rest, and one day to return to its body, be numbered with the companies of thy Saints: '
   'Who livest and reignest, God, world without end.')
 E['partem'] = 'May ' + HE + ' obtain a share in the blessed resurrection, and be found worthy to have eternal life in heaven: Through thee, O Jesus Christ, Saviour of the world, who with the Father and the Holy Ghost livest and reignest, God, world without end.'
-E['soli'] = 'O God, to whom alone it belongeth to give healing after death, grant, we beseech thee, that the soul of thy ' + m('servant', 'handmaid') + ', stripped of the stains of earth, may be numbered among thy redeemed. ' + PER_EN
+E['soli'] = 'O God, to whom alone it belongeth to give healing after death, grant, we beseech thee, that the soul of thy ' + m('servant', 'handmaid') + ', stripped of the defilements of earth, may be numbered in the portion of thy redemption. ' + PER_EN
 E['fid'] = ('O God, the Creator and Redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins: that through devout supplications they may obtain the pardon which they have always desired: '
   'Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end.')
 # the prayer "Proficiscere": the two editions name different choirs of heaven
@@ -449,18 +506,18 @@ PROF30 = ('Go forth, Christian soul, out of this world, in the name of God the F
 # the protestations
 E['p1'] = ('In the name of the most holy Trinity, of the Father ✠, and of the Son ✠, and of the Holy ✠ Ghost. I, {Nn}, protest before thee, most holy Angel of God, to whom by the goodness of God I was entrusted from my mother’s womb, and before thee, my Father N., and before all of you who stand here, that I desire and will to die '
   'in that true Catholic Faith which the Holy, Roman and Apostolic Church professeth, and in which all the Saints have departed; and that I do not wish to live a moment longer than shall please the goodness of God, to whom in all things I submit my will in conformity with his.')
-E['p2'] = ('Likewise I protest that under thine angelic protection, and with the help of the grace of God, I will depart, and that so I mean to die, without any despair or doubt of Faith: so that neither the greatness nor the number of my sins shall plunge me into the pit of despair; for I know, and truly believe, that a single drop '
+E['p2'] = ('Likewise I protest that under thine angelic protection, and with the help of the grace of God, I will depart, and that so I mean to die, without any despair or doubt of Faith: so that neither the greatness nor the number of my sins ought to plunge me into the pit of despair; for I know, and truly believe, that a single drop '
   'of his divine Blood, shed upon the altar of the Cross, would have been enough for the redemption of the whole human race, if it had so pleased the goodness of God.')
 E['p3'] = ('I protest that if, from faintness of spirit before the dreadful judgment of God in which I shall have to stand, or by the temptation of the devil, or from weakness of reason (which God forbid), I should fall into any despair or doubt of Faith, I now, being of sound mind, revoke and annul that very thing, and will to have it as not done; '
   'for it will not come of a sound and deliberate mind; and I submit myself wholly to the goodness of God.')
 E['p4'] = ('I protest also that, since the mercy of God is denied to no sinner who is contrite and hath confessed, and who desireth it for the remission of his sins, I ask that he would grant me the same mercy and remission. I desire it with my whole heart, and beg to obtain it by the merits of the most bitter death of Christ, '
   'and by the power of his most precious Blood, shed for me on the wood of his most holy Cross, and by the merits and prayers of his most holy Mother, and of all the holy Angels and Elect.')
-E['p5'] = ('I protest also upon this petition, which I offer in humble prayer: that the goodness of God would receive me into the number of those whom from eternity he hath preordained to be saved in the last judgment; even though, and however long, my sins should require that I bear the pains of Purgatory, '
+E['p5'] = ('I protest also upon this petition, which I offer in humble prayer: that the goodness of God would receive me into the number of those men whom from eternity he hath preordained to be saved in the last judgment; even though, and however long, my sins should require that I bear the pains of Purgatory, '
   'if only I be not shut out from his goodness for ever.')
 E['p6'] = ('Having made these protestations, most holy Angel of God, I commend to thee my last will and desire as the testament of my soul, that thou wouldst vouchsafe to impart to me three things from the testament of the Saviour. First, one tearful look and one sorrowful sigh out of the countless sorrows which he had as he hung alive '
   'for three hours upon the Cross, to soften the pains, sobs, groans and sighs by which I am now pressed; and that the Mother of all grace herself would share with me a single groan of her virginal heart, one sorrowful sigh and one tearful look, out of the countless sighs and tears which she had, standing beneath the Cross '
   'and gazing upon her Son, the Redeemer of the human race; receiving me into the number of those sinners who %s pardon and salvation from the Lord in the last judgment through her most holy merits and prayers.')
-E['p6b'] = ('Secondly, may thine angelic goodness come to my help, that when my wretched heart shall break, and my wretched soul be parted from my body, I may then find a gracious Judge, for the sake of that divine charity in which his loving heart was broken on the Cross for the salvation of the world, '
+E['p6b'] = ('Secondly, may thine angelic goodness come to my help, that when my wretched heart shall be rent, and my wretched soul be parted from my body, I may then find a gracious Judge, for the sake of that divine charity in which his loving heart was rent on the Cross for the salvation of the world, '
   'and his most divine soul was parted from his most divine body.')
 E['p6c'] = ('Lastly, most holy Angel of God, I commend to thee the last hour of my life and the going forth of my soul, that thou mayest guide me, and protect me from the enemies of my salvation; and that over these protestations thou wouldst be, wherever and as often as there shall be need, a faithful witness and protector against all dangers to my salvation.')
 # the prayers in the agony
@@ -470,7 +527,7 @@ E['o1'] = ('O Lord Jesus Christ, by thine agony and thy most holy prayer, which 
 E['o2'] = ('O Lord Jesus Christ, who didst vouchsafe to die for us on the Cross: I beseech thee to vouchsafe to offer and show to God the Father almighty, for the soul of this thy ' + m('servant', 'handmaid') + ', all the bitterness of thy sufferings and pains, which for us wretched sinners thou didst bear upon the Cross, '
   'and most of all in that hour when thy most holy soul went forth from thy most holy body; and deliver ' + m('his', 'her') + ' soul in this hour of death from all sins and sufferings, which ' + HE + MER + ': Who with the Father and the Holy Ghost livest and reignest, God, world without end. Amen.')
 E['o3'] = ('O Lord Jesus Christ, who hast said by the mouth of the Prophet: I have loved thee with an everlasting love, therefore have I drawn thee, taking pity on thee: I beseech thee to vouchsafe to offer and show to God the Father almighty, for the soul of this thy ' + m('servant', 'handmaid') + ', that same charity of thine '
-  'which drew thee from heaven to earth, to bear the bitterness of all thy sufferings; and deliver it from all the sufferings and pains which ' + HE + MER + ', and save ' + HIS + ' soul in this hour of ' + HIS + ' departure into eternal glory. And thou, most loving Lord Jesus Christ, who hast redeemed us '
+  'which drew thee from heaven to earth, to bear the bitterness of all thy sufferings; and deliver it from all the sufferings and pains which ' + HE + MER + ', and save ' + HIS + ' soul, in this hour of ' + HIS + ' departure, in eternal glory: and thou, most loving Lord Jesus Christ, who hast redeemed us '
   'with thy most precious Blood, have mercy on the soul of this thy ' + m('servant', 'handmaid') + ', and vouchsafe to lead it into the ever green and pleasant places of Paradise, that it may live to thee with an unseen love, which can never be parted from thee and from thine Elect: Who with the Father and the Holy Ghost livest and reignest, God, world without end. Amen.')
 # the prayers to our Lady
 E['m1'] = ('Mediatrix between God and men, and fountain of mercy, unceasingly pouring forth streams of abundant grace, O Mary: I ask thee, most sweet Mother of our Lord Jesus Christ, by that anguish which thou hadst in thy most loving heart, then and ever after, when Simeon, holy and aged, said in prophecy: '
@@ -478,8 +535,8 @@ E['m1'] = ('Mediatrix between God and men, and fountain of mercy, unceasingly po
 E['m2'] = ('Helper with God and men, and savour of everlasting peace, O Mary: I call upon thee, most beautiful Queen of Heaven, by that sorrowful anguish which thou hadst in thy most kind heart, because thou hadst lost thy most loving Son for three days: to ask him that, for the sake of that same anguish of thine, he would vouchsafe '
   'to give to ' + m('this thy servant', 'this thy handmaid') + ' full knowledge, perfect contrition, a pure confession, firm hope, sure confidence of never being parted from God, and a love so perfect and true that by that love ' + HE + ' may be found worthy to gain as great a reward in heaven as if ' + HE + ' had served '
   'more diligently for many years in the perfection of a most holy life. Amen.')
-E['m3'] = ('Restorer of the weak, and most powerful medicine of the wounded soul, O Mary: I beg thee, glorious Lady, by that anguish which thou hadst in thy most merciful heart, because the faithless Jews took and held captive the desired only Son of thy womb, of whom thou knewest in spirit that he was willing, and was bound, '
-  'to suffer for the salvation of the human race: to entreat the same thy Son, the propitiation for the world, that for the sake of that same anguish of thine he may mercifully rescue ' + m('thy servant', 'thy handmaid') + ' from all captivity, and from all tribulation of body, and from the anguish and dangers of the soul, '
+E['m3'] = ('Restorer of the weak, and most powerful medicine of the wounded soul, O Mary: I beg thee, glorious Lady, by that anguish which thou hadst in thy most merciful heart, because the perfidious Jews took and held captive the desired only Son of thy womb, of whom thou knewest in spirit that he was willing, and was bound, '
+  'to suffer for the salvation of the human race: to entreat the same thy Son, the propitiation for the world, that for the sake of that same anguish of thine he may mercifully rescue ' + m('thy servant', 'thy handmaid') + ' from all captivity, and from all tribulation of body, and from anguish of soul, and from dangers, '
   'and from the temptations of the devils, and keep ' + HIM + ' from all evils for ever. Amen.')
 E['m4'] = ('Light of the blind, and lamp of saving grace, O Mary: I entreat thee, most sweet and good Mother of God, by that anguish which thou hadst in thy most loving heart, because thy most beloved Son was fastened in thy sight, with the sharpest nails and without any pity, to the gibbet of the life-giving Cross '
   'by the most cruel Jews: to ask of the same thy Son that by that same anguish of thine he would kindle in the heart of this thy ' + m('servant', 'handmaid') + ' the fire of true love, through the fire of his love and of his Passion; whereby the same High Priest may lay ' + HIM + ' beneath the wood of the Cross and nourish ' + HIM + ', '
@@ -487,7 +544,7 @@ E['m4'] = ('Light of the blind, and lamp of saving grace, O Mary: I entreat thee
   + ', by the sorrow of that same bitter Passion, be found worthy in the hour of ' + HIS + ' death to receive of his manifold mercy as great a reward in heaven as if ' + HE + ' had spent all ' + HIS + ' days in the memory of his most sacred Passion. Amen.')
 E['m5'] = ('Advocate of all sinners whom the weight of their vices presseth down to damnation, and end of our misery, O Mary: I entreat thee, most venerable Lady of the world, by that anguish past bearing which thou hadst in thy most kind heart, in that hour when thy Son, the desired of all nations, and truly lovable to all, '
   'was taken down from the Cross with his wounds fresh, and red with his own blood, and was given by Joseph into thy bosom, he who is the crown of gladness of all the blessed on the throne of heaven: that for the sake of that same anguish of thine he may vouchsafe to go before ' + m('his servant', 'his handmaid') + ' with the abundance of his graces '
-  'and of his plentiful mercy, and may give ' + HIS + ' body and ' + HIS + ' soul for ever into thy power, and into the bosom of thy most loving mercy, which thou dost graciously open to all who devoutly ask. And with deepest love I entreat that ' + HE + ' may be so received into that sorrowing bosom, for the sake of that most sweet little Child of thine, '
+  'and of his plentiful mercy, and may give ' + HIS + ' body and ' + HIS + ' soul for ever into thy power, and into the bosom of thy most loving mercy, which thou dost graciously open to all who devoutly ask. And with deepest love I entreat that ' + HE + ' may be so received into that bosom full of groaning, for the sake of that most sweet little Child of thine, '
   'white and ruddy, chosen out of thousands, who was and is the treasure of all thy happiness, whom thou didst nurse at thine own breasts in thy most tender bosom: that in this present life, and above all in ' + HIS + ' last moments, ' + HE + ' may be found worthy to see thee with joy, and may have strength to give thanks to thy mercy for ever and ever. Amen.')
 
 # ---------------------------------------------------------------- the Litany: (1913, 1930 where it differs, English, the answer: e = miserére, o = ora, p = oráte, l = líbera, r = te rogámus)
@@ -517,7 +574,7 @@ LIT = [
  ('Ab imminéntibus peccatórum suórum perículis,', 0, 'From the dangers of ' + HIS + ' sins that threaten ' + HIM + ',', 'l'), ('Ab infestatiónibus dæmonum,', 'Ab infestatiónibus dǽmonum,', 'From the assaults of the devils,', 'l'),
  ('Per mystérium sanctæ Incarnatiónis tuæ,', 0, 'Through the mystery of thy holy Incarnation,', 'l'), ('Per Passiónem et Crucem tuam,', 0, 'Through thy Passion and Cross,', 'l'), ('Per gloriósam Resurrectiónem tuam,', 0, 'Through thy glorious Resurrection,', 'l'),
  ('Per admirábilem Ascensiónem tuam,', 0, 'Through thy wonderful Ascension,', 'l'), ('Per grátiam sancti Spíritus Parácliti,', 'Per grátiam Sancti Spíritus Parácliti,', 'Through the grace of the Holy Ghost, the Paraclete,', 'l'), ('In die Judícii,', 0, 'In the day of Judgment,', 'l'),
- ('Peccatóres,', 0, 'We sinners,', 'r'), ('Ut iracúndiæ tuæ flagélla ab ' + m('eo', 'ea') + ' amóveas,', 0, 'That thou wouldst remove from ' + HIM + ' the scourges of thine anger,', 'r'),
+ ('Peccatóres,', 0, 'We sinners,', 'r'), ('Ut iracúndiæ tuæ flagélla ab ' + m('eo', 'ea') + ' amóveas,', 0, 'That thou wouldst remove from ' + HIM + ' the scourges of thy wrath,', 'r'),
  ('Ut ejus spíritum a loco angústiæ líberes,', 0, 'That thou wouldst deliver ' + HIS + ' spirit from the place of anguish,', 'r'),
  ('Ut ' + m('eum', 'eam') + ' in regióne vivórum ætérnis gáudiis confovéri júbeas,', 0, 'That thou wouldst command that ' + HE + ' be cherished with eternal joys in the land of the living,', 'r'),
  ('Ut nos exaudíre dignéris,', 0, 'That thou wouldst vouchsafe to hear us,', 'r'), ('Fili Dei,', 0, 'Son of God,', 'r')]
@@ -531,7 +588,7 @@ LIBERA = [('ex ómnibus perículis inférni, et de láqueis pœnárum, et ex óm
  ('Henoch et Elíam de commúni morte mundi.', 0, 'Henoch and Elias from the common death of the world.'), ('Noë de dilúvio.', 0, 'Noe from the flood.'), ('Abraham de Ur Chaldæórum.', 0, 'Abraham from Ur of the Chaldees.'), ('Job de passiónibus suis.', 0, 'Job from his sufferings.'),
  ('Isaac de hóstia, et de manu patris sui Abrahæ.', 0, 'Isaac from being sacrificed, and from the hand of his father Abraham.'), ('Lot de Sódomis, et de flamma ignis.', 0, 'Lot from Sodom, and from the flame of fire.'),
  ('Móysen de manu Pharaónis, regis Ægyptiórum.', 'Móysen de manu Pharaónis regis Ægyptiórum.', 'Moses from the hand of Pharao, king of the Egyptians.'), ('Daniélem de lacu leónum.', 0, 'Daniel from the den of lions.'),
- ('tres Púeros de camíno ignis ardéntis, et de manu regis iníqui.', 0, 'the three Children from the furnace of burning fire, and from the hand of the wicked king.'), ('Susánnam de falso crímine.', 0, 'Susanna from a false accusation.'),
+ ('tres Púeros de camíno ignis ardéntis, et de manu regis iníqui.', 0, 'the three Children from the furnace of burning fire, and from the hand of the wicked king.'), ('Susánnam de falso crímine.', 0, 'Susanna from a false charge.'),
  ('David de manu regis Saul, et de manu Góliæ.', 'David de manu regis Saul, et de manu Golíæ.', 'David from the hand of king Saul, and from the hand of Goliath.'), ('Petrum et Paulum de carcéribus.', 0, 'Peter and Paul from their prisons.')]
 L13 = [180] * 10 + [181] * 3; L30 = [177] * 9 + [178] * 4
 
@@ -572,7 +629,7 @@ def rite(a):
         s = T[key][1]; at = [s.index(x) for x in marks] + [len(s)]; assert at[0] == 0 and at == sorted(at), (ed, key, at)
         return [s[i:j].strip() for i, j in zip(at, at[1:])]
     short = lambda sh, p, **o: L('R', '-', '-', p, x='short', sh=sh, **o)
-    YES = {'if': 'prot=yes'}
+    YES, REL, LAY = {'if': 'prot=yes'}, {'if': 'dyp=rel'}, {'if': 'dyp=sec'}
     Pp = []
     part = lambda id, en, lines, **o: Pp.append(dict(id=id, en=en, lines=lines, **o))
     pat = brev(*X(('1', 87), ('1', 77)))
@@ -584,37 +641,51 @@ def rite(a):
     h1, h2 = brev(*X(('26', 112), ('21', 99))), None
     g1, g2 = X((brev('201*', 1507),) * 2, (brev('175*', 2073), brev('176*', 2074)))
     D = 'Dómine' 
-    part('sig', 'The signal, and the gathering of the community', [
+    sig = [
       L('R', r[0], 'When a friar is very near to death, let the board be struck with quick strokes in the cloister, and in other places if need be.', X(174, 170),
-        sh='When a ' + FR + ' is very near to death, the wooden board that is used for signals (the *tabella*) is struck with quick strokes in the cloister, and elsewhere if need be.'),
+        sh='When a ' + FR + ' is very near to death, the board (*tabella*) is struck with quick strokes in the cloister, and in other places if need be.',
+        note='Our explanation: the tabella is a board that is struck to give a signal. It takes the place of the bells from Holy Thursday to Holy Saturday, and the friars are woken with it for Matins (Cæremoniale 1869, n. 618).'),
       L('R', r[1], 'And at once let all the friars, wherever they may be, run to the dying man, saying *I believe in God*, etc., and let them go on to the end of it, loud enough to be heard, repeating it until they come to the sick man.', X(174, 170),
-        sh='At once all the ' + FRS + ', wherever they are, hurry to the dying ' + FR + '. On the way they say the Creed aloud, again and again until they arrive:'),
+        sh='At once all the ' + FRS + ', wherever they are, run to the dying ' + FR + ', saying the Creed. They go on to the end of it, loud enough to be heard, and repeat it until they come to the sick ' + FR + ':'),
       L('T', X(CREDO13, CREDO30), CREDOEN, pat, help=1, note='The Processional prints only “Credo in Deum”. The words are those of the Apostles’ Creed at the head of the Breviary' + X('.', '; the page prints “cœli” there, and “Maria Virgine” without the accents.')),
       L('R', r[2], 'And if it is night, let the Sacristan see that candles are lighted on the way to the infirmary: but let watchmen stay in the church, in the dormitory and in the cloister, if need be.', X(174, (170, 171)),
-        sh='At night the Sacristan sees that candles are lit on the way to the infirmary. If need be, some stay behind to watch the church, the dormitory and the cloister.'),
+        sh='If it is night, the Sacristan sees that candles are lighted on the way to the infirmary; but watchmen stay in the church, in the dormitory and in the cloister, if need be.'),
       L('R', r[3], 'And let the Sacristan bring the Prelate a%s stole and the Collectarium; and let him send friars to bring the cross, if it is not there, and holy water.' % X('', ' violet'), q1,
-        sh='The Sacristan brings the Prelate a%s stole and the Collectarium (the book of the prayers), and sends ' % X('', ' violet') + FRS + ' with the cross, if there is none in the room, and with holy water.' + X('', ''),
-        **({'note': 'The book of 1913 does not give the colour of the stole. The Order’s Cæremoniale (1869, n. 567) asks for violet at the Commendation of the soul, and so does the book of 1930.'} if a else {})),
+        sh='The Sacristan brings the Prelate a%s stole and the Collectarium, and sends ' % X('', ' violet') + FRS + ' to bring the cross, if it is not there, and holy water.',
+        note=X('The Order’s Cæremoniale (1869, n. 567) has a violet stole for the Commendation of the soul; so has the Processional of 1930. ', '') + 'Our explanation: the Collectarium is the Order’s book of the prayers.'),
       L('R', s[0], 'If the friars are sitting at a meal, and are at the beginning of the meal or in the middle, on hearing the signal let all go out quickly, and let *But thou* not be said, the refectorian staying to watch the refectory.', q1, fold=TB,
-        sh='At the beginning of the meal, or in the middle: at the signal all go out quickly, and *Tu autem* is not said. The ' + m('friar', 'sister') + ' in charge of the refectory stays there.'),
-      L('R', s[1], 'But if they are near the end of the meal, at a sign from the Prior let *But thou* be said.', q1, fold=TB, sh='Near the end of the meal: at a sign from ' + PRI + ', the reader ends:'),
-      L('V', X('Tu autem Dómine miserére nostri.', 'Tu autem Dómine miserére nostri.'), 'But thou, O Lord, have mercy upon us.', h1, help=1, fold=TB, note='The Processional prints only the first words of this and of the graces. They are written out from the Breviary, which adds Glória Patri after the verse; the Processional says only that the verse is said quickly.'),
+        sh='If the ' + FRS + ' are sitting at a meal, and are at the beginning of it or in the middle: on hearing the signal all go out quickly, and *Tu autem* is not said. The refectorian stays to watch the refectory.'),
+      L('R', s[1], 'But if they are near the end of the meal, at a sign from the Prior let *But thou* be said.', q1, fold=TB, sh='But if they are near the end of the meal, at a sign from ' + PRI + ' this is said:'),
+      L('V', X('Tu autem Dómine miserére nostri.', 'Tu autem Dómine miserére nostri.'), 'But thou, O Lord, have mercy upon us.', h1, help=1, fold=TB, note='The Processional prints only the first words of this and of the graces. They are written out from the Breviary (%s). There Confiteántur and Agimus tibi grátias belong to dinner, Benedíctus Deus to supper, and Memóriam to supper and to dinner on a fast day; and Glória Patri follows the verse.' % X('1909, vol. 1, p. 201*', '1924, pp. 175*-176*')),
       L('A', 'Deo grátias.', 'Thanks be to God.', h1, help=1, fold=TB),
-      L('R', s[2], 'And when the verse *Let all thy works praise thee*, or *He hath made a remembrance*, has been said quickly,', q1, fold=TB, sh='The verse is said quickly, after dinner:'),
+      L('R', s[2], 'And when the verse *Let all thy works praise thee*, or *He hath made a remembrance*, has been said quickly,', q1, fold=TB, sh='And when this verse has been said quickly:'),
       L('T', 'Confiteántur tibi Dómine ómnia ópera tua: et Sancti tui benedícant tibi.', 'Let all thy works, O Lord, praise thee: and let thy saints bless thee.', g1, help=1, fold=TB),
-      short('or, after dinner on a fast day, and after supper:', q1, fold=TB),
+      short('or this:', q1, fold=TB),
       L('T', 'Memóriam fecit mirabílium suórum miséricors et miserátor Dóminus: escam dedit timéntibus se.', 'He hath made a remembrance of his wonderful works, being a merciful and gracious Lord: he hath given food to them that fear him.', g2, help=1, fold=TB),
-      L('R', s[3], 'the Hebdomadarian adding *We give thee thanks*, or *Blessed be God in his gifts*, etc.,', q1, fold=TB, sh='The Hebdomadarian adds, after dinner:'),
+      L('R', s[3], 'the Hebdomadarian adding *We give thee thanks*, or *Blessed be God in his gifts*, etc.,', q1, fold=TB, sh='and the Hebdomadarian has added:'),
       L('T', 'Agimus tibi grátias omnípotens Deus pro univérsis benefíciis tuis: Qui vivis et regnas per ómnia sæcula sæculórum.', 'We give thee thanks, almighty God, for all thy benefits: who livest and reignest world without end.', g2, help=1, fold=TB), amen(g2, help=1, fold=TB),
-      short('or, after supper:', q1, fold=TB),
+      short('or:', q1, fold=TB),
       L('T', 'Benedíctus Deus in donis suis, et sanctus in ómnibus opéribus suis: Qui vivit et regnat per ómnia sæcula sæculórum.', 'Blessed be God in his gifts, and holy in all his works: who liveth and reigneth world without end.', g2, help=1, fold=TB), amen(g2, help=1, fold=TB),
-      L('R', s[4], 'let them go out at once without the psalm, saying *I believe in God*, as above.', q1, fold=TB, sh='The psalm is left out. All go out at once, saying the Creed, as above.'),
+      L('R', s[4], 'let them go out at once without the psalm, saying *I believe in God*, as above.', q1, fold=TB, sh='they go out at once without the psalm, saying the Creed, as above.'),
       L('R', s[5], 'But if they are in the oratory at Mass, or at the canonical Hours, let those go out first to whom the Prior himself makes a sign: and let the others, finishing what has been begun, follow them.', X((174, 175), 171), fold=OF,
-        sh='Those to whom ' + PRI + ' makes a sign go out first. The others finish what has been begun, and follow them.')])
+        sh='But if they are in the oratory at Mass, or at the canonical Hours, those go out first to whom ' + PRI + ' ' + m('himself', 'herself') + ' makes a sign; the others finish what has been begun, and follow them.')]
+    part('sig', 'The signal, and the gathering of the community', [dict(l, **REL) for l in sig])
+
+    # 1b. the chapter for lay people, up to the Protestations
+    sq = X(212, 210)
+    lab = lambda k, i, **o: L(k, SEC[i][0], SEC[i][1], sq, sh=SEC[i][2], **o)
+    que = [L('H', 'De Commendatione Animæ pro sæcularibus personis' + X('.', ''), 'The Commendation of the Soul for Lay People', sq, x='full'), lab('R', 0), lab('R', 1), L('V', 'Pax huic dómui.', A['pax'], sq), L('A', 'Et ómnibus habitántibus in ea.', A['pax2'], sq),
+           lab('R', 2), lab('R', 3), lab('R', 4)]
+    for i, (p, r, la, en, an, ae) in enumerate(QU):
+        p = p if a else r; la = la if a else la.replace('charíssim', 'caríssim').replace('hæreses', 'hǽreses'); e = p[-1] if isinstance(p, tuple) else p   # (the answer stands on the page where the question ends)
+        que.append(L('T', la, en, p, **({'lab': 'S.'} if i else {})))
+        if i == 1: que[-1]['note'] = 'In the book “S.” stands for Sacerdos, the priest.'
+        que += [L('A', an, ae, e)] if i else [L('R', 'Respondeat Infirmus:', 'Let the sick man answer:', e, sh='The sick ' + FR + ' answers:'), L('T', an, ae, e)]
+    part('que', 'The friars at the bedside, and the questions to the dying', [dict(l, **LAY) for l in que])
 
     # 2. the Litany
     lit = [L('R', s[6], 'Let those who come first to the dying man begin the Litany at once: let a priest with a stole read it, and let the rest answer, in this way:', X(175, 171),
-             sh='Those who arrive first begin the Litany at once. A priest, wearing ' + X('a stole', 'the stole') + ', reads it, and the others answer:')]
+             sh='Those who come first to the dying ' + FR + ' begin the Litany at once. A priest with a stole reads it, and the others answer, in this way:')]
     V1 = dict(ve=1); p0 = X(175, 171)
     Ky = X('Kyrie', 'Kýrie')
     lit += [L('T', '%s, eléison. ℟. %s, eléison.' % (Ky, Ky), 'Lord, have mercy. ℟. Lord, have mercy.', p0, **V1), L('T', 'Christe, eléison. ℟. Christe, eléison.', 'Christ, have mercy. ℟. Christ, have mercy.', p0, **V1),
@@ -638,11 +709,11 @@ def rite(a):
 
     # 3. the versicles and the prayer
     v = X(177, 174)
-    lor = [L('R', 'Deinde ab omnibus communiter dicatur:', 'Then let there be said by all together:', v, sh='Then all say together:'),
+    lor = [L('R', 'Deinde ab omnibus communiter dicatur:', 'Then let there be said by all together:', v, sh='Then this is said by all together:'),
       kyr(X('Kyrie, eléison. Christe, eléison. Kyrie, eléison.', 'Kýrie, eléison. Christe, eléison, Kýrie, eléison.'), v),
-      L('R', X('postea *Pater noster.* secreto.', 'postea *Pater noster,* secreto.'), 'afterwards *Our Father*, silently.', v, sh='then, silently:'),
+      L('R', X('postea *Pater noster.* secreto.', 'postea *Pater noster,* secreto.'), 'afterwards *Our Father*, silently.', v, sh='afterwards, silently:'),
       L('T', PATER, A['pn'], v, note='The Processional prints only “Pater noster”. The words are those of the Breviary (%s).' % X('1909, vol. 1, p. 1', '1924, p. 1')),
-      L('R', 'Quo finito, dicat Sacerdos:', 'When it is ended, let the priest say:', v, sh='Then the priest says, and the others answer:'),
+      L('R', 'Quo finito, dicat Sacerdos:', 'When it is ended, let the priest say:', v, sh='When it is ended, the priest says:'),
       L('V', 'Et ne nos indúcas in tentatiónem.', A['ne'], v), L('A', 'Sed líbera nos a malo.', A['ne2'], X(183, 180), ref=1)]
     for k, la, i, j in [('V', X(m('Salvum fac servum tuum.', 'Salvam fac ancíllam tuam.'), m('Salvum fac servum tuum', 'Salvam fac ancíllam tuam') + '.'), 0, 0), ('A', 'Deus meus sperántem in te.', 0, 1),
         ('V', X('Mitte ei Dómine auxílium de sancto;', 'Mitte ei, Dómine, auxílium de sancto;'), 1, 0), ('A', 'Et de Sion tuére ' + EUM + '.', 1, 1), ('V', 'Nihil profíciat inimícus in ' + O + '.', 2, 0), ('A', 'Et fílius iniquitátis non appónat nocére ei.', 2, 1),
@@ -655,13 +726,13 @@ def rite(a):
     lor += dom(v) + [orem(v), t('conserv', **e2), amen(X(178, 174)),
       L('R', r2[0], 'When the Litany is ended, if the friar or sister is still alive, the Protestations may be read to him by the Father who is priest, which are found below in the Commendation of the soul for seculars; and the Prayers may be said by him which are likewise given below, together with the Passions of the Lord, '
         'either all, or some of them, as shall be needed;', X(178, 174),
-        sh='If ' + HE + ' is still alive after the Litany, the priest may read to ' + HIM + ' the Protestations of the dying, the prayers for one in agony and the Passions of our Lord, all or some of them, as is needed[[prot=yes|:]][[prot=no|. (They are shown when “Protestations and prayers” is chosen in the settings.)]]')]
+        sh='When the Litany is ended, if the ' + FR + ' is still alive, the Father who is priest may read to ' + HIM + ' the Protestations, which stand in the Commendation of the soul for lay people, and say the prayers which stand there too, together with the Passions of the Lord: all of them, or some, as is needed[[prot=yes|:]][[prot=no|.]]',
+        note='That chapter stands in the book on pp. %s. Before the Protestations it has the questions to the dying (pp. %s), which this rubric does not name; the whole chapter is shown here when “A lay person” is chosen in the settings.' % X(('212-221', '212-214'), ('210-219', '210-213')), **REL)]
     part('lor', 'The prayers after the Litany', lor)
 
     # 4. the protestations and the prayers, from the chapter for seculars
     x0 = X(214, 213)
-    pro = [t('p0', 'R', en='¶ The sick man may also make the following protestations, most useful against the temptations of the devil, if he is still of sound mind.', sh='If ' + HIS + ' mind is still clear, the dying ' + FR + ' may make these protestations:',
-             note='The books print the Protestations and these prayers in their chapter for lay people (1913 pp. 214-221; 1930 pp. 213-219), and allow them here for a friar or a sister. The questions which stand before them there are not named here.', **YES)]
+    pro = [t('p0', 'R', en='¶ The sick man may also make the following protestations, most useful against the temptations of the devil, if he is still of sound mind.', sh='The sick ' + FR + ' may also make the following protestations, most useful against the temptations of the devil, if ' + HE + ' is still of sound mind:', **YES)]
     for i, k, la, en in ((1, 'p1', 'Prima', 'First'), (2, 'p2', 'Secunda', 'Second'), (3, 'p3', 'Tertia', 'Third'), (4, 'p4', 'Quarta', 'Fourth'), (5, 'p5', 'Quinta', 'Fifth'), (6, 'p6', 'Sexta', 'Sixth')):
         p = T[k][0]; pro += [L('H2', la + ' Protestatio' + X('.', ''), en + ' Protestation', p if isinstance(p, int) else p[0], **YES), t(k, 'T', en=E['p6'] % X('obtain', 'shall obtain') if i == 6 else None, **YES)]
     pro += [t('p6b', 'T', **YES), t('p6c', 'T', **YES)]
@@ -669,8 +740,8 @@ def rite(a):
     y0 = X(216, 215)
     KY1 = X('Kyrie eléison. Christe[+ eléison]. Kyrie[+ eléison].', 'Kýrie, eléison. Christe[+, eléison]. Kýrie[+, eléison].')
     kpa = lambda p, **o: [kyr(KY1, p, **YES), L('T', PATER, A['pn'], p, **YES), L('T', X(AVE13, AVE30), AVEEN, p, **dict(o, **YES))]
-    ago = [L('R', 'Cum homo est in agonia mortis, legendæ sunt sequentes Orationes.', 'When a man is in the agony of death, the following prayers are to be read.', y0, sh='When the agony of death has begun, these prayers are read. First is said:', **YES),
-      L('R', 'In primis dicatur:', 'First of all let there be said:', y0, sh='', **YES)] + kpa(y0, note='The Processional prints only the first words of the Kyrie, the Our Father and the Hail Mary. The Our Father and the Hail Mary are written out from the Breviary (%s).' % X('1909, vol. 1, pp. 1 and 235*', '1924, pp. 1 and 200*'))
+    ago = [L('R', 'Cum homo est in agonia mortis, legendæ sunt sequentes Orationes.', 'When a man is in the agony of death, the following prayers are to be read.', y0, sh='When someone is in the agony of death, the following prayers are to be read.', **YES),
+      L('R', 'In primis dicatur:', 'First of all let there be said:', y0, sh='First of all is said:', **YES)] + kpa(y0, note='The Processional prints only the first words of the Kyrie, the Our Father and the Hail Mary. The Our Father and the Hail Mary are written out from the Breviary (%s).' % X('1909, vol. 1, pp. 1 and 235*', '1924, pp. 1 and 200*'))
     f1 = {} if a else {}; op = X((217, 217, (217, 218)), (215, (215, 216), 216)); oo = X((217, 217, 217), (215, 215, 216))
     f2 = [{}, {}, {}] if a else [{}, {'fix': 'The book prints “famulæ”, without the accent.'}, {'fix': 'The book prints “per eos Prophétæ”, a slip of the type for “per os Prophétæ” (so in 1913, p. 217).'}]
     for i in range(3):
@@ -679,27 +750,31 @@ def rite(a):
     part('ago', 'The prayers for one in agony', ago, **YES)
     b0 = X(218, 216)
     bmv = [L('R', X('Postea, si adhuc vixerit, subjungendæ sunt infrascriptæ Orationes, cum totidem Ave María.', 'Postea, si adhuc vixerit, subjungendæ sunt infrascriptæ Orationes, cum totidem Ave, María.'), 'Afterwards, if he is still alive, the prayers written below are to be added, with as many Hail Marys.', b0,
-             sh='If ' + HE + ' is still alive, these prayers to our Lady are added, each with a Hail Mary:', **YES),
+             sh='Afterwards, if ' + HE + ' is still alive, the prayers written below are added, with as many Hail Marys:', **YES),
       L('H', 'Orationes ad beatam gloriosamque Dei Genitricem Virginem Mariam' + X('.', ''), 'Prayers to the blessed and glorious Virgin Mary, Mother of God', b0, x='full', **YES)]
     hp = X((218, 218, 219, 219, 220), (216, 217, 217, 218, 218)); ap = X((218, 219, 219, 220, 220), (217, 217, 217, 218, 219))
-    nn = {}
     for i, (la, en) in enumerate((('Prima', 'First'), ('Secunda', 'Second'), ('Tertia', 'Third'), ('Quarta', 'Fourth'), ('Quinta', 'Fifth'))):
         av = X(AVE13 if i < 3 else AVE13.replace('Ave María', 'Ave, María'), AVE30)
-        bmv += [L('H2', la + ' Oratio' + X('.', ''), en + ' Prayer', hp[i], **YES), t('m%d' % (i + 1), **dict(nn.get(i + 1, {}), **YES)), L('T', av, AVEEN, ap[i], **YES)]
+        bmv += [L('H2', la + ' Oratio' + X('.', ''), en + ' Prayer', hp[i], **YES), t('m%d' % (i + 1), **YES), L('T', av, AVEEN, ap[i], **YES)]
     z = X(220, 219)
     bmv += [L('R', X('Hic Passiones', 'Hic passiones') + ' D. N. J. C. præleguntur Infirmo, vel omnes, vel aliquæ earum, etiam repetendæ, si opus fuerit.', 'Here the Passions of our Lord Jesus Christ are read to the sick man, all of them, or some, and they are to be repeated if need be.', z,
-             sh='Then the Passions of our Lord Jesus Christ are read to ' + HIM + ', all or some of them, and again if need be.', note='The book does not print the Passions here.', **YES),
-      L('R', X('Cum Infirmus evidentibus signis morti proximus fuerit, intermissis Passionibus, dicatur commendatio Animæ, ut supra, pag. 174. cum sequentibus Orationibus, usque ad pag. 182.', 'Cum Infirmus evidentibus signis morti proximus fuerit, intermissis Passionibus, dicatur commendatio Animae, ut supra, pag. 170, cum sequentibus Orationibus, usque ad pag. 180.'),
-        'When by clear signs the sick man is near to death, let the Passions be broken off, and let the Commendation of the soul be said, as above, p. %s, with the prayers that follow, as far as p. %s.' % X((174, 182), (170, 180)), X(221, 219), sh='', **YES),
-      L('R', 'Mox autem, ut Infirmus obierit, dicatur commendatio Animæ a Sacerdote cum Stola, ut pag. %d.' % X(182, 180), 'And as soon as the sick man has died, let the Commendation of the soul be said by the priest with a stole, as on p. %d.' % X(182, 180), X(221, 219), sh='', **YES)]
-    part('bmv', 'The prayers to our Lady', bmv, **YES)
+             sh='Here the Passions of our Lord Jesus Christ are read to the sick ' + FR + ', all of them, or some, and they are repeated if need be.', note='The book does not print the Passions here.', **YES)]
+    cum = L('R', X('Cum Infirmus evidentibus signis morti proximus fuerit, intermissis Passionibus, dicatur commendatio Animæ, ut supra, pag. 174. cum sequentibus Orationibus, usque ad pag. 182.', 'Cum Infirmus evidentibus signis morti proximus fuerit, intermissis Passionibus, dicatur commendatio Animae, ut supra, pag. 170, cum sequentibus Orationibus, usque ad pag. 180.'),
+        'When by clear signs the sick man is near to death, let the Passions be broken off, and let the Commendation of the soul be said, as above, p. %s, with the prayers that follow, as far as p. %s.' % X((174, 182), (170, 180)), X(221, 219),
+        sh='[[dyp=sec|When clear signs show that the sick ' + FR + ' is near to death, the Passions are broken off, and the Commendation of the soul is said, as it stands below, with the prayers that follow.]]')
+    # (for a lay person the note says what of the pages named stands only with the form for a friar or a sister)
+    bmv += [dict(cum, **{'if': 'dyp=rel&prot=yes'}), dict(cum, **{'if': 'dyp=sec&prot=yes', 'note': 'On pp. %s stand first the signal and the gathering of the community in the convent. They are given with the form for a friar or a sister, and so are the two rubrics that name a friar or a sister only: on the reading of the Protestations (p. %d), and on the habit in which a friar is buried (p. %d).' % X(('174-175', 178, 185), ('170-171', 174, 183))}),
+      L('R', 'Mox autem, ut Infirmus obierit, dicatur commendatio Animæ a Sacerdote cum Stola, ut pag. %d.' % X(182, 180), 'And as soon as the sick man has died, let the Commendation of the soul be said by the priest with a stole, as on p. %d.' % X(182, 180), X(221, 219),
+        sh='[[dyp=sec|As soon as the sick ' + FR + ' has died, the Commendation of the soul is said by the priest with a stole, as it stands below under “When the soul has departed”.]]', **YES)]
+    part('bmv', 'The prayers to the blessed and glorious Virgin Mary, Mother of God', bmv, **YES)
 
     # 5. the Commendation
     p1 = X(178, 175); p2 = X(179, 175); c0, c1 = X(180, 177), X(181, 178)
     SV, SE = X('servi tui', 'servi tui'), 'O Lord, the soul of thy ' + m('servant', 'handmaid')
     LI = X('Líbera Dómine ánimam ', 'Líbera, Dómine, ánimam ') + m('servi tui', 'ancíllæ tuæ')
     pro = [L('R', r2[1], 'and when he sees by clear signs that the sick man is near to death, let him break off the Passions and say the following Commendation of the soul, which is according to the use of the Roman Church; and if the dying person is a woman, let the masculine words be changed into the feminine, wherever she is mentioned.',
-             X(178, (174, 175)), sh='When clear signs show that death is near, the priest [[prot=yes|breaks off the reading of the Passions and ]]says:', note='The book says of what follows that it is “according to the use of the Roman Church”.' + X(' It prints the words for a man, and has them changed for a woman, which is done here by its own forms on pp. 177 and 178.', '')),
+             X(178, (174, 175)), sh='When the priest sees by clear signs that the sick ' + FR + ' is near to death, he breaks off the Passions and says the following Commendation of the soul, which is according to the use of the Roman Church. If the dying person is a woman, the masculine words are changed into the feminine wherever she is mentioned:',
+             note='The words change here with the settings.' + X(' For a woman they are the book’s own forms on pp. 177 and 178.', '')),
       t('prof', 'F', en=X(PROF13, PROF30)), amen(p1), orem(p1), t('miser'), amen(p2),
       t('comm', 'F', en=X(COMM[0] + COMM[2], COMM[0] + COMM[1] + COMM[2])), amen(X(180, 176)), orat(c0), t('susc'), amen(c0)]
     for i, (la, lb, en) in enumerate(LIBERA):
@@ -725,26 +800,27 @@ def rite(a):
         return o
     part('anx', 'If the agony lasts', [
       L('R', r3[0], 'If the soul is still in anguish, let these psalms be said, namely: Psalm 117, *Give praise to the Lord*, and the whole of Psalm 118, *Blessed are the undefiled*, divided as it is among the Hours, without *Glory be to the Father*.', w,
-        sh='If the agony still goes on, Psalm 117 and the whole of Psalm 118, divided as at the Hours, are said, without *Glória Patri*:')] + psalm(ed, 117, 'Psalm 117, Confitémini Dómino', NG) + ps118('Psalm 118, Beáti immaculáti') + [
-      L('R', r3[1], 'But if, when all these things are finished, he has not yet died, let them go away, leaving the cross and the holy water there.', w, fold=ND, sh='If ' + HE + ' has not died when all this is finished, the community leaves. The cross and the holy water stay in the room.'),
-      L('R', r3[2], 'And let the Prior see to some friars who are to stay there and say the Psalter without *Glory be to the Father*.', w, fold=ND, sh=m('The Prior', 'The Prioress') + ' names some ' + FRS + ' to stay and say the Psalter, without *Glória Patri*.'),
+        sh='If the soul is still in anguish, these psalms are said: Psalm 117, and the whole of Psalm 118, divided as it is among the Hours, without *Glória Patri*:')] + psalm(ed, 117, 'Psalm 117, Confitémini Dómino', NG) + ps118('Psalm 118, Beáti immaculáti') + [
+      L('R', r3[1], 'But if, when all these things are finished, he has not yet died, let them go away, leaving the cross and the holy water there.', w, fold=ND, sh='But if, when all these things are finished, ' + HE + ' has not yet died, they go away, leaving the cross and the holy water there.'),
+      L('R', r3[2], 'And let the Prior see to some friars who are to stay there and say the Psalter without *Glory be to the Father*.', w, fold=ND, sh='{The Prior|The Prioress|The Prior|The Prior} sees to some ' + FRS + ' who are to stay there and say the Psalter, without *Glória Patri*.'),
       L('R', r3[3], 'And when these see by a sure sign that the friar is about to die, let them strike the board again and call the friars; and let them repeat the Commendation of the soul, as above.', w, fold=ND,
-        sh='When they see by a sure sign that death is at hand, they strike the board again to call the community, and the Commendation is said again, as above.')])
+        sh='When these see by a sure sign that the ' + FR + ' is about to die, they strike the board again and call the ' + FRS + ', and the Commendation of the soul is said again, as above.')])
 
     # 7. after death
     r4 = cut('r4', ['Egressa', 'et fiat', 'Totum autem']); s0, s1 = X((182, 183), 180), X(183, 180); s2 = X(183, 181)
     RQ = X('Réquiem ætérnam dona ei Dómine.', 'Réquiem ætérnam dona ei, Dómine.')
     sub = [L('H', 'De Officio post obitum Fratris' + X('.', ''), 'The Office after the Death of a Friar', w, x='full'),
-      L('R', r4[0], 'As soon as the soul has departed, let the friars end the psalms which they were saying with *Eternal rest*,', w, sh='As soon as the soul has departed, the psalm that is being said is ended with *Réquiem ætérnam*. From here on everything is read clearly and not sung.'),
+      L('R', r4[0], 'As soon as the soul has departed, let the friars end the psalms which they were saying with *Eternal rest*,', w, sh='As soon as the soul has departed, the ' + FRS + ' end the psalms which they were saying with *Réquiem*,'),
       L('R', r4[1], 'and let the Commendation be made by the priest with a%s stole, beginning the responsory *Come to his assistance* and the verse that follows, without chant, the other friars going on with it.' % X('', ' black'), w,
-        sh='The priest, in a%s stole, begins the responsory, and the others go on with it:' % X('', ' black')),
-      L('R', r4[2], 'And let the whole Office of the Commendation be read clearly, until the Cantor is to begin the responsory *Deliver me*, of which p. %d treats.' % X(189, 187), w, sh=''),
+        sh='and the Commendation is made by the priest with a%s stole. He begins the responsory *Subveníte* and the verse that follows, without chant, and the others go on with it.' % X('', ' black')),
+      L('R', r4[2], 'And let the whole Office of the Commendation be read clearly, until the Cantor is to begin the responsory *Deliver me*, of which p. %d treats.' % X(189, 187), w,
+        sh='The whole Office of the Commendation is read clearly, until the Cantor is to begin the responsory *Líbera* (p. %d of the book).' % X(189, 187), note='The responsory Líbera stands with the burial.'),
       L('H', 'Commendatio Animæ' + X('.', ''), 'The Commendation of the Soul', w, x='full'),
       L('T', 'Subveníte, Sancti Dei, occúrrite, Angeli Dómini ⁎ Suscipiéntes ánimam ejus, Offeréntes eam in conspéctu Altíssimi.', 'Come to ' + HIS + ' assistance, ye Saints of God, come to meet ' + HIM + ', ye Angels of the Lord, ⁎ Receiving ' + HIS + ' soul, Offering it in the sight of the Most High.', s0, lab='℟.'),
       L('T', 'Suscípiat te Christus, qui vocávit te, et in sinum Abrahæ Angeli dedúcant te. ⁎ Suscipiéntes[+ ánimam ejus, Offeréntes eam in conspéctu Altíssimi].', 'May Christ, who hath called thee, receive thee, and may the Angels lead thee into the bosom of Abraham. ⁎ Receiving ' + HIS + ' soul, Offering it in the sight of the Most High.', s1, lab='℣.'),
       L('T', 'Réquiem ætérnam dona ei, Dómine, et lux perpétua lúceat ei. ' + X('Offeréntes[+ eam in conspéctu Altíssimi].', 'Offeréntes eam in conspéctu Altíssimi.'), REST + ' Offering it in the sight of the Most High.', s1, lab='℣.'),
-      L('R', X('Deinde:', 'Deinde'), 'Then:', s1, sh=''),
-      kyr(X('Kyrie eléison. Christe eléison. Kyrie eléison.', 'Kýrie, eléison. Christe, eléison. Kýrie, eléison.'), s1), short('then, silently:', s1), L('T', PATER, A['pn'], s1), L('R', 'secreto.', 'silently.', s1, sh='Then the priest says, and the others answer:'),
+      L('R', X('Deinde:', 'Deinde'), 'Then:', s1, sh='Then:'),
+      kyr(X('Kyrie eléison. Christe eléison. Kyrie eléison.', 'Kýrie, eléison. Christe, eléison. Kýrie, eléison.'), s1), short('silently:', s1), L('T', PATER, A['pn'], s1), L('R', 'secreto.', 'silently.', s1, sh=''),
       L('V', 'Et ne nos indúcas in tentatiónem.', A['ne'], s1), L('A', 'Sed líbera nos a malo.', A['ne2'], s1), L('V', RQ, 'Eternal rest give to ' + HIM + ', O Lord.', s1), L('A', 'Et lux perpétua lúceat ei.', 'And let perpetual light shine upon ' + HIM + '.', s1),
       L('V', 'A porta ínferi.', 'From the gate of hell.', s2), L('A', X('Erue Dómine ánimam ejus.', 'Erue, Dómine, ánimam ejus.'), 'Deliver ' + HIS + ' soul, O Lord.', s2), L('V', 'Requiéscat in pace.', 'May ' + HE + ' rest in peace.', s2), amen(s2),
       L('V', X('Dómine exáudi oratiónem meam.', 'Dómine, exáudi oratiónem meam.'), A['v'][4][0], s2), L('A', 'Et clamor meus ad te véniat.', A['v'][4][1], s2)] + dom(s2) + [orem(s2), t('tibi'), amen(s2), orem(s2),
@@ -755,46 +831,47 @@ def rite(a):
     e0, e1 = X(184, 182), X(185, 183); src, slip, V = PS[(ed, 113)]; n0 = X(14, 18)
     RE = X('Réquiem ætérnam[+ dona eis Dómine: ⁎ et lux perpétua lúceat eis].', 'Réquiem ætérnam[+ dona eis, Dómine: ⁎ et lux perpétua lúceat eis].')   # the end of a psalm (1913 p. 199, 1930 p. 197)
     NR = 'The book prints only “Réquiem ætérnam...”. As the end of a psalm the same book writes it out with “eis” (them), even at the burial of one friar (p. %d).' % X(199, 197)
-    CL = 'The clothing of the body, meanwhile'
+    CL = 'Meanwhile: the wrapping of the body, and the bier'
     r6 = cut('r6', ['Est autem', 'Est etiam', 'Cum autem', 'Sacrista vero']); k0 = X((185, 186), 183); k1 = X(186, 183)
     exi = [L('R', X('Deinde Sacerdos incipiat Antiph. *Suscípiat.* et sequentem Psalmum, quem ceteri prosequantur:', 'Deinde Sacerdos incipiat Antiph. *Suscípiat,* et sequentem Psalmum, quem ceteri prosequantur:'), 'Then let the priest begin the antiphon *May Christ receive thee*, and the following psalm, which the others are to go on with:', e0,
-             sh='The priest begins the antiphon and the psalm, and the others go on with it:'),
+             sh='Then the priest begins the antiphon *Suscípiat* and the following psalm, which the others go on with:'),
       L('T', 'Suscípiat[+ te Christus].', 'May Christ receive thee.', e0, lab='Ant.'), L('H2', 'Psalmus 113' + X('.', ''), 'Psalm 113', e0)]
     exi += [L('T', star(x[1]), x[2], e0 if i < n0 else e1, ve=1, v=x[0]) for i, x in enumerate(V)]
-    exi += [L('T', RE, RESTS, e1, ve=1, note=NR), L('R', 'Quo dicto, dicatur Antiphona:', 'When this has been said, let the antiphon be said:', e1, sh='Then the antiphon:'),
+    exi += [L('T', RE, RESTS, e1, ve=1, note=NR), L('R', 'Quo dicto, dicatur Antiphona:', 'When this has been said, let the antiphon be said:', e1, sh='When this has been said, the antiphon is said:'),
       L('T', 'Suscípiat te Christus, qui vocávit te: et in sinum Abrahæ Angeli dedúcant te.', 'May Christ, who hath called thee, receive thee: and may the Angels lead thee into the bosom of Abraham.', e1, lab='Ant.'),
-      t('r5', 'R', en='Meanwhile let the Prelate see how the body is to be wrapped: and if need be, let it be washed by some in private.', fold=CL, sh='The Prelate sees to the clothing of the body. If need be, some ' + FRS + ' wash it in private.'),
+      t('r5', 'R', en='Meanwhile let the Prelate see how the body is to be wrapped: and if need be, let it be washed by some in private.', fold=CL, sh='Meanwhile the Prelate sees how the body is to be wrapped; and if need be, it is washed by some in private.'),
       L('R', r6[0], 'The friar is to be buried with the undertunic, the stockings, the slippers, the tunic, the belt, the scapular, the cappa and the capuce, fittingly put on; care being taken about these things that they do not hang loose, nor cling too tightly about the body: the hands being laid in the form of a cross.', X(185, 183), fold=CL,
-        sh='A friar is buried in the whole habit: undertunic, stockings, slippers, tunic, belt, scapular, cappa and capuce, neither loose nor tight about the body, with the hands crossed.' + m('', ' (The book names only the clothes of a friar.)')),
-      L('R', r6[1], 'There is also to be a bier of his own, decent but humble, large enough for the body and made to its measure, with a cross marked on the upper part of the cover with which the body is covered.', k0, fold=CL, note='The book says “feretrum”: a bier, or a coffin. It does not say more.',
-        sh='The bier is decent but humble, made to the measure of the body, with a cross marked on the upper part of its cover.'),
-      L('R', r6[2], 'And while the body is being wrapped, let the friars, ranged apart from the dead man as the place allows, go on with the Office of the Commendation.', k1, sh='While the body is being clothed, the community stands apart from it, as the place allows, and goes on with this Office.'),
-      L('R', r6[3], 'And let the Sacristan see to the thurible and the candles; and let the Cantor see to friars who are to carry these, and the holy water and the cross.', k1, sh='The Sacristan makes ready the thurible and the candles. The Cantor names the ' + FRS + ' who will carry them, and the holy water and the cross.'),
-      L('R', 'Dicta post Psalmum Antiphona dicat Sacerdos:', 'When the antiphon after the psalm has been said, let the priest say:', X(186, 184), sh='After the antiphon the priest says:'), orem(X(186, 184)),
+        sh='A friar is to be buried with the undertunic, the stockings, the slippers, the tunic, the belt, the scapular, the cappa and the capuce, fittingly put on. Care is taken that these do not hang loose, nor cling too tightly about the body. The hands are laid in the form of a cross.', **REL),
+      L('R', r6[1], 'There is also to be a bier of his own, decent but humble, large enough for the body and made to its measure, with a cross marked on the upper part of the cover with which the body is covered.', k0, fold=CL, note='Our explanation: the word of the book, “feretrum”, means a bier or a coffin.',
+        sh='There is also to be a bier of ' + HIS + ' own, decent but humble, large enough for the body and made to its measure, with a cross marked on the upper part of the cover with which the body is covered.'),
+      L('R', r6[2], 'And while the body is being wrapped, let the friars, ranged apart from the dead man as the place allows, go on with the Office of the Commendation.', k1, sh='While the body is being wrapped, the ' + FRS + ', ranged apart from the dead ' + FR + ' as the place allows, go on with the Office of the Commendation.'),
+      L('R', r6[3], 'And let the Sacristan see to the thurible and the candles; and let the Cantor see to friars who are to carry these, and the holy water and the cross.', k1, sh='The Sacristan sees to the thurible and the candles; and the Cantor sees to ' + FRS + ' who are to carry these, and the holy water and the cross.'),
+      L('R', 'Dicta post Psalmum Antiphona dicat Sacerdos:', 'When the antiphon after the psalm has been said, let the priest say:', X(186, 184), sh='When the antiphon after the psalm has been said, the priest says:'), orem(X(186, 184)),
       t('omnh', en=E['omnh'] % X('faithful trust', 'trust')), amen(X(186, 184))]
     part('exi', 'Psalm 113, and the prayer', exi)
 
     # 9. the five psalms
     f0 = X(186, 184); f1 = X(187, 184); r7 = T['r7'][1]
     cho = [L('R', r7, 'Then let the priest begin the antiphon *May the choir of Angels*, and the Psalm *I have loved*, and let the community go on with it, and with the others noted here. At the end of them all let the verse *Eternal rest* be said.', f0,
-             sh='The priest begins the antiphon and the first psalm. The community goes on with it, and with the four others. *Réquiem ætérnam* is said only once, at the end of them all. All may sit for these psalms.'),
-      L('R', 'Poterunt autem Fratres sedere, dum dicunt hos Psalmos.', 'The friars may sit while they say these psalms.', f0, sh=''),
+             sh='Then the priest begins the antiphon *Chorus Angelórum* and the Psalm *Diléxi, quóniam*, and the community goes on with it, and with the others noted here. At the end of them all the verse *Réquiem* is said.'),
+      L('R', 'Poterunt autem Fratres sedere, dum dicunt hos Psalmos.', 'The friars may sit while they say these psalms.', f0, sh='The ' + FRS + ' may sit while they say these psalms.'),
       L('T', 'Chorus Angelórum.', 'May the choir of Angels.', f1, lab='Ant.'),
       L('R', X('Psalm. 114, *Diléxi.* Psalm. 115, *Crédidi.* Psalm. 116. *Laudáte Dóminum, omnes gentes.* Psalm. 117, *Confitémini.* Psalm. 118, *Beáti immaculáti.* usque ad Psalmum. *Ad Dóminum, cum tribulárer clamávi.*',
                'Psalm. 114, *Diléxi.* Psalm. 115, *Crédidi.* Psalm. 116, *Laudáte Dóminum, omnes Gentes.* Psalm. 117, *Confitémini.* Et totus Psalmus 118, *Beáti immaculáti,* per Horas distributus.'),
         X('Psalm 114, *I have loved*. Psalm 115, *I have believed*. Psalm 116, *O praise the Lord, all ye nations*. Psalm 117, *Give praise*. Psalm 118, *Blessed are the undefiled*, as far as the Psalm *In my trouble I cried to the Lord*.',
-          'Psalm 114, *I have loved*. Psalm 115, *I have believed*. Psalm 116, *O praise the Lord, all ye nations*. Psalm 117, *Give praise*. And the whole of Psalm 118, *Blessed are the undefiled*, divided as it is among the Hours.'), f1, sh='')]
+          'Psalm 114, *I have loved*. Psalm 115, *I have believed*. Psalm 116, *O praise the Lord, all ye nations*. Psalm 117, *Give praise*. And the whole of Psalm 118, *Blessed are the undefiled*, divided as it is among the Hours.'), f1,
+        sh=X('Psalms 114, 115, 116 and 117, and Psalm 118 as far as the Psalm *Ad Dóminum, cum tribulárer clamávi*.', 'Psalms 114, 115, 116 and 117, and the whole of Psalm 118, divided as it is among the Hours.'))]
     cho += psalm(ed, 114, 'Psalm 114, Diléxi', NG) + psalm(ed, 115, 'Psalm 115, Crédidi') + psalm(ed, 116, 'Psalm 116, Laudáte Dóminum') + psalm(ed, 117, 'Psalm 117, Confitémini') + ps118('Psalm 118, Beáti immaculáti')
     CHO = 'Chorus Angelórum ' + EUM + ' suscípiat, et in sinu Abrahæ ' + EUM + ' cóllocet: ut cum Lázaro quondam páupere ætérnam hábeat réquiem.'
     r8 = cut('r8', ['Finitis', 'Chorus']); assert re.sub(r' \(eam\)', '', r8[1]) == re.sub(r'\{eum\|[^}]*\}', 'eum', CHO), r8[1]
-    cho += [L('T', RE, RESTS, f0, note='The book prints only “Réquiem”; as the end of a psalm the same book writes it out with “eis” (them), even at the burial of one friar (p. %d).' % X(199, 197)), L('R', r8[0], 'When the psalms are ended, let the friars stand, and add the antiphon:', X(187, 185), sh='When the psalms are ended, all stand and say the antiphon:'),
+    cho += [L('T', RE, RESTS, f0, note='The book prints only “Réquiem”; as the end of a psalm the same book writes it out with “eis” (them), even at the burial of one friar (p. %d).' % X(199, 197)), L('R', r8[0], 'When the psalms are ended, let the friars stand, and add the antiphon:', X(187, 185), sh='When the psalms are ended, the ' + FRS + ' stand, and add the antiphon:'),
       L('T', CHO, 'May the choir of Angels receive ' + HIM + ', and set ' + HIM + ' in the bosom of Abraham: that with Lazarus, once a beggar, ' + HE + ' may have eternal rest.', X(187, 185), lab='Ant.')]
     part('cho', 'Psalms 114 to 118', cho)
 
     # 10. the last prayers
     u = X(187, 185); u2 = X(188, 186)
-    ult = [short('The priest says:', u), orem(u), t('diri', **({'fix': 'The book prints “in perpétuam”, a slip of the type for “in perpétuum” (so in 1930, p. 185).'} if a else {})), amen(u),
-      L('R', X('Postea dicatur', 'Postea dicatur'), 'Afterwards let there be said:', u, sh='Then the Our Father is said:'), L('T', PATER, A['pn'], u), short('The priest says, and the others answer:', u),
+    ult = [orem(u), t('diri', **({'fix': 'The book prints “in perpétuam”, a slip of the type for “in perpétuum” (so in 1930, p. 185).'} if a else {})), amen(u),
+      L('R', X('Postea dicatur', 'Postea dicatur'), 'Afterwards let there be said:', u, sh='Afterwards is said:'), L('T', PATER, A['pn'], u),
       L('V', 'Et ne nos[+ indúcas in tentatiónem].', A['ne'], u), L('A', 'Sed líbera nos a malo.', A['ne2'], X(183, 180), ref=1),
       L('V', X('Non intres in judícium cum ' + m('servo tuo', 'ancílla tua') + ', Dómine;', 'Non intres in judícium cum ' + m('servo tuo', 'ancílla tua') + ', Dómine;'), 'Enter not into judgment with thy ' + m('servant', 'handmaid') + ', O Lord;', u),
       L('A', 'Quia non justificábitur in conspéctu tuo omnis vivens.', 'For in thy sight no man living shall be justified.', u), L('V', 'A porta ínferi.', 'From the gate of hell.', u), L('A', X('Erue Dómine ánimam ejus.', 'Erue, Dómine, ánimam ejus.'), 'Deliver ' + HIS + ' soul, O Lord.', u),
@@ -802,13 +879,13 @@ def rite(a):
       orem(u), t('partem'), amen(X(188, 185)), orem(u2), t('soli', **({'fix': 'The book prints “cónpetit”, a slip of the type for “cómpetit” (so in 1930, p. 186).'} if a else {})), amen(u2), orem(u2),
       t('fid', note='The book ends the prayer with “etc.”; the ending is that of the Breviary (%s).' % X('1909, vol. 1, p. 178*', '1924, p. 150*')), amen(u2),
       t('r9', 'R', en='And here the Office of the Commendation ends: when it is finished, let them say the canonical Hours, if any are to be said: and when these have been said, or if there are none to be said, let the Psalter be begun at once.',
-        sh='Here the Commendation ends. If any of the Hours are due, they are said now. After them, or at once if none are due, the Psalter is begun.', note='The Psalter is said until the body is ready and is carried to the church. That, and the burial, are a rite of their own (p. %d).' % X(188, 186))]
+        sh='And here the Office of the Commendation ends. When it is finished, the canonical Hours are said, if any are to be said; and when these have been said, or if none are to be said, the Psalter is begun at once.', note='The next rubric of the book (p. %d) is that the psalmody ends when the body has been wrapped and laid on the bier. It stands with the burial.' % X(188, 186))]
     part('ult', 'The last prayers', ult)
     return Pp
 
-RITE = dict(id='commendation', title=dict(la='De Commendatione Animæ in transitu Fratris', en='The Commendation of the Soul of a Dying Friar'), sub='What the community says at the side of a dying friar or sister, and when the soul has departed, with every rubric.',
+RITE = dict(id='commendation', title=dict(la='De Commendatione Animæ in transitu Fratris', en='The Commendation of the Soul of a Dying Friar'), sub='What is said at the side of a dying friar, sister or lay person, and when the soul has departed, with every rubric.',
   who=dict(m='Friar', f='Sister'), several=0, name=1, sw=SW,
-  whonote='The words that are said change as you choose. The rubrics in full keep the book’s words, for a friar.',
+  whonote='The words that are said change as you choose. The rubrics in full keep the book’s words, for a friar or a sick man.',
   editions={
    '1913': dict(label='1913', era='old', book='Processionarium juxta ritum S. Ordinis Prædicatorum, Master Hyacinth Cormier, 1913', parts=rite(True)),
    '1930': dict(label='1930', era='new', book='Processionarium juxta ritum S. Ordinis Prædicatorum, Master Martin Stanislaus Gillet, 1930', parts=rite(False))})

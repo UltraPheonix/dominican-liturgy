@@ -1,8 +1,8 @@
 # The blessings (rites.html#blessings), asked for by Joseph on 22 Dec 2026. The text stands in blessings_form.txt (the Order's book of blessings) and blessings_brev.txt
 # (the Breviaries of 1909 and 1924); this file puts it into the lines js/rites.js reads. Two editions, never mixed: '1909' = the Breviary of 1909, and the Formularium of 1913
 # where that book has the blessing and the Breviary has not; '1924' = the Breviary of 1924 only (js/rites.js shows the other book, with its name, where the Breviary of 1924 has nothing).
-# Left out on purpose: the exorcisms of Satan and against storms (Breviary 1909 pp. 222*-224*, Formularium p. 110), and the blessing against mice, locusts and worms
-# (Formularium pp. 24-26: it needs the Ordinary's leave, and curses).
+# Nothing is left out (Joseph, 22 Dec 2026, 17:22-17:25): the exorcisms of Satan (Breviary 1909 pp. 222*-224*, Formularium pp. 110-115) and against storms (Breviary 1909
+# pp. 224*-226*), and the blessing against mice, locusts and worms (Formularium pp. 24-26) stand whole, with the leave the books ask for.
 import json, os, re
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D))
 F3 = lambda p: 'Formularium 1913, p. %d (pdf %d)' % (p, (p - p % 2 + 6) // 2)
@@ -21,11 +21,12 @@ GROUPS = [['dev', 'Rosaries, crosses, images and candles', 'rosar crux imago ico
           ['fam', 'Mothers and children', 'mulier infans pueri'],
           ['sick', 'The sick', 'lintea blas'],
           ['way', 'Journeys', 'itin via exit adv'],
-          ['field', 'Animals and fields', 'agri equi pecora'],
+          ['field', 'Animals and fields', 'agri equi pecora mures'],
           ['flower', 'Flowers and branches', 'rosae oliv palm'],
           ['wear', 'Habit, scapular and clothing', 'vestim velum cing vestbmv'],
           ['altar', 'For the altar', 'param mappa corpor tabern osten incens'],
           ['order', 'In the Order', 'tert conc prel papa'],
+          ['exorc', 'Exorcisms', 'exsat extem'],
           ['any', 'Anything else', 'omnia omnis']]
 PLACE = {x: (n, k, g[0]) for n, g in enumerate(GROUPS) for k, x in enumerate(g[2].split())}
 GROUPS = [g[:2] for g in GROUPS]
@@ -131,6 +132,18 @@ Quia multum repléta est ánima nostra: * oppróbrium abundántibus, et despéct
 REQ = ('Réquiem ætérnam dona eis Dómine: et lux perpétua lúceat eis.', 'Eternal rest give to them, O Lord: and let perpetual light shine upon them.')
 PAGE = {'ps50': [('incérta, et', 'incérta et'), ('contrítum, et', 'contrítum et')], 'benedictus': [('Israël', 'Israel')],
         'ps129': [('te, Dómine', 'te Dómine'), ('Dómine, exáudi', 'Dómine exáudi'), ('observáveris, D', 'observáveris D'), ('Dómine, quis', 'Dómine quis'), ('Israël', 'Israel')]}
+# the creed and the canticle to which the exorcism against storms sends the priest (Breviary 1909, pp. 29-30 and 18-19), as those pages print them where the Psalter of the Office differs
+QUIC = [('Sancti', 'sancti'), ('Sanctus', 'sanctus'), ('opus est, ut', 'opus est ut'), ('fidem:', 'fidem.'), ('sancti:', 'sancti.'), ('divínitas, *', 'divínitas: *'), ('Quia, sicut', 'Quia sicut'), ('sibi sunt et', 'sibi sunt, et'), ('recta ut', 'recta, ut'),
+        ('sǽcul', 'sæcul'), ('rationáli et', 'rationáli, et'), ('Qui licet', 'Qui, licet'), ('in carnem, *', 'in carnem: *'), ('suis; *', 'suis: *'), ('egérunt, ibunt', 'egérunt ibunt'), ('mala, in', 'mala in')]
+def referred(k):
+    E = lambda ref: psalter('1909', ref); out = []
+    if k == 'quic':
+        for n, (v, e) in enumerate(zip(E('23.L234'), E('23.E234'))):
+            for x, y in QUIC: v = v.replace(x, y)
+            out.append((v.strip(), e.strip(), ('p', 29 if n < 21 else 30)))
+        return 'Symbolum sancti Athanasii', out + [('Glória Patri, et Fílio, [+et Spirítui sancto.] Sicut erat [+in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]', GLO[1], ('p', 30))]
+    for n, (v, e) in enumerate(zip(E('21.L210'), E('21.E210'))): out.append((v.replace('Israël', 'Israel').replace('Mísaël', 'Mísael').strip(), e.strip(), ('p', 18 if n < 3 else 19)))
+    return 'Canticum trium Puerorum. Dan. 3.', out[:1] + [('Glória Patri, [+et Fílio, et Spirítui sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]', GLO[1], (225, 0))] + out[1:]
 def psalm(k, ed):
     """[(la, en, pages by book)] of a psalm or canticle; the pages: F = Formularium, else (1909, 1924)"""
     E = lambda ref: psalter('1909', ref)
@@ -189,7 +202,7 @@ def read(fn, ed):
         if x[0] == '!': last['note'] = (last.get('note', '') + ' ' + x[1:].strip()).strip(); continue
         cond = fold = other = None
         if x[0] == '?':
-            c, x = (re.match(r'\?(fold=.*?) (?=[RVATPFH] )(.*)', x) or re.match(r'\?(\S+) (.*)', x)).groups()
+            c, x = (re.match(r'\?(fold=.*?) (?=[RVATPFH] |\{)(.*)', x) or re.match(r'\?(\S+) (.*)', x)).groups()
             if c.startswith('fold='): fold = c[5:]
             else:
                 cs = []
@@ -214,6 +227,11 @@ def read(fn, ed):
         if x == '%priv': put('R', 'Hanc et alias duas sequentes benedictiones potest quilibet Sacerdos privatim impertiri.', 'This and the two following blessings any priest can give privately.', 'Any priest can give this blessing privately.', src=F3(50), ref=1); continue
         m = re.fullmatch(r'(\{\w+)(?:\?(\S+))?\}', x)
         if m and m.group(1)[1:] not in ('road', 'adesto', 'adesto2', 'miserere', 'stole', 'dovel', 'vinant', 'vinant2', 'vindeus', 'vindeus2'):
+            if m.group(1)[1:] in ('quic', 'beng'):
+                for la, en, pg in referred(m.group(1)[1:])[1]:
+                    put('T', star(la), star(en), fold=fold, ve=1, ref=1, src=B9(pg[1]).replace('%d* (pdf %d)' % (pg[1], 1306 + pg[1]), '%d (pdf %d)' % (pg[1], 86 + pg[1])) if pg[0] == 'p' else B9(pg[0]))
+                    if pg[0] == 225: cur['lines'][-1]['note'] = 'This is said at every verse of the canticle, as the rubric says.'
+                last = cur['lines'][-1]; continue
             h, vs = psalm(m.group(1)[1:], ed)
             if m.group(1)[1:] not in ('ps50', 'benedictus', 'ben'): put('H2', h.replace('Psalm ', 'Psalmus '), h, cond=m.group(2), src=None)   # (the others are named in the rubric before them)
             for la, en, pg in vs:

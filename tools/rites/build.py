@@ -93,4 +93,5 @@ if __name__ == '__main__':
         n = chant.tie(r); print(r['id'], 'lines with chant:', n) if n else None
         out(r['id'] + '.json', r)
     out('psalms.json', psalms()); chant.files()
+    import emergency; emergency.main()                             # the twenty questions on emergency.html, from the same text
     print({f: os.path.getsize(os.path.join(W, 'data/rites', f)) for f in sorted(os.listdir(os.path.join(W, 'data/rites')))})

@@ -51,7 +51,7 @@
     .em-go { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
     .em-go a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 22px; color: var(--ink); text-decoration: none; font-size: 17px; }
     .em-go a:hover { border-color: var(--rubric); color: var(--rubric); } .em-go a:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
-    .em .em-q { margin: 0 0 18px; } .em .em-q p { margin: 0 0 4px; } .em .em-q .em-en { font-size: 19px; } .em .em-q .em-la { font-size: 17px; font-weight: 400; color: var(--muted); } .em .em-q b { color: var(--rubric); font-weight: 600; white-space: nowrap; }
+    .em .em-q { margin: 0 0 18px; } .em .em-q p { margin: 0 0 4px; } .em-or { color: var(--rubric); } .em .em-q .em-en { font-size: 19px; } .em .em-q .em-la { font-size: 17px; font-weight: 400; color: var(--muted); } .em .em-q b { color: var(--rubric); font-weight: 600; white-space: nowrap; }
     .em .em-foot { margin-top: 26px; font-size: 15.5px; line-height: 1.45; color: var(--muted); } .em .em-foot + .em-foot { margin-top: 0; } .em .em-foot a { display: inline-block; padding: 8px 0; }
     @media (max-width: 760px) { .em main h1 { font-size: 27px; } .em .em-la { font-size: 23px; } .em .em-abs .em-la { font-size: 27px; } .em main .em-abs { padding: 14px 15px 8px; } .em main section { scroll-margin-top: 84px; } }
     @media print { .em-go { display: none; } .em main section { break-inside: avoid; } }
@@ -78,7 +78,7 @@
       <p class="em-src">The Order’s shortest form, “in urgent need, in danger of death”. Breviary of 1924, p. 181*; the same words in 1909, vol. 1, p. 212*.</p>
     </section>
 
-    <nav class="em-go" aria-label="On this page"><a href="#baptism">Baptism</a><a href="#anointing">Anointing</a><a href="#blessing">Blessing of the dying</a><a href="#sorrow">Sorrow for sin</a></nav>
+    <nav class="em-go" aria-label="On this page"><a href="#baptism">Baptism</a><a href="#anointing">Anointing</a><a href="#blessing">Blessing of the dying</a><a href="#sorrow">Questions to the dying</a></nav>
 
     <section id="baptism" aria-labelledby="em5">
       <h2 id="em5">Baptism</h2>
@@ -105,24 +105,51 @@
     </section>
 
     <section id="sorrow" aria-labelledby="em4">
-      <h2 id="em4">Sorrow for sin</h2>
+      <h2 id="em4">Questions to the dying</h2>
       <p class="em-rub">For the dying person, slowly and clearly. The book gives these questions to a priest. They are not the absolution: if no priest can come, help the dying person to answer them in his own language.</p>
-      <div class="em-q"><p class="em-en">Are you sorry from your heart for every offence you have in any way committed against the Lord God, against yourself, and against your neighbour? <b>I am sorry.</b></p>
+      <!-- que -->
+      <div class="em-q"><p class="em-en">Dost thou believe, dearest Brother <i class="em-or">(for a woman: dearest Sister)</i>, all the articles of the Faith, and the whole of holy Scripture according to the exposition of the holy Doctors and Catholics? <b>I believe.</b></p>
+        <p class="em-la" lang="la">Credis, Frater caríssime <i class="em-or">(for a woman: Soror caríssima)</i>, omnes artículos Fídei et totam sacram Scriptúram secúndum expositiónem sanctórum Doctórum et Catholicórum? <b>Credo.</b></p></div>
+      <div class="em-q"><p class="em-en">Dost thou detest and reject all the heresies and superstitions condemned and rejected by our holy Mother the Catholic Church? <b>I reject them.</b></p>
+        <p class="em-la" lang="la">Detestáris tu et réprobas omnes hǽreses et superstitiónes a sancta Matre Ecclésia Cathólica damnátas et reprobátas? <b>Réprobo.</b></p></div>
+      <div class="em-q"><p class="em-en">Art thou glad to die in the Faith of our Lord Jesus Christ? <b>I am glad.</b></p>
+        <p class="em-la" lang="la">Gaudes mori in Fide Dómini nostri Jesu Christi? <b>Gáudeo.</b></p></div>
+      <div class="em-q"><p class="em-en">Dost thou acknowledge that thou hast greatly offended the Lord God thy Creator, from whom thou hast received such great benefits, and from whom thou hast whatever good thou hast? <b>I acknowledge it.</b></p>
+        <p class="em-la" lang="la">Cognóscis te multum offendísse Dóminum Deum Creatórem tuum, a quo tanta benefícia recepísti, et a quo habes quidquid boni habes? <b>Cognósco.</b></p></div>
+      <div class="em-q"><p class="em-en">Art thou sorry from thy heart for every offence in any way committed against the Lord God, against thyself, and against thy neighbour? <b>I am sorry.</b></p>
         <p class="em-la" lang="la">Doles ex corde de omni offénsa contra Dóminum Deum, et teípsum, et próximum tuum qualitercúmque commíssa? <b>Dóleo.</b></p></div>
-      <div class="em-q"><p class="em-en">Are you sorry for this, not from fear of death or of any punishment, but only at the thought of the offence against the divine Goodness, which you have offended? <b>I am sorry.</b></p>
+      <div class="em-q"><p class="em-en">Art thou sorry for all thy negligence, and for leaving good undone, and for thy contempt of the graces given to thee by the Lord God? <b>I am sorry.</b></p>
+        <p class="em-la" lang="la">Doles de omni negligéntia et omissióne bene operándi, et de contémptu gratiárum a Dómino Deo tibi datárum? <b>Dóleo.</b></p></div>
+      <div class="em-q"><p class="em-en">Art thou sorry for this, not from fear of death or of any punishment, but only at the thought of the offence against the divine Goodness, which thou hast offended? <b>I am sorry.</b></p>
         <p class="em-la" lang="la">Doles de hoc, non timóre mortis, vel cujuscúmque pœnæ, sed solum ex consideratióne offénsæ divínæ Bonitátis, quam offendísti? <b>Dóleo.</b></p></div>
-      <div class="em-q"><p class="em-en">Do you resolve, if it please God to heal you of this sickness, to keep from mortal sins for the rest of your life, and to change your life; and to suffer any loss of worldly goods, and the death of the body, rather than offend God again by mortal sin? <b>I do so resolve.</b></p>
+      <div class="em-q"><p class="em-en">Dost thou desire to remember all the sins which thou hast forgotten, that thou mayest have a special contrition, sorrow and repentance for them? <b>I desire it.</b></p>
+        <p class="em-la" lang="la">Desíderas recordári ómnium peccatórum tuórum oblitórum, ut de ipsis habére possis speciálem contritiónem, dolórem et pœniténtiam? <b>Desídero.</b></p></div>
+      <div class="em-q"><p class="em-en">Dost thou resolve, if it please God to heal thee of this sickness, to keep from mortal sins from then on for all the rest of thy life, and to change thy life; and to suffer any temporal loss whatever, and the death of the body, rather than offend God again by mortal sin? <b>I do so resolve.</b></p>
         <p class="em-la" lang="la">Propónis de cétero, si Deo placúerit te de hac ægritúdine sanáre, deínceps toto témpore vitæ tuæ cavére a peccátis mortálibus et vitam tuam mutáre; et pótius quodcúmque damnum temporále et corporálem mortem sustinére, quam de cétero Deum per peccátum mortále offéndere? <b>Propóno.</b></p></div>
-      <div class="em-q"><p class="em-en">Do you ask God to keep you in this holy resolve? <b>I ask it.</b></p>
+      <div class="em-q"><p class="em-en">Dost thou ask God to keep thee in this holy resolve? <b>I ask it.</b></p>
         <p class="em-la" lang="la">Rogas Deum, ut te in hoc sancto propósito consérvet? <b>Rogo.</b></p></div>
-      <div class="em-q"><p class="em-en">Do you forgive all your enemies, who by word or deed have harmed you or yours in anything, for the love of your God, from whom you too ask pardon for your sins; and this not in word only, but with your heart and a firm will? <b>I forgive.</b></p>
+      <div class="em-q"><p class="em-en">Dost thou forgive all thine enemies, who by word or deed have harmed thee or thine in anything, for the love of thy God, from whom thou too askest pardon for thy sins; and this not in word only, but with thy heart and a firm will? <b>I forgive.</b></p>
         <p class="em-la" lang="la">Parcis ómnibus inimícis tuis, qui verbo, vel facto tibi, vel tuis in áliquo nocuérunt, amóre Dei tui, a quo étiam tu véniam tuórum peccatórum petis; et hoc non solum verbo, sed corde et firma voluntáte? <b>Parco.</b></p></div>
-      <h3>The dying person prays</h3>
-      <div class="em-q"><p class="em-en">Lord God, I set the death of my Lord Jesus Christ between me and thy judgment; and though I have deserved eternal death for my sins, yet I set the merit of his Passion in the place of the merit which I, poor wretch, ought to have, and have not.</p>
-        <p class="em-la" lang="la">Dómine Deus, ego pono mortem Dómini mei Jesu Christi inter me et judícium tuum; et quamvis merúerim ætérnam mortem propter peccáta mea, interpóno tamen méritum Passiónis ejúsdem loco mériti, quod ego miser debérem habére et non hábeo.</p></div>
-      <div class="em-q"><p class="em-en">Lord, I set the same Passion and death of my Lord Jesus Christ between me and thy wrath, and into thy hands, O Lord, I commend my spirit.</p>
-        <p class="em-la" lang="la">Dómine, pono eámdem Passiónem et mortem Dómini mei Jesu Christi inter me et iram tuam, et in manus tuas, Dómine, comméndo spíritum meum.</p></div>
-      <p class="em-src">Five of the questions the friars put to a dying lay person, and the prayer. Processionarium 1930, pp. 211–213; 1913, pp. 212–214.</p>
+      <div class="em-q"><p class="em-en">Wilt thou restore everything in full to those from whom thou hast acquired, received or had it, by thyself or through others, unjustly and in an undue way: and for this, if thou couldst not otherwise make satisfaction, lay out all thy substance, and renounce it? <b>I will, and I am ready.</b></p>
+        <p class="em-la" lang="la">Vis ómnia íntegre restitúere illis a quibus acquisivísses, recepísses, vel habuísses, per te, vel per álios injúste et indébito modo: et pro hoc totam facultátem tuam, si áliter satisfácere non posses, expónere, et eídem renuntiáre? <b>Volo, et parátus <i class="em-or">(for a woman: paráta)</i> sum.</b></p></div>
+      <div class="em-q"><p class="em-en">Dost thou believe that thou comest to glory, not by thine own merits, but by the power and the merit of the Passion of our Lord Jesus Christ? <b>I believe.</b></p>
+        <p class="em-la" lang="la">Credis, non própriis méritis, sed Passiónis Dómini nostri Jesu Christi virtúte et mérito, ad glóriam perveníre? <b>Credo.</b></p></div>
+      <div class="em-q"><p class="em-en">Dost thou believe that our Lord Jesus Christ died for our salvation; and that by his own merits, or in any other way, no man can be saved, except in the merit of his Passion? <b>I believe.</b></p>
+        <p class="em-la" lang="la">Credis quod Dóminus noster Jesus Christus pro nostra salúte mórtuus sit; et quod ex própriis méritis, vel álio modo nullus possit salvári, nisi in mérito Passiónis ejus? <b>Credo.</b></p></div>
+      <div class="em-q"><p class="em-en">Give him thanks with thy whole heart, as much as thou canst, and commend thyself to his Passion; and think of it in thy heart, and name it with thy lips, as much as thou canst. <b>I give him thanks.</b></p>
+        <p class="em-la" lang="la">Redde ei grátias toto corde, quantum potes, et te ipsíus Passióni recomménda; et ipsam corde cógita, et ore, quantum potes, nómina. <b>Reddo.</b></p></div>
+      <div class="em-q"><p class="em-en">Art thou sorry that thou canst not remember all thy sins, by which thou hast offended God in any place whatever and with any person whatever: which, if thou didst remember them, thou wouldst confess in full? <b>I am sorry.</b></p>
+        <p class="em-la" lang="la">Doles quod non potes recordári de ómnibus peccátis tuis, quibus Deum offendísti in quocúmque loco et cum qualicúmque persóna: quæ, si recordaréris, confiteréris integráliter? <b>Dóleo.</b></p></div>
+      <div class="em-q"><p class="em-en">Art thou sorry that, after thou hadst obtained pardon of thy sins from the Lord God, thou didst fall back and return to the same sins, or to like ones, or to greater? <b>I am sorry.</b></p>
+        <p class="em-la" lang="la">Doles quod, postquam véniam de peccátis tuis a Dómino Deo consecútus <i class="em-or">(for a woman: consecúta)</i> es, et recidívans revérsus <i class="em-or">(for a woman: revérsa)</i> es ad éadem, vel simília, vel majóra peccáta? <b>Dóleo.</b></p></div>
+      <div class="em-q"><p class="em-en">If the Devil comes to meet thee, always set against him the merits of the Passion of Christ. <b>I will set them against him.</b></p>
+        <p class="em-la" lang="la">Si occúrrerit tibi Diábolus, ei semper oppóne mérita Passiónis Christi. <b>Oppónam.</b></p></div>
+      <div class="em-q"><p class="em-en">If he tempts thee concerning the Faith, say that thou believest and confessest all things which the Holy, Catholic and Apostolic Church believeth and confesseth. <b>I will say it.</b></p>
+        <p class="em-la" lang="la">Si te tentáverit de Fide, dicas: te ómnia crédere et confitéri, quæ credit et confitétur Sancta, Cathólica et Apostólica Ecclésia. <b>Dicam.</b></p></div>
+      <div class="em-q"><p class="em-en">If the Lord God wills to judge thee according to thy sins, say: Lord God, I set the death of my Lord Jesus Christ between me and thy judgment; and though I have deserved eternal death for my sins, yet I set the merit of the same Passion in the place of the merit which I, poor wretch, ought to have, and have not. Likewise: Lord, I set the same Passion and death of my Lord Jesus Christ between me and thy wrath, and into thy hands, O Lord, I commend my spirit. <b>I will say it.</b></p>
+        <p class="em-la" lang="la">Si Dóminus Deus volúerit te secúndum tua peccáta judicáre, dicas: Dómine Deus, ego pono mortem Dómini mei Jesu Christi inter me et judícium tuum; et quamvis merúerim ætérnam mortem propter peccáta mea, interpóno tamen méritum Passiónis ejúsdem loco mériti, quod ego miser <i class="em-or">(for a woman: mísera)</i> debérem habére et non hábeo. Item: Dómine, pono eámdem Passiónem et mortem Dómini mei Jesu Christi inter me et iram tuam, et in manus tuas, Dómine, comméndo spíritum meum. <b>Dicam.</b></p></div>
+      <!-- /que -->
+      <p class="em-src">The twenty questions the friars put to a dying lay person, in the book’s order. Processionarium 1930, pp. 210–213; 1913, pp. 212–214.</p>
     </section>
 
     <p class="em-foot">Only a priest can absolve, anoint, and give the blessing of the dying. The Latin is from the Order’s traditional books, except for baptism. The English is an unofficial AI translation, for understanding only. This page also opens without a connection once the site has been visited on this device.</p>

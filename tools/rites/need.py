@@ -10,10 +10,14 @@ TOP = {   # the rubric -> what it says in the list ('' = the list says it alread
  'Only priests of the Order can use this form. Other priests need leave from the Master of the Order.': ('who', 'Priests of the Order; other priests with leave from the Master of the Order'),
  'Stole and holy water may be used or left out.': ('@rosf=short', {'note': 'The stole and the holy water may be left out.'})}
 HAVE = {'aqua': 'Water and salt', 'domalio': 'Holy water', 'aqpet': 'The water, and the relics of Saint Peter Martyr', 'dompasc': 'Water from the blessing of the font, taken before the chrism was poured in', 'aqvinc': 'The water, and a relic or an image of Saint Vincent',
+        'extem': 'A cross, holy water',   # (Breviarium 1909, p. 225*)
         'mulier': 'Holy water; a lighted candle for the mother', 'blas': 'The candles, holy water', 'agri': 'Holy water; a blessed image of Saint Vincent'}
 
 
 EXTRA = {'vestim': dict(who='Prelates, and those who have faculty from them'),   # (Formularium 1913, p. 42, note)
+         'exsat': dict(wear='Violet stole', note='The stole: the Order’s Cæremoniale (1869, n. 567).', who='Secular priests, with authority for it from the Ordinary of the place; priests of the Order, with authority for it from the Master of the Order'),   # (Breviarium 1909, p. 222*)
+         'extem': dict(wear='Violet stole', note='The stole: the Order’s Cæremoniale (1869, n. 567).'),   # (exorcism)
+         'mures': dict(who='A priest, only with the leave of the Ordinary'),   # (Formularium 1913, p. 24, note)
          'dompasc': dict(who='The parish priest, or another priest who has the faculty from him'),
          'papa': dict(who='A priest to whom letters of the Holy See give the power', have='The letters of the Holy See that grant the indulgence and this power, and their translation')}   # (Breviarium 1909, p. 214*)
 
@@ -52,13 +56,14 @@ RITE = {
  'viaticum': dict(wear=CAMISIA + '. The candle-bearers: surplices', who=P,
                   have='A pyx with its lid, or a chalice and paten, and a clean cloth; the canopy, candles, a lantern and a small bell; holy water; cruets of wine and water. In the sickroom: a table with a clean cloth and a corporal, two candles and a crucifix, a vessel for washing the fingers, a purificator'),
  'viaticum@via=ord,era=new': dict(wear=CAMISIA, who='A priest, with one server',
-                  have='A pyx with its lid, or a chalice and paten, and a clean cloth; a light and a small bell, carried by the server. In the sickroom: holy water, a table with a clean cloth and a corporal, two candles and a crucifix, a vessel for washing the fingers, a purificator'),
+                  have='A pyx with its lid, or a chalice and paten, and a clean cloth; the canopy, candles, a light and a small bell; cruets of wine and water. In the sickroom: holy water, a table with a clean cloth and a corporal, two candles and a crucifix, a vessel for washing the fingers, a purificator'),
  # (1913, pp. 174, 182, 186; 1930, pp. 171, 180, 183; Cæremoniale 1869, nn. 563, 567)
  'commendation': dict(wear='A violet stole; after death, a black one', have='A cross and holy water. After death, also the thurible and candles, the habit for the body, and a bier'),
+ 'commendation@dyp=sec': dict(have='A cross and holy water. After death, also the thurible and candles, and a bier'),
  'commendation@era=old': dict(note='The book of 1913 says only “a stole”. The colours are those of the book of 1930 and of the Cæremoniale.'),
  # (1913, pp. 188-193, 221-222, 302-303; 1930, pp. 186-191, 219-221, 300-301; the subdeacon: Cæremoniale 1869, nn. 541-544)
  'burial': dict(wear='To carry the body to the church, a stole. At the burial, ' + CLERGY + 'the four who carry the body: albs; the other priests: stoles.' + EXEQ,
-                have='Holy water, a thurible, the cross and two candles; the Processionals. At the later exequies, also a pall for the grave'),
+                have='Holy water, a thurible, the cross and two candles; the Processionals. At the later exequies, also a cloth for the grave'),
  'burial@dead=extf': dict(wear='To receive the body, a stole. At the burial, ' + CLERGY + 'the other priests: stoles.' + EXEQ),
  'burial@dead=ext': dict(wear='To receive the body, a stole. For the burial itself the book names no vestments.' + EXEQ),
  'burial@dead=chi': dict(wear='The book names no vestments', have='Holy water, a thurible, the cross and two candles'),
