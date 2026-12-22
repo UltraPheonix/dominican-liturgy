@@ -165,3 +165,8 @@
 - Rites, 10:00: "Make sure that the rites that need chant have chant."
 - Library, 10:05: "Make sure that all the chant also makes it on the library." Every chant the pages draw stands in the Library (tools/library/build_library.py; run it whenever data/chant/office.json changes).
 - Menu, 10:25: "Can you push the blessings page out there, maybe move booklets to library and make it a seperate tap" ("tab"): Blessings has its own tab in the main menu; Booklets is a tab of the Library.
+
+## 22 Dec 2026, 11:15 (Joseph: "Also feel free to swarm it now", "Your helper limit is removed, swarm")
+- The limit of three helpers (06:23) is lifted. Every helper works by the common rules of /tmp/qc/SWARM.md (kept in tools/check/wip-1221 on the branch wip-qc-1221); helpers never push; the lead checks everything before it goes live, and whoever made a change does not approve it.
+- Preces on 10 February, 22, 23 and 24 March 2027 (1954 Office): said, by the day's own place (Brev. 1924, pp. 457-458) and the Order's Ordo of 1944, against the general § XLII n. 5. The lead's decision, from the books.
+- Octave of S. Vincent on Sunday 24 January 2027 (1909 Office): no Memoria, § XIX n. 2 with § III n. 1, and the Ordo of 1913 (Sunday 26 January). The lead's decision, from the books.

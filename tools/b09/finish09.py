@@ -28,7 +28,7 @@ def decap(l):
     def f(m):
         w = m.group(1) + m.group(2); return CAPS.get(w, w)
     return re.sub(r'<[ch]>([A-ZÆŒÁÉÍÓÚ])</[ch]>(\w*)', f, l)
-KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad hunc Vers|Sequens versus|Pater noster,? (?:et Credo in Deum,? )?secreto|Orémus|Oratio absque|De S\. P\. N\.|Credo in Deum, secreto)|præparatione|^Dies infra|^Preces feriales|^Commemorátio|^Officium|^Prædicto modo dicantur Laudes|^Non dicatur Capitulum, neque|^Repetita post Canticum|^Subjungat Diaconus|^Et sic terminentur simul|^hic altiori voce|^Prosternant se fratres')     # the last seven: what the choir does on Christmas Eve and in Christmas night, shown to the choir also without the full rubrics
+KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad hunc Vers|Sequens versus|Pater noster,? (?:et Credo in Deum,? )?secreto|Orémus|Oratio absque|De S\. P\. N\.|Credo in Deum, secreto)|præparatione|^Dies infra|^Preces feriales|^Commemorátio|^Officium|^Prædicto modo dicantur Laudes|^Non dicatur Capitulum, neque|^Repetita post Canticum|^Subjungat Diaconus|^Et sic terminentur simul|^hic altiori voce|^Prosternant se fratres|^(?:Alii d|D)uo Fratres (?:ante gradus Altaris|in medio Chori):$|^Fratres ante gradus, alta voce:$|^Chorus:$')     # the last seven: what the choir does on Christmas Eve and in Christmas night, shown to the choir also without the full rubrics
 SHORT = {                                                           # the ordinary rubrics in the short words of both Offices
     'Secreto dicatur Pater noster.': 'Pater noster, secreto.', 'Pater noster. secreto.': 'Pater noster, secreto.', 'Pater noster secreto.': 'Pater noster, secreto.', 'Pater noster...': 'Pater noster, secreto.',
     'Secreto Pater noster et Credo in Deum.': 'Pater noster, et Credo in Deum, secreto.', 'Pater noster et Credo in Deum secreto.': 'Pater noster, et Credo in Deum, secreto.',
@@ -80,15 +80,27 @@ def cell(L, hour, warn):
     while k < len(L):
         a = L[k][0]
         if re.match(r'^<r>℟\.(?:br\.)?</r>.* \* ', a):
-            br = 'br.' in a[:12]; z = k + 1
+            br = 'br.' in a[:12]; z = k + 1; nr = '\u2063' in a; L[k] = tuple(t.replace('\u2063', '') for t in L[k])      # U+2063: 'Non repetatur' (build.py, NR9)
             while z < len(L) and L[z][0].strip() and re.match(r'^<r>[℣℟]', L[z][0]): z += 1
-            x = F.responsory([(p, q or PREP) for p, q in L[k:z]])
+            # the whole ℟. again on the line of its last cue ('Glória Patri. Ecce vox. ℟. Ubi est Abel.', the Sundays from Septuagesima, vol. 1 p. 335, pdf 421;
+            # 'Ut enárrem. ℟. In próximo est.', p. 405, pdf 491; § XIV n. 2): a line of its own, so that it is written out like the others
+            Y = []
+            for p, q in L[k:z]:
+                m = re.match(r'^(<r>℣\.</r> .*?) (<r>℟\.</r> [^<]+)$', p)
+                if m: h = re.split(r' (?=<r>℟\.</r>)', q or ''); Y += [(m.group(1), h[0]), (m.group(2), h[1] if len(h) == 2 else PREP)]
+                else: Y.append((p, q))
+            x = F.responsory([(p, q or PREP) for p, q in Y])
             while F.NOTE: warn(*F.NOTE.pop())
             if x is None: warn('RESP', ' || '.join(re.sub('<[^>]+>', '', p) for p, _ in L[k:z])[:240]); out += L[k:z]
             else:
                 if br:
                     x[0] = (x[0][0].replace('℟.', '℟.br.', 1), x[0][1].replace('℟.', '℟.br.', 1))
-                    if len(x) > 1 and x[1][0].startswith('<r>℣'): x.insert(1, (x[0][0].replace('br.', ''), x[0][1].replace('br.', '')))          # begun again after the cantor, as the book of 1924 prints it ("In manus.")
+                    w = tuple(t.replace('br.', '') for t in x[0])
+                    # begun again after the cantor, as the book prints it ('℟. In manus tuas Dómine * Comméndo spíritum meum. In manus.', vol. 1 p. 150, pdf 236;
+                    # 'Sana ánimam meam, * Quia peccávi tibi. Sana.', p. 39, pdf 125; Completorium 1911 p. 8), save where it says 'Non repetatur'
+                    if len(x) > 1 and x[1][0].startswith('<r>℣') and not nr: x.insert(1, w)
+                    # and at the end, though Glória Patri is left out (Passiontide): 'Et omisso Glória Patri., reincipitur ℟. In manus.' (p. 153, pdf 239); 'Et de manu. ℟. Erue.' (p. 406, pdf 492)
+                    if len(x) > 2 and not any('Glória Patri' in p for p, _ in x) and x[-1][0] != w[0]: x.append(w)
                 out += x
             k = z; continue
         out.append(L[k]); k += 1
@@ -106,6 +118,7 @@ T09 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f
 T54 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office', 'b24', 'fix', 'titles_en.json'), encoding='utf-8'))
 TT = {plain(k[8:]): v.replace('Commemoration of ', '', 1) for k, v in T54.items() if k.startswith('Memoria ')}
 TT.update({plain(k): v for k, v in T09.get('more', {}).items()}); TT.update({plain(k): v for k, v in T09['titles'].items()})
+TT.update({plain(k): v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 'r2_rules.json'), encoding='utf-8')).get('_titles_en', {}).items() if k != '_about'})
 TT.update({'de s joanne': 'Saint John', 'de s ioanne': 'Saint John', 'de ss innocentibus': 'the Holy Innocents', 'de s stephano': 'Saint Stephen', 'de s silvestro': 'Saint Silvester', 'de b maria v': 'the Blessed Virgin Mary', 'de b maria virgine': 'the Blessed Virgin Mary', 'de beata maria': 'the Blessed Virgin Mary', 'de cruce': 'the Cross', 'de s p n dominico': 'our holy Father Dominic'})
 ABB = (('MM.', 'Martyrum'), ('Mart.', 'Martyris'), ('Conf.', 'Confessoris'), ('Virg.', 'Virginis'), ('Ep.', 'Episcopi'), ('Eccl.', 'Ecclesiæ'), ('Doct.', 'Doctoris'), ('Vid.', 'Viduæ'), ('Abb.', 'Abbatis'))
 def title_en(n):
@@ -129,10 +142,21 @@ def mem_title(n):
     e = title_en(n)
     for a, b in ((r'^(Decoll|Dedic|Ordin|Commemor|Transl)átio\b', r'\1atiónis'), (r'^(Inv|Conv|Impr)(énti|érsi|éssi)o\b', None), (r'^Cáthedra (Romána|Antiochéna)', None), (r'^Festivitas', 'Festivitátis')):
         if b: n = re.sub(a, b, n)
+    # the feasts named in the nominative, in the genitive after "Memoria" (chk09, 22 Dec 2026: "Memoria Oratio D. N. J. C.")
+    n = re.sub(r'^(Decoll|Dedic|Ordin|Commemor|Transl)atio\b', r'\1atiónis', n); n = re.sub(r'^Or[aá]tio\b(?= D\. N\.)', 'Oratiónis', n); n = re.sub(r'^(Appar|Despons)[ií]?[aá]?[tT]io\b', lambda m: {'Appar': 'Apparitiónis', 'Despons': 'Desponsatiónis'}[m.group(1)], n); n = re.sub(r'^Compássio\b|^Compassio\b', 'Compassiónis', n)
     n = re.sub(r'^Invéntio\b', 'Inventiónis', n); n = re.sub(r'^Convérsio\b', 'Conversiónis', n); n = re.sub(r'^Impréssio\b', 'Impressiónis', n)
     n = re.sub(r'^Cáthedra Romána\b', 'Cáthedræ Romanæ', n); n = re.sub(r'^Cáthedra Antiochéna\b', 'Cáthedræ Antiochénæ', n)
     return ('Memoria ' + n, 'Commemoration of ' + e) if e else None
 NOT = collections.Counter()
+US9 = r'in unitáte (ejúsdem )?Spíritus [Ss]ancti,? Deus:?,? per ómnia sæcula sæculórum\.$'
+def reopen(t):
+    """a prayer that comes to this step with its long ending already written out: the ending as the book begins it ('Per.', 'Per eúmdem.', 'Qui tecum vivit.', 'Qui vivis.'),
+    so that a prayer between others takes the short one ('Si vero particulam Per. post Orationem intermediam legeris, Oratio hac breviore clausula terminanda est: Per
+    Christum Dóminum nostrum. ... Si vero Oratio intermedia fuerit, eam ... breviore formula conclude', Modus terminandi Orationes, vol. 1 p. lxv, pdf 71)"""
+    for a, b in ((r'(Per) (eúmdem )?Dóminum nostrum Jesum Christum Fílium tuum,? qui tecum vivit et regnat ', None), (r'[Qq]ui tecum vivit et regnat ', 'Qui tecum vivit'), (r'[Qq]ui vivis et regnas(?: cum Deo Patre)? ', 'Qui vivis')):
+        m = re.search(r'(?<=[.:;,!?] )' + a + US9, t)
+        if m: return t[:m.start()] + (b or ('Per eúmdem' if m.group(2) else 'Per Dóminum')) + (' in unitáte ejúsdem' if m.group(m.lastindex or 0) == 'ejúsdem ' else '') + '.'
+    return t
 def parts(L):
     """a piece that holds several (lesson and responsory; chapter, responsory and versicle) in its parts, as in the 1954 Office"""
     L = [x if not re.match(r'^<h>(?:Lectio|Responsorium) [ivx]+</h>$', x[0]) else (re.sub(r'i</h>$', 'j</h>', x[0]), x[1]) for x in L]
@@ -203,7 +227,10 @@ def main():
                     for k, (a, e) in enumerate(L):
                         lg = LONG.get((c, k), False); body = re.sub(r'^⟦\w*⟧', '', a); fl = a[:len(a) - len(body)]
                         if (c, k) in LONG or (plain(L[0][0]) == 'salve regina' and len(body) > 60 and not body.startswith('<')):
-                            x = F.ended(body, re.sub(r'^⟦\w*⟧', '', e) or PREP, lg)
+                            b0 = body if lg else reopen(body); e0 = re.sub(r'^⟦\w*⟧', '', e) or PREP
+                            if b0 != body: e0 = re.sub(r'(?<=[.:;,!?] )([Tt])hrough (?:the same )?(?:our Lord )?Jesus Christ,? (?:our Lord, )?(?:thy|[Yy]our) Son,?(?: our Lord,)? who liv.*$', r'\1hrough our Lord.', e0)
+                            if b0 != body: e0 = re.sub(r'(?<=[.:;,!?] )([Ww])ho (liv\w+ (?:and reign\w*)) .*$', r'\1ho \2.', e0)
+                            x = F.ended(b0, e0, lg)
                             if x: a, e = fl + x[0], fl + x[1]; st['endings'] += 1
                             if not (k + 1 < len(L) and plain(L[k + 1][0]) == 'amen') and F.FULL.search(body if not x else x[0]): M.append((a, e)); a, e = fl + F.AM[0], fl + F.AM[1]
                         M.append((a, e))

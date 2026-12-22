@@ -4,6 +4,7 @@ the 1909"). Sources: the 1909 Breviary itself, read by the laptop's reader (tool
     python3 tools/b09/fill09.py            fill data/office1909 and print what was filled, by kind
 Each filler gives the page it rests on; a text that its source does not settle stays "in præparatione"."""
 import datetime, json, re, os, glob, hashlib, collections, sys, unicodedata, difflib
+import acc09
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..', '..'); D9 = os.environ.get('D9') or os.path.join(R, 'data', 'office1909')
 PRET = json.load(open(os.path.join(HERE, 'read09', 'pretiosa1909.json'), encoding='utf-8'))
 pl = lambda s: re.sub(r'<[^>]*>|⟦[^⟧]*⟧', '', s)
@@ -12,7 +13,7 @@ def K(s):
     return re.sub(r'[^a-z ]', '', s.replace('æ', 'ae').replace('œ', 'oe').replace('j', 'i'))
 hid = lambda s: hashlib.blake2b(s.encode('utf-8'), digest_size=8).hexdigest()[:10]
 EV = re.compile(r'(?i)(?:L[eé]ctio sancti Evang[eé]lii )?sec[uú]ndum (Matth[æǽ]um|Marcum|Lucam|Jo[aá]nnem)[.,]?(?:</r>)?\s*(?:<r>)?\s*Cap\. ?(\d+)\.?(?:</r>)?\s*\n(.*?)\s*Et r[eé]liqua', re.S)
-NAME = {'matthaeum': 'Matthǽum', 'marcum': 'Marcum', 'lucam': 'Lucam', 'ioannem': 'Joánnem'}
+NAME = {'matthaeum': 'Matthæum', 'marcum': 'Marcum', 'lucam': 'Lucam', 'ioannem': 'Joánnem'}
 def titles(day): return [t.split(' ~ ')[0] for t in day.get('t') or []]
 def same(a, b):
     a, b = (re.sub(r'\b(s|ss|b|bb|ord|praed|op|conf\w*|virg\w*|mart\w*|episc?\w*|et|totum|duplex|simplex|oratio|soc\w*)\b', ' ', K(x)).split() for x in (a, b))
@@ -60,7 +61,7 @@ def put(day, r, G, new, st):
     """the cell's lines replaced: new = [(Latin line, the index of the old line it keeps the English of, or None)]; a new line has its Latin
     in the English cell too, which finish09.py then looks up or marks (English in preparation)"""
     la, en = G(r[0]).split('\n'), G(r[1]).split('\n'); same = r[0] == r[1] or len(la) != len(en)
-    y = '\n'.join(a for a, _ in new); z = y if same else '\n'.join(en[k] if k is not None else a for a, k in new)
+    new = [(acc09.acc(a), k) for a, k in new]; y = '\n'.join(a for a, _ in new); z = y if same else '\n'.join(en[k] if k is not None else a for a, k in new)
     for j, t in ((0, y), (1, z)): i = hid(t); day['b'][i] = t; r[j] = i
     if len(la) != len(en) and r[0] != r[1]: st['English of another length'] += 1
 FE = {}
@@ -180,7 +181,7 @@ def main():
             p = pretiosa(date, d, G)
             if not p: left['pretiosa'].append(date[5:] + ' ' + (titles(d) or ['?'])[0][:40]); continue
             n, c, x, why = p
-            x = x if '<c>' in x[:6] else re.sub(r'^(\w)', r'<c>\1</c>', x)
+            x = re.sub(r'^<c>(\w)</c>', r'\1', x)      # no large initial: as finish09.py leaves the other days
             y = t.replace(PREPG, '⟦c⟧<r>Secúndum %s. Cap. %s.</r>\n⟦c⟧%s Tu autem Dómine miserére nostri.\n⟦c⟧<r>℟.</r> Deo grátias.' % (n, c, x.replace('\n', ' ')))
             K_ = t.split('\n'); j = next(k for k, x_ in enumerate(K_) if PREPG in x_); Y = y.split('\n')          # the lines of the cell; the Gospel in place of the gap
             put(d, r, G, [(x_, k) for k, x_ in enumerate(K_[:j])] + [(x_, None) for x_ in Y[j:len(Y) - (len(K_) - j - 1)]] + [(x_, j + 1 + k) for k, x_ in enumerate(K_[j + 1:])], st)

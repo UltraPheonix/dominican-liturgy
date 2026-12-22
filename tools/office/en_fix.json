@@ -117,9 +117,9 @@
 },
 {
 "la": "Cujus non sum dignus corrígiam calceaménti sólvere",
-"old": "Whose I am not worthy.",
-"new": "Whose shoe I am not worthy to loose.",
-"src": "file: 1909 2027-01-01 Matutinum"
+"old": "*",
+"new": "The latchet of whose shoe I am not worthy to loose.",
+"src": "Douay-Rheims John 1:27"
 },
 {
 "la": "Víndica Dómine sánguinem Sanctórum tuórum",
@@ -509,5 +509,72 @@
 "new": "have mercy on us, * Alleluia, alleluia.",
 "part": true,
 "src": "asterisk moved to the Latin division; words untouched"
+},
+{
+"la": "Dómine quinque talénta tradidísti mihi",
+"old": "Lord, Thou deliverest unto me five talents behold, I have gained",
+"new": "Lord, thou deliveredst unto me five talents: behold, I have gained",
+"part": true,
+"src": "Matt 25:20, tradidísti: Douay-Rheims \"thou didst deliver to me five talents, behold I have gained\"; the rest of the filed words untouched",
+"rite": "1909"
+},
+{
+"la": "Justus ut palma florébit * In domo Dómini",
+"old": "like the palm * tree In the house",
+"new": "like the palm tree * In the house",
+"part": true,
+"src": "asterisk moved to the Latin division; words untouched",
+"rite": "1909"
+},
+{
+"la": "Hæc est domus Dómini * Fírmiter ædificáta",
+"old": "This is the Lord's * house stoutly",
+"new": "This is the Lord's house * stoutly",
+"part": true,
+"src": "asterisk moved to the Latin division; words untouched",
+"rite": "1909"
+},
+{
+"la": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro",
+"old": "this parable The kingdom",
+"new": "this parable: The kingdom",
+"part": true,
+"src": "the colon of the Latin",
+"rite": "1909"
+},
+{
+"la": "Posuísti Dómine super caput ejus",
+"old": "O Lord, Thou hast set a crown of precious stones.",
+"new": "Thou hast set, O Lord, upon his head.",
+"src": "the filed words of the two lines were in the order of the English sentence, so that at Sext and None \"Upon his head\" stood twice and the crown was lacking; now each line beside its Latin (Ps 20:4)",
+"rite": "1909"
+},
+{
+"la": "Posuísti Dómine super caput ejus",
+"old": "Thou hast set, O Lord, Upon his head.",
+"new": "Thou hast set, O Lord, upon his head.",
+"src": "the filed words of the two lines were in the order of the English sentence, so that at Sext and None \"Upon his head\" stood twice and the crown was lacking; now each line beside its Latin (Ps 20:4)",
+"rite": "1909"
+},
+{
+"la": "Posuísti Dómine super caput ejus, allelúia",
+"old": "O Lord, Thou hast set a crown of precious stones, alleluia.",
+"new": "Thou hast set, O Lord, upon his head, alleluia.",
+"src": "the filed words of the two lines were in the order of the English sentence, so that at Sext and None \"Upon his head\" stood twice and the crown was lacking; now each line beside its Latin (Ps 20:4)",
+"rite": "1909"
+},
+{
+"la": "Corónam de lápide pretióso",
+"old": "Upon his head.",
+"new": "A crown of precious stones.",
+"src": "the filed words of the two lines were in the order of the English sentence, so that at Sext and None \"Upon his head\" stood twice and the crown was lacking; now each line beside its Latin (Ps 20:4)",
+"rite": "1909"
+},
+{
+"la": "Corónam de lápide pretióso, allelúia",
+"old": "Upon his head, alleluia.",
+"new": "A crown of precious stones, alleluia.",
+"src": "the filed words of the two lines were in the order of the English sentence, so that at Sext and None \"Upon his head\" stood twice and the crown was lacking; now each line beside its Latin (Ps 20:4)",
+"rite": "1909"
 }
 ]

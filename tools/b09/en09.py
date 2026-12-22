@@ -5,7 +5,10 @@ headings of the Gospel at the Pretiosa ("Secúndum Lucam. Cap. 1."), which stood
 Only the English column is touched."""
 import glob, hashlib, json, os, re
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); D9 = os.environ.get('D9') or R + '/data/office1909'
-T = json.load(open(R + '/tools/b09/fix/en_lines09.json', encoding='utf-8'))['lines']
+T = dict({k: v for k, v in json.load(open(R + '/tools/b09/fix/r2_rules.json', encoding='utf-8')).get('_en', {}).items() if k != '_about'}, **json.load(open(R + '/tools/b09/fix/en_lines09.json', encoding='utf-8'))['lines'])      # the lines the rules of the second round add, then the corrections
+U = json.load(open(R + '/tools/b09/fix/r2_rules.json', encoding='utf-8')).get('_en_fill', {})      # only where the line stands without English
+import sys; sys.path.insert(0, R + '/tools/b09'); import acc09
+T = {acc09.acc(k): v for k, v in T.items()}; U = {acc09.acc(k): v for k, v in U.items()}      # the keys as the texts stand after acc09.py
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 EV = {'Matthæum': 'Matthew', 'Matthǽum': 'Matthew', 'Marcum': 'Mark', 'Lucam': 'Luke', 'Joánnem': 'John'}
 PRE = re.compile(r'^((?:⟦\w*⟧)*)(<[nhr]>)?(.*?)(</[nhr]>)?$')
@@ -14,8 +17,9 @@ def body(x):
     m = re.match(r'^((?:⟦\w*⟧)*(?:<r>(?:[℣℟]\.(?:br\.)?|Ant\.)</r> |<[nhr]>(?!.*</[nhr]> ))?)(.*?)(</[nhr]>)?$', x)
     return m.group(1), re.sub(r'\s+', ' ', re.sub(r'<br> ?', ' ', re.sub(r'</?[nhrc]>', '', m.group(2)))).strip(), m.group(3) or ''
 def english(x, y):
-    a, t, z = body(x)
+    a, t, z = body(acc09.acc(x))
     if t in T: return a + T[t] + z
+    if t in U and 'English in preparation' in y: return a + U[t] + z
     m = re.match(r'^Secúndum (Matth[æǽ]um|Marcum|Lucam|Joánnem)\. Cap\. (\d+)\.$', t)
     if m and re.search(r'Sec[uú]ndum|English in prep', y): return '%sAccording to %s. Chapter %s%s' % (a, EV[m.group(1)], m.group(2), z)
     if t == 'Deo grátias.' and y == x: return a + 'Thanks be to God.' + z

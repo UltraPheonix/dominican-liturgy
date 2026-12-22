@@ -1,4 +1,6 @@
 # Calendarium of the 1909 Breviary (vol. 1 pdf 24-37), transcribed from the page images. MM-DD | title | rank ; further lines = commemorations
+# corrected by the book's own 'Mutanda et addenda' (vol. 1 pdf 1560, vol. 2 pdf 1368) and Appendix (pdf 1296-1306, 1563), Joseph 21 Dec 2026: the Holy Name on the first Sunday after the
+# octave of the Epiphany (movable, build.py mov9), B. Francis de Capillas 15 Jan., the Apparition 11 Feb., the Espousals 20 Feb., B. Zedislava 28 Nov.; S. Peter of Alcantara Simplex (vol. 2 p. 895, pdf 977)
 01-01|Circumcisio Dómini|Totum Duplex
 01-02|Octava S. Stéphani Protomártyris|Tres Lectiones
 01-03|Octava S. Joánnis Apóstoli et Evangelístæ|Tres Lectiones
@@ -8,7 +10,7 @@
 01-10|B. Gundisálvi Conf. O.P.|Totum Duplex
 01-13|Octava Epiphaníæ|Simplex
 01-14|S. Hilárii Ep., Conf. et Eccl. Doct.|Duplex
-01-15|SS. Nóminis Jesu|Totum Duplex
+01-15|B. Francísci de Capíllas Mart. O.P.|Totum Duplex
 01-15|S. Mauri Abbátis|Memoria
 01-16|B. Stéphanæ de Quinzánis V. O.P.|Duplex
 01-16|S. Marcélli Papæ et Mart.|Memoria
@@ -50,8 +52,7 @@
 02-09|B. Bernárdi Scammácca Conf. O.P.|Duplex
 02-09|S. Apollóniæ Virg. et Mart.|Memoria
 02-10|S. Scholásticæ Virg.|Duplex
-02-11|Desponsátio B. Maríæ Virg.|Totum Duplex
-02-11|S. Joseph Conf. et Sponsi B. Maríæ Virg.|Memoria
+02-11|Apparítio B. Maríæ Virg. Immaculátæ|Totum Duplex
 02-12|B. Reginaldi Conf. O.P.|Duplex
 02-13|S. Catharínæ de Ríciis V. O.P.|Totum Duplex
 02-14|B. Nicolái Páleæ Conf. O.P.|Duplex
@@ -60,6 +61,8 @@
 02-17|Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum|Duplex
 02-18|B. Lauréntii a Ripafrácta Conf. O.P.|Duplex
 02-19|B. Álvari Cordubénsis Conf. O.P.|Duplex
+02-20|Desponsátio B. Maríæ Virg.|Totum Duplex
+02-20|S. Joseph Conf. et Sponsi B. Maríæ Virg.|Memoria
 02-20|Octava S. Catharínæ de Ríciis Virg. O.P.|Simplex
 02-21|B. Aimónis Taparélli Conf. O.P.|Duplex
 02-21|S. Valentíni Mart.|Memoria
@@ -338,7 +341,7 @@
 10-15|S. Terésiæ Virg.|Totum Duplex
 10-17|Octava S. Ludovíci Bertrándi|Simplex
 10-18|S. Lucæ Evangelístæ|Totum Duplex
-10-19|S. Petri ab Alcántara Conf.|Duplex
+10-19|S. Petri ab Alcántara Conf.|Simplex
 10-20|S. Marci Papæ et Conf.|Tres Lectiones
 10-20|SS. Sérgii, Bacchi, Marcélli et Apulei MM.|Memoria
 10-21|SS. Ursulæ et Sociárum VV. et MM.|Totum Duplex
@@ -388,6 +391,7 @@
 11-26|S. Andréæ Avellíni Conf.|Duplex
 11-27|B. Margarítæ de Sabáudia Vid. O.P.|Duplex
 11-27|SS. Vitális et Agrícolæ MM.|Memoria
+11-28|B. Zedislávæ Berkiánæ O.P.|Duplex
 11-29|B. Jacóbi de Benefáctis Ep. et Conf. O.P.|Duplex
 11-29|S. Saturníni Ep. et Mart.|Memoria
 11-29|Vigília|
