@@ -418,6 +418,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Rites: Communion of the sick, hour of death, commendation, burial (Processionarium 1913 pp. 162-218, 1930 pp. 158-215)
 - [x] Rites: reception of novices to the habit and the profession of a friar (1913 pp. 146-152, 441-443; 1930 pp. 149-158), read by a second reader against every page (v623, 22 Dec 2026)
 - [x] Rites: blessings, before the next rites (Joseph, 22 Dec 2026: "Can you put blessings on there before the next rites and stuff") — done 22 Dec 2026, v625
+- [x] Library: the hymns sung whole have the Order's own words (Joseph, 22 Dec 2026: "Make sure that all the chant also makes it on the library") — done v626
 - [x] Rites: the notes of what is sung; English names turned into Latin (Joseph, 22 Dec 2026) — done v625
 - [ ] Library: 27 whole hymns (gabc/op-hyf-*) whose later strophes are Divinum Officium's words: set the words of the Order's Breviaries (tools/hymns/build_full.py)
 - [ ] Chant: 282 places where a bar stands inside a word in the pieces read from the Antiphonary of 1862 (tools/chant/split_words.txt): look at the page

@@ -16,8 +16,9 @@ for c in L:
         cid = c[0]
         c[6] = 'data/chant/op/%s.gabc' % cid[1:] if cid.startswith('o') and os.path.exists('data/chant/op/%s.gabc' % cid[1:]) else 'gabc/%s.gabc' % cid
 TX = json.load(open('tools/hymns/texts.json', encoding='utf-8'))
+OFF = json.load(open('tools/hymns/office_texts.json', encoding='utf-8'))   # the words of the Order's Breviaries (tools/hymns/office_texts.py): first of all, and the only ones where the Office has the hymn (22 Dec 2026)
 # not strophic hymns: canticle verses, a refrain hymn, an antiphon
-SKIP = {'6986', '7136', 'op13-glorialaus', 'o5238', 'o6705', 'o4945'}
+SKIP = {'o7240', 'oTa1-5', 'op13-tedeum', '6986', '7136', 'op13-glorialaus', 'o5238', 'o6705', 'o4945'}
 # the words where tools/hymns/texts.json has none that fits: the old (unrevised) texts the Dominican books keep, as the
 # monastic breviary prints them (Divinum Officium, horas/Latin: HymnusM), or the Dominican office with its doxology resolved
 DOM = 'Divinum Officium (the old text, as the monastic breviary keeps it)'
@@ -56,6 +57,11 @@ def key(s): return ' '.join(re.findall(r'[a-z]+', norm(s))[:4])
 def syllabify(lines):
     r = subprocess.run(['node', 'tools/hymns/syl.js'], input=json.dumps(lines), capture_output=True, text=True)
     out = json.loads(r.stdout)
+    # cui is one syllable, and so is the Ray- of Raymúndus (Cælitum Joseph: "Turba, cui pronus famulátur æther"; Sacra Raymúndi)
+    for l in out:
+        for w in l:
+            for j in range(len(w) - 1):
+                if (re.match(r'^[Cc]u$', w[j]) and re.match(r'^i\W*$', w[j + 1]) and j == 0 and len(w) == 2) or (w[j] == 'Ra' and w[j + 1] == 'y'): w[j:j + 2] = [w[j] + w[j + 1]]; break
     # Hyacínthus: Hya- one syllable, as the Dominican melody sings it (Vox pura: "Et cor Hya-cín-thi mé-ri-tum")
     for l in out:
         for w in l:
@@ -97,6 +103,7 @@ def melody(path):
         tt = re.sub(r'<[^>]+>', '', t).strip()
         # the book's variants for the lines of later stanzas (O gente felix: "Str. 2. Hac vidit æde aut."): not the melody
         if re.match(r'^Str\.', tt): break
+        if tt == '2.' and n.strip() == '::' and seq and '...' in ''.join(x for x, _ in toks[i:]): break      # the page goes on with the first words of the second stanza (Iste Conféssor)
         # the Amen and anything after it
         if re.match(r'^A$', tt) and i + 1 < len(toks) and re.match(r'^men', re.sub(r'<[^>]+>', '', toks[i + 1][0]).strip()):
             amen = (n, toks[i + 1][1]); break
@@ -158,6 +165,13 @@ def elide(words, target, partial=False):
         i += 1
     return flat if count() == target else (flat if partial else None)
 
+def office_words(k, first):
+    out = list(OFF.get(k, []))
+    for kk, lst in OFF.items():
+        if kk == k: continue
+        for v in lst:
+            if difflib.SequenceMatcher(None, first, re.findall(r'[a-z]+', norm(' '.join(v[1][0])))[:8]).ratio() >= 0.75: out.append(v)
+    return sorted(out, key=lambda v: '1924' not in v[0])
 def build(c):
     cid, inc, typ, mode, src, gb, f = c[:7]
     if not os.path.exists(f): return None, 'no file'
@@ -166,8 +180,9 @@ def build(c):
     mtext = ' '.join(''.join(w) for w in mwords)
     k = key(mtext)
     first = re.findall(r'[a-z]+', norm(mtext))[:8]
-    cands = ([list(OLDTX[cid])] if cid in OLDTX else []) + list(TX.get(k, []))
-    for kk, lst in TX.items():
+    own = office_words(k, first)
+    cands = own or ([list(OLDTX[cid])] if cid in OLDTX else []) + list(TX.get(k, []))
+    for kk, lst in ({} if own else TX).items():
         if kk == k: continue
         for v in lst:
             if difflib.SequenceMatcher(None, first, re.findall(r'[a-z]+', norm(' '.join(v[1][0])))[:8]).ratio() >= 0.75: cands.append(v)
@@ -321,7 +336,7 @@ for c in L:
         # the stanzas that could not be set in notes are shown as text below the first (the library), from the same source
         clef, seq, mwords, amen = melody(c[6])
         mtext = ' '.join(''.join(w) for w in mwords); first = re.findall(r'[a-z]+', norm(mtext))[:8]
-        for lst in TX.values():
+        for lst in [office_words(key(mtext), first)] + list(TX.values()):
             for v in lst:
                 if difflib.SequenceMatcher(None, first, re.findall(r'[a-z]+', norm(' '.join(v[1][0])))[:8]).ratio() >= 0.75 and c[0] not in EXTRA:
                     EXTRA[c[0]] = [v[0], [l for st in v[1][1:] for l in st + ['']]]
