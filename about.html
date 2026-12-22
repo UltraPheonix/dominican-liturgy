@@ -119,6 +119,19 @@
         collection of <a href="https://www.artic.edu/open-access">The Art Institute of Chicago</a> (CC0), among them works of
         Dürer, Raphael, Schongauer, Barocci, Fra Bartolommeo, Tiepolo and Neri da Rimini. Each is named in the credits of the booklet it is in.</li>
     </ul>
+
+    <!-- (Joseph, 22 Dec 2026: "Maybe keep it as an Easter egg for the entire website at the bottom of the about section labeled 'super trad mode' which switches us to vs on the website") -->
+    <div class="ab-trad">
+      <button type="button" role="switch" aria-checked="false" id="superTrad"><b>Super trad mode</b><i aria-hidden="true"></i></button>
+      <p lang="la">Dóminus vobíscum. Et cum spíritu tuo.</p>
+    </div>
+    <script>
+      (function () {
+        var b = document.getElementById('superTrad'), H = document.documentElement, on = false; try { on = localStorage.getItem('superTrad') === '1'; } catch (e) {}
+        var show = function () { b.setAttribute('aria-checked', on ? 'true' : 'false'); H.classList.toggle('trad', on); };
+        b.addEventListener('click', function () { on = !on; try { if (on) localStorage.setItem('superTrad', '1'); else localStorage.removeItem('superTrad'); } catch (e) {} show(); }); show();
+      })();
+    </script>
   </main>
   </div></div>
 <script src="js/ui.js"></script>

@@ -767,6 +767,19 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hw-days button.on {
 .kyp-row select { min-width: 0; }
 /* the Passion's voice letter for Christ (✠): one small glyph (DejaVu Sans, scaled to about the x-height), as the Missal's
    small red cross; used only for U+2720, inside the Passion's chant and text */
+/* "Super trad mode" (About, at the very end; Joseph, 22 Dec 2026): the Latin with v for u, as in the oldest books. Only the letters are drawn otherwise (tools/fonts/trad.py): the text stays as it is */
+@font-face { font-family: 'Trad CG'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/trad/cg-400-normal.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad CG'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/trad/cg-500-normal.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad CG'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/trad/cg-600-normal.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad CG'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/trad/cg-400-italic.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad SC'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/trad/sc-500.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad SC'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/trad/sc-600.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad EB'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/trad/eb-400.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad CT'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/trad/ct-400.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+@font-face { font-family: 'Trad EB'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/trad/eb-500.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
+html.trad :is([lang="la"]:not(html, body), .o-lp:not(.no-en) > .o-la, .o-h-la, .o-head h1, .o-head .o-sub, p.la, span.la, .mass-head h1, .hw-chant-n) { --serif: 'Trad CG', 'Cormorant Garamond', 'Crimson Text', Georgia, serif; --caps: 'Trad SC', 'Cormorant SC', 'Cormorant Garamond', Georgia, serif; --say: 'Trad EB', 'EB Garamond', 'Cormorant Garamond', Georgia, serif; }
+:where(html.trad) :where([lang="la"]:not(html, body), .o-lp:not(.no-en) > .o-la, p.la, span.la) { font-family: var(--serif); }
+html.trad svg.Exsurge :is(.lyric, .dropCap) { font-family: 'Trad CT', 'Crimson Text', serif !important; }
 @font-face { font-family: 'Hw Cross'; src: url('fonts/hw-cross.ttf'); unicode-range: U+2720; }
 .part.hw .hw-pp-chant svg text.lyric { font-family: 'Hw Cross', 'Crimson Text', serif; }
 .part.hw .hw-pp p { font-family: 'Hw Cross', 'Cormorant Garamond', 'Crimson Text', Georgia, serif; }
@@ -1110,3 +1123,8 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
 .rx-n:hover, .rx-n[aria-expanded="true"] { opacity: 1; }
 #office .rubl:has(.rx-n) { cursor: pointer; }
 @media print { .rx-n { display: none; } #office .rx-full { display: none; } }
+.ab-trad { margin: 64px 0 24px; padding: 18px 0 0; border-top: 1px solid var(--line); }
+.ab-trad button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; max-width: 420px; min-height: 48px; padding: 0; border: 0; background: none; color: var(--ink); font: 400 17px/1.3 var(--ui, system-ui, sans-serif); text-align: left; cursor: pointer; }
+.ab-trad button b { font-weight: 600; } .ab-trad button i { position: relative; flex: none; width: 50px; height: 30px; border-radius: 15px; background: var(--line); transition: background .15s; } .ab-trad button i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .15s; }
+.ab-trad button[aria-checked="true"] i { background: var(--rubric); } .ab-trad button[aria-checked="true"] i::after { transform: translateX(20px); } .ab-trad button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 4px; border-radius: 8px; }
+.ab-trad p { margin: 6px 0 0; font: 400 23px/1.4 var(--serif); color: var(--muted); }

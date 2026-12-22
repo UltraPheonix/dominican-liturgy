@@ -373,10 +373,11 @@
     aqvinc: 'Water of St Vincent Ferrer', conc: 'A preacher before the sermon', exit: 'Friars setting out', adv: 'Friars coming home', itin: 'Prayers for setting out', via: 'Daily prayers on the way', prel: 'A Master, Provincial or Prior, coming or leaving', tert: 'Lay Dominicans, with plenary indulgence',
     papa: 'In the name of the Pope', pueri: 'Children', blas: 'St Blaise: candles and throats', lintea: 'Linen for the sick', agri: 'Fields, vineyards and gardens', equi: 'Horses and other animals', pecora: 'Sick cattle', param: 'Vestments', mappa: 'Altar cloths', corpor: 'Corporals and palls',
     tabern: 'A tabernacle or ciborium', lapis: 'A foundation stone', omnis: 'Anything without its own blessing', omnia: 'Anything without its own blessing (the book of blessings)', coll: 'Collation on fast days', agnus: 'A lamb at Easter', carn: 'Meat', fruct: 'New fruits', comest: 'Any food', oleum: 'Oil'};
-  var ORDER = ['dev', 'home', 'table', 'food', 'people', 'sick', 'wear', 'field', 'altar', 'saints', 'any'], GNAME = {dev: 'Rosaries, images, candles', home: 'House and home', table: 'Grace at meals', food: 'Food and drink', people: 'People and journeys', sick: 'The sick', wear: 'Habit, scapular, clothing', field: 'Animals and fields', altar: 'For the altar', saints: 'St Peter Martyr, St Vincent', any: 'Anything else'};
+  var ORDER = [], GNAME = {};   // (the groups and their order come with the blessings: tools/rites/blessings.py)
   function bname(p) { return NAME58[p.id] || p.en; }
   var seen = []; try { seen = JSON.parse(localStorage.getItem('blSeen') || '[]'); } catch (e) {}
   function list(t, r, y, keep) {   // the blessings: a search, the last ones opened, and the groups, all on one screen
+    if (!ORDER.length) r.groups.forEach(function (g) { ORDER.push(g[0]); GNAME[g[0]] = g[1]; });
     box.innerHTML = ''; unprint(); H.classList.remove('rt-reading'); var P9 = r.editions['1909'].parts, wide = window.innerWidth > 760;
     box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>' + t.en + '</span>'})]));
     var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'What do you want to bless?', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
@@ -411,8 +412,12 @@
     return a.slice(0, 4).join(', ');
   }
   function needs(t, p) {
-    var n = t.id === 'blessings' ? p.need : (NEED || {})[t.id]; if (!n || !Object.keys(n).length) return null; var ROW = [['wear', 'Wear'], ['have', 'Have ready'], ['who', 'Who may give it'], ['note', '']];
-    if (t.id === 'confession' && /^(mortis|frep)$/.test(S.form)) return null; n = copy(n); if (t.id === 'anointing' && S.unct === 'one') n.have = n.have.replace('six balls of', 'some'); if (t.id === 'profession' && (S.era === 'old' || S.prof === 'temp')) n.have = 'The new scapular; ' + n.have.charAt(0).toLowerCase() + n.have.slice(1);
+    // the rows of the rite, then those that hold only for a setting ("burial@dead=chi", or "@rosf=short" in a blessing)
+    var A = t.id === 'blessings' ? p.need || {} : NEED || {}, pre = t.id === 'blessings' ? '' : t.id, n = copy(t.id === 'blessings' ? A : A[t.id] || {}), ROW = [['wear', 'Wear'], ['have', 'Have ready'], ['who', 'Who may give it'], ['note', '']];
+    if (t.id === 'confession' && /^(mortis|frep)$/.test(S.form)) return null;
+    Object.keys(A).forEach(function (k) { var c = k.split('@'); if (c.length < 2 || c[0] !== pre) return; if (c[1].split(',').every(function (x) { x = x.split('='); return S[x[0]] === x[1]; })) n = copy(n, A[k]); });
+    if (!ROW.some(function (x) { return n[x[0]]; })) return null;
+    if (t.id === 'anointing' && S.unct === 'one') n.have = n.have.replace('six balls of cotton wool or linen for each', 'cotton wool or linen').replace('six balls of', 'some'); if (t.id === 'profession' && (S.era === 'old' || S.prof === 'temp')) n.have = 'The new scapular; ' + n.have.charAt(0).toLowerCase() + n.have.slice(1);
     return el('dl', {class: 'rt-need'}, [].concat.apply([], ROW.filter(function (x) { return n[x[0]]; }).map(function (x) { return [el('dt', {text: x[1]}), el('dd', {text: n[x[0]]})]; })));
   }
   function parts(secs) {   // where one is in a long rite: the name of the part, and the others under it

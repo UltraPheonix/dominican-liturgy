@@ -416,6 +416,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Rites: the baptism form seen on the page images of the Rituale Romanum, 1937 printing (Joseph allowed the download; 21 Dec 2026, v610)
 - [ ] Rites: a second reader for the English and for the sister and plural forms
 - [x] Rites: Communion of the sick, commendation of the dying, burial (Processionarium 1913 pp. 162-221, 1930 pp. 158-219; v630, 22 Dec 2026; every Latin line read a second time on the pages of both editions)
+- [x] Rites: "Wear / Have ready / Who may give it" read by a second reader (v631)
+- [ ] Hymns: the site keeps one tone for each hymn whatever the rank; the Antiphonary of 1933 gives tones by rank (e.g. pp. 46*-49*, 107*): Pia mater, Hujus obténtu, Quæ vox, Vírginis proles, Sanctórum méritis
 - [ ] Rites: the commendation of a dying lay person (1913 pp. 212-214)
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
 - [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which

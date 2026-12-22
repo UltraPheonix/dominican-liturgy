@@ -4,6 +4,7 @@
    'first': English on top, its Latin under it (Joseph, 22 Dec 2026: "Add an option to the entire website to have the english on top and the latin on the
             bottom. It should be latin only, latin on top, english on top, english"); the pages see it as 'both' turned round: body.en-both.en-first
    'en'   : English only where there is a translation */
+try { if (localStorage.getItem('superTrad') === '1') document.documentElement.classList.add('trad'); } catch (e) {}   // "Super trad mode" (the end of the About page): v for u in the Latin
 (function () {
   var KEY = 'enMode';
   // the propers page (index.html?p) opens in Latin and English; a choice made there lasts the visit and leaves the site's setting alone

@@ -12,8 +12,23 @@ BOOK = {'F': 'Formularium benedictionum et absolutionum ad usum FF. Ordinis Præ
         'A': 'Formularium benedictionum et absolutionum ad usum FF. Ordinis Prædicatorum, 5th edition, with the appendix of Master Louis Theissling, 1919',
         '1909': 'Breviarium juxta ritum S. Ordinis Prædicatorum, Master Hyacinth Cormier, 1909, vol. 1',
         '1924': 'Breviarium juxta ritum S. Ordinis Prædicatorum, Master Louis Theissling, 1924'}
-GROUPS = [['home', 'The home'], ['table', 'At table'], ['food', 'Food'], ['dev', 'Rosaries, candles and images'], ['wear', 'Things worn'], ['saints', 'Saint Peter Martyr and Saint Vincent Ferrer'],
-          ['people', 'People and journeys'], ['sick', 'The sick'], ['field', 'Animals and fields'], ['altar', 'For the altar'], ['any', 'Anything else']]
+# the groups a person looks under, and their order (Joseph, 22 Dec 2026: "In the blessings section why is holy water under house, please categorize all of them a bit better,
+# you don't have to follow exactly what the book does specifically there"): group, name, the blessings in it
+GROUPS = [['dev', 'Rosaries, crosses, images and candles', 'rosar crux imago icon candros candex orvinc'],
+          ['water', 'Holy water', 'aqua aqvinc aqpet'],
+          ['home', 'House and buildings', 'locus domnova domalio dompasc thal puteus lapis terr'],
+          ['table', 'Meals and food', 'mensa coll panis carn agnus ova fruct oleum comest'],
+          ['fam', 'Mothers and children', 'mulier infans pueri'],
+          ['sick', 'The sick', 'lintea blas'],
+          ['way', 'Journeys', 'itin via exit adv'],
+          ['field', 'Animals and fields', 'agri equi pecora'],
+          ['flower', 'Flowers and branches', 'rosae oliv palm'],
+          ['wear', 'Habit, scapular and clothing', 'vestim velum cing vestbmv'],
+          ['altar', 'For the altar', 'param mappa corpor tabern osten incens'],
+          ['order', 'In the Order', 'tert conc prel papa'],
+          ['any', 'Anything else', 'omnia omnis']]
+PLACE = {x: (n, k, g[0]) for n, g in enumerate(GROUPS) for k, x in enumerate(g[2].split())}
+GROUPS = [g[:2] for g in GROUPS]
 END = {'Pd': 'Per Dóminum [+nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum].',
        'Pde': 'Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.',
        'Pdej': 'Per Dóminum [+nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat] in unitáte ejúsdem [+Spíritus sancti Deus, per ómnia sæcula sæculórum].',
@@ -235,7 +250,9 @@ def parts(ed):
     f = [dict(p, book=BOOK[ed]) for p in f if raw[p['id']].split('.')[n] != '0']
     if ed == '1924': f = [dict(p, la=T24.get(p['id'], p['la'])) for p in f]
     if ed == '1909': f += [dict(p, book=BOOK['A' if p['id'] in ('blas', 'osten') else 'F']) for p in read('blessings_form.txt', 'F')]
-    order = [g[0] for g in GROUPS]; return sorted(f, key=lambda p: order.index(p['g']))
+    assert ed == '1924' or {p['id'] for p in f} == set(PLACE), {p['id'] for p in f} ^ set(PLACE)
+    for p in f: p['g'] = PLACE[p['id']][2]
+    return sorted(f, key=lambda p: PLACE[p['id']])
 T24 = {'itin': 'Orationes itinerantium in itineris ingressu dicendæ', 'tert': 'Benedictio cum Indulgentia plenaria Tertiariis sæcularibus in Confessionali danda'}   # (titles the Breviary of 1924 words otherwise, pp. 178*, 181*)
 SW = [dict(id=i, vals=[[v, ''] for v in vs.split()]) for i, vs in (('agr', 'field vine garden'), ('loc', 'place house'), ('meat', 'sheep birds other'), ('thing', 'one more'), ('wear', 'm f'), ('inf', 'one more'),
       ('kids', 'boys girls'), ('art', 'pic sculp'), ('img', 'lord bvm apo mar conf pont virg'), ('rel', 'relic image'), ('whom', 'master prov prior'), ('way', 'come go'), ('meal', 'dinner fast supper'), ('tri', 'no yes'), ('rosf', 'long short'), ('terti', 'many one'))]
