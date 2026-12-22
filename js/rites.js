@@ -18,16 +18,17 @@
     {id: 'dying', file: 'anointing', tab: 'Blessing of the dying', la: 'Benedictio Apostolica in articulo mortis', en: 'The Apostolic Blessing at the Hour of Death'},
     {id: 'blessings', file: 'blessings', tab: 'Blessings', la: 'Benedictiones', en: 'Blessings'},
     {id: 'habit', file: 'habit', tab: 'The habit', la: 'De receptione Novitiorum ad Habitum', en: 'The Reception of Novices to the Habit'},
-    {id: 'profession', file: 'profession', tab: 'Profession', la: 'Modus faciendi Professionem', en: 'The Profession of a Friar'}];
+    {id: 'profession', file: 'profession', tab: 'Profession', la: 'Modus faciendi Professionem', en: 'The Profession of a Friar'},
+    {id: 'veil', file: 'veiling', tab: 'The veil', la: 'Officium ad ponendum velum Monialibus', en: 'The Giving of the Veil to a Nun', ed: '1913'}];   // (1930 leaves it to a book of its own)
   var FAC2 = 'These are the texts of the Order’s books as they stood. The law now in force decides who may use them, and how.';
   var SHORT = {ad: 'Procession', 'in': 'In the sickroom', ven: 'Pardon and Confiteor', ps: 'Penitential Psalms', un: 'Anointing', or: 'Prayers', abs: 'Absolution', mort: 'Blessing at the hour of death', com: 'Holy Communion', fin: 'Conclusion', obit: 'If death comes',
-    'habit-cap': 'In the Chapter', ves: 'Clothing', ecc: 'Prayers', pax: 'Kiss of peace', pro: 'New name', 'profession-cap': 'In the Chapter', vow: 'The vow', sca: 'Scapular', 'profession-fin': 'Kiss of peace'};
-  var DATA = {}, PS = null, cur = null, KEY = 'rites2';
-  var DEF = {era: 'new', rub: 'short', who: 'm', sex: 'm', num: 'one', pen: 'cleric', form: 'com', grp: 'friars', occ: 'feast', mensa: 'no', priest: 'no', unct: 'all', comm: 'no', death: 'no', time: 'whole', nov: 'one', lay: 'no', prof: 'temp', term: 'three', rec: 'prior',
+    'habit-cap': 'In the Chapter', ves: 'Clothing', ecc: 'Prayers', pax: 'Kiss of peace', pro: 'New name', 'profession-cap': 'In the Chapter', vow: 'The vow', sca: 'Scapular', mis: 'Mass', call: 'Veni, sponsa', psal: 'Psalm', pre: 'Prayers', vel: 'Blessing of the veil', imp: 'Veiling', amo: 'Amo Christum', red: 'Return', 'profession-fin': 'Kiss of peace'};
+  var DATA = {}, NEED = null, PS = null, cur = null, KEY = 'rites2';
+  var DEF = {era: 'new', rub: 'short', who: 'm', sex: 'm', num: 'one', pen: 'lay', form: 'com', grp: 'friars', occ: 'feast', mensa: 'no', priest: 'no', unct: 'all', comm: 'no', death: 'no', time: 'whole', nov: 'one', lay: 'no', prof: 'temp', term: 'three', rec: 'prior', vir: 'yes',
     agr: 'field', loc: 'house', meat: 'sheep', thing: 'one', wear: 'm', inf: 'one', kids: 'boys', art: 'pic', img: 'lord', rel: 'relic', whom: 'master', way: 'come', meal: 'dinner', tri: 'no', rosf: 'long', terti: 'one', chant: 'yes'};
   var bl = '';   // the blessing that is open ('' = the list)
   // (Joseph, 22 Dec 2026: "Make a note for the English at the top of the blessings page that it is not to be used for blessings"; "The Latin can be used but especially here the English is not allowed to be used")
-  var USE = '<b>To bless, use the Latin.</b> The English is here only to help you understand it. It may not be used to give a blessing.';
+  var USE = '<b>Bless in Latin.</b> The English is only to help you understand it, and may not be used to give a blessing.';
   var S = {}; Object.keys(DEF).forEach(function (k) { S[k] = DEF[k]; });
   try { var sv = JSON.parse(localStorage.getItem(KEY) || '{}'); Object.keys(DEF).forEach(function (k) { if (typeof sv[k] === 'string') S[k] = sv[k]; }); } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
@@ -63,7 +64,7 @@
   // ---- a line's text: the words that change, the cases, what the book shortens, the words said inside a rubric
   function form(t, o) {
     if (t.file === 'blessings') return 0;
-    if (t.file === 'habit') return o.nov === 'more' ? 2 : 0; if (t.file === 'profession') return 0;
+    if (t.file === 'habit') return o.nov === 'more' ? 2 : 0; if (t.file === 'profession' || t.file === 'veiling') return 0;
     if (t.file === 'penance') return t.id === 'general' ? (o.grp === 'sisters' ? 3 : 2) : o.pen === 'woman' ? 1 : 0;
     return {m: 0, f: 1, mm: 2, ff: 3}[o.who] || 0;
   }
@@ -101,7 +102,7 @@
   // the site's own remarks on a line: a small number in the text; a tap shows the remark under the line, and all of them stand in "About this text"
   function noteOf(c, l) {
     var f = form(c.t, c.o), t = [l.fix, l.note, f % 2 && c.t.file === 'anointing' ? l.notef : ''].filter(Boolean).join(' '); if (!t) return 0;
-    c.notes.push(t); return c.notes.length;
+    c.notes.push((c.full || c.print || l.k === 'R' ? '' : '“' + l.la.replace(/\[\[.*?\]\]|[\[\]+*⁎]|\{[^}]*\}/g, '').split(' ').slice(0, 4).join(' ').replace(/[,;:.]$/, '') + ' …”: ') + t); return c.full || c.print ? c.notes.length : 0;   // (to use the rite nothing but the words and the rubrics: the notes stand in "About this text")
   }
   function fn(c, n) { return !n ? '' : c.print ? '<sup class="rt-sup">' + n + '</sup>' : '<button type="button" class="rt-fn" aria-expanded="false" aria-label="Note ' + n + '">' + n + '</button>'; }
   function under(c, n, b) {
@@ -142,10 +143,11 @@
     w.appendChild(x); w.addEventListener('toggle', function () { if (w.open && !x.childNodes.length) libs().then(function () { notes(x, k); }).catch(function () { x.textContent = 'The notes could not be loaded. Check the connection and try again.'; }); }); return w;
   }
   function predraw(all) {   // for the print: the notes at the width of the page, made while the print window is open (the pages must be ready in the tap itself)
-    if (!SC || !(all || cur === 'habit')) return Promise.resolve(); var y = S.era === 'new' ? '30' : '13';
+    if (!SC || !(all || cur === 'habit' || cur === 'veil')) return Promise.resolve(); var y = S.era === 'new' ? '30' : '13', V = Object.keys(SC).filter(function (k) { return /^vel/.test(k); });
+    V = cur === 'veil' && !all ? V : ['veni' + y, 'td' + y].concat(all ? V : []);
     return libs().then(function () {
       var h = el('div', {class: 'rt-draw', 'aria-hidden': 'true'}); d.body.appendChild(h); var p = Promise.resolve();
-      ['veni' + y, 'td' + y].forEach(function (k) { SC[k].v.forEach(function (g, i) { var id = k + '.' + i; if (PRE[id]) return; p = p.then(function () { var b = el('div', {class: 'chant'}); h.appendChild(b); return notes(b, id, {now: true, width: 640}).then(function () { if (b.querySelector('svg')) PRE[id] = b.innerHTML; }); }); }); });
+      V.forEach(function (k) { SC[k].v.forEach(function (g, i) { var id = k + '.' + i; if (PRE[id]) return; p = p.then(function () { var b = el('div', {class: 'chant'}); h.appendChild(b); return notes(b, id, {now: true, width: 640}).then(function () { if (b.querySelector('svg')) PRE[id] = b.innerHTML; }); }); }); });
       return p.then(function () { h.remove(); }, function () { h.remove(); });
     }).catch(function () {});
   }
@@ -177,6 +179,7 @@
   function starts(l, x) { return l.la.indexOf(x) === 0; }
   function linesOf(c, p) {
     var o = c.o, ls = p.lines.filter(function (l) {
+      if (l.top && !c.full && !c.print) return false;   // ("Before you begin" says it)
       if (l['if'] && !l['if'].split('&').every(function (q) { var m = q.split('='); return o[m[0]] === '*' || m[1].split(',').indexOf(o[m[0]]) >= 0; })) return false;
       return !l.x || (l.x === 'full') === c.full;
     });
@@ -206,8 +209,8 @@
     });
     var id = (c.print ? 'pr-' : '') + c.t.id + '-' + p.id;
     if (p.aside) return el('section', {class: 'rt-part rt-aside', id: id}, [body]);
-    var rg = range(own), en = (c.all && p.enA) || p.en, h = el('h2', {class: 'rt-t2' + (p.la ? ' rt-two' : ''), html: (p.la ? '<span class="rt-la" lang="la">' + esc(p.la) + '</span><span class="rt-en" lang="en">' + esc(en) + '</span>' : '<span>' + esc(en) + '</span>') + (rg ? ' <small class="rt-pp">' + rg + '</small>' : '')});
-    return el('section', {class: 'rt-part', id: id}, [c.t.id === 'dying' || (c.t.id === 'blessings' && !c.many) ? null : h, body]);   // (the blessing of the dying is one section, and so is each of the blessings: its title is the page's)
+    var rg = c.full || c.print ? range(own) : '', plainT = !c.full && !c.print, en = (c.all && p.enA) || p.en, h = el('h2', {class: 'rt-t2' + (p.la ? ' rt-two' : ''), html: (p.la && !plainT ? '<span class="rt-la" lang="la">' + esc(p.la) + '</span><span class="rt-en" lang="en">' + esc(en) + '</span>' : '<span>' + esc(en) + '</span>') + (rg ? ' <small class="rt-pp">' + rg + '</small>' : '')});
+    return el('section', {class: 'rt-part', id: id}, [c.t.id === 'dying' || (plainT && c.one) || (c.t.id === 'blessings' && !c.many) ? null : h, body]);   // (the blessing of the dying is one section, and so is each of the blessings: its title is the page's)
   }
   function build(c) {
     var t = c.t, o = c.o, ids, w = el('div', {class: 'rt-text'}), early = [];
@@ -216,9 +219,10 @@
     else if (t.id === 'general') { var g = o.grp === 'sisters'; ids = o.occ === '*' ? ['genf', 'gens', 'leo', 'elf', 'els'] : [o.occ === 'leo' ? 'leo' : o.occ === 'el' ? (g ? 'els' : 'elf') : (g ? 'gens' : 'genf')]; }
     else if (t.id === 'dying') ids = ['mort'];
     else if (t.id === 'blessings') ids = [t.part || bl];
-    else if (t.file === 'habit' || t.file === 'profession') ids = partsOf(t, o).map(function (p) { return p.id; });
+    else if (t.file === 'habit' || t.file === 'profession' || t.file === 'veiling') ids = partsOf(t, o).map(function (p) { return p.id; });
     else ids = ['ad', 'in', 'ven', 'ps', 'un', 'or', 'abs'].concat(o.death === 'yes' ? ['mort'] : [], o.comm === '*' ? ['fin', 'com'] : o.comm === 'yes' ? ['com'] : ['fin'], ['obit']);
-    if (t.id === 'confession' && o.form !== 'mortis' && o.form !== 'frep') w.appendChild(el('div', {class: 'rt-l rt-rb', lang: 'en', html: '<p>In the church, the confessor wears a violet stole and the cappa of the Order' + (c.print ? ' (Cæremoniale 1869, nn. 543, 567, 571).' : ' (Cæremoniale, nn. ' + DATA.penance.caer.map(function (x) { return '<a href="caeremoniale.html#caer-' + x[0] + '">' + x[0] + '</a>'; }).join(', ') + ').') + '</p>'}));
+    c.ids = ids; c.one = ids.filter(function (id) { return id !== 'not'; }).length < 2;   // one form: the page's title is enough
+    if (c.print && t.id === 'confession' && o.form !== 'mortis' && o.form !== 'frep') w.appendChild(el('div', {class: 'rt-l rt-rb', lang: 'en', html: '<p>In the church, the confessor wears a violet stole and the cappa of the Order' + (c.print ? ' (Cæremoniale 1869, nn. 543, 567, 571).' : ' (Cæremoniale, nn. ' + DATA.penance.caer.map(function (x) { return '<a href="caeremoniale.html#caer-' + x[0] + '">' + x[0] + '</a>'; }).join(', ') + ').') + '</p>'}));
     if (!c.full && o.comm === 'yes' && t.id === 'anointing') early = linesOf(c, P(t, o, 'com')).filter(function (l) { return l.first; });   // what is done while the prayers are said stands there
     ids.forEach(function (id) {
       var p = P(t, o, id); if (!p) return; if (id === 'com' && early.length) { p = copy(p); p.lines = p.lines.filter(function (l) { return !l.first; }); }
@@ -282,6 +286,8 @@
       add(row('nov', 'How many are clothed', [['one', 'One'], ['more', 'Several']])); add(row('lay', 'Received', [['no', 'For the choir'], ['yes', 'As a lay brother']]));
       add(row('chant', 'The hymn and the Te Deum', [['yes', 'With notes'], ['no', 'Words only']]));
       if (S.nov === 'one') { add(names('w', 'Name in the world', 'Latin', 'English: John')); add(names('r', 'Name in the Order', 'Latin', 'English: Thomas')); }
+    } else if (t.id === 'veil') {
+      add(row('vir', 'The sister is', [['yes', 'A virgin'], ['no', 'Not a virgin']]));
     } else if (t.id === 'profession') {
       if (S.era === 'new') {   // the book of 1913 has one profession only, until death
         add(row('prof', 'The vows are', [['temp', 'Temporary'], ['sol', 'Solemn']]));
@@ -308,8 +314,8 @@
     if (ls) add(el('div', {class: 'rt-row'}, [el('span', {class: 'rt-k', 'aria-hidden': 'true', text: 'Language'}), ls]));
     return b;
   }
-  function printBtn() {
-    var pb = el('button', {type: 'button', class: 'rt-print', html: '<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/></svg>Print or PDF'}); pb.addEventListener('click', printBox); return pb;
+  function printBtn(small) {
+    var pb = el('button', {type: 'button', class: 'rt-print', html: '<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/></svg><span>Print</span>', 'aria-label': 'Print or save as PDF'}); if (small) pb.classList.add('rt-psm'); pb.addEventListener('click', printBox); return pb;
   }
   function sheetOpen(on) { open = on; H.classList.toggle('rt-open', on); var b = d.querySelector('.rt-setbtn'); if (b) { b.setAttribute('aria-expanded', on ? 'true' : 'false'); if (!on) b.focus({preventScroll: true}); } if (on) { var f = d.querySelector('.rt-side .rt-done'); if (f) f.focus({preventScroll: true}); } }
   function sickTitle() { return {m: 'The Anointing of a Sick Friar', f: 'The Anointing of a Sick Sister', mm: 'The Anointing of Sick Friars', ff: 'The Anointing of Sick Sisters'}[S.who]; }
@@ -321,70 +327,116 @@
     if (t.id === 'anointing') return sickTitle(); if (t.id === 'habit') return o.nov === 'more' ? t.en : 'The Reception of a Novice to the Habit';
     return t.id === 'profession' && o.era === 'new' ? (o.prof === 'sol' ? 'The Solemn Profession of a Friar' : 'The Temporary Profession of a Friar') : t.en;
   }
-  function tabs() {
-    var nav = el('nav', {class: 'lib-nav rt-tabs hide-print', 'aria-label': 'The rites'});
-    TABS.forEach(function (x) { if (x.id === 'blessings') return; var a = el('a', {href: '#' + x.id, text: x.tab}); if (x.id === cur) a.setAttribute('aria-current', 'page'); nav.appendChild(a); }); return nav;
+  // ---- choosing: what the rites are for, in plain words (Joseph, 22 Dec: "what will the user need and design around that")
+  var HOME = [
+    ['Penance', [['#confession', 'Confession', 'The words of absolution: the common form, the shorter one, and the one for danger of death.'], ['#general', 'General absolution', 'For friars or sisters: on great feasts, in Chapters, before an election, or with the plenary indulgence.']]],
+    ['The sick and the dying', [['emergency.html', 'In danger of death', 'The shortest forms of absolution, anointing and blessing, on one page.', 1], ['#anointing', 'Anointing of the sick', 'The whole rite for a sick friar or sister, with the prayers and psalms.'], ['#dying', 'Blessing at the hour of death', 'The Apostolic Blessing with plenary indulgence, whole or shortened.']]],
+    ['Entering the Order', [['#habit', 'Clothing with the habit', 'A novice receives the habit, for the choir or as a lay brother.'], ['#profession', 'Profession', 'The vows of a friar, temporary or solemn.'], ['#veil', 'The veil of a nun', 'The blessing of the veil and the veiling, after Mass.']]]];
+  function item(h, name, sub, red) { return el('li', {}, [el('a', {href: h, class: red ? 'rt-red' : ''}, [el('b', {text: name}), sub ? el('span', {text: sub}) : null])]); }
+  function home() {
+    box.innerHTML = ''; unprint(); var w = el('div', {class: 'rt-home'});
+    box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>Sacraments + Rites</span>'})]));
+    HOME.forEach(function (g) { w.appendChild(el('section', {}, [el('h2', {text: g[0]}), el('ul', {class: 'rt-items'}, g[1].map(function (x) { return item(x[0], x[1], x[2], x[3]); }))])); });
+    w.appendChild(el('section', {}, [el('h2', {text: 'Blessings'}), el('ul', {class: 'rt-items'}, [item('#blessings', 'All the blessings', 'Holy water, rosaries, a house, food, travellers, animals and more: 58 in all.')])]));
+    box.appendChild(w); d.title = 'Dominican Rite — Other Sacraments + Rites'; H.classList.remove('rt-reading');
   }
   function useNote() { return el('p', {class: 'rt-use', role: 'note', html: USE}); }
   var find = '';
-  function list(t, r, y, keep) {   // the blessings, by what they are for
-    box.innerHTML = ''; unprint();
-    box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>' + t.en + '</span><span class="rt-h1la" lang="la">' + t.la + '</span>'})]));
+  // the names a person looks for, short; and the groups in the order they are asked for
+  var NAME58 = {domalio: 'A house, with the sprinkling of its rooms', locus: 'A house or a place', dompasc: 'Houses on Holy Saturday', terr: 'Against earthquakes and lightning', candros: 'Candles of the Rosary', candex: 'Candles', icon: 'An icon', imago: 'A picture or statue',
+    crux: 'A cross', vestim: 'The habit and the scapular', cing: 'The cincture of St Thomas Aquinas', vestbmv: 'Clothes and girdle of our Lady', aqpet: 'Water of St Peter Martyr', oliv: 'Olive branches of St Peter Martyr', palm: 'Palms of St Peter Martyr', orvinc: 'Written prayers of St Vincent Ferrer',
+    aqvinc: 'Water of St Vincent Ferrer', conc: 'A preacher before the sermon', exit: 'Friars setting out', adv: 'Friars coming home', itin: 'Prayers for setting out', via: 'Daily prayers on the way', prel: 'A Master, Provincial or Prior, coming or leaving', tert: 'Lay Dominicans, with plenary indulgence',
+    papa: 'In the name of the Pope', pueri: 'Children', blas: 'St Blaise: candles and throats', lintea: 'Linen for the sick', agri: 'Fields, vineyards and gardens', equi: 'Horses and other animals', pecora: 'Sick cattle', param: 'Vestments', mappa: 'Altar cloths', corpor: 'Corporals and palls',
+    tabern: 'A tabernacle or ciborium', lapis: 'A foundation stone', omnis: 'Anything without its own blessing', omnia: 'Anything without its own blessing (the book of blessings)', coll: 'Collation on fast days', agnus: 'A lamb at Easter', carn: 'Meat', fruct: 'New fruits', comest: 'Any food', oleum: 'Oil'};
+  var ORDER = ['dev', 'home', 'table', 'food', 'people', 'sick', 'wear', 'field', 'altar', 'saints', 'any'], GNAME = {dev: 'Rosaries, images, candles', home: 'House and home', table: 'Grace at meals', food: 'Food and drink', people: 'People and journeys', sick: 'The sick', wear: 'Habit, scapular, clothing', field: 'Animals and fields', altar: 'For the altar', saints: 'St Peter Martyr, St Vincent', any: 'Anything else'};
+  function bname(p) { return NAME58[p.id] || p.en; }
+  var seen = []; try { seen = JSON.parse(localStorage.getItem('blSeen') || '[]'); } catch (e) {}
+  function list(t, r, y, keep) {   // the blessings: a search, the last ones opened, and the groups, all on one screen
+    box.innerHTML = ''; unprint(); H.classList.remove('rt-reading'); var P9 = r.editions['1909'].parts, wide = window.innerWidth > 760;
+    box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>' + t.en + '</span>'})]));
+    var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'What do you want to bless?', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
+    box.appendChild(el('div', {class: 'rt-act rt-actb hide-print'}, [inp, printBtn(1)]));
     box.appendChild(useNote());
-    var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'Find a blessing', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
-    box.appendChild(el('div', {class: 'rt-act rt-actb hide-print'}, [inp, printBtn()]));
-    var w = el('div', {class: 'rt-list'}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No blessing by that name. “Anything that has no blessing of its own” can be used for things without one.'}), P9 = r.editions['1909'].parts;
-    r.groups.forEach(function (g) {
-      var u = el('ul');
-      P9.forEach(function (p) { if (p.g !== g[0]) return; u.appendChild(el('li', {}, [el('a', {href: '#blessings-' + p.id, html: '<span>' + esc(p.en) + '</span><small lang="la">' + esc(p.la) + '</small>'})])); });
-      if (g[0] === 'sick') [['anointing', 'The Anointing of the sick'], ['dying', 'The Apostolic Blessing at the hour of death']].forEach(function (q) { u.appendChild(el('li', {}, [el('a', {href: '#' + q[0], html: '<span>' + q[1] + '</span><small lang="la">' + esc(tabOf(q[0]).la) + '</small>'})])); });
-      if (u.childNodes.length) w.appendChild(el('section', {}, [el('h2', {text: g[1]}), u]));
+    var last = seen.map(function (id) { return P9.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean).slice(0, 4), rec = last.length ? el('div', {class: 'rt-seen'}, [el('h2', {text: 'Last opened'}), el('p', {}, last.map(function (p) { return el('a', {href: '#blessings-' + p.id, text: bname(p)}); }))]) : null;
+    if (rec) box.appendChild(rec);
+    var w = el('div', {class: 'rt-groups'}), res = el('ul', {class: 'rt-items rt-res', hidden: ''}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No blessing by that name. “Anything without its own blessing” serves for all other things.'});
+    ORDER.forEach(function (g) {
+      var ps = P9.filter(function (p) { return p.g === g; }), li = ps.map(function (p) { return el('li', {}, [el('a', {href: '#blessings-' + p.id, text: bname(p)})]); }); if (g === 'sick') li = [['anointing', 'Anointing of the sick'], ['dying', 'Blessing at the hour of death']].map(function (q) { return el('li', {}, [el('a', {href: '#' + q[0], text: q[1]})]); }).concat(li);
+      var x = el('details', {class: 'rt-g', 'data-g': g}, [el('summary', {html: '<span><b>' + GNAME[g] + '</b><small>' + esc(li.map(function (q) { return q.textContent; }).join(', ')) + '</small></span>'}), el('ul', {}, li)]); if (wide) { x.open = true; x.firstChild.addEventListener('click', function (e) { e.preventDefault(); }); } w.appendChild(x);
     });
     var flat = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe'); };
     var sift = function () {
-      find = inp.value; var q = flat(find).split(/\s+/).filter(Boolean), any = false;
-      Array.prototype.forEach.call(w.children, function (s) { var on = false, hd = flat(s.firstChild.textContent); Array.prototype.forEach.call(s.querySelectorAll('li'), function (l) { var x = flat(l.textContent) + ' ' + hd, ok = q.every(function (k) { return x.indexOf(k) >= 0; }); l.hidden = !ok; if (ok) on = true; }); s.hidden = !on; if (on) any = true; });
-      none.hidden = any;
+      find = inp.value; var q = flat(find).split(/\s+/).filter(Boolean); res.innerHTML = ''; w.hidden = !!q.length; if (rec) rec.hidden = !!q.length; res.hidden = !q.length;
+      if (q.length) P9.forEach(function (p) { var x = flat([bname(p), p.en, p.la, GNAME[p.g]].join(' ')); if (q.every(function (k) { return x.indexOf(k) >= 0; })) res.appendChild(item('#blessings-' + p.id, bname(p), GNAME[p.g])); });
+      none.hidden = !q.length || !!res.childNodes.length;
     };
     inp.addEventListener('input', sift); if (find) sift();
-    box.appendChild(el('div', {class: 'rt-main'}, [w, none, el('footer', {class: 'rt-foot'}, [el('p', {class: 'rt-fac', text: FAC}),
-      el('p', {class: 'rt-fac', text: 'From the Order’s own book of blessings, the Formularium benedictionum et absolutionum (1913, with its appendix of 1919), and from the Breviaries of 1909 and 1924. Left out: the exorcisms, and the blessing against mice, locusts and worms.'})])]));
+    box.appendChild(el('div', {class: 'rt-main'}, [res, none, w, el('footer', {class: 'rt-foot'}, [about([['Source', 'The Order’s own book of blessings, the Formularium benedictionum et absolutionum (1913, with its appendix of 1919), and the Breviaries of 1909 and 1924.'], ['Left out', 'The exorcisms, and the blessing against mice, locusts and worms, which carries one.'], ['English', 'Made for this site with AI from the Latin. It is unofficial, no Dominican has checked it yet, and it may not be used to give a blessing.'], ['Faculties', FAC]])])]));
     d.title = 'Dominican Rite — Blessings'; if (keep) window.scrollTo(0, y);
   }
+  function about(rows) { var w = el('details', {class: 'rt-fold rt-about'}, [el('summary', {html: '<span><b>About this text</b></span>'})]); rows.forEach(function (x) { w.appendChild(el('p', {html: '<b>' + x[0] + '.</b> ' + esc(x[1])})); }); return w; }
+  // what is set now, said on the button that changes it
+  var SAY = {thing: {one: 'one', more: 'several'}, rosf: {long: 'longer form', short: 'shorter form'}, num: {one: 'one', more: 'several'}, unct: {all: 'all six places', one: 'one anointing'}, comm: {yes: 'with Holy Communion', no: ''}, death: {yes: 'with the blessing of the dying', no: ''}, priest: {yes: 'a priest', no: ''},
+    pen: {cleric: 'A cleric', lay: 'A layman', woman: 'A woman'}, nov: {one: 'One novice', more: 'Several novices'}, lay: {no: 'for the choir', yes: 'as a lay brother'}, prof: {temp: 'Temporary vows', sol: 'Solemn vows'}, rec: {prior: 'received by the Prior', sub: 'received by the Subprior'}, vir: {yes: 'For a virgin', no: 'For one who is not a virgin'},
+    inf: {one: 'One infant', more: 'Several infants'}, terti: {one: 'For one, after absolution', many: 'For several together'}, wear: {m: 'For a man', f: 'For a woman'}, mensa: {yes: 'with “et in mensa”', no: ''}, rel: {relic: 'With a relic', image: 'With an image'}};
+  function now(set) {
+    var a = []; Array.prototype.forEach.call(set.querySelectorAll('.rt-row [data-c]'), function (g) { if (/^(era|rub)$/.test(g.getAttribute('data-c'))) return; var k = g.closest('.rt-row').querySelector('.rt-k').textContent, on = g.querySelector('.on'); if (!on) return; var id = g.getAttribute('data-c'), v = SAY[id] && S[id] in SAY[id] ? SAY[id][S[id]] : /^(Yes|No)$/.test(on.textContent) ? '' : on.textContent; a.push(v); });
+    a = a.filter(Boolean).map(function (x, i) { return i ? x.replace(/^(In|For|With|The|A|An|All|Common|Shorter|Great|Before|Three|Until|Of|Our|Death|No|Supper|Dinner) /, function (m) { return m === 'Our ' ? m : m.toLowerCase(); }) : x.charAt(0).toUpperCase() + x.slice(1); });
+    return a.slice(0, 4).join(', ');
+  }
+  function needs(t, p) {
+    var n = t.id === 'blessings' ? p.need : (NEED || {})[t.id]; if (!n || !Object.keys(n).length) return null; var ROW = [['wear', 'Wear'], ['have', 'Have ready'], ['who', 'Who may give it'], ['note', '']];
+    if (t.id === 'confession' && /^(mortis|frep)$/.test(S.form)) return null; n = copy(n); if (t.id === 'anointing' && S.unct === 'one') n.have = n.have.replace('six balls of', 'some'); if (t.id === 'profession' && (S.era === 'old' || S.prof === 'temp')) n.have = 'The new scapular; ' + n.have.charAt(0).toLowerCase() + n.have.slice(1);
+    return el('dl', {class: 'rt-need'}, [].concat.apply([], ROW.filter(function (x) { return n[x[0]]; }).map(function (x) { return [el('dt', {text: x[1]}), el('dd', {text: n[x[0]]})]; })));
+  }
+  function parts(secs) {   // where one is in a long rite: the name of the part, and the others under it
+    var a = Array.prototype.map.call(secs, function (s, i) { var h = s.querySelector('.rt-t2 span:last-of-type') || s.querySelector('.rt-t2'); return {id: s.id, t: SHORT[s.id] || SHORT[s.id.split('-')[1]] || (h ? h.textContent : ''), n: i + 1}; });
+    var b = el('button', {type: 'button', class: 'rt-pbtn', 'aria-expanded': 'false'}), ol = el('ol', {class: 'rt-plist', hidden: ''}), w = el('nav', {class: 'rt-jump hide-print', 'aria-label': 'Parts of this rite'}, [b, ol]);
+    var put = function (i) { b.innerHTML = '<span>' + a[i].n + ' of ' + a.length + '</span><b>' + esc(a[i].t) + '</b>'; Array.prototype.forEach.call(ol.children, function (x, k) { x.firstChild.classList.toggle('on', k === i); }); };
+    var tog = function (on) { ol.hidden = !on; b.setAttribute('aria-expanded', on ? 'true' : 'false'); w.classList.toggle('open', on); };
+    a.forEach(function (x) { var l = el('a', {href: '#' + x.id, text: x.t}); l.addEventListener('click', function () { tog(false); }); ol.appendChild(el('li', {}, [l])); });
+    b.addEventListener('click', function (e) { e.stopPropagation(); tog(ol.hidden); }); d.addEventListener('click', function (e) { if (!w.contains(e.target)) tog(false); }); w.addEventListener('keydown', function (e) { if (e.key === 'Escape') { tog(false); b.focus(); } });
+    put(0); w.put = function (id) { a.forEach(function (x, i) { if (x.id === id) put(i); }); }; return w;
+  }
+  var lock = null;   // the screen stays on while a rite is open
+  function awake() { if (!('wakeLock' in navigator)) return; if (H.classList.contains('rt-reading') && d.visibilityState === 'visible') { if (!lock) navigator.wakeLock.request('screen').then(function (w) { lock = w; w.addEventListener('release', function () { lock = null; }); }).catch(function () {}); } else if (lock) { lock.release().catch(function () {}); lock = null; } }
+  d.addEventListener('visibilitychange', awake);
   function draw(keep) {
+    if (!cur) { home(); return; }
     var t = tabOf(cur), r = DATA[t.file], y = window.scrollY, was = d.querySelector('.rt-side'), sy = was ? was.scrollTop : 0;
     if (t.id === 'blessings' && !bl) { list(t, r, y, keep); return; }
-    var set = settings(t, r);   // (it also sets right a choice this rite does not have)
-    var E = r.editions[edOf(t, S)], c = {t: t, o: S, L: lang()}, h1 = titleOf(t, S);
+    H.classList.add('rt-reading'); var set = settings(t, r);   // (it also sets right a choice this rite does not have)
+    var E = r.editions[edOf(t, S)], c = {t: t, o: S, L: lang()}, one = t.id === 'blessings' && P(t, S, bl), h1 = one ? bname(one) : titleOf(t, S), st = now(set);
     box.innerHTML = ''; unprint();
-    var one = t.id === 'blessings' && P(t, S, bl); if (!one) box.appendChild(tabs());
-    box.appendChild(el('header', {class: 'rt-head'}, [one ? el('a', {class: 'rt-up hide-print', href: '#blessings', html: '<span aria-hidden="true">‹</span> All blessings'}) : null, el('h1', {html: '<span>' + esc(h1) + '</span><span class="rt-h1la" lang="la">' + esc(one ? one.la : t.la) + '</span>'}), one ? el('p', {class: 'rt-src', text: srcLine(one)}) : null]));
-    var sb = el('button', {type: 'button', class: 'rt-setbtn', 'aria-expanded': open ? 'true' : 'false', html: '<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.600" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="8" cy="17" r="2.600" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>Settings'}); sb.addEventListener('click', function () { sheetOpen(!open); });
+    box.appendChild(el('header', {class: 'rt-head'}, [el('a', {class: 'rt-up hide-print', href: one ? '#blessings' : '#rites', html: '<span aria-hidden="true">‹</span> ' + (one ? 'Blessings' : 'Sacraments + Rites')}), el('h1', {text: h1})]));
+    var sb = el('button', {type: 'button', class: 'rt-setbtn', 'aria-expanded': open ? 'true' : 'false', html: '<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h9m5 0h2M4 17h2m5 0h9"/><circle cx="15.5" cy="7" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span><b>Settings</b>' + (st ? '<small>' + esc(st) + '</small>' : '') + '</span>'}); sb.addEventListener('click', function () { sheetOpen(!open); });
     var done = el('button', {type: 'button', class: 'rt-done', text: 'Done'}); done.addEventListener('click', function () { sheetOpen(false); });
     var back = el('div', {class: 'rt-back hide-print'}); back.addEventListener('click', function () { sheetOpen(false); });
     var side = el('aside', {class: 'rt-side hide-print', 'aria-label': 'Settings of this rite'}, [el('div', {class: 'rt-sideh'}, [el('h2', {text: 'Settings'}), done]), set]);
-    box.appendChild(el('div', {class: 'rt-act hide-print'}, [sb, printBtn(), back, side]));
-    if (one) box.appendChild(useNote());
-    var tx = build(c), secs = tx.querySelectorAll('.rt-part'), main = el('div', {class: 'rt-main'});
-    if (secs.length > 2) {
-      var j = el('nav', {class: 'rt-jump hide-print', 'aria-label': 'Parts of this rite'});
-      Array.prototype.forEach.call(secs, function (s) { j.appendChild(el('a', {href: '#' + s.id, text: SHORT[s.id] || SHORT[s.id.split('-')[1]]})); }); main.appendChild(j);
-    }
-    var many = t.file === 'anointing' && (S.who === 'mm' || S.who === 'ff');
-    main.appendChild(el('p', {class: 'rt-hint hide-print', html: (c.L === 'la' ? 'Tap a line for its English, an unofficial AI translation.' : 'The English is an unofficial AI translation.') + (many ? ' The book gives this rite for one sick person; the plural is made from it.' : '')}));
+    box.appendChild(el('div', {class: 'rt-act hide-print'}, [sb, printBtn(1), back, side]));
+    if (one && c.L !== 'la') box.appendChild(useNote());
+    var tx = build(c), secs = tx.querySelectorAll('.rt-part:not(.rt-aside)'), main = el('div', {class: 'rt-main'}), nd = needs(t, one), many = t.file === 'anointing' && (S.who === 'mm' || S.who === 'ff');
+    if (nd) main.appendChild(nd);
+    if (c.L === 'la' && !tapped) main.appendChild(el('p', {class: 'rt-tip hide-print', text: 'Tap any line to see what it means.'}));
+    if (secs.length > 2) main.appendChild(parts(secs));
     main.appendChild(tx); main.appendChild(foot(t, r, E, c, many));
     box.appendChild(main); side.scrollTop = sy;
-    d.title = 'Dominican Rite — ' + t.en;
-    if (keep) window.scrollTo(0, y); spy();
+    d.title = 'Dominican Rite — ' + h1;
+    if (keep) window.scrollTo(0, y); spy(); awake();
   }
+  var tapped = false; try { tapped = !!localStorage.getItem('rtTap'); } catch (e) {}
   function foot(t, r, E, c, many) {
-    var f = el('footer', {class: 'rt-foot'}), w = el('details', {class: 'rt-fold rt-about'}), add = function (h) { w.appendChild(el('p', {html: h})); }, own = t.file === 'habit' || t.file === 'profession', bles = t.file === 'blessings';
-    f.appendChild(el('p', {class: 'rt-fac', text: own ? FAC2 : FAC}));
+    var f = el('footer', {class: 'rt-foot'}), w = el('details', {class: 'rt-fold rt-about'}), add = function (h) { w.appendChild(el('p', {html: h})); }, own = t.file === 'habit' || t.file === 'profession', veil = t.file === 'veiling', bles = t.file === 'blessings';
+    var pp = bles ? '' : range([].concat.apply([], partsOf(t, S).filter(function (p) { return d.getElementById(t.id + '-' + p.id) || c.ids.indexOf(p.id) >= 0; }).map(function (p) { return p.lines; })));
     w.appendChild(el('summary', {html: '<span><b>About this text</b></span>'}));
-    add('<b>Source.</b> ' + esc(bles ? P(t, S, bl).book : E.book) + '. The Latin was read on the pages themselves, and follows their spelling; the accent is supplied on words printed in capitals.');
-    add('<b>English.</b> Made for this site with AI from the Latin; it is unofficial, and no Dominican has checked it yet.' + (t.id === 'habit' ? ' The hymn and the Te Deum are as in the Office.' : own || bles ? (bles ? ' It may not be used to give a blessing.' : '') : ' The psalms are the Douay-Rheims; the Confiteor is as in the Office.'));
+    add('<b>Source.</b> ' + esc(bles ? srcLine(P(t, S, bl)) + ' (' + P(t, S, bl).la + ')' : E.book + (pp ? ', ' + pp : '') + ' (' + t.la + ')') + '. The Latin was read on the pages themselves, and follows their spelling; the accent is supplied on words printed in capitals. To see the book’s own rubrics in full, with its pages, choose Settings, Rubrics, In full.');
+    add('<b>English.</b> Made for this site with AI from the Latin; it is unofficial, and no Dominican has checked it yet.' + (t.id === 'habit' ? ' The hymn and the Te Deum are as in the Office.' : veil ? ' The psalms are the Douay-Rheims.' : own || bles ? (bles ? ' It may not be used to give a blessing.' : '') : ' The psalms are the Douay-Rheims; the Confiteor is as in the Office.') + (many ? ' The book gives this rite for one sick person; the plural is made from its own note.' : ''));
+    add('<b>Faculties.</b> ' + esc(own || veil ? FAC2 : FAC));
+    if (t.id === 'confession') add('<b>Vestments.</b> The violet stole and the cappa: Cæremoniale, nn. ' + DATA.penance.caer.map(function (x) { return '<a href="caeremoniale.html#caer-' + x[0] + '">' + x[0] + '</a>'; }).join(', ') + '.');
     if (bles) add('<b>What the book shortens.</b> Where it prints only the first words of a versicle or of an ending (“Adjutórium nostrum, etc.”, “Per Christum”), or leaves out the answer, the rest stands here in full, as the Order’s books print it elsewhere.');
     if (own) add('<b>Accents.</b> The addresses are printed without accents, because they are spoken and not sung; they stand so here.' + (t.id === 'habit' ? ' The notes of the hymn and of the Te Deum were read from these pages. The books print the notes of the hymn with its first strophe, and the others are sung to the same notes; the Amen is as in the Antiphonary of 1933 (p. 13).' : ''));
+    if (veil) { add('<b>One edition.</b> Only the Processionary of 1913 has this rite. That of 1930 (p. 158) leaves the clothing, the profession and the veil of the nuns and sisters to a book of their own, the Cæremoniale de Receptione ad habitum et Professione pro Monialibus et Sororibus. We have not found a copy of it yet.');
+      add('<b>What the book shortens.</b> It gives only the beginning of the Glória Patri, of the endings of the prayers and of some answers; they stand here in full. The three prayers of the Mass are printed at the end of the rite.'); add('<b>Chant.</b> The notes were read from these pages, with their bars.'); }
     if (t.id === 'confession') add(esc(r.intro)); if (E.note && t.id === 'confession') add(esc(E.note)); if (many) add(esc(r.sevnote));
     if (c.notes.length) { add('<b>Notes.</b>'); w.appendChild(el('ol', {}, c.notes.map(function (n) { return el('li', {text: n}); }))); }
     f.appendChild(w); return f;
@@ -393,9 +445,8 @@
   // the part being read, marked in the list of parts
   var secIO = null;
   function spy() {
-    if (secIO) secIO.disconnect(); var links = {}; Array.prototype.forEach.call(d.querySelectorAll('.rt-jump a'), function (a) { links[a.getAttribute('href').slice(1)] = a; }); if (!Object.keys(links).length || !window.IntersectionObserver) return;
-    secIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) return; Object.keys(links).forEach(function (k) { links[k].classList.toggle('on', k === e.target.id); });
-      var a = links[e.target.id], n = a.parentNode; if (n.scrollWidth > n.clientWidth) n.scrollTo({left: a.offsetLeft - 40}); }); }, {rootMargin: '-18% 0px -72% 0px'});
+    if (secIO) secIO.disconnect(); var nav = d.querySelector('.rt-jump'); if (!nav || !window.IntersectionObserver) return;
+    secIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) nav.put(e.target.id); }); }, {rootMargin: '-18% 0px -72% 0px'});
     Array.prototype.forEach.call(d.querySelectorAll('.rt-text > .rt-part'), function (s) { secIO.observe(s); });
   }
 
@@ -438,8 +489,9 @@
       add('confession', b({form: '*'})); add('general', b({grp: '*', occ: '*', mensa: 'yes'}));
       add('anointing', b({unct: '*', comm: '*', death: 'no'}), sickTitle()); add('dying', b({time: '*'}));
       w.appendChild(blAll(L)); add('habit', S, titleOf(T('habit'), S)); if (S.era === 'new') { add('profession', b({prof: 'temp'}), 'The Temporary Profession of a Friar'); add('profession', b({prof: 'sol'}), 'The Solemn Profession of a Friar'); } else add('profession', S, '');
+      add('veil', S, titleOf(T('veil'), S));
     } else add(cur, S, titleOf(T(cur), S));
-    w.appendChild(el('p', {class: 'pr-end', text: (/^(habit|profession)$/.test(cur) && !all ? FAC2 : FAC) + (L === 'la' ? '' : ' The English is an unofficial AI translation, for understanding only' + (all || cur === 'blessings' ? '; it may not be used to give a blessing.' : '.')) + ' The Latin is from the Order’s books named above. dominicanrite.com'}));
+    w.appendChild(el('p', {class: 'pr-end', text: (/^(habit|profession|veil)$/.test(cur) && !all ? FAC2 : FAC) + (L === 'la' ? '' : ' The English is an unofficial AI translation, for understanding only' + (all || cur === 'blessings' ? '; it may not be used to give a blessing.' : '.')) + ' The Latin is from the Order’s books named above. dominicanrite.com'}));
     d.body.appendChild(w); H.classList.add('rt-printing'); title0 = title0 || d.title; d.title = (all === 'bl' ? 'Blessings' : all ? 'Other Sacraments and Rites' : cur === 'blessings' ? titleOf(tabOf(cur), S) : tabOf(cur).en).replace(/[^\w ,.()-]/g, '') + ' - Dominican Rite';
     window.print(); setTimeout(function () { d.title = title0; title0 = ''; }, 1500);
   }
@@ -452,26 +504,26 @@
   }
   function fail() { box.innerHTML = ''; box.appendChild(el('p', {class: 'rt-hint', text: 'The rites could not be loaded. Check the connection and open the page again.'})); }
   function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
-  var last = ''; try { last = localStorage.getItem('ritesTab') || ''; } catch (e) {}
   function go() {
     var h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
     var id = h.split('-')[0], sec = h.split('-')[1] || '';
     if (id === 'penance') { id = /^(genf|gens|leo|elf|els)$/.test(sec) ? 'general' : 'confession'; if (/^(com|brevior|mortis|jub|frep)$/.test(sec)) S.form = sec; sec = ''; }   // the addresses of the first day
-    if (!tabOf(id)) id = tabOf(last) && last !== 'blessings' ? last : 'confession';
+    if (!tabOf(id)) id = '';   // the first page: what the rites are for
     var t = tabOf(id), show = function () {
+      if (!id) { cur = ''; bl = ''; open = false; H.classList.remove('rt-open'); home(); awake(); window.scrollTo(0, 0); return; }
       var b1 = id === 'blessings' && DATA.blessings.editions['1909'].parts.some(function (p) { return p.id === sec; }) ? sec : ''; if (id === 'blessings') sec = '';
-      if (cur !== id || (id === 'blessings' && b1 !== bl)) { cur = id; bl = id === 'blessings' ? b1 : bl; open = false; H.classList.remove('rt-open'); if (id !== 'blessings') try { localStorage.setItem('ritesTab', id); } catch (e) {} draw(false); var on = d.querySelector('.rt-tabs [aria-current]'); if (on) on.parentNode.scrollLeft = on.offsetLeft - 30; if (!sec) window.scrollTo(0, 0); }
+      if (cur !== id || (id === 'blessings' && b1 !== bl)) { cur = id; bl = id === 'blessings' ? b1 : bl; open = false; H.classList.remove('rt-open'); if (bl && id === 'blessings') { seen = [bl].concat(seen.filter(function (x) { return x !== bl; })).slice(0, 6); try { localStorage.setItem('blSeen', JSON.stringify(seen)); } catch (e) {} } draw(false); if (!sec) window.scrollTo(0, 0); }
       var q = sec && d.getElementById(id + '-' + sec); if (q) q.scrollIntoView();
     };
-    var F = ['penance', 'anointing', 'habit', 'profession'];
+    var F = ['penance', 'anointing', 'habit', 'profession', 'veiling'];
     if (id === 'blessings' && !DATA.blessings) F.push('blessings');   // (its own file, read when it is first opened)
     if (PS) { if (id !== 'blessings' || DATA.blessings) { show(); return; } get('data/rites/blessings.json').then(function (x) { DATA.blessings = x; show(); }).catch(fail); return; }
-    get('data/rites/names.json').then(function (x) { FORMS = x; }).catch(function () {}); var ch = get('data/rites/chant.json').then(function (x) { SC = x; }).catch(function () {});   // (without it the Latin of a name is typed by hand)
+    get('data/rites/need.json').then(function (x) { NEED = x; }).catch(function () {}); get('data/rites/names.json').then(function (x) { FORMS = x; }).catch(function () {}); var ch = get('data/rites/chant.json').then(function (x) { SC = x; }).catch(function () {});   // (without it the Latin of a name is typed by hand)
     Promise.all(F.concat('psalms').map(function (f) { return get('data/rites/' + f + '.json'); }).concat(ch)).then(function (a) { F.forEach(function (f, i) { DATA[f] = a[i]; }); PS = a[F.length]; show(); })
       .catch(fail);
   }
   box.addEventListener('click', function (e) {   // Latin alone: a tap on a line shows its English, as in the Office
-    if (!H.classList.contains('rtl-la') || (e.target.closest && e.target.closest('button, a'))) return; var x = e.target.closest && e.target.closest('.rt-pair'); if (!x || String(window.getSelection())) return; x.classList.toggle('on');
+    if (!H.classList.contains('rtl-la') || (e.target.closest && e.target.closest('button, a'))) return; var x = e.target.closest && e.target.closest('.rt-pair'); if (!x || String(window.getSelection())) return; x.classList.toggle('on'); if (!tapped) { tapped = true; try { localStorage.setItem('rtTap', '1'); } catch (e2) {} var tip = d.querySelector('.rt-tip'); if (tip) tip.remove(); }
   });
   window.addEventListener('hashchange', go);
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) sheetOpen(false); });

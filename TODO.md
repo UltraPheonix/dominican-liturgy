@@ -423,7 +423,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Library: 27 whole hymns (gabc/op-hyf-*) whose later strophes are Divinum Officium's words: set the words of the Order's Breviaries (tools/hymns/build_full.py)
 - [ ] Chant: 282 places where a bar stands inside a word in the pieces read from the Antiphonary of 1862 (tools/chant/split_words.txt): look at the page
 - [ ] Blessings: prayers for visiting the sick (Formularium pp. 53-63); unclothing a child of the habit (pp. 97-98)
-- [ ] Rites: veiling of nuns (1913 pp. 152-161); the nuns' own ceremonial to be found (1930 p. 158: "Cæremoniale de Receptione ad habitum et Professione pro Monialibus et Sororibus ejusdem Ordinis"; ask Joseph before any download)
+- [x] Rites: veiling of nuns from the Processionarium of 1913, pp. 152-162, with its seven chants (v628, tools/rites/veil.py; read a second time on the pages by another reader).
+- [ ] Rites: the nuns' own ceremonial to be found (1930 p. 158: "Cæremoniale de Receptione ad habitum et Professione pro Monialibus et Sororibus ejusdem Ordinis"; ask Joseph before any download)
 - [x] Rites: print or save as PDF, this rite or all of them (v611, 21 Dec 2026)
 - [x] Rites: every rubric in its place, right over its words, in the look of the Office; the remarks out of the prayers (v615, 22 Dec 2026)
 - [ ] Rites: chant (Veni Creátor 1913 p. 148, 1930 p. 153; Te Deum 1913 pp. 120-123, 1930 pp. 120-124; the veiling)

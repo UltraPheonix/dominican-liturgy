@@ -30,7 +30,7 @@ MAC = {
  '%Ab': [('V', 'Adjutórium nostrum [+in nómine Dómini].', ADJE), ('A', QUI, QUIE)],
  '%E': [('V', EXA, EXAE), ('A', CLA, CLAE)], '%e': [('V', EXA, EXAE), ('A', '[+%s]' % CLA, CLAE)],
  '%D': [('V', DOM, DOME), ('A', ECS, ECSE)], '%d': [('V', DOM, DOME), ('A', '[+%s]' % ECS, ECSE)],
- '%O': [('F', 'Orémus.', 'Let us pray.')], '%N': [AM], '%n0': [('A', '[+Amen.]', 'Amen.')],
+ '%O': [('O', 'Orémus.', 'Let us pray.')], '%N': [AM], '%n0': [('A', '[+Amen.]', 'Amen.')],
  '%1': [('R', 'Aspergatur aqua benedicta.', 'Let it be sprinkled with holy water.', 'It is sprinkled with holy water.')],
  '%n1': [('R', 'Aspergantur aqua benedicta.', 'Let them be sprinkled with holy water.', 'They are sprinkled with holy water.')],
  '%K': [('T', 'Kyrie eléison. Christe eléison. Kyrie eléison.', 'Lord, have mercy. Christ, have mercy. Lord, have mercy.'),
@@ -55,7 +55,7 @@ MAC['{vinant}'] = [('T', '*Antiphona.* Adsit nobis propítius, in hujus vitæ v�
 MAC['{vinant2}'] = [('T', '*Ant.* Adsit nobis propítius in hujus vitæ véspere, ad Christum nos Vincéntius tuto ferens itínere.', '*Ant.* ' + VE), ('V', VA[0], VA[1]), ('A', VA[2], VA[3])]
 VD = 'O God, who by the wonderful preaching of blessed Vincent thy Confessor didst grant to a multitude of the nations to come to the knowledge of thy name: grant, we beseech thee, that we may be worthy to have as our rewarder in heaven him whom he foretold on earth as the Judge to come, Christ our Lord.'
 MAC['{vindeus}'] = [('P', 'Deus, qui géntium multitúdinem mira beáti Vincéntii Confessóris tui prædicatióne ad agnitiónem tui nóminis veníre tribuísti: præsta quæsumus, ut quem ventúrum Júdicem nuntiávit in terris, præmiatórem habére mereámur in cælis, Christum Dóminum nostrum.', VD)]
-MAC['{vindeus2}'] = [('F', 'Orémus.', 'Let us pray.'), ('P', 'Deus, qui géntium multitúdinem, mira beáti Vincéntii Confessóris tui prædicatióne, ad agnitiónem tui nóminis veníre tribuísti: præsta quæsumus, ut quem ventúrum Júdicem nuntiávit in terris, præmiatórem habére mereámur in cælis Christum Dóminum nostrum.', VD)]
+MAC['{vindeus2}'] = [('O', 'Orémus.', 'Let us pray.'), ('P', 'Deus, qui géntium multitúdinem, mira beáti Vincéntii Confessóris tui prædicatióne, ad agnitiónem tui nóminis veníre tribuísti: præsta quæsumus, ut quem ventúrum Júdicem nuntiávit in terris, præmiatórem habére mereámur in cælis Christum Dóminum nostrum.', VD)]
 # psalms and canticles: the Latin as each book prints it, the English verse for verse as in the Office (Douay-Rheims)
 PSAL = {}
 def psalter(ed, ref):

@@ -105,8 +105,23 @@ CH = {
 CH['sub']['v'] = [CH['sub']['v'][0].replace('  ', ' ')]
 CH['viam']['src'] = 'Antiphonarium O.P. 1862, vol. 1 (pdf 75)'
 CH['vidi']['v'] = [CH['vidi']['v'][0].replace('  ', ' ').replace('(::Z)', '(::)')]
+# ---- the giving of the veil, Processionarium 1913 pp. 152-162: read note by note from the page, 22 Dec 2026, and compared with the same pieces from other books of the Order (Antiphonary, GregoBase 6318, 6765, 6853;
+# the Antiphonary of 1862, vol. 1, pdf 511-512). The bars are those of this page: ;4 the stroke through the two middle lines, ;6 the one at the top, ;1 and ;3 those between, ;2 the short one below. A second reader read all seven from the page without seeing these, and every note, syllable and liquescent agreed.
+P13 = 'Processionarium 1913, '
+CH.update({
+ 'velveni': dict(mode='8', src=P13 + 'pp. 152-153', v=['(c3) Ve(eh)ni,(f) spon(fe)sa(d) Chri(ef)sti,(e) (::) ác(g)ci(h)pe(i) co(f)ró(h)nam(g) (:) quam(i) ti(g)bi(h) Dó(ij)mi(i)nus(hg/hih) (;4) præ(f)pa(e)rá(f)vit(f) in(h) æ(gf)tér(e)num.(e) (::)']),
+ 'velposuit': dict(mode='7', src=P13 + 'p. 157', v=['(c3) Pó(i)su(h)it(g) (::) si(i)gnum(h) (;4) in(g) fá(i)ci(ji)em(hi) me(i)am,(e) (:) ut(d) nul(f)lum,(h) præ(g)ter(f) e(hi)um,(i) (;4) a(i)ma(i)tó(gh)rem(ih) ad(f)mít(e)tam.(e) (::)']),
+ 'velamo': dict(mode='7', src=P13 + 'pp. 158-159', v=['(c2) A(cd)mo(c) (::) Chri(cdfEDe)stum,(dc) (;4) in(g) cu(fe)jus(fg) thá(hg)la(fg)mum(g) (;4) in(c)tro(efghGFE)í(f)bo,(g) (:) cu(g/gf~)jus(eDC) (;2) Ma(def)ter(ed) (;1) Vir(eDC/c>)go(de) est,(dc) (;4) '
+   'cu(f)jus(fED) Pa(eg)ter(g) (;4) fé(fEDC)mi(d)nam(ded) ne(c)scit,(c) (:) cu(ghg)jus(fgh) (;4) mi(j/jgh)hi(g) (;3) ór(g>)ga(ed/eghig)na(g) (;4) mo(g)du(f)lá(gh)tis(g) (;4) vó(g)ci(f)bus(ed) can(cde)tant:(dc) *(::) '
+   'Quem(gh) cum(g) a(g)má(hij)ve(i)ro(hg) (;4) ca(fED)sta(cded) sum:(dc) (;4) cum(f) te(ed)tí(eg)ge(hg)ro(g) (;3) mun(hj)da(iHGF) sum:(g) (;4) cum(g) ac(f)cé(ede)pe(f)ro(eDC) (;4) vir(f/fd/ec)(;2)(eg/hg)(;4)(f/fEDC)go(de) sum.(dc) (::)',
+   '(c2) <sp>V/</sp>. A(g)nu(gf)lo(ed) (;2) su(efg)o(g) (;4) sub(fe)ar(d)rhá(c)vit(ded/d) me,(c) (:) et(g) im(h)mén(i)sis(h) (;4) mo(g)ní(hg)li(fg)bus(g) (;4) or(c)ná(d)vit(efED) me.(dc) *(::) Quem.(gh) (::)']),
+ 'velista': dict(mode='8', src=P13 + 'p. 160', v=['(c3) I(efe)sta(de) est(e) (::) vir(hg~)go(f) sá(hg)pi(fe)ens,(e) (;4) quam(df) Dó(h)mi(hi)nus(i) (;6) vi(iji)gi(h)lán(hg)tem(fe) in(de)vé(e)nit:(e) (:) quæ(h) ac(i)cép(j)ta(i) lám(j)pa(hg)de(f) (;4) sump(i)sit(e) se(fg)cum(f) ó(e)le(de)um,(e) (:) '
+   'et(e) ve(fgf)ni(e)én(fe~)te(d) (;4) Dó(gxf!gh)mi(gvFE)no(ef) (;4) in(e)tro(b)í(de)vit(ed) (;1) cum(df) e(hig/hvFED)o(f) (;4) ad(fgf) núp(e)ti(de)as.(e) (::)']),
+ 'velipsi': dict(mode='7', src=P13 + 'p. 161', v=['(c3) Ip(i)si(i) sum(ig) (::) de(i)spon(j)sá(i)ta,(i) (:) cu(j)i(i) An(gh)ge(ih)li(f) sér(e)vi(e)unt,(e) (:) cu(h)jus(h) pul(h)chri(h)tú(f)di(h)nem(g) (;4) sol(f) et(e) lu(f)na(h) mi(g)rán(e)tur.(e) (::)']),
+ 'velanulo': dict(mode='7', src=P13 + 'p. 161', v=['(c3) A(i)nu(i)lo(i) su(i)o(g) (::) sub(i)ar(j)rhá(i)vit(hi) me(i) (;4) Dó(ij)mi(i)nus(i) me(i)us(gh) (;4) Je(ih)sus(f) Chri(e)stus,(e) (:) et(h) tan(h)quam(h) spon(fh)sam(g) (;4) de(f)co(e)rá(f)vit(f) me(h) co(gf)ró(e)na.(e) (::)']),
+ 'velinduit': dict(mode='7', src=P13 + 'pp. 161-162', v=['(c3) In(i)du(g)it(i) (::) me(j) Dó(i)mi(hi)nus(i) (;4) cy(i)cla(i)de(g) au(hi)ro(hg) tex(e)ta,(e) (:) et(h) im(h)mén(h)sis(h) mo(h)ní(f)li(h)bus(gf) (;4) or(ef)ná(g)vit(f) me.(e) (::)'])})
 def say(v):   # the words of a score, for comparing with the words of the rite
-    t = re.sub(r'\([^)]*\)', '', re.sub(r'<[^>]*>', '', v)).replace('‿', ' ')
+    t = re.sub(r'\([^)]*\)', '', re.sub(r'<[^>]*>', '', v.replace('<sp>V/</sp>.', ''))).replace('‿', ' ')
     return norm(t)
 def norm(t): return re.sub(r'[^a-zà-ÿœǽ]', '', re.sub(r'\*[^*]*\*(?= [A-Z])', '', t).lower().replace('ae', 'æ').replace('oe', 'œ').replace('j', 'i'))
 SING = {   # the antiphons of the blessings that have a melody: how they begin, and the score
@@ -127,8 +142,9 @@ def tie(rite):
     n = 0
     for ed, e in rite['editions'].items():
         for p in e['parts']:
-            hy = td = 0
+            hy = td = 0; seen = {}
             for l in p['lines']:
+                if l.get('ch'): q = 'vel' + l.pop('ch'); l['g'] = '%s.%d' % (q, seen.get(q, 0) % len(CH[q]['v'])); seen[q] = seen.get(q, 0) + 1
                 if rite['id'] == 'habit' and l.get('hy'): l['g'] = 'veni%s.%d' % (ed[2:], hy); hy += 1
                 elif rite['id'] == 'habit' and l.get('fold') == 'Te Deum' and l.get('ve'): l['g'] = 'td%s.%d' % (ed[2:], td); td += 1
                 elif rite['id'] == 'blessings':
@@ -137,8 +153,8 @@ def tie(rite):
                 k = l.get('g') or l.get('s')
                 if not k: continue
                 n += 1; k, i = (k.split('.') + ['0'])[:2]
-                if l.get('g'): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'])
-                a, b = say(CH[k]['v'][int(i)]), norm(l['la'].replace(' / ', ' '))
+                if l.get('g') and not k.startswith('vel'): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'])
+                a, b = say(CH[k]['v'][int(i)]), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
                 assert a == b, (rite['id'], p['id'], k, i, a, b)
             assert hy in (0, 7) and td in (0, 29), (hy, td)
     return n

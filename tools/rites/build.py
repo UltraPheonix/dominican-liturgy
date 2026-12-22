@@ -5,8 +5,8 @@
    python3 tools/rites/build.py diff     lists the differences between the two editions of the anointing, line by line"""
 import json, os, re, sys, difflib
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D)); sys.path.insert(0, D)
-import penance, anointing, habit, blessings, chant
-RITES = [penance.RITE, anointing.RITE, habit.HABIT, habit.PROFESSION, blessings.RITE]
+import penance, anointing, habit, veil, blessings, chant, need
+RITES = [penance.RITE, anointing.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, blessings.RITE]
 TOK = re.compile(r'\{([^{}]*)\}'); CASE = re.compile(r'\[\[([a-z]+)=([a-z,]+)\|(.*?)\]\]')
 KINDS = {'H', 'H2', 'R', 'V', 'A', 'P', 'O', 'F', 'T', 'S'}
 def check(r):
@@ -86,6 +86,9 @@ if __name__ == '__main__':
         sys.exit()
     os.makedirs(os.path.join(W, 'data/rites'), exist_ok=True)
     out = lambda n, o: open(os.path.join(W, 'data/rites', n), 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, separators=(',', ':'), sort_keys=False) + '\n')
+    for e in blessings.RITE['editions'].values():
+        for p in e['parts']: need.blessing(p)
+    out('need.json', need.RITE)
     for r in RITES:
         n = chant.tie(r); print(r['id'], 'lines with chant:', n) if n else None
         out(r['id'] + '.json', r)
