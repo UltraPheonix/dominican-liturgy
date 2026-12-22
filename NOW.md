@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 22 Dec 2026, v615. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
+Last updated: 22 Dec 2026, v616. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -70,6 +70,8 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v616 (22 Dec): 1954 Office, the Gospel at the Pretiosa on 12 days, 22 Dec to 10 Jan: the day's own Gospel (Brev. 1924 p. 395; the texts in the Martyrologium 1925 pp. 338-395, tools/office/mart25/evangelia1925.json, pass tools/office/pretiosa54.py at the end of after.sh 1954) instead of "In princípio", which p. 21 gives only to one who has not the Gospel at hand. Each read on the page by two. The rest of the year follows (232 days).
+- Second round running since 01:25 (22 Dec), saved every 15 minutes on branch wip-qc-1221, tools/check/wip-1221/round2 (ROUND2.md = the orders, LEDGER.md = what is settled, reports/, patches/).
 - v615 (22 Dec): rites page, the rubrics (Joseph: "The rubrics are in weird spots ... clean it up. It needs to be functional"): every short rubric rewritten, one in each place, right over the words it leads to (keys sh, x, or, fold, wh, tm, first in tools/rites/*.py, explained at the top of anointing.py); the look of the Office (small, red, ℣. ℟. Ant. in the margin); the site's remarks are small numbers and stand in "About this text"; rare cases folded; Confiteor and Misereátur written out where the books print the first words (Breviary 1909 p. 32, each with a note); "et in mensa" and feast or Chapter are settings. Tested in Safari's own engine on the Mac (~/Desktop/overnight/qc1221/rt: serve.py, shot.swift), all 300 settings, PDF.
 - v611 (21 Dec): rites page rebuilt (Joseph: "the rites should build themselves based on the options"): four tabs (Confession, General absolution, Anointing, Blessing of the dying); the choices are a plain Settings panel behind the Settings button (v612, Joseph: "in a button, not always there"), under the button on a computer and a sheet on a phone (js/rites.js settings(), row(); a first form as one sentence was refused by Joseph); build() puts together only what is said in the case chosen, nothing struck out or folded; Print or save as PDF, this rite or all the rites (print(), #rtPrint, A4). 284 combinations of the choices tested: no stray mark, no empty line. Old addresses (#penance-mortis) still open.
 - check54 and two identical rebuilds run on the 24 days 21 Dec to 13 Jan of the 1954 Office (21 Dec, 22:20): check54 only EN-LATIN before finishing; all 24 days byte-identical on the second build.
@@ -131,8 +133,8 @@ laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO 
 Helper notes and page quotes: tools/office/b24/notes/.
 
 ## 5. Open questions for Joseph
+- 1909, 2027 after the moves of "Mutanda et addenda": four Duplex feasts find no free feria (§ XXIV n. 17). Which two Simplex feasts yield to them: 20 July and 3 Aug, or 22 and 27 Sept? (tools/check/wip-1221/round2/reports/chk09)
 - Blesseds in a Common: "sanctæ N." -> "beátæ"?
-- Pretiosa "In princípio" fallback (p. 21) vs the feast's Gospel (p. 395).
 - Do Scripture references ("Cap. 2", "Eccli. 45") count as Latin in the English column?
 - Antiphon doubling on lesser days (§ XIX), when H2's research is in.
 - St Joseph's octave day prints "R. iij Festi" after lessons ij and iij: kept as printed.
