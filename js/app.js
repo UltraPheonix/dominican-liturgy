@@ -696,7 +696,9 @@
     if (s !== 'lent' && parts.al.length && parts.tr.length && !isEmber(key)) parts.tr = [];   // the Tract is only for Septuagesima-Lent (SCJ)
     if (s !== 'pasch' && !temporal && parts.al.length > 1 && !/Tempore Paschali/.test(m.title || '')) parts.al = parts.al.slice(0, 1);   // the second Alleluia is the Paschal one
     var d = state.date || (state.season === 'auto' ? state.seasonDate : null);   // (the date that sets the season: currentSeason)
-    if (ferialUseOfSunday(key, d)) {
+    // (not the Sunday within the octave of Christmas when "ejus Officium transferatur in diem 30 Decembris", M39 p. 25: its own Office,
+    // with Te Deum and Gloria, on a day of the octave, not on a feria; XIII.6 omits the Alleluia "in Feriis")
+    if (ferialUseOfSunday(key, d) && key !== 'Nat1') {
       if (/^Pasc/.test(key)) {
         // a feria of Paschaltide: one verse, taken alternately from the Sunday's two (XIII, 1)
         if (parts.al.length > 1) parts.al = [parts.al[d.getDay() % 2 ? 0 : 1]];
@@ -704,6 +706,24 @@
         parts.al = [];                                  // on ferias the Alleluia is omitted entirely (XIII, 6; XVII)
         if (/^(7a|6a|5a)$/.test(key)) parts.tr = [];    // nor is the Tract said (XIII, 7)
       }
+    }
+    // the Mass of a feast said again on the days after it
+    var mdR = d ? (d.getMonth() + 1) * 100 + d.getDate() : 0;
+    // within the octave of Christmas (29-31 December): the Mass "Die infra Octavam Nativitatis Domini" (M39 pp. 28-29; M65 pp. 20-21;
+    // Ordo 1944, 30 Dec.: "Missa de die infra oct. Nat. Puer natus"): the chants of the third Mass without the Sequence; its
+    // Epistle and Gospel: seasonalReadings
+    if (key === 'Dec25_3' && mdR > 1225) parts.se = [];
+    // "Infra Octavam Epiphaniae, omnia fiant sicut in die, excepta Sequentia" (M39 p. 36)
+    if (key === 'Epi' && mdR >= 107 && mdR <= 113) parts.se = [];
+    if (d && cal60()) {
+      // 1960 keeps no octave of the Epiphany or of the Ascension: the days after them are ferias. M65 p. 22: "Diebus ferialibus a 2
+      // ad 5 ianuarii Missa dicitur ut die 1 ianuarii, sine Gloria, Alleluia, Credo et Communicantes proprio, cum oratione propria";
+      // p. 25: "Diebus ferialibus a 7 ad 12 ianuarii ... Missa de festo Epiphaniae ... sine Gloria, Alleluia, Credo et Communicantes
+      // proprio"; p. 184: from the Friday after the Ascension "dicitur Missa de festo Ascensionis, sine Gloria, secundo versu
+      // alleluiatico, Credo et Communicantes proprio" (= M39 XIII.6 and XVII, for a feria)
+      if ((key === 'Jan1' && mdR >= 102 && mdR <= 105) || (key === 'Epi' && mdR >= 107 && mdR <= 113)) parts.al = [];
+      var fA0 = diffDays(d, easter(d.getFullYear()));
+      if (key === 'Asc' && fA0 >= 40 && fA0 <= 47) parts.al = parts.al.slice(0, 1);
     }
     // Tempore Ascensionis (Ascension to the Vigil of Pentecost) the second Alleluia is the one the Missal gives for it
     // ascAl: the Ascension verse out of the list the data gives for it. The list is [Ascension verse] (M2 fixes, 2 Dec) but
@@ -725,6 +745,9 @@
       if (fE >= 39 && fE <= 48 && parts.al.length > 1) parts.al = [parts.al[0], {id: 5526}];  // tempore Ascensionis
     }
     if (isEmber(key) && !/^Pent0/.test(key)) parts.al = [];
+    // 1960: the second Sunday after Pentecost is within no octave (the calendar has none of Corpus Christi): no Sequence, on it or on
+    // its ferias (Missale O.P. 1965, p. 203: "Dominica II post Pentecosten", without one). 1939: "Sequentia Lauda Sion" (M39 p. 262)
+    if (key === 'Pent2' && cal60()) parts.se = [];
     if (isVigil(key) && !/^(Dec24|Jan5a|AscVig)$/.test(key) && !(key === 'Dec24' && d && d.getDay() === 0)) parts.al = [];
     if (/Innocent/.test(titleText(key)) && d && d.getDay() !== 0 && !(d.getMonth() === 0 && d.getDate() === 4)) parts.al = [];   // the octave day, 4 Jan.: "cum Gloria et Alleluia" (Ordo 1944)
     var vp = votivePA(key);
@@ -803,6 +826,14 @@
     pc: ['Hæc nos commúnio, Dómine, purget a crímine; et intercedénte beáta Vírgine Dei genitríce María, cæléstis remédii fáciat esse consórtes. Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'May this communion, O Lord, cleanse us from sin and by the intercession of the blessed virgin Mary, mother of God, make us partakers of the heavenly remedy: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.']
   };
   function inNatBVM(d) { if (!d) return false; var md = (d.getMonth() + 1) * 100 + d.getDate(); return md >= 1225 || md <= 202; }
+  // the name of a Mass that depends on the date or the calendar: [Latin, English] or null
+  function dateTitle(key, d) {
+    // 1960 has no octave of Corpus Christi (Missale O.P. 1965, p. 203)
+    if (key === 'Pent2' && cal60()) return ['Dominica II post Pentecosten', '2nd Sunday after Pentecost'];
+    if (key === 'Dec25_3' && d && d.getMonth() === 11 && d.getDate() > 25) return ['Die infra Octavam Nativitatis Domini', 'Day within the Octave of Christmas'];   // M39 p. 28
+    return null;
+  }
+  function feria25Jan(d) { return !!d && cal60() && d.getMonth() === 0 && d.getDate() >= 2 && d.getDate() <= 5; }
   function seasonOrations() {
     var m79 = D.masses && D.masses.C79s, o79 = window.ORATIONS && ORATIONS.C79s;
     if (m79 && state.key === 'C79s') {
@@ -817,6 +848,24 @@
         o79.src = adv ? 'Missale O.P. (1939), pp. 54*-56* (De sancta Maria in Sabbato, I: in Adventu)' : nat ? 'Missale O.P. (1939), pp. 56*-57* (De sancta Maria in Sabbato, II: a Nativitate Domini usque ad Purificationem)' : o79.base79.src;
         o79.en_src = adv ? {or: 'dm', se: 'dm', pc: 'dm'} : nat ? {or: 'dm', se: 'ai', pc: 'dm'} : o79.base79.en_src;
       }
+    }
+    // the names that depend on the date or the calendar, as titlesOf gives them
+    ['Pent2', 'Dec25_3'].forEach(function (k) {
+      var m2 = D.masses && D.masses[k]; if (!m2) return;
+      if (!m2.base) m2.base = {title: m2.title, en: m2.en, name_en: m2.name_en};
+      var t2 = state.key === k ? dateTitle(k, state.date) : null;
+      m2.title = t2 ? t2[0] : m2.base.title; m2.en = t2 ? t2[1] : m2.base.en;
+    });
+    // 1960, the ferias from 2 to 5 January: the Mass of 1 January "cum oratione propria" (M65 pp. 21-22, "Diebus ferialibus a 2 ad 5
+    // ianuarii": Oratio Deus qui salutis, Secreta Muneribus nostris "Per eundem", Postcommunio Haec nos communio)
+    var oJ = window.ORATIONS && ORATIONS.Jan1;
+    if (oJ && state.key === 'Jan1') {
+      if (!oJ.baseJ) oJ.baseJ = {or: oJ.or, se: oJ.se, pc: oJ.pc, src: oJ.src, en_src: oJ.en_src};
+      var fJ = feria25Jan(state.date);
+      ['or', 'se', 'pc'].forEach(function (k) { oJ[k] = fJ ? C79_NAT[k] : oJ.baseJ[k]; });
+      if (fJ) oJ.se = [C79_NAT.se[0].replace('Per Dóminum nostrum', 'Per eúndem Dóminum nostrum'), C79_NAT.se[1].replace(/through our Lord Jesus Christ/, 'through the same Jesus Christ our Lord')];
+      oJ.src = fJ ? 'Missale O.P. (1965), pp. 21-22 ("Diebus ferialibus a 2 ad 5 ianuarii")' : oJ.baseJ.src;
+      oJ.en_src = fJ ? {or: 'dm', se: 'ai', pc: 'dm'} : oJ.baseJ.en_src;
     }
     var x = window.ORATIONS && ORATIONS[state.key]; if (!x || !x.tp) return;
     if (!x.base) x.base = {or: x.or, se: x.se, pc: x.pc};
@@ -850,8 +899,11 @@
     if (/^(Adv3|Quad4)$/.test(key)) return cal60() && d0IsSunday() ? 'rose' : 'violet';
     // the octave day of the Holy Innocents is in red (Ordo O.P. 1944, 4 Jan.: Dies oct. SS. Innocentium, Rb.)
     if (key === 'S1228' && dd && !(dd.getMonth() === 11 && dd.getDate() === 28)) return 'red';
-    // 1960: red for the feasts of Martyrs (R. 116 d); the Innocents' violet is not kept among the exceptions (R. 109-120)
-    if (key === 'S1228' && cal60()) return 'red';
+    // the Holy Innocents, 28 December: violet on a weekday, red on a Sunday, in the 1960 calendar as in that of 1939: M39, De coloribus,
+    // pp. 56-57, n. 4 (violet) "In festo SS. Innocentium, extra Dominicam", n. 2 (red) "quando in Dominica evenerit"; so the Mass has no
+    // Gloria and no Alleluia (XIII.6), one rule with its colour. 1960 takes only the day and its class (Joseph, RULINGS.md 3 Dec 2026
+    // 17:07, 17:35); the Ordo of 2026 too prints 28 Dec. violet. (Red from 2 to 21 Dec. 2026, by M65 R. 116 d.)
+    if (key === 'S1228' && cal60()) return d0IsSunday() ? 'red' : 'violet';
     if (!cal60()) { var c39 = color39(key, dd); if (c39) return c39; }
     if (m.color) return m.color;
     if (key === 'AscVig' && cal60()) return 'white';
@@ -918,8 +970,12 @@
   // ---------------------------------------------------------------- rubrics of the Mass
   // Missale O.P. (1939), Rubricae generales: IX (Gloria), XIII (Gradual, Alleluia, Tract, Sequence),
   // XIV (Credo), XVI (Ite missa est / Benedicamus Domino), XVII (Mass of a feria).
-  var SUNDAY_MASS = /^(Adv[1-4]|Epi[1-6]|Pent\d+|Pasc[1-6]|7a|6a|5a|Nat1)$/;
-  function ferialUseOfSunday(key, d) { return !!(d && d.getDay() !== 0 && SUNDAY_MASS.test(key)); }
+  // (also the resumed Sundays after the Epiphany, Epi3r-Epi6r, said again on the ferias of their week: "dicatur Missa praecedentis
+  // Dominicae, omissis Gloria in excelsis et Credo, et uno Versu post Responsorium cum Alleluia", XVII; and the Masses of the I
+  // Sunday after the Epiphany and after Pentecost, said only on the ferias: Missale O.P. 1965, pp. 27, 199-200)
+  var SUNDAY_MASS = /^(Adv[1-4]|Epi[1-6]r?|EpiDom1|PentDom1|Pent\d+|Pasc[1-6]|7a|6a|5a|Nat1)$/;
+  function ferialOnly(key) { return key === 'EpiDom1' || key === 'PentDom1'; }   // Masses never said on their Sunday
+  function ferialUseOfSunday(key, d) { return ferialOnly(key) || !!(d && d.getDay() !== 0 && SUNDAY_MASS.test(key)); }
   function isRequiem(key) { return /^(C114s|S1102|S1113)$/.test(key) || /Defunct/.test(D.masses[key].title || ''); }
   function titleText(key) { var m = D.masses[key]; return clean(m.title || '') + ' ' + (m.name_en || '') + ' ' + clean(m.en || ''); }
   function isVigil(key) { return /Vigili|Vigil of|pridie/i.test(titleText(key)) && !/^(Pasc6s|Quad6s)$/.test(key); }
@@ -1103,7 +1159,9 @@
     if (isTemporal(key) && /^(Adv|7a|6a|5a|Quad)/.test(key) && key !== 'Quad5f') g = false;
     if (ferialUseOfSunday(key, d) || (key === 'Epi' && (d.getMonth() + 1) * 100 + d.getDate() !== 106) || (key === 'Jan1' && (d.getMonth() + 1) * 100 + d.getDate() !== 101)) g = false;
     if (key === 'S1228' && d.getMonth() === 11 && d.getDate() === 28 && d.getDay() !== 0) g = false;
-    if (key === 'Pasc6s') c = false;                               // "Non dicatur Credo" (M39; Ordo 1944, 27 May)
+    // the Vigil of Pentecost: "post Kyrie eleison, incipiat more solito Gloria in excelsis Deo" (M39 p. 241; private Masses, p. 242:
+    // "Kyrie, et Gloria in excelsis Deo"; Ordo 1944, 27 May; M65 R. 393 c); "Non dicatur Credo" (M39 p. 242; Ordo 1944)
+    if (key === 'Pasc6s') { g = true; c = false; }
     return {gloria: !!g, credo: !!c, dismiss: g ? 'ite' : 'ben'};
   }
   // R. 444-463: the Preface proper to the Mass, else of the Time, else the Common
@@ -1111,6 +1169,9 @@
     var m = D.masses[key]; if (!m || /^Quad6[hfs]$/.test(key)) return null;
     var f = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate(), r = mr().day(d);
     if (key === 'S1112') return 'Dominico';                                          // R. 459: Omnium Sanctorum O.P.
+    // R. 449 a: "in Missis tam festivis quam votivis ... de Passione Domini et instrumentis Passionis Domini": the Crown of Thorns, 24 April
+    // (M65 p. 419, in its Mass: "Præfatio de sancta Cruce"; Ordo 2026)
+    if (key === 'S0424') return 'Sancta Cruce';
     if (key === 'C79s' || /in Sabbato/.test(m.title || '')) return (md >= 1225 || md <= 202) ? 'Nativitate' : 'B. Maria Virgine';   // R. 446 a, 456
     // M65 R. 452 (491), p. xxi: "Præfatio de Ss.mo Corde Iesu dicitur in Missis festivis et votivis de Ss.mo Corde Iesu"
     // (1960: the votive Mass of the Sacred Heart takes that Preface all year, not the 1939 Nativity/Cross of M39 p. 45*)
@@ -1352,7 +1413,7 @@
   function occursOn(key, d) { var r = massesOf(d); return r.temp.indexOf(key) >= 0 || r.alts.some(function (m) { return m.key === key; }); }
   function nextDateOf(key) {
     var d0 = new Date(); d0.setHours(12, 0, 0, 0);
-    for (var i = 0; i < 400; i++) { var d = addDays(d0, i); if (occursOn(key, d)) return d; }
+    for (var i = 0; i < 400; i++) { var d = addDays(d0, i); if (ferialOnly(key) ? massesOf(d).win === key : occursOn(key, d)) return d; }
     return null;
   }
   function showMass(key, over) {
@@ -1384,7 +1445,7 @@
     });
     $('#selMass').value = key;
     drawRing(); drawPills(); drawMass(); writeHash();
-    document.title = clean(m.title) + ' — Propria Missae O.P.';
+    document.title = (dateTitle(key, state.date) || [clean(m.title)])[0] + ' — Propria Missae O.P.';
   }
 
   var ORD_LABEL = {pf: 'Praefatio', as: 'Asperges', ky: 'Kyrie', gl: 'Gloria', cr: 'Credo', sa: 'Sanctus', ag: 'Agnus Dei', it: 'Ite, missa est'};
@@ -1648,7 +1709,7 @@
   // 7 Sept. "Praef. Nativ." and "Praef. Crucis"; 31 Mar. "Praef. B.M.V. (Et te in Compassione)"
   var PREF39X = {S0125: 'Apostolis', S0222: 'Apostolis', S1018: 'Apostolis', C62s: 'Nativitate', C64s: 'Sancta Cruce', Quad5f: 'B. Maria Virgine'};
   // a Sunday Mass sung on its Sunday (or opened without a date): never the ferial Preface or tone
-  var SUNDAY_KEY = /^(Adv[1-4]|Nat[12]|Epi[1-6]r?|7a|6a|5a|Quad[1-6]|Pasc[0-6]|Pent\d+)$/;
+  var SUNDAY_KEY = /^(Adv[1-4]|Nat[12]|Epi[1-6]r?|EpiDom1|PentDom1|7a|6a|5a|Quad[1-6]|Pasc[0-6]|Pent\d+)$/;
   function isSundayMass(key, d) { return SUNDAY_KEY.test(key) && (!d || d.getDay() === 0); }
   function keyPreface(key) {
     if (/^Nat/.test(key)) return 'Nativitate';
@@ -1795,6 +1856,9 @@
     // "Temp. Pasch. Officium Sancti tui, ut in Comm. plurim. Mart., pag. 15*; Extra Temp. Pasch. Officium Salus autem ... p. 13*")
     var sp = D.masses[key] && (D.masses[key].season || {}).pasch;
     if (sp && sp.readings && fE >= 0 && fE <= 55) return sp.readings;
+    // the days within the octave of Christmas (29-31 December): Titus 3 and Luke 2, "Pastores loquebantur" (M39 p. 28), the same
+    // Epistle and Gospel as the Mass at dawn; not those of the third Mass of the day itself
+    if (key === 'Dec25_3' && md > 1225) return (m33Readings('Dec25_2', (D.masses.Dec25_2 || {}).readings) || []).filter(function (r) { return r.type !== 'Lesson'; });
     if (key !== 'C79s') return null;
     if (inAdvent(d)) return [{type: 'Lesson', ref: 'Isaias 7: 10-15'}, {type: 'Gospel', ref: 'Lucas 1: 26-38'}];   // M39 pp. 54*-55*
     if (md >= 1225 || md <= 202) return [{type: 'Epistle', ref: 'Ad Titum 3: 4-7'}, {type: 'Gospel', ref: 'Lucas 2: 15-19'}];
@@ -2113,7 +2177,8 @@
     // All Souls: the procession with its stations after the Mass (the sung Mass is the first: M39 p. 609, "eamdem adhibeat, qui Missam
     // cum cantu celebrat"; Processionarium pp. 292-300; Caer. nn. 1689-1693; Joseph, 3 Dec 2026 14:12), both calendars
     if (key === 'S1102') return {id: 'defuncti', en: 'After Mass', what: 'the procession for the dead, with its stations', pp: '292–300', after: true};
-    if (key === 'Asc') return {id: 'ascensio', en: 'After Terce', what: 'the procession', pp: '46–51'};
+    // on Ascension Day itself (M39 and M65, before the Mass: "Finita Tertia ... Finita processione"), not on the days that repeat its Mass
+    if (key === 'Asc' && (!d || diffDays(d, easter(d.getFullYear())) === 39)) return {id: 'ascensio', en: 'After Terce', what: 'the procession', pp: '46–51'};
     if (key === 'CorpusChristi') return {id: 'corpus', en: 'After Terce', what: 'the procession', pp: '51–66'};   // Processionarium O.P. 1913
     var f = d ? diffDays(d, easter(d.getFullYear())) : null;
     if (f !== null && f >= 36 && f <= 38) return {id: 'rogationes', en: 'Rogation day, before Mass', what: 'the procession and the Litany', pp: '124–130'};
@@ -2131,6 +2196,7 @@
     var latin = clean(mb.title).replace(/^\d+ [A-Za-z.]+ — /, '');
     var english = mb.name_en || (isTemporal(key) ? clean(mb.en || '') : '');
     if (key === 'C79s' && d && inAdvent(d)) { latin = 'Missa votiva de B. Maria Virgine (Rorate)'; english = 'Votive Mass of Our Lady in Advent (Rorate)'; }   // M39 p. 55*
+    var dt0 = dateTitle(key, d); if (dt0) { latin = dt0[0]; english = dt0[1]; }
     // on a date, a feast takes its title from the 1939 calendar (e.g. "Patrocinium S. Thomæ", "Translatio S. Catharinae",
     // "B. Martini de Porres"): the Mass may be borrowed from another feast, and some titles in the Mass list are later
     var off0 = null; try { off0 = d && window.OPMissalRank ? mr().day(d).office : null; } catch (e) { off0 = null; }
@@ -2262,7 +2328,7 @@
     var mPage = m.conf === 'missal' && m.page && ['p. ', 'pp. '].some(function (p) { return (m.note || '').indexOf('Missale O.P. (1939), ' + p + m.page) === 0; });
     main.appendChild(el('p', {class: 'source hide-print'}, [
       // a Mass of the 1960 Missal only (St Pius X, M65 pp. 522-523): its texts from M65, chants from G50 where it has them
-      (m.conf === 'm65' ? 'Missale O.P. (1960), pp. ' + m.page + ' · Mass as the Missal prints it; chants from the Graduale O.P. (1950) where it has the same text, otherwise the Missal\'s text without notes. Readings and prayers: Missale O.P. (1960)' :
+      (m.conf === 'm65' ? 'Missale O.P. (1965), pp. ' + m.page + ' · Mass as the Missal prints it; chants from the Graduale O.P. (1950) where it has the same text, otherwise the Missal\'s text without notes. Readings and prayers: Missale O.P. (1965)' :
       (mPage ? 'Missale O.P. (1939), ' + (/-/.test(m.page) ? 'pp. ' : 'p. ') + m.page : (m.conf === 'g28' ? 'Graduale O.P. (1928)' : 'Graduale O.P. (1950)') + (m.page ? ', p. ' + m.page : '')) + (src ? ' · ' + src : '') + '. Readings and prayers: Missale O.P. (1933/1939)') + (isSung() ? '; reading tones: Harrison O.P. (1920)' : '') + '. ',
       el('a', {href: 'about.html', text: 'About the sources'})
     ]));
@@ -2314,12 +2380,13 @@
       'celebrating the most sacred night on which the spotless virginity of blessed Mary brought forth the Saviour to this world', 'Sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genitrícis ejúsdem Dei et Dómini nostri Jesu Christi: ', 'and honouring the memory in the first place of the same glorious ever-virgin Mary, Mother of the same our God and Lord Jesus Christ, ')};
     if (md >= 1225 || md <= 101) return {'Communicántes': communicantes('diem sacratíssimum celebrántes, quo beátæ Maríæ intemeráta virgínitas huic mundo édidit Salvatórem',
       'celebrating the most sacred day on which the spotless virginity of blessed Mary brought forth the Saviour to this world', 'Sed et memóriam venerántes, in primis ejúsdem gloriósæ semper Vírginis Maríæ, Genitrícis ejúsdem Dei et Dómini nostri Jesu Christi: ', 'and honouring the memory in the first place of the same glorious ever-virgin Mary, Mother of the same our God and Lord Jesus Christ, ')};
-    if (md >= 106 && md <= 113) return {'Communicántes': communicantes('diem sacratíssimum celebrántes, quo Unigénitus tuus in tua tecum glória coætérnus, in veritáte carnis nostræ visibíliter corporális appáruit',
+    // (1960: without the octaves of the Epiphany and the Ascension, only on the feasts themselves: M65 pp. 25, 28-29, 184-185)
+    if (md >= 106 && md <= (cal60() ? 106 : 113)) return {'Communicántes': communicantes('diem sacratíssimum celebrántes, quo Unigénitus tuus in tua tecum glória coætérnus, in veritáte carnis nostræ visibíliter corporális appáruit',
       'celebrating the most sacred day on which thine only-begotten Son, co-eternal with thee in thy glory, appeared visibly in a true body of flesh like ours')};
     if (f >= -1 && f <= 7) return {'Communicántes': f === -1 ?
       communicantes('noctem sacratíssimam celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem', 'celebrating the most sacred night of the Resurrection of our Lord Jesus Christ according to the flesh') :
       communicantes('diem sacratíssimum celebrántes Resurrectiónis Dómini nostri Jesu Christi secúndum carnem', 'celebrating the most sacred day of the Resurrection of our Lord Jesus Christ according to the flesh'), 'Hanc ígitur': HANC_PASCH};
-    if (f >= 39 && f <= 46) return {'Communicántes': communicantes('diem sacratíssimum celebrántes, quo Dóminus noster, unigénitus Fílius tuus, unítam sibi fragilitátis nostræ substántiam in glóriæ tuæ déxtera collocávit',
+    if (f >= 39 && f <= (cal60() ? 39 : 46)) return {'Communicántes': communicantes('diem sacratíssimum celebrántes, quo Dóminus noster, unigénitus Fílius tuus, unítam sibi fragilitátis nostræ substántiam in glóriæ tuæ déxtera collocávit',
       'celebrating the most sacred day on which our Lord, thine only-begotten Son, set at the right hand of thy glory the substance of our frail nature which he had united to himself')};
     if (f >= 48 && f <= 55) return {'Communicántes': communicantes('diem sacratíssimum Pentecóstes celebrántes, quo Spíritus Sanctus Apóstolis in ígneis linguis appáruit',
       'celebrating the most sacred day of Pentecost, on which the Holy Ghost appeared to the Apostles in tongues of fire', 'Sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genitrícis Dei et Dómini nostri Jesu Christi: ', 'and honouring the memory in the first place of the glorious ever-virgin Mary, Mother of our God and Lord Jesus Christ, '), 'Hanc ígitur': HANC_PASCH};
@@ -4340,7 +4407,7 @@
   }
   // a day whose Mass is in the Missal but whose propers are not on this site yet
   function lackLabel(s) { return (s || '').replace(/\s*\((M39 p\.|as the Ordo)[^)]*\)/g, ''); }
-  var LACK_EN = {EpiDom1: 'Mass of the First Sunday after Epiphany', PentDom1: 'Mass of the First Sunday after Pentecost'};
+  var LACK_EN = {};   // (its English name, by key; the last two, EpiDom1 and PentDom1, were added on 22 Dec. 2026: tools/cal60/m65_masses.py)
   function showLacking(m, head) {
     state.key = ''; state.parts = null;
     var main = $('#mass'), mhead = $('#mhead') || main;
@@ -4731,7 +4798,7 @@
       onDate(bd, !!(h && D.masses[h.key]));
       if (h && D.masses[h.key]) showMass(h.key, h.over);
       // the day's data before the booklet is built (a booklet is not drawn twice)
-      ensureData(state.key, state.date).then(function () { if (window.OPBook) OPBook.build(window.ProprOP); });
+      ensureData(state.key, state.date).then(function () { if (state.key) seasonOrations(); if (window.OPBook) OPBook.build(window.ProprOP); });   // (the title and prayers of the date)
       return;
     }
     if (h && D.masses[h.key]) {

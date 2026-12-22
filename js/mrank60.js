@@ -408,7 +408,8 @@
       }
       // the Memoriae printed: those said; ours not printed are not said (not on a feast of the province or the diocese, whose
       // Office the national Ordo does not print)
-      var printed = win.diocesan ? [] :  ln[2].filter(function (m) { return !/^\[?\s*Anniversarium|non cele|si est memoria/.test(m); }).map(function (m) { return m.replace(/^\[?\s*(Memoria|Mem\.)\s*/, '').replace(/\]$/, ''); });
+      // (a line "in SFAS" is of the provinces of the United States only)
+      var printed = win.diocesan ? [] :  ln[2].filter(function (m) { return !/^\[?\s*Anniversarium|non cele|si est memoria/.test(m) && (US || !/\bin SFAS\b/.test(m)); }).map(function (m) { return m.replace(/^\[?\s*(Memoria|Mem\.)\s*/, '').replace(/\]$/, ''); });
       var isT = function (m) { return /^(feri|Feri|Dominic|Vigili|Sabbati|Litani|Dies|diei)/i.test(m); };
       if (!win.diocesan) commems.forEach(function (c) {
         var said = printed.some(function (m) { return sameName(m, c.title) || (isT(m) && (c.kind === 'feria' || c.kind === 'sunday' || c.kind === 'vigil' || c.kind === 'litany' || c.kind === 'octave') && (/Litani/i.test(m) === (c.kind === 'litany'))); });

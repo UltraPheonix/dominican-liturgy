@@ -31,7 +31,7 @@ COMMON_M39 = {'1': ('C1bvm', 'Commune festorum B. Mariae Virg. (Salve sancta Par
               '36': ('C36s', 'Commune nec Virginis nec Martyris'),
               '37': ('C36s', 'Commune nec Virginis nec Martyris'),
               '38': ('C36s', 'Commune nec Virginis nec Martyris')}
-SPECIAL = {'Commemoratio Baptismatis Domini': 'S0113', 'B. Henrici Suso': 'S0215'}
+SPECIAL = {'Commemoratio Baptismatis Domini': 'S0113', 'B. Henrici Suso': 'S0215', 'S. Pauli a Cruce': 'S0428_2'}   # S0428_2: tools/cal60/m65_masses.py
 
 def score(a, b):
     ta, tb = tokens(a), tokens(b)

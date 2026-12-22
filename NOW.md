@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 22 Dec 2026, v616. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
+Last updated: 22 Dec 2026, v617. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -70,6 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v617 (22 Dec): Mass, 1960 calendar: every date 2026-2028 now has a Mass (EpiDom1 and PentDom1 from the Missale O.P. 1965 pp. 27-28, 199-200, read on the image by two; text without notes where no Dominican chant is known; tools/cal60/m65_masses.py); 28 Dec violet without Gloria and Alleluia (M39, De coloribus n. 4; Joseph 3 Dec 17:07); 29-31 Dec the Mass within the octave (M39 pp. 28-29); 2-12 Jan, after the Ascension, Vigil of Pentecost, Sunday II after Pentecost, 24 and 28 April (Christo confixus, M65 pp. 420-422); 1939: no Sequence within the octave of the Epiphany (M39 p. 36), 30 Dec. Report: round2/reports/rq.
 - v616 (22 Dec): 1954 Office, the Gospel at the Pretiosa on 12 days, 22 Dec to 10 Jan: the day's own Gospel (Brev. 1924 p. 395; the texts in the Martyrologium 1925 pp. 338-395, tools/office/mart25/evangelia1925.json, pass tools/office/pretiosa54.py at the end of after.sh 1954) instead of "In princípio", which p. 21 gives only to one who has not the Gospel at hand. Each read on the page by two. The rest of the year follows (232 days).
 - Second round running since 01:25 (22 Dec), saved every 15 minutes on branch wip-qc-1221, tools/check/wip-1221/round2 (ROUND2.md = the orders, LEDGER.md = what is settled, reports/, patches/).
 - v615 (22 Dec): rites page, the rubrics (Joseph: "The rubrics are in weird spots ... clean it up. It needs to be functional"): every short rubric rewritten, one in each place, right over the words it leads to (keys sh, x, or, fold, wh, tm, first in tools/rites/*.py, explained at the top of anointing.py); the look of the Office (small, red, ℣. ℟. Ant. in the margin); the site's remarks are small numbers and stand in "About this text"; rare cases folded; Confiteor and Misereátur written out where the books print the first words (Breviary 1909 p. 32, each with a note); "et in mensa" and feast or Chapter are settings. Tested in Safari's own engine on the Mac (~/Desktop/overnight/qc1221/rt: serve.py, shot.swift), all 300 settings, PDF.
@@ -133,6 +134,9 @@ laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO 
 Helper notes and page quotes: tools/office/b24/notes/.
 
 ## 5. Open questions for Joseph
+- 1960 Mass: EpiDom1 and PentDom1 were left "not available yet" on 2 Dec for want of a Dominican chant; since v617 they stand as text without notes, by his rule of 3 Dec (the 1960 books give the texts the 1939 Missal lacks). Right? (To undo: take the two keys out of data/masses.js.)
+- 1960, 28 April, St Paul of the Cross: his own Mass in the Missal of 1965 (now shown) or the Common that the Ordos of 2025-2027 cite?
+- 1960, Prefaces of Corpus Christi (Nativity) and the Transfiguration (Trinity), as in 1939: keep, or the Common Preface of the Ordo 2026?
 - 1909, 2027 after the moves of "Mutanda et addenda": four Duplex feasts find no free feria (§ XXIV n. 17). Which two Simplex feasts yield to them: 20 July and 3 Aug, or 22 and 27 Sept? (tools/check/wip-1221/round2/reports/chk09)
 - Blesseds in a Common: "sanctæ N." -> "beátæ"?
 - Do Scripture references ("Cap. 2", "Eccli. 45") count as Latin in the English column?

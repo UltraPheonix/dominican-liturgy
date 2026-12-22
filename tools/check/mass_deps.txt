@@ -1,5 +1,7 @@
-art/pd/aic3852.jpg
-art/pd/thumb/aic3852.jpg
+art/pd/aic45447.jpg
+art/pd/aic71543.jpg
+art/pd/thumb/aic45447.jpg
+art/pd/thumb/aic71543.jpg
 data/addiv.js
 data/bishops.js
 data/friars.js
@@ -177,6 +179,7 @@ js/mrank.js
 js/mrank60.js
 js/mtones.js
 js/names.js
+js/places.js
 js/play.js
 js/psalm.js
 js/settings.js
