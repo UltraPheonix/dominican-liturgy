@@ -37,3 +37,7 @@ v1 pdf 672, 674, 678, 679, 684, 687, 689, 695 (twice), 696, 697, 699 ("da-bat"),
 ## The same faults in his SOURCES (a rebuild would bring them back)
 - fix/s_machine09.json: "Isaíæ" 63 (3x), 53, 21; "dúbio". And the reverse: lesson_heads 7 of SS. Quinque Vulnerum, Pretiosissimi Sanguinis, Compassio still "Lectio sancti"; printed "Léctio sancti" (v1 pdf 731, 743, 758, seen): the pairs put it right in the data, the source not.
 - fix/mart1890*.json: 25 Jan "mártyrum Juventíni"; 26 Feb "Árium"; 18 March "Sýnodus" (printed "Synodus", IA pdf 72; the live data are right).
+
+# PART B. The rest (days before 11 January and from 1 April 2027)
+## Constitutions 1890 (item 7): read on the image, Mart. IA pdf 349-351, 356, 357, 363, 365, 369, 385
+Nothing guessed: every completed word is on the page. Pairs 57, 83, 89, 90, 91, 94, 434, 737, 738 approved (read whole). In the source: portions 0, 2, 3, 4, 15, 16, 24, 25, 28, 33, 34, 56 approved. Portion 57 (2 words joined, "Nullus", "communitati"): not looked for.
