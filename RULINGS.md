@@ -141,3 +141,8 @@
 
 ## 22 Dec 2026 (Joseph): the rites page
 - "The rubrics are in weird spots. There's this weird thing that says to be notated ... Please clean it up. It needs to be functional." So: one rubric in each place, right over the words it leads to, saying who says or does them; no two lead-ins run together; no remarks of the site among the prayers; "Notandum" is not a heading of the page but a case with its own name.
+
+## 22 Dec 2026, morning (Joseph)
+- "From now on you are limited to 3 subagents, too much stuff is making it through the cracks, please focus." At most three helpers at a time, always.
+- "Following the rubrics is the most important thing, the rubrics that are followed need to be from the correct text and year." "Things need to be absolutely accurate." With 21 Dec, "do not mix them up at all": a place that cannot be read in the book of the year stays marked; nothing from another year fills it. (So the 32 entries of the 1925 Martyrology supplied from the 1890 book were taken out, v620.)
+- "Ok well fix the errors": the known errors of both Offices from 14 Jan 2027 on, in the order of the dates.
