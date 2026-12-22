@@ -63,3 +63,10 @@ Witness: Ordo 1944, 24 Jan., 2 May (S. Athanasius, whose own Gospel the Breviary
 ### How the 187 Gospels and 398 entries were checked
 First reading from the page images; then every word against a separate machine reading of the same pages, every difference seen again enlarged; beginning and end of each against heading and "Tu autem"; every word and accent against the Vulgate, which found five misprints more (puérum, fuérat, constituérat, potius, Infirmos). All cross-references of the book lead to the Gospel and page they name. The 25 texts kept from the Breviary, and the 7 it prints that were added, compared with their images.
 The English is the Douay-Rheims from the project's own bible/ folder, cut as the Latin; no translation of mine.
+
+### Gate (22 Dec 2026, on the final files)
+- Line diff against v619: 313 days, 313 Latin and 308 English cells, all the one row of the Pretiosa lesson; its directions (Cær. n. 665) are the same.
+- Second run of the pass and of the whole after.sh 1954 with the new posture.py, and en_in: nothing changes. Shuffled file order with another hash seed: byte-identical.
+- check54, PRETIOSA rules, 420 days: pass on all 414 days in question; the only failures are the six old unfinished past days named above. orank_rules54.js: 0 failures. qc_office 1954: the same two old kinds of fault as v619, none new.
+- Browser: Prime of all 313 changed days at 390 and 1300 px: heading and whole text in Latin and English there, "In princípio" and its rubric gone, no page error, no sideways scroll: 0 problems. office_page.py (1954) on 16 of the days, all Hours, both widths: 0 problems.
+- Not done: a second person's reading against the pages; the 6 unfinished past days; the Matins faults named above (not mine).

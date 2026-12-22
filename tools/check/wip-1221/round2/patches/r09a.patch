@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..300c6801 100644
+index a28a89d0..1a2af521 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -339,7 +339,31 @@ def pstitle(num, lang):
@@ -10,9 +10,9 @@ index a28a89d0..300c6801 100644
 +# (vol. 1, seen on the images, 22 Dec 2026): (a line of the hymn, wrong, right)
 +HYWORDS9 = [(re.compile(a), [(re.compile(x), y) for x, y in L]) for a, L in (
 +    (r'Jam,? Christe sol just', [(r'Mentis diéscant', 'Mentis dehíscant'), (r'ans tempus accept', 'a tempus accept'), (r'p[æǽ]nitens', 'pœnitens'), (r'p[æǽ]niténti', 'pœniténti'), (r'cor tribue\b', 'cor tríbue')]),      # p. 21, pdf 107
-+    (r'cce [ij]am noctis', [(r't(</[ch]>)? Deus nostri miser', r't\1 Deus noster miser'), (r'Regna polorum', 'Regna polórum')]),                                                        # p. 21, pdf 107
-+    (r'octe surgéntes', [(r'réboat per omnem', 'réboat in omni'), (r'Glória mundum', 'Glória mundo')]),                  # p. 2, pdf 88
-+    (r'ummi largítor', [(r'offend[ií]sse monstrat?\b', 'offendísse monstrat')]),                                              # p. 2, pdf 88
++    (r'cce [ij]am noctis', [(r't(</[ch]>)? Deus nostri miser', r't\1 Deus noster miser'), (r'Regna polorum', 'Regna polórum'), (r'Cunctipoténtem:', 'Cunctipoténtem.'), (r'miserátus, omnem', 'miserátus omnem'), (r'et nobis,? pietáte Patris\b,?', 'et nobis, pietáte Patris,')]),                                                        # p. 21, pdf 107
++    (r'octe surgéntes', [(r'réboat per omnem', 'réboat in omni'), (r'Glória mundum', 'Glória mundo'), (r'páriter canéntes,', 'páriter canéntes')]),                  # p. 2, pdf 88
++    (r'ummi largítor', [(r'offend[ií]sse monstrat?\b', 'offendísse monstrat'), (r'precámur,? Dómine', 'precámur Dómine')]),                                              # pp. 2-3, pdf 88-89
 +    (r'ange,? lingua gloriósi\W+(?:<br>)?\s*[Pp]r', [(r'[Cc]rucis troph[æǽ]o', 'crucis trophæum'), (r'Atque ventre', 'Ac de ventre'), (r'Carne amíctus', 'Caro factus'), (r'Usqueqáque', 'Usquequáque')]),      # p. 3, pdf 89
 +    (r'ustr(?:is|a) sex', [(r'Sputa, clavi', 'Spina, clavi'), (r'Usqueqáque', 'Usquequáque')]),                          # p. 22, pdf 108
 +    (r'exílla Regis', [(r'In hac triúmphi glória', 'Hoc Passiónis témpore'), (r'Sequens stropha dicitur flexis genibus\.', 'Hic genuflectitur usque ad Te summa.')]),     # p. 128, pdf 214
