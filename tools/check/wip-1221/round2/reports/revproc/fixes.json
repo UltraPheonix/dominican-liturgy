@@ -246,5 +246,221 @@
   "new": "B13 = {1: {5: ';4'}, 2: {1: ';6', 3: ':', 5: ';4'}, 3: {1: ';6', 5: ';4', 7: ';4'}, 4: {1: ';6', 2: ';4', 6: ';4'}, 5: {4: ';4'}, 6: {2: ';6', 6: ';4'}, 7: {1: ';6', 3: ';6'}, 8: {1: ';6', 3: ';6'},\n       9: {1: ';6', 2: ';4'}, 10: {1: ';6', 5: ';4', 6: ';4'}, 11: {2: ';4'}, 12: {1: ';6', 5: ';6'}, 13: {3: ';6'}, 14: {2: ';4', 3: ''}, 15: {2: ';4', 3: ';4'}, 16: {3: ';4', 4: ';6', 5: ':', 7: ';4'}, 17: {2: ';4', 5: ';4', 6: ';3', 7: ';4'},\n       18: {3: ';4'}, 19: {1: ';6', 2: '', 3: ';4'}, 20: {2: ';4', 3: ';3', 5: ';6', 8: ';4', 9: ';4'}, 21: {5: ';3', 7: ';4'}, 22: {2: ';2', 4: ';2', 7: ';1', 8: ';4'}, 23: {2: ';2', 6: ';3'}, 24: {2: ';4'}, 25: {2: ';4', 4: ';4', 9: ';6'},\n       26: {1: ';4', 2: ';3', 6: ';4'}, 27: {1: ';4', 4: ';4'}, 28: {1: ';4', 3: ';4', 4: ';6', 7: ';4', 8: ';4'}, 29: {2: ';2', 3: ';2'}}",
   "why": "three thin strokes were not seen (imménsæ, Paráclitum, sánguine), eleven have another place or length on the page. Then run chant.py (data/rites/chant.json, gabc/op13-tedeum.gabc, used by rites.html too) and gen_saints.js",
   "page": "121-123"
+ },
+ {
+  "file": "tools/proc/gabc/regina_caeli.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/regina_caeli.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places); and the short strokes have the place of the page (;4 and ;6, not ;3 and ;5). LIVE NOW, also at the Litany of Loreto",
+  "page": "44-45"
+ },
+ {
+  "file": "tools/proc/gabc/dom_ospem.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/dom_ospem.gabc",
+  "why": "flat in the T. P. Alleluia, see DECISION in proc_book1",
+  "page": "74-75"
+ },
+ {
+  "file": "tools/proc/gabc/ass_felix.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ass_felix.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places); stroke after \"célebrant\" two spaces",
+  "page": "77-78"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_dumesset.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_dumesset.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places)",
+  "page": "82"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_avemaria.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_avemaria.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places)",
+  "page": "82-83"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_virgoparens.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_virgoparens.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places); a stroke in the T. P. Alleluia that is not on the page",
+  "page": "83-84"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_alma.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_alma.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places)",
+  "page": "86"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_speciosa.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_speciosa.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places); stroke after \"vidéntes\" two spaces",
+  "page": "88"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_averegina.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_averegina.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places)",
+  "page": "88-89"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_recordare.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_recordare.gabc",
+  "why": "full bar after \"Dei,\"",
+  "page": "87"
+ },
+ {
+  "file": "tools/proc/gabc/bmv_ogloriosa.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/bmv_ogloriosa.gabc",
+  "why": "only the heading of the file: names its source, Antiphonarium 1933, pp. 8*-9*",
+  "page": "85"
+ },
+ {
+  "file": "tools/proc/gabc/ani_nerecorderis.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_nerecorderis.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places)",
+  "page": "254"
+ },
+ {
+  "file": "tools/proc/gabc/ani_libera.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_libera.gabc",
+  "why": "a printed flat holds to the end of the staff (p. 329); our lines end elsewhere, so B was sung natural where the book has B flat (the explicit flats of 1930 confirm it in several places); stroke after \"pétimus\" two spaces",
+  "page": "285-288"
+ },
+ {
+  "file": "tools/proc/gabc/ani_quando.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_quando.gabc",
+  "why": "stroke after \"véneris\" two spaces",
+  "page": "248"
+ },
+ {
+  "file": "tools/proc/gabc/asp_vidi.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/asp_vidi.gabc",
+  "why": "stroke after \"princípio\" one space and a half",
+  "page": "4"
+ },
+ {
+  "file": "tools/proc/gabc/sa_tedeum1.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/sa_tedeum1.gabc",
+  "why": "strokes, see chant.py",
+  "page": "120-122"
+ },
+ {
+  "file": "tools/proc/gabc/sa_tedeum2.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/sa_tedeum2.gabc",
+  "why": "strokes, see chant.py",
+  "page": "122"
+ },
+ {
+  "file": "tools/proc/gabc/sa_tedeum3.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/sa_tedeum3.gabc",
+  "why": "strokes, see chant.py",
+  "page": "122-123"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev1.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev1.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev2.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev2.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev3.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev3.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev4.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev4.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev5.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev5.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev6.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev6.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev7.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev7.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "tools/proc/gabc/ani_ev8.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/ani_ev8.gabc",
+  "why": "the ending of the Gospel by p. 418, 6° and p. 426 (gen_book1.js, mended above, writes the same file)",
+  "page": "293-300"
+ },
+ {
+  "file": "gabc/op13-tedeum.gabc",
+  "place": "whole file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/gabc/op13-tedeum.gabc",
+  "why": "as chant.py writes it after the mend; used by rites.html and the Library",
+  "page": "120-123"
  }
 ]

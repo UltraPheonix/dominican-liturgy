@@ -1,15 +1,13 @@
 # ov.py NAME PAGES(comma) GABC[@k][,GABC...]: page staves with the gabc's own notes written over the note heads. @k = only the first k bars '::' (first strophe)
 import sys,re,os,numpy as np
-sys.path.insert(0,'/tmp/qc/out/proc2'); sys.path.insert(0,'/home/claude/dominican-liturgy/tools/pdfomr')
+sys.path.insert(0,'/tmp/qc/out/revproc'); sys.path.insert(0,'/tmp/qc/out/proc2'); sys.path.insert(0,'/home/claude/dominican-liturgy/tools/pdfomr')
 import heads as H
 from m39app import staves
 from PIL import Image,ImageDraw,ImageFont
-G='/tmp/wt-p/tools/proc/gabc/'
-def page(pp):
-    for d in('/tmp/qc/out/revproc/tmp/','/tmp/qc/out/proc2/gt/','/tmp/qc/out/proc1/work/gt/'):
-        f=d+'proc_%d.npy'%(pp+16)
-        if os.path.exists(f): return np.load(f,mmap_mode='r').astype(np.uint8)
-    sys.exit('no page %d'%pp)
+G=os.environ.get('GDIR','/tmp/wt-p/tools/proc/gabc/')
+from pgcache import page as _pg
+ED='13'
+def page(pp): return _pg(pp,ED)
 def toks(spec):
     n,_,k=spec.partition('@'); t=open(G+n+'.gabc',encoding='utf8').read().split('%%',1)[1]
     t=t.replace('<sp>V/</sp>','℣').replace('<sp>R/</sp>','℟'); t=re.sub(r'<[^>]*>','',t)
