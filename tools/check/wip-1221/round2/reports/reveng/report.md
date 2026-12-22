@@ -55,3 +55,35 @@ These are checks of form; they do not show that a translation is right.
 - Page images: only 1909 vol. 1 pdf 674 and 740 were looked at. The Latin of work.json and la_book was otherwise taken as given.
 - The internet was used once, for the monastery "Bobacense" (two searches, two pages read); nothing else was looked up there.
 - The 46 site corrections were written to the file only; nothing on the site was changed, and I did not read the rest of the site's English for other faults of the same kind.
+
+# Third round: the English made exact (22 Dec 2026, evening)
+
+Files: `exact.json` (1,001 Latin lines -> corrected English), `exact_log.tsv` (group, office, date, hour, Latin, old, new, why), `exact_mass.tsv` (Mass and Holy Week, a list only), `src/` (write.py makes the first two again from the tree as it stands).
+
+**Order of use.** First revlat's la_additions, la_additions_en and la_restore, then exact.json: some keys of the 1909 Martyrology exist only after la_restore. On /tmp/wt-a as it is now all keys but one are found (B. John of Vercelli at Montpellier, 1909, comes with la_restore).
+
+| group | lines |
+|---|---|
+| paraphrase, wrong or shortened (collects, hymns, antiphons, lessons) | 375 |
+| the same Latin had two Englishes: the looser one replaced by the exact one | 144 |
+| softened word (perfidy, crime, brothel, prostituted, sedition, hell, slave ...) | 139 |
+| Latin stood in the English column | 126 |
+| rubric without English (1909: All Souls, Triduum, "A capitulo de sequenti") | 117 |
+| named by the readers | 95 |
+| margin notes of 1890 | 3 (revlat's own English of all 166 records was read against the Latin: good) |
+| English one line off | 2 |
+
+**Decisions.** pérfidus / perfídia = perfidious / perfidy everywhere; only where it stands against fides (13 June, 8 Sept) "unbelief". servus / ancilla of human masters = slave; famulus = servant. mortale / letale crimen stays "mortal sin", originale crimen "original sin": that is the exact sense. "oratione vestra" (S. Cyril, 9 May) stays "your speech". Zach. 13:1 "menstruous woman", against Challoner's "unclean woman".
+
+**Kept although milder than the Vulgate, because it is the Douay text:** Isaias 53:5 "wounded for our iniquities, bruised for our sins" (scelera), Ecclus. 48:5 "from below" (ab inferis), "the wicked" for peccatores in the psalms. Your decision whether Scripture too is to be made harsher than the Douay.
+
+**Good Friday, "pro perfidis Judaeis".** J. Oesterreicher, "Pro perfidis Judaeis", Theological Studies 8 (1947), p. 80: St Andrew Missal 1927 "perfidious Jews", its 1943 edition "faithless Jews"; Callan and McHugh "perfidious Jews" in all editions; Lasance 1935 "unfaithful Jews"; Stedman 1941 "unbelieving Jews". The site (holyweek_text.js, 1939/Quad6f/1, blocks 44 and 49; source tools/hw39/Quad6f_b.src lines 69 and 77) has "faithless Jews" and "the faithlessness of the Jews". No source is written beside it; tools/hw39/PROGRESS.md says only "1959 missal's where the text is the same, otherwise ours". The article was read through a summary of the PDF, not on the page.
+
+**exact_mass.tsv, 731 rows, four classes.** (1) 5 prayers of the Mass have the ENGLISH OF ANOTHER PRAYER: Wednesday of Holy Week first collect, 23 January postcommunion (S. Raymund: the English names Emerentiana), 29 August postcommunion (S. John Baptist: the English names Sabina), memoria S. Agnes secundo postcommunion, memoria S. Quentin secret. (2) 54 where a word is lost or milder, each looked at, with exact words proposed. (3) 145 collects with the same Latin as a collect corrected in the Office; the exact English is given. (4) 527 orations which the program finds loose; I read the 62 loosest: ordinary free translation, nothing of doctrine lost, not exact.
+
+## Not reached, still open
+1. Latin still in the English column, 58 lines: 16 Dec 2026 (39), 10 Nov (8), and 11 headings, rubrics and hymn lines elsewhere. About 110 short hymn lines of 8 and 28 Nov 2026 stand verse by verse in rhymed translation.
+2. 69 lines still say "English in preparation" (58 in the 1954 Office, nearly all Matins of November and December 2026; 11 in the 1909, mostly notes), and 20 short lines have no English.
+3. About 110 collects of the 1959 missal were judged faithful and still say You / Your.
+4. The prose lessons (5,302 long lines) were all scored by the program, but only the flagged ones were read. The psalters were not touched.
+5. Mass: 465 loose orations and 438 Holy Week rows flagged by the program were not read. Epistles and Gospels were searched for harsh words only.

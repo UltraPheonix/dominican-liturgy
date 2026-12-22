@@ -1,8 +1,44 @@
 diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
-index 054d17a3..9f8b8dad 100644
+index 054d17a3..74f5bbc5 100644
 --- a/tools/office/b24/en24.json
 +++ b/tools/office/b24/en24.json
-@@ -172230,6 +172230,231 @@
+@@ -96643,7 +96643,7 @@
+   },
+   "t|quam cum paschasius interrogasset estne in te spiritus sanctus respondit caste et pie viventes templum sunt spiritus sancti at ille iubebo te ad lupanar duci ut te spiritus sanctus deserat cui virgo si invitam iusseris violari castitas mihi duplicabitur ad coronam quare paschasius ira inflammatus luciam eo trahi iussit ubi eius virginitas violaretur sed divinitus factum est ut firma virgo ita consisteret ut nulla vi de loco dimoveri posset quam ob rem praefectus circum ipsam pice resina ac ferventi oleo perfusam ignem accendi imperavit sed cum ne flamma quidem eam laederet multis tormentis excruciatae guttur gladio transfigitur quo vulnere accepto lucia praedicens ecclesiae tranquillitatem quae futura erat diocletiano et maximiano mortuis idibus decembris spiritum deo reddidit cuius corpus syracusis sepultum deinde constantinopolim postremo venetias translatum est tu autem domine miserere nostri": {
+    "batch": "more11",
+-   "en": "And when Paschasius asked her: Is the Holy Ghost in thee? she answered: Those who live chastely and piously are the temple of the Holy Ghost. And he: I will order thee to be led to a house of ill fame, that the Holy Ghost may forsake thee. To whom the Virgin: If thou shalt cause me to be violated against my will, my chastity shall be doubled unto a crown. Wherefore Paschasius, inflamed with anger, ordered Lucy to be dragged thither where her virginity might be violated: but by the power of God it came to pass that the Virgin stood so firm that by no force could she be moved from the place. Wherefore the prefect, when she had been drenched with pitch, resin and boiling oil, commanded a fire to be kindled round about her: but since not even the flame harmed her, after she had been tortured with many torments her throat was pierced with a sword. Having received this wound, Lucy, foretelling the peace of the Church which was to come after the death of Diocletian and Maximian, gave back her spirit to God on the Ides of December. Her body, buried at Syracuse, was translated afterwards to Constantinople, and lastly to Venice. But thou, O Lord, have mercy upon us.",
++   "en": "And when Paschasius asked her: Is the Holy Ghost in thee? she answered: Those who live chastely and piously are the temple of the Holy Ghost. And he: I will order thee to be led to a brothel, that the Holy Ghost may forsake thee. To whom the Virgin: If thou shalt cause me to be violated against my will, my chastity shall be doubled unto a crown. Wherefore Paschasius, inflamed with anger, ordered Lucy to be dragged thither where her virginity might be violated: but by the power of God it came to pass that the Virgin stood so firm that by no force could she be moved from the place. Wherefore the prefect, when she had been drenched with pitch, resin and boiling oil, commanded a fire to be kindled round about her: but since not even the flame harmed her, after she had been tortured with many torments her throat was pierced with a sword. Having received this wound, Lucy, foretelling the peace of the Church which was to come after the death of Diocletian and Maximian, gave back her spirit to God on the Ides of December. Her body, buried at Syracuse, was translated afterwards to Constantinople, and lastly to Venice. But thou, O Lord, have mercy upon us.",
+    "first": "2027-12-13",
+    "kind": "AI",
+    "la": "Quam cum Paschásius interrogásset, Estne in te Spíritus Sanctus? respóndit: Caste et pie vivéntes templum sunt Spíritus Sancti. At ille: Jubébo te ad lupánar duci, ut te Spíritus Sanctus déserat. Cui Virgo: Si invítam jússeris violári, cástitas mihi duplicábitur ad corónam. Quare Paschásius ira inflammátus, Lucíam eo trahi jussit, ubi ejus virgínitas violarétur: sed divínitus factum est, ut firma Virgo ita consísteret, ut nulla vi de loco dimovéri posset. Quam ob rem præféctus circum ipsam, pice, resína, ac fervénti óleo perfúsam, ignem accéndi imperávit: sed cum ne flamma quidem eam læderet, multis torméntis excruciátæ guttur gládio transfígitur. Quo vúlnere accépto, Lucía prædícens Ecclésiæ tranquillitátem, quæ futúra erat Diocletiáno et Maximiáno mórtuis, Idibus Decémbris spíritum Deo réddidit. Cujus corpus Syracúsis sepúltum, deínde Constantinópolim, postrémo Venétias translátum est. Tu autem Dómine miserére nostri.",
+@@ -115606,7 +115606,7 @@
+   },
+   "t|quam cum paschasius interrogasset estne in te spiritus sanctus respondit caste et pie viventes templum sunt spiritus sancti at ille iubebo te ad lupanar duci ut te spiritus sanctus deserat cui virgo si invitam iusseris violari castitas mihi duplicabitur ad coronam quare paschasius ira inflammatus luciam eo trahi iussit ubi eius virginitas violaretur sed divinitus factum est ut firma virgo ita consisteret ut nulla vi de loco dimoveri posset quam ob rem praefectus circum ipsam pice resina ac ferventi oleo perfusam ignem accendi imperavit sed cum ne flamma quidem eam laederet multis tormentis excruciatae guttur gladio transfigitur quo vulnere accepto lucia praedicens ecclesiae tranquillitatem quae futura erat diocletiano et maximiano mortuis idibus decembris spiritum deo reddidit cuius corpus syracusis sepultum deinde constantinopolim postremo venetias translatum est": {
+    "batch": "en-rest-4",
+-   "en": "And when Paschasius asked her: Is the Holy Ghost in thee? she answered: Those who live chastely and piously are the temple of the Holy Ghost. And he: I will order thee to be led to a house of ill fame, that the Holy Ghost may forsake thee. To whom the Virgin: If thou shalt cause me to be violated against my will, my chastity shall be doubled unto a crown. Wherefore Paschasius, inflamed with anger, ordered Lucy to be dragged thither where her virginity might be violated: but by the power of God it came to pass that the Virgin stood so firm that by no force could she be moved from the place. Wherefore the prefect, when she had been drenched with pitch, resin and boiling oil, commanded a fire to be kindled round about her: but since not even the flame harmed her, after she had been tortured with many torments her throat was pierced with a sword. Having received this wound, Lucy, foretelling the peace of the Church which was to come after the death of Diocletian and Maximian, gave back her spirit to God on the Ides of December. Her body, buried at Syracuse, was translated afterwards to Constantinople, and lastly to Venice.",
++   "en": "And when Paschasius asked her: Is the Holy Ghost in thee? she answered: Those who live chastely and piously are the temple of the Holy Ghost. And he: I will order thee to be led to a brothel, that the Holy Ghost may forsake thee. To whom the Virgin: If thou shalt cause me to be violated against my will, my chastity shall be doubled unto a crown. Wherefore Paschasius, inflamed with anger, ordered Lucy to be dragged thither where her virginity might be violated: but by the power of God it came to pass that the Virgin stood so firm that by no force could she be moved from the place. Wherefore the prefect, when she had been drenched with pitch, resin and boiling oil, commanded a fire to be kindled round about her: but since not even the flame harmed her, after she had been tortured with many torments her throat was pierced with a sword. Having received this wound, Lucy, foretelling the peace of the Church which was to come after the death of Diocletian and Maximian, gave back her spirit to God on the Ides of December. Her body, buried at Syracuse, was translated afterwards to Constantinople, and lastly to Venice.",
+    "first": "2026-12-14",
+    "kind": "AI",
+    "la": "Quam cum Paschásius interrogásset, Estne in te Spíritus sanctus? respóndit: Caste et pie vivéntes templum sunt Spíritus sancti. At ille: Jubébo te ad lupánar duci, ut te Spíritus sanctus déserat. Cui Virgo: Si invítam jússeris violári, cástitas mihi duplicábitur ad corónam. Quare Paschásius ira inflammátus, Lúciam eo trahi jussit, ubi ejus virgínitas violarétur: sed divínitus factum est, ut firma Virgo ita consísteret, ut nulla vi de loco dimovéri posset. Quam ob rem præféctus circum ipsam, pice, resína, ac fervénti óleo perfúsam, ignem accéndi imperávit: sed cum ne flamma quidem eam læderet, multis torméntis excruciátæ guttur gládio transfígitur. Quo vúlnere accépto, Lúcia prædícens Ecclésiæ tranquillitátem, quæ futúra erat Diocletiáno et Maximiáno mórtuis, Idibus Decémbris spíritum Deo réddidit. Cujus corpus Syracúsis sepúltum, deínde Constantinópolim, postrémo Venétias translátum est.",
+@@ -150006,7 +150006,7 @@
+   },
+   "t|alexandriae passio sanctae theodorae virginis et martyris haec idolis sacrificare contemnens in lupanar est tradita sed repente quidam ex fratribus nomine didymus miro dei favore commutatis vestibus illam eripuit qui postea in persecutione diocletiani sub eustratio praeside simul cum eadem virgine percussus simul coronatus est": {
+    "batch": "en-mart-5",
+-   "en": "At Alexandria, the passion of Saint Theodora, Virgin and Martyr. She, scorning to sacrifice to idols, was given over to a house of ill fame; but suddenly one of the brethren, Didymus by name, by the wonderful favour of God, having changed garments with her, rescued her; and he afterwards, in the persecution of Diocletian, under the Governor Eustratius, being struck together with the same Virgin, was crowned together with her.",
++   "en": "At Alexandria, the passion of Saint Theodora, Virgin and Martyr. She, scorning to sacrifice to idols, was given over to a brothel; but suddenly one of the brethren, Didymus by name, by the wonderful favour of God, having changed garments with her, rescued her; and he afterwards, in the persecution of Diocletian, under the Governor Eustratius, being struck together with the same Virgin, was crowned together with her.",
+    "first": "2027-04-27",
+    "kind": "AI",
+    "la": "Alexandríæ pássio sanctæ Theodóræ, Vírginis et Mártyris. Hæc, idólis sacrificáre contémnens, in lupánar est trádita, sed repénte quidam ex frátribus, nómine Dídymus, miro Dei favóre, commutátis véstibus, illam erípuit; qui póstea, in persecutióne Diocletiáni, sub Eustrátio Prǽside, simul cum eádem Vírgine percússus, simul coronátus est.",
+@@ -150516,7 +150516,7 @@
+   },
+   "t|constantinopoli sanctorum martyrum alexandri militis et antoninae virginis haec in persecutione maximiani sub praeside festo ad lupanar damnata et ab alexandro qui pro ipsa ibi remanserat mutatis vestibus clam educta cum eo postmodum iussa est torqueri et ambo simul in ignem praecisis manibus pro christo sunt iniecti atque ita egregio peracto certamine coronantur": {
+    "batch": "en-mart-5",
+-   "en": "At Constantinople, the holy Martyrs Alexander, a soldier, and Antonina, Virgin. She, in the persecution of Maximian, under the Governor Festus, was condemned to a house of ill fame, and, secretly led out by Alexander, who had stayed there in her stead, their garments being exchanged, she was afterwards ordered to be tortured with him; and both together, with their hands cut off, were thrown into the fire for Christ, and so, having fought an excellent fight, they are crowned.",
++   "en": "At Constantinople, the holy Martyrs Alexander, a soldier, and Antonina, Virgin. She, in the persecution of Maximian, under the Governor Festus, was condemned to a brothel, and, secretly led out by Alexander, who had stayed there in her stead, their garments being exchanged, she was afterwards ordered to be tortured with him; and both together, with their hands cut off, were thrown into the fire for Christ, and so, having fought an excellent fight, they are crowned.",
+    "first": "2027-05-02",
+    "kind": "AI",
+    "la": "Constantinópoli sanctórum Mártyrum Alexándri mílitis, et Antonínæ Vírginis. Hæc, in persecutióne Maximiáni, sub Prǽside Festo, ad lupánar damnáta, et ab Alexándro, qui pro ipsa ibi remánserat, mutátis véstibus clam edúcta, cum eo póstmodum jussa est torquéri; et ambo simul in ignem, præcísis mánibus, pro Christo sunt injécti, atque ita, egrégio perácto certámine, coronántur.",
+@@ -172230,6 +172230,258 @@
     "la": "<n>Omni tempore (exceptis septem diebus proximis ante Vigiliam Nativitatis Domini, et excepto tempore inter Cenam Domini et Octavam Trinitatis) quando in Feriis secundis, tertiis, quartis, quintis et sextis de Feria agitur Officium, post Antiphonam ad Magnificat, dicuntur Preces hoc modo:</n>",
     "n": 1,
     "src": "AI translation (round 2, 22 Dec 2026)"
@@ -229,6 +265,33 @@ index 054d17a3..9f8b8dad 100644
 +   "first": "2027-05-02",
 +   "kind": "AI",
 +   "la": "<n>Feriæ Rogationum sunt majores non privilegiatæ.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "t|inclina domine aurem tuam ad preces nostras quibus misericordiam tuam supplices deprecamur ut animam famuli tui quam de hoc saeculo migrare iussisti in pacis ac lucis regione constituas et sanctorum tuorum iubeas esse consortem": {
++   "batch": "r54",
++   "en": "Incline thine ear, O Lord, to our prayers, wherewith we humbly entreat thy mercy: that thou wouldst set in the land of peace and light the soul of thy servant, which thou hast bidden to depart out of this world, and command it to be a companion of thy Saints.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "Inclína Dómine aurem tuam ad preces nostras, quibus misericórdiam tuam súpplices deprecámur: ut ánimam fámuli tui, quam de hoc sæculo migráre jussísti, in pacis ac lucis regióne constítuas, et Sanctórum tuórum júbeas esse consórtem.",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "r|canticum b mariae v luc": {
++   "batch": "r54",
++   "en": "Canticle of the Blessed Virgin Mary. Luke 1",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<r>Canticum B. Mariæ V. Luc. 1</r>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "r|canticum zachariae lucae": {
++   "batch": "r54",
++   "en": "Canticle of Zachary. Luke 1",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<r>Canticum Zachariæ. Lucæ 1</r>",
 +   "n": 1,
 +   "src": "AI translation (round 2, 22 Dec 2026)"
    }
@@ -1573,7 +1636,7 @@ index 6d690b30..e01e2882 100644
      A.conclusion(day, H)
      if not pas and d_(date) >= easter(int(date[:4])) - datetime.timedelta(days=29):
 diff --git a/tools/office/b24/souls24.py b/tools/office/b24/souls24.py
-index 16005021..3103ca52 100644
+index 16005021..def1b9c4 100644
 --- a/tools/office/b24/souls24.py
 +++ b/tools/office/b24/souls24.py
 @@ -119,13 +119,23 @@ def SE_hour(d, H, bl, keys, e):
@@ -1615,7 +1678,7 @@ index 16005021..3103ca52 100644
 +        if '<r>Psalmus 114</r>' in la:
 +            L, E = la.split('\n'), en.split('\n'); k = next(n for n, x in enumerate(L) if x == rq[1:]); L.insert(k + 1, '<n>Iste ℣. dicatur in fine singulorum Psalmorum et Canticorum, nisi aliter notatum fuerit.</n>'); E.insert(k + 1, '<n>%s</n>' % A.EN_PREP); la, en = '\n'.join(L), '\n'.join(E)
 +        elif la.startswith(('<h>Canticum: Magnificat</h>', '<h>Canticum: Benedictus</h>')):
-+            la = la.replace('</h>\n', '</h>\n<n>Immediate sequitur</n>\n', 1).replace('Canticum B. Mariæ V. Lucæ I<', 'Canticum B. Mariæ V. Luc. I<').replace('Canticum Zachariæ. Luc. I<', 'Canticum Zachariæ. Lucæ I<'); en = en.replace('</h>\n', '</h>\n<n>%s</n>\n' % A.EN_PREP, 1)
++            la = la.replace('</h>\n', '</h>\n<n>Immediate sequitur</n>\n', 1).replace('Canticum B. Mariæ V. Lucæ I<', 'Canticum B. Mariæ V. Luc. 1<').replace('Canticum Zachariæ. Luc. I<', 'Canticum Zachariæ. Lucæ 1<'); en = en.replace('</h>\n', '</h>\n<n>%s</n>\n' % A.EN_PREP, 1)
 +        elif '<r>Canticum Ezechiæ</r>\n<r>Is. 38, 10-20</r>' in la: la = la.replace('<r>Canticum Ezechiæ</r>\n<r>Is. 38, 10-20</r>', '<r>Canticum Ezechiæ Regis</r>\n<r>Isaiæ 38</r>')
 +        if la != d.b[r[0]]: SE.swap(d, H, r, la, d.k[r[0]], en=en)
      for r in list(d.h[H]):
