@@ -333,3 +333,19 @@ Built with the generator of D2p1b (rev09b's corrections, /tmp/wt-a's changes, Li
 - Obits and Anniversaries at Prime of the day before (27 days); Litany of Our Lady as corrected; English of rev09b's rows.
 - New find: "Lectio sancti Evangelii secundum ... Cap. ..." was missing over the Gospel of lesson vij on 31 days of the year (feasts whose proper pages gave the Gospel without its heading). The page has it each time (machine text of both volumes, page by page; the 25 Gospels with their pages stand in build.py, GHEAD9). Here: 1, 2, 5, 6, 9-12, 17 July, 12, 17 September. In April to June: 24 May, 7, 11, 14, 24, 25, 26, 29, 30 June: see D2p1b/headings.
 - Two builds identical; 885 tests, 3 not met (as before); 8,239 checks of fixes2.tsv's kind: all met; 90 Gospels, none without heading.
+
+## D2p3: 1 October to 31 December 2027 (23 December 2026)
+
+| finding | § and page | file and line | dates |
+|---|---|---|---|
+| Rosary: II Vespers had the hymn of I Vespers; its own hymn Te gestiéntem gáudiis, its chapter; chapters headed "?" and "Ecc1i."; heading of lesson viij; virginitátis | vol. 2 pp. 826-837, pdf 908-919, all pages read | r2_rules.json, Festivitas SS. Rosarii | 2, 3 Oct |
+| octave day of the Rosary (Memoria): its antiphons, "in præparatione" till now | pp. 837-838, pdf 919-920 | build.py feast_common (movable octave day with ut_in_festo) | 9, 10 Oct |
+| All Saints, II Vespers: a Memoria of its own octave, taken out | pp. 936-937, pdf 1018-1019 (none printed); § XXI | build.py, animarum9 | 1 Nov (the same stood live on 1 Nov 2026) |
+| Dedications: antiphons of Lauds from the Common read by eye, and repeated after each psalm | pp. 20*-21*, pdf 1134-1135 | r2_rules.json _common ded | 12, 18 Nov |
+| B. Zedislava: whole Office (common, first Nocturn, homily, prayer, lessons iv-vj, English) | pp. 1018-1019, pdf 1100-1101 | r2_rules.json | 23 Dec (moved from 28 Nov, Sunday) |
+| headings of lessons that the eye files left out (book of Scripture, Father and sermon, source) | each with its page in r2_rules.json _heads (86) | build.py lesson9r | Oct-Dec in the days; Apr-Sept (69 headings) by heads/add_heads.py |
+| accents: words of three syllables without accent | the rule of acc09.py; 250 forms added | r2_rules.json _accents | whole year |
+| Memoriae carried with a transferred feast (S. Petronilla 10 Nov, SS. Marcellinus and Peter 1 Dec, S. Pudentiana 11 Sept, S. Valentine 22 Apr, S. Timothy 3 Mar): checked, RIGHT | § XII n. 3, pdf 49; § XXIV n. 10, pdf 58 | - | - |
+
+Not done, listed: 10 Nov Anniversary of the Brethren and Sisters stands as a note (the Office of the Dead is the lead's section). 10 Nov 2026 (past) Matins lesson i mixes the Gospel and homily of the Common with Romans 8; 17 Dec 2026 (past) lessons i-ii give the blessing twice.
+The asterisk at "Lectio j. *", "Lectio iv. *", "Lectio vj. *" of the feasts of 21 March to 4 April (vol. 1 pdf 1076-1078, 1129, 1139): no explanation found in the book; without effect in 2027, these feasts being kept outside Lent and Paschal time.

@@ -14,7 +14,7 @@ I did exactly this in a copy: the generators write the same files as those in `g
 | **B sung natural where the book has B flat.** These files gave the flat only where it is printed; in the book it holds to the end of the staff (p. 329). 1930 prints the flat again in several of these places. proc2 had done it right. | proc1: Felix namque, Dum esset, Ave Maria, Virgo parens, Alma, Speciosa, Ave Regina, Ne recorderis, Libera me, O spem (T. P.). **Live now: Regina cæli**, also at the Litany of Loreto |
 | **The endings of the 8 Gospels of All Souls** were not those of the book (p. 418, 6°; p. 426) | ani_ev1-8, gen_book1.js |
 | Strokes left out, or of a wrong length or place | Te Deum: 3 left out, 11 wrong (also in the Te Deum of the rites). Vidi aquam, Regina cæli, Felix, Virgo parens, Recordare, Speciosa, Domine quando, Libera |
-| Wrong notes, clefs or words in the chants with printed notes | none |
+| **Two wrong notes** (CORRECTED 23 Dec: I first wrote "none"; proc3 found them, I had overlooked them) | Ave Regina cælorum, p. 88: "Ex qua" and "Super" are e-f, not d-e. Every note of proc1 and proc2 was then tested again for ink at its exact height: no other |
 | English not exact, or milder | Pius 4 ("possessed"), Raymond 5 ("disaster"), Louis 5 (praise TO the citizens of heaven), Vincent 2, Christus resurgens, Ave stella, first rubric of St Dominic (the antiphon was left out), Te Deum. St Dominic's prayer stood in two versions |
 | Not said on the page: what is set by rule and not printed; the notes supplied at "fecérunt" and in the Alleluia of Recordare | notes added |
 

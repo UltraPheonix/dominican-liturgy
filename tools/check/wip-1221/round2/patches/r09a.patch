@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..4220f5a1 100644
+index a28a89d0..86506f88 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -2419,7 +2419,7 @@ index a28a89d0..4220f5a1 100644
 -            H['Vespera'] = H['Vespera'] + [P9('<h>Vesperæ Defunctorum</h>\n<n>Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.</n>')] + dvesp9('ordinarium')
 +            # no Memoria of the octave at the II Vespers of the feast itself (2 November being of the dead, the octave stood among the entries of the next day)
 +            if fe['title'] == 'Festívitas Ómnium Sanctórum': H['Vespera'] = [r for r in H['Vespera'] if not re.match(r'(?:<h>Commemoratio</h>\n<n>|<h>)?(?:Memoria de Octava|Infra Octavam|Dies infra Octavam) [ÓO]mnium Sanct', COMMON.get(r[0], ''))]
-+            H['Vespera'] = H['Vespera'] + [P9('<h>Vesperæ Defunctorum</h>\n<n>Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.</n>')] + dvesp9('fidelium')      # 'cum sola Oratione Fidélium Deus ómnium' (vol. 2 p. 938, pdf 1020)
++            H['Vespera'] = H['Vespera'] + [P9('<h>Vesperæ Defunctorum</h>\n<n>Finita præcedenti Oratione (et facta Memoria Dominicæ, si ea die occurrerit), dicatur: Dóminus vobíscum. ℟. Et cum spíritu tuo. Benedicámus Dómino. ℟. Deo grátias. Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.</n>')] + dvesp9('fidelium')      # 'cum sola Oratione Fidélium Deus ómnium' (vol. 2 p. 938, pdf 1020)
          if not FX and not prop and not animarum9(d) and sat_bvm9(d):      # the Office of Our Lady on Saturday
              H.update(satbvm9(d, s, w, H)); t = 'Officium B. Mariæ Virginis in Sabbato ~ Tres Lectiones'; rank = None
          vk9 = votday9(d) if not FX and not prop else None

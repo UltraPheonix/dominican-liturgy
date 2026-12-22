@@ -56,6 +56,11 @@ def check(pages,specs):
         g,L,s=crops[c][0],crops[c][1],(crops[c][1][3]-crops[c][1][0])/3
         near=[want[i][1] for i,b in found.items() if b and b[0]==c and abs(b[1]-x)<s*.45]+[want[i][1] for i,b in sure.items() if b[0]==c and abs(b[1]-x)<s*.45]
         if l in near: continue
+        lo=[(b[1],i) for i,b in sure.items() if b[0]==c and b[1]<=x+2]; hi=[(b[1],i) for i,b in sure.items() if b[0]==c and b[1]>=x-2]
+        ia=max(lo)[1] if lo else 0; ib=min(hi)[1] if hi else len(want)-1
+        seg=[want[i] for i in range(min(ia,ib),max(ia,ib)+1)]; hs_=[t[1] for t in seg if t[0]=='n']
+        if any(t[0] in('acc','clef') for t in seg+want[max(0,ia-1):ia+1]) : continue
+        if hs_ and min(hs_)<=l<=max(hs_): continue
         bad.append(('HEAD','%d:%d@%d'%(crops[c][4],crops[c][5],int(x)//2),l,'ours near: '+' '.join(near)))
     print('##',specs,len(bad))
     for b in bad: print('  ',*b)
