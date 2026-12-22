@@ -78,3 +78,15 @@ Why the first copy lacked corrections its report claimed (chk09's A to D): the t
 
 Note on chk09's "Corónam": at Terce and Vespers the two lines were right as a pair (the English had them in turned order); only at Sext and None the crown was lost. Changing the second line alone would have said the crown twice, so both lines now follow the Latin.
 The 1954 Office has the same English faults (five talents, palm tree, latchet): not touched here.
+
+### Checks of the corrected delivery 1
+- Two whole-year builds, the second with another hash seed and the order of os.listdir/glob shuffled: identical (447 files). The finished data beside the finished build: the only differences left are the choir directions (posture.py is newer than the build), the Pater noster lines of v619, and three hand fills that are kept (2 Feb Matins, six antiphons; 17 Feb Terce, chapter and ℟.; large initials at the Pretiosa).
+- Line by line against origin/main (v619): 48 days, 278 Hours; every changed line stands under a finding in d1_table.tsv (387 rows), none left over.
+- posture.py over the result: 0 days change. after.sh 1909 and en_in.py 1909 a second time: nothing changes.
+- check09.py --new against v619: the same 101 NEW lines that chk09 went through on 22 Dec (none an error), no other. qc_office.py 1909 (whole year): no kind of fault more; "in præparatione" 148 -> 125, English missing 2574 -> 2382.
+- r09b's words: apply_pairs.py run on a COPY of this data: a second run changes nothing, 4 February is then right, and nothing of this delivery is undone. It must still be run on the merged data: it also sets right "Ságuinis", "Clympo" in the hymn of the Prayer in the Garden, which delivery 1 now shows at Vespers of 26 January too.
+### Still marked or open after delivery 1
+- The note "Partes própriæ ... ex lectióne machinæ" on 26 Jan, 4, 19, 26 Feb; the Office of the Dead of 4 Feb.
+- 472 places on these days without English (664 before): mostly the Martyrology and the Offices of 26 Jan, 4, 19, 26 Feb; four of them are Martyrology entries whose Latin this delivery changes (read on 14, 16 Jan, 10, 19 Feb).
+- UNTIL DELIVERY 2 IS IN: B. Marcolinus (live 27 Feb) and the Commemoration of the Passion (live 20 Feb) have no day in 2027. Their days are 3 and 15 March, and with them move B. Margaret of Hungary (11 March), S. Peter Nolasco (13 March) and S. Andrew Corsini (16 March).
+- after.sh 1909 over the merged data will also correct English on days outside this delivery (the en_fix rules and `_en` hold for the whole year); those lines were not reviewed for the other days.
