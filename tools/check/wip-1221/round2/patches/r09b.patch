@@ -3500,7 +3500,7 @@ index 90042a2a..4540b0a1 100644
    },
    "note": "DIE XXX. SEPTEMBRIS. S. HIERONYMI PRESBYTERI CONF. ET ECCL. DOCT. TOTUM DUPLEX. Printed: Oratio Deus, qui Ecclésiæ tuæ in exponéndis sacris Scriptúris (h01.json; ends 'Per.'); IN I. NOCTURNO 'De libro Job.' lessons i-iii (Job 28); IN II. NOCTURNO lessons iv-vj; IN III. NOCTURNO rubric (rubrics). Nothing else printed (everything else from the Common of a Doctor). The page before (p. 824) carries the II Vespers and 'Per Oct. S. Michaelis' memoriae of St Michael (another helper's feast). As printed: lesson iv 'eruditos' (second time) unaccented; lesson v 'epistolis' unaccented; lesson vi 'resplenduisse' unaccented; lesson i 'sapphíri': the mark over the first i is slanted (an accent, as 'sapphíro' in lesson iii), read at 12x. First words in small capitals ('Habet', 'Semitam', 'Sapientia', 'Hieronymus', 'Elapsis', 'Hæreticos'). Read word by word from the page images (native scan resolution, zoomed), 10 Dec 2026.",
 diff --git a/tools/b09/fix/s_machine09.json b/tools/b09/fix/s_machine09.json
-index aea85e37..5075b1d0 100644
+index aea85e37..b7d7369d 100644
 --- a/tools/b09/fix/s_machine09.json
 +++ b/tools/b09/fix/s_machine09.json
 @@ -4,14 +4,14 @@
@@ -4565,13 +4565,22 @@ index aea85e37..5075b1d0 100644
 +   "3": "Christus non semetípsum clarificávit ut póntifex fíeret: sed qui locútus est ad eum: Fílius meus es tu, ego hódie génui te. Quemádmodum et in álio loco dicit: Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. Qui in diébus carnis suæ preces, supplicationésque ad eum, qui possit illum salvum fácere a morte, cum clamóre válido, et lácrimis ófferens, exaudítus est pro sua reveréntia. Et quidem cum esset Fílius Dei, dídicit ex iis, quæ passus est, obediéntiam: et consummátus, factus est ómnibus obtemperántibus sibi causa salútis ætérnæ, appellátus a Deo Póntifex juxta órdinem Melchísedech.",
 +   "4": "Nec verbis tantum, sed et factis Dóminus oráre nos dócuit, ipse orans frequénter, et déprecans, et quid fácere nos oportéret, exémpli sui contestatióne demónstrans, sicut scriptum est: Ipse autem fuit secédens in solitúdinem, et adórans. Et íterum: Exívit in montem oráre, et fuit pernóctans in oratióne Dei. Quod si ille orábat, qui sine peccáto erat, quanto magis peccatóres opórtet oráre! Et si ille per totam noctem júgiter vígilans contínuis précibus orábat, quanto nos magis in frequentánda oratióne debémus nocte vigiláre! Orábat autem Dóminus, et rogábat non pro se: quid enim pro se ínnocens precarétur? sed pro delíctis nostris, sicut et ipse declárat, cum dicit ad Petrum: Ecce Sátanas expetívit ut vos vexáret quómodo tríticum: ego autem rogávi pro te, ne defíciat fides tua. Et póstmodum pro ómnibus Patrem deprecátur, dicens: Non pro his autem rogo solis, sed et pro illis, qui creditúri sunt per verbum ipsórum in me, ut omnes unum sint, sicut tu Pater in me, et ego in te, ut et ipsi in nobis unum sint.",
 +   "5": "Sicut verus Póntifex óbtulit preces: nam in Evangélio sæpe légitur orásse, et máxime apud Lucam, qui Sacerdótis in eo descrípsit persónam. Sed et quidquid ipse egit in carne, preces et supplicatiónes fuérunt pro homínibus. Tota vita sua Patrem orávit de Resurrectióne carnis suæ, ac de nostra salúte, et instánte jam Passióne óbtulit supplicatiónes, id est humíllimas et instantíssimas oratiónes cum summa devotióne cordis et affectióne, quando factus in agonía prolíxius orábat, et factus est sudor ejus sicut guttæ sánguinis decurréntis in terram. Et has preces supplicationésque óbtulit, id est óbviam tulit Patri per exauditiónem sibi obviánti. Obtulit eas ad eum, qui posset illum a morte salvum fácere, id est resuscitáre: ad eum, quem scivit esse sufficiéntem ut salváret eum, id est immortálem et impassíbilem fáceret eripiéndo a morte, ut nec ánima remanéret in inférno, nec caro putrésceret in sepúlcro.",
-+   "6": "E T óbtulit has cum clamóre válido, id est cum intentióne piæ devotiónis vehementíssima et efficacíssima, ut quando prolíxius orábat, et étiam cum lácrimis; quia in illa prolíxa oratióne credéndus est lácrimas effudísse, cum et guttæ sánguinis pro sudóre decúrrerent ab ejus córpore: et exaudítus est, quia quod quæsíerat accépit in Resurrectióne. Exaudítus est, id est extra númerum aliórum ómnium audítus est, quóniam super omnem creatúram, post labóris sui milítiam, a Patre sublimátus est: et hoc pro sui reveréntia, id est secúndum hoc, quod ipse, sicut Dei Fílius, dignus est reveréntia et veneratióne. Vel pro sua reveréntia in Deum, id est propter quod ipse super ómnia Patrem revéritus est et honorávit. Sive pro sua reveréntia, id est sicut sua relígio méruit. Sánguinis quoque ejus effúsio potest intélligi clamor válidus, in quo exaudítus est pro reveréntia ejúsdem Passiónis. Reveréntia est, quod sine peccáto passus est sola caritáte.",
++   "6": "Et óbtulit has cum clamóre válido, id est cum intentióne piæ devotiónis vehementíssima et efficacíssima, ut quando prolíxius orábat, et étiam cum lácrimis; quia in illa prolíxa oratióne credéndus est lácrimas effudísse, cum et guttæ sánguinis pro sudóre decúrrerent ab ejus córpore: et exaudítus est, quia quod quæsíerat accépit in Resurrectióne. Exaudítus est, id est extra númerum aliórum ómnium audítus est, quóniam super omnem creatúram, post labóris sui milítiam, a Patre sublimátus est: et hoc pro sui reveréntia, id est secúndum hoc, quod ipse, sicut Dei Fílius, dignus est reveréntia et veneratióne. Vel pro sua reveréntia in Deum, id est propter quod ipse super ómnia Patrem revéritus est et honorávit. Sive pro sua reveréntia, id est sicut sua relígio méruit. Sánguinis quoque ejus effúsio potest intélligi clamor válidus, in quo exaudítus est pro reveréntia ejúsdem Passiónis. Reveréntia est, quod sine peccáto passus est sola caritáte.",
 +   "7": "Transfer a me cálicem istum. Quasi homo mortem recúsans, quasi Deus senténtiam suam servans. Opórtet enim mori nos sæculo, ut resurgámus Deo: ut juxta divínam senténtiam lex maledictiónis, resolúta in terræ limum, natúræ fine solvátur. Quod autem ait, Non mea volúntas, sed tua fiat: suam ad hóminem rétulit, Patris ad Divinitátem. Volúntas enim hóminis, temporális: volúntas Divinitátis, ætérna. Non ália volúntas Patris, ália Fílii. Una enim volúntas, ubi una Divínitas. Disce tamen Deo esse subjéctus, ut non quod ipse vis éligas, sed quod Deo scias esse placitúrum.",
 +   "8": "Deínde verbórum ipsórum proprietátem considerémus. Tristis est, inquit, ánima mea. Et álibi: Nunc ánima mea turbáta est valde. Non ergo suscípiens, sed suscépta turbátur. Anima enim obnóxia passiónibus, Divínitas líbera. Dénique: Spíritus promptus, caro autem infírma. Tristis autem est, non ipse, sed ánima. Non est tristis sapiéntia, non divína substántia, sed ánima. Suscépit enim ánimam meam, suscépit corpus meum. Non me feféllit, ut áliud esset, et áliud viderétur. Tristis videbátur, et tristis erat, non pro sua Passióne, sed pro nostra dispersióne.",
 +   "9": "Dénique ait: Percútiam pastórem, et dispergéntur oves gregis. Tristis erat, quia nos párvulos relinquébat. Céterum, quam constánter se morti obtúlerit, consequéntia declárant: quandóquidem quæréntibus occúrrit, turbátos confirmávit, trépidos provocávit, proditórem ósculi dignatióne suscépit. Nec illud distat a vero, si tristis erat pro persecutóribus suis, quos sciébat immánis sacrilégii pœnas datúros. Et ídeo dixit: Transfer hunc cálicem a me. Non quia Deus, Dei Fílius, mortem timébat: sed quia nec malos pro se períre volébat."
    },
    "lesson_heads": {
     "1": "De libro Tobíæ. Lectio j. Cap. 12.",
+@@ -1676,7 +1676,7 @@
+    "4": "Ex Tractátu sancti Cypriáni Epíscopi et Mártyris. (De Oratione Dominica.) Lectio iv.",
+    "5": "Ex Commentáriis sancti Ansélmi Epíscopi. (In Epist. ad Hebræos, cap. 5.) Lectio v.",
+    "6": "Lectio vj.",
+-   "7": "Lectio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 22.",
++   "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 22.",
+    "8": "Lectio viij.",
+    "9": "Lectio ix."
+   },
 @@ -1715,7 +1715,7 @@
      ]
     ],
@@ -4742,12 +4751,9 @@ index aea85e37..5075b1d0 100644
    "al": [
     "Miserére nostri Jesu benígne.",
     "Qui passus es cleménter pro nobis."
-@@ -1966,17 +1966,17 @@
-    ]
-   ],
+@@ -1968,30 +1968,30 @@
    "gospel7": "In illo témpore: Sciens Jesus quia ómnia consummáta sunt, ut consummarétur Scriptúra, dixit: Sítio. Et réliqua.",
--  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Hom. 84. in cap. 19. Joannis, ante medium.)",
-+  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Hom. 84. in cap. 19. Joánnis, ante médium.)",
+   "homily7": "Homilía sancti Joánnis Chrysóstomi. (Hom. 84. in cap. 19. Joannis, ante medium.)",
    "lessons": {
 -   "1": "Commendat caritátem suam Deus in nobis: quóniam cum adhuc peccatóres essémus, secúndum tempus, Christus pro nobis mórtuus est: multo ígitur magis nunc justificáti in sánguine ipsíus, salvi érimus ab ira per ipsum. Si enim cum inimíci essémus, reconciliáti sumus Deo per mortem Filii ejus: multo magis reconciliáti, salvi érimus in vita ipsius. Non solum autem: sed et gloriámur in Deo per Dóminum nostrum Jesum Christum, perquem nunc reconciliatiónem accépimus. Si enim uníus delicto mors regnávit per unum: multo magis abundántiam grátiæ, et donatiónis, et justítiæ accipiéntes, in vita regnábunt per unum Jesum Christum.",
 -   "2": "Igitur, sicut per uníus delictum in omnes hómines in condemnationem: sic et per uníus justitiam in omnes hómines in justificationem vitæ. Sicut enim per inobediéntiam uníus hóminis, peccatóres constitúti sunt multi: ita et per uníus obeditiónem, justi constituéntur multi. Lex autem subintrávit ut abundáret delictum. Ubi autem abundávit delictum, superabundávit grátia: ut sicut regnávit peccátum in mortem: ita et grátia regnet per justítiam in vitam ætérnam, per Jesum Christum Dóminum nostrum.",
@@ -4770,7 +4776,16 @@ index aea85e37..5075b1d0 100644
    },
    "lesson_heads": {
     "1": "De Epístola beáti Pauli Apóstoli ad Romános. Lectio j. Cap. 5.",
-@@ -1991,7 +1991,7 @@
+    "2": "Lectio ij.",
+    "3": "Lectio iij. Cap. 6.",
+-   "4": "Sermo sancti Augustini Epíscopi. (Serm. 41. Domin. in Palm. de Passione Domini.) Lectio iv.",
++   "4": "Sermo sancti Augustíni Epíscopi. (Serm. 41. Domin. in Palm. de Passione Domini.) Lectio iv.",
+    "5": "Lectio v.",
+    "6": "Lectio vj.",
+-   "7": "Lectio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
++   "7": "Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 19.",
+    "8": "Lectio viij.",
+    "9": "Lectio ix."
    },
    "resp": {
     "1": [
@@ -4815,7 +4830,15 @@ index aea85e37..5075b1d0 100644
    "v2.cap": null,
    "v2.hymn": null,
    "v2.vr": [
-@@ -2171,7 +2171,7 @@
+@@ -2164,14 +2164,14 @@
+    141
+   ],
+   "hymn_dox": [
+-   "Sit laus Patri ac Paráclito, / Natóque Patris único, / Nostræ dedit qui pródigus / Prétium salútis sánguinem. Amen."
++   "Sit laus Patri ac Paráclito / Natóque Patris único, / Nostræ dedit qui pródigus / Prétium salútis sánguinem. Amen."
+   ]
+  },
+  "Translatio S. Catharinæ Senensis V. O. P.": {
    "pages": "v1 pdf 692-700 (book pp. 606-614)",
    "machine": true,
    "common": "virg",

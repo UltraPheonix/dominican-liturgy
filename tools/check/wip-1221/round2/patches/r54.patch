@@ -180,7 +180,7 @@ index 8cb9a47f..04b82539 100644
          if missing: c = (c + ' — ' if c else '') + PREP
          if c: self.k[li] = c
 diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
-index 27e9262a..b49ef0b8 100644
+index 27e9262a..1dbf33c7 100644
 --- a/tools/office/b24/en24.json
 +++ b/tools/office/b24/en24.json
 @@ -170925,6 +170925,294 @@
@@ -302,15 +302,6 @@ index 27e9262a..b49ef0b8 100644
 +   "first": "2027-02-04",
 +   "kind": "AI",
 +   "la": "<h>In Anniversario Defunctorum</h>",
-+   "n": 1,
-+   "src": "AI translation (round 2, 22 Dec 2026)"
-+  },
-+  "n|si recitatum fuerit anniversarium dicto ps de profundis v a porta inferi dominus vobiscum oremus ut supra sequitur oratio": {
-+   "batch": "r54",
-+   "en": "If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, as above; then follows the prayer:",
-+   "first": "2027-02-04",
-+   "kind": "AI",
-+   "la": "<n>Si recitatum fuerit Anniversarium, dicto Ps. De profúndis, V. A porta ínferi, Dominus vobiscum, Oremus, ut supra, sequitur Oratio:</n>",
 +   "n": 1,
 +   "src": "AI translation (round 2, 22 Dec 2026)"
 +  },
@@ -475,11 +466,20 @@ index 27e9262a..b49ef0b8 100644
 +   "la": "Pius Papa décimus, cui nomen ántea Ioséphus Sarto, in Venetórum pago, quem Riése vocant, natus est. Inter seminárii Patavíni alúmnos adscríptus ac sacerdótio auctus, in óppido Tómbolo primum qua vicárius cooperátor, dein Salatiáni qua párochus, et Tarvísii qua canónicus et Cúriæ episcopális cancellárius, tanta sanctitáte excélluit, ut eum Leo décimus tértius ecclésiæ Mantuánæ præfécerit. Boni pastóris nullam partem déserens, iuventúti in sortem Dómini vocátæ rite instituéndæ máxime adlaborávit; divíni cultus decórem et piárum consociatiónum increménta promóvit; páuperum inópiæ effúsa caritáte prospéxit. Tot suffragántibus méritis, inter purpurátos Patres adléctus et Venetiárum Patriárcha creátus est. Post Leónis décimi tértii óbitum, frustra relúctans, Summum Pontificátum ut crucem suscépit. In Petri cáthedra constitútus, nihil de prístina vitæ ratióne remísit. Humilitáte præsértim, simplicitáte ac paupertáte refúlsit. Ecclésiam fírmiter rexit et præclaríssimis ornávit institútis. Fídei vigilantíssimus custos, modernísmum, ómnium hǽresum summam, damnávit ac protrívit; ecclesiásticæ libertátis vindex acérrimus, iis qui eam labefactáre conabántur, fórtiter óbstitit; sólidæ cleri institutióni provídit; leges Ecclésiæ in unum corpus redégit; cultum erga Eucharístiam et crebriórem eiúsdem usum máxime provéxit. Labóribus fractus et mæróre conféctus ob bellum Europǽum tunc exórtum, die vicésima mensis augústi anni millésimi nongentésimi décimi quarti, ad cæléstem pátriam evolávit. Eum Pius duodécimus in Sanctórum númerum rétulit. Tu autem Dómine miserére nostri.",
 +   "n": 1,
 +   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|si recitatum fuerit anniversarium dicto ps de profundis v a porta inferi dominus vobiscum oremus sequitur oratio": {
++   "batch": "r54",
++   "en": "If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, then follows the prayer:",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Si recitatum fuerit Anniversarium, dicto Ps. De profúndis, V. A porta ínferi, Dominus vobiscum, Oremus, sequitur Oratio:</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
    }
   },
   "unsure": {
 diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
-index 698d3dd2..35dbf4f6 100644
+index 698d3dd2..2f40e5b4 100644
 --- a/tools/office/b24/finish24.py
 +++ b/tools/office/b24/finish24.py
 @@ -18,7 +18,7 @@
@@ -534,15 +534,6 @@ index 698d3dd2..35dbf4f6 100644
  CONF_P = ('Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.',
            'I confess to almighty God, to blessed Mary ever Virgin, to blessed Dominic our Father, to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I beseech you to pray for me.')
  MIS_T = ('Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.',
-@@ -159,7 +195,7 @@ def ended(la, en, long_):
- 
- # ------------------------------------------------------------------ lines
- REGULA = {}
--RUB_KEEP = re.compile(r'^(?:Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad duos priores versus|Pater noster,? (?:et Credo in Deum, )?secreto|Orémus|Non fiant Prostr)')
-+RUB_KEEP = re.compile(r'^(?:Si recitatum fuerit Anniversarium|Hic genuflect|Hic n(?:on|unquam) dicitur Glória|Ad duos priores versus|Pater noster,? (?:et Credo in Deum, )?secreto|Orémus|Non fiant Prostr)')
- # the days whose rubrics are themselves the Office (the Triduum, Easter and its week, All Souls): shown, without the page numbers
- RUB_DAYS = re.compile(r'^Feria V in C[eæ]na|Parasceve|Sabbat\w+ Sanct|Dominica Resurrectionis|infra (?:Hebdomadam|Octavam) Pasch|Commemoratio\w* Omnium Fidelium', re.I)
- BOOKS = {'Gen': 'Genesis', 'Exod': 'Exodus', 'Ex': 'Exodus', 'Lev': 'Leviticus', 'Num': 'Numbers', 'Deut': 'Deuteronomy', 'Jos': 'Josue', 'Judic': 'Judges', 'Jud': 'Jude', 'Reg': 'Kings', 'Par': 'Paralipomenon', 'Tob': 'Tobias', 'Job': 'Job', 'Ps': 'Psalm', 'Prov': 'Proverbs', 'Eccle': 'Ecclesiastes', 'Cant': 'Canticle of Canticles', 'Sap': 'Wisdom', 'Eccli': 'Ecclesiasticus', 'Is': 'Isaias', 'Isa': 'Isaias', 'Jer': 'Jeremias', 'Thren': 'Lamentations', 'Bar': 'Baruch', 'Ezech': 'Ezechiel', 'Dan': 'Daniel', 'Osee': 'Osee', 'Joel': 'Joel', 'Amos': 'Amos', 'Jon': 'Jonas', 'Mich': 'Micheas', 'Hab': 'Habacuc', 'Habac': 'Habacuc', 'Soph': 'Sophonias', 'Zach': 'Zacharias', 'Mal': 'Malachias', 'Malach': 'Malachias', 'Mach': 'Machabees', 'Matth': 'Matthew', 'Marc': 'Mark', 'Luc': 'Luke', 'Joan': 'John', 'Act': 'Acts', 'Rom': 'Romans', 'Cor': 'Corinthians', 'Gal': 'Galatians', 'Ephes': 'Ephesians', 'Eph': 'Ephesians', 'Philipp': 'Philippians', 'Phil': 'Philippians', 'Colos': 'Colossians', 'Coloss': 'Colossians', 'Col': 'Colossians', 'Thess': 'Thessalonians', 'Tim': 'Timothy', 'Tit': 'Titus', 'Hebr': 'Hebrews', 'Heb': 'Hebrews', 'Jac': 'James', 'Petr': 'Peter', 'Petri': 'Peter', 'Apoc': 'Apocalypse', 'Judith': 'Judith', 'Esth': 'Esther', 'Agg': 'Aggeus', 'Abd': 'Abdias', 'Esdr': 'Esdras', 'Ruth': 'Ruth', 'Nah': 'Nahum'}
 @@ -533,12 +569,13 @@ def is_pray(i, L):
      """line i of a cell is the text of a prayer (after Orémus, or in a cell headed Oratio)"""
      return i > 0 and plain(L[i - 1][0]) == 'oremus'
@@ -572,7 +563,7 @@ index 698d3dd2..35dbf4f6 100644
      for L, cite in res:
          if L and L[0][0] == '<h>Conclusio</h>' and DVR not in L:
 diff --git a/tools/office/b24/fix/reading.json b/tools/office/b24/fix/reading.json
-index cedccd9f..cc53990e 100644
+index cedccd9f..de024b15 100644
 --- a/tools/office/b24/fix/reading.json
 +++ b/tools/office/b24/fix/reading.json
 @@ -6488,6 +6488,50 @@
@@ -642,8 +633,8 @@ index cedccd9f..cc53990e 100644
 +1862
 +],
 +[
-+"in número totíus sanctitátis",
-+"innúmera totíus sanctitátis",
++"in número totíus",
++"innúmera totíus",
 +1703
 +],
 +[
@@ -750,7 +741,7 @@ index e3c5cca1..a1a2b72c 100644
    {
     "slot": "Christus factus est",
 diff --git a/tools/office/b24/sancti24.py b/tools/office/b24/sancti24.py
-index 2fd3b77c..01528ba6 100644
+index 2fd3b77c..c787dd8f 100644
 --- a/tools/office/b24/sancti24.py
 +++ b/tools/office/b24/sancti24.py
 @@ -302,7 +302,7 @@ def lessons(bl):
@@ -819,8 +810,8 @@ index 2fd3b77c..01528ba6 100644
 +    rq = next(b for b in blocks(2045, 2045) if b['t'].startswith('Réquiem ætérnam dona eis')); rt = re.sub(r'\s*¶.*$', '', re.sub(r'\s+', ' ', rq['t']))
 +    k = next(k for k, x in PS.items() if x.get('head') == 'Psalmus 129'); la, en, pg, _ = A.psalm_rows(k)
 +    L, E = la.split('\n'), en.split('\n'); i = next(n for n, l in enumerate(L) if l.startswith('Glória Patri'))
-+    add(day, H, '<h>In Anniversario Defunctorum</h>\n<n>%s</n>\n' % re.sub(r'\s+', ' ', r['t']).lstrip('¶ ') + '\n'.join(L[:i] + [rt]), [r['pg'], rq['pg']] + list(pg),
-+        en='<h>On the Anniversary of the Dead</h>\n<n>If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, as above; then follows the prayer:</n>\n'
++    add(day, H, '<h>In Anniversario Defunctorum</h>\n<n>%s</n>\n' % re.sub(r'\s+', ' ', r['t']).lstrip('¶ ').replace(', ut supra,', ',') + '\n'.join(L[:i] + [rt]), [r['pg'], rq['pg']] + list(pg), note='"%s" (p. 22, pdf 100): the pieces named "ut supra" printed out' % re.sub(r'\s+', ' ', r['t']).lstrip('¶ '),
++        en='<h>On the Anniversary of the Dead</h>\n<n>If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, then follows the prayer:</n>\n'
 +           + '\n'.join(E[:i] + ['Eternal rest give to them, O Lord; * and let perpetual light shine upon them.']))
 +    add(day, H, '<r>℣.</r> A porta ínferi.\n<r>℟.</r> Erue Dómine ánimas eórum.\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n%s\n<r>℟.</r> Amen.\nRequiéscant in pace.\n<r>℟.</r> Amen.' % re.sub(r'\s*R\. Amen\.$', '', re.sub(r'\s+', ' ', o['t'])),
 +        [99, o['pg']])
