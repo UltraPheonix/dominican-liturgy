@@ -63,7 +63,7 @@ def reading(d):
         if k == '03-25' and d.year != 2027 and i == 0: L.append(VENIA)
     L.append(('Et álibi: aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.', 'And elsewhere, many other holy Martyrs and Confessors, and holy Virgins.')); L.append(('<r>℟.</r> Deo grátias.', '<r>℟.</r> Thanks be to God.'))
     return L, 'Martyrologium O.P. 1925, %s%s%s' % (t.strftime('%-d %B'), '; ' + '; '.join(w) if w else '', '; %s supplied from the Martyrology of 1890, where this copy is blotted out' % SUP[k] if k in SUP else '')
-VENIA = C('792', 'Omnes prosternunt se, donec Prior signum fecerit.', 'All prostrate until the Prior gives the sign.')
+VENIA = C('792', 'Omnes veniam faciunt, donec Prior signum fecerit.', 'All make the venia, stretched on the ground on the right side, until the Prior gives the sign.')
 def main():
     n = 0; no = []
     for f in sorted(glob.glob(R + '/data/office/20??/*.json')):
