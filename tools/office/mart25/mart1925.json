@@ -6,14 +6,14 @@
 "Romæ pássio sanctæ Martínæ, Vírginis et Mártyris; quæ, sub Alexándro Imperatóre, divérsis tormentórum genéribus cruciáta, tandem, gládio percússa, martýrii palmam adépta est. Ipsíus vero festum tértio Kaléndas Februárii recólitur.",
 "Cæsaréæ, in Cappadócia, deposítio sancti Basilíi, cognoménto Magni, Epíscopi, Confessóris et Ecclésiæ Doctóris; qui, témpore Valéntis Imperatóris, doctrína et sapiéntia insignítus omnibúsque virtútibus exornátus, mirabíliter effúlsit, et Ecclésiam advérsus Ariános et Macedoniános inexpugnábili constántia deféndit. Ejus autem festívitas potíssimum ágitur décimo octávo Kaléndas Júlii, quo die Epíscopus ordinátus est.",
 "Apud montem Senárium, in Etrúria, natális sancti Bonfílii Confessóris, e septem Fundatóribus Ordinis Servórum beátæ Maríæ Vírginis, quam cum idem impénse coluísset, ab ipsa in cælum repénte evocátus est. Illíus porro ac Sociórum festum prídie Idus Februárii celebrátur.",
-"Romæ sancti Almáchii Mártyris, qui, cum díceret: « Hódie Octavæ Domínici diéi sunt, cessáte a superstitiónibus idolórum et a sacrifíciis pollútis », proptérea, jubénte Præfécto Urbis Alípio, a gladiatóribus occísus est.",
+"Romæ sancti Almáchii Mártyris, qui, cum díceret: « Hódie Octávæ Domínici diéi sunt, cessáte a superstitiónibus idolórum et a sacrifíciis pollútis », proptérea, jubénte Præfécto Urbis Alípio, a gladiatóribus occísus est.",
 "Item Romæ, via Appia, corónæ sanctórum mílitum trigínta Mártyrum, sub Diocletiáno Imperatóre.",
 "Apud Spolétum sancti Concórdii, Presbýteri et Mártyris; qui, tempóribus Antoníni Imperatóris, primo cæsus fústibus, dehinc equúleo suspénsus, ac póstea macerátus in cárcere, ibíque Angélica visitatióne confortátus, demum gládio vitam finívit.",
 "Eódem die sancti Magni Mártyris.",
 "In Africa beáti Fulgéntii, Ruspénsis Ecclésiæ Epíscopi, qui, témpore Wandálicæ persecutiónis, ob cathólicam fidem eximiámque doctrínam, ab Ariánis multa perpéssus et in Sardíniam relegátus est; atque tandem, ad própriam Ecclésiam redíre permíssus, vita et verbo clarus, sancto fine quiévit.",
 "Teáte, in Aprútio citerióre, natális sancti Justíni, ejúsdem civitátis Epíscopi, sanctitáte vitæ ac miráculis clari.",
 "In território Lugdunénsi, monastério Jurénsium, sancti Eugéndi Abbátis, cujus vita virtútibus et miráculis plena refúlsit.",
-"Apud Silviníacum, in Gállia, sancti Odilónis, Abbátis Cluniacénsis, qui primus Commemoratiónem ómnium Fidélium Defúnctorum, prima die post festum ómnium Sanctórum, in suis monastériis fíeri præcépit; quem ritum póstea universális Ecclésia recípiens comprobávit.",
+"Apud Silviníacum, in Gállia, sancti Odilónis, Abbátis Cluniacénsis, qui primus Commemoratiónem ómnium Fidélium Defunctórum, prima die post festum ómnium Sanctórum, in suis monastériis fíeri præcépit; quem ritum póstea universális Ecclésia recípiens comprobávit.",
 "Alexandríæ deposítio sanctæ Euphrósynæ Vírginis, quæ in monastério virtúte abstinéntiæ ac miráculis cláruit."
 ],
 "pages": [
@@ -34,6 +34,7 @@
 "01-02": {
 "date_line": "Quarto Nonas Januárii",
 "paras": [
+"Octáva sancti Stéphani Protomártyris.",
 "In óppido Soncíni, diœcésis Cremonénsis, beátæ Stéphanæ de Quinzánis Vírginis Ordinis Prædicatórum, quæ quarto Nonas Januárii migrávit ad Sponsum.",
 "Romæ commemorátio plurimórum sanctórum Mártyrum, qui, spreto Diocletiáni Imperatóris edícto, quo tradi sacri Códices jubebántur, pótius córpora carnifícibus quam sancta dare cánibus maluérunt.",
 "Antiochíæ pássio beáti Isidóri Epíscopi.",
@@ -52,11 +53,16 @@
 18,
 "R"
 ]
+],
+"notes": [
+"the first line (Octáva sancti Stéphani Protomártyris.) is blotted or erased in this copy; supplied from the Martyrology of 1890",
+"Abbátis.: the page prints no full stop at the end"
 ]
 },
 "01-03": {
 "date_line": "Tértio Nonas Januárii",
 "paras": [
+"Octáva sancti Joánnis, Apóstoli et Evangelístæ.",
 "Jablónæ, in Bohémia, beátæ Zedíslavæ Berkiánæ pernóbilis Matrónæ, quæ a beáto Cesláo hábitu Ordinis sancti Patris Domínici indúta, contemplatióne, pœniténtia et caritátis opéribus in vita, post mortem vero miraculórum fama incláruit.",
 "Romæ, via Appia, natális sancti Anthéri, Papæ et Mártyris; qui sub Júlio Maximíno passus est, et in cœmetério Callísti sepúltus.",
 "Viénnæ, in Gállia, sancti Floréntii Epíscopi, qui, témpore Galliéni Imperatóris, in exsílium relegátus, illic martýrium consummávit.",
@@ -77,11 +83,15 @@
 19,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva sancti Joánnis, Apóstoli et Evangelístæ.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "01-04": {
 "date_line": "Prídie Nonas Januárii",
 "paras": [
+"Octáva sanctórum Innocéntium.",
 "In Creta natális sancti Titi, qui, ab Apóstolo Paulo Epíscopus Creténsium ordinátus, et, post prædicatiónis offícium fidelíssime consummátum, finem beátum adéptus, in ea sepúltus est Ecclésia, ubi a beáto Apóstolo dignus miníster fúerat constitútus. Ipsíus tamen festívitas octávo Idus Februárii celebrátur.",
 "Romæ sanctórum Mártyrum Prisci Presbýteri, et Priscilliáni Clérici, ac Benedíctæ, religiósæ féminæ; qui, témpore impiíssimi Juliáni, gládio martýrium complevérunt.",
 "Item Romæ beátæ Dafrósæ, uxóris sancti Flaviáni Mártyris, ac matris sanctárum Bibiánæ et Demétriæ, Vírginum et Mártyrum; quæ, post interfectiónem viri sui, primum exsílio relegáta, deínde, sub præfáto Príncipe, cápite plexa est.",
@@ -100,6 +110,9 @@
 19,
 "R"
 ]
+],
+"notes": [
+"the first line (Octáva sanctórum Innocéntium.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "01-05": {
@@ -124,9 +137,9 @@
 "01-06": {
 "date_line": "Octávo Idus Januárii",
 "paras": [
-"Epiphánia Dómini.",
-"Floréntiæ natális sancti Andréæ Corsíni, civis Florentíni, ex Ordine Carmelitárum, Epíscopi Fesuláni et Confessóris; quem, miráculis clarum, Urbánus Papa Octávus in Sanctórum númerum rétulit. Ejus autem festívitas recólitur prídie Nonas Februárii.",
-"Barcinóne, in Hispánia, item natális sancti Raymúndi de Pœnafort, ex Ordine Prædicatórum, Confessóris, doctrína et sanctitáte célebris. Ipsíus vero festum décimo Kaléndas Februárii celebrátur.",
+"Epiphanía Dómini.",
+"Floréntiæ natális sancti Andréæ Corsíni, civis Florentíni, ex Ordine Carmelitárum, Epíscopi Fæsuláni et Confessóris; quem, miráculis clarum, Urbánus Papa Octávus in Sanctórum númerum rétulit. Ejus autem festívitas recólitur prídie Nonas Februárii.",
+"Barcinóne, in Hispánia, item natális sancti Raymúndi de Péñafort, ex Ordine Prædicatórum, Confessóris, doctrína et sanctitáte célebris. Ipsíus vero festum décimo Kaléndas Februárii celebrátur.",
 "In Africa commemorátio plurimórum sanctórum Mártyrum, qui, in persecutióne Sevéri, ad palum ligáti sunt et igne consúmpti.",
 "In território Rheménsi pássio sanctæ Macræ Vírginis, quæ, in persecutióne Diocletiáni, jubénte Rictiováro Prǽside, cum in ignem esset præcipitáta et permansísset illǽsa, dehinc, mamíllis abscíssis et squalóre cárceris afflícta, super testas étiam acutíssimas ac prunas volutáta, tandem orans migrávit ad Dóminum.",
 "Rhédonis, in Gállia, sancti Melánii, Epíscopi et Confessóris; qui, post innumerabílium signa virtútum, júgiter cælo inténtus, gloriósus migrávit a sǽculo.",
@@ -171,7 +184,7 @@
 "date_line": "Sexto Idus Januárii",
 "paras": [
 "Venétiis deposítio sancti Lauréntii Justiniáni, primi Patriárchæ urbis ejúsdem et Confessóris; quem, doctrína et supérnis divínæ sapiéntiæ charismátibus copiosíssime replétum, Alexánder Octávus, Póntifex Máximus, in Sanctórum númerum rétulit. Ipsíus autem festívitas Nonis Septémbris, quo die Cáthedram pontificálem ascéndit, potíssimum celebrátur.",
-"Bellováci, in Gálliis, sanctórum Mártyrum Luciáni Presbýteri, Maximiáni et Juliáni. Horum duo últimi a persecutóribus gládio perémpti sunt; beátus autem Luciánus, qui, una cum sancto Dionýsio, in Gálliam vénerat, et ipse, post nímiam cædem, cum Christi nomen viva voce confitéri non timuísset, priórum senténtiam excépit.",
+"Bellóvaci, in Gálliis, sanctórum Mártyrum Luciáni Presbýteri, Maximiáni et Juliáni. Horum duo últimi a persecutóribus gládio perémpti sunt; beátus autem Luciánus, qui, una cum sancto Dionýsio, in Gálliam vénerat, et ipse, post nímiam cædem, cum Christi nomen viva voce confitéri non timuísset, priórum senténtiam excépit.",
 "In Líbya sanctórum Mártyrum Theóphili Diáconi, et Helládii, qui, primo laniáti ac téstulis peracútis compúncti, demum, in ignem conjécti, ánimas Deo reddidérunt.",
 "Augustodúni sancti Eugeniáni Mártyris.",
 "Hierápoli, in Asia, sancti Apollináris Epíscopi, qui, sub Marco Antoníno Vero, sanctitáte atque doctrína flóruit.",
@@ -267,7 +280,7 @@
 "Eódem die sancti Arcádii Mártyris, génere et miráculis clari.",
 "In Africa sanctórum Mártyrum Zótici, Rogáti, Modésti, Cástuli, et corónæ mílitum quadragínta.",
 "Tíbure sancti Zótici Mártyris.",
-"Ephési pássio sanctórum quadragínta duórum Monachórum, qui ob cultum sanctárum Imáginum, sub Constantíno Coprónymo, sævíssime cruciáti, martýrium complevérunt.",
+"Ephesi pássio sanctórum quadragínta duórum Monachórum, qui ob cultum sanctárum Imáginum, sub Constantíno Coprónymo, sævíssime cruciáti, martýrium complevérunt.",
 "Ravénnæ sancti Joánnis, Epíscopi et Confessóris.",
 "Verónæ sancti Probi Epíscopi.",
 "In Anglia sancti Benedícti, Abbátis et Confessóris."
@@ -286,6 +299,7 @@
 "01-13": {
 "date_line": "Idibus Januárii",
 "paras": [
+"Octáva Epiphaníæ.",
 "Pictávis, in Gállia, natális sancti Hilárii, Epíscopi et Confessóris; qui, ob cathólicam fidem, quam strénue propugnávit, quadriénnio apud Phrýgiam relegátus, ibi, inter ália mirácula, mórtuum suscitávit. Eum Pius Nonus, Póntifex Máximus, universális Ecclésiæ Doctórem declarávit et confirmávit. Ipsíus autem festum sequénti die celebrátur.",
 "Rhemis, in Gállia, item natális sancti Remígii, Epíscopi et Confessóris. Hic gentem Francórum convértit ad Christum, Clodovéo, ipsórum Rege, sacris baptísmatis undis et fídei sacraméntis initiáto; et, cum annos plúrimos in Episcopátu explésset, sanctitáte et miraculórum glória conspícuus, decéssit e vita. Ejus vero festívitas Kaléndis Octóbris potíssimum recólitur, quo die sacrum ipsíus corpus translátum fuit.",
 "Romæ, via Lavicána, corónæ sanctórum mílitum quadragínta, quas ipsi, sub Galliéno Imperatóre, pro veræ fídei confessióne percípere meruérunt.",
@@ -307,6 +321,9 @@
 23,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva Epiphaníæ.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "01-14": {
@@ -332,7 +349,7 @@
 "date_line": "Décimo octávo Kaléndas Februárii",
 "paras": [
 "In urbe Fogan Impérii Sinénsis, pássio beáti Francísci de Capíllas, Sacerdótis Missionárii ex Ordine Prædicatórum; qui, primus ómnium inter præcónes apostólicos, fidem Christi in eódem Império sánguine suo obsignávit.",
-"Sancti Pauli, primi Eremítæ, Confessóris; qui quarto Idus Jánuarii inter beatórum ágmina translátus fuit.",
+"Sancti Pauli, primi Eremítæ, Confessóris; qui quarto Idus Januárii inter beatórum ágmina translátus fuit.",
 "In território Andegavénsi beáti Mauri Abbátis, qui fuit discípulus sancti Benedícti; et, hujus disciplínis usque ab infántia erudítus, quantum in eis profécerit, inter ália quæ apud eum pósitus gessit (res nova et post Petrum fere inusitáta), pédibus super aquas incédens patefécit. In Gállias inde ab ipso Benedícto diréctus, ibi, constrúcto célebri monastério, cui quadragínta annis prǽfuit, miraculórum glória clarus, in pace quiévit.",
 "In Judǽa sanctórum Hábacuc et Michǽæ Prophetárum, quorum córpora, sub Theodósio senióre, divína revelatióne sunt repérta.",
 "Cárali, in Sardínia, sancti Ephísii Mártyris, qui, in persecutióne Diocletiáni, sub Flaviáno Júdice, plúrimis torméntis divína virtúte superátis, demum, abscíssis cervícibus, victor migrávit in cælum.",
@@ -341,7 +358,7 @@
 "Arvérnis, in Gállia, sancti Boníti, Epíscopi et Confessóris.",
 "In Ægýpto sancti Macárii Abbátis, qui fuit discípulus beáti Antónii, ac vita et miráculis celebérrimus éxstitit.",
 "Alexandríæ beáti Isidóri, sanctitáte vitæ, fide et miráculis clari.",
-"Constantinópoli sancti Joánnis Calybítæ, qui aliquándiu in ángulo domus patérnæ, deínde in tugúrio, ignótus paréntibus, habitávit; a quibus in morte ágnitus, miráculis cláruit. Ipsíus corpus póstea Romam translátum, et in Ínsulæ Tiberínæ Ecclésia, in ejus honórem erécta, collocátum est."
+"Constantinópoli sancti Joánnis Calybítæ, qui aliquándiu in ángulo domus patérnæ, deínde in tugúrio, ignótus paréntibus, habitávit; a quibus in morte ágnitus, miráculis cláruit. Ipsíus corpus póstea Romam translátum, et in Insulæ Tiberínæ Ecclésia, in ejus honórem erécta, collocátum est."
 ],
 "pages": [
 [
@@ -352,6 +369,9 @@
 23,
 "R"
 ]
+],
+"notes": [
+"Januárii: the page prints Januarii, without the accent"
 ]
 },
 "01-16": {
@@ -426,7 +446,7 @@
 "date_line": "Quartodécimo Kaléndas Februárii",
 "paras": [
 "Morbínii, in Rhǽtia, beáti Andréæ Piscariénsis, Prædicatóris insígnis; qui apud Vallem Tellínam magna sanctitátis, doctrínæ, ac exímiæ caritátis monuménta relíquit, miraculísque cláruit.",
-"Romæ, via Cornélia, sanctórum Mártyrum Márii et Marthæ conjúgum, et filiórum Audifácis et Abachum, nobílium Persárum; qui Romam, tempóribus Cláudii Príncipis, ad oratiónem vénerant. Ex eis vero, post tolerátos fustes, equúleum, ignes, ungues férreos manuúmque præcisiónem, Martha in Nympha necáta est; céteri sunt decolláti, et córpora eórum incénsa.",
+"Romæ, via Cornélia, sanctórum Mártyrum Márii et Marthæ cóniugum, et filiórum Audífacis et Abachum, nobílium Persárum; qui Romam, tempóribus Cláudii Príncipis, ad oratiónem vénerant. Ex eis vero, post tolerátos fustes, equúleum, ignes, ungues férreos manuúmque præcisiónem, Martha in Nympha necáta est; céteri sunt decolláti, et córpora eórum incénsa.",
 "Item sancti Canúti, Regis et Mártyris.",
 "Smyrnæ natális beáti Germánici Mártyris, qui, sub Marco Antoníno et Lúcio Aurélio, cum primǽvæ ætátis venustáte floréret, damnátus a Júdice, et, per grátiam virtútis Dei, metum corpóreæ fragilitátis exclúdens, præparátam sibi béstiam sponte provocávit; cujus déntibus comminútus, vero pani Dómino Jesu Christo, pro ipso móriens, méruit incorporári.",
 "In Africa sanctórum Mártyrum Pauli, Geróntii, Januárii, Saturníni, Succéssi, Júlii, Cati, Piæ et Germánæ.",
@@ -505,12 +525,12 @@
 "01-23": {
 "date_line": "Décimo Kaléndas Februárii",
 "paras": [
-"Barcinóne, in Hispánia, sancti Raymúndi de Péñafort Confessóris, tértii generális Magístri Ordinis Prædicatórum, doctrína sanctitáte, ac miraculórum glória insígnis. Qui Ordinem beátæ Maríæ de Mercéde Redemptiónis Captivórum fundávit; Jacóbo Aragónum regi auctor fuit, ut sacrum inquisitiónis Offícium in suis regnis institúeret; ex ínsula Baleári majóri Barcinónem reversúrus mare trajécit, solo pállio, super aquas expánso, ingénti miráculo vectus; jánuis clausis Monastérium intrávit, et quadragínta mórtuos suscitásse memorátur; prope centenárius ad cæléstem glóriam evolávit ipso die Epiphaníæ. E cujus sepúlcro, perénni miráculo, ténuis pulvis, matéria semper inexháusta, enáscitur, quo várii languóres curántur. Relátus est in Sanctórum númerum a Cleménte Octávo.",
+"Barcinóne, in Hispánia, sancti Raymúndi de Péñafort Confessóris, tértii generális Magístri Ordinis Prædicatórum, doctrína, sanctitáte, ac miraculórum glória insígnis. Qui Ordinem beátæ Maríæ de Mercéde Redemptiónis Captivórum fundávit; Jacóbo Aragónum regi auctor fuit, ut sacrum inquisitiónis Offícium in suis regnis institúeret; ex ínsula Baleári majóri Barcinónem reversúrus mare trajécit, solo pállio, super aquas expánso, ingénti miráculo vectus; jánuis clausis Monastérium intrávit, et quadragínta mórtuos suscitásse memorátur; prope centenárius ad cæléstem glóriam evolávit ipso die Epiphaníæ. E cujus sepúlcro, perénni miráculo, ténuis pulvis, matéria semper inexháusta, enáscitur, quo várii languóres curántur. Relátus est in Sanctórum númerum a Cleménte Octávo.",
 "Romæ sanctæ Emerentiánæ, Vírginis et Mártyris; quæ adhuc catechúmena, dum oráret ad sepúlcrum sanctæ Agnétis, cujus fúerat collactánea, a Gentílibus lapidáta est.",
 "Philíppis, in Macedónia, sancti Pármenæ, qui fuit unus de septem primis Diáconis. Hic, tráditus grátiæ Dei, injúnctum sibi a frátribus offícium prædicatiónis plena fide consúmmans, martýrii glóriam, sub Trajáno, est adéptus.",
 "Ancýræ, in Galátia, sancti Cleméntis Epíscopi, qui, sǽpius cruciátus, tandem, sub Diocletiáno Imperatóre, martýrium consummávit.",
 "Ibídem sancti Agathángeli, qui eódem die, sub Lúcio Prǽside, passus est.",
-"Cæsaréæ, in Mauritánia, sanctórum Mártyrum Severiáni et Aquílæ uxóris, ígnibus combustórum.",
+"Cæsaréæ, in Mauritánia, sanctórum Mártyrum Severiáni et Aquilæ uxóris, ígnibus combustórum.",
 "Apud Antínoum, Ægýpti urbem, sancti Asclæ Mártyris, qui, post divérsa torménta, pretiósam Deo ánimam, in flumen præcipitátus, réddidit.",
 "Alexandríæ sancti Joánnis Eleemosynárii, ejúsdem urbis Epíscopi, misericórdia in páuperes celebérrimi.",
 "Toléti, in Hispánia, sancti Ildefónsi Epíscopi, qui, ob singulárem vitæ integritátem, susceptámque fídei defensiónem advérsus hæréticos, sanctíssimæ Dei Genitrícis virginitátem impugnántes, ab eádem Vírgine María donátus est candidíssima veste, ac demum, sanctitáte célebris, in cælum vocátus.",
@@ -525,13 +545,16 @@
 27,
 "L"
 ]
+],
+"notes": [
+"Offícium: the page prints Officium (the ligature carries no accent)"
 ]
 },
 "01-24": {
 "date_line": "Nono Kaléndas Februárii",
 "paras": [
 "Forolívii, in Æmília, beáti Marcolíni Confessóris Ordinis Prædicatórum.",
-"Apud Ephesum sancti Timóthei, qui fuit discípulus beáti Pauli Apóstoli; atque, ab eódem Ephési ordinátus Epíscopus, ibi, post multos pro Christo agónes, cum Diánæ immolántes argúeret, lapídibus óbrutus est, ac paulo post obdormívit in Dómino.",
+"Apud Ephesum sancti Timóthei, qui fuit discípulus beáti Pauli Apóstoli; atque, ab eódem Ephesi ordinátus Epíscopus, ibi, post multos pro Christo agónes, cum Diánæ immolántes argúeret, lapídibus óbrutus est, ac paulo post obdormívit in Dómino.",
 "Antiochíæ sancti Bábilæ Epíscopi, qui, in persecutióne Décii, póstea quam frequénter passiónibus suis ac cruciátibus glorificáverat Deum, gloriósæ vitæ finem sortítus est in vínculis férreis, cum quibus et suum corpus sepelíri mandávit. Referúntur étiam passi cum eo tres púeri, scílicet Urbánus, Prilidiánus et Epolónius, quos ille in Christi fide instrúxerat.",
 "Fulgínei, in Umbria, sancti Feliciáni, qui, a sancto Victóre Papa Primo Epíscopus ejúsdem civitátis ordinátus, illic, post multos labóres, in última senectúte, sub Décio Imperatóre, martýrio coronátus est.",
 "Neocæsaréæ, in Mauritánia, sanctórum Mártyrum Mardónii, Musónii, Eugénii et Metélli; qui omnes igni tráditi sunt, et eórum relíquiæ in flumen dispérsæ.",
@@ -590,7 +613,7 @@
 "01-27": {
 "date_line": "Sexto Kaléndas Februárii",
 "paras": [
-"Sancti Joánnis Chrysóstomi, Epíscopi Constantinopolitáni, Confessóris et Ecclésiæ Doctóris, cæléstis Oratórum sacrórum Patróni qui décimo octávo Kaléndas Octóbris obdormívit in Dómino. Ejus sacrum corpus, sub Theodósio junióre hac die Constantinópolim, inde póstea Romam translátum fuit, et in Basílica Príncipis Apostolórum cónditum.",
+"Sancti Joánnis Chrysóstomi, Epíscopi Constantinopolitáni, Confessóris et Ecclésiæ Doctóris, cæléstis Oratórum sacrórum Patróni; qui décimo octávo Kaléndas Octóbris obdormívit in Dómino. Ejus sacrum corpus, sub Theodósio junióre hac die Constantinópolim, inde póstea Romam translátum fuit, et in Basílica Príncipis Apostolórum cónditum.",
 "Bríxiæ natális sanctæ Angelæ Meríci Vírginis, ex tértio Ordine sancti Francísci, quæ Societátem Vírginum sanctæ Ursulæ instítuit, quarum præcípuum munus esset dirígere adolescéntulas in vias Dómini. Ejus tamen festívitas, prídie Kaléndas Júnii celebrátur.",
 "Apud Cenómanos, in Gállia, deposítio sancti Juliáni, ejúsdem urbis primi Epíscopi, quem sanctus Petrus illuc ad prædicándum Evangélium misit.",
 "Soræ sancti Juliáni Mártyris, qui, in persecutióne Antoníni, sub Flaviáno Prǽside, comprehénsus est, et, cum idolórum templum, dum ipse torquerétur, corruísset, martýrii corónam, truncáto cápite, accépit.",
@@ -598,7 +621,7 @@
 "Ibídem sanctórum Mártyrum Dátii, Reátri et Sociórum; qui in persecutióne Wandálica passi sunt.",
 "Item sanctórum Datívi, Juliáni, Vincéntii atque aliórum vigínti septem Mártyrum.",
 "Romæ sancti Vitaliáni Papæ.",
-"In monastério Bodacénsi, in Gállia, sancti Mauri Abbátis."
+"In monastério Bobacénsi, in Gállia, sancti Mauri Abbátis."
 ],
 "pages": [
 [
@@ -609,6 +632,9 @@
 28,
 "R"
 ]
+],
+"notes": [
+"prídie Kaléndas Júnii: the page prints only \"alén-das Júnii\": about 30 letters before it are erased in this copy; \"prídie K\" is supplied, the rest cannot be read"
 ]
 },
 "01-28": {
@@ -634,6 +660,9 @@
 29,
 "L"
 ]
+],
+"notes": [
+"Ecclésiæ Doctóris: the page prints Eccléciæ"
 ]
 },
 "01-29": {
@@ -665,7 +694,7 @@
 "Sanctæ Martínæ, Vírginis et Mártyris; cujus dies natális Kaléndis Januárii recólitur.",
 "Edéssæ, in Sýria, sancti Barsimǽi Epíscopi, qui, cum Gentíles plúrimos convertísset ad fidem et præmisísset ad corónam, eos secútus est, sub Trajáno, cum palma martýrii.",
 "Antiochíæ pássio beáti Hippólyti Presbýteri, qui, decéptus aliquándiu schísmate Nováti, sed, operánte grátia Christi, corréctus, ad unitátem Ecclésiæ rédiit, pro qua et in qua póstea illústre martýrium consummávit. Hic, rogátus a suis quænam secta vérior esset, exsecrátus est dogma Nováti, et, eam fidem dicens esse servándam quam Petri Cáthedra custodíret, júgulum prǽbuit.",
-"In Africa pássio sanctórum Mártyrum Feliciáni, Philippiáni et aliórum centum vigínti quátuor.",
+"In Africa pássio sanctórum Mártyrum Feliciáni, Philappiáni et aliórum centum vigínti quátuor.",
 "Item beáti Alexándri, qui, in persecutióne Décii, comprehénsus est, ac, longǽvæ ætátis veneránda canítie et confessióne iteráta respléndens, inter carníficum torménta réddidit spíritum.",
 "Edéssæ, in Sýria, sancti Barsis Epíscopi, dono curatiónum illústris; qui, a Valénte, Imperatóre Ariáno, in díssitas regiónes ob fidem cathólicam relegátus, ac tríplici mutatióne fatigátus exsílii, vitam finívit.",
 "Hierosólymis natális sancti Matthíæ Epíscopi, de quo mira et plena fídei gesta narrántur; qui, sub Hadriáno, multa pro Christo perpéssus est, ac demum in pace quiévit.",
@@ -701,7 +730,7 @@
 "Romæ sanctæ Marcéllæ Víduæ, cujus præcláras laudes beátus Hierónymus scripsit.",
 "Item Romæ Beátæ Ludovícæ Albertóniæ, Víduæ Románæ, ex tértio Ordine sancti Francísci, virtútibus claræ.",
 "Eódem die Translátio sancti Marci Evangelístæ, cum sacrum ejus corpus ex Alexandría, a bárbaris tunc occupáta, Venétias allátum, ibídem in majóri Ecclésia, ejus nómine consecráta, honorificentíssime cónditum fuit.",
-"Augustae Taurinorum, natalis sancti Joannis Bosco, Confessoris, Societatis Salesianae ac Instituti Filiarum Mariae Auxiliatricis Fundatoris, animarum zelo et fidei propagandae conspicui, quem Pius undecimus anno millesimo nongentesimo trigesimo quarto sanctórum fastis adscripsit."
+"Augustae Taurinorum, natalis sancti Joannis Bosco, Confessoris, Societatis Salesianae ac Instituti Filiarum Mariae Auxiliatricis Fundatoris, animarum zelo et fidei propagandae conspicui, quem Pius undecimus anno millesimo nongentesimo trigesimo quarto Sanctorum fastis adscripsit."
 ],
 "pages": [
 [
@@ -784,7 +813,7 @@
 "paras": [
 "Sancti Andréæ Corsíni, ex Ordine Carmelitárum, Epíscopi Fæsuláni et Confessóris: cujus dies natális ágitur octávo Idus Januárii.",
 "Romæ sancti Eutýchii Mártyris, qui illústre martýrium consummávit, ac sepúltus est in cœmetério Callísti; ejúsque sepúlcrum póstea sanctus Dámasus Papa vérsibus exornávit.",
-"Thmui, in Ægýpto, pássio beáti Philéæ, ejúsdem civitátis Epíscopi, et Philóromi, Tribúni mílitum; qui, in persecutióne Diocletiáni, cum a cognátis et amícis suadéri non possent ut sibi párcerent, ambo, datis cervícibus, palmas a Dómino meruérunt. Cum ipsis innúmera étiam multitúdo fidélium ex eádem urbe, pastóris sui vestígia sequens, martýrio coronáta est.",
+"Thmui, in Ægýpto, pássio beáti Philéæ, ejúsdem civitátis Epíscopi, et Philorómi, Tribúni mílitum; qui, in persecutióne Diocletiáni, cum a cognátis et amícis suadéri non possent ut sibi párcerent, ambo, datis cervícibus, palmas a Dómino meruérunt. Cum ipsis innúmera étiam multitúdo fidélium ex eádem urbe, pastóris sui vestígia sequens, martýrio coronáta est.",
 "Foro Semprónii sanctórum Mártyrum Aquilíni, Gémini, Gelásii, Magni et Donáti.",
 "Trecis, in Gállia, sancti Aventíni, Presbýteri et Confessóris.",
 "Pelúsii, in Ægýpto, sancti Isidóri, Presbýteri et Mónachi, méritis et doctrína conspícui.",
@@ -806,7 +835,8 @@
 "02-05": {
 "date_line": "Nonis Februárii",
 "paras": [
-"Cátanæ, in Sicília, natális sanctæ Agáthæ, Vírginis et Mártyris; quæ, tempóribus Décii Imperatóris, sub Quinctiáno Júdice, post álapas et cárcerem, post equúleum et torsiónes, post mamillárum abscissiónem, post volutatiónem in téstulis et carbónibus, tandem in cárcere, Deum precans, consummáta est Nangasáchii, in Japónia, pássio vigínti sex Mártyrum, e quibus tres Sacerdótes atque unus Cléricus et duo Láici ad Ordinem Minórum, tres, et in eis unus quidem Cléricus, ad Societátem Jesu, ac septémdecim ad tértium sancti Francísci Ordinem revocántur. Hi omnes pro cathólica fide, in crucem acti et lanceárum íctibus perfóssi, inter divínas laudes ejusdémque fídei prædicatiónem, glorióse occubuérunt; et a Pio Nono, Pontífice Máximo, Sanctórum fastis adscrípti sunt.",
+"Cátanæ, in Sicília, natális sanctæ Agathæ, Vírginis et Mártyris; quæ, tempóribus Décii Imperatóris, sub Quinctiáno Júdice, post álapas et cárcerem, post equúleum et torsiónes, post mamillárum abscissiónem, post volutatiónem in téstulis et carbónibus, tandem in cárcere, Deum precans, consummáta est.",
+"Nangasáchii, in Japónia, pássio vigínti sex Mártyrum, e quibus tres Sacerdótes atque unus Cléricus et duo Láici ad Ordinem Minórum, tres, et in eis unus quidem Cléricus, ad Societátem Jesu, ac septémdecim ad tértium sancti Francísci Ordinem revocántur. Hi omnes pro cathólica fide, in crucem acti et lanceárum íctibus perfóssi, inter divínas laudes ejusdémque fídei prædicatiónem, glorióse occubuérunt; et a Pio Nono, Pontífice Máximo, Sanctórum fastis adscrípti sunt.",
 "In Ponto commemorátio plurimórum sanctórum Mártyrum, in persecutióne Maximiáni; quorum álii plumbo liquénti perfúsi, álii acútis arundínibus in únguibus cruciáti, ac multis horréndis vexáti torméntis, iisdémque sǽpius iterátis, palmas a Dómino et corónas illústri passióne meruérunt.",
 "Alexandríæ sancti Isidóri, mílitis et Mártyris; qui, in persecutióne Décii, a Numeriáno, exércitus duce, ob Christi fidem, cápite cæsus est.",
 "Viénnæ beáti Avíti, Epíscopi et Confessóris; cujus fide, indústria atque admirábili doctrína ab Ariánæ hǽresis infestatióne sunt Gálliæ defénsæ.",
@@ -822,6 +852,9 @@
 33,
 "L"
 ]
+],
+"notes": [
+"commemorátio: the page prints commemóratio"
 ]
 },
 "02-06": {
@@ -850,7 +883,8 @@
 "02-07": {
 "date_line": "Séptimo Idus Februárii",
 "paras": [
-"Sancti Romuáldi Abbátis, Monachórum Camaldulénsium Patris; cujus dies natális tertiodécimo Kaléndas Júlii recensétur, sed festívitas hac die, ob Translatiónem córporis ejus, potíssimum celebrátur Augústæ, cui nunc Londíni nomen, in Británnia, natális beáti Auguli Epíscopi, qui, ætátis cursu per martýrium expléto, ætérna prǽmia suscípere méruit.",
+"Sancti Romuáldi Abbátis, Monachórum Camaldulénsium Patris; cujus dies natális tertiodécimo Kaléndas Júlii recensétur, sed festívitas hac die, ob Translatiónem córporis ejus, potíssimum celebrátur.",
+"Augústæ, cui nunc Londíni nomen, in Británnia, natális beáti Auguli Epíscopi, qui, ætátis cursu per martýrium expléto, ætérna prǽmia suscípere méruit.",
 "In Phrýgia sancti Adáuci Mártyris, qui, ex Itálico génere clarus, et omni fere dignitátum gradu ab Imperatóribus insignítus, tandem, cum adhuc Quæstóris offício fungerétur, martýrii coróna pro fídei defensióne dignátus est.",
 "Ibídem plurimórum sanctórum Mártyrum, urbis uníus cívium, quorum dux erat idem Adáucus; qui, cum omnes Christiáni essent, et constánter in fídei confessióne persísterent, a Galério Maximiáno Imperatóre sunt igne consúmpti.",
 "Heracléæ, in Ponto, sancti Theodóri, ductóris mílitum, qui, Licínio imperánte, post multa torménta, truncátus cápite, victor migrávit in cælum.",
@@ -985,13 +1019,16 @@
 36,
 "L"
 ]
+],
+"notes": [
+"Constantinópoli sancti Melétii: the page prints Costantinópoli"
 ]
 },
 "02-13": {
 "date_line": "Idibus Februárii",
 "paras": [
 "Prati, in Etrúria, sanctæ Catharínæ de Rícciis Vírginis Florentínæ Ordinis Prædicatórum, cæléstium donórum cópia insígnis, quam Benedíctus Decimusquártus Póntifex Máximus sanctárum Vírginum fastis adscrípsit. Obiit virtútibus et méritis plena quarto nonas Februárii; sed ejus festum hódie celebrátur.",
-"Antiochíæ natális sancti Agábi Prophétæ, de quo beátus Lucas in Actibus Apostólicis scribit.",
+"Antiochíæ natális sancti Agabi Prophétæ, de quo beátus Lucas in Actibus Apostólicis scribit.",
 "Tudérti, in Umbria, sancti Benígni, Presbýteri et Mártyris; qui, Diocletiáni et Maximiáni Imperatórum témpore, cum fidem Christiánam verbo et exémplo propagáre non desísteret, ab idolórum cultóribus captus est, ac, váriis afféctus supplíciis, sacerdotále munus honóre martýrii cumulávit.",
 "Melitínæ, in Arménia, sancti Polyéucti Mártyris, qui in persecutióne Décii, multa passus, martýrii corónam adéptus est.",
 "Lugdúni, in Gállia, sancti Juliáni Mártyris.",
@@ -1015,7 +1052,7 @@
 "paras": [
 "Perúsii beáti Nicolái Pálea de Juvenátio Confessóris Ordinis nostri, Perusíni et Tranénsis convéntus fundatóris; qui a beáto Domínico Patre nostro ad Ordinem recéptus, et in prædicatióne verbi Dei comes admíssus, in ómnium virtútum exercítio mirabíliter resplénduit.",
 "Romæ, via Flamínia, natális sancti Valentíni, Presbýteri et Mártyris; qui, post multa sanitátum et doctrínæ insígnia, fústibus cæsus et decollátus est, sub Cláudio Cǽsare.",
-"Ibídem deposítio sancti Cyrílli, Epíscopi et Confessóris; qui, una cum sancto Methódio, simíliter Epíscopo et fratre suo, cujus dies natális octávo Idus Aprílis recensétur, multas Slávicas gentes eárumque Reges ad fidem Christi perdúxit. Horum tamen Sanctórum festívitas Nonis Júlii celebrátur.",
+"Ibídem deposítio sancti Cyrílli, Epíscopi et Confessóris; qui, una cum sancto Methódio, simíliter Epíscopo et fratre suo, cujus dies natális octávo Idus Aprílis recensétur, multas Slávicas gentes earúmque Reges ad fidem Christi perdúxit. Horum tamen Sanctórum festívitas Nonis Júlii celebrátur.",
 "Item Romæ sanctórum Mártyrum Vitális, Felículæ et Zenónis.",
 "Interámnæ sancti Valentíni, Epíscopi et Mártyris; qui, post diútinam cædem mancipátus custódiæ, et, cum superári non posset, tandem, médiæ noctis siléntio ejéctus de cárcere, decollátus est, jussu Præfécti urbis Plácidi.",
 "Alexandríæ sanctórum Mártyrum Cyriónis Presbýteri, Bassiáni Lectóris, Agathónis Exorcístæ, et Móysis; qui omnes, igne combústi, evolavérunt ad cælum.",
@@ -1067,7 +1104,7 @@
 "date_line": "Quartodécimo Kaléndas Mártii",
 "paras": [
 "Cátanæ, in Sicília, beáti Bernárdi Confessóris Ordinis Prædicatórum ex patrícia família de Scammácca, quem Deus cæléstium rerum contemplatióne, et virtútum glória mirábilem effécit.",
-"Roma beáti Onésimi, de quo sanctus Paulus Apóstolus ad Philémonem scribit; quem étiam, post sanctum Timótheum, Ephesiórum Epíscopum ordinávit, prædicationísque verbum illi commísit. Ipse autem Onésimus, vinctus Romam perdúctus ac pro fide Christi lapidátus, primo ibídem sepúltus fuit; inde ad locum ubi Epíscopus fúerat ordinátus, corpus ejus delátum est.",
+"Romæ beáti Onésimi, de quo sanctus Paulus Apóstolus ad Philémonem scribit; quem étiam, post sanctum Timótheum, Ephesiórum Epíscopum ordinávit, prædicationísque verbum illi commísit. Ipse autem Onésimus, vinctus Romam perdúctus ac pro fide Christi lapidátus, primo ibídem sepúltus fuit; inde ad locum ubi Epíscopus fúerat ordinátus, corpus ejus delátum est.",
 "In Ægýpto sancti Juliáni Mártyris, cum áliis quinque míllibus.",
 "Cæsaréæ, in Palæstína, sanctórum Mártyrum Ægyptiórum Elíæ, Jeremíæ, Isaíæ, Samuélis et Daniélis; qui, cum spontánee ministrássent Confessóribus in Cilícia ad metálla damnátis, et inde reverteréntur, sunt comprehénsi, et a Firmiliáno Prǽside, sub Galério Maximiáno Imperatóre, sævíssime torti, gládio demum percússi sunt. Post eos sanctus Porphýrius, Pámphili Mártyris fámulus, et sanctus Seléucus Cáppadox, qui iterátis certamínibus sæpe vícerant, rursus cruciáti sunt, atque alter incéndio, gládio alter corónam martýrii accepérunt.",
 "Nicomedíæ sanctæ Juliánæ, Vírginis et Mártyris; quæ, sub Maximiáno Imperatóre, primum a patre suo Africáno gráviter cæsa, deínde ab Evilásio Præfécto, cui núbere recusáverat, várie cruciáta, et póstmodum in cárcerem detrúsa, ubi palam cum diábolo conflíxit, demum, cum flammas ígnium et ollam fervéntem superásset, cápitis decollatióne martýrium consummávit. Ipsíus autem corpus póstea Cumas, in Campánia, translátum est.",
@@ -1114,7 +1151,7 @@
 "Hjerosólymis natális sancti Simeónis, Epíscopi et Mártyris; qui fílius Cléophæ et propínquus Salvatóris secúndum carnem fuísse tráditur. Hic, Hierosolymórum Epíscopus post Jacóbum, fratrem Dómini, ordinátus, et in Trajáni persecutióne, multis supplíciis afféctus, martýrio consummátus est, ómnibus qui áderant et Júdice ipso mirántibus ut centum vigínti annórum senex fórtiter constantérque supplícium crucis pertulísset.",
 "Apud Ostia Tiberína sanctórum Mártyrum Máximi et Cláudii fratrum, et Præpedígnæ, uxóris Cláudii, cum duóbus fíliis Alexándro et Cútia; qui, cum essent præclaríssimi géneris, omnes, jubénte Diocletiáno, tenti atque in exsílium deportáti sunt, ac deínde, incéndio concremáti, Deo ipsi odoríferum martýrii sacrifícium obtulérunt. Eórum relíquiæ, in flumen projéctæ et a Christiánis perquisítæ, juxta eámdem civitátem sepúltæ sunt.",
 "In Africa sanctórum Mártyrum Lúcii, Silváni, Rútuli, Clássici, Secundíni, Frúctuli et Máximi.",
-"Constantinópoli sancti Flaviáni Epíscopi, qui, cum fidem cathólicam Ephési propugnáret, ab ímpii Dióscori factióne pugnis et cálcibus percússus est, et, in exsílium actus, ibídem post tríduum vitam finívit.",
+"Constantinópoli sancti Flaviáni Epíscopi, qui, cum fidem cathólicam Ephesi propugnáret, ab ímpii Dióscori factióne pugnis et cálcibus percússus est, et, in exsílium actus, ibídem post tríduum vitam finívit.",
 "Toléti, in Hispánia, sancti Helládii, Epíscopi et Confessóris; qui a sancto Ildefónso, Toletáno Epíscopo, multis láudibus celebrátur."
 ],
 "pages": [
@@ -1216,7 +1253,7 @@
 "paras": [
 "Vigília sancti Matthíæ Apóstoli.",
 "Sancti Petri Damiáni, ex Ordine Camaldulénsi, Cardinális et Epíscopi Ostiénsis, Confessóris et Ecclésiæ Doctóris; qui evolávit in cælum prídie hujus diéi.",
-"Smyrnæ natális sancti Polycárpi, qui, beáti Joánnis Apóstoli discípulus, et ab eo ejúsdem civitátis Epíscopus ordinátus, totíus Asiæ Princeps fuit. Póstea, sub Marco Antoníno et Lúcio Aurélio Cómmodo, sedénte Procónsule et univérso pópulo in theátro advérsus eum personánte, igni tráditus est; et, cum ab igne mínime læderétur, martýrii corónam, gládio confóssus, accépit. Cum illo étiam álii duódecim, qui ex Philadélphia vénerant, in eádem Smyrnénsi urbe, martýrio consummáti sunt. Ipsíus tamen Polycárpi festum séptimo Kaléndas Februárii celebrátur.",
+"Smyrnæ natális sancti Polycárpi, qui, beáti Joánnis Apóstoli discípulus, et ab eo ejúsdem civitátis Epíscopus ordinátus, totíus Asiæ Princeps fuit. Póstea, sub Marco Antoníno et Lúcio Aurélio Cómmodo, sedénte Procónsule et univérso pópulo in theátro advérsus eum personánte, igni tráditus est; et, cum ab igne mínime læderétur, martýrii corónam, gládio confóssus, accépit. Cum illo étiam álii duódecim, qui ex Philadelphía vénerant, in eádem Smyrnénsi urbe, martýrio consummáti sunt. Ipsíus tamen Polycárpi festum séptimo Kaléndas Februárii celebrátur.",
 "Apud Sírmium beáti Siréni, Mónachi et Mártyris; qui, jubénte Maximiáno Imperatóre, reténtus est, et, cum se Christiánum esse confiterétur, cápite obtruncátus.",
 "Ibídem natális sanctórum septuagínta duórum Mártyrum, qui, martýrii certámen in præfáta urbe consummántes, mansúra percepérunt regna.",
 "In civitáte Asturicénsi, in Hispánia, sanctæ Marthæ, Vírginis et Mártyris; quæ, sub Décio Imperatóre et Patérno Procónsule, dire ob Christi fidem est cruciáta et gládio tandem occísa.",
@@ -1277,6 +1314,9 @@
 41,
 "R"
 ]
+],
+"notes": [
+"Germánia: the page prints Gérmania"
 ]
 },
 "02-26": {
@@ -1311,7 +1351,7 @@
 "Híspali, in Hispánia, natális sancti Leándri, ejúsdem civitátis Epíscopi; qui, sanctórum Isidóri Epíscopi ac Florentínæ Vírginis frater, sua prædicatióne et indústria gentem Visigothórum, adjuvánte Reccarédo, eórum Rege, ab Ariána impietáte ad cathólicam fidem convértit.",
 "Constantinópoli sanctórum Confessórum Basilíi et Procópii, qui, témpore Leónis Imperatóris, pro cultu sanctárum Imáginum strénue decertárunt.",
 "Lugdúni, in Gállia, sancti Baldoméri Subdiáconi, viri Deo devóti; cujus sepúlcrum crebris miráculis illustrátur.",
-"Ínsulæ, in Aprútio, sancti Gabriélis a Vírgine Perdolénte, Clérici Congregatiónis a Cruce et Passióne Dómini nuncupátæ et Confessóris; qui, magnis intra breve vitæ spátium méritis et post mortem miráculis clarus, a Benedícto Papa Décimo quinto in Sanctórum cánonem relátus est."
+"Insulæ, in Aprútio, sancti Gabriélis a Vírgine Perdolénte, Clérici Congregatiónis a Cruce et Passióne Dómini nuncupátæ et Confessóris; qui, magnis intra breve vitæ spátium méritis et post mortem miráculis clarus, a Benedícto Papa Décimo quinto in Sanctórum cánonem relátus est."
 ],
 "pages": [
 [
@@ -1370,6 +1410,9 @@
 43,
 "R"
 ]
+],
+"notes": [
+"Mártyrum Hermét: the page prints Mártýrum"
 ]
 },
 "03-02": {
@@ -1379,7 +1422,7 @@
 "Roma, via Latína, sanctórum Mártyrum Jovíni et Basiléi, qui passi sunt sub Valeriáno et Galliéno Imperatóribus.",
 "Item Romæ plurimórum sanctórum Mártyrum, qui sub Alexándro Imperatóre et Ulpiáno Præfécto, diu cruciáti, ad extrémum capitáli senténtia damnáti sunt.",
 "Cæsaréæ, in Cappadócia, sanctórum Mártyrum Lúcii Epíscopi, Absalónis et Lórgii.",
-"In Portu Románo sanctórum Mártyrum Pauli, Heráclii, Secundíllæ et Januáriæ.",
+"In Portu Románo sanctórum Mártyrum Pauli, Heraclíi, Secundíllæ et Januáriæ.",
 "In Campánia commemorátio sanctórum octogínta Mártyrum, qui, cum nollent carnes immolátas comédere nec caput capræ adoráre, a Longobárdis sævíssime cæsi sunt.",
 "Lichféldiæ, in Anglia, sancti Ceáddæ, Epíscopi Merciórum et Lindisfarnórum, cujus præcláras virtútes sanctus Beda Venerábilis commémorat."
 ],
@@ -1484,7 +1527,7 @@
 "date_line": "Nonis Mártii",
 "paras": [
 "In monastério Fossænóvæ, prope Tarracínam, sancti Thomæ Aquinátis Confessóris, et Ecclésiæ Doctóris, Ordinis Prædicatórum, nobilitáte géneris, vitæ sanctitáte, et theologíæ sciéntia præclaríssimi; qui virginitátis decus perpétuo cóluit, et ob exímiam eruditiónis præstántiam Doctóris Angélici nomen jure proméruit. Cujus scripta doctrínæ sólida veritáte conspícua, et Christi Dómini ore commendáta, velut fulgéntia lúmina Cathólicam Ecclésiam, et cunctas orthodóxi orbis académias mirum in modum illústrant. Quem Leo Décimus tértius scholárum ómnium catholicárum cæléstem Patrónum declarávit.",
-"Carthágine natális sanctárum Perpétuæ et Felicitátis Mártyrum; e quibus Felícitas, cum esset prægnans (ut sanctus Augustínus ait), juxta leges exspectáta ut páreret, dum parturiébat, dolébat, objécta feris gaudébat. Passi quoque sunt cum eis Saturnínus, Revocátus et Secúndulus; quorum últimus quiévit in cárcere, réliqui omnes a váriis béstiis sunt vexáti, ac demum gládiorum íctibus confécti, sub Sevéro Príncipe. Sanctárum vero Perpétuæ et Felicitátis festum prídie hujus diéi recólitur.",
+"Carthágine natális sanctárum Perpétuæ et Felicitátis Mártyrum; e quibus Felícitas, cum esset prægnans (ut sanctus Augustínus ait), juxta leges exspectáta ut páreret, dum parturiébat, dolébat, objécta feris gaudébat. Passi quoque sunt cum eis Saturnínus, Revocátus et Secúndulus; quorum últimus quiévit in cárcere, réliqui omnes a váriis béstiis sunt vexáti, ac demum gladiórum íctibus confécti, sub Sevéro Príncipe. Sanctárum vero Perpétuæ et Felicitátis festum prídie hujus diéi recólitur.",
 "Cæsaréæ, in Palæstína, pássio sancti Eubúli, qui fuit sócius sancti Hadriáni, atque, bíduo post illum, laniátus a leónibus et gládio trucidátus, martýrii corónam, últimus ómnium in ea civitáte, accépit.",
 "Nicomedíæ sancti Theóphili Epíscopi, qui, ob cultum sanctárum Imáginum in exsílium pulsus, illic defúnctus est.",
 "Pelúsii, in Ægýpto, sancti Pauli Epíscopi, qui, eámdem ob causam, exsul occúbuit.",
@@ -1500,6 +1543,9 @@
 46,
 "L"
 ]
+],
+"notes": [
+"theologíæ: the page prints thelogíæ"
 ]
 },
 "03-08": {
@@ -1571,7 +1617,7 @@
 "paras": [
 "Sardis sancti Euthýmii Epíscopi, qui, ob cultum sanctárum Imáginum, a Michaéle, Imperatóre Iconoclásta, in exsílium missus est; ac demum, Theóphilo imperánte, búbulis nervis inhumániter cæsus, martýrium consummávit.",
 "Córdubæ, in Hispánia, sancti Eulógii, Presbýteri et Mártyris; qui, in persecutióne Saracenórum, ob præcláram et intrépidam Christi confessiónem, verbéribus et álapis cæsus ac decollátus gládio, adjúngi ejúsdem urbis Martýribus méruit, quorum pro fide certámina scribéndo fúerat æmulátus.",
-"Carthágine sanctórum Mártyrum Heráclii et Zósimi.",
+"Carthágine sanctórum Mártyrum Heraclíi et Zósimi.",
 "Alexandríæ pássio sanctórum Cándidi, Piperiónis et aliórum vigínti.",
 "Laodicéæ, in Sýria, sanctórum Mártyrum Tróphimi et Thali, qui in persecutióne Diocletiáni, post multa sǽvaque torménta, corónas glóriæ sunt assecúti.",
 "Antiochíæ commemorátio plurimórum sanctórum Mártyrum, quorum álii, Maximiáni Imperatóris mandáto, candéntibus cratículis superpósiti, non ad mortem sed ad diutúrnum cruciátum assáti, álii áliis sævíssimis affécti supplíciis, ad palmam martýrii pervenérunt.",
@@ -1666,7 +1712,7 @@
 "Córdubæ, in Hispánia, sanctæ Leocrítiæ, Vírginis et Mártyris; quæ ob Christi fidem, in persecutióne Arábica, divérsis cruciátibus afflícta et gládio decolláta est.",
 "Thessalonícæ sanctæ Matrónæ, quæ, cum esset ancílla cujúsdam Judǽæ, et occúlte Christum cóleret, ac furtívis oratiónibus quotídie Ecclésiam frequentáret, a dómina sua est deprehénsa et multiplíciter afflícta, atque novíssime, robústis fústibus usque ad mortem cæsa, in confessióne Christi, incorrúptum Deo spíritum réddidit.",
 "Reáte sancti Probi Epíscopi, cui moriénti Juvenális et Eleuthérius Mártyres adfuérunt.",
-"Vindobónæ, in Austria, sancti Cleméntis-Maríæ Hofbauer, Sacerdótis proféssi Congregatiónis a sanctíssimo Redemptóre nuncupátæ, plúrimis in Dei glória et animárum salúte promovénda ac dilatánda ipsa Congregatióne exantlátis labóribus insígnis; quem, virtútibus et miráculis clarum, Pius Décimus, Póntifex Máximus, in Sanctórum cánonem rétulit.",
+"Vindobónæ, in Austria, sancti Cleméntis-Maríæ Hofbáuer, Sacerdótis proféssi Congregatiónis a sanctíssimo Redemptóre nuncupátæ, plúrimis in Dei glória et animárum salúte promovénda ac dilatánda ipsa Congregatióne exantlátis labóribus insígnis; quem, virtútibus et miráculis clarum, Pius Décimus, Póntifex Máximus, in Sanctórum cánonem rétulit.",
 "Apud Cápuam sancti Speciósi Mónachi, cujus ánimam (ut scribit beátus Gregórius Papa) germánus ejus deférri vidit in cælum."
 ],
 "pages": [
@@ -1741,6 +1787,9 @@
 50,
 "L"
 ]
+],
+"notes": [
+"Constantinopolitána: the page prints Costantinopolitána"
 ]
 },
 "03-19": {
@@ -1748,10 +1797,10 @@
 "paras": [
 "In Judǽa natális sancti Joseph, Sponsi beatíssimæ Vírginis Maríæ, Confessóris; quem Pius Nonus, Póntifex Máximus, votis et précibus ánnuens totíus cathólici Orbis, universális Ecclésiæ Patrónum declarávit.",
 "Surrénti sanctórum Mártyrum Quincti, Quinctíllæ, Quartíllæ et Marci, cum áliis novem.",
-"Nicomedíæ sancti Panchárii Románi, qui, sub Diocletiáno Imperatóre, in hujus grátiam Christum pro diis inánibus ejurávit, sed, matre ac soróre instántibus, ad veram fidem mox rédivit, et ob immótam in ea constántiam, nervis cæsus et cápite truncátus, martýrii corónam accépit.",
+"Nicomedíæ sancti Panchárii Románi, qui, sub Diocletiáno Imperatóre, in hujus grátiam Christum pro diis inánibus ejurávit, sed, matre ac soróre instántibus, ad veram fidem mox redívit, et ob immótam in ea constántiam, nervis cæsus et cápite truncátus, martýrii corónam accépit.",
 "Eódem die sanctórum Apollónii et Leóntii Episcopórum.",
 "Gandávi, in Flándria, sanctórum Landoáldi, Presbýteri Románi, et Amántii Diáconi; qui, a sancto Martíno Papa ad prædicándum Evangélium missi, ambo apostólicum sibi commíssum opus fidéliter implevérunt, ac multis post óbitum sunt illustráti miráculis.",
-"Apud Pinnénsem civitátem natális beáti Joánnis, magnæ sanctitátis viri; qui, de Sýria ad Itáliam venit, atque ibi, constrúcto monastério, multórum servórum Dei per quátuor et quadragínta annos Pater éxstitit, et, clarus virtútibus, in pace quiévit."
+"Apud Pinnénsem civitátem natális beáti Joánnis, magnæ sanctitátis viri; qui, de Sýria ad Itáliam vénit, atque ibi, constrúcto monastério, multórum servórum Dei per quátuor et quadragínta annos Pater éxstitit, et, clarus virtútibus, in pace quiévit."
 ],
 "pages": [
 [
@@ -1772,7 +1821,7 @@
 "In Asia natális sancti Archíppi, qui beáti Pauli Apóstoli éxstitit commílito, et cujus ipse in Epístola ad Philémonem et ad Colossénses méminit.",
 "In Sýria sanctórum Mártyrum Pauli, Cyrílli, Eugénii et aliórum quátuor.",
 "Eódem die sanctórum Photínæ Samaritánæ, Joseph et Victóris filiórum, itémque Sebastiáni Ducis, Anatólii, Phótii, Phótidis, Parascéves et Cyríacæ germanárum; qui omnes, Christum conféssi, martýrium sunt assecúti.",
-"Amísi, in Paphlagónia, sanctárum septem mulíerum, scílicet Alexándræ, Cláudiæ, Euphrásiæ, Matrónæ, Juliánæ, Euphémiæ et Theodósiæ; quæ in fídei confessióne sunt cæsæ, eásque secútæ sunt Derphúta et soror ipsíus.",
+"Amisi, in Paphlagónia, sanctárum septem mulíerum, scílicet Alexándræ, Cláudiæ, Euphrásiæ, Matrónæ, Juliánæ, Euphémiæ et Theodósiæ; quæ in fídei confessióne sunt cæsæ, eásque secútæ sunt Derphúta et soror ipsíus.",
 "Apollóniæ sancti Nicétæ Epíscopi, qui, pro sanctárum Imáginum cultu ejéctus in exsílium, illic réddidit spíritum.",
 "In monastério Fontanéllæ, in Gállia, sancti Wulfránni, Epíscopi Senonénsis; qui, relícto Episcopátu, ibídem, clarus miráculis, decéssit e vita.",
 "In Británnia deposítio sancti Cuthbérti, Epíscopi Lindisfarnénsis; qui, a puerítia ad óbitum usque, sanctis opéribus et miraculórum signis effúlsit."
@@ -1792,7 +1841,7 @@
 "date_line": "Duodécimo Kaléndas Aprílis",
 "paras": [
 "In monte Cassíno natális sancti Benedícti Abbátis, qui in Occidénte fere collápsam Monachórum disciplínam restítuit ac mirífice propagávit; cujus vitam, virtútibus et miráculis gloriósam, beátus Gregórius Papa conscrípsit.",
-"Cátanæ, in Sicília, sancti Birilli, qui, a beáto Petro ordinátus Epíscopus, ibídem, cum multos Gentílium convertísset ad fidem, in última senectúte quiévit in pace.",
+"Cátanæ, in Sicília, sancti Birílli, qui, a beáto Petro ordinátus Epíscopus, ibídem, cum multos Gentílium convertísset ad fidem, in última senectúte quiévit in pace.",
 "Alexandríæ commemorátio sanctórum Mártyrum, qui, sub Constántio Imperatóre et Præfécto Philágrio, irruéntibus Ariánis et Gentílibus in Ecclésias, in die Parascéves cæsi sunt.",
 "Eódem die sanctórum Mártyrum Philémonis et Domníni.",
 "Alexandríæ beáti Serapiónis, Anachorétæ et Epíscopi Thmúeos, magnárum virtútum viri; qui, Arianórum furóre in exsílium actus, Conféssor migrávit ad Dóminum.",
@@ -1838,12 +1887,12 @@
 "03-23": {
 "date_line": "Décimo Kaléndas Aprílis",
 "paras": [
-"Papíæ beátae Sibyllínæ Virginis Tértii Ordinis Praedicatorum: quae duodennis corporalibus luminibus orbata, artior reddita fuit ad passionis Domini nostri Jesu Christi mysteria contemplanda, quae in suis operibus exprimere máximæ statuit.",
+"Papíæ beátae Sibyllínæ Virginis Tértii Ordinis Praedicatorum: quae duodennis corporalibus luminibus orbata, artior reddita fuit ad passionis Domini nostri Jesu Christi mysteria contemplanda, quae in suis operibus exprimere maxime statuit.",
 "In Africa sanctórum Mártyrum Victoriáni, Procónsulis Cartháginis; et duórum germanórum, Aquisregénsium; item Fruméntii et altérius Fruméntii, mercatórum. Hi omnes, in persecutióne Wandálica (ut scribit Victor, Africánus Epíscopus), sub Ariáno Rege Hunneríco, pro constántia cathólicæ confessiónis, immaníssimis supplíciis cruciáti, egrégie coronáti sunt.",
 "Item in Africa sancti Fidélis Mártyris.",
 "Ibídem sancti Felícis et aliórum vigínti Mártyrum.",
 "Cæsaréæ, in Palæstína, sanctórum Mártyrum Nicónis et aliórum nonagínta novem.",
-"Item corónæ sanctórum Mártyrum Domítii, Pelágiæ, Aquílæ, Epárchii et Theodósiæ.",
+"Item corónæ sanctórum Mártyrum Domítii, Pelágiæ, Aquilæ, Epárchii et Theodósiæ.",
 "Limæ, in Perúvia, sancti Turíbii Epíscopi, cujus virtúte fides et disciplína ecclesiástica per Amerícam diffúsæ sunt.",
 "Antiochíæ sancti Theodúli Presbýteri.",
 "Barcinóne, in Hispánia, sancti Joséphi Oriol Presbýteri, Ecclésiæ sanctæ Maríæ Regum Beneficiárii, omnígena virtúte ac præsértim córporis afflictatióne, paupertátis cultu atque in egénos et infírmos caritáte célebris; quem, in vita et post mortem miráculis gloriósum, Pius Papa Décimus in Sanctórum número recénsuit.",
@@ -1916,7 +1965,7 @@
 "Sírmii sanctórum Mártyrum Montáni Presbýteri, et Máximæ, qui, ob Christi fidem, in flumen demérsi sunt.",
 "Item sanctórum Mártyrum Quadráti, Theodósii, Emmanuélis et aliórum quadragínta.",
 "Alexandríæ sanctórum Mártyrum Eutýchii et aliórum; qui, Constántii témpore, sub Ariáno Epíscopo Geórgio, pro fide cathólica gládio cæsi sunt.",
-"Eódem die sancti Ludgéri, Epíscopi Monasteriénsis, qui Saxonibus Evangélium prædicávit.",
+"Eódem die sancti Ludgéri, Epíscopi Monasteriénsis, qui Saxónibus Evangélium prædicávit.",
 "Cæsaraugústæ, in Hispánia, sancti Bráulii, Epíscopi et Confessóris.",
 "Tréviris sancti Felícis Epíscopi."
 ],
@@ -1935,7 +1984,7 @@
 "date_line": "Sexto Kaléndas Aprílis",
 "paras": [
 "Sancti Joánnis Damascéni, Presbýteri, Confessóris et Ecclésiæ Doctóris; cujus dies natális ágitur prídie Nonas Maji.",
-"Drizíparæ, in Pannónia, sancti Alexándri mílitis, qui, sub Maximiáno Imperatóre, post multos pro Christo agónes superátos multáque mirácula édita, cápitis abscissióne martýrium complévit.",
+"Drizíparæ, in Pannónia, sancti Alexándri mílitis, qui, sub Maximiáno Imperatóre, post multos pro Christo agónes superátos múltaque mirácula édita, cápitis abscissióne martýrium complévit.",
 "In Illýrico sanctórum Philéti Senatóris, Lýdiæ uxóris, et filiórum Macédonis et Theoprépii, itémque Amphilóchii Ducis, et Crónidæ Commentariénsis; qui, pro Christi confessióne, torméntis plúribus superátis, corónam glóriæ sunt adépti.",
 "In Pérside sanctórum Mártyrum Zanítæ, Lázari, Marótæ, Narsétis et aliórum quinque; qui sub Rege Persárum Sápore, sævíssime trucidáti, martýrii palmam meruérunt.",
 "Salisbúrgi, in Nórico, sancti Rupérti, Epíscopi et Confessóris; qui apud Bávaros et Nóricos Evangélium mirífice propagávit.",
@@ -1999,7 +2048,7 @@
 "In castro Silvanecténsi, in Gállia, deposítio sancti Réguli, Arelaténsis Epíscopi.",
 "Auréliæ, in Gállia, sancti Pastóris Epíscopi.",
 "Syracúsis, in Sicília, sancti Zósimi, Epíscopi et Confessóris.",
-"In monte Sina sancti Joánnis Climáci Abbátis.",
+"In monte Sina sancti Joánnis Clímaci Abbátis.",
 "Aquilériæ, in Hispánia, sancti Petri Regaláti, in urbe Vallisoletána orti, Sacerdótis ex Ordine Minórum et Confessóris, reguláris disciplínæ in Hispániæ cœnóbiis restitutóris; quem Benedíctus Décimus quartus, Póntifex Máximus, Sanctórum fastis adscrípsit.",
 "Apud Aquínum sancti Clínii Confessóris."
 ],
@@ -2086,7 +2135,7 @@
 "Thessalonícæ pássio sanctárum Vírginum Agapis et Chióniæ, Diocletiáno Imperatóre, sub quo et sancta Virgo Iréne, eárum soror, póstmodum passúra erat. Ambæ vero, cum Christum negáre nollent, primum in cárcere macerátæ sunt, póstea in ignem missæ, sed a flammis intáctæ, ibi, oratióne ad Dóminum fusa, ánimas reddidérunt.",
 "In monastério Medícii, in Bithýnia, deposítio sancti Nicétæ Abbátis, qui ob cultum sanctárum Imáginum, sub Leóne Arméno, multa passus est, ac tandem, juxta Constantinópolim, Conféssor quiévit in pace.",
 "In Anglia sancti Richárdi, Epíscopi Cicestrénsis, sanctitáte et miraculórum glória conspícui.",
-"Eboríaci, in território Meldénsi, sanctæ Burgundofáræ, étiam Faræ nómine appellátæ, Abbatíssæ et Vírginis."
+"Eboríaci, in território Meldénsi, sanctæ Burgundófaræ, étiam Faræ nómine appellátæ, Abbatíssæ et Vírginis."
 ],
 "pages": [
 [
@@ -2186,7 +2235,7 @@
 "date_line": "Sexto Idus Aprílis",
 "paras": [
 "Commemorátio sanctórum Herodiónis, Asýncriti et Phlegóntis; de quibus scribit beátus Paulus Apóstolus in Epístola ad Romános.",
-"Alexandríæ sancti Ædésii Mártyris, qui, sub Maximiáno Galério Imperatóre, cum esset beáti Apphiáni frater, et ímpium Júdicem, quod Deo dicátas Vírgines leónibus tráderet, palam argúeret, idcírco, a milítibus tentus sævissimísque afféctus supplíciis, in mare demérsus est pro Christo Dómino.",
+"Alexandríæ sancti Ædésii Mártyris, qui, sub Maximiáno Galério Imperatóre, cum esset beáti Apphiáni frater, et ímpium Júdicem, quod Deo dicátas Vírgines lenónibus tráderet, palam argúeret, idcírco, a milítibus tentus sævissimísque afféctus supplíciis, in mare demérsus est pro Christo Dómino.",
 "In Africa sanctórum Mártyrum Januárii, Máximæ et Macáriæ.",
 "Carthágine sanctæ Concéssæ Mártyris.",
 "Apud Corínthum beáti Dionýsii Epíscopi, qui eruditióne et grátia, quam hábuit in verbo Dei, non solum suæ civitátis et provínciæ pópulos, sed et aliárum provinciárum et úrbium Epíscopos epístolis erudívit; Romanósque Pontífices ádeo cóluit, ut eórum epístolas públice légere in Ecclésia diébus Domínicis consuéverit. Cláruit autem tempóribus Marci Antoníni Veri et Lúcii Aurélii Cómmodi.",
@@ -2235,7 +2284,7 @@
 "04-10": {
 "date_line": "Quarto Idus Aprílis",
 "paras": [
-"Tunéti, in Africa, beáti Antónii Neyrot Ordinis nostri; qui cum a fide defecísset, illam paulo post suo sánguine glorióse signavit, ejúsque corpus Rívulos fuit translátum.",
+"Tunéti, in Africa, beáti Antónii Neyrot Ordinis nostri; qui cum a fide defecísset, illam paulo post suo sánguine glorióse signávit, ejúsque corpus Rívulos fuit translátum.",
 "Apud Babylónem sancti Ezechiélis Prophétæ, qui, a Júdice pópuli Israël, quod eum de cultu idolórum argúeret, interféctus, in sepúlcro Sem et Arpháxad, Abrahæ progenitórum, sepúltus est; ad quod sepúlcrum, oratiónis causa, multi conflúere consuevérunt.",
 "Romæ natális plurimórum sanctórum Mártyrum, quos sanctus Alexánder Papa, cum detinerétur in cárcere, baptizávit. Hos autem omnes Aureliánus Præféctus, navi vetústæ impósitos, in altum mare dedúci, et illic, ligátis ad colla lapídibus, mergi præcépit.",
 "Alexandríæ sanctórum Mártyrum Apollónii Presbýteri, et aliórum quinque; qui, in persecutióne Maximiáni, in mare demérsi sunt.",
@@ -2248,13 +2297,16 @@
 59,
 "L"
 ]
+],
+"notes": [
+"obtruncatióne: the page prints obruncatióne"
 ]
 },
 "04-11": {
 "date_line": "Tértio Idus Aprílis",
 "paras": [
 "Sancti Leónis Papæ Primi, cognoménto Magni, Confessóris et Ecclésiæ Doctóris; cujus dies natális recólitur quarto Idus Novémbris.",
-"Pérgami, in Asia, sancti Antípæ, testis fidélis, cujus méminit sanctus Joánnes in Apocalýpsi. Ipse autem Antípas, sub Domitiáno Imperatóre, in bovem ǽneum candéntem conjéctus, martýrium consummávit.",
+"Pérgami, in Asia, sancti Antipæ, testis fidélis, cujus méminit sanctus Joánnes in Apocalýpsi. Ipse autem Antipas, sub Domitiáno Imperatóre, in bovem ǽneum candéntem conjéctus, martýrium consummávit.",
 "Salónæ, in Dalmátia, sanctórum Mártyrum Domniónis Epíscopi, cum milítibus octo.",
 "Gortýnæ, in Creta, sancti Philíppi Epíscopi, vita et doctrína claríssimi, qui, tempóribus Marci Antoníni Veri et Lúcii Aurélii Cómmodi, Ecclésiam sibi créditam regens, a furóre Gentílium et ab hæreticórum insídiis eámdem tutátus est.",
 "Nicomedíæ sancti Eustórgii Presbýteri.",
@@ -2322,7 +2374,7 @@
 "Sancti Justíni, Philósophi et Mártyris; cujus memória prídie hujus diéi recensétur.",
 "Romæ, via Appia, natális sanctórum Mártyrum Tibúrtii, Valeriáni et Máximi, sub Alexándro Imperatóre et Almáchio Præfécto. Horum duo primi, beátæ Cæcíliæ exhortatióne ad Christum convérsi et a sancto Urbáno Papa baptizáti, póstmodum, ob fídei confessiónem, fústibus cæsi, gládio percússi sunt; Máximus vero, Præfécti cubiculárius, cum et ipse, eórum permótus constántia et angélica visióne firmátus, in Christum credidísset, támdiu plumbátis verberátus est, donec spíritum exhaláret.",
 "Interámnæ sancti Próculi, Epíscopi et Mártyris.",
-"Eódem die sancti Ardaliónis mimi, qui, dum Sacris Christiánorum in theátro illúderet, derepénte mutátus est, et ea non solum verbis, sed étiam testimónio sui sánguinis comprobávit.",
+"Eódem die sancti Ardaliónis mimi, qui, dum Sacris Christianórum in theátro illúderet, derepénte mutátus est, et ea non solum verbis, sed étiam testimónio sui sánguinis comprobávit.",
 "Interámnæ sanctæ Domnínæ, Vírginis et Mártyris, cum Sóciis Virgínibus coronátæ.",
 "Alexandríæ sanctæ Thomáidis Mártyris, quæ a sócero, cujus impudícis nolúerat consentíre votis, gládio percússa est atque in duas partes per médium discíssa.",
 "Lugdúni, in Gállia, sancti Lambérti, Epíscopi et Confessóris.",
@@ -2458,10 +2510,10 @@
 "04-20": {
 "date_line": "Duodécimo Kaléndas Maji",
 "paras": [
-"In Monte Politiáno sanctæ Agnétis Vírginis, Ordinis sancti Patris nostri Domínici; quæ máximis virtútibus et miráculis illústris, divínis a Christo sponso munéribus decorári méruit, cui se parem in cælésti glória fore sancta Catharína Senénsis divínitus accépit.",
+"In Monte Politíano sanctæ Agnétis Vírginis, Ordinis sancti Patris nostri Domínici; quæ máximis virtútibus et miráculis illústris, divínis a Christo sponso munéribus decorári méruit, cui se parem in cælésti glória fore sancta Catharína Senénsis divínitus accépit.",
 "Romæ sanctórum Mártyrum Sulpícii et Serviliáni, qui, prædicatióne et miráculis beátæ Domitíllæ Vírginis ad Christi fidem convérsi, ambo, cum nollent idólis immoláre, in persecutióne Trajáni, a Præfécto Urbis Aniáno sunt cápite cæsi.",
 "Nicomedíæ sanctórum Mártyrum Victóris, Zótici, Zenónis, Acíndyni, Cæsárei, Severiáni, Chrysóphori, Theónæ et Antoníni; qui, sub Diocletiáno Imperatóre, passióne ac signis beáti Geórgii ad Christum convérsi sunt, et ob intrépidam fídei confessiónem, várie tentáti, martýrium complevérunt.",
-"Tomis, in Scýthia, sancti Theótimi Epíscopi, quem, ob insígnem ipsíus sanctitátem atque mirácula, étiam infidéles bárbari veneráti sunt.",
+"Tomis, in Scýthia, sancti Theotími Epíscopi, quem, ob insígnem ipsíus sanctitátem atque mirácula, étiam infidéles bárbari veneráti sunt.",
 "Ebredúni, in Gálliis, sancti Marcellíni, qui fuit primus ejúsdem urbis Epíscopus. Hic, Dei mónitu, cum sanctis Sóciis Vincéntio et Domníno, ex Africa venit, et máximam Alpium maritimárum partem verbo et signis admirándis, quibus usque hódie refúlget, ad Christi fidem convértit.",
 "Antisiodóri sancti Marciáni Presbýteri.",
 "Apud Constantinópolim sancti Theodóri Confessóris, ab áspera cilícii veste, qua tegebátur, cognoménto Tríchinas, qui multis virtútibus, præsértim advérsus dǽmones, cláruit; ex cujus córpore scatúriens unguéntum ægrótis sanitátem impértit."
@@ -2475,13 +2527,16 @@
 63,
 "R"
 ]
+],
+"notes": [
+"Serviliáni: the page prints Cerviliáni"
 ]
 },
 "04-21": {
 "date_line": "Undécimo Kaléndas Maji",
 "paras": [
 "Cantuáriæ, in Anglia, sancti Ansélmi Epíscopi, Confessóris et Ecclésiæ Doctóris, sanctitáte et doctrína conspícui.",
-"In Pérside natális sancti Simeónis, Epíscopi Seleucíæ et Ctesiphóntis, qui, jubénte Rege Persárum Sápore, comprehénsus ferróque onústus, iníquis tribunálibus exhíbitus, et, cum Solem ipsum adoráre nollet et de Jesu Christo voce líbera et constantíssima testarétur, primum carceráli ergástulo, cum áliis centum (ex quibus álii Epíscopi, álii erant Presbýteri, álii diversórum órdinum Clérici), longo témpore macerátus est. Deínde, cum Usthazánes, Regis nutrítius, qui ante jam lapsus a fide, sed per eum ad pœniténtiam fúerat revocátus, martýrium constánter subiísset, postrídie, qui erat ánnuus Domínicæ passiónis dies, ómnibus ante Simeónis óculos, qui unumquémque eórum strénue exhortabátur, gládio jugulátis, novíssime et ipse decollátus est. Passi sunt étiam cum ipso claríssimi viri Abdéchalas et Ananías, qui ejus erant Presbýteri. Pusícius quoque, Præféctus artíficum Regis, eo quod Ananíam titubántem corroborásset, ídeo, collo circa téndinem perforáto et lingua exínde extrácta, crudéli morte occúbuit; post quem et fília ejus, quæ erat sacra Virgo, plúribus et diris afflícta cruciátibus ac demum ense decolláta est.",
+"In Pérside natális sancti Simeónis, Epíscopi Seleucíæ et Ctesiphóntis, qui, jubénte Rege Persárum Sápore, comprehénsus ferróque onústus, iníquis tribunálibus exhíbitus, et, cum Solem ipsum adoráre nollet et de Jesu Christo voce líbera et constantíssima testarétur, primum carceráli ergástulo, cum áliis centum (ex quibus álii Epíscopi, álii erant Presbýteri, álii diversórum órdinum Clérici), longo témpore macerátus est. Deínde, cum Usthazánes, Regis nutrítius, qui ante jam lapsus a fide, sed per eum ad pœniténtiam fúerat revocátus, martýrium constánter subísset, postrídie, qui erat ánnuus Domínicæ passiónis dies, ómnibus ante Simeónis óculos, qui unumquémque eórum strénue exhortabátur, gládio jugulátis, novíssime et ipse decollátus est. Passi sunt étiam cum ipso claríssimi viri Abdéchalas et Ananías, qui ejus erant Presbýteri. Pusícius quoque, Præféctus artíficum Regis, eo quod Ananíam titubántem corroborásset, ídeo, collo circa téndinem perforáto et lingua exínde extrácta, crudéli morte occúbuit; post quem et fília ejus, quæ erat sacra Virgo, plúribus et diris afflícta cruciátibus ac demum ense decolláta est.",
 "Alexandríæ sanctórum Mártyrum Aratóris Presbýteri, Fortunáti, Felícis, Sílvii et Vitális; qui in cárcere quievérunt.",
 "Nicomedíæ sanctórum Mártyrum Apóllinis, Isácii et Codráti; e quibus, sub Diocletiáno Imperatóre, últimus cápite plexus, et, paucis post illum diébus, duo primi in vínculis fame confécti, martýrii corónam meruérunt.",
 "Antiochíæ sancti Anastásii Sinaítæ Epíscopi."
@@ -2504,7 +2559,7 @@
 "Romæ, via Appia, natális sancti Sotéris, Papæ et Mártyris.",
 "Item Romæ sancti Caji, Papæ et Mártyris; qui martýrio coronátus est sub Diocletiáno Príncipe.",
 "Smyrnæ sanctórum Apéllis et Lúcii, ex primis Christi discípulis.",
-"Eódem die sanctórum plurimórum Mártyrum, qui, sequénti anno post óbitum Simeónis, ánnuo item die quo passiónis Domínicæ memória celebrabátur, per totam Pérsidis regiónem, pro Christi nómine, sub Rege Sápore, gládio cædi jussi sunt. In quo fídei certámine passus est Azades eunúchus, Regi caríssimus; Milles Epíscopus, sanctitáte et miraculórum virtúte insígnis; Acépsimas Epíscopus, cum Presbýtero suo Jacóbo, item Aíthala et Josépho Presbýteris, Azadáne et Abdiéso Diáconis, et complúribus áliis Cléricis; Maréas quoque et Bicor Epíscopi, cum áliis vigínti Epíscopis, et Cléricis fere ducéntis quinquagínta, Mónachis étiam et sacris Virgínibus plúrimis. Has inter Vírgines fuit étiam sancti Simeónis Epíscopi soror; nómine Tárbula, cum pedísequa sua; quæ, stipítibus cum pedíssequa sua; quæ, stipítibus alligátæ serráque scissæ, crudelíssime necátæ sunt.",
+"Eódem die sanctórum plurimórum Mártyrum, qui, sequénti anno post óbitum Simeónis, ánnuo item die quo passiónis Domínicæ memória celebrabátur, per totam Pérsidis regiónem, pro Christi nómine, sub Rege Sápore, gládio cædi jussi sunt. In quo fídei certámine passus est Azades eunúchus, Regi caríssimus; Milles Epíscopus, sanctitáte et miraculórum virtúte insígnis; Acépsimas Epíscopus, cum Presbýtero suo Jacóbo, item Aíthala et Josépho Presbýteris, Azadáne et Abdiéso Diáconis, et complúribus áliis Cléricis; Maréas quoque et Bicor Epíscopi, cum áliis vigínti Epíscopis, et Cléricis fere ducéntis quinquagínta, Mónachis étiam et sacris Virgínibus plúrimis. Has inter Vírgines fuit étiam sancti Simeónis Epíscopi soror, nómine Tárbula, cum pedíssequa sua; quæ, stipítibus alligátæ serráque scissæ, crudelíssime necátæ sunt.",
 "Item in Pérside sanctórum Parménii, Heliménæ et Chrysóteli Presbyterórum, Lucæ et Múcii Diaconórum; quorum triúmphus martýrii in passióne sanctórum Abdon et Sennen habétur.",
 "Alexandríæ natális sancti Leónidæ Mártyris, qui sub Sevéro passus est.",
 "Lugdúni, in Gállia, sancti Epipódii, qui, in persecutióne Antoníni Veri, cum Alexándro colléga tentus, ibídem, post dira torménta, martýrium abscissióne cápitis complévit.",
@@ -2521,6 +2576,10 @@
 64,
 "R"
 ]
+],
+"notes": [
+"Constantinópoli: the page prints Constantinopóli",
+"Mártyris: the page prints Martýris"
 ]
 },
 "04-23": {
@@ -2550,7 +2609,7 @@
 "In Anglia deposítio sancti Mellíti Epíscopi, qui, a sancto Gregório Papa in Angliam missus, orientáles Sáxones et ipsórum Regem ad fidem convértit.",
 "Illíberi, in Hispánia, sancti Gregórii, Epíscopi et Confessóris.",
 "Bríxiæ sancti Honórii Epíscopi.",
-"In Jona, Scótiæ ínsula, sancti Egbérti, Presbýteri et Mónachi, admirándæ humilitátis et continéntiæ viri.",
+"In Ióna, Scótiæ ínsula, sancti Egbérti, Presbýteri et Mónachi, admirándæ humilitátis et continéntiæ viri.",
 "Rhemis, in Gállia, sanctárum Vírginum Bovæ et Dodæ.",
 "Medioláni Convérsio sancti Augustíni Epíscopi, Confessóris et Ecclésiæ Doctóris; quem beátus Ambrósius Epíscopus veritátem fídei cathólicæ dócuit, et hac die baptizávit."
 ],
@@ -2563,6 +2622,9 @@
 65,
 "L"
 ]
+],
+"notes": [
+"evasísset: the page prints evassísset"
 ]
 },
 "04-25": {
@@ -2590,7 +2652,7 @@
 "04-26": {
 "date_line": "Sexto Kaléndas Maji",
 "paras": [
-"Besians, in regno Aragoniae Hispaniarum, beatorum Dominici et Gregorii Ordinis nostri qui praedicationis causa iter agentes, saeva tempestate surrepti sub rupe se recipientes ab ea corruente oppressi sunt. Quorum corpora miro modo incolae invenientes, eos veluti Sanctos venerári coeperunt.",
+"Besians, in regno Aragoniae Hispaniarum, beatorum Dominici et Gregorii Ordinis nostri qui praedicationis causa iter agentes, saeva tempestate surrepti sub rupe se recipientes ab ea corruente oppressi sunt. Quorum corpora miro modo incolae invenientes, eos veluti Sanctos venerari coeperunt.",
 "Romæ natális beáti Cleti, Papæ et Mártyris; qui, secúndus post Apóstolum Petrum, rexit Ecclésiam, et martýrio in persecutióne Domitiáni coronátus est.",
 "Sancti Marcellíni, Papæ et Mártyris; cujus dies natális octávo Kaléndas Novémbris recensétur.",
 "Amaséæ, in Ponto, sancti Basiléi, Epíscopi et Mártyris; qui, sub Licínio Imperatóre, illústre martýrium consummávit. Ipsíus autem corpus, in mare projéctum, et ab Elpidíphoro, Angeli mónitu repértum, honorífice tumulátum fuit.",
@@ -2620,7 +2682,7 @@
 "Bríxiæ sancti Theóphili Epíscopi.",
 "In Ægýpto sancti Theodóri Abbátis, qui fuit discípulus sancti Pachómii.",
 "Constantinópoli sancti Joánnis Abbátis, qui pro cultu sacrárum Imáginum, sub Leóne Isáurico, plúrimum decertávit.",
-"Tarracóne, in Hispánia, Beáti Petri Armengáudii, ex Ordine beáte Maríæ de Mercéde redemptiónis captivórum; qui, multa pro fidélibus rediméndis in Africa passus, tandem, in convéntu sanctæ Maríæ Pratórum, beáto fine quiévit.",
+"Tarracóne, in Hispánia, Beáti Petri Armengáudii, ex Ordine beátæ Maríæ de Mercéde redemptiónis captivórum; qui, multa pro fidélibus rediméndis in Africa passus, tandem, in convéntu sanctæ Maríæ Pratórum, beáto fine quiévit.",
 "Lucæ, in Túscia, Beátæ Zitæ Vírginis, virtútum et miraculórum fama conspícuæ."
 ],
 "pages": [
@@ -2637,7 +2699,7 @@
 "04-28": {
 "date_line": "Quarto Kaléndas Maji",
 "paras": [
-"In pago sancti Lauréntii ad Séparam, diœcésis Lucionénsis, Ludovíci Maríæ Grignon de Montfort, Confessóris Tértii Ordinis de Pœniténtia sancti Domínici, géminæ Congregatiónis Missionariórum Societátis Maríæ et Puellárum a Sapiéntia fundatóris.",
+"In pago sancti Lauréntii ad Séparam, diœcésis Lucionénsis, sancti Ludovíci Maríæ Grignon de Montfort, Confessóris Tértii Ordinis de Pœniténtia sancti Domínici, géminæ Congregatiónis Missionariórum Societátis Maríæ et Puellárum a Sapiéntia nuncupatárum fundatóris; quem Pius Duodécimus Sanctórum catálogo adscrípsit.",
 "Sancti Pauli a Cruce, Presbýteri et Confessóris; qui Congregatiónis a Cruce et Passióne Dómini nostri Jesu Christi nuncupátæ Institútor fuit, atque in Dómino obdormívit quintodécimo Kaléndas Novémbris.",
 "Ravénnæ natális sancti Vitális Mártyris, viri sanctæ Valériæ ac patris sanctórum Gervásii et Protásii; qui, cum beáti Ursicíni corpus sublátum débita honestáte sepelísset, tentus est a Paulíno Consulári, et, post equúlei torménta, jussus depóni in profúndam fóveam, et terra ac lapídibus óbrui; talíque martýrio migrávit ad Christum.",
 "Atínæ, in Campánia, sancti Marci, qui, a beáto Petro Apóstolo Epíscopus ordinátus, Æquícolis primus Evangélium prædicávit, et in persecutióne Domitiáni, sub Máximo Prǽside, martýrii corónam accépit.",
@@ -2658,6 +2720,9 @@
 67,
 "L"
 ]
+],
+"notes": [
+"sancti Ludovíci: the page prints \"beáti\", blotted, with \"sancti\" by hand above; the end of the sentence is erased, and \"Pius Duodecimus Sanctorum catalogo adscripsit\" is written in by hand (canonized 1947)"
 ]
 },
 "04-29": {
@@ -2694,7 +2759,7 @@
 "Nováriæ sancti Lauréntii Presbýteri, et puerórum Mártyrum, quos ille suscéperat educándos.",
 "Alexandríæ sanctórum Mártyrum Aphrodísii Presbýteri, et aliórum trigínta.",
 "Lambésæ, in Numídia, natális sanctórum Mártyrum Mariáni Lectóris, et Jacóbi Diáconi. Horum prior, cum infestatiónes jamprídem Deciánæ persecutiónis in confessióne Christi vicísset, íterum cum claríssimo colléga tentus est; et ambo, post dira et exquisíta supplícia, mirabíliter divínis revelatiónibus secúndo confortáti, novíssime, cum multis áliis, gládio consummáti sunt.",
-"Ephési sancti Máximi Mártyris, qui in persecutióne Décii coronátus est.",
+"Ephesi sancti Máximi Mártyris, qui in persecutióne Décii coronátus est.",
 "Firmi, in Picéno, sanctæ Sophíæ, Vírginis et Mártyris.",
 "Evóreæ, in Epíro, sancti Donáti Epíscopi, qui, témpore Theodósii Imperatóris, exímia sanctitáte refúlsit.",
 "Neápoli, in Campánia, sancti Pompónii Epíscopi.",
@@ -2839,6 +2904,9 @@
 71,
 "L"
 ]
+],
+"notes": [
+"effóssum: the page prints effósum"
 ]
 },
 "05-06": {
@@ -2870,7 +2938,7 @@
 "date_line": "Nonis Maji",
 "paras": [
 "Sancti Stanislái, Epíscopi Cracoviénsis et Mártyris; qui prídie hujus diéi corónam martýrii consecútus est.",
-"Tarracínæ, in Campánia, natális beátæ Fláviæ Domitíllæ, Vírginis et Mártyris; quæ, cum esset fília sanctæ Plautíllæ, soróris sancti Mártyris Flávii Cleméntis Cónsulis, et sacro velámine fuísset a sancto Cleménte Pontífice consecráta, primum, in persecutióne Domitiáni, ob testimónium Christi, in ínsulam Póntiam, cum áliis plúrimis, exsílio deportáta, longum illic martýrium duxit. Novíssime vero, Tarracínam dedúcta, ibi, cum plúrimos doctrína et miráculis ad Christi fidem convertísset, Júdicis jussu incénso cubículo, in quo simul cum suis virgínibus Euphrósyna et Theodóra morabátur, cursum gloriósi martýrii consummávit. Ipsa vero Domitílla, una cum sanctis Martýribus Néreo et Achílleo atque Pancrátio, festíva celebritáte quarto Idus mensis hujus recólitur.",
+"Tarracínæ, in Campánia, natális beátæ Fláviæ Domitíllæ, Vírginis et Mártyris; quæ, cum esset fília sanctæ Plautíllæ, soróris sancti Mártyris Flávii Cleméntis Cónsulis, et sacro velámine fuísset a sancto Cleménte Pontífice consecráta, primum, in persecutióne Domitiáni, ob testimónium Christi, in ínsulam Póntiam, cum áliis plúrimis, exílio deportáta, longum illic martýrium duxit. Novíssime vero, Tarracínam dedúcta, ibi, cum plúrimos doctrína et miráculis ad Christi fidem convertísset, Júdicis jussu incénso cubículo, in quo simul cum suis virgínibus Euphrósyna et Theodóra morabátur, cursum gloriósi martýrii consummávit. Ipsa vero Domitílla, una cum sanctis Martýribus Néreo et Achílleo atque Pancrátio, festíva celebritáte quarto Idus mensis hujus recólitur.",
 "Eódem die sancti Juvenális Mártyris.",
 "Nicomedíæ sanctórum Mártyrum fratrum Flávii, Augústi et Augustíni.",
 "Ibídem sancti Quadráti Mártyris, qui, in persecutióne Décii Imperatóris, sǽpius ad torménta repetítus, demum, cápite truncátus, martýrium complévit.",
@@ -2992,7 +3060,7 @@
 "05-12": {
 "date_line": "Quarto Idus Maji",
 "paras": [
-"In monastério Aveirensi Ordinis Praedicatorum natalis beatae Joannae Virginis, Lusitaniae Infantis, Alphonsi Quinti regis filiae, cujus ob singularia merita Innocentius Duodécimus de venerabilium sanctae Romanæ Ecclesiae Cardinalium sacris ritibus praepositorum consilio, in toto regno Portugaliae, Missam et Officium de Communi unius Virginis nonis Martyris celebrari permisit.",
+"In monasterio Aveirensi Ordinis Praedicatorum natalis beatae Joannae Virginis, Lusitaniae Infantis, Alphonsi Quinti regis filiae, cujus ob singularia merita Innocentius Duodecimus de venerabilium sanctae Romanæ Ecclesiae Cardinalium sacris ritibus praepositorum consilio, in toto regno Portugaliae, Missam et Officium de Communi unius Virginis non Martyris celebrari permisit.",
 "Romæ, via Ardeatína, sanctórum Mártyrum Nérei et Achíllei fratrum, qui primo cum Flávia Domitílla, cujus erant eunúchi, in ínsula Póntia longum pro Christo duxérunt exsílium; póstmodum gravíssimis verbéribus attrectáti sunt; deínde, cum a Minútio Rufo, viro Consulári, equúleo et flammis ad immolándum compelleréntur, diceréntque se, a beáto Petro Apóstolo baptizátos, nulla ratióne posse idólis immoláre, cápite cæsi sunt. Horum sacræ relíquiæ, simúlque Fláviæ Domitíllæ, ex Diaconía sancti Hadriáni in antíquum eórum Títulum, ubi asservabántur olim recónditæ, dénuo restaurátum, solémniter translátæ sunt prídie hujus diéi, jussu Cleméntis Papæ Octávi; qui exínde hodiérna celebrándum die indíxit étiam festum ipsíus beátæ Domitíllæ Vírginis, cujus pássio Nonis hujus mensis recensétur.",
 "Item Romæ, via Aurélia, sancti Pancrátii Mártyris, qui, cum esset annórum quatuórdecim, sub Diocletiáno, cápitis obtruncatióne martýrium complévit.",
 "Salamínæ, in Cypro, sancti Epiphánii Epíscopi, qui, multíplici eruditióne et sacrárum sciéntia litterárum excéllens, vitæ quoque sanctitáte, zelo cathólicæ fídei, munificéntia in páuperes et virtúte miraculórum éxstitit admirándus.",
@@ -3082,7 +3150,7 @@
 "05-16": {
 "date_line": "Décimo séptimo Kaléndas Júnii",
 "paras": [
-"Pragæ, in Bohémia, sancti Joánnis Nepomucéni, Metropolitánæ Ecclésiæ Canónici; qui, frustra tentátus ut sigílli sacraméntalis fidem próderet, martýrii palmam, in flumen Moldávam dejéctus, eméruit.",
+"Pragæ, in Bohémia, sancti Joánnis Nepomucéni, Metropolitánæ Ecclésiæ Canónici; qui, frustra tentátus ut sigílli sacramentális fidem próderet, martýrii palmam, in flumen Moldávam dejéctus, eméruit.",
 "Eugúbii sancti Ubáldi, Epíscopi et Confessóris, miráculis clari.",
 "Antisiodóri pássio sancti Peregríni, qui fuit primus ejúsdem civitátis Epíscopus. Hic, a beáto Xysto Papa Secúndo in Gállias, una cum áliis Cléricis, missus, ibi, Evangélicæ prædicatiónis múnere expléto, capitáli senténtia damnátus corónam méruit sempitérnam.",
 "In Pérside sanctórum Mártyrum Audæ Epíscopi, septem Presbyterórum, novem Diaconórum, et septem Vírginum; qui sub Isdegérde Rege, váriis tormentórum genéribus cruciáti, gloriósum martýrium complevérunt.",
@@ -3145,6 +3213,9 @@
 77,
 "L"
 ]
+],
+"notes": [
+"Upsáliæ: the page prints Upsali"
 ]
 },
 "05-19": {
@@ -3168,18 +3239,21 @@
 77,
 "R"
 ]
+],
+"notes": [
+"abdicávit: the page prints ábdicavit"
 ]
 },
 "05-20": {
 "date_line": "Tertiodécimo Kaléndas Júnii",
 "paras": [
 "Perúsiæ beátæ Colúmbæ de Reáte Vírginis Ordinis sancti Patris Domínici, puritáte, patiéntia, atque abstinéntia conspícuæ.",
-"Aquílæ, in Vestínis, sancti Bernardíni Senénsis, Sacerdótis ex Ordine Minórum et Confessóris; qui verbo et exémplo Itáliam illustrávit.",
+"Aquilæ, in Vestínis, sancti Bernardíni Senénsis, Sacerdótis ex Ordine Minórum et Confessóris; qui verbo et exémplo Itáliam illustrávit.",
 "Romæ sanctæ Plautíllæ, féminæ Consuláris, quæ beatórum Mártyrum Flávii Cleméntis Cónsulis soror et Fláviæ Domitíllæ Vírginis mater éxstitit; atque, a sancto Petro Apóstolo baptizáta, ómnium virtútum laude refúlgens quiévit in pace.",
 "Item Romæ, via Salária, natális sanctæ Basíllæ Vírginis, quæ, cum esset ex régio génere, et illustríssimum sponsum habéret illúmque dimisísset, accusáta fuit ab eo quod esset Christiána, et mox decrétum est a Galliéno Augústo ut aut sponsum recíperet, aut gládio interíret; cumque ipsa Virgo, convénta de hoc, respondísset se Regem regum habére sponsum, gládio transverberáta est.",
 "Nemáusi, in Gálliis, sancti Baudélii Mártyris, qui comprehénsus est a Pagánis, et, cum sacrificáre nollet idólis et in Christi fide inter vérbera et torménta immóbilis persísteret, martýrii palmam pretiósa morte suscépit.",
 "Edéssæ, apud Ægas, in Cilícia, sanctórum Mártyrum Thalelǽi, Astérii, Alexándri et Sociórum; qui sub Numeriáno Imperatóre passi sunt.",
-"In Thebáide sancti Aquílæ Mártyris, qui pectínibus pro Christo dilaniátus fuit.",
+"In Thebáide sancti Aquilæ Mártyris, qui pectínibus pro Christo dilaniátus fuit.",
 "Apud Bitúricas, in Aquitánia, sancti Austregísili, Epíscopi et Confessóris.",
 "Bríxiæ sancti Anastásii Epíscopi.",
 "Papíæ sancti Theodóri Epíscopi."
@@ -3193,6 +3267,9 @@
 78,
 "L"
 ]
+],
+"notes": [
+"Aquilæ, in: the page prints a semicolon after Aquilæ"
 ]
 },
 "05-21": {
@@ -3217,6 +3294,9 @@
 78,
 "R"
 ]
+],
+"notes": [
+"Donáti: the page prints Dónati"
 ]
 },
 "05-22": {
@@ -3278,13 +3358,13 @@
 "Item beátæ Joánnæ, uxóris Chuzæ, procuratóris Heródis, quam Lucas Evangelísta commémorat.",
 "In Portu Románo natális sancti Vincéntii Mártyris.",
 "Nannéte, in Británnia minóre, beatórum Mártyrum Donatiáni et Rogatiáni fratrum, qui, sub Diocletiáno Imperatóre, pro constántia fídei, in cárcerem missi, et in equúleo suspénsi ac laniáti, deínde láncea militári confóssi, novíssime cápite præcísi sunt.",
-"In Istria sanctórum Mártyrum Zoélli, Servílii, Felícis, Silváni et Dióclis.",
+"In Istria sanctórum Mártyrum Zoélli, Servílii, Felícis, Silváni et Díoclis.",
 "Eódem die sanctórum Mártyrum Melétii, ducis exércitus, ac Sociórum ejus ducentórum et quinquagínta duórum mílitum; qui divérso mortis génere martýrium complevérunt.",
 "Item sanctárum Mártyrum Susánnæ, Marciánæ et Palládiæ, eorúmdem mílitum uxórum; quæ, una cum párvulis suis, confráctæ sunt.",
 "Medioláni sancti Robustiáni Mártyris.",
 "Bríxiæ sanctæ Afræ Mártyris, quæ sub Hadriáno Imperatóre passa est.",
 "In monastério Lirinénsi, in Gállia, sancti Vincéntii Presbýteri, doctrína et sanctitáte conspícui.",
-"Marróchii, in Africa, Beáti Joánnis de Prado, Sacerdótis ex Ordine Minórum et Mártyris; qui, in prædicatióne Evangélii, post víncula, cárceres, flagélla plurimáque ália torménta, pro Christo fórtiter toleráta, per ignem martýrium consummávit."
+"Marróchii, in Africa, Beáti Joánnis de Prado, Sacerdótis ex Ordine Minórum et Mártyris; qui, in prædicatióne Evangélii, post víncula, cárceres, flagélla plúrimaque ália torménta, pro Christo fórtiter toleráta, per ignem martýrium consummávit."
 ],
 "pages": [
 [
@@ -3333,7 +3413,7 @@
 "Romæ sanctórum Mártyrum Simítrii Presbýteri, et aliórum vigínti duórum; qui sub Antoníno Pio passi sunt.",
 "Viénnæ, in Gállia, sancti Zacharíæ, Epíscopi et Mártyris; qui sub Trajáno passus est.",
 "In Africa sancti Quadráti Mártyris, in cujus solemnitáte sanctus Augustínus sermónem hábuit.",
-"Tudérti, in Umbria, natális sanctórum Mártyrum Felicíssimi, Heráclii et Paulíni.",
+"Tudérti, in Umbria, natális sanctórum Mártyrum Felicíssimi, Heraclíi et Paulíni.",
 "In território Antisiodorénsi pássio sancti Prisci Mártyris, qui, cum ingénti multitúdine fidélium Christi, cápite cæsus est."
 ],
 "pages": [
@@ -3368,7 +3448,7 @@
 "05-28": {
 "date_line": "Quinto Kaléndas Júnii",
 "paras": [
-"Floréntiæ beátæ Maríæ Bartholomǽæ de Bagnésiis Vírginis Tértii Ordinis sancti Domínici; quæ váriis ac diutúrnis cruciátibus tentáta, crucifíxo Sponso méruit conformári. Sancti Augustíni, Epíscopi Cantuariénsis et Confessóris; cujus dies natális ágitur séptimo Kaléndas Júnii.",
+"Floréntiæ beátæ Maríæ Bartholómææ de Bagnésiis Vírginis Tértii Ordinis sancti Domínici; quæ váriis ac diutúrnis cruciátibus tentáta, crucifíxo Sponso méruit conformári. Sancti Augustíni, Epíscopi Cantuariénsis et Confessóris; cujus dies natális ágitur séptimo Kaléndas Júnii.",
 "In Sardínia sanctórum Mártyrum Æmílii, Felícis, Príami et Luciáni; qui, pro Christo certántes, ab eo glorióse coronáti sunt.",
 "Carnóti, in Gállia, sancti Caráuni Mártyris, qui sub Domitiáno Imperatóre, cápite amputátus, martýrium sumpsit.",
 "Item pássio sanctórum Crescéntis, Dioscóridis, Pauli et Helládii.",
@@ -3425,7 +3505,7 @@
 "Antiochíæ sanctórum Syci et Palatíni, qui, pro Christi nómine, multa torménta passi sunt.",
 "Ravénnæ sancti Exsuperántii, Epíscopi et Confessóris.",
 "Papíæ sancti Anastásii Epíscopi.",
-"Cæsaréæ, in Cappadócia, sanctórum Basilíi et Emméliæ uxóris, qui fuérunt paréntes beatórum Basilíi Magni et Gregórii Nysséni ac Petri Sebasténsis Episcopórum, atque Macrínæ Vírginis. Hi vero sancti cónjuges, témpore Galérii Maximiáni, extórres facti, Pónticas solitúdines incoluére; et post persecutiónem, fíliis suárum relíctis virtútum herédibus, in pace quievérunt.",
+"Cæsaréæ, in Cappadócia, sanctórum Basilíi et Emméliæ uxóris, qui fuérunt paréntes beatórum Basilíi Magni et Gregórii Nysseni ac Petri Sebasténsis Episcopórum, atque Macrínæ Vírginis. Hi vero sancti cónjuges, témpore Galérii Maximiáni, extórres facti, Pónticas solitúdines incoluére; et post persecutiónem, fíliis suárum relíctis virtútum herédibus, in pace quievérunt.",
 "Híspali, in Hispánia, sancti Ferdinándi Tértii, Castéllæ et Legiónis Regis, ob virtútum præstántiam cognoménto Sancti; qui, fídei propagándæ zelo clarus, tandem, devíctis Mauris, ad cæléste regnum, terréno relícto, felíciter evolávit.",
 "Rotómagi, sanctæ Joánnæ Arcénsis Vírginis, Puéllæ Aurelianénsis appellátæ, quæ, cum fórtiter pro pátria dimicásset, tandem, in hóstium potestátem trádita, iníquo judício condemnáta est et igne combústa; atque a Benedícto Décimo quinto, Pontífice Máximo, Sanctórum fastis adscrípta."
 ],
@@ -3502,7 +3582,7 @@
 "Sandomíriæ pássio quadragínta novem Mártyrum Ordinis Prædicatórum; qui verbis iísdem prídie móniti, et sacro huic catálogo præinsérti, Deíparam in templo devóte salutántes, ab infidélibus una hora trucidáti sunt.",
 "Roma natális sanctórum Mártyrum Marcellíni Presbýteri, et Petri Exorcístæ, qui, sub Diocletiáno, cum multos in cárcere ad fidem erudírent, ídeo, post dira víncula et plúrima torménta, a Seréno Júdice decolláti sunt in qui dicebátur Silva Nigra; quæ deínde, in honórem Sanctórum, commutáto nómine, Silva Cándida appelláta est. Horum córpora in crypta, juxta sanctum Tibúrtium, sepúlta sunt; eorúmque sepúlcrum sanctus Dámasus Papa vérsibus póstea exornávit.",
 "In Campánia sancti Erásmi, Epíscopi et Mártyris. Hic, sub Diocletiáno Augústo, primum plumbátis cæsus, deínde fústibus gráviter mactátus, post resína, súlphure, plumbo, pice, cera oleóque perfúsus, illǽsus appáruit; deínde Fórmiis, sub Maximiáno, divérsis atque immaníssimis supplíciis íterum tortus, sed ad confirmándum céteros a Deo servátus; tandem, vocánte Dómino, martýrio clarus, sancto fine quiévit. Ipsíus autem corpus Cajétam póstea translátum est.",
-"Lugdúni, in Gállia, sanctórum Mártyrum Pothíni Epíscopi, Sancti Diáconi, Vétii epagáthi, Maturi, Póntici, Bíblidis, Attali, Alexándri et Blandínæ, cum áliis multis; quorum fórtia et iteráta certámina, témpore Marci Aurélii Antoníni et Lúcii Veri, Ecclésiæ Lugdunénsis epístola, ad Ecclésias Asiæ et Phrýgiæ scripta, recénset. In his sancta Blandína, sexu infírmior, córpore imbecíllior, conditióne dejéctior, diuturnióra et acerbióra certámina súbiens, et fortis adhuc pérmanens, gládio juguláta, céteros secúta est, quos hortabátur ad palmam.",
+"Lugdúni, in Gállia, sanctórum Mártyrum Pothíni Epíscopi, Sancti Diáconi, Vétii epagáthi, Matúri, Póntici, Bíblidis, Attali, Alexándri et Blandínæ, cum áliis multis; quorum fórtia et iteráta certámina, témpore Marci Aurélii Antoníni et Lúcii Veri, Ecclésiæ Lugdunénsis epístola, ad Ecclésias Asiæ et Phrýgiæ scripta, recénset. In his sancta Blandína, sexu infírmior, córpore imbecíllior, conditióne dejéctior, diuturnióra et acerbióra certámina súbiens, et fortis adhuc pérmanens, gládio juguláta, céteros secúta est, quos hortabátur ad palmam.",
 "In ínsula Proconnéso, in Propóntide, sancti Nicéphori, Epíscopi Constantinopolitáni, qui, paternárum traditiónum propugnátor acérrimus, pro cultu sanctárum Imáginum se Leóni Arméno, Imperatóri Iconoclástæ, constánter oppósuit; a quo mulctátus exsílio, ibídem, cum per quatuórdecim annos longum duxísset martýrium, migrávit ad Dóminum.",
 "Romæ sancti Eugénii Primi, Papæ et Confessóris.",
 "Trani, in Apúlia, sancti Nicolái Peregríni Confessóris; cujus mirácula in Concílio Románo, cui Beátus Urbánus Papa Secúndus prǽfuit, recitáta sunt."
@@ -3541,6 +3621,9 @@
 85,
 "L"
 ]
+],
+"notes": [
+"affíxus: the page prints afflíxus"
 ]
 },
 "06-04": {
@@ -3594,7 +3677,7 @@
 "date_line": "Octávo Idus Júnii",
 "paras": [
 "Magdebúrgi sancti Norbérti, ejúsdem civitátis Epíscopi et Confessóris; qui Fundátor éxstitit Ordinis Præmonstraténsis.",
-"Cæsaréæ, in Palæstína, natális beáti Philíppi, qui fuit unus de septem primis Diáconis. Hic, signis et prodígiis clarus, Samaríam ad Christi fidem convértit, et Regínæ Æthíopum Candácis Eunúchum baptizávit, ac demum apud Cæsaréam requiévit. Juxta ipsum tres Vírgines, ejus fíliæ ac Prophetíssæ, tumulátæ jacent; nam quarta fília ejus, plena Spíritu Sancto, Ephési occúbuit.",
+"Cæsaréæ, in Palæstína, natális beáti Philíppi, qui fuit unus de septem primis Diáconis. Hic, signis et prodígiis clarus, Samaríam ad Christi fidem convértit, et Regínæ Æthíopum Candácis Eunúchum baptizávit, ac demum apud Cæsaréam requiévit. Juxta ipsum tres Vírgines, ejus fíliæ ac Prophetíssæ, tumulátæ jacent; nam quarta fília ejus, plena Spíritu Sancto, Ephesi occúbuit.",
 "Romæ sancti Artémii, cum uxóre sua Cándida, et fília Paulína. Ex his Artémius, ad prædicatiónem et mirácula sancti Petri Exorcístæ, ad Christum convérsus, et, cum omni domo sua, a sancto Marcellíno Presbýtero baptizátus, Seréni Júdicis jussu plumbátis cæsus et gládio percússus est; uxor vero ejus et fília, in cryptam impúlsæ, lapídibus ruderibúsque sunt óbrutæ.",
 "In agro Bononiénsi sancti Alexándri, Epíscopi Fæsuláni et Mártyris; qui, rédiens ex urbe Papía, ubi Ecclésiæ suæ bona apud Longobardórum Regem ab usurpatóribus vindicáverat, ab his in Rhenum flúvium est dejéctus et aquis præfocátus.",
 "Tarsi, in Cilícia, sanctórum Mártyrum vigínti, qui, tempóribus Diocletiáni et Maximiáni, sub Simplício Júdice, per divérsa torménta glorificavérunt Deum in corpóribus suis.",
@@ -3639,9 +3722,9 @@
 "Aquis, in Gállia, sancti Maximíni, qui éxstitit primus ejúsdem civitátis Epíscopus, ac Dómini discípulus fuísse tráditur.",
 "Eódem die sanctæ Callíopæ Mártyris, quæ, ob Christi fidem, abscíssis mammis atque adústis cárnibus, super téstulas volutáta, demum, truncáta cápite, martýrii palmam accépit.",
 "Eboráci, in Anglia, sancti Willhélmi, Epíscopi et Confessóris; qui, inter cétera ad ejus sepúlcrum patráta mirácula, tres mórtuos suscitávit, atque ab Honório Papa Tértio in Sanctórum cánonem relátus est.",
-"Apud Suessiónes, in Gálliis, natális sancti Medárdi, Epíscopi Novioménsis; cujus vita et mors pretiósa gloriósis miráculis commendátur.",
+"Apud Suessíones, in Gálliis, natális sancti Medárdi, Epíscopi Novioménsis; cujus vita et mors pretiósa gloriósis miráculis commendátur.",
 "Rotómagi sancti Gildárdi Epíscopi, qui fuit frater ejúsdem sancti Medárdi. Ambo autem fratres, eódem die nati eodémque die Epíscopi consecráti, uno quoque die de hac vita subtrácti, simul in cælum migrárunt.",
-"Apud Sénonas sancti Heráclii Epíscopi.",
+"Apud Sénonas sancti Heraclíi Epíscopi.",
 "Metis, in Gállia, sancti Clodúlphi Epíscopi.",
 "In Picéno sancti Severíni, Septempedáni Epíscopi.",
 "In Sardínia sancti Sallustiáni Confessóris.",
@@ -3668,7 +3751,7 @@
 "Apud Antiochíam sanctæ Pelágiæ, Vírginis et Mártyris; quam sancti Ambrósius et Joánnes Chrysóstomus magnis éfferunt láudibus.",
 "Syracúsis, in Sicília, sancti Maximiáni Epíscopi, cujus sanctus Gregórius Papa sǽpius méminit.",
 "Andriæ, in Apúlia, sancti Richárdi, qui fuit primus ejúsdem civitátis Epíscopus, et miráculis cláruit.",
-"In Jona, Scótiæ ínsula, sancti Colúmbæ, Presbýteri et Abbátis.",
+"In Ióna, Scótiæ ínsula, sancti Colúmbæ, Presbýteri et Abbátis.",
 "Edéssæ, in Sýria, sancti Juliáni Mónachi, cujus præclára gesta sanctus Ephræm Diáconus scripsit."
 ],
 "pages": [
@@ -3778,7 +3861,7 @@
 "Samaríæ, in Palæstína, sancti Eliséi Prophétæ, cujus sepúlcrum, ubi et Prophéta quiéscit Abdías, a dæmónibus perhorrésci sanctus Hierónymus scribit.",
 "Syracúsis, in Sicília, sancti Marciáni Epíscopi, qui, a beáto Petro Apóstolo ordinátus Epíscopus, ibídem, post Evangélii prædicatiónem, a Judǽis occísus est.",
 "Córdubæ, in Hispánia, sanctórum Mártyrum Anastásii Presbýteri, Felícis Mónachi, et Dignæ Vírginis.",
-"Apud Suessiónes, in Gálliis, sanctórum Mártyrum Valérii et Rufíni, qui, in persecutióne Diocletiáni, a Prǽside Rictiováro, post multa torménta, jussi sunt decollári.",
+"Apud Suessíones, in Gálliis, sanctórum Mártyrum Valérii et Rufíni, qui, in persecutióne Diocletiáni, a Prǽside Rictiováro, post multa torménta, jussi sunt decollári.",
 "Constantinópoli sancti Methódii Epíscopi.",
 "Viénnæ, in Gállia, sancti Æthérii Epíscopi.",
 "Apud Rhuténos, in Gállia, sancti Quinctiáni Epíscopi."
@@ -3792,6 +3875,9 @@
 90,
 "L"
 ]
+],
+"notes": [
+"persecutióne Diocletiáni: the page prints Dioclétiani"
 ]
 },
 "06-15": {
@@ -3843,7 +3929,7 @@
 "06-17": {
 "date_line": "Quintodécimo Kaléndas Júlii",
 "paras": [
-"Romæ natális ducentórum et sexagínta duórum Mártyrum, qui in persecutióne Diocletiáni, pro fide Christi sunt necáti, ac pósiti via Salária véteri, ad clivum Cucúmeris.",
+"Romæ natális ducentórum et sexagínta duórum Mártyrum, qui, in persecutióne Diocletiáni, pro fide Christi sunt necáti, ac pósiti via Salária véteri, ad clivum Cucúmeris.",
 "Vesontióne, in Gálliis, sancti Antídii, Epíscopi et Mártyris; qui, ob Christi fidem, a Wándalis occísus fuit.",
 "Apollóniæ, in Macedónia, sanctórum Mártyrum Atheniénsium Isáuri Diáconi, Innocéntii, Felícis, Jeremíæ et Peregríni; qui, a Tripóntio Tribúno várie torti, cápite obtruncáti sunt.",
 "Tarracínæ, in Campánia, sancti Montáni mílitis, qui sub Hadriáno Imperatóre et Leóntio Consulári, post multa torménta, martýrii corónam accépit.",
@@ -3912,7 +3998,7 @@
 "06-20": {
 "date_line": "Duodécimo Kaléndas Júlii",
 "paras": [
-"Mántuæ beátæ Osánnæ Vírginis Tértii Ordinis sancti Patris Domínici; quæ adhuc septénnis virginitátem Deo vovit, illamque jejúniis, cilíciis, flagéllis, aliísque córporis cruciátibus illibátam usque ad mortem custodívit.",
+"Mántuæ beátæ Osánnæ Vírginis Tértii Ordinis sancti Patris Domínici; quæ adhuc septénnis virginitátem Deo vovit, illámque jejúniis, cilíciis, flagéllis, aliísque córporis cruciátibus illibátam usque ad mortem custodívit.",
 "In ínsula Póntia natális sancti Silvérii, Papæ et Mártyris; qui cum Anthimum, Epíscopum hæréticum, a suo prædecessóre Agapíto depósitum, restitúere noluísset, a Bellisário, agénte ímpia Theodóra Augústa, in exsílium pulsus est, et ibídem, pro fide cathólica multis ærúmnis conféctus, defécit.",
 "Romæ deposítio sancti Nováti, qui fuit fílius beáti Pudéntis Senatóris, et frater sancti Timóthei Presbýteri et sanctárum Christi Vírginum Pudentiánæ et Praxédis, qui ab Apóstolis erudíti sunt in fide. Ipsórum vero domus, in Ecclésiam commutáta, Pastóris Títulus appellátur.",
 "Tomis, in Ponto, sanctórum Mártyrum Pauli et Cyríaci.",
@@ -4012,7 +4098,7 @@
 "In vico Christólio, in território Parisiénsi, pássio sanctórum Mártyrum Agoárdi et Aglibérti, cum áliis innúmeris promíscui sexus.",
 "Augustodúni deposítio sancti Simplícii, Epíscopi et Confessóris.",
 "Augustodúni deposítio sancti Simplícii, Epíscopi et Confessóris.",
-"Láubiis, in Bélgio, sancti Theodúlphi Epíscopi."
+"Láubiis, in Belgio, sancti Theodúlphi Epíscopi."
 ],
 "pages": [
 [
@@ -4092,7 +4178,7 @@
 "date_line": "Quarto Kaléndas Júlii",
 "paras": [
 "Vigília sanctórum Apostolórum Petri et Pauli.",
-"Lugdúni, in Gállia, sancti Irenǽi, Epíscopi et Mártyris; qui (ut scribit sanctus Hierónymus) beáti Polycárpi, Smyrnénsis Epíscopi, discípulus fuit, et Apostolicórum témporum vicínus. Is, cum advérsus hæréticos verbis ac scriptis plúrimum decertásset, tandem, in persecutióne Sevéri, cum omni fere civitátis suæ pópulo, coronátus Ipsíus tamen festívitas quinto Nonas Júlii est glorióso martýrio.",
+"Lugdúni, in Gállia, sancti Irenǽi, Epíscopi et Mártyris; qui (ut scribit sanctus Hierónymus) beáti Polycárpi, Smyrnénsis Epíscopi, discípulus fuit, et Apostolicórum témporum vicínus. Is, cum advérsus hæréticos verbis ac scriptis plúrimum decertásset, tandem, in persecutióne Sevéri, cum omni fere civitátis suæ pópulo, coronátus est glorióso martýrio.",
 "Trajécti sancti Benígni, Epíscopi et Mártyris.",
 "Alexandríæ, in persecutióne Sevéri, sanctórum Mártyrum Plutárchi, Seréni, Heraclídis catechúmeni, Herónis neóphyti, et altérius Seréni, Rháidis catechúmenæ, et Potamiœ́næ cum ipsíus matre Marcélla; inter quos præcípue enítuit Potamiœ́na Virgo, quæ, primo imménsos innumerósque agónes pro virginitáte desudávit, deínde étiam exquisíta et inaudíta torménta pro fide sustínuit, ad últimum, simul cum matre, igne consúmpta est.",
 "Eódem die sancti Pápii Mártyris, qui, in persecutióne Diocletiáni Imperatóris, flagris cæsus, atque in lebétem, óleo et ádipe fervénti plenum, immíssus, áliaque horrénda supplícia perpéssus, demum, datis cervícibus, coronátur.",
@@ -4108,6 +4194,9 @@
 96,
 "L"
 ]
+],
+"notes": [
+"glorióso martýrio: the page prints after it, in handwriting, \"Ipsius tamen festivitas quinto Nonas Julii celebratur\" (the calendar of 1960): left out"
 ]
 },
 "06-29": {
@@ -4141,7 +4230,7 @@
 "Alexandríæ pássio sancti Basílidis, qui, sub Sevéro Imperatóre, cum sanctam Potamiœ́nam Vírginem, quam ad supplícium ducébat, ab impudicórum hóminum petulántia tutátus esset, religiósi offícii mercédem ab ea recépit; nam ipsa, post tríduum illi appárens et ejus cápiti corónam impónens, non tantum convértit eum ad Christum, sed étiam, brevi agóne certántem, suis précibus Mártyrem gloriósum effécit.",
 "Lemóvicis, in Aquitánia, sancti Martiális Epíscopi, cum duóbus Presbýteris Alpiniáno et Austricliniáno; quorum vita signis miraculórum ádmodum effúlsit.",
 "In território Vivariénsi, in Gálliis, sancti Ostiáni, Presbýteri et Confessóris.",
-"Satánicæ, in território Vicentíno, sancti Theobáldi, Presbýteri et Eremítæ, ex Campániæ Gállicæ Comítibus; quem Alexánder Papa Tértius, ob sanctitátis et miraculórum famam, Sanctórum cánoni adjúnxit."
+"Salánicæ, in território Vicentíno, sancti Theobáldi, Presbýteri et Eremítæ, ex Campániæ Gállicæ Comítibus; quem Alexánder Papa Tértius, ob sanctitátis et miraculórum famam, Sanctórum cánoni adjúnxit."
 ],
 "pages": [
 [
@@ -4152,11 +4241,15 @@
 97,
 "L"
 ]
+],
+"notes": [
+"Martiális: the page prints Mártialis"
 ]
 },
 "07-01": {
 "date_line": "Kaléndis Júlii",
 "paras": [
+"Octáva sancti Joánnis Baptístæ.",
 "Festum pretiosíssimi Sánguinis Dómini nostri Jesu Christi.",
 "In monte Hor deposítio sancti Aaron, primi ex órdine Levítico Sacerdótis.",
 "Viénnæ, in Gállia, sancti Martíni Epíscopi, Apostolórum discípuli.",
@@ -4166,7 +4259,7 @@
 "In território Lugdunénsi deposítio sancti Domitiáni Abbátis, qui primus illic eremíticam vitam exércuit, et, cum plúrimos ibi in Dei servítio congregásset, tandem, magnis virtútibus et gloriósis miráculis valde clarus, ad patres, in senectúte bona, colléctus est.",
 "Engolísmæ, in Gállia, sancti Epárchii Abbátis.",
 "In território Rheménsi sancti Theoderíci Presbýteri, qui fuit discípulus beáti Remígii Epíscopi.",
-"Apud Eméssam, in Phœnícia, sancti Simeónis Confessóris, cognoménto Sali, qui stultus propter Christum factus est; sed álium ejus sapiéntiam Deus magnis miráculis declarávit."
+"Apud Eméssam, in Phœnícia, sancti Simeónis Confessóris, cognoménto Sali, qui stultus propter Christum factus est; sed altam ejus sapiéntiam Deus magnis miráculis declarávit."
 ],
 "pages": [
 [
@@ -4177,6 +4270,9 @@
 97,
 "R"
 ]
+],
+"notes": [
+"the first line (Octáva sancti Joánnis Baptístæ.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "07-02": {
@@ -4185,7 +4281,7 @@
 "Visitátio beátæ Maríæ Vírginis ad Elísabeth.",
 "Romæ, via Aurélia, natális sanctórum Mártyrum Procéssi et Martiniáni, qui, a beáto Petro Apóstolo in Mamertíni custódia baptizáti, et, sub Neróne, oris contusiónem, equúleum, nervos, fustes, flammas scorpionésque perpéssi, novíssime, gládio percússi, martýrio coronáti sunt.",
 "Item Romæ pássio sanctórum trium mílitum, qui, ad Christum convérsi in martýrio beáti Pauli Apóstoli, cum eo partícipes fíeri cæléstis glóriæ meruérunt.",
-"Eódem die sanctórum Mártyrum Aristónis, Crescentiáni, Eutychiáni, Urbáni, Vitális, Justi, Felicíssimi, Felícis, Márciæ et Symphorósæ; qui omnes apud Campániam, cum Diocletiáni Imperatóris persecútio desævíret, martýrio coronáti sunt.",
+"Eódem die sanctórum Mártyrum Arístonis, Crescentiáni, Eutychiáni, Urbáni, Vitális, Justi, Felicíssimi, Felícis, Márciæ et Symphorósæ; qui omnes apud Campániam, cum Diocletiáni Imperatóris persecútio desævíret, martýrio coronáti sunt.",
 "Wintóniæ, in Anglia, sancti Swithúni Epíscopi, cujus sánctitas miráculis effúlsit.",
 "Bambérgæ sancti Othónis Epíscopi, qui Pomeránis Evangélium prædicávit, et eos ad fidem convértit.",
 "Turónis, in Gállia, deposítio sanctæ Monegúndis, religiósæ féminæ."
@@ -4256,7 +4352,7 @@
 "Tomis, in Scýthia, sanctórum Mártyrum Maríni, Theódoti et Sédophæ.",
 "Cyréne, in Líbya, sanctæ Cyríllæ Mártyris, quæ, in persecutióne Diocletiáni, ardéntes carbónes cum thure super manum pósitos diu ténuit, ne, prunas excutiéndo, thus obtulísse viderétur; deínde, sævíssime laniáta, próprio decoráta sánguine migrávit ad Sponsum.",
 "Tréviris sancti Numeriáni, Epíscopi et Confessóris.",
-"Apud Septempedános, in Picéno, sanctæ Philoménæ Vírginis."
+"Apud Septempedános, in Picéno, sanctæ Philómenæ Vírginis."
 ],
 "pages": [
 [
@@ -4272,12 +4368,13 @@
 "07-06": {
 "date_line": "Prídie Nonas Júlii",
 "paras": [
+"Octáva sanctórum Apostolórum Petri et Pauli.",
 "Hierosólymis sancti Isaíæ Prophétæ, qui, sub Manásse Rege, in duas sectus partes occúbuit, sepultúsque est sub quercu Rogel, juxta tránsitum aquárum.",
 "Fǽsulis, in Túscia, sancti Rómuli, Epíscopi et Mártyris; qui fuit beáti Petri Apóstoli discípulus. Hic, ab eódem Apóstolo missus ad prædicándum Evangélium, in multis Itáliæ locis Christum annuntiávit; ac tandem, Fǽsulas regréssus, ibi, sub Domitiáno Príncipe, martýrio coronátus est cum áliis Sóciis.",
 "Romæ natális sancti Tranquillíni Mártyris, patris sanctórum Marci et Marcelliáni; qui, ad prædicatiónem sancti Sebastiáni Mártyris convérsus ad Christum, a beáto Polycárpo Presbýtero baptizátus est, et a sancto Cajo Papa Présbyter ordinátus. Ipse, die Octavárum Apostolórum, cum ad confessiónem beáti Pauli oráret, ibídem, sub Diocletiáno Imperatóre, a Pagánis tentus est, et, ab eis lapidátus, martýrium consummávit.",
 "In Campánia sanctæ Domínicæ, Vírginis et Mártyris; quæ, sub Diocletiáno Imperatóre, cum fregísset idóla, hinc ad béstias damnáta, sed ab illis nil læsa, demum, cápite obtruncáta, migrávit ad Dóminum. Ipsíus vero corpus Tropéæ, in Calábria, summa veneratióne asservátur.",
 "Eódem die sanctæ Lúciæ Mártyris, quæ, natióne Campána, a Ríxio Varo Vicário tenta et ácriter cruciáta, eúmdem convértit ad Christum; quibus adjúncti sunt Antonínus, Severínus, Diodórus, Dion, et álii decem et septem, qui in passióne collégæ et in coróna fuére consórtes.",
-"In pago Trevirénsi sancti Goaris, Presbýteri et Confessóris."
+"In pago Trevirénsi sancti Góaris, Presbýteri et Confessóris."
 ],
 "pages": [
 [
@@ -4288,6 +4385,9 @@
 99,
 "R"
 ]
+],
+"notes": [
+"the first line (Octáva sanctórum Apostolórum Petri et Pauli.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "07-07": {
@@ -4296,14 +4396,14 @@
 "Perúsiæ Beáti Benedícti Papæ Undécimi, Tarvisíni, ex Ordine Prædicatórum, Confessóris; qui, brevi Pontificátus sui spátio, Ecclésiæ pacem, disciplínæ restauratiónem, religiónis increméntum mirífice promóvit.",
 "Sanctórum Episcopórum et Confessórum Cyrílli et Methódii fratrum; quorum natális respectíve ágitur sextodécimo Kaléndas Mártii et octávo Idus Aprílis.",
 "Romæ sanctórum Mártyrum Cláudii Commentariénsis, Nicóstrati primiscrínii, qui fuit vir beátæ Mártyris Zoæ, Castórii, Victoríni et Symphoriáni; quos omnes sanctus Sebastiánus ad fidem Christi ' perdúxit, et beátus Polycárpus Présbyter baptizávit. Eósdem, in perquiréndis sanctórum Mártyrum corpóribus occupátos, Fabiánus Judex comprehéndi jussit, et, cum eos, per decem dies minis et blandítiis exágitans, in nullo pénitus posset commovére, jussit tértio torquéri, ac póstea in mare præcípites dari.",
-"Dyrráchii, in Macedónia, sanctórum Mártyrum Peregríni, Luciáni, Pompéji, Hesýchii, Pápii, Saturníni et Germáni; qui, natióne Itáli, in persecutióne Trajáni, cum ad eam urbem confugíssent, et ibi sanctum Astíum Epíscopum, pro fide Christi, in cruce pendéntem vidérent, ac se páriter Christiános esse palam confiteréntur, ídeo, Prǽsidis jussu, tenti sunt atque in mare demérsi.",
+"Dyrráchii, in Macedónia, sanctórum Mártyrum Peregríni, Luciáni, Pompéji, Hesýchii, Pápii, Saturníni et Germáni; qui, natióne Itali, in persecutióne Trajáni, cum ad eam urbem confugíssent, et ibi sanctum Astíum Epíscopum, pro fide Christi, in cruce pendéntem vidérent, ac se páriter Christiános esse palam confiteréntur, ídeo, Prǽsidis jussu, tenti sunt atque in mare demérsi.",
 "Bríxiæ sancti Apollónii, Epíscopi et Confessóris.",
 "Eystádii, in Germánia, sancti Willebáldi, ejúsdem urbis primi Epíscopi, qui fílius éxstitit sancti Richárdi, Anglórum Regis, et frater sanctæ Walbúrgæ Vírginis; atque, una cum sancto Bonifátio, labórans in Evangélio, multas gentes convértit ad Christum.",
 "Arvérnis, in Gállia, sancti Illídii Epíscopi.",
 "Urgéllæ, in Hispánia Tarraconénsi, sancti Odónis Epíscopi.",
 "In Anglia sancti Heddæ, Epíscopi Sáxonum occidentálium.",
 "Alexandríæ natális sancti Pantǽni, viri Apostólici et omni sapiéntia adornáti, cui tantum stúdii et amóris erga verbum Dei fuit, ut étiam ad prædicándum Christi Evangélium géntibus quæ in Oriéntis últimis secéssibus recondúntur, fídei et devotiónis calóre succénsus, proféctus sit; ac demum, Alexandríam revérsus, ibi, sub Antoníno Caracálla, in pace quiévit.",
-"Eboriáci, in território Meldénsi, sanctæ Edilbúrgæ, Abbatíssæ et Vírginis, Anglórum Regis fíliæ."
+"Eboríaci, in território Meldénsi, sanctæ Edilbúrgæ, Abbatíssæ et Vírginis, Anglórum Regis fíliæ."
 ],
 "pages": [
 [
@@ -4320,7 +4420,7 @@
 "date_line": "Octávo Idus Júlii",
 "paras": [
 "Lusitanórum Regínæ; quæ ad regnum cæléste quarto Nonas hujus mensis transívit.",
-"In Asia minóre sanctórum Aquílæ et Priscíllæ uxóris, de quibus in Actibus Apostolórum scríbitur.",
+"In Asia minóre sanctórum Aquilæ et Priscíllæ uxóris, de quibus in Actibus Apostolórum scríbitur.",
 "Herbípoli, in Germánia, sancti Chiliáni Epíscopi, qui, a Románo Pontífice ad prædicándum Evangélium missus, ibi, cum multos ad Christum perduxísset, una cum Sóciis Colománno Presbýtero et Totnáno Diácono, trucidátus est.",
 "In Portu Románo sanctórum quinquagínta mílitum Mártyrum, qui, in sanctæ Bonósæ confessióne ad fidem addúcti, et a beáto Felíce Papa Primo baptizáti, in Aureliáni Imperatóris persecutióne occísi sunt.",
 "Cæsaréæ, in Palæstína, sancti Procópii Mártyris, qui, sub Diocletiáno Imperatóre, ab Scythópoli ductus Cæsaréam, illic, ad primam responsiónum ejus confidéntiam, a Júdice Fabiáno est cápite cæsus.",
@@ -4369,7 +4469,7 @@
 "Item Romæ sanctárum Vírginum et Mártyrum Rufínæ et Secúndæ sorórum, quæ, in persecutióne Valeriáni et Galliéni, torméntis subáctæ sunt; atque ad últimum, cum álteri caput illísum esset gládio, et álteri cervix cæsa, migrárunt in cælum. Ipsárum vero córpora in Basílica Lateranénsi, prope Baptistérium, débito honóre servántur.",
 "In Africa sanctórum Mártyrum Januárii, Maríni, Náboris et Felícis; qui gládio decolláti sunt.",
 "Nicópoli, in Arménia, sanctórum Mártyrum Leóntii, Maurítii, Daniélis et Sociórum; qui, sub Licínio Imperatóre et Lýsia Prǽside, várie excruciáti, tandem, in ignem conjécti, martýrii cursum confecérunt.",
-"In Pisídia sanctórum Mártyrum Bianóris et Silváni, qui, sævíssima pro Christi nómine passi, demum, cervícibus abscíssis, coronántur.",
+"In Pisídia sanctórum Mártyrum Biánoris et Silváni, qui, sævíssima pro Christi nómine passi, demum, cervícibus abscíssis, coronántur.",
 "Icónii, in Lycaónia, sancti Apollónii Mártyris, qui per crucem insígne martýrium consummávit.",
 "Apud Gandávum, in Flándria, sanctæ Amelbérgæ Vírginis."
 ],
@@ -4420,7 +4520,7 @@
 "Eódem die pássio sanctórum Procli et Hilariónis, qui, sub Trajáno Imperatóre et Máximo Prǽside, per acerbíssima torménta ad palmam martýrii pervenérunt.",
 "Toléti, in Hispánia, sanctæ Marciánæ, Vírginis et Mártyris; quæ pro fide Christi, objécta béstiis atque a tauro discérpta, martýrio coronátur.",
 "Apud Leontínos, in Sicília, sanctæ Epíphanæ, quæ sub Diocletiáno Imperatóre et Tertýllo Prǽside, ubéribus præcísis, réddidit spíritum.",
-"Lugdúni, in Gállia, sancti Viventióli Epíscopi.",
+"Lugdúni, in Gállia, sancti Viventíoli Epíscopi.",
 "Bonóniæ sancti Paterniáni Epíscopi."
 ],
 "pages": [
@@ -4432,6 +4532,9 @@
 102,
 "R"
 ]
+],
+"notes": [
+"sanctórum: the page prints sanctorum, without the accent"
 ]
 },
 "07-13": {
@@ -4463,7 +4566,7 @@
 "Sancti Bonaventúræ, ex Ordine Minórum, Cardinális et Epíscopi Albanénsis, Confessóris et Ecclésiæ Doctóris; qui sequénti die migrávit ad Dóminum.",
 "Romæ natális sancti Camílli de Lellis, Presbýteri et Confessóris, Clericórum Regulárium infírmis ministrántium Institutóris; quem, virtútibus et miráculis clarum, Summus Póntifex Benedíctus Décimus quartus in Sanctórum número recénsuit, et Leo Décimus tértius cæléstem hospitálium et infirmórum Patrónum renuntiávit. Ipsíus tamen festívitas quintodécimo Kaléndas Augústi recólitur.",
 "Item Romæ sancti Justi mílitis, qui, sub Cláudio Tribúno, apparénte sibi divínitus Cruce, crédidit in Christum, et, mox baptizátus, ómnia sua paupéribus erogávit; tentus deínde a Magnétio Præfécto, atque verberári nervis, gálea igníta cóntegi et in rogum immítti jussus ac ne in capíllo quidem læsus, in Dómini confessióne réddidit spíritum.",
-"Synópe, in Ponto, sancti Phocæ Mártyris, ejúsdem civitátis Epíscopi, qui, sub Trajáno Imperatóre, cárcerem, víncula, ferrum ignemque pro Christo súperans, evolávit in cælum. Ejus relíquiæ póstea Viénnam, in Gállia, sunt delátæ, et in Basílica sanctórum Apostolórum cónditæ.",
+"Synópe, in Ponto, sancti Phocæ Mártyris, ejúsdem civitátis Epíscopi, qui, sub Trajáno Imperatóre, cárcerem, víncula, ferrum ignémque pro Christo súperans, evolávit in cælum. Ejus relíquiæ póstea Viénnam, in Gállia, sunt delátæ, et in Basílica sanctórum Apostolórum cónditæ.",
 "Alexandríæ sancti Héraclæ Antístitis, ob cujus celebérrimam opiniónem, Africánus historiógraphus mémorat se Alexandríam, ad eum viséndum, properásse.",
 "Carthágine sancti Cyri Epíscopi, in cujus festivitáte sanctus Augustínus de eo sermónem ad pópulum hábuit.",
 "Novocómi sancti Felícis, qui fuit primus ejúsdem civitátis Epíscopus.",
@@ -4538,10 +4641,10 @@
 "paras": [
 "Wratisláviæ beáti Ceslái Confessóris Ordinis sancti Patris Domínici, a quo Romæ hábitum Religiónis suscépit, cujus étiam virtútes imitári stúduit; zelo salútis animárum flagrans totam Silésiam pédibus peragrávit, plurimósque verbo et exémplo ab erróribus ad fidem, a peccátis ad pœniténtiam perdúxit.",
 "Romæ sancti Aléxii Confessóris, ex Euphemiáno Senatóre progéniti. Hic, prima nocte nuptiárum, sponsa intácta, e domo sua abscédens, ac, post longam peregrinatiónem, ad Urbem rédiens, decem et septem annos tamquam egénus in domo patérna recéptus hospítio, nova mundum arte delúdens, incógnitus mansit; sed post óbitum, et voce per Urbis Ecclésias audíta et scripto suo ágnitus, Innocéntio Primo Pontífice Máximo, ad sancti Bonifátii Ecclésiam summo honóre delátus est, ibíque multis miráculis cláruit.",
-"Carthágine natális sanctórum Mártyrum Scillitanórum, id est Speráti, Narzális, Cythíni, Vetúrii, Felícis, Acyllíni, Lætántii, Jánuariæ, Generósæ, Vestínæ, Donátæ et Secúndæ; qui, jussu Saturníni Præfécti, post primam Christi confessiónem, in cárcerem trusi et in ligno confíxi, deínde gládio decolláti sunt. Speráti autem relíquiæ, cum óssibus beáti Cypriáni et cápite sancti Pantaleónis Mártyris, ex Africa in Gállias translátæ, Lugdúni, in Basílica sancti Joánnis Baptístæ, religióse cónditæ fuérunt.",
+"Carthágine natális sanctórum Mártyrum Scillitanórum, id est Speráti, Narzális, Cythíni, Vetúrii, Felícis, Acyllíni, Lætántii, Januáriæ, Generósæ, Vestínæ, Donátæ et Secúndæ; qui, jussu Saturníni Præfécti, post primam Christi confessiónem, in cárcerem trusi et in ligno confíxi, deínde gládio decolláti sunt. Speráti autem relíquiæ, cum óssibus beáti Cypriáni et cápite sancti Pantaleónis Mártyris, ex Africa in Gállias translátæ, Lugdúni, in Basílica sancti Joánnis Baptístæ, religióse cónditæ fuérunt.",
 "Amástride, in Paphlagónia, sancti Hyacínthi Mártyris, qui sub Castrítio Prǽside, multa passus, quiévit in cárcere.",
 "Tíbure sancti Generósi Mártyris.",
-"Constantinópoli sanctæ Theodótæ Mártyris, sub Leóne Iconoclásta.",
+"Constantinópoli sanctæ Theódotæ Mártyris, sub Leóne Iconoclásta.",
 "Romæ deposítio sancti Leónis Papæ Quarti.",
 "Papíæ sancti Ennódii, Epíscopi et Confessóris.",
 "Antisiodóri sancti Theodósii Epíscopi.",
@@ -4557,6 +4660,9 @@
 105,
 "L"
 ]
+],
+"notes": [
+"consecratiónis: the page prints consecrátionis"
 ]
 },
 "07-18": {
@@ -4571,7 +4677,7 @@
 "Medioláni sancti Matérni Epíscopi, qui, sub Maximiáno Imperatóre, pro fide Christi et pro Ecclésia sibi commíssa, in cárcerem detrúsus et sæpe verbéribus cæsus est; ac tandem, multis confessiónibus clarus, obdormívit in Dómino.",
 "Bríxiæ natális sancti Philástrii, qui fuit ejúsdem civitátis Epíscopus. Hic advérsus hæréticos, præsértim Ariános, a quibus multa passus est, plúrimum verbis scriptísque pugnávit; demum, clarus miráculis, Conféssor in pace quiévit.",
 "Metis, in Gállia, sancti Arnúlphi Epíscopi, qui, sanctitáte et miráculis illústris, eremíticam delégit vitam, et beáto fine quiévit.",
-"Signiæ sancti Brunónis, Epíscopi et Confessóris.",
+"Sígniæ sancti Brunónis, Epíscopi et Confessóris.",
 "Foro Pompílii, in Æmília, sancti Ruffílli, ejúsdem civitátis Epíscopi."
 ],
 "pages": [
@@ -4661,13 +4767,13 @@
 "date_line": "Undécimo Kaléndas Augústi",
 "paras": [
 "Apud Massíliam, in Gállia, natális sanctæ Maríæ Magdalénæ, de qua Dóminus ejécit septem dæmónia, et quæ ipsum Salvatórem a mórtuis resurgéntem prima vidére méruit.",
-"Philíppis, in Macedónia, sanctæ Syntyches, cujus méminit beátus Paulus Apóstolus.",
+"Philíppis, in Macedónia, sanctæ Sýntyches, cujus méminit beátus Paulus Apóstolus.",
 "Ancýræ, in Galátia, natális sancti Platónis Mártyris, qui, sub Agrippíno Vicário, verbéribus cæsus, uncis laniátus férreis, aliísque immaníssimis tormentórum genéribus cruciátus, demum, abscísso cápite, invíctam ánimam Deo réddidit. Ipsíus vero mirácula in subveniéndis captívis, Acta secúndæ Sýnodi Nicǽnæ testántur.",
 "In Cypro sancti Theóphili Prætóris, qui ab Arábibus tentus, et, cum nec donis nec minis flecti posset ut Christum negáret, gládio cæsus est.",
 "Antiochíæ sancti Cyrílli Epíscopi, doctrína et sanctitáte conspícui.",
 "Menáti, in território Arvernénsi, sancti Meneléi Abbátis.",
 "In monastério Fontanéllæ, in Gállia, sancti Wandregísili Abbátis, miráculis clari; cujus corpus ad Blandínum monastérium, in Flándria, póstea delátum fuit.",
-"Ulyssipóne, in Lusitánia, natális sancti Lauréntii de Brundúsio, Confessóris, ex Ordine Fratrum Minórum Capuccinórum, quem verbi Dei praedicatione, caelesti doctrína, pontificiis legatiónibus rebusque ad Dei glóriam et Ecclesiae utilitatem felíciter gestis praeclarum, Leo Papa Décimus tértius Sanctórum fastis adscrípsit, et Summus Póntifex Joánnes vigesimus tértius universális Ecclesiae Doctórem declarávit.",
+"Ulyssipóne, in Lusitánia, natális sancti Lauréntii de Brundúsio, Confessóris, ex Ordine Fratrum Minórum Capuccinórum, quem verbi Dei praedicatione, caelesti doctrína, pontificiis legatiónibus rebusque ad Dei glóriam et Ecclesiae utilitatem felíciter gestis praeclarum, Leo Papa Décimus tértius Sanctórum fastis adscrípsit.",
 "Scythopoli, in Palæstina, sancti Josephi Comitis."
 ],
 "pages": [
@@ -4679,6 +4785,9 @@
 107,
 "R"
 ]
+],
+"notes": [
+"Sanctórum fastis adscrípsit: the page prints on a typed slip of 1959 or later, which goes on \"et Summus Pontifex Ioannes vigesimus tertius universalis Ecclesiae Doctorem declaravit\": left out as later than 1954; the print under the slip cannot be read"
 ]
 },
 "07-23": {
@@ -4704,6 +4813,9 @@
 108,
 "L"
 ]
+],
+"notes": [
+"divérso mortis: the page prints diverso, without the accent"
 ]
 },
 "07-24": {
@@ -4776,12 +4888,12 @@
 "paras": [
 "Nicomedíæ pássio sancti Pantaleónis médici, qui, pro fide Christi, a Maximiáno Imperatóre tentus; et equúlei pœna ac lampadárum exustióne afflíctus, sed inter hæc, Dómino sibi apparénte, refrigerátus, gládii tandem ictu martýrium consummávit.",
 "Vigíliis, in Apúlia, sanctórum Mártyrum Mauri Epíscopi, Pantaleémonis et Sérgii; qui passi sunt sub Trajáno.",
-"In regno Tunquinensi beatórum Martyrum Josephi Mariae Sanjurjo et Melchioris Sampedro, Episcoporum Ordinis Praedicatorum, triumque et viginti Sociorum, qui multa diversis tempóribus pro Christi fide torménta perpessi, gloriosam martyrii palmam perceperunt.",
+"In regno Tunquinensi beatorum Martyrum Josephi Mariae Sanjurjo et Melchioris Sampedro, Episcoporum Ordinis Praedicatorum, triumque et viginti Sociorum, qui multa diversis temporibus pro Christi fide tormenta perpessi, gloriosam martyrii palmam perceperunt.",
 "Nicomedíæ sancti Hermolái Presbýteri, cujus doctrína beátus Pantáleon ad fidem convérsus est; itémque sanctórum Hermíppi et Hermócratis fratrum, qui, post multas pœnas sibi illátas, capitáli senténtia, ob confessiónem Christi, a Maximiáno Imperatóre puníti sunt.",
 "Córdubæ, in Hispánia, sanctórum Mártyrum Geórgii Diáconi, Aurélii et uxóris Natáliæ, Felícis et uxóris Liliósæ, in persecutióne Arábica.",
 "Nolæ, in Campánia, sanctórum Mártyrum Felícis, Júliæ et Jucúndæ.",
 "Apud Homerítas, in Arábia, commemorátio sanctórum Mártyrum, qui, sub Dúnaan tyránno, ob Christi fidem, incéndio tráditi sunt.",
-"Ephési natális sanctórum septem Dormiéntium, scílicet Maximiáni, Malchi, Martiniáni, Dionýsii, Joánnis, Serapiónis et Constantíni.",
+"Ephesi natális sanctórum septem Dormiéntium, scílicet Maximiáni, Malchi, Martiniáni, Dionýsii, Joánnis, Serapiónis et Constantíni.",
 "Romæ sancti Cælestíni Papæ Primi, qui damnávit Constantinopolitánum Epíscopum Nestórium, Pelagiúmque fugávit; cujus étiam auctoritáte universális sancta Sýnodus Ephesína advérsus eúmdem Nestórium celebráta est.",
 "Antisiodóri deposítio beáti Æthérii, Epíscopi et Confessóris.",
 "Constantinópoli beátæ Anthúsæ Vírginis, quæ, sub Constantíno Coprónymo, ob cultum sanctárum Imáginum, verbéribus cæsa et exsílio relegáta, quiévit in Dómino."
@@ -4851,6 +4963,9 @@
 111,
 "L"
 ]
+],
+"notes": [
+"Societátis: the page prints Sociétatis"
 ]
 },
 "07-30": {
@@ -4872,6 +4987,9 @@
 111,
 "R"
 ]
+],
+"notes": [
+"Romam: the page prints Roman"
 ]
 },
 "07-31": {
@@ -4903,10 +5021,10 @@
 "Romæ, in Exquíliis, Dedicátio sancti Petri ad Víncula.",
 "Antiochíæ pássio sanctórum septem fratrum Machabæórum Mártyrum, qui, cum matre sua, passi sunt sub Antíocho Epíphane Rege. Eórum relíquiæ, Romam translátæ, in eádem Ecclésia sancti Petri ad Víncula cónditæ fuérunt.",
 "Vercéllis natális sancti Eusébii, Epíscopi et Mártyris; qui, ob confessiónem fídei cathólicæ, a Constántio Príncipe Scythópolim, in Palæstína, et inde in Cappadóciam relegátus, póstmodum ad Ecclésiam suam revérsus, martýrium, persequéntibus Ariánis, passus est. Ipsíus autem memória étiam décimo octávo Kaléndas Januárii solémniter habétur, quo die fuit Epíscopus ordinátus; ejúsque festum recólitur décimo séptimo Kaléndas Januárii.",
-"Nucériæ Paganórum, in Campánia, item natális sancti Alfónsi-Maríæ de Ligório, Fundatóris Congregatiónis a sanctíssimo Redemptóre nuncupátæ, Epíscopi sanctæ Agáthæ Gothórum et Confessóris, zelo animárum, scriptis, verbo et exémplo insígnis; quem Summus Póntifex Gregórius Décimus sextus albo Sanctórum adscrípsit, et Pius Nonus Doctórem universális Ecclésiæ declarávit. Ipsíus vero festívitas sequénti die celebrátur.",
+"Nucériæ Paganórum, in Campánia, item natális sancti Alfónsi-Maríæ de Ligório, Fundatóris Congregatiónis a sanctíssimo Redemptóre nuncupátæ, Epíscopi sanctæ Agathæ Gothórum et Confessóris, zelo animárum, scriptis, verbo et exémplo insígnis; quem Summus Póntifex Gregórius Décimus sextus albo Sanctórum adscrípsit, et Pius Nonus Doctórem universális Ecclésiæ declarávit. Ipsíus vero festívitas sequénti die celebrátur.",
 "Romæ, via Latína, sanctórum Mártyrum Boni Presbýteri, Fausti et Mauri, cum áliis novem; qui in Actis sancti Stéphani Papæ describúntur.",
 "Item Romæ pássio sanctárum Vírginum Fídei, Spei et Caritátis, e sancta Sophía matre progenitárum; quæ, sub Hadriáno Príncipe, martýrii corónam adéptæ sunt.",
-"Philadelphíæ, in Arábia, sanctórum Mártyrum Cyrílli, Aquílæ, Petri, Domitiáni, Rufi et Menándri, una die coronatórum.",
+"Philadelphíæ, in Arábia, sanctórum Mártyrum Cyrílli, Aquilæ, Petri, Domitiáni, Rufi et Menándri, una die coronatórum.",
 "Perge, in Pamphýlia, sanctórum Mártyrum Leóntii, Attii, Alexándri, et aliórum sex agricolárum; qui, in persecutióne Diocletiáni, sub Flaviáno Prǽside, decolláti sunt.",
 "Gerúndæ, in Hispánia, natális sancti Felícis Mártyris, qui, post divérsa tormentórum génera, a Daciáno támdiu jussus est laniári, donec invíctum Christo spíritum rédderet.",
 "In território Parisiénsi sancti Justíni Mártyris.",
@@ -4928,9 +5046,9 @@
 "08-02": {
 "date_line": "Quarto Nonas Augústi",
 "paras": [
-"Sancti Alfónsi-Maríæ de Ligório, Fundatóris Congregatiónis a sanctíssimo Redemptóre nuncupátæ, Epíscopi sanctæ Agáthæ Gothórum, Confessóris et Ecclésiæ Doctóris; qui requiévit in Dómino prídie hujus diéi.",
+"Sancti Alfónsi-Maríæ de Ligório, Fundatóris Congregatiónis a sanctíssimo Redemptóre nuncupátæ, Epíscopi sanctæ Agathæ Gothórum, Confessóris et Ecclésiæ Doctóris; qui requiévit in Dómino prídie hujus diéi.",
 "Romæ, in cœmetério Callísti, natális sancti Stéphani Primi, Papæ et Mártyris; qui, in persecutióne Valeriáni, dum Missæ Sacrum perágeret, et, superveniéntibus milítibus, ante altáre intrépidus et immóbilis cœpta mystéria perfíceret, in sede sua decollátus est.",
-"Nicǽæ, in Bithýnia, pássio sanctæ Theodótæ, cum tribus fíliis suis. Ex his primogénitum, nómine Evódium, cum Christum fiduciáliter confiterétur, fecit primo Nicétius, Consuláris Bithýniæ, fústibus cædi; deínde matrem, cum ómnibus fíliis, igne consúmi.",
+"Nicǽæ, in Bithýnia, pássio sanctæ Theódotæ, cum tribus fíliis suis. Ex his primogénitum, nómine Evódium, cum Christum fiduciáliter confiterétur, fecit primo Nicétius, Consuláris Bithýniæ, fústibus cædi; deínde matrem, cum ómnibus fíliis, igne consúmi.",
 "In Africa sancti Rutílii Mártyris, qui cum sǽpius, de loco in locum fúgiens, persecutiónem declinásset, et perículum intérdum étiam pecúnia redemísset, ex inopináto aliquándo comprehénsus est, et, Prǽsidi oblátus, torméntis cruciátur plúrimis; demum, ígnibus tráditus, egrégio martýrio coronátur.",
 "Patávii sancti Máximi, ejúsdem civitátis Epíscopi, qui, miráculis clarus, beáto fine quiévit."
 ],
@@ -5064,6 +5182,9 @@
 115,
 "R"
 ]
+],
+"notes": [
+"miráculis clari: the page prints miraculis, without the accent"
 ]
 },
 "08-08": {
@@ -5134,6 +5255,7 @@
 "08-11": {
 "date_line": "Tértio Idus Augústi",
 "paras": [
+"Octáva sancti Patris nostri Domínici.",
 "Romæ, inter duas Lauros, natális sancti Tibúrtii Mártyris, qui, sub Júdice Fabiáno, in persecutióne Diocletiáni, cum Christum, nudis plantis super carbónes ardéntes ingréssus, majóri confiterétur constántia, duci in tértium ab Urbe milliárium atque ibídem gládio animadvérti jubétur.",
 "Item Romæ sanctæ Susánnæ Vírginis, quæ, cum ex nóbili prosápia esset orta et beáti Caji Pontíficis neptis, martýrii palmam, témpore Diocletiáni, cápitis obtruncatióne proméruit.",
 "Assísii, in Umbria, natális sanctæ Claræ Vírginis, primæ plantæ Páuperum Dominárum Ordinis Minórum; quam, vita et miráculis célebrem, Alexánder Papa Quartus in númerum sanctárum Vírginum rétulit. Ipsíus tamen festum sequénti die celebrátur.",
@@ -5153,6 +5275,9 @@
 117,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva sancti Patris nostri Domínici.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "08-12": {
@@ -5274,6 +5399,7 @@
 "08-17": {
 "date_line": "Sextodécimo Kaléndas Septémbris",
 "paras": [
+"Octáva sancti Lauréntii Mártyris.",
 "Cracóviæ, in Polónia, sancti Hyacínthi Confessóris, Ordinis Prædicatórum; qui, e mánibus sancti Patris nostri Domínici hábitum sacræ Religiónis accípiens, admirábili vitæ innocéntia et doctrína excélluit, siccis pédibus ingéntia flúmina trajécit, et miraculórum glória ínclytus fuit, dúlcibus sacræ Dei Genitrícis allóquiis dignus, virginitáte insígnis, ac Spíritu Sancto plenus, tandem carne depósita ad ætérna prǽmia evocátus est ipso die Assumptiónis beátæ Maríæ; quem Clemens Papa Octávus in Sanctórum númerum rétulit.",
 "Carthágine sanctórum Mártyrum Liberáti Abbátis, Bonifátii Diáconi, Servi et Rústici Subdiaconórum, Rogáti et Séptimi Monachórum, et Máximi púeri; qui, in persecutióne Wandálica, sub Hunneríco Rege, pro confessióne cathólicæ fídei et pro únici Baptísmatis defensióne, váriis et inaudítis supplíciis exagitáti, demum super ligna, quibus concremándi erant, clavis confíxi, et, cum ignis sǽpius accénsus fuísset ac divínitus semper exstínctus, Regis jussu remórum véctibus percússi, et, comminútis cérebris, enecáti, speciósum cursum certáminis sui, coronánte Dómino, perfecérunt.",
 "In Achája sancti Myrónis, Presbýteri et Mártyris; qui, sub Décio Imperatóre et Antípatre Prǽside, Cýzici, post multa torménta, cápite truncátus est.",
@@ -5293,6 +5419,9 @@
 120,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva sancti Lauréntii Mártyris.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "08-18": {
@@ -5755,6 +5884,7 @@
 "09-04": {
 "date_line": "Prídie Nonas Septémbris",
 "paras": [
+"Octáva sancti Augustíni Epíscopi.",
 "In Pedemóntio beátæ Catharínæ Raconixiénsis Vírginis Tértii Ordinis Prædicatórum, quæ mira caritáte, et divinórum charísmatum ubertáte refúlsit.",
 "In monte Nebo, terræ Moab, sancti Móysis, legislatóris et Prophétæ.",
 "Neápoli, in Campánia, natális sanctæ Cándidæ, quæ sancto Petro Apóstolo, ad eam urbem veniénti, prima occúrrit, atque, ab eo baptizáta, póstea sancto fine quiévit.",
@@ -5778,6 +5908,9 @@
 130,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva sancti Augustíni Epíscopi.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "09-05": {
@@ -5830,7 +5963,7 @@
 "09-07": {
 "date_line": "Séptimo Idus Septémbris",
 "paras": [
-"Trecis, in Gállia, sancti Nemórii Diáconi, et Sociórum Mártyrum: quos Attíla, Rex Hunnórum, interfécit.",
+"Trecis, in Gállia, sancti Nemórii Diáconi, et Sociórum Mártyrum; quos Attila, Rex Hunnórum, interfécit.",
 "Nicomedíæ natális beáti Joánnis Mártyris, qui, cum vidéret crudélia advérsus Christiános edícta in foro pendére, hinc, fídei ardóre accénsus, injécta manu, illa detráxit atque discérpsit. Cumque hoc relátum esset Diocletiáno et Maximiáno Augústis, in eádem urbe constitútis, ómnia suppliciórum génera in eum experíri jussérunt; quæ vir nobilíssimus tanta vultus ac spíritus alacritáte pértulit, ut ne tristis quidem pro his vidéri potúerit.",
 "Cæsaréæ, in Cappadócia, sancti Eupsýchii Mártyris, qui, sub Hadriáno Imperatóre, accusátus quod Christiánus esset, in cárcerem conjéctus est; et, paulo post inde emíssus, patrimónium statim véndidit, et prétium partim paupéribus, partim accusatóribus, tamquam benefactóribus, distríbuit. Sed, íterum comprehénsus, atque, cum sacrificáre nollet idólis, sævíssime dilaniátus et gládio confóssus, sub Saprítio Júdice martýrium consummávit.",
 "Pompejópoli, in Cilícia, sancti Sozóntis Mártyris, qui sub Maximiáno Imperatóre, in ignem injéctus, réddidit spíritum.",
@@ -5875,6 +6008,9 @@
 132,
 "L"
 ]
+],
+"notes": [
+"América: the page prints Ameríca"
 ]
 },
 "09-09": {
@@ -5934,7 +6070,7 @@
 "In Ægýpto sancti Paphnútii Epíscopi, qui unus fuit ex iis Confessóribus, qui, sub Galério Maximiáno Imperatóre, dextro óculo effósso et sinístro póplite excíso, ad metálla damnáti fuérunt; deínde, sub Constantíno Magno, advérsus Ariános, pro fide cathólica, strénue decertávit; et demum, multis corónis auctus, in pace quiévit.",
 "Lugdúni, in Gállia, deposítio sancti Patiéntis Epíscopi.",
 "Vercéllis sancti Æmiliáni Epíscopi.",
-"Alexandríæ sanctæ Theodóræ, quæ, cum incáute deliquísset, inde, facti pœnitens, mirábili abstinéntia et patiéntia in hábitu sancto perseverávit incógnita usque ad mortem."
+"Alexandríæ sanctæ Theodóræ, quæ, cum incáute deliquísset, inde, facti pœ́nitens, mirábili abstinéntia et patiéntia in hábitu sancto perseverávit incógnita usque ad mortem."
 ],
 "pages": [
 [
@@ -6015,6 +6151,7 @@
 "09-15": {
 "date_line": "Décimo séptimo Kaléndas Octóbris",
 "paras": [
+"Octáva Nativitátis beatíssimæ Vírginis Genitrícis Dei Maríæ.",
 "Festum Septem Dolórum beatíssima Vírginis Maríæ.",
 "Romæ, via Nomentána, natális beáti Nicomédis, Presbýteri et Mártyris; qui, cum díceret compelléntibus se sacrificáre: « Ego non sacrífico nisi Deo omnipoténti, qui regnat in cælis », plumbátis diutíssime cæsus est, atque in eo torménto migrávit ad Dóminum.",
 "Córdubæ, in Hispánia, sanctórum Mártyrum Emilæ Diáconi, et Jeremíæ, qui, in persecutióne Arábica, post longam cárceris maceratiónem, demum, cervícibus pro Christo abscíssis, martýrium complevérunt.",
@@ -6039,6 +6176,9 @@
 135,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva Nativitátis beatíssimæ Vírginis Genitrícis Dei Maríæ.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "09-16": {
@@ -6078,7 +6218,7 @@
 "Romæ, via Tiburtína, natális sancti Justíni, Presbýteri et Mártyris; qui, in persecutióne Valeriáni et Galliéni, ob confessiónis glóriam fuit insígnis. Hic beáti Pontíficis Xysti Secúndi, Lauréntii, Hippólyti aliorúmque plurimórum Sanctórum córpora sepelívit, ac demum, sub Cláudio, martýrium consummávit.",
 "Item Romæ sanctórum Mártyrum Narcíssi et Crescentiónis.",
 "Apud Leódium, in Bélgio, beáti Lambérti, Epíscopi Trajecténsis, qui, cum régiam domum zelo religiónis increpásset, a nocéntibus ínnocens occísus est, sicque aulam regni cæléstis perpétuo victúrus intrávit.",
-"Cæsaraugústæ, in Hispánia, sancti Petri de Arbues, primi in Aragóniæ regno Quæsitóris fídei; quem, a relápsis Judǽis ob eamdem, quam pro múnere suo strénue tuebátur, cathólicam fidem, immániter trucidátum, sanctórum Mártyrum catálogo Pius Papa Nonus adjúnxit.",
+"Cæsaraugústæ, in Hispánia, sancti Petri de Arbues, primi in Aragóniæ regno Quæsitóris fídei; quem, a relápsis Judǽis ob eámdem, quam pro múnere suo strénue tuebátur, cathólicam fidem, immániter trucidátum, sanctórum Mártyrum catálogo Pius Papa Nonus adjúnxit.",
 "In Británnia sanctórum Mártyrum Sócratis et Stéphani.",
 "Noviodúni, in Gálliis, sanctórum Mártyrum Valeriáni, Macríni et Gordiáni.",
 "Augustodúni sancti Flocélli púeri, qui, sub Antoníno Imperatóre et Valeriáno Prǽside, multa passus, demum, a feris discérptus, martýrii corónam adéptus est.",
@@ -6145,6 +6285,9 @@
 137,
 "R"
 ]
+],
+"notes": [
+"consecúta: the page prints consécuta"
 ]
 },
 "09-20": {
@@ -6198,7 +6341,7 @@
 "09-22": {
 "date_line": "Décimo Kaléndas Octóbris",
 "paras": [
-"Sedúni, in Gállia, in Agáuno, natális sanctórum Mártyrum Thebæórum Maurítii, Exsupérii, Cándidi, Victóris, Innocéntii et Vitális, cum Sóciis ejúsdem legiónis; qui, sub Maximiáno, pro Christo necáti, gloriósa passióne mundum illustrárunt.",
+"Sedúni, in Gállia, in loco Agáuno, natális sanctórum Mártyrum Thebæórum Maurítii, Exsupérii, Cándidi, Victóris, Innocéntii et Vitális, cum Sóciis ejúsdem legiónis; qui, sub Maximiáno, pro Christo necáti, gloriósa passióne mundum illustrárunt.",
 "Sancti Thomæ a Villa Nova, ex Eremitárum sancti Augustíni Ordine, Epíscopi Valentíni et Confessóris; cujus dies natális recólitur sexto Idus Septémbris.",
 "Romæ pássio sanctárum Vírginum et Mártyrum Dignæ et Eméritæ, sub Valeriáno et Galliéno; quarum relíquiæ in Ecclésia sancti Marcélli asservántur.",
 "Ratisbónæ, in Bavária, sancti Emmerámi, Epíscopi et Mártyris; qui, ut álios liberáret, mortem sævíssimam, Christi causa, patiénter súbiit.",
@@ -6248,7 +6391,7 @@
 "09-24": {
 "date_line": "Octávo Kaléndas Octóbris",
 "paras": [
-"Commemorátio beátæ Maríæ Vírginis de Mercéde nuncupátæ, Ordinis redemptiónis captivórum sub ejus nómine Institutrícis; de cujus Apparitióne ágitur quarto Idus Augústi.",
+"Festum beátæ Maríæ Vírginis de Mercéde nuncupátæ, Ordinis redemptiónis captivórum sub ejus nómine Institutrícis; de cujus Apparitióne ágitur quarto Idus Augústi.",
 "Bríxiæ deposítio sancti Anathalónis Epíscopi, qui, beáti Bárnabæ Apóstoli discípulus, in ejus locum Epíscopus Ecclésiæ Mediolanénsis succéssit.",
 "In Pannónia sancti Gerárdi, Epíscopi Morisénæ sedis et Mártyris, Hungarórum Apóstoli nuncupáti, patrícii Véneti; qui, cum e Chanadiénsi óppido Albam Regálem se conférret, prope flumen Danúbium ab infidélibus impetítus, lapídibus óbrutus ac tandem láncea transfíxus occúbuit, sicque primus pátriam nóbili martýrio illustrávit.",
 "Augustodúni natális sanctórum Mártyrum Andóchii Presbýteri, Thyrsi Diáconi, et Felícis. Hi, a beáto Polycárpo, Smyrnénsi Epíscopo, ab Oriénte dirécti ad docéndam Gálliam, ibídem flagéllis duríssime cæsi, ac tota die invérsis mánibus suspénsi, et in ignem missi sunt, sed non combústi; tandem eórum colla véctibus feriúntur, et ita Mártyres gloriosíssime coronántur.",
@@ -6272,6 +6415,7 @@
 "09-25": {
 "date_line": "Séptimo Kaléndas Octóbris",
 "paras": [
+"Commemorátio sancti Patris nostri Domínici in Suriáno.",
 "Apud castéllum Emmaus natális beáti Cléophæ, qui fuit Christi discípulus; quem et in eádem domo in qua mensam Dómino paráverat, pro confessióne illíus a Judǽis occísum tradunt, et gloriósa memória sepúltum.",
 "Ambiáni, in Gállia, beáti Firmíni Epíscopi, qui, in persecutióne Diocletiáni, sub Rictiováro Prǽside, post vária torménta, cápitis decollatióne martýrium sumpsit.",
 "Eódem die, via Cláudia, sancti Herculáni, mílitis et Mártyris; qui, sub Antoníno Imperatóre, miráculis in passióne beáti Alexándri Epíscopi ad Christum convérsus, atque ob fídei confessiónem, post multa torménta, gládio cæsus est.",
@@ -6292,6 +6436,9 @@
 140,
 "R"
 ]
+],
+"notes": [
+"the first line (Commemorátio sancti Patris nostri Domínici in Suriáno.) is blotted or erased in this copy; supplied from the Martyrology of 1890, 15 September"
 ]
 },
 "09-26": {
@@ -6345,16 +6492,15 @@
 "09-28": {
 "date_line": "Quarto Kaléndas Octóbris",
 "paras": [
-"Pistóri, in Hetrúria, beáti Lauréntii a Ripafrácta Confessóris ut.",
-"Ordinis nostri; qui, ascensiónes in corde suo dispónens, ómnibus religiósis virtútibus enítuit. Quem sanctus Antonínus vitæ suæ reguláris institutórem cum habuísset, ejus sanctimóniam perspéctam hábuit, et magnis láudibus éxtulit.",
+"Pistórii, in Hetrúria, beáti Lauréntii a Ripafrácta Confessóris Ordinis nostri; qui, ascensiónes in corde suo dispónens, ómnibus religiósis virtútibus enítuit. Quem sanctus Antonínus vitæ suæ reguláris institutórem cum habuísset, ejus sanctimóniam perspéctam hábuit, et magnis láudibus éxtulit.",
 "Apud Bolesláviam véterem, in Bohémia, sancti Wenceslái, Ducis Bohemórum et Mártyris, sanctitáte et miráculis gloriósi; qui, dolo fratris sui necátus, victor pervénit ad palmam.",
 "Romæ sancti Priváti Mártyris, qui, ulcéribus plenus, a beáto Callísto Papa est sanátus; inde, sub Alexándro Imperatóre, ob Christi fidem plumbátis cæsus est usque ad mortem.",
 "Item Romæ sancti Stáctei Mártyris.",
 "In Africa sanctórum Mártyrum Martiális, Lauréntii et aliórum vigínti.",
-"Antiochíæ Pisídiæ sancti Marci Mártyris, pastóris óvium; itémque commemorátio sanctórum Alphii, Alexándri et Zósimi fratrum, Nicónis, Neónis, Heliodóri et trigínta mílitum, qui, cum ad mirácula beáti Marci credidíssent in Christum, divérsis in locis ac diébus variísque modis martýrio coronáti sunt.",
+"Antiochíæ Pisídiæ sancti Marci Mártyris, pastóris óvium; itémque commemorátio sanctórum Alphíi, Alexándri et Zósimi fratrum, Nicónis, Neónis, Heliodóri et trigínta mílitum, qui, cum ad mirácula beáti Marci credidíssent in Christum, divérsis in locis ac diébus variísque modis martýrio coronáti sunt.",
 "Eódem die pássio sancti Máximi, sub Décio Imperatóre.",
 "Tolósæ sancti Exsupérii, Epíscopi et Confessóris; qui beátus vir quantum sibi parcus exstíterit quantúmque áliis largus, sanctus Hierónymus relátu prosecútus est memorábili.",
-"Génuæ sancti Salomónis, Epíscopi et Confessóris.",
+"Genuæ sancti Salomónis, Epíscopi et Confessóris.",
 "Bríxiæ sancti Silvíni Epíscopi.",
 "In Béthlehem Judæ sanctæ Eustóchii Vírginis, quæ cum beáta Paula, matre sua, ex urbe Roma in Palæstínam profécta est; ibíque, ad Præsépe Dómini cum áliis Virgínibus enutríta, præcláris méritis fulgens migrávit ad Dóminum.",
 "Schorneshémii, prope Mogúntiam, sanctæ Líobæ Vírginis, miráculis claræ."
@@ -6679,6 +6825,9 @@
 148,
 "L"
 ]
+],
+"notes": [
+"confessióne: the page prints conféssione"
 ]
 },
 "10-12": {
@@ -6694,7 +6843,7 @@
 "Verónæ sancti Salvíni Epíscopi.",
 "In Sýria sancti Eustáchii, Presbýteri et Confessóris.",
 "Asculi, in Picéno, sancti Seraphíni Confessóris, ex Ordine Minórum Capuccinórum, vitæ sanctimónia et humilitáte conspícui; quem Clemens Décimus tértius, Póntifex Máximus, Sanctórum fastis adscrípsit.",
-"Montis Cerignonis, Dioecesis Feretranae, Beati Dominici Spadafora, Ordinis nostri, assiduo orationis studio ac regulari observantia insignis, divinique verbi praeconis eximii, cuius immemorabilem cultum Benedictus Papa décimus quintus ratum habuit et confirmávit."
+"Montis Cerignonis, Dioecesis Feretranae, Beati Dominici Spadafora, Ordinis nostri, assiduo orationis studio ac regulari observantia insignis, divinique verbi praeconis eximii, cuius immemorabilem cultum Benedictus Papa decimus quintus ratum habuit et confirmavit."
 ],
 "pages": [
 [
@@ -6738,7 +6887,7 @@
 "Arímini sancti Gaudéntii, Epíscopi et Mártyris.",
 "Cæsaréæ, in Palæstína, sanctórum Carpónii, Evarísti et Prisciáni, fratrum beátæ Fortunátæ; qui, gládio juguláti, páriter martýrii corónam percepérunt.",
 "Item sanctórum Saturníni et Lupi.",
-"Cæsaréæ, in Palæstína, sanctæ Fortunátæ, Vírginis et Mártyris, ac prædicatórum Mártyrum Carpónii, Evarísti et Prisciáni soróris; quæ in persecutióne Diocletiáni, post equúleum, ignes, béstias et ália torménta superáta, spíritum Deo réddidit. Ipsíus corpus póstea Neápolim, in Campánia, delátum fuit.",
+"Cæsaréæ, in Palæstína, sanctæ Fortunátæ, Vírginis et Mártyris, ac prædictórum Mártyrum Carpónii, Evarísti et Prisciáni soróris; quæ in persecutióne Diocletiáni, post equúleum, ignes, béstias et ália torménta superáta, spíritum Deo réddidit. Ipsíus corpus póstea Neápolim, in Campánia, delátum fuit.",
 "Tudérti, in Umbria, sancti Fortunáti Epíscopi, qui (ut beátus Gregórius Papa refert) in immúndis spirítibus effugándis imménsæ grátia virtútis emícuit.",
 "Herbípoli, in Germánia, sancti Burchárdi, qui fuit primus illíus civitátis Epíscopus.",
 "Brugis Flandrórum sancti Donatiáni, Rheménsis Epíscopi.",
@@ -6877,7 +7026,7 @@
 "paras": [
 "Sancti Joánnis Cántii, Presbýteri et Confessóris; qui nono Kaléndas Januárii obdormívit in Dómino.",
 "In Aviénsi civitáte, prope Aquilam, in Vestínis, natális beáti Máximi, Levítæ et Mártyris; qui, patiéndi desidério, inquiréntibus se persecutóribus palam osténdit, et, post responsiónis constántiam, equúleo suspénsus ac tortus, deínde fústibus cæsus, ad últimum e sublími loco præcipitátus occúbuit.",
-"Agénni, in Gállia, sancti Caprásii Mártyris, qui, cum rábiem persecutiónis declínans latéret in spelúnca, tandem, áudiens quáliter beáta Fides Virgo pro Christo agonizáret, índeque animátus ad tolerántiam passiónum, orávit ad Dóminum, ut, si eum glória martýrii dignum judicáret, ex lápide spelúncæ limpidíssima aqua manáret; quod cum Dóminum præstitísset, secúrus ad áream certáminis properávit, et palmam martýrii, sub Maximiáno Imperatóre, fórtiter dimicándo proméruit.",
+"Agénni, in Gállia, sancti Caprásii Mártyris, qui, cum rábiem persecutiónis declínans latéret in spelúnca, tandem, áudiens quáliter beáta Fides Virgo pro Christo agonizáret, índeque animátus ad tolerántiam passiónum, orávit ad Dóminum, ut, si eum glória martýrii dignum judicáret, ex lápide spelúncæ limpidíssima aqua manáret; quod cum Dóminus præstitísset, secúrus ad áream certáminis properávit, et palmam martýrii, sub Maximiáno Imperatóre, fórtiter dimicándo proméruit.",
 "Antiochíæ sancti Artémii, Ducis Augustális, qui, sub Constantíno Magno præcláris milítiæ honóribus functus, a Juliáno Apóstata, quem sævítiæ in Christiános argúerat, fústibus cædi, aliísque torméntis afflígi, ac demum cápite truncári jubétur.",
 "Constantinópoli sancti Andréæ Creténsis Mónachi, qui ob cultum sacrárum Imáginum, sub Constantíno Coprónymo, sǽpius verberátus, tandem, amputáto áltero pede, réddidit spíritum.",
 "Colóniæ Agrippínæ pássio sanctárum Vírginum Marthæ et Saulæ, cum áliis plúribus.",
@@ -6900,7 +7049,7 @@
 "10-21": {
 "date_line": "Duodécimo Kaléndas Novémbris",
 "paras": [
-"Cortónæ beáti Petri Capútii a Tiférno Confessóris Ordinis nostri; qui jugi mortis meditatióne seípsum ad supérna diréxit, illiúsque prædicatióne non paucos pérditos hómines-ad meliórem frugem perdúxit.",
+"Cortónæ beáti Petri Capútii a Tiférno Confessóris Ordinis nostri; qui jugi mortis meditatióne seípsum ad supérna diréxit, illiúsque prædicatióne non paucos pérditos hómines ad meliórem frugem perdúxit.",
 "In Cypro natális sancti Hilariónis Abbátis, cujus vitam, virtútibus atque miráculis plenam, sanctus Hierónymus scripsit.",
 "Apud Colóniam Agrippínam natális sanctárum Ursulæ et Sociárum ejus; quæ, pro Christiána religióne et virginitátis constántia ab Hunnis interféctæ, martýrio vitam consummárunt, earúmque plúrima córpora fuérunt Colóniæ cóndita.",
 "Apud Ostia Tiberína sancti Astérii, Presbýteri et Mártyris; qui (ut in passióne beáti Callísti Papæ légitur) sub Alexándro Imperatóre passus est.",
@@ -6927,7 +7076,7 @@
 "Hierosólymis sanctæ Maríæ Salóme, matris sanctórum Jacóbi et Joánnis Apostolórum, quæ in Evangélio légitur circa Dómini sepultúram sollícita.",
 "Item Hierosólymis beáti Marci Epíscopi, claríssimi et doctíssimi viri, qui primus ex Géntibus Ecclésiam Hierosolymórum suscépit regéndam, ac, non multo post, sub Antoníno Imperatóre, martýrii méruit palmam.",
 "Hadrianópoli, in Thrácia, natális sanctórum Mártyrum Philíppi Epíscopi, Sevéri Presbýteri, Eusébii et Hermétis; qui, sub Juliáno Apóstata, post cárceres et flagélla, incéndio cremáti sunt.",
-"Item sanctórum Mártyrum Alexándri Epíscopi, Heráclii mílitis, et Sociórum.",
+"Item sanctórum Mártyrum Alexándri Epíscopi, Heraclíi mílitis, et Sociórum.",
 "Apud Firmum, in Picéno, natális sancti Philíppi, Epíscopi et Mártyris.",
 "Apud Colóniam Agrippínam sanctæ Córdulæ, quæ, cum esset una ex sodálibus sanctæ Ursulæ, atque aliárum supplíciis et cǽdibus pertérrita se occultásset, postrídie, ejus rei pœnitens, se ultro patefécit Hunnis, et, novíssima ómnium, martýrii corónam accépit.",
 "Oscæ, in Hispánia, sanctárum Vírginum Nunilónis et Alódiæ sorórum, quæ, a Saracénis ob fídei confessiónem capitáli senténtia punítæ, martýrium consummárunt.",
@@ -6999,7 +7148,8 @@
 "10-25": {
 "date_line": "Octávo Kaléndas Novémbris",
 "paras": [
-"Romæ sanctórum Mártyrum Chrysánthi et Daríæ uxóris, qui, post multas, quas sub Celeríno Præfécto pro Christo sustinuérunt, passiónes, a Numeriáno Imperatóre jussi sunt via Salária in Arenário depóni, atque vivéntes illic terra et lapídibus óbrui. ibídem natális sancti Marcellíni, Papæ et Mártyris; qui, sub Maximiáno, pro fide Christi, una cum Cláudio, Cyríno et Antoníno, cápite truncátus est. Quo témpore ita magna fuit persecútio, ut decem et septem míllia Christianórum, intra unum mensem, martýrio coronaréntur. Ipsíus tamen sancti Marcellíni festum, una cum festo sancti Cleti, Papæ et Mártyris, sexto Kaléndas Maji celebrátur.",
+"Romæ sanctórum Mártyrum Chrysánthi et Daríæ uxóris, qui, post multas, quas sub Celeríno Præfécto pro Christo sustinuérunt, passiónes, a Numeriáno Imperatóre jussi sunt via Salária in Arenário depóni, atque vivéntes illic terra et lapídibus óbrui.",
+"Ibídem natális sancti Marcellíni, Papæ et Mártyris; qui, sub Maximiáno, pro fide Christi, una cum Cláudio, Cyríno et Antoníno, cápite truncátus est. Quo témpore ita magna fuit persecútio, ut decem et septem míllia Christianórum, intra unum mensem, martýrio coronaréntur. Ipsíus tamen sancti Marcellíni festum, una cum festo sancti Cleti, Papæ et Mártyris, sexto Kaléndas Maji celebrátur.",
 "Petragóricis, in Gállia, sancti Frontónis, qui, a beáto Petro Apóstolo Epíscopus ordinátus, cum Geórgio Presbýtero magnam illíus gentis multitúdinem convértit ad Christum, et, miráculis clarus, in pace quiévit.",
 "Romæ natális sanctórum quadragínta sex mílitum, qui, simul baptizáti a sancto Dionýsio Papa, mox Cláudii Imperatóris jussu decolláti sunt, ac via Salária sepúlti; ubi et álii Mártyres centum vigínti et unus pósiti sunt, inter quos fuérunt quátuor mílites Christi, scílicet Theodósius, Lúcius, Marcus et Petrus.",
 "Túrribus, in Sardínia, sanctórum Mártyrum Proti Presbýteri, et Januárii Diáconi, qui, a sancto Cajo Papa ad eam ínsulam missi, ibídem, témpore Diocletiáni, sub Bárbaro Prǽside, consummáti sunt.",
@@ -7023,9 +7173,9 @@
 "10-26": {
 "date_line": "Séptimo Kaléndas Novémbris",
 "paras": [
-"Régii Lépidi beáti Damiáni Furchérii a Finário; qui vitæ integritátem córporis castigatióni adjúnxit, zelo prædicatióni incénsus, præco exímius éxstitit, et post mortem miráculis cláruit.",
+"Régii Lépidi beáti Damiáni Furchérii a Finário; qui vitæ integritátem córporis castigatióni adjúnxit, zelo prædicatiónis incénsus, præco exímius éxstitit, et post mortem miráculis cláruit.",
 "Romæ sancti Evarísti, Papæ et Mártyris; qui Dei Ecclésiam, sub Hadriáno Imperatóre, suo sánguine purpurávit.",
-"In Africa sanctórum Mártyrum Rogatiáni Presbýteri, et Felícissimi, qui, in persecutióne Valeriáni et Galliéni, illústri martýrio coronáti sunt; de quibus étiam scribit sanctus Cypriánus in epístola ad Confessóres.",
+"In Africa sanctórum Mártyrum Rogatiáni Presbýteri, et Felicíssimi, qui, in persecutióne Valeriáni et Galliéni, illústri martýrio coronáti sunt; de quibus étiam scribit sanctus Cypriánus in epístola ad Confessóres.",
 "Nicomedíæ sanctórum Mártyrum Luciáni, Flórii et Sociórum.",
 "Narbóne, in Gállia, sancti Rústici, Epíscopi et Confessóris; qui cláruit tempóribus Valentiniáni et Leónis Imperatórum.",
 "Apud Salérnum sancti Gaudiósi Epíscopi.",
@@ -7210,6 +7360,9 @@
 158,
 "L"
 ]
+],
+"notes": [
+"Commemorátio: the page prints Commemóratio"
 ]
 },
 "11-03": {
@@ -7250,7 +7403,7 @@
 "Augustodúni sancti Próculi, Epíscopi et Mártyris.",
 "Myræ, in Lýcia, sanctórum Mártyrum Nicándri Epíscopi, et Hermæ Presbýteri, sub Libánio Prǽside.",
 "In pago Vilcassíno, in Gállia, sancti Clari, Presbýteri et Mártyris.",
-"Ephési sancti Porphýrii Mártyris, sub Aureliáno Imperatóre.",
+"Ephesi sancti Porphýrii Mártyris, sub Aureliáno Imperatóre.",
 "Apud Ruthénos, in Gállia, beáti Amántii Epíscopi, cujus vita éxstitit sanctitáte et miráculis gloriósa.",
 "Romæ natális sancti Piérii, Presbýteri Alexandríni, qui, in divínis Scriptúris nobíliter erudítus, vita puríssimus, et ad Christiánam philosophíam nudus pénitus et expedítus, sub Caro et Diocletiáno Princípibus, regénte Alexandrínam Ecclésiam Theóna, florentíssime dócuit pópulum, et divérsos tractátus édidit; post persecutiónem vero, omne vitæ suæ tempus Romæ versátus, in pace quiévit.",
 "In Bithýnia sancti Joannícii Abbátis.",
@@ -7276,7 +7429,7 @@
 "Item sanctæ Elísabeth, ejúsdem sanctíssimi Præcursóris matris.",
 "Tarracínæ, in Campánia, natális sanctórum Mártyrum Felícis Presbýteri, et Eusébii Mónachi. Ex his Eusébius, cum sepelísset sanctos Mártyres Juliánum et Cæsárium, et multos convérteret ad fidem Christi, quos sanctus Felix Présbyter baptizábat, una cum ipso Felíce tentus est; et, ad Júdicis forum ducti nec superáti, inde in cárcerem inclúsi, ambo, nocte eádem, cum sacrificáre noluíssent, decolláti sunt.",
 "Eméssæ, in Phœnícia, sanctórum Mártyrum Galatiónis et Epistémis cónjugis, qui in Décii persecutióne, flagris cæsi, mánibus pedibúsque et lingua ínsuper mutiláti, dénique, truncáto cápite, martýrium consummárunt.",
-"Item sanctórum Mártyrum Domníni, Theótimi, Philóthei, Silváni et Sociórum, sub Maximíno Imperatóre.",
+"Item sanctórum Mártyrum Domníni, Theotími, Philóthei, Silváni et Sociórum, sub Maximíno Imperatóre.",
 "Medioláni sancti Magni, Epíscopi et Confessóris.",
 "Bríxiæ sancti Dominatóris Epíscopi.",
 "Tréviris sancti Fibítii, qui ex Abbáte factus est ejúsdem civitátis Epíscopus.",
@@ -7341,11 +7494,15 @@
 160,
 "R"
 ]
+],
+"notes": [
+"civitátis: the page prints civitatis, without the accent"
 ]
 },
 "11-08": {
 "date_line": "Sexto Idus Novémbris",
 "paras": [
+"Octáva ómnium Sanctórum.",
 "Romæ, via Lavicána, tértio ab Urbe milliário, pássio sanctórum Mártyrum Cláudii, Nicóstrati, Symphoriáni, Castórii et Simplícii; qui, primo in cárcerem missi, deínde scorpiónibus gravíssime cæsi, tandem, cum ex fide Christi dimovéri non possent, a Diocletiáno jussi sunt in flúvium præcípites dari.",
 "Ibídem, via Lavicána, natális sanctórum Quátuor Coronatórum fratrum, id est Sevéri, Severiáni, Carpóphori et Victoríni; qui, sub eódem Imperatóre, íctibus plumbatárum usque ad mortem cæsi sunt. Horum autem nómina, quæ póstea, interjéctis annis, Dómino revelánte, osténsa sunt, cum mínime reperíri tunc potuíssent, statútum fuit ut anniversária dies ipsórum, una cum illis quinque, sub nómine sanctórum Quátuor Coronatórum recolerétur; qui mos, étiam postquam reveláta sunt, in Ecclésia perseverávit.",
 "Item Romæ sancti Deúsdedit Papæ Primi, qui tanti mériti fuit, ut leprósum ósculo a lepra sanáverit.",
@@ -7363,6 +7520,9 @@
 161,
 "L"
 ]
+],
+"notes": [
+"the first line (Octáva ómnium Sanctórum.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "11-09": {
@@ -7393,7 +7553,7 @@
 "paras": [
 "Neápoli, in Campánia, natális sancti Andréæ Avellíni, Clérici Reguláris et Confessóris, sanctitáte et salútis proximórum procurándæ stúdio præcélebris; quem, miráculis clarum, Clemens Undécimus, Póntifex Máximus, Sanctórum catálogo adscrípsit.",
 "Eódem die natális sanctórum Mártyrum Tryphónis, et Respícii, ac Nymphæ Vírginis.",
-"Romæ natális sancti Leónis Papæ Primi, Confessóris et Ecclésiæ Doctóris; qui, virtútum excéllens méritis, dictus est Magnus. Ejus tempóribus celebráta fuit sancta Sýnodus Chalcedonénsis, in qua ipse per legátos damnávit Eutýchen; cujus étiam Sýnodi decréta póstmodum auctoritáte sua confirmávit. Tandem, cum sanxísset multa luculentérque scripsísset, Pastor bonus, de sancta Dei Ecclésia et univérso grege Domínico óptime méritus, quiévit in pace. Ipsíus tamen festívitas tértio Idus Aprílis celebrátur.",
+"Romæ natális sancti Leónis Papæ Primi, Confessóris et Ecclésiæ Doctóris; qui, virtútum excéllens méritis, dictus est Magnus. Ejus tempóribus celebráta fuit sancta Sýnodus Chalcedonénsis, in qua ipse per legátos damnávit Eutychen; cujus étiam Sýnodi decréta póstmodum auctoritáte sua confirmávit. Tandem, cum sanxísset multa luculentérque scripsísset, Pastor bonus, de sancta Dei Ecclésia et univérso grege Domínico óptime méritus, quiévit in pace. Ipsíus tamen festívitas tértio Idus Aprílis celebrátur.",
 "Icónii, in Lycaónia, sanctárum mulíerum Tryphénnæ et Tryphósæ, quæ, beáti Pauli prædicatióne et exémplo Theclæ, in Christiána disciplína plúrimum profecérunt.",
 "Antiochíæ sanctórum Demétrii Epíscopi, Aniáni Diáconi, Eustósii et aliórum vigínti Mártyrum.",
 "In território Agathénsi, in Gállia, sanctórum Mártyrum Tibérii, Modésti et Floréntiæ; qui témpore Diocletiáni, váriis torméntis cruciáti, martýrium complevérunt.",
@@ -7417,7 +7577,7 @@
 "11-11": {
 "date_line": "Tértio Idus Novémbris",
 "paras": [
-"Turónis, in Gállia, natális beáti Martíni, Epíscopi et Confessóris: cujus vita tantis éxstitit miráculis gloriósa, ut trium mortuórum suscitátor esse merúerit.",
+"Turónis, in Gállia, natális beáti Martíni, Epíscopi et Confessóris; cujus vita tantis éxstitit miráculis gloriósa, ut trium mortuórum suscitátor esse merúerit.",
 "Cotyǽi, in Phrýgia, insígnis pássio sancti Mennæ, Ægýptii mílitis, qui, in persecutióne Diocletiáni, postquam, abjécto milítiæ cíngulo, méruit cælésti Regi secréta conversatióne in erémo militáre, procéssit in públicum, et, se Christiánum líbera voce declárans, primo diris cruciátibus examinátur; novíssime, fixis in oratióne génibus, Dómino Jesu Christo grátias agens, gládio cæsus est, ac multis post mortem miráculis cláruit.",
 "Ravénnæ sanctórum Mártyrum Valentíni, Feliciáni et Victoríni; qui in Diocletiáni persecutióne coronáti sunt.",
 "In Mesopotámia sancti Athenodóri Mártyris, qui, sub eódem Diocletiáno et Eléusio Prǽside, ígnibus cruciátus et áliis supplíciis tortus, demum cápitis damnátus est, et, cum cárnifex corruísset neque ullus álius gládio illum feríre ausus esset, orans obdormívit in Dómino.",
@@ -7542,6 +7702,7 @@
 "11-16": {
 "date_line": "Sextodécimo Kaléndas Decémbris",
 "paras": [
+"Ferráriæ beátæ Lucíæ de Nárnia Vírginis Ordinis sancti Patris Domínici, cujus corpus incorrúptum Ferráriæ summa veneratióne cólitur. Obiit décimo séptimo Kaléndas Decémbris; sed ejus festívitas hódie celebrátur.",
 "Edimbúrgi, in Scótia, natális sanctæ Margarítæ Víduæ, Scotórum Regínæ, amóre in páuperes et voluntária paupertáte célebris. Ipsíus tamen festívitas quarto Idus Júnii celebrátur.",
 "In Africa sanctórum Mártyrum Rufíni, Marci, Valérii et Sociórum.",
 "Eódem die sanctórum Mártyrum Elpídii, Marcélli, Eustóchii et Sociórum; ex quibus Elpídius, cum esset órdinis Senatórii et coram Juliáno Apóstata Christiánam fidem constantíssime profiterétur, ídeo, primum equis indómitis, una cum Sóciis, alligátus atque pertráctus, deínde, in ignem conjéctus, gloriósum martýrium consummávit.",
@@ -7559,6 +7720,9 @@
 165,
 "L"
 ]
+],
+"notes": [
+"the first line (Ferráriæ beátæ Lucíæ de Nárnia Vírginis Ordinis sancti Patris Domínici, cujus corpus incorrúptum Ferráriæ summa veneratióne cólitur. Obiit décimo séptimo Kaléndas Decémbris; sed ejus festívitas hódie celebrátur.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "11-17": {
@@ -7630,6 +7794,9 @@
 166,
 "R"
 ]
+],
+"notes": [
+"Diocletiáno: the page prints Docletiáno"
 ]
 },
 "11-20": {
@@ -7637,7 +7804,7 @@
 "paras": [
 "Sancti Felícis Valésii, Presbýteri et Confessóris; qui Ordinis sanctíssimæ Trinitátis redemptiónis captivórum éxstitit Fundátor ac prídie Nonas Novémbris obdormívit in Dómino.",
 "In Pérside pássio sanctórum Nersæ Epíscopi, et Sociórum.",
-"Messánæ, in Sicília, sanctórum Mártyrum Ampéli et Caji.",
+"Messánæ, in Sicília, sanctórum Mártyrum Ampeli et Caji.",
 "Tauríni sanctórum Mártyrum Octávii, Solutóris et Adventóris, Thebánæ legiónis mílitum; qui sub Maximiáno Imperatóre, egrégie decertántes, martýrio coronáti sunt.",
 "Cæsaréæ, in Palæstína, sancti Agápii Mártyris, qui, sub Galério Maximiáno Imperatóre, damnátus ad béstias et ab iis nil læsus, tandem, lapídibus ad pedes appénsis, in mare demérgitur.",
 "Doróstori, in Mýsia inferióre, sancti Dásii Mártyris, qui, cum in festo Satúrni nollet impudicítiis ejus consentíre, sub Basso Prǽside cæsus est.",
@@ -7685,7 +7852,8 @@
 "11-22": {
 "date_line": "Décimo Kaléndas Decémbris",
 "paras": [
-"Sanctæ Cæcíliæ, Vírginis et Mártyris; quæ ad cæléstem Sponsum próprio sánguine purpuráta, transívit sextodécimo Kaléndas: Octóbris Colóssis, in Phrýgia, sanctórum Philémonis et Apphíæ, sancti. Pauli discipulórum; qui, sub Neróne Imperatóre, cum Gentíles, in die festo Diánæ, invasíssent Ecclésiam, ambo, céteris fugiéntibus, tenti, jussu Artoclis Prǽsidis verbéribus cæsi sunt, et, usque ad renes in fóveam inclúsi, lapídibus opprimúntur.",
+"Sanctæ Cæcíliæ, Vírginis et Mártyris; quæ ad cæléstem Sponsum próprio sánguine purpuráta, transívit sextodécimo Kaléndas Octóbris.",
+"Colóssis, in Phrýgia, sanctórum Philémonis et Apphiæ, sancti Pauli discipulórum; qui, sub Neróne Imperatóre, cum Gentíles, in die festo Diánæ, invasíssent Ecclésiam, ambo, céteris fugiéntibus, tenti, jussu Artoclis Prǽsidis verbéribus cæsi sunt, et, usque ad renes in fóveam inclúsi, lapídibus opprimúntur.",
 "Romæ sancti Mauri Mártyris, qui, cum ex Africa venísset ad sepúlcra Apostolórum, sub Imperatóre Numeriáno et Urbis Præfécto Celeríno agonizávit.",
 "Antiochíæ Pisídiæ pássio sanctórum Marci et Stéphani, sub Diocletiáno Imperatóre.",
 "Augustodúni sancti Pragmátii, Epíscopi et Confessóris."
@@ -7770,7 +7938,7 @@
 "Apud Fabriánum, in Picéno, beáti Silvéstri Abbátis, Institutóris Congregatiónis Monachórum Silvestrinórum.",
 "Alexandríæ natális sancti Petri, ejúsdem urbis Epíscopi et Mártyris; qui, cum esset ómnibus virtútibus exornátus, ibídem, Galérii Maximiáni præcépto, cápite obtruncátus est.",
 "Passi sunt étiam Alexandríæ, in eádem persecutióne, sancti Mártyres Faustus Présbyter, Dídius et Ammónius, itémque Epíscopi quátuor Ægýptii, idest Philéas, Hesýchius, Pachómius et Theodórus, cum áliis sexcéntis sexagínta; quos persecutiónis gládius evéxit ad cælos.",
-"Apud villam cui nomen Fracta, in território Rhodigiénsi, sancti Bellíni, Epíscopi Patavíni et Mártyris; qui a sicáriis, cum esset Ecclésiæ jurium defénsor exímius, crudéliter impetítus ac multis illátis vulnéribus occísus est.",
+"Apud villam cui nomen Fracta, in território Rhodigiénsi, sancti Bellíni, Epíscopi Patavíni et Mártyris; qui a sicáriis, cum esset Ecclésiæ júrium defénsor exímius, crudéliter impetítus ac multis illátis vulnéribus occísus est.",
 "Nicomedíæ sancti Marcélli Presbýteri, qui, Constántii témpore, ab Ariánis e rupe præcipitátus, Martyr occúbuit.",
 "Romæ sancti Sirícii, Papæ et Confessóris, doctrína, pietáte et religiónis zelo præclári; qui vários damnávit hæréticos, et disciplínam ecclesiásticam salubérrimis decrétis instaurávit.",
 "Augustodúni sancti Amatóris Epíscopi.",
@@ -7801,7 +7969,8 @@
 "Aquiléjæ sancti Valeriáni Epíscopi.",
 "Apud Régium, in Gállia, sancti Máximi, Epíscopi et Confessóris; qui, usque a primǽvæ ætátis annis omni virtútum grátia prǽditus, primum Lirinénsis cœnóbii Pater, deínde Regiénsis Ecclésiæ Epíscopus, signis et prodígiis ínclytus éxstitit.",
 "Salisbúrgi, in Nórico, sancti Virgílii, Epíscopi et Carinthiórum Apóstoli; qui a Gregório Nono, Pontífice Máximo, in Sanctórum númerum adscríptus est.",
-"Apud Indos, Persis finítimos, sanctórum Bárlaam et Jósaphat, quorum actus mirándos sanctus Joánnes Damascénus conscrípsit. Subalpínis, Lutétiæ Parisiórum deposítio sancti Severíni, Mónachi et Solitárii."
+"Apud Indos, Persis finítimos, sanctórum Bárlaam et Jósaphat, quorum actus mirándos sanctus Joánnes Damascénus conscrípsit.",
+"Lutétiæ Parisiórum deposítio sancti Severíni, Mónachi et Solitárii."
 ],
 "pages": [
 [
@@ -7817,7 +7986,7 @@
 "11-28": {
 "date_line": "Quarto Kaléndas Decémbris",
 "paras": [
-"Apud Corínthum natális sancti Sósthenis, ex beáti Pauli Apóstoli e discípulis: cuius mentiónem facit idem Apóstolus Corínthiis scribens. Ipse autem Sósthenes, ex príncipe Synagógæ convérsus ad Christum, fídei suæ primórdia, ante Galliónem Procónsulem ácriter verberátus, præcláro inítio consecrávit.",
+"Apud Corínthum natális sancti Sósthenis, ex beáti Pauli Apóstoli discípulis; cujus mentiónem facit idem Apóstolus Corínthiis scribens. Ipse autem Sósthenes, ex príncipe Synagógæ convérsus ad Christum, fídei suæ primórdia, ante Galliónem Procónsulem ácriter verberátus, præcláro inítio consecrávit.",
 "Romæ sancti Rufi, quem, cum omni família sua, Christi Mártyrem Diocletiánus fecit.",
 "In Africa sanctórum Mártyrum Papiniáni et Mansuéti Episcopórum, qui, témpore Wandálicæ persecutiónis, sub Rege Ariáno Genseríco, pro fídei cathólicæ defensióne, candéntibus ferri láminis toto córpore adústi, gloriósum agónem consummárunt. Quo étiam témpore álii novem sancti Epíscopi, scílicet Valeriánus, Urbánus, Crescens, Eustáchius, Crescónius, Crescentiánus, Felix, Hortulánus et Florentiánus, damnáti exsílio, cursum vitæ suæ implevérunt.",
 "Constantinópoli sanctórum Mártyrum Stéphani junióris, Basilíi, Petri, Andréæ, et Sociórum trecentórum et trigínta novem Monachórum; qui, sub Constantíno Coprónymo, pro sanctárum Imáginum cultu váriis excruciáti supplíciis, veritátem cathólicam effúso sánguine confirmárunt.",
@@ -7910,7 +8079,7 @@
 "12-02": {
 "date_line": "Quarto Nonas Decémbris",
 "paras": [
-"Romæ pássio sanctæ Bibiánæ, Vírginis et Mártyris; quæ, sub Juliáno Imperatóre sacrílego, ob Christum támdiu plumbátis cæsa est, donec rédderet spíritum.",
+"Romæ pássio sanctæ Bibiánæ, Vírginis et Mártyris, quæ, sub Juliáno Imperatóre sacrílego, ob Christum támdiu plumbátis cæsa est, donec rédderet spíritum.",
 "Apud Forum Cornélii, in Æmília, natális sancti Petri, Epíscopi Ravennátis, Confessóris et Ecclésiæ Doctóris, cognoménto Chrysólogi, doctrína et sanctitáte célebris. Ipsíus tamen festum prídie Nonas hujus mensis recólitur.",
 "In Sanciáno, Sinárum ínsula, item natális sancti Francísci Xavérii, Sacerdótis e Societáte Jesu et Confessóris, Indiárum Apóstoli, géntium conversióne, donis et miráculis clari; qui plenus méritis et labóribus obdormívit in Dómino. Ipsum beátum virum Pius Décimus, Póntifex Máximus, cæléstem Sodalitáti et óperi Propagándæ Fídei Patrónum elégit atque constítuit. Ejus autem festívitas, jussu Alexándri Papæ Séptimi, sequénti die celebrátur.",
 "Romæ sanctórum Mártyrum Eusébii Presbýteri, Marcélli Diáconi, Hippólyti, Máximi, Adriæ, Paulínæ, Neónis, Maríæ, Martánæ et Auréliæ; qui omnes in persecutióne Valeriáni, sub Secundiáno Júdice, martýrium complevérunt.",
@@ -8038,7 +8207,7 @@
 "Tubúrbi, in Africa, sancti Servi Mártyris, qui, in persecutióne Wandálica, sub Ariáno Rege Hunneríco, fústibus diutíssime cæsus, tróchleis frequénter in sublíme elevátus atque ictu céleri super sílices póndere córporis dimíssus, et lapídibus acutíssimis perfricátus, martýrii palmam adéptus est.",
 "Theáni, in Campánia, sancti Urbáni, Epíscopi et Confessóris.",
 "Apud Sántonas, in Gállia, sancti Martíni Abbátis, ad cujus túmulum crebérrima divínitus fiunt mirácula.",
-"Eboriáci, in território Meldénsi, Commemorátio sanctæ Faræ, étiam Burgundofáræ nómine appellátæ, Abbatíssæ et Vírginis; cujus dies natális tértio Nonas Aprílis recensétur."
+"Eboríaci, in território Meldénsi, Commemorátio sanctæ Faræ, étiam Burgundófaræ nómine appellátæ, Abbatíssæ et Vírginis; cujus dies natális tértio Nonas Aprílis recensétur."
 ],
 "pages": [
 [
@@ -8166,7 +8335,7 @@
 "12-13": {
 "date_line": "Idibus Decémbris",
 "paras": [
-"Syracúsis, in Sicília, natális sanctæ Lúciæ, Vírginis et Mártyris, i persecutióne Diocletiáni. Hæc nóbilis Virgo, cum eam lenónes quibus, jubénte Paschásio Consulári, trádita erat ut a pópulo castitáti ejus illuderétur, dúcere vellent, nullátenus per illos movéri pótuit, nec fúnibus ádditis, nec boum jugis plúrimis; deínde vero, picem, resínam ac fervens óleum nil læsa súperans, tandem, gládio in gútture percússa, martýrium consummávit.",
+"Syracúsis, in Sicília, natális sanctæ Lúciæ, Vírginis et Mártyris, in persecutióne Diocletiáni. Hæc nóbilis Virgo, cum eam lenónes, quibus, jubénte Paschásio Consulári, trádita erat ut a pópulo castitáti ejus illuderétur, dúcere vellent, nullátenus per illos movéri pótuit, nec fúnibus ádditis, nec boum jugis plúrimis; deínde vero, picem, resínam ac fervens óleum nil læsa súperans, tandem, gládio in gútture percússa, martýrium consummávit.",
 "Molíni, in Gállia, natális sanctæ Joánnæ-Francíscæ Frémiot de Chantal Víduæ, quæ Ordinis Sanctimoniálium Visitatiónis sanctæ Maríæ fuit Institútrix; ac, nobilitáte géneris, vitæ sanctimónia, quam in quadrúplici statu constánter duxit, et miraculórum dono illústris, a Cleménte Décimo tértio, Pontífice Máximo, in Sanctárum númerum reláta est. Sacrum ejus corpus Annésium, in Sabáudia, translátum fuit, et solémni pompa in prima sui Ordinis Ecclésia tumulátum. Ipsíus autem festum duodécimo Kaléndas Septémbris ab univérsa Ecclésia Clemens Papa Décimus quartus celebrári mandávit.",
 "In Arménia pássio sanctórum Mártyrum Eustrátii, Auxéntii, Eugénii, Mardárii et Oréstis, in persecutióne Diocletiáni. Ex ipsis Eustrátius, primum sub Lýsia, deínde Sebáste, sub Agricoláo Prǽside, una cum Oréste exquisítis torméntis cruciátus, in fornácem missus réddidit spíritum; Oréstes autem, in stratum férreum ignítum pósitus, migrávit ad Dóminum; céteri apud Arábracos, sævíssimis agitáti supplíciis, sub Lýsia Prǽside, diversímode martýrium consummárunt. Eórum córpora, póstea Romam transláta, in Ecclésia sancti Apollináris honorífice collocáta sunt.",
 "In Sulcitána ínsula, apud Sardíniam, pássio sancti Antíochi, sub Hadriáno Imperatóre.",
@@ -8213,6 +8382,7 @@
 "12-15": {
 "date_line": "Décimo octávo Kaléndas Januárii",
 "paras": [
+"Octáva immaculátæ Conceptiónis beátæ Maríæ Vírginis.",
 "Romæ sanctórum Mártyrum Irenǽi, Antónii, Theodóri, Saturníni, Victóris, et aliórum decem et septem; qui, in persecutióne Valeriáni, pro Christo passi sunt.",
 "In Africa pássio sanctórum Faustíni, Lúcii, Cándidi, Cæliáni, Marci, Januárii et Fortunáti.",
 "Ibídem sancti Valeriáni Epíscopi, qui, cum esset annórum plus octogínta, in persecutióne Wandálica, sub Rege Ariáno Genseríco, convéntus ab eo ut tráderet Ecclésiæ utensília, idque constánter renuísset, extra civitátem singuláris jussus est pelli; cumque præcéptum esset ut nullus eum neque in domo neque in agro dimítteret habitáre, multo témpore in strata pública nudo sub áëre jácuit, et, in confessióne et defensióne cathólicæ veritátis, cursum beátæ vitæ complévit.",
@@ -8225,6 +8395,9 @@
 177,
 "R"
 ]
+],
+"notes": [
+"the first line (Octáva immaculátæ Conceptiónis beátæ Maríæ Vírginis.) is blotted or erased in this copy; supplied from the Martyrology of 1890"
 ]
 },
 "12-16": {
@@ -8255,7 +8428,7 @@
 "paras": [
 "Romæ natális sancti Joánnis de Matha, Presbýteri et Confessóris; qui Ordinis sanctíssimæ Trinitátis redemptiónis captivórum Fundátor éxstitit. Ipsíus tamen festívitas, ex dispositióne Innocéntii Papæ Undécimi, ágitur sexto Idus Februárii.",
 "Massíliæ, in Gállia, beáti Lázari Epíscopi, sanctárum Maríæ Magdalénæ ac Marthæ fratris, quem Dóminus in Evangélio appellásse amícum et a mórtuis excitásse légitur.",
-"Eleutherópoli, in Palæstína, sanctórum Mártyrum Floriáni, Calaníci, et Sociórum quinquagínta et octo; qui, témpore Heráclii Imperatóris, a Saracénis ob Christi fidem occísi sunt.",
+"Eleutherópoli, in Palæstína, sanctórum Mártyrum Floriáni, Calaníci, et Sociórum quinquagínta et octo; qui, témpore Heraclíi Imperatóris, a Saracénis ob Christi fidem occísi sunt.",
 "In monastério Fuldénsi sancti Stúrmii, Abbátis et Saxóniæ Apóstoli; quem Innocéntius Papa Secúndus, in Concílio secúndo Lateranénsi, in Sanctórum númerum rétulit.",
 "Bigárdis, prope Bruxéllas, in Brabántia, sanctæ Wivínæ Vírginis, cujus egrégiam sanctitátem mirácula crebra testántur.",
 "Constantinópoli sanctæ Olympíadis Víduæ.",
@@ -8365,7 +8538,7 @@
 "12-22": {
 "date_line": "Undécimo Kaléndas Januárii",
 "paras": [
-"Patrocínii beatíssimæ semper Vírginis Maríæ.",
+"Festum Patrocínii beatíssimæ semper Vírginis Maríæ.",
 "Romæ, via Lavicána, inter duas Lauros, natális sanctórum trigínta Mártyrum; qui omnes una die, in persecutióne Diocletiáni, martýrio coronáti sunt.",
 "Item Romæ sancti Flaviáni Expræfécti, viri beátæ Mártyris Dafrósæ atque patris beatárum Vírginum et Mártyrum Bibiánæ ac Demétriæ; qui, sub Juliáno Apóstata, pro Christo inscriptióne damnátus, et ad Aquas Taurínas, in Etrúria, in exsílium missus, illic in oratióne spíritum Deo réddidit.",
 "In Ægýpto sanctórum Chærémonis, Epíscopi Nilópolis, et aliórum plurimórum Mártyrum. Horum álii, sæviénte Décii persecutióne, fuga dispérsi, in solitudínibus errántes, a béstiis interémpti sunt; álii fame, frígore ac languóre consúmpti; álii a bárbaris et latrónibus necáti; atque ita omnes, divérso mortis génere, eádem martýrii glória coronáti sunt.",
@@ -8391,7 +8564,7 @@
 "Romæ sanctæ Victóriæ, Vírginis et Mártyris; quæ, in persecutióne Décii Imperatóris, cum esset desponsáta Eugénio pagáno et nec núbere vellet neque sacrificáre, ídeo, post multa facta mirácula quibus plúrimas Deo Vírgines aggregáverat, a carnífice percússa est gládio in corde, rogátu sui sponsi.",
 "Nicomedíæ pássio sanctórum Migdónii et Mardónii, quorum alter, in Diocletiáni persecutióne, igne cremátus, alter in fossam projéctus occúbuit. Tunc étiam Diáconus sancti Anthimi, Epíscopi Nicomediénsis, passus est; qui, cum lítteras perférret ad Mártyres, a Gentílibus tentus est, atque, lapídibus óbrutus, migrávit ad Dóminum.",
 "Ibídem natális sanctórum vigínti Mártyrum, quos ípsamet Diocletiána persecútio, gravíssimis torméntis cruciátos, Mártyres Christi fecit.",
-"In Creta sanctórum Mártyrum Theodúli, Saturníni, Eupori, Gelásii, Euniciáni, Zetici, Leómenis, Agathópodis, Basílidis et Evarísti; qui, in Décii persecutióne, crudélia passi sunt et cápite cæsi.",
+"In Creta sanctórum Mártyrum Theodúli, Saturníni, Eupori, Gelásii, Euniciáni, Zétici, Leómenis, Agathópodis, Basílidis et Evarísti; qui, in Décii persecutióne, crudélia passi sunt et cápite cæsi.",
 "Romæ beáti Sérvuli, qui (ut sanctus Gregórius Papa scribit), a primǽva sui ætáte usque ad finem vitæ, paralýticus jácuit in pórticu prope Ecclésiam sancti Cleméntis, et demum, Angelórum cántibus invitátus, ad paradísi glóriam transívit; ad cujus túmulum Deus mirácula crebérrime osténdit."
 ],
 "pages": [
@@ -8403,6 +8576,9 @@
 181,
 "L"
 ]
+],
+"notes": [
+"persecutióne, igne: the page prints persecútione"
 ]
 },
 "12-24": {
@@ -8471,12 +8647,15 @@
 182,
 "R"
 ]
+],
+"notes": [
+"ex órdine: the page prints ordine, without the accent"
 ]
 },
 "12-27": {
 "date_line": "Sexto Kaléndas Januárii",
 "paras": [
-"Apud Ephesum natális sancti Joánnis, Apóstoli et Evangelístæ; qui, post Evangélii scriptiónem, post exsílii relegatiónem e Apocalýpsim divínam, usque ad Trajáni Príncipis témpora persevérans, totíus Asiæ fundávit rexítque Ecclésias, ac tandem, conféctus sénio, sexagésimo octávo post passiónem Dómini anno mórtuus est, et juxta eámdem urbem sepúltus.",
+"Apud Ephesum natális sancti Joánnis, Apóstoli et Evangelístæ; qui, post Evangélii scriptiónem, post exsílii relegatiónem et Apocalýpsim divínam, usque ad Trajáni Príncipis témpora persevérans, totíus Asiæ fundávit rexítque Ecclésias, ac tandem, conféctus sénio, sexagésimo octávo post passiónem Dómini anno mórtuus est, et juxta eámdem urbem sepúltus.",
 "Constantinópoli sanctórum Confessórum Theodóri et Theóphanis fratrum, qui, a puerítia in Palæstinénsi sancti Sabbæ monastério nutríti, cum póstea pro sanctárum Imáginum cultu advérsus Leónem Arménum strénue decertárent, ejus jussu verbéribus affécti sunt et exsílio relegáti. Sed, eódem Leóne mórtuo, rursus Theóphilo Imperatóri, qui eádem impietáte detinebátur, constánter resisténtes, verbéribus íterum cæsi et in exsílium pulsi sunt, ubi Theodórus in cárcere exspirávit. Theóphanes vero, pace demum Ecclésiæ réddita, factus est Nicǽnæ civitátis Epíscopus, et confessiónis glória præclárus quiévit in Dómino.",
 "Alexandríæ sancti Máximi Epíscopi, qui satis clarus et insígnis título confessiónis efféctus est.",
 "Constantinópoli sanctæ Nicáretes Vírginis, quæ, sub Arcádio Imperatóre, cláruit sanctitáte."
@@ -8519,7 +8698,7 @@
 "12-29": {
 "date_line": "Quarto Kaléndas Januárii",
 "paras": [
-"Cantuáriæ, in Anglia, natális sancti Thomæ, Epíscopi et Mártyris; qui, ob defensiónem justítiæ et ecclesiásticæ immunitátis in Basílica sua, ab impiórum hóminum factióne percússus gládio, Martyr migrávit ad Christum.",
+"Cantuáriæ, in Anglia, natális sancti Thomæ, Epíscopi et Mártyris; qui, ob defensiónem justítiæ et ecclesiásticæ immunitátis, in Basílica sua, ab impiórum hóminum factióne percússus gládio, Martyr migrávit ad Christum.",
 "Hierosólymis sancti David, Regis et Prophétæ.",
 "Areláte, in Gállia, natális sancti Tróphimi, cujus méminit sanctus Paulus ad Timótheum scribens. Ipse autem Tróphimus, ab eódem Apóstolo Epíscopus ordinátus, præfátæ urbi primus ad Christi Evangélium prædicándum diréctus est; ex cujus prædicatiónis fonte (ut sanctus Zósimus Papa scribit) tota Gállia rívulos fídei recépit.",
 "Romæ sanctórum Mártyrum Callísti, Felícis et Bonifátii.",
@@ -8545,7 +8724,7 @@
 "Ibídem sancti Anýsii, ejúsdem civitátis Epíscopi.",
 "Medioláni sancti Eugénii, Epíscopi et Confessóris.",
 "Ravénnæ sancti Libérii Epíscopi.",
-"Aquílæ, in Vestínis, sancti Rainérii Epíscopi."
+"Aquilæ, in Vestínis, sancti Rainérii Epíscopi."
 ],
 "pages": [
 [

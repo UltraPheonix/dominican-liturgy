@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 22 Dec 2026, v617. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
+Last updated: 22 Dec 2026, v618. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -70,6 +70,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
+- v618 (22 Dec): 1954 Office, Martyrology of 1925 at Prime: the entries read from 22 Dec to 31 Jan proved against the page (three machine readings compared, every difference looked at on the image; 14 of 41 read whole), and about 120 more corrections through the year (139 days). 14 beginnings blotted out in this copy supplied from the Martyrology of 1890 and named in the source line (martyr54.py SUP). The entries from 1 Feb on are being proved.
 - v617 (22 Dec): Mass, 1960 calendar: every date 2026-2028 now has a Mass (EpiDom1 and PentDom1 from the Missale O.P. 1965 pp. 27-28, 199-200, read on the image by two; text without notes where no Dominican chant is known; tools/cal60/m65_masses.py); 28 Dec violet without Gloria and Alleluia (M39, De coloribus n. 4; Joseph 3 Dec 17:07); 29-31 Dec the Mass within the octave (M39 pp. 28-29); 2-12 Jan, after the Ascension, Vigil of Pentecost, Sunday II after Pentecost, 24 and 28 April (Christo confixus, M65 pp. 420-422); 1939: no Sequence within the octave of the Epiphany (M39 p. 36), 30 Dec. Report: round2/reports/rq.
 - v616 (22 Dec): 1954 Office, the Gospel at the Pretiosa on 12 days, 22 Dec to 10 Jan: the day's own Gospel (Brev. 1924 p. 395; the texts in the Martyrologium 1925 pp. 338-395, tools/office/mart25/evangelia1925.json, pass tools/office/pretiosa54.py at the end of after.sh 1954) instead of "In princípio", which p. 21 gives only to one who has not the Gospel at hand. Each read on the page by two. The rest of the year follows (232 days).
 - Second round running since 01:25 (22 Dec), saved every 15 minutes on branch wip-qc-1221, tools/check/wip-1221/round2 (ROUND2.md = the orders, LEDGER.md = what is settled, reports/, patches/).

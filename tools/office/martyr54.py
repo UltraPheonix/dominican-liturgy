@@ -14,7 +14,8 @@ hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]; PREP = 'Englis
 T = json.load(open(R + '/tools/office/mart25/mart1925.json', encoding='utf-8')); E24 = json.load(open(R + '/tools/office/b24/en24.json', encoding='utf-8'))['lines']
 src = open(R + '/tools/b09/build.py', encoding='utf-8').read(); ns = {'datetime': datetime}                     # the words for the moon and the English date, as in the 1909 Office
 for a, b in (('LUNAW9 = [', 'MPH9 = None'), ('_ORDEN = [', 'MARTEN9 = {}')): exec(src[src.index(a):src.index(b, src.index(a))], ns)
-SUP = dict({k: 'the first entry' for k in ('01-01', '01-05', '01-18', '02-22', '05-03', '08-01', '07-24', '08-23', '09-20', '10-27', '10-31', '11-29', '12-20')}, **{'05-01': 'the end of the entry of Saint James',
+SUP = dict({k: 'the first entry' for k in ('01-01', '01-05', '01-18', '02-22', '05-03', '08-01', '07-24', '08-23', '09-20', '10-27', '10-31', '11-29', '12-20',
+                                              '01-02', '01-03', '01-04', '01-13', '07-01', '07-06', '08-11', '08-17', '09-04', '09-15', '09-25', '11-08', '11-16', '12-15')}, **{'05-01': 'the end of the entry of Saint James',
        '07-10': 'one word of the first entry', '07-29': 'the end of the entry of Saints Simplicius, Faustinus and Beatrice', '11-24': 'the beginning of the entry of Saint Chrysogonus', '12-14': 'the entry of Saint Nicasius'})
 MOV = [  # (the title of the day in the Office, the announcement, its English, page)
  (r'^SS\. Nominis Jesu', 'Solémnitas sanctíssimi Nóminis Jesu.', 'The Solemnity of the Most Holy Name of Jesus.', '1890'),
