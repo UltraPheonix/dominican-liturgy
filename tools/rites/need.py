@@ -30,6 +30,15 @@ RITE = {   # rite -> the page's rows
  'anointing': dict(wear='Surplice and violet stole', have=ANOINT),
  'dying': dict(have='Holy water', who='A priest who has the faculty for it from the Apostolic See'),
  'confession': dict(wear='In the church, a violet stole and the cappa'),
+ # (Processionarium 1913, pp. 163-165; 1930, pp. 158-161)
+ 'viaticum': dict(wear='Camisia, surplice and stole; to carry the Blessed Sacrament, the long veil on the shoulders',
+                  have='A pyx with its lid, or a chalice and paten, and a clean cloth; the canopy, candles, a lantern and a small bell; holy water; cruets of wine and water. In the sickroom: a table with a clean cloth and a corporal, two candles and a crucifix, a vessel for washing the fingers, a purificator',
+                  who='The Prelate, or the priest charged with it'),
+ # (1913, pp. 174, 182, 186; 1930, pp. 171, 180, 183; the violet stole: Cæremoniale 1869, n. 567)
+ 'commendation': dict(wear='A violet stole; after death, a black one', have='A cross and holy water; after death, also the thurible and candles'),
+ # (1913, pp. 188-193, 221-222, 302-303; 1930, pp. 186-191, 219-221, 300-301)
+ 'burial': dict(wear='The priest, the deacon and the subdeacon: albs, stoles and maniples; the candle-bearers: surplices. To carry the body to the church, or to receive a lay person: a stole',
+                have='Holy water, a thurible, the cross and two candles'),
  'habit': dict(have='The clothes of the Order; holy water'),
  'profession': dict(have='The book of the Constitutions; holy water'),
  'veil': dict(have='The veil, candles, and a cushion before the altar')}

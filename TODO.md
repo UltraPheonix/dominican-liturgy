@@ -415,7 +415,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Emergency page: absolution, baptism, anointing, blessing of the dying, sorrow for sin (v609, 21 Dec 2026)
 - [x] Rites: the baptism form seen on the page images of the Rituale Romanum, 1937 printing (Joseph allowed the download; 21 Dec 2026, v610)
 - [ ] Rites: a second reader for the English and for the sister and plural forms
-- [ ] Rites: Communion of the sick, hour of death, commendation, burial (Processionarium 1913 pp. 162-218, 1930 pp. 158-215)
+- [x] Rites: Communion of the sick, commendation of the dying, burial (Processionarium 1913 pp. 162-221, 1930 pp. 158-219; v630, 22 Dec 2026; every Latin line read a second time on the pages of both editions)
+- [ ] Rites: the commendation of a dying lay person (1913 pp. 212-214)
+- [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
+- [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which
 - [x] Rites: reception of novices to the habit and the profession of a friar (1913 pp. 146-152, 441-443; 1930 pp. 149-158), read by a second reader against every page (v623, 22 Dec 2026)
 - [x] Rites: blessings, before the next rites (Joseph, 22 Dec 2026: "Can you put blessings on there before the next rites and stuff") — done 22 Dec 2026, v625
 - [x] Library: the hymns sung whole have the Order's own words (Joseph, 22 Dec 2026: "Make sure that all the chant also makes it on the library") — done v626
@@ -427,7 +430,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Rites: the nuns' own ceremonial to be found (1930 p. 158: "Cæremoniale de Receptione ad habitum et Professione pro Monialibus et Sororibus ejusdem Ordinis"; ask Joseph before any download)
 - [x] Rites: print or save as PDF, this rite or all of them (v611, 21 Dec 2026)
 - [x] Rites: every rubric in its place, right over its words, in the look of the Office; the remarks out of the prayers (v615, 22 Dec 2026)
-- [ ] Rites: chant (Veni Creátor 1913 p. 148, 1930 p. 153; Te Deum 1913 pp. 120-123, 1930 pp. 120-124; the veiling)
+- [x] Rites: chant of the clothing and of the veiling (v625, v628)
 - [x] The language of the whole site in four choices: Latin, Latin on top, English on top, English (v623, 22 Dec 2026)
 
 ## 11. Laptop and tools

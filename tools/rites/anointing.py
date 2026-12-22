@@ -330,7 +330,7 @@ def sicut(c13):
     part('obit', 'If death comes before the end', [
       L('R', 'Si, antequam terminetur Officium Unctionis, Fratrem mori contigerit, statim cognita ejus morte, intermissis omnibus, incipiatur Commendatio Animæ, post obitum Fratris ' + X('*Subveníte.*,', '*Subveníte,*') + ' sicut infra, pag. ' + X('182.', '180.'),
         E['mort'] % X(182, 180), X(174, 170), sh='If the {sick friar|sick sister|sick friar|sick sister} dies before the Anointing is ended, everything is broken off as soon as the death is known, and the Commendation of the soul after death is begun: *Subveníte.*',
-        note='The Commendation of the soul (p. %d) is not on this site yet.' % X(182, 180))])
+        note='The Commendation of the soul after death (p. %d) stands under Sacraments + Rites, Commendation of the dying.' % X(182, 180))])
     return Pp
 
 def blessing(a, L, X, dom, orem, amen, pg, pp, brev):
