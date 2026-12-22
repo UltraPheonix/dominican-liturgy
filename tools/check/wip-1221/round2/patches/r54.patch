@@ -587,7 +587,7 @@ index f1ff42cf..123d909d 100644
   },
   "unsure": {
 diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
-index 698d3dd2..52b4e69b 100644
+index 698d3dd2..b21a35b0 100644
 --- a/tools/office/b24/finish24.py
 +++ b/tools/office/b24/finish24.py
 @@ -18,7 +18,7 @@
@@ -642,6 +642,15 @@ index 698d3dd2..52b4e69b 100644
  CONF_P = ('Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.',
            'I confess to almighty God, to blessed Mary ever Virgin, to blessed Dominic our Father, to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I beseech you to pray for me.')
  MIS_T = ('Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.',
+@@ -498,7 +534,7 @@ def finish(D, date, warnings=None, en_lines=None):
+             M = []
+             for x, y in L:
+                 y = re.sub(r'\b([Aa])llel[uú][ij]{1,2}a\b', r'\1lleluia', y)
+-                if PREP in y or (not y.strip() and x.strip()):
++                if PREP in y or (not y.strip() and x.strip()) or (x == y and x.startswith('<h>')):          # a heading left in Latin in the English column (22 Dec 2026)
+                     e = en24(x)
+                     if e:
+                         y = (re.match(r'^(?:⟦\w*⟧)?(?:<r>[℣℟]\.</r> |<r>Ant\.</r> )?', x).group(0) + e) if not re.match(r'^(?:⟦\w*⟧)?<[nh]>', x) else re.match(r'^(?:⟦\w*⟧)?', x).group(0) + '<%s>%s</%s>' % (x[x.index('<') + 1], e, x[x.index('<') + 1])
 @@ -533,12 +569,13 @@ def is_pray(i, L):
      """line i of a cell is the text of a prayer (after Orémus, or in a cell headed Oratio)"""
      return i > 0 and plain(L[i - 1][0]) == 'oremus'

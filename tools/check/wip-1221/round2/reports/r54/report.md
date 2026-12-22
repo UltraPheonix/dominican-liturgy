@@ -1,4 +1,4 @@
-# r54: corrections of the 1954 Office, second round (worktree /tmp/wt-r54, base v615)
+# r54: corrections of the 1954 Office, second round (worktree /tmp/wt-r54, now on origin/main = v619, 60d20f91)
 Each line: finding -> § and page (pdf) -> file and function -> dates. "image" = I saw the page itself on 22 Dec 2026.
 Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, montage mon.py); on the laptop ~/Desktop/overnight/qc1221/r54 (par.py builds the year in 4 minutes, fin.py checks and finishes).
 
@@ -48,6 +48,20 @@ Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, monta
     -> fix/reading.json. No other dropped line of three words or more was found in the 380 days.
 27. 20 Jan., Lectio ix "criminabántur" (pdf 487, image; the reader: "criminbántur") -> fix/reading.json. 25 Sept. "innúmera totíus" (pdf 1703) -> fix/reading.json.
 28. 16 Aug. Vespers, Memoria of S. Hyacinth: versicle "Ora pro nobis beáte Hyacínthe", not the verse of the responsory (pdf 1596) -> sancti24.auto_mem_own.
+
+### Third part (22 Dec, 04:20 and 07:45-), on the base v619
+29. Posture report, for the builders, 2: Terce "Quia peccávi tibi Sana." -> p. 77 (pdf 155, image: "R. Sana ánimam meam, * Quia peccávi tibi Sana. V. Ego dixi: Dómine miserére mei. Quia. Glória. Sana."): the last word is the cue of the
+    beginning, not part of the answer -> b24/fix/reading.json (split) -> 26 Jan., 16, 17, 21, 23 June, 8 July, 14, 26 Aug., 7, 13 Sept., 12, 20 Oct., 10 Nov.
+30. Posture report 15: Preces of Terce, Sext, None: the cue "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos." (pp. 77-84, pdf 155-162) is written out as Lauds print it (p. 70, pdf 148) -> b24/finish24.py
+    -> the ferias with Preces (72 Hours, 29 days).
+31. Headings of 12 Memoriae that stood in Latin in the English column (S. Hyacinth, the octaves of the Trinity, of Corpus Christi, of S. John, etc.): English filed in en24.json (batch r54, AI); finish24.py; merge54.py
+    -> 27 Apr., 24, 25, 28, 30 May, 4, 25, 26, 28, 30 June, 27 July, 16 Aug., 2, 3 Sept., 9, 10 Oct. (Latin unchanged).
+Posture report 3 = no. 9 above; 16 = no. 20; 4, 5, 6, 10 fall in March, April and November (D2/D3).
+
+### Found while checking, not built (no doubt about the text; they touch every day or belong to another)
+- The titles "Canticum Zachariæ. Luc. I" and "Canticum B. Mariæ V. Lucæ I" (every Lauds and Vespers) print the figure 1, not a Roman I (pdf 150, 122, images). The English already says "Luke 1". One more case of no. 25; for D2, because it changes all 380 days.
+- 24 Dec. Prime, Pretiosa: "Secúndum Matthæum. Cap. I" (figure 1 as above): of the Pretiosa helper.
+- Citation notes with a page number not read, "pp. 1088-None (pdf 1164-1165)" (45 notes, live too): assemble24's page numbers; D2.
 
 ## Held for D2/D3, ready
 - /tmp/qc/out/r54/orank_mutanda_D2.patch: the Mutanda (pdf 2129) in the engine: the Memoriae of the Cross and of Our Lady on Sundays within a solemn octave (17 Apr. Vespers, 18 Apr., 4 July Lauds, 7 Nov. Lauds) and the Athanasian Creed (4 July, 7 Nov.).
