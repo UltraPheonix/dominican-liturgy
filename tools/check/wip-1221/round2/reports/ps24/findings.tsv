@@ -1,0 +1,44 @@
+type	part	verse	site	page	pdf	note
+fix	118:129	118:129	Ídeo scrutáta	ídeo scrutáta	115	small í after the star (seen enlarged)
+mis	118:129	118:131	spíritum. *	spíritum . * (upper dot of the colon has not taken ink)	115	the book sets a space before a colon, never before a stop: a worn ":"; the verse has ":" in the Breviary of 1909
+mis	53:3	53:4	verba oris mei	verba oris mei (no stop at the end of the verse)	105	stop left out by the printer; site prints as the page
+fix	62:2	62:3	et inaquósa: * sic in sancto appárui tibi, ut vidérem	et inaquósa: † sic in sancto appárui tibi, * ut vidérem	87	the sign after inaquósa is the flex; the star after tibi is worn away, its place is printed empty (as Ps. 62 again on pdf 93-94)
+mis	92:1	92:5	sanctitúdo, Dómine	sanctitúdo, Domine	87	accent left out by the printer; site has the right Dómine, but the correction is not in the list of noted misprints
+mis	C:canticum_trium_puerorum	3:59	benedícite, cæli	benedícite, cœli	88	printed cœli with œ (elsewhere cæli); site has cæli, not in the list of noted misprints
+fix	C:canticum_b_mariae_v_lucae_i	1:46	Magnificat * ánima mea	Magníficat * ánima mea	125	the accent is printed; the same canticle on pdf 122 is right on the site
+fix	1:1	1:6	iter impiórum, períbit.	iter impiórum períbit.	80	a speck of dirt below the line, not a comma (seen enlarged); the seven other times the book prints the verse (machine reading), and the Breviary of 1909, have no comma
+mis	2:1	2:10	erudímini. qui judicátis terram	erudímini. qui (a stop is what can be seen; other commas of this worn page have also lost their tail)	81	site prints a stop as the page; in mid-sentence, before a small letter: a comma without its tail. The feasts print no sign here (machine reading)
+fix	3:2	3:6	et exsurréxi, quia	et exurréxi, quia	81	printed without s (the book has both exs- and ex-); the star before "et" is worn away, as already noted
+fix	17:2	17:9	in ira ejus: et ignis	in ira ejus: † et ignis	139	the flex at the end of the line is missing on the site
+mis	17:17	17:20	quóniam vóluit me	quóniam vóluit me (no stop at the end of the verse)	139	stop left out by the printer; site prints as the page
+mis	36:1	36:2	Quóniam támquam	támquam (accent one too many: the Psalter has "tamquam" 28 times)	172	site prints as the page
+mis	50:3	50:15	et ímpii ad te converténtur	et ímpii ad te converténtur (no stop at the end of the verse)	92	stop left out by the printer, or lost at the edge of the column; site prints as the page
+mis	C:canticum_tobiae	Tob 13:2	qui effúgiat manum tuam	qui effúgiat manum tuam (no stop at the end of the verse)	177	stop left out by the printer; site prints as the page
+mis	50:3#2	50:12	in viscéribus meis,	in viscéribus meis, (comma at the end of the verse; the seven other times the psalm is printed it is a stop)	179	site prints as the page
+mis	C:canticum_trium_puerorum#1	Dan 3:52	et glóriósus	et gló-riósus (two accents; the first is one too many: gloriósus)	94	site prints as the page; seen enlarged
+mis	24:1	24:1	Deus meus. in te confído	Deus meus. in te confído (a stop, or a comma whose tail has not taken ink; sense and the small letter after it want a comma)	182	site prints a stop; the site's 1909 text has the same
+mis	126:1	126:2	fructus véntris	fructus véntris (accent one too many, a word of two syllables)	188	site prints as the page
+fix	45:2	45:9	ópera Dómini, quæ pósuit	ópera Dómini, † quæ pósuit	191	the flex is missing on the site
+fix	49:16	49:22	ne quando	ne quándo	194	printed as two words with the accent; the same psalm on pdf 196 has "nequándo"
+mis	49:1#1	49:1	et vocávit terram,	et vocávit terram, (comma at the end of the verse; the same psalm on pdf 193 has a stop)	195	site prints as the page
+fix	33:12	33:22	et qui odérunt justum; delínquent	et qui odérunt justum, delínquent	211	the last stroke of the m is broken (two dots before the comma); no semicolon is printed
+fix	71:2	71:4	Judicábit páuperes pópuli, et salvos	Judicábit páuperes pópuli, † et salvos	225	the flex is missing on the site
+mis	135:10	135:12	misericórdia ejus,	misericórdia ejus, (comma at the end of the verse; the others of this psalm have a stop)	230	site prints as the page
+fix	C:canticum_habacuc	Hab 3:9	jurauénta tríbubus	juraménta tríbubus	245	the m is battered in print, its strokes still seen; "jurauénta" is a slip of the reading
+fix	C:canticum_habacuc	Hab 3:13	usque ad colum.	usque ad collum.	246	printed col-lum at the line's end
+mis	104:28	104:41	in sicco flúmina;	in sicco flúmina; (semicolon at the end of the verse; other verses have : or .)	259	site prints as the page
+fix	106:1	106:2	redémpti sunt a Dómino, quos redémit	redémpti sunt a Dómino, † quos redémit	262	the flex is missing on the site
+mis	106:15	106:20	Mísit verbum suum	Mísit (accent one too many, a word of two syllables)	262	site prints as the page
+fix	150:1	150:5	in cymbalis benesonántibus: * laudáte	in cymbalis benesonántibus: † laudáte	266	the sign printed is the flex; the site shows two stars in the verse (the same psalm on pdf 271 was corrected, this one not)
+fix	91:2#1	91:10	inimíci tui, Dómine, quóniam ecce	inimíci tui, Dómine, † quóniam ecce	268	the flex is missing on the site
+mis	102:13	102:17	Misericórdia autem	Misericórdía autem (accent one too many)	285	site has the right Misericórdia, but the correction is not in the list of noted misprints
+fix	62:2	62:6	et lábiis exsultatiónis laudábit	et lábiis exultatiónis laudábit	87	printed without s (as "exúltent", "exultáte" elsewhere on the same pages); not a misprint
+doubt	C:canticum_trium_puerorum	3:62	Benedícite, sol et luna,	Benedícite, sol et luna, (a slanting stroke above the comma: a blemish or a battered semicolon)	88	nothing to change
+fix	Te Deum	v. 25	Et laudamus nomen tuum	Et laudámus nomen tuum	86	the accent is printed (book p. 10)
+mis	94 (pp. 1-2)	94:10	Semper hi errant corde ipsi vero	Semper hi errant corde   ipsi vero (the sign between has not taken ink: its place is printed empty)	78	p. 56 (pdf 134) prints "corde; ipsi", pdf 509, 554, 589 "corde: ipsi"; site prints no sign on 19 Sundays
+mis	94 (Septuagesima)	94:6	plorémus coram Dómino, qui fecit nos	plorémus coram Dómine, qui fecit nos (misprint of the book)	509	site has the right Dómino (24 Jan, 31 Jan, 7 Feb 2027), without a note
+mis	94 (pp. 1-2)	94:2	et in psálmis jubilémus ei	et in psálmis (accent one too many, a word of two syllables)	77	site prints as the page (19 Sundays); the same psalm on pdf 134 prints psalmis
+mis	C:canticum_ezechiae	Is 38:14	Attenúati sunt	Attenúati (accent on the wrong syllable: Attenuáti)	180	site prints as the page; the Breviary of 1909 has Attenuáti
+mis	93:1	93:6	Viduam, et ádvenam	Viduam (accent left out: Víduam)	272	site prints as the page; the Breviary of 1909 has Víduam
+mis	78:1	78:10	intróëat	intróëat (with two dots on the e; elsewhere intróeat)	238	site prints as the page; only a spelling
+doubt	113:1	113:5	et tu, Jordánis, quia	Jordánis, quia (a tiny speck above the comma: blemish, or a battered semicolon)	119	nothing to change; the Breviary of 1909 has a comma

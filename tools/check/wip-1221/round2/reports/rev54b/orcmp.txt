@@ -1,0 +1,55 @@
+== range 2026 11 17 2027 12 31
+2027-02-10
+   /vesperae/memoriae/0/kind: "feast" -> "feria"
+   /vesperae/memoriae/0/key: "S0210" -> "5ah"
+   /vesperae/memoriae/0/title: "S. Scholasticæ Virg." -> "Feria"
+   /vesperae/memoriae/0/rank: "Duplex" -> ""
+   /vesperae/memoriae/0/order: 5 -> 11
+   /vesperae/memoriae/0/fromPrev: true -> undefined
+   /vesperae/memoriae/1/kind: "feria" -> "feast"
+   /vesperae/memoriae/1/key: "5ah" -> "S0210"
+   /vesperae/memoriae/1/title: "Feria" -> "S. Scholasticæ Virg."
+   /vesperae/memoriae/1/rank: "" -> "Duplex"
+   /vesperae/memoriae/1/order: 11 -> 5
+   /vesperae/memoriae/1/fromPrev: undefined -> true
+2027-05-12
+   /vesperae/how: "integral" -> "capitulo"
+2027-06-02
+   /vesperae/how: "integral" -> "capitulo"
+2027-06-10
+   /vesperae/how: "integral" -> "capitulo"
+2027-11-03
+   /resumedSunday: null -> "Epi4r"
+2027-11-04
+   /resumedSunday: "Epi4r" -> null
+6 days
+== range 2026 0 1 2026 11 16
+2026-03-26  /vesperae/memoriae/0/kind /vesperae/memoriae/0/key /vesperae/memoriae/0/title /vesperae/memoriae/0/rank
+2026-05-20  /vesperae/how
+2026-06-10  /vesperae/how
+2026-06-18  /vesperae/how
+2026-11-03  /resumedSunday
+2026-11-07  /resumedSunday
+6 days
+== range 2028 0 1 2032 11 31
+2028-03-01  /vesperae/memoriae/0/kind /vesperae/memoriae/0/key /vesperae/memoriae/0/title /vesperae/memoriae/0/rank
+2028-05-31  /vesperae/how
+2028-06-21  /vesperae/how
+2029-02-14  /vesperae/memoriae/0/kind /vesperae/memoriae/0/key /vesperae/memoriae/0/title /vesperae/memoriae/0/rank
+2029-05-16  /vesperae/how
+2029-06-06  /vesperae/how
+2029-06-14  /vesperae/how
+2030-06-05  /vesperae/how
+2030-06-26  /vesperae/how
+2030-07-04  /vesperae/how
+2031-04-03  /vesperae/memoriae/0/kind /vesperae/memoriae/0/key /vesperae/memoriae/0/title /vesperae/memoriae/0/rank
+2031-05-28  /vesperae/how
+2031-06-18  /vesperae/how
+2031-06-26  /vesperae/how
+2032-02-11  /vesperae/memoriae/0/kind /vesperae/memoriae/0/key /vesperae/memoriae/0/title /vesperae/memoriae/0/rank
+2032-05-12  /vesperae/how
+2032-06-02  /vesperae/how
+2032-06-10  /vesperae/how
+2032-11-03  /resumedSunday
+2032-11-04  /resumedSunday
+20 days

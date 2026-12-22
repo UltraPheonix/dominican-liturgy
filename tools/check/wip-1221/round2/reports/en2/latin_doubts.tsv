@@ -1,0 +1,69 @@
+day	office	hour	line	site has	the book has	book and page	seen on the picture	English
+2027-03-20	1909	Nona	19	decorávit me sol	decolorávit me sol	Brev. 1909 vol. 1 p. 674 (pdf 760)	yes	English follows the book
+2027-03-21	1954	Prima	34	Narbóne. in Gállia	the page prints "Narbóne." with a stop where a comma is meant (or a worn "Narbónæ")	Martyrologium 1925 pdf 51 right	yes	none
+2027-03-22	1954	Prima	35	artior reddita fuit	aptior reddita fuit (typed page, the p without its tail as in "passionis" of the next line)	Martyrologium 1925 pdf 52 left	yes	English follows the book ("more fit")
+2027-03-22	1954	Prima	35	the line has few accents	the typed page has accents on some words (Papíae beátae Sibyllínae, Tértii)	Martyrologium 1925 pdf 52 left	yes	none
+2027-03-24	1909	Prima	43	Maríæ. * Festum totum Duplex	the star is the mark of a marginal note, not of the text (24-26 March are not in the scan I have)	Martyrologium 1890, 25 March	no: the pdf here begins at p. 64	no star in the English
+2027-03-30	1909	Prima	52	Amasías * sacérdos ... ejus * vecte	stars of marginal notes (the margin is cut off in the scan)	Martyrologium 1890 pdf 2 left	yes	no star in the English
+2027-03-30	1909	Prima	52	Thecuæ in Palæstína	the page seems to print "Thecue"	Martyrologium 1890 pdf 2 left	yes, not sure	none
+2027-04-02	1909	Prima	54	Commemoratio* ... Festum Duplex, T auroménii ... EpíscoAntea Kalend. Aprilis celebr. pi.	Commemorátio impressiónis Stígmatum ... Festum Duplex. Tauroménii in Sicília : sancti Pancrátii Epíscopi. Qui ... ("Antea Kalend. Aprilis celebr." is a note in the margin)	Martyrologium 1890 p. 67-68 (pdf 2-3)	yes	English follows the book
+2027-04-03	1909	Prima	55	Idus Aprílis celebrátu.	the page itself prints "celebrátu." (for "celebrátur.")	Martyrologium 1890 p. 68 (pdf 3)	yes	translated as "is kept"
+2027-04-06	1954	Prima	61	post ália torménta,. cápite	post ália torménta, cápite (the page prints ",.")	Martyrologium 1925 pdf 58 left	machine text only	none
+2027-04-06	1909	Prima	62	aliórum trédecim Synope in Ponto	aliórum trédecim. Synope in Ponto (new sentence)	Martyrologium 1890, 7 April (pdf 4)	machine text only	two sentences in the English
+2027-04-08	1954	Prima	105	Richerásii, in Subalpínis	Bricherásii (the initial B is outside the text block); the entry of 1890 has Bricherásii	Martyrologium 1925 pdf 58 right; 1890 p. 72	yes	English "Bricherasio"
+2027-04-08	1954	Prima	105	transáctam,(candidáto	transáctam, candidáto (the "(" is a pen stroke in this copy)	Martyrologium 1925 pdf 58 right	yes	none
+2027-04-09	1909	Prima	108	Festum Semiduplex, Ezechiélis	Festum Duplex. Ezechiélis: "semiduplex" is written by hand over the printed word; full stop	Martyrologium 1890 p. 73 (pdf 5)	yes	English keeps the site's Semiduplex
+2027-04-10	1909	Prima	111	S alónæ ; A pud Gazam	Salónæ ; Apud Gazam	Martyrologium 1890 p. 73 (pdf 5)	yes	none
+2027-04-11	1909	Prima	112	P rídie idus Aprílis	Prídie Idus Aprílis	Martyrologium 1890 pdf 6	no	none
+2027-04-11	1909	Prima	113	A pud Vapíngum	Apud Vapíngum	Martyrologium 1890 pdf 6	no	none
+2027-04-12	1909	Prima	116	ad beneMARTYROLOG. PRÆD. b Fer. Fer. ficia Ordinis	ad beneficia Ordinis (signature line and margin of the page taken into the text; right on 7 January)	Martyrologium 1890, Constitutions	no; the same text stands clean on 2027-01-07	English follows the clean text
+2027-04-14	1909	Prima	128	intrávit. Festum Romæ	intrávit. Festum Duplex. Romæ: "Semiduplex" is written by hand over the printed "Duplex"; the site has lost the rank	Martyrologium 1890 p. 76 (pdf 7)	yes	the English has no rank: add "A semidouble feast." (or "A double feast.") when the Latin has it
+2027-04-14	1909	Prima	128	emítterent spíritum. Et calibi aliorum et	... spíritum. (the rest is a note written by hand: "Et alibi aliorum etc.")	Martyrologium 1890 p. 76 (pdf 7)	yes	left out of the English
+2027-04-15	1909	Prima	130	natális * sanctórum mártyrum Ti xvi Kalendas Maii antea celebr. búrtii	natális sanctórum mártyrum Tibúrtii ("xviij Kalendas Maii antea celebr." is a note in the margin)	Martyrologium 1890 p. 77 (pdf 7)	yes	English follows the book
+2027-04-15	1909	Prima	130	Drogónis confessóris. xu B	Drogónis confessóris. ("xii B" is the golden number and letter of the next day)	Martyrologium 1890 p. 78 (pdf 8)	yes	left out of the English
+2027-04-16	1909	Prima	133	sancti Domi nici ejúsdem civitáti,	sancti Domínici ejúsdem civitátis,	Martyrologium 1890 p. 78 (pdf 8)	yes	none
+2027-04-17	1909	Prima	136	M essánæ : * natális sanctórum mártyrum* Alias Eleuthérii ; I bídem ; B ríxiæ ; M edioláni	Messánæ : natális sanctórum mártyrum Eleuthérii (note in the margin: "* Alias Messapiæ") ; Ibídem ; Bríxiæ ; Medioláni	Martyrologium 1890 p. 79 (pdf 8)	yes	English follows the book
+2027-04-18	1909	Prima	180	T ertiodécimo	Tertiodécimo	Martyrologium 1890 p. 79 (pdf 8)	yes	none
+2027-04-18	1909	Prima	181	M elitínæ ; R omæ	Melitínæ ; Romæ	Martyrologium 1890 p. 79 (pdf 8)	yes	none
+2027-04-20	1909	Prima	187	sed per cum ad pœniténtiam	sed per eum ad pœniténtiam (the sense and the text of 1925; the letter is worn on the page)	Martyrologium 1890 p. 81 (pdf 9)	yes, not sure of the letter	English "by him"
+2027-04-20	1909	Prima	187	Epíscopi. ✠ (end)	the cross only fills the line	Martyrologium 1890 p. 81 (pdf 9)	yes	left out of the English
+2027-04-21	1954	Prima	188	Has inter Vírgines	so in the machine text of 1925; not looked at	Martyrologium 1925	no	none
+2027-04-21	1909	Prima	189	I bídem ; E ódem die ; A nastasiópoli	Ibídem ; Eódem die ; Anastasiópoli	Martyrologium 1890 pdf 10	no	none
+2027-04-26	1909	Prima	196	Ooctava beátæ Agnétis	Octáva beátæ Agnétis	Martyrologium 1890 p. 85	no	none
+2027-04-27	1909	Prima	201	exímius ... in Dómino. Memoria.	the page prints "Festum Duplex.", struck out by hand, "Memoria" written beside it	Martyrologium 1890 p. 86 (pdf 12)	yes	English keeps the site's Memoria ("Commemoration.")
+2027-04-27	1909	Prima	201	patris sancto rum	patris sanctórum	Martyrologium 1890 p. 86 (pdf 12)	yes	none
+2027-04-27	1909	Prima	201	Corsínii in Pelígnis	the page prints "Corsínii"; the place is Corfínium (Corfínii in 1925)	Martyrologium 1890 p. 87 (pdf 12)	yes	English "Corfinium"
+2027-04-28	1909	Prima	202	Festum totum Duplex, Apud Paphum	Festum totum Duplex. Apud Paphum (the page prints a comma)	Martyrologium 1890 p. 87 (pdf 12)	yes	none
+2027-04-30	1909	Prima	209	Atalis beatórum Apostolórum	Natális beatórum Apostolórum (the initial N is a picture)	Martyrologium 1890 p. 89 (pdf 13)	yes	none
+2027-05-04	1909	Prima	225	Panórmi * in Sicília ... Alias Leocátæ (end)	Panórmi in Sicília ("* Alias Leocátæ" is a note in the margin)	Martyrologium 1890 p. 93 (pdf 15)	yes	left out of the English
+2027-05-08	1909	Prima	236	dicétes: Quis, puta, major est	dicéntes: Quis, putas, major est	Brev. 1909 vol. 1 pdf 1234, right column	yes	English follows the book
+2027-05-10	1909	Prima	247	natális* sancti Stanislái ... Natalis est ... insígnia, Idus Maii. in persecutióne	natális sancti Stanislái ... insígnia, in persecutióne ("* Natalis est Octavo Idus Maii." is a note in the margin)	Martyrologium 1890 p. 97 (pdf 17)	yes	left out of the English
+2027-05-10	1909	Prima	247	triduánas Litanías in ea urbe piens comprobávit	A LINE IS MISSING: triduánas Litanías in ea urbe instítuit : quem ritum póstea universális Ecclésia recípiens comprobávit (star and margin: "Alias restituit")	Martyrologium 1890 p. 98 (pdf 18)	yes	English gives the full text of the book
+2027-05-15	1954	Prima	263	Brendáni. Presbýteri	Brendáni, Presbýteri (sense); page not looked at for the stop	Martyrologium 1925 pdf 76 left	no	none
+2027-05-15	1954	Prima	264	virtútibus. in pace	the page prints a stop where a comma is meant	Martyrologium 1925 pdf 76 left	yes	none
+2027-05-16	1954	Prima	267	Confessóri Ordinis	Confessóris Ordinis	Martyrologium 1925 pdf 76 right (gutter)	not clear on the page	none
+2027-05-17	1909	Matutinum	274	Ultimo festivitáti die	Ultimo festivitátis die	Brev. 1909 vol. 1 p. 572 (pdf 658)	yes	English follows the book
+2027-05-17	1909	Prima	275	sancti Potamiónis Epíscopi. pi. ; a præ side	sancti Potamiónis Epíscopi. ; a præside	Martyrologium 1890 p. 104 (pdf 22)	yes	none
+2027-05-20	1909	Matutinum	283	velut induméntum quodam	velut induméntum quoddam	Brev. 1909 vol. 1 p. 576 (pdf 662)	yes	none
+2027-05-20	1909	Matutinum	284	recéptis apostolica prædicationis vestigii	recéptis apostólicæ prædicatiónis vestígiis	Brev. 1909 vol. 1 p. 577 (pdf 663)	yes	English follows the book
+2027-05-20	1954	Prima	286	Polyéucti. Victórii	Polyéucti, Victórii (sense); page not looked at	Martyrologium 1925	no	none
+2027-05-23	1909	Nona	291	cæli firmát sunt	cæli firmáti sunt (also in 292; three places in the Hour)	Psalm 32:6; place in the Breviary not found by the machine text	no	English "were established"
+2027-05-23	1909	Prima	293	laniáti. deínde	laniáti, deínde	Martyrologium 1890 pdf 24	no	none
+2027-05-25	1954	Prima	295	misit, qui-Lúcium	misit, qui Lúcium	Martyrologium 1925 pdf 80	machine text only	none
+2027-05-25	1909	Prima	296	virginitáti et prophetíæ dono ; Fuga tium	virginitátis et prophetíæ dono ; Fugátium	Martyrologium 1890 p. 110 (pdf 25)	yes	English follows the book ("the gift of virginity and of prophecy")
+2027-05-26	1909	Prima	297	Natalis sancti Joánnis Papæ et mártyri rico Itáliæ rege Ariáno Ravénnam tissimum Dominum Nostrum ... CARD. A Pro propter	A PASTED SLIP READ AS TEXT: Natális sancti Joánnis Papæ et mártyris. Qui a Theodoríco Itáliæ rege Ariáno Ravénnam evocátus; ibídem propter Orthodóxam fidem in cárcere diu macerátus : vitam finívit.	Martyrologium 1890 p. 110-111 (clean on pdf 25, slip on pdf 26)	yes	English gives the book's text
+2027-05-27	1909	Prima	299	diutúrnis cruciátibu tentáta ; sacras relíquiæ	diutúrnis cruciátibus tentáta ; sacras relíquias	Martyrologium 1890 p. 111-112 (pdf 26-27)	yes	none
+2027-05-28	1909	Prima	304	témpore Honórii im* In vita S. Ambrosii. peratóris ... scribit * beátus	témpore Honórii imperatóris ... scribit beátus ("* In vita S. Ambrosii." is a note in the margin)	Martyrologium 1890 p. 112 (pdf 27)	yes	left out of the English
+2027-05-29	1909	Prima	313	Cesaréæ in Cappadócia	so on the page (for Cæsaréæ)	Martyrologium 1890 p. 113 (pdf 27)	yes	none
+2027-05-30	1954	Prima	329	ex tértio Ordine sancti Francísci; accipiéndam corónam	A LINE IS MISSING: ex tértio Ordine sancti Francísci; quæ fuit Institútrix Societátis Vírginum sanctæ Ursulæ, et ad accipiéndam corónam	Martyrologium 1925 pdf 82 right	yes	English gives the full text of the book
+2027-05-30	1909	Prima	330	Vvenetiis ; end: xxvn E	Venétiis ; "xxvii E" is the golden number and letter of the next day	Martyrologium 1890 p. 113-114 (pdf 27-28)	yes	left out of the English
+2027-05-31	1909	Prima	335	ad annum mille simum	ad annum millésimum	Martyrologium 1890 p. 114-115 (pdf 28)	yes	none
+2027-06-01	1954	Prima	342	Roma natális ; decolláti sunt in qui dicebátur	Romæ natális ; decolláti sunt in loco qui dicebátur	Martyrologium 1925 pdf 84 left	yes	English follows the book
+2027-06-01	1954	Prima	343	Vétii epagáthi	Vétii epágathi (so on the page, small e)	Martyrologium 1925 pdf 84 right	yes	none
+2027-06-01	1909	Prima	344	imbecíllior. conditióne ; end: XXIV. 25. G	the stop is on the page (a comma is meant) ; "xxiv. 25. G" belongs to the head of the next day	Martyrologium 1890 p. 116 (pdf 29)	yes	left out of the English
+2027-06-02	1909	Prima	349	mártyrum Lucillian, et	mártyrum Lucilliáni, et (the end is blotted)	Martyrologium 1890 p. 116 (pdf 29)	yes	none
+2027-06-03	1954	Matutinum	350	quod décidéit	quod décidit	Acts 15:16; the 1909 has décidit; page of 1924 not looked at	no	none
+2027-06-03	1954	Prima	362	sub Galério Præsidæ	sub Galério Præside (broken over the line)	Martyrologium 1925 pdf 85 right	machine text only	none
+2027-06-03	1909	Prima	363	end: B	letter of the next day's head	Martyrologium 1890 p. 118 (pdf 30)	no	left out of the English
+2027-06-04	1909	Matutinum	411	latus et Cor: stemúsque	so on the page: stemúsque (the like lesson of 1924 has oremúsque)	Brev. 1909 vol. 2 p. 381 (pdf 463)	yes	translated as printed: "and let us stand"
+2027-06-04	1909	Nona	430	Psa1m. 68.	Psalm. 68. (a figure 1 for the letter l)	Brev. 1909 vol. 2 pdf 468	machine text only	none

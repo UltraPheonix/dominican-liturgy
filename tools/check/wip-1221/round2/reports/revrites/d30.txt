@@ -1,0 +1,106 @@
+
+###### ad The procession 
+R [1930, p. 161 (pdf 93)] {'x': 'short', 'if': 'via=ord'} -
+     SH This is for a Communion of the sick that is not Viaticum. The priest, in camisia, surplice and stole, gives it with one server. Everything is done as for Viaticum, but the question of faith is left out.
+     NOTE The book gives this form in three lines (p. 161): the priest does everything “as above”, leaves out the questions, and the server says the Confiteor and answers. It does not say whether the asking of pardon is kept when the community is not there.
+R [1930, p. 161 (pdf 93)] {'x': 'short', 'if': 'via=ord'} -
+     SH Holy water, and a vessel for washing the fingers, are made ready in the cell of the {sick friar|sick sister|sick friars|sick sisters}.
+R [1930, p. 158 (pdf 92)] {'if': 'via=viat'} Quando communicandus est Infirmus, fiat signum per ictus cum Campana Capituli, vel illa qua solet pulsari primum signum ad Horas, aliqualiter tamen prolixius quam sit primum signum ad Horas; et facto modico intervallo, iterum pulsetur eadem Campana, sed aliquantulum prolixius quam prius.
+     SH The bell of the Chapter, or the one that rings the first signal for the Hours, is rung by strokes, somewhat longer than for the Hours; after a short interval it is rung again, a little longer.
+     FIX The title in the book reads “De Communioni Infirmi”, a slip of the type for “De Communione Infirmi”.
+R [1930, p. 158 (pdf 92)] {'if': 'via=viat'} Sacrista interim provideat de Ministris, et de cereis pro comitantibus SS. Sacramentum, Umbella, seu Baldachino, et aliis necessariis.
+     SH Meanwhile the Sacristan sees to the ministers, to candles for those who walk with the Blessed Sacrament, to the canopy, and to whatever else is needed.
+R [1930, p. 158 (pdf 92)] {'if': 'via=viat'} Congregatis Fratribus, Prælatus, vel ille cui injunctum fuerit, indutus Camisia et Superpelliceo cum Stola, vadat cum Conventu ex Sacristia ad Ecclesiam, præcedentibus Ceroferariis indutis superpelliceis, et cereis accensis:
+     SH When all have gathered, the Prelate, or the priest charged with it, in camisia, surplice and stole, goes with the community from the sacristy to the church. Candle-bearers in surplices go before them with lighted candles.
+     NOTE The camisia is a linen garment with narrow sleeves, much the same as a rochet (Cæremoniale 1869, n. 537). The book does not give the colour of the stole.
+R [1930, p. 158 (pdf 92)] et accedens ad Altare ubi servatur Corpus Christi, prius genua flectens, reverenter assumat Corpus Christi, et reponat in Pyxide ad hoc parata, cooperta proprio suo cooperculo (vel Calice cooperto patena) et mappula munda;
+     SH At the altar where the Body of Christ is kept he kneels, takes it with reverence, and puts it in a pyx closed with its lid (or in a chalice covered with a paten), with a clean cloth over it.
+R [1930, p. 158 (pdf 92)] et imposito sibi prius super humeros oblongo velo decenti, accipiens utraque manu Vas cum SS. Sacramento, tectum extremitatibus Veli humeris impositi, procedat capite discooperto sub Umbella, seu Baldachino (a dignioribus, vel quibus commissum fuerit, deferendo), ad Infirmum hoc ordine:
+     SH He puts the long veil on his shoulders, takes the vessel in both hands, covered with the ends of the veil, and goes to the {sick friar|sick sister|sick friars|sick sisters} with his head uncovered[[via=viat|, under the canopy, which those of highest rank carry, or those charged with it.]][[via=ord|.]]
+R [1930, pp. 158-159 (pdf 92)] {'if': 'via=viat'} Primo procedant Ceroferarii, et alii duo Fratres sine Superpelliceis, quorum unus portet laternam cum lumine, et nolam, pulsando eam; et alter Aquam benedictam et ampullas cum vino et aqua; deinde sequatur Conventus, incipiendo a junioribus; ultimo loco Sacerdos deferens Corpus Christi,
+     SH They go in this order: the candle-bearers; {a friar|a sister|a friar|a sister} without surplice, with a lantern and a small bell, which {he|she|he|she} rings; another, with holy water and with cruets of wine and water; the community, the juniors first; last, the priest with the Body of Christ, and around it some {friars|sisters|friars|sisters} with lighted candles.
+R [1930, p. 159 (pdf 92)] {'if': 'via=viat'} dicens alternatim cum Conventu Psalmos Graduales: et circa Sacramentum aliqui Fratres gestent cereos accensos.
+     SH On the way the priest says the Gradual Psalms by turns with the community:
+   --- fold: The fifteen Gradual Psalms
+   --- fold: None
+R [1930, p. 161 (pdf 93)] {'x': 'full', 'if': 'via=ord'} ¶ In Communione Infirmorum, quæ non fit per modum Viatici, Sacerdos cum uno acolytho omnia peragat, ut supra, omittendo interrogationes.
+     SH 
+     NOTE The book gives this form in three lines (p. 161): the priest does everything “as above”, leaves out the questions, and the server says the Confiteor and answers. It does not say whether the asking of pardon is kept when the community is not there.
+R [1930, p. 161 (pdf 93)] {'if': 'via=ord'} In accessu ad Infirmum recitet Ps. *Miserére,* vel alia, alternatim cum Acolytho, qui portet lumen et nolam,
+     SH On the way he says the Psalm *Miserére*, or others, by turns with the server, who carries the light and the small bell:
+   --- fold: Psalm 50, Miserére
+   --- fold: None
+R [1930, p. 161 (pdf 93)] {'if': 'via=ord'} dicat *Confíteor,* et respondeat Sacerdoti. Aqua benedicta et vas pro ablutione in cella Infirmi præparentur.
+     SH 
+
+###### in In the sickroom 
+R [1930, p. 159 (pdf 92)] Cum autem Sacerdos pervenerit ad Infirmum, dicat aliquantulum alte:
+     SH On reaching the {sick friar|sick sister|sick friars|sick sisters}, the priest says in a somewhat raised voice, and [[via=viat|the community answers:]][[via=ord|the server answers:]]
+V [1930, p. 159 (pdf 92)] Pax huic dómui.
+R [1930, p. 159 (pdf 92)] Conventus respondeat:
+     SH 
+A [1930, p. 159 (pdf 92)] Et ómnibus habitántibus in ea.
+R [1930, p. 159 (pdf 92)] Deinde deponat Pyxidem cum SS. Sacramento super Corporale expansum super mensam coopertam linteo mundo, in qua sint duo candelabra cum cereis accensis, et cum imagine sanctissimi Crucifixi in medio eorum. Facta genuflexione, Sacerdos, conversus ad Infirmum, dicat Antiphonam:
+     SH He sets the pyx on a corporal, on a table covered with a clean cloth, where two candles are burning and a crucifix stands between them. He genuflects and, turned towards the {sick friar|sick sister|sick friars|sick sisters}, says the antiphon:
+T [1930, p. 159 (pdf 92)] Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.
+R [1930, p. 159 (pdf 92)] Et aspergat Infirmum et cubiculum Aqua benedicta.
+     SH He sprinkles the {sick friar|sick sister|sick friars|sick sisters} and the room with holy water. Then he says, and [[via=viat|the community answers:]][[via=ord|the server answers:]]
+R [1930, p. 159 (pdf 92)] Deinde dicat:
+     SH 
+V [1930, p. 159 (pdf 92)] {Salvum fac servum tuum|Salvam fac ancíllam tuam|Salvos fac servos tuos|Salvas fac ancíllas tuas},
+     NOTE The book prints these versicles and the prayer after them for one friar only. The feminine and the plural are the plain forms of the same words, as the book prints them elsewhere (pp. 13, 165 and 168).
+A [1930, p. 159 (pdf 92)] Deus meus, {sperántem|sperántem|sperántes|sperántes} in te.
+V [1930, p. 159 (pdf 92)] Mitte {ei|ei|eis|eis}, Dómine, auxílium de sancto;
+A [1930, p. 159 (pdf 92)] Et de Sion tuére {eum|eam|eos|eas}.
+V [1930, p. 159 (pdf 92)] Nihil profíciat inimícus in {eo|ea|eis|eis}.
+A [1930, p. 159 (pdf 92)] Et fílius iniquitátis non appónat nocére {ei|ei|eis|eis}.
+V [1930, p. 159 (pdf 92)] Esto {ei|ei|eis|eis}, Dómine, turris fortitúdinis,
+A [1930, p. 159 (pdf 92)] A fácie inimíci.
+V [1930, p. 159 (pdf 92)] Dómine, exáudi oratiónem meam;
+A [1930, p. 159 (pdf 92)] Et clamor meus ad te véniat.
+V [1930, p. 159 (pdf 92)] Dóminus vobíscum.
+A [1930, p. 159 (pdf 92)] Et cum spíritu tuo.
+O [1930, p. 160 (pdf 93)] Orémus
+P [1930, p. 160 (pdf 93)] Deus, infirmitátis humánæ singuláre præsídium, auxílii tui super {infírmum nostrum|infírmam nostram|infírmos nostros|infírmas nostras} osténde virtútem: ut ope misericórdiæ tuæ {adjútus|adjúta|adjúti|adjútæ}, Ecclésiæ tuæ sanctæ {incólumis|incólumis|incólumes|incólumes} repræsentári {mereátur|mereátur|mereántur|mereántur}. Per Christum [+Dóminum nostrum].
+A [1930, p. 160 (pdf 93)] Amen.
+
+###### ven The asking of pardon, and the Confiteor 
+R [1930, p. 160 (pdf 93)] Hac Oratione finita, Infirmus, ad insinuationem Sacerdotis qui facit Officium, roget humiliter Prælatum, et ceteros adstantes, ut si quid contra eos deliquit, ipsi misericorditer dimittatur; et Sacerdote ex parte Fratrum respondente quod ei totum dimittitur, Infirmus dicat *Confíteor;*
+     SH [[via=viat|At a sign from the priest, the {sick friar|sick sister|sick friars|sick sisters} humbly {asks|asks|ask|ask} the Prelate and all present to forgive {him|her|them|them} if {he|she|they|they} {has|has|have|have} offended them in anything, and the priest answers for {the friars|the sisters|the friars|the sisters} that all is forgiven. Then {he|she|they|they} {says|says|say|say}:]][[via=ord|At a sign from the priest, the {sick friar|sick sister|sick friars|sick sisters} humbly {asks|asks|ask|ask} those present to forgive {him|her|them|them} if {he|she|they|they} {has|has|have|have} offended them in anything, and the priest answers that all is forgiven. Then the server says:]]
+T [B1924, p. 30 (pdf 108)] {'help': 1} Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.
+     NOTE The Processional prints only “Confíteor”. The words are those of the Breviary, where one says it before the brethren, at Prime. It is printed there for friars (“vobis Fratres”).
+R [1930, p. 160 (pdf 93)] {'if': 'via=viat', 'or': 1} vel si illud dicere nequiverit, tundens pectus suum, si commode poterit, dicat
+     SH If {he|she|they|they} cannot say it, {he|she|they|they} {strikes|strikes|strike|strike} {his|her|their|their} breast, if {he|she|they|they} can, and {says|says|say|say}:
+T [1930, p. 160 (pdf 93)] {'if': 'via=viat', 'or': 1} Mea culpa de ómnibus peccátis meis.
+R [1930, p. 160 (pdf 93)] {'if': 'via=viat', 'or': 1} Conventus vero pro ipso dicat *Confíteor.*
+     SH and the community says the Confiteor for {him|her|them|them}.
+R [1930, p. 160 (pdf 93)] Et Sacerdos dicat
+     SH Then the priest says:
+T [1930, p. 160 (pdf 93)] Misereátur {tui|tui|vestri|vestri} omnípotens Deus, et dimíttat {tibi ómnia peccáta tua|tibi ómnia peccáta tua|vobis ómnia peccáta vestra|vobis ómnia peccáta vestra}, líberet {te|te|vos|vos} ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat {te|te|vos|vos} ad vitam ætérnam. Amen.
+R [1930, p. 160 (pdf 93)] Postea Prælatus, sive faciat Officium, sive non, dicat:
+     SH [[via=viat|Then the Prelate, whether or not he is the priest who gives Communion, says the following; if he is absent, the priest says it:]][[via=ord|Then the Prelate says the following; if he is absent, the priest says it:]]
+T [1930, p. 160 (pdf 93)] Absolutiónem et remissiónem ómnium peccatórum tríbuat {tibi|tibi|vobis|vobis} omnípotens et miséricors Dóminus. Amen.
+R [1930, p. 160 (pdf 93)] ¶ Si vero Prælatus absens fuerit, tunc Sacerdos faciens Officium dicat *Absolutiónem,* etc.
+     SH 
+   --- fold: If the {sick friar is|sick sister is|sick friars include|sick sisters include} the Prelate
+
+###### com Holy Communion 
+R [1930, p. 161 (pdf 93)] {'if': 'via=viat'} His expeditis, Sacerdos proponat Infirmo Eucharistiam, et quærat ab eo:
+     SH The priest holds the Eucharist before the {sick friar|sick sister|sick friars|sick sisters}, and asks:
+T [1930, p. 161 (pdf 93)] {'if': 'via=viat'} Credis quod hic sit Christus Salvátor mundi?
+R [1930, p. 161 (pdf 93)] [[via=viat|Et responso *Credo,* ]]porrigat ei Eucharistiam, dicens:
+     SH [[via=viat|The {sick friar|sick sister|sick friars|sick sisters} {answers|answers|answer|answer} *Credo.* The priest gives {him|her|them|them} the Eucharist, saying:]][[via=ord|The priest gives the {sick friar|sick sister|sick friars|sick sisters} the Eucharist, saying:]]
+F [1930, p. 161 (pdf 93)] Corpus Dómini nostri Jesu Christi custódiat te, et perdúcat ad vitam ætérnam. Amen.
+
+###### fin Conclusion 
+R [1930, p. 161 (pdf 93)] Postea abluat digitos in vas ad hoc præparatum, eosque Purificatorio tergat, et det Infirmo ablutionem.
+     SH He washes his fingers in the vessel made ready for this, dries them with a purificator, and gives the {sick friar|sick sister|sick friars|sick sisters} the water of the washing. Then he says:
+R [1930, p. 161 (pdf 93)] Quo facto, dicat:
+     SH 
+V [1930, p. 161 (pdf 93)] Dóminus vobíscum.
+A [1930, p. 161 (pdf 93)] Et cum spíritu tuo.
+O [1930, p. 161 (pdf 93)] Orémus
+P [1930, p. 161 (pdf 93)] Exáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus: et míttere dignéris sanctum Angelum tuum de cælis, qui custódiat, fóveat, prótegat, vísitet, atque deféndat omnes habitántes in hoc habitáculo. Per Christum Dóminum nostrum.
+A [1930, p. 161 (pdf 93)] Amen.
+R [1930, p. 161 (pdf 93)] Postea revertantur eo ordine, quo venerunt, ad Sacristiam, extinctis luminibus, et sine pulsu nolæ: nisi forte in casu, quo Corpus Domini contingeret reportari.
+     SH They go back to the sacristy [[via=viat|in the order in which they came, ]][[via=ord|]]with the lights put out and without ringing the bell, unless the Body of the Lord is being carried back.

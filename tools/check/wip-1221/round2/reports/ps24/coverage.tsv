@@ -1,0 +1,479 @@
+text (§)	psalm or canticle	verses	book page	pdf	days	first seen (day, Hour)	read by eye	times read
+§50.64247aa2c0	1:1	7	4	80	83	2026-11-11 Matutinum	yes	2
+§50.8a12e54706	2:1	13	5	81	82	2026-11-11 Matutinum	yes	2
+§50.35c9272b84	3:2	8	5	81	72	2026-11-11 Matutinum	yes	2
+§50.7251bc682b	8:2	9	6	82	113	2026-11-01 Matutinum	yes	2
+§50.28f8ee7152	9:2	10	6,7	82,83	38	2026-11-29 Matutinum	yes	2
+§50.d59758b4d6	9:12	11	7	83	39	2026-11-29 Matutinum	yes	2
+§50.08f6d0a7a7	9:22	13	7,8	83,84	36	2026-11-29 Matutinum	yes	2
+§50.1e674e0fad	9:33	8	8	84	37	2026-11-29 Matutinum	yes	2
+§51.599030c749	10:2	8	8,9	84,85	53	2026-11-29 Matutinum	yes	2
+§59.bf0a272472	92:1	7	11	87	185	2026-11-01 Laudes	yes	2
+§59.a7ec7c4a4d	99:2	5	11	87	185	2026-11-01 Laudes	yes	2
+§56.00a371aeab	62:2	10	11,12	87,88	190	2026-11-01 Laudes	yes	2
+§66.9794b47053	C:canticum_trium_puerorum	20	12	88	185	2026-11-01 Laudes	yes	2
+§64.bc553dd4b0	148:1	13	13	91	188	2026-11-01 Laudes	yes	2
+§55.9cb4bd4a52	50:3	20	13,14	91,92	14	2026-11-02 Laudes	yes	2
+§61.4cb79ae810	117:1	29	14,15	92,93	9	2027-01-24 Laudes	yes	2
+§56.f31549e71d	62:2#1	10	15,16	93,94	9	2027-01-24 Laudes	yes	2
+§66.3aa276c909	C:canticum_trium_puerorum#1	7	16	94	9	2027-01-24 Laudes	yes	2
+§64.6d26d3962a	148:1#1	13	16	94	9	2027-01-24 Laudes	yes	2
+§61.d9ece5d9d7	116:1	2	21	99	420	2026-11-01 Prima	yes	1 (and once in trial sheets)
+§61.5d7c2f40b4	117:1#1	29	23,24	101,102	30	2026-11-29 Prima	yes	1 (and once in trial sheets)
+§61.55c3ef7191	118:1	16	24	102	30	2026-11-29 Prima	yes	1 (and once in trial sheets)
+§61.3e5d94a7ff	118:17	16	24,25	102,103	30	2026-11-29 Prima	yes	1 (and once in trial sheets)
+§59.c45500b99c	92:1#1	7	25	103	9	2027-01-24 Prima	yes	1 (and once in trial sheets)
+§59.f75df9579d	99:2#1	5	25	103	9	2027-01-24 Prima	yes	2
+§61.4679f12993	118:1#1	16	25,26	103,104	9	2027-01-24 Prima	yes	2
+§61.3e5d94a7ff	118:17#1	16	26	104	30	2026-11-29 Prima	yes	2
+§55.341bef9bd6	53:3	7	27	105	147	2026-11-01 Prima	yes	2
+§61.0d77040b84	118:1#2	16	27	105	147	2026-11-01 Prima	yes	2
+§61.86c7d4fdae	118:17#2	16	27,28	105,106	147	2026-11-01 Prima	yes	2
+§61.af3003a20c	118:33	16	32	110	186	2026-11-01 Tertia	yes	2
+§61.5678c8ac9b	118:49	16	32,33	110,111	186	2026-11-01 Tertia	yes	2
+§61.983a458cf4	118:65	16	33	111	186	2026-11-01 Tertia	yes	2
+§61.43d5883de6	118:81	16	34,35	112,113	186	2026-11-01 Sexta	yes	2
+§61.33ff6731ff	118:97	16	35	113	186	2026-11-01 Sexta	yes	2
+§61.a3f2689f1a	118:113	16	35,36	113,114	186	2026-11-01 Sexta	yes	2
+§61.90e528a0ad	118:129	16	37	115	186	2026-11-01 Nona	yes	2
+§61.42a14de9f4	118:145	16	37,38	115,116	186	2026-11-01 Nona	yes	2
+§61.3190af5c1c	118:161	16	38	116	186	2026-11-01 Nona	yes	2
+§60.5a4c239cd7	109:1	8	39,40	117,118	153	2026-11-01 Vespera	yes	2
+§61.875f105acb	110:1	10	40	118	83	2026-12-06 Vespera	yes	2
+§61.2c832fcc3b	111:1	9	40	118	94	2026-11-13 Vespera	yes	2
+§61.3467ea2bd5	112:1	8	41	119	118	2026-11-01 Vespera	yes	2
+§61.0d42919c5c	113:1	27	41,42	119,120	32	2026-12-06 Vespera	yes	2
+§66.bb3522bec1	C:canticum_b_mariae_v_	10	44	122	393	2026-11-01 Vespera	yes	2
+§61.8d39ff9de9	112:1#1	8	45	123	86	2026-11-11 Vespera	yes	2
+§61.790065a049	116:1#1	2	45	123	86	2026-11-11 Vespera	yes	2
+§64.ca1f832e18	145:2	9	45,46	123,124	89	2026-11-01 Vespera	yes	2
+§64.38342d7347	146:1	12	46	124	35	2026-11-05 Laudes	yes	2
+§64.62bef2fdb8	147:1	9	46,47	124,125	134	2026-11-09 Vespera	yes	2
+§66.cc37b15ecd	C:canticum_b_mariae_v_lucae_i	10	47	125	27	2026-12-24 Vespera	yes	2
+§50.989e158c74	4:2	10	49	127	252	2026-11-01 Completorium	yes	1 (and once in trial sheets)
+§59.afa8ecd91f	90:1	16	49,50	127,128	249	2026-11-01 Completorium	yes	1 (and once in trial sheets)
+§63.43f633deec	133:1	4	50	128	249	2026-11-01 Completorium	yes	1 (and once in trial sheets)
+§66.6f6cae099d	C:canticum_simeonis_luc_2	4	51	129	420	2026-11-01 Completorium	yes	1 (and once in trial sheets)
+§51.bd0888378f	13:1	11	59	137	32	2026-11-16 Matutinum	yes	2
+§51.ea663b02f7	14:1	7	59	137	66	2026-11-11 Matutinum	yes	2
+§51.71e0180f63	16:1	17	59,60	137,138	33	2026-11-16 Matutinum	yes	2
+§51.4c68a16d77	17:2	18	60,61	138,139	31	2026-11-16 Matutinum	yes	2
+§51.8497904b23	17:17	19	61,62	139,140	31	2026-11-16 Matutinum	yes	2
+§51.8845926cee	17:36	17	62	140	31	2026-11-16 Matutinum	yes	2
+§51.4659b8e026	19:2	10	62,63	140,141	40	2026-11-16 Matutinum	yes	2
+§52.ec77c17bee	20:2	13	63	141	60	2026-11-11 Matutinum	yes	1
+§52.856c846a60	29:2	15	63,64	141,142	35	2026-11-16 Matutinum	yes	1
+§54.6bb070d3c5	46:2	9	65	143	62	2026-11-16 Laudes	yes	1
+§50.526caf764b	5:2	15	65,66	143,144	59	2026-11-02 Matutinum	yes	1
+§52.29b3aacbb8	28:1	10	66	144	37	2026-11-16 Laudes	yes	1
+§66.7b23394ffe	C:canticum_david	7	66,67	144,145	28	2026-11-16 Laudes	yes	1
+§61.15b6a027f8	116:1#2	2	67	145	28	2026-11-16 Laudes	yes	1
+§55.1d525878ad	50:3#1	20	67,68	145,146	36	2026-11-04 Matutinum	yes	1
+§50.e591bd97b2	5:2#1	15	68	146	3	2027-03-15 Laudes	yes	1
+§52.4274d5db63	28:1#1	10	68,69	146,147	3	2027-03-15 Laudes	yes	1
+§66.247ebc73a3	C:canticum_isaiae	7	69	147	3	2027-03-15 Laudes	yes	1
+§61.15b6a027f8	116:1#3	2	69	147	28	2026-11-16 Laudes	yes	1
+§66.46da1429d6	C:canticum_zachariae_luc_i	12	72,73	150,151	420	2026-11-01 Laudes	yes	1
+§52.20fe2b4475	23:1	10	73,74	151,152	104	2026-11-09 Matutinum	yes	1
+§51.5a3ececf55	18:2	7	74	152	95	2026-11-01 Matutinum	yes	1
+§51.5f6127a70a	18:8	9	74	152	95	2026-11-01 Matutinum	yes	1
+§52.fddc36449b	26:1	11	75,76	153,154	39	2026-11-02 Matutinum	yes	1
+§52.b1828c8701	26:7	9	76	154	39	2026-11-02 Matutinum	yes	1
+§52.a2b4d3e0de	27:1	12	76	154	35	2026-11-16 Tertia	yes	1
+§53.8d9cde8804	30:2	10	79	157	36	2026-11-16 Sexta	yes	1
+§53.13f1b3a97a	30:10	12	79	157	36	2026-11-16 Sexta	yes	1
+§53.c2cc33d4b9	30:20	9	79,80	157,158	36	2026-11-16 Sexta	yes	1
+§53.3d7668c37d	31:1	14	82	160	37	2026-11-12 Matutinum	yes	1
+§53.7b476fe32a	32:1	11	82	160	45	2026-11-01 Matutinum	yes	1
+§53.ac2cbb2754	32:12	11	82,83	160,161	45	2026-11-01 Matutinum	yes	1
+§61.8988cd7f7c	114:1	9	85	163	26	2026-11-01 Vespera	yes	1
+§61.ab33b0bfe1	115:1	8	85,86	163,164	82	2026-11-01 Vespera	yes	1
+§61.e9ca84f943	119:1	6	86	164	28	2026-11-01 Vespera	yes	1
+§62.859652dbe2	120:1	8	86	164	26	2026-11-01 Vespera	yes	1
+§62.4b4029ff81	121:1	9	86	164	60	2026-11-02 Vespera	yes	1
+§66.bb3522bec1	C:canticum_b_mariae_v_lucae_i#1	10	90	168	393	2026-11-01 Vespera	yes	1
+§50.64fae0b781	6:2	10	90,91	168,169	27	2026-11-02 Matutinum	yes	1
+§50.89db274c63	7:2	10	91	169	28	2026-11-02 Matutinum	yes	1
+§50.384c36e595	7:11	8	91	169	28	2026-11-02 Matutinum	yes	1
+§53.566858fec3	34:1	12	92	170	34	2026-11-03 Matutinum	yes	1
+§53.ffabd55e53	34:11	8	92,93	170,171	34	2026-11-03 Matutinum	yes	1
+§53.4676aaeb10	34:18	12	93	171	34	2026-11-03 Matutinum	yes	1
+§53.39b54080d9	36:1	16	93,94	171,172	35	2026-11-03 Matutinum	yes	1
+§53.93504e4d45	36:16	15	94,95	172,173	35	2026-11-03 Matutinum	yes	1
+§53.46da55d506	36:30	11	95	173	35	2026-11-03 Matutinum	yes	1
+§53.274554c01b	37:2	10	95,96	173,174	35	2026-11-03 Matutinum	yes	1
+§53.85c182b46b	37:12	13	96	174	35	2026-11-03 Matutinum	yes	1
+§53.b8aba6c85c	38:2	18	96,97	174,175	34	2026-11-03 Matutinum	yes	1
+§59.8beac6abfb	95:1	13	98	176	85	2026-11-03 Laudes	yes	1
+§54.0ea8677494	42:1	6	98,99	176,177	42	2026-11-03 Laudes	yes	1
+§56.5065eb7d74	66:2	6	99	177	33	2026-11-03 Laudes	yes	1
+§66.08b3e4f77b	C:canticum_tobiae	11	99	177	33	2026-11-03 Laudes	yes	1
+§63.67866c82c9	134:1	21	99,100	177,178	33	2026-11-03 Laudes	yes	1
+§55.9ea8eb128d	50:3#2	20	100,101	178,179	3	2027-01-26 Laudes	yes	1
+§54.0ea8677494	42:1#1	6	101	179	42	2026-11-03 Laudes	yes	1
+§56.5ff88e4332	66:2#1	6	101,102	179,180	3	2027-01-26 Laudes	yes	1
+§66.4e4393be89	C:canticum_ezechiae	15	102	180	6	2026-11-02 Laudes	yes	1
+§63.bcf0d91b56	134:1#1	21	102,103	180,181	3	2027-01-26 Laudes	yes	1
+§52.e40f9a3da5	24:1	8	104	182	41	2026-11-02 Matutinum	yes	1
+§52.e53bd00c8a	24:8	7	104	182	41	2026-11-02 Matutinum	yes	1
+§52.24a25fd7db	24:15	8	104	182	41	2026-11-02 Matutinum	yes	1
+§53.423e47c35e	39:2	11	105	183	40	2026-11-02 Matutinum	yes	1
+§53.c50a9a693d	39:10	7	105,106	183,184	40	2026-11-02 Matutinum	yes	1
+§53.4b6eb2549c	39:15	6	106	184	40	2026-11-02 Matutinum	yes	1
+§54.edaaaa3e8a	40:2	14	106,107	184,185	44	2026-11-02 Matutinum	yes	1
+§54.3894e5281b	41:2	7	107	185	48	2026-11-02 Matutinum	yes	1
+§54.ba14888891	41:7	9	107	185	48	2026-11-02 Matutinum	yes	1
+§54.10a8c4da9b	43:2	10	108	186	37	2026-11-03 Nona	yes	1
+§54.0cc4d74c01	43:10	11	108	186	37	2026-11-03 Nona	yes	1
+§54.efab36f380	43:21	7	108,109	186,187	37	2026-11-03 Nona	yes	1
+§62.eeaef69b31	122:1	5	109	187	29	2026-11-03 Vespera	yes	1
+§62.3929b67085	123:1	8	109	187	29	2026-11-03 Vespera	yes	1
+§62.b78cc2fd4c	124:1	5	109,110	187,188	29	2026-11-03 Vespera	yes	1
+§62.77b16f0226	125:1	8	110	188	68	2026-11-01 Vespera	yes	1
+§62.387b8545c6	126:1	6	110	188	65	2026-11-03 Vespera	yes	1
+§51.aae7df9aef	11:2	9	110,111	188,189	28	2026-11-03 Completorium	yes	1
+§51.1b79499091	12:1	6	111	189	28	2026-11-03 Completorium	yes	1
+§51.27206a2532	15:1	11	111	189	41	2026-11-03 Completorium	yes	1
+§54.f041d29df9	44:2	11	112	190	94	2026-11-01 Matutinum	yes	1
+§54.6155a9c029	44:11	9	113	191	94	2026-11-01 Matutinum	yes	1
+§54.59c8e0af0f	45:2	11	113	191	84	2026-11-01 Matutinum	yes	1
+§54.cd996163fe	47:2	13	114	192	57	2026-11-04 Matutinum	yes	1
+§54.e01edbb120	48:2	12	114,115	192,193	38	2026-11-04 Matutinum	yes	1
+§54.7bbf26b67f	48:14	9	115	193	38	2026-11-04 Matutinum	yes	1
+§54.6e8ef60e78	49:1	16	115,116	193,194	36	2026-11-04 Matutinum	yes	1
+§54.23bdf84867	49:16	8	116	194	30	2026-11-04 Matutinum	yes	1
+§55.1d525878ad	50:3#3	20	116,117	194,195	36	2026-11-04 Matutinum	yes	1
+§54.c918802ae7	49:1#1	7	117	195	4	2027-02-10 Matutinum	yes	1
+§54.293a7a0809	49:7	9	117,118	195,196	10	2026-12-09 Matutinum	yes	1
+§54.4d756dc4f5	49:16#1	8	118	196	4	2027-02-10 Matutinum	yes	1
+§59.e3c8ba650a	96:1	13	119	197	110	2026-11-04 Laudes	yes	1
+§56.05ffe05b1a	64:2	14	119,120	197,198	39	2026-11-02 Laudes	yes	1
+§60.bc614839d8	100:1	10	120	198	37	2026-11-04 Laudes	yes	1
+§66.d443b279c2	C:canticum_iudith_iudith_16_15_21	8	120,121	198,199	37	2026-11-04 Laudes	yes	1
+§64.7d9b822ff2	145:2#1	9	121	199	37	2026-11-04 Laudes	yes	1
+§55.1d525878ad	50:3#4	20	121,122	199,200	36	2026-11-04 Matutinum	yes	1
+§56.6d37cca6d2	64:2#1	14	122,123	200,201	4	2027-02-10 Laudes	yes	1
+§60.bc614839d8	100:1#1	10	123	201	37	2026-11-04 Laudes	yes	1
+§66.a3cc8227d4	C:canticum_annae	16	123,124	201,202	4	2027-02-10 Laudes	yes	1
+§64.7d9b822ff2	145:2#2	9	124	202	37	2026-11-04 Laudes	yes	1
+§52.92230f4a9d	25:1	12	125	203	43	2026-11-04 Prima	yes	1
+§55.f59e7625c2	51:3	9	125	203	42	2026-11-04 Prima	yes	1
+§55.bce38cfdda	52:1	8	125,126	203,204	42	2026-11-04 Prima	yes	1
+§55.58b149d289	53:3#1	7	126	204	42	2026-11-04 Tertia	yes	1
+§55.5268c9b824	54:2	17	127	205	42	2026-11-04 Tertia	yes	1
+§55.7198b8ee7c	54:17	10	127	205	42	2026-11-04 Tertia	yes	1
+§55.cb40222346	55:2	13	128	206	43	2026-11-04 Sexta	yes	1
+§55.b2af96e334	56:2	14	128,129	206,207	42	2026-11-04 Sexta	yes	1
+§55.c790207d9c	57:2	11	129	207	42	2026-11-04 Sexta	yes	1
+§55.fe22516538	58:2	10	129,130	207,208	43	2026-11-04 Nona	yes	1
+§55.03a766bffd	58:12	10	130	208	43	2026-11-04 Nona	yes	1
+§55.940d7e6399	59:3	13	130,131	208,209	42	2026-11-04 Nona	yes	1
+§62.3c2ee9be46	127:1	7	131	209	39	2026-11-04 Vespera	yes	1
+§62.ef90002621	128:1	7	131	209	28	2026-11-04 Vespera	yes	1
+§62.172d03480d	129:1	8	131,132	209,210	48	2026-11-01 Vespera	yes	1
+§63.d7a0e7713e	130:1	5	132	210	28	2026-11-04 Vespera	yes	1
+§63.614516b812	131:1	19	132	210	40	2026-11-04 Vespera	yes	1
+§53.47bee643e2	33:2	10	133	211	51	2026-11-01 Matutinum	yes	1
+§53.cad26014ab	33:12	12	133,134	211,212	51	2026-11-01 Matutinum	yes	1
+§56.c514fb41dd	60:2	8	134	212	49	2026-11-04 Completorium	yes	1
+§56.633274edf7	61:2	11	134,135	212,213	38	2026-11-05 Matutinum	yes	1
+§56.9a1f636851	65:1	11	135	213	46	2026-11-05 Matutinum	yes	1
+§56.dde7e3c334	65:13	8	135,136	213,214	46	2026-11-05 Matutinum	yes	1
+§56.25bafa4631	67:2	11	136	214	45	2026-11-05 Matutinum	yes	1
+§56.6e60c605c3	67:12	14	136,137	214,215	45	2026-11-05 Matutinum	yes	1
+§56.40461ed9aa	67:25	13	137	215	45	2026-11-05 Matutinum	yes	1
+§56.f2adbc59c5	68:2	16	138	216	39	2026-11-05 Matutinum	yes	1
+§56.68dd5f43cf	68:14	17	138,139	216,217	39	2026-11-05 Matutinum	yes	1
+§56.67c86bef25	68:30	9	139	217	39	2026-11-05 Matutinum	yes	1
+§59.a30e737341	97:1	10	140	218	78	2026-11-05 Laudes	yes	1
+§58.f62d076bc5	89:1	19	140,141	218,219	36	2026-11-05 Laudes	yes	1
+§53.8c99c180c6	35:2	13	141,142	219,220	40	2026-11-05 Laudes	yes	1
+§66.4e174d0bdd	C:canticum_ieremiae	9	142	220	35	2026-11-05 Laudes	yes	1
+§64.38342d7347	146:1#1	12	142	220	35	2026-11-05 Laudes	yes	1
+§55.6c1a051a00	50:3#5	20	143	221	3	2026-12-17 Laudes	yes	1
+§58.e2ef5a2747	89:1#1	19	144	222	3	2026-12-17 Laudes	yes	1
+§53.8c99c180c6	35:2#1	13	144,145	222,223	40	2026-11-05 Laudes	yes	1
+§66.ff88fb992b	C:canticum_moysis	22	145,146	223,224	4	2026-12-17 Laudes	yes	1
+§64.a0eeb2f6d8	146:1#2	12	146	224	3	2026-12-17 Laudes	yes	1
+§52.540c7a7f9a	22:1	9	147	225	53	2026-11-02 Matutinum	yes	1
+§57.aac444934c	71:2	8	147	225	57	2026-11-05 Prima	yes	1
+§57.6162fa7114	71:9	12	147,148	225,226	57	2026-11-05 Prima	yes	1
+§57.536e6debc7	72:1	9	148	226	42	2026-11-05 Tertia	yes	1
+§57.119cf3bda3	72:10	8	149	227	42	2026-11-05 Tertia	yes	1
+§57.fafce625fb	72:18	11	149	227	42	2026-11-05 Tertia	yes	1
+§57.1becd75144	73:1	10	150	228	43	2026-11-05 Sexta	yes	1
+§57.9b6e6661dc	73:10	8	150	228	43	2026-11-05 Sexta	yes	1
+§57.46a847d8a3	73:18	6	150	228	43	2026-11-05 Sexta	yes	1
+§57.c6915e49c7	74:2	10	151	229	58	2026-11-05 Nona	yes	1
+§57.b502b0c652	75:2	6	151	229	45	2026-11-05 Nona	yes	1
+§57.9000a3623a	75:8	6	151,152	229,230	45	2026-11-05 Nona	yes	1
+§63.f76a53f838	132:1	4	152	230	27	2026-11-05 Vespera	yes	1
+§63.a08d460d8a	135:1	9	152	230	27	2026-11-05 Vespera	yes	1
+§63.05eabcf7c1	135:10	18	152,153	230,231	27	2026-11-05 Vespera	yes	1
+§63.3864643293	136:1	12	153	231	27	2026-11-05 Vespera	yes	1
+§63.18528de8a0	137:1	9	153,154	231,232	31	2026-11-01 Vespera	yes	1
+§56.c729d8720e	69:2	7	154	232	30	2026-11-05 Completorium	yes	1
+§57.ef2fe0f4f9	70:1	13	154,155	232,233	30	2026-11-05 Completorium	yes	1
+§57.5f7cf1b9f2	70:13	13	155	233	30	2026-11-05 Completorium	yes	1
+§57.78b0727c04	77:1	11	156	234	33	2026-11-06 Matutinum	yes	1
+§57.7717f94eec	77:9	8	156,157	234,235	33	2026-11-06 Matutinum	yes	1
+§57.672b1a9e7e	77:17	16	157	235	33	2026-11-06 Matutinum	yes	1
+§57.64276d55ef	77:32	11	157,158	235,236	34	2026-11-06 Matutinum	yes	1
+§57.3624ddd030	77:42	18	158,159	236,237	34	2026-11-06 Matutinum	yes	1
+§57.0b92b1db77	77:59	14	159	237	34	2026-11-06 Matutinum	yes	1
+§57.9abc129402	78:1	15	159,160	237,238	34	2026-11-06 Matutinum	yes	1
+§58.da2ebe75b8	80:2	15	160,161	238,239	42	2026-11-06 Matutinum	yes	1
+§58.1d4459bd3e	82:2	17	161	239	34	2026-11-06 Matutinum	yes	1
+§59.9650babafe	98:1	10	162,163	240,241	54	2026-11-06 Laudes	yes	1
+§64.638bbec64e	142:1	14	163	241	33	2026-11-06 Laudes	yes	1
+§58.b50c868286	84:2	14	163,164	241,242	41	2026-11-06 Laudes	yes	1
+§66.2f4494e258	C:canticum_isaiae#1	16	164	242	32	2026-11-06 Laudes	yes	1
+§64.e6e28e28f7	147:1#1	9	165	243	32	2026-11-06 Laudes	yes	1
+§55.1d525878ad	50:3#6	20	165,166	243,244	36	2026-11-04 Matutinum	yes	1
+§64.fa9f26e57a	142:1#1	14	166	244	4	2026-12-18 Laudes	yes	1
+§58.fc2c550013	84:2#1	14	167	245	4	2026-12-18 Laudes	yes	1
+§66.eb284c18d8	C:canticum_habacuc	32	167,168	245,246	5	2026-12-18 Laudes	yes	1
+§64.e6e28e28f7	147:1#2	9	168	246	32	2026-11-06 Laudes	yes	1
+§52.cf664097bc	21:2	11	169	247	41	2026-11-06 Prima	yes	1
+§52.52cc371837	21:13	12	169,170	247,248	41	2026-11-06 Prima	yes	1
+§52.1a82067f9f	21:24	11	170	248	41	2026-11-06 Prima	yes	1
+§57.cd9fbbcea5	79:2	8	171	249	39	2026-11-06 Tertia	yes	1
+§57.abe2abcdb8	79:9	12	171	249	39	2026-11-06 Tertia	yes	1
+§58.806ee690e1	81:1	8	171,172	249,250	39	2026-11-06 Tertia	yes	1
+§58.5e341925af	83:2	7	172	250	55	2026-11-01 Matutinum	yes	1
+§58.1d5c2ae527	83:9	6	172,173	250,251	55	2026-11-01 Matutinum	yes	1
+§58.0c7b18f9d6	86:1	7	173	251	79	2026-11-06 Sexta	yes	1
+§58.d76b17518c	88:2	18	173,174	251,252	44	2026-11-06 Nona	yes	1
+§58.88ac202293	88:20	18	174	252	44	2026-11-06 Nona	yes	1
+§58.5cc967c824	88:39	15	174,175	252,253	44	2026-11-06 Nona	yes	1
+§63.d28f3a184d	138:1	12	175,176	253,254	42	2026-11-06 Vespera	yes	1
+§63.2d5bfbe320	138:14	11	176	254	42	2026-11-06 Vespera	yes	1
+§63.909db3924b	139:2	14	176,177	254,255	33	2026-11-01 Vespera	yes	1
+§64.094110f430	140:1	11	177	255	30	2026-11-06 Vespera	yes	1
+§64.0763485218	141:2	10	177	255	30	2026-11-06 Vespera	yes	1
+§57.d9a58abdd8	76:2	12	178	256	28	2026-11-06 Completorium	yes	1
+§57.d69b6d98de	76:14	8	178	256	28	2026-11-06 Completorium	yes	1
+§58.16ce31ffae	85:1	16	178,179	256,257	34	2026-11-06 Completorium	yes	1
+§60.79dd8ce62f	104:1	15	180	258	39	2026-11-07 Matutinum	yes	1
+§60.7e4144d5e4	104:16	11	180,181	258,259	39	2026-11-07 Matutinum	yes	1
+§60.81f802186b	104:28	18	181	259	39	2026-11-07 Matutinum	yes	1
+§60.4989566f69	105:1	16	182	260	39	2026-11-07 Matutinum	yes	1
+§60.654ef4e3d2	105:16	15	182,183	260,261	39	2026-11-07 Matutinum	yes	1
+§60.b4a9042d1b	105:32	16	183,184	261,262	39	2026-11-07 Matutinum	yes	1
+§60.82ca9919dd	106:1	14	184	262	38	2026-11-07 Matutinum	yes	1
+§60.88daa4495d	106:15	16	184,185	262,263	38	2026-11-07 Matutinum	yes	1
+§60.2cdaa4d51f	106:31	13	185	263	38	2026-11-07 Matutinum	yes	1
+§64.e5781abeb3	149:1	9	186,187	264,265	39	2026-11-07 Laudes	yes	1
+§59.47c176c9fd	91:2	15	187	265	35	2026-11-01 Matutinum	yes	1
+§56.df37a544f4	63:2	11	187,188	265,266	50	2026-11-07 Laudes	yes	1
+§66.df81ab8bba	C:canticum_ecclesiastici	16	188	266	33	2026-11-07 Laudes	yes	1
+§65.78335c1446	150:1	5	188	266	35	2026-11-02 Laudes	yes	1
+§55.1d525878ad	50:3#7	20	189	267	36	2026-11-04 Matutinum	yes	1
+§59.6a2b83d686	91:2#1	15	189,190	267,268	6	2026-12-19 Laudes	yes	1
+§56.df37a544f4	63:2#1	11	190	268	50	2026-11-07 Laudes	yes	1
+§66.77c0e6b19e	C:canticum_moysis_deut_32_1_43	65	190,191,192,193	268,269,270,271	6	2026-12-19 Laudes	yes	1
+§65.6866953417	150:1#1	5	193	271	6	2026-12-19 Laudes	yes	1
+§59.71e3f6e33b	93:1	11	193,194	271,272	47	2026-11-07 Prima	yes	1
+§59.996b6ffeb2	93:12	12	194	272	47	2026-11-07 Prima	yes	1
+§60.757c169c4b	107:2	14	194,195	272,273	45	2026-11-07 Prima	yes	1
+§60.86244363f0	101:2	13	195,196	273,274	40	2026-11-07 Tertia	yes	1
+§60.bbcab51cd5	101:14	10	196	274	40	2026-11-07 Tertia	yes	1
+§60.0278365a33	101:24	6	196	274	40	2026-11-07 Tertia	yes	1
+§60.a3575e9440	103:1	13	197	275	48	2026-11-07 Sexta	yes	1
+§60.826d86d57c	103:13	11	197	275	48	2026-11-07 Sexta	yes	1
+§60.0eb6789750	103:24	12	197,198	275,276	48	2026-11-07 Sexta	yes	1
+§60.e82300fe07	108:2	12	198,199	276,277	40	2026-11-07 Nona	yes	1
+§60.b5a9c30277	108:14	8	199	277	40	2026-11-07 Nona	yes	1
+§60.111b1122e8	108:22	10	199	277	40	2026-11-07 Nona	yes	1
+§64.36a766c5d9	143:1	9	200	278	36	2026-11-07 Vespera	yes	1
+§64.70be7c572a	143:9	9	200	278	36	2026-11-07 Vespera	yes	1
+§64.80dbf0ffd2	144:1	7	200,201	278,279	36	2026-11-07 Vespera	yes	1
+§64.dea2455c12	144:8	6	201	279	36	2026-11-07 Vespera	yes	1
+§64.9e753b3600	144:13	9	201	279	36	2026-11-07 Vespera	yes	1
+§66.bb3522bec1	C:canticum_b_mariae_v_lucae_i#2	10	205	283	393	2026-11-01 Vespera	yes	1
+§58.e15895f3ff	87:2	19	205,206	283,284	38	2026-11-07 Completorium	yes	1
+§60.07dedd7e7e	102:1	12	206	284	40	2026-11-01 Matutinum	yes	1
+§60.139c5b6ae8	102:13	10	206,207	284,285	40	2026-11-01 Matutinum	yes	1
+(day files)	Ps. 94, p. 56	5	56	134	390	2026-11-01 Matutinum	yes	1
+(day files)	Ps. 94, pp. 1-2	5	1,2	77,78	19	2027-01-17 Matutinum	yes	1
+(day files)	Ps. 94, Epiphany	10	353,354	431,432	1	2027-01-06 Matutinum	yes	1
+(day files)	Ps. 94, Septuagesima	5	431	509	3	2027-01-24 Matutinum	yes, but the picture cut the last 1-3 letters of each line	1
+(day files)	Ps. 94, Lent II	5	476	554	1	2027-02-21 Matutinum	yes	1
+(day files)	Ps. 94, Passion Sunday	5	511	589	1	2027-03-14 Matutinum	yes, but the picture cut the last 1-3 letters of each line	1
+(common.json)	Te Deum	29	9,10	85,86	339	2026-11-01 Matutinum	yes	1
+(day files)	Symbolum Athanasianum	40	28,29	106,107	7	2027-05-23 Prima	yes	1
+(day file)	Ps. 88 whole, 31 Oct 2027 (Full)	50	173-175	251-253	1	2027-10-31 Matutinum	same words as the three parts of the Psalter (by program)	1
+§00.cd311610f7	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			2	2026-11-08 Matutinum	no	0
+§00.9c05588177	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			2	2026-11-08 Matutinum	no	0
+§00.c04ac7cadc	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			2	2026-11-08 Matutinum	no	0
+§00.b1e67b5a89	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			2	2026-11-08 Matutinum	no	0
+§00.1aaf03a99e	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			2	2026-11-08 Matutinum	no	0
+§00.6fe618985b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			2	2026-11-08 Matutinum	no	0
+§00.dad2b93f32	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			2	2026-11-08 Matutinum	no	0
+§00.3a77a0e01d	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			2	2026-11-08 Matutinum	no	0
+§01.8b464eaed3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			2	2026-11-08 Matutinum	no	0
+§09.658c561086	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			2	2026-11-08 Laudes	no	0
+§09.c6bb135e4a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	5			2	2026-11-08 Laudes	no	0
+§06.a4708abe00	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			2	2026-11-08 Laudes	no	0
+§00.fe79c3969e	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	20			2	2026-11-08 Laudes	no	0
+§14.232667ba17	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			2	2026-11-08 Laudes	no	0
+§00.a84ba42878	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			6	2026-11-08 Laudes	no	0
+§11.ac8cbdfba3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	29			2	2026-11-08 Prima	no	0
+§11.67bc1e721e	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Prima	no	0
+§11.8d7dfb064f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Prima	no	0
+§11.66d6af014b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	2			6	2026-11-08 Prima	no	0
+§11.bfac8827ba	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Tertia	no	0
+§11.06a201ad82	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Tertia	no	0
+§11.d9507ca6ae	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Tertia	no	0
+§11.746598834b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Sexta	no	0
+§11.871eebfad0	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Sexta	no	0
+§11.da964c7117	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Sexta	no	0
+§11.9422bcdef7	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Nona	no	0
+§11.52d623b4a3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Nona	no	0
+§11.b6a448c904	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Nona	no	0
+§10.1bff9ae2c6	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			2	2026-11-08 Vespera	no	0
+§11.f90ddf5594	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			2	2026-11-08 Vespera	no	0
+§11.c4e6608dff	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			2	2026-11-08 Vespera	no	0
+§11.dc3358e6e7	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			2	2026-11-08 Vespera	no	0
+§11.1ff9239bb6	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	27			2	2026-11-08 Vespera	no	0
+§00.a228cea5a8	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			6	2026-11-08 Vespera	no	0
+§00.79d0f0e10a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			2	2026-11-08 Completorium	no	0
+§09.c74c5e93c8	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			2	2026-11-08 Completorium	no	0
+§13.15187fbe98	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	4			2	2026-11-08 Completorium	no	0
+§00.f0c002767a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	4			6	2026-11-08 Completorium	no	0
+§03.a3f107f457	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-10 Matutinum	no	0
+§03.21b06601cb	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-10 Matutinum	no	0
+§03.e393cc1b7e	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-10 Matutinum	no	0
+§03.a7acff53d9	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-10 Matutinum	no	0
+§03.4dc45e7f79	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-10 Matutinum	no	0
+§03.93da2997dd	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-10 Matutinum	no	0
+§03.964ddf212d	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-10 Matutinum	no	0
+§03.e3614976c7	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-11-10 Matutinum	no	0
+§03.8df1cc86e3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	18			1	2026-11-10 Matutinum	no	0
+§09.a7c11c6d9c	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-11-10 Laudes	no	0
+§04.1c03cadd4c	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-10 Laudes	no	0
+§06.5131872438	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-10 Laudes	no	0
+§01.f65d2884b5	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-10 Laudes	no	0
+§13.1be898406b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	21			1	2026-11-10 Laudes	no	0
+§02.3ce8d215c2	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-10 Prima	no	0
+§02.0d1e78a59c	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-10 Prima	no	0
+§02.cbea61a7e8	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-10 Prima	no	0
+§03.acf6a01f9b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-10 Tertia	no	0
+§03.c9e9945d79	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-10 Tertia	no	0
+§03.e5283a3f17	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-10 Tertia	no	0
+§04.d2dac55244	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-10 Sexta	no	0
+§04.2afe0eb724	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-10 Sexta	no	0
+§04.73276b42f4	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-10 Sexta	no	0
+§04.2c28597fc6	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-10 Nona	no	0
+§04.8421991721	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-10 Nona	no	0
+§04.cea8012bc4	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-10 Nona	no	0
+§12.9d345f4be9	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	5			1	2026-11-10 Vespera	no	0
+§12.ca0fee4efe	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-10 Vespera	no	0
+§12.9c2fc71bb3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	5			1	2026-11-10 Vespera	no	0
+§12.3cf80d397c	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-10 Vespera	no	0
+§12.168badcd55	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-10 Vespera	no	0
+§01.189a63e7a0	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-10 Completorium	no	0
+§01.92d75a754c	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-10 Completorium	no	0
+§01.fa58304b89	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-10 Completorium	no	0
+§07.e0578af32a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-27 Matutinum	no	0
+§07.8585f87664	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-27 Matutinum	no	0
+§07.a4c5de49a4	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-27 Matutinum	no	0
+§07.7922fc7f4a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-27 Matutinum	no	0
+§07.0218dddcd3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	18			1	2026-11-27 Matutinum	no	0
+§07.1e83c6e427	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-27 Matutinum	no	0
+§07.7133c0b241	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-27 Matutinum	no	0
+§08.241ec428b0	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-27 Matutinum	no	0
+§08.62df94e230	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	17			1	2026-11-27 Matutinum	no	0
+§09.ee955cea4b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-27 Laudes	no	0
+§14.3ff32242ff	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-27 Laudes	no	0
+§08.ba9bbd4310	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-27 Laudes	no	0
+§04.b9962dc5b5	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-27 Laudes	no	0
+§14.d9b51f04e0	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-27 Laudes	no	0
+§02.6d17869b72	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-27 Prima	no	0
+§02.e674640c12	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-27 Prima	no	0
+§02.d9619f2796	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-27 Prima	no	0
+§07.0b1a7b4d16	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-27 Tertia	no	0
+§07.8a7c858024	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-27 Tertia	no	0
+§08.d1fd62ee46	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-27 Tertia	no	0
+§08.4ea297164b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-27 Sexta	no	0
+§08.3bc4d690fb	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-27 Sexta	no	0
+§08.a744efa12b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-27 Sexta	no	0
+§08.586b1fc8c2	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	18			1	2026-11-27 Nona	no	0
+§08.a4fe2f974e	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	18			1	2026-11-27 Nona	no	0
+§08.641fe0ad51	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-27 Nona	no	0
+§13.643f15db92	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-27 Vespera	no	0
+§13.b4a8c3d0e4	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-27 Vespera	no	0
+§13.7ca36e659f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-27 Vespera	no	0
+§14.fc0cc13cb4	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-27 Vespera	no	0
+§14.be679c4dda	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-27 Vespera	no	0
+§07.5b0f1877ce	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-27 Completorium	no	0
+§07.3e12c16d23	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-27 Completorium	no	0
+§08.b730306a95	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-27 Completorium	no	0
+§10.8a1b397525	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-28 Matutinum	no	0
+§10.e376c9feaa	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-28 Matutinum	no	0
+§10.8fe7679581	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	18			1	2026-11-28 Matutinum	no	0
+§10.6168dc172f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-28 Matutinum	no	0
+§10.3c6b80be03	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-28 Matutinum	no	0
+§10.aa78b27414	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-28 Matutinum	no	0
+§10.a47075442e	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-28 Matutinum	no	0
+§10.f252f6d97f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-28 Matutinum	no	0
+§10.57566e02cf	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-11-28 Matutinum	no	0
+§14.4483b2f70f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-28 Laudes	no	0
+§09.126b746fba	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	15			1	2026-11-28 Laudes	no	0
+§06.f25b4cf6cf	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-28 Laudes	no	0
+§03.8657f9319b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-11-28 Laudes	no	0
+§15.3bdcb86a91	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	5			1	2026-11-28 Laudes	no	0
+§09.6825b1f5d8	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-28 Prima	no	0
+§09.433102d698	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-28 Prima	no	0
+§10.caef085f9f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-11-28 Prima	no	0
+§10.c92e804498	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-11-28 Tertia	no	0
+§10.813207b903	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-28 Tertia	no	0
+§10.96d0d44d32	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-28 Tertia	no	0
+§10.47317a980b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-11-28 Sexta	no	0
+§10.ce6a80596d	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-11-28 Sexta	no	0
+§10.0ce5767c00	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-28 Sexta	no	0
+§10.c64ee1cb7d	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-28 Nona	no	0
+§10.c3f92bcab9	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-11-28 Nona	no	0
+§10.b2792c0874	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-28 Nona	no	0
+§14.70cfb59ced	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-28 Vespera	no	0
+§14.922b568e84	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-28 Vespera	no	0
+§14.75646d951f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-11-28 Vespera	no	0
+§14.cce7aa99ee	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	6			1	2026-11-28 Vespera	no	0
+§14.fad34cfc4c	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-11-28 Vespera	no	0
+§08.cbb5142a90	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	19			1	2026-11-28 Completorium	no	0
+§10.9a3ce7739f	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-11-28 Completorium	no	0
+§10.836c6b2b7a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-11-28 Completorium	no	0
+§04.0279ba4b6a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-12-16 Matutinum	no	0
+§04.46b17cc520	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-12-16 Matutinum	no	0
+§04.ad47eb6a26	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-12-16 Matutinum	no	0
+§04.c9591057d5	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-12-16 Matutinum	no	0
+§04.e6ef814cfc	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-12-16 Matutinum	no	0
+§04.5a683d134d	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-12-16 Matutinum	no	0
+§04.648f8367d6	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	16			1	2026-12-16 Matutinum	no	0
+§04.d7633a2c1b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-12-16 Matutinum	no	0
+§05.53ee802b60	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	20			1	2026-12-16 Matutinum	no	0
+§09.96d4749822	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-12-16 Laudes	no	0
+§06.8568f8555a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-12-16 Laudes	no	0
+§10.860f942c20	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-12-16 Laudes	no	0
+§01.fd989081d9	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-12-16 Laudes	no	0
+§14.72dceaa275	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-12-16 Laudes	no	0
+§02.1f51499f31	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-12-16 Prima	no	0
+§05.42a7bca5e2	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	9			1	2026-12-16 Prima	no	0
+§05.f6919c52be	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-12-16 Prima	no	0
+§05.9a6c7ec809	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-12-16 Tertia	no	0
+§05.1de3ec58b3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	17			1	2026-12-16 Tertia	no	0
+§05.68148d90d3	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-12-16 Tertia	no	0
+§05.725960e5e1	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-12-16 Sexta	no	0
+§05.a2c0b5869a	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	14			1	2026-12-16 Sexta	no	0
+§05.bc17c960b9	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	11			1	2026-12-16 Sexta	no	0
+§05.77a5386859	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-12-16 Nona	no	0
+§05.ac23440f27	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-12-16 Nona	no	0
+§05.ab767da567	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	13			1	2026-12-16 Nona	no	0
+§12.681ce826bf	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-12-16 Vespera	no	0
+§12.03f9350e97	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	7			1	2026-12-16 Vespera	no	0
+§12.d787ab5298	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-12-16 Vespera	no	0
+§13.6956d0a132	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	5			1	2026-12-16 Vespera	no	0
+§13.ff68fc1379	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	19			1	2026-12-16 Vespera	no	0
+§03.d6502e46bb	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	10			1	2026-12-16 Completorium	no	0
+§03.f88a95022b	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	12			1	2026-12-16 Completorium	no	0
+§06.bed93cb083	old text of six past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026)	8			1	2026-12-16 Completorium	no	0

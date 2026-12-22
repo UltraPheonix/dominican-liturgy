@@ -1,0 +1,18 @@
+psalm	verse	what the book prints	what it should be, and what the site has	where	book page (vol. 1)	pdf page	remark
+Ps. 13	13:5	trepidavérumt	trepidavérunt	both volumes	p. 9	95	the site is right; the other printing of the psalm has -runt (machine)
+Ps. 44	44:11	domum patris tuis	tui	both volumes	p. 65	151	the site is right; 17 other printings of the psalm have tui (machine)
+Ps. 54	54:9	Exspectábam cum	eum	both volumes	p. 74	160	the site is right; c for e
+Ps. 131	131:18	Inimícos e us	ejus	both volumes	p. 136	222	the j has fallen out
+Ps. 135	135:24	ab inimícis nóstris	nostris	both volumes	p. 138	224	an accent too many on a word of two syllables
+Ps. 138	138:8	si descéndero n inférnum	in	both volumes	p. 139	225	the i has fallen out
+Ps. 32	32:20	nester (or a broken o)	noster	both volumes	p. 51	137	the letter is worn: not certain; four other printings noster (machine)
+Ps. 104	104:13	ad pópulum álterum..	álterum.	both volumes (vol. 2: a stray mark)	p. 115	201	two points
+Ps. 77	77:28	in médio castrórum suórum	eórum ?	both volumes	p. 93	179	NOT certain: it may be a reading of the book. The page is followed in fixes.tsv; the 1924 Breviary and the Vulgate have eórum. For the lead to decide
+Ps. 118	118:111	in æternum	ætérnum	vol. 1 only; vol. 2 has the accent	p. 41	127	accent missing; the site keeps it
+Ps. 143	143:13	Promptuária eorum	eórum	vol. 1 only; vol. 2 has the accent	p. 142	228	accent missing; the site keeps it
+Ps. 58	58:17	susceptor meus es	suscéptor	vol. 1 only; vol. 2 has the accent	p. 77	163	accent missing; the site keeps it
+Ps. 108	108:20	Domini	Dómini	vol. 2 only	(vol. 2 p. 120)	202	accent missing; vol. 1 has it
+Ps. 149	149:1	canticum novum	cánticum	both volumes, Sunday Lauds only; the three ferial printings have cánticum	p. 20	106	accent missing; the site keeps it
+Ps. 62	62:7	fuisti (Sunday Lauds)	fuísti	both volumes; the three ferial printings have fuísti	p. 18	104	i with a dot
+several	4:6, 52:1, 91:10, 118:40, 118:51, 144:21	sacrificium, insipiens, peribunt, concupivi, inique, benedicat	sacrifícium, insípiens, períbunt, concupívi, iníque, benedícat	both volumes			the i seems to carry a plain dot; the same words have í elsewhere in the book: the site keeps the accent. List not complete for í: see report
+several	118:121, 127:5, 136:8	justitiam, Benedicat, retribuet	justítiam, Benedícat, retríbuet	vol. 1; vol. 2 has í			as above

@@ -1,0 +1,42 @@
+--- js/orank.js	2026-12-22 03:24:11.454174266 +0100
++++ /tmp/r54/orank_full.js	2026-12-22 03:24:11.362226793 +0100
+@@ -308,7 +308,13 @@
+     // nor on the Sundays after the octave of Easter when a Totum Duplex communis or Duplex is commemorated
+     var f = fromEaster(d);
+     // ("diebus infra Octavam Solemnem": also on a feast kept within it, § XXVI.2 p. [30]; audit 16 Dec 2026)
+-    if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && !cel.inSolOct &&
++    // ("MUTANDA ET CORRIGENDA", pdf 2129, read on the page image 22 Dec 2026: "In Rubricis de Memoria B. Mariæ V. et S. Crucis, Dominicis diebus ad utrasque
++    // Vesperas et Laudes facienda, deleas verba: exceptis Dominicis infra Octavas Solemnes, vel: omittitur infra Octavas Solemnes"; "§ XXXII - n. 9, linea 10,
++    // deleas verba Solemnis et"; "§ XXVI - n. 4, legas sic: Quæcumque Octava Solemnis occurrens in Dominica... consideretur tamquam Octava Simplex": so on a
++    // Sunday kept within a solemn octave the Cross and Our Lady have their Memoria, but not Our Lady within an octave of her own. The Sundays within the
++    // privileged octaves are not "de simplici Dominica": Ordo 1944, 21 May "m. Ascens." only, 11 June "m. oct. et S. Barnabae", 18 June "m. SS. Cordis")
++    var sunSol = /^SUN/.test(cel.cls) && cel.inSolOct && !cel.inPrivOct;
++    if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && (!cel.inSolOct || sunSol) &&
+         !(d.getDay() === 0 && f !== 7 && out.some(function (x) { return x.order === 4 || x.order === 5; })))          // "Dominicis post Octavam Paschæ": not Low Sunday, which has it always (p. 619, pdf 697: "Postea fiat Memoria de Cruce")
+       out.push({kind: 'cross', title: 'De Cruce', order: 18});
+     // § XXXII.9 (p. [42]-[43]): Our Lady on Sundays when the Sunday is kept (not within solemn octaves and those of Our Lady and on
+@@ -316,7 +322,9 @@
+     // the I Vespers of the octave day of the Epiphany (not at Lauds of the Vigil of the Epiphany, nor on the Holy Name, the
+     // Epiphany, the Holy Family)
+     var md = mmdd(d);
+-    if ((cel.cls === 'SUN' || cel.cls === 'SUN1' || cel.cls === 'SUN2') && !(cel.inSolOct) && !out.some(function (x) { return x.order === 4 || x.order === 5 || x.order === 3 || x.order === 9; }))
++    // (p. 395, pdf 473: "exceptis Dominicis infra Octavas ejusdem beatæ Virginis ..., exceptis etiam Dominicis, in quibus Memoria Totius Duplicis, Duplicis, vel
++    // diei Oct. Solemnis facta fuerit"; the days within the other solemn octaves by the Mutanda above)
++    if ((cel.cls === 'SUN' || cel.cls === 'SUN1' || cel.cls === 'SUN2') && (!cel.inSolOct || sunSol) && !out.some(function (x) { return x.order === 4 || x.order === 5 || x.order === 3 || (x.order === 9 && isBVM(x.title || '')); }))
+       out.push({kind: 'bvmSun', title: 'De B. Maria V.', order: 19});
+     // (from the octave day of St Stephen, 2 Jan., not from 27 Dec.: Ordo 1944, 29 and 31 Dec. without it, 3 Jan. "m. ... B.M.V.";
+     // and on the days within the octave of the Epiphany, which are not the feast: Ordo 1944, 8 Jan. "m. B. V."; audit 16 Dec 2026)
+@@ -691,9 +699,11 @@
+       teDeum: teDeum(cel, b.o.t),
+       // § XXXIX.1 (p. [46]): the Athanasian Creed at Prime on Trinity Sunday and on the Sundays after the Epiphany and after
+       // Trinity when their Office is said; not when a Totum Duplex communis, Duplex or solemn octave is commemorated
+-      // ("vel Octavae solemnis": a day within a solemn octave too, and the solemnissimae, § XXVII p. [31]; audit 16 Dec 2026)
++      // ("MUTANDA ET CORRIGENDA", pdf 2129: "§ XXXIX - n. 1, linea 2, legatur: et in Dominicis post Octavas Epiphaniæ et Trinitatis; et in fine diei Octavæ
++      // Solemnis pro Octavæ Solemnis": so not a day within a solemn octave, 22 Dec 2026; the Sundays within the octaves of Corpus Christi and of the Sacred
++      // Heart are without it: Ordo 1944, 11 and 18 June, "In Prima Ps. Deus in nomine")
+       athanasian: (fromEaster(d) === 56) || (cel.cls === 'SUN' && /^(Epi[2-6]r?|Pent([2-9]|1\d|2[0-4])|Epi[3-6]r)$/.test(b.o.t.key || '') &&
+-                  !lauds.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || x.order === 9 || (x.order === 2 && /solemn/.test(x.grade || gradeOf({key: x.key, title: x.title}))); })),
++                  !lauds.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || (x.order === 2 && /solemn/.test(x.grade || gradeOf({key: x.key, title: x.title}))); })),
+       resumedSunday: b.o.resume ? b.o.resume.key : null,
+       season: b.o.t.season
+     };

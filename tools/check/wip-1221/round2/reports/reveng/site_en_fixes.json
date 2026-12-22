@@ -1,0 +1,576 @@
+[
+ {
+  "la": "In Africa natális sanctórum Mártyrum Saturníni Presbýteri, Datívi, Felícis, Ampélii et Sociórum; qui, in persecutióne Diocletiáni, cum ad Domínicum ex more celebrándum conveníssent, idcírco, a milítibus comprehénsi, sub Anolíno Procónsule passi sunt.",
+  "old": "In Africa, the birthday of the holy Martyrs Saturninus, Priest, Dativus, Felix, Ampelius and their Companions, who, in the persecution of Diocletian, when they had assembled as usual to celebrate the Lord's day, were for that reason seized by the soldiers, and suffered under the Proconsul Anulinus.",
+  "new": "In Africa, the birthday of the holy Martyrs Saturninus, Priest, Dativus, Felix, Ampelius and their Companions, who, in the persecution of Diocletian, when they had assembled as usual to celebrate the Lord's Supper, were for that reason seized by the soldiers, and suffered under the Proconsul Anulinus.",
+  "why": "\"Dominicum\" without \"diem\" is the Eucharist (the martyrs of Abitina: \"sine Dominico non possumus\"); the day would be \"diem Dominicum\"",
+  "where": "en24.json, key t|in africa natalis sanctorum martyrum saturnini presbyteri dativi felicis ampel",
+  "first": "2027-02-10",
+  "kind": "AI",
+  "edit": [
+   [
+    "celebrate the Lord's day,",
+    "celebrate the Lord's Supper,"
+   ]
+  ]
+ },
+ {
+  "la": "Romæ natális sancti Felícis Papæ Tértii, qui sancti Gregórii Magni átavus fuit; qui étiam (ut ipse Gregórius refert), sanctæ Tharsíllæ nepti appárens, illam ad cæléstia regna vocávit.",
+  "old": "At Rome, the birthday of Saint Felix the Third, Pope, who was the great-great-grandfather of Saint Gregory the Great; who also (as Gregory himself relates), appearing to Saint Tharsilla, his niece, called her to the heavenly kingdom.",
+  "new": "At Rome, the birthday of Saint Felix the Third, Pope, who was the forefather of Saint Gregory the Great; who also (as Gregory himself relates), appearing to Saint Tharsilla, his descendant, called her to the heavenly kingdom.",
+  "why": "Tharsilla was the aunt of S. Gregory (the site says so itself on 24 December and 5 January), and Felix was Gregory's \"atavus\": she was his descendant many times removed; \"neptis\" is here not a niece. \"Atavus\" is not the great-great-grandfather (abavus): \"forefather\" is certain",
+  "where": "en24.json, key t|romae natalis sancti felicis papae tertii qui sancti gregorii magni atavus fui",
+  "first": "2027-02-28",
+  "kind": "AI",
+  "edit": [
+   [
+    "who was the great-great-grandfather of Saint Gregory",
+    "who was the forefather of Saint Gregory"
+   ],
+   [
+    "Saint Tharsilla, his niece,",
+    "Saint Tharsilla, his descendant,"
+   ]
+  ]
+ },
+ {
+  "la": "In monastério Bodacénsi, in Gállia, sancti Mauri Abbátis.",
+  "old": "In the monastery of Bèze in Gaul, Saint Maurus, Abbot.",
+  "new": "In the monastery of Bodon in Gaul, Saint Maurus, Abbot.",
+  "why": "Bobacense / Bodacense (so the 1925 text) is Bodon or Val-Benois, diocese of Sisteron, whose abbot S. Marius (27 January) is called \"by mistake S. Maurus\" (Butler, Lives of the Saints, 27 January, with the note \"Vallis Bodonensis\"); a published English Martyrology has \"La Val-Benois\". Beze (Fons Besuae, near Dijon) is another house",
+  "where": "en24.json, key t|in monasterio bodacensi in gallia sancti mauri abbatis",
+  "first": "2027-01-26",
+  "kind": "AI",
+  "edit": [
+   [
+    "In the monastery of Bèze in Gaul",
+    "In the monastery of Bodon in Gaul"
+   ]
+  ]
+ },
+ {
+  "la": "In monastério Bobacénsi, in Gállia, sancti Mauri Abbátis.",
+  "old": "In the monastery of Bèze in Gaul, Saint Maurus, Abbot.",
+  "new": "In the monastery of Bodon in Gaul, Saint Maurus, Abbot.",
+  "why": "Bobacense / Bodacense (so the 1925 text) is Bodon or Val-Benois, diocese of Sisteron, whose abbot S. Marius (27 January) is called \"by mistake S. Maurus\" (Butler, Lives of the Saints, 27 January, with the note \"Vallis Bodonensis\"); a published English Martyrology has \"La Val-Benois\". Beze (Fons Besuae, near Dijon) is another house",
+  "where": "en24.json, key t|in monasterio bobacensi in gallia sancti mauri abbatis",
+  "first": "",
+  "kind": "AI",
+  "edit": [
+   [
+    "In the monastery of Bèze in Gaul",
+    "In the monastery of Bodon in Gaul"
+   ]
+  ]
+ },
+ {
+  "la": "Rupefideli in Hispánia : beátæ Joánnæ de Aza matris beatíssimi Patriárchæ Domínici. Quæ exímia virtúte, ac pietáte Deo amábilis : Calarógæ obdormívit in ósculo Dómini. Festum Duplex. Romæ in cœmetério Callísti : natális sancti Stéphani Papæ et martyris. Qui in persecutióne Valeriáni, dum Missæ sacrum perageret, superveniéntibus milítibus, ante altáre intrépidus et immóbilis cœpta mystéria perficiens : in sede sua decollátus est. Memoria. Nicææ in Bithynia : pássio sanctæ Teódotæ, cum tribus filiis suis. Ex quibus primogénitum nómine Evódium, Christum fiduciáliter confiténtem, fecit primo Nicétius consuláris Bithyniæ fústibus cædi : deínde matrem cum ómnibus filiis igne consúmi. In Africa : sancti Rutílii mártyris. Qui cum sæpius de loco in locum persecutiónem fugísset, et perículum intérdum étiam pecúnia redemísset ; ex inopináto aliquándo comprehénsus, et præsidi oblátus, torméntis plúrimis cruciátur : demum ígnibus tráditus, egrégio martyrio coronátur. Patávii : sancti Máximi ejúsdem civitátis Epíscopi, qui miráculis clarus beáto fine quiévit.",
+  "old": "At Caleruega in Spain, blessed Jane of Aza, mother of the most blessed Patriarch Dominic, who, beloved of God for her outstanding virtue and piety, fell asleep in the kiss of the Lord. A double feast. At Rome, in the cemetery of Callistus, the birthday of Saint Stephen, Pope and martyr, who in the persecution of Valerian, while he was celebrating the holy Mass, when soldiers came upon him, finished the mysteries he had begun, fearless and unmoved before the altar, and was beheaded in his own chair. Commemoration. At Nicaea in Bithynia, the passion of Saint Theodota with her three sons, of whom the eldest, named Evodius, confessing Christ boldly, Nicetius, the consular of Bithynia, first had beaten with rods, and then had the mother with all her sons consumed by fire. In Africa, Saint Rutilius, martyr, who, having often fled persecution from place to place, and sometimes even bought off the danger with money, was at last unexpectedly seized and brought before the governor, tormented with very many torments, and finally, being given to the flames, was crowned with a noble martyrdom. At Padua, Saint Maximus, Bishop of that city, who, renowned for miracles, rested in a blessed end.",
+  "new": "At Peñafiel in Spain, blessed Jane of Aza, mother of the most blessed Patriarch Dominic, who, beloved of God for her outstanding virtue and piety, fell asleep at Caleruega in the kiss of the Lord. A double feast. At Rome, in the cemetery of Callistus, the birthday of Saint Stephen, Pope and martyr, who in the persecution of Valerian, while he was celebrating the holy Mass, when soldiers came upon him, finished the mysteries he had begun, fearless and unmoved before the altar, and was beheaded in his own chair. Commemoration. At Nicaea in Bithynia, the passion of Saint Theodota with her three sons, of whom the eldest, named Evodius, confessing Christ boldly, Nicetius, the consular of Bithynia, first had beaten with rods, and then had the mother with all her sons consumed by fire. In Africa, Saint Rutilius, martyr, who, having often fled persecution from place to place, and sometimes even bought off the danger with money, was at last unexpectedly seized and brought before the governor, tormented with very many torments, and finally, being given to the flames, was crowned with a noble martyrdom. At Padua, Saint Maximus, Bishop of that city, who, renowned for miracles, rested in a blessed end.",
+  "why": "\"Rupefideli\" is Peñafiel (where her body lies), not Caleruega; \"Calarogae\", at Caleruega, was left out",
+  "where": "en24.json, key t|rupefideli in hispania beatae ioannae de aza matris beatissimi patriarchae dom",
+  "first": "2027-08-01",
+  "kind": "AI"
+ },
+ {
+  "la": "Cælórum regnum, fratres caríssimi, idcírco terrénis rebus símile dícitur; ut ex his, quæ ánimus novit, surgat ad incógnita, quæ non novit: quátenus exémplo visibílium se ad invisibília rápiat, et per ea, quæ usu dídicit, quasi confricátus incaléscat: ut per hoc, quod scit notum dilígere, discat et incógnita amáre. Ecce enim cælórum regnum thesáuro abscóndito in agro comparátur: quem qui ínvenit homo abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Tu autem Dómine miserére nostri.",
+  "old": "Dearly beloved brethren, the kingdom of heaven is likened unto the things of earth, to the end that by the mean of things which we know, our mind may rise to the contemplation of the things which we know not by the example of things which are seen, may fix her gaze on things which are not seen by the touch of things which she useth, may be warmed towards the things which she useth not; by things which she knoweth and loveth, to love also the things which she knoweth not. For, behold, “the kingdom of heaven is likened unto treasure hid in a field, the which when a man hath found, he hideth, and, for joy thereof, goeth and selleth all that he hath and buyeth that field.” But thou, O Lord, have mercy upon us.",
+  "new": "Dearly beloved brethren, the kingdom of heaven is likened unto the things of earth, to the end that by the mean of things which we know, our mind may rise to the contemplation of the things which we know not; by the example of things which are seen, may fix her gaze on things which are not seen; by the touch of things which she useth, may be warmed towards the things which she useth not; by things which she knoweth and loveth, may learn to love also the things which she knoweth not. For, behold, “the kingdom of heaven is likened unto treasure hid in a field, the which when a man hath found, he hideth, and, for joy thereof, goeth and selleth all that he hath and buyeth that field.” But thou, O Lord, have mercy upon us.",
+  "why": "two stops were lost, so that the sentence cannot be read; \"may learn\" supplied for \"discat\"",
+  "where": "en24.json, key t|caelorum regnum fratres carissimi idcirco terrenis rebus simile dicitur ut ex ",
+  "first": "2026-12-23",
+  "kind": "published",
+  "edit": [
+   [
+    "which we know not by the example",
+    "which we know not; by the example"
+   ],
+   [
+    "which are not seen by the touch",
+    "which are not seen; by the touch"
+   ],
+   [
+    "loveth, to love also",
+    "loveth, may learn to love also"
+   ]
+  ]
+ },
+ {
+  "la": "Gundisálvus, peregrinántium, anachoretárum et prædicatórum illústre spéculum, Athanagílde in Lusitánia nobílibus ac piis paréntibus natus est. Ab ipso suscépto baptísmate, atque adhuc infántulus, suæ erga Christi, Deíparæ ac Sanctórum imágines, religiónis indícia præbuit. A devóto presbytero virtútum ac litterárum rudiméntis imbútus, adolescéntiam sub doméstica Bracarénsis Archiepíscopi disciplína sancte perégit. A quo demum initiátus sacerdótio, Ecclésiæ sancti Pelágii super Viscéllam præféctus est. Hoc in múnere, virtútum ómnium exémplo pastóris óptimi partes explévit. Antístitis sui accépta vénia, relictóque vicário, in peragándis ac inviséndis Hierosolymitánis ac Románis sacráriis quatuórdecim annos impéndit. Ad própria demum revérsus, et a vicário suo, quem ob páuperum eleemósynas in próprium luxum convérsas dure incrépuit, minis ac fústibus excéptus, eremíticam vitam elégit. Amaranthúmque secédens, exstrúcto in honórem Deíparæ sacéllo, solitárius hæsit, et vicínæ plebi instruéndæ se devóvit. Tu autem Dómine miserére nostri.",
+  "old": "Gundisalvus, a shining mirror of pilgrims, anchorites and preachers, was born at Athanagilde in Lusitania of noble and pious parents. From the very time of his baptism, while still a little infant, he gave signs of his devotion toward the images of Christ, of the Mother of God and of the Saints. Grounded by a devout priest in the first elements of virtue and of letters, he spent his youth holily under the household discipline of the Archbishop of Braga. Ordained priest at length by him, he was set over the church of Saint Pelagius on the Viscella. In this office, by the example of every virtue, he fulfilled the part of an excellent shepherd. Having obtained leave of his bishop, and leaving a vicar in his place, he spent fourteen years in travelling to and visiting the holy places of Jerusalem and of Rome. Returning at length to his own, and being received with threats and blows by his vicar, whom he sharply rebuked for turning the alms of the poor to his own luxury, he chose the life of a hermit. And withdrawing to Amaranthum, he built a chapel in honour of the Mother of God, and remained there alone, and gave himself to the instruction of the people round about. But thou, O Lord, have mercy upon us.",
+  "new": "Gundisalvus, a shining mirror of pilgrims, anchorites and preachers, was born at Tagilde in Lusitania of noble and pious parents. From the very time of his baptism, while still a little infant, he gave signs of his devotion toward the images of Christ, of the Mother of God and of the Saints. Grounded by a devout priest in the first elements of virtue and of letters, he spent his youth holily under the household discipline of the Archbishop of Braga. Ordained priest at length by him, he was set over the church of Saint Pelagius on the Vizela. In this office, by the example of every virtue, he fulfilled the part of an excellent shepherd. Having obtained leave of his bishop, and leaving a vicar in his place, he spent fourteen years in travelling to and visiting the holy places of Jerusalem and of Rome. Returning at length to his own, and being received with threats and blows by his vicar, whom he sharply rebuked for turning the alms of the poor to his own luxury, he chose the life of a hermit. And withdrawing to Amarante, he built a chapel in honour of the Mother of God, and remained there alone, and gave himself to the instruction of the people round about. But thou, O Lord, have mercy upon us.",
+  "why": "places left in Latin; the Martyrology of the site has Amarante",
+  "where": "en24.json, key t|gundisalvus peregrinantium anachoretarum et praedicatorum illustre speculum at",
+  "first": "2027-01-16",
+  "kind": "AI",
+  "edit": [
+   [
+    "at Athanagilde in Lusitania",
+    "at Tagilde in Lusitania"
+   ],
+   [
+    "on the Viscella",
+    "on the Vizela"
+   ],
+   [
+    "withdrawing to Amaranthum",
+    "withdrawing to Amarante"
+   ]
+  ]
+ },
+ {
+  "la": "Ad vitæ genus Deíparæ acceptíssimum aspírans, íntegram Quadragésimam solo pane et aqua transégit: eámdem ardentíssimis précibus interpéllans, ut voluntátem suam, hac in re, apérto signo testarétur. Res ei pro voto cessit: designatúmque Prædicatórum Ordinem proféssus est. Exácto Religiónis tirocínio, statim ei prædicatiónis munus impónitur: proque uberióri animárum lucro Amaránthum, sócio Religiónis adjúncto, remíttitur. Inter ália mirífica, quibus totam illam regiónem rápuit, prodigiósum opus aggréssus est: cum precáriis subsídiis, periculóso flúmini Támagæ pontem sáxeum arcuátæ molis instrávit, loco quidem impérvio, sed sibi per Angelum designáto. Operários, elícitis e petra copiósis vini fluéntis, potávit sæpius: pisces quoque in eórum alimóniam, quotquot suffícerent, ad ripam plúries evocávit, et obsequéntes ad manum hábuit. Post multos ab óbitu suo annos, eúmdem pontem, désuper ómnibus conspícuus, ab inevitábili exítio servávit. Tu autem Dómine miserére nostri.",
+  "old": "Aspiring to the kind of life most pleasing to the Mother of God, he spent the whole of Lent on bread and water alone, entreating her with most ardent prayers to show her will in this matter by a clear sign. The thing fell out as he wished: and the Order of Preachers being pointed out to him, he made his profession in it. His novitiate being completed, the office of preaching was straightway laid upon him: and for the richer gain of souls he was sent back to Amaranthum, with a companion of his Order. Among other wonders, by which he won over that whole region, he undertook a marvellous work: with the help of alms he laid a stone bridge of arched structure over the dangerous river Tamaga, in a place indeed impassable, but pointed out to him by an Angel. Many times he gave the workmen to drink from abundant streams of wine drawn forth from the rock: fishes too, as many as would suffice, he often called to the bank for their food, and had them obedient to his hand. Many years after his death, appearing above it in the sight of all, he saved the same bridge from certain destruction. But thou, O Lord, have mercy upon us.",
+  "new": "Aspiring to the kind of life most pleasing to the Mother of God, he spent the whole of Lent on bread and water alone, entreating her with most ardent prayers to show her will in this matter by a clear sign. The thing fell out as he wished: and the Order of Preachers being pointed out to him, he made his profession in it. His novitiate being completed, the office of preaching was straightway laid upon him: and for the richer gain of souls he was sent back to Amarante, with a companion of his Order. Among other wonders, by which he won over that whole region, he undertook a marvellous work: with the help of alms he laid a stone bridge of arched structure over the dangerous river Tamega, in a place indeed impassable, but pointed out to him by an Angel. Many times he gave the workmen to drink from abundant streams of wine drawn forth from the rock: fishes too, as many as would suffice, he often called to the bank for their food, and had them obedient to his hand. Many years after his death, appearing above it in the sight of all, he saved the same bridge from certain destruction. But thou, O Lord, have mercy upon us.",
+  "why": "places left in Latin",
+  "where": "en24.json, key t|ad vitae genus deiparae acceptissimum aspirans integram quadragesimam solo pan",
+  "first": "2027-01-16",
+  "kind": "AI",
+  "edit": [
+   [
+    "back to Amaranthum",
+    "back to Amarante"
+   ],
+   [
+    "river Tamaga",
+    "river Tamega"
+   ]
+  ]
+ },
+ {
+  "la": "Clara Petro Gambacúrta, viro pernóbili, Pisis orta est. Puélla, licet venustáte prædita et ingénio prompto, religiónis devotionísque exercítiis fuit addícta, ita ut in iis omne stúdium póneret, et jejúniis, non sine gravi stómachi moléstia, inténderet. Coævis puéllis accersítis, illas ad pietátem instruébat inflammabátque. Páuperum indigéntiis misericórditer affécta, copiósas eleemósynas eísdem erogábat, et aliquándo étiam próprias vestes elargíta est. Duodénnis matrimónio juncta fuit cuídam júveni Pisáno, divítiis æque ac nobilitáte præcláro, cui pater septénnem spopónderat. Ea in ætáte majóri caritátis in Deum et próximum fervóre exársit: nam sæpíssime coram Crucifíxi imágine, et in sacrosánctæ Hóstiæ elevatióne suum expromébat desidérium totam se Deo dicándi, si quando ei licuísset. Pretiósas vestes muliebrésque ornátus parvi fáciens, si aliquándo his uti cogebátur, ásperum sub iisdem tegébat cilícium. Anno círciter tértio a matrimónio ínito, vir ejus procul agens mortem oppétiit. Mortis sponsi sui núntio accépto, se totóndit, id perfectúra, quod semper concupíverat. Utque id assequerétur, ínsciis paréntibus, in monastérium sancti Martíni Ordinis sanctæ Claræ se recépit, ubi Thoræ nomen in Claram commutávit. Ægre hoc feréntes pater fratrésque, armórum vi eam eripuérunt, ac domi cárceri mancipárunt: ubi omni solátio destitúta, iis étiam, quæ ad vitam sunt necessária, cáruit. Ast Deus, qui est mæréntium consolátor, spirituálibus delíciis ancíllam suam recreáre non déstitit. Tandem génitrix, fíliæ moléstiis commóta, patri suásit ut eam libertáte donáret eíque morem géreret. Sicque factum est ut monastérium sanctæ Crucis Ordinis Prædicatórum ingrederétur, in quo hábitum Religiónis máxima cum ánimi exsultatióne suscépit. Tu autem Dómine miserére nostri.",
+  "old": "Clare was born at Pisa, of Peter Gambacurta, a man of high nobility. As a girl, though gifted with beauty and a ready mind, she was given to the exercises of religion and devotion, so that she put all her care into them, and applied herself to fasting, not without grave trouble to her stomach. She called together girls of her own age, and taught them piety and kindled them to it. Moved with mercy for the needs of the poor, she gave them abundant alms, and at times even gave away her own clothes. At twelve years old she was married to a certain young man of Pisa, distinguished as much for his wealth as for his nobility, to whom her father had promised her when she was seven. At that age she burned with a greater fervour of charity towards God and her neighbour: for very often, before an image of the Crucified, and at the elevation of the most holy Host, she poured out her desire to give herself wholly to God, if ever she might. She cared little for costly clothes and a woman's ornaments, and if at any time she was forced to use them, she hid a rough hair shirt beneath them. About the third year after her marriage, her husband died while far away. On receiving the news of her husband's death, she cut off her hair, meaning to accomplish what she had always longed for. And to attain it, without her parents' knowledge, she withdrew into the monastery of Saint Martin of the Order of Saint Clare, where she changed her name Thora to Clare. Her father and brothers, taking this ill, carried her off by force of arms, and shut her up at home as in a prison: where, deprived of all comfort, she lacked even the things that are necessary for life. But God, who is the comforter of the sorrowful, did not cease to refresh his handmaid with spiritual delights. At length her mother, moved by her daughter's troubles, persuaded her father to give her her freedom and to do as she wished. And so it came about that she entered the monastery of the Holy Cross of the Order of Preachers, where she received the religious habit with the greatest joy of soul. But thou, O Lord, have mercy upon us.",
+  "new": "Clare was born at Pisa, of Peter Gambacorta, a man of high nobility. As a girl, though gifted with beauty and a ready mind, she was given to the exercises of religion and devotion, so that she put all her care into them, and applied herself to fasting, not without grave trouble to her stomach. She called together girls of her own age, and taught them piety and kindled them to it. Moved with mercy for the needs of the poor, she gave them abundant alms, and at times even gave away her own clothes. At twelve years old she was married to a certain young man of Pisa, distinguished as much for his wealth as for his nobility, to whom her father had promised her when she was seven. At that age she burned with a greater fervour of charity towards God and her neighbour: for very often, before an image of the Crucified, and at the elevation of the most holy Host, she poured out her desire to give herself wholly to God, if ever she might. She cared little for costly clothes and a woman's ornaments, and if at any time she was forced to use them, she hid a rough hair shirt beneath them. About the third year after her marriage, her husband died while far away. On receiving the news of her husband's death, she cut off her hair, meaning to accomplish what she had always longed for. And to attain it, without her parents' knowledge, she withdrew into the monastery of Saint Martin of the Order of Saint Clare, where she changed her name Thora to Clare. Her father and brothers, taking this ill, carried her off by force of arms, and shut her up at home as in a prison: where, deprived of all comfort, she lacked even the things that are necessary for life. But God, who is the comforter of the sorrowful, did not cease to refresh his handmaid with spiritual delights. At length her mother, moved by her daughter's troubles, persuaded her father to give her her freedom and to do as she wished. And so it came about that she entered the monastery of the Holy Cross of the Order of Preachers, where she received the religious habit with the greatest joy of soul. But thou, O Lord, have mercy upon us.",
+  "why": "the family name as in the title and the Martyrology of the site",
+  "where": "en24.json, key t|clara petro gambacurta viro pernobili pisis orta est puella licet venustate pr",
+  "first": "2027-04-17",
+  "kind": "AI",
+  "edit": [
+   [
+    "of Peter Gambacurta",
+    "of Peter Gambacorta"
+   ]
+  ]
+ },
+ {
+  "la": "Agnétis de Monte Politiáno, Ordinis sancti Domínici, Vírginis integérrimæ nativitátem faces divínitus accénsæ in cubículo matris illustrárunt. Claustrále institútum ampléxa est nono ætátis anno: et quintumdécimum necdum egréssa, Summi Pontíficis jussu, moniálibus invíta præfícitur. Ejus léctulus nuda humus, cervícal saxum fuit: et quíndecim annos in pane et aqua jejunávit. Sæpe inter orándum, nec major annis quatuórdecim, a terra cúbito tollebátur; ejúsque pállium roris cándidi guttis, quæ crucis effígiem síngulæ referébant, respergebátur: ac locus, ubi génua fixísset, súbito pulchérrimis flóribus ornabátur. A sacra Deípara Jesum forma lacténtis orans excépit: eúmque aliquándiu sinu compléxa, párvulam crucem ténui filo nexam ab ejúsdem collo detráxit. Tu autem Dómine miserére nostri.",
+  "old": "The birth of Agnes of Monte Politiano, of the Order of Saint Dominic, a most spotless Virgin, was made bright by lights kindled from heaven in her mother's chamber. She embraced the cloistered life in the ninth year of her age: and before she had passed her fifteenth, by command of the Supreme Pontiff, she was set over the nuns against her will. Her bed was the bare ground, her pillow a stone: and for fifteen years she fasted on bread and water. Often while praying, when she was no more than fourteen years old, she was raised a cubit from the ground; and her mantle was sprinkled with drops of white dew, each of which bore the form of a cross: and the place where she had knelt was suddenly adorned with most beautiful flowers. While praying she received from the holy Mother of God Jesus in the form of a suckling child: and when she had held him in her bosom for some time, she took from his neck a little cross tied with a thin thread. But thou, O Lord, have mercy upon us.",
+  "new": "The birth of Agnes of Montepulciano, of the Order of Saint Dominic, a most spotless Virgin, was made bright by lights kindled from heaven in her mother's chamber. She embraced the cloistered life in the ninth year of her age: and before she had passed her fifteenth, by command of the Supreme Pontiff, she was set over the nuns against her will. Her bed was the bare ground, her pillow a stone: and for fifteen years she fasted on bread and water. Often while praying, when she was no more than fourteen years old, she was raised a cubit from the ground; and her mantle was sprinkled with drops of white dew, each of which bore the form of a cross: and the place where she had knelt was suddenly adorned with most beautiful flowers. While praying she received from the holy Mother of God Jesus in the form of a suckling child: and when she had held him in her bosom for some time, she took from his neck a little cross tied with a thin thread. But thou, O Lord, have mercy upon us.",
+  "why": "the place as elsewhere on the site",
+  "where": "en24.json, key t|agnetis de monte politiano ordinis sancti dominici virginis integerrimae nativ",
+  "first": "2027-04-20",
+  "kind": "AI",
+  "edit": [
+   [
+    "Agnes of Monte Politiano",
+    "Agnes of Montepulciano"
+   ]
+  ]
+ },
+ {
+  "la": "In salúte animárum procuránda assídue versabátur: peculiáris grátiæ dono hæréticos ácriter confutábat. Tantam in concionándo vim hábuit, ut innumerábilis hóminum multitúdo ad eum audiéndum conflúeret, multíque ad pœniténtiam converteréntur. Tanto fídei ardóre incénsus erat, ut pro ea mortem subíre optáret, eámque a Deo grátiam eníxe precarétur. Itaque hærétici necem, quam is paulo ante concionándo prædíxerat, illi intulérunt. Nam cum sanctæ Inquisitiónis munus géreret, illum, Como Mediolánum redeúntem, ímpius sicárius semel atque íterum in cápite gládio vulnerávit: jamque pene mórtuus Symbolum fídei, quam infans viríli fortitúdine conféssus fúerat, in ipso suprémo spíritu pronuntiávit: iterúmque látera mucróne transverberátus, ad martyrii palmam migrávit in cælum, anno Salútis millésimo ducentésimo quinquagésimo secúndo: quem multis illústrem miráculis Innocéntius Quartus anno sequénti sanctórum Mártyrum número adscrípsit. Tu autem Dómine miserére nostri.",
+  "old": "He was constantly engaged in seeking the salvation of souls: by the gift of a special grace he refuted heretics keenly. He had such power in preaching that a countless multitude of men flocked to hear him, and many were converted to penance. He was set on fire with such ardour for the faith, that he longed to undergo death for it, and earnestly begged this grace of God. And so the heretics brought upon him the death which he had foretold a little before in his preaching. For while he held the office of the holy Inquisition, as he was returning from Como to Milan, an impious assassin wounded him again and again in the head with a sword: and now almost dead, with his last breath he recited the Creed of the faith which as a child he had confessed with manly courage: and, his side being pierced again with a blade, he passed to heaven with the palm of martyrdom, in the year of salvation one thousand two hundred and fifty-two: and Innocent the Fourth, in the following year, enrolled him, famous for many miracles, among the number of the holy Martyrs. But thou, O Lord, have mercy upon us.",
+  "new": "He was constantly engaged in seeking the salvation of souls: by the gift of a special grace he refuted heretics keenly. He had such power in preaching that a countless multitude of men flocked to hear him, and many were converted to penance. He was set on fire with such ardour for the faith, that he longed to undergo death for it, and earnestly begged this grace of God. And so the heretics brought upon him the death which he had foretold a little before in his preaching. For while he held the office of the holy Inquisition, as he was returning from Como to Milan, an impious assassin wounded him once and again in the head with a sword: and now almost dead, with his last breath he recited the Creed of the faith which as a child he had confessed with manly courage: and, his side being pierced again with a blade, he passed to heaven with the palm of martyrdom, in the year of salvation one thousand two hundred and fifty-two: and Innocent the Fourth, in the following year, enrolled him, famous for many miracles, among the number of the holy Martyrs. But thou, O Lord, have mercy upon us.",
+  "why": "\"semel atque iterum\": two blows",
+  "where": "en24.json, key t|in salute animarum procuranda assidue versabatur peculiaris gratiae dono haere",
+  "first": "2027-04-29",
+  "kind": "AI",
+  "edit": [
+   [
+    "wounded him again and again in the head",
+    "wounded him once and again in the head"
+   ]
+  ]
+ },
+ {
+  "la": "<r>℣.</r> Dum exténdit virgam Rosárii, demergúntur hostes nefárii.",
+  "old": "While he stretches out the rod of the Rosary, the wicked enemies are drowned.",
+  "new": "While he stretcheth out the rod of the Rosary, the wicked enemies are drowned.",
+  "why": "the older verb form, as in the lines around it",
+  "where": "en24.json, key t|dum extendit virgam rosarii demerguntur hostes nefarii",
+  "first": "2027-05-04",
+  "kind": "AI",
+  "edit": [
+   [
+    "While he stretches out",
+    "While he stretcheth out"
+   ]
+  ]
+ },
+ {
+  "la": "Pius in óppido Insúbriæ, quod Boscum vocant, natus, sed e Bonónia oriúndus ex nóbili Ghisleriórum família, cum quatuórdecim esset annórum, Ordinem Prædicatórum ingréssus est. Erat in eo admirábilis patiéntia, profúnda humílitas, summa vitæ austéritas, contínuum oratiónis stúdium et reguláris observántiæ ac divíni honóris ardentíssimus zelus. Philosophíæ vero ac theologíæ incúmbens, ádeo in iis excélluit, ut illas docéndi munus magna cum laude per multos annos exercúerit. Sacras conciónes plúribus in locis cum ingénti auditórum fructu hábuit. Inquisitóris offícium inviolábili ánimi fortitúdine diu sustínuit: multásque civitátes, non sine vitæ discrímine, ab hæresi tunc grassánte immúnes servávit. A Paulo Quarto, cui ob exímias virtútes caríssimus erat, ad Nepesínum et Sutrínum Episcopátum promótus, et post biénnium inter Románæ Ecclésiæ Presbyteros Cardináles adscríptus fuit. Tum ad Ecclésiam Montis Regális in Subalpínis a Pio Quarto translátus, cum plures in eam abúsus irrepsísse cognovísset, totam diœcésim lustrávit: rebúsque compósitis Romam revérsus, gravíssimis expediéndis negótiis applicátus, quod justum erat apostólica libertáte et constántia decernébat. Tu autem Dómine miserére nostri.",
+  "old": "Pius was born in the town of Insubria called Bosco, but was descended from the noble family of the Ghislieri of Bologna. When he was fourteen years old he entered the Order of Preachers. There was in him wonderful patience, deep humility, great austerity of life, constant zeal for prayer, and a most ardent zeal for regular observance and for the honour of God. Applying himself to philosophy and theology, he so excelled in them that for many years he held the office of teaching them, with great praise. He preached sacred sermons in many places, with great fruit for his hearers. For a long time he bore the office of Inquisitor with unshaken strength of mind, and, not without danger to his life, he kept many cities free from the heresy then spreading. Paul the Fourth, to whom he was very dear for his outstanding virtues, promoted him to the Bishopric of Nepi and Sutri, and two years later he was enrolled among the Cardinal Priests of the Roman Church. Then, being moved by Pius the Fourth to the Church of Mondovì among the Subalpine peoples, and learning that many abuses had crept into it, he visited the whole diocese; and when he had set things in order and returned to Rome, being employed in the despatch of most weighty affairs, he decided what was just with apostolic freedom and constancy. But thou, O Lord, have mercy upon us.",
+  "new": "Pius was born in the town of Insubria called Bosco, but was descended from the noble family of the Ghislieri of Bologna. When he was fourteen years old he entered the Order of Preachers. There was in him wonderful patience, deep humility, great austerity of life, constant zeal for prayer, and a most ardent zeal for regular observance and for the honour of God. Applying himself to philosophy and theology, he so excelled in them that for many years he held the office of teaching them, with great praise. He preached sacred sermons in many places, with great fruit for his hearers. For a long time he bore the office of Inquisitor with unshaken strength of mind, and, not without danger to his life, he kept many cities free from the heresy then spreading. Paul the Fourth, to whom he was very dear for his outstanding virtues, promoted him to the Bishopric of Nepi and Sutri, and two years later he was enrolled among the Cardinal Priests of the Roman Church. Then, being moved by Pius the Fourth to the Church of Mondovì in Piedmont, and learning that many abuses had crept into it, he visited the whole diocese; and when he had set things in order and returned to Rome, being employed in the despatch of most weighty affairs, he decided what was just with apostolic freedom and constancy. But thou, O Lord, have mercy upon us.",
+  "why": "\"in Subalpinis\" is Piedmont, as in the Martyrology",
+  "where": "en24.json, key t|pius in oppido insubriae quod boscum vocant natus sed e bononia oriundus ex no",
+  "first": "2027-05-05",
+  "kind": "AI",
+  "edit": [
+   [
+    "Mondovì among the Subalpine peoples",
+    "Mondovì in Piedmont"
+   ]
+  ]
+ },
+ {
+  "la": "Antonínus, Floréntiæ honéstis paréntibus natus, ab ipsa jam puerítia egrégium futúræ sanctitátis spécimen exhíbuit. Annum agens sextumdécimum, Religiónem Prædicatórum ampléxus, cœpit exínde máximis clarére virtútibus. Otio perpétuum bellum indíxit. Post noctúrnum brevem somnum, primus matutínis précibus áderat: quibus persolútis, réliquum tempus noctis oratiónibus, aut certe lectióni et scriptióni librórum tribuébat. Et si quando importúnior fessis membris somnus obréperet, ad paríetem páululum declináto cápite, ac tantísper discússo somno, mox sacras vigílias avídius repetébat. Disciplínæ reguláris severíssimus observátor, carnes, nisi in gravi ægritúdine, nunquam edit. Humi aut in nudo tabuláto cubábat: cilício semper usus, et intérdum zona férrea ad vivam cutem incínctus, virginitátem integérrime semper cóluit. In explicándis consíliis tantæ dexteritátis fuit, ut commúni elógio Antonínus Consiliórum dicerétur. Tu autem Dómine miserére nostri.",
+  "old": "Antoninus, born at Florence of respectable parents, gave from his very boyhood an outstanding sign of the holiness to come. In his sixteenth year he embraced the religious life of the Preachers, and from then on he began to shine with the greatest virtues. He declared unending war on idleness. After a short sleep at night he was the first at the morning prayers; and when they were finished he gave the rest of the night to prayer, or else to reading and writing books. And if ever sleep crept upon his weary limbs too pressingly, he would lean his head against the wall for a little, and having shaken off sleep for the while, he would soon return more eagerly to his holy watching. A most strict observer of regular discipline, he never ate meat except in serious illness. He slept on the ground or on bare boards; he always wore a hair shirt, and sometimes was girt with an iron chain on his bare skin, and he always kept his virginity wholly unstained. He had such skill in giving counsel that by common praise he was called Antoninus of the Counsels. But thou, O Lord, have mercy upon us.",
+  "new": "Antoninus, born at Florence of respectable parents, gave from his very boyhood an outstanding sign of the holiness to come. In his sixteenth year he embraced the religious life of the Preachers, and from then on he began to shine with the greatest virtues. He declared unending war on idleness. After a short sleep at night he was the first at the morning prayers; and when they were finished he gave the rest of the night to prayer, or else to reading and writing books. And if ever sleep crept upon his weary limbs too pressingly, he would lean his head against the wall for a little, and having shaken off sleep for the while, he would soon return more eagerly to his holy watching. A most strict observer of regular discipline, he never ate meat except in serious illness. He slept on the ground or on bare boards; he always wore a hair shirt, and sometimes was girt with an iron girdle on his bare skin, and he always kept his virginity wholly unstained. He had such skill in giving counsel that by common praise he was called Antoninus of the Counsels. But thou, O Lord, have mercy upon us.",
+  "why": "\"zona ferrea\"",
+  "where": "en24.json, key t|antoninus florentiae honestis parentibus natus ab ipsa iam pueritia egregium f",
+  "first": "2027-05-10",
+  "kind": "AI",
+  "edit": [
+   [
+    "an iron chain on his bare skin",
+    "an iron girdle on his bare skin"
+   ]
+  ]
+ },
+ {
+  "la": "Hæc locútus sum vobis, ut non scandalizémini. Si enim, inquit, vobis téstibus, tot tántaque mirabília feci, sic Paráclitus quoque in vobis simília fáciet: nec tamen Judæi ad melióra reducéntur. Nolíte conturbári, si oratióne vestra convértere illos non potéritis; sed mementóte ubíque sermónis mei: non esse discípulum super magístrum, sed nec servum dómino suo majórem. Tu autem Dómine miserére nostri.",
+  "old": "These things have I spoken to you, that you may not be scandalized. For if, he says, I have done so many and such great wonders with you as witnesses, so too the Paraclete will do the like in you: and yet the Jews will not be brought back to better things. Be not troubled if you cannot convert them by your prayer; but remember everywhere my saying, that the disciple is not above the master, nor is the servant greater than his lord. But thou, O Lord, have mercy upon us.",
+  "new": "These things have I spoken to you, that you may not be scandalized. For if, he says, I have done so many and such great wonders with you as witnesses, so too the Paraclete will do the like in you: and yet the Jews will not be brought back to better things. Be not troubled if you cannot convert them by your speech; but remember everywhere my saying, that the disciple is not above the master, nor is the servant greater than his lord. But thou, O Lord, have mercy upon us.",
+  "why": "S. Cyril speaks of the preaching of the Apostles: \"oratione\" is here speech, not prayer",
+  "where": "en24.json, key t|haec locutus sum vobis ut non scandalizemini si enim inquit vobis testibus tot",
+  "first": "2027-05-09",
+  "kind": "AI",
+  "edit": [
+   [
+    "convert them by your prayer",
+    "convert them by your speech"
+   ]
+  ]
+ },
+ {
+  "la": "Hunc ítaque cibum, et potum, societátem vult intélligi córporis, et membrórum suórum, quod est sancta Ecclésia in prædestinátis, et vocátis, et justificátis, et glorificátis sanctis, et fidélibus ejus: quorum primum jam factum est, id est, prædestinátio: secúndum, et tértium, et factum est, et fit, et fiet, id est, vocátio, et justificátio: quartum vero nunc in spe est, in re autem futúrum est, id est, glorificátio. Tu autem Dómine miserére nostri.",
+  "old": "This meat therefore and drink he would have us understand to be the fellowship of his body and his members, which is the holy Church in his predestinate, and called, and justified, and glorified Saints and faithful: of which the first is already done, that is, the predestination; the second and the third both hath been done, and is being done, and shall be done, that is, the calling and the justification; but the fourth is now in hope, and in reality is yet to come, that is, the glorification. But thou, O Lord, have mercy upon us.",
+  "new": "This meat therefore and drink he would have us understand to be the fellowship of his body and his members, which is the holy Church in his predestinate, and called, and justified, and glorified Saints and faithful: of which the first is already done, that is, the predestination; the second and the third both have been done, and are being done, and shall be done, that is, the calling and the justification; but the fourth is now in hope, and in reality is yet to come, that is, the glorification. But thou, O Lord, have mercy upon us.",
+  "why": "grammar: two subjects",
+  "where": "en24.json, key t|hunc itaque cibum et potum societatem vult intelligi corporis et membrorum suo",
+  "first": "2027-06-03",
+  "kind": "AI",
+  "edit": [
+   [
+    "the second and the third both hath been done, and is being done",
+    "the second and the third both have been done, and are being done"
+   ]
+  ]
+ },
+ {
+  "la": "Quis mortálium, nisi divíno fretus oráculo, de vera Dei et hóminis Genitríce quidquam módicum, sive grande præsúmat pollútis lábiis nomináre: quam Pater ante sæcula Deus perpétuam prædestinávit in Vírginem digníssimam; Fílius elégit in Matrem; Spíritus sanctus omnis grátiæ domicílium præparávit? Quibus verbis ego homúnculus sensus altíssimos virgínei Cordis, sanctíssimo ore prolátos, éfferam: quibus non súfficit lingua ómnium hóminum, et étiam angelórum? Dóminus enim ait: Bonus homo de bono thesáuro cordis sui profert bona. Quis autem inter puros hómines mélior homo potest excogitári quam illa, quæ méruit éffici Mater Dei, quæ in Corde et in útero suo ipsum Deum hospitáta est? Quis thesáurus mélior quam ipse divínus amor, quo Cor Vírginis ardens erat? Tu autem Dómine miserére nostri.",
+  "old": "Who among mortals, unless relying on a divine oracle, would presume with polluted lips to name anything, small or great, concerning the true Mother of God and man: whom God the Father before the ages predestined to be a perpetual and most worthy Virgin; whom the Son chose for his Mother; whom the Holy Ghost prepared as the dwelling-place of all grace? With what words shall I, a poor little man, set forth the most high thoughts of the virginal Heart, uttered by that most holy mouth: for which the tongue of all men, and even of angels, sufficeth not? For the Lord saith: A good man out of the good treasure of his heart bringeth forth good things. And who among mere men can be thought of as a better man than she, who was found worthy to be made the Mother of God, who in her Heart and in her womb gave lodging to God himself? What treasure is better than the divine love itself, with which the Heart of the Virgin was aflame? But thou, O Lord, have mercy upon us.",
+  "new": "Who among mortals, unless relying on a divine oracle, would presume with polluted lips to name anything, small or great, concerning the true Mother of God and man: whom God the Father before the ages predestined to be a perpetual and most worthy Virgin; whom the Son chose for his Mother; whom the Holy Ghost prepared as the dwelling-place of all grace? With what words shall I, a poor little man, set forth the most high thoughts of the virginal Heart, uttered by that most holy mouth: for which the tongue of all men, and even of angels, sufficeth not? For the Lord saith: A good man out of the good treasure of his heart bringeth forth good things. And who among mere men can be thought of as better than she, who was found worthy to be made the Mother of God, who in her Heart and in her womb gave lodging to God himself? What treasure is better than the divine love itself, with which the Heart of the Virgin was aflame? But thou, O Lord, have mercy upon us.",
+  "why": "\"a better man than she\" sounds amiss",
+  "where": "en24.json, key t|quis mortalium nisi divino fretus oraculo de vera dei et hominis genitrice qui",
+  "first": "2027-06-05",
+  "kind": "AI",
+  "edit": [
+   [
+    "thought of as a better man than she, who",
+    "thought of as better than she, who"
+   ]
+  ]
+ },
+ {
+  "la": "Est autem Rosárium, sive Psaltérium, sacra quædam fórmula precándi Deum in honórem beátæ Maríæ: qua per quíndecim Salutatiónis Angélicæ décades, interjécta síngulis Oratióne Domínica, quíndecim præcípua Redemptiónis humánæ Mystéria piis meditatiónibus percenséntur. Inter innúmeros porro ejus fructus mérito navális ea victória celebrátur, quam anno Dómini millésimo quingentésimo septuagésimo primo, die séptima Octóbris, quæ Domínica fuit, ad Naupáctum Acháici sinus de Turcárum classe longe potentióri, christiáni Príncipes reportárunt. Nam cum eo die sodalitátes Rosárii sólitas preces ac processiónes habérent, eas pie créditum est pro christiána classe plúrimum profuísse. Tu autem Dómine miserére nostri.",
+  "old": "Now the Rosary, or Psalter, is a certain sacred form of praying to God in honour of blessed Mary: in which, through fifteen decades of the Angelic Salutation, with the Lord's Prayer set before each, the fifteen chief Mysteries of human Redemption are gone through in devout meditations. Among its countless fruits that naval victory is rightly celebrated which, in the year of the Lord fifteen hundred and seventy-one, on the seventh day of October, which was a Sunday, the Christian Princes won at Naupactus in the gulf of Achaia over the far more powerful fleet of the Turks. For since on that day the confraternities of the Rosary were holding their accustomed prayers and processions, it is devoutly believed that these were of very great help to the Christian fleet. But thou, O Lord, have mercy upon us.",
+  "new": "Now the Rosary, or Psalter, is a certain sacred form of praying to God in honour of blessed Mary: in which, through fifteen decades of the Angelic Salutation, with the Lord's Prayer set before each, the fifteen chief Mysteries of human Redemption are gone through in devout meditations. Among its countless fruits that naval victory is rightly celebrated which, in the year of the Lord fifteen hundred and seventy-one, on the seventh day of October, which was a Sunday, the Christian Princes won at Lepanto in the gulf of Achaia over the far more powerful fleet of the Turks. For since on that day the confraternities of the Rosary were holding their accustomed prayers and processions, it is devoutly believed that these were of very great help to the Christian fleet. But thou, O Lord, have mercy upon us.",
+  "why": "the name by which the victory is known; the Martyrology of 5 May on the site has Lepanto",
+  "where": "en24.json, key t|est autem rosarium sive psalterium sacra quaedam formula precandi deum in hono",
+  "first": "2027-10-03",
+  "kind": "AI",
+  "edit": [
+   [
+    "won at Naupactus in the gulf",
+    "won at Lepanto in the gulf"
+   ]
+  ]
+ },
+ {
+  "la": "<r>℟.</r> Dum novus hic Móyses in colle pansis mánibus Deum precabátur, ad Naupáctum Amalech Israéli pérfidus mari profligátur:* Pártaque victória Pio revelátur, Allelúia.",
+  "old": "While this new Moses, with hands outstretched on the hill, was praying to God, at Naupactus the faithless Amalec is routed at sea by Israel: * And the victory won is revealed to Pius, Alleluia.",
+  "new": "While this new Moses, with hands outstretched on the hill, was praying to God, at Lepanto the faithless Amalec is routed at sea by Israel: * And the victory won is revealed to Pius, Alleluia.",
+  "why": "the same",
+  "where": "en24.json, key t|dum novus hic moyses in colle pansis manibus deum precabatur ad naupactum amal",
+  "first": "2027-05-04",
+  "kind": "AI",
+  "edit": [
+   [
+    "at Naupactus",
+    "at Lepanto"
+   ]
+  ]
+ },
+ {
+  "la": "Nam sicut regnántium státuæ, quæ sine causa sunt, et sermóne, nonnúnquam ad se confugiéntibus homínibus, ánima et ratióne decorátis, subveníre consuevérunt, non quia sunt ære conféctæ sed quia rétinent imáginem principálem: ita et sanguis ille, qui irrationális fuit, ánimas habéntes hómines liberávit, non quia sanguis fuit, sed quia hujus Sánguinis ostendébat advéntum. Et tunc Angelus ille vastátor, cum linítos postes atque áditus pervidéret, transjécit gressus, et non est ausus intráre. Nunc ergo si víderit inimícus, non póstibus impósitum sánguinem typi, sed fidélium ore lucéntem Sánguinem veritátis Christi, templi póstibus dedicátum, multo magis se súbtrahet. Si enim Angelus cessit exémplo, quanto magis terrébitur inimícus, si ipsam perspéxerit veritátem! Vis et áliam hujus Sánguinis scrutári virtútem? Volo. Unde primum cucúrrit inspícias, et de quo fonte manávit. De ipsa primum cruce procéssit: latus illud Domínicum inítium fuit. Mórtuo enim, ait, Jesu, et adhuc in crúce pendénte, appróximat miles, latus láncea percússit, et exínde aqua fluxit, et sanguis: unum baptísmatis symbolum, áliud sacraménti. Ideo non ait, Exiit sanguis et aqua; sed, Exiit aqua primum, et sanguis: quia primum baptísmate dilúimur, et póstea mystério dedicámur. Tu autem Dómine miserére nostri.",
+  "old": "For as the statues of kings, which are without soul and speech, are sometimes wont to help men endowed with soul and reason who flee to them, not because they are made of bronze, but because they bear the image of the prince: so also that blood, which was without reason, set free men who had souls, not because it was blood, but because it showed forth the coming of this Blood. And then that destroying Angel, when he saw the doorposts and entrances smeared, passed on his way, and dared not enter. Now therefore, if the enemy see, not the blood of the figure put upon the doorposts, but the Blood of the truth of Christ shining on the lips of the faithful, consecrated on the doorposts of the temple, much more will he withdraw. For if the Angel gave way to the figure, how much more will the enemy be terrified, if he behold the truth itself! Wouldst thou search out yet another power of this Blood? I would. See whence it first ran, and from what fountain it flowed. It came forth first from the cross itself: that side of the Lord was its beginning. For when Jesus, it saith, was dead, and still hanging on the cross, the soldier cometh near, pierced his side with a lance, and thence came forth water and blood: the one a symbol of baptism, the other of the sacrament. Therefore he saith not, There came forth blood and water; but, There came forth first water, and then blood: because first we are washed by baptism, and afterwards consecrated by the mystery. But thou, O Lord, have mercy upon us.",
+  "new": "For as the statues of kings, which are without reason and speech, are sometimes wont to help men endowed with soul and reason who flee to them, not because they are made of bronze, but because they bear the image of the prince: so also that blood, which was without reason, set free men who had souls, not because it was blood, but because it showed forth the coming of this Blood. And then that destroying Angel, when he saw the doorposts and entrances smeared, passed on his way, and dared not enter. Now therefore, if the enemy see, not the blood of the figure put upon the doorposts, but the Blood of the truth of Christ shining on the lips of the faithful, consecrated on the doorposts of the temple, much more will he withdraw. For if the Angel gave way to the figure, how much more will the enemy be terrified, if he behold the truth itself! Wouldst thou search out yet another power of this Blood? I would. See whence it first ran, and from what fountain it flowed. It came forth first from the cross itself: that side of the Lord was its beginning. For when Jesus, it saith, was dead, and still hanging on the cross, the soldier cometh near, pierced his side with a lance, and thence came forth water and blood: the one a symbol of baptism, the other of the sacrament. Therefore he saith not, There came forth blood and water; but, There came forth first water, and then blood: because first we are washed by baptism, and afterwards consecrated by the mystery. But thou, O Lord, have mercy upon us.",
+  "why": "the book prints \"sine causa\" (1909 vol. 1, pdf 740 and 1460): reason, not soul",
+  "where": "en24.json, key t|nam sicut regnantium statuae quae sine causa sunt et sermone nonnunquam ad se ",
+  "first": "2027-07-01",
+  "kind": "AI",
+  "edit": [
+   [
+    "which are without soul and speech",
+    "which are without reason and speech"
+   ]
+  ]
+ },
+ {
+  "la": "Salónæ, in Dalmátia, sancti Anastásii Corniculárii, qui, cum vidéret beátum Agapítum constánter torménta perferéntem, convérsus est ad fidem, et, pro confessióne nóminis Christi, jubénte Aureliáno Imperatóre, interémptus, Martyr migrávit ad Dóminum.",
+  "old": "At Salona in Dalmatia, Saint Anastasius, Cornicularius, who, when he saw blessed Agapitus steadfastly enduring torments, was converted to the faith, and, put to death for the confession of the name of Christ by order of the Emperor Aurelian, passed to the Lord a Martyr.",
+  "new": "At Salona in Dalmatia, Saint Anastasius, an adjutant in the army, who, when he saw blessed Agapitus steadfastly enduring torments, was converted to the faith, and, put to death for the confession of the name of Christ by order of the Emperor Aurelian, passed to the Lord a Martyr.",
+  "why": "Latin word left in the English",
+  "where": "en24.json, key t|salonae in dalmatia sancti anastasii cornicularii qui cum videret beatum agapi",
+  "first": "2027-08-20",
+  "kind": "AI",
+  "edit": [
+   [
+    "Saint Anastasius, Cornicularius, who",
+    "Saint Anastasius, an adjutant in the army, who"
+   ]
+  ]
+ },
+ {
+  "la": "Romæ sancti Theodóri, qui Mansionárius Ecclésiæ sancti Petri fuit; cujus et méminit beátus Gregórius Papa.",
+  "old": "At Rome, Saint Theodore, who was Mansionary of the Church of Saint Peter; of whom blessed Gregory, Pope, also makes mention.",
+  "new": "At Rome, Saint Theodore, who was sacristan of the Church of Saint Peter; of whom blessed Gregory, Pope, also makes mention.",
+  "why": "\"mansionarius\" is the sacristan (S. Gregory, Dialogues I 5, III 24)",
+  "where": "en24.json, key t|romae sancti theodori qui mansionarius ecclesiae sancti petri fuit cuius et me",
+  "first": "2026-12-25",
+  "kind": "AI",
+  "edit": [
+   [
+    "who was Mansionary of the Church",
+    "who was sacristan of the Church"
+   ]
+  ]
+ },
+ {
+  "la": "Ancónæ sancti Constántii, Ecclésiæ Mansionárii, miraculórum grátia conspícui.",
+  "old": "At Ancona, Saint Constantius, Mansionary of the Church, distinguished for the grace of miracles.",
+  "new": "At Ancona, Saint Constantius, sacristan of the Church, distinguished for the grace of miracles.",
+  "why": "the same",
+  "where": "en24.json, key t|anconae sancti constantii ecclesiae mansionarii miraculorum gratia conspicui",
+  "first": "2027-09-22",
+  "kind": "AI",
+  "edit": [
+   [
+    "Mansionary of the Church",
+    "sacristan of the Church"
+   ]
+  ]
+ },
+ {
+  "la": "Lustris sex a tam gloriósa confessióne nondum exáctis, áliam de christiáni nóminis hóstibus victóriam retulérunt Hyacínthus Castañéda, et Vincéntius Liem a Pace, indígena, Prædicatórum famíliæ páriter alúmni. Horum alter Hyacínthus, cum annis quinque apostólico múnere in Tunquíno functus esset, tandem comprehénsus, ac bíduo cibi potúsque expers, præsidi sístitur, atque in cáveam arundíneam ádeo exíguam trúditur ut neque standi locus esset, neque cubándi. Vincéntium, brevi póstea deprehénsum, in cáveam non absímilem conjíciunt nefárii satéllites. Hyacínthus dénique extrémo supplício damnátur. Póterat Vincéntius mortem effúgere, cum, persecutiónis edícto, a capitáli pœna immúnes essent indígenæ, sed eníxe flagitávit ut illíus consors fíeret in martyrio, cujus consors fúerat in apostolátu. Sicque generósi fídei confessóres, quómodo in vita dilexérunt se, ita et in morte non sunt separáti. Passi sunt séptimo Idus Novémbris, anno millésimo septingentésimo septuagésimo tértio. Tu autem Dómine miserére nostri.",
+  "old": "Six lustres had not yet passed since so glorious a confession, when Hyacinth Castañeda and Vincent Liem a Pace, a native, both alike sons of the family of Preachers, won another victory over the enemies of the Christian name. Of these, Hyacinth, after he had discharged the apostolic office in Tonkin for five years, was at length seized, and, having been two days without food and drink, was set before the governor, and thrust into a cage of reeds so small that there was room neither to stand nor to lie. Vincent, seized shortly after, the wicked officers threw into a cage not unlike it. At length Hyacinth was condemned to the last punishment. Vincent could have escaped death, since by the edict of persecution the natives were exempt from capital punishment; but he earnestly demanded to become the partner in martyrdom of him whose partner he had been in the apostolate. And thus the generous confessors of the faith, as they loved each other in life, so in death they were not separated. They suffered on the seventh day before the Ides of November, in the year one thousand seven hundred and seventy-three. But thou, O Lord, have mercy upon us.",
+  "new": "Six lustres had not yet passed since so glorious a confession, when Hyacinth Castañeda and Vincent Liem of Peace, a native, both alike sons of the family of Preachers, won another victory over the enemies of the Christian name. Of these, Hyacinth, after he had discharged the apostolic office in Tonkin for five years, was at length seized, and, having been two days without food and drink, was set before the governor, and thrust into a cage of reeds so small that there was room neither to stand nor to lie. Vincent, seized shortly after, the wicked officers threw into a cage not unlike it. At length Hyacinth was condemned to the last punishment. Vincent could have escaped death, since by the edict of persecution the natives were exempt from capital punishment; but he earnestly demanded to become the partner in martyrdom of him whose partner he had been in the apostolate. And thus the generous confessors of the faith, as they loved each other in life, so in death they were not separated. They suffered on the seventh day before the Ides of November, in the year one thousand seven hundred and seventy-three. But thou, O Lord, have mercy upon us.",
+  "why": "Latin left in the English; the Martyrology of 5 November has \"of Peace\"",
+  "where": "en24.json, key t|lustris sex a tam gloriosa confessione nondum exactis aliam de christiani nomi",
+  "first": "2027-11-06",
+  "kind": "AI",
+  "edit": [
+   [
+    "Vincent Liem a Pace",
+    "Vincent Liem of Peace"
+   ]
+  ]
+ },
+ {
+  "la": "Lustris sex a tam gloriósa confessióne nondum exáctis, áliam de christiáni nóminis hóstibus victóriam retulérunt Hyacínthus Castañéda, et Vincéntius Liem a Pace, indígena, Prædicatórum famíliæ páriter alúmni. Horum alter Hyacínthus, cum annis quinque apostólico múnere in Tunquíno functus esset, tandem comprehénsus, ac bíduo cibi potúsque expers, præsidi sístitur, atque in cáveam arundíneam ádeo exíguam trúditur ut neque standi locus esset, neque cubándi. Vincéntium, brevi póstea deprehénsum, in cáveam non absímilem conjíciunt nefárii satéllites. Hyacínthus dénique extrémo supplício damnátur. Póterat Vincéntius mortem effúgere, cum, persecutiónis edícto, a capitáli pœna immúnes essent indígenæ, sed eníxe flagitávit ut illíus consors fíeret in martyrio, cujus consors fúerat in apostolátu. Sicque generósi fídei confessóres, quómodo in vita dilexérunt se, ita et in morte non sunt separáti. Passi sunt séptimo Idus Novémbris, anno millésimo septingentésimo septuagésimo tértio.",
+  "old": "Six lustres had not yet passed since so glorious a confession, when Hyacinth Castañeda and Vincent Liem a Pace, a native, both alike sons of the family of Preachers, won another victory over the enemies of the Christian name. Of these, Hyacinth, after he had discharged the apostolic office in Tonkin for five years, was at length seized, and, having been two days without food and drink, was set before the governor, and thrust into a cage of reeds so small that there was room neither to stand nor to lie. Vincent, seized shortly after, the wicked officers threw into a cage not unlike it. At length Hyacinth was condemned to the last punishment. Vincent could have escaped death, since by the edict of persecution the natives were exempt from capital punishment; but he earnestly demanded to become the partner in martyrdom of him whose partner he had been in the apostolate. And thus the generous confessors of the faith, as they loved each other in life, so in death they were not separated. They suffered on the seventh day before the Ides of November, in the year one thousand seven hundred and seventy-three.",
+  "new": "Six lustres had not yet passed since so glorious a confession, when Hyacinth Castañeda and Vincent Liem of Peace, a native, both alike sons of the family of Preachers, won another victory over the enemies of the Christian name. Of these, Hyacinth, after he had discharged the apostolic office in Tonkin for five years, was at length seized, and, having been two days without food and drink, was set before the governor, and thrust into a cage of reeds so small that there was room neither to stand nor to lie. Vincent, seized shortly after, the wicked officers threw into a cage not unlike it. At length Hyacinth was condemned to the last punishment. Vincent could have escaped death, since by the edict of persecution the natives were exempt from capital punishment; but he earnestly demanded to become the partner in martyrdom of him whose partner he had been in the apostolate. And thus the generous confessors of the faith, as they loved each other in life, so in death they were not separated. They suffered on the seventh day before the Ides of November, in the year one thousand seven hundred and seventy-three.",
+  "why": "Latin left in the English; the Martyrology of 5 November has \"of Peace\"",
+  "where": "en24.json, key t|lustris sex a tam gloriosa confessione nondum exactis aliam de christiani nomi",
+  "first": "2026-11-06",
+  "kind": "AI",
+  "edit": [
+   [
+    "Vincent Liem a Pace",
+    "Vincent Liem of Peace"
+   ]
+  ]
+ },
+ {
+  "la": "In Pérside : natális beáti Polychrónii Epíscopi Babylónis. Qui in persecutióne Décii, ore lapídibus cæso, mánibus exténsis óculos ad cælum élevans : emísit spíritum. Concórdiæ : sanctórum mártyrum Donáti, Secundiáni, et Rómuli, cum áliis octogínta sex ejúsdem corónæ consórtibus. Cæsaréæ in Palæstína : sancti Theóduli senis. Qui ex família præsidis Firmiliáni, mártyrum excitátus exémplo, cum Christum constánter confiterétur, cruci affíxus : martyrii palmam nóbili triúmpho proméruit. Ibídem : sancti Juliáni Cappádocis. Qui exósculans necatórum Mártyrum córpora, ut Christiánus delátus, et ad præsidem ductus : lento igne jussus est combúri. In pago Tarvanénsi : sancti Silvíni Epíscopi Tolosáni. In Scótia : sancti Fintáni Presbyteri et confessóris.",
+  "old": "In Persia: the birthday of blessed Polychronius, Bishop of Babylon. Who, in the persecution of Decius, his mouth being struck with stones, with hands outstretched and eyes raised to heaven, gave up his spirit. At Concordia: of the holy martyrs Donatus, Secundian and Romulus, with eighty-six others, companions of the same crown. At Caesarea in Palestine: of Saint Theodulus, an old man. Who, of the household of the governor Firmilian, stirred up by the example of the martyrs, when he steadfastly confessed Christ, was fastened to a cross, and merited the palm of martyrdom by a noble triumph. In the same place: of Saint Julian of Cappadocia. Who, kissing the bodies of the slain Martyrs, was denounced as a Christian, and brought before the governor: and he was ordered to be burned with a slow fire. In the district of Thérouanne: of Saint Silvinus, Bishop of Toulouse. In Scotland: of Saint Fintan, Priest and confessor.",
+  "new": "In Persia: the birthday of blessed Polychronius, Bishop of Babylon. Who, in the persecution of Decius, his mouth being struck with stones, with hands outstretched and eyes raised to heaven, gave up his spirit. At Concordia: of the holy martyrs Donatus, Secundian and Romulus, with eighty-six others, companions of the same crown. At Caesarea in Palestine: of Saint Theodulus, an old man. Who, of the household of the governor Firmilian, stirred up by the example of the martyrs, when he steadfastly confessed Christ, was fastened to a cross, and merited the palm of martyrdom by a noble triumph. In the same place: of Saint Julian of Cappadocia. Who, kissing the bodies of the slain Martyrs, was denounced as a Christian, and brought before the governor: and he was ordered to be burned with a slow fire. In the district of Thérouanne: of Saint Silvinus, Bishop of Toulouse. In Ireland: of Saint Fintan, Priest and confessor.",
+  "why": "\"Scotia\" is Ireland in the old Martyrologies; the edition of 1925 names for the same Saint a house in Ireland, and the site has \"in Ireland\" there (Clonenagh)",
+  "where": "en24.json, key t|in perside natalis beati polychronii episcopi babylonis qui in persecutione de",
+  "first": "2027-02-16",
+  "kind": "AI",
+  "edit": [
+   [
+    "In Scotland: of Saint Fintan",
+    "In Ireland: of Saint Fintan"
+   ]
+  ]
+ },
+ {
+  "la": "Natalis sancti Ignátii Epíscopi et mártyris. Qui tértius post beátum Apóstolum Petrum Antiochénam rexit Ecclésiam : atque in persecutióne Trajáni damnátus ad béstias, Romam vinctus míttitur. Ubi circumsedénte senátu, immaníssimis pœnárum supplíciis primo afféctus, leónibus dehinc objícitur : quorum déntibus præfocátus, hóstia Christi effícitur. Festum Duplex. Smyrnæ : sancti Piónii Presbyteri et mártyris. Qui post apologías pro fide Christiána conscríptas, post squalórem cárceris, ubi multos fratrum ad martyrii tolerántiam suis exhortatiónibus roborávit, cruciátibus multis vexátus, clavis confíxus, et ardénti rogo superpósitus : beátum pro Christo finem sortítus est. Cum quo et álii quíndecim passi sunt. Ravénnæ : sancti Sevéri Epíscopi, qui ob præclára mérita signo colúmbæ fuit eléctus. Trecis : sancti Pauli Epíscopi. Cujus vita virtútibus cláruit : et mors pretiósa miráculis commendátur. Eódem die : sancti Ephræm, Edessénæ Ecclésiæ Diáconi. Qui post multos labóres pro fide Christi suscéptos : sub Valénte imperatóre sanctitáte et doctrína conspícuus quiévit in Dómino. In Scótia : sanctæ Brígidæ vírginis. Quæ cum lignum altáris tetigísset in testimónium virginitátis suæ : statim víride factum est.",
+  "old": "The birthday of Saint Ignatius, Bishop and martyr. Who ruled the Church of Antioch third after the blessed Apostle Peter: and being condemned to the beasts in the persecution of Trajan, was sent bound to Rome. There, the senate sitting round, he was first put to the most savage punishments and tortures, and then thrown to the lions: and, choked by their teeth, he was made a victim of Christ. A double feast. At Smyrna, Saint Pionius, Priest and martyr. Who, after writing apologies for the Christian faith, after the filth of prison, where by his exhortations he strengthened many of the brethren to bear martyrdom, being tormented with many tortures, pierced with nails, and placed on a burning pyre, obtained a blessed end for Christ. With him fifteen others also suffered. At Ravenna, Saint Severus, Bishop, who for his illustrious merits was chosen by the sign of a dove. At Troyes, Saint Paul, Bishop. Whose life shone with virtues, and whose precious death is commended by miracles. On the same day, Saint Ephrem, Deacon of the Church of Edessa. Who, after undergoing many labours for the faith of Christ, rested in the Lord under the emperor Valens, conspicuous for holiness and learning. In Scotland, Saint Brigid, virgin. Who, when she had touched the wood of the altar in witness of her virginity, it at once became green.",
+  "new": "The birthday of Saint Ignatius, Bishop and martyr. Who ruled the Church of Antioch third after the blessed Apostle Peter: and being condemned to the beasts in the persecution of Trajan, was sent bound to Rome. There, the senate sitting round, he was first put to the most savage punishments and tortures, and then thrown to the lions: and, choked by their teeth, he was made a victim of Christ. A double feast. At Smyrna, Saint Pionius, Priest and martyr. Who, after writing apologies for the Christian faith, after the filth of prison, where by his exhortations he strengthened many of the brethren to bear martyrdom, being tormented with many tortures, pierced with nails, and placed on a burning pyre, obtained a blessed end for Christ. With him fifteen others also suffered. At Ravenna, Saint Severus, Bishop, who for his illustrious merits was chosen by the sign of a dove. At Troyes, Saint Paul, Bishop. Whose life shone with virtues, and whose precious death is commended by miracles. On the same day, Saint Ephrem, Deacon of the Church of Edessa. Who, after undergoing many labours for the faith of Christ, rested in the Lord under the emperor Valens, conspicuous for holiness and learning. In Ireland, Saint Brigid, virgin. Who, when she had touched the wood of the altar in witness of her virginity, it at once became green.",
+  "why": "\"Scotia\" is Ireland in the old Martyrologies; the edition of 1925 names for the same Saint a house in Ireland, and the site has \"in Ireland\" there (Kildare)",
+  "where": "en24.json, key t|natalis sancti ignatii episcopi et martyris qui tertius post beatum apostolum ",
+  "first": "2027-01-31",
+  "kind": "AI",
+  "edit": [
+   [
+    "In Scotland, Saint Brigid",
+    "In Ireland, Saint Brigid"
+   ]
+  ]
+ },
+ {
+  "la": "Nicomediæ : pássio sanctórum mártyrum Doróthei et Gorgónii. Qui apud Diocletiánum Augústum honóres amplíssimos consecúti, cum persecutiónem, quam ille Christiánis inferébat, detestaréntur : præsénte eo, jussi sunt primo appéndi, et flagris toto córpore laniári ; deínde viscéribus pelle nudátis, acéto et sale perfúndi, sicque in cratícula assári : atque ad últimum láqueo necári. Interjécto autem témpore beáti Gorgónii corpus Romam delátum fuit, ac via Latína pósitum : et inde ad basílicam sancti Petri translátum. Memoria. In Sabínis, trigésimo ab Urbe milliário : sanctórum mártyrum Hyacínthi, Alexándri, et Tibúrtii. Sebáste : sancti Severiáni mílitis Licínii imperatóris. Qui cum quadragínta mártyres in cárcere deténtos frequens visitáret ; jussu Lysiæ præsidis saxo ad pedes ligáto suspénsus, ac verbéribus cæsus : flagris laniátus, in torméntis réddidit spíritum. Eódem die : pássio sancti Stratónis. Qui pro Christo ad duas árbores ligátus, atque discérptus : martyrium consummávit. Romæ : sancti Sérgii Papæ et confessóris. In território Tarvanénsi : sancti Audómari Epíscopi. In Scótia : sancti Queráni Abbatis.",
+  "old": "At Nicomedia, the passion of the holy martyrs Dorotheus and Gorgonius. Who, having obtained the highest honours with the Augustus Diocletian, when they abhorred the persecution which he was waging against the Christians, were in his presence ordered first to be hung up, and to be torn with scourges over their whole body; then, their inner parts being laid bare of skin, to be drenched with vinegar and salt, and so roasted on a gridiron: and at last to be killed with a noose. After some time the body of blessed Gorgonius was carried to Rome, and laid on the Latin Way: and from there translated to the basilica of Saint Peter. Commemoration. In the Sabine country, thirty miles from the City, the holy martyrs Hyacinth, Alexander and Tiburtius. At Sebaste, Saint Severian, a soldier of the emperor Licinius. Who, because he often visited the forty martyrs held in prison, by order of the governor Lysias was hung up with a stone tied to his feet, and beaten with stripes: and, torn with scourges, gave up his spirit in the torments. On the same day, the passion of Saint Straton. Who, for Christ, being tied to two trees and torn apart, completed his martyrdom. At Rome, Saint Sergius, Pope and confessor. In the territory of Thérouanne, Saint Omer, Bishop. In Scotland, Saint Kieran, Abbot.",
+  "new": "At Nicomedia, the passion of the holy martyrs Dorotheus and Gorgonius. Who, having obtained the highest honours with the Augustus Diocletian, when they abhorred the persecution which he was waging against the Christians, were in his presence ordered first to be hung up, and to be torn with scourges over their whole body; then, their inner parts being laid bare of skin, to be drenched with vinegar and salt, and so roasted on a gridiron: and at last to be killed with a noose. After some time the body of blessed Gorgonius was carried to Rome, and laid on the Latin Way: and from there translated to the basilica of Saint Peter. Commemoration. In the Sabine country, thirty miles from the City, the holy martyrs Hyacinth, Alexander and Tiburtius. At Sebaste, Saint Severian, a soldier of the emperor Licinius. Who, because he often visited the forty martyrs held in prison, by order of the governor Lysias was hung up with a stone tied to his feet, and beaten with stripes: and, torn with scourges, gave up his spirit in the torments. On the same day, the passion of Saint Straton. Who, for Christ, being tied to two trees and torn apart, completed his martyrdom. At Rome, Saint Sergius, Pope and confessor. In the territory of Thérouanne, Saint Omer, Bishop. In Ireland, Saint Kieran, Abbot.",
+  "why": "\"Scotia\" is Ireland in the old Martyrologies; the edition of 1925 names for the same Saint a house in Ireland, and the site has \"in Ireland\" there (Clonmacnoise)",
+  "where": "en24.json, key t|nicomediae passio sanctorum martyrum dorothei et gorgonii qui apud diocletianu",
+  "first": "2027-09-08",
+  "kind": "AI",
+  "edit": [
+   [
+    "In Scotland, Saint Kieran",
+    "In Ireland, Saint Kieran"
+   ]
+  ]
+ },
+ {
+  "la": "<r>Ant.</r> Secus decúrsus aquárum plantávit víneam justórum: et in lege Dómini fuit volúntas eórum.",
+  "old": "<r>Ant.</r> By the rivers of water hath the Lord planted the vineyard of the righteous, and in His Law do they meditate day and night.",
+  "new": "<r>Ant.</r> By the running waters hath he planted the vineyard of the just: and their will was in the law of the Lord.",
+  "why": "the Latin says \"their will (delight) was in the law of the Lord\"; \"in His Law do they meditate day and night\" is another verse",
+  "where": "site data: 1909 2026-11-06 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "<r>Ant.</r> Sanctis, qui in terra sunt ejus, mirificávit omnes voluntátes meas inter illos.",
+  "old": "<r>Ant.</r> To the Saints that are in the earth Thou hast made all my counsels admirable.",
+  "new": "<r>Ant.</r> To the saints, who are in his land, he hath made wonderful all my desires in them.",
+  "why": "Psalm 15:3 in the Douay-Rheims; the old English has the wrong person (\"Thou hast made\") and the wrong word (\"counsels admirable\")",
+  "where": "site data: 1909 2026-11-06 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "Ob sacrum cujus méritum frequénter<br> Membra languéntum modo sanitáti,<br> Quólibet morbo fúerint graváta,<br> Restituúntur.",
+  "old": "For whose holy merit oftentimes<br> Sorely by ailments manifold afflicted,<br> Oft-times have welcomed health and strength returning,<br> At his petition.",
+  "new": "For whose holy merit oftentimes<br> the limbs of the sick are now restored to health,<br> by whatever disease<br> they have been weighed down.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1909 2026-11-02 Vespera; 1909 2026-12-01 Matutinum; 1909 2026-12-31 Matutinum; 1909 2027-04-06 Vespera; 1954 2026-11-02 Vespera; 1954 2026-11-03 Vespera ...",
+  "kind": "AI"
+ },
+ {
+  "la": "Unde nunc noster chorus in honórem<br> Ipsius hymnum canit hunc libénter:<br> Ut piis ejus précibus juvémur,<br> Omne per ævum.",
+  "old": "Wherefore now our choir, in his honour<br> Chanting his praises with devout affection,<br> that we may be helped by his loving prayers,<br> Now and forever.",
+  "new": "Wherefore now our choir, in his honour,<br> gladly singeth this hymn:<br> that we may be helped by his loving prayers<br> throughout all ages.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1909 2026-11-02 Vespera; 1909 2026-12-01 Matutinum; 1909 2027-04-06 Vespera; 1954 2026-11-02 Vespera; 1954 2026-11-03 Vespera; 1954 2027-04-26 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "Unde nunc noster chorus in honórem<br> Ipsíus hymnum canit hunc libénter:<br> Ut piis ejus précibus juvémur,<br> Omne per ævum.",
+  "old": "Wherefore now our choir, in his honour<br> Chanting his praises with devout affection,<br> that we may be helped by his loving prayers,<br> Now and forever.",
+  "new": "Wherefore now our choir, in his honour,<br> gladly singeth this hymn:<br> that we may be helped by his loving prayers<br> throughout all ages.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1909 2026-12-31 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "Sit salus illi, decus atque virtus,<br> Qui supra cæli résidens cacúmen,<br> Tótius mundi máchinam gubérnat<br> Trinus et unus.",
+  "old": "Salvation, honour and power be to him,<br> Who over all things reigneth in the highest,<br> Earth’s mighty fabric ruling and directing,<br> Onely and Trinal.",
+  "new": "Salvation, honour and power be to him,<br> who, seated above the height of heaven,<br> governeth the frame of the whole world,<br> Three and One.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1909 2026-11-02 Vespera; 1909 2026-12-01 Matutinum; 1909 2026-12-31 Matutinum; 1954 2026-11-02 Vespera; 1954 2026-11-03 Vespera",
+  "kind": "AI"
+ },
+ {
+  "la": "Sit salus illi, decus atque virtus,<br> Qui supra cæli résidens cacúmen<br> Tótius mundi máchinam gubérnat.<br> Trinus et unus.",
+  "old": "Salvation, honour and power be to him,<br> Who over all things reigneth in the highest,<br> Earth’s mighty fabric ruling and directing,<br> Onely and Trinal.",
+  "new": "Salvation, honour and power be to him,<br> who, seated above the height of heaven,<br> governeth the frame of the whole world,<br> Three and One.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1909 2027-04-06 Vespera",
+  "kind": "AI"
+ },
+ {
+  "la": "Sit salus illi, decus atque virtus,<br> Qui supra cæli résidens cacúmen<br> Tótius mundi máchinam gubérnat.<br> Trinus et unus.",
+  "old": "Salvation, honour and power be to him,<br> Who over all things reigneth in the highest,<br> Earth’s mighty fabric ruling and directing,<br> Three and One.",
+  "new": "Salvation, honour and power be to him,<br> who, seated above the height of heaven,<br> governeth the frame of the whole world,<br> Three and One.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1954 2027-04-26 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "Iste Conféssor Dómini sacrátus,<br> Festa plebs cujus célebrat per orbem,<br> Hódie lætus méruit secréta<br> Scándere cæli.",
+  "old": "This holy Confessor of the Lord,<br> Now all the faithful celebrate, with gladness<br> Erst on this feast-day merited to enter<br> Into his glory.",
+  "new": "This hallowed confessor of the Lord,<br> whose feast the people keep throughout the world,<br> this day joyfully merited to ascend<br> to the hidden places of heaven.",
+  "why": "the English is a splice of two translations and does not say what the Latin says; the English of the same strophe in en1 (lines 56-60)",
+  "where": "site data: 1954 2027-04-26 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "Te Joseph célebrent ágmina Cælitum,<br> Te cuncti résonent Christíadum chori,<br> Qui clarus méritis junctus es ínclytæ<br> Casto fœdere Vírgini.",
+  "old": "Let the hosts of heaven praise thee, O Joseph,<br> While Christendom's sweet choirs the gladsome strains repeat,<br> who, renowned in merits, wast joined to the glorious<br> Wherewith we all thy glory greet.",
+  "new": "Let the hosts of heaven praise thee, O Joseph,<br> let all the choirs of Christendom sound forth thy name,<br> who, renowned in merits, wast joined to the glorious<br> Virgin in a chaste bond.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1909 2027-03-18 Vespera; 1954 2027-03-18 Vespera",
+  "kind": "AI"
+ },
+ {
+  "la": "Te Joseph célebrent ágmina cælitum,<br> Te cuncti résonent Christíadum chori,<br> Qui clarus méritis junctus es ínclytæ<br> Casto fœdere Vírgini.",
+  "old": "Let the hosts of heaven praise thee, O Joseph,<br> While Christendom's sweet choirs the gladsome strains repeat,<br> who, renowned in merits, wast joined to the glorious<br> Wherewith we all thy glory greet.",
+  "new": "Let the hosts of heaven praise thee, O Joseph,<br> let all the choirs of Christendom sound forth thy name,<br> who, renowned in merits, wast joined to the glorious<br> Virgin in a chaste bond.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1909 2027-04-17 Vespera",
+  "kind": "AI"
+ },
+ {
+  "la": "Te Joseph célebrent ágmina cælitum,<br> Te cuncti résonent Christíadum chori,<br> Qui clarus méritis junctus es ínclytæ<br> Casto fœdere Vírgini.",
+  "old": "Thee, Joseph, let the hosts of heaven celebrate, of thee let all the choirs of Christians resound, who, renowned in merits, wast joined to the glorious Wherewith we all thy glory greet.",
+  "new": "Let the hosts of heaven praise thee, O Joseph,<br> let all the choirs of Christendom sound forth thy name,<br> who, renowned in merits, wast joined to the glorious<br> Virgin in a chaste bond.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1954 2027-04-13 Vespera",
+  "kind": "AI"
+ },
+ {
+  "la": "Nobis summa Trias parce precántibus,<br> Da Joseph méritis sídera scándere:<br> Ut tandem líceat nos tibi pérpetim<br> Gratum prómere cánticum.",
+  "old": "Spare us who pray, O most high Trinity,<br> In highest bliss and love, above the stars to reign,<br> That we in joy with him may praise our loving God,<br> to offer a pleasing song.",
+  "new": "Spare us who pray, O most high Trinity,<br> grant us by the merits of Joseph to climb above the stars:<br> that at the last we may be allowed for ever<br> to offer thee a pleasing song.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1909 2027-03-18 Vespera; 1909 2027-04-17 Vespera; 1954 2027-03-18 Vespera; 1954 2027-04-13 Vespera",
+  "kind": "AI"
+ },
+ {
+  "la": "Cælitum Joseph decus, atque nostræ<br> Certa spes vitæ, columénque mundi,<br> Quas tibi læti cánimus, benígnus<br> Súscipe laudes.",
+  "old": "Joseph, glory of the heavenly ones, and of our<br> Sure pledge of life, and safety of the wide world,<br> As in our joy we sing to thee, in kindness<br> List to our praises.",
+  "new": "O Joseph, glory of the dwellers in heaven,<br> sure hope of our life, and pillar of the world,<br> the praises which we joyfully sing to thee<br> do thou graciously receive.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1909 2027-04-18 Laudes",
+  "kind": "AI"
+ },
+ {
+  "la": "Cælitum Joseph decus, atque nostræ<br> Certa spes vitæ, columénque mundi,<br> Quas tibi læti cánimus, benígnus<br> Súscipe laudes.",
+  "old": "Joseph, glory of the heavenly ones, and of our<br> Sure pledge of life, and safety of the wide world,<br> the praises which we joyfully sing to thee, graciously<br> receive our praises.",
+  "new": "O Joseph, glory of the dwellers in heaven,<br> sure hope of our life, and pillar of the world,<br> the praises which we joyfully sing to thee<br> do thou graciously receive.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1954 2027-04-14 Laudes",
+  "kind": "AI"
+ },
+ {
+  "la": "Sit Patri, Nato, páriter coævo<br> Flámini sancto salus una, cujus<br> Nomen in cælis sine fine laudat<br> Spíritus omnis.",
+  "old": "To the Father, to the Son, and equally to the co-eternal<br> To the Holy Ghost be one salvation, whose<br> name is praised in heaven without end by<br> every spirit.",
+  "new": "To the Father, to the Son, and equally to the co-eternal<br> Holy Ghost be one salvation, whose<br> name is praised in heaven without end by<br> every spirit.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1909 2027-04-06 Matutinum; 1954 2027-04-05 Matutinum",
+  "kind": "AI"
+ },
+ {
+  "la": "Jesu, tuis obédiens<br> Qui factus es paréntibus,<br> Cum Patre summo ac Spíritu<br> Semper tibi sit glória.",
+  "old": "O Jesus, obedient to thine own,<br> who parents dost obey;<br> Praise to the sovereign Father<br> and Paraclete for aye.",
+  "new": "O Jesus, who wast made obedient<br> to thine own parents,<br> with the most high Father and the Spirit<br> be glory evermore to thee.",
+  "why": "the English is a splice of two translations and makes no sense; new translation",
+  "where": "site data: 1954 2027-01-09 Completorium; 1954 2027-01-10 Nona; 1954 2027-01-10 Prima; 1954 2027-01-10 Sexta; 1954 2027-01-10 Tertia",
+  "kind": "AI"
+ }
+]

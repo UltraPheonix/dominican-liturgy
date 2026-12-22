@@ -1,0 +1,10 @@
+1913 pp.185-211, 221-224: Latin read on images, no wrong word so far. lot part doubles the Commendation -> remove. "coffin" (commendation) / "bier" (burial): make one.
+1913 ALL pages of burial read on image: 185-211,221-228,230,232-233,264-265,269-271,285-292,302-303. Only fault: p.291 colon missing after 'pro pluribus'
+1930 burial pp.186-192 read, all agree. Accents missing in the print (perfruatur 187, deprecamur 192): set right with note like the commendation does
+1930 burial pp.193-200 read, agree. societ 194, Fuerunt 198 accents; p.197 'Deus meus es tu, exaltabo te' without et; 1930 p.198 has NO Ant. Ingrediar before Ps 41 (check short rubric)
+1930 burial pp.201-209 read, agree. p.205 coetibus: page has accent on ligature; utero 202 no accent
+1930 burial pp.220-227 read, agree. p.222 prints 'Psalm. 148. Laudate Dominum de caelis, etc., ut in Laudibus Defunct.'; p.226 'Ps. 148. Laudate Dominum in Sanctis ejus, terminando per Requiem, ut infra in Laudibus Officii Def.'
+1930 burial pp.219,230-232,263-264,268 read, agree. COMMENDATION: rubric 'Mox autem, ut Infirmus obierit, dicatur commendatio Animae a Sacerdote cum Stola, ut pag. 180' (1930 p.219; 1913 p.221?) missing in draft -> add
+1930 burial pp.283-290,300-302 read, agree. p.302 'Si Frater defunctus' (capital) - draft has 'Si frater'. ALL 1930 burial pages read.
+TO DO burial.py: remove part lot (stands in commendation), note on del; S psalms end with Requiem? check js; accents with fix: 1930 perfruatur 187, deprecamur 192, societ 194, Fuerunt 198, utero 202; 1913 collocet 194; note exaltabo te without et (1930 197); coetibus accent 205; colon 'pro pluribus' 1913 291; Si Frater 302 1930; Oremus after the rubric in del and suf; heading exs whole; note Gradual psalms -> viaticum; Ps148 evidence.
+TO DO commendation: 'Mox autem' rubric (1913 221, 1930 219); feretrum = bier in both.
