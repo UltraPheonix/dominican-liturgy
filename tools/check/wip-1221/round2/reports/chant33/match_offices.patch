@@ -1,0 +1,11 @@
+--- a/tools/chant/match_offices.py
++++ b/tools/chant/match_offices.py
+@@ -136,7 +136,7 @@
+ def main(a):
+     M = json.load(open(MAP, encoding='utf-8')); P = pieces(); write = '--write' in a
+     byid = {}
+-    for v in M.values(): byid.setdefault(v[0], v)
++    for v in M.values(): byid.setdefault(v[0], (v + ['', '', 0, 1, ''][len(v):]) if len(v) < 5 else v)      # (entries of three fields made the whole run stop: b[4])
+     LY = {}; NT = {}; EL = {}; NM = {}         # the letters of each score; without its ending of Paschaltide; before and after "N."
+     def named(i, g):
+         x = NAME.split(g.split('%%', 1)[-1])

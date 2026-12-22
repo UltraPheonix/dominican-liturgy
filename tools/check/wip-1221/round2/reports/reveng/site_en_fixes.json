@@ -306,7 +306,7 @@
   "la": "Nam sicut regnántium státuæ, quæ sine causa sunt, et sermóne, nonnúnquam ad se confugiéntibus homínibus, ánima et ratióne decorátis, subveníre consuevérunt, non quia sunt ære conféctæ sed quia rétinent imáginem principálem: ita et sanguis ille, qui irrationális fuit, ánimas habéntes hómines liberávit, non quia sanguis fuit, sed quia hujus Sánguinis ostendébat advéntum. Et tunc Angelus ille vastátor, cum linítos postes atque áditus pervidéret, transjécit gressus, et non est ausus intráre. Nunc ergo si víderit inimícus, non póstibus impósitum sánguinem typi, sed fidélium ore lucéntem Sánguinem veritátis Christi, templi póstibus dedicátum, multo magis se súbtrahet. Si enim Angelus cessit exémplo, quanto magis terrébitur inimícus, si ipsam perspéxerit veritátem! Vis et áliam hujus Sánguinis scrutári virtútem? Volo. Unde primum cucúrrit inspícias, et de quo fonte manávit. De ipsa primum cruce procéssit: latus illud Domínicum inítium fuit. Mórtuo enim, ait, Jesu, et adhuc in crúce pendénte, appróximat miles, latus láncea percússit, et exínde aqua fluxit, et sanguis: unum baptísmatis symbolum, áliud sacraménti. Ideo non ait, Exiit sanguis et aqua; sed, Exiit aqua primum, et sanguis: quia primum baptísmate dilúimur, et póstea mystério dedicámur. Tu autem Dómine miserére nostri.",
   "old": "For as the statues of kings, which are without soul and speech, are sometimes wont to help men endowed with soul and reason who flee to them, not because they are made of bronze, but because they bear the image of the prince: so also that blood, which was without reason, set free men who had souls, not because it was blood, but because it showed forth the coming of this Blood. And then that destroying Angel, when he saw the doorposts and entrances smeared, passed on his way, and dared not enter. Now therefore, if the enemy see, not the blood of the figure put upon the doorposts, but the Blood of the truth of Christ shining on the lips of the faithful, consecrated on the doorposts of the temple, much more will he withdraw. For if the Angel gave way to the figure, how much more will the enemy be terrified, if he behold the truth itself! Wouldst thou search out yet another power of this Blood? I would. See whence it first ran, and from what fountain it flowed. It came forth first from the cross itself: that side of the Lord was its beginning. For when Jesus, it saith, was dead, and still hanging on the cross, the soldier cometh near, pierced his side with a lance, and thence came forth water and blood: the one a symbol of baptism, the other of the sacrament. Therefore he saith not, There came forth blood and water; but, There came forth first water, and then blood: because first we are washed by baptism, and afterwards consecrated by the mystery. But thou, O Lord, have mercy upon us.",
   "new": "For as the statues of kings, which are without reason and speech, are sometimes wont to help men endowed with soul and reason who flee to them, not because they are made of bronze, but because they bear the image of the prince: so also that blood, which was without reason, set free men who had souls, not because it was blood, but because it showed forth the coming of this Blood. And then that destroying Angel, when he saw the doorposts and entrances smeared, passed on his way, and dared not enter. Now therefore, if the enemy see, not the blood of the figure put upon the doorposts, but the Blood of the truth of Christ shining on the lips of the faithful, consecrated on the doorposts of the temple, much more will he withdraw. For if the Angel gave way to the figure, how much more will the enemy be terrified, if he behold the truth itself! Wouldst thou search out yet another power of this Blood? I would. See whence it first ran, and from what fountain it flowed. It came forth first from the cross itself: that side of the Lord was its beginning. For when Jesus, it saith, was dead, and still hanging on the cross, the soldier cometh near, pierced his side with a lance, and thence came forth water and blood: the one a symbol of baptism, the other of the sacrament. Therefore he saith not, There came forth blood and water; but, There came forth first water, and then blood: because first we are washed by baptism, and afterwards consecrated by the mystery. But thou, O Lord, have mercy upon us.",
-  "why": "the book prints \"sine causa\" (1909 vol. 1, pdf 740 and 1460): reason, not soul",
+  "why": "the book prints \"sine causa\" (1909 vol. 1, page image pdf 740; pdf 1460 only in the OCR text): reason, not soul",
   "where": "en24.json, key t|nam sicut regnantium statuae quae sine causa sunt et sermone nonnunquam ad se ",
   "first": "2027-07-01",
   "kind": "AI",
@@ -389,6 +389,21 @@
    [
     "Vincent Liem a Pace",
     "Vincent Liem of Peace"
+   ]
+  ]
+ },
+ {
+  "la": "Romæ, via Lavicána, sancti Cástuli Mártyris, qui, cum esset zetárius Palátii et hospes Sanctórum, a persecutóribus tértio appénsus, tértio audítus, et, in confessióne Dómini persevérans, missus est in fóveam, ac, dimíssa super eum massa arenária, martýrio coronátus est.",
+  "old": "At Rome, on the Labican Way, Saint Castulus, Martyr, who, being a chamberlain of the Palace and a host of the Saints, was three times hung up and three times heard by the persecutors, and, persevering in the confession of the Lord, was thrown into a pit, and, a mass of sand being let down upon him, was crowned with martyrdom.",
+  "new": "At Rome, on the Labican Way, Saint Castulus, Martyr, who, being a chamberlain of the Palace and a host of the Saints, was three times hung up and three times examined by the persecutors, and, persevering in the confession of the Lord, was thrown into a pit, and, a mass of sand being let down upon him, was crowned with martyrdom.",
+  "why": "\"auditus\" is the hearing before a judge",
+  "where": "en24.json, key t|romae via lavicana sancti castuli martyris qui cum esset zetarius palatii et h",
+  "first": "2027-03-25",
+  "kind": "AI",
+  "edit": [
+   [
+    "three times heard by the persecutors",
+    "three times examined by the persecutors"
    ]
   ]
  },

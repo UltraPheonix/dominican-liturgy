@@ -1,7 +1,27 @@
 diff --git a/js/orank.js b/js/orank.js
-index bf4568f0..6d91d8b1 100644
+index bf4568f0..70412ae9 100644
 --- a/js/orank.js
 +++ b/js/orank.js
+@@ -20,8 +20,8 @@
+   'use strict';
+   var R = MissalRank(KAL, {});
+   var DAY = 864e5;
+-  // the corrected rubrics of "MUTANDA ET CORRIGENDA" (Brev. S.O.P. 1924, pdf 2129) on the Memoriæ of the Cross and of Our Lady and on the Athanasian Creed: built, switched off
+-  var MUTANDA_ON = false;
++  // the corrected rubrics of "MUTANDA ET CORRIGENDA" (Brev. S.O.P. 1924, pdf 2129) on the Memoriæ of the Cross and of Our Lady and on the Athanasian Creed
++  var MUTANDA_ON = true;
+   function addDays(d, n) { var r = new Date(d.getFullYear(), d.getMonth(), d.getDate()); r.setDate(r.getDate() + n); return r; }
+   function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+   function mmdd(d) { return String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); }
+@@ -330,7 +330,7 @@
+     // deleas verba Solemnis et"; "§ XXVI - n. 4, legas sic: Quæcumque Octava Solemnis occurrens in Dominica... consideretur tamquam Octava Simplex": so on a
+     // Sunday kept within a solemn octave the Cross and Our Lady have their Memoria, but not Our Lady within an octave of her own. The Sundays within the
+     // privileged octaves are not "de simplici Dominica": Ordo 1944, 21 May "m. Ascens." only, 11 June "m. oct. et S. Barnabae", 18 June "m. SS. Cordis".
+-    // BUILT BUT SWITCHED OFF (MUTANDA_ON, by the coordinator's word, until the checker knows the corrected rule): 17-18 Apr., 4 July, 7 Nov. 2027)
++    // Switched on (MUTANDA_ON) 22 Dec 2026, when the checker had the corrected rule: 17 Apr. (Vespers), 18 Apr., 4 July, 7 Nov. 2027)
+     var sunSol = MUTANDA_ON && /^SUN/.test(cel.cls) && cel.inSolOct && !cel.inPrivOct;
+     if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && (!cel.inSolOct || sunSol) &&
+         !(d.getDay() === 0 && f !== 7 && out.some(function (x) { return x.order === 4 || x.order === 5; })))          // "Dominicis post Octavam Paschæ": not Low Sunday, which has it always (p. 619, pdf 697: "Postea fiat Memoria de Cruce")
 @@ -466,6 +466,10 @@
      // § XLII.5: all the preces cease on ferias with a Memoria of a Totum Duplex communis or Duplex; with a Memoria of a
      // Semiduplex, Simplex or feast of three lessons, at Prime and Compline only
@@ -170,6 +190,135 @@ index 2f6b3793..941edb0b 100644
      def hymn(h):
          ls = hy(h)
          if syll8(' '.join(ls)): ls = ls + ['Deo Patri sit glória']          # the place of the doxology, for hy_tp()
+diff --git a/tools/office/b24/questions.json b/tools/office/b24/questions.json
+index 0ac6bb95..342d1418 100644
+--- a/tools/office/b24/questions.json
++++ b/tools/office/b24/questions.json
+@@ -4232,22 +4232,6 @@
+   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
+   "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  },
+- {
+-  "date": "2027-07-04",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-07-04",
+-  "hour": "Prima",
+-  "slot": "Antiphona",
+-  "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
+-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+- },
+  {
+   "date": "2027-07-08",
+   "hour": "Prima",
+@@ -4493,40 +4477,6 @@
+   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
+   "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  },
+- {
+-  "date": "2027-11-07",
+-  "hour": "Completorium",
+-  "slot": "Ad Nunc dimittis Ant. Salva nos",
+-  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+-  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+-  "status": "settled",
+-  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+- },
+- {
+-  "date": "2027-11-07",
+-  "hour": "Prima",
+-  "slot": "Antiphona",
+-  "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
+-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+- },
+- {
+-  "date": "2027-11-07",
+-  "hour": "Laudes",
+-  "slot": "Memoriae",
+-  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
+-  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
+-  "status": "settled",
+-  "ruling": "Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
+- },
+- {
+-  "date": "2027-11-07",
+-  "hour": "Matutinum",
+-  "slot": "Lectiones",
+-  "question": "November of four Sundays: the lessons of Sunday and week III are read in week II (R nov_four)",
+-  "page": "Brev. S.O.P. 1924, p. 862, pdf 942",
+-  "status": "settled",
+-  "ruling": "the book (rule quoted)"
+- },
+  {
+   "date": "2027-11-10",
+   "hour": "Prima",
+@@ -6686,5 +6636,59 @@
+   "page": "Brev. S.O.P. 1924, Proper p. 1785 (pdf 1861)",
+   "status": "settled",
+   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
++ },
++ {
++  "date": "2027-07-04",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-07-04",
++  "hour": "Prima",
++  "slot": "Antiphona",
++  "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
++  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: the ruling of 16 Dec stands (antiphons in full before and after). 'Ant. Allelúia.' before the psalms (p. 22) is the book's cue of the antiphon printed whole on p. 30; § XIX.1 speaks only of the antiphons of Magnificat and Benedictus."
++ },
++ {
++  "date": "2027-11-07",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2027-11-07",
++  "hour": "Prima",
++  "slot": "Antiphona",
++  "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
++  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: the ruling of 16 Dec stands (antiphons in full before and after). 'Ant. Allelúia.' before the psalms (p. 22) is the book's cue of the antiphon printed whole on p. 30; § XIX.1 speaks only of the antiphons of Magnificat and Benedictus."
++ },
++ {
++  "date": "2027-11-07",
++  "hour": "Laudes",
++  "slot": "Memoriae",
++  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
++  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
++  "status": "settled",
++  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
++ },
++ {
++  "date": "2027-11-07",
++  "hour": "Matutinum",
++  "slot": "Lectiones",
++  "question": "November of four Sundays: the lessons of Sunday and week III are read in week II (R nov_four)",
++  "page": "Brev. S.O.P. 1924, p. 862, pdf 942",
++  "status": "settled",
++  "ruling": "the book (rule quoted)"
+  }
+ ]
+\ No newline at end of file
 diff --git a/tools/office/b24/sancti24.py b/tools/office/b24/sancti24.py
 index 025ac383..3952a458 100644
 --- a/tools/office/b24/sancti24.py

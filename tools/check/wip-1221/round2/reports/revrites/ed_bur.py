@@ -54,4 +54,10 @@ r("""But the Lauds of the Dead of this edition have only Psalm 150 in that place
   """But the Lauds of the Dead of this edition have only Psalm 150 under this antiphon (p. 268), as the Breviary of 1924 has (p. 163*), and Psalm 148 stands nowhere in the book. '
                               'The rubric is that of 1913, whose Lauds of the Dead still had Psalms 148, 149 and 150 there; in the burial of a child the edition of 1930 changed the same rubric to the first words of Psalm 150 (p. 226), and left this one as it was. '
                               'So Psalm 150 may well be meant; the page itself says 148. The words of Psalm 148 here are those of the Breviary of 1924, p. 13; Psalm 150 is given below.')""")
+r("in the bosom of Abraham. ⁎ In the sight of the Most High.', B(194, 192), lab='℣.'),","in the bosom of Abraham. ⁎ In the sight of the Most High.', B(194, 192), lab='℣.', fix='The book prints “collocet”, without the accent.' if a else None),")
+r("' + XTE, B((194, 195), (192, 193))),","' + XTE, B((194, 195), (192, 193)), fix=None if a else 'The book prints “deprecamur”, without the accent.'),")
+r("with the choirs of Angels. ' + XTE, B(196, 194)),","with the choirs of Angels. ' + XTE, B(196, 194), fix=None if a else 'The book prints “societ”, without the accent.'),")
+r("    PS41 = psalm(41, end='')\n","    PS41, PS138 = psalm(41, end=''), psalm(138, end='')\n")
+r("        + psalm(138, end='') + [","        + PS138 + [")
+r("'The book prints “Fuerunt”, without the accent.'","'The book prints “Fuerunt”, without the accent.'\n        next(l for l in PS138 if 'útero' in l['la'])['fix'] = 'The book prints “utero”, without the accent.'\n        next(l for l in ps117 if 'tu, exaltábo' in l['la'])['note'] = 'The book has no “et” before “exaltábo te” here; its edition of 1913 has it (p. 199), and so has the Breviary of 1924 (p. 24).'")
 open('burial.py','w',encoding='utf-8').write(s)

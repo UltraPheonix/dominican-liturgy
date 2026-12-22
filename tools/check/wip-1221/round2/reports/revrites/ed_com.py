@@ -24,4 +24,9 @@ r("I protest also over and above this petition, which I offer in humble prayer:"
 r("with an unseen love, and can never be parted from thee","with an unseen love, which can never be parted from thee")
 r("through the fire of the love of his Passion;","through the fire of his love and of his Passion;")
 r("' + HE + ', sighing, may be so received into that bosom,","' + HE + ' may be so received into that sorrowing bosom,")
+# 6. a rubric that was left out (1913 p. 221, 1930 p. 219)
+r("as far as p. %s.' % X((174, 182), (170, 180)), X(221, 219), sh='', **YES)]","as far as p. %s.' % X((174, 182), (170, 180)), X(221, 219), sh='', **YES),\n      L('R', 'Mox autem, ut Infirmus obierit, dicatur commendatio Animæ a Sacerdote cum Stola, ut pag. %d.' % X(182, 180), 'And as soon as the sick man has died, let the Commendation of the soul be said by the priest with a stole, as on p. %d.' % X(182, 180), X(221, 219), sh='', **YES)]")
+# 7. feretrum: the same word here and in the burial
+r("There is also to be a coffin of his own, decent but humble, large enough for the body and made to its measure, with a cross marked on the upper part of the cover with which the body is covered.', k0, fold=CL,","There is also to be a bier of his own, decent but humble, large enough for the body and made to its measure, with a cross marked on the upper part of the cover with which the body is covered.', k0, fold=CL, note='The book says “feretrum”: a bier, or a coffin. It does not say more.',")
+r("sh='The coffin is decent but humble,","sh='The bier is decent but humble,")
 open('commendation.py','w',encoding='utf-8').write(s)

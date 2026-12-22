@@ -506,7 +506,7 @@ def edition(a):
         T('Subveníte, Sancti Dei, occúrrite, Angeli Dómini: suscipiéntes ánimam {ejus|ejus}, offeréntes eam ⁎ In conspéctu Altíssimi.',
           'Come to {his|her} assistance, ye Saints of God, come to meet {him|her}, ye Angels of the Lord: receiving {his|her} soul, offering it ⁎ In the sight of the Most High.', B(194, (191, 192)), lab='℟.'),
         T('Chorus Angelórum eam suscípiat, et in sinum Abrahæ eam cóllocet. ⁎ In conspéctu [+Altíssimi].',
-          'May the choir of Angels receive it, and set it in the bosom of Abraham. ⁎ In the sight of the Most High.', B(194, 192), lab='℣.'),
+          'May the choir of Angels receive it, and set it in the bosom of Abraham. ⁎ In the sight of the Most High.', B(194, 192), lab='℣.', fix='The book prints “collocet”, without the accent.' if a else None),
         R('Post resumptionem, Cantores incipiant ‹*Kyrie.*,¦*Kýrie,*› et Conventus prosequatur:', 'After the repeat let the cantors begin *Lord, have mercy*, and let the community go on:', B(194, 192), sh='The cantors begin, and the community goes on:'),
         kyr(B(194, 192)),
         R('Deinde dicat Sacerdos, eo modo quo supra, Orationem sequentem‹.¦›', 'Then let the priest say, in the same way as above, the following prayer‹.¦›', B(194, 192), sh='The priest sings:'),
@@ -516,7 +516,7 @@ def edition(a):
                'et in novíssimo magni Judícii die inter Sanctos et Eléctos tuos eam fácias perpétuæ glóriæ percípere portiónem: quam óculus non vidit, nec auris audívit, et in cor hóminis non ascéndit † quam præparásti diligéntibus te: ' + XT,
           'O God, unto whom all things live, and unto whom our bodies do not perish in dying, but are changed for the better, we humbly beseech thee: that whatever of vice, and of things contrary to thy will, the soul of ' + SRVE + ' hath contracted by the deceit of the devil, and by its own wickedness and frailty, '
           'thou in thy pity and mercy wouldst forgive and wash away; and that thou wouldst bid it be received by the hands of thy holy Angels, to be led into the bosom of thy Patriarchs, of Abraham thy friend, and Isaac thy chosen one, and Jacob thy beloved, whence sorrow and sadness and sighing have fled away, '
-          'and where the souls of the faithful rejoice in happy gladness; and that on the last day, the day of the great Judgment, thou wouldst make it receive among thy Saints and Elect a share in everlasting glory, which eye hath not seen, nor ear heard, neither hath it entered into the heart of man, which thou hast prepared for them that love thee. ' + XTE, B((194, 195), (192, 193))),
+          'and where the souls of the faithful rejoice in happy gladness; and that on the last day, the day of the great Judgment, thou wouldst make it receive among thy Saints and Elect a share in everlasting glory, which eye hath not seen, nor ear heard, neither hath it entered into the heart of man, which thou hast prepared for them that love thee. ' + XTE, B((194, 195), (192, 193)), fix=None if a else 'The book prints “deprecamur”, without the accent.'),
         am(B(195, 193)),
         R('Finita Oratione, sequitur ℟. ‹*Antequam.*,¦*Antequam,*› inchoandum et cantandum, ut supra de alio dictum est; et Sacerdos aspergat Corpus et thurificet.',
           'When the prayer is finished, the ℟. *Before I was born* follows, to be begun and sung as was said above of the other; and let the priest sprinkle the body and incense it.', B(195, 193),
@@ -530,7 +530,7 @@ def edition(a):
         short('The priest sings:', B(196, 194)),
         orem(B(196, 194)),
         L('P', 'Fac, ‹quæsumus¦quǽsumus›, Dómine, hanc cum {servo tuo defúncto|ancílla tua defúncta} misericórdiam † ut factórum suórum in pœnis non recípiat vicem, {qui|quæ} tuam in votis ténuit voluntátem: et quia hic {illum|illam} vera fides junxit fidélium turmis † illic {eum|eam} miserátio tua sóciet Angélicis Choris: ' + XT,
-          'Show, we beseech thee, O Lord, this mercy to {thy servant departed|thy handmaid departed}: that {he|she}, who in {his|her} desires held fast to thy will, may not receive in punishment the return of {his|her} deeds; and that, as here true faith joined {him|her} to the company of the faithful, so there thy mercy may give {him|her} fellowship with the choirs of Angels. ' + XTE, B(196, 194)),
+          'Show, we beseech thee, O Lord, this mercy to {thy servant departed|thy handmaid departed}: that {he|she}, who in {his|her} desires held fast to thy will, may not receive in punishment the return of {his|her} deeds; and that, as here true faith joined {him|her} to the company of the faithful, so there thy mercy may give {him|her} fellowship with the choirs of Angels. ' + XTE, B(196, 194), fix=None if a else 'The book prints “societ”, without the accent.'),
         am(B(196, 194)),
         R('Oratione finita, dicat Sacerdos alta voce: *Pater noster.* Quo audito dicant illud omnes in silentio. Et eo finito subjungat Sacerdos:', 'When the prayer is finished, let the priest say in a raised voice: *Our Father.* When they hear this, let all say it in silence. And when it is finished, let the priest add:', B(196, 194),
           sh='The priest sings the first two words aloud, and all say the rest silently:'),
@@ -561,10 +561,12 @@ def edition(a):
 
     # 8 ------------------------------------------------------------ at the grave
     FN = 'fill=no'
-    PS41 = psalm(41, end='')
+    PS41, PS138 = psalm(41, end=''), psalm(138, end='')
     if not a:
         next(l for l in PS41 if 'ínvocat' in l['la'])['fix'] = 'The book prints “invócat”.'
         next(l for l in PS41 if 'Fuérunt' in l['la'])['fix'] = 'The book prints “Fuerunt”, without the accent.'
+        next(l for l in PS138 if 'útero' in l['la'])['fix'] = 'The book prints “utero”, without the accent.'
+        next(l for l in ps117 if 'tu, exaltábo' in l['la'])['note'] = 'The book has no “et” before “exaltábo te” here; its edition of 1913 has it (p. 199), and so has the Breviary of 1924 (p. 24).'
     part('sep', '', 'At the grave', [
         R('Cum ad tumulum pervenerint, Sacerdos et Ministri ordinent se ad caput fossæ modo supradicto; vel aliter, secundum aptitudinem loci, prout commode poterunt. Conventus vero ordinet se, sicut loci et temporis opportunitas permiserit.',
           'When they have come to the grave, let the priest and the ministers take their places at the head of it in the way given above; or otherwise, as the place is fit for it and as they conveniently can. And let the community take its place as the place and the weather allow.', B(200, 198),
@@ -617,7 +619,7 @@ def edition(a):
           sh='As he begins the antiphon and the psalm, the priest throws earth upon the body. Then those appointed for it fill the grave or close the tomb. Going on with the psalm, the priest draws back a little from the grave, the ministers standing before him.',
           fix=None if a else 'The book prints “et Psalmus 138”; the sentence needs “Psalmum”.'),
         T('De terra plasmásti me.', 'Out of the earth thou didst form me.', B(204, 202), lab='Ant.')]
-        + psalm(138, end='') + [
+        + PS138 + [
         T('De terra plasmásti me et carne induísti me, Redémptor meus, Dómine: resúscita me in novíssimo die.', 'Out of the earth thou didst form me, and with flesh thou didst clothe me, O Lord my Redeemer: raise me up again on the last day.', B(205, 203), lab='Ant.'),
         R('Postea Sacerdos dicit Orationem.', 'Afterwards the priest says the prayer.', B(205, 203), sh='Then the priest says:'),
         L('P', 'Orémus, Fratres caríssimi, pro spíritu {cari nostri, quem|caræ nostræ, quam} Dóminus de láqueo hujus ‹sæculi¦sǽculi› liberáre dignátus est, cujus corpúsculum hódie sepultúræ tráditur: ut {eum|eam} píetas Dómini in sinu Abrahæ, Isaac et Jacob collocáre dignétur; ut cum dies Judícii advénerit, inter Sanctos et Eléctos suos {eum|eam} '
