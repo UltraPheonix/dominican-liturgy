@@ -131,3 +131,7 @@ posture.py, en09.py, en_fix.py, apply_pairs.py: a second run changes nothing.
 - The running cycle of the Constitutions now has four more days in March (22, 23, 24, 26); 12 April (live) repeats a portion until delivery 2 comes.
 - S. Gregory the Great (live 13 March) and S. Romuald (live 16 March) have no day until delivery 2: in the new build they fall on 7 June and 7 April.
 - The Office of the Commemoration of the Passion stands largely without English, as before (live: 20 Feb.).
+- office_page.py (all Hours, two widths) on 40 changed days, all of March among them: 0 problems. The other 40 days were not run again: they differ from D1final only in words (r09b), English and, on 23 and 25 Jan, 18 and 25 Feb, one line of the Martyrology.
+- English that after.sh 1909 changes outside 11 January - 31 March: /tmp/qc/out/r09a/en_outside.tsv, 77 different lines, 1,550 places on 251 days (249 places filled that were empty; 1,301 reworded). NOT in the folder.
+- Left as in the live version: about 30 long rubric notes of 25-27 March ("Full rubrics") stand in Latin in the English column.
+- Noted for delivery 2 (coordinator, 22 Dec): S. Vincent's monthly Office, S. Thomas on Wednesdays from April (§ XVII n. 4: a feast of three Lessons that cannot be moved within fifteen days is kept, with a Memoria of S. Thomas); octave day of the Ascension, 13 May: the Sunday homily, lessons j-ij, Pretiosa John 15; r09b's note: the paragraphs "Sabbato ante Dominicam ..." of the Martyrology.

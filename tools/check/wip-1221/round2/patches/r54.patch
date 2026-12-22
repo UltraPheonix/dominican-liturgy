@@ -153,8 +153,313 @@ index 04b82539..d50e5a45 100644
      t = title(day.e, day.date) + ' ~ ' + day.e['rank']
      out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
      if getattr(day, 'p', None): out['p'] = day.p          # SHARED (advent helper): the priest's rows of Hours kept as they were
+diff --git a/tools/office/b24/en24.json b/tools/office/b24/en24.json
+index 123d909d..cafcaf67 100644
+--- a/tools/office/b24/en24.json
++++ b/tools/office/b24/en24.json
+@@ -171288,12 +171288,12 @@
+   },
+   "t|deus indulgentiarum domine da animabus famulorum famularumque tuarum quorum anniversarium depositionis diem commemoramus refrigerii sedem quietis beatitudinem et luminis claritatem per christum dominum nostrum": {
+    "batch": "r54",
+-   "en": "O God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light. Through Christ our Lord.",
++   "en": "O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light. Through Christ our Lord.",
+    "first": "2027-02-04",
+    "kind": "AI",
+    "la": "Deus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem. Per Christum Dóminum nostrum.",
+    "n": 1,
+-   "src": "AI translation (round 2, 22 Dec 2026)"
++   "src": "the 1959 St Dominic Missal, as on the site (data/orations.js), with the words of the Anniversary added"
+   },
+   "h|in anniversario defunctorum": {
+    "batch": "r54",
+@@ -171468,7 +171468,7 @@
+   },
+   "n|si recitatum fuerit anniversarium dicto ps de profundis v a porta inferi dominus vobiscum oremus sequitur oratio": {
+    "batch": "r54",
+-   "en": "If the Anniversary has been recited: after the psalm De profundis, ℣. From the gate of hell, The Lord be with you, Let us pray, there follows the Prayer:",
++   "en": "If the Anniversary has been recited: after the psalm De profundis, ℣. From the gates of hell, The Lord be with you, Let us pray, there follows the Prayer:",
+    "first": "2027-02-04",
+    "kind": "AI",
+    "la": "<n>Si recitatum fuerit Anniversarium, dicto Ps. De profúndis, V. A porta ínferi, Dominus vobiscum, Oremus, sequitur Oratio:</n>",
+@@ -171582,6 +171582,276 @@
+    "la": "<h>Memoria diei Octavæ SS. Rosarii B. M. V.</h>",
+    "n": 1,
+    "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "t|parce mihi domine nihil enim sunt dies mei quid est homo quia magnificas eum aut quid apponis erga eum cor tuum visitas eum diluculo et subito probas illum usquequo non parcis mihi nec dimittis me ut glutiam salivam meam pecavi quid faciam tibi o custos hominum quare posuisti me contrarium tibi et factus sum mihimetipsi gravis cur non tollis peccatum meum et quare non aufers iniquitatem meam ecce nunc in pulvere dormiam et si mane me quaesieris non subsistam": {
++   "batch": "r54",
++   "en": "Spare me, O Lord, for my days are nothing. What is a man that thou shouldst magnify him? or why dost thou set thy heart upon him? Thou visitest him early in the morning, and thou provest him suddenly. How long wilt thou not spare me, nor suffer me to swallow down my spittle? I have sinned: what shall I do to thee, O keeper of men? why hast thou set me opposite to thee, and I am become burdensome to myself? Why dost thou not remove my sin, and why dost thou not take away my iniquity? Behold now I shall sleep in the dust: and if thou seek me in the morning, I shall not be.",
++   "first": "2027-02-04",
++   "kind": "AI (from Douay-Rheims)",
++   "la": "Parce mihi Dómine, nihil enim sunt dies mei. Quid est homo, quia magníficas eum? aut quid appónis erga eum cor tuum? Vísitas eum dilúculo, et súbito probas illum. Usquequo non parcis mihi, nec dimíttis me ut glútiam salívam meam? Pecávi, quid fáciam tibi o custos hóminum? Quare posuísti me contrárium tibi, et factus sum mihimetípsi gravis? Cur non tollis peccátum meum, et quare non aufers iniquitátem meam? Ecce, nunc in púlvere dórmiam: et si mane me quæsíeris, non subsístam.",
++   "n": 1,
++   "src": "Job 7:16-21, Douay-Rheims (Challoner), adapted to the Breviary's words"
++  },
++  "t|taedet animam meam vitae meae dimittam adversum me eloquium meum loquar in amaritudine animae meae dicam deo noli me condemnare indica mihi cur me ita iudices numquid bonum tibi videtur si calumnieris me et opprimas me opus manuum tuarum et consilium impiorum adiuves numquid oculi carnei tibi sunt aut sicut videt homo et tu videbis numquid sicut dies hominis dies tui et anni tui sicut humana sunt tempora ut quaeras iniquitatem meam et peccatum meum scruteris et scias quia nihil impium fecerim cum sit nemo qui de manu tua possit eruere": {
++   "batch": "r54",
++   "en": "My soul is weary of my life, I will let go my speech against myself, I will speak in the bitterness of my soul. I will say to God: Do not condemn me: tell me why thou judgest me so. Doth it seem good to thee that thou shouldst calumniate me, and oppress me, the work of thy own hands, and help the counsel of the wicked? Hast thou eyes of flesh: or, shalt thou see as man seeth? Are thy days as the days of man, and are thy years as the times of men: That thou shouldst inquire after my iniquity, and search after my sin? And shouldst know that I have done no wicked thing, whereas there is no man that can deliver out of thy hand.",
++   "first": "2027-02-04",
++   "kind": "published",
++   "la": "Tædet ánimam meam vitæ meæ, dimíttam advérsum me elóquium meum, loquar in amaritúdine ánimæ meæ. Dicam Deo: Noli me condemnáre: índica mihi cur me ita júdices. Numquid bonum tibi vidétur, si calumniéris me, et ópprimas me opus mánuum tuárum, et consílium impiórum ádjuves? Numquid óculi cárnei tibi sunt: aut sicut videt homo, et tu vidébis? Numquid sicut dies hóminis dies tui, et anni tui sicut humána sunt témpora, ut quæras iniquitátem meam, et peccátum meum scrutéris? Et scias quia nihil ímpium fécerim, cum sit nemo qui de manu tua possit erúere.",
++   "n": 1,
++   "src": "Job 10:1-7, Douay-Rheims (Challoner)"
++  },
++  "t|manus tuae domine fecerunt me et plasmaverunt me totum in circuitu et sic repente praecipitas me memento quaeso quod sicut lutum feceris me et in pulverem reduces me nonne sicut lac mulsisti me et sicut caseum me coagulasti pelle et carnibus vestisti me ossibus et nervis compegisti me vitam et misericordiam tribuisti mihi et visitatio tua custodivit spiritum meum": {
++   "batch": "r54",
++   "en": "Thy hands, O Lord, have made me, and fashioned me wholly round about, and dost thou thus cast me down headlong on a sudden? Remember, I beseech thee, that thou hast made me as the clay, and thou wilt bring me into dust again. Hast thou not milked me as milk, and curdled me like cheese? Thou hast clothed me with skin and flesh: thou hast put me together with bones and sinews: Thou hast granted me life and mercy, and thy visitation hath preserved my spirit.",
++   "first": "2027-02-04",
++   "kind": "AI (from Douay-Rheims)",
++   "la": "Manus tuæ, Dómine, fecérunt me, et plasmavérunt me totum in circúitu: et sic repénte præcípitas me? Meménto quæso quod sicut lutum féceris me, et in púlverem redúces me. Nonne sicut lac mulsísti me, et sicut cáseum me coagulásti? Pelle et cárnibus vestísti me: óssibus et nervis compegísti me. Vitam et misericórdiam tribuísti mihi, et visitátio tua custodívit spíritum meum.",
++   "n": 1,
++   "src": "Job 10:8-12, Douay-Rheims (Challoner), adapted to the Breviary's words"
++  },
++  "t|responde mihi quantas habeo iniquitates et peccata scelera mea et delicta ostende mihi cur faciem tuam abscondis et arbitraris me inimicum tuum contra folium quod vento rapitur ostendis potentiam tuam et stipulam siccam persequeris scribis enim contra me amaritudines et consumere me vis peccatis adolescentiae meae posuisti in nervo pedem meum et observasti omnes semitas meas et vestigia pedum meorum considerasti qui quasi putredo consumendus sum et quasi vestimentum quod comeditur a tinea": {
++   "batch": "r54",
++   "en": "Answer me. How many are my iniquities and sins? make me know my crimes and offences. Why hidest thou thy face, and thinkest me thy enemy? Against a leaf, that is carried away with the wind, thou shewest thy power, and thou pursuest a dry straw. For thou writest bitter things against me, and wilt consume me for the sins of my youth. Thou hast put my feet in the stocks, and hast observed all my paths, and hast considered the steps of my feet: Who am to be consumed as rottenness, and as a garment that is moth-eaten.",
++   "first": "2027-02-04",
++   "kind": "AI (from Douay-Rheims)",
++   "la": "Respónde mihi. Quantas hábeo iniquitátes et peccáta, scélera mea et delícta osténde mihi. Cur fáciem tuam abscóndis, et arbitráris me inimícum tuum? Contra fólium, quod vento rápitur, osténdis poténtiam tuam, et stípulam siccam perséqueris. Scribis enim contra me amaritúdines, et consúmere me vis peccátis adolescéntiæ meæ. Posuísti in nervo pedem meum, et observásti omnes sémitas meas, et vestígia pedum meórum considerásti: Qui quasi putrédo consuméndus sum, et quasi vestiméntum, quod coméditur a tínea.",
++   "n": 1,
++   "src": "Job 13:22-28, Douay-Rheims (Challoner), adapted to the Breviary's words"
++  },
++  "t|homo natus de muliere brevi vivens tempore repletur multis miseriis qui quasi flos egreditur et conteritur et fugit velut umbra et nunquam in eodem statu permanet et dignum ducis super huiuscemodi aperire oculos tuos et adducere eum tecum in iudicium quis potest facere mundum de immundo conceptum semine nonne tu qui solus es breves dies hominis sunt numerus mensium eius apud te est constituisti terminos eius qui praeteriri non poterunt recede paululum ab eo ut quiescat donec optata veniat sicut mercenarii dies eius": {
++   "batch": "r54",
++   "en": "Man born of a woman, living for a short time, is filled with many miseries. Who cometh forth like a flower, and is destroyed, and fleeth as a shadow, and never continueth in the same state. And dost thou think it meet to open thy eyes upon such an one, and to bring him into judgment with thee? Who can make him clean that is conceived of unclean seed? is it not thou who only art? The days of man are short, and the number of his months is with thee: thou hast appointed his bounds which cannot be passed. Depart a little from him, that he may rest, until his wished for day come, as that of the hireling.",
++   "first": "2027-02-04",
++   "kind": "published",
++   "la": "Homo natus de mulíere, brevi vivens témpore, replétur multis misériis. Qui quasi flos egréditur et contéritur, et fugit velut umbra, et nunquam in eódem statu pérmanet. Et dignum ducis super hujuscémodi aperíre óculos tuos, et addúcere eum tecum in judícium? Quis potest fácere mundum de immúndo concéptum sémine? Nonne tu qui solus es? Breves dies hóminis sunt, númerus ménsium ejus apud te est: constituísti términos ejus, qui præteríri non póterunt. Recéde páululum ab eo, ut quiéscat, donec optáta véniat, sicut mercenárii dies ejus.",
++   "n": 1,
++   "src": "Job 14:1-6, Douay-Rheims (Challoner)"
++  },
++  "t|quis mihi hoc tribuat ut in inferno protegas me et abscondas me donec pertranseat furor tuus et constituas mihi tempus in quo recorderis mei putasne mortuus homo rursum vivat cunctis diebus quibus nunc milito exspecto donec veniat immutatio mea vocabis me et ego respondebo tibi operi manuum tuarum porriges dexteram tu quidem gressus meos dinumerasti sed parce peccatis meis": {
++   "batch": "r54",
++   "en": "Who will grant me this, that thou mayst protect me in hell, and hide me till thy wrath pass, and appoint me a time when thou wilt remember me? Shall man that is dead, thinkest thou, live again? all the days in which I am now in warfare, I expect until my change come. Thou shalt call me, and I will answer thee: to the work of thy hands thou shalt reach out thy right hand. Thou indeed hast numbered my steps, but spare my sins.",
++   "first": "2027-02-04",
++   "kind": "published",
++   "la": "Quis mihi hoc tríbuat, ut in inférno prótegas me, et abscóndas me, donec pertránseat furor tuus, et constítuas mihi tempus, in quo recordéris mei? Putásne mórtuus homo rursum vivat? Cunctis diébus, quibus nunc mílito, exspécto donec véniat immutátio mea. Vocábis me, et ego respondébo tibi: óperi mánuum tuárum pórriges déxteram. Tu quidem gressus meos dinumerásti, sed parce peccátis meis.",
++   "n": 1,
++   "src": "Job 14:13-16, Douay-Rheims (Challoner)"
++  },
++  "t|spiritus meus attenuabitur dies mei breviabuntur et solum mihi superest sepulcrum non peccavi et in amaritudinibus moratur oculus meus libera me domine et pone me iuxta te et cuiuvis manus pugnet contra me dies mei transierunt cogitationes meae dissipatae sunt torquentes cor meum noctem verterunt in diem et rursum post tenebras spero lucem si sustinuero infernus domus mea est et in tenebris stravi lectulum meum putredini dixi pater meus es mater mea et soror mea vermibus ubi est ergo nunc praestolatio mea et patientia mea tu es domine deus meus": {
++   "batch": "r54",
++   "en": "My spirit shall be wasted, my days shall be shortened, and only the grave remaineth for me. I have not sinned, and my eye abideth in bitterness. Deliver me O Lord, and set me beside thee, and let any man's hand fight against me. My days have passed away, my thoughts are dissipated, tormenting my heart. They have turned night into day, and after darkness I hope for light again. If I wait hell is my house, and I have made my bed in darkness. If I have said to rottenness: Thou art my father; to worms, my mother and my sister. Where is now then my expectation, and my patience? Thou art it, O Lord my God.",
++   "first": "2027-02-04",
++   "kind": "AI (from Douay-Rheims)",
++   "la": "Spíritus meus attenuábitur, dies mei breviabúntur, et solum mihi súperest sepúlcrum. Non peccávi, et in amaritudínibus morátur óculus meus. Líbera me Dómine, et pone me juxta te, et cujúvis manus pugnet contra me. Dies mei transiérunt, cogitatiónes meæ dissipátæ sunt, torquéntes cor meum. Noctem vertérunt in diem, et rursum post ténebras spero lucem. Si sustinúero, inférnus domus mea est, et in ténebris stravi léctulum meum. Putrédini dixi: Pater meus es, mater mea, et soror mea, vérmibus. Ubi est ergo nunc præstolátio mea, et patiéntia mea? Tu es, Dómine Deus meus.",
++   "n": 1,
++   "src": "Job 17:1-3, 11-15, Douay-Rheims (Challoner), adapted to the Breviary's words"
++  },
++  "t|pelli meae consumptis carnibus adhaesit os meum et derelicta sunt tantummodo labia circa dentes meos miseremini mei miseremini mei saltem vos amici mei quia manus domini tetigit me quare persequimini me sicut deus et carnibus meis saturamini quis mihi tribuat ut scribantur sermones mei quis mihi det ut exarentur in libro stylo ferreo et plumbi lamina vel celte sculpantur in silice scio enim quod redemptor meus vivit et in novissimo die de terra surrecturus sum et rursum circumdabor pelle mea et in carne mea videbo deum salvatorem meum quem visurus sum ego ipse et oculi mei conspecturi sunt et non alius reposita est haec spes mea in sinu meo": {
++   "batch": "r54",
++   "en": "My bone hath cleaved to my skin, the flesh being consumed, and nothing but lips are left about my teeth. Have pity on me, have pity on me, at least you my friends, because the hand of the Lord hath touched me. Why do you persecute me as God, and glut yourselves with my flesh? Who will grant me that my words may be written? Who will grant me that they may be marked down in a book? With an iron pen and in a plate of lead, or else be graven with an instrument in flint stone. For I know that my Redeemer liveth, and in the last day I shall rise out of the earth. And I shall be clothed again with my skin, and in my flesh I shall see God my Saviour. Whom I myself shall see, and my eyes shall behold, and not another: this my hope is laid up in my bosom.",
++   "first": "2027-02-04",
++   "kind": "AI (from Douay-Rheims)",
++   "la": "Pelli meæ, consúmptis cárnibus, adhæsit os meum, et derelícta sunt tantúmmodo lábia circa dentes meos. Miserémini mei, miserémini mei, saltem vos amíci mei, quia manus Dómini tétigit me. Quare persequímini me sicut Deus, et cárnibus meis saturámini? Quis mihi tríbuat ut scribántur sermónes mei? Quis mihi det ut exaréntur in libro stylo férreo, et plumbi lámina, vel celte sculpántur in sílice? Scio enim quod Redémptor meus vivit, et in novíssimo die de terra surrectúrus sum: et rursum circúmdabor pelle mea, et in carne mea vidébo Deum Salvatórem meum. Quem visúrus sum ego ipse, et óculi mei conspectúri sunt, et non álius: repósita est hæc spes mea in sinu meo.",
++   "n": 1,
++   "src": "Job 19:20-27, Douay-Rheims (Challoner), adapted to the Breviary's words"
++  },
++  "t|quare de vulva eduxisti me qui utinam consumptus essem ne oculus me videret fuissem quasi non essem de utero translatus ad tumulum numquid non paucitas dierum meorum finietur brevi dimitte ergo me ut plangam paululum dolorem meum antequam vadam et non revertar ad terram tenebrosam et opertam mortis caligine terram miseriae et tenebrarum ubi umbra mortis et nullus ordo sed sempiternus horror inhabitat": {
++   "batch": "r54",
++   "en": "Why didst thou bring me forth out of the womb? O that I had been consumed that eye might not see me! I should have been as if I had not been, carried from the womb to the grave. Shall not the fewness of my days be ended shortly? suffer me, therefore, that I may lament my sorrow a little: Before I go, and return no more, to a land that is dark and covered with the mist of death: A land of misery and darkness, where the shadow of death, and no order, but everlasting horror dwelleth.",
++   "first": "2027-02-04",
++   "kind": "published",
++   "la": "Quare de vulva eduxísti me? qui útinam consúmptus essem ne óculus me vidéret. Fuíssem quasi non essem, de útero translátus ad túmulum. Numquid non páucitas diérum meórum finiétur brevi? Dimítte ergo me, ut plangam páululum dolórem meum: ántequam vadam et non revértar, ad terram tenebrósam, et opértam mortis calígine: terram misériæ et tenebrárum, ubi umbra mortis, et nullus ordo, sed sempitérnus horror inhábitat.",
++   "n": 1,
++   "src": "Job 10:18-22, Douay-Rheims (Challoner)"
++  },
++  "h|officium defunctorum": {
++   "batch": "r54",
++   "en": "The Office of the Dead",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<h>Officium Defunctorum</h>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "h|ad vesperas": {
++   "batch": "r54",
++   "en": "At Vespers",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<h>Ad Vesperas</h>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "h|ad matutinum": {
++   "batch": "r54",
++   "en": "At Matins",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<h>Ad Matutinum</h>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "h|ad laudes": {
++   "batch": "r54",
++   "en": "At Lauds",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<h>Ad Laudes</h>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "h|orationes": {
++   "batch": "r54",
++   "en": "Prayers",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<h>Orationes</h>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "r|oratio prima": {
++   "batch": "r54",
++   "en": "First prayer",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<r>Oratio prima</r>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "r|oratio secunda": {
++   "batch": "r54",
++   "en": "Second prayer",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<r>Oratio secunda</r>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "r|oratio tertia": {
++   "batch": "r54",
++   "en": "Third prayer",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<r>Oratio tertia</r>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|in omni anniversario": {
++   "batch": "r54",
++   "en": "On every Anniversary:",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>In omni Anniversario:</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|dici solet in choro in die depositionis item dicendum est choraliter in quatuor anniversariis ordinis pro quibus a choro absentes illud infra hebdomadam respectivam privatim licet in partes divisum recitare tenentur tale anniversarium quodlibet eo die quo positum est in kalendario debet celebrari nisi in illo die occurrerit dominica aut festum de praecepto vel totum duplex i aut ii classis vel feria vigilia et octava privilegiata quo in casu anniversarium transfertur in sequentem diem similiter non impeditam officium debet esse persolutum ante missam pro defunctis": {
++   "batch": "r54",
++   "en": "It is customarily said in choir on the day of a burial. It is likewise to be said in choir on the four Anniversaries of the Order; those absent from choir are bound to recite it for them privately within the week concerned, though it may be divided into parts. Every such Anniversary must be kept on the day on which it stands in the Calendar, unless on that day there falls a Sunday, or a feast of obligation, or a Totum Duplex of the first or second class, or a privileged feria, vigil or octave; in which case the Anniversary is transferred to the next day that is likewise not impeded. The Office must be completed before the Mass for the dead.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Dici solet in choro in die depositionis. Item dicendum est choraliter in quatuor Anniversariis Ordinis, pro quibus a choro absentes illud infra hebdomadam respectivam privatim, licet in partes divisum, recitare tenentur. Tale Anniversarium quodlibet eo die, quo positum est in Kalendario, debet celebrari: nisi in illo die occurrerit Dominica, aut Festum de præcepto, vel Totum Duplex I aut II classis, vel Feria, Vigilia et Octava privilegiata; quo in casu Anniversarium transfertur in sequentem diem similiter non impeditam. Officium debet esse persolutum ante Missam pro Defunctis.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|si in hora canonica immediate praecedenti factae sunt in choro prostrationes fiant quoque in officio defunctorum etiam si solemne fuerit finita post canticum magnificat in vesperis vel post canticum benedictus in laudibus antiphona fratres prostrati dicant secreto pater noster et voce mediocri psalmum lauda anima mea in vesperis in laudibus vero psalmum de profundis post primam orationem se erigant et ad pater noster post requiescant in pace iterum se prosternant": {
++   "batch": "r54",
++   "en": "If prostrations were made in choir in the canonical Hour immediately before, let them be made in the Office of the Dead also, even if it is solemn. When the antiphon after the canticle Magnificat at Vespers, or after the canticle Benedictus at Lauds, is finished, let the Friars, prostrate, say the Our Father silently, and in a moderate voice the psalm Praise the Lord, O my soul at Vespers, but at Lauds the psalm Out of the depths. After the first prayer let them rise, and at the Our Father after May they rest in peace let them prostrate again.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Si in Hora canonica immediate præcedenti factæ sunt in choro Prostrationes, fiant quoque in Officio Defunctorum, etiam si solemne fuerit. Finita post Canticum Magníficat in Vesperis, vel post Canticum Benedíctus in Laudibus Antiphona, Fratres prostrati dicant secreto Pater noster, et voce mediocri Psalmum Lauda ánima mea in Vesperis, in Laudibus vero Psalmum De profúndis. Post primam Orationem se erigant, et ad Pater noster post Requiéscant in pace iterum se prosternant.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|si autem prostrationes non fiant inclinet chorus contra chorum ad utrumque pater noster et ad primam orationem psalmus vero lauda anima mea et psalmus de profundis a fratribus erectis toti dicendi sunt": {
++   "batch": "r54",
++   "en": "But if prostrations are not made, let choir bow to choir at each Our Father and at the first prayer. The psalm Praise the Lord, O my soul and the psalm Out of the depths are to be said entirely by the Friars standing.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Si autem Prostrationes non fiant, inclinet Chorus contra Chorum ad utrumque Pater noster, et ad primam Orationem. Psalmus vero Lauda ánima mea et Psalmus De profúndis a Fratribus erectis toti dicendi sunt.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|postea dicatur pater noster nisi immediate dicendum fuerit matutinum defunctorum aut completorium diei": {
++   "batch": "r54",
++   "en": "Afterwards the Our Father is said, unless Matins of the Dead or Compline of the day is to be said immediately.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Postea dicatur Pater noster, nisi immediate dicendum fuerit Matutinum Defunctorum, aut Completorium diei.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|non dicatur pater noster neque credo neque domine labia mea aperies neque deus in adiutorium neque venite exsultemus sed absolute inchoetur": {
++   "batch": "r54",
++   "en": "The Our Father is not said, nor the Creed, nor O Lord, open thou my lips, nor O God, come to my assistance, nor Come, let us praise the Lord, but it is begun at once without them.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Non dicatur Pater noster, neque Credo, neque Dómine lábia mea apéries, neque Deus in adjutórium, neque Veníte exsultémus, sed absolute inchoëtur.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|sine benedictione et sine titulo legantur omnes sequentes lectiones": {
++   "batch": "r54",
++   "en": "All the following lessons are read without a blessing and without a title.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Sine benedictione, et sine titulo legantur omnes sequentes Lectiones.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|lectiones terminentur sine tu autem vel alia conclusione": {
++   "batch": "r54",
++   "en": "The lessons end without But thou, O Lord, or any other conclusion.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Lectiones terminentur sine Tu autem, vel alia conclusione.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "n|immediate inchoetur": {
++   "batch": "r54",
++   "en": "There is begun at once:",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Immediate inchoëtur:</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
++  },
++  "t|deus indulgentiarum domine da animabus famulorum famularumque tuarum quorum anniversarium depositionis diem commemoramus refrigerii sedem quietis beatitudinem et luminis claritatem": {
++   "batch": "r54",
++   "en": "O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "Deus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem.",
++   "n": 1,
++   "src": "the 1959 St Dominic Missal, as on the site (data/orations.js), with the words of the Anniversary added"
++  },
++  "t|deus veniae largitor et humanae salutis auctor quaesumus clementiam tuam ut nostrae congregationis fratres sorores familiares et benefactores qui ex hoc saeculo transierunt beata maria semper virgine intercedente cum omnibus sanctis tuis ad perpetuae beatitudinis consortium pervenire concedas": {
++   "batch": "r54",
++   "en": "O God, the giver of pardon, and the author of human salvation, we beseech Your clemency, that by the intercession of the blessed Mary ever-virgin, and of all Your saints, You would grant that the brethren, sisters, relatives and benefactors of our order who have passed out of this life, may partake of everlasting bliss.",
++   "first": "2027-02-04",
++   "kind": "published",
++   "la": "Deus, véniæ largítor et humánæ salútis auctor, quæsumus cleméntiam tuam: ut nostræ congregatiónis fratres, soróres, familiáres et benefactóres, qui ex hoc sæculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas.",
++   "n": 1,
++   "src": "1959 St Dominic Missal, as on the site (data/addiv.js)"
++  },
++  "t|creator omnium rerum deus qui me de limo terrae formasti et mirabiliter proprio sanguine redemisti corpusque meum licet modo putrescat de sepulcro facies in die iudicii resuscitari exaudi exaudi me ut animam meam in sinu abrahae patriarchae tui iubeas collocari": {
++   "batch": "r54",
++   "en": "O God, Creator of all things, who didst form me from the slime of the earth, and didst wonderfully redeem me with thine own blood, and wilt make my body, though now it rot, to be raised up from the tomb on the day of judgment; hear me, hear me, that thou mayest command my soul to be placed in the bosom of Abraham thy Patriarch.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári: exáudi, exáudi me, ut ánimam meam in sinu Abrahæ patriárchæ tui júbeas collocári.",
++   "n": 1,
++   "src": "AI translation"
++  },
++  "n|quando officium in choro dicitur nocturnis continuentur semper laudes cum vacaverit quod si non vacaverit finito ultimo libera me cum versibus dicatur pater noster deinde dicat sacerdos et ne nos inducas in tentationem sed libera nos a malo a porta inferi erue domine animas eorum dominus vobiscum et cum spiritu tuo oremus oratio fidelium deus omnium ut supra requiescant in pace amen deinde pater noster secreto": {
++   "batch": "r54",
++   "en": "When the Office is said in choir, Lauds always follows the nocturns without a break, if there is time. If there is not time, when the last ℟. Deliver me with its verses is finished, the Our Father is said. Then the priest says: And lead us not into temptation. ℟. But deliver us from evil. ℣. From the gates of hell. ℟. Deliver their souls, O Lord. The Lord be with you. ℟. And with thy spirit. Let us pray. The prayer O God, the creator and redeemer of all the faithful, as above. May they rest in peace. ℟. Amen. Then the Our Father, silently.",
++   "first": "2027-02-04",
++   "kind": "AI",
++   "la": "<n>Quando Officium in choro dicitur, Nocturnis continuentur semper Laudes, cum vacaverit. Quod si non vacaverit, finito ultimo ℟. Líbera me, cum Versibus, dicatur Pater noster. Deinde dicat Sacerdos: Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. A porta ínferi. ℟. Erue Dómine ánimas eórum. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus. Oratio Fidélium Deus ómnium, ut supra. Requiéscant in pace. ℟. Amen. Deinde Pater noster, secreto.</n>",
++   "n": 1,
++   "src": "AI translation (round 2, 22 Dec 2026)"
+   }
+  },
+  "unsure": {
 diff --git a/tools/office/b24/finish24.py b/tools/office/b24/finish24.py
-index b21a35b0..8228ad64 100644
+index b21a35b0..9eb58125 100644
 --- a/tools/office/b24/finish24.py
 +++ b/tools/office/b24/finish24.py
 @@ -73,7 +73,7 @@ def figures(C):
@@ -166,6 +471,15 @@ index b21a35b0..8228ad64 100644
              if x == a: continue
              if '11' in x and '11' not in a: e = re.sub(r'\b([Hh]omily|[Cc]hapter) (?:2|II)\b', r'\1 11', e)
              L[k] = (x, e)
+@@ -233,7 +233,7 @@ CUT = [(re.compile(r'^(<r>℟\.</r> Allelúia\.) Dicitur Canticum Te Deum\.$'),
+        (re.compile(r'^(<r>℟\.</r> Allelúia, allelúia\.) Ante I\. laudes V\. Emítte Spíritum tuum, et creabúntur, allelúia\.$'), 'next'),
+        (re.compile(r'^(<r>℟\.</r> Accípite, et comédite\.) Ex Epístola sancti Cypriáni Epíscopi et Mártyris ad Cæcílium\.$'), ''),
+        (re.compile(r'^(.* Per eúmdem Dóminum\.) Aliæ Memoriæ non fiant\.$'), '<n>Aliæ Memoriæ non fiant.</n>'),
+-       (re.compile(r'^(<r>℟\.</r> Quando cæli), usque ad Dum véneris, exclusive\.$'), 'libera')]
++       (re.compile(r'^(<r>℟\.</r> Quando cæli), usque ad Dum véneris,? exclusive\.$'), 'libera')]
+ def cut(L):
+     out = []; skip = False
+     for a, e in L:
 @@ -325,6 +325,7 @@ def responsory(L):
              P, Q = cues(a, e)
              if all(re.match(GPC, p) or from_cue(body, p) for p in P):
@@ -237,7 +551,7 @@ index b21a35b0..8228ad64 100644
              L = N
          res.append([L, cite])
      if Y54 and hour == 'Matutinum': res = one_reprise(res)
-+    if Y54 and hour == 'Matutinum':          # R. Líbera me Dómine, after V. j and V. iij: "— Quando cæli, usque ad Dum véneris, exclusive" (pdf 1824 and 2058, seen on the page images 22 Dec 2026)
++    if Y54 and hour in ('Matutinum', 'Defunctorum'):          # R. Líbera me Dómine, after V. j and V. iij: "— Quando cæli, usque ad Dum véneris, exclusive" (pdf 1824 and 2058, seen on the page images 22 Dec 2026)
 +        for L, cite in res:          # Dominica I Adventus: "Finita resumptione post Glória Patri, R. Aspíciens reincipiatur usque ad V. j Quique terrígenæ exclusive" (p. 210, pdf 288, page image 22 Dec 2026)
 +            if L and L[0][0] == '<h>Responsorium j</h>' and any(x[0].startswith(V + 'Quique terrígenæ') for x in L) and any(x[0].startswith(V + 'Glória Patri') for x in L):
 +                r0 = next(x for x in L if x[0].startswith(R + 'Aspíciens a longe'))
@@ -245,10 +559,98 @@ index b21a35b0..8228ad64 100644
 +                    L += [fl('f', (n_('Finita resumptione post Glória Patri, ℟. Aspíciens reincipiatur usque ad ℣. j Quique terrígenæ exclusive.'), n_('When the part after the Glory be to the Father has been repeated, the responsory Looking from afar is begun again, as far as the first verse exclusively.'))), r0]
 +        for c in res:
 +            if any('Líbera me Dómine de morte ætérna, in die illa treménda: * Quando' in a for a, _ in c[0]):
-+                c[0] = [((R + 'Quando cæli movéndi sunt, et terra.'), re.sub(r',? \* .*$', '.', e)) if a.startswith(R + 'Quando cæli movéndi sunt, et terra: * Dum') else (a, e) for a, e in c[0]]
++                c[0] = [((R + 'Quando cæli movéndi sunt, et terra.'), re.sub(r',?(?: \*)? and [Tt]hou shalt come.*$|,? \* .*$', '.', e)) if re.match(re.escape(R + 'Quando cæli movéndi sunt, et terra:') + r'(?: \*)? Dum', a) else (a, e) for a, e in c[0]]
      if Y54 and hour == 'Vespera': lent_vespers(res, date)
      if Y54 and hour != 'Prima': figures(res)          # (the Gospel of the Pretiosa has a pass of its own)
      # the rule of p. 386 stands once, at the end of the Hour
+diff --git a/tools/office/b24/fix/reading.json b/tools/office/b24/fix/reading.json
+index fa17ff27..29779221 100644
+--- a/tools/office/b24/fix/reading.json
++++ b/tools/office/b24/fix/reading.json
+@@ -6532,6 +6532,26 @@
+ "criminbántur": [
+ "criminabántur",
+ 487
++],
++"cogitaciónes": [
++"cogitatiónes",
++2057
++],
++"sucúrre": [
++"succúrre",
++2054
++],
++"ádefaultum": [
++"ádditum",
++980
++],
++"réliquia": [
++"réliqua",
++493
++],
++"milium": [
++"míllium",
++992
+ ]
+ },
+ "ctx": [
+@@ -11742,6 +11762,13 @@
+ "Parisiénsi",
+ "móribus",
+ 1422
++],
++[
++"consórtem",
++"consórtium",
++"beatitúdinis",
++"perveníre",
++2048
+ ]
+ ],
+ "split": [
+@@ -12174,6 +12201,11 @@
+ "Quia peccávi tibi Sana.",
+ "Quia peccávi tibi. Sana.",
+ 155
++],
++[
++"A spícite",
++"Aspícite",
++955
+ ]
+ ]
+ }
+\ No newline at end of file
+diff --git a/tools/office/b24/merge54.py b/tools/office/b24/merge54.py
+index e788d30c..bfbdd207 100644
+--- a/tools/office/b24/merge54.py
++++ b/tools/office/b24/merge54.py
+@@ -7,6 +7,10 @@ A heading that stands in Latin in the live English column gets its English. HELD
+ import collections, difflib, glob, hashlib, json, os, re, sys, unicodedata
+ hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]; PREP = 'English in preparation'
+ HELD = {('2027-09-03', 'Prima'): 'Secúndum Ioánnem'}          # (date, Hour): words that mark the row.  S. Pius X, the Gospel of the Pretiosa: the live form (pretiosa54.py) is kept
++ENNEW = [('If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, then follows the prayer:',
++          'If the Anniversary has been recited: after the psalm De profundis, ℣. From the gates of hell, The Lord be with you, Let us pray, there follows the Prayer:'),
++         ('O God, the Lord of all pardon, grant to the souls of thy servants and handmaids, the anniversary of whose burial we keep, a place of refreshment, the blessedness of rest, and the brightness of light.',
++          'O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, the anniversary of whose burial we commemorate, a place of refreshment, the happiness of rest and the brightness of Your light.')]
+ def pl(s): return re.sub(r'[^a-z0-9]', '', ''.join(c for c in unicodedata.normalize('NFD', re.sub(r'<[^>]+>|⟦\w*⟧|⟨\w+⟩', '', s).lower().replace('æ', 'ae').replace('ǽ', 'ae').replace('œ', 'oe').replace('j', 'i')) if not unicodedata.combining(c)))
+ def kind(s): return re.match(r'^(?:⟦\w*⟧)*(<\w>)?', s).group(0)
+ def load(p): return json.load(open(p, encoding='utf-8'))
+@@ -57,6 +61,14 @@ def main(a):
+                         b = best(l); E.append(b if b else en[k]); st['line from the live days' if b else 'line new'] += 1
+                     rows.append(place(R, N, B[j], la, '\n'.join(E))); st['row'] += 1
+             if [go(r[0]) if r in A else 0 for r in rows] != ta or len(rows) != len(A): R['h'][h] = rows; ch = True
++        # a note whose page number was not found ("pp. 1088-None") takes the new build's; the English lines settled anew since the last build (their Latin is unchanged)
++        for i, k in list((R.get('k') or {}).items()):
++            if re.search(r'-None \(pdf', str(k)) and i in N.get('k', {}) and '-None' not in N['k'][i]: R['k'][i] = N['k'][i]; ch = True; st['note'] += 1
++        for rs in R['h'].values():
++            for r in rs:
++                e = R['b'].get(r[1], '') if len(r) > 1 else ''; e2 = e
++                for x, y in ENNEW: e2 = e2.replace(x, y)
++                if e2 != e: r[1] = hid('en' + e2); R['b'][r[1]] = e2; ch = True; st['English corrected'] += 1
+         # a heading whose live English is the Latin itself takes the English of the new build ("never Latin in the English column", RULES.md)
+         hd = {}
+         for rs in N['h'].values():
 diff --git a/tools/office/b24/natalis24.json b/tools/office/b24/natalis24.json
 index d388181e..d5e60465 100644
 --- a/tools/office/b24/natalis24.json
@@ -456,7 +858,7 @@ index 89f0dc55..959be41e 100644
      main()
      if '--shards' in sys.argv: write_shards()
 diff --git a/tools/office/b24/questions.json b/tools/office/b24/questions.json
-index 0ac6bb95..74fdb6ae 100644
+index 0ac6bb95..2860b24b 100644
 --- a/tools/office/b24/questions.json
 +++ b/tools/office/b24/questions.json
 @@ -240,24 +240,6 @@
@@ -1401,7 +1803,7 @@ index 0ac6bb95..74fdb6ae 100644
    "hour": "Completorium",
    "slot": "Ad Nunc dimittis Ant. Salva nos",
    "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
-@@ -6672,19 +5990,669 @@
+@@ -6672,19 +5990,750 @@
    "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
   },
   {
@@ -2076,11 +2478,92 @@ index 0ac6bb95..74fdb6ae 100644
 +  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
 +  "status": "settled",
 +  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
++ },
++ {
++  "date": "2026-11-08",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2026-11-08",
++  "hour": "Prima",
++  "slot": "Antiphona",
++  "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
++  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: the ruling of 16 Dec stands (antiphons in full before and after). 'Ant. Allelúia.' before the psalms (p. 22) is the book's cue of the antiphon printed whole on p. 30; § XIX.1 speaks only of the antiphons of Magnificat and Benedictus."
++ },
++ {
++  "date": "2026-11-08",
++  "hour": "Matutinum",
++  "slot": "Lectiones",
++  "question": "November of four Sundays: the lessons of Sunday and week III are read in week II (R nov_four)",
++  "page": "Brev. S.O.P. 1924, p. 862, pdf 942",
++  "status": "settled",
++  "ruling": "the book (rule quoted)"
++ },
++ {
++  "date": "2026-11-10",
++  "hour": "Prima",
++  "slot": "Preces",
++  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
++  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
++  "status": "settled",
++  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
++ },
++ {
++  "date": "2026-11-10",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2026-11-22",
++  "hour": "Completorium",
++  "slot": "Ad Nunc dimittis Ant. Salva nos",
++  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
++  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
++  "status": "settled",
++  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
++ },
++ {
++  "date": "2026-11-22",
++  "hour": "Prima",
++  "slot": "Antiphona",
++  "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
++  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
++  "status": "settled",
++  "ruling": "Settled 18 Dec 2026: the ruling of 16 Dec stands (antiphons in full before and after). 'Ant. Allelúia.' before the psalms (p. 22) is the book's cue of the antiphon printed whole on p. 30; § XIX.1 speaks only of the antiphons of Magnificat and Benedictus."
++ },
++ {
++  "date": "2026-11-22",
++  "hour": "Laudes",
++  "slot": "Memoriae",
++  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
++  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
++  "status": "settled",
++  "ruling": "WITHDRAWN 22 Dec 2026 (it contradicts § XXXII.7; see settle_mems). Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
++ },
++ {
++  "date": "2026-11-22",
++  "hour": "Matutinum",
++  "slot": "Lectiones",
++  "question": "November of four Sundays: the lessons of Sunday and week V are read in week IV (R nov_four)",
++  "page": "Brev. S.O.P. 1924, p. 862, pdf 942",
++  "status": "settled",
++  "ruling": "the book (rule quoted)"
   }
  ]
 \ No newline at end of file
 diff --git a/tools/office/b24/sancti24.py b/tools/office/b24/sancti24.py
-index c787dd8f..df109868 100644
+index c787dd8f..025ac383 100644
 --- a/tools/office/b24/sancti24.py
 +++ b/tools/office/b24/sancti24.py
 @@ -54,6 +54,12 @@ def book_rh(pg):
@@ -2118,7 +2601,7 @@ index c787dd8f..df109868 100644
      L, E = la.split('\n'), en.split('\n'); i = next(n for n, l in enumerate(L) if l.startswith('Glória Patri'))
      add(day, H, '<h>In Anniversario Defunctorum</h>\n<n>%s</n>\n' % re.sub(r'\s+', ' ', r['t']).lstrip('¶ ').replace(', ut supra,', ',') + '\n'.join(L[:i] + [rt]), [r['pg'], rq['pg']] + list(pg), note='"%s" (p. 22, pdf 100): the pieces named "ut supra" printed out' % re.sub(r'\s+', ' ', r['t']).lstrip('¶ '),
 -        en='<h>On the Anniversary of the Dead</h>\n<n>If the Anniversary has been recited, there is said the psalm De profundis with the verse Eternal rest, ℣. From the gate of hell, The Lord be with you, Let us pray, then follows the prayer:</n>\n'
-+        en='<h>On the Anniversary of the Dead</h>\n<n>If the Anniversary has been recited: after the psalm De profundis, ℣. From the gate of hell, The Lord be with you, Let us pray, there follows the Prayer:</n>\n'
++        en='<h>On the Anniversary of the Dead</h>\n<n>If the Anniversary has been recited: after the psalm De profundis, ℣. From the gates of hell, The Lord be with you, Let us pray, there follows the Prayer:</n>\n'
             + '\n'.join(E[:i] + ['Eternal rest give to them, O Lord; * and let perpetual light shine upon them.']))
      add(day, H, '<r>℣.</r> A porta ínferi.\n<r>℟.</r> Erue Dómine ánimas eórum.\n<r>℣.</r> Dóminus vobíscum.\n<r>℟.</r> Et cum spíritu tuo.\nOrémus.\n%s\n<r>℟.</r> Amen.\nRequiéscant in pace.\n<r>℟.</r> Amen.' % re.sub(r'\s*R\. Amen\.$', '', re.sub(r'\s+', ' ', o['t'])),
          [99, o['pg']])
@@ -2601,22 +3084,23 @@ index 253c8865..38348a60 100644
      out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
      p = os.path.join(HERE, 'dry', day.date[:4], day.date[5:] + '.json')
 diff --git a/tools/office/b24/slips24.py b/tools/office/b24/slips24.py
-index ca844b6a..9529bd42 100644
+index ca844b6a..2738dc49 100644
 --- a/tools/office/b24/slips24.py
 +++ b/tools/office/b24/slips24.py
-@@ -164,6 +164,7 @@ invocant ínvocant 1341
+@@ -164,6 +164,8 @@ invocant ínvocant 1341
  PHRASES = [('cunctas illústrat. Ecclésias', 'cunctas illústrat Ecclésias'), ('virum péperitsine', 'virum péperit sine'), ('sanctitáti simágine', 'sanctitátis imágine'), ('F range esuriénti', 'Frange esuriénti'), ('In manus tuas Dómine Comméndo', 'In manus tuas Dómine * Comméndo'), ('Joseph, decus,\nCatque nostræ Certa spes', 'Joseph, decus, atque nostræ\nCerta spes'), ('Joseph decus,\natque nostræ Certa spes', 'Joseph decus, atque nostræ\nCerta spes'), ('E míssus e castro', 'Emíssus e castro'), ('quib bus', 'quibus'), ('nutú que pendébat', 'nutúque pendébat'), ('intercedéntibus beáti Domínico', 'intercedéntibus beátis Domínico'), ('Corónat Regem omnium', 'Corónat Regem ómnium'), ('mén tibus', 'méntibus'), ('men tibus', 'méntibus'), ('mens tibus', 'méntibus'), ('glóriæ induite eum', 'glóriæ índuit eum'), ('parsemper', 'par semper'), ('ECÉxit', 'porréxit'), ('Omniumsinguláriumgrátiárum', 'Omnium singulárium gratiárum'),
             ('de quanatus est', 'de qua natus est'), ('Domí nico', 'Domínico'), ('Inter céde', 'Intercéde'), ('discurr erunt', 'discurrérunt'),
             ('Oquam pulchra', 'O quam pulchra'), ('non creditis quia', 'non credis quia'), ('vobis, expedit vobis', 'vobis, éxpedit vobis'),
++           ('Orante sancto Cleménte', 'Oránte sancto Cleménte'),          # pdf 1883, page image 22 Dec 2026
 +           ('Et laudamus nomen tuum', 'Et laudámus nomen tuum'),          # Te Deum (p. 10, pdf 86, page image 22 Dec 2026): no accented word stands beside it
             ('rite probatis', 'rite probátis'), ('prælia Dómini præliári', 'prœlia Dómini prœliári'), ('stúdio Hierosólymam', 'stúdio Jerosólymam')]
  _R = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 'reading.json'), encoding='utf-8'))
  WORDS += [[a, b.replace(' ', '~'), p] for a, (b, p) in _R['words'].items() if a not in {w[0] for w in WORDS}]
 diff --git a/tools/office/b24/souls24.py b/tools/office/b24/souls24.py
-index 2dab95ff..e0386825 100644
+index 2dab95ff..16005021 100644
 --- a/tools/office/b24/souls24.py
 +++ b/tools/office/b24/souls24.py
-@@ -115,3 +115,54 @@ def SE_hour(d, H, bl, keys, e):
+@@ -115,3 +115,56 @@ def SE_hour(d, H, bl, keys, e):
          SE.add(d, H, '<h>Confiteor</h>\n' + '\n'.join(L), [rest[i]['pg']] + [b['pg'] for b in cb[1:]]); rest = rest[i + 1:]
      rest = [dict(x, t=re.sub(r'^Deinde (?=V\. A porta)', '', x['t'])) for x in rest]
      SE.walk(d, H, rest, e, None)
@@ -2653,9 +3137,9 @@ index 2dab95ff..e0386825 100644
 +        r = d.h[H][n0]; t = d.b[r[0]]; SE.swap(d, H, r, '<h>Nocturnus %s</h>\n' % ('I', 'II', 'III')[k] + t, d.k[r[0]], en='<h>Nocturn %s</h>\n' % ('I', 'II', 'III')[k] + d.b[r[1]])
 +        SE.add(d, H, '<n>Pater noster.</n>\n<r>℣.</r> Et ne nos indúcas in tentatiónem.\n<r>℟.</r> Sed líbera nos a malo.', [S[i]['pg']])
 +        L = []
-+        for x in S[i + 1:]:          # "Lectio iij | Job 10", the two ends of one line read apart (p. 154*, pdf 2052); the sign of a rubric is not repeated in the line
++        for x in S[i + 1:]:          # "Lectio iij | Job 10", the two ends of one line read apart (p. 154*, pdf 2052)
 +            if L and re.match(r'^Lectio [ijvx]+$', L[-1]['t']) and re.match(r'^Job \d+$', x['t']): L[-1] = dict(L[-1], t=L[-1]['t'] + ' ' + x['t'])
-+            else: L.append(dict(x, t=re.sub(r'^¶ (?=Sine benedictione|Lectiones terminentur)', '', x['t'])))
++            else: L.append(x)
 +        if k == 2:
 +            j = next(n for n, x in enumerate(L) if x['t'].startswith('R. ix.')); SE.walk(d, H, L[:j], d.e, nogl, first=7); R = L[j:]
 +            ls = ['<h>Responsorium ix</h>', '<r>℟.</r> ' + re.sub(r'^R\. ix\.\s*', '', R[0]['t'])]
@@ -2669,7 +3153,9 @@ index 2dab95ff..e0386825 100644
 +    SE.add(d, H, '<h>Ad Laudes</h>\n<n>%s</n>' % D[i]['t'], [D[i]['pg']])
 +    L = [dict(x, t=re.sub(r'\s*Orémus\.$', '', x['t'])) for x in D[i + 1:j] if not x['t'].startswith('Orationes dicantur ut in Vesperis')]
 +    SE.walk(d, H, L, d.e, nogl, ant_note=AN); tail3(d, H, D)
-+    e = next(n for n in range(j, len(D)) if D[n]['t'].startswith('R. Amen. Deinde Pater noster')); SE.add(d, H, '⟦c⟧<n>%s</n>' % SE.join_blocks(D[j:e + 1]).lstrip('¶ '), [x['pg'] for x in D[j:e + 1]])
++    e = next(n for n in range(j, len(D)) if D[n]['t'].startswith('R. Amen. Deinde Pater noster')); SE.add(d, H, '⟦c⟧<n>%s</n>' % re.sub(r'\b([RV])\. (?=[A-ZÁÉÍÓÚ])', lambda m: {'R': '℟. ', 'V': '℣. '}[m.group(1)], SE.join_blocks(D[j:e + 1]).lstrip('¶ ')), [x['pg'] for x in D[j:e + 1]])
++    for r in list(d.h[H]):
++        if d.b[r[0]].startswith('<n>¶ '): SE.swap(d, H, r, d.b[r[0]].replace('<n>¶ ', '<n>', 1), d.k[r[0]])
 +    Z.en_final(d)
 diff --git a/tools/office/b24/tempora24.py b/tools/office/b24/tempora24.py
 index 33c8de4d..12f35462 100644
@@ -2743,6 +3229,18 @@ index 33c8de4d..12f35462 100644
      t = T.title(day.e, day.date) + ' ~ ' + day.e['rank']
      out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
      p = os.path.join(outdir, 'dry', day.date[:4], day.date[5:] + '.json')
+diff --git a/tools/office/fix24.py b/tools/office/fix24.py
+index 3f3aeafb..2e4ea3e8 100644
+--- a/tools/office/fix24.py
++++ b/tools/office/fix24.py
+@@ -20,6 +20,7 @@ FIX = [
+  ('Suavíssimâ fragrántiâ. O\n\nMargaríta, pátriæ', 'Suavíssimâ fragrántiâ.\n\nO Margaríta, pátriæ', 'the O of the strophe stood at the end of the one before (1962, I p. 873)'),
+  ('(Sérmo 47 de diversis)', '(Sermo 47 de diversis)', 'a speck read as an accent (p. 1402)'),
+  ('In tribus Nocturnis Psalli, Antiphonæ', 'In tribus Nocturnis Psalmi, Antiphonæ', "the reader's slip corrected: Psal-mi divided at the line end (pdf 1820)"),
++ ('Et laudamus nomen tuum in sæculum', 'Et laudámus nomen tuum in sæculum', "the reader's slip corrected: the accent of the Te Deum (p. 10, pdf 86, read on the page image 22 Dec 2026)"),          # the days built before 17 Dec. 2026; the others by b24/slips24.py
+  ('quæ in fine Hora rum dici', 'quæ in fine Horarum dici', "the reader's slip corrected: a word divided at the line end (p. 1749)"),
+ ]
+ # the stop at the end of the line, left out on the page of 1924 or set as a comma (Joseph, 17 Dec 2026); the Breviary of 1909 has the stop in every one
 diff --git a/tools/office/martyr54.py b/tools/office/martyr54.py
 index 3c24ce1b..bf465ad4 100644
 --- a/tools/office/martyr54.py
