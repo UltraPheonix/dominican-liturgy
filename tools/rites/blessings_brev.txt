@@ -1,0 +1,659 @@
+# The blessings of the two Breviaries: 1909 (Cormier), vol. 1, pp. 199*-221*, and 1924 (Theissling), pp. 174*-189*. Read by tools/rites/blessings.py; the marks are those of blessings_form.txt.
+# ##b9.b4 = from here on page b9* of 1909 and page b4* of 1924 (0 = not in that book). A line beginning ?ed=1909 or ?ed=1924 stands in that book only.
+# The 1924 text is the same but for "Spíritus Sancti" with a capital and the lines marked; the check against both books' readings is tools/rites/bless_cmp.py.
+@ mensa | table | Benedictio mensæ | Grace at meals | 200.174
+H Ante mensam
+= Before the meal
+R Præmisso *Benedícite,* immediate dicatur:
+= When *Benedícite* has been said first, let this be said at once:
+~ After *Benedícite*, this is said at once:
+?meal=dinner V Oculi ómnium in te sperant Dómine: et tu das escam illórum in témpore opportúno: áperis tu manum tuam, et imples omne ánimal benedictióne.
+= The eyes of all hope in thee, O Lord: and thou givest them meat in due season: thou openest thy hand, and fillest with blessing every living creature.
+##200.174
+?meal=fast,supper V Edent páuperes et saturabúntur: et laudábunt Dóminum qui requírunt eum: vivent corda eórum in sæculum sæculi.
+= The poor shall eat and shall be filled: and they shall praise the Lord that seek him: their hearts shall live for ever and ever.
+?tri=no T Glória Patri, [+et Fílio, et Spirítui Sancto.] Sicut erat [+in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]
+= Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+%K
+%O
+P Béne ✠ dic Dómine dona tua, quæ de tua largitáte sumus sumptúri. Per Christum Dóminum nostrum.
+= Bless ✠, O Lord, thy gifts, which of thy bounty we are about to receive. Through Christ our Lord.
+%N
+R Et dicto *Jube domne benedícere,* detur Benedictio:
+= And when *Pray, sir, a blessing* has been said, let the blessing be given:
+~ *Jube domne benedícere* is said, and the blessing is given:
+?meal=dinner,fast T Mensæ cæléstis partícipes fáciat nos Rex ætérnæ glóriæ.
+= May the King of eternal glory make us partakers of the heavenly table.
+?meal=supper T Ad cenam vitæ ætérnæ perdúcat nos Rex glóriæ.
+= May the King of glory bring us to the supper of eternal life.
+%N
+##200.175
+?tri=yes&meal=fast R Feria quinta in Cena Domini et Feria sexta in Parasceve non dicitur *Glória Patri.*
+= On Maundy Thursday and Good Friday the *Glory be to the Father* is not said.
+~ On Maundy Thursday and Good Friday the *Glória Patri* is not said.
+##201.175
+H Gratiarum actio post mensam
+= Thanksgiving after the meal
+?meal=dinner V Confiteántur tibi Dómine ómnia ópera tua: et Sancti tui benedícant tibi.
+= Let all thy works, O Lord, praise thee: and let thy Saints bless thee.
+##201.176
+?meal=fast,supper V Memóriam fecit mirabílium suórum miséricors et miserátor Dóminus: escam dedit timéntibus se.
+= He hath made a remembrance of his wonderful works, being a merciful and gracious Lord: he hath given food to them that fear him.
+##201.175
+?tri=no T Glória Patri, [+et Fílio, et Spirítui Sancto.] Sicut erat [+in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]
+= Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+?meal=dinner,fast T Agimus tibi grátias omnípotens Deus pro univérsis benefíciis tuis: Qui vivis et regnas per ómnia sæcula sæculórum.
+= We give thee thanks, almighty God, for all thy benefits: Who livest and reignest for ever and ever.
+##201.176
+?meal=supper T Benedíctus Deus in donis suis, et sanctus in ómnibus opéribus suis: Qui vivit et regnat per ómnia sæcula sæculórum.
+= Blessed be God in his gifts, and holy in all his works: Who liveth and reigneth for ever and ever.
+%N
+R Psalmus 50. *Miserére mei Deus,* et in fine dicatur *Glória Patri.*
+= Psalm 50, *Have mercy on me, O God,* and at the end let the *Glory be to the Father* be said.
+~ Psalm 50 is said:
+{ps50}
+%K
+##201.175
+V Dispérsit, dedit paupéribus.
+= He hath distributed, he hath given to the poor.
+A Justítia ejus manet in sæculum sæculi.
+= His justice remaineth for ever and ever.
+V Benedícam Dóminum in omni témpore.
+= I will bless the Lord at all times.
+A Semper laus ejus in ore meo.
+= His praise shall be always in my mouth.
+V In Dómino laudábitur ánima mea.
+= In the Lord shall my soul be praised.
+A Audiant mansuéti, et læténtur.
+= Let the meek hear and rejoice.
+V Magnificáte Dóminum mecum.
+= O magnify the Lord with me.
+A Et exaltémus nomen ejus in idípsum.
+= And let us extol his name together.
+V Sit nomen Dómini benedíctum.
+= Blessed be the name of the Lord.
+A Ex hoc nunc, et usque in sæculum.
+= From henceforth now and for ever.
+R Postea sine *Dóminus vobíscum* et sine *Orémus,* dicatur Oratio:
+= Then, without *The Lord be with you* and without *Let us pray*, let the prayer be said:
+~ Without *Dóminus vobíscum* and *Orémus*, this prayer follows at once:
+P Retribúere dignáre Dómine ómnibus nobis bona faciéntibus propter nomen sanctum tuum vitam ætérnam.
+= Deign, O Lord, for thy holy name’s sake, to reward with eternal life all who do good to us.
+%N
+##201.176
+V Benedicámus Dómino.
+= Let us bless the Lord.
+A Deo grátias.
+= Thanks be to God.
+?tri=no R Si non sequitur aliqua Hora, dicatur:
+= If no Hour follows, let this be said:
+~ If no Hour of the Office follows, this is added:
+?tri=no V Fidélium ánimæ per misericórdiam Dei requiéscant in pace.
+= May the souls of the faithful, through the mercy of God, rest in peace.
+?tri=no A Amen.
+= Amen.
+?tri=no R Et subjungatur secreto *Pater noster.*
+= And let the *Our Father* be added silently.
+~ Then the *Our Father* is said silently.
+?tri=yes&meal=fast R Feria tamen quinta in Cena Domini et Feria sexta in Parasceve non dicitur *Glória Patri,* neque *Fidélium ánimæ.*
+= But on Maundy Thursday and Good Friday neither the *Glory be to the Father* nor *May the souls of the faithful* is said.
+~ On Maundy Thursday and Good Friday neither the *Glória Patri* nor *Fidélium ánimæ* is said.
+##202.176
+?fold=If the signal for a dying friar is heard during the meal R Quando sedentibus ad refectionem Fratribus auditum fuerit signum, quod fieri solet cum Frater penitus morti appropinquaverit, si fuerint in principio refectionis aut in medio, velociter exeant omnes, omisso *Tu autem,* et accurrant ad morientem dicentes: *Credo in Deum,* et prosequantur totum tam alte ut possit audiri, repetendo quousque ad infirmum pervenerint. Completis autem quæ de Commendatione animæ in transitu existentis, de Suffragiis egressa anima dicendis etc. notata sunt, ad refectionem redeant, ita tamen ut nola non pulsetur, nec Benedictio repetatur; sed Lector incipiat ubi dimiserat. Quod etiam fiat in Quadragesima.
+= When, as the friars sit at the meal, the signal is heard which is usually given when a friar has come very near to death: if they are at the beginning of the meal or in the middle, let all go out quickly, leaving out *But thou*, and hasten to the dying man, saying *I believe in God*, and let them go on with the whole of it loud enough to be heard, repeating it until they reach the sick man. When all that is noted on the commendation of a soul that is passing, on the suffrages to be said when the soul has departed, etc., has been completed, let them return to the meal, but so that the bell is not rung, nor the blessing repeated; but let the reader begin where he left off. Let this be done in Lent too.
+~ At the beginning or in the middle of the meal, all go out quickly, without *Tu autem*, and hasten to the dying friar, saying the *Credo in Deum* aloud, over and over, until they reach him. When the commendation of the soul and the suffrages are finished, they return to the meal. The bell is not rung and the blessing is not repeated: the reader goes on where he left off. This is so in Lent too.
+?fold=If the signal for a dying friar is heard during the meal R Si vero, audito signo prædicto, circa finem refectionis fuerint, innuente Priore dicatur *Tu autem.* Et dicto breviter Versu *Confiteántur* vel *Memóriam,* subjungente Hebdomadario *Agimus tibi grátias,* vel *Benedíctus Deus in donis suis,* absque Psalmo, statim exeant dicentes *Credo in Deum,* ut supra.
+= But if, when that signal is heard, they are near the end of the meal, at a sign from the Prior let *But thou* be said. And when the verse *Let all thy works* or *He hath made a remembrance* has been said briefly, the Hebdomadarian adding *We give thee thanks* or *Blessed be God in his gifts*, without the psalm, let them go out at once, saying *I believe in God*, as above.
+~ Near the end of the meal, at a sign from the Prior, *Tu autem* is said, then briefly the verse and *Agimus tibi grátias* (or *Benedíctus Deus*), without the psalm; and they go out at once, saying the *Credo in Deum* as above.
+@ coll | table | De Collatione | The collation on fast days | 202.177
+R Præmisso *Benedícite,* detur Benedictio:
+= When *Benedícite* has been said first, let the blessing be given:
+~ After *Benedícite*, the blessing is given:
+P Largítor ómnium bonórum bene ✠ dícat potum servórum suórum.
+= May the giver of all good things bless ✠ the drink of his servants.
+%N
+R Finita Collatione dicatur
+= When the collation is over, let this be said:
+~ When the collation is over:
+%A
+@ conc | people | Benedictio ante concionem | A preacher, before the sermon | 199.0
+R Quando in Capitulo dicendum fuerit *Pretiósa,* si sermo fuerit faciendus, si extranei non debuerint interesse, dicto *Benedícite,* et propositis si qua voluerit proponere, qui tenet Capitulum dicat:
+= When *Pretiósa* is to be said in Chapter and a sermon is to be given, if no strangers are to be present: when *Benedícite* has been said, and he has set forth whatever he wishes to set forth, let the one who holds the Chapter say:
+~ In the Chapter, when no strangers are present, the one who presides says after *Benedícite*:
+! The book also gives the case where strangers are present: then *Pretiósa* ends as usual, and the psalm *Laudáte Dóminum omnes gentes* follows. Here its words about the case without strangers are put together.
+T Surgat qui debet fácere sermónem.
+= Let him rise who is to give the sermon.
+R Et ille surgens veniat ante eum, et flexis genibus et inclinato capite, petat benedictionem dicendo:
+= And let him, rising, come before him, and, kneeling with bowed head, ask the blessing, saying:
+~ The preacher rises, comes before him, kneels, bows his head and asks the blessing:
+T Jube domne benedícere.
+= Pray, sir, a blessing.
+R et detur ei Benedictio:
+= and let the blessing be given him:
+~ The one who presides blesses him:
+P Dóminus sit in corde tuo et in lábiis tuis, ad pronuntiándum digne et fructuóse verba sua sancta. In nómine Patris ✠, et Fílii, et Spíritus sancti.
+= The Lord be in thy heart and on thy lips, that thou mayest worthily and fruitfully proclaim his holy words. In the name of the Father ✠, and of the Son, and of the Holy Ghost.
+%N
+##200.0
+R Recepta Benedictione, vadat ad locum ubi facientes sermonem esse consueverunt. Finito sermone, qui tenet Capitulum, si velit aliqua subjungere, subjungat; et cum finem dicendi fecerit, incipiat Psalmum *Laudáte Dóminum omnes gentes.* Post Psalmum dicatur ℣. *Osténde nobis, Dóminus vobíscum. Orémus. Actiónes nostras,* et ℣. *Adjutórium nostrum,* uti pag. 26. notatum est.
+= Having received the blessing, let him go to the place where those who give the sermon are used to stand. When the sermon is ended, let the one who holds the Chapter add something, if he wishes; and when he has finished speaking, let him begin the psalm *Praise the Lord, all ye nations.* After the psalm let there be said the ℣. *Show us, The Lord be with you. Let us pray. Prevent, we beseech thee,* and the ℣. *Our help is in the name,* as noted on p. 26.
+~ The preacher goes to his place. After the sermon the one who presides may add something. Then he begins the psalm *Laudáte Dóminum omnes gentes*, and Pretiosa ends as usual, with *Osténde nobis*, the prayer *Actiónes nostras* and *Adjutórium nostrum*.
+@ exit | people | Benedictio fratrum egredientium | Friars setting out on a journey | 205.0
+R Fratres itinerare volentes accipiant Benedictionem a Prælato, aut ab aliquo Sacerdote hoc modo. Prostratis Fratribus iter acturis in modum veniæ in Choro, vel ante aliquod Altare, vel ante Crucifixum in Capitulo, Sacerdos qui daturus est Benedictionem incipiat Psalmum *Levávi óculos meos in montes,* et qui astant eum prosequantur hoc modo, quod Sacerdos solus dicat unum Versum, et omnes astantes dicant alium.
+= Let friars who wish to go on a journey receive the blessing from the Prelate, or from some priest, in this way. When the friars about to make the journey have prostrated themselves as for the venia in the choir, or before some altar, or before the crucifix in the Chapter, let the priest who is to give the blessing begin the psalm *I have lifted up my eyes to the mountains*, and let those present go on with it in such a way that the priest alone says one verse, and all those present say the other.
+~ The friars who are leaving prostrate themselves, as for the venia, in the choir, before an altar, or before the crucifix in the Chapter. The Prelate, or another priest, says the psalm with those present, he one verse and they the next:
+{ps120}
+{road}
+%O
+{adesto}
+%N
+##206.0
+R Sacerdos postmodum ipsos erectos aspergat aqua benedicta.
+= Afterwards let the priest sprinkle them, when they have risen, with holy water.
+~ They rise, and the priest sprinkles them with holy water.
+@ adv | people | Benedictio fratrum advenientium | Friars coming home from a journey | 206.0
+R Fratres advenientes accipiant Benedictionem a Prælato aut ab aliquo Sacerdote hoc modo: Prostratis Fratribus advenientibus in modum veniæ in Choro, vel ante aliquod Altare, vel ante Crucifixum in Capitulo, Sacerdos qui daturus est Benedictionem incipiat Psalmum *Ad te levávi;* et qui astant eum prosequantur hoc modo, quod Sacerdos solus dicat unum Versum et omnes astantes alium.
+= Let friars on their arrival receive the blessing from the Prelate, or from some priest, in this way: when the friars who arrive have prostrated themselves as for the venia in the choir, or before some altar, or before the crucifix in the Chapter, let the priest who is to give the blessing begin the psalm *To thee have I lifted up my eyes*; and let those present go on with it in such a way that the priest alone says one verse, and all those present the other.
+~ The friars who have arrived prostrate themselves, as for the venia, in the choir, before an altar, or before the crucifix in the Chapter. The Prelate, or another priest, says the psalm with those present, he one verse and they the next:
+{ps122}
+{road}
+%O
+P Miserére, quæsumus Dómine, fámulis tuis: et quidquid eis in via subrípuit visus vel audítus malæ rei, aut otiósi sermónis, totum tua ineffábili cleméntia, et méritis beatíssimæ Matris tuæ Maríæ et sancti Patris nostri Domínici, déleas et abstérgas. Qui vivis et regnas per ómnia sæcula sæculórum.
+= Have mercy, we beseech thee, O Lord, on thy servants: and whatever of evil sight or hearing, or of idle speech, has stolen upon them on the way, do thou blot out and wipe away wholly in thy unspeakable mercy, and by the merits of thy most blessed Mother Mary and of our holy Father Dominic. Who livest and reignest for ever and ever.
+%N
+R Sacerdos postmodum ipsos erectos aspergat aqua benedicta.
+= Afterwards let the priest sprinkle them, when they have risen, with holy water.
+~ They rise, and the priest sprinkles them with holy water.
+@ itin | people | Itinerarium, seu orationes in ipso itineris ingressu dicendæ | Prayers at the start of a journey | 208.178
+T In viam pacis dírige nos Dómine.
+= Guide us, O Lord, into the way of peace.
+R Canticum *Benedíctus Dóminus Deus Israel.*
+= The canticle *Blessed be the Lord God of Israel.*
+~ The canticle *Benedíctus* is said:
+{benedictus}
+T *Ant.* In viam pacis et prosperitátis dírigat nos omnípotens et miséricors Dóminus: et Angelus Ráphael comitétur nobíscum in via, ut cum pace, salúte et gáudio revertámur ad própria.
+= *Ant.* May the almighty and merciful Lord guide us into the way of peace and prosperity: and may the Angel Raphael accompany us on the way, that we may return home with peace, safety and joy.
+T *Ant.* Dómine non secúndum peccáta nostra fácias nobis: neque secúndum iniquitátes nostras retríbuas nobis.
+= *Ant.* O Lord, deal not with us according to our sins: neither reward us according to our iniquities.
+T *Ant.* Dómine ne memíneris iniquitátum nostrárum antiquárum: cito antícipent nos misericórdiæ tuæ, quia páuperes facti sumus nimis.
+= *Ant.* O Lord, remember not our former iniquities: let thy mercies speedily prevent us, for we are become exceeding poor.
+T *Ant.* Adjuva nos Deus salutáris noster: et propter glóriam nóminis tui Dómine líbera nos: et propítius esto peccátis nostris propter nomen tuum.
+= *Ant.* Help us, O God our Saviour: and for the glory of thy name, O Lord, deliver us: and forgive us our sins for thy name’s sake.
+T *Ant.* Sub tuum præsídium confúgimus, sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus, sed a perículis cunctis líbera nos semper, Virgo benedícta.
+= *Ant.* We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin.
+T *Ant.* Angeli, Archángeli, Throni, et Dominatiónes, Principátus, et Potestátes, Virtútes cælórum, laudáte Dóminum de cælis, et oráte pro nobis.
+= *Ant.* Angels, Archangels, Thrones and Dominations, Principalities and Powers, Virtues of the heavens, praise the Lord from the heavens, and pray for us.
+T *Ant.* Magne Pater sancte Domínice, mortis hora nos tecum súscipe, et hic semper nos pie réspice.
+= *Ant.* Great Father, holy Dominic, in the hour of death receive us with thee, and here look always lovingly upon us.
+T *Ant.* Christi pia grátia Sanctos sublimávit quos Patris ##209.178 Domínici Ordo propagávit: nos eórum méritis pétimus juvári, atque suis précibus Deo commendári.
+= *Ant.* The loving grace of Christ has raised on high the Saints whom the Order of Father Dominic has brought forth: we ask to be helped by their merits, and commended to God by their prayers.
+T *Ant.* Sancti Dei omnes intercédere dignémini pro nostra, omniúmque salúte.
+= *Ant.* All ye Saints of God, deign to intercede for our salvation, and the salvation of all.
+T *Ant.* Lux ætérna lúceat eis Dómine, cum Sanctis tuis in ætérnum, quia pius es.
+= *Ant.* May light eternal shine upon them, O Lord, with thy Saints for ever, for thou art merciful.
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+R *Pater noster.*
+= *Our Father.*
+~ The *Our Father* is said.
+V Et ne nos [+indúcas in tentatiónem.]
+= And lead us not into temptation.
+A [+Sed líbera nos a malo.]
+= But deliver us from evil.
+V Benedíctus Dóminus die quotídie.
+= Blessed be the Lord day by day.
+A Prósperum iter fáciat nobis Deus salutárium nostrórum.
+= May the God of our salvation make our journey prosperous to us.
+V Vias tuas Dómine demónstra nobis.
+= Show us thy ways, O Lord.
+A Et sémitas tuas édoce nos.
+= And teach us thy paths.
+V Utinam dirigántur viæ nostræ.
+= O that our ways may be directed.
+A Ad custodiéndas justificatiónes tuas.
+= To keep thy justifications.
+V Erunt prava in dirécta.
+= The crooked shall become straight.
+A Et áspera in vias planas.
+= And the rough ways plain.
+V Convérte nos Deus salutáris noster.
+= Convert us, O God our Saviour.
+A Et avérte iram tuam a nobis.
+= And turn off thy anger from us.
+V Post partum Virgo invioláta permansísti.
+= After childbirth, O Virgin, thou didst remain inviolate.
+A Dei Génitrix intercéde pro nobis.
+= O Mother of God, intercede for us.
+V Angelis suis Deus mandávit de te.
+= God hath given his Angels charge over thee.
+A Ut custódiant te in ómnibus viis tuis.
+= To keep thee in all thy ways.
+##209.179
+V Pie Pater Domínice, tuórum memor óperum.
+= Loving Father Dominic, mindful of thy works.
+A Sta coram summo Júdice pro tuo cœtu páuperum.
+= Stand before the supreme Judge for thy company of the poor.
+V Exsultábunt Sancti in glória.
+= The Saints shall rejoice in glory.
+A Lætabúntur in cubílibus suis.
+= They shall be joyful in their beds.
+V Oráte pro nobis omnes Sancti Dei.
+= Pray for us, all ye Saints of God.
+A Ut digni efficiámur promissiónibus Christi.
+= That we may be made worthy of the promises of Christ.
+V A porta ínferi.
+= From the gate of hell.
+A Erue Dómine ánimas eórum.
+= Deliver their souls, O Lord.
+{dovel}
+%O
+P Deus, qui fílios Israel per maris médium sicco vestígio ire fecísti, quique tribus Magis iter ad te, stella duce, pandísti: tríbue nobis, quæsumus, iter prósperum, tempúsque tranquíllum: ut Angelo tuo sancto cómite, ad eum, quo pérgimus, locum, ac demum ad ætérnæ salútis portum perveníre felíciter valeámus.
+= O God, who didst make the children of Israel go dry-shod through the midst of the sea, and didst open to the three Wise Men the way to thee by the guidance of a star: grant us, we beseech thee, a prosperous journey and a time of peace: that, with thy holy Angel for companion, we may come happily to the place to which we go, and at last to the haven of eternal salvation.
+P Deus, qui Abraham púerum tuum, de Ur Chaldæórum edúctum, per omnes suæ peregrinatiónis vias illæsum custodísti: quæsumus ut nos fámulos tuos custodíre dignéris. Esto nobis Dómine in procínctu suffrágium, in via solátium, in æstu umbráculum, in plúvia et frígore teguméntum, in lassitúdine vehículum, in adversitáte præsídium, in lúbrico báculus, in naufrágio portus: ut te duce, quo téndimus próspere perveniámus, et demum incólumes ad própria redeámus.
+= O God, who didst lead Abraham thy servant out of Ur of the Chaldees, and keep him unharmed through all the ways of his wandering: we beseech thee, deign to keep us thy servants. Be to us, O Lord, a help as we make ready, a comfort on the way, a shade in the heat, a covering in rain and cold, a carriage in weariness, a defence in adversity, a staff on slippery ground, a harbour in shipwreck: that with thee for guide we may come safely to the place to which we go, and at last return home unharmed.
+{adesto2}
+P Deus, qui nos in tantis perículis constitútos pro humána scis fragilitáte non posse subsístere: da nobis salútem mentis et córporis; ut ea, quæ pro peccátis nostris pátimur, te adjuvánte vincámus.
+= O God, who knowest that, set amid such great dangers, we cannot stand by reason of our human frailty: give us health of mind and body, that what we suffer for our sins we may overcome by thy help.
+P Prótege Dómine fámulos tuos subsídiis pacis: et beátæ Maríæ semper Vírginis patrocíniis confidéntes a cunctis hóstibus redde secúros.
+= Protect thy servants, O Lord, with the help of peace: and make them, as they trust in the patronage of blessed Mary ever Virgin, safe from all their enemies.
+##210.179
+P Deus, qui miro órdine Angelórum ministéria, hominúmque dispénsas; concéde propítius: ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur.
+= O God, who in a wonderful order dost dispose the services of Angels and of men: mercifully grant that our life on earth may be guarded by those who always stand and serve thee in heaven.
+P Concéde, quæsumus omnípotens Deus: ut qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur.
+= Grant, we beseech thee, almighty God: that we who are weighed down by the burden of our sins may be raised up by the patronage of blessed Dominic, thy Confessor, our Father.
+P Concéde, quæsumus omnípotens Deus: ut ad meliórem vitam Sanctórum Ordinis nostri exémpla nos próvocent, quátenus quorum memóriam ágimus étiam actus imitémur.
+= Grant, we beseech thee, almighty God: that the examples of the Saints of our Order may stir us to a better life, so that we may imitate also the deeds of those whose memory we keep.
+##210.180
+P Tríbue, quæsumus Dómine, omnes Sanctos tuos júgiter pro nobis oráre; et eos cleménter exaudíre dignéris.
+= Grant, we beseech thee, O Lord, that all thy Saints may pray for us without ceasing; and deign mercifully to hear them.
+P Absólve, quæsumus Dómine, ánimas famulórum famularúmque tuárum ab omni vínculo delictórum: ut in resurrectiónis glória inter Sanctos et Eléctos tuos resuscitáti respírent. Per Dóminum [+nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum. Amen.]
+= Absolve, we beseech thee, O Lord, the souls of thy servants and handmaids from every bond of their sins: that in the glory of the resurrection, raised up among thy Saints and Elect, they may breathe again. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever. Amen.
+V Procedámus in pace.
+= Let us go forth in peace.
+A In nómine Dómini. Amen.
+= In the name of the Lord. Amen.
+@ via | people | Orationes itinerantium quotidianæ | Daily prayers on a journey, and at a cemetery or a church on the way | 210.0
+R Fratres itinerantes consueverunt in via facere quotidie aliquam Orationem. Et possunt qui volunt hoc modo orare: Incepta Aña *In viam pacis,* dicant Canticum *Benedíctus,* cum *Glória Patri.*
+= Friars on a journey are accustomed to make some prayer every day on the way. And those who wish can pray in this way: when the antiphon *Into the way of peace* has been begun, let them say the canticle *Blessed be the Lord*, with the *Glory be to the Father.*
+~ Every day on the way, the antiphon *In viam pacis* is begun, and the canticle *Benedíctus* is said:
+{benedictus}
+T *Ant.* In viam pacis dírige nos Dómine.
+= *Ant.* Guide us, O Lord, into the way of peace.
+%K
+V Benedíctus Dóminus die quotídie.
+= Blessed be the Lord day by day.
+A Prósperum iter fáciat nobis Deus salutárium nostrórum.
+= May the God of our salvation make our journey prosperous to us.
+{dovel}
+%O
+P Adésto Dómine supplicatiónibus nostris, et viam famulórum tuórum in salútis tuæ prosperitáte dispóne: ut inter omnes viæ et vitæ hujus varietátes tuo semper protegántur auxílio. {Pc}
+= Hear our prayers, O Lord, and order the way of thy servants in the happiness of thy salvation: that amid all the changes of this journey and this life they may always be protected by thy help. {Pce}
+R Item solent orare in via pro benefactoribus suis, tam vivis quam mortuis, de quorum eleemosynis sustentantur, dicendo Psalmos *Ad te levávi* et *De profúndis,* cum ℣℣. et Orationibus quæ solent dici in Capitulo post recitationem beneficiorum, pag. 198⁎.
+= They are also accustomed to pray on the way for their benefactors, both living and dead, by whose alms they are supported, saying the psalms *To thee have I lifted up* and *Out of the depths*, with the versicles and prayers which are usually said in Chapter after the reading of the benefactions, p. 198⁎.
+~ They also pray on the way for their benefactors, living and dead, with the psalms *Ad te levávi* and *De profúndis* and the versicles and prayers said in Chapter after the benefactions are read (p. 198⁎).
+H Item transeuntes per cœmeteria
+= Passing a cemetery
+R Item pium est quod transeuntes per cœmeteria orent pro mortuis dicendo Psalmum *De profúndis,* cum ℣. *Réquiem ætérnam, Pater noster.*
+= It is also a devout custom that those who pass by cemeteries should pray for the dead, saying the psalm *Out of the depths*, with the ℣. *Eternal rest*, and the *Our Father.*
+~ The psalm *De profúndis* is said, with *Réquiem ætérnam* and the *Our Father*:
+{ps129}
+V Et ne nos indúcas in tentatiónem.
+= And lead us not into temptation.
+A Sed líbera nos a malo.
+= But deliver us from evil.
+V A porta ínferi.
+= From the gate of hell.
+A Erue Dómine ánimas eórum.
+= Deliver their souls, O Lord.
+{dovel}
+%O
+P Deus, cujus miseratióne ánimæ fidélium requiéscunt: fámulis et famulábus tuis ómnibus, hic et ubíque in Christo quiescéntibus, da propítius véniam peccatórum, ut a cunctis reátibus absolúti tecum sine fine læténtur. Per eúmdem Christum [+Dóminum nostrum].
+= O God, by whose mercy the souls of the faithful find rest: grant in thy goodness to all thy servants and handmaids, who rest in Christ here and everywhere, the forgiveness of their sins, that, absolved from all guilt, they may rejoice with thee without end. Through the same Christ our Lord.
+##211.0
+H Item intrantes ecclesiam
+= Entering a church
+R Item intrantes ecclesiam quamcumque, flexis genibus debent orare secreto secundum quod Dominus cuilibet inspirabit, et varii affectus et necessitates requirunt. Potest autem, præmisso *Pater noster, Ave María* et ℣. *Oráte pro nobis omnes Sancti Dei,* cum ℟. *Ut digni efficiámur promissiónibus Christi,* animo erecto ad Sanctum vel ad Sanctos qui in illa ecclesia venerationi habentur, sic dici:
+= Likewise, on entering any church, they should kneel and pray silently, as the Lord shall inspire each one, and as their various feelings and needs require. But, when the *Our Father*, the *Hail Mary*, and the ℣. *Pray for us, all ye Saints of God*, with the ℟. *That we may be made worthy of the promises of Christ*, have been said first, this may be said, the mind being raised to the Saint or the Saints who are venerated in that church:
+~ On entering any church they kneel and pray silently, as the Lord inspires each. This may be said, after the *Our Father*, the *Hail Mary* and *Oráte pro nobis omnes Sancti Dei* with its answer, thinking of the Saint or Saints honoured there:
+{dovel}
+%O
+P Infirmitátem nostram, quæsumus Dómine, propítius réspice, et mala ómnia quæ juste merémur, beáti N. (vel beatórum N. et N.) et ómnium Sanctórum tuórum intercessióne avérte. {Pc}
+= Look graciously, we beseech thee, O Lord, upon our weakness, and by the intercession of blessed N. (or of blessed N. and N.) and of all thy Saints turn away all the evils which we justly deserve. {Pce}
+H Item intrantes domum
+= Entering a house
+R Item intrantes domum quamcumque possunt dicere juxta doctrinam Salvatoris:
+= Likewise, on entering any house, they can say, according to the teaching of the Saviour:
+~ On entering any house they can say, as the Saviour taught:
+T Pax huic dómui. Et ómnibus habitántibus in ea.
+= Peace be to this house. And to all who dwell in it.
+R Ad hæc possunt alias Orationes pro libito dicere in via constituti secundum devotionem a Deo sibi datam. (Ex Ordinario.)
+= Besides these, those who are on the way can say other prayers as they choose, according to the devotion given them by God. (From the Ordinary.)
+~ They can also say other prayers on the way, as they choose, according to the devotion God gives them.
+@ prel | people | Benedictio Magistri Ordinis, Prioris Provincialis et Prioris Conventualis | The Master, a Provincial or a Prior, coming or leaving | 206.0
+?way=come&whom=master R Si Magister Ordinis de novo post susceptum magisterium venit ad domum, vel etiam post longum tempus ex quo non fuit in domo, præscito adventu suo, cum appropinquat ad domum, convocandi sunt Fratres cum campana Capituli ad Ecclesiam, ubi collocantes se ordinate in Choro inferiori, reverenter eum recipiant.
+= If the Master of the Order comes to a house for the first time after receiving his office, or even after he has not been in the house for a long time: his coming being known beforehand, when he draws near to the house, the friars are to be called together to the church by the bell of the Chapter, and there, placing themselves in order in the lower choir, let them receive him with reverence.
+~ When the Master comes for the first time, or after a long absence, the friars are called to the church by the bell of the Chapter as he draws near, and receive him in order in the lower choir.
+##207.0
+?way=come&whom=prov R Circa Benedictionem quoque Prioris Provincialis venientis observetur quod dictum est circa Benedictionem Magistri, dimissis illis quæ de ducendo ad locum proprium præparatum, vel de intrando Capitulum, vel de visitando cœmeterium vel infirmos dicta sunt; quæ nihilominus poterit facere, cum sibi videbitur faciendum.
+= At the blessing of a Prior Provincial on his coming, let that be observed too which has been said of the blessing of the Master, leaving out what has been said about leading him to the place prepared for him, or entering the Chapter, or visiting the cemetery or the sick; which, nevertheless, he may do when it seems good to him.
+~ For a Provincial all is as for the Master, except that the Chapter, the visits to the cemetery and the sick, and the leading to his room are left out; he may do these too if he wishes.
+?way=come&whom=prior R Idem etiam observetur circa Benedictionem Prioris Conventualis, cum primo venit ad domum, si de Conventu alio sit assumptus.
+= Let the same be observed also at the blessing of a Conventual Prior, when he first comes to the house, if he has been taken from another convent.
+~ For a Prior taken from another convent the same is done as for a Provincial, when he first comes to the house.
+##206.0
+?way=come R Magistro Ordinis et Fratribus cum eo advenientibus prostratis in Choro in modum veniæ, Sacerdos, qui major est inter Fratres domus, stans prope prostratos, incipiat Psalmum *Ad te levávi,* et Conventus eum prosequatur hoc modo quod Sacerdos solus dicat unum Versum et totus Conventus alium.
+= When the Master of the Order and the friars who come with him have prostrated themselves in the choir as for the venia, let the priest who is highest among the friars of the house, standing near those prostrate, begin the psalm *To thee have I lifted up*, and let the community go on with it in such a way that the priest alone says one verse and the whole community the other.
+~ [[whom=master|The Master]][[whom=prov|The Provincial]][[whom=prior|The Prior]] and the friars who come with him prostrate themselves in the choir, as for the venia. The highest priest of the house, standing near them, says the psalm with the community, he one verse and they the next:
+##207.0
+?way=go R Quando recessurus est Magister Ordinis non reversurus in brevi, si tali hora vult recedere, quod Fratres vocari possint commode, convocandi sunt cum campana Capituli ad Ecclesiam, ubi collocent se ordinate in Choro inferiori. Magistro Ordinis et Fratribus cum eo recessuris prostratis in Choro ##208.0 in modum veniæ, Sacerdos, qui major est inter Fratres domus, stans prope prostratos, incipiat Psalmum *Levávi óculos meos in montes,* et Conventus eum prosequatur hoc modo quod Sacerdos solus dicat unum Versum et totus Conventus alium.
+= When the Master of the Order is about to leave and will not return soon, if he wishes to leave at such an hour that the friars can conveniently be called, they are to be called together to the church by the bell of the Chapter, and there let them place themselves in order in the lower choir. When the Master of the Order and the friars who are leaving with him have prostrated themselves in the choir as for the venia, let the priest who is highest among the friars of the house, standing near those prostrate, begin the psalm *I have lifted up my eyes to the mountains*, and let the community go on with it in such a way that the priest alone says one verse and the whole community the other.
+~ When [[whom=master|the Master]][[whom=prov,prior|the Provincial]] leaves and will not return soon, the friars are called to the church by the bell of the Chapter, if the hour allows, and stand in order in the lower choir. He and those leaving with him prostrate themselves, as for the venia. The highest priest of the house, standing near them, says the psalm with the community, he one verse and they the next:
+##208.0
+?way=go&whom=prov,prior R Circa Benedictionem quoque Prioris Provincialis recedentis observetur quod dictum est circa Benedictionem recedentis Magistri Ordinis.
+= At the blessing of a Prior Provincial on his leaving, let that be observed too which has been said of the blessing of the Master of the Order on his leaving.
+~
+{ps122?way=come}
+{ps120?way=go}
+{road}
+%O
+{miserere?way=come}
+{adesto?way=go}
+%N
+##207.0
+R Sacerdos postmodum ipsos erectos aspergat aqua benedicta.
+= Afterwards let the priest sprinkle them, when they have risen, with holy water.
+~ They rise, and the priest sprinkles them with holy water.
+##208.0
+?way=go R Quo peracto, detur pax Fratribus a Magistro Ordinis, omissis aliis supradictis de intrando Capitulum, et de cœmeterio et de infirmis visitandis, nisi de mandato suo aliud fiat.
+= When this is done, let the kiss of peace be given to the friars by the Master of the Order, leaving out the other things said above about entering the Chapter, and visiting the cemetery and the sick, unless something else is done at his command.
+~ Then [[whom=master|the Master]][[whom=prov,prior|the Provincial]] gives the friars the kiss of peace.
+##207.0
+?way=come R Quo peracto, et data pace Fratribus a Magistro, ipso præcedente Capitulum intrent Fratres, ad hoc iterum campana pulsata, ut tunc recommendet Fratrum orationibus recommendandos, et alia, si qua vult dicere Fratribus, proponat ibidem.
+= When this is done, and the kiss of peace has been given to the friars by the Master, let the friars enter the Chapter, he going first, the bell being rung again for this, that he may then commend to the prayers of the friars those who are to be commended, and there set forth whatever else he wishes to say to the friars.
+~ [[whom=master|The Master gives the friars the kiss of peace. The bell rings again, and he leads them into the Chapter, where he commends to their prayers those who are to be commended and says what he wishes.]][[whom=prov|The Provincial gives the friars the kiss of peace.]][[whom=prior|The Prior gives the friars the kiss of peace.]]
+?way=come&whom=master R Quo facto, eat cum Fratribus sine processionis ordine ad cœmeterium Fratrum, et ibidem incipiat Psalmum *De profúndis,* et ipse Versum unum dicat, et alii Fratres alium. Finito Psalmo per ℣. *Réquiem ætérnam,* et dicto *Pater noster* sine *Kyrie,* dicat:
+= When this has been done, let him go with the friars, not in the order of a procession, to the cemetery of the friars, and there begin the psalm *Out of the depths*, and let him say one verse, and the other friars the other. When the psalm has been ended with the ℣. *Eternal rest*, and the *Our Father* has been said without *Lord, have mercy*, let him say:
+~ He goes with the friars, not in procession, to their cemetery, and there says the psalm with them, he one verse and they the next. It ends with *Réquiem ætérnam*, and the *Our Father* follows without the Kyrie:
+{ps129?way=come&whom=master}
+?way=come&whom=master V Et ne nos indúcas in tentatiónem.
+= And lead us not into temptation.
+?way=come&whom=master A Sed líbera nos a malo.
+= But deliver us from evil.
+?way=come&whom=master V A porta ínferi.
+= From the gate of hell.
+?way=come&whom=master A Erue Dómine ánimas eórum.
+= Deliver their souls, O Lord.
+?way=come&whom=master V Dóminus vobíscum.
+= The Lord be with you.
+?way=come&whom=master A Et cum spíritu tuo.
+= And with thy spirit.
+?way=come&whom=master F Orémus.
+= Let us pray.
+?way=come&whom=master P Deus véniæ largítor et humánæ salútis auctor, quæsumus cleméntiam tuam: ut nostræ congregatiónis fratres, soróres, familiáres et benefactóres, qui ex hoc sæculo transiérunt, beáta María semper Vírgine intercedénte cum ómnibus Sanctis tuis, ad perpétuæ beatitúdinis consórtium perveníre concédas. Per Christum Dóminum nostrum.
+= O God, giver of pardon and author of man’s salvation, we beseech thy mercy: grant that the brethren, sisters, friends and benefactors of our congregation who have passed out of this world may, by the intercession of blessed Mary ever Virgin with all thy Saints, come to the fellowship of everlasting blessedness. Through Christ our Lord.
+?way=come&whom=master A Amen.
+= Amen.
+?way=come&whom=master V Requiéscant in pace.
+= May they rest in peace.
+?way=come&whom=master A Amen.
+= Amen.
+?way=come&whom=master R Postea ducatur Magister Ordinis ab eo qui præest in domo cum aliquibus aliis ad visitandum infirmos, si sint in domo. Deinde ducatur ad locum sibi paratum.
+= Afterwards let the Master of the Order be led by the one who is over the house, with some others, to visit the sick, if there are any in the house. Then let him be led to the place prepared for him.
+~ The one who is over the house, with some others, leads the Master to visit the sick, if there are any, and then to his room.
+@ tert | people | Benedictio cum Indulgentia plenaria Tertiariis sæcularibus danda | Lay Dominicans: the blessing with plenary indulgence | 213.181
+?ed=1909&terti=many T *Aña.* Intret orátio mea in conspéctu tuo Dómine; inclína aurem tuam ad preces nostras: parce Dómine, parce pópulo tuo, quem redemísti Sánguine tuo pretióso: ne in ætérnum irascáris nobis.
+= *Ant.* Let my prayer come in before thee, O Lord; incline thy ear to our prayers: spare, O Lord, spare thy people, whom thou hast redeemed with thy precious Blood: be not angry with us for ever.
+?ed=1909&terti=many T Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy. Our Father.
+?ed=1909&terti=many V Et ne nos indúcas in tentatiónem.
+= And lead us not into temptation.
+?ed=1909&terti=many A Sed líbera nos a malo.
+= But deliver us from evil.
+?ed=1909&terti=many V Salvos fac servos tuos.
+= Save thy servants.
+?ed=1909&terti=many A Deus meus sperántes in te.
+= Who hope in thee, O my God.
+?ed=1909&terti=many V Mitte eis Dómine auxílium de sancto.
+= Send them help, O Lord, from the sanctuary.
+?ed=1909&terti=many A Et de Sion tuére eos.
+= And defend them out of Sion.
+?ed=1909&terti=many V Esto eis Dómine turris fortitúdinis.
+= Be to them, O Lord, a tower of strength.
+?ed=1909&terti=many A A fácie inimíci.
+= Against the face of the enemy.
+?ed=1909&terti=many V Nihil profíciat inimícus in nobis.
+= Let the enemy have no advantage over us.
+?ed=1909&terti=many A Et fílius iniquitátis non appónat nocére nobis.
+= Nor the son of iniquity have power to hurt us.
+?ed=1909&terti=many V Dómine exáudi oratiónem meam.
+= O Lord, hear my prayer.
+?ed=1909&terti=many A Et clamor meus ad te véniat.
+= And let my cry come unto thee.
+?ed=1909&terti=many V Dóminus vobíscum.
+= The Lord be with you.
+?ed=1909&terti=many A Et cum spíritu tuo.
+= And with thy spirit.
+?ed=1909&terti=many F Orémus.
+= Let us pray.
+?ed=1909&terti=many P Deus, cui próprium est miseréri semper et párcere, súscipe deprecatiónem nostram: ut nos et omnes fámulos tuos, quos delictórum caténa constríngit, miserátio tuæ pietátis cleménter absólvat.
+= O God, whose property is ever to have mercy and to spare: receive our prayer, that we, and all thy servants whom the chain of sins doth bind, may be mercifully set free by the pity of thy loving kindness.
+?ed=1909&terti=many P Exáudi, quæsumus Dómine, súpplicum preces, et confiténtium tibi parce peccátis: ut páriter nobis indulgéntiam tríbuas benígnus et pacem.
+= Hear, we beseech thee, O Lord, the prayers of thy suppliants, and spare the sins of those who confess to thee: that in thy kindness thou mayest grant us both pardon and peace.
+##214.181
+?ed=1909&terti=many P Ineffábilem nobis Dómine misericórdiam tuam cleménter osténde: ut simul nos et a peccátis ómnibus éxuas, et a pœnis quas pro his merémur erípias.
+= Show us in thy clemency, O Lord, thy unspeakable mercy: that thou mayest both strip us of all our sins, and snatch us from the punishments which we deserve for them.
+?ed=1909&terti=many P Deus, qui culpa offénderis, pœniténtia placáris; preces pópuli tui supplicántis propítius réspice, et flagélla tuæ iracúndiæ, quæ pro peccátis nostris merémur, avérte. Per Christum Dóminum nostrum.
+= O God, who art offended by sin and appeased by penance: look graciously upon the prayers of thy suppliant people, and turn away the scourges of thy anger, which we deserve for our sins. Through Christ our Lord.
+?ed=1909&terti=many A Amen.
+= Amen.
+?ed=1909&terti=many R Dicto deinde *Confíteor,* etc. Sacerdos prosequitur: *Misereátur vestri,* etc., *Indulgéntiam, absolutiónem,* etc.
+= Then, when *I confess*, etc., has been said, the priest goes on: *May almighty God have mercy upon you*, etc., *Pardon, absolution*, etc.
+~ The Confiteor is said. The priest goes on with *Misereátur vestri* and *Indulgéntiam, absolutiónem*:
+?ed=1909&terti=many P Dóminus noster Jesus Christus, qui beáto Petro Apóstolo dedit potestátem ligándi atque solvéndi, ille vos absólvat ab omni vínculo delictórum, ut habeátis vitam ætérnam, et vivátis in sæcula sæculórum. Amen.
+= May our Lord Jesus Christ, who gave to the blessed Apostle Peter the power of binding and loosing, himself absolve you from every bond of sins, that you may have life everlasting, and live for ever and ever. Amen.
+?ed=1909&terti=many P Per sacratíssimam Passiónem et mortem Dómini nostri Jesu Christi, précibus et méritis beatíssimæ semper Vírginis Maríæ, beatórum Apostolórum Petri et Pauli, beáti Patris nostri N. et ómnium Sanctórum, auctoritáte a Summis Pontifícibus mihi commíssa, plenáriam Indulgéntiam ómnium peccatórum vestrórum vobis impértior. In nómine Patris ✠, et Fílii, et Spíritus sancti. Amen.
+= By the most sacred Passion and death of our Lord Jesus Christ, by the prayers and merits of the most blessed Mary ever Virgin, of the blessed Apostles Peter and Paul, of our blessed Father N. and of all the Saints, by the authority entrusted to me by the Supreme Pontiffs, I grant you a plenary indulgence of all your sins. In the name of the Father ✠, and of the Son, and of the Holy Ghost. Amen.
+?ed=1909&terti=one R Si autem hæc Indulgentia uni tantum post sacramentalem Absolutionem elargienda fuerit (et potest dari a quolibet Confessario), reliquis omissis, dicat Sacerdos:
+= But if this indulgence is to be granted to one person only, after sacramental absolution (and it can be given by any confessor), let the priest, leaving out the rest, say:
+~ To one person only, after sacramental absolution, any confessor can give it, with these words alone:
+?ed=1924&terti=one,many R Ad hanc Indulgentiam uni tantum post sacramentalem Absolutionem elargiendam (et potest dari a quolibet Confessario) dicat Sacerdos:
+= To grant this indulgence to one person only, after sacramental absolution (and it can be given by any confessor), let the priest say:
+~ After sacramental absolution, any confessor can give it to a single person. The priest says:
+?tertf=any P Dóminus noster Jesus Christus, qui beáto Petro Apóstolo dedit potestátem ligándi atque solvéndi, ille te absólvat ab omni vínculo delictórum, ut hábeas vitam ætérnam, et vivas in sæcula sæculórum. Amen.
+= May our Lord Jesus Christ, who gave to the blessed Apostle Peter the power of binding and loosing, himself absolve thee from every bond of sins, that thou mayest have life everlasting, and live for ever and ever. Amen.
+?tertf=any P Per sacratíssimam Passiónem et mortem Dómini nostri Jesu Christi, précibus et méritis beatíssimæ semper Vírginis Maríæ, beatórum Apostolórum Petri et Pauli, beáti Patris nostri N. et ómnium Sanctórum, auctoritáte a Summis Pontifícibus mihi commíssa, plenáriam Indulgéntiam ómnium peccatórum tuórum tibi impértior. In nómine Patris ✠, et Fílii, et Spíritus sancti. Amen.
+= By the most sacred Passion and death of our Lord Jesus Christ, by the prayers and merits of the most blessed Mary ever Virgin, of the blessed Apostles Peter and Paul, of our blessed Father N. and of all the Saints, by the authority entrusted to me by the Supreme Pontiffs, I grant thee a plenary indulgence of all thy sins. In the name of the Father ✠, and of the Son, and of the Holy Ghost. Amen.
+?ed=1924 H Forma brevissima
+= The shortest form
+?ed=1924 P Auctoritáte a Summis Pontifícibus mihi concéssa, plenáriam ómnium peccatórum tuórum Indulgéntiam tibi impértior. In nómine Patris ✠ et Fílii, et Spíritus Sancti. Amen.
+= By the authority granted to me by the Supreme Pontiffs, I grant thee a plenary indulgence of all thy sins. In the name of the Father ✠, and of the Son, and of the Holy Ghost. Amen.
+@ papa | people | Benedictio D. Papæ nomine impertienda | The blessing in the name of the Pope | 214.0
+R Admoneatur populus de Indulgentia a Sede Apostolica concessa, de præceptis operibus pro ea lucrifacienda, de die quo visitanda est designata Ecclesia, de hora denique qua dabitur Pontificia Benedictio. De quibus quatenus opus sit, etiam schedis impressis, et consuetis locis palam affixis, certior fiat.
+= Let the people be told of the indulgence granted by the Apostolic See, of the works prescribed for gaining it, of the day on which the appointed church is to be visited, and of the hour at which the Papal Blessing will be given. Let them be informed of these things, so far as is needed, also by printed notices posted publicly in the usual places.
+~ The people are told beforehand of the indulgence, of the works prescribed for it, and of the day, the church and the hour.
+R Postquam statutis die et hora populus ad Ecclesiam convenerit, lectis alta voce litteris Apostolicis quibus Indulgentia conceditur una cum potestate Benedictionem Apostolicam super populum effundendi, et in vulgarem sermonem conversis, pio brevique sermone ad suorum scelerum detestationem populus excitetur. Post quæ Sacerdos, nullis circum##215.0 stantibus ministris, stola et superpelliceo indutus, ante altare genuflexus sequentibus verbis Dei opem imploret:
+= When on the day and at the hour appointed the people have come together in the church, and the Apostolic letters by which the indulgence is granted, together with the power of giving the Apostolic Blessing to the people, have been read aloud and put into the common tongue, let the people be moved by a devout and short sermon to detest their sins. After this let the priest, with no ministers standing by, wearing a surplice and stole, and kneeling before the altar, implore the help of God in these words:
+~ When the people have come, the letters granting the indulgence are read aloud and translated, and a short sermon moves them to detest their sins. Then the priest, without ministers, in surplice and stole, kneels before the altar and says:
+%A
+V Salvum fac pópulum tuum Dómine.
+= Save thy people, O Lord.
+A Et bénedic hereditáti tuæ.
+= And bless thine inheritance.
+%D
+R Deinde stans sequentem recitet Orationem:
+= Then, standing, let him say the following prayer:
+~ He stands and says:
+%O
+P Omnípotens et miséricors Deus da nobis auxílium de sancto, et vota pópuli hujus in humilitáte cordis véniam peccatórum poscéntis, tuámque benedictiónem præstolántis et grátiam, cleménter exáudi: déxteram tuam super eum benígnus exténde, ac plenitúdinem divínæ benedictiónis effúnde, qua bonis ómnibus cumulátus, felicitátem et vitam consequátur ætérnam. Per Christum Dóminum nostrum.
+= Almighty and merciful God, grant us help from the sanctuary, and mercifully hear the desires of this people, who in lowliness of heart ask pardon for their sins, and await thy blessing and grace: stretch out over them in kindness thy right hand, and pour forth the fulness of the divine blessing, that, enriched by it with all good things, they may obtain happiness and life everlasting. Through Christ our Lord.
+%N
+R Postea ad cornu Epistolæ accedens, non trino, sed unico signo crucis astantes benedicat, proferens alta voce hæc verba:
+= Then, going to the Epistle side of the altar, let him bless those present, not with a threefold but with a single sign of the cross, saying these words aloud:
+~ He goes to the Epistle side and blesses the people with a single sign of the cross, saying aloud:
+P Benedícat vos omnípotens Deus, ✠ Pater, et Fílius, et Spíritus sanctus.
+= May almighty God bless you, ✠ the Father, and the Son, and the Holy Ghost.
+%N
+R Præcedens Benedictio Tertiariis S. P. N. Dominici, ex concessione Sanctissimi Domini nostri Leonis Papæ XIII. impertiri potest, sed nonnisi bis in anno, et sub conditione quod nunquam detur eadem die et in eodem loco, ubi Episcopus eam impertiat.
+= The foregoing blessing can be given to the Tertiaries of our holy Father Dominic, by the grant of our most holy Lord Pope Leo XIII, but only twice a year, and on condition that it is never given on the same day and in the same place where the Bishop gives it.
+~ By the grant of Leo XIII it can be given to the Tertiaries of Saint Dominic, but only twice a year, and never on the same day and in the same place as the Bishop gives it.
+! The appendix of 1919 to the Formularium (p. 131) says that the Papal Blessing with plenary indulgence can no longer be given to the secular Tertiaries as before.
+@ rosar | dev | Benedictio Rosariorum | Rosaries | 216.183
+{stole?rosf=long}
+?rosf=long %A
+?rosf=long %E
+?rosf=long %D
+?rosf=long F Orémus.
+= Let us pray.
+##217.183
+?rosf=long P Omnípotens et miséricors Deus, qui propter exímiam caritátem tuam qua dilexísti nos, Fílium tuum unigénitum Dóminum nostrum Jesum Christum de cælis in terram descéndere, et de beatíssimæ Vírginis ##217.184 Maríæ Dóminæ nostræ útero sacratíssimo, Angelo nuntiánte, carnem suscípere, crucémque ac mortem subíre, et tértia die glorióse a mórtuis resúrgere voluísti, ut nos eríperes de potestáte diáboli: obsecrámus imménsam cleméntiam tuam ut [[thing=more|hæc signa]] [[thing=one|(vel hoc signum)]] Rosárii in honórem et laudem ejúsdem Genitrícis Fílii tui ab Ecclésia tua fidéli [[thing=more|dicáta]] [[thing=one|(vel dicátum)]] bene ✠ dícas et sanctí ✠ fices, [[thing=more|eísque]] [[thing=one|(vel eíque)]] tantam infúndas virtútem Spíritus sancti, ut quicúmque [[thing=more|horum quódlibet]] [[thing=one|(vel hoc)]] secum portáverit, atque in domo sua reverénter tenúerit, et in [[thing=more|eis]] [[thing=one|(vel eo)]] ad te, secúndum ejúsdem sanctæ Societátis institúta, divína contemplándo mystéria, devóte oráverit, salúbri et perseveránti devotióne abúndet, sitque consors et párticeps ómnium gratiárum, privilegiórum et Indulgentiárum, quæ eídem Societáti per sanctam Sedem Apostólicam concéssa fuérunt, ab omni hoste visíbili et invisíbili semper et ubíque in hoc sæculo liberétur, et in éxitu suo ab ipsa beatíssima Vírgine María Dei Genitríce tibi plenus bonis opéribus præsentári mereátur. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte ejúsdem Spíritus sancti Deus, per ómnia sæcula sæculórum.
+= Almighty and merciful God, who, for the exceeding charity with which thou hast loved us, didst will that thy only-begotten Son, our Lord Jesus Christ, should come down from heaven to earth, and, at the message of an Angel, take flesh from the most sacred womb of our Lady, the most blessed Virgin Mary, and undergo the cross and death, and on the third day rise gloriously from the dead, that thou mightest snatch us from the power of the devil: we beseech thy boundless mercy that thou wouldst bless ✠ and sanctify ✠ [[thing=more|these tokens]] [[thing=one|(or this token)]] of the Rosary, dedicated by thy faithful Church to the honour and praise of the same Mother of thy Son, and pour into [[thing=more|them]] [[thing=one|(or it)]] such power of the Holy Ghost, that whoever shall carry [[thing=more|any one of them]] [[thing=one|(or this)]] with him, and keep it reverently in his house, and with [[thing=more|them]] [[thing=one|(or it)]] shall devoutly pray to thee, contemplating the divine mysteries according to the rules of the same holy Society, may abound in wholesome and persevering devotion, and be a sharer and partaker in all the graces, privileges and indulgences which have been granted to that Society by the holy Apostolic See; may always and everywhere in this world be delivered from every enemy, seen and unseen; and at his departing may be worthy to be presented to thee, full of good works, by the most blessed Virgin Mary herself, the Mother of God. Through the same our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the same Holy Ghost, God, for ever and ever.
+?rosf=long A Amen.
+= Amen.
+?rosf=long R Aspergantur aqua benedicta.
+= Let them be sprinkled with holy water.
+~ [[thing=more|They are]][[thing=one|It is]] sprinkled with holy water.
+?ed=1909&app=128&rosf=short H Benedictio Rosariorum per formulam breviorem a S. R. C. Decret. 23 Novembris 1918 approbatam
+= The shorter form, approved by the Sacred Congregation of Rites on 23 November 1918
+?ed=1909&app=128&rosf=short P Ad laudem et glóriam Deíparæ Vírginis Maríæ, in memóriam mysteriórum vitæ, mortis et resurrectiónis ejúsdem Dómini Nostri Jesu Christi, [[thing=one|bene ✠ dicátur et sancti ✠ ficétur hæc sacratíssimi Rosárii coróna]][[thing=more|bene ✠ dicántur et sancti ✠ ficéntur hæ sacratíssimi Rosárii corónæ]]: In nómine Patris ✠ et Fílii et Spíritus Sancti.
+= To the praise and glory of the Virgin Mary, Mother of God, in memory of the mysteries of the life, death and resurrection of the same our Lord Jesus Christ, may [[thing=one|this chaplet]][[thing=more|these chaplets]] of the most holy Rosary be blessed ✠ and sanctified ✠: in the name of the Father ✠, and of the Son, and of the Holy Ghost.
+! The Breviary of 1909 has only the longer form. This one stands in the appendix of 1919 to the Order’s book of blessings. The book prints the words for one rosary, and says that for several they are put into the plural. The plural here is made from them.
+?ed=1909&app=128&rosf=short A Amen.
+= Amen.
+?ed=1909&app=128&rosf=short R Stola et aqua benedicta adhiberi possunt ad libitum.
+= A stole and holy water can be used at choice.
+~ Stole and holy water may be used or left out.
+?ed=1909&app=128&rosf=short R Si plures fuerint coronæ, mutetur singulare in plurali.
+= If there are several chaplets, let the singular be changed into the plural.
+~
+?ed=1924&rosf=short H Formula brevior
+= The shorter form
+?ed=1924&rosf=short P Ad laudem et glóriam Deíparæ Vírginis Maríæ, in memóriam mysteriórum vitæ, mortis et resurrectiónis ejúsdem Dómini nostri Jesu Christi, [[thing=one|bene ✠ dicátur et sancti ✠ ficétur hæc sacratíssimi Rosárii coróna]][[thing=more|bene ✠ dicántur et sancti ✠ ficéntur hæ sacratíssimi Rosárii corónæ]]: in nómine Patris ✠, et Fílii, et Spíritus Sancti. Amen.
+= To the praise and glory of the Virgin Mary, Mother of God, in memory of the mysteries of the life, death and resurrection of the same our Lord Jesus Christ, may [[thing=one|this chaplet]][[thing=more|these chaplets]] of the most holy Rosary be blessed ✠ and sanctified ✠: in the name of the Father ✠, and of the Son, and of the Holy Ghost. Amen.
+! The book prints the words for one rosary, and says that for several they are put into the plural. The plural here is made from them.
+?ed=1924&rosf=short R Si plura sint Rosaria benedicenda Formula pronuntiatur in plurali.
+= If there are several rosaries to be blessed, the formula is said in the plural.
+~
+?ed=1924&rosf=short R Stola et aqua benedicta ad libitum.
+= Stole and holy water at choice.
+~ Stole and holy water may be used or left out.
+@ rosae | dev | Benedictio rosarum | Roses | 217.184
+{stole}
+%A
+%D
+%O
+P Deus, creátor et conservátor géneris humáni, dator grátiæ spirituális, et largítor ætérnæ salútis, benedictióne tua sancta béne ✠ dic has rosas, quas pro grátiis tibi exsolvéndis cum devotióne ac veneratióne beátæ sempérque Vírginis Maríæ ejúsque Rosárii hódie tibi præsentámus, et pétimus benedíci: et infúnde eis per virtútem sanctæ Cru ✠ cis benedictiónem cæléstem, qui eas ad odóris suavitátem et repelléndas infirmitátes humáno úsui ##217.185 tribuísti; talémque signáculo sanctæ Cru ✠ cis benedictiónem accípiant, ut quibuscúmque in infirmitátibus appósitæ fúerint, seu qui eas in dómibus suis portáverint, ab infirmitáte sanéntur; discédant diáboli, contremíscant et fúgiant pávidi cum suis minístris de habitatiónibus illis, nec ámplius tibi serviéntes inquietáre præsúmant. Per Christum Dóminum nostrum.
+= O God, creator and preserver of mankind, giver of spiritual grace, and bestower of eternal salvation, bless ✠ with thy holy blessing these roses, which we today present to thee and ask to be blessed, to give thee thanks, with devotion and veneration of the blessed and ever Virgin Mary and of her Rosary: and pour upon them, by the power of the holy Cross ✠, a heavenly blessing, thou who hast given them to the use of men for the sweetness of their fragrance and for driving away sicknesses; and may they receive such a blessing by the sign of the holy Cross ✠, that those to whom they shall be applied in sickness, or who shall carry them in their houses, may be healed of their sickness; may the devils depart, tremble, and flee in fear with their servants from those dwellings, and no longer dare to trouble those who serve thee. Through Christ our Lord.
+%N
+%n1
+@ candros | dev | Benedictio candelarum Societatis sanctissimi Rosarii | Candles of the Rosary Confraternity | 217.185
+{stole}
+##218.185
+%A
+%D
+%O
+P Dómine Jesu Christe, lux vera, qui illúminas omnem hóminem veniéntem in hunc mundum, effúnde per intercessiónem beátæ Vírginis Maríæ matris tuæ, et per quíndecim ejus Rosárii mystéria, bene ✠ dictiónem tuam super hos céreos et candélas, et sanctífica eas lúmine tuæ grátiæ; et concéde propítius ut sicut hæc luminária igne visíbili accénsa noctúrnas depéllunt ténebras; ita corda nostra, invisíbili igne ac Spíritus ✠ sancti splendóre illustráta, ómnium vitiórum cæcitáte cáreant: ut puro mentis óculo cérnere semper possímus quæ tibi plácita sunt, et nostræ salúti utília: quátenus post hujus sæculi caliginósa discrímina, ad lucem indeficiéntem perveníre mereámur. Qui vivis et regnas per ómnia sæcula sæculórum.
+= O Lord Jesus Christ, the true light, who enlightenest every man that cometh into this world: through the intercession of the blessed Virgin Mary thy mother, and through the fifteen mysteries of her Rosary, pour forth thy blessing ✠ upon these tapers and candles, and sanctify them with the light of thy grace; and mercifully grant that, as these lights, kindled with visible fire, drive away the darkness of night, so our hearts, enlightened by the invisible fire and the brightness of the Holy ✠ Ghost, may be free from the blindness of all vices: that with the pure eye of the mind we may always be able to see what is pleasing to thee, and useful to our salvation; so that after the dark dangers of this world we may be worthy to come to the light that never fails. Who livest and reignest for ever and ever.
+%N
+%n1
+@ vestim | wear | Benedictio vestimentorum Fratrum et Sororum | The habit, and the scapular of St Dominic | 218.185
+{stole}
+%A
+%D
+%O
+P Dómine Jesu Christe, qui tégimen nostræ mortalitátis indúere dignátus es: obsecrámus imménsam largitátis tuæ abundántiam ut hoc genus vestimentórum, quod sancti Patres ad innocéntiæ et humilitátis indícium ferre sanxérunt, ita bene ✠ dícere dignéris, ut [[wear=m|qui hoc usus]] [[wear=f|(vel quæ hoc usa)]] fúerit te indúere mereátur Christum Dóminum nostrum.
+= O Lord Jesus Christ, who didst deign to put on the clothing of our mortality: we beseech the boundless abundance of thy bounty that thou wouldst deign so to bless ✠ this kind of garment, which the holy Fathers ordained to be worn as a sign of innocence and humility, that [[wear=m|he who]] [[wear=f|(or she who)]] shall use it may be worthy to put on thee, Christ our Lord.
+! The Formularium of 1913 (p. 42) says that this formula also serves for the small scapular of Saint Dominic, and that the blessing belongs to Prelates, or to those who have faculty from them.
+%N
+%n1
+@ cing | wear | Benedictio cingulorum S. Thomæ Aquinatis | The cincture of St Thomas Aquinas | 218.186
+{stole}
+%A
+%D
+%O
+P Dómine Jesu Christe, Fili Dei vivi, puritátis amátor et custos, obsecrámus imménsam cleméntiam tuam: ut sicut ministério angelórum sanctum Thomam Aquinátem cíngulo castitátis cíngere, et a labe córporis ac ánimæ præserváre fecísti, ita ad honórem et glóriam ejus bene ✠ dícere et sancti ✠ ficáre dignéris [[thing=more|Cíngula ista]] [[thing=one|(vel Cíngulum istud)]]: ut quicúmque [[thing=more|ipsa]] [[thing=one|(vel ipsum)]] circa renes reverénter portáverit ac tenúerit ab omni immundítia mentis et córporis purificétur, atque in éxitu suo per manus sanctórum angelórum tibi digne præsentári mereátur: Qui cum Patre et Spíritu sancto vivis et regnas per ómnia sæcula sæculórum.
+= O Lord Jesus Christ, Son of the living God, lover and guardian of purity, we beseech thy boundless mercy: that as by the ministry of Angels thou didst cause Saint Thomas Aquinas to be girded with the girdle of chastity, and kept from stain of body and soul, so to his honour and glory thou wouldst deign to bless ✠ and sanctify ✠ [[thing=more|these girdles]] [[thing=one|(or this girdle)]]: that whoever shall reverently wear and keep [[thing=more|them]] [[thing=one|(or it)]] about his loins may be cleansed from all uncleanness of mind and body, and at his departing may be worthy to be fitly presented to thee by the hands of the holy Angels: Who with the Father and the Holy Ghost livest and reignest for ever and ever.
+%N
+%n1
+@ aqpet | saints | Benedictio aquæ cum Reliquiis S. Petri Martyris | Water, with the relics of St Peter Martyr | 219.186
+{stole}
+%A
+%D
+%O
+P Deus, qui ad salútem humáni géneris, máxima quæque sacraménta in aquárum substántia condidísti, adésto propítius invocatiónibus nostris, et eleménto huic aquæ, quod beáti Petri Mártyris tui virtúte consignámus, virtútem tuæ bene ✠ dictiónis infúnde: ut per intervéntum ejúsdem Mártyris tui, sit fidélibus tuis in remédium salutáre, dæmones ab eis ejíciens, morbos ac infirmitátes córporis et ánimæ repéllens: et præsta, ut quicúmque eam súmpserint, vel ea aspérsi fúerint, ab omni adversitáte ánimæ et córporis liberéntur, et utriúsque hóminis recípiant sanitátem. Per Christum Dóminum nostrum.
+= O God, who for the salvation of mankind hast founded the greatest of the sacraments in the substance of water: graciously hear our prayers, and pour the power of thy blessing ✠ into this element of water, which we seal with the virtue of blessed Peter thy Martyr: that, by the intercession of the same thy Martyr, it may be to thy faithful a saving remedy, casting out devils from them, and driving away diseases and weaknesses of body and soul: and grant that whoever shall drink it, or be sprinkled with it, may be delivered from every adversity of soul and body, and receive health of the whole man. Through Christ our Lord.
+%N
+%O
+P Imménsam cleméntiam tuam, omnípotens ætérne Deus, humíliter implorámus: ut hos fidéles tuos, ad relíquias beáti Petri Mártyris devóte accedéntes, et ejus suffrágia postulántes, tua ineffábili virtúte bene ✠ dícere dignéris: ut per intervéntum ejúsdem Mártyris tui ab omni ægritúdine mentis et córporis liberáti, tuáque hic et ubíque misericórdia custodíti, et grátia salváti, post hujus quoque viæ ac vitæ cursum, ad ætérna ##219.187 mereántur gáudia perveníre. Per Christum Dóminum nostrum.
+= Almighty everlasting God, we humbly beseech thy boundless mercy: that by thy unspeakable power thou wouldst deign to bless ✠ these thy faithful, who come devoutly to the relics of blessed Peter Martyr and ask for his help: that, delivered by the intercession of the same thy Martyr from every sickness of mind and body, guarded here and everywhere by thy mercy, and saved by thy grace, they may be worthy, when the course of this journey and this life is over, to come to eternal joys. Through Christ our Lord.
+%N
+@ oliv | saints | Benedictio olivarum in festo S. Petri Martyris | Olive branches, on the feast of St Peter Martyr | 219.187
+{stole}
+%A
+%D
+%O
+P Dómine Jesu Christe, Fili Dei vivi, béne ✠ dic olívas istas supplicatiónibus nostris: et infúnde eis, Dómine, per virtútem sanctæ Cru ✠ cis, et per intercessiónem beáti Petri Mártyris, benedictiónem cæléstem, qui eas ad repelléndas ténebras humáno géneri tribuísti: talémque benedictiónem signáculo sanctæ Cru ✠ cis accípiant, ut in quibuscúmque locis pósitæ fúerint, discédant príncipes tenebrárum, et contremíscant, et fúgiant pávidi, cum ómnibus minístris suis, de locis vel habitatiónibus illis: non ibi nóceant fúlmina, et tempestátes; non fructus terræ consúmat, aut depérdat ulla intempéries eleménti; nihílque inquiétet aut moléstet serviéntes tibi omnipoténti Deo: Qui vivis et regnas per ómnia sæcula sæculórum.
+= O Lord Jesus Christ, Son of the living God, bless ✠ these olives at our prayers: and pour upon them, O Lord, by the power of the holy Cross ✠, and by the intercession of blessed Peter Martyr, a heavenly blessing, thou who hast given them to mankind to drive away the darkness: and may they receive such a blessing by the sign of the holy Cross ✠, that in whatever places they are set, the princes of darkness may depart, and tremble, and flee in fear with all their servants from those places or dwellings: let not lightning and storms do harm there; let no violence of the elements consume or destroy the fruits of the earth; and let nothing trouble or molest those who serve thee, almighty God: Who livest and reignest for ever and ever.
+%N
+%n1
+@ palm | saints | Benedictio palmarum vel aliorum ramorum in eodem festo | Palms or other branches, on the feast of St Peter Martyr | 219.187
+{stole}
+##220.187
+%A
+%D
+%O
+P Dómine Jesu Christe, Fili Dei vivi, béne ✠ dic hos árborum ramos supplicatiónibus nostris: et infúnde eis, Dómine, per virtútem sanctæ Cru ✠ cis, et per intercessiónem beáti Petri Mártyris, benedictiónem cæléstem, qui triumphatúrus de hoste géneris humáni, per manus puerórum palmas, et árborum ramos in honórem tuum adhibéri voluísti: talémque benedictiónem signáculo sanctæ Cru ✠ cis accípiant, ut in quibuscúmque locis áliquid ex eis pósitum fúerit, discédant príncipes tenebrárum, et contremíscant, ac fúgiant pávidi cum ómnibus minístris suis de locis, vel habitatiónibus illis: non ibi nóceant fúlmina, et tempestátes; non fructus terræ consúmat aut depérdat ulla intempéries eleménti, nihílque inquiétet aut moléstet serviéntes tibi omnipoténti Deo: Qui vivis et regnas per ómnia sæcula sæculórum.
+= O Lord Jesus Christ, Son of the living God, bless ✠ these branches of trees at our prayers: and pour upon them, O Lord, by the power of the holy Cross ✠, and by the intercession of blessed Peter Martyr, a heavenly blessing, thou who, when thou wast about to triumph over the enemy of mankind, didst will that palms and branches of trees be used in thine honour by the hands of children: and may they receive such a blessing by the sign of the holy Cross ✠, that in whatever places any of them is set, the princes of darkness may depart, and tremble, and flee in fear with all their servants from those places or dwellings: let not lightning and storms do harm there; let no violence of the elements consume or destroy the fruits of the earth; and let nothing trouble or molest those who serve thee, almighty God: Who livest and reignest for ever and ever.
+%N
+%n1
+@ orvinc | saints | Benedictio orationum S. Vincentii Ferrerii | Written prayers of St Vincent Ferrer | 220.188
+{stole}
+%A
+%D
+%O
+P Omnípotens sempitérne Deus bene ✠ dícere, et sancti ✠ ficáre tua pietáte dignéris has Oratiónes scriptas in tui nóminis honórem, beátæ Vírginis Maríæ Genitrícis tuæ, ac beáti Vincéntii Confessóris tui: ut qui eis usi fúerint, vel in se portáverint, méritis et précibus ejúsdem beáti Vincéntii, salútem ánimæ et córporis a te recípere mereántur: Qui vivis et regnas per ómnia sæcula sæculórum.
+= Almighty everlasting God, deign in thy kindness to bless ✠ and sanctify ✠ these prayers, written in honour of thy name, of the blessed Virgin Mary thy Mother, and of blessed Vincent thy Confessor: that those who use them, or carry them upon themselves, may by the merits and prayers of the same blessed Vincent be worthy to receive from thee health of soul and body: Who livest and reignest for ever and ever.
+%N
+%n1
+@ aqvinc | saints | Benedictio aquæ S. Vincentii Ferrerii pro infirmis | Water of St Vincent Ferrer, for the sick | 220.188
+?form=23 R Hac formula uti valent tantum Sacerdotes Ordinis Prædicatorum. S. R. C. 30 Jan. 1873 appr. a Pio IX. Cum licentia Magistri Ordinis possunt omnes Sacerdotes. Ex nova concessione Apostolica.
+= Only priests of the Order of Preachers can use this formula (S. R. C., 30 January 1873, approved by Pius IX). With leave from the Master of the Order all priests can, by a new Apostolic grant.
+~ Only priests of the Order can use this form. Other priests need leave from the Master of the Order.
+! This stands in the Order’s book of blessings of 1913, p. 23, and not in the Breviary.
+{stole}
+%A
+V Sit nomen Dómini benedíctum.
+= Blessed be the name of the Lord.
+A Ex hoc nunc et usque in sæculum.
+= From henceforth now and for ever.
+%E
+%D
+%O
+P Majestátem tuam Dómine súpplices exorámus, ut qui in desérto erémi petram benedixísti, ut bis a virga Móysi percússa, aquæ ex ea largíssime egrederéntur, et géminam illam percussiónem sacraméntum Passiónis et duo ligna Crucis significáre voluísti, tua quoque benignitáte et cleméntia, per ejúsdem sanctæ Crucis mystérium, aquam ##221.188 istam larga benedictióne sanctí ✠ fices, ut omnis infírmus, qui de ea bíberit, vel ex ea aspérsus fúerit, séntiat statim salutárem tuæ benedictiónis efféctum. Per Christum Dóminum nostrum.
+= We humbly beseech thy majesty, O Lord, that, as thou didst bless the rock in the wilderness, so that when it was struck twice by the rod of Moses waters came forth from it most abundantly, and didst will that twofold stroke to signify the mystery of the Passion and the two beams of the Cross, so also, in thy kindness and clemency, through the mystery of the same holy Cross, thou wouldst sanctify ✠ this water with a generous blessing: that every sick person who shall drink of it, or be sprinkled with it, may feel at once the healing effect of thy blessing. Through Christ our Lord.
+%N
+P Benedíco hanc aquam in nómine Dei Pa ✠ tris omnipoténtis, qui hoc ad usum humánum gratum creávit eleméntum, ut sit sórdium lavácrum córporis et ánimæ, mira omnipoténtia elevátum; potum sitiéntibus tríbuat, refrigérium sit æstuántibus, via et sémita navigántibus; et qui in aqua et per aquam in mundi univérsi submersióne sacraméntum novæ Legis præsignávit, cum octo ánimas salvávit in arca super eam ambulánte, et apértis cataráctis cæli plúere fecit eam quadragínta diébus, et quadragínta nóctibus super terram, hanc aquam bene ✠ dícat et sanctí ✠ ficet, ut ad sui sancti nóminis et sancti Vincéntii invocatiónem ægrótum ##221.189 sanet, consólidet infírmum, dejéctum érigat, immúndum puríficet, ac peténti ab eo salútem poténter restítuat. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ sancti. Amen.
+= I bless this water in the name of God the Father ✠ almighty, who created this pleasing element for the use of man, that it might be a washing of stains for the body, and, raised up by his wonderful almighty power, for the soul too; may it give drink to the thirsty, be coolness to those in the heat, a way and a path to those who sail; and may he who in water and through water, at the drowning of the whole world, foreshowed the sacrament of the new Law, when he saved eight souls in the ark that moved upon it, and, opening the floodgates of heaven, made it rain forty days and forty nights upon the earth, bless ✠ and sanctify ✠ this water, that at the calling upon his holy name and upon holy Vincent it may heal the sick, strengthen the weak, raise up the downcast, cleanse the unclean, and mightily restore health to whoever asks it of him. In the name of the Father ✠, and of the Son ✠, and of the Holy ✠ Ghost. Amen.
+R Tangens Sacerdos vas aquæ Reliquia vel Imagine sancti Vincentii dicat:
+= Let the priest, touching the vessel of water with a relic or an image of Saint Vincent, say:
+~ The priest touches the vessel of water with [[rel=relic|a relic]][[rel=image|an image]] of Saint Vincent. The four crosses in this prayer are made with it. He says:
+%O
+P Adésto, Dómine, supplicatiónibus nostris, et eleménto huic aquæ méritis sancti Vincéntii, cujus [[rel=relic|Relíquia]] [[rel=image|(vel Imágine)]] tángitur, virtútem tuæ iterátæ bene ✠ dictiónis infúnde, ut bibénti fiat potus ad salútem. In nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ sancti. Amen.
+= Hear our prayers, O Lord, and by the merits of Saint Vincent, with whose [[rel=relic|relic]] [[rel=image|(or image)]] it is touched, pour into this element of water the power of thy repeated blessing ✠, that to whoever drinks it it may be a draught unto health. In the name of the Father ✠, and of the Son ✠, and of the Holy ✠ Ghost. Amen.
+R Quatuor Cruces in hac Oratione præsignatæ fieri debent cum Reliquia vel Imagine.
+= The four crosses marked in this prayer must be made with the relic or the image.
+~
+R Sacerdos dicat Añam:
+= Let the priest say the antiphon:
+~ The priest says the antiphon:
+{vinant2}
+{vindeus2}
+%N
+@ omnis | any | Benedictio omnis rei de qua benedictionis forma propria non habetur | Anything that has no blessing of its own (Breviary) | 221.189
+{stole}
+%A
+%D
+%O
+P Béne ✠ dic Dómine creatúram istam N. ut sit remédium salutáre géneri humáno: et præsta, per invocatiónem tui sancti nóminis, ut quicúmque ea usi fúerint, córporis sanitátem et ánimæ tutélam accípiant. Per Christum Dóminum nostrum.
+= Bless ✠, O Lord, this creature, N., that it may be a saving remedy for mankind: and grant, by the calling upon thy holy name, that whoever shall use it may receive health of body and protection of soul. Through Christ our Lord.
+%N
+%1

@@ -9,7 +9,15 @@
   },
   {
    "t": "Other Sacraments + Rites",
-   "d": "The Dominican rite of Penance, the Anointing of a sick friar, the reception of the habit and the profession of a friar, each from two editions of the Order’s books, in Latin and English. Blessings, the veiling of nuns and burial come next."
+   "d": "The Dominican rite of Penance, the Anointing of a sick friar, the reception of the habit and the profession of a friar, each from two editions of the Order’s books, in Latin and English. The hymn and the Te Deum of the clothing have their notes. Type a name in English, and the Latin comes by itself."
+  },
+  {
+   "t": "Blessings",
+   "d": "A tab of its own in the menu: 58 blessings from the Order’s book of blessings and the two Breviaries, for the home, the table, rosaries, the sick, journeys, animals and fields. To bless, use the Latin."
+  },
+  {
+   "t": "Every chant in the Library",
+   "d": "About 1,200 more chants of the Office, with their English. Booklets is now a tab of the Library."
   },
   {
    "t": "English on top",

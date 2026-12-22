@@ -11,9 +11,9 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
+  var LIB = ['booklet.html', 'breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
-    ['booklet.html', 'Booklets', 'booklet.html'], ['library.html', 'Library', 'library.html']];
+    ['library.html', 'Library', 'library.html']];
   function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
 
   // ---- the menu
@@ -24,13 +24,17 @@
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
     // each with a short name for a phone, where the row wraps onto two lines instead of running past the edge (11 Dec 2026)
-    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics of the Missal', 'Rubrics'], ['breviary-rubrics.html', 'Rubrics of the Breviary', 'Breviary'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale'],
+    [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics of the Missal', 'Rubrics'], ['breviary-rubrics.html', 'Rubrics of the Breviary', 'Breviary'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale'],
      ['processions.html', 'Processionarium', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources', 'About'], ['status.html', 'Project status', 'Status']].forEach(function (t) {
       var a = el('a', {href: t[0]}); a.innerHTML = t[2] ? '<span class="lf">' + t[1] + '</span><span class="ls">' + t[2] + '</span>' : t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
       sub.appendChild(a);
     });
     inner.insertBefore(sub, inner.firstChild);
+    if (path === 'booklet.html' && window === window.top) {   // (not in the preview, which is this page again in a frame) the Booklets, a tab of the Library since 22 Dec 2026: the row stands over the maker of the booklets, which js/booklet.js puts in after the page is read
+      var over = function () { var b = d.getElementById('bld'); if (!b) return false; sub.classList.add('bk-nav'); b.parentNode.insertBefore(sub, b); return true; };
+      if (!over()) { var ob = new MutationObserver(function () { if (over()) ob.disconnect(); }); ob.observe(d.body, {childList: true, subtree: true}); }
+    }
     var cur = sub.querySelector('[aria-current]'), seen = function () { if (cur && cur.offsetLeft + cur.offsetWidth > sub.scrollLeft + sub.clientWidth) sub.scrollLeft = cur.offsetLeft - 20; };   // the page's own tab in sight
     seen(); window.addEventListener('load', seen);   // again once the page's own styles have settled (Status, 17 Dec 2026)
     // a fade at the side of the row that has more (a phone)
@@ -315,7 +319,8 @@
         MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
       t.appendChild(el('span', {class: 'ph-ttl-k', text: WD[n.getDay()] + ' ' + n.getDate() + ' ' + MO[n.getMonth()]}));
     }
-    t.appendChild(el('span', {class: 'ph-ttl-t', text: name}));
+    var tt = el('span', {class: 'ph-ttl-t', text: name}); t.appendChild(tt);
+    if (path === 'rites.html') { var nm = function () { tt.textContent = /^#blessings/.test(location.hash) ? 'Blessings' : 'Rites'; }; nm(); window.addEventListener('hashchange', nm); }   // (the Blessings have a tab of their own)
     var br = inn.querySelector('.brand'); inn.insertBefore(t, br ? br.nextSibling : inn.firstChild);
     d.body.classList.add('ph-app', 'ph-' + ((path || 'index.html').replace(/\.html$/, '') || 'index'));   /* ph-index, ph-office ...: each page's own phone styles */
   })();

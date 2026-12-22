@@ -15,7 +15,9 @@ def lyrics(path, n=7):
     try: b = open(path, encoding='utf-8').read().split('%%')[-1]
     except OSError: return ''
     b = re.sub(r"<sp>'(ae|æ)</sp>", 'ǽ', b); b = re.sub(r'<sp>(ae|æ)</sp>', 'æ', b); b = re.sub(r'<sp>(oe|œ)</sp>', 'œ', b)
+    b = re.sub(r'<sp>([VR])/?</sp>', r'\1/', b)
     b = re.sub(r'\([^)]*\)', '', b); b = re.sub(r'<[^>]+>', '', b); b = re.sub(r'\[[^\]]*\]', '', b)
+    b = re.sub(r'(?<=\w)-(?=\w)', '', b); b = re.sub(r'\bV/\.?', '℣.', b); b = re.sub(r'^\s*R/\.?\s*', '', b); b = re.sub(r'\bR/\.?', '℟.', b)
     b = re.sub(r'\{|\}', '', b); b = re.sub(r'\s+', ' ', b).strip()
     w = [x for x in b.split(' ') if re.search(r'[A-Za-zÀ-ÿ]', x)]
     return ' '.join(w[:n]).rstrip(',;:.*') + ('…' if len(w) > n else '')
@@ -74,7 +76,7 @@ PAGE = [(r'^op-(hw|ash|mand|abl|lit|exsultet|vexilla|pange|tantum)|^op13|^op39|^
         (r'^op-g28|^op-g50|^op-m39|^opX|^op-pax|^op-pater|^op59', 'index.html')]
 for f in sorted(glob.glob('gabc/op*.gabc')):
     cid = os.path.basename(f)[:-5]
-    if cid in seen or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
+    if cid in seen or cid == 'op13-tedeum' or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
     h = gabc_header(f); typ = h.get('office-part', '')
     if not typ or typ in SKIP: continue
     if re.search(r'-vel$', cid): continue
@@ -111,6 +113,22 @@ for key, v in OF.items():
     gb = cid if re.match(r'^\d+$', cid) else ''
     add('o' + cid, lyrics(f), typ, v[1] if v[1] not in ('0', '') else '', ('GregoBase, Dominican version' if gb else 'Dominican books, transcribed here'), gb, f, [['_page', 'office.html']], '')
 
+# ---- what the pages draw from a file of its own, without office.json (Joseph, 22 Dec 2026: "Make sure that all the chant also makes it on the library"): the Te Deum, the
+# Benedicamus Domino after the Antiphonary of 1933 (js/tones.js BEN), the Alleluia of the Resurrection and the short responsory of Compline in Passiontide (js/office.js)
+BEN = {'4206': 'on feasts of the I class', '4227': 'on feasts of Our Lady', '7984': 'on feasts of the II class', '7985': 'on greater Sundays and common Totum Duplex feasts', '7986': 'on Duplex feasts and lesser Sundays', '7993': 'on Semiduplex and Simplex feasts', '7994': 'on ferias'}
+for cid, w in BEN.items(): add('o' + cid, 'Benedicámus Dómino', 'Benedicamus Domino', '', 'Antiphonarium O.P. (1933), pp. 11-12', cid, 'data/chant/op/%s.gabc' % cid, [['_page', 'office.html']], 'Let us bless the Lord. ℟. Thanks be to God.', 'Sung at Lauds and Vespers ' + w + '.')
+TDE = 'We praise thee, O God: we acknowledge thee to be the Lord. '
+TDL = [l for l in json.load(open('data/rites/habit.json', encoding='utf-8'))['editions']['1930']['parts'] if l['id'] == 'pax'][0]['lines']
+TDEN = ' '.join(l['en'] for l in TDL if l.get('ve'))
+add('oTa1-5', 'Te Deum laudámus', 'Hymnus', '4', 'Antiphonarium O.P. (1933), pp. 140*-143*', '', 'data/chant/op/Ta1-5.gabc', [['_page', 'office.html'], ['_page', 'rites.html']], TDEN, 'All kneel at the verse Te ergo quǽsumus.')
+add('op13-tedeum', 'Te Deum laudámus', 'Hymnus', '4', 'Processionarium O.P. (1913), pp. 120-123', '', 'gabc/op13-tedeum.gabc', [['_page', 'rites.html']], TDEN, 'The same notes as in the Antiphonary of 1933; the small strokes between the words are those of the book of 1913.')
+for cid, typ in (('6913', 'Antiphona'), ('C49-inmanus-pass', 'Responsorium breve')):
+    if 'o' + cid not in seen: add('o' + cid, lyrics('data/chant/op/%s.gabc' % cid), typ, '8' if cid == '6913' else '4', 'GregoBase, Dominican version' if cid == '6913' else 'Dominican books, transcribed here', cid if cid == '6913' else '', 'data/chant/op/%s.gabc' % cid, [['_page', 'office.html']], '')
+VCEN = ' '.join(l['en'] for l in [q for q in json.load(open('data/rites/habit.json', encoding='utf-8'))['editions']['1930']['parts'] if q['id'] == 'ves'][0]['lines'] if l.get('hy')).replace(' / ', ' ')
+for x in out:
+    if x[0] == 'o7240': x[8] = VCEN; x[7] = [['_page', 'office.html'], ['_page', 'rites.html']]
+    if x[0] in ('7347', '7348', 'op-abl-a18', 'o4578', 'oJ1-75-1'): x[7] = x[7] + [['_page', 'rites.html']]
+
 # ---- the hymns sung whole (tools/hymns/build_full.py): the library shows gabc/op-hyf-<id>.gabc where there is one, and the
 # stanzas that could not be set in notes as text (tools/hymns/extra_text.json)
 EXTRA = json.load(open('tools/hymns/extra_text.json', encoding='utf-8')) if os.path.exists('tools/hymns/extra_text.json') else {}
@@ -129,7 +147,7 @@ def first_line(f):
 for x in out:
     if x[0] in ('o5238', 'o6705'): x[2] = 'Antiphona'
 for x in out:
-    if x[2] != 'Hymnus': continue
+    if x[2] != 'Hymnus' or x[0] in ('oTa1-5', 'op13-tedeum'): continue
     fl = first_line(x[6]) if x[0] not in ('6986', '7136', 'op13-glorialaus', 'o5238', 'o6705') else ''
     if 3 <= len(fl) <= 70: x[1] = fl
     full = 'gabc/op-hyf-%s.gabc' % x[0]
@@ -153,7 +171,45 @@ for x in out:
     if not x[8] and x[0] in ENX:
         x[8] = ENX[x[0]][0]
         if ENX[x[0]][1] in ('do', 'ai'): ensrc[x[0]] = ENX[x[0]][1]
-print('English', sum(1 for x in out if x[8]), 'of', len(out), {k: list(ensrc.values()).count(k) for k in ('do', 'ai')})
+# the rest: the English that stands beside the same Latin in the Office on this site ('of')
+def letters(t):
+    t = re.sub(r'<[^>]+>', ' ', t); t = re.sub(r'℣\.|℟\.(?:br\.)?|\bAnt\.|\*|†', ' ', t).lower().replace('æ', 'ae').replace('ǽ', 'ae').replace('œ', 'oe').replace('j', 'i')
+    import unicodedata; return re.sub(r'[^a-z]', '', ''.join(c for c in unicodedata.normalize('NFD', t) if not unicodedata.combining(c)))
+def office_english():
+    """the antiphons (and hymns) line by line, a responsory with its verse: {letters of the Latin: English}"""
+    A, Q = {}, {}
+    for r in ('office', 'office1909'):
+        C = json.load(open('data/%s/common.json' % r, encoding='utf-8')); done = set()
+        for f in sorted(glob.glob('data/%s/20*/*.json' % r)):
+            D = json.load(open(f, encoding='utf-8')); B = D.get('b', {})
+            for h in D['h'].values():
+                for row in h:
+                    if len(row) < 2 or tuple(row[:2]) in done: continue
+                    done.add(tuple(row[:2])); la, en = [[l for l in (B.get(q) or C.get(q) or '').split('\n') if '<n>' not in l] for q in row[:2]]
+                    if len(la) != len(en): continue
+                    for k, (a, b) in enumerate(zip(la, en)):
+                        if 'præparatione' in a or 'in preparation' in b or not b.strip(): continue
+                        if re.match(r'<r>℟\.', a) and k + 1 < len(la) and re.match(r'<r>℣\.', la[k + 1]) and len(letters(a)) > 17: Q.setdefault(letters(a), (b + ' ' + en[k + 1], a))
+                        elif len(letters(a)) > 8: A.setdefault(letters(re.sub(r'^<r>[^<]*</r>\s*', '', a)), (b, a))
+    return A, Q
+need = [x for x in out if not x[8]]
+if need:
+    A, Q = office_english(); QK = sorted(Q, key=len, reverse=True)
+    def words_of(f):
+        b = open(f, encoding='utf-8').read().split('%%')[-1]; b = re.sub(r"<sp>'?(ae|æ)</sp>", 'æ', b); b = re.sub(r'<sp>(oe|œ)</sp>', 'œ', b); b = re.sub(r'<eu>.*?</eu>', '', b); b = re.sub(r'<sp>.*?</sp>', '', b)
+        b = re.sub(r'<v>[^<]*?(ae|oe)[^<]*</v>', r'\1', b); return re.sub(r'\([^)]*\)', '', b)
+    for x in need:
+        if not os.path.exists(x[6]): continue
+        k = letters(re.split(r'T\.? ?P\.', re.sub(r'<[^>]+>', '', words_of(x[6])))[0]); k = re.sub(r'euouae$', '', k); en = None
+        if x[2] in ('Responsorium', 'Responsorium breve'): q = next((q for q in QK if k.startswith(q)), None); en = Q.get(q)
+        else: en = A.get(k) or A.get(re.sub(r'(alleluia)+$', '', k)) if 'alleluia' not in k[-8:] else A.get(k)
+        if en:
+            en, la = en
+            if re.match(r'^oT?[JN]', x[0]) or x[0][1:3] in ('Ta',):   # (the first words as the Office has them: the reader of the staves cut some words in two)
+                w = re.sub(r'<[^>]+>|⟦[^⟧]*⟧|⟨[^⟩]*⟩|\*', '', re.sub(r'^\s*<r>[^<]*</r>', '', la)).split(); x[1] = ' '.join(w[:7]).rstrip(',;:.') + ('…' if len(w) > 7 else '')
+            en = re.sub(r'<r>℣\.</r>', '℣.', en); en = re.sub(r'<[^>]+>', '', en).replace(' / ', ' ').replace(' * ', ' '); en = re.sub(r'⟦[^⟧]*⟧|⟨[^⟩]*⟩', '', en)
+            x[8] = re.sub(r'\s+', ' ', re.sub(r'^\s*℟\.(br\.)?\s*', '', en)).strip(); x[8] = re.sub(r'^Ant\.\s*', '', x[8]); ensrc[x[0]] = 'of'
+print('English', sum(1 for x in out if x[8]), 'of', len(out), {k: list(ensrc.values()).count(k) for k in ('do', 'ai', 'of')})
 
 types = {}
 for x in out: types[x[2]] = types.get(x[2], 0) + 1

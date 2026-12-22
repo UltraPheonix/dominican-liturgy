@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Builds data/rites/*.json (the page rites.html, js/rites.js) from tools/rites/{penance,anointing,habit}.py and the penitential psalms.
+"""Builds data/rites/*.json (the page rites.html, js/rites.js) from tools/rites/{penance,anointing,habit,blessings}.py and the penitential psalms.
    python3 tools/rites/build.py          writes the files; every line must have Latin, English and its page, and its marks must be sound
    python3 tools/rites/build.py tokens   lists the variable words (Latin and English) for checking
    python3 tools/rites/build.py diff     lists the differences between the two editions of the anointing, line by line"""
 import json, os, re, sys, difflib
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D)); sys.path.insert(0, D)
-import penance, anointing, habit
-RITES = [penance.RITE, anointing.RITE, habit.HABIT, habit.PROFESSION]
+import penance, anointing, habit, blessings, chant
+RITES = [penance.RITE, anointing.RITE, habit.HABIT, habit.PROFESSION, blessings.RITE]
 TOK = re.compile(r'\{([^{}]*)\}'); CASE = re.compile(r'\[\[([a-z]+)=([a-z,]+)\|(.*?)\]\]')
 KINDS = {'H', 'H2', 'R', 'V', 'A', 'P', 'O', 'F', 'T', 'S'}
 def check(r):
@@ -86,6 +86,8 @@ if __name__ == '__main__':
         sys.exit()
     os.makedirs(os.path.join(W, 'data/rites'), exist_ok=True)
     out = lambda n, o: open(os.path.join(W, 'data/rites', n), 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, separators=(',', ':'), sort_keys=False) + '\n')
-    for r in RITES: out(r['id'] + '.json', r)
-    out('psalms.json', psalms())
+    for r in RITES:
+        n = chant.tie(r); print(r['id'], 'lines with chant:', n) if n else None
+        out(r['id'] + '.json', r)
+    out('psalms.json', psalms()); chant.files()
     print({f: os.path.getsize(os.path.join(W, 'data/rites', f)) for f in sorted(os.listdir(os.path.join(W, 'data/rites')))})

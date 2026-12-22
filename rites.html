@@ -10,6 +10,7 @@
   <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="play.css">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon-180.png">
   <!-- the screen an iPhone or iPad shows while the app opens from the home screen (splash/) -->
@@ -44,6 +45,13 @@
     .rt-print, .rt-go, .rt-no { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 0 18px; border: 1px solid var(--ink); border-radius: 22px; background: var(--ink); color: var(--paper); font: inherit; font-size: 17px; font-weight: 600; line-height: 1.1; cursor: pointer; }
     .rt-print:hover, .rt-go:hover { background: var(--rubric); border-color: var(--rubric); color: #fff; } .rt-print:focus-visible, .rt-go:focus-visible, .rt-no:focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; }
     .rt main .rt-hint { margin: 0 0 8px; font-size: 16px; line-height: 1.45; color: var(--muted); max-width: 720px; text-align: left; }
+    /* the blessings: the note on the English, the list by what they are for, and the way back to it */
+    .rt main .rt-use { max-width: 720px; box-sizing: border-box; margin: 0 0 20px; padding: 12px 16px; border: 1.5px solid var(--rubric); border-radius: 12px; font-size: 18px; line-height: 1.4; color: var(--ink); text-align: left; } .rt-use b { color: var(--rubric); font-weight: 600; }
+    .rt-up { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: -8px 0 2px; font-size: 17px; color: var(--rubric); text-decoration: none; } .rt-up:hover { text-decoration: underline; } .rt-up span { font-size: 1.35em; line-height: 1; margin-top: -3px; }
+    .rt main .rt-src { margin: -10px 0 18px; font-size: 16px; line-height: 1.4; color: var(--muted); text-align: left; }
+    .rt-actb { max-width: 720px; } .rt-find { flex: 1; min-width: 0; box-sizing: border-box; min-height: 46px; padding: 6px 18px; border: 1px solid var(--line); border-radius: 23px; background: var(--paper); color: var(--ink); font: inherit; font-size: 18px; -webkit-appearance: none; appearance: none; } .rt-find::placeholder { color: var(--muted); opacity: 1; } .rt-find:focus-visible { outline: 2px solid var(--rubric); outline-offset: 1px; }
+    .rt-list section { margin: 0 0 30px; } .rt .rt-list h2 { margin: 0 0 4px; font-size: 23px; line-height: 1.2; font-weight: 600; color: var(--rubric); letter-spacing: 0; text-align: left; } .rt-list ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 34px; }
+    .rt-list li { border-top: 1px solid var(--line); } .rt .rt-list a { display: block; padding: 10px 2px 11px; min-height: 0; color: var(--ink); text-decoration: none; } .rt .rt-list a span { display: block; font-size: 19.5px; line-height: 1.25; } .rt .rt-list a small { display: block; margin-top: 2px; font-size: 15.5px; line-height: 1.3; font-style: italic; color: var(--muted); } .rt-list a:hover span { color: var(--rubric); } .rt-list a:focus-visible { outline: 2px solid var(--rubric); outline-offset: -2px; } .rt-list [hidden] { display: none; }
     /* the text, and the settings beside it */
     .rt-act { position: relative; display: flex; gap: 10px; margin: 0 0 22px; }
     .rt-setbtn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 20px; border: 1px solid var(--ink); border-radius: 23px; background: var(--paper); color: var(--ink); font: inherit; font-size: 17px; font-weight: 600; cursor: pointer; } .rt-setbtn:hover { border-color: var(--rubric); color: var(--rubric); } .rt-setbtn:focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; }
@@ -53,9 +61,9 @@
     .rt-done { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--rubric); font: inherit; font-size: 18px; font-weight: 600; cursor: pointer; } .rt-done:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
     .rt-row { padding: 7px 0; } .rt-k { display: block; margin: 0 0 5px; font-size: 16px; line-height: 1.25; color: var(--ink); }
     .rt .rt-rows .seg { display: flex; width: 100%; box-sizing: border-box; } @media (min-width: 761px) { .rt .rt-rows .seg.rt-many { border-radius: 10px; } .rt .rt-rows .seg.rt-many button { border-radius: 8px; } .rt .rt-rows .seg button.on { background: var(--ink) !important; color: var(--paper) !important; font-weight: 600; } } .rt .rt-rows .seg button { flex: 1 1 0; min-width: 0; min-height: 42px; padding: 4px 6px; font-size: 14px; line-height: 1.15; white-space: normal; }
-    .rt .rt-rows .seg.rt-many { flex-wrap: wrap; border-radius: 16px; } .rt .rt-rows .seg.rt-many button { border-radius: 13px; } .rt .rt-rows .seg.rt-many button { flex: 1 1 42%; } .rt .rt-rows .seg.rt-stack button { flex: 1 1 100%; }
+    .rt .rt-rows .seg.pl-lang.rt-many { flex-wrap: wrap; border-radius: 16px; } .rt .rt-rows .seg.pl-lang.rt-many button { border-radius: 13px; } .rt .rt-rows .seg.rt-many button { flex: 1 1 42%; } .rt .rt-rows .seg.rt-stack button { flex: 1 1 100%; }
     @media (min-width: 761px) { .rt-side { width: 540px; } .rt-row { display: grid; grid-template-columns: 186px minmax(0, 1fr); gap: 0 14px; align-items: center; padding: 5px 0; } .rt-k { margin: 0; } }
-    .rt-in2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .rt-in2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .rt main .rt-say { grid-column: 1 / -1; margin: 0; font-size: 15px; line-height: 1.3; color: var(--rubric); text-align: left; } .rt-say:empty { display: none; }
     .rt-rows hr { height: 1px; margin: 9px 0 5px; border: 0; background: var(--line); }
     .rt-row input { width: 100%; box-sizing: border-box; min-height: 44px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; font-size: 17px; } .rt-row input:focus-visible { outline: 2px solid var(--rubric); outline-offset: 1px; }
     @media (min-width: 1181px) { html body.shell.pg-rites .content > .inner, html body.shell.pg-rites .content main { max-width: 1000px !important; } }
@@ -116,21 +124,34 @@
       .rt-jump { top: var(--toph, 62px); transition: top .28s cubic-bezier(.2, .8, .2, 1); } html.hdr-off .rt-jump { top: env(safe-area-inset-top, 0px); } .rt-part { scroll-margin-top: calc(var(--toph, 62px) + 58px); }
     }
     @media (max-width: 760px) {
+      html body.ph-app.rt .rt-rows .seg.pl-lang.rt-many { border-radius: 18px !important; } html body.ph-app.rt .rt-rows .seg.pl-lang.rt-many > button { border-radius: 15px !important; min-height: 42px; }
+      .rt-list ul { grid-template-columns: minmax(0, 1fr); } .rt .rt-actb > button { flex: 0 0 auto; } .rt-find { font-size: 17px; }
       .rt-side { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: auto; max-width: none; max-height: 86vh; padding: 12px 18px calc(18px + env(safe-area-inset-bottom, 0px)); border: 0; border-radius: 18px 18px 0 0; box-shadow: none; opacity: 1; transform: translateY(105%); transition: transform .24s ease, visibility 0s .24s; } html.rt-open .rt-side { transform: none; transition: transform .24s ease; }
       html.rt-open .rt-back { background: rgba(0, 0, 0, .42); } html.rt-open body { overflow: hidden; } .rt .rt-rows .seg button { min-height: 44px; } .rt-act { margin-bottom: 14px; }
-      .rt main h1 { font-size: 30px; margin-bottom: 14px; } .rt .rt-tabs { margin: 0 -18px 18px; padding: 0 12px; } .rt-act > button { flex: 1; }
+      .rt main h1 { font-size: 30px; margin-bottom: 14px; } .rt .rt-bhead h1 > span:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* (the bar over the page has this name in large type) */
+      .rt .rt-tabs { margin: 0 -18px 18px; padding: 0 12px; } .rt-act > button { flex: 1; }
       .rt-jump { margin: 0 -18px 12px; padding: 0 12px; } .rt-jump a:first-child { padding-left: 6px; } .rt-pair { grid-template-columns: minmax(0, 1fr); } .rt .rt-pair p { font-size: 20.5px; } html.rtl-both #rites .rt-pair .rt-en { font-size: 18px; margin-top: 3px; } .rt .rt-f .rt-pair p { font-size: 22px; } html.rtl-both #rites .rt-f .rt-en { font-size: 18.5px; }
       html:not(.rtl-en) #rites .rt-pair .rt-hang.rt-en { text-indent: 0; } html:not(.rtl-en) #rites .rt-hang.rt-en > .rt-m { display: none; } html.rtl-both #rites .rt-amen .rt-en { display: none; } html.rtl-both #rites .rt-o .rt-pair { display: flex; align-items: baseline; gap: 12px; } html.rtl-both #rites .rt-o .rt-en { margin: 0; font-style: italic; } .rt .rt-t2 { font-size: 24px; } html.rtl-both #rites .rt-rub .rt-en, html.rtl-both #rites .rt-h2 .rt-en { font-size: 17px; margin-top: 1px; }
     }
     @media (prefers-reduced-motion: reduce) { .rt-side, html.rt-open .rt-side, .rt-jump { transition: none; } }
     /* print: the book, not the page */
+    /* the chant: the notes take the whole width, with the English below them */
+    .rt .rt-pair.rt-sung { display: flex; flex-direction: column; gap: 0; max-width: 700px; } .rt-sung .rt-score { margin: 0; min-height: 76px; } .rt .rt-words { display: none; } .rt .rt-sung .rt-gn { margin: 0; font-size: 15px; }
+    /* its play button stands beside the English, under the notes */
+    .rt .rt-sung > .rt-la { position: relative; } .rt-sung .pl-row { position: absolute; right: 0; top: 100%; margin: 2px 0 0; z-index: 1; } .rt .rt-pair.rt-sung .rt-en { padding-right: 52px; min-height: 40px; } html.rtl-la #rites .rt-l.rt-gl { margin-bottom: 44px; } html.lang-first #rites .rt-sung .pl-row { position: static; } html.lang-first #rites .rt-pair.rt-sung .rt-en { padding-right: 0; min-height: 0; }
+    .rt .rt-l.rt-gl { margin: 0 0 20px; } .rt .rt-pair.rt-sung .rt-en { font-size: 18px; } .rt-nog .rt-score { display: none; } .rt .rt-nog .rt-words { display: block; }
+    .rt .rt-l > .rt-fold.rt-sing { margin: 6px 0 16px; max-width: 700px; } .rt-sing .rt-score { margin: 4px 0 12px; }
+    .rt-draw { position: absolute; left: -9999px; top: 0; width: 640px; } .rt-draw .chant { width: 640px; }
     #rtPrint { display: none; }
     @media print {
       @page { size: A4; margin: 17mm 16mm 18mm; @bottom-center { content: counter(page); font: 10pt "Cormorant Garamond", serif; } }
       html.rt-printing, html.rt-printing body { background: #fff !important; } html.rt-printing body > *:not(#rtPrint) { display: none !important; } html.rt-printing #rtPrint { display: block; color: #000; }
       #rtPrint .pr-rite { break-before: page; } #rtPrint .pr-rite:first-child { break-before: auto; }
       #rtPrint .pr-h { margin: 0 0 6mm; padding: 0 0 4mm; border-bottom: .6pt solid #000; text-align: center; break-after: avoid; } #rtPrint .pr-h h1 { margin: 0; font-size: 22pt; line-height: 1.1; font-weight: 600; color: #000; } #rtPrint .pr-h h1 span { display: block; margin-top: 1.5mm; font-size: 13pt; font-weight: 400; font-style: italic; } #rtPrint .pr-h p { margin: 2mm 0 0; font-size: 10pt; text-align: center; color: #444; }
+      #rtPrint .rt-use { margin: 3mm auto 0; padding: 2mm 4mm; max-width: 150mm; border: .8pt solid #A3231F; font-size: 11pt; line-height: 1.35; text-align: center; color: #000; } #rtPrint .rt-use b { color: #A3231F; } #rtPrint .pr-h p.rt-use { margin: 3mm auto 0; font-size: 11pt; color: #000; }
+      #rtPrint .pr-g { margin: 9mm 0 0; font-size: 17pt; font-weight: 600; text-align: center; color: #A3231F; break-after: avoid; } #rtPrint .pr-blh { margin: 7mm 0 2.5mm; font-size: 14.5pt; line-height: 1.2; font-weight: 600; color: #000; break-after: avoid; } #rtPrint .pr-blh span { display: block; font-size: 11.5pt; font-weight: 400; font-style: italic; } #rtPrint .pr-blh small { display: block; margin-top: .6mm; font-size: 9.5pt; font-weight: 400; color: #555; } #rtPrint .pr-bl .pr-notes { margin-top: 3mm; padding-top: 2mm; }
       #rtPrint .rt-part { margin: 0; } #rtPrint .rt-part + .rt-part { margin-top: 7mm; } #rtPrint .rt-t2 { font-size: 14.5pt; margin: 0 0 2.5mm; color: #000; break-after: avoid; break-inside: avoid; } #rtPrint .rt-body > :first-child { break-before: avoid; } #rtPrint .rt-pp { font-size: 9.5pt; color: #555; }
+      #rtPrint .rt-gl { break-inside: avoid; margin: 0 0 3.5mm; } #rtPrint .rt-sung { max-width: none; } #rtPrint .rt-sung .rt-score { min-height: 0; } #rtPrint .rt-sung .rt-score svg { width: 100%; max-width: 170mm; height: auto; color: #000; } #rtPrint .rt-sung p.rt-en { margin-top: 1mm; }
       #rtPrint .rt-pair { gap: 0 7mm; } #rtPrint .rt-pair p { font-size: 11.8pt; line-height: 1.36; color: #000; } #rtPrint .rt-f .rt-pair p { font-size: 12.8pt; } #rtPrint .rt-f .rt-la { font-weight: 600; }
       #rtPrint .rt-l { margin: 0 0 2.4mm; } #rtPrint .rt-v { margin-bottom: .4mm; } #rtPrint .rt-l:not(.rt-pr), #rtPrint .rt-psalm .rt-pair { break-inside: avoid; }
       #rtPrint .rt-rb { margin: 0 0 1.2mm; break-after: avoid; break-inside: avoid; } #rtPrint .rt-l:not(.rt-rb) + .rt-rb { margin-top: 3.6mm; } #rtPrint .rt-rb p { margin: 0; font-size: 10.6pt; line-height: 1.32; font-style: italic; color: #A3231F; } #rtPrint .rt-rb .rb-inc { font-weight: 500; font-style: normal; color: inherit; }

@@ -65,7 +65,7 @@ function items() {
     {id: 'c2', t: 'Chant reader', p: null, st: 'y', s: n(K.chant_reader_chants) + ' Office chants read from the 1862 Antiphonary; the words under the notes being corrected.', d: ''},
     {id: 's6', t: 'Rubrics of the Breviary', p: 100, s: 'The general rubrics of 1909 (§§ I-XXXIX) and of 1924 (§§ I-XLIII, the two Tables, their Notanda, the Modus terminandi) in the Library, every section read on the page images, in Latin and English.', d: 'tools/office/rubrics/text/*.txt; the 1924 text also as one file for reading by program: tools/office/rubrics/rubricae_generales_1924.md and .json.'},
     {id: 'k4', t: 'Readers help check', p: 0, st: 'p', s: 'Volunteers choose the right reading of doubtful words; last, once all the text and chant are in.', d: ''},
-    {id: 'r1', t: 'Other Sacraments + Rites', p: null, st: 'y', s: 'Penance, the Anointing of a sick friar, the reception of the habit and the profession, each from two editions, and the emergency page for the danger of death.', d: 'Next: the blessings, the veiling of nuns, Communion of the sick, burial; then the chant. The nuns’ own ceremonial is not found yet. The English is AI and unread by a Dominican.'},
+    {id: 'r1', t: 'Other Sacraments + Rites', p: null, st: 'y', s: 'Penance, the Anointing of a sick friar, the reception of the habit and the profession, each from two editions; the 58 blessings, with a tab of their own; and the emergency page for the danger of death. The hymn and the Te Deum of the clothing have their notes.', d: 'Next: the veiling of nuns, Communion of the sick, burial. The nuns’ own ceremonial is not found yet. The English is AI and unread by a Dominican.'},
     {id: 's5', t: 'Offline download', p: 0, st: 'p', s: 'The whole site on a device, when everything is complete.', d: ''}]]
   ];
 }
@@ -133,7 +133,7 @@ var N = [
  ['k3', 'check', 'y', 'Word cut-outs', 'Doubtful words checked as small pictures instead of whole pages.', ['k1']],
  ['k4', 'check', 'p', 'Readers help check', 'Volunteers choose the right reading; the site updates when enough agree.', ['k3', 'c5', 'proof']],
  ['k5', 'check', 'p', 'Accounts', 'Login; settings and favourites on every device.', ['k4']],
- ['r1', 'site', 'y', 'Other Sacraments + Rites', 'Confession, general absolution, Anointing, the blessing of the dying, the habit, the profession and the emergency page are open, with a PDF; blessings, veiling and burial next.', []],
+ ['r1', 'site', 'y', 'Other Sacraments + Rites', 'Confession, general absolution, Anointing, the blessing of the dying, the habit, the profession, the blessings and the emergency page are open, with a PDF and the chant; veiling and burial next.', []],
  ['s1', 'site', 'g', 'Today page and search', 'Home page, search and the Daily Ordo.', []],
  ['s2', 'site', 'g', 'Booklets', 'Choir, priest, people, readings and propers; printing from a phone.', ['m3']],
  ['s3', 'site', 'g', 'Laptop control centre', 'Progress, temperatures, pause, queue, lock-in; from anywhere with Tailscale.', []],

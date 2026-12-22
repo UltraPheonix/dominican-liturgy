@@ -497,6 +497,7 @@
     // where the English is from, when it is not the site's own (as the Mass pages mark theirs: js/app.js enSrc)
     var src = ENSRC[c.id];
     if (src === 'ai') box.appendChild(el('span', {class: 'tr-src tr-ai', text: 'AI translation, not yet checked by a human translator'}));
+    else if (src === 'of') box.appendChild(el('span', {class: 'tr-src', text: 'English as it stands in the Office on this site; unofficial'}));
     else if (src === 'do') box.appendChild(el('span', {class: 'tr-src', text: 'English from Divinum Officium'}));
     return box;
   }

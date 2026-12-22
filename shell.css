@@ -3072,8 +3072,8 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.shell .nav a { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 500; }
   body.shell .top-tools .srch-btn, body.shell .top-tools > button { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 13px; }
   /* tabs and chips: one rounded, plain-lettered control everywhere */
-  body.shell .lib-nav { gap: 4px; border-bottom: 0; padding: 4px; margin: 0 0 26px; background: var(--soft, rgba(0,0,0,.04)); border-radius: 12px; width: max-content; max-width: 100%; }
-  body.shell .lib-nav a { font: 500 13px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; padding: 8px 12px; border: 0 !important; border-radius: 9px; color: var(--muted); }
+  body.shell .lib-nav { gap: 1px; border-bottom: 0; padding: 4px; margin: 0 0 26px; background: var(--soft, rgba(0,0,0,.04)); border-radius: 12px; width: max-content; max-width: 100%; }
+  body.shell .lib-nav a { font: 500 13px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; padding: 8px 10px; border: 0 !important; border-radius: 9px; color: var(--muted); }
   body.shell .lib-nav a:hover { color: var(--ink); }
   body.shell .lib-nav a[aria-current="page"] { color: var(--ink); background: var(--card, var(--paper)); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
   body.shell .bv-books { gap: 4px; padding: 4px; background: var(--soft, rgba(0,0,0,.04)); border-radius: 12px; }
@@ -3153,9 +3153,9 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 /* the computer (the side rail, 1000px and wider): research first, then chant practice, then the booklets (Joseph, 17 Dec 2026:
    "Research then booklets ... research and chant practice should come above booklets") */
 @media screen and (min-width: 1000px) {
-  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="library"] { order: 2; } body.shell .nav a[href^="booklet"] { order: 3; }
+  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="library"] { order: 2; }
   body.shell .nav a[href^="index"] { order: 4; margin-top: 12px; } body.shell .nav a[href^="office"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
-  body.shell .nav a[href^="rites"] { order: 7; } body.shell .nav a.nav-rt .nav-lg { font-size: .94em; letter-spacing: -.01em; white-space: nowrap; }
+  body.shell .nav a[href^="rites"] { order: 7; } body.shell .nav a.nav-bl { order: 8; } body.shell .nav a.nav-rt .nav-lg { font-size: .94em; letter-spacing: -.01em; white-space: nowrap; }
   body.pg-today .td-tiles { display: none; }
 }
 /* a tablet (768 to 999px, the tab bar at the foot): a middle ground, prayer and research, one way into the booklets (Joseph, 17 Dec
@@ -3164,7 +3164,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media screen and (min-width: 768px) and (max-width: 999px) {
   html.th-day body.shell .top::before { display: none; }
   body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="index"] { order: 2; } body.shell .nav a[href^="office"] { order: 3; }
-  body.shell .nav a[href^="library"] { order: 4; } body.shell .nav a[href^="booklet"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
+  body.shell .nav a[href^="library"] { order: 4; } body.shell .nav a[href^="holyweek"] { order: 6; }
   body.shell .nav a[href^="rites"] { order: 3; }
   body.pg-today .td-desk .td-dbks, body.pg-today .td-desk .td-dbh { display: none; }
   body.pg-today .td-desk { margin-top: 0; }
@@ -3658,3 +3658,11 @@ dialog.new-dlg { background: var(--pop, var(--paper)); } html[data-theme="dark"]
 #mhead .o-hint:has(> select) { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; } #mhead .o-hint > select { flex: 0 1 auto; min-width: 0; max-width: 100%; box-sizing: border-box; min-height: 34px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: 500 13px/1.2 var(--ui); text-overflow: ellipsis; }
 @media (max-width: 767px) { body.ph-index #mhead .o-hint:has(> select) { color: rgba(255, 255, 255, .8); } body.ph-index #mhead .o-hint > select { border-color: rgba(255, 255, 255, .3); background: rgba(0, 0, 0, .3); color: #fff; } }
 
+
+/* the Booklets as a tab of the Library (22 Dec 2026): its row of tabs over the maker of the booklets */
+body.builder .bk-nav { box-sizing: border-box; }
+@media screen and (min-width: 1000px) { body.shell.builder .bk-nav { margin: 16px 26px 0; } }
+@media screen and (max-width: 999px) { body.ph-app.builder .bk-nav { margin: 0; padding: 6px 18px 10px; } }
+/* a group of the Missal's rubrics (rubrics.html): its English under its Latin, the arrow beside both (the English had been squeezed into the arrow's column) */
+.rb a.rb-g-t > .rb-h-la, .rb a.rb-g-t > .rb-h-en { grid-column: 1; } .rb a.rb-g-t > .rb-chev { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+html.lang-first .rb a.rb-g-t:has(> .rb-h-la):has(> .rb-h-en) { display: grid; } html.lang-first .rb a.rb-g-t > .rb-h-en { grid-row: 1; } html.lang-first .rb a.rb-g-t > .rb-h-la { grid-row: 2; }

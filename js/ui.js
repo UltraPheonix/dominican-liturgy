@@ -205,7 +205,7 @@
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
       ['.bld-books, .ph-bkg, .bld-date', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
     {id: 'lib', name: 'The library', url: function () { return 'library.html'; }, test: /library\.html$/, steps: [
-      ['.lib-nav', 'Everything to look up', 'The chants, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
+      ['.lib-nav', 'Everything to look up', 'The chants, the booklets, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
       ['.srch-btn', 'Search from any page', 'The magnifying glass at the top searches the whole site, in English or Latin.'],
       [null, 'That’s the tour', 'Take it again any time from Settings. May it serve your prayer.']]}];
   function tState() { try { return JSON.parse(sessionStorage.getItem('tour') || 'null'); } catch (e) { return null; } }
@@ -1052,11 +1052,13 @@
   // the menu (Joseph, 3 Dec 2026, design "A+E 1"): the Library holds the rubrics, the Caeremoniale, the Processionarium,
   // the prayers and the page about the site
   // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
-  // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
+  // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Blessings gives way
   // Other Sacraments + Rites in the main menu (Joseph, 21 Dec 2026: "its own page in the main menu"): on a phone the sixth tab, "Rites"
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
-    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html', 'Sacraments + Rites', /(rites|emergency)\.html$/, 'nav-rt', 'Rites'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
-    ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about|status)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
+    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html#rites', 'Sacraments + Rites', {test: function (p) { return /(rites|emergency)\.html$/.test(p) && !blessings(); }}, 'nav-rt', 'Rites'],
+    ['rites.html#blessings', 'Blessings', {test: function (p) { return /rites\.html$/.test(p) && blessings(); }}, 'nav-bk nav-bl'],   // (Joseph, 22 Dec 2026: "push the blessings page out there, maybe move booklets to library and make it a separate tab")
+    ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about|status|booklet)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
+  function blessings() { return /^#blessings/.test(location.hash); }
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {
     Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',
@@ -1064,6 +1066,7 @@
     Office: '<path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
     'Holy Week': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 21V8M12 8c0-3 2-5 5-5-0 3-2 5-5 5zM12 12c0-3-2-5-5-5 0 3 2 5 5 5zM12 16c0-3 2-5 5-5 0 3-2 5-5 5z"/>',
     'Sacraments + Rites': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v4.2C7.600 8.300 6 10.700 6 13.500V19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5.500c0-2.800-1.600-5.200-4-6.300V3M12 11.500v5.500M9.500 14h5"/>',
+    Blessings: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.800C9.400 6.600 5.800 10.200 5.800 14.600a6.200 6.200 0 0 0 12.400 0C18.200 10.200 14.600 6.600 12 2.800z"/><path fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" d="M12 10.500v7M9.300 13.200h5.400"/>',
     Booklets: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/>',
     Library: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>'
   };
@@ -1081,9 +1084,13 @@
         var l = document.createElement('span'); l.className = 'nav-l'; l.textContent = n[1]; a.appendChild(l);
         if (n[4]) { l.classList.add('nav-lg'); var sh = document.createElement('span'); sh.className = 'nav-l nav-sm'; sh.textContent = n[4]; a.appendChild(sh); }   // a short name for the phone's tab bar
         a.title = n[1];
-        if (n[2].test(path)) { a.setAttribute('aria-current', 'page'); var mk = document.createElement('i'); mk.className = 'nav-mark'; mk.setAttribute('aria-hidden', 'true'); a.appendChild(mk); }
         nav.appendChild(a);
       });
+      var mark = function () { NAV.forEach(function (n, i) {   // the page one is on (again when the Rites page goes over to the Blessings, which are the same page)
+        var a = nav.children[i], on = n[2].test(path), mk = a.querySelector('.nav-mark'); if (!!mk === on) return;
+        if (on) { a.setAttribute('aria-current', 'page'); mk = document.createElement('i'); mk.className = 'nav-mark'; mk.setAttribute('aria-hidden', 'true'); a.appendChild(mk); } else { a.removeAttribute('aria-current'); mk.remove(); }
+      }); };
+      mark(); window.addEventListener('hashchange', mark);
     }
     var brand = document.querySelector('.top .brand');   // the cross and the name lead home, to Today
     if (brand) { brand.href = 'today.html'; brand.setAttribute('aria-label', 'Dominican Rite, Today'); }

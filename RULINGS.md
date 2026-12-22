@@ -163,3 +163,5 @@
 - Blessings, 09:30: "Make a note for the English at the top of the blessings page that it is not to be used for blessings." "The Latin can be used but especially here the English is not allowed to be used." The note stands on the list, on every blessing and on what is printed.
 - Names in the rites, 09:56: "Convert the english name to latin automatically": the Latin comes from a list (tools/rites/names.py), each name found in the Order's books; a name not found there is asked for, never guessed.
 - Rites, 10:00: "Make sure that the rites that need chant have chant."
+- Library, 10:05: "Make sure that all the chant also makes it on the library." Every chant the pages draw stands in the Library (tools/library/build_library.py; run it whenever data/chant/office.json changes).
+- Menu, 10:25: "Can you push the blessings page out there, maybe move booklets to library and make it a seperate tap" ("tab"): Blessings has its own tab in the main menu; Booklets is a tab of the Library.

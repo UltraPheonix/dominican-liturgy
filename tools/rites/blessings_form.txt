@@ -1,0 +1,727 @@
+# The blessings of the Formularium benedictionum et absolutionum (Rome 1913, Cormier, 5th edition, approved 25 June 1912; with the appendix of Theissling, 1919).
+# Read on the page images, 22 Dec 2026; read by tools/rites/blessings.py. One line of Latin, then "=" its English (AI, unofficial); "~" the short rubric.
+# @ id | group | Latin title | English title | page.   #45 = from here on page 45.   ?set=value = only in that case.   ! = the site's note on the line above.
+# %a V. Adjutórium nostrum, etc.  %A the same in full  %e Dómine exáudi alone  %E with its answer  %d Dóminus vobíscum alone  %D with its answer  %O Orémus  %N Amen
+# %1 Aspergatur aqua benedicta  %n1 Aspergantur aqua benedicta  %n0 Amen where the book does not print it
+@ aqua | home | Modus benedicendi aquam, qua fideles asperguntur | Holy water | 3
+R Sacerdos utitur Stola violacea.
+= The priest wears a violet stole.
+~ The priest wears a violet stole.
+%A
+H Exorcismus salis
+= The exorcism of the salt
+P Exorcízo te, creatúra salis, per Deum ✠ vivum, per Deum ✠ verum, per Deum ✠ sanctum: per Deum, qui te per Eliséum Prophétam in aquam mitti jussit, ut sanarétur sterílitas aquæ: ut efficiáris sal exorcizátum in salútem credéntium: et sis ómnibus suméntibus te sánitas ánimæ et córporis: et effúgiat, atque discédat a loco, in quo aspérsum fúeris, omnis phantásia, et nequítia, vel versútia diabólicæ fraudis, omnísque spíritus immúndus, adjurátus per eum, qui ventúrus est judicáre vivos et mórtuos, et sæculum per ignem.
+= I exorcise thee, creature of salt, by the living ✠ God, by the true ✠ God, by the holy ✠ God: by the God who commanded that thou be cast into the water by the prophet Eliseus, so that the barrenness of the water might be healed: that thou mayest become salt exorcised for the salvation of those who believe; and mayest be health of soul and body to all who take thee; and that every delusion and wickedness, or craft of the devil’s deceit, and every unclean spirit, may flee and depart from the place where thou hast been sprinkled, adjured by him who shall come to judge the living and the dead, and the world by fire.
+%N
+%O
+P Imménsam cleméntiam tuam, omnípotens ætérne Deus, humíliter implorámus: ut hanc creatúram salis, quam in usum géneris humáni tribuísti, bene ✠ dícere, et sancti ✠ ficáre tua pietáte dignéris: ut sit ómnibus suméntibus salus #4 mentis et córporis: et quidquid ex eo tactum, vel respérsum fúerit, cáreat omni immundítia, omníque impugnatióne spiritális nequítiæ. {Pd}
+= Almighty everlasting God, we humbly beseech thy boundless mercy: that in thy kindness thou wouldst deign to bless ✠ and sanctify ✠ this creature of salt, which thou hast given for the use of mankind: that it may be health of mind and body to all who take it; and that whatever is touched or sprinkled with it may be free from all uncleanness, and from every assault of spiritual wickedness. {Pde}
+%n0
+H Exorcismus aquæ
+= The exorcism of the water
+P Exorcízo te creatúra aquæ, in nómine Dei ✠ Patris omnipoténtis, et in nómine Jesu ✠ Christi Fílii ejus Dómini nostri, et in virtúte Spíritus ✠ sancti: ut fias aqua exorcizáta ad effugándam omnem potestátem inimíci, et ipsum inimícum eradicáre et explantáre váleas cum ángelis suis apostáticis, per virtútem ejúsdem Dómini nostri Jesu Christi: qui ventúrus est judicáre vivos et mórtuos, et sæculum per ignem.
+= I exorcise thee, creature of water, in the name of God ✠ the Father almighty, and in the name of Jesus ✠ Christ his Son our Lord, and in the power of the Holy ✠ Ghost: that thou mayest become water exorcised, to put to flight all the power of the enemy; and mayest be able to root out and cast forth that enemy himself, with his apostate angels, by the power of the same our Lord Jesus Christ, who shall come to judge the living and the dead, and the world by fire.
+%N
+%O
+P Deus, qui ad salútem humáni géneris máxima quæque sacraménta in aquárum substántia condidísti: adésto propítius invocatiónibus nostris, et eleménto huic multimódis purificatiónibus præparáto virtútem tuæ bene ✠ dictiónis infúnde: ut creatúra tua mystériis tuis sérviens, ad abigéndos dæmones, morbósque pelléndos divínæ grátiæ sumat efféctum: ut quidquid in dómibus, vel in locis fidélium hæc unda respérserit, cáreat omni immundítia, liberétur a noxa: non illic resídeat spíritus péstilens, non aura corrúmpens: discédant omnes insídiæ laténtis inimíci: et si quid est, quod aut incolumitáti habi#5 tántium ínvidet, aut quiéti, aspersióne hujus aquæ effúgiat: ut salúbritas per invocatiónem sancti nóminis tui expetíta, ab ómnibus sit impugnatiónibus defénsa. {Pd}
+= O God, who for the salvation of mankind hast founded the greatest of the sacraments in the substance of water: graciously hear our prayers, and pour the power of thy blessing ✠ into this element, made ready by many purifications: that thy creature, serving thy mysteries, may receive the effect of divine grace for casting out devils and driving away diseases; that whatever this water shall sprinkle in the houses or places of the faithful may be free from all uncleanness, and delivered from harm; let no spirit of pestilence dwell there, nor any corrupting air; let all the snares of the hidden enemy depart; and if there be anything that begrudges the safety or the peace of those who live there, let it flee at the sprinkling of this water: that the health which is sought by calling upon thy holy name may be defended from every assault. {Pde}
+%n0
+R Hic ter mittat sal in aquam in modum crucis, dicendo semel:
+= Here let him put salt into the water three times in the form of a cross, saying once:
+~ He puts salt into the water three times in the form of a cross, saying once:
+P Commíxtio salis et aquæ páriter fiat in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ sancti.
+= May this mingling of salt and water together be made in the name of the Father ✠, and of the Son ✠, and of the Holy ✠ Ghost.
+%N
+%D
+%O
+P Deus invíctæ virtútis auctor, et insuperábilis impérii rex, ac semper magníficus triumphátor: qui advérsæ dominatiónis vires réprimis, qui inimíci rugiéntis sævítiam súperas, qui hostíles nequítias poténter expúgnas: te Dómine, treméntes et súpplices deprecámur, ac pétimus ut hanc creatúram salis et aquæ dignánter aspícias, benígnus illústres, pietátis tuæ rore sanctí ✠ fices: ut ubicúmque fúerit aspérsa, per invocatiónem sancti tui nóminis, omnis infestátio immúndi spíritus abigátur, terrórque venenósi serpéntis procul pellátur, et præséntia sancti Spíritus nobis misericórdiam tuam poscéntibus ubíque adésse dignétur. {Pdej}
+= O God, author of unconquered might, and king of an empire that cannot be overthrown, and ever glorious in triumph: who dost hold back the strength of the power that opposes us, who dost overcome the fury of the raging enemy, who dost mightily cast down the wickedness of our foes: trembling and suppliant we pray thee, O Lord, and ask thee, that thou wouldst look graciously upon this creature of salt and water, make it bright in thy kindness, and sanctify ✠ it with the dew of thy mercy: that wherever it shall be sprinkled, by the calling upon thy holy name, every assault of the unclean spirit may be driven away, and the terror of the venomous serpent banished afar, and the presence of the Holy Ghost may deign to be everywhere with us who ask thy mercy. {Pdeje}
+%n0
+@ candex | dev | Benedictio candelarum extra festum Purificationis B. Mariæ Virg. | Candles, outside Candlemas | 9
+%s
+%a
+%d
+%O
+P Dómine Jesu Christe, Fili Dei vivi, béne ✠ dic candélas istas supplicatiónibus nostris: infúnde eis, Dómine, per virtútem sanctæ Cru ✠ cis benedictiónem cæléstem, qui eas ad repelléndas ténebras humáno géneri tribuísti: talémque benedictiónem signáculo sanctæ Cru ✠ cis accípiant, ut in quibuscúmque locis accénsæ, sive pósitæ fúerint, discédant príncipes tenebrárum, et contremíscant, et fúgiant pávidi cum ómnibus minístris suis ab habitatiónibus illis: nec præsúmant ámplius inquietáre aut molestáre serviéntes tibi omnipoténti Deo: {Qv}
+= O Lord Jesus Christ, Son of the living God, bless ✠ these candles at our prayers: pour upon them, O Lord, by the power of the holy Cross ✠, a heavenly blessing, thou who hast given them to mankind to drive away the darkness: and may they receive such a blessing by the sign of the holy Cross ✠, that in whatever places they are lit or set, the princes of darkness may depart, and tremble, and flee in fear with all their servants from those dwellings; and may they no longer dare to trouble or molest those who serve thee, almighty God: {Qve}
+%N
+%n1
+@ agri | field | Benedictio agrorum et vinearum cum invocatione S. Vincentii Ferrerii Ord. Præd. | Fields, vineyards and gardens, with St Vincent Ferrer | 14
+%s
+%A
+V Osténde nobis Dómine misericórdiam tuam.
+= Show us, O Lord, thy mercy.
+A Et salutáre tuum da nobis.
+= And grant us thy salvation.
+V Adjuva nos Deus salutáris noster.
+= Help us, O God our Saviour.
+A Et propter glóriam tui sanctíssimi nóminis líbera nos.
+= And for the glory of thy most holy name deliver us.
+V Nihil profíciat inimícus in nobis.
+= Let the enemy have no advantage over us.
+A Et fílius iniquitátis non appónat nocére nobis.
+= Nor the son of iniquity have power to hurt us.
+V Fiat misericórdia tua Dómine super nos.
+= Let thy mercy, O Lord, be upon us.
+A Quemádmodum sperávimus in te.
+= As we have hoped in thee.
+V Salvum fac pópulum tuum, Dómine.
+= Save thy people, O Lord.
+A Et bénedic hereditáti tuæ.
+= And bless thine inheritance.
+V Non privábis bonis eos, qui ámbulant in innocéntia.
+= Thou wilt not deprive of good things those who walk in innocence.
+A Dómine virtútum, beátus homo, qui sperat in te.
+= O Lord of hosts, blessed is the man who trusteth in thee.
+H Responsorium
+= Responsory
+T O lumen Hespériæ, / Nova lux Itáliæ, / Decus atque glória / Urbis Valentínæ. / Ad te cæci, ad te claudi, / Mórtui quoque et infírmi #15 / Currunt, et obédiunt / Mors et perícula. / Cedit aër, imbres cedunt, / Cedit pestis, ignis cedit, / Mare, flumen et tempéstas, / Dæmones et mundus. / Lætántes uno ore / Omnes pópuli vocáte / Vincéntium, hunc Patrem / Laudáte in sæcula.
+= O light of Spain, / new light of Italy, / honour and glory / of the city of Valencia: / to thee the blind, to thee the lame, / the dead too, and the sick, / come running; and death and dangers / obey thee. / The air gives way, the rains give way, / the plague gives way, the fire gives way, / sea, river and storm, / the devils and the world. / Rejoicing with one voice, / all ye peoples, call / on Vincent, and this Father / praise for ever.
+T Glória Patri et Fílio, [+et Spirítui sancto.]
+= Glory be to the Father, and to the Son, and to the Holy Ghost.
+T Lætántes, uno ore, [+omnes pópuli vocáte Vincéntium, hunc Patrem laudáte in sæcula.]
+= Rejoicing with one voice, all ye peoples, call on Vincent, and this Father praise for ever.
+{vinant}
+%E
+%D
+%O
+P Omnípotens sempitérne Deus, ætérni impérii Rex, qui das escam omni carni; qui óperis cælum núbibus, et paras terræ plúviam; qui mandas désuper, et jánuas cæli áperis; qui transfers Austrum de cælo, et indúcis in virtúte tua Africum; qui rigas montes de superióribus tuis, et de fructu óperum tuórum satiátur terra; qui Angelo præcepísti ne terræ, mari #16 neque arbóribus nocéret: parce Dómine metuéntibus, et propitiáre supplicántibus. Te enim Dómine súpplices exorámus per intercessiónem et mérita sancti Vincéntii Confessóris tui, ut procul absit ab [[agr=field|hoc agro]] [[agr=vine|(vel hac vínea]] [[agr=garden|vel hoc viridário)]] incúrsio túrbinum, calámitas tempestátum, fragor grándinum, percússio fúlminum, et quælibet insídia inimíci: temperéntur infésta tonítrua, nóxiæ plúviæ, ventorúmque flamma fiat moderáte suspénsa; omnis quoque spíritus procellárum, et aéreæ potestátes virtúte potentíssimæ déxteræ tuæ prosternántur. Descéndat, quæsumus Dómine, super [[agr=field|hunc campum]] [[agr=vine|(vel hanc víneam]] [[agr=garden|vel hoc viridárium)]] Spíritus sanctus, et sicut Samuéli, cornígerum agnum in holocáustum tuum mactánti, fragor aurárum turbam répulit adversántem; ita fugátis ómnibus contráriæ potestátis virtútibus, mentes et córpora fidélium, frugésque manus servet Angélica, protectióne supérna; et post sopítos núbium ímpetus, in laudis, et devotiónis, ac spirituális amóris augméntum tránseat comminátio tempestátis.
+= Almighty everlasting God, King of the eternal empire, who givest food to all flesh; who coverest the heavens with clouds, and preparest rain for the earth; who commandest from above, and openest the doors of heaven; who removest the south wind from heaven, and bringest in the southwest wind by thy power; who waterest the hills from thy upper rooms, and the earth is filled with the fruit of thy works; who didst command the Angel not to hurt the earth, the sea, nor the trees: spare, O Lord, those who fear thee, and be merciful to those who beseech thee. For we humbly pray thee, O Lord, by the intercession and the merits of Saint Vincent thy Confessor, that there may be kept far from [[agr=field|this field]] [[agr=vine|(or this vineyard]] [[agr=garden|or this garden)]] the onrush of whirlwinds, the ruin of storms, the crashing of hail, the stroke of lightning, and every snare of the enemy: may the dangerous thunder and the harmful rains be tempered, and the blast of the winds be held in check; and may every spirit of the tempest, and the powers of the air, be laid low by the might of thy most powerful right hand. May the Holy Ghost come down, we beseech thee, O Lord, upon this field [[agr=vine|(or this vineyard]] [[agr=garden|or this garden)]]; and as, when Samuel was slaying a horned lamb for thy burnt offering, the crash of the winds drove back the hostile throng, so, when all the forces of the adverse power have been put to flight, may the hand of the Angels keep with heavenly protection the minds and bodies of the faithful, and the crops; and when the rush of the clouds is stilled, may the threat of the storm pass into an increase of praise, of devotion, and of spiritual love.
+%O
+P Omnípotens sempitérne Deus, árbiter throni, qui molem terræ ex níhilo pendéntem gubérnas, et ad victum humáni géneris, corporísque sustentatiónem, agros excólere opéribus jussísti: misericórdiam #17 tuam, méritis et intercessióne sancti Vincéntii Confessóris tui, súpplices exorámus, ut quidquid in [[agr=field|hoc agro]] [[agr=vine|(vel hac vínea]] [[agr=garden|vel hoc viridário)]] satum atque plantátum est, et in pósterum serétur atque plantábitur, aspéctu tuæ cleméntiæ respícias, et áeris tempériem moderári dignéris, ut resecáto atque absórpto ómnium grándinum et tempestátum squalóre, effícias fruges fecúndas, et ad maturitátem perféctam tríbuas perveníre, ut nos fámuli tui úberem donórum tuórum fructum cum gratiárum actióne percipiéntes, débitas atque accéptas nómini sancto tuo laudes reférre mereámur.
+= Almighty everlasting God, judge upon thy throne, who dost govern the mass of the earth that hangs upon nothing, and hast commanded that the fields be tilled by labour for the food of mankind and the support of the body: we humbly beseech thy mercy, by the merits and intercession of Saint Vincent thy Confessor, that thou wouldst look with the eyes of thy clemency on whatever is sown and planted, and shall hereafter be sown and planted, in [[agr=field|this field]] [[agr=vine|(or this vineyard]] [[agr=garden|or this garden)]], and wouldst deign to govern the mildness of the air; that, all the ruin of hail and storms being cut off and swallowed up, thou mayest make the crops fruitful, and grant them to come to perfect ripeness: so that we thy servants, receiving with thanksgiving the abundant fruit of thy gifts, may be worthy to give to thy holy name due and acceptable praise.
+! The book prints “grandínum” here (p. 17); on p. 16 it prints “grándinum”.
+%O
+P Te Dómine pétimus, ac méritis et intercessióne sancti Vincéntii Confessóris tui rogámus, ut [[agr=field|hunc agrum]] [[agr=vine|(vel hanc víneam]] [[agr=garden|vel hoc viridárium)]] frugésque séminum cujuscúmque géneris ex [[agr=field,garden|eo]] [[agr=vine|(vel ea)]] procedéntes, tuis óculis serénis, hilaríque vultu respícere dignéris; sicut enim locútus es Móysi fámulo tuo, dicens: Dic fíliis Israel, cum ingréssi fúerint terram promissiónis, quam eis datúrus sum, ut primítias frugum ófferant Sacerdótibus, et erunt benedíctæ fruges: ita et nos orámus te, Dómine, ut auxílium grátiæ tuæ super nos, et [[agr=field|agrum istum]] [[agr=vine|(vel víneam istam]] [[agr=garden|vel viridárium istud)]] fructúsque ex [[agr=field,garden|eo]] [[agr=vine|(vel ea)]] procedéntes, rorem #18 tuæ benedictiónis infúndas, ut non grando subrípiat, non turbo subvértat, nec vis tempestátis detrúncet, nec áeris serénitas exúrat: non inundátio pluviális extérminet; sed incólumes, et superabundántes, propter usum hóminum, ad pleníssimam maturitátem perdúcere dignéris.
+= We ask thee, O Lord, and by the merits and intercession of Saint Vincent thy Confessor we pray thee, that thou wouldst deign to look with kindly eyes and a cheerful countenance upon [[agr=field|this field]] [[agr=vine|(or this vineyard]] [[agr=garden|or this garden)]], and upon the crops of every kind of seed that come forth from it. For as thou didst speak to Moses thy servant, saying: Tell the children of Israel, when they have entered the land of promise which I shall give them, to offer the first fruits of their crops to the priests, and the crops shall be blessed: so we too pray thee, O Lord, that thou wouldst pour the help of thy grace upon us, and the dew of thy blessing upon [[agr=field|this field]] [[agr=vine|(or this vineyard]] [[agr=garden|or this garden)]] and the fruits that come forth from it; that hail may not snatch them away, nor whirlwind overturn them, nor the force of the storm cut them down, nor clear skies scorch them, nor flood of rain destroy them; but that thou wouldst deign to bring them, unharmed and overflowing, for the use of men, to the fullest ripeness.
+%O
+{vindeus}
+%N
+R Deinde aspergat aqua benedicta, dicens:
+= Then let him sprinkle with holy water, saying:
+~ He sprinkles with holy water, saying:
+P Per mérita et intercessiónem sancti Vincéntii dignáre, omnípotens et miséricors Deus, benedícere, præserváre, conserváre, et a grándine, túrbine, fúlgure, et tempestáte liberáre [[agr=field|agrum istum]] [[agr=vine|(vel víneam istam]] [[agr=garden|vel viridárium istud)]] cum ómnibus frúctibus ejus, et omnes habitántes in [[agr=field,garden|eo]] [[agr=vine|(vel ea)]]. In nómine Pa ✠ tris et Fí ✠ lii et Spíritus ✠ sancti.
+= By the merits and intercession of Saint Vincent deign, almighty and merciful God, to bless, preserve and keep [[agr=field|this field]] [[agr=vine|(or this vineyard]] [[agr=garden|or this garden)]] with all its fruits, and to deliver it from hail, whirlwind, lightning and storm, with all who dwell there. In the name of the Father ✠, and of the Son ✠, and of the Holy ✠ Ghost.
+%N
+R Mox dicatur Canticum Dan. 3.
+= Then let the canticle of Daniel 3 be said.
+~ Then the canticle of the three young men is said:
+{ben}
+#20
+T *Ant.* Sub tuum præsídium confúgimus, sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus, sed a perículis cunctis líbera nos semper, Virgo benedícta.
+= *Ant.* We fly to thy protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O blessed Virgin.
+V Post partum Virgo invioláta permansísti.
+= After childbirth, O Virgin, thou didst remain inviolate.
+A Dei Génitrix intercéde pro nobis.
+= O Mother of God, intercede for us.
+%e
+%d
+%O
+P Plebs tua, Dómine, cápiat sacræ benedictiónis augméntum, et méritis beátæ Maríæ semper Vírginis, et intercessióne beáti Vincéntii, copiósis beneficiórum tuórum sublevétur auxíliis, et tantis intercessórum deprecatiónibus adjuvétur. Per Jesum Christum Dóminum [+nostrum].
+= May thy people, O Lord, receive an increase of thy holy blessing, and, by the merits of blessed Mary ever Virgin and the intercession of blessed Vincent, be raised up by the abundant help of thy benefits, and aided by the prayers of so many intercessors. Through Jesus Christ our Lord.
+%N
+V Benedicámus Dómino.
+= Let us bless the Lord.
+A Deo grátias.
+= Thanks be to God.
+#21
+P Per mérita beátæ Maríæ semper Vírginis, et beáti Vincéntii Ferrérii, et ómnium Sanctórum, benedíctio Dei omnipoténtis Pa ✠ tris et Fí ✠ lii et Spíritus ✠ sancti descéndat super nos, et máneat semper.
+= By the merits of blessed Mary ever Virgin, and of blessed Vincent Ferrer, and of all the Saints, may the blessing of almighty God, the Father ✠, and the Son ✠, and the Holy ✠ Ghost, descend upon us, and remain always.
+%N
+R Completa benedictione, affigatur imago benedicta S. Vincentii, ita ut sit in conspectu totius agri, et servetur a pluvia et ventis. Dominus agri quotidie semel *Pater, Ave* et *Glória* in honorem sancti Vincentii recitare, et primitias frugum in usum pauperum pro gratiarum actione donare meminerit.
+= When the blessing is finished, let a blessed image of Saint Vincent be put up, so that it is in sight of the whole field and is kept from rain and winds. Let the owner of the field remember to say once every day the *Our Father*, the *Hail Mary* and the *Glory be to the Father* in honour of Saint Vincent, and to give the first fruits of the crop for the use of the poor in thanksgiving.
+~ A blessed image of Saint Vincent is put up in sight of the whole field, sheltered from rain and wind. The owner says one *Our Father*, *Hail Mary* and *Glory be* every day in honour of Saint Vincent, and gives the first fruits to the poor in thanksgiving.
+@ terr | home | Oratio contra terræmotus et fulmina | Prayer against earthquakes and lightning | 24
+T ✠ Sanctus Deus ✠ Sanctus Fortis ✠ Sanctus et Immortális miserére nobis.
+= ✠ Holy God, ✠ Holy Strong One, ✠ Holy and Immortal One, have mercy on us.
+%O
+P Omnípotens sempitérne Deus, qui réspicis terram, et facis eam trémere: parce metuéntibus, propitiáre supplícibus: ut cujus iram terræ fundaménta concutiéntem expávimus, cleméntiam contritiónes ejus sanántem júgiter sentiámus. {Pc}
+= Almighty everlasting God, who lookest upon the earth and makest it tremble: spare those who fear thee, be merciful to those who beseech thee: that we who have dreaded thine anger as it shook the foundations of the earth may always feel thy clemency as it heals the earth’s wounds. {Pce}
+%n0
+%O
+P A domo tua, quæsumus Dómine, spiritáles nequítiæ repellántur, et aereárum discédat malígnitas tempestátum. {Pc}
+= May the spirits of wickedness, we beseech thee, O Lord, be driven from thy house, and may the malice of the storms of the air depart. {Pce}
+%n0
+@ equi | field | Benedictio equorum et aliorum animalium in festo S. Antonii Abbatis et alio tempore | Horses and other animals, on St Antony’s day and at other times | 27
+%s
+%A
+%E
+%D
+%O
+P Deus refúgium nostrum, et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis: et præsta; ut quod fidéliter pétimus, efficáciter consequámur. Per Christum Dóminum nostrum.
+= O God, our refuge and our strength, thou who art thyself the author of devotion: hear the devout prayers of thy Church, and grant that what we ask in faith we may obtain in effect. Through Christ our Lord.
+%N
+%O
+P Omnípotens sempitérne Deus, qui gloriósum beátum Antónium váriis tentatiónibus probátum inter mundi hujus túrbines illæsum abíre fecísti: concéde fámulis tuis, ut et præcláro ipsíus proficiámus exémplo, et a præséntis vitæ perículis ejus méritis et intercessióne liberémur. Per Christum Dóminum [+nostrum].
+= Almighty everlasting God, who didst make the glorious blessed Antony, tried by many temptations, pass unharmed through the storms of this world: grant to thy servants, that we may both profit by his noble example, and by his merits and intercession be delivered from the dangers of this present life. Through Christ our Lord.
+%N
+%O
+P Benedictiónem tuam, Dómine, hæc animália accípiant, qua córpore salvéntur, et ab omni malo per intercessiónem beáti Antónii liberéntur. Per Christum Dóminum nostrum.
+= May these animals receive thy blessing, O Lord, by which they may be healthy in body, and be delivered from every evil by the intercession of blessed Antony. Through Christ our Lord.
+%N
+R Deinde aspergantur aqua benedicta.
+= Then let them be sprinkled with holy water.
+~ They are sprinkled with holy water.
+@ locus | home | Benedictio loci | A place or a house | 28
+%s
+%a
+%d
+%O
+P Béne ✠ dic, Dómine Deus omnípotens, [[loc=place|locum istum,]] [[loc=house|(vel domum istam)]] ut sit [[loc=place|in eo]] [[loc=house|(vel in ea)]] sánitas, cástitas, victória, virtus, humílitas, bónitas, et mansuetúdo, plenitúdo legis, et gratiárum áctio Deo Patri, et Fílio, et Spirítui sancto: et hæc benedíctio máneat [[loc=place|super hunc locum,]] [[loc=house|(vel super hanc domum)]] et super habitántes [[loc=place|in eo]] [[loc=house|(vel in ea)]] nunc, et in ómnia sæcula sæculórum.
+= Bless ✠, O Lord God almighty, [[loc=place|this place,]] [[loc=house|(or this house)]] that there may be in it health, chastity, victory, strength, humility, goodness and meekness, the fulness of the law, and thanksgiving to God the Father, and to the Son, and to the Holy Ghost: and may this blessing remain [[loc=place|upon this place]] [[loc=house|(or upon this house)]] and upon all who dwell in it, now and for all ages of ages.
+%N
+%1
+@ domnova | home | Benedictio domus novæ | A new house | 28
+%s
+%a
+%d
+%O
+P Te Deum Patrem omnipoténtem supplíciter exorámus pro hac domo, et habitatóribus ejus, ac rebus: ut eam bene ✠ dícere et sancti ✠ ficáre, ac bonis ómnibus ampliáre dignéris: tríbue eis, Dómine, de rore cæli abundántiam, et de pinguédine terræ vitæ substántiam, et desidéria voti eórum ad efféctum tuæ miseratiónis perdúcas. Ad intróitum ergo nostrum bene ✠ dícere et sancti ✠ ficáre #29 dignéris hanc domum, sicut benedícere dignátus es domum Abraham, et Isaac, et Jacob: et intra paríetes domus istíus Angeli tuæ lucis inhábitent, eámque et ejus habitatóres custódiant. {Pc}
+= We humbly beseech thee, God the Father almighty, for this house, and for those who dwell in it, and for all that is in it: that thou wouldst deign to bless ✠ and sanctify ✠ it, and to enrich it with all good things: grant them, O Lord, abundance from the dew of heaven, and the means of life from the fatness of the earth, and bring the desires of their prayer to fulfilment in thy mercy. At our coming in, therefore, deign to bless ✠ and sanctify ✠ this house, as thou didst deign to bless the house of Abraham, and of Isaac, and of Jacob: and may the Angels of thy light dwell within the walls of this house, and guard it and those who dwell in it. {Pce}
+%N
+%1
+@ dompasc | home | Benedictio domorum in Sabbato sancto Paschæ | Houses on Holy Saturday | 29
+R Parochus, seu alius Sacerdos ab ipso facultatem habens, superpelliceo, et stola alba indutus, cum ministro deferente vas aquæ ex benedictione Fontium ante perfusionem Chrismatis acceptæ, visitet domos suæ parochiæ, aspergens eas eadem aqua benedicta. Ingrediens domum dicit:
+= Let the parish priest, or another priest having leave from him, wearing a surplice and a white stole, with a server carrying a vessel of the water taken from the blessing of the font before the chrism was poured in, visit the houses of his parish, sprinkling them with the same holy water. On entering the house he says:
+~ The parish priest, or a priest with his leave, wears a surplice and a white stole. A server carries water from the blessing of the font, taken before the chrism was poured in. On entering the house he says:
+T Pax huic dómui, et ómnibus habitántibus in ea.
+= Peace be to this house, and to all who dwell in it.
+R Deinde aspergens loca præcipua domus, et eos qui habitant in ea, dicit Antiphonam:
+= Then, sprinkling the chief places of the house, and those who dwell in it, he says the antiphon:
+~ Sprinkling the chief rooms and those who live there, he says the antiphon:
+T Vidi aquam egrediéntem de templo a látere dextro, allelúia. Et omnes ad quos pervénit aqua ista, salvi facti sunt, et dicent: allelúia, allelúia.
+= I saw water flowing from the right side of the temple, alleluia. And all to whom that water came were saved, and they shall say: alleluia, alleluia.
+T *Psalmus.* Confitémini Dómino quóniam bonus: quóniam in sæculum misericórdia ejus.
+= *Psalm.* Praise the Lord, for he is good: for his mercy endureth for ever.
+T Glória Patri, et Fílio, et Spirítui sancto. Sicut erat, [+in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]
+= Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+R Repetitur Aña: *Vidi aquam;* deinde dicit:
+= The antiphon *I saw water* is repeated; then he says:
+~ The antiphon *Vidi aquam* is repeated. Then he says:
+#30
+V Osténde nobis Dómine misericórdiam tuam, allelúia.
+= Show us, O Lord, thy mercy, alleluia.
+A Et salutáre tuum da nobis, allelúia.
+= And grant us thy salvation, alleluia.
+%E
+%D
+%O
+P Exáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus: et sicut domos Hebræórum in éxitu de Ægypto Agni sánguine linítas, quod Pascha nostrum, in quo immolátus est Christus, figurábat, ab Angelo percutiénte custodísti; ita míttere dignéris sanctum Angelum tuum de cælis, qui custódiat, fóveat, prótegat, vísitet, atque deféndat omnes habitántes in hoc habitáculo. Per eúmdem Christum [+Dóminum nostrum].
+= Hear us, O holy Lord, Father almighty, eternal God: and as thou didst guard from the destroying Angel the houses of the Hebrews at their going out of Egypt, smeared with the blood of the lamb, which was a figure of our Pasch, in which Christ was sacrificed, so deign to send thy holy Angel from heaven, to guard, cherish, protect, visit and defend all who dwell in this house. Through the same Christ our Lord.
+%N
+@ domalio | home | Altera benedictio domorum alio tempore facienda cum aspersione aquæ benedictæ | Houses at other times of the year | 30
+%s
+R Parochus, seu alius Sacerdos volens aliquam particularem domum, vel generaliter domos fidelium alio tempore infra annum aspergere aqua benedicta, ingrediens domum dicat:
+= Let the parish priest, or another priest who wishes to sprinkle a particular house, or the houses of the faithful in general, with holy water at another time of the year, say on entering the house:
+~ On entering the house he says:
+T Pax huic dómui, et ómnibus habitántibus in ea.
+= Peace be to this house, and to all who dwell in it.
+R Deinde loca aspergendo dicat:
+= Then, sprinkling the rooms, let him say:
+~ Sprinkling the rooms, he says:
+T *Ant.* Aspérges me, Dómine, hyssópo, et #31 mundábor: lavábis me, et super nivem dealbábor.
+= *Ant.* Thou shalt sprinkle me with hyssop, O Lord, and I shall be cleansed: thou shalt wash me, and I shall be made whiter than snow.
+T *Psalmus.* Miserére mei Deus, secúndum magnam misericórdiam tuam.
+= *Psalm.* Have mercy on me, O God, according to thy great mercy.
+T Glória Patri, [+et Fílio, et Spirítui sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]
+= Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+R Et repetitur Antiphona. *Aspérges me, Dómine.*
+= And the antiphon *Thou shalt sprinkle me, O Lord* is repeated.
+~ The antiphon *Aspérges me* is repeated. Then he says:
+V Osténde nobis, Dómine, misericórdiam tuam.
+= Show us, O Lord, thy mercy.
+A Et salutáre tuum da nobis.
+= And grant us thy salvation.
+%E
+%D
+%O
+P Exáudi nos, Dómine sancte, Pater omnípotens, ætérne Deus: et míttere dignéris sanctum Angelum tuum de cælis; qui custódiat, fóveat, prótegat, vísitet, atque deféndat omnes habitántes in hoc habitáculo. Per Christum Dóminum nostrum.
+= Hear us, O holy Lord, Father almighty, eternal God: and deign to send thy holy Angel from heaven, to guard, cherish, protect, visit and defend all who dwell in this house. Through Christ our Lord.
+%N
+@ thal | home | Benedictio thalami | The bridal chamber | 31
+%s
+%a
+%d
+%O
+P Béne ✠ dic, Dómine, thálamum hunc: ut omnes habitántes in eo in tua pace consístant, et in tua voluntáte permáneant, et senéscant, et multiplicéntur in #32 longitúdine diérum, et ad regna cælórum pervéniant. {Pc}
+= Bless ✠, O Lord, this bridal chamber: that all who dwell in it may stand fast in thy peace, and abide in thy will, and grow old, and be multiplied in length of days, and come to the kingdom of heaven. {Pce}
+%N
+%1
+@ agnus | food | Benedictio agni in Pascha | A lamb at Easter | 32
+%s
+%A
+%D
+%O
+P Deus qui per fámulum tuum Móysen, in liberatióne pópuli tui de Ægypto, agnum occídi jussísti in similitúdinem Dómini nostri Jesu Christi, et utrósque postes domórum de sánguine ejúsdem agni perúngi præcepísti: tu bene ✠ dícere et sancti ✠ ficáre dignéris hanc creatúram carnis, quam nos fámuli tui ad laudem tuam súmere desiderámus, per Resurrectiónem ejúsdem Dómini nostri Jesu Christi: Qui tecum vivit et regnat per ómnia sæcula sæculórum.
+= O God, who by thy servant Moses, at the deliverance of thy people from Egypt, didst command that a lamb be slain as a likeness of our Lord Jesus Christ, and didst order that both the doorposts of the houses be anointed with the blood of that lamb: deign to bless ✠ and sanctify ✠ this creature of flesh, which we thy servants desire to eat to thy praise, through the Resurrection of the same our Lord Jesus Christ: Who liveth and reigneth with thee for ever and ever.
+%N
+%1
+H Alia forma benedicendi agnum in Pascha
+= Another form
+%a
+%d
+%O
+P Jesu Christe, Fili Dei vivi, qui es verus et immaculátus Agnus, quique immolátus in ara Crucis peccáta mundi de#33 levísti, et nos ad ovíle própriis húmeris reportásti: has carnes agni, quas ad usus hóminum creásti, bene ✠ dícere, et sancti ✠ ficáre tua pietáte dignéris: ut omnes ex eis suméntes, se séntiant tuis benefíciis replétos, et córporis et ánimæ sanitátem, te annuénte, se percepísse læténtur, Salvátor mundi: Qui vivis et regnas per ómnia sæcula sæculórum.
+= O Jesus Christ, Son of the living God, who art the true and spotless Lamb, and who, sacrificed on the altar of the Cross, hast blotted out the sins of the world, and brought us back to the fold upon thine own shoulders: in thy kindness deign to bless ✠ and sanctify ✠ this lamb’s flesh, which thou hast created for the use of men: that all who eat of it may feel themselves filled with thy benefits, and rejoice that by thy favour they have received health of body and soul, O Saviour of the world: Who livest and reignest for ever and ever.
+%N
+%1
+@ carn | food | Benedictio aliarum carnium | Other meat | 33
+%s
+%a
+%d
+%O
+P Dignáre, Dómine Deus omnípotens, bene ✠ dícere et sancti ✠ ficáre has [[meat=sheep|óvium]] [[meat=birds|(vel ávium]] [[meat=other|vel N.)]] carnes: ut quicúmque ex pópulis tuis fidélibus de eis coméderint, omni benedictióne cum grátia saturáti repleántur. {Pc}
+= Deign, O Lord God almighty, to bless ✠ and sanctify ✠ this meat [[meat=sheep|of sheep]] [[meat=birds|(or of birds]] [[meat=other|or of N.)]]: that whoever of thy faithful people shall eat of it may be satisfied and filled with every blessing and with grace. {Pce}
+%N
+%n1
+@ ova | food | Benedictio ovorum | Eggs | 33
+%s
+%A
+%D
+#34
+%O
+P Subvéniat, quæsumus Dómine, tuæ bene ✠ dictiónis grátia huic ovórum creatúræ: ut cibus salúbris fiat fidélibus tuis in tuárum gratiárum actióne suméntibus, ob Resurrectiónem Dómini nostri Jesu Christi: Qui tecum vivit et regnat per ómnia sæcula sæculórum.
+= May the grace of thy blessing ✠, we beseech thee, O Lord, come upon this creature of eggs: that it may be wholesome food for thy faithful, who eat it with thanksgiving to thee, for the Resurrection of our Lord Jesus Christ: Who liveth and reigneth with thee for ever and ever.
+%N
+%n1
+@ panis | food | Benedictio panis | Bread | 34
+%s
+%a
+%d
+%O
+P Dómine Jesu Christe, panis Angelórum, panis vivus ætérnæ vitæ, bene ✠ dícere dignáre panem istum, sicut benedixísti quinque panes in desérto: ut omnes ex eo gustántes inde córporis et ánimæ percípiant sanitátem. {Qv}
+= O Lord Jesus Christ, bread of Angels, living bread of eternal life, deign to bless ✠ this bread, as thou didst bless the five loaves in the desert: that all who taste of it may receive from it health of body and soul. {Qve}
+%N
+%1
+H Alia benedictio panis
+= Another blessing of bread
+%a
+%d
+%O
+P Dómine sancte, Pater omnípotens, ætérne Deus, bene ✠ dícere dignéris hunc panem tua sancta spirituáli benedictióne: ut sit ómnibus suméntibus salus mentis et #35 córporis, atque contra omnes morbos et univérsas inimicórum insídias tutámen. Per Dóminum nostrum Jesum Christum Fílium tuum, panem vivum, qui de cælo descéndit, et dat vitam et salútem mundo, et tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.
+= O holy Lord, Father almighty, eternal God, deign to bless ✠ this bread with thy holy spiritual blessing: that it may be to all who eat it health of mind and body, and a protection against all diseases and all the snares of our enemies. Through our Lord Jesus Christ thy Son, the living bread, who came down from heaven, and gives life and salvation to the world, and lives and reigns with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+%1
+@ fruct | food | Benedictio novorum fructuum | New fruits | 35
+%s
+%a
+%d
+%O
+P Béne ✠ dic, Dómine, hos novos fructus N. et præsta ut qui ex eis in tuo sancto nómine vescéntur, córporis et ánimæ salúte potiántur. {Pc}
+= Bless ✠, O Lord, these new fruits, N., and grant that those who eat of them in thy holy name may enjoy health of body and soul. {Pce}
+%N
+%n1
+@ comest | food | Benedictio ad quæcumque volueris comestibilia | Any food | 35
+%s
+%a
+%d
+%O
+P Béne ✠ dic, Dómine, creatúram istam N. ut sit remédium salutáre géneri humáno: et præsta per invocatiónem sanctíssimi nóminis tui, ut quicúmque ex ea súmpserint, vel gustáverint, córpo#36 ris sanitátem, et ánimæ tutélam percípiant. Per Christum Dóminum nostrum.
+= Bless ✠, O Lord, this creature, N., that it may be a saving remedy for mankind: and grant, by the calling upon thy most holy name, that whoever shall eat or taste of it may receive health of body and protection of soul. Through Christ our Lord.
+%N
+%n1
+@ oleum | food | Benedictio olei simplicis | Plain oil | 36
+%s
+%A
+H Exorcismus
+= The exorcism
+P Exorcízo te creatúra ólei per Deum Patrem ✠ omnipoténtem, qui fecit cælum et terram, mare, et ómnia quæ in eis sunt. Omnis virtus adversárii, omnis exércitus diáboli, et omnis incúrsus, omne phantásma Sátanæ eradicáre et effugáre ab hac creatúra ólei, ut fiat ómnibus, qui eo usúri sunt, salus mentis et córporis, in nómine Dei Patris ✠ omnipoténtis, et Jesu ✠ Christi Fílii ejus Dómini nostri, et Spíritus ✠ sancti Parácliti, et in caritáte ejúsdem Dómini nostri Jesu Christi, qui ventúrus est judicáre vivos et mórtuos, et sæculum per ignem.
+= I exorcise thee, creature of oil, by God the Father ✠ almighty, who made heaven and earth, the sea, and all that is in them. Be rooted out and driven forth from this creature of oil, every power of the adversary, every host of the devil, and every assault and every phantom of Satan: that it may become, to all who shall use it, health of mind and body, in the name of God the Father ✠ almighty, and of Jesus ✠ Christ his Son our Lord, and of the Holy ✠ Ghost the Paraclete, and in the charity of the same our Lord Jesus Christ, who shall come to judge the living and the dead, and the world by fire.
+%N
+%E
+%D
+%O
+P Dómine Deus omnípotens, cui adstat exércitus Angelórum cum tremóre, #37 quorum servítium spirituále cognóscitur; dignáre respícere, bene ✠ dícere, et sancti ✠ ficáre hanc creatúram ólei, quam ex olivárum succo eduxísti, et ex eo infírmos inúngi mandásti, quátenus sanitáte percépta, tibi Deo vivo et vero grátias ágerent: præsta quæsumus, ut hi, qui hoc óleo, quod in tuo nómine bene ✠ dícimus, usi fúerint, ab omni languóre, omníque infirmitáte, atque cunctis insídiis inimíci liberéntur; et cunctæ adversitátes separéntur a plásmate tuo, quod pretióso Sánguine Fílii tui redemísti, ut nunquam lædátur a morsu antíqui serpéntis. Per eúmdem Dóminum nostrum [+Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum].
+= O Lord God almighty, before whom the host of Angels stands in awe, whose service we know to be spiritual: deign to look upon, to bless ✠ and to sanctify ✠ this creature of oil, which thou hast brought forth from the juice of olives, and with which thou hast commanded the sick to be anointed, that, having received health, they might give thanks to thee, the living and true God: grant, we beseech thee, that those who shall use this oil, which we bless ✠ in thy name, may be delivered from all weakness, and every sickness, and all the snares of the enemy; and that all adversities may be kept away from thy handiwork, which thou hast redeemed by the precious Blood of thy Son, that it may never be hurt by the bite of the ancient serpent. Through the same our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+R Aspergat oleum aqua benedicta.
+= Let him sprinkle the oil with holy water.
+~ He sprinkles the oil with holy water.
+@ puteus | home | Benedictio putei | A well | 37
+%s
+%a
+%d
+%O
+P Dómine Deus omnípotens, qui in hujus pútei altitúdinem per crepídinem fistulárum cópiam aquárum manáre jussísti: præsta ut te juvánte atque bene ✠ dicénte, per nostræ offícium functiónis, repúlsis hinc phantasmáticis collusiónibus ac diabólicis insídiis, purificátus atque emundátus semper hic púteus persevéret. {Pc}
+= O Lord God almighty, who hast commanded that a plentiful supply of water should flow through the lining of the pipes into the depth of this well: grant that by thy help and blessing ✠, through the service of our ministry, the deceits of phantoms and the snares of the devil being driven hence, this well may always remain purified and clean. {Pce}
+%N
+%1
+@ incens | altar | Benedictio incensi | Incense | 38
+%s
+%a
+%d
+%O
+P Tua, quæsumus omnípotens sempitérne Deus, imménsæ majestátis déxtera, hanc creatúram incénsi bene ✠ dícere et sancti ✠ ficáre dignéris; ut in virtúte sancti nóminis tui, omnes immundórum spirítuum phantásticos incúrsus effugáre, omnésque morbos, réddita sanitáte, expéllere, ubicúmque fumus ejus affláverit, mirabíliter possit, atque tibi omnipoténti Deo odóre fragrantíssimo perpétua suavitáte redolére. {Pc}
+= Deign, we beseech thee, almighty everlasting God, to bless ✠ and sanctify ✠ this creature of incense with the right hand of thy boundless majesty: that in the power of thy holy name it may wonderfully avail, wherever its smoke shall breathe, to put to flight all the deluding assaults of unclean spirits, and to drive out all diseases and restore health; and that it may give forth to thee, almighty God, a most fragrant odour, with everlasting sweetness. {Pce}
+%N
+%1
+@ omnia | any | Benedictio ad omnia | Anything that has no blessing of its own (Formularium) | 39
+%s
+%a
+%d
+%O
+P Deus, cujus verbo sanctificántur ómnia, bene ✠ dictiónem tuam effúnde super [[thing=one|creatúram istam]] [[thing=more|(vel creatúras istas)]]: et præsta ut quisquis [[thing=one|ea]] [[thing=more|(vel eis)]] secúndum legem et voluntátem tuam cum gratiárum actióne usus fúerit, per invocatiónem sanctíssimi nóminis tui, córporis sanitátem et ánimæ tutélam, te auctóre, percípiat. {Pc}
+= O God, by whose word all things are made holy, pour forth thy blessing ✠ upon [[thing=one|this creature]] [[thing=more|(or these creatures)]]: and grant that whoever shall use [[thing=one|it]] [[thing=more|(or them)]] with thanksgiving, according to thy law and thy will, may by thy gift, through the calling upon thy most holy name, receive health of body and protection of soul. {Pce}
+%N
+R Deinde illam (vel illas) aspergat aqua benedicta.
+= Then let him sprinkle it (or them) with holy water.
+~ He sprinkles [[thing=one|it]][[thing=more|them]] with holy water.
+R Adhiberi potest pro omnibus rebus, de quibus specialis benedictio non habetur.
+= It can be used for all things for which there is no special blessing.
+~ This blessing can be used for all things that have no special blessing.
+@ lapis | home | Benedictio primarii lapidis ædificii | The first stone of a building | 39
+%s
+%a
+%d
+%O
+P Deus, a quo omne bonum sumit inítium, et semper ad potióra progrédiens pércipit increméntum: concéde quæsumus supplicántibus nobis; ut quod ad laudem nóminis tui inchoáre aggrédimur, ætérno tuæ patérnæ sapiéntiæ múnere perducátur ad términum. {Pc}
+= O God, from whom every good thing takes its beginning, and, always advancing to better things, receives its increase: grant, we beseech thee, to us who pray to thee, that what we set out to begin for the praise of thy name may be brought to its end by the eternal gift of thy fatherly wisdom. {Pce}
+%N
+@ vestbmv | wear | Benedictio vestium et cinguli quæ deferuntur in honorem B. M. V. | Clothes and girdle worn in honour of our Lady | 40
+%s
+H Pro benedictione vestis
+= For the blessing of the garment
+%a
+%d
+%O
+P Béne ✠ dic Dómine vestem istam, in honórem et sub protectióne beatíssimæ Vírginis Maríæ suméndam: et præsta per invocatiónem sancti tui nóminis, ut qui eam indúerit, córporis sanitátem et ánimæ tutélam percípiat. {Pc}
+= Bless ✠, O Lord, this garment, to be put on in honour of the most blessed Virgin Mary and under her protection: and grant, by the calling upon thy holy name, that whoever shall wear it may receive health of body and protection of soul. {Pce}
+%N
+R Aspergatur vestis aqua benedicta.
+= Let the garment be sprinkled with holy water.
+~ The garment is sprinkled with holy water.
+H Pro benedictione cinguli
+= For the blessing of the girdle
+%a
+%d
+%O
+P Deus, qui ut servum redímeres, Fílium tuum per manus impiórum ligári voluísti: béne ✠ dic, quæsumus, cíngulum istud; et præsta ut [[wear=m|fámulus tuus, qui]] [[wear=f|(vel fámula tua quæ)]] eo véluti sui córporis pœnitentiáli ligámine cingétur, vinculórum ejúsdem Dómini nostri Jesu Christi [[wear=m|perpétuus exístat amátor,]] [[wear=f|(vel perpétua exsístat amátrix)]] tuísque semper obséquiis se [[wear=m|alligátum]] [[wear=f|(vel alligátam)]] esse cognóscat. Per eúmdem Dóminum nostrum [+Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum].
+= O God, who, to redeem a servant, didst will that thy Son be bound by the hands of the wicked: bless ✠, we beseech thee, this girdle; and grant that thy [[wear=m|servant, who]] [[wear=f|(or handmaid, who)]] shall be girded with it as with a penitential bond of the body, may ever be a lover of the bonds of the same our Lord Jesus Christ, and may always know [[wear=m|himself]] [[wear=f|(or herself)]] to be bound to thy service. Through the same our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+R Aspergatur cingulum aqua benedicta.
+= Let the girdle be sprinkled with holy water.
+~ The girdle is sprinkled with holy water.
+@ lintea | sick | Benedictio linteaminum pro infirmis | Linen and clothes for the sick | 41
+%s
+%a
+%d
+%O
+P Dómine Jesu Christe, qui per tactum fimbriárum vestimentórum tuórum mulíerem fluxu sánguinis laborántem, aliósque passim infírmos sanáre dignátus es, et per sudária et semicínctia Apóstoli tui Pauli languóres et spíritus nequam ab infírmis eádem virtúte fugásti: præsta, quæsumus, ut qui his vestiméntis, velis et linteamínibus, quæ in tuo nómine bene ✠ dícimus, indúti vel opérti fúerint, sanitátem mentis et córporis percípere mereántur. Qui vivis et regnas per ómnia sæcula sæculórum.
+= O Lord Jesus Christ, who by the touch of the hem of thy garments didst deign to heal the woman suffering from an issue of blood, and other sick people everywhere, and by the kerchiefs and aprons of thine Apostle Paul didst by the same power put to flight diseases and evil spirits from the sick: grant, we beseech thee, that those who shall be clothed or covered with these garments, veils and linens, which we bless ✠ in thy name, may be worthy to receive health of mind and body. Who livest and reignest for ever and ever.
+%N
+%n1
+@ pecora | field | Benedictio pecorum et jumentorum gravi infirmitate vexatorum | Cattle and beasts of burden that are gravely sick | 41
+R Sacerdos utitur Stola violacea.
+= The priest wears a violet stole.
+~ The priest wears a violet stole.
+%a
+%d
+%O
+P Misericórdiam tuam, Dómine, súpplices exorámus: ut hæc animália, quæ gravi infirmitáte vexántur, in nómine tuo, atque tuæ bene ✠ dictiónis virtúte sanéntur. Exstinguátur in eis omnis diabólica potéstas: et ne ultérius ægrótent, tu eis, #42 Dómine, sis defénsio vitæ, et remédium sanitátis. Per Dóminum nostrum [+Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum].
+= We humbly beseech thy mercy, O Lord: that these animals, which are afflicted with grave sickness, may be healed in thy name and by the power of thy blessing ✠. May every power of the devil be put out in them: and, that they may be sick no more, be thou, O Lord, the defence of their life and the remedy of their health. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+%n1
+@ velum | wear | Benedictio veli | A veil | 43
+%s
+R Hæc et subsequens benedictio sunt juris Prælatorum, vel ab iis facultatem habentium.
+= This and the following blessing belong by right to Prelates, or to those having faculty from them.
+~ This blessing belongs to Prelates, or to those who have faculty from them.
+#43
+%a
+%d
+%O
+P Caput ómnium fidélium Deus, et tótius córporis salvátor, hoc operiméntum veláminis, quod fámula tua propter tuum tuæque beatíssimæ Genitrícis semper vírginis Maríæ amórem, suo cápiti impositúra est, tua déxtera béne ✠ dic; et hoc, quod per illud mystice datur intélligi, tua semper custódia córpore et ánimo incontamináto custódiat: ut quando ad perpétuam Sanctórum remuneratiónem vénerit, cum prudéntibus et ipsa virgínibus præparáta, te perducénte, ad perpétuæ felicitátis núptias intráre mereátur. {Pc}
+= O God, head of all the faithful, and saviour of the whole body, bless ✠ with thy right hand this covering veil, which thy handmaid is about to place upon her head for love of thee and of thy most blessed Mother, Mary ever virgin: and may she always keep, by thy protection, with body and mind undefiled, that which is mystically given to be understood by it: that, when she comes to the everlasting reward of the Saints, she too, made ready with the wise virgins, may, led by thee, be worthy to enter the wedding feast of unending happiness. {Pce}
+%N
+R Postea aspergatur aqua benedicta.
+= Afterwards let it be sprinkled with holy water.
+~ The veil is sprinkled with holy water.
+@ mulier | people | Benedictio mulieris post partum | A mother after childbirth | 43
+R Si qua puerpera post partum, juxta piam ac laudabilem consuetudinem, ad Ecclesiam venire voluerit, pro incolumitate sua Deo gratias actura, petieritque a Sacerdote benedictionem, ipse superpelliceo et stola alba indutus, cum ministro aspergillum deferente, ad fores Ecclesiæ accedat, ubi illam foris ad limina genuflectentem, et candelam accensam #44 in manu tenentem, aqua benedicta aspergat, deinde dicat:
+= If a mother after childbirth, according to a devout and praiseworthy custom, wishes to come to church to give thanks to God for her safety, and asks the priest for a blessing, let him, wearing a surplice and a white stole, with a server carrying the sprinkler, go to the doors of the church, where, as she kneels outside at the threshold, holding a lighted candle in her hand, let him sprinkle her with holy water, and then say:
+~ The mother kneels at the door of the church with a lighted candle in her hand. The priest, in surplice and white stole, sprinkles her with holy water and says:
+%A
+T *Ant.* Hæc accípiet.
+= *Ant.* She shall receive.
+{ps23}
+#45
+T *Ant.* Hæc accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo: quia hæc est generátio quæréntium Dóminum.
+= *Ant.* She shall receive a blessing from the Lord, and mercy from God her Saviour: for this is the generation of them that seek the Lord.
+R Deinde porrigens ad manum mulieris extremam partem stolæ, eam introducit in Ecclesiam dicens:
+= Then, holding out the end of his stole to the woman’s hand, he leads her into the church, saying:
+~ He gives the end of his stole into her hand and leads her into the church, saying:
+T Ingrédere in templum Dei, adóra Fílium beátæ Maríæ Vírginis, qui tibi fecunditátem tríbuit prolis.
+= Enter into the temple of God, adore the Son of the blessed Virgin Mary, who has given thee fruitfulness of offspring.
+R Et ipsa ingressa genuflectit coram altari, et orat, gratias agens Deo de beneficiis sibi collatis; et Sacerdos dicit:
+= And she, having entered, kneels before the altar and prays, giving thanks to God for the benefits bestowed on her; and the priest says:
+~ She kneels before the altar and gives thanks to God. The priest says:
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+R *Pater noster.* secreto.
+= *Our Father,* silently.
+~ The *Our Father* is said silently.
+V Et ne nos indúcas in tentatiónem.
+= And lead us not into temptation.
+A Sed líbera nos a malo.
+= But deliver us from evil.
+V Salvam fac ancíllam tuam, Dómine.
+= Save thy handmaid, O Lord.
+A Deus meus sperántem in te.
+= Who hopeth in thee, O my God.
+V Mitte ei, Dómine, auxílium de sancto.
+= Send her help, O Lord, from the sanctuary.
+A Et de Sion tuére eam.
+= And defend her out of Sion.
+V Nihil profíciat inimícus in ea.
+= Let the enemy have no advantage over her.
+A Et fílius iniquitátis non appónat nocére ei.
+= Nor the son of iniquity have power to hurt her.
+! The page prints “nócere”; the accent is set right as on p. 14 of the same book.
+V Dómine exáudi oratiónem meam.
+= O Lord, hear my prayer.
+! Here the page has the signs for the versicle and the answer the wrong way round.
+A Et clamor meus ad te véniat.
+= And let my cry come unto thee.
+%D
+#46
+%O
+P Omnípotens sempitérne Deus, qui per beátæ Maríæ Vírginis partum, fidélium pariéntium dolóres in gáudium vertísti: réspice propítius super hanc fámulam tuam, ad templum sanctum tuum pro gratiárum actióne lætam accedéntem: et præsta, ut post hanc vitam, ejúsdem beátæ Maríæ méritis et intercessióne, ad ætérnæ beatitúdinis gáudia cum prole sua perveníre mereátur. Per Christum Dóminum nostrum.
+= Almighty everlasting God, who by the childbearing of the blessed Virgin Mary hast turned the pains of the faithful in childbirth into joy: look graciously upon this thy handmaid, who comes with gladness to thy holy temple to give thanks: and grant that after this life, by the merits and intercession of the same blessed Mary, she may be worthy to come, with her child, to the joys of everlasting blessedness. Through Christ our Lord.
+%N
+R Deinde illam aspergit iterum aqua benedicta in modum Crucis, dicens:
+= Then he sprinkles her again with holy water in the form of a cross, saying:
+~ He sprinkles her again with holy water in the form of a cross, saying:
+P Pax et benedíctio Dei omnipoténtis Pa ✠ tris, et Fílii, et Spíritus sancti descéndat super te, et máneat semper.
+= May the peace and blessing of almighty God, the Father ✠, and the Son, and the Holy Ghost, descend upon thee and remain for ever.
+%N
+@ param | altar | Benedictio vestimentorum sacerdotalium in genere | Priestly vestments in general | 46
+%s
+%fac
+%a
+%d
+%O
+P Omnípotens sempitérne Deus, qui per Móysen fámulum tuum pontificália, #47 et sacerdotália, seu levítica vestiménta, ad expléndum in conspéctu tuo ministérium eórum, ad honórem et decórem nóminis tui fíeri decrevísti: adésto propítius invocatiónibus nostris, et hæc induménta sacerdotália, seu levítica, désuper irrigánte grátia tua, ingénti benedictióne, per nostræ humilitátis servítium, puri ✠ ficáre, bene ✠ dícere, et conse ✠ cráre dignéris: ut divínis cúltibus et sacris mystériis apta et benedícta exsístant: his quoque sacris véstibus Pontífices, et Sacerdótes, seu Levítæ tui indúti, ab ómnibus impulsiónibus seu tentatiónibus malignórum spirítuum muníti et defénsi esse mereántur, tuísque mystériis apte et condígne servíre et inhærére, atque in his plácite et devóte perseveráre tríbue. {Pc}
+= Almighty everlasting God, who by Moses thy servant didst decree that pontifical and priestly, or levitical, vestments should be made, for the fulfilling of their ministry in thy sight, to the honour and beauty of thy name: graciously hear our prayers, and deign, thy grace flowing upon them from above with a mighty blessing, through the service of our lowliness, to purify ✠, bless ✠ and consecrate ✠ these priestly, or levitical, garments: that they may be fit and blessed for the divine worship and the sacred mysteries; and that thy Bishops and Priests, or Levites, clothed in these sacred vestments, may be worthy to be fortified and defended against all the assaults or temptations of evil spirits; and grant them to serve and cleave to thy mysteries fitly and worthily, and to persevere in them acceptably and devoutly. {Pce}
+! The page prints “fiéri” for “fíeri”, a slip of the accent.
+%N
+%O
+P Deus invíctæ virtútis triumphátor, et ómnium rerum creátor ac sanctificátor, inténde propítius preces nostras: et hæc induménta levíticæ et sacerdotális glóriæ minístris tuis fruénda, tuo ore próprio bene ✠ dícere, sancti ✠ ficáre, et conse ✠ cráre dignéris: omnésque eis uténtes tuis mystériis aptos, et tibi in eis devóte et laudabíliter serviéntes, gratos effícere dignéris. {Pd}
+= O God, whose unconquered might triumphs, creator and sanctifier of all things, look graciously upon our prayers: and deign with thine own mouth to bless ✠, sanctify ✠ and consecrate ✠ these garments of levitical and priestly glory, to be used by thy ministers: and deign to make all who use them fit for thy mysteries, and pleasing to thee as they serve thee in them devoutly and worthily. {Pde}
+%N
+#48
+%O
+P Dómine Deus omnípotens, qui vestiménta Pontifícibus, Sacerdótibus et Levítis in usum tabernáculi fœderis necessária, Móysen fámulum tuum ágere jussísti, eúmque spíritu sapiéntiæ ad id peragéndum replevísti: hæc vestiménta in usum et cultum mystérii tui bene ✠ dícere, sancti ✠ ficáre, et conse ✠ cráre dignéris; atque minístros altáris tui, qui ea indúerint, septifórmis Spíritus grátia dignánter repléri, atque castitátis stola, beáta fácias, cum bonórum fructu óperum, ministérii congruéntis immortalitáte vestíri. {Pc}
+= O Lord God almighty, who didst command Moses thy servant to make the vestments needful to Bishops, Priests and Levites for the use of the tabernacle of the covenant, and didst fill him with the spirit of wisdom to accomplish it: deign to bless ✠, sanctify ✠ and consecrate ✠ these vestments for the use and worship of thy mystery; and grant in thy goodness that the ministers of thine altar who put them on may be filled with the grace of the sevenfold Spirit, and be clothed with the robe of chastity and with blessed immortality, together with the fruit of good works befitting their ministry. {Pce}
+%N
+R Deinde aspergat ea aqua benedicta: et facto signo Crucis dicat:
+= Then let him sprinkle them with holy water; and, making the sign of the cross, let him say:
+~ He sprinkles them with holy water, and, making the sign of the cross, says:
+P Benedíctio Dei omnipoténtis, Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ Sancti descéndat super has vestes, et máneat semper.
+= May the blessing of almighty God, the Father ✠, and the Son ✠, and the Holy ✠ Ghost, descend upon these vestments, and remain for ever.
+%N
+@ mappa | altar | Benedictio mapparum, seu linteaminum altaris | Altar cloths and linens | 48
+%s
+%fac
+%a
+%d
+%O
+P Dómine Deus omnípotens, qui Móysen fámulum tuum ornaménta et linteámina fácere per quadragínta dies docuísti; quæ étiam María téxuit, et fecit in usum ministérii tabernáculi fœderis: #49 bene ✠ dícere, sancti ✠ ficáre, et conse ✠ cráre dignéris hæc linteámina, ad tegéndum involvéndumque altáre gloriosíssimi Fílii tui Dómini nostri Jesu Christi: Qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum.
+= O Lord God almighty, who for forty days didst teach Moses thy servant to make ornaments and linens, which Mary also wove and made for the use of the ministry of the tabernacle of the covenant: deign to bless ✠, sanctify ✠ and consecrate ✠ these linens, for covering and enfolding the altar of thy most glorious Son, our Lord Jesus Christ: Who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+R Deinde aspergantur aqua benedicta.
+= Then let them be sprinkled with holy water.
+~ They are sprinkled with holy water.
+@ corpor | altar | Benedictio corporalium | Corporals and palls | 49
+%s
+%fac
+R Palla benedicetur simul cum corporale. Quando vero corporale est jam benedictum, tunc cum eadem formula benedicitur et palla, vel pallæ.
+= The pall shall be blessed together with the corporal. But when the corporal is already blessed, then the pall, or palls, are blessed with the same formula.
+~ The pall is blessed together with the corporal. If the corporal is already blessed, the same formula serves for the pall alone.
+%a
+%d
+%O
+P Clementíssime Dómine, cujus inenarrábilis est virtus, cujus mystéria arcánis mirabílibus celebrántur: tríbue quæsumus, ut hoc linteámen tuæ propitiatiónis bene ✠ dictióne sanctificétur, ad consecrándum super illud Corpus et Sánguinem Dei et Dómini nostri Jesu Christi Fílii tui: Qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum.
+= O most merciful Lord, whose power is beyond all telling, whose mysteries are celebrated with hidden wonders: grant, we beseech thee, that this linen may be sanctified by the blessing ✠ of thy mercy, for the consecrating upon it of the Body and Blood of our God and Lord Jesus Christ thy Son: Who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+%O
+P Omnípotens sempitérne Deus, bene ✠ dícere, sancti ✠ ficáre, et conse ✠ cráre dignéris linteámen istud, ad tegéndum et involvéndum Corpus et Sánguinem #50 Dómini nostri Jesu Christi Fílii tui: Qui tecum vivit et regnat in unitáte [+Spíritus sancti Deus, per ómnia sæcula sæculórum].
+= Almighty everlasting God, deign to bless ✠, sanctify ✠ and consecrate ✠ this linen, for covering and enfolding the Body and Blood of our Lord Jesus Christ thy Son: Who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+%n1
+@ tabern | altar | Benedictio tabernaculi seu vasculi pro SS. Eucharistia conservanda | A tabernacle or ciborium | 50
+%s
+%fac
+%a
+%d
+%O
+P Omnípotens sempitérne Deus, majestátem tuam súpplices deprecámur, ut vásculum hoc, pro Córpore Fílii tui Dómini nostri Jesu Christi in eo condéndo fabricátum, bene ✠ dictiónis tuæ grátia dicáre dignéris. Per eúmdem Dóminum nostrum [+Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum].
+= Almighty everlasting God, we humbly beseech thy majesty: that thou wouldst deign to dedicate, by the grace of thy blessing ✠, this vessel, made for the Body of thy Son, our Lord Jesus Christ, to be laid up in it. Through the same our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+R Deinde aspergatur aqua benedicta.
+= Then let it be sprinkled with holy water.
+~ It is sprinkled with holy water.
+@ icon | dev | Benedictio iconis | An icon | 50
+%s
+%priv
+%a
+%d
+%O
+P Omnípotens sempitérne Deus, majestátem tuam supplíciter exorámus, ut icónem hanc, in qua gloriosíssimæ imágines, tua, et Fílii tui Dómini nostri Jesu Christi, gloriosæque Vírginis Maríæ, aliorúmque Sanctórum N. et N. depíctæ sunt, bene ✠ dícere et sancti ✠ ficáre digné#51 ris: ante quam quicúmque ob devotiónem se ad ipsam devóte adorándam inclináverint, salútem mentis et córporis consequántur, et a cunctis perículis liberéntur, et quidquid juste petíerint, obtinére mereántur. Per eúmdem Christum [+Dóminum nostrum].
+= Almighty everlasting God, we humbly beseech thy majesty, that thou wouldst deign to bless ✠ and sanctify ✠ this icon, on which are painted the most glorious images of thyself, and of thy Son our Lord Jesus Christ, and of the glorious Virgin Mary, and of other Saints, N. and N.: that whoever out of devotion shall bow down before it to venerate it devoutly may obtain health of mind and body, and be delivered from all dangers, and be worthy to receive whatever they rightly ask. Through the same Christ our Lord.
+%N
+R Postea aspergatur aqua benedicta.
+= Afterwards let it be sprinkled with holy water.
+~ It is sprinkled with holy water.
+@ imago | dev | Benedictio imaginum Jesu Christi Domini nostri, beatæ Virginis Mariæ et aliorum Sanctorum | A picture or statue of our Lord, our Lady or a Saint | 51
+%s
+%priv
+%a
+%d
+%O
+P Omnípotens sempitérne Deus, qui Sanctórum tuórum imágines (seu effígies) sculpi aut pingi non réprobas, ut quóties illas óculis córporis intuémur, tóties eórum actus et sanctitátem ad imitándum memóriæ óculis meditémur: hanc, quæsumus, [[art=pic|imáginem]] [[art=sculp|(vel sculptúram)]] in honórem et memóriam [[img=lord|unigéniti Fílii tui Dómini nostri Jesu Christi,]] [[img=bvm|(vel beatíssimæ Vírginis Maríæ Matris Dómini nostri Jesu Christi,]] [[img=apo|vel beáti N. Apóstoli tui,]] [[img=mar|vel [+beáti N.] Mártyris tui,]] [[img=conf|vel [+beáti N.] Confessóris tui,]] [[img=pont|vel [+beáti N.] Pontíficis tui,]] [[img=virg|vel [+beátæ N.] Vírginis tuæ)]] adaptátam bene ✠ dícere et sancti ✠ ficáre dignéris: et præsta ut quicúmque coram illa [[img=lord|unigénitum Fílium tuum]] [[img=bvm|(vel beatíssimam Vírginem,]] [[img=apo|vel gloriósum Apóstolum #52 tuum]] [[img=mar|sive [+gloriósum] Mártyrem tuum]] [[img=conf|sive [+gloriósum] Confessórem tuum]] [[img=pont|[+gloriósum Pontíficem tuum] ]] [[img=virg|aut gloriósam Vírginem tuam)]] supplíciter cólere et honoráre studúerit, illíus méritis et obténtu a te grátiam in præsénti, et ætérnam glóriam obtíneat in futúrum. Per [[img=lord,bvm|(eúmdem)]] Christum Dóminum nostrum.
+= Almighty everlasting God, who dost not forbid the images (or likenesses) of thy Saints to be carved or painted, that as often as we look on them with the eyes of the body, so often may we ponder with the eyes of memory their deeds and their holiness, to imitate them: deign, we beseech thee, to bless ✠ and sanctify ✠ this [[art=pic|picture]] [[art=sculp|(or statue)]], made in honour and memory [[img=lord|of thine only-begotten Son our Lord Jesus Christ]] [[img=bvm|(or of the most blessed Virgin Mary, Mother of our Lord Jesus Christ]] [[img=apo|or of blessed N. thine Apostle]] [[img=mar|or of blessed N. thy Martyr]] [[img=conf|or of blessed N. thy Confessor]] [[img=pont|or of blessed N. thy Bishop]] [[img=virg|or of blessed N. thy Virgin)]]: and grant that whoever before it shall strive humbly to serve and honour [[img=lord|thine only-begotten Son]] [[img=bvm|(or the most blessed Virgin]] [[img=apo|or thy glorious Apostle]] [[img=mar|or thy glorious Martyr]] [[img=conf|or thy glorious Confessor]] [[img=pont|or thy glorious Bishop]] [[img=virg|or thy glorious Virgin)]] may, by [[img=lord,apo,mar,conf,pont|his]] [[img=bvm,virg|(or her)]] merits and pleading, obtain from thee grace in the present and eternal glory in the time to come. Through [[img=lord,bvm|the same]] Christ our Lord.
+! For a Bishop the book gives the words only the first time (“vel Pontíficis tui”). The second time they are made on the same pattern.
+%N
+R Ultimo aspergat imaginem aqua benedicta.
+= Lastly let him sprinkle the image with holy water.
+~ He sprinkles the [[art=pic|picture]][[art=sculp|statue]] with holy water.
+@ crux | dev | Benedictio novæ crucis | A new cross | 52
+%s
+%priv
+R Quæ publice exponitur in angulis viarum, cœmeteriis etc. (S. R. C. 7. Aug. 1628). Si in Cruce adsit etiam Imago J. C. D. N., tunc adhibenda est formula benedictionum Imaginum, ut supra (S. R. C. 4. Sept. 1880).
+= One that is set up in public at street corners, in cemeteries, etc. (S. R. C., 7 August 1628). If there is also an image of our Lord Jesus Christ on the cross, then the formula of the blessing of images is to be used, as above (S. R. C., 4 September 1880).
+~ This is for a cross set up in public, at a street corner, in a cemetery and the like. If it has a figure of our Lord on it, the blessing of a picture or statue is used instead.
+%A
+%E
+%D
+%O
+P Rogámus te, Dómine sancte, Pater omnípotens, ætérne Deus, ut dignéris bene ✠ dícere hoc signum Crucis: ut sit remédium salutáre géneri humáno, sit solíditas fídei, proféctus bonórum óperum, redémptio animárum; sit solámen, et protéctio, ac tutéla contra sæva jácula inimicórum. Per Christum Dóminum nostrum.
+= We beseech thee, O holy Lord, Father almighty, eternal God, that thou wouldst deign to bless ✠ this sign of the Cross: that it may be a saving remedy for mankind; that it may be firmness of faith, increase of good works, and the redemption of souls; that it may be comfort, and protection, and a defence against the cruel darts of the enemy. Through Christ our Lord.
+%N
+#53
+H Alia Oratio ad idem
+= Another prayer for the same
+P Béne ✠ dic, Dómine Jesu Christe, hanc Crucem tuam, per quam eripuísti mundum a potestáte dæmonum, et superásti Passióne tua suggestórem peccáti, qui gaudébat in prævaricatióne primi hóminis per ligni vétiti sumptiónem: Qui cum Deo Patre et Spíritu sancto vivis et regnas per ómnia sæcula sæculórum.
+= Bless ✠, O Lord Jesus Christ, this thy Cross, by which thou hast snatched the world from the power of the devils, and hast overcome by thy Passion the tempter to sin, who rejoiced in the first man’s fall through the eating of the forbidden tree: Who with God the Father and the Holy Ghost livest and reignest for ever and ever.
+%N
+R Hic aspergat Crucem aqua benedicta.
+= Here let him sprinkle the cross with holy water.
+~ He sprinkles the cross with holy water.
+P Sanctificétur hoc signum Crucis, in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ sancti, ut orántes inclinantésque se propter Dóminum ante istam Crucem, invéniant córporis et ánimæ sanitátem. Per Christum Dóminum nostrum.
+= May this sign of the Cross be sanctified, in the name of the Father ✠, and of the Son ✠, and of the Holy ✠ Ghost: that those who pray and bow down for the Lord’s sake before this Cross may find health of body and soul. Through Christ our Lord.
+%N
+R Postea Sacerdos genuflexus ante Crucem devote adorat, et osculatur, et idem faciunt quicumque voluerint.
+= Afterwards the priest, kneeling before the cross, devoutly venerates and kisses it, and whoever wish to do so do the same.
+~ The priest kneels before the cross, venerates and kisses it, and so do all who wish.
+@ infans | people | Benedictio infantis | An infant | 98
+%s
+%A
+V Deus noster miserétur.
+= Our God is merciful.
+A Custódiens párvulos Dóminus.
+= The Lord is the keeper of little ones.
+%E
+%D
+#99
+%O
+P Dómine Jesu Christe, Fili Dei vivi, qui ante sæcula génitus, in témpore tamen infans esse voluísti, et hujus ætátis díligis innocéntiam; qui párvulos tibi oblátos amánter compléxus es, iísque benedixísti, [[inf=one|infántem istum]][[inf=more|infántes istos]] præveni in benedictiónibus dulcédinis, et præsta, ne malítia mutet intelléctum [[inf=one|ejus, eíque]][[inf=more|eórum, eísque]] concéde, ut [[inf=one|profíciens]][[inf=more|proficiéntes]] ætáte, sapiéntia et grátia, tibi semper placére [[inf=one|váleat]][[inf=more|váleant]]: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.
+= O Lord Jesus Christ, Son of the living God, who, begotten before all ages, didst yet will to be an infant in time, and dost love the innocence of this age; who didst lovingly embrace the little ones brought to thee, and didst bless them: go before [[inf=one|this infant]][[inf=more|these infants]] with the blessings of sweetness, and grant that wickedness may not change [[inf=one|its]][[inf=more|their]] understanding; and grant that, advancing in age, wisdom and grace, [[inf=one|it]][[inf=more|they]] may always be able to please thee: Who livest and reignest with God the Father in the unity of the Holy Ghost, God, for ever and ever.
+%N
+R Deinde infantem aspergat aqua benedicta in modum crucis, dicens:
+= Then let him sprinkle the infant with holy water in the form of a cross, saying:
+~ He sprinkles the [[inf=one|infant]][[inf=more|infants]] with holy water in the form of a cross, saying:
+P Pax et benedíctio Dei omnipoténtis, Patris et Fílii ✠ et Spíritus Sancti, descéndat super [[inf=one|te]][[inf=more|vos]] et máneat semper.
+= May the peace and blessing of almighty God, the Father, and the Son ✠, and the Holy Ghost, descend upon [[inf=one|thee]][[inf=more|you]] and remain for ever.
+%N
+R Si fuerint plures, Oratio et benedictio dicantur in numero plurali.
+= If there are several, let the prayer and the blessing be said in the plural.
+~
+! The book gives the words for one infant, and says that for several they are put into the plural. The plural here is made from them.
+@ pueri | people | Benedictio puerorum cum præsertim in Ecclesia præsentantur | Children, especially when presented in church | 99
+%s
+R Die et hora constitutis, pueri conveniant in Ecclesiam, quos ibi a parentibus vel magistris associari maxime deceret, ut in silentio et modestia facilius se componant. Quibus per ordinem dispositis, et pueris a puellis, si adsunt, separatis, #100 Sacerdos ad ipsos accedat, et brevissimo ac simplici sermone eos alloquatur, prout opportunum sibi visum fuerit.
+= On the day and at the hour appointed, let the children gather in the church; and it would be most fitting that they be accompanied there by their parents or teachers, so that they may more easily settle in silence and good order. When they have been arranged in order, and the boys separated from the girls, if any are present, let the priest go to them, and speak to them in a very short and simple address, as shall seem to him suitable.
+~ The children gather in the church, best with their parents or teachers, the boys apart from the girls. The priest first speaks to them very briefly and simply.
+R Deinde stans versus eos, dicat:
+= Then, standing and facing them, let him say:
+~ Standing and facing them, he says:
+%A
+T *Antiphona.* Laudáte púeri Dóminum, laudáte nomen Dómini.
+= *Antiphon.* Praise the Lord, ye children, praise the name of the Lord.
+R Psalmus 112 incipitur a secundo versu *Sit nomen Dómini.*
+= Psalm 112 is begun from the second verse, *Blessed be the name of the Lord.*
+~ The psalm is begun from its second verse, *Sit nomen Dómini*. If there are only a few children, or the blessing is less solemn, the psalm and antiphon may be left out.
+{ps112}
+R Et repetitur Antiphona:
+= And the antiphon is repeated:
+~ The antiphon is repeated:
+T Laudáte púeri Dóminum, laudáte nomen Dómini.
+= Praise the Lord, ye children, praise the name of the Lord.
+#101
+R Qui Psalmus cum sua Antiphona, si paucis tantum, aut minus solemniter conferatur benedictio, omitti poterit.
+= This psalm with its antiphon may be left out, if the blessing is given to a few only, or less solemnly.
+~
+R Finito Psalmo et repetita Antiphona, Sacerdos dicit:
+= When the psalm is ended and the antiphon repeated, the priest says:
+~ The priest says:
+V Sínite párvulos veníre ad me.
+= Suffer the little children to come unto me.
+A Tálium est enim regnum cælórum.
+= For of such is the kingdom of heaven.
+V Angeli eórum.
+= Their Angels.
+A Semper vident fáciem Patris.
+= Always see the face of the Father.
+V Nihil profíciat inimícus in eis.
+= Let the enemy have no advantage over them.
+A Et fílius iniquitátis non appónat nocére eis.
+= Nor the son of iniquity have power to hurt them.
+%E
+%D
+%O
+P Dómine Jesu Christe, qui párvulos tibi oblátos et ad te veniéntes compléxus es, manúsque super illos impónens benedixísti eis atque dixísti: Sínite párvulos veníre ad me, et nolíte prohibére eos, tálium est enim regnum cælórum, et Angeli eórum semper vident fáciem Patris mei; réspice, quæsumus, ad [[kids=boys|puerórum]] [[kids=girls|(vel puellárum)]] præséntium innocéntiam, et ad eórum paréntum devotiónem, et cleménter [[kids=boys|eos]] [[kids=girls|(vel eas)]] hódie per ministérium nostrum béne ✠ dic; ut in tua grátia et misericórdia semper profíciant, te sápiant, te díligant, te tímeant, et mandáta tua custódiant et #102 ad finem optátum felíciter pervéniant: per te, Salvátor mundi, qui cum Patre et Spíritu Sancto vivis et regnas Deus in sæcula sæculórum.
+= O Lord Jesus Christ, who didst embrace the little ones who were brought to thee and came to thee, and, laying thy hands upon them, didst bless them and say: Suffer the little children to come unto me, and forbid them not, for of such is the kingdom of heaven, and their Angels always see the face of my Father: look, we beseech thee, upon the innocence of the [[kids=boys|children]] [[kids=girls|(or girls)]] here present, and upon the devotion of their parents, and mercifully bless ✠ them today through our ministry; that they may always advance in thy grace and mercy, may savour thee, love thee, fear thee, and keep thy commandments, and come happily to the end they long for: through thee, O Saviour of the world, who with the Father and the Holy Ghost livest and reignest, God, for ever and ever.
+! The book adds, in the brackets, that the word for girls is used if only girls are present.
+%N
+%O
+P Defénde, quæsumus, Dómine, beáta María semper Vírgine intercedénte, istam ab omni adversitáte famíliam: et toto corde tibi prostrátam, ab hóstium propítius tuére cleménter insídiis. Per Christum Dóminum nostrum.
+= Defend, we beseech thee, O Lord, by the intercession of blessed Mary ever Virgin, this family from all adversity: and, as it bows down before thee with its whole heart, graciously and mercifully protect it from the snares of its enemies. Through Christ our Lord.
+%N
+%O
+P Deus, qui ineffábili providéntia sanctos Angelos tuos ad nostram custódiam míttere dignáris: largíre supplícibus tuis; et eórum semper protectióne deféndi et ætérna societáte gaudére. Per Christum Dóminum nostrum.
+= O God, who in thine unspeakable providence dost deign to send thy holy Angels to guard us: grant to those who beseech thee both to be always defended by their protection, and to rejoice in their company for ever. Through Christ our Lord.
+%N
+R Postea manu dextera producens signum crucis super pueros, benedicit eos, dicens:
+= Afterwards, making the sign of the cross over the children with his right hand, he blesses them, saying:
+~ Making the sign of the cross over the children with his right hand, he says:
+P Benedícat vos Deus, et custódiat corda vestra et intelligéntias vestras, Pater et Fílius ✠ et Spíritus Sanctus.
+= May God bless you, and keep your hearts and your understandings, the Father, and the Son ✠, and the Holy Ghost.
+%N
+R Deinde aspergat pueros aqua benedicta per modum crucis.
+= Then let him sprinkle the children with holy water in the form of a cross.
+~ He sprinkles the children with holy water in the form of a cross.
+@ blas | people | Benedictio candelarum in festo S. Blasii Episc. et Mart. | Candles and throats, on St Blaise’s day | 128
+%s
+%Ab
+%D
+#129
+%O
+P Omnípotens et mitíssime Deus, qui ómnium mundi rerum diversitátes solo Verbo creásti et ad hóminum reformatiónem illud idem Verbum per quod facta sunt ómnia, incarnári voluísti: qui magnus es et imménsus, terríbilis atque laudábilis, ac fáciens mirabília: pro cujus fídei confessióne gloriósus Martyr et Póntifex Blásius, diversórum tormentórum génera non pavéscens martyrii palmam felíciter est adéptus: quique eídem inter cæteras grátias hanc prærogatívam contulísti, ut quoscúmque gútturis morbos tua virtúte curáret; majestátem tuam supplíciter exorámus, ut non inspéctu reátus nostri, sed ejus placátus méritis et précibus, hanc ceræ creatúram bene ✠ dícere, ac sanctificáre tua venerábili pietáte dignéris, tuam grátiam infundéndo: ut omnes, quorum colla per eam ex bona fide tacta fúerint, a quocúmque gútturis morbo ipsíus passiónis méritis liberéntur, et in Ecclésia sancta tua sani et hílares tibi gratiárum réferant actiónes, laudéntque nomen tuum gloriósum, quod est benedíctum in sæcula sæculórum. Per Dóminum nostrum Jesum Christum Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.
+= Almighty and most gentle God, who by thy Word alone didst create all the many things of the world, and for the remaking of men didst will that the same Word, by whom all things were made, should become incarnate; who art great and boundless, terrible and worthy of praise, and doest wonders: for the confession of whose faith the glorious Martyr and Bishop Blaise, not fearing the many kinds of torment, happily won the palm of martyrdom; and who, among other graces, didst bestow on him this gift, that by thy power he should heal all diseases of the throat: we humbly beseech thy majesty that, looking not on our guilt, but appeased by his merits and prayers, thou wouldst deign in thy worshipful kindness to bless ✠ and sanctify this creature of wax, pouring thy grace into it: that all whose necks shall in good faith be touched with it may be delivered from every disease of the throat by the merits of his passion, and, healthy and glad, may give thee thanks in thy holy Church, and praise thy glorious name, which is blessed for ever and ever. Through our Lord Jesus Christ thy Son: Who liveth and reigneth with thee in the unity of the Holy Ghost, God, for ever and ever.
+%N
+%n1
+#130
+R Deinde Sacerdos terminata Missa, deposita casula et manipulo, accensis duobus cereis, ac in modum crucis aptatis, apponens illos sub mento gutturi cujusvis benedicendorum, ipsis ante Altare genuflectentibus, dicat:
+= Then let the priest, when Mass is ended, having laid aside the chasuble and maniple, with two candles lit and joined in the form of a cross, placing them under the chin at the throat of each of those to be blessed, as they kneel before the altar, say:
+~ When Mass is over the priest lays aside the chasuble and maniple. Two of the candles are lit and joined in the form of a cross. He holds them under the chin, at the throat of each person kneeling before the altar, and says:
+P Per intercessiónem sancti Blásii, Epíscopi et Mártyris, líberet te Deus a malo gútturis et a quólibet álio malo. In nómine Patris et Fílii, et Spíritus Sancti. Amen.
+= By the intercession of Saint Blaise, Bishop and Martyr, may God deliver thee from every disease of the throat, and from every other evil. In the name of the Father, and of the Son, and of the Holy Ghost. Amen.
+@ osten | altar | Benedictio ostensorii pro SS. Sacramento fidelium venerationi exponendo | A monstrance | 130
+%s
+%a
+%d
+%O
+P Omnípotens sempitérne Deus, vásculum istud pro Fílii tui Dómini nostri Jesu Christi Córpore fidélium veneratióni exponéndo fabrefáctum, bene ✠ dícere et sancti ✠ ficáre dignáre: ut omnes qui eúmdem Unigénitum in hoc sæculo pio afféctu venerántur, et in futúro perpétuam pietátis suæ mercédem accípiant. Per eúmdem Christum Dóminum nostrum.
+= Almighty everlasting God, deign to bless ✠ and sanctify ✠ this vessel, made for showing the Body of thy Son, our Lord Jesus Christ, to the veneration of the faithful: that all who in this world venerate the same Only-begotten with devout affection may receive in the world to come the everlasting reward of their devotion. Through the same Christ our Lord.
+%N
+%1

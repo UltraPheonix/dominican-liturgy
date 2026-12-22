@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""chant.py: the chant of the rites (Joseph, 22 Dec 2026: "Make sure that the rites that need chant have chant", "Make sure that all the chant also makes it on the library").
+Writes data/rites/chant.json (for js/rites.js), data/chant/op/Ta1-5.gabc and gabc/op13-tedeum.gabc (the Te Deum), gabc/op-hyf-o7240.gabc (Veni Creator whole).
+
+What the books say is sung: at the clothing the hymn Veni Creator (Processionarium 1913 p. 148, 1930 p. 153) and the Te Deum (1913 p. 147, 1930 p. 154 "cantetur"), and nothing else in the rites that stand
+on the site so far. The Anointing is said (the Our Father "sine nota"), the Professions and the blessings are spoken ("dicat"). For the antiphons of the blessings that have a melody in the Order's own books
+the chant is offered folded, with its book. "O lumen Hespériæ" (Formularium p. 14) has no melody in any book here.
+
+The Te Deum was read note by note from three books, 22 Dec 2026, by a reader of the staves and by eye: Processionarium 1913 pp. 120-123, Processionarium 1930 pp. 120-124, Antiphonarium 1933 pp. 140*-143*.
+The notes are the same in all three. The bars of 1930 and 1933 are the same; 1913 has the small strokes between the words as well. (The file the site had before, from GregoBase, had "ventúrus" the wrong way
+round, two liquescents upside down, and a quilisma in "ergo" that no book prints.)"""
+import json, os, re
+W = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+TD33 = """(c4) Te(e) De(gh)um(h) (::) lau(hg~)dá(hj)mus:(ih) (:) te(e) Dó(gh)mi(h)num(h) con(g)fi(hi)té(iHG)mur.(g) (::)
+Te(gi) æ(h)tér(j)num(i) Pa(hi)trem,(h) (:) o(e)mnis(g) ter(h)ra(h) ve(g)ne(hi)rá(iHG)tur.(g) (::)
+Ti(gi)bi(h) o(j)mnes(i) An(hi)ge(hg)li,(h) (:) ti(e)bi(g) cæ(h)li(h) et(h) u(h)ni(h)vér(h)sæ(h) Po(g)te(hi)stá(iHG)tes,(g) (::)
+Ti(gi)bi(h) Ché(j)ru(i)bim(h) et(h) Sé(hi)ra(hg)phim(h) (:) in(e)ces(g)sá(h)bi(h)li(h) vo(h)ce(g) pro(hi)clá(iHG)mant:(g) (::)
+San(ghj)ctus,(ih) (::) San(eghj)ctus,(ih) (::) San(eghj)ctus,(ih) (:) Dó(h)mi(h)nus(h) De(g)us(hi) Sá(i)ba(hg)oth.(g) (::)
+Ple(gi)ni(h) sunt(h) cæ(j)li(i) et(h) ter(hi)ra(h) (:) ma(e)je(g)stá(h)tis(h) gló(h)ri(g)æ(hi) tu(iHG)æ.(g) (::)
+Te(gih) glo(j)ri(i)ó(hi)sus(h) (:) A(h)po(h)sto(h)ló(g)rum(hi) Cho(iHG)rus,(g) (::)
+Te(gih) Pro(j)phe(i)tá(hi)rum(h) (:) lau(h)dá(h)bi(g)lis(hi) nú(i)me(hg)rus,(g) (::)
+Te(gih) Már(j)ty(i)rum(h) can(h)di(h)dá(hi)tus(h) (:) lau(h)dat(g) ex(hi)ér(i)ci(hg)tus.(g) (::)
+Te(gi) per(h) or(j)bem(i) ter(h)rá(hi)rum(h) (:) san(e)cta(gh) con(h)fi(h)té(h)tur(g) Ec(hi)clé(i)si(hg)a:(g) (::)
+Pa(ghj)trem(ih) (:) im(h)mén(h)sæ(h) ma(g)je(hi)stá(iHG)tis,(g) (::)
+Ve(gi)ne(h)rán(j)dum(i) tu(h)um(h) ve(hi)rum(h) (:) et(h) ú(h)ni(g)cum(hi) Fí(i)li(hg)um,(g) (::)
+San(ghj)ctum(ih) quo(hi)que(h) (:) Pa(h)rá(hg)cli(h)tum(hi) Spí(i)ri(hg)tum.(g) (::)
+Tu(gh) Rex(h) gló(hg)ri(h)æ,(hi) (;) Chri(g)ste.(e) (::)
+Tu(e) Pa(gh)tris(h) (;) sem(h)pi(h)tér(hg)nus(h) es(hi) Fí(g)li(e)us.(e) (::)
+Tu,(e) ad(g) li(h)be(h)rán(h)dum(h) su(h)sce(h)ptú(g)rus(hi) hó(i)mi(hg)nem,(h) (::) non(e) hor(g)ru(h)í(h)sti(h) Vír(hg~)gi(h)nis(hi) ú(g)te(e)rum.(e) (::)
+Tu(e) de(g)ví(h)cto(h) mor(h)tis(g) a(hi)cú(i)le(hg)o,(h) (:) a(e)pe(g)ru(h)í(h)sti(h) cre(h)dén(i)ti(h)bus(h) (;) re(hg~)gna(h) cæ(hi)ló(g)rum.(e) (::)
+Tu(e) ad(g) déx(h)te(h)ram(h) De(g)i(hi) se(hg)des(h) (:) in(h) gló(hg)ri(h)a(hi) Pa(g)tris.(e) (::)
+Ju(gh)dex(h) cré(i)de(h)ris(h) (;) es(hg)se(h) ven(hi)tú(g)rus.(e) (::)
+Te(e) er(gh~)go(h) quǽ(h)su(h)mus,(h) (;) tu(h)is(h) fá(h)mu(g)lis(hi) súb(i)ve(hg)ni,(h) (:) quos(e) pre(g)ti(h)ó(h)so(h) sán(i)gui(h)ne(hg) re(h)de(hi)mí(g)sti.(e) (::)
+Æ(f)tér(fe)na(df) fac(eDC) (;) cum(c) San(e)ctis(f) tu(g)is(g) (;) in(g) gló(g)ri(g)a(g) nu(h)me(f)rá(gFE)ri.(e) (::)
+Sal(c)vum(df) fac(f) pó(f)pu(f)lum(f) tu(f)um,(f) Dó(d)mi(f)ne,(eDC) (:) et(c) bé(df)ne(f)dic(f) (;) he(f)re(fe)di(d)tá(f)ti(gh) tu(gFE)æ.(e) (::)
+Et(f) re(fe)ge(d) e(f)os,(eDC) (;) et(c) ex(df)tól(f)le(d) il(g)los(g) (;) us(g)que(g) in(h) æ(f)tér(gFE)num.(e) (::)
+Per(e) sín(g)gu(h)los(hg) di(hj)es(ih) (:) be(h)ne(hg)dí(hi)ci(g)mus(g) te.(e) (::)
+Et(e) lau(g)dá(h)mus(h) no(h)men(h) tu(h)um(g) in(hi) sǽ(i)cu(hg)lum,(h) (:) et(h) in(h) sǽ(hg)cu(h)lum(hi) sǽ(g)cu(e)li.(e) (::)
+Di(e)gná(g)re,(h) Dó(h)mi(h)ne,(g) (;) di(hi)e(i) i(hg)sto(h) (:) si(e)ne(g) pec(h)cá(h)to(h) nos(hg) cu(h)sto(hi)dí(g)re.(e) (::)
+Mi(e)se(g)ré(h)re(h) no(g)stri,(hi) Dó(i)mi(hg)ne:(h) (:) mi(h)se(hg)ré(h)re(hi) no(g)stri.(e) (::)
+Fi(e)at(g) mi(h)se(h)ri(h)cór(h)di(h)a(h) tu(h)a,(h) Dó(h)mi(g)ne,(hi) su(i)per(hg) nos,(h) (:) quem(e)ád(g)mo(h)dum(h) spe(h)rá(hg)vi(h)mus(hi) in(g) te.(e) (::)
+In(c) te,(df) Dó(fe)mi(d)ne,(f) spe(gh)rá(gfgf)vi:(ed) (:) non(c) con(df)fún(fe)dar(dc) (;) in(f) æ(gh)tér(gfgf/fe~)num.(e) (::)"""
+# the bars of 1913 after each word that has one there and not in 1930, or another: [verse from 1, word from 1, bar]; '' = the bar of 1930 is not in 1913
+B13 = {1: {5: ';4'}, 2: {1: ';6', 3: ':', 5: ';4'}, 3: {1: ';6', 5: ';4', 7: ';4'}, 4: {1: ';6', 2: ';4', 6: ';4'}, 5: {4: ';4'}, 6: {2: ';6', 6: ';4'}, 7: {1: ';6', 3: ';6'}, 8: {1: ';6', 3: ';6'},
+       9: {1: ';6', 2: ';4'}, 10: {1: ';6', 5: ';4', 6: ';4'}, 12: {1: ';6', 5: ';6'}, 14: {2: ';4', 3: ''}, 15: {2: ';4', 3: ';4'}, 16: {3: ';4', 4: ';6', 5: ':', 7: ';4'}, 17: {2: ';4', 5: ';4', 6: ';4', 7: ';4'},
+       18: {3: ';4'}, 19: {1: ';6', 2: '', 3: ';4'}, 20: {2: ';4', 5: ';6', 8: ';4'}, 21: {7: ';4'}, 22: {2: ';1', 4: ';1', 8: ';4'}, 23: {2: ';1', 6: ';4'}, 24: {2: ';4'}, 25: {2: ';4', 4: ';4', 9: ';6'},
+       26: {1: ';4', 6: ';4'}, 27: {1: ';4', 4: ';4'}, 28: {1: ';4', 3: ';4', 4: ';6', 7: ';4', 8: ';4'}, 29: {2: ';1', 3: ';1'}}
+TOK = re.compile(r'([^()\n]*)\(([^)]*)\)')
+def words(v):
+    """[[syllables], bar] of a verse"""
+    out = []
+    for t, n in TOK.findall(v):
+        if re.fullmatch(r'[cf]b?\d', n): continue
+        if re.match(r'[:;,]', n): out[-1][1] = n; continue
+        if t[:1] in (' ', '') and t.strip() or not out: out.append([[], ''])
+        out[-1][0].append((t.strip(), n))
+    return out
+def write(ws): return ' '.join(''.join('%s(%s)' % s for s in w) + (' (%s)' % b if b else '') for w, b in ws)
+V33 = TD33.split('\n')
+def td13():
+    out = []
+    for i, v in enumerate(V33, 1):
+        ws = words(v)
+        for k, b in B13.get(i, {}).items(): ws[k - 1][1] = b
+        out.append(('(c4) ' if i == 1 else '') + write(ws).replace('ǽ', 'æ'))   # (the type of 1913 has no accented æ)
+    return out
+V13 = td13()
+# ---- Veni Creator: the first strophe as the books print it, the others to the same notes (their words from the same pages)
+NOTES = ['e f ed e fe h ih h', 'h e f h ih i j i', 'h ij hg fe hi e ef h', 'gh f ed f fgf e d e']
+BARS = ['::', ':', ';', '::']
+VC = ['''Ve-ni Cre-á-tor Spí-ri-tus, | Men-tes tu-ó-rum ví-si-ta, | Im-ple su-pér-na grá-ti-a | Quæ tu cre-á-sti pé-cto-ra.''',
+ '''Qui Pa-rá-cli-tus dí-ce-ris, | Do-num De-i al-tís-si-mi, | Fons vi-vus, i-gnis, cá-ri-tas, | Et spi-ri-tá-lis ún-cti-o.''',
+ '''Tu se-pti-fór-mis mú-ne-re, | Dex-træ De-i tu dí-gi-tus, | Tu ri-te pro-mís-sum Pa-tris, | Ser-mó-ne di-tans gút-tu-ra.''',
+ '''Ac-cén-de lu-men sén-si-bus, | In-fún-de_a-mó-rem cór-di-bus, | In-fír-ma no-stri cór-po-ris, | Vir-tú-te fir-mans pér-pe-ti.''',
+ '''Ho-stem re-pél-las lón-gi-us, | Pa-cém-que do-nes pró-ti-nus: | Du-ctó-re sic te præ-vi-o, | Vi-té-mus o-mne nó-xi-um.''',
+ '''Per te sci-á-mus da Pa-trem, | No-scá-mus at-que Fí-li-um, | Te u-tri-ús-que Spí-ri-tum, | Cre-dá-mus o-mni tém-po-re.''',
+ '''Sit laus Pa-tri cum Fí-li-o, | San-cto si-mul Pa-rá-cli-to: | No-bís-que mit-tat Fí-li-us | Cha-rís-ma san-cti Spí-ri-tus.''']
+def strophe(s, ed):
+    if ed != '1913': s = s.replace('præ-vi-o', 'prǽ-vi-o').replace('Cha-rís-ma san-cti', 'Cha-rís-ma San-cti')
+    if ed == '1930': s = s.replace('Ve-ni Cre', 'Ve-ni, Cre')
+    out = '(c3)'
+    for li, (l, n, b) in enumerate(zip(s.split('|'), NOTES, BARS)):
+        n = n.split(); sy = [[x.replace('_', '‿') for x in w.split('-')] for w in l.split()]; k = 0
+        for w in sy:
+            out += ' '
+            for x in w: out += '%s(%s)' % (x, n[k]); k += 1
+        assert k == len(n), (l, k, len(n))
+        out += ' (%s)' % b
+    return out
+AMEN = ' A(efe)men.(de) (::)'   # Antiphonarium 1933, p. 13: Modus cantandi Amen post Hymnos, VII et VIII
+def veni(ed): v = [strophe(s, ed) for s in VC]; v[-1] += AMEN; return v
+def op(f): return open(os.path.join(W, f), encoding='utf-8').read().split('%%')[-1].strip().replace('\n', ' ')
+def first(g, end):   # as far as the words the blessing prints
+    i = g.index(end) + len(end); return g[:i] + ' (::)'
+AS = op('gabc/7347.gabc'); VI = op('gabc/7348.gabc'); SU = op('data/chant/op/4578.gabc').replace('con(h)fu(ij)', 'con(h)fú(ij)').replace('trix :(e)', 'trix:(e)')
+CH = {
+ 'veni13': dict(mode='8', src='Processionarium 1913, p. 148; the Amen as in the Antiphonarium of 1933, p. 13', v=veni('1913')),
+ 'veni30': dict(mode='8', src='Processionarium 1930, p. 153; the Amen as in the Antiphonarium of 1933, p. 13', v=veni('1930')),
+ 'td13': dict(mode='4', src='Processionarium 1913, pp. 120-123', v=V13), 'td30': dict(mode='4', src='Processionarium 1930, pp. 120-124', v=V33),
+ 'adsit': dict(mode='1', src='Ecclesiasticum Officium O.P. Triduo ante Pascha, 1927, p. 93', v=[op('gabc/op-abl-a18.gabc')]),
+ 'asper': dict(mode='7', src='Graduale O.P. 1950, p. V', v=[AS[:AS.index('<sp>V/</sp>')].strip()]),
+ 'vidi': dict(mode='8', src='Graduale O.P. 1950, p. VI', v=[VI[:VI.index('<sp>V/</sp>')].replace('*(::)', '(::)').strip()]),
+ 'sub': dict(mode='7', src='Completorium O.P. 1949, p. 94', v=[SU[:SU.index('<c>')].strip()]),
+ 'viam': dict(mode='', src='', v=[op('data/chant/op/J1-75-1.gabc')])}
+CH['sub']['v'] = [CH['sub']['v'][0].replace('  ', ' ')]
+CH['viam']['src'] = 'Antiphonarium O.P. 1862, vol. 1 (pdf 75)'
+CH['vidi']['v'] = [CH['vidi']['v'][0].replace('  ', ' ').replace('(::Z)', '(::)')]
+def say(v):   # the words of a score, for comparing with the words of the rite
+    t = re.sub(r'\([^)]*\)', '', re.sub(r'<[^>]*>', '', v)).replace('‿', ' ')
+    return norm(t)
+def norm(t): return re.sub(r'[^a-zà-ÿœǽ]', '', re.sub(r'\*[^*]*\*(?= [A-Z])', '', t).lower().replace('ae', 'æ').replace('oe', 'œ').replace('j', 'i'))
+SING = {   # the antiphons of the blessings that have a melody: how they begin, and the score
+ 'Adsit nobis propítius': 'adsit', 'Aspérges me, Dómine, hyssópo': 'asper', 'Vidi aquam egrediéntem': 'vidi', 'Sub tuum præsídium': 'sub', 'In viam pacis dírige': 'viam'}
+def dress(v, line):
+    """the words of a score take the capitals, commas and stops of the page (as the rite prints that verse)"""
+    m = re.match(r'\([cf]b?\d\) ?', v); head = m.group(0) if m else ''; ws = words(v); W1 = line.replace(' / ', ' ').split(); k = 0
+    amen = W1[-1] == 'Amen.'
+    for w, b in ws:
+        t = ''.join(x for x, n in w); q = W1[k].replace(' ', ''); k += 1
+        while '‿' in t and norm(q) != norm(t): q += '‿' + W1[k]; k += 1
+        assert norm(q.replace('‿', '')) == norm(t.replace('‿', '')), (t, q, line)
+        x0, n0 = w[0]; w[0] = (q[0] + x0[1:], n0); x1, n1 = w[-1]; w[-1] = (re.sub(r'[,;:.!?]+$', '', x1) + (re.search(r'[,;:.!?]*$', q).group(0)), n1)
+    assert k == len(W1), (k, W1)
+    return head + write(ws)
+def tie(rite):
+    """the lines of a rite get their notes: g = the notes stand for the Latin; s = the notes are offered below it"""
+    n = 0
+    for ed, e in rite['editions'].items():
+        for p in e['parts']:
+            hy = td = 0
+            for l in p['lines']:
+                if rite['id'] == 'habit' and l.get('hy'): l['g'] = 'veni%s.%d' % (ed[2:], hy); hy += 1
+                elif rite['id'] == 'habit' and l.get('fold') == 'Te Deum' and l.get('ve'): l['g'] = 'td%s.%d' % (ed[2:], td); td += 1
+                elif rite['id'] == 'blessings':
+                    for a, k in SING.items():
+                        if re.sub(r'^\*[^*]*\* ', '', l['la']).startswith(a): l['s'] = k
+                k = l.get('g') or l.get('s')
+                if not k: continue
+                n += 1; k, i = (k.split('.') + ['0'])[:2]
+                if l.get('g'): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'])
+                a, b = say(CH[k]['v'][int(i)]), norm(l['la'].replace(' / ', ' '))
+                assert a == b, (rite['id'], p['id'], k, i, a, b)
+            assert hy in (0, 7) and td in (0, 29), (hy, td)
+    return n
+def files():
+    json.dump(CH, open(os.path.join(W, 'data/rites/chant.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    head = lambda name, part, mode, book, note: 'name:%s;\noffice-part:%s;\nmode:%s;\nbook:%s;\ntranscriber:Read from the pages for dominicanrite.com, 22 December 2026;\ncommentary:%s;\n%%%%\n' % (name, part, mode, book, note)
+    w = lambda f, t: open(os.path.join(W, f), 'w', encoding='utf-8').write(t + '\n')
+    w('data/chant/op/Ta1-5.gabc', head('Te Deum laudámus', 'Hymnus', 4, 'Antiphonarium O.P. 1933, pp. 140*-143*; Processionarium O.P. 1930, pp. 120-124', 'All kneel at the verse Te ergo quæsumus') + '\n'.join(CH['td30']['v']))
+    w('gabc/op13-tedeum.gabc', head('Te Deum laudámus', 'Hymnus', 4, 'Processionarium O.P. 1913, pp. 120-123', 'The same notes as in the books of 1930 and 1933; the small strokes between the words are those of 1913. All kneel at the verse Te ergo quæsumus') + '\n'.join(CH['td13']['v']))
+    v = [x.replace('Veni, Cre', 'Veni Cre').replace('Ve(e)ni,(f)', 'Ve(e)ni(f)') for x in CH['veni30']['v']]; w('gabc/op-hyf-o7240.gabc', head('Veni Creátor Spíritus', 'Hymnus', 8, 'Antiphonarium O.P. 1933, pp. 520-521; Processionarium O.P. 1930, pp. 153-154, and 1913, pp. 148-149', 'The books print the notes with the first strophe; the others are sung to the same notes. The Amen: Antiphonarium 1933, p. 13')
+      + v[0] + ' ' + ' '.join('%d. %s' % (i, x.replace('(c3) ', '', 1)) for i, x in enumerate(v[1:], 2)))
+    for f, a, b in (('data/chant/op/4578.gabc', 'con(h)fu(ij)gi(ji)mus', 'con(h)fú(ij)gi(ji)mus'), ('data/chant/op/4578.gabc', 'trix :(e)', 'trix:(e)')):   # an accent and a space
+        t = open(os.path.join(W, f), encoding='utf-8').read()
+        if a in t: w(f, t.replace(a, b).rstrip('\n'))
