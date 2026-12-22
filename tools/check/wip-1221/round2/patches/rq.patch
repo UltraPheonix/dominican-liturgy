@@ -189,13 +189,6 @@ index ddb487c8..fd968450 100644
 @@ -1 +1 @@
 -(c4) A(fgffe)spi(c)ci(d)é(fg)bam(fefg/gf) (::) in(f) vi(ixfhiHG)su(i) noc(high)tis,(gf) (;) et(fh) ec(jhj)ce(kj)(;)(jhjghggf) (;) in(f/fe) nú(g)bi(h)bus(ghg) cæ(fgh/GFg)li(gf) (:) Fí(c)li(d)us(fgf) (;) hó(ffe)mi(g)nis(ghjHG/ixhiHG) (;) ve(f)ni(f)é(fghGFg)bat:(gf) (:) et(f) da(ghgh)(;)(jkjk)tum(ij) est(h/ixij) (;) e(gf)i(fgh) (;) re(hGFE/ghggf)gnum(gf) (:) et(g) ho(ffdf)(;)(cdffdf)nor:(cd) *(::) Et(cd) om(ffg)nis(f) (;) pó(ixgighi)pu(i)lus,(i) (;) tri(iiHG)bus(i) (;) et(i) lin(high)gua(gf) (;) sér(fghghFED/fg)vi(h)ent(ghg) (;) e(fgh/GF)i.(gf) <sp>V/</sp>.(::) Po(f)té(ixfgi)stas(ihiHG/hg) (;) e(hijk)jus,(j) po(j)té(j)stas(j) æ(j)tér(jk)na,(j) (;) quæ(j) non(ixj/IH) au(i)fe(ghg)ré(fe/gh)tur:(gf) (:) et(c) re(d)gnum(f) e(fg)jus,(f) (;) quod(f) non(ghf) cor(fe)rum(ixfgi)pé(ighihG)tur.(gh/Gf/gf) *(::) Et.(cd) (::)
 +(c4) A(fgffe)spi(c)ci(d)é(fg)bam(fefg/gf) (::) in(f) vi(ixfhiHG)su(i) noc(high)tis,(gf) (;) et(fh) ec(jhj)ce(kj)(;)(jhjghggf) (;) in(f/fe) nú(g)bi(h)bus(ghg) cæ(fgh/GFg)li(gf) (:) Fí(c)li(d)us(fgf) (;) hó(ffe)mi(g)nis(ghjHG/ixhiHG) (;) ve(f)ni(f)é(fghGFg)bat:(gf) (:) et(f) da(ghgh)(;)(jkjk)tum(ij) est(h/ixij) (;) e(gf)i(fgh) (;) re(hGFE/ghggf)gnum(gf) (:) et(g) ho(ffdf)(;)(cdffdf)nor:(cd) *(::) Et(cd) om(ffg)nis(f) (;) pó(ixgighi)pu(i)lus,(i) (;) tri(iiHG)bus(i) (;) et(i) lin(high)guæ(gf) (;) sér(fghghFED/fg)vi(h)ent(ghg) (;) e(fgh/GF)i.(gf) <sp>V/</sp>.(::) Po(f)té(ixfgi)stas(ihiHG/hg) (;) e(hijk)jus,(j) po(j)té(j)stas(j) æ(j)tér(jk)na,(j) (;) quæ(j) non(ixj/IH) au(i)fe(ghg)ré(fe/gh)tur:(gf) (:) et(c) re(d)gnum(f) e(fg)jus,(f) (;) quod(f) non(ghf) cor(fe)rum(ixfgi)pé(ighihG)tur.(gh/Gf/gf) *(::) Et.(cd) (::)
-diff --git a/data/chant/op/Ta1-305.gabc b/data/chant/op/Ta1-305.gabc
-index fd0fa579..108183e7 100644
---- a/data/chant/op/Ta1-305.gabc
-+++ b/data/chant/op/Ta1-305.gabc
-@@ -1 +1 @@
--(c4) In(c) ad(d)vén(cdef)tu(e) (::) sum(e)mi(fg) Re(gFDe)gis(e) mun(dh)dén(h)tur(g~h) cor(hih)da(gf) hó(ghg)mi(fd)num,(e) (;) ut(efgFE) di(de)gne(ddc) am(c)bu(de)lé(fe)mus(d) in(dg) oc(gf)cúr(gh)sum(gf) il(de)lí(e)us(e) (;) qui(cdef)a(e) ec(e)ce(fg) vé(gf)ni(dc)et(c) et(d) non(e~f) tra(de)dá(e)bit.(e) (::)
-+(c4) In(c) ad(d)vén(cdef)tu(e) (::) sum(e)mi(fg) Re(gFDe)gis(e) mun(dh)dén(h)tur(g~h) cor(hih)da(gf) hó(ghg)mi(fd)num,(e) (;) ut(efgFE) di(de)gne(ddc) am(c)bu(de)lé(fe)mus(d) in(dg) oc(gf)cúr(gh)sum(gf) il(de)lí(e)us(e) (;) qui(cdef)a(e) ec(e)ce(fg) vé(gf)ni(dc)et(c) et(d) non(e~f) tar(de)dá(e)bit.(e) (::)
 diff --git a/data/chant/op/Ta2a-735.gabc b/data/chant/op/Ta2a-735.gabc
 index 97ed3d9f..31379822 100644
 --- a/data/chant/op/Ta2a-735.gabc
@@ -238,13 +231,6 @@ index d3f13ee6..45cee690 100644
 @@ -1 +1 @@
 -(f3) O(h) Dó(h)mine(hGF/f) (::) sal(fh)vum(f) me(e) fac:(fh) (:) fac:(hf) O(h) Dó(j)mi(iji)(;) ne,(g) bene(h) pro(i)spe(ef)rá(f)re,(f) al(e)le(ef)lu(f)ia.(f) (::)
 +(f3) O(h) Dó(h)mi(hGF)ne(f) (::) sal(fh)vum(f) me(e) fac:(fh) (:) o(hf) Dó(h)mi(j)ne,(iji) (;) be(g)ne(h) pro(i)spe(ef)rá(f)re.(f) <i>T. P.</i>(::) Al(e)le(ef)lú(f)ia.(f) (::)
-diff --git a/data/chant/op/Ta3-697.gabc b/data/chant/op/Ta3-697.gabc
-index 85579d5d..e4d7ab23 100644
---- a/data/chant/op/Ta3-697.gabc
-+++ b/data/chant/op/Ta3-697.gabc
-@@ -1 +1 @@
--(c4) Lon(g)ge(h) fe(h)cí(g)sti(g) (::) sti(j) notos(h/j) meos(i/h) a(h) (;) me;(jk) trá(ij)di(hg)tussum,(h) et(g) non(e) e(f)gre(gh)di(h)é(g)bar.(g) (::)
-+(c4) Lon(g)ge(h) fe(h)cí(g)sti(g) (::) no(j)tos(h) me(j)os(i) a(h) me:(h) (;) trá(jk)di(ij)tus(hg) sum,(h) et(g) non(e) e(f)gre(gh)di(h)é(g)bar.(g) (::)
 diff --git a/data/chant/op/Ta3-935.gabc b/data/chant/op/Ta3-935.gabc
 index faf57fa7..bf936eaf 100644
 --- a/data/chant/op/Ta3-935.gabc

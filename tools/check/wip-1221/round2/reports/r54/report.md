@@ -4,7 +4,7 @@ Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, monta
 
 ## Method
 - The unchanged builder rebuilds v615 letter for letter in Latin, except 26 days: 24 whose rule (rub54 no. 18, eve of an impeded feast) was already in the code but not in the data, 2027-08-26
-  (hymn "Iste Conféssor" of a day that is not the day of death, rule of v600) and 2027-01-23 (Benedicámus with double Allelúia, rub54 no. 28, not settled: left as live).
+  (hymn "Iste Conféssor" of a day that is not the day of death, rule of v600) and 2027-01-23 (Benedicámus with double Allelúia: settled below, no. 23).
 
 ## Corrections (all year unless dates are named)
 1. rub54 17, 18, 19 (Memoriæ of one Common) -> § XXXII.7 (p. [42], pdf 62); lists pp. 42*, 50*, 53*, 59*, 68*, 70*, 76*, 84*, 87*, 100*, 109*, 111* (images); Ordo 1944, 14 Jan., 6 and 20 Oct.
@@ -12,8 +12,8 @@ Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, monta
 2. part54a A3 (Our Lady at Saturday Vespers) -> p. 398 (pdf 476, image) "in ij Vesperis"; Ordo 1944 -> js/orank.js day().
 3. part54a A4 (Our Lady beside a Duplex at II Vespers) -> p. 398, p. 45 (images) -> js/orank.js day().
 4. Mutanda et corrigenda (pdf 2129, image, read whole):
-   - § XXVI.4, § XXXII.9 and the Psalter's rubrics: Our Lady and the Cross on Sundays within a solemn octave -> js/orank.js laudsMemoriae: 18 Apr. (and the Cross on 17 Apr. Vespers), 4 July Lauds, 7 Nov. Lauds.
-   - § XXXIX.1: Athanasian Creed -> js/orank.js: 4 July, 7 Nov.
+   - § XXVI.4, § XXXII.9 and the Psalter's rubrics: Our Lady and the Cross on Sundays within a solemn octave: HELD for D2/D3 (see below).
+   - § XXXIX.1: Athanasian Creed: HELD (see below).
    - pp. 9*, 74*, 96*, title of the Homily -> b24/assemble24.py mutanda().
    - p. 50* "Nos solve": was right. Calendar 24 July (S. Christina at Lauds only): was right. § XXXIII.1, titles of Lauds, title p. 193: no place on the site changes.
 5. rub54 21 (last responsory begun twice; third responsory of ferias and of the I Nocturn) -> pp. 213, 399, 435 (pdf 291, 477, 513, images) -> b24/finish24.py one_reprise.
@@ -28,3 +28,37 @@ Work files: /tmp/r54 (diff tool dl.py, viewer v.py, line cropper wcrop.py, monta
 14. lat54: every word seen on its page line -> b24/fix/reading.json (words, split), MISPRINTS (lumen vitæ, p. 50*).
 15. rub54 6 (16 Aug.) -> § XXVIII.1 b and "Festa feriata" (p. [35]) -> js/orank.js feriata.
 16. rub54 10, 29 Nov. -> § XXXVII.1 -> js/orank.js. 17. rub54 11 -> § XXIX.9, Notanda 7 -> js/orank.js.
+
+### Second part (22 Dec, 03:10-04:20), with the gate check /tmp/qc/out/gate54/report.md
+17a. rub54 2, Compline psalms of the feria -> § XII.6 (p. [23]), p. 1407 (pdf 1483) -> js/orank.js complinePsalms -> 21 Apr., 5, 6, 27 July, 26 Aug.
+18. gate54 (1), S. Pius X, 3 Sept.: lost his lesson, the opening of his hymn and his Gospel when 2 Sept. was built before him -> b24/sancti24.py build_day, auto_ok (a feast set up from its label always goes
+    through auto_day); built after 2 Sept. and alone: the same file. English of the lesson: AI (en24.json, batch r54); Gospel: Douay.
+19. gate54 (2), 26 Aug. Vespers -> p. 75* (pdf 1975, image) -> the rule was in the builder, the day had not been rebuilt.
+20. gate54 (3) / rub54 23, title of the Gospel at Matins -> pdf 574, 576, 1585, 308 (images) -> 4 March (the page prints "santi": MISPRINTS, assemble24.py; sancti24.lessons), 6 March (with "Cap. 8"; season24.feria_lessons),
+    14 Aug. (tempora24.vigil), 12 Dec. (adventus24.sunday). (rub54 on 1 March "Cap. 1": still to do, D2.)
+21. gate54 (4), 29 June R. vj, "— Glória. — Quia cecidérunt caténæ." supplied with a note -> pdf 1443 and 1539 (images) -> sancti24.gloria_sup.
+22. gate54 (5), 25 May Compline -> § XXVI n. 2 (pdf 50, image) -> tools/office/allel24.py OPEN emptied.
+23. gate54 (7) / rub54 28, 23 Jan. Vespers, SETTLED -> § XXXI n. 3 (pdf 59, image): the major Sunday has whole Vespers against any feast "quod non sit Totum Duplex I aut II classis"; S. Raymund is of the II class, so the
+    I Vespers of Septuagesima, whose close p. 431 (pdf 509, image) prints, are not said: plain "Benedicámus Dómino", as live. Ordo 1944, 5 Feb., has the double Allelúia where the Vespers are of the Sunday. The ruling of 18 Dec.
+    in rulings24.json is replaced; sancti24.finish.
+24. gate54 (8), the English -> new tool b24/merge54.py: LIVE NEW OUT. A row whose Latin is unchanged is kept as live, byte for byte; in a changed row each unchanged Latin line keeps the live English. assemble24.english() was already in fixed order
+    (own former file, en24, orig/ sorted); what varied was the order of the slips in a citation (Te Deum): sorted now.
+25. gate54 (a) 2, the figure 11 read as Roman II ("Homil. II", "cap. II", English "Homily 2"), and 1 read as I, in the sources of the Homilies -> 27 places seen on the images -> finish24.figures. Not at Prime (the Pretiosa is another helper's).
+26. A line the reader had dropped, found by a new comparison of every Latin line with the second machine reading of its pages (/tmp/r54/skip.py): 25 Apr., Lectio j, "et quartum ánimal símile áquilæ volánti. Et" (pdf 1319, image)
+    -> fix/reading.json. No other dropped line of three words or more was found in the 380 days.
+27. 20 Jan., Lectio ix "criminabántur" (pdf 487, image; the reader: "criminbántur") -> fix/reading.json. 25 Sept. "innúmera totíus" (pdf 1703) -> fix/reading.json.
+28. 16 Aug. Vespers, Memoria of S. Hyacinth: versicle "Ora pro nobis beáte Hyacínthe", not the verse of the responsory (pdf 1596) -> sancti24.auto_mem_own.
+
+## Held for D2/D3, ready
+- /tmp/qc/out/r54/orank_mutanda_D2.patch: the Mutanda (pdf 2129) in the engine: the Memoriae of the Cross and of Our Lady on Sundays within a solemn octave (17 Apr. Vespers, 18 Apr., 4 July Lauds, 7 Nov. Lauds) and the Athanasian Creed (4 July, 7 Nov.).
+  With it orank_rules54.js gives 3 failures, because the checker quotes the text before its correction: rule CROSS (§ XXXII.10) must except only the privileged octaves and those of Our Lady; rule ATHAN (§ XXXIX.1) must read "et in fine diei Octavæ
+  Solemnis" (only the octave DAY, order 2, not a day within: order 9). Not mine to change.
+- Built and tested in a copy (/tmp/r54/W0): rub54 1, 5, 22; part54a B9, B10, B11; part54c A12.
+
+## Doubtful, left as they are
+- rub54 21 for 14 and 21 March: p. 515 has the whole responsory once in place of the Glória Patri, and p. 435 has it again in place of the Te Deum; the site says both.
+- rubricae_generales_1924.md and the Library page still print the rubrics without the Mutanda (not my files).
+- questions.json was not rewritten (it still holds the old question of 23 Jan.).
+
+## For Joseph
+- Preces on Ash Wednesday and Monday to Wednesday of Holy Week when a Duplex is commemorated. The ending of the Holy Name collect.

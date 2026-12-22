@@ -5,6 +5,13 @@ line_pairs.json: "la" = [old Latin line, new Latin line]; "en" = [new Latin line
 import glob, hashlib, json, os, sys
 H = os.path.dirname(os.path.abspath(__file__)); J = json.load(open(H + '/line_pairs.json', encoding='utf-8')); LA = dict(map(tuple, J['la'])); EN = dict(map(tuple, J['en'])); D = sys.argv[1]; W = '--write' in sys.argv
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]; C = json.load(open(D + '/common.json', encoding='utf-8')); n = m = days = 0
+# SHROUD: the invitatory of the Holy Shroud stood whole seven times (no space after the star): whole and half in turn
+INV = '<r>Ant.</r> Christum Dóminum, qui Passiónis suæ memóriam in sacra Síndone rénovat, * Veníte adorémus.'
+def shroud(A, E):
+    A = [INV if l == INV.replace('* V', '*V') else l for l in A]; k = [i for i, l in enumerate(A) if l == INV]
+    if len(k) == 7 and len(E) == len(A):
+        for i in k[1:6:2]: A[i], E[i] = '<r>Ant.</r> Veníte adorémus.', '<r>Ant.</r> O come, let us adore Him.'
+    return A, E
 for f in sorted(glob.glob(D + '/20??/*.json')):
     d = json.load(open(f, encoding='utf-8')); B = d.setdefault('b', {}); ch = False
     for rows in d['h'].values():
@@ -14,7 +21,8 @@ for f in sorted(glob.glob(D + '/20??/*.json')):
             e = (B.get(r[1]) or C.get(r[1], '')) if len(r) > 1 and r[1] else None
             if G != A: n += sum(x != y for x, y in zip(A, G)); r[0] = hid('\n'.join(G)); B[r[0]] = '\n'.join(G); ch = True; r[1:2] = [r[0]] if same else r[1:2]
             if e is not None and not same:
-                E = e.split('\n')
+                E = e.split('\n'); G2, E2 = shroud(list(G), list(E))
+                if G2 != G: n += sum(x != y for x, y in zip(G, G2)); m += 3; G = G2; E = E2; e = '\n'.join(E); r[0] = hid('\n'.join(G)); B[r[0]] = '\n'.join(G); r[1] = hid('en' + e); B[r[1]] = e; ch = True
                 if len(E) == len(G):
                     K = [EN.get(a, x) for a, x in zip(G, E)]
                     if K != E: m += sum(x != y for x, y in zip(E, K)); r[1] = hid('en' + '\n'.join(K)); B[r[1]] = '\n'.join(K); ch = True

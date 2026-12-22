@@ -2,13 +2,13 @@
 Worktree /tmp/wt-r09b (base v615), uncommitted. No .py file changed. Every correction below was read on the page image unless its line says otherwise. "pdf" = page of the pdf; vol. 1 pdf = page + 86. Dates: the days whose live text changed.
 
 ## 1. Summary
-- Live data (data/office1909): 1705 Latin lines changed on 344 days (1305 places where only accents or capitals change, 1023 where letters or stops change, most of these "allelúja" -> "allelúia"), the 23 marks "in præparatione" up to 28 February filled, 145 English lines. common.json and psalter/ unchanged. No row, Hour or title changed.
+- Live data (data/office1909): 1725 Latin lines changed on 344 days (1310 places where only accents or capitals change, 1046 where letters or stops change, most of these "allelúja" -> "allelúia"), the 23 marks "in præparatione" up to 28 February filled, 145 English lines. common.json and psalter/ unchanged. No row, Hour or title changed.
 - Sources: 35 changed files of tools/b09/fix and the new fix/tempora_hymni.json; also labels1909.json, lessons1909.json, propers_fix.json, psalter1909.json, read09/octave1909.json, read09/octfill.json, read09/pretiosa1909.json.
-- Rebuild with the unchanged builder, all 426 days, old texts against new: 744 distinct Latin pairs, 1427 places, 335 days; psalter the same. 128 placeholders gone, 2 line breaks, the rest words. One thing besides: on 30 June the builder no longer adds its rubric "℟℟. de Communi ... cum duplici Allelúia" at Terce, Sext and None, now that the feast has its own responsories.
+- Rebuild with the unchanged builder, all 426 days, old texts against new: 752 distinct Latin pairs, 1444 places, 335 days; psalter the same. 128 placeholders gone, 2 line breaks, the rest words. One thing besides: on 30 June the builder no longer adds its rubric "℟℟. de Communi ... cum duplici Allelúia" at Terce, Sext and None, now that the feast has its own responsories.
 - tools/check/qc_office.py 1909: 8 kinds of fault (9 before); "in præparatione" 125 (148 before). tools/check/orank_rules54.js: 0 failures.
 
 ## 2. To merge
-- r09a has rebuilt 14 Jan to 28 Feb. Take his day files, then run `python3 /tmp/qc/out/r09b/apply_pairs.py <data/office1909> --write`: it puts these words in line by line (line_pairs.json, 734 lines) and leaves everything else alone; a second run changes nothing. Tried on the old live data: gives the same Latin as this worktree, but for the filled gaps. On a dry run over r09a's data it changes 1650 Latin lines on 341 days, and no old reading of mine is left after it.
+- r09a has rebuilt 14 Jan to 28 Feb. Take his day files, then run `python3 /tmp/qc/out/r09b/apply_pairs.py <data/office1909> --write`: it puts these words in line by line (line_pairs.json, 751 lines) and leaves everything else alone; a second run changes nothing. Tried on the old live data: gives the same Latin as this worktree, but for the filled gaps. On a dry run over r09a's data it changes 1667 Latin lines on 341 days, and no old reading of mine is left after it.
 - The gaps of 14 Jan to 28 Feb are filled in both worktrees with the same words. Only mine: 11 Jan (Gospel at the Pretiosa).
 - build.py: `NOTOK_C9` and `NOTOK_HY9` can be emptied: all their doubtful letters are settled (section 9). Line 888: "irascéris" -> "irásceris" (v1 pdf 239), corrected in the live data only.
 - HYWORDS9 lacks "Et réserans Paradísum" (Ad cenam Agni, v1 pdf 215) and "Cujus" for "Cuius". The hymn of 14 and 21 March (Pange lingua, Lustris sex) still has the other edition's words in the live data of those two days: the right text is in fix/tempora_hymni.json, to come with your March delivery.
@@ -721,7 +721,42 @@ New, my own: the five elogia of 17 Feb, 23 May, 5 July, 11 July, 5 Oct; "Vírgin
 ## 13. For Joseph
 - 20 March, B. Isnard: his handwritten slip. Joseph's ruling of 12 Dec (read before the printed entry) is not applied: the rank on the slip is unclear and the feast is not in the calendar of 1909.
 - B. Martin de Porres, year of birth: printed "sexagésimo nono", corrected by hand to "septuagésimo". Printed text kept.
-- 5 March, ℟. iv: the book prints "Per mortem dextrúxit" (v1 p. 643, pdf 729, image), plainly for "destrúxit"; not in the errata. Kept as printed.
+- 19 Feb, hymn Quænam lingua, last strophe (v1 p. 614, pdf 700, image): "Qui Clavórum áditus sígnaque / que Lánceæ", the "que" twice at the turn of the line; the verse has a syllable too many. No other page prints it, so it is kept as printed: may the second "que" go?
+Settled by the coordinator: B. Isnard left out; B. Martin 1569 as printed, the handwriting told in the note of the entry (s_octnov.json); "dextrúxit" corrected (section 15).
 
 ## 14. Not checked
 The pages in a browser; chant ties for the changed words (tools/chant); the ten machine-read Offices line by line (section 5); the first words of section 5 against the image.
+
+## 15. Second delivery, part 1: the machine-read Offices of January and February, line by line on the page
+Read whole on the page image (260 to 290 dpi, doubtful letters at 600): v1 pdf 667-678 In Monte Oliveti (26 Jan), 678-692 Commemoratio Passionis (20 Feb in v615; 15 March in r09a), 692-700 Translatio S. Catharinæ (4 Feb), 700-711 SS. Lanceæ et Clavorum (19 Feb), 711-723 SS. Sindonis (26 Feb). Psalms were not compared (they come from the Psalter).
+| Office, place | old | new | page | why |
+|---|---|---|---|---|
+| Oratio, lessons 6 | E T óbtulit | Et óbtulit | v1 pdf 672 | large initial cut |
+| Oratio, lesson_heads 7 | Lectio sancti | Léctio sancti | v1 pdf 674 |  |
+| Commemoratio Passionis, lesson_heads 7 | Lectio sancti | Léctio sancti | v1 pdf 687 |  |
+| Commemoratio Passionis, lesson_heads 4 | Augustini | Augustíni | v1 pdf 684 |  |
+| Commemoratio Passionis, homily7 | cap. 19. Joánnis, ante médium. | cap. 19. Joannis, ante medium. | v1 pdf 687 | references are printed without accents (my own slip of the first delivery) |
+| Commemoratio Passionis, hymn_dox 0 | Paráclito, / | Paráclito / | v1 pdf 679, 689 | no comma, both times |
+| Translatio S. Catharinæ Senensis V. O. P., laud.ant 2 | óperam dabit | óperam dabat | v1 pdf 699 |  |
+| Translatio S. Catharinæ Senensis V. O. P., mat.nants 1 1 | in córporo suo | in córpore suo | v1 pdf 695 |  |
+| Translatio S. Catharinæ Senensis V. O. P., lessons 3 | in córporo meo | in córpore meo | v1 pdf 695 |  |
+| Translatio S. Catharinæ Senensis V. O. P., lessons 5 | Interea vero | Intérea vero | v1 pdf 696 | opening in capitals, house rule |
+| Translatio S. Catharinæ Senensis V. O. P., lesson_heads 7 | Lectio sancti | Léctio sancti | v1 pdf 697 |  |
+| SS. Lanceæ et Clavorum, lesson_heads 7 | Lectio sancti | Léctio sancti | v1 pdf 707 |  |
+| SS. Lanceæ et Clavorum, v1.hymn 2 | O clavi | O Clavi | v1 pdf 700 | capital C, as elsewhere in this Office |
+| SS. Lanceæ et Clavorum, homily7 | in Joánnem | in Joannem | v1 pdf 707 | references are printed without accents (my own slip of the first delivery) |
+| Commemoratio Passionis, v1.hymn 1 | Accincta heu | Accíncta heu | v1 pdf 678 | opening in capitals, house rule |
+| SS. Sindonis, lesson_heads 7 | Lectio sancti | Léctio sancti | v1 pdf 719 |  |
+| SS. Sindonis, lessons 5 | Bonum linteum | Bonum línteum | v1 pdf 717 |  |
+| SS. Sindonis, lessons 7 | Parasceve græce | Parascéve græce | v1 pdf 719 | opening in capitals, house rule; "parascéve" printed in the Gospel above |
+| SS. Sindonis, mat.invit | *Veníte | * Veníte | v1 pdf 712 | space |
+| SS. Quinque Vulnerum, resp 4 | dextrúxit | destrúxit | v1 pdf 729 | misprint of the book: "dextrúxit"; the right form in the same Office, v1 p. 646, pdf 732, chapter of Terce or None and elsewhere ("qui destrúxit mortem") |
+| SS. Lanceæ et Clavorum, homily7 | Episcopi. | Epíscopi. | v1 pdf 707 |  |
+| Pretiosissimi Sanguinis, homily7 | Episcopi. | Epíscopi. | v1 pdf 743 |  |
+| Pretiosissimi Sanguinis, homily7 | in Joánnem | in Joannem | v1 pdf 743 | references are printed without accents |
+| Compassio B. Mariæ, homily7 | in Joánnem | in Joannem | v1 pdf 758 | references are printed without accents |
+- Because of the missing space after the star, the invitatory of 26 Feb was said whole seven times; now whole and half in turn. apply_pairs.py does this too.
+- With "dabat" and "in córpore" the English already filed for those lines is found (4 Feb).
+- On the letter i this scan does not tell a dot from an accent: some unaccented i have the same mark (fuit, scriptum). So "rivis", "Diris", "sine", "ista", "quique", "véteri", where the mark could be either, stand without accent, as this book prints every word of two syllables; and the accents on i that I set in the first delivery rest on the image only as far as the image can show it.
+- Correction of my first delivery: accents wrongly put in the references of four homilies (Joannem, Joannis, medium).
+- Also seen: 17, 19, 20, 21 May 2027 the heading "Lectio sancti Evangélii" without accent, from another source; not looked up yet.
