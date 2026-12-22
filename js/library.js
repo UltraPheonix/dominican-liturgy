@@ -69,7 +69,8 @@
   var LKEY = 'libLang';
   // the library's own language (js/pagelang.js): it starts from Settings > Language, and a pick here is kept for the library
   function readLang() { return window.OPPageLang ? OPPageLang.get(LKEY) : 'both'; }
-  var LANG = readLang();
+  function enFirst() { return LANG === 'both' && !!window.OPPageLang && OPPageLang.first(LKEY); }   // English on top
+  var LANG = readLang(), TOP = enFirst();
   function titleOf(c) { return LANG === 'en' && c.eh ? c.eh : c.inc; }
   function keyOf(c) { return LANG === 'en' ? c.ekey : c.key; }
   function laKind(t) { return String(t || '').replace(/ \(.*\)$/, ''); }
@@ -81,8 +82,8 @@
     return w;
   }
   function setLang(v) {
-    if (v === LANG) return;
-    LANG = v;
+    var top0 = TOP; if (v === LANG && enFirst() === top0) return;
+    LANG = v; TOP = enFirst();
     memo = null;
     if (ONE) paintLang(); else keepPlace(drawList);
   }
@@ -485,7 +486,7 @@
     // the kind is a link to the list of its chants (it was beside All chants at the top, where a phone had no room for it)
     V.typeA.textContent = LANG === 'la' ? la : LANG === 'en' ? nice(c.type) : la;
     V.kindRest.textContent = (LANG === 'both' && EN[c.type] && EN[c.type] !== la ? ' · ' + EN[c.type] : '') + (c.mode && modeOf(c.mode) ? ' · mode ' + modeOf(c.mode) : '');
-    V.enTop.hidden = !(c.en && LANG === 'en'); V.enBot.hidden = !(c.en && LANG === 'both');
+    V.enTop.hidden = !(c.en && (LANG === 'en' || TOP)); V.enBot.hidden = !(c.en && LANG === 'both' && !TOP);
     V.noEn.hidden = !(LANG === 'en' && !c.en);
     document.title = (enT ? c.eh : c.inc) + ' — Chant library';
     Array.prototype.forEach.call(main.querySelectorAll('.lbx-pn a[data-id]'), function (a) { var x = byId[a.getAttribute('data-id')]; if (x) a.lastChild.textContent = titleOf(x); });

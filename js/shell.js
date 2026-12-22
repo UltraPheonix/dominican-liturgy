@@ -411,12 +411,16 @@
       [/Sancti Dominici|S\. Dominici|Saint Dominic/i, 'aic6993'], [/Requiem|Defunct|Dead/i, 'aic19559'], [/Corpus Christi|Sacratissimi|Eucharist/i, 'aic81782'],
       [/Beat(a|æ|ae) Mari|Blessed Virgin|Our Lady|Annuntiat|Assumpt|Immaculat|Rosar/i, 'aic16434']];
     function art() {
-      var w = mh.textContent, f = 'aic14691';
-      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
+      if (!window.OPDayPicture) return;   // (it stands further down in this file)
+      var w = mh.textContent, f = 'aic14691', v = (d.getElementById('date') || {}).value || '', t = /^\d{4}-\d\d-\d\d$/.test(v) ? new Date(+v.slice(0, 4), v.slice(5, 7) - 1, +v.slice(8)) : null, own = null;
+      // the Mass of the day has the day's own picture, the same as Today and every other page (Joseph, 22 Dec 2026); a votive Mass or another day's, one from its name
+      try { own = t && window.ProprOP && ProprOP.dayInfo ? (ProprOP.dayInfo(t) || {}).la : null; } catch (e) {}
+      if (t && (!own || w.indexOf(own) >= 0)) f = OPDayPicture(t);
+      else for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
       var u = 'url("art/pd/' + f + '.jpg")';
       if (mh.style.getPropertyValue('--art') !== u) mh.style.setProperty('--art', u);
     }
-    art();
+    setTimeout(art, 0);
     new MutationObserver(art).observe(mh, {subtree: true, childList: true, characterData: true});
   })();
 
@@ -471,7 +475,7 @@
     gear.setAttribute('aria-label', 'Office settings');
     gear.addEventListener('click', function () { var b = d.querySelector('.pg-chip[aria-controls="sheet"]') || d.querySelector('.top .us-btn'); if (b) b.click(); });
     function heads() { return Array.prototype.filter.call(d.querySelectorAll('h3.o-h'), function (h) { return h.offsetParent; }); }
-    function hname(h) { var en = h.querySelector('.o-h-en'); return (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim() || (en ? en.textContent : ''); }
+    function hname(h) { var en = h.querySelector('.o-h-en'), la = h.querySelector('.o-h-la'); return (la ? la.textContent : h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim() || (en ? en.textContent : ''); }
     var cur = null;
     function spy() {
       var hs = heads(), c = hs[0] || null;
@@ -588,6 +592,7 @@
       if (!day) return;
       var words = (title ? title.textContent : '') + ' ' + (en ? en.textContent : ''), f = 'aic16434';
       for (var i = 0; i < ART.length; i++) if (ART[i][0].test(words)) { f = ART[i][1]; break; }
+      if (window.OPDayPicture) f = OPDayPicture(window.OPPlace ? OPPlace.now() : new Date());   // the day's own picture, as on every page
       day.style.setProperty('--art', 'url("art/pd/' + f + '.jpg")');
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
@@ -1009,10 +1014,18 @@
       if (en && /^Quad[56]/.test(key) && md === 325) en = '';
       return {key: key, en: en};
     }
+    // the picture of each day, the same on every page, in both calendars; a day outside these years is worked out as before
+    var TH_DAYS = {from: '2026-11-01', c1960: 'TTRTTPTSTSTHTTSSTTTTTRTTTRRTETETTTEETKEETEEEEEDDCCBCCAFTFTFFFFTSFFSSSTSSSTTTTSTSTTTTPTPTTTTPTTPTTTPTTPPPPPPPPPPPPTPTPPPPPPPPPPPTPPPPPOOOOOKOOOOOLMNQQQQQQQQJQQQQTQQQQQQTQQTTQQTQQQTITTQQTQQTTQTTQQQQQRRRRRRRTTTLTTRTRRTTTRRRRRTTRTRRRTTRRRTFRTRTTTTTTRTTRRTTRTRTTRTRTTRTRTRTTRTRTRTRHKTTRTTRTRKKTTRRTTRRTTRTTRTTRTTTRRRFRTTRRTTTRTRTTTRTTRTRTTRTRTTTKTTRRRRTTTRTTRRRTRRRRTRTTTTSTTPSSTSTHTSTSTTTTRTTTTRREETETTTETTKEETETEEEDCCCBCCAFFTTFFFFSFFFSSTSSSSTTTSTTSTTTSSTSTTTSTTTSTTSTTTTKTPTTPPPTPPTTPTTPPPPPPPPPTPPPPPPPPPPPPKPPPPJPPPPPPPOOOTOOOOOOOLMNQQQQQQQQTTQQTIQTTQTTTQTTTTQTQTQQTTTQQQQQTTQQQTQQQQRRRRRRRTTTLTTRRRRRTFRTRTTTTRTRTRRTRTTTRTTRRTTTRTRRTTTRTRTRTRHKTTRTTRTRKKTTRTRTKRTTTRTTTTRTRRRRRFTRRTRTTTRTTTTTTRRRTRTTRTTTTTKRTRRRRTRRRTTRTRRTRRRTTRRTTRTRPRRTRTRTRTRTTSTTTTTTRRRRTRTETETTKEETETEEEDDDDBDCAFTTTFFF', c1939: 'TTTTTPRSTTTHTTTSTTTTTRTTTTTTETTTTTKEKKKKTKEKKEDDCCBDDAFTTTTFTFTSTTSSSSSSSSSTTSTTTTTTPTTTTTTPTTTTTTPTTPPPTPPPPPPPPPPTPPPPPPPPPPPTPPPPPOOOOOKOOOOOLMNQQQQQQQQTJTQTTQTTQQQTQQTQTTTTQTTITTQTTTQTTQTTTQTQQRRRRRRRTRTLLLLLLLLTKRTTTHTTRTTTRTTRTTTFFTRTTTTTTRTTTTTTRTTTTKTRTTTTTTTTTRTTTRTTHKTTRTTHTTKKTTRTTTKTTTRTTRTTTTTTRTRFTPTRTTTTTTRTTTTKHRTTTTTTKTTTRTTTTRTTTTRTTTTTTRTTTTTTTTTTSTPSTTTTHTSTTTTTTRTTTTTTETTTTTTETKKKKTETKETDCCDBDDAFTTTTFTFSTTTSSSSSSSSTTSTTTTTTTTTSTTTSTTTTTTSTTTTKTPTTTTTTPTTTTTTPTTPPPPPPTPPPPPPPPPPPPKPPPPJPPPPPPPOOOTOOOOOOOLMNQQQQQQQQTTTTTITTQQTTTQTTTTTTQTTTTTTQTTQQTTQTTTQTQQRRRRRRRTTTLLLLLLLLTFRTTTTTTTTRTTTTTTTTTTRRTTTTTTRTTTTTTRTTTTHKTTTRTHTRKKTTTTRTKTTTTRTTTTTTTTRTRFTRTTTTTTRTTTTTTRHTTTTTKTRTTTTRTTTTTTRTRTTRTTTTRTTTTRTTTTTRPTTTTTHTRTTTTSTTTTTTRTRTTTTETTTKKKETKTKKTDDDDBDCAFTTTTFF'};   // (tools/theme/day_pictures.js)
+    function known(t) {
+      if (!TH_DAYS.from) return null; var c = ''; try { c = localStorage.getItem('calendar') || ''; } catch (e) {}
+      var f = TH_DAYS.from.split('-'), n = Math.round((Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(+f[0], f[1] - 1, +f[2])) / 864e5), k = (TH_DAYS[c === '1939' ? 'c1939' : 'c1960'] || '').charCodeAt(n) - 65;
+      return n >= 0 && RULES[k] ? k : null;
+    }
     var body = d.body, done = '';
     // a page with the calendar keeps its choice for the day, so a page without one shows the same picture
     function ymd(t) { return t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate(); }
     function pick(t) {
+      var kn = known(t); if (kn !== null) return [RULES[kn], {key: 't' + kn}];
       var P = window.ProprOP, x, i, mem = {}, real = !!(P && P.dayInfo);
       try { mem = JSON.parse(localStorage.getItem('thPick2') || '{}') || {}; } catch (e) {}
       try { x = real ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); real = false; }
@@ -1024,6 +1037,7 @@
       }
       return [RULES[i], x];
     }
+    window.OPDayPicture = function (t) { return pick(new Date(t.getFullYear(), t.getMonth(), t.getDate()))[0][1]; };
     // each day of the week on its own picture
     function week() {
       Array.prototype.forEach.call(d.querySelectorAll('.ph-wd:not([data-th])'), function (a) {
@@ -1171,7 +1185,7 @@
   function pushBtn(seg, v) { var b = seg && seg.querySelector('[data-v="' + v + '"]'); if (b) b.click(); }
   var selRole = pick('I am', [['', 'choose\u2026'], ['priest', 'the priest'], ['choir', 'in the choir'], ['pews', 'in the pews'], ['friar', 'a friar in choir']], function (v) { if (v) pushBtn(roleSeg, v); });
   var selForm = pick('This Mass is', [['low', 'Low Mass'], ['sung', 'Sung Mass'], ['solemn', 'Solemn Mass'], ['conv', 'Conventual Mass']], function (v) { pushBtn(formSeg, v); });
-  var selLang = pick('Language', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], function (v) { pushBtn(segLang, v); });
+  var selLang = pick('Language', [['tap', 'Latin only'], ['both', 'Latin, English under it'], ['first', 'English, Latin under it'], ['en', 'English only']], function (v) { pushBtn(segLang, v); });
   var selCal = pick('Calendar', [['', '1939'], ['1960', '1960']], function (v) { pushBtn(segCal, v); });
   var sentence = el('p', {class: 'sentence'}, ['I am ', selRole, ' at a ', selForm, ', reading ', selLang, ', by the ', selCal, ' calendar.']);
   // in the pews: the Ordinary shown or not (Joseph, 11 Dec 2026: "a show ordinary option in the pews mode … just shows
@@ -1332,7 +1346,7 @@
   // the priest, the choir, in the pews, a friar, or to study the whole; the language; the large type of practice mode
   var who = el('div', {class: 'who hide-print', role: 'toolbar', 'aria-label': 'Who you are and how the Mass is shown'});
   var WHO = [['priest', 'Priest', 'every prayer and rubric'], ['choir', 'Choir', 'what the choir sings'], ['pews', 'In the pews', 'sing the Ordinary, read the rest'], ['friar', 'Friar', 'with the friars’ rubrics'], ['study', 'Study', 'everything, every rubric open']];
-  var LANGS = [['tap', 'Latin', 'tap a line for its English'], ['both', 'Latin and English', 'side by side'], ['en', 'English', 'where there is a translation']];
+  var LANGS = [['tap', 'Latin only', 'tap a line for its English'], ['both', 'Latin on top', 'the English under it or beside it'], ['first', 'English on top', 'the Latin under it or beside it'], ['en', 'English only', 'where there is a translation']];
   // a pill that opens a short list (the manner of the Settings chip beside the date)
   function menuPill(label, items, onPick) {
     var wrap = el('div', {class: 'who-m'});

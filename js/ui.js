@@ -1,6 +1,8 @@
 /* Shared by the Mass and Office pages: how the English is shown.
    'tap'  : Latin only; tap a passage to show (or hide) its English   (default)
-   'both' : English with the Latin (beside it on wide screens)
+   'both' : Latin on top, its English under it (beside it on wide screens)
+   'first': English on top, its Latin under it (Joseph, 22 Dec 2026: "Add an option to the entire website to have the english on top and the latin on the
+            bottom. It should be latin only, latin on top, english on top, english"); the pages see it as 'both' turned round: body.en-both.en-first
    'en'   : English only where there is a translation */
 (function () {
   var KEY = 'enMode';
@@ -8,16 +10,37 @@
   var PROP = /[?&]p\b/.test(location.search) && /(^|\/)(index\.html)?$/.test(location.pathname);
   function get() {
     try {
-      if (PROP) { var pv = sessionStorage.getItem('enModeP'); if (pv === 'tap' || pv === 'both' || pv === 'en') return pv; return localStorage.getItem(KEY) === 'en' ? 'en' : 'both'; }
+      if (PROP) { var pv = sessionStorage.getItem('enModeP'); if (/^(tap|both|first|en)$/.test(pv || '')) return pv; var sv = localStorage.getItem(KEY); return sv === 'en' || sv === 'first' ? sv : 'both'; }
       var v = localStorage.getItem(KEY);
-      if (v === 'both' || v === 'en') return v;   // three settings (Joseph, 3 Dec 2026): all Latin / English under each line / all English
+      if (v === 'both' || v === 'first' || v === 'en') return v;
     } catch (e) {}
     return 'tap';
   }
   function apply(m) {
     var b = document.body; if (!b) return;
     b.classList.remove('en-tap', 'en-both', 'en-only');
-    b.classList.add(m === 'both' ? 'en-both' : m === 'en' ? 'en-only' : 'en-tap');
+    b.classList.add(m === 'both' || m === 'first' ? 'en-both' : m === 'en' ? 'en-only' : 'en-tap');
+    b.classList.toggle('en-first', m === 'first');
+    // (the pages of prayers showed both languages to everyone; Latin alone there only for a reader who chose it)
+    var set = ''; try { set = localStorage.getItem(KEY) || ''; } catch (e) {} b.classList.toggle('en-set', !!set || PROP);
+    turn(m === 'first');
+  }
+  // English on top: a translation that stands under a chant (or under a proper read aloud) goes over it. Two texts side by side in one box are turned by the
+  // style sheet alone (shell.css, "English on top"). Each moved line leaves a mark where it stood, and goes back to it when the choice changes.
+  var UNDER = '.part > .tone-en, .asp-after > .tone-en, .part > .m-tr, .o-lines > .o-tr, .o-col > .o-tr, section > .em-en', watch = null, due = 0;
+  function over(e) {
+    if (e._was) return; var p = e.previousElementSibling, top = null;
+    while (p) { if (p.matches('.chant, .said, .em-la')) top = p; else if (top || p.matches('h1, h2, h3, h4, .part-head, .tone-en, .m-tr, .o-tr, .r-cols, .o-lp')) break; p = p.previousElementSibling; }
+    if (!top) return; e._was = document.createComment('en'); e.parentNode.insertBefore(e._was, e); e.classList.add('en-over'); e.parentNode.insertBefore(e, top);
+  }
+  function turnAll() { due = 0; Array.prototype.forEach.call(document.querySelectorAll(UNDER), over); }
+  function turn(on) {
+    if (on) {
+      turnAll(); if (watch || !window.MutationObserver) return;
+      watch = new MutationObserver(function () { if (!due) due = requestAnimationFrame(turnAll); }); watch.observe(document.body, {childList: true, subtree: true}); return;
+    }
+    if (watch) { watch.disconnect(); watch = null; }
+    Array.prototype.forEach.call(document.querySelectorAll('.en-over'), function (e) { if (e._was && e._was.parentNode) e._was.parentNode.replaceChild(e, e._was); e._was = null; e.classList.remove('en-over'); });
   }
   window.OPLang = {
     get: get,
@@ -26,11 +49,28 @@
       apply(m);
       document.dispatchEvent(new CustomEvent('oplang', {detail: m}));
     },
-    apply: function () { apply(get()); }
+    apply: function () { apply(get()); },
+    // the four choices, named alike everywhere
+    names: [['tap', 'Latin'], ['both', 'Latin on top'], ['first', 'English on top'], ['en', 'English']],
+    row: row
   };
+  // the choice as a row of buttons, the site's own kind (.seg): opts [[value, name]]
+  function row(opts, cur, label, onPick) {
+    var d = document, w = d.createElement('div'), bs; w.className = 'seg pl-lang'; w.setAttribute('role', 'radiogroup'); w.setAttribute('aria-label', label);
+    w.set = function (v) { cur = v; bs.forEach(function (b) { var on = b.getAttribute('data-v') === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', on ? 'true' : 'false'); }); };
+    bs = opts.map(function (o) { var b = d.createElement('button'); b.type = 'button'; b.setAttribute('role', 'radio'); b.setAttribute('data-v', o[0]); b.textContent = o[1]; b.addEventListener('click', function () { if (o[0] === cur) return; w.set(o[0]); onPick(o[0]); }); w.appendChild(b); return b; });
+    w.set(cur); return w;
+  }
   // the EN switch at the top of the column: off = Latin, tap for English; on = Latin and English
   function wire() {
     apply(get());
+    // the Prayers and the Processions had no choice of the language: the site's own, beside the title
+    var h1 = document.querySelector('body.pr main h1');
+    if (h1 && document.querySelector('.pr-pair') && !document.querySelector('.pr-hrow')) {
+      var hr = document.createElement('div'), now = 'both'; try { now = localStorage.getItem(KEY) ? get() : 'both'; } catch (e) {}
+      hr.className = 'pr-hrow'; h1.parentNode.insertBefore(hr, h1); hr.appendChild(h1);
+      hr.appendChild(row(window.OPLang.names, now, 'Language', function (v) { window.OPLang.set(v); }));
+    }
     Array.prototype.forEach.call(document.querySelectorAll('.en-toggle'), function (t) {
       var mark = function () { var on = get() !== 'tap'; t.classList.toggle('on', on); t.setAttribute('aria-pressed', on); t.title = on ? 'Hide the English (tap a passage to show it)' : 'Show the English with the Latin'; };
       mark();
@@ -40,7 +80,7 @@
   if (document.readyState !== 'loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 
   // English on tap: the smallest passage that has a translation opens or closes
-  var PAIR = '.o-lp, .o-pair, .r-cols, .m-pair, .o-sec, .o-resp';
+  var PAIR = '.o-lp, .o-pair, .r-cols, .m-pair, .o-sec, .o-resp, .en-set .pr-pair';
   document.addEventListener('click', function (e) {
     if (!document.body.classList.contains('en-tap')) return;
     if (e.target.closest('a, button, summary, select, input, label, textarea, .no-tap')) return;
@@ -55,7 +95,7 @@
     }
     if (ten && ten.parentElement && ten.parentElement.matches('.part, .asp-after')) { ten.classList.toggle('show-en'); return; }
     var p = e.target.closest(PAIR);
-    while (p && !p.querySelector('.o-en, .o-tr, .en-text, .m-tr')) p = p.parentElement && p.parentElement.closest(PAIR);
+    while (p && !p.querySelector('.o-en, .o-tr, .en-text, .m-tr, .pr-en')) p = p.parentElement && p.parentElement.closest(PAIR);
     if (!p) return;
     p.classList.toggle('show-en');
     // a sung exchange opens as one: the priest's line and the people's answer (js/app.js respLine) show their English together
@@ -521,7 +561,7 @@
           '<button type="button" class="wel-link wel-unsure">Not sure yet: choose later</button></section>' +
         // 2: how it reads
         '<section class="wel-p"><p class="wel-k">Step 2 of 4</p><h2 class="wel-h">How should it read?</h2>' +
-          '<h3 class="wel-q">Language</h3>' + seg('wel-lang', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']]) +
+          '<h3 class="wel-q">Language</h3>' + seg('wel-lang', OPLang.names) +
           '<h3 class="wel-q">Text size</h3>' + seg('wel-size', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']]) +
           '<div class="wel-sample" aria-live="polite"><p class="wel-la" lang="la">Dóminus vobíscum. <span class="r">℟.</span> Et cum spíritu tuo.</p><p class="wel-en">The Lord be with you. <span class="r">℟.</span> And with thy spirit.</p><p class="wel-hint">Tap the Latin to see the English</p></div>' +
           '<button type="button" class="wel-go">Continue</button></section>' +
@@ -568,7 +608,7 @@
       if (window.ResizeObserver) { var ro = new ResizeObserver(function () { if (root.isConnected) fit(); }); Array.prototype.forEach.call(panels, function (x) { ro.observe(x); }); }
       var summary = function () {
         var r = get('role'), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
-        var en = {tap: 'Latin', both: 'Latin and English', en: 'English'}[get('enMode') || 'tap'];
+        var en = OPLang.names.filter(function (x) { return x[0] === (get('enMode') || 'tap'); }).map(function (x) { return x[1]; })[0];
         var ts = {'': 'Normal text', l: 'Large text', xl: 'Larger text'}[get('textSize')] || 'Normal text';
         var cal = (get('calendar') === '1939' ? '1939' : '1960') + ' calendar';
         var box = root.querySelector('.wel-sum'); box.innerHTML = '';
@@ -1075,12 +1115,12 @@
     }
     var inn = document.querySelector('.top .top-in');
     if (inn && !inn.querySelector('.top-tools')) { var t = document.createElement('div'); t.className = 'top-tools'; inn.appendChild(t); }
-    // the language switch: Latin (tap a passage for its English) / Latin + English, under the title of the page
+    // the language switch, under the title of the page
     var old = document.querySelector('.top .en-toggle');
     var seg = document.querySelector('.seg[data-lang]');
     if (old && !seg) {
       seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('data-lang', ''); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Language');
-      seg.innerHTML = '<button type="button" role="radio" data-v="tap">Latin</button><button type="button" role="radio" data-v="both">Latin + English</button><button type="button" role="radio" data-v="en">English</button>';
+      seg.innerHTML = OPLang.names.map(function (x) { return '<button type="button" role="radio" data-v="' + x[0] + '">' + x[1] + '</button>'; }).join('');
       var bar = document.createElement('div'); bar.className = 'pagebar hide-print'; bar.appendChild(seg);
       var slot = document.getElementById('hwbar') || document.getElementById('hours');
       if (slot && slot.id === 'hwbar') slot.insertBefore(seg, slot.firstChild);

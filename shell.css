@@ -679,7 +679,6 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .seg.pl-lang button + button { border-left: 0; }
 .seg.pl-lang button:hover { color: var(--rubric); }
 .seg.pl-lang button.on { background: color-mix(in srgb, var(--rubric) 13%, transparent); color: var(--rubric); }
-.seg.pl-lang .lg { display: none; } .seg.pl-lang .sm { display: inline; }
 @media (max-width: 760px) { .seg.pl-lang button { min-height: 32px; padding: 1px 11px 0; } }
 .lbx-hrow { margin-bottom: 12px; }
 .lbx-gloss { grid-column: 1; font-style: italic; color: var(--muted); font-size: 16px; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -3600,3 +3599,62 @@ body.shell .top-tools > a.em-cross:hover { background: color-mix(in srgb, curren
 html.rail-closed body.shell .top-tools > a.em-cross { min-width: 0; min-height: 0; } html.rail-closed .em-cross span { display: none; }
 /* AI English marked as such (RULES.md § 2): shown whenever the English stands on the page (js/office.js) */
 #office .o-ai { display: none; margin: 4px 0 14px; font-size: .84em; line-height: 1.4; color: var(--muted); } body.en-both #office .o-ai, body.en-only #office .o-ai { display: block; }
+
+/* ---- English on top (Joseph, 22 Dec 2026: "latin only, latin on top, english on top, english"). The pages set it out as Latin and English (body.en-both, or
+   html.rbl-both / rtl-both on the pages with a language of their own); here the two are turned round: the English first, in full size and black, the Latin under it,
+   smaller and grey. Beside one another (wide screens) the English stands at the left. A translation under a chant is moved over it by js/ui.js (.en-over). */
+/* the Office: the red Ant., the versicle signs and the numbers of the verses go with the line on top */
+body.en-first #office .o-lp:not(.no-en):not(.pst), body.en-first #office .o-pair { display: flex; flex-direction: column; }
+body.en-first #office .o-lp:not(.pst) > .o-en, body.en-first #office .o-pair > .o-en { order: -1; margin: 0 !important; font-size: 1em !important; line-height: 1.45 !important; color: var(--ink); font-style: normal; }
+body.en-first #office .o-lp:not(.no-en):not(.pst) > .o-la, body.en-first #office .o-pair > .o-la { margin: 3px 0 0; font-size: .84em; line-height: 1.5; color: var(--muted); }
+body.en-first #office .o-lp:not(.no-en) > .o-la:has(.chant, svg) { margin: 6px 0 0; font-size: 1em; color: var(--ink); }
+body.en-first #office .o-lp:is(.ant, .vr) > .o-en { text-indent: -1.9em !important; } body.en-first #office .o-lp:is(.ant, .vr):not(.no-en) > .o-la { text-indent: 0 !important; }
+body.en-first #office .o-lp.ant > .o-en > .r:first-child { display: inline-block; width: calc(1.9em / .8); text-indent: 0; font-family: var(--caps); font-size: .8em; }
+body.en-first #office .o-lp.vr > .o-en > .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; }
+body.en-first #office .o-lp.vs > .o-en > .r.vn:first-child { display: block; position: absolute; left: 0; top: .55em; width: 1.6em; text-align: right; font-size: .62em; line-height: 1; color: var(--muted); }
+body.en-first #office .o-lp:is(.ant, .vr, .vs):not(.no-en) > .o-la > .r:first-child { display: none; }
+body.en-first .o-h:has(> .o-h-en) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; } body.en-first .o-h > .o-h-en { order: -1; margin: 0; font: inherit; letter-spacing: inherit; color: inherit; }
+body.en-first .o-h > .o-h-la { font-family: var(--serif); color: var(--muted); letter-spacing: 0; font-size: 16px; font-style: italic; }
+/* the headings of the Ordinary (Latin, and its English beside or under it); a proper's heading has its first Latin words there, and stays */
+html body.en-both.en-first .part.ordo > .part-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; } html body.en-both.en-first .part.ordo > .part-head > .incipit { order: -1; margin: 0; font: 500 21px/1.25 var(--serif); font-style: normal; color: var(--ink); } html body.en-both.en-first .part.ordo > .part-head > h2 { font-size: 15.5px; }
+/* what js/ui.js moved over a chant or over a proper that is read */
+html body.en-both.en-first .en-over { border-left: 0 !important; padding-left: 0 !important; margin: 12px 0 6px !important; font-size: 18px !important; line-height: 1.5; font-style: normal; color: var(--ink) !important; }
+html body.en-both.en-first .part.m-pair:has(.said) > .said > .la { font-size: 16px; line-height: 1.5; color: var(--muted); }
+/* the Mass, Holy Week: two texts in one box */
+html body.en-both.en-first .r-cols > .en-text { order: -1; border-left: 0 !important; padding-left: 0 !important; margin: 0 !important; color: var(--ink) !important; font-size: 18px !important; font-style: normal; line-height: 1.5; }
+html body.en-both.en-first .r-cols:has(> .en-text) > .la { margin: 5px 0 12px !important; padding: 1px 0 1px 11px !important; border-left: 2px solid var(--line); font-size: 16px !important; line-height: 1.5; color: var(--muted) !important; text-align: left; }
+@media (max-width: 819px) { html body.en-both.en-first .r-cols { display: flex; flex-direction: column; } }
+@media (min-width: 820px) { html body.en-both.en-first .r-cols:has(> .en-text) > .la { margin-top: 0 !important; } }
+html body.en-both.en-first .part:has(.o-resp) .r-cols.o-line:has(> .la > .o-mark:first-child) { display: flex; flex-direction: column; }
+html body.en-both.en-first .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { padding-left: var(--dg) !important; }
+html body.en-both.en-first .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark:first-child { display: inline; } html body.en-both.en-first .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark:first-child { position: absolute; left: 0; top: 0; }
+html body.en-both.en-first .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child):has(> .en-text) > .la { margin: 3px 0 0 var(--dg) !important; }
+html body.en-both.en-first .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child):has(> .en-text) > .la > .o-mark:first-child { display: none; }
+html body.en-both.en-first .o-resp:not(.as-text):has(> .tone-en) > :is(.r-lead, .chant, .pl-btn) { grid-row: 2; }
+html body.en-both.en-first .o-resp:not(.as-text) > .tone-en { grid-row: 1; margin: 0 0 4px !important; border-left: 0 !important; padding-left: 0 !important; font-size: 18px !important; line-height: 1.45; color: var(--ink) !important; }
+/* the Library's books: the Rubrics, the Cæremoniale */
+html.lang-first .rb .rb-pair > .rb-en { order: -1; color: var(--ink); font-style: normal; font-size: 1em; } html.lang-first .rb .rb-pair > .rb-la { color: var(--muted); font-size: .94em; }
+@media (min-width: 761px) { html.lang-first .rb .rb-pair > .caer-cite { grid-column: 1; } }
+html.lang-first .rb :is(h1, h2, h3, h4, .rb-tt, .rb-pn a, .rb-g-t):has(> .rb-h-la):has(> .rb-h-en) { display: flex; flex-direction: column; }
+html.lang-first .rb :has(> .rb-h-la) > .rb-h-en { order: -1; margin: 0; font: inherit; font-style: normal; letter-spacing: inherit; color: inherit; } html.lang-first .rb :has(> .rb-h-en) > .rb-h-la { margin-top: 3px; font-size: .82em; font-style: italic; font-weight: 400; color: var(--muted); }
+/* the Prayers and the Processions: the choice of the whole site; Latin alone only for one who chose it */
+body.en-first .pr .pr-pair > .pr-en, body.en-first.pr .pr-pair > .pr-en { order: -1; color: var(--ink); font-style: normal; font-size: 1em; opacity: 1; padding-left: 0; border-left: 0; } body.en-first.pr .pr-pair > [lang="la"] { color: var(--muted); font-size: .94em; }
+body.en-first.pr .pr-pair.pr-rub > p { color: var(--rubric); }
+body.en-first.pr :is(h2, h3):has(> .pr-h-en) { display: flex; flex-direction: column; } body.en-first.pr :is(h2, h3) > .pr-h-en { order: -1; margin: 0 0 3px; font-style: normal; color: var(--ink); font-size: 20px; line-height: 1.3; }
+body.en-only.pr .pr-pair { grid-template-columns: minmax(0, 760px); } body.en-only.pr .pr-pair:has(> .pr-en) > [lang="la"] { display: none; } body.en-only.pr .pr-pair > .pr-en { color: var(--ink); font-style: normal; font-size: 1em; opacity: 1; padding-left: 0; border-left: 0; } body.en-only.pr .pr-pair.pr-rub > .pr-en { color: var(--rubric); font-style: italic; }
+body.en-tap.en-set.pr .pr-pair { grid-template-columns: minmax(0, 760px); cursor: pointer; -webkit-tap-highlight-color: transparent; } body.en-tap.en-set.pr .pr-pair:has(> [lang="la"]):not(.show-en) > .pr-en { display: none; } body.en-tap.en-set.pr .pr-pair.show-en > .pr-en { animation: en-in .18s ease-out; }
+/* the welcome's example */
+body .wel-sample[data-l="both"], body .wel-sample[data-l="first"] { display: flex; flex-direction: column; gap: 4px; } .wel-sample[data-l="first"] .wel-en { order: -1; color: var(--ink); } .wel-sample[data-l="first"] .wel-la { color: var(--muted); }
+/* the choice of the language, four in one row: each button as wide as its words need, the row as wide as the page on a phone */
+body.shell .seg.pl-lang[data-key] > button, body.shell .pr-hrow .seg.pl-lang > button { flex: 1 1 auto; white-space: nowrap; }
+@media (max-width: 760px) { .rb-hrow .seg.pl-lang, .rb-bar .seg.pl-lang, .pr-hrow .seg.pl-lang, .lbx-hrow .seg.pl-lang, .lbx-langv .seg.pl-lang { display: flex; width: 100%; box-sizing: border-box; } body.shell .seg.pl-lang[data-key] > button, body.shell .pr-hrow .seg.pl-lang > button { padding: 1px 4px 0 !important; font-size: 12.5px !important; } }
+.set-seg:has(> :nth-child(4):last-child) { grid-auto-columns: auto; } .set-seg:has(> :nth-child(4):last-child) button { white-space: nowrap; }
+@media (max-width: 600px) { body.shell .set-seg:has(> :nth-child(4):last-child) button { padding: 7px 2px; font-size: 12.5px !important; } }
+.wel-seg:has(> :nth-child(4):last-child) button { flex: 1 1 auto; padding: 9px 2px; font-size: 15px; white-space: nowrap; }
+.pr-hrow { display: flex; align-items: center; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; margin: 0 0 12px; } .pr-hrow h1 { margin: 0; }
+/* What’s new: a solid card (on Today the cards are glass, and the page showed through the words: 22 Dec 2026) */
+dialog.new-dlg { background: var(--pop, var(--paper)); } html[data-theme="dark"] dialog.new-dlg::backdrop { background: rgba(0, 0, 0, .6); }
+/* the form of a Mass that has two (4 August), in the head of the Mass: on a phone a white box ran off the picture (22 Dec 2026) */
+#mhead .o-hint:has(> select) { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; } #mhead .o-hint > select { flex: 0 1 auto; min-width: 0; max-width: 100%; box-sizing: border-box; min-height: 34px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: 500 13px/1.2 var(--ui); text-overflow: ellipsis; }
+@media (max-width: 767px) { body.ph-index #mhead .o-hint:has(> select) { color: rgba(255, 255, 255, .8); } body.ph-index #mhead .o-hint > select { border-color: rgba(255, 255, 255, .3); background: rgba(0, 0, 0, .3); color: #fff; } }
+

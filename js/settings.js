@@ -67,7 +67,7 @@
 
   // ---- reading
   var reading = group('Reading', [
-    row('Language', 'Latin with the English a tap away, the two side by side, or English', choice('enMode', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], get('enMode') || 'tap', function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} }, 'Language')),
+    row('Language', 'Latin alone (tap a line for its English), English alone, or both with the one you want on top', choice('enMode', OPLang.names, get('enMode') || 'tap', function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} }, 'Language')),
     // Readings in English here too, for the whole site (Joseph, 5 Dec 2026, 10:42: "put the readings in English in the universal
     // settings for the website"); the same key as the switch in the Mass page's own Settings (js/app.js ProprOP.setReadEn)
     row('Readings in English', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones; in the booklets too', toggle('readEn', get('readEn') === '1', function (on) {

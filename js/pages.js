@@ -304,8 +304,8 @@
     // English psalms options"): four plain lines instead of two switches that worked on each other. The page's own language
     // buttons and the checkbox "Readings and psalms in English" stay behind them.
     var rdBox = d.getElementById('rdEn'), lang4 = el('div', {class: 'lang4', role: 'radiogroup', 'aria-label': 'Language'});
-    [['tap', 'Latin', 'Tap a line to see its English'], ['read', 'Latin, with psalms and readings in English', 'Antiphons, hymns and prayers stay in Latin'],
-     ['both', 'Latin and English', 'Both, line by line'], ['en', 'English', 'Everything in English']].forEach(function (x) {
+    [['tap', 'Latin only', 'Tap a line to see its English'], ['read', 'Latin, with psalms and readings in English', 'Antiphons, hymns and prayers stay in Latin'],
+     ['both', 'Latin on top', 'The English under each line'], ['first', 'English on top', 'The Latin under each line'], ['en', 'English only', 'Everything in English']].forEach(function (x) {
       var b = el('button', {type: 'button', role: 'radio', 'data-v': x[0], 'aria-checked': 'false'}), t = el('span', {class: 'l4-t'}), n = el('span', {class: 'l4-n'});
       t.textContent = x[1]; n.textContent = x[2]; b.appendChild(t); b.appendChild(n); lang4.appendChild(b);
       b.addEventListener('click', function () {

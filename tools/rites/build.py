@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Builds data/rites/*.json (the page rites.html, js/rites.js) from tools/rites/{penance,anointing}.py and the penitential psalms.
+"""Builds data/rites/*.json (the page rites.html, js/rites.js) from tools/rites/{penance,anointing,habit}.py and the penitential psalms.
    python3 tools/rites/build.py          writes the files; every line must have Latin, English and its page, and its marks must be sound
    python3 tools/rites/build.py tokens   lists the variable words (Latin and English) for checking
    python3 tools/rites/build.py diff     lists the differences between the two editions of the anointing, line by line"""
 import json, os, re, sys, difflib
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D)); sys.path.insert(0, D)
-import penance, anointing
-RITES = [penance.RITE, anointing.RITE]
+import penance, anointing, habit
+RITES = [penance.RITE, anointing.RITE, habit.HABIT, habit.PROFESSION]
 TOK = re.compile(r'\{([^{}]*)\}'); CASE = re.compile(r'\[\[([a-z]+)=([a-z,]+)\|(.*?)\]\]')
 KINDS = {'H', 'H2', 'R', 'V', 'A', 'P', 'O', 'F', 'T', 'S'}
 def check(r):
@@ -24,7 +24,7 @@ def check(r):
                 assert l.get('x') in (None, 'short', 'full'), w
                 for t in TOK.findall(l.get('sh', '')): assert t.count('|') == 3, w + ' ' + t
                 for f in ('la', 'en'):
-                    for t in TOK.findall(l[f]): assert t == 'N' or t.count('|') == 3, w + ' ' + t
+                    for t in TOK.findall(l[f]): assert re.fullmatch('N[a-z]?', t) or t.count('|') == 3, w + ' ' + t
                     assert l[f].count('*') % 2 == 0, 'stars: ' + w
                     assert l[f].count('[[') == len(CASE.findall(l[f])) and l[f].count('{') == l[f].count('}'), 'marks: ' + w
                     assert '  ' not in l[f] and ' ,' not in l[f] and ' :' not in l[f] and ' ;' not in l[f], 'spaces: ' + w

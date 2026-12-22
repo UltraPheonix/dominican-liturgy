@@ -155,3 +155,8 @@
 - Corpus Christi octave, the five antiphons "in the order of the days": he does not know; left on Fri, Sat, Mon, Tue, Wed until a book settles it.
 - 1909, S. Michael 8 May 2027: lessons j-ij of the feast, iij the Apparition's own lesson iv, and the responsories follow the lessons; octave day of S. Agnes 27 April: j-ij Scripture, iij her lesson vj. Allelúia added on the 17 Easter-time days ("addito suis locis Allelúia").
 - Duet's pull requests 43-73: closed.
+
+## 22 Dec 2026, morning (Joseph)
+- Language of the whole site, 08:50: "Add an option to the entire website to have the english on top and the latin on the bottom. It should be latin only, latin on top, english on top, english". Choice shown in the site's own row of buttons: "That option picker on top looks horrible, please do a UI check of everything before you push" (four buttons in two rows), "That language picker does not fit the UI design langugae" (a menu).
+- **Before every push that touches the look: a check of every page, phone and computer, light and dark.**
+- Rites, 09:06: "Can you put blessings on there before the next rites and stuff": blessings first, then the veiling of nuns, Communion of the sick, commendation, burial.

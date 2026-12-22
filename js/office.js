@@ -850,6 +850,7 @@
     if (la.head || en.head) {
       html += '<h3 class="o-h">' + esc(lang === 'en' ? (en.head || la.head) : (la.head || en.head)) +
         (lang === 'both' && en.head && la.head && en.head !== la.head ? ' <span class="o-h-en">' + esc(en.head) + '</span>' : '') + '</h3>';
+      if (/o-h-en/.test(html)) html = html.replace('<h3 class="o-h">' + esc(la.head), '<h3 class="o-h"><span class="o-h-la">' + esc(la.head) + '</span>');   // (its own box, for English on top)
     }
     // readings and psalms in English (enMarks): only where each Latin line has its English line; a chant over such lines
     // (a lesson or chapter tone) gives way to the English
