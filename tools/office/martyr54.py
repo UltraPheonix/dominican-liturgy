@@ -5,8 +5,8 @@ day's (p. xxi: "Legitur autem semper præcedenti die Lectio illa, quæ memorias 
 Idus, et quantitatem Lunæ ejusdem sequentis diei"); the movable feasts "post Kalendarum et Lunæ pronuntiationem immediate" (pp. xxi-xxiii);
 the close "Et álibi: aliórum plurimórum ...", and the Choir "Deo grátias" (p. xxi). Also in the Triduum (Brev. 1924, rubric on those days:
 "Pronuntiatis Luna et quæ de Kalendario et Martyrologio pronuntianda sunt"). The moon: tools/b09/luna1890.py, the same tables.
-This copy was brought up to date by hand about 1960: ranks blotted out, so they are left out; its blotted or erased entries are left out and marked
-(GAP), never supplied from another book; its additions of after 1954 (Our Lady of the Rosary on 7 Oct., Joseph the Worker, ...) are not taken."""
+This copy was brought up to date by hand about 1960: ranks blotted out, so they are left out; its blotted or erased entries are supplied from
+the Martyrology of 1890, the one the 1909 Office reads (SUP; Joseph, 22 Dec 2026, 08:29: "Just use the 1909 those days"), and the source line says so; its additions of after 1954 (Our Lady of the Rosary on 7 Oct., Joseph the Worker, ...) are not taken."""
 import datetime, glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); sys.path.insert(0, R + '/tools/b09')
 import luna1890
@@ -14,21 +14,11 @@ hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]; PREP = 'Englis
 T = json.load(open(R + '/tools/office/mart25/mart1925.json', encoding='utf-8')); E24 = json.load(open(R + '/tools/office/b24/en24.json', encoding='utf-8'))['lines']
 src = open(R + '/tools/b09/build.py', encoding='utf-8').read(); ns = {'datetime': datetime}                     # the words for the moon and the English date, as in the 1909 Office
 for a, b in (('LUNAW9 = [', 'MPH9 = None'), ('_ORDEN = [', 'MARTEN9 = {}')): exec(src[src.index(a):src.index(b, src.index(a))], ns)
-G1 = ('<n>(Prima commemoratio hujus diei in præparatione.)</n>', '<n>(The first entry of this day: in preparation.)</n>'); GM = ('<n>(Cetera in præparatione.)</n>', '<n>(The rest: in preparation.)</n>')
-# what is blotted out or erased in this copy is LEFT OUT and marked, never supplied from another book (Joseph, 22 Dec 2026: "do not mix them up at all"); until v619 it was
-# supplied from the Martyrology of 1890. mart1925.json still holds those words: {entry: {paragraph: (Latin that is read on the page, English)}}
-GAP = dict({k: {0: G1} for k in ('01-01', '01-02', '01-03', '01-04', '01-05', '01-13', '01-18', '02-22', '05-03', '07-01', '07-06', '07-24', '08-01', '08-11', '08-17', '08-23', '09-04', '09-15',
-                                 '09-20', '09-25', '10-27', '10-31', '11-08', '11-16', '11-29', '12-15', '12-20')}, **{
- '05-01': {0: ('Natális beatórum Philíppi et Jacóbi Apostolórum. Ex his Philíppus, cum omnem fere Scýthiam ad Christi fidem convertísset, tandem apud Hierápolim, Asiæ civitátem, cruci affíxus et lapídibus óbrutus, glorióso fine quiévit; Jacóbus vero, qui et frater Dómini légitur et primus Hierosolymórum Epíscopus, e pinna Templi ' + GM[0],
-               'The birthday of the blessed Apostles Philip and James. Of these, Philip, when he had converted almost all Scythia to the faith of Christ, at last at Hierapolis, a city of Asia, fastened to a cross and overwhelmed with stones, rested by a glorious end; and James, who is also read of as the brother of the Lord, and was the first Bishop of Jerusalem, from the pinnacle of the Temple ' + GM[1])},          # p. 103 (pdf 68 R)
- '07-10': {0: ('Romæ pássio sanctórum septem Mártyrum fratrum, filiórum sanctæ Felicitátis Mártyris, id est Januárii, Felícis, Philíppi, Silváni, Alexándri, Vitális et Martiális, témpore Antoníni Imperatóris, sub Præfécto Urbis Públio. Ex ipsis vero Januárius, post virgárum vérbera et cárceris maceratiónem, plumbátis occísus; Felix et Philíppus fústibus mactáti; Silvánus præcipítio <n>(in præparatione)</n> Vitális et Martiális capitáli senténtia puníti sunt.',
-               'At Rome, the passion of the seven holy Martyrs, brothers, sons of Saint Felicitas, Martyr, that is, Januarius, Felix, Philip, Silvanus, Alexander, Vitalis and Martial, in the time of the Emperor Antoninus, under Publius, Prefect of the City. Of these, Januarius, after beating with rods and wasting in prison, was killed with leaded whips; Felix and Philip were slain with clubs; Silvanus by being thrown headlong <n>(in preparation)</n> Vitalis and Martial were punished by sentence of death.')},   # p. 168 (pdf 101 L)
- '07-29': {2: ('Romæ, via Portuénsi, sanctórum Mártyrum Simplícii, Faustíni et Beatrícis, tempóribus Diocletiáni Imperatóris. ' + GM[0], 'At Rome, on the Way of Porto, the holy Martyrs Simplicius, Faustinus and Beatrice, in the times of the Emperor Diocletian. ' + GM[1])},          # p. 187 (pdf 110 R)
- '11-24': {1: ('<n>(Initium hujus commemorationis in præparatione.)</n> víncula et cárceres pro constantíssima Christi confessióne tolerátos, Aquiléjam, jubénte Diocletiáno, perdúctus, tandem, cæsus cápite et in mare projéctus, martýrium consummávit.',
-               '<n>(The beginning of this entry: in preparation.)</n> chains and prisons endured for his most constant confession of Christ, was brought to Aquileia by order of Diocletian, and at last, beheaded and thrown into the sea, completed his martyrdom.')},          # p. 302 (pdf 168 L)
- '12-14': {3: ('<n>(Una commemoratio in præparatione.)</n>', '<n>(One entry: in preparation.)</n>')}})
+SUP = dict({k: 'the first entry' for k in ('01-01', '01-05', '01-18', '02-22', '05-03', '08-01', '07-24', '08-23', '09-20', '10-27', '10-31', '11-29', '12-20',
+                                              '01-02', '01-03', '01-04', '01-13', '07-01', '07-06', '08-11', '08-17', '09-04', '09-15', '09-25', '11-08', '11-16', '12-15')}, **{'05-01': 'the end of the entry of Saint James',
+       '07-10': 'one word of the first entry', '07-29': 'the end of the entry of Saints Simplicius, Faustinus and Beatrice', '11-24': 'the beginning of the entry of Saint Chrysogonus', '12-14': 'the entry of Saint Nicasius'})
 MOV = [  # (the title of the day in the Office, the announcement, its English, page)
- (r'^SS\. Nominis Jesu', '<n>(Nuntiatio festi sanctissimi Nominis Jesu in præparatione.)</n>', '<n>(The announcement of the feast of the most holy Name of Jesus: in preparation.)</n>', 'erased'),
+ (r'^SS\. Nominis Jesu', 'Solémnitas sanctíssimi Nóminis Jesu.', 'The Solemnity of the Most Holy Name of Jesus.', '1890'),
  (r'^Sanctae Familiae', 'Sanctæ Famíliæ Jesu, Maríæ, Joseph: ex qua Christiánis famíliis sanctíssima proponúntur exémpla, et opportúna invocántur auxília.', 'The Holy Family, Jesus, Mary and Joseph: from which the most holy examples are set before Christian families, and fitting help is invoked.', 'xxi'),
  (r'in Septuagesima', 'Domínica Septuagésimæ, in qua depónitur Cánticum Dómini, Allelúia.', 'Septuagesima Sunday, on which the Song of the Lord, Alleluia, is laid aside.', 'xxii'),
  (r'^Feria IV Cinerum', 'Dies Cínerum et inítium jejúnii sacratíssimæ Quadragésimæ.', 'The Day of Ashes, and the beginning of the fast of most holy Lent.', 'xxii'),
@@ -60,11 +50,10 @@ def reading(d):
     if k == '12-25': L.append(C('1347', 'Ad signum Prælati surgunt; Cantor lectionem cantat.', 'At a sign from the Prelate all rise; the Cantor sings the lesson.'))
     L.append(('%s. Luna %s.' % (e['date_line'], ns['lunaw9'](age)), '%s. The %s day of the moon.' % (ns['mart_date_en9'](t), ns['_ORDEN'][age - 1])))
     for rx, la, eng, pg in MOV:
-        if re.search(rx, tt): L.append((la, eng)); w.append('the movable feast, %s' % ('erased in our copy' if pg == 'erased' else 'p. ' + pg))
+        if re.search(rx, tt): L.append((la, eng)); w.append('the movable feast, %s' % ('from the Martyrology of 1890, where this copy is erased' if pg == '1890' else 'p. ' + pg))
     if d.year == 2027 and k == '03-25': P = P[1:]; w.append('the Annunciation is announced on the day before the feast is kept, 4 April (Cæremoniale, n. 1633)')
     if (d.year, d.month, d.day) == (2027, 4, 4): L += [(T['03-25']['paras'][0], en(T['03-25']['paras'][0])), VENIA]
     for i, p in enumerate(P):
-        if i in GAP.get(k, {}): L.append(GAP[k][i]); continue
         for q in re.split(r'(⟪.*?⟫)', p):
             q = q.strip()
             if not q: continue
@@ -73,7 +62,7 @@ def reading(d):
             else: L.append((q, en(q)))
         if k == '03-25' and d.year != 2027 and i == 0: L.append(VENIA)
     L.append(('Et álibi: aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.', 'And elsewhere, many other holy Martyrs and Confessors, and holy Virgins.')); L.append(('<r>℟.</r> Deo grátias.', '<r>℟.</r> Thanks be to God.'))
-    return L, 'Martyrologium O.P. 1925, %s%s%s' % (t.strftime('%-d %B'), '; ' + '; '.join(w) if w else '', '; what is marked is blotted out in our copy' if k in GAP else '')
+    return L, 'Martyrologium O.P. 1925, %s%s%s' % (t.strftime('%-d %B'), '; ' + '; '.join(w) if w else '', '; %s supplied from the Martyrology of 1890, where this copy is blotted out' % SUP[k] if k in SUP else '')
 VENIA = C('792', 'Omnes veniam faciunt, donec Prior signum fecerit.', 'All make the venia, stretched on the ground on the right side, until the Prior gives the sign.')
 def main():
     n = 0; no = []

@@ -146,3 +146,12 @@
 - "From now on you are limited to 3 subagents, too much stuff is making it through the cracks, please focus." At most three helpers at a time, always.
 - "Following the rubrics is the most important thing, the rubrics that are followed need to be from the correct text and year." "Things need to be absolutely accurate." With 21 Dec, "do not mix them up at all": a place that cannot be read in the book of the year stays marked; nothing from another year fills it. (So the 32 entries of the 1925 Martyrology supplied from the 1890 book were taken out, v620.)
 - "Ok well fix the errors": the known errors of both Offices from 14 Jan 2027 on, in the order of the dates.
+- 08:29: "Just use the 1909 those days": where our copy of the 1925 Martyrology is blotted out (32 entries, the announcement of the Holy Name), the 1954 Office reads the Martyrology that the 1909 Office reads (that of 1890), named in the source line. An exception for these places only; the rule not to mix stands everywhere else.
+- **Before asking Joseph anything, search this file, tools/handoff/RULINGS.md, NOW.md and the ledger for his answer.** On 22 Dec two questions were put to him that were already settled: (a) the votive Office on Wednesdays: his ruling 6 of 12 Dec (S. Thomas every Wednesday, S. Vincent monthly, "always as the rubric says; no setting"; 1909 § XVII nn. 4, 7): never carried out, now ordered; (b) the Office of the Dead on the Anniversaries: settled on the page 21 Dec: it is said IN ADDITION to the Office of the day, Vespers, Matins of nine lessons and Lauds (1909 vol. 1 pp. 174*-175*, pdf 1480-1481; 1924 p. 146*, pdf 2044).
+
+## Answers Joseph gave 18-20 Dec 2026 (written down here only on 22 Dec)
+- Holy Innocents, memoria antiphon: "córum" -> "eórum", with a note. The saint's name in place of N. (Thomas, Silvéster, Silvéstro): right. "Iesu nostra redémptio": keep Iesu. Circumcision lessons: the 1924 text, marked, until the two pages are found.
+- Octave day of the Ascension 2027 (13 May): read the Sunday homily (the Sunday was impeded): lessons j-ij from it, Pretiosa John 15.
+- Corpus Christi octave, the five antiphons "in the order of the days": he does not know; left on Fri, Sat, Mon, Tue, Wed until a book settles it.
+- 1909, S. Michael 8 May 2027: lessons j-ij of the feast, iij the Apparition's own lesson iv, and the responsories follow the lessons; octave day of S. Agnes 27 April: j-ij Scripture, iij her lesson vj. Allelúia added on the 17 Easter-time days ("addito suis locis Allelúia").
+- Duet's pull requests 43-73: closed.

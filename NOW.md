@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 22 Dec 2026, v621. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
+Last updated: 22 Dec 2026, v622. Whole-site check under way: findings and rulings in tools/check/qc_2026-12-21.md.
 Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
@@ -71,6 +71,7 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
 - **Joseph, 22 Dec, 06:21-06:45 (Lisbon):** "Please stop breaking rules"; "From now on you are limited to 3 subagents, too much stuff is making it through the cracks, please focus"; "Ok well fix the errors". So: one job at a time in date order, at most three helpers, the WHOLE gate (RULES § 3) run and written down before each push. Order: 1954 Gospels at the Pretiosa from 14 Jan (pret54 P2); 1909 14 Jan-28 Feb (r09a D1); 1954 14 Jan-28 Feb (r54 D1); then March on. Known errors still live, tested on v619: the list given to him 22 Dec 06:44 = reports rub09, rub54, part09*, part54* on branch wip-qc-1221.
+- v622 (22 Dec): 1954 Martyrology: the 32 blotted places and the Holy Name are read again from the Martyrology of 1890, by Joseph's word of 08:29 (RULINGS.md); Martyrology of the 39 days = that of v619, nothing else changed. NOW § 5 and RULINGS.md put in order. Still to carry out: the Wednesday Office of S. Thomas and the monthly one of S. Vincent in the 1909 (ruling 6 of 12 Dec); the Office of the Dead on the four Anniversaries, both Offices.
 - v621 (22 Dec): (1) 1954 Office, the Gospel at the Pretiosa on every day of 1 Nov 2026-31 Dec 2027 (313 days changed): the feast's own, or that read at Matins (Brev. 1924 p. 395), from the Martyrologium 1925 pp. 338-395; the lead's ruling of 16 Dec ("In princípio" of p. 21) is WITHDRAWN: it is only for one who has not the Gospel at hand. Made by pret54, read by an independent reader (review.md: 187 texts, 361 days, 59 days of the Rule, no error), 23 compared by the lead. Still to follow once Matins are right: 22 Nov (S. Cæcilia, Matins homily "decem virgínibus", p. 1803), 20 Jan, 28 July, 18 Aug, 7 Oct, 3 Nov (the displaced Sunday's homily): after.sh 1954 then sets the Gospel. The six old past days (8, 10, 22, 27, 28 Nov, 16 Dec 2026) are untouched. (2) js/tones.js: "Deus in adjutórium" three times at Prime shows its notes again: v619's new line "Ad Glória Patri inclinant" had hidden it, 840 places. After any change of the direction lines compare all chant segments with the version before: tools/check/chant_segs.js and chant_segs_diff.py.
 - v620 (22 Dec): (1) 1954 Martyrology: every word taken from the Martyrology of 1890 is out again and marked (32 entries and the announcement of the Holy Name; martyr54.py GAP), because Joseph forbids mixing the books. A clean copy of the 1925 book would fill them: Fr Thompson's reprint at Lulu (newliturgicalmovement.org, 13 April 2019). (2) Chant: words under the notes of 38 scores corrected; "Benedícam te" (Sunday Lauds) has its own melody (5011, Ant. 1933 pp. 19-20, every note compared); seven scores of the Thompson set (Ta3-226, 278, 487, 935, 952, Ta4-803, 1079) had wrong or missing NOTES and are copied anew from the page (Ant. 1862 / 1933), six of them equal to the chant reader's own reading note for note; Ta4-942 and Ta2a-735 untied (another wording than the 1862 page). **The other ~245 "Ta" scores (Fr Thompson's modern book, read by program) are NOT compared with a printed book yet: next chant job, with the reader's page readings (/tmp/r3/m2) and tools/chant/ta_check.py.**
 - v619 (22 Dec): both Offices, the choir directions (tools/office/posture.py) corrected and completed from the Cæremoniale 1869, each paragraph seen on its page, reviewed by a second reader (round2/reports/posture: report.md, review.md); no word of a prayer changed (proof.py). Compline blessing: "super nos" the common form, "super vos" the Prelate's (n. 222). 2,108 old English notes out of the Latin of the 1909. Left open by the book: Ps. 149-150 on Saturdays in 1954 (n. 652). ANY later delivery of Office days: run this posture.py on it before comparing with the live days.
@@ -139,6 +140,7 @@ laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO 
 Helper notes and page quotes: tools/office/b24/notes/.
 
 ## 5. Open questions for Joseph
+(Answered questions are taken out and stand in RULINGS.md. Search there before asking.)
 - 1960 Mass: EpiDom1 and PentDom1 were left "not available yet" on 2 Dec for want of a Dominican chant; since v617 they stand as text without notes, by his rule of 3 Dec (the 1960 books give the texts the 1939 Missal lacks). Right? (To undo: take the two keys out of data/masses.js.)
 - 1960, 28 April, St Paul of the Cross: his own Mass in the Missal of 1965 (now shown) or the Common that the Ordos of 2025-2027 cite?
 - 1960, Prefaces of Corpus Christi (Nativity) and the Transfiguration (Trinity), as in 1939: keep, or the Common Preface of the Ordo 2026?
@@ -147,12 +149,11 @@ Helper notes and page quotes: tools/office/b24/notes/.
 - Do Scripture references ("Cap. 2", "Eccli. 45") count as Latin in the English column?
 - Antiphon doubling on lesser days (§ XIX), when H2's research is in.
 - St Joseph's octave day prints "R. iij Festi" after lessons ij and iij: kept as printed.
-- 1909 (18 Dec): Holy Innocents' memoria antiphon prints "córum" (for eórum?, v1 pdf 847): kept as printed. Innocents' Compline rubric "℟. In manus tuas. dicatur cum duplici Allelúia., etiamsi Dominica non fuerit" (pdf 857) shown as printed.
-- 1909: names put for N. in a Common: "Thomas" (29 Dec), "Silvéster" (as printed on his pages) and the dative "Silvéstro" (invitatory, 31 Dec): right?
+- 1909: Innocents' Compline rubric "℟. In manus tuas. dicatur cum duplici Allelúia., etiamsi Dominica non fuerit" (pdf 857) shown as printed.
 - 1909: Corpus Christi octave antiphons: five printed "juxta ordinem et numerum dierum", taken as Fri, Sat, Mon, Tue, Wed (the Sunday has its own Office). Right?
-- 1909: Ascension octave day 2027: the Sunday homily (9 May, St Gregory Nazianzen) — was it read? The page's rubric is shown; the lessons and the Pretiosa Gospel (Mark 16) are those for "not read in the Nocturn".
-- PRs 43-73 (Duet's English and gap fills) are all taken in (v545-v570): may I close them?
-- 1909: "Iesu nostra redémptio" (the live Compline hymn of Paschaltide) is spelled with I, from the chant text; the 1909 page spells Jesu. Change to Jesu?
+- 1954, Preces on Ash Wednesday and Monday-Wednesday of Holy Week when a Duplex is commemorated (page p. 457 and Ordo 1944 for; § XLII n. 5 against).
+- 1954, Epiphany octave, reading after Prime: the Breviary (p. 362) has the Rule, the Ordo of 1944 the feast's Gospel; the Breviary is kept.
+- A reader for the English (a Dominican); the scans of the Processionarium in the public history of the repository.
 
 ## 6. Places
 - Laptop (Mac M4 Max), ~/Desktop/overnight: pdfs/ (all books: breviarium_1924, breviarium_1962 pars prior/altera,
