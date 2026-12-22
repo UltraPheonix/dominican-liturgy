@@ -1,0 +1,250 @@
+[
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "St Pius V, hymn, strophe 4, English",
+  "old": "Cleansing bodies beset by the indwelling of demons, he freed",
+  "new": "Cleansing possessed bodies from the indwelling of demons, he freed",
+  "why": "\"Ab incolátu dæmonum obséssa purgans córpora\": ab incolátu belongs to purgans; obsessa = possessed, not only beset (milder)",
+  "page": "100"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "St Raymond, hymn, strophe 5, English",
+  "old": "grant us a safe course on our journey without harm",
+  "new": "grant us a safe course on our journey without disaster",
+  "why": "\"sine clade\": clades is disaster, \"harm\" is milder",
+  "page": "105"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "St Louis Bertrand, hymn, strophe 5, English",
+  "old": "let praise be given by the citizens of heaven, with timbrels and cymbals",
+  "new": "praise be to the citizens of heaven, with timbrels and cymbals",
+  "why": "\"Laus sit polórum cívibus\": praise TO the citizens of heaven, as \"Sit laus Patri\" before it",
+  "page": "106"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "St Vincent Ferrer, hymn, strophe 2, English",
+  "old": "O loving Vincent, whose venerable day is honoured through all the world, receive",
+  "new": "O loving Vincent, whose venerable day, this day, is honoured through all the world, receive",
+  "why": "\"Hæc dies\" was left out",
+  "page": "103"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "St Dominic, prayer, English",
+  "old": "grant that by his intercession she may not be left without temporal helps, and may ever advance in spiritual growth. ",
+  "new": "grant that by his intercession she may not be left without temporal helps, and may ever advance in spiritual increase. ",
+  "why": "the same prayer stands twice on the page: one English for both (\"increméntis\" = increase)",
+  "page": "97"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Rubric of the procession of the Saints, English",
+  "old": "the candle-bearers, the cantor prompting them, say:",
+  "new": "the candle-bearers, the cantor giving them the note, say:",
+  "why": "\"Cantore eis deferente\" is \"giving them the note\" in the other new sections: one English for one rubric",
+  "page": "96"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Saints of the Order, first note",
+  "old": "it is said below, in its place.'),",
+  "new": "it is said below, in its place. Neither book prints notes for the versicles and prayers, nor for the strophes of a hymn after the first: the versicles and prayers are set here to the tones of this book (pp. 395-396, 405, 407-408), the other strophes to the notes of the first, and Amen as on p. 401. The response “Ut digni efficiámur” is written out from p. 91, and the end of the prayers from other pages of this book.'),",
+  "why": "what is supplied by rule and not printed must be said on the page",
+  "page": "96-110"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Several Martyrs, after the responsory Laverunt",
+  "old": " + ant('gaudent', '6',",
+  "new": " + [('note', 'At “fecérunt” the last note of the group on -cé- has not printed in the edition of 1913; it is given from that of 1930 (p. 115).')] + ant('gaudent', '6',",
+  "why": "a note not on the page of 1913 must be said to be supplied",
+  "page": "114"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 3, English",
+  "old": "To Thee all Angels cry aloud, the Heavens, and all the Powers therein,",
+  "new": "To Thee all Angels, to Thee the Heavens, and all the Powers,",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 4, English",
+  "old": "To Thee Cherubim and Seraphim continually do cry:",
+  "new": "To Thee Cherubim and Seraphim cry out with unceasing voice:",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 9, English",
+  "old": "The glorious company of the Apostles praise Thee,",
+  "new": "Thee the glorious choir of the Apostles,",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 10, English",
+  "old": "The goodly fellowship of the Prophets praise Thee,",
+  "new": "Thee the praiseworthy number of the Prophets,",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 11, English",
+  "old": "The noble army of Martyrs praise Thee.",
+  "new": "Thee the white-robed army of Martyrs doth praise.",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 14, English",
+  "old": "Thine honourable, true, and only Son,",
+  "new": "Thy venerable, true, and only Son,",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 19, English",
+  "old": "When Thou hadst overcome the sharpness of death, Thou didst open the Kingdom of Heaven to all believers.",
+  "new": "When Thou hadst overcome the sting of death, Thou didst open to believers the Kingdom of Heaven.",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 21, English",
+  "old": "We believe that Thou shalt come to be our Judge.",
+  "new": "Thou art believed to be the Judge that is to come.",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 26, English",
+  "old": "Day by day we magnify Thee;",
+  "new": "Day by day we bless Thee;",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 27, English",
+  "old": "And we praise Thy Name for ever, world without end.",
+  "new": "And we praise Thy Name for ever, and for ever and ever.",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 30, English",
+  "old": "O Lord, let Thy mercy lighten upon us, as our trust is in Thee.",
+  "new": "Let Thy mercy be upon us, O Lord, even as we have hoped in Thee.",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_saints.py",
+  "place": "Te Deum, verse 31, English",
+  "old": "O Lord, in Thee have I trusted: let me never be confounded.",
+  "new": "In Thee, O Lord, have I hoped: let me not be confounded for ever.",
+  "why": "the English is that of the Book of Common Prayer and is not exact here (DECISION: the same English stands with the Te Deum elsewhere on the site; change all or none)",
+  "page": "120-123"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "Christus resurgens, verse, English",
+  "old": "or adore Him rising again, saying with us: * For in that.",
+  "new": "or with us adore Him rising again, saying: * For in that.",
+  "why": "\"adórent nobíscum, dicéntes\": with us belongs to adore",
+  "page": "43-44"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "Ave stella matutina, English",
+  "old": "Hail, morning star, healer of sinners,",
+  "new": "Hail, morning star, medicine of sinners,",
+  "why": "\"peccatórum medicína\"",
+  "page": "86-87"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "St Dominic, first rubric, English",
+  "old": "and the following responsories, the versicle of the antiphon and the prayer are sung.'),",
+  "new": "and the following responsories, antiphon, versicle and prayer are sung.'),\n  ('note', 'The edition of 1913 prints “℟℟., Antiphonæ ℣., Oratio”, that of 1930 (p. 72) “℟℟., Antiphona, ℣., Oratio”.'),",
+  "why": "the antiphon O lumen was left out of the English; 1930 has the comma",
+  "page": "73"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "St Dominic, prayer, English",
+  "old": "by the merits and teaching of blessed Dominic",
+  "new": "by the merits and teachings of blessed Dominic",
+  "why": "the same prayer stands twice on the page: one English for both (\"doctrínis\")",
+  "page": "76"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "O spem miram, note after the responsory",
+  "old": "  R('In Processione B. P. Dominici in quarta Dominica mensis,",
+  "new": "  ('note', 'In the Alleluia of Paschaltide B is flat here, because the flat printed before “juvans” still holds on that staff of the edition of 1913; the edition of 1930 (p. 75) prints this Alleluia on a staff without the flat.'),\n  R('In Processione B. P. Dominici in quarta Dominica mensis,",
+  "why": "the two editions differ in sound only by where the line breaks: say so (DECISION: flat after 1913, or natural after 1930)",
+  "page": "75"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "O gloriosa Domina, heading",
+  "old": "'Hymn (p. 85; the book prints the words only: here to the notes of the hymn before it, which has the same metre)'",
+  "new": "'Hymn (p. 85; the book prints the words only. The notes are those of this hymn in the Antiphonarium O.P. of 1933, pp. 8*-9*, on the feasts of Our Lady: the same as those of the hymn before it)'",
+  "why": "\"the same metre\" is no ground; the Order's Antiphonary has this very hymn with these notes (seen on p. 9*)",
+  "page": "85"
+ },
+ {
+  "file": "tools/proc/proc_book1.py",
+  "place": "Recordare, note after the antiphon",
+  "old": "  R('Antiphona toni v.', 'Antiphon, mode 5 (p. 88)'),",
+  "new": "  ('note', 'In the Alleluia of Paschaltide one note on -le- has not printed in the edition of 1913 (p. 87; only its stroke is there); it is given from that of 1930 (p. 88).'),\n  R('Antiphona toni v.', 'Antiphon, mode 5 (p. 88)'),",
+  "why": "a note not on the page of 1913 must be said to be supplied",
+  "page": "87"
+ },
+ {
+  "file": "tools/proc/build_proc.py",
+  "place": "first paragraph of the page",
+  "old": "note by note; the texts are given beneath in Latin and English.</p>',",
+  "new": "note by note; the texts are given beneath in Latin and English. Where the book prints a versicle, a prayer or a Gospel without notes, it is set here to the book’s own tones (Regulæ Cantus, pp. 395-396, 405, 407-408, 424-426); the stanzas of a hymn printed without notes are set to the notes of the first, and their Amen as on p. 401.</p>',",
+  "why": "the page says now that everything is typeset from the book note by note, which is not so of these",
+  "page": "395-426"
+ },
+ {
+  "file": "tools/proc/gen_book1.js",
+  "place": "Gospels of the stations of All Souls",
+  "old": "let n = 0;\n",
+  "new": "// the end of a Gospel (p. 418, 6°, and p. 426 \"Fines Evangeliorum\"): two parts, parted by a short pause: the first with RE between its last two accents and RE-FA on the last,\n// the second with MI before its last accent. In these eight Gospels the pause is the only semicolon, in the last sentence.\nconst FIN = global.OPMassTones._proc.finalE;\nfunction gospelEnd(g, text) {\n  const i = text.lastIndexOf(';');\n  if (i < 0 || text.split(';').length !== 2) { console.error('GOSPEL END', text.slice(-60)); process.exit(1); }\n  const w = text.slice(i + 1).trim().split(/\\s+/), p1 = FIN(text.slice(0, i).match(/[^.:?!]*$/)[0].trim() + '; pax').split(' (,) ')[0];\n  const pre = w.slice(0, -3).map(x => render(syl(x), syl(x).map(() => 'h'))).join(' '), p2 = (pre ? pre + ' ' : '') + FIN('Pax pax; ' + w.slice(-3).join(' ')).split(' (,) ')[1];\n  const a = g.lastIndexOf(' (;) '), b = Math.max(g.lastIndexOf(' (;) ', a - 1), g.lastIndexOf(' (:) ', a - 1));\n  return g.slice(0, b + 5) + p1 + ' (,) ' + p2 + ' (::)';\n}\nlet n = 0;\n",
+  "why": "the ending of the 8 Gospels was not that of the book (mediation where the first part of the ending belongs, or the pause at a wrong word)",
+  "page": "418, 426"
+ },
+ {
+  "file": "tools/proc/gen_book1.js",
+  "place": "Gospels of the stations of All Souls, call",
+  "old": "g = global.OPMassTones.gospelProc(m[2], {book: EVN[m[1]], dv: true})",
+  "new": "g = gospelEnd(global.OPMassTones.gospelProc(m[2], {book: EVN[m[1]], dv: true}), m[2])",
+  "why": "as above",
+  "page": "418, 426"
+ },
+ {
+  "file": "tools/rites/chant.py",
+  "place": "Te Deum of 1913, strokes",
+  "old": "B13 = {1: {5: ';4'}, 2: {1: ';6', 3: ':', 5: ';4'}, 3: {1: ';6', 5: ';4', 7: ';4'}, 4: {1: ';6', 2: ';4', 6: ';4'}, 5: {4: ';4'}, 6: {2: ';6', 6: ';4'}, 7: {1: ';6', 3: ';6'}, 8: {1: ';6', 3: ';6'},\n       9: {1: ';6', 2: ';4'}, 10: {1: ';6', 5: ';4', 6: ';4'}, 12: {1: ';6', 5: ';6'}, 14: {2: ';4', 3: ''}, 15: {2: ';4', 3: ';4'}, 16: {3: ';4', 4: ';6', 5: ':', 7: ';4'}, 17: {2: ';4', 5: ';4', 6: ';4', 7: ';4'},\n       18: {3: ';4'}, 19: {1: ';6', 2: '', 3: ';4'}, 20: {2: ';4', 5: ';6', 8: ';4'}, 21: {7: ';4'}, 22: {2: ';1', 4: ';1', 8: ';4'}, 23: {2: ';1', 6: ';4'}, 24: {2: ';4'}, 25: {2: ';4', 4: ';4', 9: ';6'},\n       26: {1: ';4', 6: ';4'}, 27: {1: ';4', 4: ';4'}, 28: {1: ';4', 3: ';4', 4: ';6', 7: ';4', 8: ';4'}, 29: {2: ';1', 3: ';1'}}",
+  "new": "B13 = {1: {5: ';4'}, 2: {1: ';6', 3: ':', 5: ';4'}, 3: {1: ';6', 5: ';4', 7: ';4'}, 4: {1: ';6', 2: ';4', 6: ';4'}, 5: {4: ';4'}, 6: {2: ';6', 6: ';4'}, 7: {1: ';6', 3: ';6'}, 8: {1: ';6', 3: ';6'},\n       9: {1: ';6', 2: ';4'}, 10: {1: ';6', 5: ';4', 6: ';4'}, 11: {2: ';4'}, 12: {1: ';6', 5: ';6'}, 13: {3: ';6'}, 14: {2: ';4', 3: ''}, 15: {2: ';4', 3: ';4'}, 16: {3: ';4', 4: ';6', 5: ':', 7: ';4'}, 17: {2: ';4', 5: ';4', 6: ';3', 7: ';4'},\n       18: {3: ';4'}, 19: {1: ';6', 2: '', 3: ';4'}, 20: {2: ';4', 3: ';3', 5: ';6', 8: ';4', 9: ';4'}, 21: {5: ';3', 7: ';4'}, 22: {2: ';2', 4: ';2', 7: ';1', 8: ';4'}, 23: {2: ';2', 6: ';3'}, 24: {2: ';4'}, 25: {2: ';4', 4: ';4', 9: ';6'},\n       26: {1: ';4', 2: ';3', 6: ';4'}, 27: {1: ';4', 4: ';4'}, 28: {1: ';4', 3: ';4', 4: ';6', 7: ';4', 8: ';4'}, 29: {2: ';2', 3: ';2'}}",
+  "why": "three thin strokes were not seen (imménsæ, Paráclitum, sánguine), eleven have another place or length on the page. Then run chant.py (data/rites/chant.json, gabc/op13-tedeum.gabc, used by rites.html too) and gen_saints.js",
+  "page": "121-123"
+ }
+]

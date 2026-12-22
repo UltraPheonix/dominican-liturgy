@@ -29,3 +29,5 @@ AMEN p.401: right for tones 1,2,5,6,7,8 (I. et II. same: fgf ef on f3 = ded cd o
 VENI right. 1930 p.72 "Antiphona, V., Oratio" (1913 "Antiphonæ V., Oratio")
 TE DEUM: notes right. Bars: check strokes missing: 121:1 after imménsæ, 121:3 after Paráclitum, 122:2 after sánguine
 TE DEUM bars CONFIRMED on zoom: missing ;4 after imménsæ, ;6 after Paráclitum, ;4 after sánguine. Lengths by measure: credéntibus ;3, quæsumus ;3, tuis(23) ;3, fac(24) ;2, tuum(24) ;2, bénedic ;1, rege ;2, illos ;3, Dómine(28) ;3, te(31) ;2, Dómine(31) ;2  -> also tools/rites/chant.py B13 (gabc/op13-tedeum)
+Also: bmv_recordare "Dei," full bar ':' (p.87 staff 5) not ';'; bmv_speciosa "vidéntes" ';' not ;3.  All bars of all pieces measured again with corrected files: agree. Thin strokes searched on all pages: only the three of Te Deum missing.
+corrected gabc whole in gabc/ (generator addflats.py, work/ev.js)

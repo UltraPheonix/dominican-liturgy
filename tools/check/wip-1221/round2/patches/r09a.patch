@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..08a7d8c4 100644
+index a28a89d0..4220f5a1 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -852,7 +852,7 @@ index a28a89d0..08a7d8c4 100644
 +    t = nb(re.sub(r'^In illo témpore\s*:?\s*', '', re.sub(r'<[^>]+>', '', g or '')))
 +    return next((h for a, h in GHEAD9 if t.startswith(nb(a))), None)
  def lesson9r(n, txt, head=None, gospel=None, homily=None, bless=None, resp=None, tu_autem=True, close=None, extra=None, has_resp=True):
-+    if n == 1 and not head and not gospel: head = next((h for a_, h, _p in R2_9['_heads1']['t'] if nb(re.sub(r'<[^>]+>', '', txt or '')).startswith(nb(a_))), None)      # the name of the book, r2 '_heads1'
++    if not head and not gospel: head = next((h for a_, h, _p in R2_9['_heads']['t'] if nb(re.sub(r'<[^>]+>', '', txt or '')).startswith(nb(a_))), None)      # the heading of the lesson, r2 '_heads'
      la = ['<h>Lectio %s</h>' % ROMN[n]]
      if bless: la += [*JUBE9, '<r>Benedictio.</r> ' + BLESS_RE.sub('', bless), '<r>℟.</r> Amen.']
 +    if gospel and txt and not re.search(r'sancti Evang', head or ''): head = ghead9(gospel) or head
