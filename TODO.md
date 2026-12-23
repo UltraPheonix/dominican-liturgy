@@ -350,7 +350,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
 - [x] 1 September - 31 December 2027 corrected from the pages, second reader; the Office of the Dead on the four Anniversaries as a section after Compline — done 23 Dec 2026, v636.
 - [ ] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before.
-- [ ] 1954 Office: the Obits of the Masters and the announcement of the Anniversaries at the Pretiosa (tools/office/obitus54.py, 72 days): built 23 Dec 2026, waits for a second reader.
+- [x] 1954 Office: the Obits of the Masters and the announcement of the Anniversaries at the Pretiosa. Done, v642.
 - [ ] js/mrank.js NOT_VACANT: take 1103 out (B. Simon's Homily is the Common's, p. 1752), then compare 3 and 4 November on the Mass page with the Ordo.
 - [ ] About 410 rubrics with the sign ¶ that stand on no day (wip r54/rubrics_not_given.tsv): put in what tells the friar what to do.
 
@@ -439,6 +439,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Chant for every sung text (Joseph, 22 Dec 2026, 17:45): list every sung text of the Office, the Mass and the rites that has no notes; fill it from the Order's books; what no book has stays listed
 - [ ] Mass page: link the processions of St Dominic (pp. 73-76), the Assumption (77-81) and Easter (37-45) (js/app.js procOf; mind the length of the booklets).
 - [ ] Booklets of All Souls: the priest's has 63 pages with all nine stations and their notes; ask Joseph whether four stations are enough there (js/booklet.js).
+- [ ] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer).
 - [ ] O sacrum convivium of the Office (data/chant/op/7187): B natural in seven places where the Processional has a flat: look at the page of the Antiphonary.
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
 - [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which

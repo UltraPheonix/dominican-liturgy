@@ -6,8 +6,8 @@
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 43200,
-  "eye": 1930,
+  "machine": 43192,
+  "eye": 2074,
   "missing": 2
  },
  "o54_audit": {
@@ -62,7 +62,7 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 90,
+  "done": 91,
   "open": 141
  },
  "manual": {
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 641,
- "updated": "2026-12-23T01:44Z"
+ "version": 642,
+ "updated": "2026-12-23T12:21Z"
 }
