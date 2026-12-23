@@ -2180,6 +2180,8 @@
     // on Ascension Day itself (M39 and M65, before the Mass: "Finita Tertia ... Finita processione"), not on the days that repeat its Mass
     if (key === 'Asc' && (!d || diffDays(d, easter(d.getFullYear())) === 39)) return {id: 'ascensio', en: 'After Terce', what: 'the procession', pp: '46–51'};
     if (key === 'CorpusChristi') return {id: 'corpus', en: 'After Terce', what: 'the procession', pp: '51–66'};   // Processionarium O.P. 1913
+    if (key === 'S0804') return {id: 'dominici', en: 'After Terce', what: 'the procession', pp: '73–76'};
+    if (key === 'S0815') return {id: 'assumptio', en: 'After Terce', what: 'the procession', pp: '77–81'};
     var f = d ? diffDays(d, easter(d.getFullYear())) : null;
     if (f !== null && f >= 36 && f <= 38) return {id: 'rogationes', en: 'Rogation day, before Mass', what: 'the procession and the Litany', pp: '124–130'};
     // St Mark, the Greater Litanies (Missale O.P. 1939, p. 418: "Hodie omnia fiant ut in diebus Rogationum ... et si contingat

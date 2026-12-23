@@ -58049,12 +58049,12 @@
 },
 "t|fidelium deus omnium conditor et redemptor animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum ut indulgentiam quam semper optaverunt piis supplicationibus consequantur qui vivis et regnas cum deo patre in unitate spiritus sancti deus per omnia saecula saeculorum": {
 "batch": "more2.py",
-"en": "O God, the creator and redeemer of all the faithful, grant to the souls of Your servants departed, the remission of all their sins; that through pious supplications they may obtain the pardon they have always desired: who live and reign with God the Father in the unity of the Holy Spirit, God, world without end.",
+"en": "O God, the creator and redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins: that through pious supplications they may obtain the pardon which they have always desired. Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end.",
 "first": "2027-11-01",
-"kind": "published",
+"kind": "AI",
 "la": "Fidélium Deus ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.",
 "n": 6,
-"src": "1959 St Dominic Missal, as on the site's orations (S1102, collect); conclusion as in the Breviary"
+"src": "AI translation, exact, read by a second reader (22 Dec 2026)"
 },
 "t|deus qui beatum simonem confessorem tuum inter ceteras eius virtutes iugi orandi studio et singulari humilitatis praerogativa decorasti ipsum nobis imitari concede ut spretis omnibus quae sunt mundi te hic solum quaerere ac tandem promissa in caelis humilibus praemia consequi valeamus per": {
 "batch": "more2.py",
@@ -171646,12 +171646,12 @@
 },
 "t|pelli meae consumptis carnibus adhaesit os meum et derelicta sunt tantummodo labia circa dentes meos miseremini mei miseremini mei saltem vos amici mei quia manus domini tetigit me quare persequimini me sicut deus et carnibus meis saturamini quis mihi tribuat ut scribantur sermones mei quis mihi det ut exarentur in libro stylo ferreo et plumbi lamina vel celte sculpantur in silice scio enim quod redemptor meus vivit et in novissimo die de terra surrecturus sum et rursum circumdabor pelle mea et in carne mea videbo deum salvatorem meum quem visurus sum ego ipse et oculi mei conspecturi sunt et non alius reposita est haec spes mea in sinu meo": {
 "batch": "r54",
-"en": "My bone hath cleaved to my skin, the flesh being consumed, and nothing but lips are left about my teeth. Have pity on me, have pity on me, at least you my friends, because the hand of the Lord hath touched me. Why do you persecute me as God, and glut yourselves with my flesh? Who will grant me that my words may be written? Who will grant me that they may be marked down in a book? With an iron pen and in a plate of lead, or else be graven with an instrument in flint stone. For I know that my Redeemer liveth, and in the last day I shall rise out of the earth. And I shall be clothed again with my skin, and in my flesh I shall see God my Saviour. Whom I myself shall see, and my eyes shall behold, and not another: this my hope is laid up in my bosom.",
+"en": "The flesh being consumed, my bone hath cleaved to my skin, and nothing but lips are left about my teeth. Have pity on me, have pity on me, at least you my friends, because the hand of the Lord hath touched me. Why do you persecute me as God, and glut yourselves with my flesh? Who will grant me that my words may be written? Who will grant me that they may be marked down in a book, with an iron pen and in a plate of lead, or else be graven with an instrument in flint stone? For I know that my Redeemer liveth, and in the last day I shall rise out of the earth. And I shall be clothed again with my skin, and in my flesh I shall see God my Saviour. Whom I myself shall see, and my eyes shall behold, and not another: this my hope is laid up in my bosom.",
 "first": "2027-02-04",
-"kind": "AI (from Douay-Rheims)",
+"kind": "AI",
 "la": "Pelli meæ, consúmptis cárnibus, adhæsit os meum, et derelícta sunt tantúmmodo lábia circa dentes meos. Miserémini mei, miserémini mei, saltem vos amíci mei, quia manus Dómini tétigit me. Quare persequímini me sicut Deus, et cárnibus meis saturámini? Quis mihi tríbuat ut scribántur sermónes mei? Quis mihi det ut exaréntur in libro stylo férreo, et plumbi lámina, vel celte sculpántur in sílice? Scio enim quod Redémptor meus vivit, et in novíssimo die de terra surrectúrus sum: et rursum circúmdabor pelle mea, et in carne mea vidébo Deum Salvatórem meum. Quem visúrus sum ego ipse, et óculi mei conspectúri sunt, et non álius: repósita est hæc spes mea in sinu meo.",
 "n": 1,
-"src": "Job 19:20-27, Douay-Rheims (Challoner), adapted to the Breviary's words"
+"src": "AI translation, exact, read by a second reader (22 Dec 2026)"
 },
 "t|quare de vulva eduxisti me qui utinam consumptus essem ne oculus me videret fuissem quasi non essem de utero translatus ad tumulum numquid non paucitas dierum meorum finietur brevi dimitte ergo me ut plangam paululum dolorem meum antequam vadam et non revertar ad terram tenebrosam et opertam mortis caligine terram miseriae et tenebrarum ubi umbra mortis et nullus ordo sed sempiternus horror inhabitat": {
 "batch": "r54",
@@ -190870,7 +190870,7 @@
 },
 "t|dies illa dies irae calamitatis et miseriae dies magna et amara valde": {
 "batch": "en22x",
-"en": "That day is a day of wrath, of calamity and misery, a great day and exceeding bitter.",
+"en": "That day, a day of wrath, of calamity and misery, a great day and exceeding bitter.",
 "first": "",
 "kind": "AI",
 "la": "<r>℣.</r> Dies illa dies iræ, calamitátis et misériæ, dies magna et amára valde.",
@@ -190942,7 +190942,7 @@
 },
 "t|libera me domine de morte aeterna in die illa tremenda quando caeli movendi sunt et terra dum veneris iudicare saeculum per ignem": {
 "batch": "en22x",
-"en": "Deliver me, O Lord, from eternal death in that awful day; * When the heavens and the earth shall be shaken: * When thou shalt come to judge the world by fire.",
+"en": "Deliver me, O Lord, from eternal death in that awful day: * When the heavens and the earth shall be shaken: when thou shalt come to judge the world by fire.",
 "first": "",
 "kind": "AI",
 "la": "<r>℟.</r> Líbera me Dómine de morte ætérna, in die illa treménda: * Quando cæli movéndi sunt, et terra: * Dum véneris judicáre sæculum per ignem.",
@@ -191144,6 +191144,24 @@
 "first": "",
 "kind": "AI",
 "la": "⟦f⟧<n>Postea sequitur: Dóminus vobíscum. ℟. Et cum spíritu tuo. Inítium sancti Evangélii secúndum Matthæum. ℟. Glória tibi Dómine. Cap. 1.</n>",
+"n": 1,
+"src": "AI translation, exact, read by a second reader (22 Dec 2026)"
+},
+"t|complaceat tibi domine ut eripias me domine ad adiuvandum me respice": {
+"batch": "en22x",
+"en": "Be pleased, O Lord, to deliver me: look down, O Lord, to help me.",
+"first": "",
+"kind": "AI",
+"la": "<r>Ant.</r> Compláceat tibi Dómine ut erípias me: Dómine, ad adjuvándum me réspice.",
+"n": 1,
+"src": "AI translation, exact, read by a second reader (22 Dec 2026)"
+},
+"t|spiritus meus attenuabitur dies mei breviabuntur et solum mihi superest sepulcrum non peccavi et in amaritudinibus moratur oculus meus libera me domine et pone me iuxta te et cuiusvis manus pugnet contra me dies mei transierunt cogitationes meae dissipatae sunt torquentes cor meum noctem verterunt in diem et rursum post tenebras spero lucem si sustinuero infernus domus mea est et in tenebris stravi lectulum meum putredini dixi pater meus es mater mea et soror mea vermibus ubi est ergo nunc praestolatio mea et patientia mea tu es domine deus meus": {
+"batch": "en22x",
+"en": "My spirit shall be wasted, my days shall be shortened, and only the grave remaineth for me. I have not sinned, and my eye abideth in bitterness. Deliver me O Lord, and set me beside thee, and let any man’s hand fight against me. My days have passed away, my thoughts are dissipated, tormenting my heart. They have turned night into day, and after darkness I hope for light again. If I wait hell is my house, and I have made my bed in darkness. I have said to rottenness: Thou art my father; to worms, my mother and my sister. Where is now then my expectation, and my patience? Thou art, O Lord my God.",
+"first": "",
+"kind": "AI",
+"la": "Spíritus meus attenuábitur, dies mei breviabúntur, et solum mihi súperest sepúlcrum. Non peccávi, et in amaritudínibus morátur óculus meus. Líbera me Dómine, et pone me juxta te, et cujúsvis manus pugnet contra me. Dies mei transiérunt, cogitatiónes meæ dissipátæ sunt, torquéntes cor meum. Noctem vertérunt in diem, et rursum post ténebras spero lucem. Si sustinúero, inférnus domus mea est, et in ténebris stravi léctulum meum. Putrédini dixi: Pater meus es, mater mea, et soror mea, vérmibus. Ubi est ergo nunc præstolátio mea, et patiéntia mea? Tu es, Dómine Deus meus.",
 "n": 1,
 "src": "AI translation, exact, read by a second reader (22 Dec 2026)"
 }

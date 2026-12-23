@@ -437,7 +437,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Rites: the twenty questions to a dying lay person whole, also on emergency.html (1913 pp. 212-214, 1930 pp. 210-213); the exorcisms (Breviary 1909 pp. 222*-226*), the blessing against mice, locusts and worms (Formularium pp. 24-26): live v634
 - [x] Processions page: what is missing (1913): general rules 1, sprinkling 2-5, Easter 37-45, St Dominic 73-76, Assumption 77-81, chants of Our Lady 82-88, Saints of the Order 96-110, other Saints 111-117, time of war 118, Te Deum 119-123, weekly procession for the dead 300-302, monthly processions 304-324, prayers on the Passion 324-327; notes of the All Souls' procession Done, v641.
 - [ ] Chant for every sung text (Joseph, 22 Dec 2026, 17:45): list every sung text of the Office, the Mass and the rites that has no notes; fill it from the Order's books; what no book has stays listed
-- [ ] Mass page: link the processions of St Dominic (pp. 73-76), the Assumption (77-81) and Easter (37-45) (js/app.js procOf; mind the length of the booklets).
+- [x] Mass page: links to the processions of St Dominic and the Assumption (js/app.js procOf; the booklets have their own list). Easter: at dawn and at Vespers, so it belongs to the Office page.
+- [ ] 1954 Office of the Dead on the Anniversaries: the notes of the choir from the Cæremoniale nn. 640, 1976-1978, as in the 1909 Office.
 - [ ] Booklets of All Souls: the priest's has 63 pages with all nine stations and their notes; ask Joseph whether four stations are enough there (js/booklet.js).
 - [ ] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer).
 - [ ] O sacrum convivium of the Office (data/chant/op/7187): B natural in seven places where the Processional has a flat: look at the page of the Antiphonary.
