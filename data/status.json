@@ -47,10 +47,10 @@
   "open": 85
  },
  "o09_parts": {
-  "rows": 52270,
-  "placeholder": 68,
+  "rows": 52414,
+  "placeholder": 33,
   "days": 426,
-  "days_with_placeholder": 22
+  "days_with_placeholder": 13
  },
  "o09_audit": {
   "ok": 51,
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 644,
- "updated": "2026-12-23T12:59Z"
+ "version": 645,
+ "updated": "2026-12-23T13:20Z"
 }

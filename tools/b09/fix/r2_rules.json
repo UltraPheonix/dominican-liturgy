@@ -1582,6 +1582,17 @@
    "v2": [
     "Tuum Dómine fac sentiámus auxílium, qui beáti Hyacínthi depóscimus patrocínium.",
     null
+   ],
+   "alt": [
+    [
+     "laud",
+     "conf=",
+     [
+      "Justus ut palma florébit in domo Dómini.",
+      "Sicut cedrus Líbani multiplicábitur."
+     ],
+     "§ XXXII n. 6 (vol. 1 p. lxj, pdf 67): 'In Laudibus vero pro prima Memoria Versiculus erit positus in tertio Nocturno'; the Office has the other ℣. of the Common; the page of this octave gives none"
+    ]
    ]
   },
   "S. Augustíni Ep. Conf. et Eccl. Doct.": {
@@ -1593,6 +1604,17 @@
    "v2": [
     "Lætáre mater nostra Jerúsalem, quia Rex tuus dispensatórem strénuum et civem fidelíssimum de servitúte Babylónis tibi redémit Augustínum.",
     null
+   ],
+   "alt": [
+    [
+     "laud",
+     "conf=",
+     [
+      "Justus ut palma florébit in domo Dómini.",
+      "Sicut cedrus Líbani multiplicábitur."
+     ],
+     "§ XXXII n. 6 (vol. 1 p. lxj, pdf 67): 'In Laudibus vero pro prima Memoria Versiculus erit positus in tertio Nocturno'; the Office has the other ℣. of the Common; the page of this octave gives none"
+    ]
    ]
   },
   "S. Rosæ a Lima Virg. O.P.": {
@@ -1609,6 +1631,17 @@
     [
      "Ora pro nobis beáta Rosa.",
      "Ut digni efficiámur promissiónibus Christi."
+    ]
+   ],
+   "alt": [
+    [
+     "laud",
+     "virg=",
+     [
+      "Adjuvábit eam Deus vultu suo.",
+      "Deus in médio ejus, non commovébitur."
+     ],
+     "§ XXXII n. 6 (vol. 1 p. lxj, pdf 67): 'In Laudibus vero pro prima Memoria Versiculus erit positus in tertio Nocturno'; the Office has the other ℣. of the Common; the page of this octave gives none; vol. 1 p. 95*, pdf 1401"
     ]
    ]
   },
@@ -1643,6 +1676,17 @@
     [
      "Stetit Angelus juxta aram templi.",
      "Habens thuríbulum áureum in manu sua."
+    ]
+   ],
+   "alt": [
+    [
+     "laud",
+     "title:Angelórum Custódum",
+     [
+      "In conspéctu Angelórum psallam tibi Deus meus.",
+      "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+     ],
+     "vol. 2 p. 851, pdf 933; Ordos 1913, 1916, 2 Oct.: (V. In conspectu.)"
     ]
    ]
   },
@@ -1700,7 +1744,21 @@
    "v2": [
     "Dóminus Deus ejus erat cum eo, et magnificávit eum in excélsum: confortátus est in regno suo.",
     null
-   ]
+   ],
+   "alt": [
+    [
+     "laud",
+     "conf=",
+     [
+      "Justus ut palma florébit in domo Dómini.",
+      "Sicut cedrus Líbani multiplicábitur."
+     ],
+     "§ XXXII n. 6 (vol. 1 p. lxj, pdf 67): 'In Laudibus vero pro prima Memoria Versiculus erit positus in tertio Nocturno'; the Office has the other ℣. of the Common; the page of this octave gives none"
+    ]
+   ],
+   "vr": {
+    "v2": "ordo"
+   }
   },
   "Festívitas Ómnium Sanctórum": {
    "page": "vol. 2 p. 943, pdf 1025",
@@ -3645,7 +3703,19 @@
   "Spíritus autem Dómini recéssit a Saul, et exagitábat eum spíritus nequam, a Dómino. Dixerúntque servi Saul ad eum: Ecce spíritus Dei malus exágitat te. Júbeat Dóminus noster, et servi tui, qui coram te sunt, quærent hóminem sciéntem psállere cíthara, ut quando arripúerit te spíritus Dómini malus, psallat manu sua, et lévius feras.": "But the spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him. And the servants of Saul said to him: Behold now an evil spirit from God troubleth thee. Let our lord give orders, and thy servants who are before thee will seek out a man skillful in playing on the harp, that when the evil spirit from the Lord is upon thee, he may play with his hand, and thou mayest bear it more easily.",
   "Et ait Saul ad servos suos: Providéte ergo mihi áliquem bene psalléntem, et addúcite eum ad me. Et respóndens unus de púeris, ait: Ecce vidi fílium Isai Bethlehemítem sciéntem psállere, et fortíssimum róbore, et virum bellicósum, et prudéntem in verbis, et virum pulchrum: et Dóminus est cum eo. Misit ergo Saul núntios ad Isai, dicens: Mitte ad me David fílium tuum, qui est in páscuis.": "And Saul said to his servants: Provide me then some man that can play well, and bring him to me. And one of the servants answering, said: Behold I have seen a son of Isai the Bethlehemite, a skillful player, and one of great strength, and a man fit for war, and prudent in his words, and a comely person: and the Lord is with him. Then Saul sent messengers to Isai, saying: Send me David thy son, who is in the pastures.",
   "Tulit ítaque Isai ásinum plenum pánibus, et lagénam vini, et hædum de capris unum, et misit per manum David fílii sui Saúli. Et venit David ad Saul, et stetit coram eo: at ille diléxit eum nimis, et factus est ejus ármiger. Misítque Saul ad Isai, dicens: Stet David in conspéctu meo: invénit enim grátiam in óculis meis.": "And Isai took an ass laden with bread, and a bottle of wine, and a kid of the flock, and sent them by the hand of David his son to Saul. And David came to Saul, and stood before him: and he loved him exceedingly, and made him his armourbearer. And Saul sent to Isai, saying: Let David stand before me: for he hath found favour in my sight.",
-  "Elisabeth implétum est tempus pariéndi, et péperit fílium. Et audiérunt vicíni, et cognáti ejus quia magnificávit Dóminus misericórdiam suam cum illa, et congratulabántur ei. Et réliqua.": "Elizabeth's full time of being delivered was come, and she brought forth a son. And her neighbours and kinsfolks heard that the Lord had shewed his great mercy towards her, and they congratulated with her. And the rest."
+  "Elisabeth implétum est tempus pariéndi, et péperit fílium. Et audiérunt vicíni, et cognáti ejus quia magnificávit Dóminus misericórdiam suam cum illa, et congratulabántur ei. Et réliqua.": "Elizabeth's full time of being delivered was come, and she brought forth a son. And her neighbours and kinsfolks heard that the Lord had shewed his great mercy towards her, and they congratulated with her. And the rest.",
+  "Deus, qui beátæ Zedíslavæ concédere dignátus es ut te júgiter erécta mente contemplarétur, unáque próximo sollícite prospíceret: ea intercedénte, fac nos diligénti stúdio cæléstibus insístere, et caritátem piis opéribus exercére. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sæcula sæculórum.": "O God, who didst vouchsafe to grant to blessed Zedislava that she should ever contemplate thee with uplifted mind, and at the same time provide carefully for her neighbour: by her intercession make us apply ourselves with diligent zeal to heavenly things, and exercise charity in loving works. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.",
+  "Ex libro Apocalypsis beáti Joánnis Apóstoli. Cap. 1.": "From the book of the Apocalypse of blessed John the Apostle, chapter 1",
+  "In monastério Passiniáno prope Floréntiam : sancti Joánnis Gualbérti Abbátis, institutóris Ordinis Vallis umbrósæ. Festum Duplex. Medioláni : sanctórum mártyrum Náboris et Felícis, qui in persecutióne Maximiáni passi sunt. In Cypro : beáti Jasónis, antíqui Christi discípuli. Aquiléiæ : natális sancti Hermágoræ, discípuli beáti Marci Evangelístæ, et primi ejúsdem civitátis Epíscopi. Qui inter mirácula sanitátum, et prædicatiónis instántiam, ac populórum conversiónem, plúrima pœnárum génera expértus ; tandem una cum Fortunáto Diácono suo : capitáli supplício perpétuum méruit triúmphum. Lucæ in Túscia : beáti Paulíni. Qui a sancto Petro primus ejúsdem civitátis Epíscopus ordinátus : sub Neróne ad radíces montis Pisáni post multos agónes martyrium suum cum áliis sóciis consummávit. Toléti : sanctæ Marciánæ vírginis et mártyris. Quæ pro fide Christi béstiis objécta, atque tauro discérpta : martyrio coronátur. Bonóniæ : sancti Paterniáni Epíscopi. ✠ Anniversarium etc.": "In the monastery of Passignano near Florence, Saint John Gualbert, Abbot, founder of the Order of Vallombrosa. A double feast. At Milan, the holy martyrs Nabor and Felix, who suffered in the persecution of Maximian. In Cyprus, blessed Jason, an early disciple of Christ. At Aquileia, the birthday of Saint Hermagoras, disciple of blessed Mark the Evangelist, and first Bishop of that city. Who, amid miracles of healing, and earnest preaching, and the conversion of peoples, having suffered very many kinds of punishments, at last, together with Fortunatus his Deacon, merited by capital punishment an everlasting triumph. At Lucca in Tuscany, blessed Paulinus. Who, ordained the first Bishop of that city by Saint Peter, finished his martyrdom under Nero at the foot of Monte Pisano, after many struggles, with other companions. At Toledo, Saint Marciana, virgin and martyr. Who for the faith of Christ was thrown to the beasts, and torn in pieces by a bull, and is crowned with martyrdom. At Bologna, Saint Paternian, Bishop. ✠ The Anniversary, etc.",
+  "Antiochiæ : pássio sanctæ Margarítæ vírginis et mártyris. Festum Simplex. In monte Carmélo : sancti Elíæ Prophétæ. Eódem die : natális beáti Joseph, qui cognominátus est Justus. Quem Apóstoli cum beáto Matthía statuérunt, ut locum Apostolátus Judæ proditóris impléret : sed cum sors cecidísset super Matthíam, ipse nihilóminus prædicatiónis et sanctitátis officio insérviens ; multámque pro fide Christi a Judæis persecutiónem sústinens : in Judæa victorióso fine quiévit. De quo étiam refértur, quod venénum bíberit : et nihil ex hoc triste propter Dómini fidem pertúlerit. Damásci : sanctórum mártyrum Sabíni, Juliáni, Máximi, Macróbii, Cássiæ, et Paulæ, cum áliis decem. Córdubæ : sancti Pauli Diáconi et mártyris. Qui cum infidéles príncipes Mahuméticæ impietátis ac sævítiæ argúeret, et Christum constantíssime prædicáret ; eórum jussu necátus : ad præmia evolávit in cælum. In pago Bononiénsi in Gállia : sancti Vulmári Abbátis, admirándæ sanctitátis viri. ✠": "At Antioch, the passion of Saint Margaret, virgin and martyr. A simple feast. On Mount Carmel, Saint Elias the Prophet. On the same day, the birthday of blessed Joseph, who was surnamed the Just, whom the Apostles put forward with blessed Matthias, to fill the place in the Apostleship of Judas the traitor: but when the lot had fallen upon Matthias, he nevertheless, serving in the office of preaching and holiness, and suffering much persecution from the Jews for the faith of Christ, rested in Judea with a victorious end. Of him also it is related that he drank poison: and because of his faith in the Lord suffered no harm from it. At Damascus, the holy martyrs Sabinus, Julian, Maximus, Macrobius, Cassia and Paula, with ten others. At Cordova, Saint Paul, Deacon and martyr, who, when he rebuked the infidel princes for their Mahometan impiety and cruelty, and most steadfastly preached Christ, was put to death by their command: and flew up to his reward in heaven. In the country of Boulogne in Gaul, Saint Wulmar, Abbot, a man of wonderful holiness. ✠",
+  "Sermo sancti Joánnis Damascéni. (Orat. 2. de Nativ B. Mariæ prope finem.)": "Sermon of Saint John Damascene. (Oration 2 on the Nativity of the Blessed Mary, near the end)",
+  "Hunc Virgo visit ínclyta, Solátur et dat gáudia: Miraculórum glória Christi corúscat grátia.": "Him the renowned Virgin visiteth, comforteth, and giveth him joys: in the glory of miracles he shineth by the grace of Christ.",
+  "Sermo sancti Epiphánii Epíscopi. (De Laud. S. Deiparæ.)": "Sermon of Saint Epiphanius, Bishop. (In praise of the Holy Mother of God)",
+  "Sermo sancti Joánnis Damascéni. (Serm. 1. de Nativ. Deiparæ.)": "Sermon of Saint John Damascene. (Sermon 1 on the Nativity of the Mother of God)",
+  "Homilía sancti Augustíni Epíscopi. (Serm. 44. de verb. Domini, circa init.)": "Homily of Saint Augustine, Bishop. (Sermon 44 on the words of the Lord, near the beginning)",
+  "Exáudi nos Deus salutáris noster: ut sicut de beátæ Pudentiánæ Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per Christum Dóminum nostrum.": "Graciously hear us, O God our Saviour: that, as we rejoice in the festival of blessed Pudentiana, thy Virgin, so we may be taught by the affection of loving devotion. Through Christ our Lord.",
+  "Média nocte clamor factus est: Ecce sponsus venit, exíte óbviam ei.": "At midnight there was a cry made: Behold, the Bridegroom cometh, go ye out to meet him.",
+  "Hæc est Virgo sápiens, quam Dóminus vigilántem invénit.": "This is one of the wise virgins, whom the Lord found watching."
  },
  "_mart": {
   "_about": "the Martyrology of 1890 on the days the Mutanda move: the slips pasted in this copy (Joseph: 9 Dec 2026, the slips are applied; 12 Dec, \"the 20 Feb slip read first, then the printed entry\", Francis de Capillas \"from the slip\"; 21 Dec, the Mutanda followed)",
@@ -4785,6 +4855,21 @@
    "veníte adorémus,* Qui",
    "veníte adorémus, * Qui",
    "the space before the asterisk, as in the other invitatories"
+  ],
+  [
+   "hæc eádem duplicitátis",
+   "hæc éadem duplicitátis",
+   "vol. 2 pdf 560"
+  ],
+  [
+   "Eádem Ancílla",
+   "Eadem Ancílla",
+   "vol. 2 p. 1038, pdf 1120"
+  ],
+  [
+   "eádem Virgo et Gé",
+   "éadem Virgo et Gé",
+   "vol. 2 pdf 1120"
   ]
  ],
  "_accents": {
@@ -6017,13 +6102,15 @@
   ]
  },
  "Octava Nativitátis B. Maríæ Virg.": {
-  "pages": "vol. 2 p. 786, pdf 868",
+  "pages": "vol. 2 pp. 786, 788, 789, pdf 868, 870, 871",
   "v1.ant": "Beatíssimæ Vírginis Maríæ Nativitátem devotíssime celebrémus: ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.",
   "v1.vr": [
    "Ora pro nobis sancta Dei Génitrix.",
    "Ut digni efficiámur promissiónibus Christi."
   ],
-  "oratio": "Supplicatiónem servórum tuórum Deus miserátor exáudi: ut qui in Nativitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem."
+  "oratio": "Supplicatiónem servórum tuórum Deus miserátor exáudi: ut qui in Nativitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem.",
+  "laud.bened": "Nativitátem hodiérnam perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit, allelúia.",
+  "v2.magn": "Natívitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam."
  },
  "Octava S. Michaélis": {
   "pages": "vol. 2 pp. 869-870, pdf 951-952",
@@ -6231,13 +6318,121 @@
    "7": "Ad commendatiónem grátiæ suæ, et ad destructiónem humánæ sapiéntiæ, Deus de fémina, sed Vírgine, dignátus est carnem assúmere: ut similem símili rédderet, contrárium contrário curáret, pestiferam spinam evélleret, peccáti chirógraphum potentissime deléret. Heva spina fuit: María rosa éxstitit. Heva spina vulnerándo: María rosa ómnium afféctus mulcéndo. Heva spina infígens ómnibus mortem: María rosa reddens salutiferam ómnibus sortem. Maria rosa fuit cándida per virginitátem, rubicúnda per caritátem. Cándida carne, rubicúnda mente: cándida virtútem sectándo, rubicúnda vítia calcándo. Cándida afféctum purificándo, rubicúnda carnem mortificándo: cándida Deum diligéndo, rubicúnda próximo compatiéndo.",
    "8": "Verbum caro factum est: et hábitat jam in nobis. Hábitat in memória nostra, hábitat in cogitatione: quia usque ad ipsam descéndit imaginatiónem. Quonam modo? inquis. Nimírum jacens in præsépio, in virgináli grémio cubans, in monte prædicans, in oratióne pernóctans, in cruce pendens, in morte pallens, liber inter mórtuos, et in inférno imperans: seu étiam tértia die resúrgens, et Apóstolis loca clavórum, victóriæ signa, demónstrans, novíssime coram eis cæli secréta conscéndens. Quid horum non vere, non pie, non sancte cogitátur?",
    "9": "Quidquid horum cógito, Deum cógito, et per ómnia ipse est Deus meus. Hæc ego meditári dixi sapiéntiam, et prudéntiam judicávi eructáre memóriam suavitátis, quam in hujuscémodi núcleis virga sacerdotális copióse prodúxit, quam in supérnis háuriens, ubérius nobis María refúdit. In supérnis plane, et ultra ángelos: quæ Verbum ex ipso Patris corde suscépit."
+  },
+  "prime": {
+   "resp_verse": [
+    "Jesu Christe.",
+    "Qui natus es de Vírgine María."
+   ]
   }
  },
  "Octava S. Augustíni": {
   "ut_in_festo": "S. Augustíni Ep. Conf. et Eccl. Doct."
  },
  "Octava S. P. N. Francísci": {
-  "ut_in_festo": "S. P. N. Francísci Conf."
+  "ut_in_festo": "S. P. N. Francísci Conf.",
+  "resp": {
+   "1": [
+    "Francíscus ut in públicum cessat negotiári, in agrum mox Domínicum secédit meditári:",
+    "Invéntum evangélicum thesáurum vult mercári.",
+    [
+     "Deum quid agat únicum consúltans, audit cælicum insígne sibi dari."
+    ],
+    [
+     "Invéntum.",
+     false
+    ]
+   ],
+   "2": [
+    "In Dei fervens ópere, statim ut sua véndidit, paupéribus impéndere pecúniam inténdit:",
+    "Quæ gravi suo póndere cor líberum offéndit.",
+    [
+     "Quam formidánte páupere Presbytero recípere, abjéctam vilipéndit."
+    ],
+    [
+     "Quæ gravi.",
+     false
+    ]
+   ],
+   "3": [
+    "Dum pater hunc perséquitur, latens dat locum iræ; constánter post aggréditur in públicum prodíre:",
+    "Squalénti vultu cérnitur, putátur insaníre.",
+    [
+     "Luto, saxis impétitur: sed pátiens Vir nítitur, ut surdus pertransíre."
+    ],
+    [
+     "Squalénti vultu cérnitur.",
+     "Squalénti vultu cérnitur."
+    ]
+   ],
+   "4": [
+    "Dum seminúdo córpore laudes decántat gállice zelátor novæ legis, latrónibus in némore",
+    "Respóndet sic prophétice: Præco sum magni Regis.",
+    [
+     "Audit in nivis frígore projéctus: Jace rústice, futúrus pastor gregis."
+    ],
+    [
+     "Respóndet sic prophétice.",
+     false
+    ]
+   ],
+   "5": [
+    "Amícum quærit prístinum, qui spretum in cœnóbio tunícula contéxit: contémptu gaudens hóminum",
+    "Leprósis fit obséquio, quos ántea despéxit.",
+    [
+     "Sub typo trium Ordinum, tres, nutu Dei prævio, ecclésias eréxit."
+    ],
+    [
+     "Leprósis fit obséquio.",
+     false
+    ]
+   ],
+   "6": [
+    "Audit in Evangélio quæ suis Christus lóquitur ad prædicándum missis. Hoc, inquit, est quod cúpio:",
+    "Lætánter his innítitur memóriæ commíssis.",
+    [
+     "Non utens virga, cálceo, nec pera, fune cíngitur, duplícibus dimíssis."
+    ],
+    [
+     "Lætánter his innítitur.",
+     "Lætánter his innítitur."
+    ]
+   ],
+   "7": [
+    "Carnis spicam contémptus área Francíscus terens, calcans térrea,",
+    "Granum purum, excússa pálea, Summi Regis intrat in hórrea.",
+    [
+     "Vivo Pani morte junctus, vita vivit vita functus."
+    ],
+    [
+     "Granum purum.",
+     false
+    ]
+   ],
+   "8": [
+    "De paupertátis hórreo sanctus Francíscus sátiat turbam Christi famélicam, in via ne defíciat:",
+    "Iter pandit ad glóriam, et vitæ viam ámpliat.",
+    [
+     "Pro paupertátis cópia regnat dives in Pátria, reges sibi substítuens, quos hic ditat inópia."
+    ],
+    [
+     "Iter pandit ad glóriam.",
+     false
+    ]
+   ],
+   "9": [
+    "Mihi absit gloriári, nisi in Cruce Dómini nostri Jesu Christi:",
+    "Per quem mihi mundus crucifíxus est, et ego mundo.",
+    [
+     "Ego enim stígmata Dómini Jesu in córpore meo porto."
+    ],
+    [
+     "Per quem mihi mundus.",
+     "Per quem mihi mundus."
+    ]
+   ]
+  },
+  "r2note": "'Quæ in tribus Nocturnis hic posita non sunt fiant ut in Festo' (v2 p. 863, pdf 945); vij-ix printed p. 865, pdf 947"
  },
  "Octava S. Ludovíci Bertrándi": {
   "ut_in_festo": "S. Ludovíci Bertrándi Conf. O.P."
@@ -6266,7 +6461,7 @@
     "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege / Et hora mortis súscipe.",
     "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
    ],
-   "nunc": "Sub tuum præsídium confúgimus sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus, sed a perículis cunctis líbera nos semper Virgo benedícta."
+   "nunc_ant": "Sub tuum præsídium confúgimus sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus, sed a perículis cunctis líbera nos semper Virgo benedícta."
   },
   "mat.invit": "Sancta María Dei Génitrix Virgo * Intercéde pro nobis.",
   "mat.nants": [
@@ -6466,7 +6661,7 @@
    ]
   },
   "v2.ant": "Dum esset rex in accúbitu suo, nardus mea dedit odórem suavitátis.",
-  "v2.magn": "Sancta María succúrre míseris, juva pusillánimes, réfove flébiles, ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu: séntiant omnes tuum juvámen, quicúmque sanctum tuum implórant auxílium.",
+  "v2.magn": "Solémnitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
   "title": "SS. NOMINIS MARIÆ. TOTUM DUPLEX. DOMINICA INFRA OCTAVAM NATIVITATIS B. MARIÆ V.",
   "v1.magn": "Beáta Mater et intácta Virgo, gloriósa Regína mundi, intercéde pro nobis ad Dóminum.",
   "oratio": "Deus, qui gloriósam Matrem tuam nominári Maríam voluísti: concéde, quæsumus, ut qui dulce Maríæ nomen implórant, perpétuum séntiant suæ benedictiónis auxílium. Qui vivis.",
@@ -6491,7 +6686,8 @@
   "laud.hymn": "O gloriósa Dómina., pag. 10*.",
   "lesson_heads": {
    "3": "Lectio iij. Cap. 8. et cap. 9."
-  }
+  },
+  "r2note": "Compline: v2 p. 768, pdf 850, 'Ad Nunc dimittis Aña. Sub tuum præsídium'; Magnificat of II Vespers: p. 773, pdf 855, 'Solémnitas tua'"
  },
  "Patrocinium B. Maríæ Virg.": {
   "pages": "v2 pdf 1040 (book p. 958)",
@@ -7719,5 +7915,69 @@
  "Natívitas S. Joánnis Baptístæ": {
   "gospel7": "Elisabeth implétum est tempus pariéndi, et péperit fílium. Et audiérunt vicíni, et cognáti ejus quia magnificávit Dóminus misericórdiam suam cum illa, et congratulabántur ei. Et réliqua.",
   "r2note": "The Gospel of lesson vij begins without 'In illo témpore' (vol. 2 p. 540, pdf 622, image seen by rev09c)."
+ },
+ "Exspectátio partus B. Maríæ Virg.": {
+  "compl": {
+   "ant": "Ecce Virgo concípiet, et páriet fílium, et vocábitur nomen ejus Emmánuel.",
+   "nunc_ant": "Ecce ancílla Dómini: fiat mihi secúndum verbum tuum."
+  },
+  "hymn_dox": [
+   "María Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Laus, honor, virtus, glória / Deo Patri et Fílio, / Sancto simul Paráclito, / In sempitérna sæcula. Amen."
+  ],
+  "v2.vr": [
+   "Roráte cæli désuper, et nubes pluant justum.",
+   "Aperiátur terra, et gérminet Salvatórem."
+  ],
+  "mem_adv_vr": [
+   "Ex Sion spécies decóris ejus.",
+   "Deus noster maniféste véniet."
+  ],
+  "r2note": "v1 p. 735, pdf 821 'AD UTRUMQUE COMPLETORIUM'; p. 741, pdf 827 'Hæ duæ ultimæ Strophæ María Mater. et Laus, honor, virtus. dicantur etiam in fine Hymnorum ad Primam, Tertiam, Sextam et Nonam'; p. 742, pdf 828 'Capitulum, Hymnus, et ℣. ut in j. Vesperis', 'Ad Memoriam de Adventu ... ℣. Ex Sion'"
+ },
+ "S. Lauréntii Mart.": {
+  "psalms": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    5,
+    8
+   ],
+   [
+    10,
+    16,
+    20
+   ]
+  ],
+  "r2note": "the psalms of the III Nocturn are printed out: 10, 16, 20 (v2 pp. 678-679, pdf 760-761; Ordo 1916, 10 Aug.: \"In Mat. 8us Ps. ppr.\")"
+ },
+ "Præsentátio B. Maríæ Virg.": {
+  "oratio": "Deus, qui beátam Maríam semper Vírginem, Spíritus sancti habitáculum, hodiérna die in templo præsentári voluísti; præsta, quæsumus, ut ejus intercessióne in templo glóriæ tuæ præsentári mereámur. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte ejúsdem Spíritus sancti Deus, per ómnia sæcula sæculórum.",
+  "r2note": "the ending of the prayer is printed whole: 'in unitáte ejúsdem Spíritus sancti Deus' (v2 pp. 992, 997, pdf 1074, 1079)"
+ },
+ "SS. Joánnis O.P. et Sociórum MM.": {
+  "v2.vr": [
+   "Ora pro nobis beáte Joánnes cum Sóciis tuis.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "r2note": "II Vespers: hymn and ℣. 'ut in j. Vesperis' (v2 p. 594, pdf 676)"
+ },
+ "Convérsio S. Augustíni Ep. Conf. et Eccl. Doct.": {
+  "v2.vr": [
+   "Ora pro nobis beáte Augustíne.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "r2note": "II Vespers: hymn and ℣. 'ut in j. Vesperis' (v2 p. 472, pdf 554)"
+ },
+ "S. Ludovíci Bertrándi Conf. O.P.": {
+  "v2.vr": [
+   "Ora pro nobis beáte Ludovíce.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "r2note": "II Vespers: hymn and ℣. 'ut in j. Vesperis' (v2 p. 880, pdf 962)"
  }
 }
