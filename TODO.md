@@ -441,6 +441,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] 1909: about 25 general rubrics of October to December, and more in the rest of the year, stand on no day (list: tools/b09/lay, rubcov; found by machine text, to be read on the page).
 - [ ] 1954 Office of the Dead on the Anniversaries: the notes of the choir from the Cæremoniale nn. 640, 1976-1978, as in the 1909 Office.
 - [x] Booklets of All Souls: all nine stations (Joseph, 23 Dec 2026: "9").
+- [ ] TONES CHECK (Joseph, 23 Dec 2026, 15:43): the common tones against the Processionarium 1913 pp. 389-429 (reader: /tmp/qc/out/tones), the preface tones, the English readings; samples to Joseph.
+- [ ] Office Latin: about 2,000 word forms of three syllables or more stand without their accent (e.g. "promittunt", "Jubilate Deo", "o dulcis Virgo Maria"): to be compared with the page and given the accent where the book has it.
 - [ ] FLATS BY THE LINE (Joseph, 23 Dec 2026, 14:25): rule, method, tools and lists in tools/chant/FLATS.md. Done in v650 for the Office (1933, 1936, Nocturnale, Thompson), the Passions, the Triduum of 1927 and the hymns sung whole. Left: the Mass chants (346 files; the lines of the Graduale 1950 are needed) and the pieces of 1862 (J1-, J2-).
 - [ ] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off).
 - [ ] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group in about 60 places, and the small bars left out; the PDFs are exact (text and rows).

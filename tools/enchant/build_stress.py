@@ -231,3 +231,45 @@ if os.path.exists(P):
         'window.EN_STRESS = Object.assign(window.EN_STRESS || {}, ' + json.dumps(o2, ensure_ascii=False, separators=(',', ':')) + ');\n')
     open('tools/check/out/en_fallback_psalter.txt', 'w').write('word\tsplit\tstress\tcount\n' + '\n'.join(f2) + '\n')
     print('psalter words', len(pw), 'listed', len(o2), 'fallback', len(f2), 'bytes', os.path.getsize('data/en_stress_ps.js'))
+
+# the words of the Office in English (both rites) that the readings and the psalter do not have: a third file, loaded by the Office
+# only when its psalms and readings are sung in English (js/entones.js; Joseph, 23 Dec 2026)
+import glob
+ow = collections.Counter()
+for rite in ('data/office', 'data/office1909'):
+    com = json.load(open(rite + '/common.json', encoding='utf-8')); com = com.get('b', com)
+    for f in sorted(glob.glob(rite + '/20*/*.json')):
+        D2 = json.load(open(f, encoding='utf-8')); B2 = D2.get('b', {})
+        for h, rs in D2['h'].items():
+            for r in rs:
+                t = (B2.get(r[1]) or com.get(r[1]) or '') if len(r) > 1 else ''
+                if not isinstance(t, str): continue
+                t = re.sub(r'<(n|h)>.*?</\1>|⟦[^⟧]*⟧|⟨[^⟩]*⟩|§\S+', ' ', t); t = re.sub(r'<[^>]*>', ' ', t)
+                for w in re.split(r"[\s\-—–]+", t):
+                    b = bare(w)
+                    if b and re.search('[a-z]', b) and b not in words and b not in pw: ow[b] += 1
+# names and Church words of the Office: the Latin stress (Eu-se-bi-us, An-to-ni-nus, Ger-ma-nus), and overrides
+OFF = """vouchsafe vouch-safe|1 vouchsafed vouch-safed|1 vouchsafest vouch-saf-est|1 breviary bre-vi-ar-y|0 allurements al-lure-ments|1 allurement al-lure-ment|1
+defilements de-file-ments|1 defilement de-file-ment|1 eleison e-lei-son|1 kyrie ky-ri-e|0 christe chris-te|0 continence con-ti-nence|0 shamefaced shame-faced|0 forechosen fore-cho-sen|1
+diocletian di-o-cle-tian|2 callistus cal-lis-tus|1 callixtus cal-lix-tus|1 impiety im-pi-e-ty|1 auxerre aux-erre|1 zacchaeus zac-chae-us|1 zachaeus za-chae-us|1 gallienus gal-li-e-nus|2
+episcopate e-pis-co-pate|1 irenaeus i-re-nae-us|2 coeternal co-e-ter-nal|2 autun au-tun|1 handmaiden hand-maid-en|0 handmaidens hand-maid-ens|0 effectually ef-fec-tu-al-ly|1
+consubstantial con-sub-stan-tial|2 almsgiving alms-giv-ing|0 unconquerable un-con-quer-a-ble|1 thessalonica thes-sa-lo-ni-ca|3 cyriacus cy-ri-a-cus|1 paralipomenon pa-ra-li-po-me-non|3
+lamentations lam-en-ta-tions|2 isai i-sa-i|0 theodulus the-o-du-lus|1 apollinaris a-pol-li-na-ris|3 sebaste se-bas-te|1 unfading un-fad-ing|1 viterbo vi-ter-bo|1 jesu je-su|0 cordoba cor-do-ba|0
+ecclesiasticus ec-cle-si-as-ti-cus|3 suppliant sup-pli-ant|0 incorrupt in-cor-rupt|2 unlearned un-learn-ed|1 unwonted un-wont-ed|1 damasus dam-a-sus|0 chrysostom chry-sos-tom|1
+ceslaus ces-la-us|0 nicholas nich-o-las|0 rheims rheims|0 seraphic se-raph-ic|1 thessalonians thes-sa-lo-ni-ans|2 martyrology mar-tyr-ol-o-gy|2 antiphon an-ti-phon|0 responsory re-spon-so-ry|1
+compline com-pline|0 consolest con-sol-est|1 paschal pas-chal|0 dominic dom-i-nic|0 dominican do-min-i-can|1 preachers preach-ers|0 magnificat mag-ni-fi-cat|1 benedictus ben-e-dic-tus|2"""
+for w, sp in zip(OFF.split()[::2], OFF.split()[1::2]): OV[w] = (sp.split('|')[0].split('-'), int(sp.split('|')[1]))
+_guess = guess_stress
+def guess_stress(n, w, parts=None):
+    if parts and n >= 3:
+        if re.search(r"(tions|sions|tious|cious|gious)$", w): return n - 2
+        if re.search(r"(ius|ium|ia|io|ii|ian|ians)$", w): return n - 3 if parts[-1][0] in 'aeiou' else n - 2      # Eu-se-bi-us, Cam-pa-ni-a, Au-re-li-an
+        if re.search(r"(aeus|aea|eus)$", w): return n - 2
+        if re.search(r"(an|in|en|on|at|it|ut|ar|or|er|os|iv|av|ens|ell|ill|ist|est|ust|ant|ent)(us|a|um|is|es|o)$", w): return n - 2      # Ger-ma-nus, An-to-ni-nus, For-tu-na-tus
+    return _guess(n, w, parts)
+o3, f3, m3 = analyse_words(ow)
+open('data/en_stress_of.js', 'w', encoding='utf-8').write(
+    '/* English syllables and stress of the words of the Office not in data/en_stress.js or data/en_stress_ps.js (tools/enchant/build_stress.py) */\n'
+    'window.EN_STRESS = Object.assign(window.EN_STRESS || {}, ' + json.dumps(o3, ensure_ascii=False, separators=(',', ':')) + ');\n')
+open('tools/check/out/en_fallback_office.txt', 'w').write('word\tsplit\tstress\tcount\n' + '\n'.join(f3) + '\n')
+print('office words', len(ow), 'listed', len(o3), 'fallback', len(f3), 'bytes', os.path.getsize('data/en_stress_of.js'))

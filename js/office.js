@@ -407,7 +407,7 @@
     eh = eh.replace(/^(<span class="r vn">[^<]*<\/span>)?\s*/, '$1');
     var showEn = hasEn(l, e2);
     // read in English (enMarks): the English in the Latin's place, the Latin a tap away under it, without its verse number
-    if (sw && showEn) return '<div class="o-lp ' + lc + ' o-sw"><div class="o-la">' + eh + '</div><div class="o-en">' + lh.replace(/^<span class="r vn">[^<]*<\/span>\s*/, '') + '</div></div>';
+    if (sw && showEn) return '<div class="o-lp ' + lc + ' o-sw"><div class="o-la' + (va ? ' o-pv"' + va : '"') + '>' + eh + '</div><div class="o-en">' + lh.replace(/^<span class="r vn">[^<]*<\/span>\s*/, '') + '</div></div>';
     return '<div class="o-lp ' + lc + (showEn ? '' : ' no-en') + '"><div class="o-la' + (va ? ' o-pv"' + va : '"') + '>' + lh + '</div>' + (showEn ? '<div class="o-en">' + eh + '</div>' : '') + '</div>';
   }
   function bare(x) { return plain(x || '').replace(/^\s*(?:\d+:\d+[a-z]?|Ant\.|Aña\.|℣\.|℟\.)\s*/, '').replace(/\s+/g, ' ').trim(); }
@@ -769,7 +769,7 @@
         if (!tone) return;
         groups[k].forEach(function (el) {
           var cant = el.getAttribute('data-cant') === '1', first = el.getAttribute('data-first') === '1';
-          var pv = OPPsalm.pointVerse(el.getAttribute('data-t'), tone, {inton: first || cant, solemn: cant});
+          var pv = OPPsalm.pointVerse(el.getAttribute('data-t'), tone, {inton: first || cant, solemn: cant, en: el.getAttribute('data-en') === '1' && !!window.OPEnglish});
           var num = el.getAttribute('data-num') || '';
           if (first || state.allPs) {
             // the first verse is sung from the notes, its translation beneath, as with the antiphon
@@ -825,6 +825,7 @@
     var a = ' data-ps="' + esc(ps.ant) + '" data-t="' + esc(t) + '" data-num="' + esc(num) + '"';
     if (ps.first) { a += ' data-first="1"'; ps.first = false; }
     if (ps.cant) a += ' data-cant="1"';
+    if (la === true) a += ' data-en="1"';                    // the verse in English (js/entones.js)
     return a;
   }
 
@@ -845,6 +846,20 @@
       return '<div><dt>' + esc(plain(x[0]).slice(0, 60)) + '</dt><dd>' + rubLinks(esc(x[1].replace(/ — machine reading, not yet checked against the book/g, '')), '1924') + '</dd></div>';
     }).join('') + '</dl></details>';
   }
+  var enSung = false;
+  // the rubrics that stand between the lines of the opening of an Hour (bowing at the Glória Patri; from Septuagesima): over its score
+  function hasNote(g, L) { return L.slice(g.s, g.e).some(function (x) { return /^<n>/.test(x); }); }
+  function inNotes(g, L) { return g.kind === 'inc' ? L.slice(g.s, g.e).filter(function (x) { return /^<n>(?!\d+:\d+)/.test(x); }).map(drawLine).join('') : ''; }
+  function enTone(g, la, en) { try { return OPEnTones.gabc(g, la, en, toneCtx || {}); } catch (e) { return null; } }
+  // the English on the tones: the syllables and stresses, loaded only when the Office is sung in English
+  var enLoading = null;
+  function enLoad() {
+    if (enLoading) return enLoading;
+    var add = function (src) { return new Promise(function (ok, no) { var x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = no; document.head.appendChild(x); }); };
+    enLoading = Promise.all([add('js/entone.js'), add('data/en_stress.js')]).then(function () { return add('data/en_stress_ps.js'); }).then(function () { return add('data/en_stress_of.js'); })
+      .then(function () { return add('js/entones.js'); }).catch(function () { enLoading = null; });
+    return enLoading;
+  }
   function drawRow(row, day, ps) {
     ps = ps || {};
     curDay = day;
@@ -859,8 +874,36 @@
     // readings and psalms in English (enMarks): only where each Latin line has its English line; a chant over such lines
     // (a lesson or chapter tone) gives way to the English
     var sw = readEnOn() && lang === 'both' && !same && la.lines.length === en.lines.length ? enMarks(la.head, la.lines) : null;
-    var segs = state.chant && lang !== 'en' ? chantSegs(la.lines, la.head) : [];
-    if (sw) segs = segs.filter(function (g) { for (var q = g.s; q < g.e; q++) if (sw[q] && hasEn(la.lines[q], en.lines[q])) return false; return true; });
+    var enS = state.chant && window.OPEnTones && window.OPEnglish && chantMap && la.lines.length === en.lines.length && !same;   // sung in English
+    var segs = state.chant && (lang !== 'en' || enS) ? chantSegs(la.lines, la.head) : [];
+    if (sw) segs = segs.filter(function (g) {
+      for (var q = g.s, any = false; q < g.e; q++) if (sw[q] && hasEn(la.lines[q], en.lines[q])) any = true;
+      if (any && enS && g.gabc && (g.eng = enTone(g, la.lines, en.lines))) { enSung = true; return true; }
+      return !any;
+    });
+    if (lang === 'en' && enS) {
+      // the whole Hour in English: the psalms, lessons, chapters, prayers and versicles on the tones; what has its own melody in letters
+      var eo = '', eat = {}, sung = false;
+      segs.forEach(function (g) { eat[g.s] = g; });
+      ps.cant = /Benedictus|Magnificat/.test(la.head || '');
+      for (var z = 0; z < en.lines.length; z++) {
+        var eg = eat[z], ll = la.lines[z], el = en.lines[z];
+        if (eg) {
+          if (eg.kind === 'an') { ps.ant = /^Invitatorium/.test(la.head || '') ? null : eg.key; ps.first = true; }
+          var ec = eg.gabc && enTone(eg, la.lines, en.lines);
+          if (ec) { eo += inNotes(eg, en.lines) + chantDiv({gabc: ec, kind: eg.kind}); z = eg.e - 1; sung = true; continue; }
+          for (; z < eg.e - 1; z++) eo += drawLine(en.lines[z]);
+          eo += drawLine(en.lines[z]); continue;
+        }
+        if (/^<r>Ant\.<\/r>|^<r>℟\.(?:br\.)?<\/r>.* \* /.test(ll)) ps.ant = null;
+        if (ps.ant && isVerse(ll) && hasEn(ll, el)) { eo += '<div class="' + lineClass(el) + ' o-pv"' + verseAttrs(el, ps, true) + '>' + fmt(el) + '</div>'; sung = true; }
+        else eo += drawLine(el);
+      }
+      var kq = state.rite === '1954' && day.k && day.k[row[0]];
+      if (kq) srcs.push([la.head || (la.lines.find(function (x) { return /^<r>(?:Psalmus|Canticum)/.test(x); }) || la.lines[0] || ''), kq]);
+      if (sung) enSung = true;
+      return '<section class="o-sec">' + html + '<div class="o-col">' + eo + '</div></section>';
+    }
     ps.cant = /Benedictus|Magnificat/.test(la.head || '');
     var psalmCell = state.chant && lang !== 'en' && chantMap && (segs.length || ps.ant) && la.lines.some(isVerse);
     var at = {};
@@ -873,15 +916,15 @@
         var g = at[i];
         if (g) {
           if (g.kind === 'an') { ps.ant = /^Invitatorium/.test(la.head || '') ? null : g.key; ps.first = true; }
-          out += chantDiv(g);
-          if (paired) out += '<div class="o-tr">' + en.lines.slice(g.s, g.e).filter(function (x) { return x.trim(); }).map(fmt).join('<br>') + '</div>';
+          out += inNotes(g, paired && hasNote(g, en.lines) ? en.lines : la.lines) + chantDiv(g.eng ? {gabc: g.eng, kind: g.kind} : g);
+          if (paired) out += '<div class="o-tr">' + (g.eng ? la : en).lines.slice(g.s, g.e).filter(function (x) { return x.trim() && !(g.kind === 'inc' && /^<n>(?!\d+:\d+)/.test(x)); }).map(fmt).join('<br>') + '</div>';
           i = g.e - 1;
           continue;
         }
         var l = la.lines[i];
         if (/^<r>Ant\.<\/r>|^<r>℟\.(?:br\.)?<\/r>.* \* /.test(l)) ps.ant = null;      // an antiphon without its chant: its psalm stays read
         var e2 = paired ? en.lines[i] : '', swl = sw && sw[i] && hasEn(l, e2);
-        var va = ps.ant && isVerse(l) && !swl ? verseAttrs(l, ps, la) : '';
+        var va = ps.ant && isVerse(l) ? (!swl ? verseAttrs(l, ps, la) : enS ? verseAttrs(e2, ps, true) : '') : '';
         if (paired) {
           out += (!l.trim() && !e2.trim()) ? '<div class="o-gap"></div>' : pairRow(l, e2, va, swl);
         } else if (va) out += '<div class="' + lineClass(l) + ' o-pv"' + va + '>' + fmt(l) + '</div>';
@@ -932,6 +975,8 @@
 
   function draw() {
     var main = $('#office'), d = state.date, key = iso(d);
+    // Settings > Language: English, with the chant: the Hour is sung in English (js/entones.js); without it the pairs are shown by the style sheet
+    state.lang = state.chant && window.OPLang && OPLang.get() === 'en' ? 'en' : 'both';
     if (state.cal) state.cal.set(d);
     $('#date').value = key;
     drawHours();
@@ -946,7 +991,8 @@
     main.innerHTML = '<div class="o-skel" aria-label="Loading"><i class="h"></i><i></i><i></i><i class="s"></i><i class="h"></i><i></i><i></i><i></i><i class="s"></i></div>';
     loading(true);
     Promise.all([getJSON(BASE + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(BASE + 'common.json'),
-      state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
+      state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null,
+      state.chant && (state.lang === 'en' || readEnOn()) ? enLoad() : null])
       .then(function (r) {
         var day = r[0];
         if (r[1]) common = r[1];
@@ -975,13 +1021,14 @@
         $('#dayMeta').textContent = shortDate(d);
         // the title and rank kept for the next visit to this Hour, which office.html writes before the scripts have run
         try { localStorage.setItem('officeHead', JSON.stringify({k: state.rite + '|' + key + '|' + hour, t: $('#dayTitle').textContent, r: $('#dayRank').textContent})); } catch (er) {}
-        var rows = rowsOf(day, hour); srcs = [];
+        var rows = rowsOf(day, hour); srcs = []; enSung = false;
         // AI English is marked as such (RULES.md § 2): at the foot of every Hour, and under its head when the English is shown
         var AIEN = ' <b>English:</b> much of it is an unofficial AI translation, not yet checked by a Dominican; the rest is the Douay-Rheims, the St Dominic Missal of 1959 and Divinum Officium.';
         main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + '<p class="o-ai">The English is partly an unofficial AI translation, not yet checked by a Dominican.</p>' + note +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
           (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
         document.title = h[2] + ' — ' + t[0];
+        if (enSung) { var es = document.createElement('p'); es.className = 'o-note o-ensing hide-print'; es.textContent = 'Sung in English: our own adaptation of the Order’s tones, for practice. The books give the tones for the Latin only; antiphons, hymns and responsories have their melodies in Latin.'; var ai0 = main.querySelector('.o-ai'); if (ai0) ai0.parentNode.insertBefore(es, ai0.nextSibling); }
         // at the foot of the Hour, the next one, so the Office reads on like a book (11 Dec 2026)
         (function () {
           var hs = hoursOf(state.date), i = 0; hs.forEach(function (x, k) { if (x[0] === state.hour) i = k; });
@@ -1101,7 +1148,6 @@
       var b = e.target.closest('button'); if (!b) return;
       var m = b.getAttribute('data-l');
       if (window.OPLang) OPLang.set(m);
-      state.lang = m === 'en' ? 'en' : 'both';
       draw();
     });
     var pr = $('#priest');
@@ -1130,7 +1176,7 @@
       try { localStorage.setItem('officeReadEn', state.rdEn ? '1' : '0'); } catch (er) {}
       reMark(); draw();
     });
-    document.addEventListener('oplang', function () { reMark(); if (state.rdEn) draw(); });
+    document.addEventListener('oplang', function () { reMark(); if (state.rdEn || state.chant) draw(); });
     // Full rubrics; another Hour follows at once (the Fidélium, the Salve Regína and the rest are then said after the last one)
     var sr = $('#oRub');
     if (sr) sr.addEventListener('click', function (e) {

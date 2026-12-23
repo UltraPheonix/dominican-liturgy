@@ -56,6 +56,17 @@
   }
   var ONSET = {bl: 1, br: 1, cl: 1, cr: 1, dr: 1, fl: 1, fr: 1, gl: 1, gr: 1, pl: 1, pr: 1, tr: 1, ch: 1, ph: 1, th: 1,
                gn: 1, st: 1, sc: 1, sp: 1, ct: 1, pt: 1, mn: 1, ps: 1, qu: 1, gu: 1};
+  // two vowels, one syllable: ae, oe, au; not where the second has the accent (Ra-pha-é-lem, Jo-é-lis, co-ér-ceat), nor in names in
+  // -aus, -aum (Ca-phár-na-um, Ni-co-lá-um; so the chants) and Saul (Sa-ul). eu in seu, heu and in Greek words: Eu-ge (so the
+  // Order's antiphon), Eu-sé-bi-us, Deu-te-ro-nó-mi-um, pseu-do-; not e-úm-dem, e-ún-tes, De-us. ay in Ray-mún-dus (Triduum 1927 p. 104)
+  function one(w, i, nth) {
+    if (/[áéíóúý]/i.test(w.charAt(i))) return false;
+    var v = base(w.charAt(i - 1)) + base(w.charAt(i)), k = w.normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase();
+    if (v === 'au') return !(nth > 1 && /au[sm]$/.test(k) && i >= w.replace(/[^A-Za-zÀ-ÿæœǽÆŒǼ]+$/, '').length - 2) && k !== 'saul';
+    if (v === 'eu') return /^([hsnc]eu|eu([^aeiouymn]|n[ui])|deute|pseu|seleu|[a-z]*leuth)/.test(k) && /^([hsnc]eu$|eu|deu|pseu|seleu|[a-z]*leuth)/.test(k) && k.indexOf('eu') === w.slice(0, i - 1).replace(/[^A-Za-zÀ-ÿ]/g, '').length;
+    if (v === 'ay') return /^raym/.test(k);
+    return v === 'ae' || v === 'oe';
+  }
   // split a word (letters, possibly with punctuation around) into syllables
   function syllabify(w) {
     var idx = [], i;
@@ -63,8 +74,7 @@
     var nuc = [];
     idx.forEach(function (i) {
       var last = nuc[nuc.length - 1];
-      if (last && last[last.length - 1] === i - 1 && w.charAt(i) !== 'ë' &&
-          /^(ae|oe|au)$/.test(base(w.charAt(i - 1)) + base(w.charAt(i)))) last.push(i);
+      if (last && last[last.length - 1] === i - 1 && w.charAt(i) !== 'ë' && one(w, i, nuc.length)) last.push(i);
       else nuc.push([i]);
     });
     if (nuc.length <= 1) return [w];
@@ -75,13 +85,22 @@
       for (var k = s; k < e; k++) if (/[A-Za-z]/.test(base(w.charAt(k)))) cons += base(w.charAt(k));
       if (n === 0) cuts.push(e);
       else if (n === 1) cuts.push(s);
-      else cuts.push(ONSET[cons.slice(-2)] ? e - 2 : e - 1);
+      else cuts.push(n >= 3 && /(ph|ch|th)[rl]$/.test(cons) ? e - 3 : ONSET[cons.slice(-2)] ? e - 2 : e - 1);       // se-púl-chrum
     }
     var out = [], st = 0;
     cuts.forEach(function (c) { out.push(w.slice(st, c)); st = c; });
     out.push(w.slice(st));
     return out.filter(function (x) { return x; });
   }
+  // a long word printed without its accent. A capital vowel cannot carry one in the books: Angelus, Iterum, Excita: the first
+  // syllable (of three). Else the penult if it is long: ae, oe (Ju-dæ-a, Ga-li-læ-am, Mat-thæ-us, ge-ni-tæ-que) or closed
+  // (so-lem-nis, a-bys-si, pro-mit-tunt); if not, the one before it
+  function unmarked(parts, n) {
+    if (n === 3 && /^[^A-Za-zÀ-ÿ]*[AEIOUÆŒ]/.test(parts[0])) return 0;
+    var p = base2(parts[n - 2]), nx = base2(parts[n - 1]), closed = /[bcdfghjklmnpqrstvxz]$/.test(p) || /^[xz]/.test(nx) || (/^[bcdfghjklmnpqrstvxz]{2}/.test(nx) && !/^([bcdfgpt][rl]|ch|ph|th|qu)/.test(nx));
+    return /[æœ]/.test(p) || closed ? n - 2 : n - 3;
+  }
+  function base2(x) { return x.normalize('NFD').replace(/[^A-Za-zæœ]/g, '').toLowerCase(); }
   // words -> syllables with accents: [{t, word, first, last, acc (tonic), sec (secondary)}]
   function analyse(text) {
     var words = text.trim().split(/\s+/).filter(function (w) { return /[A-Za-zÀ-ÿǼǽ]/.test(w); });
@@ -90,7 +109,7 @@
       var parts = syllabify(w), n = parts.length, acc = -1;
       parts.forEach(function (p, i) { if (ACUTE.test(p)) acc = i; });
       if (acc < 0 && n === 2) acc = 0;
-      else if (acc < 0 && n >= 3) acc = n - 3;      // unmarked long words are Hebrew names: Ísrael
+      else if (acc < 0 && n >= 3) acc = unmarked(parts, n);
       parts.forEach(function (p, i) {
         syl.push({t: p, word: wi, first: i === 0, last: i === n - 1, acc: i === acc, mono: n === 1,
                   // secondary accents (art. I § IV a, b)

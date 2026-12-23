@@ -393,6 +393,41 @@
     return g.replace(/\s+/g, ' ').trim();
   }
 
+  // English (BETA, js/entones.js): the same tones II and III on the English stresses. The conclusion is found by its first words;
+  // flexio at "thy Son" / "God the Father", elevatio at "the Holy Ghost, God", then "world without end"
+  var CONCL_EN = /^(.*?[a-z)][.,;:]?\s+|)((?:Through|Who|Thou who)\b(?:(?![.!?]\s).)*(?:without end|ever and ever|(?:Christ,?|Jesus) our Lord|our Lord Jesus Christ)[.]?)$/i;
+  function orationProcEn(text, o) {
+    o = o || {}; EN = true;
+    try {
+      var III = o.tone === 'hours' || o.tone === 'III', t = plain(String(text || '')).replace(/\s*\.\s*$/, '.'), b = t, c = '', g = '(f3) ';
+      // the last place where a conclusion can begin
+      var re = /(?:^|\s)(?=(?:Through|Who|Thou who)\b)/gi, m, at = -1;
+      while ((m = re.exec(t))) { var rest = t.slice(m.index).trim(); if (/^(through (the same |our |jesus|christ|him)|who (livest|liveth|lives|with|together)|thou who)/i.test(rest) && CONCL_EN.test(rest) && !/[.!?]\s/.test(rest)) { at = m.index; break; } if (re.lastIndex === m.index) re.lastIndex++; }
+      if (at >= 0) { b = t.slice(0, at).trim(); c = t.slice(at).trim(); }
+      if (o.oremus) g += III ? 'Let(h) us(h) pray.(f) (::) ' : 'Let(h) us(gh) pray.(h) (::) ';
+      var ms = b ? pieces(b, ':;.?!') : [];
+      if (ms.length > 1 && ms[ms.length - 1].t.split(' ').length < 3) { var z = ms.pop(); ms[ms.length - 1].t += ' ' + z.t; }
+      g += body(ms, III, false, false);
+      if (c) {
+        if ((m = /^(.*?)\s*[,;:]?\s*(world without end|for ever and ever|forever and ever)\.?$/i.exec(c))) {
+          var head = m[1], f = /^(.*?\b(?:(?:thy|his|your) Son(?:,? our Lord)?|God the Father|the Father))\s*[,;:]?\s+((?:who|in the unity|with)\b.*)$/i.exec(head);
+          if (f) { g += flexO(f[1] + ',', III) + ' (,) '; head = f[2]; }
+          if (head) g += elevO(head + ':', III) + ' (;) ';
+          var e = syls(m[2] + '.'), n = fill(e, FA), L = e.length - 1;
+          if (III) n[L] = RE; else { n[L] = FA + MI; if (L > 1) n[L - 2] = MI; if (L > 2) n[L - 3] = MI; }
+          g += out(e, n);
+        } else {
+          var q = syls(c), k = fill(q, FA), Q = q.length - 1;
+          if (III) k[Q] = RE; else if (Q > 1) k[Q - 1] = MI;
+          g += out(q, k);
+        }
+        g += ' (::)';
+      } else g = g.replace(/ \([;,]\) $/, ' (::)');
+      if (o.amen !== false) g += ' <sp>R/</sp>. A(g)men.(h) (::)';
+      return g.replace(/\s+/g, ' ').trim();
+    } finally { EN = false; }
+  }
+
   // ================================================================ Lessons and prophecies: IV (pp. 408-413)
   // FLEX: the syllables after the last accent to RE; none after a monosyllable or Hebrew name (p. 409)
   function flexL(t) {
@@ -685,7 +720,7 @@
   }
   T.orationProc = orationProc; T.lessonProc = lessonProc; T.readingProc = readingProc; T.epistleTitleProc = epistleTitleProc;
   T.epistleProc = epistleProc; T.gospelProc = gospelProc;
-  T.readingProcEn = readingProcEn; T.epistleTitleProcEn = epistleTitleProcEn; T.lessonProcEn = lessonProcEn;
+  T.orationProcEn = orationProcEn; T.readingProcEn = readingProcEn; T.epistleTitleProcEn = epistleTitleProcEn; T.lessonProcEn = lessonProcEn;
   T._proc = {syls: syls, flexO: flexO, elevO: elevO, flexL: flexL, medL: medL, termL: termL, semiL: semiL, questL: questL,
     medE: medE, termE: termE, questE: questE, finalE: finalE, part1: part1, conclusion2: conclusion2, verses: verses};
 })();
