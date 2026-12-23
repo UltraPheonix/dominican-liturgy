@@ -398,3 +398,21 @@ All rows of fixes.tsv that begin with B, seen on the pages named there (pdf 290-
 - "Novem Lectiones." a rubric on 9 Nov 2026 and 3 Feb 2027; 11 July, 5 Sept, 9 Nov 2027 come with their deliveries.
 The tools of the laying stand in tools/b09/lay (run_r4.sh).
 Not right in the reviewers' lists: 17 August "Máii" (rev09c row 91): the page prints the accent (vol. 2 p. 707, pdf 789, seen at 330 dpi).
+
+## D2p2 after the second reader: 1 July to 30 September 2027 (commit 3aa8ee59 in /tmp/wt-c1, on R4 3a7e2d58)
+The rows are those of /tmp/qc/out/rev09c/fixes.tsv (his page stands there); each was seen on the page before it was built. The rule for each stands in tools/b09/build.py or finish09.py with its page.
+
+| rows | what now stands | page | dates |
+|---|---|---|---|
+| 9, 10, 22-31 | headings of the Gospel and the source after the Father's name | vol. 2 pdf 533-875, 1179 | 1, 2, 5, 6, 9-12, 17 July, 8, 17 Sept |
+| 35-41 | the proper antiphons of II and III Nocturns; S. Laurence psalms 10, 16, 20 | vol. 2 pdf 672-673, 759-762, 783-784, 812-813, 822-823, 832-835 | 9 July, 10, 16, 28, 30 Aug, 4 Sept |
+| 42-48, 59, 60 | II Vespers with the hymn (and ℣.) of I Vespers, where the page so orders | vol. 2 pdf 554, 666, 676, 700, 722, 787, 815, 825, 836 | 6, 9, 10, 22 July, 1, 16, 28, 30 Aug, 4 Sept |
+| 52 | Quicumque on the Sunday within the octave of SS. Peter and Paul | vol. 1 p. 29, pdf 115 | 4 July |
+| 53, 61 | Name of Mary: Sub tuum at both Complines; Solemnitas tua at II Vespers | vol. 2 pdf 850, 855 | 11, 12 Sept |
+| 54, 64, 65, 75-78 | order of the Memoriae; no Responsory at first Vespers of an octave day; antiphons and ℣℣. of the Memoriae within octaves | § XXXIII n. 2, § XXXII n. 6; vol. 2 pdf 661, 832, 870, 871, 826; vol. 1 pdf 1381, 1401 | as in fixes.tsv |
+| 73, 83, 84, 86, 87 | the approved English kept wherever the Latin has not changed (lay/1_en_keep.py) | data against data | the whole quarter |
+| 91 | "Maii", "éadem", "Eadem" as printed; but 17 August keeps "Máii": there the page has the accent | vol. 2 p. 707, pdf 789 | 11 Sept |
+| Pretiosa | Anniversaries announced the day before the day they are kept | vol. 1 pp. 174*-175* | 11 July, 5 Sept |
+| Office of the Dead | the section after Compline | vol. 1 pp. 174*-193* | 12 July, 6 Sept |
+
+Checks: rowcheck.py, 38 tests of his rows, none unmet; no missing text, no empty row, no line without English in the quarter; days outside the quarter unchanged but for one accent (16 Oct 2027, "éadem"); 90 Gospels with their heading; after.sh and en_in.py run again: nothing changed; qc_office: no new kind of fault ("a psalm without its antiphon" 36 to 63 is the De profúndis announced for the dead, which has none), marks "in præparatione" 71 to 36; browser: 4, 9 July, 10, 16 Aug, 5, 6, 8, 12 Sept, no empty box. Table of differences: D2p2r/table.tsv.
