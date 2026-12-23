@@ -2671,7 +2671,7 @@ index 40fa24f3..1e2addae 100644
              K_ = t.split('\n'); j = next(k for k, x_ in enumerate(K_) if PREPG in x_); Y = y.split('\n')          # the lines of the cell; the Gospel in place of the gap
              put(d, r, G, [(x_, k) for k, x_ in enumerate(K_[:j])] + [(x_, None) for x_ in Y[j:len(Y) - (len(K_) - j - 1)]] + [(x_, j + 1 + k) for k, x_ in enumerate(K_[j + 1:])], st)
 diff --git a/tools/b09/finish09.py b/tools/b09/finish09.py
-index ce08eeb6..4d2325b3 100644
+index ce08eeb6..4a8c1c94 100644
 --- a/tools/b09/finish09.py
 +++ b/tools/b09/finish09.py
 @@ -22,13 +22,14 @@ def from_cue(resp, cue):
@@ -2701,7 +2701,7 @@ index ce08eeb6..4d2325b3 100644
          m = re.match(r'^<n>(.*)</n>( Amen\.)?$', b)
          if m:
              t = m.group(1)
-@@ -80,15 +81,27 @@ def cell(L, hour, warn):
+@@ -80,15 +81,32 @@ def cell(L, hour, warn):
      while k < len(L):
          a = L[k][0]
          if re.match(r'^<r>℟\.(?:br\.)?</r>.* \* ', a):
@@ -2716,8 +2716,13 @@ index ce08eeb6..4d2325b3 100644
 +                m = re.match(r'^(<r>℣\.</r> .*?) (<r>℟\.</r> [^<]+)$', p)
 +                if m: h = re.split(r' (?=<r>℟\.</r>)', q or ''); Y += [(m.group(1), h[0]), (m.group(2), h[1] if len(h) == 2 else PREP)]
 +                else: Y.append((p, q))
++            # U+2064 at the end of a repetition (r2_rules.json, _r9def): 'Quando cæli. usque ad Dum véneris. exclusive.' (vol. 2 pp. 941-942, pdf 1023-1024): it ends there, though the ℟. goes on
++            EX = [p.replace('\u2064', '') for p, q in Y if '\u2064' in p]; Y = [(p.replace('\u2064', ''), q) for p, q in Y]
 +            x = F.responsory([(p, q or PREP) for p, q in Y])
              while F.NOTE: warn(*F.NOTE.pop())
++            for i_ in range(1, len(x or ())):
++                e_ = next((e for e in EX if x[i_][0].startswith(e.rstrip('.') + ': * ')), None)
++                if e_: x[i_] = (e_, re.sub(r'[:;,.]*$', '.', x[i_][1].split(' * ')[0]))
              if x is None: warn('RESP', ' || '.join(re.sub('<[^>]+>', '', p) for p, _ in L[k:z])[:240]); out += L[k:z]
              else:
                  if br:
@@ -2732,7 +2737,7 @@ index ce08eeb6..4d2325b3 100644
                  out += x
              k = z; continue
          out.append(L[k]); k += 1
-@@ -106,6 +119,7 @@ T09 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f
+@@ -106,6 +124,7 @@ T09 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f
  T54 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office', 'b24', 'fix', 'titles_en.json'), encoding='utf-8'))
  TT = {plain(k[8:]): v.replace('Commemoration of ', '', 1) for k, v in T54.items() if k.startswith('Memoria ')}
  TT.update({plain(k): v for k, v in T09.get('more', {}).items()}); TT.update({plain(k): v for k, v in T09['titles'].items()})
@@ -2740,7 +2745,7 @@ index ce08eeb6..4d2325b3 100644
  TT.update({'de s joanne': 'Saint John', 'de s ioanne': 'Saint John', 'de ss innocentibus': 'the Holy Innocents', 'de s stephano': 'Saint Stephen', 'de s silvestro': 'Saint Silvester', 'de b maria v': 'the Blessed Virgin Mary', 'de b maria virgine': 'the Blessed Virgin Mary', 'de beata maria': 'the Blessed Virgin Mary', 'de cruce': 'the Cross', 'de s p n dominico': 'our holy Father Dominic'})
  ABB = (('MM.', 'Martyrum'), ('Mart.', 'Martyris'), ('Conf.', 'Confessoris'), ('Virg.', 'Virginis'), ('Ep.', 'Episcopi'), ('Eccl.', 'Ecclesiæ'), ('Doct.', 'Doctoris'), ('Vid.', 'Viduæ'), ('Abb.', 'Abbatis'))
  def title_en(n):
-@@ -129,10 +143,29 @@ def mem_title(n):
+@@ -129,10 +148,29 @@ def mem_title(n):
      e = title_en(n)
      for a, b in ((r'^(Decoll|Dedic|Ordin|Commemor|Transl)átio\b', r'\1atiónis'), (r'^(Inv|Conv|Impr)(énti|érsi|éssi)o\b', None), (r'^Cáthedra (Romána|Antiochéna)', None), (r'^Festivitas', 'Festivitátis')):
          if b: n = re.sub(a, b, n)
@@ -2770,7 +2775,7 @@ index ce08eeb6..4d2325b3 100644
  def parts(L):
      """a piece that holds several (lesson and responsory; chapter, responsory and versicle) in its parts, as in the 1954 Office"""
      L = [x if not re.match(r'^<h>(?:Lectio|Responsorium) [ivx]+</h>$', x[0]) else (re.sub(r'i</h>$', 'j</h>', x[0]), x[1]) for x in L]
-@@ -142,6 +175,11 @@ def parts(L):
+@@ -142,6 +180,11 @@ def parts(L):
          q = mem_title(m.group(1))
          if q: L[:2] = [('<h>%s</h>' % q[0], '<h>%s</h>' % q[1])]
          else: NOT[m.group(1)] += 1
@@ -2782,7 +2787,7 @@ index ce08eeb6..4d2325b3 100644
      out = [[]]; h = plain(L[0][0]) if L else ''
      if h in ('capitulum responsorium versus', 'capitulum hymnus versus', 'responsorium versus'):
          L[0] = ('<h>Capitulum</h>', '<h>Chapter</h>') if h.startswith('cap') else L[0]
-@@ -158,6 +196,8 @@ def parts(L):
+@@ -158,6 +201,8 @@ def parts(L):
          while x and not x[0][0].strip(): x.pop(0)
          while x and not x[-1][0].strip(): x.pop()
      return [x for x in out if x]
@@ -2791,7 +2796,7 @@ index ce08eeb6..4d2325b3 100644
  def main():
      check = '--check' in sys.argv; verb = '-v' in sys.argv; base = os.environ.get('F9_BASE') or R + '/data/office1909'
      C = json.load(open(base + '/common.json', encoding='utf-8')); W = collections.Counter()
-@@ -186,10 +226,11 @@ def main():
+@@ -186,10 +231,11 @@ def main():
                      A, E = a.split('\n'), b.split('\n')
                      if len(A) != len(E): st['pieces whose English had other lines'] += 1; E = E + [''] * (len(A) - len(E)) if len(E) < len(A) and False else ['' if not x.startswith('§') else x for x in A]
                      E = [y if y.startswith('§') or not x.startswith('§') else x for x, y in zip(A, E)]
@@ -2805,7 +2810,7 @@ index ce08eeb6..4d2325b3 100644
              sets = []
              for c, k in P:
                  if sets and not any(plain(cells[z][0][0]).startswith(('conclusio', 'ad pretiosa', 'commemoratio def')) for z in range(sets[-1][-1][0] + 1, c + 1)): sets[-1].append((c, k))
-@@ -198,12 +239,17 @@ def main():
+@@ -198,12 +244,17 @@ def main():
              rows2 = []
              for c, L in enumerate(cells):
                  sig = tuple((k, LONG[(c, k)]) for k in range(len(L)) if (c, k) in LONG); ky = (id(L), sig)
@@ -2824,7 +2829,7 @@ index ce08eeb6..4d2325b3 100644
                              if x: a, e = fl + x[0], fl + x[1]; st['endings'] += 1
                              if not (k + 1 < len(L) and plain(L[k + 1][0]) == 'amen') and F.FULL.search(body if not x else x[0]): M.append((a, e)); a, e = fl + F.AM[0], fl + F.AM[1]
                          M.append((a, e))
-@@ -228,6 +274,8 @@ def main():
+@@ -228,14 +279,26 @@ def main():
                          if '✠' not in b and not b.startswith('§'): g = re.sub(r'(?<!\w)[✠✙+] ?', '', g)
                          if re.match(r'^<r>(?:Ant\.|[℣℟])', b) and ' * ' not in b: g = g.replace(' * ', ' ')
                          g = re.sub(r'\b([Aa])llel[uú][ij]{1,2}a\b', r'\1lleluia', g)
@@ -2833,7 +2838,9 @@ index ce08eeb6..4d2325b3 100644
                          Q.append((fl + b, fl + g if g.strip() else g))
                      Q = F.en_resp(Q)
                      while Q and not Q[0][0].strip(): Q.pop(0)
-@@ -236,6 +284,15 @@ def main():
+                     while Q and not Q[-1][0].strip(): Q.pop()
++                    if h == 'Matutinum' and Q and Q[0][0].startswith('<h>Lectio') and Q[-1][0].endswith('Convertímini ad me, et salvi éritis.'): Q.append(('<r>℟.</r> Deo grátias.', '<r>℟.</r> Thanks be to God.'))      # the answer after the close of the Prophets, vol. 1 p. 295 (S. Charles and six other feasts of November 2027 lacked it)
+                     la, en = '\n'.join(a for a, _ in Q), '\n'.join(e for _, e in Q); i, j = hid(la), hid('en' + en)
                      if la == en: j = i
                      N[i], N[j] = la, en; done[ky] = [i, j]
                  rows2.append(done[ky])

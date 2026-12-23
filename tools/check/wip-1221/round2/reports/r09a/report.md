@@ -416,3 +416,25 @@ The rows are those of /tmp/qc/out/rev09c/fixes.tsv (his page stands there); each
 | Office of the Dead | the section after Compline | vol. 1 pp. 174*-193* | 12 July, 6 Sept |
 
 Checks: rowcheck.py, 38 tests of his rows, none unmet; no missing text, no empty row, no line without English in the quarter; days outside the quarter unchanged but for one accent (16 Oct 2027, "éadem"); 90 Gospels with their heading; after.sh and en_in.py run again: nothing changed; qc_office: no new kind of fault ("a psalm without its antiphon" 36 to 63 is the De profúndis announced for the dead, which has none), marks "in præparatione" 71 to 36; browser: 4, 9 July, 10, 16 Aug, 5, 6, 8, 12 Sept, no empty box. Table of differences: D2p2r/table.tsv.
+
+## D2p3 after the second reader: 1 October to 31 December 2027 (commit in /tmp/wt-c1, on D2p2)
+Every row of rev09c for these months was seen on its page before it was built, and tested by script one by one: D2p3r/rows.tsv (30 rows: 49-51, 55-58, 62, 63, 66-72, 74, 79-82, 84-92; all met; 19 of them of weight A). Table of differences to the D2p3 he read: D2p3r/table.tsv.
+
+Found and corrected beyond his rows:
+| finding | page | file | dates |
+|---|---|---|---|
+| ℟. ix Libera me: the two repetitions "Quando cæli. usque ad Dum véneris. exclusive." ran on over "Dum véneris"; now they end at "et terra." | vol. 2 pp. 941-942, pdf 1023-1024 [img] | finish09.py (mark U+2064), r2_rules.json _r9def | 2 Nov |
+| "℟. Deo grátias." was wanting after the close of the Prophets | vol. 1 p. 295 | finish09.py; lay/6_small.py | 4, 17, 19, 20, 23, 24, 26 Nov |
+| Dom. iv of Advent: "Si vero hodie non evenerit" stood without the sentence it answers, "Quando Vigilia Nativitatis Domini hac Dominica evenerit, fiat Officium ut notatur infra in Rubrica pag. 198." | vol. 1 p. 188, pdf 274 [img] | lay/rubrics09.json | 19 Dec |
+| four rubrics stood after the piece they order, now before it | vol. 2 pdf 945; vol. 1 pdf 787 [img] | lay/rubrics09.json | 10 Oct, 2, 6, 7 Dec |
+| words in capitals after a drop initial (IN, POTEST, SIGNA, FILI, DOMINUS, VIDI) | typography of the print | finish09.py | 3, 6 Dec 2027; 12, 18 Nov, 3, 9 Dec 2026 |
+| Martyrology English of 26 Nov: a note twice, the answer lost. Cause: the live English of that day was already shifted by one line, and 1_en_keep.py takes the Martyrology as one piece; it now refuses a piece whose lines do not answer line for line, and 6_small.py repairs it | - | lay/1_en_keep.py, lay/6_small.py | 26 Nov |
+| the transfers of § XXIV n. 17 were reckoned for the last year of the build only, so that a build reaching into 2028 gave 2027 other seats; now each year by itself | vol. 1 p. liij, pdf 59 | build.py effective_calendar | (no change in 2027) |
+
+Checks: no missing text, no empty row, no line without English in the quarter; 88 Gospels with their heading; after.sh and en_in.py run again change nothing; qc_office: no new kind of fault ("Dóminus vobíscum without the choice" 2 to 4 is Christmas Lauds, now as in 2026), marks "in præparatione" 36 to 18; browser: 11, 31 Oct, 4, 10, 26 Nov, 18, 19, 25 Dec, no empty box.
+Still wanting (seen by a new comparison of the machine text of the pages with all days, rubcov.py): general rubrics of the temporal and of the feasts that stand on no day, about 25 for October to December (e.g. vol. 1 pdf 269, 273, 274, 790, 814, 820, 833, 840, 857, 863; vol. 2 pdf 393, 933, 936, 943, 949, 954, 1020, 1027, 1080, 1084) and others for the rest of the year (vol. 2 pdf 298, 299, 347, 348, 363). To be read on the page and placed: next job, if the lead agrees.
+
+### For Joseph (open at the end of D2p3)
+- S. Michael, 8 May: how it is kept beside the Offices of that week (see D2).
+- Which feasts Simplex give up their day to an impeded Duplex, § XXIV n. 17 (vol. 1 p. liij): the book does not say; built in 2027: 27 April and 1 July (simple octave days), 19 October (S. Peter of Alcantara) and 13 November (S. Didacus), after the Ordos of 1890, 1913, 1916.
+- About 637 directions of the book that only name a piece ("Psalmi ut in Psalterio, pag. 4") are not printed, since the piece itself stands in its place. Are they wanted too in "Full rubrics"?
