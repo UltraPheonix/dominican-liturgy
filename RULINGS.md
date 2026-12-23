@@ -185,3 +185,9 @@
 - 17:51: "Can you start work on the rest of those rites that you mentioned" (the list is in TODO.md).
 - 21:47: "do perfidious": Good Friday's "pro pérfidis Judǽis" is "the perfidious Jews", "Judáicam perfídiam" "the perfidy of the Jews" (the St Andrew Missal of 1927 and Callan-McHugh have "perfidious"); the same word in the Commendation.
 - 21:47-21:48: "Lets limit to 4 helpers"; "Dont shut one down, but when its finished just go back to 4": never more than 4 helpers at a time.
+
+## 23 Dec 2026, 14:25-14:27 (Joseph)
+- Booklets of All Souls: "9" - all nine stations stand in the booklets.
+- "the way Dominican chant flats work are very different than Roman, so figure out a way to solve that problem because they go by line" ... "Maybe you can write a program to see how each chant renders and then put a flat depending on the rendering where it goes or we can figure it out. Just come up with a way make sure it's perfect." So: the flat holds to the end of the line of the staff; the site puts the signs by the lines as they stand on the screen (or the paper), from the sound of each note, never by a rule of the Roman books.
+- A visitor (e-mail, sent on by Joseph) sings from the Jandel editions (1862, mensural: long, square and diamond notes) and asks that they stay on the site: "I want to figure out how we can make a switch for this stuff." So: a switch for the notation of 1862 beside the later one.
+- "Make sure the rubrics are perfect if there's anything else interesting in the books on the Google Drive we can put that in. Just maybe tell me what it is." So: tell him first what is there.
