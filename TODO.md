@@ -426,6 +426,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Rites: Communion of the sick, commendation of the dying, burial (Processionarium 1913 pp. 162-221, 1930 pp. 158-219; v630, 22 Dec 2026; every Latin line read a second time on the pages of both editions)
 - [x] Rites: "Wear / Have ready / Who may give it" read by a second reader (v631)
 - [ ] Hymns: the site keeps one tone for each hymn whatever the rank; the Antiphonary of 1933 gives tones by rank (e.g. pp. 46*-49*, 107*): Pia mater, Hujus obténtu, Quæ vox, Vírginis proles, Sanctórum méritis
+- [x] Rites: visiting the sick, excommunication, Chapter, refectory, elections, General Chapter, Master of Theology, receptions, rules for blessings; preparation and thanksgiving on prayers.html — done 23 Dec 2026, v638.
+- [ ] Rites: the nuptial blessing: needs a picture of the Missal of 1939, pp. 96*-97*, then a reading (tools/rites/caer_text.txt has the rest).
+- [ ] prayers.html on a computer: a link to a place inside the page stops 1,300 to 2,100 px too high.
+- [ ] Search: single rites are not found by name.
 - [ ] Rites: everything of the books that is not on the site yet (Joseph, 22 Dec 2026, 17:41-17:51), being written now, by part:
       (done, v635: Third Order clothing and profession, a child clothed by devotion or vow, Rosary Confraternity and the others, reception to the benefits of the Order: Cæremoniale 1869 pp. 541-550, Formularium 1913);
       receptions of a convent, legates, princes, elections, the Pontiff's visitation (Processionarium 1913 pp. 135-145, 1930 appendix); chapters, daily chapter, mastership of theology, nuptial blessing, blessing of the preacher, visiting the sick, vesting prayers (Cæremoniale Pars III)

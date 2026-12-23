@@ -1,0 +1,1490 @@
+# The rites of the Caeremoniale juxta ritum S. Ordinis Praedicatorum (Mechlin, 1869, Master Jandel), Pars IV, cap. II, art. II-V, read by tools/rites/caer.py (22 Dec 2026).
+# The Latin was read on the page images (Caeremoniale 1869, pdf = page + 27; Breviarium 1909 vol. 1, starred page n* = pdf 1306 + n, plain page = pdf page - 86; Breviarium 1924, n* = pdf 1898 + n, plain = pdf - 78).
+# The Caeremoniale names most prayers by their first words: they stand here whole from the Breviaries of 1909 and 1924, or from the book named at the line.
+# == rite | Latin title | English title      @part | Latin | English      %C1847.555 = Caeremoniale n. 1847, p. 555;  %B25.20 = Breviary p. 25 of 1909, p. 20 of 1924;  %S198.173 = the same, starred pages;
+# %F122 = Formularium 1913; %M95 = Missale 1939 p. 95*; %P388 = Processionarium 1913; %R149.164 = the blessings of the Breviaries (starred), taken for a line that the Caeremoniale only names
+# kind [?cond] Latin   = English   ~ the short rubric   ! a note.  Conditions: a=b&c=d,e ; ed=1909 holds for that edition only. {X} = a macro of caer.py. <key.n> = the notes of the line, <<key> = notes offered below it.
+
+== chapter | De Capitulo quotidiano | The Daily Chapter
+@pre | Ad Pretiosa | Pretiosa
+%C1847.555
+R Finitis Matutinis, teneatur Capitulum, vel aliquando post Primam, vel etiam intermittatur, (secundum declarationes Capitulorum generalium), ne studium impediatur.
+= When Matins are ended, let the Chapter be held, or sometimes after Prime, or let it even be left out (according to the declarations of the General Chapters), lest study be hindered.
+~ The Chapter is held after Matins, or sometimes after Prime. By the declarations of the General Chapters it may even be left out, lest study be hindered.
+%B27.22
+?ed=1924 R ¶ Si Matutinæ in sero vel ante mediam noctem absolvantur, *Pretiósa* dicatur immediate post Primam.
+= ¶ If Matins are finished in the evening or before midnight, let the *Pretiosa* be said immediately after Prime.
+~ When Matins are finished in the evening or before midnight, the *Pretiosa* is said at once after Prime.
+%C1847.555
+R Ingresso Conventu Capitulum, sedentibus Fratribus, Lector pronunciet Lunam et quæ de Calendario pronuncianda sunt. (V. n° 292, 600, et 925.)
+= When the community has entered the Chapter, and the friars are seated, let the Reader announce the Moon, and what is to be announced from the Calendar. (See nn. 292, 600 and 925.)
+~ The friars enter the Chapter and sit. The Reader announces the moon, and what is to be announced from the Calendar.
+%C1848.555
+R Responso a Choro in fine Lectionis, *Deo gratias,* subjungat Hebdomadarius stans versus ad Chorum, surgentibus Fratribus, capite discooperto:
+= When the choir has answered *Thanks be to God* at the end of the Lesson, let the Hebdomadary, standing turned towards the choir, add, the friars rising with heads uncovered:
+~ At the end of the Lesson the choir answers *Deo grátias*. The friars rise with heads uncovered, and the Hebdomadary, standing turned towards the choir, says:
+%B25.20
+V Pretiósa est in conspéctu Dómini.
+= Precious in the sight of the Lord.
+A Mors Sanctórum ejus.
+= Is the death of his Saints.
+%C1848.555
+R Deinde dicat, sine *Dominus vobiscum* et sine *Oremus,* Choro inclinante ad genua:
+= Then let him say, without *The Lord be with you* and without *Let us pray*, the choir bowing to the knees:
+~ The choir bows to the knees. He says, without *Dóminus vobíscum* and without *Orémus*:
+%B25.20
+P Sancta María et omnes Sancti intercédant pro nobis ad Dóminum: ut mereámur adjuvári ab eo, qui vivit et regnat per ómnia sæcula sæculórum.
+= Holy Mary and all the Saints intercede for us with the Lord: that we may deserve to be helped by him, who liveth and reigneth for ever and ever.
+{AM}
+%C1848.555-556
+R Postea dicat ter: *Deus in adjutorium,* erecto Choro verso ad invicem et respondente:
+= Afterwards let him say three times *O God, come to my assistance*, the choir standing upright, the sides turned towards each other, and answering:
+~ The choir stands upright, the two sides facing each other. This versicle and its answer are said three times:
+%B25.20
+V Deus in adjutórium meum inténde.
+= O God, come to my assistance.
+A Dómine ad adjuvándum me festína.
+= O Lord, make haste to help me.
+%C1848.556
+R Quo dicto subjungatur ab omnibus inclinantibus usque ad genua *Gloria Patri,* etc... *Kyrie eleison... Pater noster* secreto et inclinando profunde.
+= When this has been said, let all add, bowing to the knees, *Glory be to the Father*, *Lord, have mercy*, and the *Our Father* silently, bowing profoundly.
+~ All bow to the knees, and say the *Glória Patri* and the *Kyrie eléison*; then the *Pater noster* silently, bowing profoundly:
+%B25-26.20
+{GP}
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+%C1848.556
+R Deinde dicat Hebdomadarius:
+= Then let the Hebdomadary say:
+~ The Hebdomadary:
+%B26.20
+{ET}
+V Réspice Dómine in servos tuos, et in ópera tua, et dírige fílios eórum.
+= Look upon thy servants, O Lord, and upon thy works: and direct their children.
+A Et sit splendor Dómini Dei nostri super nos, et ópera mánuum nostrárum dírige super nos: et opus mánuum nostrárum dírige.
+= And let the brightness of the Lord our God be upon us: and direct thou the works of our hands over us; yea, the work of our hands do thou direct.
+%C1848.556
+R Deinde sequitur Oratio, dicenda eo modo quo dicuntur Orationes ad Horas, sine *Dominus vobiscum* et sine *Oremus:*
+= Then follows the Prayer, to be said in the way in which the Prayers are said at the Hours, without *The Lord be with you* and without *Let us pray*:
+~ Then this prayer, said as the prayers at the Hours are said, without *Dóminus vobíscum* and without *Orémus*:
+%B26.20
+P Dirígere et sanctificáre dignéris Dómine sancte, Pater omnípotens, ætérne Deus, hódie corda et córpora nostra in lege tua, et in opéribus mandatórum tuórum; ut hic, et in ætérnum, te auxiliánte, semper salvi esse mereámur: Per Christum Dóminum nostrum.
+= Vouchsafe, O holy Lord, almighty Father, eternal God, to direct and sanctify this day our hearts and bodies in thy law, and in the works of thy commandments; that here and for ever, by thy help, we may deserve to be always safe: Through Christ our Lord.
+{AM}
+@lec |  | The Reading
+%C1849.556
+R Qui legit Calendas dicat:
+= Let him who read the Calendar say:
+~ The one who read the Calendar says:
+%B26.21
+T <capjube.1> Jube Domne benedícere.
+= Pray, sir, a blessing.
+%C1849.556
+R et detur Benedictio ab Hebdomadario (V. n° 295.), et legatur de Evangelio aut de Constitutionibus, prout supra dictum est (n° 296): hoc observato quod dum legitur Evangelium stent Fratres discooperto capite; dum autem legitur de Constitutionibus sedeant, et cooperiant caput.
+= and let the blessing be given by the Hebdomadary (see n. 295), and let there be read from the Gospel or from the Constitutions, as was said above (n. 296): observing this, that while the Gospel is read the friars are to stand with heads uncovered, but while the Constitutions are read they are to sit, and cover their heads.
+~ The Hebdomadary gives the blessing. [[lec=gos|While the Gospel is read the friars stand with heads uncovered.]][[lec=con|While the Constitutions are read the friars sit, and cover their heads.]]
+%B26.21
+?ed=1909&lec=con R ¶ Si vero de Constitutionibus, detur Benedictio:
+= ¶ But if from the Constitutions, let the blessing be given:
+~ 
+?ed=1924&lec=con R ¶ Si vero de Regula seu de Constitutionibus, detur Benedictio:
+= ¶ But if from the Rule or from the Constitutions, let the blessing be given:
+~ 
+?lec=con P Reguláribus disciplínis ínstruat nos Magíster cæléstis.
+= May the heavenly Master instruct us in the disciplines of the Rule.
+?lec=gos R Postea dicto *Jube Domne benedícere,* si de Evangelio legendum fuerit, detur Benedictio:
+= Afterwards, when *Pray, sir, a blessing* has been said, if there is to be a reading from the Gospel, let the blessing be given:
+~ 
+?lec=gos P <capdivin.1> Divínum auxílium máneat semper nobíscum.
+= May the divine help remain always with us.
+{AM}
+?ed=1909 R Data Benedictione, sequitur Lectio de Evangelio, vel de Constitutionibus.
+= When the blessing has been given, the Reading from the Gospel or from the Constitutions follows.
+~ The Reading follows. It ends:
+?ed=1924 R Data Benedictione, sequitur Lectio de Evangelio, vel de Regula seu de Constitutionibus.
+= When the blessing has been given, the Reading from the Gospel, or from the Rule or the Constitutions, follows.
+~ The Reading follows[[lec=con|, from the Rule or from the Constitutions]]. It ends:
+{TU}
+?lec=gos&fold=Friars outside the choir or the Chapter R ¶ Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu non habuerint, dicant:
+= ¶ Let the friars who are outside the choir or the Chapter say, if they have not the proper Gospel at hand:
+~ Friars who are outside the choir or the Chapter, and have not the proper Gospel at hand, say:
+?lec=gos&fold=Friars outside the choir or the Chapter T *Secúndum Joánnem. Cap. 1.* In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil. Tu autem Dómine miserére nostri.
+= *According to John. Chapter 1.* In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him: and without him was made nothing. But thou, O Lord, have mercy upon us.
+?lec=gos&fold=Friars outside the choir or the Chapter A Deo grátias.
+= Thanks be to God.
+?ed=1909&lec=con&fold=Friars outside the choir or the Chapter R ¶ De Constitutionibus extra Chorum aut Capitulum dicatur Lectio. *Prolog.*
+= ¶ From the Constitutions, outside the choir or the Chapter, let this Lesson be said. *Prologue.*
+~ Outside the choir or the Chapter this Lesson is said, from the Prologue of the Constitutions:
+?ed=1924&lec=con&fold=Friars outside the choir or the Chapter R ¶ De Constitutionibus extra Chorum aut Capitulum:
+= ¶ From the Constitutions, outside the choir or the Chapter:
+~ Outside the choir or the Chapter this Lesson is said, from the Constitutions:
+?lec=con&fold=Friars outside the choir or the Chapter T Quóniam ex præcépto Régulæ jubémur habére cor unum et ánimam unam in Dómino: justum est ut qui sub una Régula et uníus professiónis voto vívimus, unifórmes in observántiis canónicæ Religiónis inveniámur. Tu autem Dómine miserére nostri.
+= Since by the precept of the Rule we are commanded to have one heart and one soul in the Lord: it is right that we who live under one Rule and by the vow of one profession should be found uniform in the observances of canonical Religion. But thou, O Lord, have mercy upon us.
+?lec=con&fold=Friars outside the choir or the Chapter A Deo grátias.
+= Thanks be to God.
+@com |  | The Commemoration of the Dead
+%C1850.556
+R Terminata Lectione per *Tu autem.* ℟. *Deo gratias,* ille qui dixit Lectionem immediate subjungit eodem tono: *Obitus* vel *Anniversarium* si fuerit legendum, vel *Commemoratio Fratrum,* etc... si non fuerit,
+= When the Lesson has been ended with *But thou*, ℟. *Thanks be to God*, he who said the Lesson at once adds in the same tone the Death or the Anniversary, if there is one to be read, or, if there is none, *The commemoration of the Brethren*, etc.,
+~ [[obit=no|He who read the Lesson at once adds in the same tone, when there is no death and no anniversary to be read:]][[obit=ob|He who read the Lesson at once reads, in the same tone, the death of the Master of the Order, in place of the commemoration of the brethren.]][[obit=obs|He who read the Lesson at once reads, in the same tone, the deaths of the Masters of the Order, in place of the commemoration of the brethren.]][[obit=ann|He who read the Lesson at once reads, in the same tone, the anniversary, in place of the commemoration of the brethren.]][[obit=both|He who read the Lesson at once reads, in the same tone, the anniversary and the death, in place of the commemoration of the brethren.]]
+%B26.21
+?obit=no T Commemorátio Fratrum, Sorórum, Familiárium, Benefactórum defunctórum Ordinis nostri.
+= The commemoration of the departed Brethren, Sisters, Familiars and Benefactors of our Order.
+%C1850.556
+R et dicatur a Prælato, vel ab Hebdomadario, (V. n° 1098) eodem tono quo supra:
+= and let the Prelate, or the Hebdomadary (see n. 1098), say in the same tone as above:
+~ The Prelate, or the Hebdomadary, in the same tone:
+%B26.21
+V Requiéscant in pace.
+= May they rest in peace.
+{AM}
+%C1851.556
+?cap=culp,serm,sols R Quod si tunc tenendum est Capitulum, qui illud tenere debet, dicto *Requiescant in pace.* ℟. *Amen,* antequam incipiatur Ps. *Laudate,* dicat, inclinando se: *Benedicite,* et respondebit Conventus: *Dominus,* et omnes inclinent caput.
+= But if the Chapter is then to be held, let him who is to hold it, when *May they rest in peace*, ℟. *Amen* has been said, before the Psalm *Praise the Lord* is begun, bow and say *Bless ye*, and the community shall answer *The Lord*, and let all bow the head.
+~ Before the Psalm *Laudáte* is begun, he who holds the Chapter bows and says *Benedícite*. The community answers, and all bow the head:
+%S198.173
+?cap=culp,serm,sols V Benedícite.
+= Bless ye.
+?cap=culp,serm,sols A Dóminus.
+= The Lord.
+@ser |  | The Sermon
+%C1853.557
+?cap=serm R Si autem extranei interesse non debuerint, dicto *Benedicite,* etc. et propositis, si quæ tunc voluerit Prælatus proponere, dicat: *Surgat qui debet facere sermonem,*
+= But if outsiders are not to be present, when *Bless ye*, etc., has been said, and whatever the Prelate may then wish to put forward has been put forward, let him say, *Let him rise who is to make the sermon*,
+~ When no outsiders are to be present: the Prelate puts forward what he may wish to put forward, and then says:
+%S199.0
+?cap=serm T Surgat qui debet fácere sermónem.
+= Let him rise who is to make the sermon.
+! The Breviary of 1909 (p. 199*) prints these words with their accents; that of 1924 has not this part. They are those of the Cæremoniale.
+%C1853.557
+?cap=serm R et ille surgens veniat ante eum, et flexis genibus et inclinato capite petit ab eo Benedictionem dicendo:
+= and let him, rising, come before him, and on bended knees and with head bowed he asks of him the blessing, saying:
+~ The preacher rises, comes before him, kneels, bows his head, and asks the blessing:
+%S199.0
+?cap=serm T <capjube.1> Jube Domne benedícere.
+= Pray, sir, a blessing.
+%C1853.557
+?cap=serm R et datur ei a Prælato Benedictio:
+= and the blessing is given him by the Prelate:
+~ The Prelate blesses him:
+?cap=serm P Dominus sit in corde tuo et in labiis tuis ad pronuntiandum digne et fructuose verba sua sancta. In nomine Patris ✠ et Filii ✠ et Spiritus ✠ Sancti. Amen.
+= The Lord be in thy heart and on thy lips, to proclaim worthily and fruitfully his holy words. In the name of the Father ✠ and of the Son ✠ and of the Holy ✠ Ghost. Amen.
+! The Cæremoniale has three crosses here (and again on p. 569); the Breviary of 1909 (p. 199*) has one, after “Patris”.
+?cap=serm R Qua recepta, eat ad locum ubi faciendus est sermo.
+= When he has received it, let him go to the place where the sermon is to be made.
+~ He goes to the place where the sermon is to be made.
+%C1854.557
+?cap=serm R Finito sermone, si velit aliqua subjungere, Prælatus subjungat; et cum finem fecerit dicendi, incipiat Psalmum *Laudate,* et quæ sequuntur de *Pretiosa* dicantur.
+= When the sermon is ended, if the Prelate wishes to add anything, let him add it; and when he has made an end of speaking, let him begin the Psalm *Praise the Lord*, and let what follows of the Pretiosa be said.
+~ After the sermon the Prelate adds what he may wish to add. Then he begins the Psalm *Laudáte*, and the rest of the Pretiosa is said.
+@ben |  | The Prayers for the Pope and the Benefactors
+%C1855.557
+?cap=culp R Si vero faciendum sit Capitulum de culpis, fiant Orationes pro Benefactoribus hoc modo: Dicto *Benedicite,* ut supra, subjungat Prælatus:
+= But if the Chapter of faults is to be held, let the Prayers for the Benefactors be made in this way: when *Bless ye* has been said, as above, let the Prelate add:
+~ In the Chapter of faults the prayers for the benefactors come first. The Prelate says:
+?cap=culp T Recitentur beneficia quæ sunt recitanda.
+= Let the benefits be recited which are to be recited.
+?cap=culp R Quo facto, sedeant omnes, et commendatis quæ commendare habuerit vel voluerit Prælatus surgens, surgentibus et cæteris omnibus, dicat sine *Oremus:* *Retribuere,* etc., (V. n.° 766.)
+= When this has been done, let all sit; and when the Prelate has commended what he had, or wished, to commend, let him rise, and, all the others rising too, let him say without *Let us pray*: *Deign to reward*, etc. (See n. 766.)
+~ The benefits are recited. Then all sit, and the Prelate commends what he has, or wishes, to commend. He rises, and all with him, and he says without *Orémus*:
+%S198.173
+?cap=culp R sequentem Orationem, ad quam Fratres profunde inclinent:
+= the following Prayer, at which let the friars bow profoundly:
+~ The friars bow profoundly.
+?cap=culp P Retribúere dignáre Dómine ómnibus nobis bona faciéntibus propter nomen sanctum tuum vitam ætérnam.
+= Deign, O Lord, for thy holy name’s sake, to reward with eternal life all who do good to us.
+?cap=culp {AM}
+%C1856.557
+?cap=culp R Deinde Cantor vel Succentor pro ordine Hebdomadæ incipiat Ps. *Ad te levavi,* et Conventu per Choros Versus alternatim prosequente, dicatur totus, et terminetur per *Gloria.*
+= Then let the Cantor or the Succentor, according to the order of the week, begin the Psalm *To thee have I lifted up*, and, the community carrying it on by the two choirs verse by verse in turn, let it be said whole, and ended with *Glory be*.
+~ The Cantor or the Succentor, as the week is his, begins this Psalm. The two choirs say it whole, verse by verse in turn, and end it with *Glória Patri*:
+?cap=culp {PS122}
+?cap=culp R Deinde sequatur Ps. *De profundis,* eodem modo dicendus, et terminandus per *Requiem.*
+= Then let the Psalm *Out of the depths* follow, to be said in the same way, and ended with *Eternal rest*.
+~ Then this Psalm, said in the same way, and ended with *Réquiem ætérnam*:
+?cap=culp {PS129}
+?cap=culp R Postea dicitur communiter: *Kyrie eleison,* etc. *Pater noster,* omnibus profunde inclinantibus.
+= Afterwards there is said in common *Lord, have mercy*, etc., and the *Our Father*, all bowing profoundly.
+~ All together, bowing profoundly:
+%S198.173
+?cap=culp T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+%C1856.557
+?cap=culp R Quo dicto secreto, subjungat Hebdomadarius:
+= When this has been said silently, let the Hebdomadary add:
+~ The *Pater noster* is said silently. Then the Hebdomadary:
+%S198.173
+?cap=culp {ET}
+?cap=culp V Orémus pro Dómino Papa.
+= Let us pray for the Lord Pope.
+?cap=culp A Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus.
+= The Lord preserve him, and give him life, and make him blessed upon the earth, and deliver him not up to the will of his enemies.
+?cap=culp V Salvos fac servos tuos et ancíllas tuas.
+= Save thy servants and thy handmaids.
+?cap=culp A Deus meus sperántes in te.
+= Who hope in thee, O my God.
+%S199.173
+?cap=culp V Requiéscant in pace.
+= May they rest in peace.
+?cap=culp {AM}
+?cap=culp {DV}
+%C1856.557
+?cap=culp R et tres Orationes: *Omnipotens, Prætende, Fidelium,* eo modo quo dicuntur Orationes ad Horas, et terminentur sub uno: *Qui vivis.* (Collect.)
+= and three Prayers, *Almighty*, *Stretch forth*, *O God, the Creator*, in the way in which the Prayers are said at the Hours, and let them be ended under one *Who livest*. (Collectarium.)
+~ Then these three prayers, said as the prayers at the Hours are said, under one *Orémus* and one ending:
+%S199.173
+?cap=culp {OR}
+?cap=culp P Omnípotens sempitérne Deus, qui facis mirabília magna solus, præténde super fámulum tuum N. Papam nostrum, et super cunctas congregatiónes illi commíssas spíritum grátiæ salutáris: et ut in veritáte tibi compláceant, perpétuum eis rorem tuæ benedictiónis infúnde.
+= Almighty, everlasting God, who alone dost great wonders, stretch forth upon thy servant N., our Pope, and upon all the congregations committed to him, the spirit of saving grace: and that they may please thee in truth, pour out upon them the unfailing dew of thy blessing.
+%S199.173-174
+?cap=culp P Præténde Dómine fámulis et famulábus tuis déxteram cæléstis auxílii: ut te toto corde perquírant, et quæ digne póstulant assequántur.
+= Stretch forth, O Lord, over thy servants and handmaids the right hand of thy heavenly help: that they may seek thee with their whole heart, and obtain what they worthily ask.
+%S199.174
+?cap=culp P Fidélium Deus ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas per ómnia sæcula sæculórum.
+= O God, the Creator and Redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins: that through devout supplications they may obtain the pardon which they have always desired: Who livest and reignest for ever and ever.
+?cap=culp {AM}
+?cap=culp R ¶ Vacante Sede Apostolica omittenda sunt quæ ad Summum Pontificem referuntur.
+= ¶ When the Apostolic See is vacant, what refers to the Supreme Pontiff is to be left out.
+~ While the Apostolic See is vacant, what refers to the Pope is left out.
+@cul |  | The Chapter of Faults
+%C1857.558
+?cap=culp R Terminatis Orationibus, sedentibusque omnibus, Prælatus poterit dicere breviter si quid ad honestatem Ordinis et correctionem Fratrum viderit expedire.
+= When the Prayers are ended, and all are seated, the Prelate may say briefly anything that he sees to be expedient for the good repute of the Order and the correction of the friars.
+~ All sit. The Prelate may say briefly what he sees to be expedient for the good repute of the Order and the correction of the friars.
+?cap=culp R Post hæc autem egrediantur Novitii; quibus egressis dicat qui præest:
+= After this let the Novices go out; and when they have gone out, let him who presides say:
+~ The Novices go out. Then he who presides says:
+?cap=culp T Faciant venias suas qui se reos existimant.
+= Let those who think themselves guilty make their venias.
+?cap=culp R Continuo qui se reos intellexerint, prostrati veniam petant. Deinde surgentes humiliter confiteantur culpas suas, (*Const. ibid.*) factaque accusatione iterum veniam faciant et accepta pœnitentia, surgant.
+= At once let those who know themselves guilty, prostrate, ask pardon. Then rising let them humbly confess their faults (*Constitutions, ibid.*), and when the accusation has been made let them make the venia again, and, having received a penance, let them rise.
+~ Those who know themselves guilty at once ask pardon, prostrate. They rise and humbly confess their faults, make the venia again, receive a penance, and rise.
+! Venia: the prostration of the friars, lying on the right side. How it is made: Cæremoniale, pp. 224-225.
+%S199.174
+?cap=culp R Terminatis Orationibus, Prælatus audiat culpas, quibus auditis, surgentibus omnibus, dicat ℣. *Adjutórium nostrum in nómine Dómini.* ℟. *Qui fecit cælum et terram.*
+= When the Prayers are ended, let the Prelate hear the faults; when they have been heard, all rising, let him say the ℣. *Our help is in the name of the Lord.* ℟. *Who made heaven and earth.*
+~ By the Breviaries, when this Chapter is held apart from the Pretiosa, all rise after the faults and the Prelate says only *Adjutórium nostrum*, and it is ended.
+?ed=1909&cap=culp R ¶ Si tamen quæ supra scripta sunt simul cum *Pretiósa* peragenda fuerint, dicto *Commemorátio Fratrum* et *Requiéscant in pace,* responsoque *Amen,* ut pag. 26, subdatur *Benedícite,* recitentur beneficia, fiant commendationes, et dicantur ℣℣. cum Orationibus pro Domino Papa et benefactoribus, ut supra; deinde auditis culpis, dicatur Psalmus *Laudáte Dóminum omnes gentes.* ℣. *Osténde nobis, Dóminus vobíscum. Orémus. Actiónes nostras,* et ℣. *Adjutórium nostrum,* uti pag. 26 pariter notatum est.
+= ¶ But if what is written above is to be done together with the *Pretiosa*, when *The commemoration of the Brethren* and *May they rest in peace* have been said, and *Amen* answered, as on p. 26, let *Bless ye* be added, let the benefits be recited, let the commendations be made, and let the versicles be said with the Prayers for the Lord Pope and the benefactors, as above; then, when the faults have been heard, let the Psalm *Praise the Lord, all ye nations* be said, the ℣. *Show us*, *The Lord be with you. Let us pray. Prevent our actions*, and the ℣. *Our help*, as is likewise noted on p. 26.
+~ Joined with the Pretiosa, as here, it goes on with the Psalm *Laudáte* and what follows below.
+?ed=1924&cap=culp R ¶ Si tamen quæ supra scripta sunt simul cum *Pretiósa* peragenda fuerint, dicto *Commemorátio Fratrum* et *Requiéscant in pace,* responsoque *Amen,* ut pag. 21, subdatur *Benedícite,* recitentur beneficia, fiant commendationes, et dicantur ℣℣. cum Orationibus pro Domino Papa et benefactoribus, ut supra; deinde auditis culpis, dicatur Psalmus *Laudáte Dóminum omnes gentes.* ℣. *Osténde nobis, Dóminus vobíscum. Orémus. Actiónes nostras,* et ℣. *Adjutórium nostrum,* uti pag. 21 pariter notatum est.
+= ¶ But if what is written above is to be done together with the *Pretiosa*, when *The commemoration of the Brethren* and *May they rest in peace* have been said, and *Amen* answered, as on p. 21, let *Bless ye* be added, let the benefits be recited, let the commendations be made, and let the versicles be said with the Prayers for the Lord Pope and the benefactors, as above; then, when the faults have been heard, let the Psalm *Praise the Lord, all ye nations* be said, the ℣. *Show us*, *The Lord be with you. Let us pray. Prevent our actions*, and the ℣. *Our help*, as is likewise noted on p. 21.
+~ Joined with the Pretiosa, as here, it goes on with the Psalm *Laudáte* and what follows below.
+@fin |  | The End of the Chapter
+%C1850.556
+?cap=plain R Responsoque *Amen* a Conventu, (si non fuerit Capitulum solemne,) Cantor vel Succentor, juxta ordinem hebdomadæ incipiat Psalmum *Laudate,* quem uterque Chorus alternatim dicat per Versus;
+= And when *Amen* has been answered by the community (if it is not a solemn Chapter), let the Cantor or the Succentor, according to the order of the week, begin the Psalm *Praise the Lord*, which let the two choirs say in turn, verse by verse;
+~ The Cantor or the Succentor, as the week is his, begins this Psalm. The two choirs say it in turn, verse by verse:
+%C1852.557
+?cap=sols R Si sit Capitulum solemne, et in eo faciendus sit sermo præsentibus extraneis, ipse Prælatus incipiat Ps. *Laudate;* Conventuque prosequente, cætera addantur ut supra antequam sermo fiat.
+= If the Chapter is solemn, and in it a sermon is to be made in the presence of outsiders, let the Prelate himself begin the Psalm *Praise the Lord*; and, the community carrying it on, let the rest be added as above before the sermon is made.
+~ In a solemn Chapter, with a sermon in the presence of outsiders, the Prelate himself begins this Psalm and the community carries it on. All that follows is said before the sermon is made:
+%C1854.557
+?cap=serm R incipiat Psalmum *Laudate,* et quæ sequuntur de *Pretiosa* dicantur.
+= let him begin the Psalm *Praise the Lord*, and let what follows of the Pretiosa be said.
+~ The Prelate begins this Psalm:
+%C1858.558
+?cap=culp R Auditis vero culpis, dicatur Ps. *Laudate Dominum omnes gentes,* et cætera ut supra.
+= When the faults have been heard, let the Psalm *Praise the Lord, all ye nations* be said, and the rest as above.
+~ When the faults have been heard, this Psalm is said, and the rest as follows:
+{PS116}
+%C1850.556
+R subjungatque Hebdomadarius Versiculos: *Ostende nobis,* etc., *Domine exaudi,* etc., *Dominus vobiscum,* et Orationem *Actiones.*
+= and let the Hebdomadary add the versicles *Show us*, etc., *O Lord, hear*, etc., *The Lord be with you*, and the Prayer *Prevent our actions*.
+~ The Hebdomadary adds the versicles and the prayer:
+%B26.21
+V Osténde nobis Dómine misericórdiam tuam.
+= Show us, O Lord, thy mercy.
+A Et salutáre tuum da nobis.
+= And grant us thy salvation.
+{DE}
+! The Cæremoniale names this versicle too; the Breviaries have not got it here.
+{DV}
+{OR}
+%B26-27.21
+P Actiónes nostras, quæsumus Dómine, aspirándo præveni et adjuvándo proséquere: ut cuncta nostra operátio a te semper incípiat, et per te cœpta finiátur: Per Christum Dóminum nostrum.
+= Prevent, we beseech thee, O Lord, our actions by thy inspiration, and further them with thy help: that our every work may always begin from thee, and through thee be brought to its end: Through Christ our Lord.
+%B27.21
+{AM}
+%C1850.556
+?cap=plain,serm,sols R Postea dicat qui præest: *Adjutorium,* etc.;
+= Afterwards let him who presides say *Our help*, etc.;
+~ He who presides says:
+%C1858.558
+?cap=culp R In fine dicat Prior: *Adjutorium nostrum in nomine Domini,* ℟. *Qui fecit,* etc., et sic solvitur Capitulum.
+= At the end let the Prior say *Our help is in the name of the Lord*, ℟. *Who made*, etc., and so the Chapter is dismissed.
+~ At the end the Prior says this, and so the Chapter is dismissed:
+%B27.21
+{AD}
+%C1850.556
+R si fuerit in Choro, et non sequatur alia Hora, dicatur: *Fidelium, Pater noster,* etc., ut in terminatione Horarum; addaturque *De Profundis* si recitatus fuerit Obitus vel Anniversarium. (V. n° 300).
+= if it is in choir, and no other Hour follows, let *May the souls*, *Our Father*, etc., be said, as at the end of the Hours; and let *Out of the depths* be added if a Death or an Anniversary has been read. (See n. 300.)
+~ If it was in choir, and no other Hour follows, this is said, and the *Pater noster*, as at the end of the Hours:
+%B27.21
+{FI}
+@obi |  | After a Death or an Anniversary
+%B27.21
+?obit=ob,obs,both R ¶ Si recitatus fuerit Obitus alicujus Magistri Generalis, immediate post *Fidélium ánimæ.* dicatur pro ejus anima Psalmus 129. *De profúndis.* (ut in Psalterio ad Vesperas Feriæ quartæ), cum Versu *Réquiem ætérnam.* et in fine ℣. *A porta ínferi.*
+= ¶ If the Death of any Master General has been read, let there be said for his soul, immediately after *May the souls*, Psalm 129, *Out of the depths* (as in the Psalter at Vespers of Wednesday), with the verse *Eternal rest*, and at the end the ℣. *From the gate of hell*.
+~ When the death of a Master General has been read, this Psalm is said for his soul at once after *Fidélium ánimæ*:
+%B27.22
+?obit=ann R ¶ Si recitatum fuerit Anniversarium, dicto Ps. *De profúndis.,* ℣. *A porta ínferi., Dóminus vobíscum., Orémus.,* ut supra, sequitur Oratio:
+= ¶ If an Anniversary has been read, when the Psalm *Out of the depths*, the ℣. *From the gate of hell*, *The Lord be with you* and *Let us pray* have been said as above, the Prayer follows:
+~ When an anniversary has been read, this Psalm is said, with the versicle and the prayer:
+?obit=ob,obs,ann,both {PS129}
+%B27.21-22
+?obit=ob,obs,ann,both V A porta ínferi.
+= From the gate of hell.
+?obit=ob,obs,ann,both A Erue Dómine ánimas eórum.
+= Deliver their souls, O Lord.
+%B27.22
+?obit=ob,obs,ann,both {DV}
+?obit=ob,obs,ann,both {OR}
+?obit=both R ¶ Si eadem die Anniversarium et Obitus inciderint, sub una conclusione dicatur utraque Oratio, deinde: *Requiéscant in pace.* ℟. *Amen.*
+= ¶ If an Anniversary and a Death fall on the same day, let both Prayers be said under one ending, and then *May they rest in peace*. ℟. *Amen.*
+~ When an anniversary and a death fall on the same day, both prayers are said under one ending:
+?obit=ob P Deus, qui inter Apostólicos Sacerdótes fámulum tuum Pontificáli (vel Sacerdotáli) fecísti dignitáte vigére: præsta, quæsumus, ut eórum quoque perpétuo aggregétur consórtio: Per Christum Dóminum nostrum.
+= O God, who among the Apostolic Priests didst make thy servant to flourish in the dignity of a Bishop (or of a Priest): grant, we beseech thee, that he may also be joined for ever to their fellowship: Through Christ our Lord.
+?obit=both P Deus, qui inter Apostólicos Sacerdótes fámulum tuum Pontificáli (vel Sacerdotáli) fecísti dignitáte vigére: præsta, quæsumus, ut eórum quoque perpétuo aggregétur consórtio.
+= O God, who among the Apostolic Priests didst make thy servant to flourish in the dignity of a Bishop (or of a Priest): grant, we beseech thee, that he may also be joined for ever to their fellowship.
+! The ending “Per Christum” is left out here, because the book has both prayers under one ending. It does not say which prayer comes first.
+?obit=obs R Pro pluribus Magistris Oratio sic dicatur:
+= For several Masters let the Prayer be said thus:
+~ For several Masters:
+?obit=obs P Deus, qui inter Apostólicos Sacerdótes fámulos tuos Sacerdotáli fecísti dignitáte vigére: præsta, quæsumus, ut eórum quoque perpétuo aggregéntur consórtio. Per Christum Dóminum nostrum.
+= O God, who among the Apostolic Priests didst make thy servants to flourish in the dignity of Priests: grant, we beseech thee, that they may also be joined for ever to their fellowship. Through Christ our Lord.
+?obit=ann,both P Deus indulgentiárum Dómine, da animábus famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus, refrigérii sedem, quiétis beatitúdinem et lúminis claritátem. Per Christum Dóminum nostrum.
+= O God, the Lord of pardons, grant to the souls of thy servants and handmaids, the anniversary day of whose burial we commemorate, a seat of refreshment, the blessedness of rest, and the brightness of light. Through Christ our Lord.
+?obit=ob,obs,ann,both {AM}
+?obit=ob,obs,both R Post Orationem dicatur:
+= After the Prayer let there be said:
+~ 
+?obit=ob,obs,ann,both V Requiéscant in pace.
+= May they rest in peace.
+?obit=ob,obs,ann,both {AM}
+
+== gencap | De Capitulo Generali | The General Chapter
+@ora | De Oratione pro Capitulo generali et pro pergentibus ad illud | The Prayer for the General Chapter and for Those Going to It
+%C1831.551
+R « Die Lunæ post Octavas Paschæ, et deinceps usque ad sextam Feriam ante Pentecosten inclusive, omni die, nisi Festum sit Totum Duplex, finito *Pater noster,* quod dicitur post Nonam, vel post Officium mortuorum si fiat a Conventu immediate post Nonam, dicatur Psalmus: *Ad te levavi,* ab utroque Choro alternatim cum *Gloria Patri,* Cantore ex parte Hebdomadarii incipiente:
+= « On the Monday after the Octave of Easter, and thenceforth until the Friday before Pentecost inclusive, every day, unless it is a Totum Duplex feast, when the *Our Father* which is said after None is ended, or after the Office of the Dead if the community says it at once after None, let there be said the Psalm *To thee have I lifted up* by both choirs in turn, with *Glory be to the Father*, the Cantor on the Hebdomadary’s side beginning it:
+~ In a year when the General Chapter is held, this is said every day from the Monday after the Octave of Easter until the Friday before Pentecost inclusive, unless the feast is a Totum Duplex: after the *Pater noster* that ends None, or after the Office of the Dead if the community says it at once after None. The Cantor on the Hebdomadary’s side begins the Psalm, and the two choirs say it in turn:
+%S202.177
+R Anno quo celebrandum fuerit Capitulum generale,
+= In the year in which the General Chapter is to be held,
+~ 
+! The Breviary adds these words to the same rubric.
+{PS122}
+%C1831.551
+R postea Antiphona *Veni Sancte Spiritus;*
+= afterwards the antiphon *Come, Holy Spirit*;
+~ Then this antiphon:
+%S203.177
+T <<capveni> *Ant.* Veni sancte Spíritus: reple tuórum corda fidélium, et tui amóris in eis ignem accénde: qui per diversitátem linguárum multárum gentes in unitáte fídei congregásti.
+= *Ant.* Come, Holy Spirit, fill the hearts of thy faithful, and kindle in them the fire of thy love: who through the diversity of many tongues hast gathered the nations together in the unity of the faith.
+%C1831.551
+R deinde *Kyrie eleison. Christe eleison. Kyrie eleison. Pater noster.*
+= then *Lord, have mercy. Christ, have mercy. Lord, have mercy. Our Father.*
+~ 
+%S203.177
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+R *Pater noster.* secreto.
+= *Our Father*, silently.
+~ The *Pater noster* is said silently.
+%C1831.551
+R Quo dicto subjungat Hebdomadarius legendo:
+= When this has been said, let the Hebdomadary add, reading:
+~ The Hebdomadary adds, reading:
+%S203.177
+{ET}
+{EM}
+V Salvos fac servos tuos.
+= Save thy servants.
+A Deus meus sperántes in te.
+= Who hope in thee, O my God.
+{DV}
+{OR}
+{COR}
+%S203.177-178
+P Adésto Dómine supplicatiónibus nostris, et viam famulórum tuórum in salútis tuæ prosperitáte dispóne: ut inter omnes viæ et vitæ hujus varietátes, tuo semper protegántur auxílio. Per Christum Dóminum nostrum.
+= Hear our prayers, O Lord, and order the way of thy servants in the happiness of thy salvation: that amid all the changes of this journey and this life they may always be protected by thy help. Through Christ our Lord.
+{AM}
+%C1831.551
+R et terminetur sub uno *Per Christum.* Fratres vero qui non sunt in Choro nihilominus idem debent dicere. » (*Ord.*)
+= and let it be ended under one *Through Christ*. The friars, however, who are not in choir must nevertheless say the same. » (*Ordinarium.*)
+~ The two prayers have one ending. Friars who are not in choir must say the same.
+@pro | De Processione generali Capituli Generalis aut Provincialis | The General Procession of a General or Provincial Chapter
+%C1832.551
+R Hæc Processio, ubi potest celebrari, majori qua poterit solemnitate fiat.
+= Let this Procession, where it can be held, be made with the greatest solemnity possible.
+~ Where this procession can be held, it is made with the greatest solemnity possible.
+R Scribantur sigillatim omnes Fratres juxta gradus suos et locum professionis; provideatur de via per quam Fratres processionaliter transire, vel de loco Stationis, si alicubi pausare debent.
+= Let all the friars be written down one by one according to their ranks and the place of their profession; let provision be made for the way by which the friars are to pass in procession, or for the place of the Station, if they are to halt anywhere.
+~ All the friars are written down one by one, by their ranks and the place of their profession. The way is settled beforehand, and the place of the Station, if they are to halt anywhere.
+%C1832.551-552
+R Ordinetur ubi cantari debet Missa; et pariter qui Hymni, vel Psalmi cantandi erunt; fiantque plures ordines Cantorum: omnes vero, tam Cantores quam alii, sint rasi.
+= Let it be appointed where the Mass is to be sung, and likewise which hymns or psalms are to be sung; and let several bands of singers be made: but let all, both the singers and the others, be shaven.
+~ It is settled where the Mass is to be sung, and which hymns or psalms are to be sung. Several bands of singers are made. All, singers and others, are to be shaven.
+! The book prints no words and no notes for this procession: it leaves the hymns and psalms to be chosen.
+%C1833.552
+R Fiant Directores Processionis, qui prævideant viam, et cum silentio Fratres corrigant. Sint aliqui Fratres parati ad deferendas Reliquias Sanctorum; et insuper scribantur alii duodecim Fratres, qui, parati sacris Indumentis, incedant in fine Processionis. Sint in Processione duæ Cruces cum quatuor Acolythis: una in principio, alia in medio.
+= Let there be Directors of the Procession, who are to look over the way beforehand, and in silence to correct the friars. Let some friars be ready to carry the Relics of the Saints; and besides let twelve other friars be written down who, vested in the sacred vestments, are to walk at the end of the Procession. Let there be in the Procession two Crosses with four Acolytes: one at the beginning, the other in the middle.
+~ Directors look over the way beforehand, and in silence correct the friars. Some friars are ready to carry the relics of the Saints. Twelve others, vested in the sacred vestments, walk at the end. There are two crosses with four acolytes: one at the beginning, one in the middle.
+%C1834.552
+R Publicetur Processio in Concione, et ante Processionem, Provincialis intret Capitulum et Fratribus declaret modum Processionis, et hos hortetur ut discrete et honeste incedant, et disponat quod judicaverit mandandum pro recto ordine Processionis.
+= Let the Procession be made known in the sermon, and before the Procession let the Provincial enter the Chapter and declare to the friars the manner of the Procession, and exhort them to walk discreetly and becomingly, and arrange what he judges must be commanded for the right order of the Procession.
+~ The procession is announced in the sermon. Before it the Provincial enters the Chapter, tells the friars how the procession is made, exhorts them to walk discreetly and becomingly, and orders what he judges needful for its right order.
+R Inter Missarum solemnia fiat sermo.
+= Let there be a sermon during the solemnities of the Mass.
+~ There is a sermon during the Mass.
+R Si Missa fuerit celebrata extra Conventum, omnes redeant processionaliter ad Ecclesiam nostram eodem ordine quo venerunt. (*Ex Cærem. et Formul.*)
+= If the Mass has been celebrated outside the Convent, let all return in procession to our church in the same order in which they came. (*From the Cæremoniale and the Formularium.*)
+~ If the Mass was celebrated outside the convent, all go back in procession to our church, in the order in which they came.
+@cel | De solemni celebratione Capituli | The Solemn Celebration of the Chapter
+%C1835.552
+R Cum in Feria II. post Pentecosten, vel in ipso eodem Festo, Fratres in Capitulum venerint, primo omnium invocetur Spiritus Sanctus, a quo Filii Dei aguntur, et dicatur ℣. *Emitte Spiritum tuum,* etc., cum Collecta de Spiritu Sancto.
+= When on the Monday after Pentecost, or on the feast itself, the friars have come into the Chapter, first of all let the Holy Ghost be invoked, by whom the sons of God are led, and let there be said the ℣. *Send forth thy Spirit*, etc., with the Collect of the Holy Ghost.
+~ On Whit Monday, or on Whitsunday itself, the friars come into the Chapter. First of all the Holy Ghost is invoked, by whom the sons of God are led:
+%R203.177
+{EM}
+! The Cæremoniale names only the first words; the versicle and the Collect are as the Breviary has them in the prayer for the General Chapter.
+{OR}
+{COR}
+R *Per Christum Dóminum nostrum.* ℟. *Amen.*
+= *Through Christ our Lord.* ℟. *Amen.*
+~ It ends: *Per Christum Dóminum nostrum.* ℟. *Amen.*
+%C1835.552
+R Deinde residentibus Fratribus et loca sua tenentibus, ut verbo Dei cœli firmentur, verbum Dei in communi fiat. Sermoni autem interesse poterunt qui ad ædificationem interesse voluerint.
+= Then, the friars being seated and keeping their places, that by the word of God the heavens may be established, let the word of God be preached in common. And those may be present at the sermon who wish to be present for their edification.
+~ The friars sit in their places, and the word of God is preached in common, that by the word of God the heavens may be established. Those who wish to be there for their edification may hear the sermon.
+%C1836.552-553
+R Finito sermone, quia indigentibus quantocius subveniendum est, obitus Fratrum post præcedens Capitulum Defunctorum in communi recitentur, et fiat eis communis Absolutio, et dicatur pro eis Psalmus *De Profundis, Kyrie eleison, Pater noster, A porta...* Oratio *Absolve.* (Vid. *Collect.* p. 326.)
+= When the sermon is ended, because those who are in need must be helped as soon as may be, let the deaths of the friars who have died since the last Chapter be read out in common, and let a common Absolution be made for them, and let there be said for them the Psalm *Out of the depths*, *Lord, have mercy*, *Our Father*, *From the gate*..., the Prayer *Absolve*. (See the Collectarium, p. 326.)
+~ After the sermon, because those in need must be helped as soon as may be, the deaths of the friars since the last Chapter are read out, a common absolution is made for them, and this is said for them:
+{PS129}
+%R198.173
+{KYP}
+{ET}
+%R207.164
+V A porta ínferi.
+= From the gate of hell.
+A Erue Dómine ánimas eórum.
+= Deliver their souls, O Lord.
+%R210.180
+?ed=1909 P Absólve, quæsumus Dómine, ánimas famulórum famularúmque tuárum ab omni vínculo delictórum; ut in resurrectiónis glória inter Sanctos et Eléctos tuos resuscitáti respírent. Per Dóminum {PER}.
+= Absolve, we beseech thee, O Lord, the souls of thy servants and handmaids from every bond of their sins: that in the glory of the resurrection, raised up among thy Saints and Elect, they may breathe again. {PERE}
+! The Cæremoniale gives only “Oratio Absolve” and sends to the Collectarium, p. 326, a book that is not at hand. This is the prayer for the dead that begins so in the Breviary (p. 210*).
+?ed=1924 P Absólve, quæsumus Dómine, ánimas famulórum famularúmque tuárum ab omni vínculo delictórum: ut in resurrectiónis glória inter Sanctos et Eléctos tuos resuscitáti respírent. Per Dóminum {PER}.
+= Absolve, we beseech thee, O Lord, the souls of thy servants and handmaids from every bond of their sins: that in the glory of the resurrection, raised up among thy Saints and Elect, they may breathe again. {PERE}
+! The Cæremoniale gives only “Oratio Absolve” and sends to the Collectarium, p. 326, a book that is not at hand. This is the prayer for the dead that begins so in the Breviary (p. 180*).
+{AM}
+%C1837.553
+R Postmodum, si litteræ legendæ sunt legantur; et eis suo tempore cum consilio respondeatur.
+= Afterwards, if there are letters to be read, let them be read; and let them be answered in due time with counsel.
+~ Letters that are to be read are read, and are answered in due time, with counsel.
+R Perlectis autem litteris ac facta recommendatione vivorum dicatur Psalmus *Ad te levavi,* etc. *Kyrie eleison, Pater noster,* etc. ℣. *Salvos fac* et Oratio *Prætende,* etc. (Vid. *Collect.* p. lvj.)
+= When the letters have been read through, and the living have been recommended, let there be said the Psalm *To thee have I lifted up*, etc., *Lord, have mercy*, *Our Father*, etc., the ℣. *Save*, and the Prayer *Stretch forth*, etc. (See the Collectarium, p. lvj.)
+~ When the letters have been read, the living are recommended, and this is said for them:
+{PS122}
+%R198.173
+{KYP}
+{ET}
+V Salvos fac servos tuos et ancíllas tuas.
+= Save thy servants and thy handmaids.
+A Deus meus sperántes in te.
+= Who hope in thee, O my God.
+! The Cæremoniale names only the first words and sends to the Collectarium, p. lvj, a book that is not at hand; the versicle and the prayer are those that begin so in the Breviary, in the prayers for the benefactors. The ending of this prayer is not printed there by itself.
+%R199.173-174
+P Præténde Dómine fámulis et famulábus tuis déxteram cæléstis auxílii: ut te toto corde perquírant, et quæ digne póstulant assequántur.
+= Stretch forth, O Lord, over thy servants and handmaids the right hand of thy heavenly help: that they may seek thee with their whole heart, and obtain what they worthily ask.
+%C1837.553
+R Et tunc omnes qui non sunt de Capitulo egrediantur.
+= And then let all who are not of the Chapter go out.
+~ Then all who are not of the Chapter go out.
+%C1838.553
+R In fine Capituli, fiat communis Confessio et Absolutio, et perseverantibus Benedictio.
+= At the end of the Chapter let there be a common Confession and Absolution, and a Blessing for those who persevere.
+~ At the end of the Chapter there is a common Confession and Absolution, and a Blessing for those who persevere.
+! The words of the general absolution in Chapters stand on their own page here: Sacraments + Rites, General absolution, When: Chapters.
+R Et hæc eadem forma in Capitulo Provinciali similiter observetur. (*Const. Dist. II. C. IX.*)
+= And let this same form be kept likewise in the Provincial Chapter. (*Constitutions, Dist. II, ch. 9.*)
+~ In a Provincial Chapter the same is kept.
+@abs | De Absolutionibus tam in Capitulis quam extra | The Absolutions in the Chapters
+%C1859.558
+R *In Capitulis.* Quando fit Absolutio generalis de culpis, in Solemnitatibus magnis vel Capitulis, vel die Communionis generalis, Fratres prostrati super formas, sedente Prælato dicant: *Confiteor,* etc.; quo dicto subjungat Prælatus: *Misereatur,* etc.; deinde surgens dicat: *Si tenemini,* etc. *Eadem auctoritate ego dispenso vobiscum super irregularitate,* etc. *Item eadem auctoritate absolvo vos ab omni transgressione Regulæ,* etc...
+= *In the Chapters.* When the general Absolution from faults is made, on great Solemnities or in Chapters, or on the day of the general Communion, let the friars, prostrate upon the forms, the Prelate being seated, say *I confess*, etc.; when it has been said let the Prelate add *May almighty God have mercy*, etc.; then rising let him say *If ye are bound*, etc. *By the same authority I dispense you from irregularity*, etc. *Likewise by the same authority I absolve you from every transgression of the Rule*, etc.
+~ On great Solemnities, in Chapters, or on the day of the general Communion, the general absolution from faults is made so: the friars, prostrate upon the forms, say the *Confíteor*, the Prelate being seated. He adds *Misereátur*. Then he rises and says *Si tenémini*, and dispenses from irregularity, and absolves from every transgression of the Rule.
+! Whole, with all its words, this absolution stands on its own page here: Sacraments + Rites, General absolution.
+R Si fuerit Prior Provincialis vel ejus Vicarius, vel ab eo habuerit specialem facultatem, vel si fuerit Magister Ordinis, vel ejus Vicarius, addat: *Et in mensa.* Finita Absolutione, pœnitentiam injungat ad libitum suum. (*Coll. et Brev.*)
+= If he is the Prior Provincial or his Vicar, or has special faculty from him, or if he is the Master of the Order, or his Vicar, let him add *And at table*. When the Absolution is ended, let him enjoin a penance at his own choice. (*Collectarium and Breviary.*)
+~ The Provincial, the Master of the Order, their Vicars, and one who has special faculty from the Provincial, add *Et in mensa*. After the absolution he enjoins what penance he chooses.
+R Idem fiat pro Sororibus, omissa in Absolutione clausula suspensionis, et dispensatione super irregularitate. In Absolutione Fratrum et Sororum Tertii Ordinis servetur etiam forma specialis prout in manuali libro.
+= Let the same be done for the Sisters, the clause of suspension and the dispensation from irregularity being left out in the Absolution. In the Absolution of the Brothers and Sisters of the Third Order let the special form also be kept, as in the manual.
+~ For the Sisters the same is done, without the clause of suspension and the dispensation from irregularity. For the Brothers and Sisters of the Third Order the special form of the manual is kept as well.
+
+== master | De electione Magistri Ordinis | The Election of the Master of the Order
+@bef |  | Before the Election
+%C1839.553
+R Instante electione Magistri Ordinis injungendæ sunt Orationes privatæ Fratribus per totum Ordinem, et nihilominus ipso die electionis prius celebranda est in quolibet Conventu totius Ordinis Missa de Spiritu Sancto, cum Orationibus de Beata Virgine, et de Beato Dominico. (V. n° 1578.)
+= When the election of the Master of the Order is at hand, private Prayers are to be enjoined on the friars throughout the whole Order, and nevertheless on the very day of the election there is first to be celebrated in every Convent of the whole Order the Mass of the Holy Ghost, with the Prayers of the Blessed Virgin and of Blessed Dominic. (See n. 1578.)
+~ When the election is at hand, private prayers are enjoined on the friars throughout the whole Order. On the very day, before it, the Mass of the Holy Ghost is celebrated in every convent of the Order, with the prayers of the Blessed Virgin and of blessed Dominic.
+R Completa Missa in Conventu, in quo celebratur electio, et inclusis electoribus, Fratres qui non habent alias necessarias occupationes bonum est ut vacent Missis, et Orationibus, quandiu electores morantur in electione.
+= When the Mass is ended in the Convent in which the election is held, and the electors are shut in, it is good that the friars who have no other necessary occupations should give themselves to Masses and Prayers as long as the electors remain at the election.
+~ After the Mass, where the election is held, the electors are shut in. Friars who have no other necessary work do well to give themselves to Masses and prayers as long as the electors remain.
+@inv |  | The Invocation of the Holy Ghost
+%C1840.553
+R Electores vero inclusi, antequam procedant ad electionem, dicant flexis genibus, sine cantu, Hymnum: *Veni Creator Spiritus,* cum *Kyrie eleison, Pater noster.* ℣. *Emitte. Dominus vobiscum. Oremus. Deus qui corda.* Et terminetur *Per Christum,* Priore Provinciali qui primum locum tenuerit dicente unum Versum Hymni, et Orationem;
+= Let the electors, being shut in, before they proceed to the election, say on bended knees, without chant, the hymn *Come, Creator Spirit*, with *Lord, have mercy*, *Our Father*, ℣. *Send forth*, *The Lord be with you*, *Let us pray*, *O God, who hast taught the hearts*. And let it be ended *Through Christ*, the Prior Provincial who holds the first place saying one verse of the hymn, and the Prayer;
+~ The electors, shut in, kneel. Before they go on to the election they say the hymn without chant: the Prior Provincial who holds the first place says one verse, and all the others the next.
+%S203.0
+R et aliis omnibus alium.
+= and all the others the next.
+~ 
+! These words are those of the Breviary of 1909, from which the hymn, the versicles and the prayer are given here.
+{VENI}
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+R *Pater noster.* Dicat Prior Provincialis prædictus:
+= *Our Father.* Let the said Prior Provincial say:
+~ The *Our Father* is said. Then the same Prior Provincial says:
+{ET}
+{EM}
+{DV}
+%S204.0
+{OR}
+P Deus, qui corda fidélium sancti Spíritus illustratióne docuísti: da nobis in eódem Spíritu recta sápere, et de ejus semper consolatióne gaudére. Per Christum Dóminum nostrum.
+= O God, who hast taught the hearts of the faithful by the light of the Holy Ghost: grant us in the same Spirit to relish what is right, and ever to rejoice in his consolation. Through Christ our Lord.
+{AM}
+%C1840.553
+R et deinde procedatur ad electionem.
+= and then let them proceed to the election.
+~ Then they go on to the election.
+@pos |  | After the Election
+%C1841.554
+R Qua facta, convocato Capitulo, et recitato processu ibi coram Fratribus a prædicto Provinciali breviter et summatim, Cantor incipiat: *Te Deum,* quod Fratres devote prosequentes vadant ad Chorum non servato Processionis ordine.
+= When it has been made, and the Chapter has been called together, and the process has been recited there before the friars by the said Provincial briefly and in sum, let the Cantor begin the *Te Deum*, and let the friars, devoutly carrying it on, go to the choir, not keeping the order of a procession.
+~ When the election has been made the Chapter is called together, and the same Provincial recites the process before the friars, briefly and in sum. The Cantor begins the *Te Deum*, and the friars, devoutly carrying it on, go to the choir, not in the order of a procession.
+%C1843.554
+?pres=no R Si vero præsens non fuerit Magister, nihilominus post electionem convocato Capitulo, et recitato processu cantetur *Te Deum,* et eatur ad Chorum, et dicatur Versiculus cum Oratione; non tamen oportet Fratres ad Capitulum convenire secundo. (*Ordin.*)
+= But if the Master is not present, nevertheless after the election, when the Chapter has been called together and the process recited, let the *Te Deum* be sung, and let them go to the choir, and let the versicle be said with the Prayer; yet the friars need not come together to the Chapter a second time. (*Ordinarium.*)
+~ When the new Master is not there, the process is recited all the same, the *Te Deum* is sung, they go to the choir, and the versicle and the prayer are said; but the friars need not come together in the Chapter a second time.
+{TEDEUM}
+%C1841.554
+?pres=yes R Duo vero Priores Provinciales, qui primum locum tenuerint, unus ad dextram Magistri, si præsens fuerit, et alius ad sinistram, ducant ipsum ante gradum Altaris, ubi, flexis genibus, prostratus maneat quousque infrascripta Oratio terminetur.
+= And let the two Priors Provincial who hold the first places, one at the right hand of the Master, if he is present, and the other at his left, lead him before the step of the altar, where let him remain on bended knees, prostrate, until the Prayer written below is ended.
+~ The two Priors Provincial who hold the first places, one at the Master’s right and the other at his left, lead him before the step of the altar. He stays there kneeling, prostrate, until the prayer below is ended.
+R Finito *Te Deum,* immediate primus Prior de duobus prædictis dicat:
+= When the *Te Deum* is ended, let the first Prior of the said two at once say:
+~ At once after the *Te Deum* the first of those two Priors says:
+%S204.0
+V Salvum fac servum tuum.
+= Save thy servant.
+A Deus meus sperántem in te.
+= Who hopeth in thee, O my God.
+{DV}
+%C1841.554
+R *Oremus. Concede quæsumus,* eo modo quo dicuntur Orationes ad Horas diei, terminando Orationes *Per Christum.*
+= *Let us pray. Grant, we beseech thee*, in the way in which the Prayers are said at the Hours of the day, ending the Prayers *Through Christ*.
+~ The prayer is said as the prayers at the Hours of the day are said:
+%S204.0
+{OR}
+P Concéde, quæsumus omnípotens Deus: ut fámulum tuum, quem ad régimen animárum nostrárum elégimus, dono tuæ grátiæ prosequáris; ut te largiénte, cum ipsa nostra electióne tibi placeámus. Per Christum Dóminum nostrum.
+= Grant, we beseech thee, almighty God: that thou wouldst follow with the gift of thy grace thy servant whom we have elected to the government of our souls; that by thy bounty we may, together with this our election, be pleasing to thee. Through Christ our Lord.
+{AM}
+%C1841.554
+?pres=yes R Postmodum vero prædicti Provinciales erigant eum, et ducant ad Chorum, et collocent in sede sua.
+= Afterwards let the said Provincials raise him up, and lead him to the choir, and set him in his seat.
+~ The same Provincials raise him up, lead him to the choir, and set him in his seat.
+%C1842.554
+?pres=yes R Interim pulsata iterum Campana pro Capitulo postquam Magister fuerit in sede sua, conveniant Fratres in Capitulo sine Processionis ordine, Magistro ultimo eunte. Cum in Capitulum venerint, Magister sedens in sede sua, Fratrum orationibus se recommendet, et alia si voluerit proponere, proponat.
+= Meanwhile, the bell for the Chapter being rung again after the Master is in his seat, let the friars come together in the Chapter without the order of a procession, the Master going last. When they have come into the Chapter, let the Master, sitting in his seat, recommend himself to the prayers of the friars, and put forward other things, if he wishes to put any forward.
+~ When the Master is in his seat the bell for the Chapter is rung again. The friars go to the Chapter, not in the order of a procession, the Master last. Sitting in his seat, he recommends himself to the prayers of the friars, and puts forward other things if he wishes.
+%S204.0
+?pres=yes R Completo Capitulo, surgat Magister et dicat
+= When the Chapter is ended, let the Master rise and say
+~ When the Chapter is ended the Master rises and says:
+! This last rubric is that of the Breviary of 1909 (p. 204*); the Cæremoniale has not got it.
+?pres=yes {AD}
+
+== prior | De electione Prioris Provincialis | The Election of a Provincial or Conventual Prior
+@bef |  | Before the Election
+%C1844.554-555
+R Instante vero electione Prioris Provincialis injungantur Orationes privatæ, faciendæ per totam Provinciam ante diem electionis, vel ipso die, si certa dies fuerit ad hoc statuta. In Conventu autem in quo celebratur electio, cantetur Missa de Spiritu Sancto, et fiat in Capitulo invocatio Spiritus Sancti sicut supra de electione Magistri Ordinis dictum est.
+= When the election of the Prior Provincial is at hand, let private Prayers be enjoined, to be made throughout the whole Province before the day of the election, or on the day itself, if a certain day has been appointed for it. And in the Convent in which the election is held let the Mass of the Holy Ghost be sung, and let the invocation of the Holy Ghost be made in the Chapter, as was said above of the election of the Master of the Order.
+~ [[elec=prov|When the election is at hand, private prayers are enjoined throughout the whole Province, before the day, or on the day itself if one has been appointed. ]]In the convent where the election is held the Mass of the Holy Ghost is sung, and the Holy Ghost is invoked in the Chapter, as at the election of the Master of the Order.
+%C1846.555
+?elec=prior R In electione Prioris Conventualis idem fiat: (*Process.*) excepto quod dicatur legendo Psalm. *Laudate Dominum omnes gentes,* dextro Choro dicente primum Versum.
+= At the election of a Conventual Prior let the same be done (*Processionarium*), except that the Psalm *Praise the Lord, all ye nations* is to be said reading, the right choir saying the first verse.
+~ For a Conventual Prior the same is done as for a Provincial, except that the Psalm after the election is read, not sung.
+@inv |  | The Invocation of the Holy Ghost
+%C1840.553
+R Electores vero inclusi, antequam procedant ad electionem, dicant flexis genibus, sine cantu, Hymnum: *Veni Creator Spiritus,* cum *Kyrie eleison, Pater noster.* ℣. *Emitte. Dominus vobiscum. Oremus. Deus qui corda.* Et terminetur *Per Christum,* Priore Provinciali qui primum locum tenuerit dicente unum Versum Hymni, et Orationem;
+= Let the electors, being shut in, before they proceed to the election, say on bended knees, without chant, the hymn *Come, Creator Spirit*, with *Lord, have mercy*, *Our Father*, ℣. *Send forth*, *The Lord be with you*, *Let us pray*, *O God, who hast taught the hearts*. And let it be ended *Through Christ*, the Prior Provincial who holds the first place saying one verse of the hymn, and the Prayer;
+~ Before the election they kneel and say the hymn without chant: he who holds the first place says one verse, and all the others the next.
+%S203.0
+R et aliis omnibus alium.
+= and all the others the next.
+~ 
+! These words are those of the Breviary of 1909, from which the hymn, the versicles and the prayer are given here.
+{VENI}
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+R *Pater noster.* Dicat Prior Provincialis prædictus:
+= *Our Father.* Let the said Prior Provincial say:
+~ The *Our Father* is said. Then he who holds the first place says:
+{ET}
+{EM}
+{DV}
+%S204.0
+{OR}
+P Deus, qui corda fidélium sancti Spíritus illustratióne docuísti: da nobis in eódem Spíritu recta sápere, et de ejus semper consolatióne gaudére. Per Christum Dóminum nostrum.
+= O God, who hast taught the hearts of the faithful by the light of the Holy Ghost: grant us in the same Spirit to relish what is right, and ever to rejoice in his consolation. Through Christ our Lord.
+{AM}
+%C1840.553
+R et deinde procedatur ad electionem.
+= and then let them proceed to the election.
+~ Then they go on to the election.
+@pos |  | After the Election
+%C1845.555
+?elec=prov R Completa vero electione, Fratribus convocatis ad Capitulum, recitatoque processu breviter ab eo cui competit, Cantor incipiat Psalmum *Laudate Dominum omnes gentes,* in ea voce qua solet dici ad *Pretiosa;* et Conventus prosequatur Psalmum cum *Gloria Patri,* dextro Choro dicente primum Versum.
+= When the election is completed, and the friars have been called together to the Chapter, and the process has been recited briefly by him to whom it belongs, let the Cantor begin the Psalm *Praise the Lord, all ye nations*, in the tone in which it is wont to be said at the Pretiosa; and let the community carry on the Psalm with *Glory be to the Father*, the right choir saying the first verse.
+~ After the election the friars are called to the Chapter, and he to whom it belongs recites the process briefly. The Cantor begins this Psalm, in the tone it has at the Pretiosa; the right choir says the first verse:
+?elec=prior R Completa vero electione, Fratribus convocatis ad Capitulum, recitatoque processu breviter ab eo cui competit,
+= When the election is completed, and the friars have been called together to the Chapter, and the process has been recited briefly by him to whom it belongs,
+~ After the election the friars are called to the Chapter, and he to whom it belongs recites the process briefly. This Psalm is read; the right choir says the first verse:
+?elec=prov {PS116}
+?elec=prior {PR116}
+%C1845.555
+?elec=prov R Quo finito, sine *Kyrie eleison,* et sine *Pater noster,* Vicarius Prioris Provincialis, si non est electus, alias Prior Conventualis, vel qui primum locum tenet, dicat legendo:
+= When it is ended, without *Lord, have mercy* and without *Our Father*, let the Vicar of the Prior Provincial, if he has not been elected, otherwise the Conventual Prior, or he who holds the first place, say, reading:
+~ Without the *Kyrie eléison* and without the *Pater noster*, the Vicar of the Prior Provincial says the versicle, reading; if he himself has been elected, the Conventual Prior does it, or he who holds the first place:
+%S205.0
+?elec=prov V Confírma hoc Deus, quod operátus es in nobis.
+= Confirm, O God, what thou hast wrought in us.
+?elec=prov A A templo sancto tuo, quod est in Jerúsalem.
+= From thy holy temple, which is in Jerusalem.
+?elec=prov {DV}
+%C1845.555
+?elec=prov R et Orationem prædictam *Concede quæsumus,* etc.
+= and the aforesaid Prayer, *Grant, we beseech thee*, etc.
+~ 
+%S205.0
+?elec=prov {OR}
+?elec=prov P Concéde, quæsumus omnípotens Deus: ut fámulum tuum, quem ad régimen animárum nostrárum elégimus, dono tuæ grátiæ prosequáris; ut te largiénte, cum ipsa nostra electióne tibi placeámus. Per Christum Dóminum nostrum.
+= Grant, we beseech thee, almighty God: that thou wouldst follow with the gift of thy grace thy servant whom we have elected to the government of our souls; that by thy bounty we may, together with this our election, be pleasing to thee. Through Christ our Lord.
+?elec=prov {AM}
+%C1845.555
+?elec=prov R Et deinde dicat, *Adjutorium nostrum;*
+= And then let him say *Our help*;
+~ Then he says:
+%C1846.555
+?elec=prior R Postea qui tenet Capitulum dicat, *Adjutorium,* etc. (*Ord.*)
+= Afterwards let him who holds the Chapter say *Our help*, etc. (*Ordinarium.*)
+~ Then he who holds the Chapter says:
+%S205.0
+{AD}
+%C1845.555
+R et sic discedant Fratres, nisi Prior vel electus (si præsens fuerit) eos voluerit retinere.
+= and so let the friars depart, unless the Prior or the one elected (if he is present) wishes to keep them.
+~ So the friars depart, unless the Prior, or the one elected if he is there, wishes to keep them.
+
+== excom | De Absolutione ab Excommunicatione in foro exteriori | Absolution from Excommunication in the External Forum
+@@1869
+@jur |  | The Oath and What Is Enjoined
+%C1860.559
+R Forma Absolutionis ab Excommunicatione majori, in foro exteriori.
+= Form of Absolution from the major Excommunication, in the external forum.
+~ This is the form of absolution from the major excommunication, in the external forum.
+R Post habitam ab eo, qui potest dare, licentiam absolvendi aliquem a vinculo excommunicationis: primo ab ipso excommunicato exigendum est juramentum quod paratus sit stare mandatis Ecclesiæ, quæ scilicet fient ei pro illa causa.
+= When leave to absolve someone from the bond of excommunication has been had from him who can give it: first there is to be required of the excommunicated man himself an oath that he is ready to abide by the commands of the Church, those namely which shall be laid on him for that cause.
+~ The priest must first have leave to absolve, from him who can give it. Then the excommunicated man must swear that he is ready to abide by the commands of the Church, those which shall be laid on him for that cause.
+R Quo juramento præstito, injungantur ei, ut si est excommunicatus, quia incidit in aliquem Canonem, de cætero proponat illud non committere. Et si ex hoc secutum est damnum alicujus, vel offensa, promittat satisfacere pro posse.
+= When this oath has been taken, let it be enjoined on him that, if he is excommunicated because he has fallen under some Canon, he purpose not to commit it henceforth. And if from this there has followed harm to anyone, or an offence, let him promise to make satisfaction as far as he can.
+~ When he has sworn, he is told: if he fell under some Canon, he must purpose not to commit it again; and if harm to anyone, or an offence, has followed from it, he must promise to make satisfaction as far as he can.
+@psa |  | The Psalm and the Strokes
+%C1860.559
+R Hoc facto Pœnitens denudatis humeris utrumque genu flectat coram Confessario, qui sedens disciplina, vel virga percutiat eum dicendo Psalm. *Miserere mei Deus,* vel alium Psalmum Pœnitentialem, dando ad quemlibet Versum unum ictum;
+= This done, let the penitent, his shoulders bared, kneel on both knees before the Confessor, who, sitting, is to strike him with a discipline or a rod while saying the Psalm *Have mercy on me, O God*, or another Penitential Psalm, giving one stroke at every verse;
+~ The penitent, his shoulders bared, kneels on both knees before the confessor. The confessor, sitting, strikes him with a discipline or a rod, one stroke at every verse, while he says this Psalm, or another of the Penitential Psalms:
+{PS50}
+@pre |  | The Versicles and the Prayer
+%C1860.559
+R post *Gloria* surgat, et discooperto capite subjungat:
+= after *Glory be* let him rise, and with head uncovered add:
+~ After the *Glória Patri* he rises, and with head uncovered goes on:
+{KYL}
+R *Pater noster,* etc.
+= *Our Father*, etc.
+~ The *Our Father* is said.
+%F123
+{ETV}
+V Salvum fac servum tuum (vel ancíllam tuam), Dómine.
+= Save thy servant (or thy handmaid), O Lord.
+! The Cæremoniale names the versicles and the prayer by their first words; they stand here whole from the Order’s Formularium of 1913, pp. 122-123.
+A Deus meus sperántem in te.
+= Who hopeth in thee, O my God.
+V Esto ei, Dómine, turris fortitúdinis.
+= Be thou unto him, O Lord, a tower of strength.
+A A fácie inimíci.
+= From the face of the enemy.
+V Nihil profíciat inimícus in eo (vel in ea).
+= Let the enemy have no advantage over him (or over her).
+A Et fílius iniquitátis non appónat nocére ei.
+= Nor the son of iniquity have power to hurt him.
+{DEF}
+{DVF}
+{OR}
+P Deus, cui próprium est miseréri semper et párcere, súscipe deprecatiónem nostram, ut hunc fámulum tuum, quem excommunicatiónis senténtia constríngit, miserátio tuæ pietátis cleménter absólvat. Per Christum Dóminum nostrum.
+= O God, whose property is ever to have mercy and to spare, receive our prayer, that this thy servant, whom the sentence of excommunication binds, may be mercifully absolved by the pity of thy loving kindness. Through Christ our Lord.
+{AM}
+@abs |  | The Absolution
+%C1860.559
+R Et immediate post *Amen,* Sacerdos subjungat Absolutionem, sedendo et cooperto capite:
+= And immediately after *Amen* let the priest add the Absolution, sitting and with head covered:
+~ At once after *Amen* the priest, sitting and with his head covered, gives the absolution:
+P Auctoritate omnipotentis Dei, et Beatorum Apostolorum Petri et Pauli, et Domini N. Papæ IV vel VI vel VII. (si fuerit Absolutio Papalis) vel Domini N. Episcopi N. (si fuerit Absolutio Episcopalis) vel talis Superioris mihi commissa, ego absolvo te a vinculo excommunicationis quam incurristi propter talem causam: puta propter manum violentam in Clericum, vel Religiosum; vel propter ingressum Monasterii Monialium in casu non concesso.
+= By the authority of almighty God, and of the blessed Apostles Peter and Paul, and of the Lord N., Pope, the fourth, or the sixth, or the seventh (if it is a Papal Absolution), or of the Lord N., Bishop of N. (if it is an Episcopal Absolution), or of such a Superior, committed to me, I absolve thee from the bond of excommunication which thou hast incurred for such a cause: for instance for laying violent hands on a Cleric or a Religious; or for entering a Monastery of Nuns in a case not allowed.
+R — Et si pluribus sententiis sit ligatus dicendum est:
+= — And if he is bound by several sentences there is to be said:
+~ If he is bound by several sentences, this is added:
+P Item absolvo te ab excommunicatione, quam incurristi: et restituo te sanctis Sacramentis Ecclesiæ, communioni et unitati fidelium.
+= Likewise I absolve thee from the excommunication which thou hast incurred: and I restore thee to the holy Sacraments of the Church, to the communion and unity of the faithful.
+%C1860.560
+P In nomine Patris ✠ et Filii, et Spiritus Sancti Amen,
+= In the name of the Father ✠ and of the Son, and of the Holy Ghost. Amen,
+R verberando ipsum usque ad ultimum *Amen.* Hæc tamen verberatio non est de necessitate, sed ad terrorem debet fieri. (*Collect.*)
+= striking him until the last *Amen*. This striking, however, is not of necessity, but ought to be done to strike terror. (*Collectarium.*)
+~ He strikes him until the last *Amen*. The striking is not of necessity, but ought to be done to strike terror.
+@oth |  | The Other Absolutions outside the Chapters | What the Cæremoniale says of the other absolutions outside the Chapters (pp. 560–561)
+%C1861.560
+R *In Sacramento Pœnitentiæ.* « Patres Confessarii quoties in exteriori Ecclesia populo Sacramentum Pœnitentiæ administrant, Stolam patenter deferunt, sicut Romæ et aliis in locis jam fieri consuevit; nec tamen ob hoc intermittatur usus Capparum, ubi talis inolevit consuetudo. » (*Rom.* 1656.)
+= *In the Sacrament of Penance.* « The Father Confessors, as often as they administer the Sacrament of Penance to the people in the outer church, wear the stole openly, as is already the custom at Rome and in other places; yet let not the use of the cappa be given up on this account, where such a custom has grown up. » (*Chapter of Rome, 1656.*)
+~ In the Sacrament of Penance: when the confessors hear the people in the outer church they wear the stole openly. The cappa is not to be given up on this account where it is the custom.
+R « De forma Absolutionis observanda communiter in Confessione sacramentali » nota: « Quod nunquam debes aliquem qui sit excommunicatus, etiam minori excommunicatione absolvere a peccatis, nisi ipsum prius ab excommunicatione absolvas, si potes: et si non potes remitte illum ad eum qui potest; et cum ab excommunicatione ab ipso, vel a te de ejus commissione fuerit absolutus, ipsum a peccatis absolvas modo infrascripto: *Si teneris,* etc. *Misereatur,* etc. *Dominus noster,* etc. *Passio,* etc. » (*Collect.*)
+= On « the form of Absolution to be commonly observed in sacramental Confession » note: « That thou must never absolve from sins anyone who is excommunicated, even with the minor excommunication, unless thou first absolve him from the excommunication, if thou canst: and if thou canst not, send him to him who can; and when he has been absolved from the excommunication by him, or by thee on his commission, absolve him from his sins in the way written below: *If thou art bound*, etc. *May almighty God have mercy*, etc. *Our Lord*, etc. *The Passion*, etc. » (*Collectarium.*)
+~ No one who is excommunicated, even with the minor excommunication, may be absolved from his sins before he is absolved from the excommunication. If the confessor cannot do that, he sends him to one who can. Only then does he absolve him from his sins, with the common form.
+! The common form, the shorter one and those for danger of death and for a Jubilee stand on their own page here: Sacraments + Rites, Confession.
+R *In Reconciliatione, et in casu mortis repentinæ vel alias imminentis,* Sacerdos utatur forma breviori: *Si teneris,* etc. *Item,* etc. ut in Breviario.
+= *In Reconciliation, and in a case of sudden death, or of death otherwise at hand,* let the priest use the shorter form: *If thou art bound*, etc. *Likewise*, etc., as in the Breviary.
+~ In reconciliation, and in sudden death or when death is otherwise at hand, the priest uses the shorter form of the Breviary.
+R *Tempore autem Jubilæi* aut similium gratiarum servetur modus specialis absolvendi a censuris prout ibidem præscribitur. « At si de excommunicatione Confessarius sit certus, et facultatem super ea obtinuerit, post præmittenda dicat sic: *Absolvo te a vinculo excommunicationis quam incurristi,* propter talem, vel talem causam, etc. Deinde a peccatis absolvat, ut supra. » (*Brev.*)
+= *But in the time of a Jubilee* or of like graces let the special manner of absolving from censures be kept, as is prescribed there. « But if the Confessor is certain of the excommunication, and has obtained faculty over it, let him, after what is to go before, say thus: *I absolve thee from the bond of excommunication which thou hast incurred*, for such or such a cause, etc. Then let him absolve from sins, as above. » (*Breviary.*)
+~ In a Jubilee, or at the time of like graces, the special manner of absolving from censures is kept. If the confessor is certain of the excommunication, and has faculty over it, he says: *Absólvo te a vínculo excommunicatiónis quam incurrísti*, for such a cause; then he absolves from sins.
+%C1862.560-561
+R *In articulo mortis.* Absolutio, seu Indulgentiæ impertiendæ Confratribus sanctissimi Rosarii in articulo mortis. Dicto *Confiteor,* Sacerdos dicat: *Misereatur,* etc. *Indulgentiam,* etc. *Dominus noster Jesus Christus.*
+= *At the point of death.* The Absolution, or the Indulgences, to be imparted to the Brothers of the Most Holy Rosary at the point of death. When *I confess* has been said, let the priest say *May almighty God have mercy*, etc. *May the almighty and merciful Lord*, etc. *Our Lord Jesus Christ.*
+~ At the point of death, to members of the Confraternity of the Most Holy Rosary: after the *Confíteor* the priest says *Misereátur*, *Indulgéntiam*, and *Dóminus noster Jesus Christus*.
+%C1862.561
+R Forma generalis Absolutionis in mortis articulo, vel alias, cum Confessarius habet plenissimam potestatem a Pontifice. Dicat prius confitens: *Confiteor Deo,* etc. Deinde Sacerdos: *Misereatur tui,* etc. et postea subjungat: *Dominus noster Jesus Christus,* etc.
+= General form of Absolution at the point of death, or at other times, when the Confessor has the fullest power from the Pontiff. Let him who confesses first say *I confess to God*, etc. Then the priest *May almighty God have mercy on thee*, etc., and afterwards let him add *Our Lord Jesus Christ*, etc.
+~ At the point of death, or at other times, when the confessor has the fullest power from the Pope: the penitent says the *Confíteor*, and the priest *Misereátur tui* and *Dóminus noster Jesus Christus*.
+R Formula Benedictionis impertiendæ in articulo mortis constitutis, ab iis qui facultatem habent a Sede Apostolica, præscripta a SS. D. N. Benedicto P. P. XIV. in Constitutione 5 Apr. 1747, quæ incipit: *Pia Mater.*
+= Formula of the Blessing to be imparted to those who are at the point of death, by those who have the faculty from the Apostolic See, prescribed by our Most Holy Lord Pope Benedict XIV in the Constitution of 5 April 1747 which begins *Pia Mater*.
+~ The blessing for those at the point of death was prescribed by Pope Benedict XIV on 5 April 1747. It is given by those who have the faculty from the Apostolic See.
+! It stands whole on its own page here: Sacraments + Rites, Blessing at the hour of death.
+R ℣. *Pax huic domui.* ℟. *Et omnibus,* etc. Ant. *Ne reminiscaris. Kyrie eleison,* etc. *Pater noster.* ℣. *Et ne nos.* Deinde ℣. et Oratio *Clementissime Deus.* Tum dicto ab uno ex adstantibus *Confiteor,* Sacerdos dicat: *Misereatur.* Deinde *Dominus noster,* etc.
+= ℣. *Peace be to this house.* ℟. *And to all*, etc. Antiphon *Remember not. Lord, have mercy*, etc. *Our Father.* ℣. *And lead us not.* Then the ℣. and the Prayer *Most merciful God.* Then, when one of those who stand by has said the *I confess*, let the priest say *May almighty God have mercy.* Then *Our Lord*, etc.
+~ Its order: *Pax huic dómui*; the antiphon *Ne reminiscáris*; *Kyrie*, *Pater noster* and the versicles; the prayer *Clementíssime Deus*; the *Confíteor*, said by one of those present; *Misereátur*; and *Dóminus noster*.
+
+@@1913
+@jur |  | Before the Absolution
+%F122
+R De Absolutione ab Excommunicatione in foro exteriori. (Ex Rit. Rom. Tit. III. cap. 8.)
+= Of the Absolution from Excommunication in the external forum. (From the Roman Ritual, Title III, ch. 8.)
+~ The Order’s book of 1913 takes this form from the Roman Ritual, Title III, chapter 8.
+R Sacerdos, cui a Superiore facta fuerit potestas absolvendi ab excommunicationis sententia in forma Ecclesiæ consueta, injunctis injungendis, hunc absolvendi ritum observabit.
+= A priest to whom power has been given by the Superior to absolve from the sentence of excommunication in the accustomed form of the Church shall, when he has enjoined what is to be enjoined, observe this rite of absolving.
+~ It is for a priest to whom the Superior has given power to absolve from the sentence of excommunication in the accustomed form of the Church. He first enjoins what is to be enjoined.
+@psa |  | The Psalm and the Strokes
+%F122
+R Pœnitentem coram se utroque genu flexo, in humero, (si vir fuerit) usque ad camisiam exclusive denudato, virga aut funiculis sedens leviter percutit, dicendo totum Psalm. 50 *Miserére,* cum *Glória Patri.*
+= Sitting, he lightly strikes the penitent, who kneels before him on both knees, on the shoulder, bared (if it is a man) as far as the shirt but not beyond, with a rod or with cords, while he says the whole of Psalm 50, *Have mercy*, with *Glory be to the Father*.
+~ The penitent kneels before him on both knees, a man with his shoulder bared as far as the shirt, but not beyond. The priest, sitting, strikes him lightly on the shoulder with a rod or cords, while he says this whole Psalm:
+{PS50}
+@pre |  | The Versicles and the Prayer
+%F122
+R Deinde surgit et aperto capite dicit
+= Then he rises, and with head uncovered says
+~ He rises, and with head uncovered says:
+T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+R *Pater noster.*
+= *Our Father.*
+~ The *Our Father* is said.
+%F123
+{ET}
+V Salvum fac servum tuum (vel ancíllam tuam), Dómine.
+= Save thy servant (or thy handmaid), O Lord.
+A Deus meus sperántem in te.
+= Who hopeth in thee, O my God.
+V Nihil profíciat inimícus in eo (vel in ea).
+= Let the enemy have no advantage over him (or over her).
+A Et fílius iniquitátis non appónat nocére ei.
+= Nor the son of iniquity have power to hurt him.
+V Esto ei, Dómine, turris fortitúdinis.
+= Be thou unto him, O Lord, a tower of strength.
+A A fácie inimíci.
+= From the face of the enemy.
+{DEF}
+{DV}
+{OR}
+P Deus, cui próprium est miseréri semper et párcere, súscipe deprecatiónem nostram, ut hunc fámulum tuum, quem excommunicatiónis senténtia constríngit, miserátio tuæ pietátis cleménter absólvat. Per Christum Dóminum nostrum.
+= O God, whose property is ever to have mercy and to spare, receive our prayer, that this thy servant, whom the sentence of excommunication binds, may be mercifully absolved by the pity of thy loving kindness. Through Christ our Lord.
+{AM}
+@abs |  | The Absolution
+%F123
+R Mox sedet, et cooperto capite dicit:
+= Presently he sits, and with head covered says:
+~ Then he sits, and with his head covered says:
+%F123-124
+P Dóminus noster Jesus Christus te absólvat: et ego auctoritáte ipsíus, et sanctíssimi Dómini nostri Papæ (vel Revmi Epíscopi N., vel talis Superióris) mihi commíssa, absólvo te a vínculo excommunicatiónis, in quam incurrísti (vel incurrísse declarátus es) propter tale factum (vel talem causam etc.); et restítuo te communióni et unitáti fidélium, et sanctis Sacraméntis Ecclésiæ, in nómine Patris ✠ et Fílii, et Spíritus Sancti.
+= Our Lord Jesus Christ absolve thee: and I, by his authority, and that of our most holy Lord the Pope (or of the most reverend Bishop N., or of such a Superior) committed to me, absolve thee from the bond of excommunication into which thou hast fallen (or hast been declared to have fallen) for such a deed (or such a cause, etc.); and I restore thee to the communion and unity of the faithful, and to the holy Sacraments of the Church, in the name of the Father ✠ and of the Son, and of the Holy Ghost.
+%F124
+R Si vero nulla sit a Superiore præscripta forma, et res non fuerit adeo gravis, absolvere poterit, dicens:
+= But if no form has been prescribed by the Superior, and the matter is not so grave, he can absolve saying:
+~ If the Superior has prescribed no form, and the matter is not so grave, he can absolve with these words alone:
+P Dóminus noster Jesus Christus te absólvat: et ego auctoritáte ipsíus, et Sanctíssimi Dómini nostri Papæ (vel Revmi Epíscopi N. vel talis Superióris) mihi concéssa, absólvo te [+a vínculo excommunicatiónis, in quam incurrísti (vel incurrísse declarátus es) propter tale factum (vel talem causam etc.); et restítuo te communióni et unitáti fidélium, et sanctis Sacraméntis Ecclésiæ, in nómine Patris ✠ et Fílii, et Spíritus Sancti.]
+= Our Lord Jesus Christ absolve thee: and I, by his authority, and that of our most holy Lord the Pope (or of the most reverend Bishop N., or of such a Superior) granted to me, absolve thee from the bond of excommunication into which thou hast fallen (or hast been declared to have fallen) for such a deed (or such a cause, etc.); and I restore thee to the communion and unity of the faithful, and to the holy Sacraments of the Church, in the name of the Father ✠ and of the Son, and of the Holy Ghost.
+! After “absólvo te” the book prints “etc. ut supra”: the rest is the end of the formula before it.
+
+== magister | De modo promovendi ad Magisterium sacræ Theologiæ | Promotion to Master of Sacred Theology
+@pet |  | The Petition and the Promise
+%C1808.538
+R Cum aliquis Frater promovendus est ad gradum Magisterii in Sacra Theologia, convocatis Fratribus, Promotor, hoc est Provincialis vel aliquis Pater gravis, habeat annulum et birretum nigrum paratum, et sedens expectet promovendum: qui flexis genibus ad pedes Promotoris interrogetur ab eo:
+= When a friar is to be promoted to the degree of Master in Sacred Theology, the friars being called together, let the Promoter, that is, the Provincial or some grave Father, have ready a ring and a black biretta, and, sitting, wait for him who is to be promoted: and let him, kneeling at the feet of the Promoter, be asked by him:
+~ The friars are called together. The Promoter, that is, the Provincial or some grave Father, has a ring and a black biretta ready, and waits sitting. The one to be promoted kneels at his feet, and the Promoter asks him:
+T Quid petis?
+= What dost thou ask?
+R — Et respondeat humiliter:
+= — And let him humbly answer:
+~ He humbly answers:
+T Peto promoveri ad gradum Doctoratus et Magisterii S. Theologiæ.
+= I ask to be promoted to the degree of Doctor and Master of Sacred Theology.
+R Promotor:
+= The Promoter:
+~ The Promoter:
+T Promittis tenere, servare, docere et defendere doctrinam sanam et catholicam juxta terminationem S. Matris Ecclesiæ Catholicæ Romanæ?
+= Dost thou promise to hold, keep, teach and defend sound and Catholic doctrine, according to the determination of our holy Mother the Roman Catholic Church?
+R Promovendus:
+= He who is to be promoted:
+~ The one to be promoted:
+T Promitto, et spondeo in hac forma:
+= I promise, and I pledge it in this form:
+@fid | Professio fidei juxta formam Bullæ Pii Papæ IV. | The Profession of Faith, according to the Bull of Pope Pius IV
+%C1809.538-539
+T Ego Fr. *N.* firma fide credo, et profiteor omnia, et singula, quæ continentur in Symbolo fidei, quo sancta Romana Ecclesia utitur, videlicet: Credo in unum Deum Patrem omnipotentem, factorem cœli, et terræ, visibilium omnium, et invisibilium. Et in unum Dominum Jesum Christum filium Dei unigenitum. Et ex Patre natum ante omnia sæcula. Deum de Deo, lumen de lumine, Deum verum de Deo vero. Genitum non factum, consubstantialem Patri, per quem omnia facta sunt. Qui propter nos homines, et propter nostram salutem descendit de cœlis. Et incarnatus est de Spiritu sancto ex Maria Virgine, et Homo factus est. Crucifixus etiam pro nobis sub Pontio Pilato, passus, et sepultus est. Et resurrexit tertia die secundum Scripturas. Et ascendit in cœlum, sedet ad dexteram Patris. Et iterum venturus est cum gloria judicare vivos, et mortuos, cujus regni non erit finis. Et in Spiritum sanctum Dominum, et vivificantem, qui ex Patre, Filioque procedit, qui cum Patre, et Filio simul adoratur, et conglorificatur, qui locutus est per Prophetas. Et unam, sanctam, catholicam, et Apostolicam Ecclesiam. Confiteor unum baptisma in remissionem peccatorum. Et expecto resurrectionem mortuorum. Et vitam venturi sæculi. Amen.
+= I, Brother *N.*, with firm faith believe and profess all and every one of the things which are contained in the Symbol of faith which the holy Roman Church uses, namely: I believe in one God, the Father almighty, maker of heaven and earth, of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God. And born of the Father before all ages. God of God, light of light, true God of true God. Begotten, not made, consubstantial with the Father, by whom all things were made. Who for us men, and for our salvation, came down from heaven. And was incarnate by the Holy Ghost of the Virgin Mary, and was made Man. He was crucified also for us, suffered under Pontius Pilate, and was buried. And the third day he rose again according to the Scriptures. And ascended into heaven, and sitteth at the right hand of the Father. And he shall come again with glory to judge the living and the dead, of whose kingdom there shall be no end. And in the Holy Ghost, the Lord and giver of life, who proceedeth from the Father and the Son, who together with the Father and the Son is adored and glorified, who spoke by the Prophets. And one, holy, catholic and Apostolic Church. I confess one baptism for the remission of sins. And I look for the resurrection of the dead. And the life of the world to come. Amen.
+%C1809.539
+T Apostolicas, et Ecclesiasticas traditiones, reliquasque ejusdem Ecclesiæ observationes, et constitutiones firmissime admitto, et amplector. Item sacram Scripturam juxta eum sensum, quem tenuit, et tenet sancta Mater Ecclesia, cujus est judicare de vero sensu, et interpretatione sacrarum Scripturarum admitto: nec eam umquam, nisi juxta unanimem consensum Patrum accipiam, et interpretabor.
+= The Apostolic and Ecclesiastical traditions, and the other observances and constitutions of the same Church, I most firmly admit and embrace. Likewise I admit Holy Scripture according to that sense which holy Mother Church has held and holds, to whom it belongs to judge of the true sense and interpretation of the Holy Scriptures: nor will I ever take and interpret it otherwise than according to the unanimous consent of the Fathers.
+T Profiteor quoque, septem esse vere, et proprie Sacramenta novæ Legis, a Jesu Christo Domino instituti, atque ad salutem humani generis, licet non omnia singulis, necessaria: scilicet, Baptismum, Confirmationem, Eucharistiam, Pœnitentiam, Extremam Unctionem, Ordinem, et Matrimonium; illaque gratiam conferre; et ex his Baptismum, Confirmationem, et Ordinem sine sacrilegio reiterari non posse. Receptos quoque, et approbatos Ecclesiæ catholicæ ritus in supradictorum omnium Sacramentorum solemni administratione recipio, et admitto.
+= I profess also that there are truly and properly seven Sacraments of the New Law, instituted by Jesus Christ the Lord, and necessary for the salvation of mankind, though not all for each one: namely Baptism, Confirmation, the Eucharist, Penance, Extreme Unction, Order and Matrimony; and that they confer grace; and that of these Baptism, Confirmation and Order cannot be repeated without sacrilege. I also receive and admit the received and approved rites of the Catholic Church in the solemn administration of all the aforesaid Sacraments.
+! “instituti” stands so on p. 539; the sense, and the Bull, ask for “instituta” (the Sacraments).
+T Omnia, et singula, quæ de peccato originali, et de justificatione in sacrosancta Tridentina Synodo definita, et declarata fuerunt, amplector, et recipio. Profiteor pariter, in Missa offerri Deo verum, proprium, et propitiatorium Sacrificium pro vivis, et defunctis, atque in sanctissimo Eucharistiæ Sacramento esse vere, realiter, et substantialiter Corpus, et Sanguinem una cum anima, et divinitate Domini nostri Jesu Christi, fierique conversionem totius substantiæ panis in Corpus, et totius substantiæ vini in Sanguinem, quam conversionem catholica Ecclesia transubstantiationem appellat.
+= All and every one of the things which have been defined and declared in the most holy Council of Trent concerning original sin and justification I embrace and receive. I profess likewise that in the Mass there is offered to God a true, proper and propitiatory Sacrifice for the living and the dead, and that in the most holy Sacrament of the Eucharist there are truly, really and substantially the Body and Blood, together with the soul and divinity, of our Lord Jesus Christ, and that there is made a conversion of the whole substance of the bread into the Body, and of the whole substance of the wine into the Blood, which conversion the Catholic Church calls transubstantiation.
+%C1809.539-540
+T Fateor etiam sub altera tantum specie totum, atque integrum Christum, verumque Sacramentum sumi. Constanter teneo Purgatorium esse, animasque ibi detentas Fidelium suffragiis juvari. Similiter et Sanctos una cum Christo regnantes, venerandos, atque invocandos esse, eosque orationes Deo pro nobis offerre; atque eorum Reliquias esse venerandas. Firmiter assero, Imagines Christi, ac Deiparæ semper Virginis, necnon aliorum Sanctorum habendas, et retinendas esse, atque eis debitum honorem, ac venerationem impertiendam.
+= I confess also that under one kind alone Christ whole and entire, and the true Sacrament, is received. I constantly hold that there is a Purgatory, and that the souls detained there are helped by the suffrages of the faithful. Likewise that the Saints reigning together with Christ are to be venerated and invoked, and that they offer prayers to God for us; and that their Relics are to be venerated. I firmly assert that the Images of Christ, and of the Mother of God ever Virgin, and also of the other Saints, are to be had and kept, and that due honour and veneration is to be given to them.
+%C1809.540
+T Indulgentiarum etiam potestatem a Christo in Ecclesia relictam fuisse, illarumque usum christiano populo maxime salutarem esse affirmo. Sanctam, Catholicam, et Apostolicam Romanam Ecclesiam omnium Ecclesiarum Matrem, et Magistram agnosco; Romanoque Pontifici beati Petri Apostolorum Principis Successori, ac Jesu Christi Vicario, veram obedientiam spondeo, ac juro.
+= I affirm also that the power of Indulgences was left by Christ in the Church, and that the use of them is most wholesome to the Christian people. I acknowledge the holy, Catholic and Apostolic Roman Church as the Mother and Mistress of all Churches; and to the Roman Pontiff, successor of blessed Peter, Prince of the Apostles, and Vicar of Jesus Christ, I pledge and swear true obedience.
+T Cætera item omnia a sacris canonibus, et œcumenicis Conciliis, ac præcipue a sacrosancta Tridentina Synodo tradita, definita, et declarata, indubitanter recipio, atque profiteor, simulque contraria omnia, atque hæreses quascumque ab Ecclesia damnatas, et rejectas, et anathematizatas, ego pariter damno, rejicio, et anathematizo.
+= All the other things likewise which have been handed down, defined and declared by the sacred canons and the ecumenical Councils, and above all by the most holy Council of Trent, I receive and profess without doubting, and at the same time all things contrary to them, and all heresies whatsoever which the Church has condemned and rejected and anathematized, I in like manner condemn, reject and anathematize.
+! The stop after “declarata” is blurred on p. 540; it is given as a comma.
+T Hanc veram catholicam fidem, extra quam nemo salvus esse potest, quam in præsenti sponte profiteor, et veraciter teneo, eamdem integram, et immaculatam usque ad extremum vitæ spiritum constantissime, Deo adjuvante, retineri, confiteri, atque a meis subditis, seu illis, quorum cura ad me in munere meo spectabit, teneri doceri et prædicari, (quantum in me erit) curaturum. Ego idem Fr. N. spondeo, voveo, ac juro. Item juro me non recessurum a solida angelici Præceptoris S. Thomæ doctrina. Sic me Deus adjuvet, et hæc sancta Dei Evangelia.
+= This true Catholic faith, outside which no one can be saved, which I now of my own will profess and truly hold, I will take care, as far as in me lies, that the same be kept and confessed whole and unstained, most constantly, with God’s help, until the last breath of life, and that it be held, taught and preached by my subjects, or by those whose care shall in my office belong to me. I, the same Brother N., pledge, vow and swear it. Likewise I swear that I will not depart from the solid doctrine of the Angelic Teacher, Saint Thomas. So help me God, and these holy Gospels of God.
+@ann |  | The Ring
+%C1810.540-541
+R Deinde legi poterunt Litteræ institutionis a Rmo Magistro Ordinis emanatæ. Quibus lectis dicat Promotor:
+= Then the Letters of institution issued by the Most Reverend Master of the Order may be read. When they have been read let the Promoter say:
+~ Then the letters of institution from the Master of the Order may be read. After them the Promoter says:
+%C1810.541
+P Quoniam sapientiam vocasti amicam et amator formæ illius quæsisti eam tibi sponsam assumere, ecce Deus dat tibi eam sponsam, ut semper tecum sit et cor tuum, possideat. In signum ergo, accipe annulum in manu tua et ego auctoritate mihi commissa instituo, creo, et facio te Doctorem et Magistrum in S. Theologia, doque tibi potestatem et facultatem publice legendi, docendi, interpretandi, exponendi et declarandi sacram Theologiam. In nomine Patris, et Filii, et Spiritus sancti. Amen.
+= Because thou hast called wisdom thy friend, and, a lover of her beauty, hast sought to take her for thy bride, behold, God giveth her to thee for a bride, that she may be always with thee and possess thy heart. For a sign of this, therefore, receive the ring on thy hand, and I, by the authority committed to me, institute, create and make thee Doctor and Master in Sacred Theology, and I give thee power and faculty publicly to lecture on, teach, interpret, expound and declare sacred Theology. In the name of the Father, and of the Son, and of the Holy Ghost. Amen.
+@sed |  | The Seat and the Biretta
+%C1811.541
+R Deinde surgat Promotor, et faciat Promovendum sedere in sella sua dicens:
+= Then let the Promoter rise, and make the one who is to be promoted sit in his own seat, saying:
+~ The Promoter rises, and makes him sit in his own seat, saying:
+P Promoveo te ad gradum magisterii sacræ Theologiæ, annumerans te consortio, Doctorum et Magistrorum dictæ facultatis: ita collocet et sedere te faciat Dominus cum principibus, ut solium gloriæ teneas.
+= I promote thee to the degree of Master of Sacred Theology, numbering thee in the fellowship of the Doctors and Masters of the said faculty: so may the Lord place thee and make thee sit with princes, that thou mayest hold the throne of glory.
+R Deinde imponat birretum capiti ejus dicens:
+= Then let him put the biretta on his head, saying:
+~ He puts the biretta on his head, saying:
+P Accipe infulam, seu birretum nigrum, insigne Magisterii: sic ornet te Deus corona gloriæ.
+= Receive the infula, or black biretta, the badge of the Mastership: so may God adorn thee with the crown of glory.
+R Deinde elevet eum, et dans ei osculum dicat:
+= Then let him raise him up, and, giving him the kiss, say:
+~ He raises him up, and says as he gives him the kiss:
+P Ecce odor filii mei sicut odor agri pleni; crescere te faciat Dominus in millibus, et benedicat tibi in sæcula sæculorum. Amen.
+= Behold, the smell of my son is as the smell of a plentiful field; the Lord make thee to increase into thousands, and bless thee for ever and ever. Amen.
+R Dentur inde Litteræ patentes novo Magistro, in quibus inscribantur dies et annus promotionis, et de emissione professionis fidei fiat attestatio.
+= Then let Letters patent be given to the new Master, in which let the day and the year of the promotion be written, and let attestation be made of the profession of faith having been made.
+~ The new Master is given letters patent, with the day and the year of his promotion, and a testimony that he has made the profession of faith.
+
+== visit | Orationes faciendæ in visitatione Infirmorum | Prayers When Visiting the Sick
+@int |  | On Coming to the Sick
+%S236.201
+R Cum Fratres aliquam personam infirmam decumbentem visitaverint, intrantes domum, vel cameram infirmi, dicant:
+= When friars visit a sick person who is lying in bed, let them say, on entering the house or the room of the sick person:
+~ On entering the house, or the room of the sick, the friars say:
+V Pax huic dómui.
+= Peace be to this house.
+A Et ómnibus habitántibus in ea.
+= And to all who dwell therein.
+%S236.201-202
+R Et accedentes ad lectulum infirmi, eum dulciter salutent, ad patientiam hortantes, et aliqua verba sancta pro ipsius exhortatione et consolatione dicentes. Et quia infirmitas corporalis frequentius evenit propter infirmitatem spiritualem, hortentur eum, ut si cito velit sanari ab infirmitate, etiam si infirmitas non sit multum gravis, integram et veram confessionem faciat de omnibus peccatis suis.
+= And coming to the bed of the sick person, let them greet him gently, exhorting him to patience, and saying some holy words for his exhortation and consolation. And because bodily sickness very often comes on account of spiritual sickness, let them exhort him that, if he wishes to be healed quickly of his sickness, he make, even if the sickness is not very grave, a whole and true confession of all his sins.
+~ They come to the bed, greet {him|her|them|them} gently, exhort {him|her|them|them} to patience, and say some holy words to encourage and console {him|her|them|them}. Because sickness of the body very often comes from sickness of the soul, they exhort {him|her|them|them}, if {he wishes|she wishes|they wish|they wish} to be healed quickly, to make a whole and true confession of all {his|her|their|their} sins, even if the sickness is not very grave.
+%S236.202
+R Tunc si orare super eum voluerint, alter ex Fratribus, qui major fuerit inter eos et Sacerdos, hac forma uti poterit, quam ipsi liceat ad libitum abbreviare.
+= Then, if they wish to pray over him, that one of the friars who is the elder among them, and a priest, can use this form, which he may shorten as he pleases.
+~ Then, if they wish to pray over {him|her|them|them}, the elder of the friars, who must be a priest, can use this form. He may shorten it as he pleases.
+R ¶ Si autem plures infirmi in eodem cubiculo seu loco fuerint, Sacerdos, quoties de eis mentio in sequentibus occurrerit, numero plurali utatur.
+= ¶ But if there are several sick in the same room or place, let the priest use the plural number as often as they are mentioned in what follows.
+~ If there are several sick in the same room or place, the priest says everything about them in the plural.
+@pro |  | The Promise
+%S236.202
+?vis=whole P {Caríssime|Caríssima|Caríssimi|Caríssimæ}, si Dóminus {tibi|tibi|vobis|vobis} præstáre dignábitur sanitátem, nonne {propónis|propónis|propónitis|propónitis} de cétero pro víribus, et a peccátis cavére, et ejus mandáta serváre?
+= Dearly beloved, if the Lord shall vouchsafe to grant {thee|thee|you|you} health, {dost thou not purpose|dost thou not purpose|do you not purpose|do you not purpose} henceforth, according to {thy|thy|your|your} strength, both to beware of sins and to keep his commandments?
+! The book prints these words for one man (“Caríssime”); for a woman and for several they follow its own rule.
+?vis=whole R Quo promittente, dicat Sacerdos
+= When he promises, let the priest say
+~ When {he promises|she promises|they promise|they promise}, the priest says:
+?vis=whole {AD}
+?vis=whole {DV}
+?vis=whole {OR}
+?vis=whole P Intróeat, quæsumus Dómine Jesu Christe, domum hanc sub nostræ humilitátis ingréssu ætérna felícitas, divína prospéritas, seréna lætítia, cáritas fructuósa, sánitas sempitérna. Effúgiat ex hoc loco accéssus dæmonum, adsint Angeli pacis: domúmque hanc déserat et effúgiat discórdia. Magnífica Dómine super nos nomen sanctum tuum, béne ✠ dic conversatióni nostræ, sanctífica nostræ humilitátis ingréssum: qui sanctus et pius es, et pérmanes cum Patre et Spíritu sancto in sæcula sæculórum. Amen.
+= May there enter this house, we beseech thee, O Lord Jesus Christ, together with the entrance of our lowliness, everlasting happiness, divine prosperity, serene gladness, fruitful charity, and everlasting health. May the approach of the devils flee from this place; may the Angels of peace be present; and may discord forsake this house and flee from it. Magnify upon us, O Lord, thy holy name; bless ✠ our conversation; sanctify the entrance of our lowliness: thou who art holy and loving, and abidest with the Father and the Holy Ghost for ever and ever. Amen.
+@mat |  | Psalm 6 and the Gospel of the Centurion
+%S236.202
+?vis=whole {PS6}
+%S236.202
+?vis=whole {DV}
+?vis=whole V Sequéntia sancti Evangélii secúndum Matthæum.
+= The continuation of the holy Gospel according to Matthew.
+?vis=whole A Glória tibi Dómine.
+= Glory be to thee, O Lord.
+%S237.202
+?vis=whole R Dum Sacerdos dicit *Sequéntia sancti,* etc., signum Crucis faciat super se in fronte, super os et super pectus, et similiter super infirmum, si vir fuerit: si vero femina fuerit, dum Sacerdos se signat, per semetipsam in locis prædictis se signet. Hoc idem in sequentibus Evangeliis observetur.
+= While the priest says *The continuation of the holy*, etc., let him make the sign of the Cross over himself on the forehead, on the mouth and on the breast, and in like manner over the sick person, if it is a man: but if it is a woman, let her, while the priest signs himself, sign herself in the said places. Let the same be observed in the Gospels which follow.
+~ As he says these words the priest signs himself with the cross on the forehead, the mouth and the breast, and {signs the sick man in the same way|the sick woman, while he does so, signs herself in the same places|signs the sick men in the same way|the sick women, while he does so, sign themselves in the same places}. The same is done at the Gospels that follow.
+%S237.202-203
+?vis=whole P In illo témpore: Cum introísset Jesus Caphárnaum, accéssit ad eum Centúrio, rogans eum, et dicens: Dómine, puer meus jacet in domo paralyticus, et male torquétur. Et ait illi Jesus: Ego véniam, et curábo eum. Et respóndens Centúrio, ait: Dómine, non sum dignus ut intres sub tectum meum: sed tantum dic verbo, et sanábitur puer meus. Nam et ego homo sum sub potestáte constitútus, habens sub me mílites, et dico huic Vade, et vadit: et álii Veni, et venit; et servo meo Fac hoc, et facit. Audiens autem Jesus mirátus est, et sequéntibus se dixit: Amen dico vobis, non invéni tantam fidem in Israel. Dico autem vobis, quod multi ab Oriénte, et Occidénte vénient, et recúmbent cum Abraham, et Isaac, et Jacob in regno cælórum: fílii autem regni ejiciéntur in ténebras exterióres: ibi erit fletus, et stridor déntium. Et dixit Jesus Centurióni: Vade, et sicut credidísti, fiat tibi. Et sanátus est puer in illa hora.
+= At that time: When Jesus had entered into Capharnaum, there came to him a centurion, beseeching him, and saying: Lord, my servant lieth at home sick of the palsy, and is grievously tormented. And Jesus saith to him: I will come and heal him. And the centurion, making answer, said: Lord, I am not worthy that thou shouldst enter under my roof: but only say the word, and my servant shall be healed. For I also am a man subject to authority, having under me soldiers; and I say to this, Go, and he goeth, and to another, Come, and he cometh, and to my servant, Do this, and he doeth it. And Jesus hearing this, marvelled; and said to them that followed him: Amen I say to you, I have not found so great faith in Israel. And I say to you that many shall come from the east and the west, and shall sit down with Abraham, and Isaac, and Jacob in the kingdom of heaven: but the children of the kingdom shall be cast out into the exterior darkness: there shall be weeping and gnashing of teeth. And Jesus said to the centurion: Go, and as thou hast believed, so be it done to thee. And the servant was healed at the same hour.
+! Matthew 8, 5-13.
+%S237.203
+?vis=whole {DV}
+?vis=whole {OR}
+?vis=whole P Virtútum cæléstium Deus, qui ab humánis corpóribus omnem languórem et omnem infirmitátem præcépti tui potestáte depéllis: adésto propítius {huic fámulo tuo|huic fámulæ tuæ|his fámulis tuis|his famulábus tuis}, ut fugátis infirmitátibus, et víribus recéptis, nomen sanctum tuum, instauráta prótinus sanitáte, {benedícat|benedícat|benedícant|benedícant}. Per Dóminum {PER}.
+= O God of the heavenly powers, who by the power of thy command dost drive every languor and every sickness from the bodies of men: mercifully be present to {this thy servant|this thy handmaid|these thy servants|these thy handmaids}, that, {his|her|their|their} sicknesses being put to flight, and {his|her|their|their} strength regained, {he|she|they|they} may, being at once restored to health, bless thy holy name. {PERE}
+?vis=whole {AM}
+@exa |  | Psalm 19 and the Antiphon “In the midst of life”
+%S237.203
+?vis=whole {PS19}
+%S237.203
+?vis=whole T <<capmedia> *Ant.* Média vita in morte sumus: quem quærimus adjutórem, nisi te Dómine, qui pro peccátis nostris juste irásceris? ⁎ Sancte Deus, sancte fortis, sancte et miséricors Salvátor, amáræ morti ne tradas nos.
+= *Ant.* In the midst of life we are in death: whom do we seek to help us but thee, O Lord, who for our sins art justly angered? ⁎ Holy God, holy and mighty, holy and merciful Saviour, deliver us not to bitter death.
+%S238.203
+?vis=whole V Ne projícias nos in témpore senectútis: cum defécerit virtus nostra, ne derelínquas nos Dómine. Sancte Deus, [+sancte fortis, sancte et miséricors Salvátor, amáræ morti ne tradas nos.]
+= Cast us not off in the time of old age: when our strength shall fail, do not thou forsake us, O Lord. Holy God, holy and mighty, holy and merciful Saviour, deliver us not to bitter death.
+@ver |  | The Versicles and the Prayers
+%S238.203
+?vis=whole T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+?vis=whole R *Pater noster.*
+= *Our Father.*
+~ The *Our Father* is said.
+?vis=whole {ET}
+?vis=whole V Miserére mei Dómine, quóniam infírmus sum.
+= Have mercy on me, O Lord, for I am weak.
+?vis=whole A Sana me Dómine, quóniam conturbáta sunt ómnia ossa mea.
+= Heal me, O Lord, for all my bones are troubled.
+?vis=whole V Post partum Virgo invioláta permansísti.
+= After childbirth, O Virgin, thou didst remain inviolate.
+?vis=whole A Dei Génitrix intercéde pro nobis.
+= O Mother of God, intercede for us.
+?vis=whole V Angelis suis Deus mandávit de te.
+= God hath given his Angels charge over thee.
+?vis=whole A Ut custódiant te in ómnibus viis tuis.
+= To keep thee in all thy ways.
+?vis=whole V Ora pro nobis, beáte Pater Domínice.
+= Pray for us, blessed Father Dominic.
+?vis=whole A Ut digni efficiámur promissiónibus Christi.
+= That we may be made worthy of the promises of Christ.
+%S238.204
+?vis=whole V {Salvum fac servum tuum|Salvam fac ancíllam tuam|Salvos fac servos tuos|Salvas fac ancíllas tuas}.
+= Save thy {servant|handmaid|servants|handmaids}.
+! The book prints “Salvum fac servum tuum. (vel ancíllam tuam.)”; for a woman, and for several, the words follow its own rule for the plural and the gender.
+?vis=whole A Deus meus {sperántem|sperántem|sperántes|sperántes} in te.
+= Who {hopeth|hopeth|hope|hope} in thee, O my God.
+?vis=whole V Mitte {ei|ei|eis|eis} Dómine auxílium de sancto.
+= Send {him|her|them|them} help, O Lord, from the holy place.
+?vis=whole A Et de Sion tuére {eum|eam|eos|eas}.
+= And defend {him|her|them|them} out of Sion.
+?vis=whole V Nihil profíciat inimícus in {eo|ea|eis|eis}.
+= Let the enemy have no advantage over {him|her|them|them}.
+?vis=whole A Et fílius iniquitátis non appónat nocére {ei|ei|eis|eis}.
+= Nor the son of iniquity have power to hurt {him|her|them|them}.
+?vis=whole V Esto {ei|ei|eis|eis} Dómine turris fortitúdinis.
+= Be thou unto {him|her|them|them}, O Lord, a tower of strength.
+?vis=whole A A fácie inimíci.
+= From the face of the enemy.
+?vis=whole {DE}
+?vis=whole {DV}
+?vis=whole {OR}
+?vis=whole P Omnípotens sempitérne Deus, infirmitátem {fámuli tui|fámulæ tuæ|famulórum tuórum|famulárum tuárum} propítius réspice, atque ad protegéndum {eum|eam|eos|eas} déxteram tuæ majestátis exténde.
+= Almighty, everlasting God, look mercifully upon the infirmity of thy {servant|handmaid|servants|handmaids}, and stretch forth the right hand of thy majesty to protect {him|her|them|them}.
+?vis=whole P Concéde {hunc fámulum tuum|hanc fámulam tuam|hos fámulos tuos|has fámulas tuas}, quæsumus Dómine Deus, perpétua mentis et córporis salúte gaudére: et gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia, et ætérna pérfrui lætítia.
+= Grant, we beseech thee, O Lord God, that {this thy servant|this thy handmaid|these thy servants|these thy handmaids} may rejoice in perpetual health of mind and body: and by the glorious intercession of blessed Mary ever Virgin be delivered from present sadness, and enjoy eternal gladness.
+?vis=whole P Deus, qui miro órdine Angelórum ministéria, hominúmque dispénsas: concéde propítius ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur.
+= O God, who in a wonderful order dost dispose the services of Angels and of men: mercifully grant that our life on earth may be guarded by those who always stand and serve thee in heaven.
+?vis=whole P Concéde, quæsumus omnípotens Deus: ut qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui Patris nostri patrocínio sublevémur.
+= Grant, we beseech thee, almighty God: that we who are weighed down by the burden of our sins may be raised up by the patronage of blessed Dominic, thy Confessor, our Father.
+?vis=whole P Deus, qui factúræ tuæ semper pio domináris afféctu: inclína aurem tuam supplicatiónibus nostris, et {fámulum tuum|fámulam tuam|fámulos tuos|fámulas tuas} ex advérsa valetúdine córporis {laborántem|laborántem|laborántes|laborántes}, placátus réspice, et vísita in salutári tuo, et cæléstis grátiæ præsta {ei|ei|eis|eis} medicínam. Per Dóminum {PER}.
+= O God, who always rulest thy creature with loving affection: incline thine ear to our supplications, and graciously look upon thy {servant|handmaid|servants|handmaids}, who {suffereth|suffereth|suffer|suffer} from the ill health of the body, and visit {him|her|them|them} in thy salvation, and grant {him|her|them|them} the medicine of heavenly grace. {PERE}
+?vis=whole {AM}
+@vin |  | The Prayer of Blessed Vincent
+%F63
+?vis=vin&ed=1909 R Alia brevior Oratio de S. Vincentio Ferrerio pro infirmis.
+= Another shorter Prayer of Saint Vincent Ferrer for the sick.
+~ The shorter form of the Order’s book of blessings (1913, p. 63):
+?vis=vin&ed=1909 R Sacerdos utramque manum ponat super caput infirmi, et dicat:
+= Let the priest put both hands on the head of the sick person, and say:
+~ The priest puts both hands on the head of the sick {man|woman|men|women}, and says:
+%S238.204
+?vis=whole R Completa ultima Oratione, Sacerdos utramque manum ponat super caput infirmi, et dicat Orationem de beato Vincentio, qua utebatur sanctus Ludovicus Bertrandus.
+= When the last Prayer is ended, let the priest put both hands on the head of the sick person, and say the Prayer of blessed Vincent, which Saint Louis Bertrand used to say.
+~ After the last prayer the priest puts both hands on the head of the sick {man|woman|men|women}, and says the prayer of blessed Vincent which Saint Louis Bertrand used:
+%S238-239.204
+P Super ægros manus impónent, et bene habébunt. Jesus Maríæ Fílius, mundi salus et Dóminus, qui {te|te|vos|vos} traxit ad fidem cathólicam, {te|te|vos|vos} in ea consérvet, et {beátum|beátam|beátos|beátas} fáciat, et méritis beátæ Vírginis Maríæ, et beáti Domínici Patris nostri, et beáti Vincéntii, et ómnium Sanctórum, {te|te|vos|vos} ab hac infirmitáte liberáre dignétur.
+= They shall lay their hands upon the sick, and they shall recover. May Jesus, the Son of Mary, the Saviour and Lord of the world, who hath drawn {thee|thee|you|you} to the Catholic faith, preserve {thee|thee|you|you} in it, and make {thee|thee|you|you} blessed, and by the merits of the blessed Virgin Mary, and of blessed Dominic our Father, and of blessed Vincent, and of all the Saints, may he vouchsafe to deliver {thee|thee|you|you} from this infirmity.
+@eva |  | The Last Gospel
+%S239.204
+R Postea dicat:
+= Afterwards let him say:
+~ Then:
+{DV}
+?gos=joa V Inítium sancti Evangélii secúndum Joánnem.
+= The beginning of the holy Gospel according to John.
+?gos=joa A Glória tibi Dómine.
+= Glory be to thee, O Lord.
+%S239.205
+?gos=joa P In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est, in ipso vita erat, et vita erat lux hóminum: et lux in ténebris lucet, et ténebræ eam non comprehendérunt. Fuit homo missus a Deo, cui nomen erat Joánnes. Hic venit in testimónium, ut testimónium perhibéret de lúmine, ut omnes créderent per illum. Non erat ille lux, sed ut testimónium perhibéret de lúmine. Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. In mundo erat, et mundus per ipsum factus est, et mundus eum non cognóvit. In própria venit, et sui eum non recepérunt. Quotquot autem recepérunt eum, dedit eis potestátem fílios Dei fíeri, his qui credunt in nómine ejus: qui non ex sanguínibus, neque ex voluntáte carnis, neque ex voluntáte viri, sed ex Deo nati sunt.
+= In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men: and the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him, he gave them power to be made the sons of God, to them that believe in his name: who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.
+! John 1, 1-14.
+?gos=joa R Hic genuflectitur.
+= Here all kneel.
+~ Here all kneel.
+?gos=joa P Et Verbum caro factum est, et habitávit in nobis: et vídimus glóriam ejus, glóriam quasi Unigéniti a Patre, plenum grátiæ et veritátis.
+= And the Word was made flesh, and dwelt among us, and we saw his glory, the glory as it were of the only begotten of the Father, full of grace and truth.
+?gos=mar R ¶ Pro præcedenti Evangelio sequens dicere potest.
+= ¶ In place of the foregoing Gospel he can say the following.
+~ 
+?gos=mar V Sequéntia sancti Evangélii secúndum Marcum.
+= The continuation of the holy Gospel according to Mark.
+?gos=mar A Glória tibi Dómine.
+= Glory be to thee, O Lord.
+?gos=mar P In illo témpore: Recumbéntibus úndecim discípulis, appáruit illis Jesus, et exprobrávit incredulitátem eórum, et durítiam cordis; quia iis qui víderant eum resurrexísse non credidérunt. Et dixit eis: Eúntes in mundum univérsum, prædicáte Evangélium omni creatúræ. Qui credíderit et baptizátus fúerit, salvus erit: qui vero non credíderit, condemnábitur. Signa autem eos, qui credíderint, hæc sequéntur: In nómine meo dæmónia ejícient: linguis loquéntur novis: serpéntes tollent: et si mortíferum quid bíberint, non eis nocébit: super ægros manus impónent, et bene habébunt.
+= At that time: Jesus appeared to the eleven as they were at table: and he upbraided them with their incredulity and hardness of heart, because they did not believe them who had seen him after he was risen again. And he said to them: Go ye into the whole world, and preach the gospel to every creature. He that believeth and is baptized, shall be saved: but he that believeth not shall be condemned. And these signs shall follow them that believe: In my name they shall cast out devils: they shall speak with new tongues: they shall take up serpents: and if they shall drink any deadly thing, it shall not hurt them: they shall lay their hands upon the sick, and they shall recover.
+! Mark 16, 14-18.
+A Deo grátias.
+= Thanks be to God.
+@bnd |  | The Blessing
+%S239.205
+R Postea subjungat:
+= Afterwards let him add:
+~ Then the priest adds:
+P Dóminus Jesus Christus apud {te|te|vos|vos} sit, ut {te|te|vos|vos} deféndat: intra {te|te|vos|vos} sit ut {te|te|vos|vos} consérvet: ante {te|te|vos|vos} sit, ut {te|te|vos|vos} dedúcat: post {te|te|vos|vos} sit, ut {te|te|vos|vos} custódiat: super {te|te|vos|vos} sit, ut {te|te|vos|vos} bene ✠ dícat: Qui cum Patre et Spíritu sancto in unitáte perfécta vivit et regnat per ómnia sæcula sæculórum.
+= The Lord Jesus Christ be with {thee|thee|you|you}, to defend {thee|thee|you|you}: within {thee|thee|you|you}, to preserve {thee|thee|you|you}: before {thee|thee|you|you}, to lead {thee|thee|you|you}: behind {thee|thee|you|you}, to guard {thee|thee|you|you}: over {thee|thee|you|you}, to bless ✠ {thee|thee|you|you}: Who with the Father and the Holy Ghost in perfect unity liveth and reigneth for ever and ever.
+{AM}
+%S239.205-206
+P Benedíctio Dei omnipoténtis, Patris ✠, et Fílii, et Spíritus sancti, descéndat super {te|te|vos|vos}, et máneat semper.
+= The blessing of almighty God, the Father ✠, and the Son, and the Holy Ghost, descend upon {thee|thee|you|you}, and remain always.
+{AM}
+%S239.206
+?vis=whole R Deinde aspergat infirmum Aqua benedicta.
+= Then let him sprinkle the sick person with holy water.
+~ He sprinkles the sick {man|woman|men|women} with holy water.
+@cae | De Orationibus faciendis in visitatione infirmorum | The Same Rubrics in the Cæremoniale | The same rubrics as the Cæremoniale of 1869 has them (pp. 574–575)
+%C1902.574-575
+R « Cum Fratres aliquam personam infirmam decumbentem visitaverint, et aliquam Orationem super eam facere voluerint, poterunt uti forma quæ habetur ad calcem Breviarii videlicet: Primo, intrantes domum vel cameram infirmi dicant: ℣. *Pax huic domui.* ℟. *Et omnibus habitantibus in ea.*
+= « When friars visit a sick person who is lying in bed, and wish to make some Prayer over him, they can use the form which is found at the end of the Breviary, namely: First, on entering the house or the room of the sick person let them say: ℣. *Peace be to this house.* ℟. *And to all who dwell therein.*
+~ When friars visit a sick person who is lying in bed, and wish to pray over him, they can use the form at the end of the Breviary. On entering they say *Pax huic dómui*.
+%C1902.575
+R « Et accedentes ad lectulum infirmi eum dulciter salutent, ad patientiam hortantes, et aliqua verba sancta pro ipsius exhortatione et consolatione dicentes. Et quia infirmitas corporalis frequentius evenit propter infirmitatem spiritualem, hortentur eum, ut si cito velit sanari ab infirmitate, etiam si infirmitas non sit multum gravis, integram et veram confessionem faciat de omnibus peccatis suis.
+= « And coming to the bed of the sick person let them greet him gently, exhorting him to patience, and saying some holy words for his exhortation and consolation. And because bodily sickness very often comes on account of spiritual sickness, let them exhort him that, if he wishes to be healed quickly of his sickness, he make, even if the sickness is not very grave, a whole and true confession of all his sins.
+~ They greet him gently, exhort him to patience, and say some holy words. Because sickness of the body very often comes from sickness of the soul, they exhort him, if he wishes to be healed quickly, to make a whole and true confession of all his sins, even if the sickness is not very grave.
+%C1903.575
+R « Postmodum alter ex Fratribus qui major fuerit et Sacerdos, dicat: *Carissime,* etc... » Deinde leguntur Orationes et Evangelia, prout ibidem notatur, hoc observato: « Dum Sacerdos dicit: *Sequentia sancti Evangelii,* etc. signum Crucis faciat super se in fronte, super os, et super pectus, et similiter super infirmum, maxime si fuerit masculus: si vero femina fuerit dum Sacerdos se signat, per semetipsam in locis prædictis se signet. (*Brev.*)
+= « Afterwards let that one of the friars who is the elder, and a priest, say *Dearly beloved*, etc. » Then the Prayers and Gospels are read, as is noted there, this being observed: « While the priest says *The continuation of the holy Gospel*, etc., let him make the sign of the Cross over himself on the forehead, on the mouth and on the breast, and in like manner over the sick person, above all if it is a man: but if it is a woman, let her, while the priest signs himself, sign herself in the said places. (*Breviary.*)
+~ The elder of the friars, who must be a priest, says *Caríssime*. Then the prayers and Gospels are read as the Breviary has them. At *Sequéntia sancti Evangélii* the priest signs himself on the forehead, the mouth and the breast, and then the sick person in the same way, above all a man; a sick woman signs herself, while the priest signs himself.
+%C1904.575
+R Cum Sacerdos voluerit subjungere Orationem S. Vincentii, utramque manum ponat super caput infirmi, et dicat: *Super ægros,* etc... Postea Evangelium S. Joannis, *In principio,* vel aliud ibidem notatum, deinde subjungat dicens; *Dominus,* etc. (*Ibid.*)
+= When the priest wishes to add the Prayer of Saint Vincent, let him put both hands on the head of the sick person, and say *They shall lay their hands upon the sick*, etc. Afterwards the Gospel of Saint John, *In the beginning*, or the other noted there; then let him add, saying, *The Lord*, etc. (*Ibid.*)
+~ When the priest wishes to add the prayer of Saint Vincent, he puts both hands on the head of the sick person. After it he reads the Gospel of Saint John, or the other, and adds *Dóminus Jesus Christus*.
+R « Prædicta Oratio potest abbreviari ad libitum. » (*Ibid.*)
+= « The said Prayer can be shortened at will. » (*Ibid.*)
+~ All this can be shortened at will.
+
+== nuptial | De Benedictione Nuptiarum | The Blessing of Bride and Groom at Mass
+@pro |  | After the Pater noster
+%C1886.568-569
+R Cum Benedictio solemnis Sponso et Sponsæ infra Missam pro eisdem erit impertienda, « dicto *Pater noster,* Sacerdos antequam dicat *Libera nos quæsumus,* etc. stans in cornu Epistolæ, versus Sponsum et Sponsam ante Altare genuflexos, dicit super eos Orationes, prout in Missali: *Oremus. Propitiare... Per Dominum,* etc. *Oremus. Deus qui potestate... Per eumdem,* etc.
+= When the solemn Blessing is to be given to the bridegroom and the bride within the Mass for them, « after the *Our Father*, before he says *Deliver us, we beseech thee*, etc., the priest, standing at the Epistle corner, turned towards the bridegroom and the bride, who are kneeling before the altar, says over them the Prayers as in the Missal: *Let us pray. Look favourably*... *Through our Lord*, etc. *Let us pray. O God, who by the might*... *Through the same*, etc.
+~ The solemn blessing is given within the Mass for bridegroom and bride. After the *Pater noster*, before *Líbera nos*, the priest stands at the Epistle corner, turned towards the bridegroom and the bride, who kneel before the altar, and says over them:
+! The chants, readings and prayers of this Mass stand on the Mass page (Missa pro Sponso et Sponsa).
+%M96
+O Oremus.
+= Let us pray.
+P Propitiare, Domine, supplicationibus nostris, et institutis tuis, quibus propagationem humani generis ordinasti, benignus assiste; ut quod te auctore jungitur, te auxiliante servetur. Per Dominum [+nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia saecula saeculorum].
+= Look favourably, O Lord, upon our supplications, and graciously assist thine own institutions, by which thou hast ordained the propagation of mankind: that what is joined together by thy authority may be preserved by thy help. Through our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.
+O Oremus.
+= Let us pray.
+P Deus, qui potestate virtutis tuae de nihilo cuncta fecisti: qui, dispositis universitatis exordiis, homini ad imaginem Dei facto, ideo inseparabile mulieris adjutorium condidisti, ut femineo corpori de virili dares carne principium, docens quod ex uno placuisset institui, numquam licere disjungi: Deus, qui tam excellenti mysterio conjugalem copulam consecrasti, ut Christi et Ecclesiae sacramentum praesignares in foedere nuptiarum: Deus, per quem mulier jungitur viro, et societas principaliter ordinata, ea benedictione donatur, quae sola nec per originalis peccati poenam, nec per diluvii est ablata sententiam:
+= O God, who by the might of thy power didst make all things out of nothing: who, having set in order the beginnings of the universe, didst for man, made to the image of God, therefore create the inseparable help of woman, that thou mightest give to the woman’s body its beginning from the flesh of the man, teaching that what it had pleased thee to institute out of one it should never be lawful to put asunder: O God, who hast consecrated the bond of marriage by so excellent a mystery, that in the covenant of marriage thou mightest foreshow the sacrament of Christ and of the Church: O God, by whom woman is joined to man, and that fellowship which was ordained from the beginning is endowed with that blessing which alone was not taken away, neither by the punishment of original sin, nor by the sentence of the flood:
+P respice propitius super hanc famulam tuam, quae maritali jungenda consortio, tua se expetit protectione muniri: sit in ea jugum dilectionis et pacis: fidelis et casta nubat in Christo, imitatrixque sanctarum permaneat feminarum: sit amabilis viro suo, ut Rachel: sapiens, ut Rebecca: longaeva et fidelis, ut Sara: nihil in ea ex actibus suis ille auctor praevaricationis usurpet: nexa fidei, mandatisque permaneat: uni toro juncta, contactus illicitos fugiat: muniat infirmitatem suam robore disciplinae: sit verecundia gravis, pudore venerabilis, doctrinis caelestibus erudita: sit fecunda in sobole, sit probata et innocens: et ad Beatorum requiem, atque ad caelestia regna perveniat: et videant ambo filios filiorum suorum usque in tertiam, et quartam generationem: et ad optatam perveniant senectutem. Per eumdem Dominum [+nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia saecula saeculorum].
+= look mercifully upon this thy handmaid, who, about to be joined in the fellowship of wedlock, seeks to be guarded by thy protection: may the yoke of love and peace be upon her: may she marry in Christ faithful and chaste, and remain a follower of holy women: may she be lovable to her husband, as Rachel: wise, as Rebecca: long-lived and faithful, as Sara: may that author of transgression usurp nothing in her from his own deeds: may she remain bound to the faith and to the commandments: joined to one bed, may she flee unlawful contacts: may she strengthen her weakness by the vigour of discipline: may she be grave in modesty, venerable in chastity, learned in heavenly doctrine: may she be fruitful in offspring, may she be approved and innocent: and may she come to the rest of the Blessed, and to the heavenly kingdom: and may they both see their children’s children, even to the third and fourth generation: and may they come to the old age which they desire. Through the same our Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.
+%C1886.569
+R « Tunc Sacerdos reversus ad medium Altaris dicat: *Libera nos,* et reliqua more solito: et postquam sumpserit Sanguinem communicet Sponsos, et prosequatur Missam.
+= « Then let the priest, having gone back to the middle of the altar, say *Deliver us*, and the rest in the accustomed way: and when he has received the Blood let him give Communion to the bridegroom and the bride, and go on with the Mass.
+~ The priest goes back to the middle of the altar, says *Líbera nos*, and goes on as usual. When he has received the Blood he gives Communion to the bridegroom and the bride, and goes on with the Mass.
+@fin |  | Before the Last Blessing
+%C1887.569
+R « Sacerdos, dicto *Benedicamus Domino,* vel si Missæ illius dici conveniat *Ite Missa est,* antequam det Benedictionem, conversus ad Sponsum et Sponsam dicit: *Deus Abraham,* etc... ℟. *Amen.*
+= « When *Let us bless the Lord* has been said, or, if it befits that Mass, *Go, the Mass is ended*, the priest, before he gives the Blessing, turned towards the bridegroom and the bride, says *The God of Abraham*, etc. ℟. *Amen.*
+~ After *Benedicámus Dómino*, or *Ite missa est* if it befits that Mass, before he gives the blessing, the priest turns to the bridegroom and the bride and says:
+%M96-97
+P Deus Abraham, Deus Isaac, et Deus Jacob sit vobiscum: et ipse adimpleat benedictionem suam in vobis; ut videatis filios filiorum vestrorum usque ad tertiam et quartam generationem et postea vitam aeternam habeatis sine fine, adjuvante Domino nostro Jesu Christo; qui cum Patre, et Spiritu Sancto vivit et regnat Deus: per omnia saecula saeculorum.
+= The God of Abraham, the God of Isaac, and the God of Jacob be with you: and may he fulfil his blessing in you; that you may see your children’s children even to the third and fourth generation, and afterwards have life everlasting without end, by the help of our Lord Jesus Christ; who with the Father and the Holy Ghost liveth and reigneth God, world without end.
+{AM}
+%C1887.569
+R « Moneat eos Sacerdos sermone gravi, ut sibi invicem servent fidem: orationis tempore, et præsertim jejuniorum, ac solemnitatum casti maneant: et vir uxorem atque uxor virum diligat: et in timore Dei permaneant.
+= « Let the priest admonish them in grave words that they keep faith with one another; that in the time of prayer, and above all of fasts and of solemnities, they remain chaste; that the husband love his wife, and the wife her husband; and that they persevere in the fear of God.
+~ The priest admonishes them in grave words: to keep faith with one another; in the time of prayer, and above all on fasts and solemnities, to remain chaste; the husband to love his wife, and the wife her husband; and to persevere in the fear of God.
+R « Postea aspergat eos Aqua benedicta, et dicto *Placeat tibi,* etc. det Benedictionem, et dicat, ut solitum est, Evangelium S. Joannis *In principio.* (*Miss. loc. prop.*)
+= « Afterwards let him sprinkle them with holy water, and, when *May it please thee*, etc., has been said, let him give the Blessing, and say, as is customary, the Gospel of Saint John, *In the beginning*. (*Missal, in its own place.*)
+~ He sprinkles them with holy water, says *Pláceat tibi*, gives the blessing, and says the Gospel of Saint John as usual.
+%M97
+R Si benedictio nuptiarum facienda sit die Dominica, vel alio die festo, dicatur Missa de Dominica, vel festo cum *Gloria in excelsis,* et *Credo,* si illa Missa id requirit, et cum commemoratione praecedentis Missae pro Sponso et Sponsa, et reliquis, quae pro communione, et complemento benedictionis in ea habentur.
+= If the blessing of the marriage is to be made on a Sunday, or on another feast day, let the Mass of the Sunday or of the feast be said, with the *Glory be to God on high* and the *Creed*, if that Mass requires it, and with a commemoration of the foregoing Mass for bridegroom and bride, and with the rest that is in it for the Communion and the completion of the blessing.
+~ On a Sunday or another feast day the Mass of the day is said, with the *Glória* and the *Credo* if that Mass has them, with a commemoration of the Mass for bridegroom and bride, and with all that this Mass has for their Communion and for the completion of the blessing.
+! From the Missal of 1939, p. 97*.
+%C362.94
+R Missæ pro Sponso et Sponsa prohibentur « a Dominica I. Adventus usque in diem Epiphaniæ, et a Feria IV. Cinerum usque in Octavam Paschatis inclusive ». (*Miss. in principio.*) Quibus temporibus neque addi potest pro eis Oratio in Missa currenti, neque Preces pro Benedictione Nuptiarum recitandæ. (*S. R. C.* 31 *Aug.* 1839.)
+= Masses for bridegroom and bride are forbidden « from the first Sunday of Advent until the day of the Epiphany, and from Ash Wednesday until the Octave of Easter inclusive ». (*Missal, at the beginning.*) At these times neither can a Prayer for them be added in the Mass of the day, nor are the prayers for the Blessing of the marriage to be recited. (*Sacred Congregation of Rites, 31 August 1839.*)
+~ The Mass for bridegroom and bride is forbidden from the first Sunday of Advent until the Epiphany inclusive, and from Ash Wednesday until the Octave day of Easter inclusive. At these times no prayer for them is added in the Mass of the day either, and the prayers of this blessing are not said (Cæremoniale, n. 362).
+
+== refectory | De Benedictione Mensæ | The Blessing of the Table in the Refectory
+@ven |  | Going to the Refectory
+%C1863.561
+?meal=dinner,fast,supper R Hora competenti, ante Prandium a Sacrista paucis ictibus Campana pulsetur, ut Fratres ad refectionem venire non tardent. Postmodum pulsetur cymbalum si cibus paratus sit, alioquin non pulsetur donec paratus sit. (*Const.*)
+= At the fitting hour, before dinner, let the bell be rung by the Sacristan with a few strokes, that the friars may not be slow in coming to the meal. Afterwards let the cymbal be struck if the food is ready; otherwise let it not be struck until it is ready. (*Constitutions.*)
+~ Before dinner the Sacristan rings the bell with a few strokes, that the friars may not be slow in coming to the meal. Then the cymbal is struck, but only when the food is ready.
+?meal=dinner,fast,supper R Pulsato cymbalo pro refectione, Fratres cum silentio et matura festinatione, veniant ad locum ubi debent manus abluere. Quibus ablutis, sedeant secundum ordinem suum super scamna extra Refectorium præparata. (*Ibid.*)
+= When the cymbal has been struck for the meal, let the friars come in silence and with seemly haste to the place where they are to wash their hands. When these are washed, let them sit according to their order on the benches prepared outside the refectory. (*Ibid.*)
+~ The friars come in silence and with seemly haste to wash their hands, and sit in their order on the benches outside the refectory.
+%C1864.561-562
+?meal=dinner,fast,supper R Tunc Prior incipiat Psalmum *De profundis,* stantibus omnibus et respondentibus alterum Versum.
+= Then let the Prior begin the Psalm *Out of the depths*, all standing and answering the next verse.
+~ The Prior begins this Psalm. All stand, and answer him verse by verse:
+?meal=dinner,fast,supper {PS129}
+%C1864.562
+?meal=dinner,fast,supper R Terminato Psalmo per *Requiem,* dicat Prior:
+= When the Psalm has been ended with *Eternal rest*, let the Prior say:
+~ The Prior says:
+%R207.164
+?meal=dinner,fast,supper V A porta ínferi.
+= From the gate of hell.
+! The Cæremoniale names the versicles and the prayer by their first words; they are whole here from the Breviaries.
+?meal=dinner,fast,supper A Erue Dómine ánimas eórum.
+= Deliver their souls, O Lord.
+?meal=dinner,fast,supper {DV}
+%R199.174
+?meal=dinner,fast,supper P Fidélium Deus ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas per ómnia sæcula sæculórum.
+= O God, the Creator and Redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission of all their sins: that through devout supplications they may obtain the pardon which they have always desired: Who livest and reignest for ever and ever.
+?meal=dinner,fast,supper {AM}
+%C1865.562
+?meal=dinner,fast,supper R Quo dicto, « ingrediatur Refectorium, et postquam Prælatus cum nola Refectorii breve signum fecerit, » (*Ord.*) ingrediantur Fratres Refectorium bini et bini minoribus præcedentibus. Cum fuerint in medio debent inclinare reverenter ad Crucem vel Imaginem quæ supra sedem Prioris collocata est, et postea ire ad loca sua ordinate.
+= When this has been said, « let him enter the refectory, and after the Prelate has made a short signal with the bell of the refectory, » (*Ordinarium*) let the friars enter the refectory two by two, the younger going first. When they are in the middle they must bow reverently to the Cross, or to the Image which is set over the Prior’s seat, and then go in order to their places.
+~ The Prelate goes in and gives a short signal with the bell of the refectory. The friars go in two by two, the younger first. In the middle they bow reverently to the cross or image over the Prior’s seat, and go in order to their places.
+?meal=dinner,fast,supper R « Dum autem ingrediuntur Prælatus pulset nolam non nimis breviter. Pulsatione finita, ille qui est notatus ad Responsoria Horarum vadens ante locum suum ad medium Refectorii dicat:
+= « And while they are going in let the Prelate ring the bell, not too briefly. When the ringing is ended, let him who is noted for the Responsories of the Hours, going before his place to the middle of the refectory, say:
+~ While they go in the Prelate rings the bell, not too briefly. Then the friar who is noted for the responsories of the Hours goes to the middle of the refectory and says:
+%S200.174
+?meal=dinner,fast,supper T <capbened.1> Benedícite.
+= Bless ye.
+%C1865.562
+?meal=dinner,fast,supper R Quo dicto, caput inclinet, et sic revertatur ad locum suum.
+= When this has been said, let him bow his head, and so go back to his place.
+~ He bows his head, and goes back to his place.
+@ant |  | The Blessing before the Meal
+%C1871.564
+?meal=supper R « Idem modus servetur in cœna, hoc excepto: quod ante comestionem dicitur Versus, *Edent pauperes,* et Lectori datur ab Hebdomadario, etiamsi Missam non celebravit, Benedictio: *Ad cœnam vitæ,* etc. Post comestionem vero dicitur Versus *Memoriam,* et *Benedictus Dominus in donis suis* (*Ord.*) et omnia perficiuntur in Refectorio (*Cærem.*) et non dicitur Antiphona prædicta.
+= « Let the same manner be kept at supper, with this exception: that before eating the verse *The poor shall eat* is said, and that the blessing *To the supper of eternal life*, etc., is given to the Reader by the Hebdomadary, even if he has not celebrated the Mass. And after eating the verse *He hath made a remembrance* is said, and *Blessed be the Lord in his gifts* (*Ordinarium*), and all is completed in the refectory (*Cæremoniale*), and the aforesaid antiphon is not said.
+~ At supper all is as at dinner, except this: the verse is *Edent páuperes*; the Hebdomadary blesses the Reader, even if he has not celebrated the Mass, with *Ad cenam vitæ ætérnæ*; after supper the verse is *Memóriam*, with *Benedíctus Deus in donis suis*; all is completed in the refectory; and the antiphon of our Lady is not said.
+! The Cæremoniale has “Benedictus Dominus in donis suis”; both Breviaries have “Benedíctus Deus in donis suis”, and so it stands below.
+%C1872.564
+?meal=fast R « *Quando autem jejunatur* ante comestionem dicitur: ℣. *Edent,* et datur Lectori Benedictio: *Mensæ cœlestis.* Post comestionem vero dicitur: ℣. *Memoriam,* et *Agimus tibi gratias;* cætera non mutantur. Prædictus modus per totum annum servatur, nisi quod in die Cœnæ, et Parasceves non dicitur *Gloria Patri,* etc.
+= « But when there is a fast, before eating the ℣. *The poor shall eat* is said, and the blessing *Of the heavenly table* is given to the Reader. And after eating the ℣. *He hath made a remembrance* is said, and *We give thee thanks*; the rest is not changed. This manner is kept through the whole year, except that on Maundy Thursday and Good Friday *Glory be to the Father*, etc., is not said.
+~ On a fast day, before the meal, the verse is *Edent páuperes* and the blessing of the Reader *Mensæ cæléstis*; after it the verse is *Memóriam*, and *Agimus tibi grátias* is said. The rest is not changed, the whole year through; but on Maundy Thursday and Good Friday the *Glória Patri* is not said.
+%C1865.562
+?meal=dinner,fast,supper R « Dicto vero *Benedicite,* tempore quo bis reficiuntur Fratres, Cantor, vel Succentor, secundum quod fuerit hebdomada, ad prandium incipiet: ℣. *Oculi Omnium,* et Conventus ipsum communiter prosequatur cum *Gloria Patri,* et *Kyrie eleison,* et *Pater noster.*
+= « When *Bless ye* has been said, at the time when the friars eat twice in the day, the Cantor or the Succentor, according to the week, shall at dinner begin the ℣. *The eyes of all*, and let the community carry it on together, with *Glory be to the Father*, and *Lord, have mercy*, and *Our Father*.
+~ [[meal=dinner|In the time when the friars eat twice in the day, at dinner, the]][[meal=fast,supper|The]] Cantor or the Succentor, as the week is his, begins this verse, and the community carries it on together, with the *Glória Patri*, the *Kyrie eléison* and the *Pater noster*:
+?meal=dinner {B mensa Oculi ómnium}
+?meal=fast,supper {B mensa Edent páuperes}
+?meal=dinner,supper {B mensa Glória Patri}
+?meal=fast&tri=no {B mensa Glória Patri}
+?meal=dinner,fast,supper {B mensa Kyrie eléison}
+?meal=dinner,fast,supper {B mensa *Pater noster}
+%C1865.562
+?meal=dinner,fast,supper R Deinde subjungat qui Missam celebravit in Conventu, verso vultu ad Imaginem:
+= Then let him who celebrated the Mass in the Convent add, his face turned towards the Image:
+~ Then the priest who celebrated the conventual Mass, his face turned towards the image:
+%S200.174
+?meal=dinner,fast,supper {ET}
+?meal=dinner,fast,supper {OR}
+?meal=dinner,fast,supper {B mensa Béne ✠ dic}
+%C1865.562
+?meal=dinner,fast,supper R tantum unam Crucem faciendo super omnes mensas.
+= making only one Cross over all the tables.
+~ He makes only one cross over all the tables.
+%S200.174
+?meal=dinner,fast,supper {AM}
+%C1866.562
+?meal=dinner,fast,supper R Responso *Amen,* « Qui lecturus est in mensa stans in medio Refectorii dicat:
+= When *Amen* has been answered, « let him who is to read at table, standing in the middle of the refectory, say:
+~ The one who is to read at table, standing in the middle of the refectory, says:
+%S200.174
+?meal=dinner,fast,supper T <capjube.2> Jube domne benedícere.
+= Pray, sir, a blessing.
+%C1866.562
+?meal=dinner,fast,supper R et Sacerdos prædictus, verso vultu ad Conventum, dat Benedictionem: *Mensæ cœlestis* (ad quam inclinent omnes usque ad genua).
+= and the said priest, his face turned towards the community, gives the blessing *Of the heavenly table* (at which let all bow to the knees).
+~ [[meal=supper|The Hebdomadary]][[meal=dinner,fast|The same priest]], his face turned towards the community, gives the blessing, and all bow to the knees:
+?meal=dinner,fast {B mensa Mensæ cæléstis}
+?meal=supper {B mensa Ad cenam vitæ}
+%S200.174
+?meal=dinner,fast,supper {AM}
+%C1866.562
+?meal=dinner,fast,supper R Responso *Amen,* Fratres se collocent per mensas, et Lector vadat ad locum in quo legendum est, et Fratribus collocatis, incipiat legere. » (*Ord.*)
+= When *Amen* has been answered, let the friars place themselves at the tables, and let the Reader go to the place where the reading is to be; and when the friars are placed let him begin to read. » (*Ordinarium.*)
+~ The friars take their places at the tables. The Reader goes to his place, and when they are in their places begins to read.
+?meal=dinner,fast,supper R Fratres autem maneant capite discooperto donec, lectis duobus versibus, signum fiat a Prælato.
+= And let the friars remain with heads uncovered until, when two verses have been read, the signal is given by the Prelate.
+~ The friars keep their heads uncovered until two verses have been read and the Prelate gives the signal.
+@pos |  | The Thanksgiving after the Meal
+%C1867.562-563
+?meal=dinner,fast,supper R Finito prandio, fit signum ad auferendum sal et panem; tunc omnes discooperiant caput, factoque iterum signo a Prælato cum nola, Lectio terminetur per *Tu autem Domine,* hoc proviso antequam signum faciat, quod sit idonea terminatio.
+= When dinner is ended the signal is given to take away the salt and the bread; then let all uncover their heads, and, the signal being given again by the Prelate with the bell, let the Reading be ended with *But thou, O Lord*, care being taken, before he gives the signal, that there is a fitting place to end.
+~ After the meal a signal is given to take away the salt and the bread, and all uncover their heads. The Prelate, taking care that the reading has come to a fitting place to end, gives the signal again with the bell, and the Reader ends:
+%B26.21
+?meal=dinner,fast,supper T Tu autem Dómine miserére nostri.
+= But thou, O Lord, have mercy upon us.
+?meal=dinner,fast,supper A Deo grátias.
+= Thanks be to God.
+%C1867.563
+?meal=dinner,fast,supper R Dicto autem *Deo gratias,* Prælatus stans in sede sua pulset nolam quousque magna pars Fratrum collocaverit se in locis suis ante mensas. Qui vero habent facere venias, ante terminationem pulsationis non faciant. »
+= And when *Thanks be to God* has been said, let the Prelate, standing in his seat, ring the bell until the greater part of the friars have placed themselves in their places before the tables. And those who have venias to make are not to make them before the end of the ringing. »
+~ The Prelate, standing in his seat, rings the bell until the greater part of the friars stand in their places before the tables. Those who have venias to make do not make them before the ringing ends.
+%C1868.563
+?meal=dinner,fast,supper R « Pulsatione terminata, Cantor vel Succentor prædictus incipiat ℣. *Confiteantur,* et Conventus communiter prosequatur, subjungens: *Gloria Patri. Sicut erat.*
+= « When the ringing is ended, let the said Cantor or Succentor begin the ℣. *Let them praise thee*, and let the community carry it on together, adding *Glory be to the Father. As it was.*
+~ The same Cantor or Succentor begins this verse, and the community carries it on together:
+?meal=dinner {B mensa Confiteántur tibi Dómine}
+?meal=fast,supper {B mensa Memóriam fecit}
+?meal=dinner,supper {B2 mensa Glória Patri}
+?meal=fast&tri=no {B2 mensa Glória Patri}
+%C1868.563
+?meal=dinner,fast,supper R Quo dicto, qui dedit Benedictionem, verso vultu ad Imaginem, quæ debet esse supra sedem Prioris in quolibet Refectorio, dicat: *Agimus tibi,* etc.
+= When this has been said, let him who gave the blessing, his face turned towards the Image which ought to be over the Prior’s seat in every refectory, say *We give thee thanks*, etc.
+~ Then the one who gave the blessing, his face turned towards the image, which ought to be over the Prior’s seat in every refectory:
+?meal=dinner,fast {B mensa Agimus tibi}
+?meal=supper {B mensa Benedíctus Deus in donis}
+%S201.175
+?meal=dinner,fast,supper {AM}
+%C1868.563
+?meal=dinner,fast,supper R « Deinde, responso *Amen,* Cantor vel Succentor prædictus incipiat Ps. *Miserere mei* (eo modo quo notatur), et Conventus ipsum prosequendo, utroque Choro alternatim suum Versum dicente, processionaliter, præcedentibus junioribus, ad Chorum vadat.
+= « Then, when *Amen* has been answered, let the said Cantor or Succentor begin the Psalm *Have mercy on me* (in the way in which it is noted), and let the community, carrying it on, the two choirs saying their verses in turn, go in procession to the choir, the younger going first.
+~ The same Cantor or Succentor begins this Psalm. [[meal=dinner,fast|The friars go in procession to the choir, the younger first, and carry it on, the two choirs saying their verses in turn:]][[meal=supper|The two choirs say their verses in turn, and all remains in the refectory:]]
+! “In the way in which it is noted”: the tone is that of the Processionarium (1913, p. 388) for the psalms before and after table.
+?meal=dinner,fast,supper {PSM}
+%C1869.563
+?meal=dinner,fast,supper R « Finito Psalmo cum *Gloria Patri,* subjungatur *Kyrie eleison,* communiter; deinde *Pater noster.* Quo dicto, subjungat Sacerdos prædictus, verso vultu ad Altare: ℣. *Et ne nos.* ℣. *Dispersit.* ℣. *Benedicam.* ℣. *In Domino laudabitur.* ℣. *Magnificate.* ℣. *Sit nomen Domini.* » Chorus respondeat.
+= « When the Psalm has been ended with *Glory be to the Father*, let *Lord, have mercy* be added in common; then *Our Father*. When this has been said, let the said priest add, his face turned towards the altar, the ℣. *And lead us not*, ℣. *He hath distributed*, ℣. *I will bless*, ℣. *In the Lord*, ℣. *O magnify*, ℣. *Blessed be the name of the Lord.* » Let the choir answer.
+~ All together say the *Kyrie eléison*, and the *Pater noster* silently. Then the same priest, his face turned towards the altar; the choir answers:
+%S201.176
+?meal=dinner,fast,supper T Kyrie eléison. Christe eléison. Kyrie eléison.
+= Lord, have mercy. Christ, have mercy. Lord, have mercy.
+?meal=dinner,fast,supper {ET}
+?meal=dinner,fast,supper {BP mensa Dispérsit, dedit 10}
+%C1869.563
+?meal=dinner,fast,supper R « Postea sine *Dominus vobiscum,* et sine *Oremus,* dicat Orationem *Retribuere.* » (*Ord.*) et *Benedicamus Domino.* ℟. *Deo gratias.*
+= « Afterwards, without *The Lord be with you* and without *Let us pray*, let him say the Prayer *Deign to reward*, » (*Ordinarium*) and *Let us bless the Lord.* ℟. *Thanks be to God.*
+~ Without *Dóminus vobíscum* and without *Orémus*:
+?meal=dinner,fast,supper {BP mensa Retribúere dignáre 4}
+%C1870.563
+?meal=dinner,fast&pas=no R Solet autem in multis Conventibus post *Benedicamus* dici communiter Ant. *Recordare;*
+= In many Convents, however, after *Let us bless the Lord* the antiphon *Remember* is wont to be said in common;
+~ In many convents this antiphon of our Lady is said here by all together:
+%P87
+?meal=dinner,fast&pas=no T <<caprecord> *Ant.* Recordáre Virgo mater, dum stéteris in conspéctu Dei, ut loquáris pro nobis bona, et ut avértas indignatiónem suam a nobis.
+= *Ant.* Remember, O Virgin Mother, when thou standest in the sight of God, to speak good things for us, and to turn away his indignation from us.
+! The Cæremoniale names the antiphon only; its words and its notes are those of the Processionarium (1913, p. 87; 1930, p. 88).
+%C1870.563-564
+?meal=dinner,fast&pas=yes R Tempore vero Paschæ et Ascensionis, dicitur Ant. *Regina Cœli,* et Versiculis additur *Alleluia.*
+= And in the time of Easter and of the Ascension the antiphon *Queen of heaven* is said, and *Alleluia* is added to the versicles.
+~ In many convents this antiphon of our Lady is said here by all together, in the time of Easter and of the Ascension:
+%B485.598
+?meal=dinner,fast&pas=yes T <<capregina> *Ant.* Regína cæli lætáre, allelúia: quia quem meruísti portáre, allelúia, resurréxit, sicut dixit, allelúia. Ora pro nobis Deum, allelúia.
+= *Ant.* Queen of heaven, rejoice, alleluia: for he whom thou wast made worthy to bear, alleluia, hath risen, as he said, alleluia. Pray for us to God, alleluia.
+%C1870.563
+?meal=dinner,fast R qua dicta, Hebdomadarius subjungat: ℣. *Post partum,* et Orationem *Protege.*
+= and when it has been said let the Hebdomadary add the ℣. *After childbirth*, and the Prayer *Protect*.
+~ The Hebdomadary adds:
+%R209.178
+?meal=dinner,fast V Post partum Virgo invioláta permansísti[[pas=yes|, allelúia]].
+= After childbirth, O Virgin, thou didst remain inviolate[[pas=yes|, alleluia]].
+?meal=dinner,fast A Dei Génitrix intercéde pro nobis[[pas=yes|, allelúia]].
+= O Mother of God, intercede for us[[pas=yes|, alleluia]].
+%R209.179
+?meal=dinner,fast P Prótege Dómine fámulos tuos subsídiis pacis: et beátæ Maríæ semper Vírginis patrocíniis confidéntes a cunctis hóstibus redde secúros.
+= Protect thy servants, O Lord, with the help of peace: and make them, as they trust in the patronage of blessed Mary ever Virgin, safe from all their enemies.
+%C1869.563
+?meal=dinner,fast,supper R Tunc Prælatus dicat more solito *Fidelium.* Quo dicto Fratres inclinati profunde, vel prostrati pro tempore, dicant secreto *Pater noster,* et facto signo discedant, nisi sequatur Nona.
+= Then let the Prelate say in the accustomed way *May the souls*. When this has been said let the friars, bowing profoundly, or prostrate according to the season, say silently the *Our Father*, and, the signal being given, let them depart, unless None follows.
+~ [[tri=no|The Prelate says *Fidélium*. ]]The friars, bowing profoundly, or prostrate according to the season, say the *Pater noster* silently, and at the signal go away, unless None follows:
+! This rubric stands in the book before the one on the antiphon; it is put here because the antiphon is said first, after “Benedicamus”.
+%S201.176
+?meal=fast R ¶ Feria tamen quinta in Cena Domini et Feria sexta in Parasceve non dicitur *Glória Patri,* neque *Fidélium ánimæ.*
+= ¶ But on Maundy Thursday and on Good Friday *Glory be to the Father* is not said, nor *May the souls of the faithful*.
+~ On Maundy Thursday and Good Friday neither *Glória Patri* nor *Fidélium ánimæ* is said.
+?meal=dinner,supper {BP mensa Fidélium ánimæ 2}
+?meal=fast&tri=no {BP mensa Fidélium ánimæ 2}
+@col | Ad Collationem | At Collation
+%C1873.564
+?meal=coll R *Ad Collationem.* Factis signis cum campana minore et cymbalo, Fratres ad collationem, tempore jejunii, in Refectorium conveniant, et cum Prælatus fecerit signum, in suis locis se collocent. (*Cærem.*)
+= *At Collation.* When the signals have been made with the smaller bell and the cymbal, let the friars, in the time of fasting, come together to the refectory for collation, and, when the Prelate has given the signal, place themselves in their places. (*Cæremoniale.*)
+~ In the time of fasting, when the smaller bell and the cymbal have given the signals, the friars come to the refectory for collation, and take their places when the Prelate gives the signal.
+?meal=coll R « Quo facto, ad signum Prælati, vel Hebdomadarii (si Prælatus, vel Supprior, vel Vicarius in Refectorio non fuerit) Lector aliquid lectione legere incipiat; deinde iterum facto signo a Prælato vel Hebdomadario, ut supra, dicat Lector:
+= « When this has been done, at the signal of the Prelate, or of the Hebdomadary (if neither the Prelate, nor the Subprior, nor a Vicar is in the refectory), let the Reader begin to read something; then, the signal being given again by the Prelate or the Hebdomadary, as above, let the Reader say:
+~ At the signal of the Prelate, or of the Hebdomadary if neither the Prelate nor the Subprior nor a Vicar is there, the Reader begins to read. At a second signal the Reader says:
+%S202.177
+?meal=coll T <capbened.1> Benedícite.
+= Bless ye.
+%C1873.564
+?meal=coll R et Hebdomadarius stando in loco suo unum tantum signum Crucis faciendo, det Benedictionem super potum:
+= and let the Hebdomadary, standing in his place, making only one sign of the Cross, give the blessing over the drink:
+~ The Hebdomadary, standing in his place, makes only one sign of the cross and blesses the drink:
+?meal=coll {BP coll Largítor ómnium 2}
+%C1873.564
+?meal=coll R « Postquam vero Fratres biberint, ad signum Prælati, vel Hebdomadarii, terminetur Lectio per *Tu autem.*
+= « And after the friars have drunk, at the signal of the Prelate or of the Hebdomadary, let the Reading be ended with *But thou*.
+~ When the friars have drunk, at the signal of the Prelate or the Hebdomadary the Reader ends:
+%B26.21
+?meal=coll T Tu autem Dómine miserére nostri.
+= But thou, O Lord, have mercy upon us.
+?meal=coll A Deo grátias.
+= Thanks be to God.
+%C1873.564
+?meal=coll R Postmodum dicto ab eo qui præest ℣. *Adjutorium.* ℟. *Qui fecit,*
+= Afterwards, when he who presides has said the ℣. *Our help*, ℟. *Who made*,
+~ He who presides says:
+%S202.177
+?meal=coll {AD}
+%C1873.564
+?meal=coll R Fratres in silentio vadant ad Ecclesiam, vel, si Completorium dictum fuerit, ad sua negotia, vel ad Dormitorium. » (*Ord.*)
+= let the friars go in silence to the church, or, if Compline has been said, to their own business, or to the dormitory. » (*Ordinarium.*)
+~ The friars go in silence to the church, or, if Compline has been said, to their work or to the dormitory.
+
+== rules | De Benedictionibus et sacris Reliquiis | Rules for Blessings, Journeys and Relics
+@itn | De Benedictione Itinerantium | The Blessing of Travellers
+%C1874.565
+R Si Fratres peregrinantur ad Limina Apostolorum, vel ad loca Terræ Sanctæ, vel ad alia loca sancta poterit benedici et eis tradi capsella et baculus secundum formulam in Collectario præscriptam.
+= If friars go on pilgrimage to the threshold of the Apostles, or to the places of the Holy Land, or to other holy places, a scrip and a staff can be blessed and given to them, according to the formula prescribed in the Collectarium.
+~ When friars go on pilgrimage to the threshold of the Apostles, to the Holy Land or to other holy places, a scrip and a staff can be blessed and given to them, with the formula of the Collectarium.
+! The words of this blessing stand only in the Collectarium of the Order. We have not found a copy of it yet.
+%C1875.565
+R Sequens Benedictio est impertienda (non tamen de necessitate) Fratribus tam exeuntibus ultra dietam, et extra Conventum per notabile tempus commoraturis, quam venientibus de via, sive de novo per assignationem missis, sive per transitum ad alium Conventum per aliquos dies declinantibus. (*Ex Cærem.*)
+= The following blessing is to be given (yet not of necessity) both to friars who go out farther than a day’s journey and are to stay outside the Convent for a notable time, and to those who come from the road, whether newly sent by assignation, or, in passing to another Convent, turning in for some days. (*From the Cæremoniale.*)
+~ The blessing for travellers is to be given, though it is not of necessity, to friars who go farther than a day’s journey and will be away from the convent for a notable time, and to friars who arrive: those newly assigned, and those who stop for some days on their way to another convent.
+%C1876.565
+R Dicti Fratres itinerare volentes accipiant Benedictionem ab aliquo Sacerdote, hoc modo: Prostratis Fratribus in modum veniæ in Choro, vel ante Crucifixum in Capitulo, Sacerdos qui daturus est Benedictionem incipiat Psalmum: *Levavi oculos meos;* et qui astant prosequantur secundum modum prænotatum in Rubrica de disciplinis.
+= Let the said friars who wish to set out receive the blessing from some priest, in this way: the friars being prostrate in the manner of the venia in the choir, or before the Crucifix in the Chapter, let the priest who is to give the blessing begin the Psalm *I have lifted up my eyes*; and let those who stand by carry it on in the way noted before in the rubric of the disciplines.
+~ Friars who set out receive the blessing from a priest: they lie prostrate as for the venia, in the choir or before the Crucifix in the Chapter, and he begins Psalm 120, which those who stand by carry on with him.
+! The whole blessing stands under Blessings: “Friars setting out” and “Friars coming home”. There too, in the words of the Breviaries, stand the blessing of the Master of the Order and of other superiors (Cæremoniale, nn. 1877-1881), the prayers of friars on a journey (nn. 1883-1885) and the blessing before a sermon (n. 1888).
+R Dicto autem *Gloria Patri, Kyrie* et *Pater noster,* subjungat Sacerdos prædictus: ℣. *Et ne nos.* ℣. *Salvos fac. Dominus vobiscum. Oremus. Adesto Domine,* etc. Postmodum ipsos aspergat Aqua benedicta, aliquo de astantibus sibi aspersorium deferente.
+= When *Glory be to the Father*, *Lord, have mercy* and *Our Father* have been said, let the said priest add the ℣. *And lead us not*, ℣. *Save*, *The Lord be with you*, *Let us pray*, *Hear, O Lord*, etc. Afterwards let him sprinkle them with holy water, one of those who stand by bringing him the sprinkler.
+~ Then come the *Pater noster*, the versicles and the prayer *Adésto Dómine*, and he sprinkles them with holy water; one of those who stand by brings him the sprinkler.
+R Circa venientes de via idem observetur, hoc excepto: quod pro eis dicatur Psalm. *Ad te levavi.* Oratio *Miserere quæsumus, Domine,* etc.
+= For those who come from the road let the same be observed, with this exception: that for them the Psalm *To thee have I lifted up* is to be said, and the Prayer *Have mercy, we beseech thee, O Lord*, etc.
+~ For those who arrive it is the same, with Psalm 122 and the prayer *Miserére, quæsumus Dómine*.
+@vis |  | The Arrival of the Visitator
+%C1882.567
+R Visitator cum primum pervenerit ad Conventum, accepta Benedictione, et facta brevi Oratione, convocari faciat Fratres ad Capitulum, ibique legi litteras suas, ut innotescat omnibus ejus auctoritas. Inde exponat succincte quæ intendit a Fratribus audire, tam circa essentialia Religionis et tria vota, quam circa cæremonialia et cæteras observantias Regulæ et Constitutionum.
+= As soon as the Visitator has come to the Convent, when he has received the blessing and made a short Prayer, let him have the friars called together to the Chapter, and his letters read there, that his authority may be known to all. Then let him set forth briefly what he means to hear from the friars, both on the essentials of Religion and the three vows, and on the ceremonies and the other observances of the Rule and the Constitutions.
+~ As soon as the Visitator arrives, he receives the blessing, prays briefly, and has the friars called to the Chapter. His letters are read there, that all may know his authority. He says briefly what he means to hear from the friars: on the essentials of Religion and the three vows, on the ceremonies, and on the other observances of the Rule and the Constitutions.
+R Postea super his faciat (viva voce) præceptum in virtute sanctæ obedientiæ, ut Fratres dicant sibi confidenter et zelo Religionis, absque ulla passione, quæ dicere tenentur. Inde vadat ad sepulturas Fratrum, infirmosque visitet, ut supra. Poterit etiam Visitator S. S. Sacramentum visitare, prout fieri solet in multis Provinciis.
+= Afterwards let him on these matters give a precept (by word of mouth) in virtue of holy obedience, that the friars tell him, with confidence and with zeal for Religion, without any passion, what they are bound to tell. Then let him go to the graves of the friars, and visit the sick, as above. The Visitator can also visit the Most Holy Sacrament, as is wont to be done in many Provinces.
+~ Then by word of mouth, in virtue of holy obedience, he commands the friars to tell him what they are bound to tell, with confidence and zeal for Religion, and without any passion. He goes to the graves of the friars and visits the sick. He can also visit the Most Holy Sacrament, as is the custom in many Provinces.
+@res | De Benedictionibus rerum | The Blessings of Things
+%C1889.569-570
+R Regulæ generales. « Noverit Sacerdos quarum rerum Benedictiones ad ipsum, et quæ ad Episcopum (aut Prælatum) suo jure pertineant, ne majoris dignitatis munera temere aut imperite umquam usurpet propria auctoritate. » (*Rituale Romanum.*)
+= General rules. « Let the priest know which things’ blessings belong to himself, and which by their own right to the Bishop (or Prelate), lest he ever rashly or ignorantly usurp by his own authority the functions of a higher dignity. » (*Roman Ritual.*)
+~ The priest must know which blessings belong to him, and which by right to the Bishop or Prelate, lest he rashly or ignorantly usurp by his own authority the functions of a higher dignity.
+%C1889.570
+R (1) Prælatis regularibus omnia et singula suorum Ordinum Ecclesias, Cœmeteria, Capitula et Oratoria ubicumque existentia, tam recepta quam recipienda, solemni benedictione benedicere valent, et idipsum possunt alii Fratres eorumdem Ordinum qui ad hoc in Capitulis generalibus fuerint deputati. (*Leo X. Const. Religionis suadet honestas.* 3 *Febr.* 1514.)
+= (1) Regular Prelates have power to bless with the solemn blessing all and every one of the Churches, Cemeteries, Chapters and Oratories of their Orders, wherever they are, both those received and those to be received, and the same can be done by other friars of the same Orders who have been deputed to this in the General Chapters. (*Leo X, Constitution “Religionis suadet honestas”, 3 February 1514.*)
+~ Prelates of the Order can bless with the solemn blessing all the churches, cemeteries, Chapters and oratories of their Orders, wherever they are, those they have and those they are still to receive; so can other friars deputed to it by a General Chapter (Leo X, 1514).
+! This and the two following are the book’s own footnote (1) on p. 570. It prints “Prælatis regularibus ... valent”, where the sense asks for “Prælati regulares”.
+R Item, Prælati nostri Ordinis possunt, ex privilegio, benedicere sacram supellectilem, scilicet: Tabernaculum, Crucem Altaris, Vestimenta sacerdotalia, Linteamina Altaris, Corporalia et similia, ad usum propriæ Ecclesiæ tantum.
+= Likewise the Prelates of our Order can, by privilege, bless the sacred furnishings, namely: the Tabernacle, the Cross of the Altar, the priestly Vestments, the linens of the Altar, the Corporals and the like, for the use of their own church only.
+~ By privilege the Prelates of our Order can bless a tabernacle, an altar cross, priestly vestments, altar linens, corporals and the like, but only for the use of their own church.
+R Sunt et aliæ Benedictiones quæ requirunt in Benedicente specialem facultatem ad communicandas indulgentias, prout est Benedictio Rosariorum, Candelarum Societatis S.S. Rosarii, Cinguli S. Thomæ Aquinatis, et similium.
+= There are also other blessings which require in him who blesses a special faculty for communicating indulgences, such as the blessing of Rosaries, of the Candles of the Society of the Most Holy Rosary, of the Girdle of Saint Thomas Aquinas, and the like.
+~ Other blessings need a special faculty to give the indulgences: those of rosaries, of the candles of the Society of the Most Holy Rosary, of the girdle of Saint Thomas Aquinas, and the like.
+%C1890.570
+R « Benedictiones autem variæ (quæ fiunt extra Missam) semper a Sacerdote cum Stola, (pro ratione temporis, *Rit. Rom.*) stando, discooperto capite dici debent. » (*Collect.*)
+= « The various blessings (which are made outside Mass) must always be said by the priest with a stole (according to the season, *Roman Ritual*), standing, with head uncovered. » (*Collectarium.*)
+~ Outside Mass the priest must always bless wearing a stole (of the colour of the season), standing, with his head uncovered.
+%C1891.570
+R Versiculi: *Adjutorium nostrum in nomine Domini.* ℟. *Qui fecit,* etc. *Dominus vobiscum.* ℟. *Et cum,* etc. præmittantur cuilibet ex Benedictionibus quæ in Collectario vel Missali reperiuntur. Deinde dicatur Oratio propria, una vel plures, prout suo loco notatum fuerit. Postea res aspergantur Aqua benedicta. (*Ibid.*)
+= Let the versicles *Our help is in the name of the Lord*, ℟. *Who made*, etc., *The Lord be with you*, ℟. *And with*, etc., be put before every one of the blessings which are found in the Collectarium or the Missal. Then let the proper Prayer be said, one or several, as is noted in its place. Afterwards let the things be sprinkled with holy water. (*Ibid.*)
+~ Before each blessing of the Collectarium or the Missal come *Adjutórium nostrum* and *Dóminus vobíscum* with their answers. Then the proper prayer or prayers are said, and the things are sprinkled with holy water.
+%C1892.570
+R « Cum Sacerdos aliquid benedicturus est habeat ministrum cum vase Aquæ benedictæ, et aspergillo et libro. Caveat ne Benedictionis causa ponat aliquid indecens super Altare, veluti esculenta; sed quod ejusmodi est ponatur super mensam commode loco præparatam. (*Rit. Rom.*)
+= « When the priest is about to bless something, let him have a server with a vessel of holy water, and a sprinkler and a book. Let him take care not to put for the sake of the blessing anything unbecoming on the altar, such as food; but let what is of that kind be put on a table prepared in a convenient place. (*Roman Ritual.*)
+~ A server stands by with a vessel of holy water, a sprinkler and the book. Nothing unbecoming, such as food, is put on the altar to be blessed; it is put on a table prepared in a convenient place.
+%C1893.570-571
+R *Quoad Regulas particulares* serventur a Sacerdote speciales Rubricæ quæ pro singulis Benedictionibus habentur, prout supra dictum est in Capite I de Rubricis propriis, et in libris Ritualibus exponuntur. Si qua autem facienda sit Benedictio, formam habens propriam quæ in nostris libris non reperitur, prout sunt Benedictiones reservatæ, facultatem habens benedicendi omnino utatur formula Ritualis Romani.
+= *As to the particular rules*, let the priest observe the special rubrics which there are for the several blessings, as was said above in Chapter I, On the Proper Rubrics, and as they are set forth in the Ritual books. But if a blessing is to be made which has a form of its own that is not found in our books, as are the reserved blessings, let him who has the faculty of blessing by all means use the formula of the Roman Ritual.
+~ For each blessing the priest keeps its own rubrics. If a blessing has a form of its own that is not in our books, as the reserved blessings have, the one who has the faculty must use the formula of the Roman Ritual.
+@rel | De sacris Reliquiis | The Holy Relics
+%C1894.571
+R Nec publicæ venerationi exponi, nec processionaliter deferri possunt Sanctorum Reliquiæ nisi fuerint ab Ordinario loci diligenter recognitæ, adprobatæ, et ejusdem Ordinarii firmatæ sigillis. Immo etiam Reliquiæ a Romano Pontifice approbatæ recognoscendæ sunt ab Ordinario loci priusquam venerationi exponantur.
+= The Relics of the Saints can be neither exposed to public veneration nor carried in procession unless they have been carefully examined and approved by the Ordinary of the place, and secured with the seals of the same Ordinary. Nay, even Relics approved by the Roman Pontiff are to be examined by the Ordinary of the place before they are exposed to veneration.
+~ Relics of the Saints can be exposed to public veneration, or carried in procession, only when the Ordinary of the place has carefully examined and approved them and sealed them with his seals. Even relics approved by the Pope must first be examined by the Ordinary of the place.
+R Quamobrem Reliquiis de quarum identitate certo non constat Ecclesiasticus cultus nullatenus est exhibendus. Multo minus, de Sanctis, ad quos eædem pertinere dicuntur licebit Festum peragere cum Officio et Missa. (V. n° 69 et seq.) (*S. R. C. et Gardell.* n° 4542.)
+= Wherefore to Relics of whose identity there is no certainty no ecclesiastical worship whatever is to be shown. Much less will it be allowed to keep a feast, with Office and Mass, of the Saints to whom they are said to belong. (See nn. 69 and following.) (*Sacred Congregation of Rites, and Gardellini, n. 4542.*)
+~ Relics whose identity is not certain may be shown no ecclesiastical worship whatever. Much less may a feast with Office and Mass be kept of the Saints to whom they are said to belong.
+%C1895.571
+R « An ante sacras Reliquias expositas unica solum lampas continuo ardere debeat? » — R: « Omnino debere, et super Altare saltem ardeant duo lumina; alias Reliquiæ non exponantur. » (*S. R. C.* 22 *Janv.* 1701.) Sacerdos in Missa privata sacris indutus paramentis potest Reliquias Sanctorum deosculandas præbere. (16 *Mart.* 1833.)
+= « Whether before holy Relics that are exposed only one lamp ought to burn continually? » — Answer: « By all means it ought, and on the altar let at least two lights burn; otherwise the Relics are not to be exposed. » (*Sacred Congregation of Rites, 22 January 1701.*) A priest vested in the sacred vestments can at a private Mass offer the Relics of the Saints to be kissed. (*16 March 1833.*)
+~ Before relics that are exposed a lamp must burn continually, and at least two lights on the altar; otherwise they are not to be exposed. A priest in vestments can offer the relics of the Saints to be kissed at a private Mass.
+%C1896.571-572
+R « Beatorum Reliquiæ in Processionibus minime circumferantur. » (*Decr. S. R. C.* 27 *Sept.* 1679) « Nec licet umquam Sanctorum Reliquias processionaliter sub Baldachino circumferre: tolerari tamen potest et permitti quod Lignum S.S. Crucis, aliaque instrumenta Dominicæ Passionis... deferantur *sub Baldachino,* dummodo tamen id fiat seorsim a Sanctorum Reliquiis. » (*S. R. C.* 27 *Maji* 1826.)
+= « Let the Relics of the Blessed by no means be carried round in processions. » (*Decree of the Sacred Congregation of Rites, 27 September 1679*) « Nor is it ever lawful to carry the Relics of the Saints round in procession under a canopy: yet it can be tolerated and permitted that the Wood of the Most Holy Cross, and the other instruments of the Lord’s Passion... be carried *under a canopy*, provided that it be done apart from the Relics of the Saints. » (*Sacred Congregation of Rites, 27 May 1826.*)
+~ Relics of the Blessed are not carried in processions. Relics of the Saints are never carried under a canopy; the Wood of the Holy Cross and the other instruments of the Passion may be, if it is done apart from the relics of the Saints.
+%C1896.572
+R « In Processionibus in quibus defertur S.S. Crucis Lignum tam Clerus quam sæculares detecto capite incedere debent; in aliis vero Processionibus in quibus deferuntur Reliquiæ vel Statuæ Sanctorum, tunc sæculares et Clerici illas deferentes detecto capite, alii vero possunt incedere tecto capite. » (*S. R. C.* 2 *Sept.* 1690.)
+= « In processions in which the Wood of the Most Holy Cross is carried both the clergy and seculars must walk with heads uncovered; but in other processions in which Relics or Statues of the Saints are carried, then the seculars and clerics who carry them must walk with heads uncovered, but the others can walk with heads covered. » (*Sacred Congregation of Rites, 2 September 1690.*)
+~ When the Wood of the Holy Cross is carried in procession, clergy and laity all walk with heads uncovered. When relics or statues of the Saints are carried, those who carry them walk with heads uncovered; the others may cover theirs.
+%C1897.572
+R Expleta Expositione, vel Processione, Benedictio potest impertiri populo cum Reliquia S. Crucis. Item post Processionem cum Reliquiis Sanctorum, prout supra jam dictum est. Quæcumque autem Reliquia a Celebrante stante, non autem genuflexo, si id fiat, thurificetur. (*Ibid.*)
+= When the exposition or the procession is over, the blessing can be given to the people with the Relic of the Holy Cross. Likewise after a procession with the Relics of the Saints, as has already been said above. And any Relic whatever, if this is done, is to be incensed by the celebrant standing, and not kneeling. (*Ibid.*)
+~ After the exposition or the procession the people can be blessed with the relic of the Holy Cross, and after a procession with the relics of the Saints. A relic, if it is incensed, is incensed by the celebrant standing, not kneeling.
+R Sanctorum Reliquiæ non sunt collocandæ super Altare in quo reipsa S.S. Sacramentum publicæ venerationi est expositum. (*S. R. C.* 2 *Sept.* 1741.) (V. adn. (1) ad n° 1753.)
+= The Relics of the Saints are not to be placed on the altar on which the Most Holy Sacrament is itself exposed to public veneration. (*Sacred Congregation of Rites, 2 September 1741.*) (See note (1) to n. 1753.)
+~ Relics of the Saints are not placed on an altar where the Most Holy Sacrament is exposed.

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Builds data/rites/*.json (the page rites.html, js/rites.js) from tools/rites/{penance,anointing,habit,blessings}.py and the penitential psalms.
+"""Builds data/rites/*.json (the page rites.html, js/rites.js) from tools/rites/*.py and the penitential psalms.
    python3 tools/rites/build.py          writes the files; every line must have Latin, English and its page, and its marks must be sound
    python3 tools/rites/build.py tokens   lists the variable words (Latin and English) for checking
    python3 tools/rites/build.py diff     lists the differences between the two editions of the anointing, line by line"""
 import json, os, re, sys, difflib
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D)); sys.path.insert(0, D)
-import penance, anointing, viaticum, commendation, burial, habit, veil, third, confrat, blessings, chant, need
-RITES = [penance.RITE, anointing.RITE, viaticum.RITE, commendation.RITE, burial.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, third.THIRD, third.CHILD, third.TERT, confrat.ROSARY, confrat.ANY, confrat.IMELDA, confrat.BENEF, blessings.RITE]
+import penance, anointing, viaticum, commendation, burial, habit, veil, third, confrat, blessings, caer, receptions, elections, chant, chant_rec, need
+RITES = [penance.RITE, anointing.RITE, viaticum.RITE, commendation.RITE, burial.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, third.THIRD, third.CHILD, third.TERT, confrat.ROSARY, confrat.ANY, confrat.IMELDA, confrat.BENEF, blessings.RITE] + caer.RITES + receptions.RITES + elections.RITES
 TOK = re.compile(r'\{([^{}]*)\}'); CASE = re.compile(r'\[\[([a-z]+)=([a-z,]+)\|(.*?)\]\]')
 KINDS = {'H', 'H2', 'R', 'V', 'A', 'P', 'O', 'F', 'T', 'S'}
 def check(r):
@@ -62,6 +62,7 @@ def psalms():
 if __name__ == '__main__':
     mode = sys.argv[1] if len(sys.argv) > 1 else ''
     for r in RITES: print(r['id'], check(r), 'lines')
+    for r in caer.HELD: print('(' + r['id'] + ', not on the site yet:', check(r), 'lines)')
     if mode == 'tokens':
         for r in RITES:
             seen = {}
@@ -89,6 +90,9 @@ if __name__ == '__main__':
     for e in blessings.RITE['editions'].values():
         for p in e['parts']: need.blessing(p)
     out('need.json', need.RITE)
+    for r in receptions.RITES + elections.RITES: chant_rec.tones(r)
+    chant.CH.update(chant_rec.CH)
+    assert not chant_rec.NEED, 'run python3 tools/rites/chant_rec.py first: ' + str(chant_rec.NEED[:3])
     for r in RITES:
         n = chant.tie(r); print(r['id'], 'lines with chant:', n) if n else None
         out(r['id'] + '.json', r)

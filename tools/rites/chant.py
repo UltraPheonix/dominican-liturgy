@@ -121,7 +121,7 @@ CH.update({
  'velanulo': dict(mode='7', src=P13 + 'p. 161', v=['(c3) A(i)nu(i)lo(i) su(i)o(g) (::) sub(i)ar(j)rhá(i)vit(hi) me(i) (;4) Dó(ij)mi(i)nus(i) me(i)us(gh) (;4) Je(ih)sus(f) Chri(e)stus,(e) (:) et(h) tan(h)quam(h) spon(fh)sam(g) (;4) de(f)co(e)rá(f)vit(f) me(h) co(gf)ró(e)na.(e) (::)']),
  'velinduit': dict(mode='7', src=P13 + 'pp. 161-162', v=['(c3) In(i)du(g)it(i) (::) me(j) Dó(i)mi(hi)nus(i) (;4) cy(i)cla(i)de(g) au(hi)ro(hg) tex(e)ta,(e) (:) et(h) im(h)mén(h)sis(h) mo(h)ní(f)li(h)bus(gf) (;4) or(ef)ná(g)vit(f) me.(e) (::)'])})
 def say(v):   # the words of a score, for comparing with the words of the rite
-    t = re.sub(r'\([^)]*\)', '', re.sub(r'<[^>]*>', '', v.replace('<sp>V/</sp>.', ''))).replace('‿', ' ')
+    t = re.sub(r'\([^)]*\)', '', re.sub(r'<[^>]*>', '', re.sub(r'<sp>[VR]/</sp>\.', '', v))).replace('‿', ' ')
     return norm(t)
 def norm(t): return re.sub(r'[^a-zà-ÿœǽ]', '', re.sub(r'\*[^*]*\*(?= [A-Z])', '', t).lower().replace('ae', 'æ').replace('oe', 'œ').replace('j', 'i'))
 SING = {   # the antiphons of the blessings that have a melody: how they begin, and the score
@@ -158,11 +158,13 @@ def tie(rite):
                 k = l.get('g') or l.get('s')
                 if not k: continue
                 n += 1; k, i = (k.split('.') + ['0'])[:2]
-                if l.get('g') and not k.startswith('vel'): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
-                a, b = say(CH[k]['v'][int(i)]), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
+                if l.get('g') and not k.startswith(('vel', 'cap', 'rec')): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
+                a, b = say(CH[k]['v'][int(i)].replace('*(', '(')), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
                 assert a == b, (rite['id'], p['id'], k, i, a, b)
             assert hy in (0, 7) and td in (0, 29), (hy, td)
     return n
+import caer
+CH.update(caer.build_chant())   # the tones and antiphons of the rites of the Cæremoniale
 def files():
     json.dump(CH, open(os.path.join(W, 'data/rites/chant.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     head = lambda name, part, mode, book, note: 'name:%s;\noffice-part:%s;\nmode:%s;\nbook:%s;\ntranscriber:Read from the pages for dominicanrite.com, 22 December 2026;\ncommentary:%s;\n%%%%\n' % (name, part, mode, book, note)

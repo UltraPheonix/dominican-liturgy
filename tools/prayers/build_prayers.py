@@ -4,6 +4,8 @@ import html, os, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from prayers_data import PARTS
 from prayers_published import SOURCES, PUB
+import prayers_brev
+PARTS = PARTS + prayers_brev.PARTS   # the preparation and the thanksgiving of the Order's Breviaries (1909, 1924)
 ROOT = os.path.join(H, '..', '..')
 E = html.escape
 import re
@@ -38,7 +40,7 @@ for pid, la, en, rub, items in PARTS:
             paras = [(a, b) for (a, _), b in zip(paras, pub[1])]
             s.append('<p class="pr-srcline">English: %s.</p>' % E(SOURCES[pub[0]]))
         else:
-            s.append('<p class="pr-srcline ai">English: AI translation (Claude), not yet checked by a human translator.</p>')
+            s.append('<p class="pr-srcline%s">English: %s</p>' % (('', 'Douay-Rheims.') if re.match(r'Psalmus|Aña Trium', hla) else (' ai', 'AI translation (Claude), not yet checked by a human translator.')))
         verse = any('\n' in a for a, b in paras)
         for a, b in paras:
             s.append('<div class="pr-pair%s"><p class="pr-la" lang="la">%s</p><p class="pr-en" lang="en">%s</p></div>' % (' pr-verse' if verse else '', txt(a), txt(b)))
@@ -81,8 +83,8 @@ page = '''<!DOCTYPE html>
   <main class="prose">
     <h1>Orationes Sacerdotis</h1>
     <p class="pr-src">The prayers of the priest from the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), pp. 57&ndash;64:
-      at the washing of the hands and the vesting, and before and after Mass, with English translations.</p>
-    <p class="ai-note">Where a published English translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin.
+      at the washing of the hands and the vesting, and before and after Mass, with English translations; and the preparation and the thanksgiving of the Order&rsquo;s Breviaries of 1909 (vol. 1, pp. 226*&ndash;232*) and 1924 (pp. 189*&ndash;196*).</p>
+    <p class="ai-note">Where a published English translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal and of the Breviary; where the two differ, follow the Latin.
       The rubrics of the vesting are in the <a href="rubrics.html#praeparatio">Rubrics</a>.</p>
     <details class="lib-toc hide-print"><summary>Contents</summary><ol class="pr-toc">%s</ol></details>
     <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
@@ -97,5 +99,13 @@ page = '''<!DOCTYPE html>
 </body>
 </html>
 ''' % (''.join(toc), '\n    '.join(body))
-open(os.path.join(ROOT, 'prayers.html'), 'w', encoding='utf8').write(page)
-print('prayers.html', len(page))
+# The page has been changed by hand since (the head, the splash screens, the scripts): what stands there stays, and only the introduction, the contents and the prayers are put in anew.
+F = os.path.join(ROOT, 'prayers.html')
+if os.path.exists(F):
+    old = open(F, encoding='utf8').read()
+    def cut(t): a = t.index('<p class="pr-src">'); return a, t.index('</p>', a) + 4
+    def toc_(t): a = t.index('<ol class="pr-toc">'); return a, t.index('</ol></details>', a)
+    def body_(t): a = t.index('<h2 class="pr-ph"'); return a, t.index('</main>', a)
+    for f in (body_, toc_, cut): (a, b), (c, d) = f(old), f(page); old = old[:a] + page[c:d] + old[b:]
+    page = old.replace('The Latin is the text of the Missal; where', 'The Latin is the text of the Missal and of the Breviary; where')
+open(F, 'w', encoding='utf8').write(page)

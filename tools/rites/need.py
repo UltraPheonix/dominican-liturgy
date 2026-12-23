@@ -71,6 +71,11 @@ RITE = {
  'habit': dict(wear='The cappa: the one who receives, and the one who is received', have='The clothes of the Order; holy water'),
  'profession': dict(wear='The cappa: the one who receives, and the one who is professed', have='The book of the Constitutions; holy water'),
  'veil': dict(have='The veil, candles, and a cushion before the altar'),
+ # the rites of the Cæremoniale (caer_text.txt): 1869, nn. 1808, 1810-1811 (pp. 538-541); 1860 (p. 559), Formularium 1913, p. 122; Breviarium 1909, pp. 236*, 239*
+ 'magister': dict(who='The Promoter: the Provincial, or some grave Father', have='A ring and a black biretta; the letters of institution; letters patent for the new Master'),
+ 'excom': dict(who='A priest who has leave from him who can give it', have='A discipline or a rod'),
+ 'excom@era=new': dict(who='A priest to whom the Superior has given power to absolve from the excommunication', have='A rod or cords'),
+ 'visit': dict(who='The elder of the friars, who must be a priest', have='Holy water'),
  # (Formularium 1913, pp. 74, 76, 81-82; Cæremoniale 1869, nn. 1812-1815)
  'third': dict(who='A priest who has faculty from the Master General or the Provincial', wear='The cappa of the Order and a stole', have='The habit, laid at the Epistle side; two candles lighted on the altar, a candle and holy water carried by the server; where it is the custom, a lighted candle for each one received'),
  'third@act=prof': dict(have='Two candles lighted on the altar, a candle and holy water carried by the server; where it is the custom, a lighted candle and the book of the Rule for each one professed; the book of professions, and the document for each'),
@@ -95,4 +100,19 @@ RITE = {
  'imelda': dict(who='A priest to whom the faculties are entrusted', have='The medal of Blessed Imelda; holy water; the sheet which attests the enrolment'),
  # (1869, nn. 1824-1829)
  'benefits': dict(who='The Prior, or one who holds his place; the Provincial for his Province, the Master for the whole Order', have='The book of the Rule and Constitutions, made ready by the Sacristan'),
- 'benefits@pers=high': dict(have='')}
+ 'benefits@pers=high': dict(have=''),
+ # (Processionarium 1913, pp. 135-137; 1930, pp. 138-141)
+ 'convent': dict(who='The Prior sent with the friars, or one he names', have='Holy water and the cross'),
+ # (1913, pp. 138-143; 1930, pp. 141-146)
+ 'legate': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another is present, he is asked to do it',
+                have='Holy water and the sprinkler, a thurible and incense, the cross, the book of the Gospels, the book for the office; a place in the choir or on the steps where the Legate can kneel'),
+ 'prince': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another is present, he is asked to do it',
+                have='Holy water and the sprinkler, a thurible and incense, the cross, the book of the Gospels, the book for the office; a place in the choir or on the steps where he can kneel'),
+ # (1930, pp. 459-462)
+ 'prelate': dict(wear='As for a Legate: the Superior in a stole over the cappa, or in a silk cope with the ministers in surplices', who='The Superior receives him',
+                 have='Holy water and the sprinkler, a thurible and incense, the cross, the book of the Gospels'),
+ 'prelate@pvis=yes': dict(wear='The Pontiff: amice, violet (or black) stole and cope, and the simple mitre; for the visit of the church, a white stole and cope. The Superior, to receive him, as for a Legate',
+                         have='Holy water and the sprinkler, a thurible and incense, the cross, two candles, the book of the Gospels; the new ornaments to be blessed'),
+ # (1913, pp. 143-146; 1930, pp. 146-149)
+ 'master': dict(who='The Provincial who holds the first place', have='The record of the election, to be read in the Chapter'),
+ 'prior': dict(who='The one who holds the first place', have='The record of the election, to be read in the Chapter')}
