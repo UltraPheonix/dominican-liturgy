@@ -71,7 +71,7 @@
 0,
 "",
 0,
-"The chant has the words of the Antiphonary: “vitam ei” for “ei vitam”."
+"The chant has the words of the Antiphonary: “in morte” for “morte”, “vitam ei” for “ei vitam”."
 ],
 "intribulationelapidumseprementiumpositusmilliapopulisecircumdantisnontimuitquiasusceptoremsuumiesumuteumsalvumfaceretexsurgereincaelovidit": [
 "J1-454-1",
@@ -215,7 +215,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “tuórum velut” for “velut”.",
 "vindicadominesanguinemsanctorumtuorumquieffususestetnoneratquisepeliret"
 ],
 "reeffuderuntsanguinemsanctorumvelutaquamincircuituierusalem_vindicadominesanguinemsa": [
@@ -225,7 +225,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “tuórum velut” for “velut”.",
 "vindicadominesanguinemsanctorumtuorumquieffususestetnoneratquisepeliret"
 ],
 "reistisuntsanctiquipassisuntproptertedominevindicaeos": [
@@ -271,7 +271,11 @@
 "cantatedeopsalmumdicitenominieiusiterfaciteeiquiascenditsuperoccasumdominusnomenilli": [
 "J1-501-10",
 "1",
-0
+0,
+0,
+"",
+0,
+"The chant has the words of the Antiphonary: “Dómino” for “Deo”."
 ],
 "magnificatedominummecumetexaltemusnomeneiusinidipsum": [
 "J1-499-5",

@@ -71,7 +71,7 @@
 0,
 "",
 0,
-"The chant has the words of the Antiphonary: “vitam ei” for “ei vitam”."
+"The chant has the words of the Antiphonary: “in morte” for “morte”, “vitam ei” for “ei vitam”."
 ],
 "intribulationelapidumseprementiumpositusmilliapopulisecircumdantisnontimuitquiasusceptoremsuumiesumuteumsalvumfaceretexsurgereincaelovidit": [
 "J1-454-1",
@@ -215,7 +215,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “tuórum velut” for “velut”.",
 "vindicadominesanguinemsanctorumtuorumquieffususestetnoneratquisepeliret"
 ],
 "reeffuderuntsanguinemsanctorumvelutaquamincircuituierusalem_vindicadominesanguinemsa": [
@@ -225,7 +225,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “tuórum velut” for “velut”.",
 "vindicadominesanguinemsanctorumtuorumquieffususestetnoneratquisepeliret"
 ],
 "reistisuntsanctiquipassisuntproptertedominevindicaeos": [
@@ -271,7 +271,11 @@
 "cantatedeopsalmumdicitenominieiusiterfaciteeiquiascenditsuperoccasumdominusnomenilli": [
 "J1-501-10",
 "1",
-0
+0,
+0,
+"",
+0,
+"The chant has the words of the Antiphonary: “Dómino” for “Deo”."
 ],
 "magnificatedominummecumetexaltemusnomeneiusinidipsum": [
 "J1-499-5",
@@ -1929,7 +1933,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “consílium” for “concílium”.",
 "dicetureiquidsuntplagaeistaeinmediomanuumtuarumfoderuntmanusmeasetpedesmeos"
 ],
 "requoniamcircumdederuntmecanesmulticonciliummalignantiumobseditme_dicetureiquidsuntplagaei": [
@@ -1939,7 +1943,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “consílium” for “concílium”.",
 "dicetureiquidsuntplagaeistaeinmediomanuumtuarumfoderuntmanusmeasetpedesmeos"
 ],
 "tressuntquitestimoniumdantinterraspiritusaquaetsanguisethitresunumsunt": [
@@ -3051,7 +3055,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “regem” for “reges”.",
 "populemeusquidfecitibiautinquocontristaviterespondemihiettudedisticapitimeospineamcoronametpercussistiarundinecaputmeum"
 ],
 "reegoproptertechananaeorumregespercussietdeditibisceptrumregale_populemeusquidfecitibiau": [
@@ -3061,7 +3065,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “regem” for “reges”.",
 "populemeusquidfecitibiautinquocontristaviterespondemihiettudedisticapitimeospineamcoronametpercussistiarundinecaputmeum"
 ],
 "reegopropterteflagellaviaegyptumcumprimogenitissuis": [
@@ -3091,7 +3095,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “salutári” for “salútis”.",
 "populemeusquidfecitibiautinquocontristaviterespondemihiettumepotastifelleetaceto"
 ],
 "reegotepotaviaquasalutisdepetra_populemeusquidfecitibiau": [
@@ -3101,7 +3105,7 @@
 1,
 "",
 0,
-0,
+"The chant has the words of the Antiphonary: “salutári” for “salútis”.",
 "populemeusquidfecitibiautinquocontristaviterespondemihiettumepotastifelleetaceto"
 ],
 "refactusestobediens": [
@@ -5044,7 +5048,7 @@
 1,
 "",
 0,
-"The chant has the words of the Antiphonary: “dixit Angelus Ráphaël vos autem benedícite Dóminum” for “vos autem benedícite Deum”.",
+"The chant has the words of the Antiphonary: “dixit Angelus Ráphaël vos autem benedícite Dóminum” for “vos autem benedícite Deum”, “narráte” for “enarráte”.",
 ""
 ],
 "adoramustechristeetbenedicimustibiquiapercrucemtuamredemistimundum": [
@@ -5157,7 +5161,7 @@
 0,
 "",
 0,
-"The chant has the words of the Antiphonary: “tuis” for “virginitátis”."
+"The chant has the words of the Antiphonary: “es” for “est”, “tuis” for “virginitátis”."
 ],
 "militesplectentescoronamdespinisimposueruntsupercaputeius": [
 "J2-592-14",
@@ -5636,7 +5640,7 @@
 1,
 "",
 0,
-"The chant has the words of the Antiphonary: “post” for “autem post”.",
+"The chant has the words of the Antiphonary: “post” for “autem post”, “baptízo” for “baptizávi”.",
 "egobaptizavivosaquailleautembaptizabitvosspiritusanctocuiusnonsumdignuscorrigiamcalceamentorumsolvere"
 ],
 "remeoportetminuiillumautemcrescerequiautempostmevenitantemefactusest_egobaptizavivosaquaillea": [
@@ -5646,7 +5650,7 @@
 1,
 "",
 0,
-"The chant has the words of the Antiphonary: “post” for “autem post”.",
+"The chant has the words of the Antiphonary: “post” for “autem post”, “baptízo” for “baptizávi”.",
 "egobaptizavivosaquailleautembaptizabitvosspiritusanctocuiusnonsumdignuscorrigiamcalceamentorumsolvere"
 ]
 }
