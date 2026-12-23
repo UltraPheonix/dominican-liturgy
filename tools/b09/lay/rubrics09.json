@@ -1,0 +1,2614 @@
+{
+"_about": "rubrics of the 1909 Breviary, read by eye into tools/b09/fix/*.json, that stood on no day: dates, Hour, heading after which it stands (\"\" = before the Hour, END = at the end), Latin of the book, English (own translation, AI), page or source key",
+"t": [
+[
+[
+"2026-12-24",
+"2027-12-24"
+],
+"Mat",
+"",
+"Non dicatur Officium quotidianum beatæ Mariæ Virginis.",
+"The daily Office of the blessed Virgin Mary is not said.",
+"v1 pdf 281-284 (book p. 195-198)"
+],
+[
+[
+"2026-12-24",
+"2027-12-24"
+],
+"Mat",
+"Responsorium iij",
+"Non repetatur prædictum ℟. Sanctificámini fílii Israel., nisi Dominica fuerit.",
+"The foregoing ℟. Sanctificámini fílii Israel. is not repeated, unless it be Sunday.",
+"v1 pdf 281-284 (book p. 195-198)"
+],
+[
+[
+"2026-12-24",
+"2027-12-24"
+],
+"Mat",
+"Responsorium iij",
+"Non dicatur Canticum Te Deum laudámus.",
+"The Canticle Te Deum laudámus is not said.",
+"v1 pdf 281-284 (book p. 195-198)"
+],
+[
+[
+"2026-12-24",
+"2027-12-24"
+],
+"Lau",
+"",
+"Hac die in Laudibus et deinceps usque ad Vesperas exclusive fiat Officium sicut in festo Duplici.",
+"On this day at Lauds, and from then until Vespers exclusive, let the Office be made as on a Duplex feast.",
+"v1 pdf 281-284 (book p. 195-198)"
+],
+[
+[
+"2026-12-24",
+"2027-12-24"
+],
+"Lau",
+"Oratio",
+"Hæc Oratio dicitur ad Tertiam, Sextam, Nonam et Vesp.",
+"This prayer is said at Terce, Sext, None and Vespers.",
+"v1 pdf 281-284 (book p. 195-198)"
+],
+[
+[
+"2026-12-25",
+"2027-12-25"
+],
+"Mat",
+"Hymnus",
+"Ista Stropha Glória tibi Dómine, Qui natus es de Vírgine. dicatur ad omnes Hymnos ejusdem metri, etiam in festis Sanctorum, usque ad Epiphaniam exclusive.",
+"This strophe Glória tibi Dómine, Qui natus es de Vírgine. is to be said at all hymns of the same metre, even on feasts of Saints, until the Epiphany exclusive.",
+"v1 pdf 285-302 (book p. 199-216)"
+],
+[
+[
+"2026-12-25",
+"2027-12-25"
+],
+"Mat",
+"Te Deum",
+"Canticum Te Deum., pag. 16. Finito Te Deum., si Missa immediate non sequatur, dicatur: ℣. Puer natus est nobis. ℟. Et fílius datus est nobis. ℣. Deus in adjutórium meum inténde. ℟. Dómine ad adjuvándum me festína. Glória Patri... Sicut erat... Allelúia.",
+"The Canticle Te Deum., p. 16. When the Te Deum. is finished, if the Mass do not follow at once, let there be said: ℣. A child is born to us. ℟. And a son is given to us. ℣. O God, come to my assistance. ℟. O Lord, make haste to help me. Glory be to the Father... As it was in the beginning... Alleluia.",
+"v1 pdf 285-302 (book p. 199-216)"
+],
+[
+[
+"2026-12-25",
+"2027-12-25"
+],
+"Pri",
+"Responsorium breve",
+"Ad Primam. ℟. Jesu Christe. ℣. Qui natus es de Vírgine María. Iste ℣. dicatur quotidie ad Primam, etiam in festis Sanctorum, usque ad Epiphaniam exclusive.",
+"At Prime. ℟. Jesu Christe. ℣. Who wast born of the Virgin Mary. This ℣. is to be said daily at Prime, even on feasts of Saints, until the Epiphany exclusive.",
+"v1 pdf 285-302 (book p. 199-216)"
+],
+[
+[
+"2026-12-25",
+"2027-12-25"
+],
+"Ter",
+"Oratio",
+"Hæc Oratio dicatur etiam ad Sextam, Nonam et ij. Vesperas.",
+"This prayer is to be said also at Sext, None and II Vespers.",
+"v1 pdf 285-302 (book p. 199-216)"
+],
+[
+[
+"2026-12-25",
+"2027-12-25"
+],
+"Ves",
+"<Capitulum",
+"Prædicti Psalmi cum suis Antiphonis dicantur quotidie ad Vesperas infra Octavam Nativitatis, etiam in festis Sanctorum.",
+"The foregoing psalms with their antiphons are to be said daily at Vespers within the Octave of the Nativity, even on feasts of Saints.",
+"v1 pdf 285-302 (book p. 199-216)"
+],
+[
+[
+"2026-12-25",
+"2027-12-25"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"Prædictæ Antiphonæ [Completorii] dicantur quotidie in Completorio usque ad Vigiliam Epiphaniæ.",
+"The foregoing antiphons [of Compline] are to be said daily at Compline until the Vigil of the Epiphany.",
+"v1 pdf 285-302 (book p. 199-216)"
+],
+[
+[
+"2026-12-30",
+"2027-12-30"
+],
+"Mat",
+"",
+"Si proxima dies post festum S. Thomæ Episcopi et Martyris Dominica aut Sabbatum non fuerit, hoc modo fiat Officium.",
+"If the day next after the feast of Saint Thomas, Bishop and Martyr, be not Sunday or Saturday, let the Office be made in this way.",
+"v1 pdf 308-312 (book p. 222-226)"
+],
+[
+[
+"2026-12-30",
+"2027-12-30"
+],
+"Lau",
+"Memoria Dominicæ",
+"Si festum Nativitatis Domini, vel S. Stephani, vel S. Joannis, vel SS. Innocentium, vel S. Thomæ in Dominica evenerit, illa die de Dominica nihil fiat; sed in crastino S. Thomæ legatur in Matutinis Homilia Dominicæ; et post Memorias de Sanctis, in Laudibus fiat Memoria de Dominica per Aña Dum médium., ℣. Notum fecit Dóminus. et Orationem Omnípotens sempitérne Deus, dírige actus nostros.; in Vesperis vero per Aña Erant Joseph et María., ℣. Verbum caro factum est. et Orationem prædictam. Quæ omnia infra per extensum ponuntur.",
+"If the feast of the Nativity of the Lord, or of Saint Stephen, or of Saint John, or of the Holy Innocents, or of Saint Thomas fall on Sunday, let nothing be made of the Sunday on that day; but on the morrow of Saint Thomas let the Homily of the Sunday be read at Matins; and after the Memoriae of the Saints, let a Memoria of the Sunday be made at Lauds by the antiphon Dum médium., ℣. Notum fecit Dóminus. and the prayer Omnípotens sempitérne Deus, dírige actus nostros.; and at Vespers by the antiphon Erant Joseph et María., ℣. Verbum caro factum est. and the foregoing prayer. All these are set down below at length.",
+"v1 pdf 303-308 (book p. 217-222)"
+],
+[
+[
+"2026-12-30",
+"2027-12-30"
+],
+"Lau",
+"<Capitulum",
+"Ad Laudes: Psalmus Dóminus regnávit. cum ceteris, pag. 17. Prædicta Aña Quem vidístis. dicatur etiam ad Primam.",
+"At Lauds: Psalm Dóminus regnávit. with the rest, p. 17. The foregoing antiphon Quem vidístis. is to be said also at Prime.",
+"v1 pdf 308-312 (book p. 222-226)"
+],
+[
+[
+"2026-12-30",
+"2027-12-30"
+],
+"Ves",
+"",
+"Ad Vesperas. Antiphonæ super Psalmos et Psalmi ut in ij. Vesperis Nativitatis Domini, pag. 214. Capitulum, Hymnus et quæ sequuntur erunt de j. Vesperis S. Silvestri, ut die xxxj. Decembris notatum est. Memoria fiat de Octavis Nativitatis, S. Stephani, S. Joannis et SS. Innocentium, ut eadem die xxxj. Decembris in j. Vesperis notatum est. Ultimo fiat Memoria de Dominica infra Octavam Nativitatis Domini.",
+"At Vespers. The antiphons over the psalms and the psalms as in II Vespers of the Nativity of the Lord, p. 214. The chapter, hymn and what follows shall be of I Vespers of Saint Silvester, as is noted on the 31st day of December. Let a Memoria be made of the Octaves of the Nativity, of Saint Stephen, of Saint John and of the Holy Innocents, as is noted on the same 31st day of December at I Vespers. Last let a Memoria be made of the Sunday within the Octave of the Nativity of the Lord.",
+"v1 pdf 308-312 (book p. 222-226)"
+],
+[
+[
+"2027-01-02"
+],
+"Mat",
+"",
+"Si Dominica non fuerit. Non dicitur Officium quotidianum B. Mariæ Virginis.",
+"If it be not Sunday. The daily Office of the blessed Virgin Mary is not said.",
+"v1 pdf 873-876 (book pp. 787-790); II Vespers as pp. 786-787"
+],
+[
+[
+"2027-01-04"
+],
+"Mat",
+"",
+"Si Dominica non fuerit. Non dicitur Officium quotidianum B. Mariæ Virginis.",
+"If it be not Sunday. The daily Office of the blessed Virgin Mary is not said.",
+"v1 pdf 888-890 (book pp. 802-804); Little Hours and II Vespe"
+],
+[
+[
+"2027-01-05"
+],
+"Mat",
+"",
+"Si hac die Dominica non fuerit, ita fiat Officium:",
+"If this day be not Sunday, let the Office be made thus:",
+"v1 pdf 330-332 (book p. 244-246)"
+],
+[
+[
+"2027-01-06"
+],
+"Lau",
+"Hymnus",
+"Hæc Stropha Glória tibi Dómine, qui apparuísti. dicatur in fine omnium Hymnorum ejusdem metri, etiam de Sanctis per Octavam Epiphaniæ, nisi aliter notetur.",
+"This strophe Glória tibi Dómine, qui apparuísti. is to be said at the end of all hymns of the same metre, even of the Saints, through the Octave of the Epiphany, unless it be noted otherwise.",
+"v1 pdf 332-345 (book p. 246-259)"
+],
+[
+[
+"2027-01-06"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"Prædictæ Antiphonæ [Completorii] dicantur quotidie in Completorio usque ad diem Octavam Epiphaniæ inclusive, etiam in festis Sanctorum, nisi aliter notetur.",
+"The foregoing antiphons [of Compline] are to be said daily at Compline until the Octave day of the Epiphany inclusive, even on feasts of Saints, unless it be noted otherwise.",
+"v1 pdf 332-345 (book p. 246-259)"
+],
+[
+[
+"2027-01-06"
+],
+"Mat",
+"Incipit",
+"Ad Matutinum. Non dicatur Invitatorium, neque Hymnus, sed statim post Dómine lábia mea apéries. et Deus in adjutórium. incipiatur In I. Nocturno Psalmus 28. Afférte Dómino.",
+"At Matins. Neither Invitatory nor hymn is said, but immediately after Dómine lábia mea apéries. and Deus in adjutórium. let there be begun, in the first Nocturn, Psalm 28. Afférte Dómino.",
+"v1 pdf 332-345 (book p. 246-259)"
+],
+[
+[
+"2027-01-06"
+],
+"Pri",
+"Responsorium breve",
+"Ad Primam: ℟. Jesu Christe. ℣. Qui apparuísti hódie. Et dicatur quotidie usque ad diem Octavam inclusive, etiam in festis Sanctorum, nisi aliter notetur.",
+"At Prime: ℟. Jesu Christe. ℣. Who hast appeared to-day. And let it be said daily until the Octave day inclusive, even on feasts of Saints, unless it be noted otherwise.",
+"v1 pdf 332-345 (book p. 246-259)"
+],
+[
+[
+"2027-01-06"
+],
+"Ter",
+"Responsorium breve",
+"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia., etiam in festis Sanctorum.",
+"And so from then until the morrow of the Octave day of the Epiphany exclusive let the responsories of the Hours be said daily with double Alleluia, even on feasts of Saints.",
+"v1 pdf 332-345 (book p. 246-259)"
+],
+[
+[
+"2027-01-06"
+],
+"Mat",
+"In III Nocturno",
+"Prædicta Aña Veníte adorémus. cum suo Psalmo Veníte exsultémus. hodie tantum dicatur. Infra Octavam, loco Psalmi Veníte exsultémus. dicatur sequens Psalmus Fundaménta.",
+"The foregoing antiphon Veníte adorémus. with its psalm Veníte exsultémus. is said only to-day. Within the Octave, in place of the psalm Veníte exsultémus. let the following psalm Fundaménta. be said.",
+"v1 pdf 332-345 (book p. 246-259)"
+],
+[
+[
+"2027-01-07"
+],
+"Mat",
+"<In Nocturno",
+"In Nocturno. Psalmi sicut in Festo, excepto Psalmo Veníte exsultémus., qui omitti debet, et loco illius dicendus est Psalmus Fundaménta. Super Psalmos singulis diebus dicatur una Antiphona, ut suis locis notatum est.",
+"In the Nocturn. The psalms as on the Feast, except the psalm Veníte exsultémus., which must be left out, and in its place the psalm Fundaménta. is to be said. Over the psalms let one antiphon be said on each day, as is noted in its place.",
+"v1 pdf 345-347 (book p. 259-261)"
+],
+[
+[
+"2027-01-07"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"Versiculus ante Lectiones (nisi aliter signetur) et tria Responsoria Festi secundum ordinem Nocturnorum dicantur, ut singulis diebus infra Octavam per extensum posita sunt.",
+"The versicle before the lessons (unless it be marked otherwise) and the three responsories of the Feast, according to the order of the Nocturns, are to be said, as they are set down at length on each day within the Octave.",
+"v1 pdf 345-347 (book p. 259-261)"
+],
+[
+[
+"2027-01-07"
+],
+"Lau",
+"Oratio",
+"Per Octavam Epiphaniæ fiat quotidie Memoria de B. Maria Virgine in Laudibus et Vesperis, nisi aliter notetur.",
+"Through the Octave of the Epiphany let a Memoria of the blessed Virgin Mary be made daily at Lauds and Vespers, unless it be noted otherwise.",
+"v1 pdf 345-347 (book p. 259-261)"
+],
+[
+[
+"2027-01-07"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"Si in Vesperis Officium fuerit de Octava, dicantur Preces in Completorio, finita post Canticum Nunc dimíttis. Aña Allelúia, Omnes de Saba vénient.",
+"If at Vespers the Office was of the Octave, let the Preces be said at Compline when the antiphon Allelúia, Omnes de Saba vénient. after the Canticle Nunc dimíttis. is finished.",
+"v1 pdf 345-347 (book p. 259-261)"
+],
+[
+[
+"2027-01-07"
+],
+"Mat",
+"<In Nocturno",
+"Psalmi novem ut in Festo (pag. 247. et sequentibus), excepto Psalmo Veníte, exsultémus., qui omitti debet; et loco illius dicendus est Psalmus Fundaménta ejus., ut pag. 253. notatum est.",
+"The nine psalms as on the Feast (p. 247 and following), except the psalm Veníte, exsultémus., which must be left out; and in its place the psalm Fundaménta ejus. is to be said, as is noted on p. 253.",
+"v1 pdf 347-349 (book p. 261-263)"
+],
+[
+[
+"2027-01-07"
+],
+"Mat",
+"<Responsorium j",
+"Responsoria dicantur secundum Feriam.",
+"The responsories are to be said according to the feria.",
+"v1 pdf 347-349 (book p. 261-263)"
+],
+[
+[
+"2027-01-08"
+],
+"Mat",
+"<In Nocturno",
+"Psalmi novem ut in Festo (pag. 247. et sequentibus), excepto Psalmo Veníte, exsultémus., qui omitti debet; et loco illius dicendus est Psalmus Fundaménta ejus., ut pag. 253. notatum est.",
+"The nine psalms as on the Feast (p. 247 and following), except the psalm Veníte, exsultémus., which must be left out; and in its place the psalm Fundaménta ejus. is to be said, as is noted on p. 253.",
+"v1 pdf 349-351 (book p. 263-265)"
+],
+[
+[
+"2027-01-08"
+],
+"Mat",
+"<Responsorium j",
+"Responsoria dicantur secundum Feriam.",
+"The responsories are to be said according to the feria.",
+"v1 pdf 349-351 (book p. 263-265)"
+],
+[
+[
+"2027-01-09"
+],
+"Mat",
+"<In Nocturno",
+"Psalmi novem ut in Festo (pag. 247. et sequentibus), excepto Psalmo Veníte, exsultémus., qui omitti debet; et loco illius dicendus est Psalmus Fundaménta ejus., ut pag. 253. notatum est.",
+"The nine psalms as on the Feast (p. 247 and following), except the psalm Veníte, exsultémus., which must be left out; and in its place the psalm Fundaménta ejus. is to be said, as is noted on p. 253.",
+"v1 pdf 351-353 (book p. 265-267)"
+],
+[
+[
+"2027-01-09"
+],
+"Mat",
+"<Responsorium j",
+"Responsoria dicantur secundum Feriam.",
+"The responsories are to be said according to the feria.",
+"v1 pdf 351-353 (book p. 265-267)"
+],
+[
+[
+"2027-01-10"
+],
+"Mat",
+"",
+"Si Inventio D. N. Jesu Christi in crastino Epiphaniæ evenerit, in ij. Vesperis Epiphaniæ nulla fiet de ea Memoria.",
+"If the Finding of our Lord Jesus Christ fall on the morrow of the Epiphany, no Memoria of it shall be made at II Vespers of the Epiphany.",
+"v1 pdf 353-355 (book p. 267-269)"
+],
+[
+[
+"2027-01-10"
+],
+"Mat",
+"",
+"Si in die ix. Januarii evenerit, festum B. Gundisalvi carebit j. Vesperis et habebit solam Memoriam in ij. Vesperis Inventionis Domini.",
+"If it fall on the 9th day of January, the feast of blessed Gundisalvus shall have no I Vespers, and shall have only a Memoria at II Vespers of the Finding of the Lord.",
+"v1 pdf 353-355 (book p. 267-269)"
+],
+[
+[
+"2027-01-10"
+],
+"Mat",
+"",
+"Si Inventio Domini in die x. Januarii evenerit, festum B. Gundisalvi transferetur in Feriam ij. proxime sequentem, et carebit j. Vesperis, de quibus fiet sola Memoria in ij. Vesperis Inventionis Domini.",
+"If the Finding of the Lord fall on the 10th day of January, the feast of blessed Gundisalvus shall be transferred to the Monday next following, and shall have no I Vespers, of which only a Memoria shall be made at II Vespers of the Finding of the Lord.",
+"v1 pdf 353-355 (book p. 267-269)"
+],
+[
+[
+"2027-01-10"
+],
+"Mat",
+"",
+"Si Inventio Domini in die xj. Januarii evenerit, carebit j. Vesperis, de quibus fiet sola Memoria in ij. Vesperis B. Gundisalvi.",
+"If the Finding of the Lord fall on the 11th day of January, it shall have no I Vespers, of which only a Memoria shall be made at II Vespers of blessed Gundisalvus.",
+"v1 pdf 353-355 (book p. 267-269)"
+],
+[
+[
+"2027-01-10"
+],
+"Mat",
+"",
+"Si Inventio Domini in die xij. Januarii evenerit, habebit utrasque Vesperas integras; de primis vero Vesperis Octavæ Epiphaniæ Memoria tantum fiet in ij. Vesperis Inventionis Domini per Añam Baptízat., ℣. Reges Tharsis. et Orationem Deus cujus Unigénitus., ut suo loco notatur.",
+"If the Finding of the Lord fall on the 12th day of January, it shall have both its Vespers whole; but of I Vespers of the Octave of the Epiphany only a Memoria shall be made at II Vespers of the Finding of the Lord, by the antiphon Baptízat., ℣. Reges Tharsis. and the prayer Deus cujus Unigénitus., as is noted in its place.",
+"v1 pdf 353-355 (book p. 267-269)"
+],
+[
+[
+"2027-01-10"
+],
+"Mat",
+"",
+"Si dies Epiphaniæ Dominica fuerit, festum Inventionis fiet in sequenti Feria iv., idest die ix. Januarii; Dominica vero sequenti, quæ erit dies Octava Epiphaniæ, nihil fiet de Dominica, sed Dominica prima post Octavam Epiphaniæ numerabitur illa, quæ præfatam Dominicam in Octava die Epiphaniæ incidentem proxime sequetur, nisi fuerit Septuagesima.",
+"If the day of the Epiphany be Sunday, the feast of the Finding shall be kept on the Wednesday following, that is, on the 9th day of January; and on the Sunday following, which will be the Octave day of the Epiphany, nothing shall be made of the Sunday, but that Sunday shall be counted the first Sunday after the Octave of the Epiphany which shall next follow the said Sunday falling on the Octave day of the Epiphany, unless it be Septuagesima.",
+"v1 pdf 353-355 (book p. 267-269)"
+],
+[
+[
+"2027-01-10"
+],
+"Lau",
+"Hymnus",
+"Hæc Stropha Jesu tibi. dicitur in fine omnium Hymnorum.",
+"This strophe Jesu tibi. is said at the end of all the hymns.",
+"v1 pdf 356-366 (book p. 270-280)"
+],
+[
+[
+"2027-01-10"
+],
+"Lau",
+"Oratio",
+"De Dominica vero et de B. Maria Virgine nihil fiat in utrisque Vesperis et in Laudibus festi præsentis.",
+"Of the Sunday and of the blessed Virgin Mary let nothing be made at either Vespers or at Lauds of the present feast.",
+"v1 pdf 356-366 (book p. 270-280)"
+],
+[
+[
+"2027-01-12"
+],
+"Ves",
+"",
+"Si vero dies xij. Januarii extra Dominicam evenerit, sic fiet in Vesperis Officium: Psalmus Dixit Dóminus. cum ceteris, Aña Ante lucíferum., Capitulum Surge illumináre., Hymnus Hostis Heródes ímpie. et ℣. Reges Tharsis., ut in ij. Vesperis Epiphaniæ, pag. 257. et sequentibus.",
+"But if the 12th day of January fall outside Sunday, the Office at Vespers shall be made thus: Psalm Dixit Dóminus. with the rest, antiphon Ante lucíferum., chapter Surge illumináre., hymn Hostis Heródes ímpie. and ℣. Reges Tharsis., as in II Vespers of the Epiphany, p. 257 and following.",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-12"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"Ad Completorium: Finita post Canticum Nunc dimíttis Antiphona, dicantur Preces.",
+"At Compline: When the antiphon after the Canticle Nunc dimíttis is finished, let the Preces be said.",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-13"
+],
+"Mat",
+"",
+"Ad Matutinum: Psalmi, Antiphonæ et Versiculi trium Nocturnorum ut in Festo, exceptis Psalmo Veníte exsultémus. et ejus Aña Veníte adorémus., quorum loco Psalmus Fundaménta. et Aña Homo. dicantur, ut pag. 253. notatum est.",
+"At Matins: The psalms, antiphons and versicles of the three Nocturns as on the Feast, except the psalm Veníte exsultémus. and its antiphon Veníte adorémus., in place of which let the psalm Fundaménta. and the antiphon Homo. be said, as is noted on p. 253.",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-13"
+],
+"Lau",
+"Oratio",
+"Præcedens Oratio dicatur etiam ad Tertiam, Sextam et Nonam.",
+"The foregoing prayer is to be said also at Terce, Sext and None.",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-13"
+],
+"Ves",
+"",
+"Si tamen dies Octava Epiphaniæ Dominica fuerit, super Psalmos de ij. Vesperis Epiphaniæ dicetur Aña Véterem hóminem. et Officium S. Hilarii incipiet a Capitulo.",
+"If however the Octave day of the Epiphany be Sunday, over the psalms of II Vespers of the Epiphany the antiphon Véterem hóminem. shall be said, and the Office of Saint Hilary shall begin from the chapter.",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-13"
+],
+"Ves",
+"Oratio",
+"Non fiat Memoria de B. Maria Virgine [in ij. Vesperis].",
+"Let no Memoria be made of the blessed Virgin Mary [at II Vespers].",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-13"
+],
+"Com",
+"",
+"Ad Completorium. Antiphonæ super Psalmos et ad Nunc dimittis ut infra Octavam Epiphaniæ; ℟. In manus. cum duplici Allelúia. In fine Hymni dicatur Stropha Glória tibi Dómine, Qui apparuísti hódie. Omittantur Preces.",
+"At Compline. The antiphons over the psalms and at the Nunc dimittis as within the Octave of the Epiphany; ℟. In manus. with double Alleluia. At the end of the hymn let the strophe Glória tibi Dómine, Qui apparuísti hódie. be said. Let the Preces be left out.",
+"v1 pdf 367-373 (book p. 281-287)"
+],
+[
+[
+"2027-01-14"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"Si vero festum S. Hilarii in Dominica j. post Octavam Epiphaniæ evenerit, dicentur Lectiones j. Nocturni ejusdem Dominicæ: De iis autem., pag. 294.",
+"But if the feast of Saint Hilary fall on the first Sunday after the Octave of the Epiphany, the lessons of the first Nocturn of the same Sunday shall be said: De iis autem., p. 294.",
+"v1 pdf 373-374 (book p. 287-288)"
+],
+[
+[
+"2027-01-15"
+],
+"Mat",
+"",
+"Ubi tamen festum SS. Nominis Jesu Dominica j. post Octavam Epiphaniæ celebrari consuevit, dicantur die xv. Januarii (si extra Dominicam evenerit) Lectiones sequentes.</n>\n⟦f⟧<r>De Epístola prima ad Corínthios. Cap. 6.</r>\n⟦f⟧<r>Lectio j.</r>\n⟦f⟧Audet áliquis vestrum habens negótium advérsus álterum, judicári apud iníquos, et non apud sanctos? An nescítis quóniam sancti de hoc mundo judicábunt? Et si in vobis judicábitur mundus, indígni estis qui de mínimis judicétis? Nescítis quóniam Angelos judicábimus? quanto magis sæculária? Sæculária ígitur judícia si habuéritis: contemptíbiles, qui sunt in ecclésia, illos constitúite ad judicándum.\n⟦f⟧<r>Lectio ij.</r>\n⟦f⟧Ad verecúndiam vestram dico. Sic non est inter vos sápiens quisquam, qui possit judicáre inter fratrem suum? Sed frater cum fratre judício conténdit: et hoc apud infidéles? Jam quidem omníno delíctum est in vobis, quod judícia habétis inter vos. Quare non magis injúriam accípitis? quare non magis fraudem patímini? Sed vos injúriam fácitis, et fraudátis: et hoc frátribus. An nescítis quia iníqui regnum Dei non possidébunt?\n⟦f⟧<r>Lectio iij.</r>\n⟦f⟧Nolíte erráre: Neque fornicárii, neque idólis serviéntes, neque adúlteri, neque molles, neque masculórum concubitóres, neque fures, neque avári, neque ebriósi, neque malédici, neque rapáces regnum Dei possidébunt. Et hæc quidem fuístis: sed ablúti estis, sed sanctificáti estis, sed justificáti estis in nómine Dómini nostri Jesu Christi, et in Spíritu Dei nostri.",
+"Where however the feast of the most holy Name of Jesus is wont to be kept on the first Sunday after the Octave of the Epiphany, let the following lessons be said on the 15th day of January (if it fall outside Sunday).</n>\n⟦f⟧<r>From the first Epistle to the Corinthians. Chapter 6</r>\n⟦f⟧<r>Lesson i</r>\n⟦f⟧Dare any of you, having a matter against another, go to be judged before the unjust, and not before the saints? Know you not that the saints shall judge this world? And if the world shall be judged by you, are you unworthy to judge the smallest matters? Know you not that we shall judge angels? how much more things of this world? If therefore you have judgments of things pertaining to this world, set them to judge, who are the most despised in the church.\n⟦f⟧<r>Lesson ii</r>\n⟦f⟧I speak to your shame. Is it so that there is not among you any one wise man, that is able to judge between his brethren? But brother goeth to law with brother, and that before unbelievers. Already indeed there is plainly a fault among you, that you have lawsuits one with another. Why do you not rather take wrong? Why do you not rather suffer yourselves to be defrauded? But you do wrong and defraud, and that to your brethren. Know you not that the unjust shall not possess the kingdom of God?\n⟦f⟧<r>Lesson iii</r>\n⟦f⟧Do not err: neither fornicators, nor idolaters, nor adulterers, nor the effeminate, nor liers with mankind, nor thieves, nor covetous, nor drunkards, nor railers, nor extortioners, shall possess the kingdom of God. And such some of you were; but you are washed, but you are sanctified, but you are justified in the name of our Lord Jesus Christ, and the Spirit of our God.",
+"v1 pdf 374-375 (book p. 288-289)"
+],
+[
+[
+"2027-01-24"
+],
+"Mat",
+"Incipit",
+"¶ Nec deinceps dicatur Allelúia. usque ad Sabbatum sanctum: sed in principio Horarum, post ℣. Deus in adjutórium., Glória Patri., Sicut erat., pro Allelúia, dicatur: Laus tibi Dómine Rex ætérnæ glóriæ.",
+"¶ From now on until Holy Saturday Alleluia. is not said: but at the beginning of the Hours, after ℣. Deus in adjutórium., Glória Patri., Sicut erat., in place of Alleluia let there be said: Laus tibi Dómine Rex ætérnæ glóriæ.",
+"v1 pdf 417-422 (book p. 331-336)"
+],
+[
+[
+"2027-01-24"
+],
+"Mat",
+"Responsorium ix",
+"¶ Non dicatur Te Deum. usque ad Pascha, exceptis festis Duplicibus, et supra: sed ix. Responsorium repetatur usque ad ℣. exclusive.",
+"¶ Let the Te Deum. not be said until Easter, except on Duplex feasts and above: but let the ninth responsory be repeated as far as the ℣. exclusive.",
+"v1 pdf 417-422 (book p. 331-336)"
+],
+[
+[
+"2027-01-24"
+],
+"Ter",
+"Responsorium breve",
+"Ad Tertiam: Non repetatur ℟. (et sic in aliis ℟℟. quæ ad Tertiam, Sextam et Nonam deinceps notabuntur in Dominicis usque ad Dominicam in Ramis palmarum inclusive), sed immediate sequitur ℣.",
+"At Terce: Let the ℟. not be repeated (and so with the other ℟℟. which from now on shall be noted at Terce, Sext and None on Sundays until Palm Sunday inclusive), but the ℣. follows at once.",
+"v1 pdf 417-422 (book p. 331-336)"
+],
+[
+[
+"2027-02-10"
+],
+"Lau",
+"Oratio",
+"¶ Ab hac die et deinceps usque ad Cenam Domini exclusive, Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam, cum de Tempore agitur; ad Vesperas autem dicantur propriæ per singulas Ferias notatæ.",
+"¶ From this day on until the Supper of the Lord exclusive, let the prayers placed at Lauds on each feria be said at Terce, Sext and None, when the Office is of the Season; but at Vespers let the proper ones noted for each feria be said.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-10"
+],
+"Lau",
+"Oratio",
+"Dicta in Laudibus Oratione de Feria Præsta Dómine fidélibus tuis., ut supra, fiat Memoria de Officio votivo in Feriis quartis celebrari solito.",
+"When the prayer of the feria Præsta Dómine fidélibus tuis. has been said at Lauds, as above, let a Memoria be made of the votive Office wont to be kept on Wednesdays.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-10"
+],
+"Non",
+"Versiculum in Duplicibus",
+"¶ Ab hac die usque ad Feriam iv. ante Cenam Domini inclusive, quando fit Officium de Feria, non omittantur Preces (sc. Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.) ad Nonam, etiam in Sabbato et in Vigilia festi novem Lectionum.",
+"¶ From this day until the Wednesday before the Supper of the Lord inclusive, when the Office is of the feria, let the Preces (that is, Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.) not be left out at None, even on Saturday and on the Vigil of a feast of nine lessons.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-10"
+],
+"Ves",
+"",
+"¶ Hac die et deinceps usque ad Sabbatum sanctum inclusive dicantur Vesperæ ante prandium, exceptis Dominicis diebus.",
+"¶ On this day and from then until Holy Saturday inclusive let Vespers be said before dinner, except on Sundays.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-10"
+],
+"Ves",
+"",
+"¶ Si Vesperæ de Feria non fuerint, fiet de ea Memoria per Añam Thesaurizáte., ℣. Dirigátur. et Orationem Inclinántes se., ut supra.",
+"¶ If Vespers be not of the feria, a Memoria of it shall be made by the antiphon Thesaurizáte., ℣. Dirigátur. and the prayer Inclinántes se., as above.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-10"
+],
+"Ves",
+"",
+"¶ Ordo hujus Feriæ servetur usque ad Vesperas proximi Sabbati exclusive, præter Invitatorium, Psalmos, Antiphonas super Psalmos et ℣. Nocturni, Psalmos et Antiphonas super Psalmos Laudum, Psalmos et Antiphonas super Psalmos Vesperarum, quæ accipiantur ex Psalterio pro Feria occurrente, et præter ea quæ propriis locis notantur. Ad Pretiósa. vero legatur de Constitutionibus, et post Nonam omittantur Psalmi pœnitentiales.",
+"¶ Let the order of this feria be kept until Vespers of the next Saturday exclusive, except the Invitatory, psalms, antiphons over the psalms and ℣. of the Nocturn, the psalms and antiphons over the psalms of Lauds, the psalms and antiphons over the psalms of Vespers, which are to be taken from the Psalter for the feria occurring, and except those things which are noted in their own places. But at the Pretiósa. let there be read from the Constitutions, and after None let the penitential psalms be left out.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-10"
+],
+"Ter",
+"Capitulum",
+"¶ Prædicta vero tria Capitula dicantur quotidie ad Horas diebus Profestis usque ad Dominicam in Passione.",
+"¶ But the foregoing three chapters are to be said daily at the Hours on ferial days until Passion Sunday.",
+"v1 pdf 438-442 (book p. 352-356)"
+],
+[
+[
+"2027-02-14"
+],
+"Com",
+"Responsorium",
+"¶ ℟. In pace. dicatur tantum in Sabbatis et Dominicis diebus, in festis Duplicibus et Totis Duplicibus ad utrumque Completorium et infra Octavas Solemnes usque ad Sabbatum ante Dominicam in Passione exclusive. Ceteris autem diebus dicatur ℟. In manus tuas.",
+"¶ Let ℟. In pace. be said only on Saturdays and Sundays, on Duplex and Totum Duplex feasts at both Complines, and within solemn Octaves, until the Saturday before Passion Sunday exclusive. But on the other days let ℟. In manus tuas be said.",
+"v1 pdf 445-451 (book p. 359-365)"
+],
+[
+[
+"2027-02-14"
+],
+"Com",
+"Hymnus",
+"¶ Hymnus Christe, qui lux es. dicatur quotidie usque ad diem Cenæ exclusive, etiam in festis Sanctorum.",
+"¶ Let the hymn Christe, qui lux es. be said daily until the day of the Supper exclusive, even on feasts of Saints.",
+"v1 pdf 445-451 (book p. 359-365)"
+],
+[
+[
+"2027-02-14"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"¶ Aña Evígila. dicatur ad Nunc dimittis quotidie usque ad Sabbatum ante Dominicam iij. Quadragesimæ exclusive, exceptis festis B. Mariæ V. et diebus infra Octavam Annuntiationis, quando infra hoc tempus evenerint. Si tamen Vesperæ præcedentes de Tempore fuerint in Sabbato aut in Dominica, dicatur ad Nunc dimittis Aña Evígila., etiam infra Octavam Annuntiationis.",
+"¶ Let the antiphon Evígila. be said at the Nunc dimittis daily until the Saturday before the third Sunday of Lent exclusive, except on feasts of the blessed Virgin Mary and the days within the Octave of the Annunciation, when they fall within this time. If however the preceding Vespers were of the Season on Saturday or Sunday, let the antiphon Evígila. be said at the Nunc dimittis even within the Octave of the Annunciation.",
+"v1 pdf 445-451 (book p. 359-365)"
+],
+[
+[
+"2027-02-14"
+],
+"Ter",
+"Capitulum",
+"¶ Prædicta tria Capitula dicantur deinceps ad Horas in quibus notata sunt in Dominicis diebus usque ad Vesperas Sabbati ante Dominicam in Passione exclusive. Hymni pariter et Versiculi ad utrasque Vesperas, Matutinum et Laudes dicantur usque ad Vesperas Sabbati ante Dominicam in Passione exclusive, quando de Tempore agitur. Responsoria Horarum nonnisi usque ad Dominicam iij. Quadragesimæ exclusive dicantur cum de Tempore agitur; Versiculi tamen post prædicta Responsoria (id est Dicet Dómino. et ceteri) dicantur usque ad Dominicam in Passione.",
+"¶ Let the foregoing three chapters be said from now on at the Hours in which they are noted, on Sundays, until Vespers of the Saturday before Passion Sunday exclusive. Likewise let the hymns and versicles at both Vespers, Matins and Lauds be said until Vespers of the Saturday before Passion Sunday exclusive, when the Office is of the Season. Let the responsories of the Hours be said only until the third Sunday of Lent exclusive, when the Office is of the Season; but let the versicles after the said responsories (that is, Dicet Dómino. and the rest) be said until Passion Sunday.",
+"v1 pdf 445-451 (book p. 359-365)"
+],
+[
+[
+"2027-02-28"
+],
+"Ter",
+"Responsorium breve",
+"¶ Hæc Responsoria dicantur quotidie ad Horas, quando de Tempore agitur, usque ad Dominicam in Passione exclusive.",
+"¶ Let these responsories be said daily at the Hours, when the Office is of the Season, until Passion Sunday exclusive.",
+"v1 pdf 467-472 (book p. 381-386)"
+],
+[
+[
+"2027-01-24"
+],
+"Mat",
+"Responsorium ix",
+"¶ ℟℟. matutinalia præcedentis Dominicæ et aliarum subsequentium usque ad Pascha, dicantur etiam per Hebdomadam in profestis diebus secundum ordinem Nocturnorum et Feriarum qui præscribitur in Rubricis generalibus §. vij. num. 1. [In libro ad Feriam secundam.]",
+"¶ Let the ℟℟. of Matins of the preceding Sunday, and of the others following until Easter, be said also through the week on ferial days, according to the order of the Nocturns and of the ferias which is laid down in the general Rubrics, § vii, n. 1. [In the book at the Monday.]",
+"v1 pdf 422-423 (book p. 336-337)"
+],
+[
+[
+"2027-03-14"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"¶ Hæc Antiphona [O Rex glorióse] dicatur quotidie ad Nunc dimittis usque ad Cenam Domini exclusive, exceptis festis B. Mariæ V. et diebus infra Octavam Annuntiationis ejusdem, si eo tempore occurrerint. Si tamen Vesperæ præcedentes de Tempore fuerint in Sabbato aut in Dominica, dicatur ad Nunc dimittis Aña O Rex glorióse.",
+"¶ Let this antiphon [O Rex glorióse] be said daily at the Nunc dimittis until the Supper of the Lord exclusive, except on feasts of the blessed Virgin Mary and the days within the Octave of her Annunciation, if they occur at that time. If however the preceding Vespers were of the Season on Saturday or Sunday, let the antiphon O Rex glorióse. be said at the Nunc dimittis.",
+"v1 pdf 487-492 (book p. 401-406)"
+],
+[
+[
+"2027-03-14"
+],
+"Mat",
+"Invitatorium",
+"Non dicatur Glória Patri sed post ultimum Versum bis ex integro repetatur Invitatorium: Hódie si vocem Dómini audiéritis, Nolíte obduráre corda vestra.",
+"Let Glória Patri not be said, but after the last verse let the Invitatory be repeated twice from the beginning, whole: Hódie si vocem Dómini audiéritis, Nolíte obduráre corda vestra.",
+"v1 pdf 487-492 (book p. 401-406)"
+],
+[
+[
+"2027-03-14"
+],
+"Pri",
+"Capitulum",
+"¶ Ab hac die usque ad Dominicam in Albis exclusive, non dicatur ad Primam ℟. Jesu Christe. nisi in festis Sanctorum: sed usque ad Cenam Domini exclusive, cum de Tempore agitur, post Capitulum immediate subjungatur ℣. Exsúrge Dómine, ádjuva nos. ℟. Et líbera nos propter nomen tuum.",
+"¶ From this day until the Sunday in Albis exclusive, let ℟. Jesu Christe. not be said at Prime except on feasts of Saints: but until the Supper of the Lord exclusive, when the Office is of the Season, let ℣. Exsúrge Dómine, ádjuva nos. ℟. Et líbera nos propter nomen tuum. be added at once after the chapter.",
+"v1 pdf 487-492 (book p. 401-406)"
+],
+[
+[
+"2027-03-14"
+],
+"Ter",
+"Capitulum",
+"¶ Prædicta Capitula, Hymni, ℣℣. et ℟℟. ad Horas, dicuntur usque ad Cenam Domini exclusive, cum de Tempore agitur.",
+"¶ The foregoing chapters, hymns, ℣℣. and ℟℟. at the Hours are said until the Supper of the Lord exclusive, when the Office is of the Season.",
+"v1 pdf 487-492 (book p. 401-406)"
+],
+[
+[
+"2027-03-22"
+],
+"Mat",
+"Invitatorium",
+"¶ Hoc Invitatorium deinceps quotidie dicatur usque ad Cenam Domini ferialibus diebus: et in fine Psalmi Veníte. bis ex integro repetatur, prætermisso Glória Patri.",
+"¶ Let this Invitatory be said daily from now on until the Supper of the Lord on ferial days: and at the end of the psalm Veníte. let it be repeated twice from the beginning, whole, Glória Patri being left out.",
+"v1 pdf 493-494 (book p. 407-408)"
+],
+[
+[
+"2027-03-21"
+],
+"Mat",
+"Invitatorium",
+"Ad Matutinum: Dicto ultimo Versu Psalmi Venite exsultémus. usque ad verba Semper hi errant corde. inclusive, prætermisso Glória Patri., bis ex integro repetatur Invitatorium: Ipsi vero non cognovérunt vias meas: Quibus jurávi in ira mea: Si introíbunt in réquiem meam. Ipsi vero...",
+"At Matins: When the last verse of the psalm Venite exsultémus. has been said as far as the words Semper hi errant corde. inclusive, Glória Patri. being left out, let the Invitatory be repeated twice from the beginning, whole: Ipsi vero non cognovérunt vias meas: Quibus jurávi in ira mea: Si introíbunt in réquiem meam. Ipsi vero...",
+"v1 pdf 498-504 (book p. 412-418)"
+],
+[
+[
+"2027-03-21"
+],
+"Pri",
+"Capitulum",
+"Post Capitulum Regi sæculórum., omisso ℟. Jesu Christe., statim dicatur: ℣. Exsúrge Dómine, ádjuva nos. ℟. Et líbera nos propter nomen tuum.",
+"After the chapter Regi sæculórum., ℟. Jesu Christe. being left out, let there be said at once: ℣. Exsúrge Dómine, ádjuva nos. ℟. Et líbera nos propter nomen tuum.",
+"v1 pdf 498-504 (book p. 412-418)"
+],
+[
+[
+"2027-03-21"
+],
+"Com",
+"END",
+"Ad Litanias Sanctorum. Hodie post Completorium, a Fratribus genuflexis usque ad ultimam Orationem Deus a quo sancta desidéria. inclusive, dicatur in Choro Psalmus Deus in adjutórium meum inténde. (addito Glória Patri.) cum Litaniis Sanctorum, Precibus, Versiculis et Orationibus, ut pagg. 156-159. notatum est. ¶ Qui autem tunc non fuerint in Choro ad ea recitanda minime teneantur.",
+"At the Litanies of the Saints. To-day after Compline let there be said in choir by the brethren, kneeling until the last prayer Deus a quo sancta desidéria. inclusive, the psalm Deus in adjutórium meum inténde. (with Glória Patri added) with the Litanies of the Saints, the Preces, versicles and prayers, as is noted on pp. 156-159. ¶ But those who were not then in choir are by no means bound to recite them.",
+"v1 pdf 498-504 (book p. 412-418)"
+],
+[
+[
+"2027-03-22"
+],
+"Mat",
+"Invitatorium",
+"Hoc Invitatorium in fine Psalmi Veníte exsultémus. bis ex integro repetatur, prætermisso Glória Patri. Hymnus Pange lingua gloriósi., pag. 3.",
+"Let this Invitatory be repeated twice from the beginning, whole, at the end of the psalm Veníte exsultémus., Glória Patri being left out. Hymn Pange lingua gloriósi., p. 3.",
+"v1 pdf 504-507 (book p. 418-421)"
+],
+[
+[
+"2027-03-22"
+],
+"Pri",
+"Capitulum",
+"Non dicatur ℟. Jesu Christe., sed post Capitulum immediate subjungatur ℣. Exsúrge Dómine, ádjuva nos. ℟. Et líbera nos propter nomen tuum. Deinde dicantur Preces et Oratio Dómine Deus omnípotens., ut ad Primam in Psalterio, pag. 32. et pag. 33. notatum est.",
+"Let ℟. Jesu Christe. not be said, but at once after the chapter let ℣. Exsúrge Dómine, ádjuva nos. ℟. Et líbera nos propter nomen tuum. be added. Then let the Preces be said and the prayer Dómine Deus omnípotens., as is noted at Prime in the Psalter, p. 32 and p. 33.",
+"v1 pdf 504-507 (book p. 418-421)"
+],
+[
+[
+"2027-03-22",
+"2027-03-23"
+],
+"Com",
+"Oratio",
+"¶ Hodie et cras, finita ad Nunc dimittis Aña O Rex glorióse., dicantur Preces pag. 151. signatæ. Post Orationem Vísita. dicto Dóminus vobíscum., Benedicámus Dómino. et data Benedictione, recitetur Completorium de B. Maria V., ut pag. 173*. notatum est.",
+"¶ To-day and to-morrow, when the antiphon O Rex glorióse. at the Nunc dimittis is finished, let the Preces marked on p. 151 be said. After the prayer Vísita., when Dóminus vobíscum., Benedicámus Dómino. have been said and the blessing given, let Compline of the blessed Virgin Mary be recited, as is noted on p. 173*.",
+"v1 pdf 504-507 (book p. 418-421)"
+],
+[
+[
+"2027-03-22",
+"2027-03-23"
+],
+"Com",
+"END",
+"Ad Litanias Sanctorum. ¶ Hodie et cras post Completorium, a Fratribus prostratis usque ad ultimam Orationem Deus a quo sancta desidéria. inclusive, dicatur in Choro Psalmus Deus in adjutórium meum inténde. (addito Glória Patri.) cum Litaniis Sanctorum, Precibus, Versiculis et Orationibus, ut pagg. 156-159. notatum est. ¶ Qui autem tunc non fuerint in Choro ad ea recitanda minime teneantur.",
+"At the Litanies of the Saints. ¶ To-day and to-morrow after Compline let there be said in choir by the brethren, prostrate until the last prayer Deus a quo sancta desidéria. inclusive, the psalm Deus in adjutórium meum inténde. (with Glória Patri added) with the Litanies of the Saints, the Preces, versicles and prayers, as is noted on pp. 156-159. ¶ But those who were not then in choir are by no means bound to recite them.",
+"v1 pdf 504-507 (book p. 418-421)"
+],
+[
+[
+"2027-03-23"
+],
+"Mat",
+"Invitatorium",
+"Hoc Invitatorium in fine Psalmi Veníte exsultémus. bis ex integro repetatur, prætermisso Glória Patri. Hymnus Pange lingua gloriósi., pag. 3.",
+"Let this Invitatory be repeated twice from the beginning, whole, at the end of the psalm Veníte exsultémus., Glória Patri being left out. Hymn Pange lingua gloriósi., p. 3.",
+"v1 pdf 507-510 (book p. 421-424)"
+],
+[
+[
+"2027-03-23"
+],
+"Pri",
+"Capitulum",
+"Non dicatur ℟. Jesu Christe., sed post Capitulum immediate subjungatur ℣. Exsúrge Dómine ádjuva nos. ℟. Et líbera nos propter nomen tuum. Deinde dicantur Preces et Oratio Dómine Deus omnípotens., ut ad Primam in Psalterio, pag. 32. et pag. 33 notatum est.",
+"Let ℟. Jesu Christe. not be said, but at once after the chapter let ℣. Exsúrge Dómine ádjuva nos. ℟. Et líbera nos propter nomen tuum. be added. Then let the Preces be said and the prayer Dómine Deus omnípotens., as is noted at Prime in the Psalter, p. 32 and p. 33.",
+"v1 pdf 507-510 (book p. 421-424)"
+],
+[
+[
+"2027-03-23"
+],
+"Ves",
+"Oratio",
+"Fiat Memoria de Officio votivo in Feriis quartis celebrari solito.",
+"Let a Memoria be made of the votive Office wont to be kept on Wednesdays.",
+"v1 pdf 507-510 (book p. 421-424)"
+],
+[
+[
+"2027-03-24"
+],
+"Mat",
+"Invitatorium",
+"Hoc Invitatorium in fine Psalmi Veníte exsultémus. bis ex integro repetatur, prætermisso Glória Patri. Hymnus Pange lingua., pag. 3.",
+"Let this Invitatory be repeated twice from the beginning, whole, at the end of the psalm Veníte exsultémus., Glória Patri being left out. Hymn Pange lingua., p. 3.",
+"v1 pdf 510-512 (book p. 424-426)"
+],
+[
+[
+"2027-03-24"
+],
+"Lau",
+"Oratio",
+"Fiat Memoria de Officio Votivo in Feriis quartis celebrari solito.",
+"Let a Memoria be made of the votive Office wont to be kept on Wednesdays.",
+"v1 pdf 510-512 (book p. 424-426)"
+],
+[
+[
+"2027-03-24"
+],
+"Pri",
+"Capitulum",
+"Ad Primam: Non dicatur ℟. Jesu Christe., sed post Capitulum immediate subjungatur ℣. Exsúrge Dómine ádjuva nos. ℟. Et líbera nos propter nomen tuum. Deinde dicantur Preces et Oratio Dómine Deus omnípotens., ut ad Primam in Psalterio, pag. 32. et pag. 33. notatum est.",
+"At Prime: Let ℟. Jesu Christe. not be said, but at once after the chapter let ℣. Exsúrge Dómine ádjuva nos. ℟. Et líbera nos propter nomen tuum. be added. Then let the Preces be said and the prayer Dómine Deus omnípotens., as is noted at Prime in the Psalter, p. 32 and p. 33.",
+"v1 pdf 510-512 (book p. 424-426)"
+],
+[
+[
+"2027-03-24"
+],
+"Ves",
+"",
+"Ad Vesperas. Non dicatur Officium beatæ Mariæ Virginis, nec fiant Prostrationes. Psalmus Nisi Dóminus. et ceteri cum suis Antiphonis ut in Psalterio. pag. 134. Capitulum Tu autem Dómine Sábaoth., Hymnus Vexílla Regis pródeunt. et ℣. Eripe me Dómine., pag. 128.",
+"At Vespers. Let the Office of the blessed Virgin Mary not be said, nor let prostrations be made. Psalm Nisi Dóminus. and the rest with their antiphons as in the Psalter, p. 134. Chapter Tu autem Dómine Sábaoth., hymn Vexílla Regis pródeunt. and ℣. Eripe me Dómine., p. 128.",
+"v1 pdf 510-512 (book p. 424-426)"
+],
+[
+[
+"2027-03-24"
+],
+"Ves",
+"Canticum: Magnificat",
+"Post Magnificat: Non dicantur Preces.",
+"After the Magnificat: Let the Preces not be said.",
+"v1 pdf 510-512 (book p. 424-426)"
+],
+[
+[
+"2027-03-24"
+],
+"Ves",
+"Oratio",
+"Non fiat aliqua Memoria. Dóminus vobíscum. ℟. Et cum spíritu tuo. Benedicámus Dómino. ℟. Deo grátias. Fidélium., etc.",
+"Let no Memoria be made. Dóminus vobíscum. ℟. Et cum spíritu tuo. Benedicámus Dómino. ℟. Deo grátias. Fidélium., etc.",
+"v1 pdf 510-512 (book p. 424-426)"
+],
+[
+[
+"2027-03-25"
+],
+"Mat",
+"<Responsorium j",
+"¶ Et ita usque ad Sabbatum sanctum inclusive, terminentur Lectiones Jeremiæ.",
+"¶ And so let the lessons of Jeremias be ended, until Holy Saturday inclusive.",
+"v1 pdf 512-532 (book p. 426-446)"
+],
+[
+[
+"2027-03-27"
+],
+"Pri",
+"Ad Pretiosa",
+"Ad Pretiosa. Pronuntiatis Luna et quæ de Calendario et Martyrologio pronuntianda sunt, Pretiósa. dicatur ut in die Cenæ, pag. 443. notatum est, cum sequenti tamen Evangelio:",
+"At the Pretiosa. When the moon and the things to be announced from the Calendar and Martyrology have been announced, let Pretiósa. be said as is noted on the day of the Supper, p. 443, but with the following Gospel:",
+"v1 pdf 550-565 (book p. 464-479)"
+],
+[
+[
+"2027-03-28"
+],
+"Mat",
+"",
+"¶ Hac die, et per totam Hebdomadam usque ad Vesperas sequentis Sabbati exclusive, ad Horas tam diei quam noctis, nullus dicatur Hymnus.",
+"¶ On this day, and through the whole week until Vespers of the following Saturday exclusive, let no hymn be said at the Hours, whether of the day or of the night.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Mat",
+"Versiculum in Duplicibus",
+"¶ Hic ℣. [Resurréxit Dóminus] dicatur in Nocturno in Dominica et Feria secunda et quinta usque ad Ascensionem, quando de Tempore agitur.",
+"¶ Let this ℣. [Resurréxit Dóminus] be said in the Nocturn on Sunday, Monday and Thursday until the Ascension, when the Office is of the Season.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Mat",
+"Responsorium iij",
+"Post ℟. iij.: Canticum Te Deum. Et dicatur per totam Hebdomadam.",
+"After ℟. iij.: Canticle Te Deum. And let it be said through the whole week.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Lau",
+"",
+"¶ Hic ℣. dicatur ante Laudes usque ad Ascensionem, dum agitur de Tempore.",
+"¶ Let this ℣. be said before Lauds until the Ascension, while the Office is of the Season.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Lau",
+"<Psalmi",
+"¶ Hac die et per totam Hebdomadam usque ad Vesperas Sabbati exclusive, tam ad Laudes quam ad ceteras Horas non dicatur Capitulum, neque Hymnus. Versiculi autem nonnisi in Nocturno, ante Laudes, in Memoriis Vesperarum et ad Processionem post Completorium dicantur.",
+"¶ On this day and through the whole week until Vespers of Saturday exclusive, neither at Lauds nor at the other Hours let chapter or hymn be said. But let versicles be said only in the Nocturn, before Lauds, in the Memoriae of Vespers, and at the procession after Compline.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Lau",
+"Conclusio",
+"¶ Et sic cum duplici Allelúia. dicatur Benedicámus. in Laudibus et in Vesperis tam in Dominicis quam in festis Simplicibus et supra; et etiam in Officiis Votivis usque ad j. Vesperas Trinitatis exclusive. In Officio vero Feriæ et trium Lectionum, et infra Octavas non Solemnes dicitur cum uno Allelúia. Ad ceteras autem Horas Benedicámus Dómino. nunquam dicitur cum Allelúia.",
+"¶ And so, with double Alleluia, let Benedicámus. be said at Lauds and at Vespers, both on Sundays and on Simplex feasts and above; and also in votive Offices, until I Vespers of the Trinity exclusive. But in the Office of the feria and of three lessons, and within Octaves that are not solemn, it is said with one Alleluia. But at the other Hours Benedicámus Dómino. is never said with Alleluia.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Ves",
+"<Canticum: Magnificat",
+"¶ Prædicti tres tantum Psalmi, prædicta Antiphona et ℟. Hæc dies. dicantur quotidie ad Vesperas usque ad sequens Sabbatum exclusive.",
+"¶ Let only the foregoing three psalms, the foregoing antiphon and ℟. Hæc dies. be said daily at Vespers until the following Saturday exclusive.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28",
+"2027-03-29",
+"2027-03-30"
+],
+"Ves",
+"Conclusio",
+"¶ Et hoc modo his tribus diebus Vesperæ terminentur. ¶ Qui vero extra Chorum sunt omnia dicant quæ a Conventu cantantur.",
+"¶ And in this way let Vespers be ended on these three days. ¶ But let those who are outside the choir say all the things which are sung by the community.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-28"
+],
+"Com",
+"Oratio",
+"¶ Idem modus dicendi Completorium servetur usque ad Sabbatum subsequens exclusive, nisi quod Oratio Spíritum nobis. duobus tantum diebus sequentibus dicetur.",
+"¶ Let the same way of saying Compline be kept until the following Saturday exclusive, except that the prayer Spíritum nobis. shall be said only on the two days following.",
+"v1 pdf 566-572 (book p. 480-486)"
+],
+[
+[
+"2027-03-29"
+],
+"Lau",
+"Oratio",
+"¶ Usque ad Vesperas Sabbati exclusive, Oratio quæ dicta fuerit in Laudibus dicatur etiam ad Tertiam, Sextam, Nonam et Vesperas.",
+"¶ Until Vespers of Saturday exclusive, let the prayer which was said at Lauds be said also at Terce, Sext, None and Vespers.",
+"v1 pdf 572-576 (book p. 486-490)"
+],
+[
+[
+"2027-03-29"
+],
+"Pri",
+"",
+"¶ Hoc modo dicatur Prima per totam Hebdomadam, nisi quod in quarta Feria et deinceps dicitur Oratio In hac hora hujus diéi., et in Sabbato, loco Responsorii Hæc dies., dicitur: Allelúia. Hæc dies.",
+"¶ Let Prime be said in this way through the whole week, except that on Wednesday and from then on the prayer In hac hora hujus diéi. is said, and on Saturday, in place of the responsory Hæc dies., there is said: Alleluia. Hæc dies.",
+"v1 pdf 572-576 (book p. 486-490)"
+],
+[
+[
+"2027-03-29"
+],
+"Ter",
+"",
+"¶ Sequentibus Hebdomadæ diebus, Tertia, Sexta et Nona dicantur ut supra in hac Feria secunda notatum est, nisi quod singulis diebus dicatur Oratio ut in Laudibus Feriæ de qua fit Officium, et in Sabbato, loco Responsorii Hæc dies., dicatur: Allelúia. ℣. Hæc dies.",
+"¶ On the following days of the week, let Terce, Sext and None be said as is noted above on this Monday, except that on each day the prayer be said as at Lauds of the feria of which the Office is, and on Saturday, in place of the responsory Hæc dies., let there be said: Alleluia. ℣. Hæc dies.",
+"v1 pdf 572-576 (book p. 486-490)"
+],
+[
+[
+"2027-03-30"
+],
+"Mat",
+"Versiculum in Duplicibus",
+"¶ Hic ℣. [Surréxit Dóminus vere] dicatur in Nocturno Feriæ tertiæ et Feriæ sextæ usque ad Ascensionem, cum de Tempore agitur.",
+"¶ Let this ℣. [Surréxit Dóminus vere] be said in the Nocturn of Tuesday and Friday until the Ascension, when the Office is of the Season.",
+"v1 pdf 576-579 (book p. 490-493)"
+],
+[
+[
+"2027-03-31"
+],
+"Mat",
+"Versiculum in Duplicibus",
+"¶ Hic ℣. [Surréxit Dóminus de sepúlcro] dicatur in Nocturno Feriæ iv. et Sabbati usque ad Ascensionem, cum de Tempore agitur.",
+"¶ Let this ℣. [Surréxit Dóminus de sepúlcro] be said in the Nocturn of Wednesday and Saturday until the Ascension, when the Office is of the Season.",
+"v1 pdf 579-582 (book p. 493-496)"
+],
+[
+[
+"2027-03-31"
+],
+"Lau",
+"<Canticum: Benedictus",
+"Dicta post Psalmos Aña Angelus., statim sequitur Canticum Benedíctus. ¶ Et ita usque ad Sabbatum inclusive observetur.",
+"When the antiphon Angelus. has been said after the psalms, the Canticle Benedíctus. follows at once. ¶ And let it be so kept until Saturday inclusive.",
+"v1 pdf 579-582 (book p. 493-496)"
+],
+[
+[
+"2027-03-31"
+],
+"Pri",
+"Confiteor",
+"Ad Primam. Post Confíteor. et Misereátur., subjungatur consueta Oratio In hac hora., quod etiam fiat sequentibus aliis diebus. Cetera ut Feria ij præcedenti, pag. 489.",
+"At Prime. After Confíteor. and Misereátur., let the accustomed prayer In hac hora. be added, which is to be done also on the other days following. The rest as on the preceding Monday, p. 489.",
+"v1 pdf 579-582 (book p. 493-496)"
+],
+[
+[
+"2027-03-31"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"In Completorio. Post Antiphonam ad Nunc dimittis, subjungatur consueta Oratio Vísita, quæsumus., quod etiam fiat aliis sequentibus diebus. Cetera ut in die sancto Paschæ, pag. 485.",
+"At Compline. After the antiphon at the Nunc dimittis let the accustomed prayer Vísita, quæsumus. be added, which is to be done also on the other days following. The rest as on the holy day of Easter, p. 485.",
+"v1 pdf 579-582 (book p. 493-496)"
+],
+[
+[
+"2027-04-01"
+],
+"Ves",
+"Oratio",
+"Postea fiat Memoria de Cruce, ut Feria quarta, pag. 496. Omittatur Memoria de B. Maria Virgine.",
+"Afterwards let a Memoria be made of the Cross, as on Wednesday, p. 496. Let the Memoria of the blessed Virgin Mary be left out.",
+"v1 pdf 582-585 (book p. 496-499)"
+],
+[
+[
+"2027-04-02"
+],
+"Ves",
+"Oratio",
+"Postea fiat Memoria de Cruce ut Feria quarta, pag. 496. Omittatur Memoria de B. Maria Virgine.",
+"Afterwards let a Memoria be made of the Cross, as on Wednesday, p. 496. Let the Memoria of the blessed Virgin Mary be left out.",
+"v1 pdf 585-588 (book p. 499-502)"
+],
+[
+[
+"2027-04-03"
+],
+"Lau",
+"Oratio",
+"¶ Prædicta Oratio dicatur etiam ad Tertiam, Sextam et Nonam.",
+"¶ Let the foregoing prayer be said also at Terce, Sext and None.",
+"v1 pdf 588-590 (book p. 502-504)"
+],
+[
+[
+"2027-04-03"
+],
+"Ves",
+"Oratio",
+"Postea fiat Memoria de Cruce.",
+"Afterwards let a Memoria be made of the Cross.",
+"v1 pdf 590-594 (book p. 504-508); I Vespers are those of Sat"
+],
+[
+[
+"2027-04-04"
+],
+"Mat",
+"Invitatorium",
+"¶ Hoc Invitatorium dicatur Dominicis diebus usque ad Ascensionem, cum de Tempore agitur.",
+"¶ Let this Invitatory be said on Sundays until the Ascension, when the Office is of the Season.",
+"v1 pdf 590-594 (book p. 504-508); I Vespers are those of Sat"
+],
+[
+[
+"2027-04-04"
+],
+"Lau",
+"Memoria de Cruce",
+"¶ Prædicto modo in Vesperis et in Laudibus, post alias Memorias occurrentes (excepta Memoria B. Mariæ Virginis quæ fit Dominicis diebus) fiat Memoria de Cruce quotidie, usque ad Vigiliam Ascensionis exclusive, exceptis festis Duplicibus ac Totis Duplicibus et diebus infra Octavas Solemnes.",
+"¶ In the foregoing way, at Vespers and at Lauds, after the other Memoriae occurring (except the Memoria of the blessed Virgin Mary which is made on Sundays), let a Memoria be made of the Cross daily, until the Vigil of the Ascension exclusive, except on Duplex and Totum Duplex feasts and the days within solemn Octaves.",
+"v1 pdf 590-594 (book p. 504-508); I Vespers are those of Sat"
+],
+[
+[
+"2027-04-04"
+],
+"Lau",
+"Hymnus",
+"¶ Duæ prædictæ Strophæ dicantur in fine omnium Hymnorum ejusdem metri, etiam in festis Sanctorum, usque ad j. Vesperas Ascensionis Domini, nisi aliter notetur.",
+"¶ Let the two foregoing strophes be said at the end of all hymns of the same metre, even on feasts of Saints, until I Vespers of the Ascension of the Lord, unless it be noted otherwise.",
+"v1 pdf 590-594 (book p. 504-508); I Vespers are those of Sat"
+],
+[
+[
+"2027-04-04"
+],
+"Pri",
+"Responsorium breve",
+"¶ Et sic [Responsorium] dicatur usque ad Ascensionem, nisi aliter notetur.",
+"¶ And so let [the responsory] be said until the Ascension, unless it be noted otherwise.",
+"v1 pdf 590-594 (book p. 504-508); I Vespers are those of Sat"
+],
+[
+[
+"2027-04-04"
+],
+"Mat",
+"",
+"¶ In omni Officio usque ad festum Trinitatis exclusive (præterquam in Officio quotidiano B. Mariæ V. et in Officio Defunctorum) addatur Allelúia. in fine Invitatoriorum, Antiphonarum, Responsoriorum et Versiculorum.",
+"¶ In every Office until the feast of the Trinity exclusive (except in the daily Office of the blessed Virgin Mary and in the Office of the Dead) let Alleluia. be added at the end of Invitatories, antiphons, responsories and versicles.",
+"v1 pdf 590-594 (book p. 504-508); I Vespers are those of Sat"
+],
+[
+[
+"2027-05-05"
+],
+"Mat",
+"",
+"¶ Si festum Simplex vel majus, vel dies Octava Solemnis in hac Vigilia venerit, Homilia Vigiliæ omittitur illo anno.",
+"¶ If a Simplex feast or a greater, or a solemn Octave day, fall on this Vigil, the Homily of the Vigil is left out that year.",
+"v1 pdf 621-622 (book p. 535-536)"
+],
+[
+[
+"2027-05-05"
+],
+"Lau",
+"<Memoria Feriæ",
+"¶ Si in Vigilia Ascensionis Domini de aliquo Festo aut de aliqua Octava Officium celebrari contigerit, sic fiat Memoria prædictæ Vigiliæ in Laudibus:",
+"¶ If on the Vigil of the Ascension of the Lord the Office happen to be kept of any feast or of any Octave, let a Memoria of the foregoing Vigil be made thus at Lauds:",
+"v1 pdf 621-622 (book p. 535-536)"
+],
+[
+[
+"2027-05-03"
+],
+"Mat",
+"",
+"¶ Si festum Simplex vel majus, vel dies Octava Solemnis in hac Feria secunda venerit, prædicta Homilia legatur in tertia Feria sequenti, nisi aliud festum aut dies Octava Solemnis in ea occurrerit: tunc enim dimittitur illo anno.",
+"¶ If a Simplex feast or a greater, or a solemn Octave day, come on this Monday, let the foregoing Homily be read on the Tuesday following, unless another feast or a solemn Octave day occur on it: for then it is left out that year.",
+"v1 pdf 619-620 (book p. 533-534)"
+],
+[
+[
+"2027-05-02"
+],
+"Com",
+"END",
+"¶ Post Completorium hujus diei, et duorum dierum sequentium (si in crastino fiat de Feria), dicatur in Choro Psalmus Deus in adjutórium., cum Precibus et Orationibus absque Litaniis, cum hæ dicantur ante Missam.",
+"¶ After Compline of this day, and of the two days following (if on the morrow the Office be of the feria), let the psalm Deus in adjutórium. be said in choir, with the Preces and prayers, without the Litanies, since these are said before Mass.",
+"v1 pdf 617-619 (book p. 531-533)"
+],
+[
+[
+"2027-05-02"
+],
+"Mat",
+"",
+"¶ Quando aliquod festum Duplex vel Totum Duplex in hac Dominica occurrerit, Homilia Dominicalis dimittitur illo anno.",
+"¶ When any Duplex or Totum Duplex feast occurs on this Sunday, the Homily of the Sunday is dropped that year.",
+"v1 pdf 617-619 (book p. 531-533)"
+],
+[
+[
+"2027-05-06"
+],
+"Lau",
+"Hymnus",
+"¶ Istæ duæ Strophæ Tu esto. et Glória tibi Dómine, qui scandis. dicantur in fine omnium Hymnorum ejusdem metri usque ad Pentecosten exclusive, etiam in festis Sanctorum, nisi aliter sit notatum.",
+"¶ Let these two strophes Tu esto. and Glória tibi Dómine, qui scandis. be said at the end of all hymns of the same metre until Pentecost exclusive, even on feasts of Saints, unless it be noted otherwise.",
+"v1 pdf 623-628 (book p. 537-542)"
+],
+[
+[
+"2027-05-05"
+],
+"Com",
+"Canticum: Nunc dimittis",
+"¶ Hæc Antiphona [ad Nunc dimittis] dicatur ad Nunc dimittis usque ad Completorium Vigiliæ Pentecostes exclusive, etiam in festis Sanctorum, nisi aliter notetur.",
+"¶ Let this antiphon [at the Nunc dimittis] be said at the Nunc dimittis until Compline of the Vigil of Pentecost exclusive, even on feasts of Saints, unless it be noted otherwise.",
+"v1 pdf 623-628 (book p. 537-542)"
+],
+[
+[
+"2027-05-07"
+],
+"Lau",
+"Oratio",
+"¶ Infra Octavam Ascensionis omittitur Memoria de festo trium Lectionum et de festo habente solam Memoriam.",
+"¶ Within the Octave of the Ascension the Memoria of a feast of three lessons and of a feast having only a Memoria is left out.",
+"v1 pdf 629-632 (book p. 543-546)"
+],
+[
+[
+"2027-05-08"
+],
+"Ves",
+"Oratio",
+"In Vesperis [Sabbati] nihil fiat de Dominica.",
+"At Vespers [of Saturday] let nothing be made of the Sunday.",
+"v1 pdf 633-635 (book p. 547-549)"
+],
+[
+[
+"2027-05-14"
+],
+"Lau",
+"Oratio",
+"¶ Si festum in hac sexta Feria evenerit, nulla Memoria fiat de Ascensione.",
+"¶ If a feast fall on this Friday, let no Memoria be made of the Ascension.",
+"v1 pdf 639-640 (book p. 553-554)"
+],
+[
+[
+"2027-05-14"
+],
+"Com",
+"END",
+"¶ Post Completorium hujus diei, dicatur in Choro Psalmus Deus in adjutórium., pag. 156., cum Precibus et Orationibus, pag. 159., absque Litaniis, cum hæ dicantur cras ante Missam. Dum autem prædicta recitantur, Fratres debent esse genuflexi ab initio Psalmi Deus in adjutórium. usque ad ultimam Orationem Deus, a quo sancta desidéria. inclusive. ¶ Qui autem tunc non fuerint in Choro ad ea recitanda minime teneantur.",
+"¶ After Compline of this day let the psalm Deus in adjutórium., p. 156, be said in choir, with the Preces and prayers, p. 159, without the Litanies, since these are to be said to-morrow before Mass. While the foregoing are recited, the brethren must be kneeling from the beginning of the psalm Deus in adjutórium. until the last prayer Deus, a quo sancta desidéria. inclusive. ¶ But those who were not then in choir are by no means bound to recite them.",
+"v1 pdf 639-640 (book p. 553-554)"
+],
+[
+[
+"2027-05-15"
+],
+"Pri",
+"Oratio",
+"¶ Ad reliquas Horas non dicantur Preces.",
+"¶ At the other Hours let the Preces not be said.",
+"v1 pdf 640-647 (book p. 554-561)"
+],
+[
+[
+"2027-05-15"
+],
+"Ves",
+"<Psalmi",
+"Ad I. Vesperas: Omissis Psalmis Laudáte púeri Dóminum. et Laudáte Dóminum omnes gentes., dicantur tres Psalmi sequentes: Psalmus 145. Lauda ánima mea., Psalmus 146. Laudáte Dóminum quóniam bonus., Psalmus 147. Lauda Jerúsalem.",
+"At I Vespers: The psalms Laudáte púeri Dóminum. and Laudáte Dóminum omnes gentes. being left out, let the three following psalms be said: Psalm 145. Lauda ánima mea., Psalm 146. Laudáte Dóminum quóniam bonus., Psalm 147. Lauda Jerúsalem.",
+"v1 pdf 647-657 (book p. 561-571)"
+],
+[
+[
+"2027-05-16"
+],
+"Lau",
+"Hymnus",
+"¶ Istæ duæ ultimæ Strophæ [Dudum sacráta, Sit laus] dicantur in fine Hymnorum per totam Hebdomadam nisi in Hymno Veni Creátor., in quo dicitur tantum Stropha Sit laus.",
+"¶ Let these two last strophes [Dudum sacráta, Sit laus] be said at the end of the hymns through the whole week, except in the hymn Veni Creátor., in which only the strophe Sit laus. is said.",
+"v1 pdf 647-657 (book p. 561-571)"
+],
+[
+[
+"2027-05-15"
+],
+"Com",
+"<Psalmi",
+"¶ Omittatur Psalmus Qui hábitat. usque ad Sabbatum sequens exclusive.",
+"¶ Let the psalm Qui hábitat. be left out until the following Saturday exclusive.",
+"v1 pdf 647-657 (book p. 561-571)"
+],
+[
+[
+"2027-05-17"
+],
+"Lau",
+"Oratio",
+"¶ Usque ad primas Vesperas SS. Trinitatis exclusive, Oratio quæ dicta fuerit in Laudibus dicatur etiam ad Tertiam, Sextam, Nonam et Vesperas.",
+"¶ Until I Vespers of the most holy Trinity exclusive, let the prayer which was said at Lauds be said also at Terce, Sext, None and Vespers.",
+"v1 pdf 657-659 (book p. 571-573)"
+],
+[
+[
+"2027-05-22"
+],
+"Lau",
+"Oratio",
+"¶ Hæc Oratio dicatur etiam ad Tertiam, Sextam et Nonam.",
+"¶ Let this prayer be said also at Terce, Sext and None.",
+"v1 pdf 665-666 (book p. 579-580)"
+],
+[
+[
+"2027-05-24"
+],
+"Lau",
+"Oratio",
+"¶ Per Octavam Trinitatis omittitur Memoria de festo trium Lectionum et de festo habente solam Memoriam.",
+"¶ Through the Octave of the Trinity the Memoria of a feast of three lessons and of a feast having only a Memoria is left out.",
+"v2 pdf 254-255 (book p. 172-173)"
+],
+[
+[
+"2027-05-27"
+],
+"Lau",
+"Versiculum in Duplicibus",
+"¶ Et sic deinceps per totam Octavam addatur Allelúia ad omnes VV. proprios SS. Sacramenti; ad alios autem quoscumque non addatur.",
+"¶ And so from now on through the whole Octave let Alleluia be added to all the ℣℣. proper to the most holy Sacrament; but to all others whatsoever let it not be added.",
+"v2 pdf 257-270 (book p. 175-188)"
+],
+[
+[
+"2027-05-27"
+],
+"Lau",
+"Oratio",
+"¶ In utrisque Vesperis et Laudibus Corporis Christi omittitur Memoria de Octava SS. Trinitatis.",
+"¶ At both Vespers and at Lauds of Corpus Christi the Memoria of the Octave of the most holy Trinity is left out.",
+"v2 pdf 257-270 (book p. 175-188)"
+],
+[
+[
+"2027-05-27"
+],
+"Pri",
+"Hymnus",
+"¶ Prædicta Stropha Glória tibi Dómine. [Qui natus es de Vírgine] dicatur per totam Octavam Corporis Christi ad omnes Hymnos ejusdem metri, etiam in festis Sanctorum, excepto Hymno Verbum supérnum pródiens.",
+"¶ Let the foregoing strophe Glória tibi Dómine. [Qui natus es de Vírgine] be said through the whole Octave of Corpus Christi at all hymns of the same metre, even on feasts of Saints, except the hymn Verbum supérnum pródiens.",
+"v2 pdf 257-270 (book p. 175-188)"
+],
+[
+[
+"2027-05-27"
+],
+"Com",
+"",
+"Ad Completorium: Cetera non mutantur. ¶ Eodem modo dicatur Completorium per totam Octavam, etiam in festis Sanctorum.",
+"At Compline: The rest is not changed. ¶ In the same way let Compline be said through the whole Octave, even on feasts of Saints.",
+"v2 pdf 257-270 (book p. 175-188)"
+],
+[
+[
+"2027-05-28"
+],
+"Mat",
+"",
+"¶ De Festis ac Memoriis infra Octavam Corporis Christi faciendis vel omittendis dicitur in Rubricis generalibus § xxiij. numero 1. et § xxiv. numeris 4. et 5.",
+"¶ Of the feasts and Memoriae to be made or left out within the Octave of Corpus Christi it is said in the general Rubrics, § xxiij, n. 1, and § xxiv, nn. 4 and 5.",
+"v2 pdf 270-273 (book p. 188-191)"
+],
+[
+[
+"2027-05-28"
+],
+"Mat",
+"",
+"PER OCTAVAM CORPORIS CHRISTI. Quando infra Octavam Corporis Christi de ipsa agitur, hoc modo fiat Officium, nisi Dominica fuerit.",
+"THROUGH THE OCTAVE OF CORPUS CHRISTI. When within the Octave of Corpus Christi the Office is of the Octave itself, let it be made in this way, unless it be Sunday.",
+"v2 pdf 270-273 (book p. 188-191)"
+],
+[
+[
+"2027-05-28"
+],
+"Ter",
+"",
+"AD HORAS. Omnia dicantur ut in Festo, pag. 185.",
+"AT THE HOURS. Let all be said as on the Feast, p. 185.",
+"v2 pdf 270-273 (book p. 188-191)"
+],
+[
+[
+"2027-05-28"
+],
+"Lau",
+"Oratio",
+"¶ Feria sexta infra Octavam Corporis Christi in Laudibus et Vesperis, Sabbato autem in Laudibus tantum, fiat Memoria de Octava SS. Trinitatis.",
+"¶ On the Friday within the Octave of Corpus Christi, at Lauds and Vespers, but on Saturday at Lauds only, let a Memoria be made of the Octave of the most holy Trinity.",
+"v2 pdf 270-273 (book p. 188-191)"
+],
+[
+[
+"2027-05-29"
+],
+"Lau",
+"Oratio",
+"[Sabbato infra Octavam] Fiat Memoria de Octava Trinitatis in Laudibus tantum, ut pag. 190. In Vesperis nihil fiat de Dominica.",
+"[Saturday within the Octave] Let a Memoria be made of the Octave of the Trinity at Lauds only, as on p. 190. At Vespers let nothing be made of the Sunday.",
+"v2 pdf 274-278 (book p. 192-196)"
+],
+[
+[
+"2027-05-29"
+],
+"Ves",
+"Oratio",
+"In Vesperis nihil fiat de Dominica.",
+"At Vespers let nothing be made of the Sunday.",
+"v2 pdf 273-274 (book p. 191-192)"
+],
+[
+[
+"2027-06-03"
+],
+"Ves",
+"",
+"In I. Vesperis. Omnia de die Octava Corporis Christi sine ulla Memoria. ¶ Si tamen contingat hoc Festum habere j. Vesperas, super Psalmum Laudáte púeri. et ceteros in Totis Duplicibus dici solitos dicatur Aña. Díscite a me quia mitis sum, et húmilis corde: et inveniétis réquiem animábus vestris. Hymnus Quicúmque., ut ad Matutinum.",
+"At I Vespers. All of the Octave day of Corpus Christi without any Memoria. ¶ If however this feast happen to have I Vespers, over the psalm Laudáte púeri. and the others wont to be said on Totum Duplex feasts let the antiphon be said: Learn of me, because I am meek, and humble of heart: and you shall find rest to your souls. Hymn Quicúmque., as at Matins.",
+"v2 pdf 456-469 (book p. 374-387)"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Responsorium j",
+"¶ Hæc Historia, ℟℟. scilicet Deus ómnium. etc. legi debet in hac Dominica, et in sequentibus usque ad Dominicam primam Augusti exclusive, quando de Dom. agitur. Si autem omnes Dominicæ impeditæ fuerint, distribuenda erit per Ferias, ut notatur in Rubricis generalibus § VII.",
+"¶ This History, that is, the ℟℟. Deus ómnium. etc., must be read on this Sunday, and on the following ones until the first Sunday of August exclusive, when the Office is of the Sunday. But if all the Sundays be impeded, it is to be spread over the ferias, as is noted in the general Rubrics, § VII.",
+"v2 pdf 291"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Lectio iv||<h>Lectio iv</h>",
+"¶ Lectiones de Apostolo pro secundo Nocturno, Homiliæ pro tertio Nocturno, Antiphonæ ad Benedictus, Orationes, Antiphonæ ad Magnificat dicendæ, tam in hac Dominica quam successive in omnibus aliis Dominicis post Octavam Trinitatis, ponuntur inferius ad calcem Hebdomadæ quintæ Novembris.",
+"¶ The lessons from the Apostle for the second Nocturn, the homilies for the third Nocturn, the antiphons at the Benedictus, the prayers, and the antiphons at the Magnificat, to be said both on this Sunday and in turn on all the other Sundays after the Octave of the Trinity, are placed below at the end of the fifth week of November.",
+"v2 pdf 304"
+],
+[
+[
+"2027-06-27"
+],
+"Mat",
+"<Responsorium ix",
+"¶ In sequentibus omnibus aliis Dominicis, quando de Dominica agitur, postquam Historia dominicalis fuerit semel lecta, loco ix. Responsorii dicatur sequens R. Honor, virtus.",
+"¶ On all the other following Sundays, when the Office is of the Sunday, after the Sunday History has once been read, in place of the ninth responsory let the following ℟. Honor, virtus. be said.",
+"v2 pdf 290-294 (book p. 208-212)"
+],
+[
+[
+"2027-07-31"
+],
+"Ves",
+"Memoria Dominicæ",
+"¶ In hoc Sabbato et deinceps in Sabbatis usque ad Adventum dicatur in Vesperis Oratio Dominicæ post Octavam Trinitatis quæ in crastinum occurrerit, ut ad calcem Hebdomadæ quintæ Novembris respective notatum est.",
+"¶ On this Saturday and from then on Saturdays until Advent, let there be said at Vespers the prayer of the Sunday after the Octave of the Trinity which shall fall on the morrow, as is noted for each at the end of the fifth week of November.",
+"v2 pdf 332-333"
+],
+[
+[
+"2027-10-17"
+],
+"Mat",
+"Responsorium j",
+"¶ Hæc Historia Adapériat Dóminus. legatur hodie, et in aliis sequentibus Dominicis, quando de eis agitur, usque ad primam Dominicam Novembris exclusive.",
+"¶ Let this History Adapériat Dóminus. be read to-day, and on the other following Sundays, when the Office is of them, until the first Sunday of November exclusive.",
+"v2 pdf 369"
+],
+[
+[
+"2027-10-17"
+],
+"Mat",
+"Responsorium ix",
+"¶ Hoc ℟. ix. Ornavérunt. semel lecto, loco illius in sequentibus Dominicis dicatur :</n>\n⟦f⟧<r>℟.</r> Laudábilis pópulus, quem Dóminus exercítuum benedíxit, dicens: Opus mánuum meárum tu es: * Heréditas mea Israel.\n⟦f⟧<r>℣.</r> Beáta gens, cujus est Dóminus Deus ejus: pópulus eléctus in hereditátem.\n⟦f⟧<r>℟.</r> Heréditas mea Israel.\n⟦f⟧<r>℣.</r> Glória Patri, et Fílio, et Spirítui sancto.\n⟦f⟧<r>℟.</r> Heréditas mea Israel.",
+"¶ When this ninth ℟. Ornavérunt. has once been read, in place of it on the following Sundays let there be said:</n>\n⟦f⟧<r>℟.</r> Praiseworthy is the people whom the Lord of hosts hath blessed, saying: Thou art the work of my hands: * Israel my inheritance.\n⟦f⟧<r>℣.</r> Blessed is the nation whose God is the Lord: the people chosen for an inheritance.\n⟦f⟧<r>℟.</r> Israel my inheritance.\n⟦f⟧<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost.\n⟦f⟧<r>℟.</r> Israel my inheritance.",
+"v2 pdf 370"
+],
+[
+[
+"2027-10-17"
+],
+"Mat",
+"",
+"Si Dominicæ post Octavam Trinitatis fuerint tantum viginti una, Homilia sequentis Dominicæ quæ est sub numero xxj. cum Antiphonis ad Benedictus et ad Magnificat et Oratione debet legi Feria sexta aut alia vacante præcedentis Hebdomadæ, et in ipsa Dominica xxj. legantur Lectiones ij. et iij. Nocturni cum Antiphonis ad Benedictus et ad Magnificat et Oratione Dominicæ quæ est sub numero xxij. ¶ Si autem in Hebdomada præcedenti non fuerit aliqua Feria vacans, in qua possit legi Homilia Dominicæ xxj., tunc Feria minoris solemnitatis festo occupata illius Hebdomadæ fiet Memoria Dominicæ xxj. per Antiphonas ad Benedictus et ad Magnificat et Orationem præfatæ Dominicæ proprias. Quod si aliqua Octava contigerit tunc celebrari, poterit in aliqua die infra Octavam legi Homilia Dominicæ xxj. et de ea quoque fiet ea die Memoria modo supradicto.",
+"If the Sundays after the Octave of the Trinity be only twenty-one, the Homily of the following Sunday, which stands under number xxj, with the antiphons at the Benedictus and at the Magnificat and the prayer, must be read on the Friday or another vacant feria of the preceding week, and on Sunday xxj itself let there be read the lessons of the second and third Nocturns, with the antiphons at the Benedictus and at the Magnificat and the prayer, of the Sunday which stands under number xxij. ¶ But if in the preceding week there be no vacant feria on which the Homily of Sunday xxj can be read, then on the feria of that week occupied by the feast of lesser solemnity a Memoria shall be made of Sunday xxj by the antiphons at the Benedictus and at the Magnificat and the prayer proper to the said Sunday. And if any Octave happen then to be kept, the Homily of Sunday xxj may be read on any day within the Octave, and on that day a Memoria shall also be made of it in the way said above.",
+"v2 pdf 437-438 (book p. 355-356)"
+],
+[
+[
+"2027-10-31"
+],
+"Mat",
+"",
+"Dominicæ post Octavam Trinitatis usque ad Adventum exclusive non possunt esse pauciores viginti una, nec plures viginti sex. Cum fuerint plures viginti duabus, tunc post vigesimam primam Dominicam resumantur quæ eo anno superfuerunt post Octavam Epiphaniæ, quoad Orationem, Lectiones secundi Nocturni, Homiliam, Antiphonam ad Benedictus et Antiphonam ad Magnificat, hoc ordine: ¶ Si Dominicæ post Octavam Trinitatis fuerint viginti tres, Dominica vigesima secunda post Octavam Trinitatis erit quæ est quinta post Octavam Epiphaniæ. ¶ Si fuerint viginti quatuor, Dominica vigesima secunda erit quæ est quarta post Octavam Epiphaniæ, et vigesima tertia quæ est quinta. ¶ Si fuerint viginti quinque, Dominica vigesima secunda erit quæ est tertia post Octavam Epiphaniæ; vigesima tertia quæ est quarta, et vigesima quarta quæ est quinta. ¶ Si fuerint viginti sex, Dominica vigesima secunda erit quæ est secunda post Octavam Epiphaniæ; vigesima tertia quæ est tertia; vigesima quarta quæ est quarta; et vigesima quinta quæ est quinta post Octavam Epiphaniæ, ut infra. ¶ Et ultimo loco semper ponitur quæ sequitur hic ordine vigesima secunda.",
+"The Sundays after the Octave of the Trinity until Advent exclusive cannot be fewer than twenty-one, nor more than twenty-six. When they are more than twenty-two, then after the twenty-first Sunday let those be taken up which that year were left over after the Octave of the Epiphany, as to the prayer, lessons of the second Nocturn, Homily, antiphon at the Benedictus and antiphon at the Magnificat, in this order: ¶ If the Sundays after the Octave of the Trinity be twenty-three, the twenty-second Sunday after the Octave of the Trinity shall be that which is the fifth after the Octave of the Epiphany. ¶ If they be twenty-four, the twenty-second Sunday shall be that which is the fourth after the Octave of the Epiphany, and the twenty-third that which is the fifth. ¶ If they be twenty-five, the twenty-second Sunday shall be that which is the third after the Octave of the Epiphany; the twenty-third that which is the fourth, and the twenty-fourth that which is the fifth. ¶ If they be twenty-six, the twenty-second Sunday shall be that which is the second after the Octave of the Epiphany; the twenty-third that which is the third; the twenty-fourth that which is the fourth; and the twenty-fifth that which is the fifth after the Octave of the Epiphany, as below. ¶ And in the last place is always put that which follows here as the twenty-second in order.",
+"v2 pdf 439-440 (book p. 357-358)"
+],
+[
+[
+"2027-11-28"
+],
+"Mat",
+"Lectio j",
+"¶ Et ita per clausulam Hæc dicit Dóminus Deus., loco clausulæ Tu autem Dómine., terminentur deinceps omnes Lectiones de Propheta Isaia, usque ad Matutinum Nativitatis Domini inclusive, nisi aliter signetur.",
+"¶ And so by the ending Hæc dicit Dóminus Deus., in place of the ending Tu autem Dómine., let all the lessons from the Prophet Isaias be ended from now on, until Matins of the Nativity of the Lord inclusive, unless it be marked otherwise.",
+"v1 pdf 247-252 (book p. 161-166)"
+],
+[
+[
+"2027-11-28"
+],
+"Mat",
+"Responsorium j",
+"¶ Quando hoc ℟. dicendum erit infra Hebdomadam, dicatur tantum cum tertio ℣. Excita Dómine. et resumptione Qui regnatúrus es in pópulo Israel., sine Glória Patri.",
+"¶ When this ℟. is to be said within the week, let it be said only with the third ℣. Excita Dómine. and the repetition Qui regnatúrus es in pópulo Israel., without Glória Patri.",
+"v1 pdf 247-252 (book p. 161-166)"
+],
+[
+[
+"2027-11-28"
+],
+"Lau",
+"",
+"¶ Hic ℣. [Emítte Agnum] dicatur quotidie per Adventum ante Laudes, cum de Tempore agitur.",
+"¶ Let this ℣. [Emítte Agnum] be said daily through Advent before Lauds, when the Office is of the Season.",
+"v1 pdf 247-252 (book p. 161-166)"
+],
+[
+[
+"2027-11-28"
+],
+"Pri",
+"Responsorium breve",
+"¶ Versus Qui ventúrus es in mundum. dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, nisi aliter notetur.",
+"¶ Let the versicle Qui ventúrus es in mundum. be said at Prime through all Advent, even on feasts of Saints, unless it be noted otherwise.",
+"v1 pdf 247-252 (book p. 161-166)"
+],
+[
+[
+"2027-11-28"
+],
+"Ter",
+"Capitulum",
+"¶ Hujus diei Capitula, Hymni, ℣℣. et ℟℟. Horarum dicantur suis locis, quando agitur de Adventu usque ad Vigiliam Nativitatis Domini exclusive.",
+"¶ Let the chapters, hymns, ℣℣. and ℟℟. of the Hours of this day be said in their places, when the Office is of Advent, until the Vigil of the Nativity of the Lord exclusive.",
+"v1 pdf 247-252 (book p. 161-166)"
+],
+[
+[
+"2027-11-29"
+],
+"Lau",
+"Memoria Feriæ",
+"¶ Oratio Dominicæ dicatur ad Laudes, Tertiam, Sextam, Nonam et Vesperas, quando de Tempore agitur, vel ad Memoriam Feriæ in Laudibus et Vesperis usque ad Vesperas Sabbati exclusive. Idem fiat per totum Adventum, nisi aliter notatum fuerit.",
+"¶ Let the prayer of the Sunday be said at Lauds, Terce, Sext, None and Vespers, when the Office is of the Season, or for the Memoria of the feria at Lauds and Vespers, until Vespers of Saturday exclusive. Let the same be done through all Advent, unless it be noted otherwise.",
+"v1 pdf 252-253 (book p. 166-167)"
+],
+[
+[
+"2027-12-15"
+],
+"Lau",
+"Memoria Feriæ",
+"¶ Hæc Oratio [Festína] dicitur ad Laudes tantum. Ad alias autem Horas Oratio Dominicæ. Idem fiat de Orationibus, quæ sequuntur Feria sexta, et Sabbato.",
+"¶ This prayer [Festína] is said at Lauds only. But at the other Hours the prayer of the Sunday. Let the same be done with the prayers which follow on Friday and Saturday.",
+"v1 pdf 268-269 (book p. 182-183)"
+],
+[
+[
+"2027-12-17"
+],
+"Ves",
+"<Memoria Feriæ",
+"¶ Debent sequentes septem Antiphonæ quæ incipiunt per O. die xvij. Decembris inchoari, et sic consequenter dici ad Magnificat vel ad Memoriam de Adventu usque ad Vigiliam Nativitatis Domini exclusive, servato dumtaxat hoc ordine quo positæ sunt. Et tunc in Vesperis nec Preces dicantur nec prostrationes fiant, etiam si Officium de Feria fuerit.",
+"¶ The following seven antiphons which begin with O. must be begun on the 17th day of December, and so be said in turn at the Magnificat or at the Memoria of Advent until the Vigil of the Nativity of the Lord exclusive, only that order being kept in which they are placed. And then at Vespers let neither the Preces be said nor prostrations be made, even if the Office was of the feria.",
+"v1 pdf 272-273 (book p. 186-187)"
+],
+[
+[
+"2027-12-19"
+],
+"Mat",
+"",
+"¶ Si vero hodie non evenerit, dicitur Officium Dominicæ prout hic habetur.",
+"¶ But if it [the Vigil of the Nativity] do not fall to-day, the Office of the Sunday is said as it stands here.",
+"v1 pdf 274-278 (book p. 188-192)"
+],
+[
+[
+"2027-01-30"
+],
+"Ves",
+"<Canticum: Magnificat",
+"Capitulum præcedens, Hymnus, et ℣. dicantur omnibus Sabbatis ad Vesperas usque ad Quadragesimam exclusive, et Sabbato post Octavam Trinitatis et deinceps omnibus Sabbatis usque ad Adventum exclusive, quando de Dominica agitur. ℟. autem Deus, qui sedes. hac die tantum dicatur.",
+"Let the foregoing chapter, hymn and ℣. be said on all Saturdays at Vespers until Lent exclusive, and on the Saturday after the Octave of the Trinity and from then on all Saturdays until Advent exclusive, when the Office is of the Sunday. But let the ℟. Deus, qui sedes. be said on this day only.",
+"v1 pdf 376-388 (book p. 290-302)"
+],
+[
+[
+"2027-01-30"
+],
+"Ves",
+"<Canticum: Magnificat",
+"Omni vero tempore, quando Historia dominicalis in sua propria Dominica inchoatur, ℟. quod suo loco notatum erit, dicatur in j. Vesperis post Capitulum. Quando vero propter aliquod impedimentum Dominica non habet j. Vesperas, vel Historia dominicalis non legitur in Dominica, in qua primo debuit inchoari, tunc ℟. in j. Vesperis alterius Dominicæ non dicatur.",
+"But at every season, when the Sunday History is begun on its own Sunday, let the ℟. which shall be noted in its place be said at I Vespers after the chapter. But when because of some impediment the Sunday has no I Vespers, or the Sunday History is not read on the Sunday on which it ought first to be begun, then let the ℟. not be said at I Vespers of another Sunday.",
+"v1 pdf 376-388 (book p. 290-302)"
+],
+[
+[
+"2027-12-18"
+],
+"Lau",
+"Hymnus",
+"¶ Hæ duæ ultimæ Strophæ María Mater. et Laus, honor, virtus. dicantur etiam in fine Hymnorum ad Primam, Tertiam, Sextam et Nonam.",
+"¶ Let these two last strophes María Mater. and Laus, honor, virtus. be said also at the end of the hymns at Prime, Terce, Sext and None.",
+"v1 pdf 821-828 (book pp. 735-742)"
+],
+[
+[
+"2027-12-17"
+],
+"Ves",
+"<Hymnus",
+"Hymnus. Hic genuflectitur usque ad Sumens.",
+"Hymn. Here all kneel until Sumens.",
+"v1 pdf 821-828 (book pp. 735-742)"
+],
+[
+[
+"2027-12-30"
+],
+"Ves",
+"Memoria Domínicæ",
+"¶ Ultimo fiat Memoria de Dominica infra Octavam Nativitatis, si hac die evenerit, per Añam Erant Joseph., ℣. Verbum caro factum est. et Orationem Omnípotens sempitérne Deus, dírige actus nostros., pag. 226.",
+"¶ Last let a Memoria be made of the Sunday within the Octave of the Nativity, if it fall on this day, by the antiphon Erant Joseph., ℣. Verbum caro factum est. and the prayer Omnípotens sempitérne Deus, dírige actus nostros., p. 226.",
+"v1 pdf 863-868 (book pp. 777-782)"
+],
+[
+[
+"2026-12-31",
+"2027-12-31"
+],
+"Mat",
+"",
+"AD MATUTINUM ET IN TRIBUS NOCTURNIS. Quæ infra notata non sunt dicantur de Communi unius Confessoris, pag. 68*. et sequentibus.",
+"AT MATINS AND IN THE THREE NOCTURNS. Let the things not noted below be said from the Common of one Confessor, p. 68* and following.",
+"v1 pdf 863-868 (book pp. 777-782)"
+],
+[
+[
+"2026-12-31",
+"2027-12-31"
+],
+"Lau",
+"Memoria de SS. Innocentibus",
+"¶ Ultimo fiat Memoria de Dominica, si hac die evenerit, per Añam Dum médium., ℣. Notum fecit Dóminus. et Orationem Omnípotens sempitérne Deus dírige actus nostros., ut pag. 225. et pag. 226. notatum est.",
+"¶ Last let a Memoria be made of the Sunday, if it fall on this day, by the antiphon Dum médium., ℣. Notum fecit Dóminus. and the prayer Omnípotens sempitérne Deus dírige actus nostros., as is noted on p. 225 and p. 226.",
+"v1 pdf 863-868 (book pp. 777-782)"
+],
+[
+[
+"2027-02-19"
+],
+"Ves",
+"<Hymnus",
+"Hymnus. Hic genuflectitur usque ad Sumens illud Ave.",
+"Hymn. Here all kneel until Sumens illud Ave.",
+"v1 pdf 983-989 (book pp. 897-903)"
+],
+[
+[
+"2027-02-20"
+],
+"Mat",
+"<In I Nocturno",
+"¶ In tribus Nocturnis, Psalmi, Antiphonæ et Versiculi ut in Festis B. Mariæ Virginis, pag. 2*. et sequentibus; cetera ut hic sunt notata.",
+"¶ In the three Nocturns the psalms, antiphons and versicles as on the Feasts of the blessed Virgin Mary, p. 2* and following; the rest as they are noted here.",
+"v1 pdf 983-989 (book pp. 897-903)"
+],
+[
+[
+"2027-02-20"
+],
+"Lau",
+"Hymnus",
+"¶ Prædictæ duæ ultimæ Strophæ María Mater grátiæ. et Glória tibi Dómine. dicantur etiam ad Primam, Tertiam, Sextam et Nonam.",
+"¶ Let the two foregoing last strophes María Mater grátiæ. and Glória tibi Dómine. be said also at Prime, Terce, Sext and None.",
+"v1 pdf 983-989 (book pp. 897-903)"
+],
+[
+[
+"2027-02-20"
+],
+"Lau",
+"Canticum: Benedictus",
+"¶ Ante Septuagesimam, huic Antiphonæ addatur Allelúia.",
+"¶ Before Septuagesima let Alleluia be added to this antiphon.",
+"v1 pdf 983-989 (book pp. 897-903)"
+],
+[
+[
+"2027-02-20"
+],
+"Ter",
+"Responsorium breve",
+"¶ Infra Septuagesimam non dicitur Allelúia. in ℟℟. Horarum.",
+"¶ Within Septuagesima Alleluia is not said in the ℟℟. of the Hours.",
+"v1 pdf 983-989 (book pp. 897-903)"
+],
+[
+[
+"2027-02-17"
+],
+"Mat",
+"<In I Nocturno",
+"¶ Antiphonæ et Psalmi trium Nocturnorum de Communi unius Confessoris, pag. 68*. et sequentibus; cetera ut infra.",
+"¶ The antiphons and psalms of the three Nocturns from the Common of one Confessor, p. 68* and following; the rest as below.",
+"v1 pdf 1002-1011 (book pp. 916-925)"
+],
+[
+[
+"2027-02-17"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"¶ Ante Cineres, dicantur Lectiones de Scriptura currente.",
+"¶ Before Ash Wednesday let the lessons be said from the current Scripture.",
+"v1 pdf 1002-1011 (book pp. 916-925)"
+],
+[
+[
+"2027-02-17"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"¶ Post Cineres vero, dicantur Lectiones sequentes:",
+"¶ But after Ash Wednesday let the following lessons be said:",
+"v1 pdf 1002-1011 (book pp. 916-925)"
+],
+[
+[
+"2027-08-01"
+],
+"Mat",
+"<In I Nocturno",
+"¶ In tribus Nocturnis Antiphonæ, Psalmi et Versiculi de Communi Apostolorum, pag. 27* et sequentibus; Lectiones et Responsoria ut infra.",
+"¶ In the three Nocturns the antiphons, psalms and versicles from the Common of Apostles, p. 27* and following; the lessons and responsories as below.",
+"v2 pdf 716-721 (book p. 635-640, through II Vespers; the Mag"
+],
+[
+[
+"2027-04-12"
+],
+"Pri",
+"Ad Pretiosa",
+"AD PRETIOSA. ¶ Si in Nocturno lecta non fuerit Homilia Dominicalis, dicatur hoc Evangelium: Secúndum Lucam. Cap. 1. In illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilææ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Tu autem Dómine. ¶ Si vero lecta fuerit in Nocturno Homilia Dominicalis, dicatur ad Pretiósa. Evangelium Dixit Jesus Pharisæis: Ego sum pastor bonus., quod pag. 1041. in eodem Nocturno positum est.",
+"AT THE PRETIOSA. ¶ If the Homily of the Sunday was not read in the Nocturn, let this Gospel be said: According to Luke, chapter 1. At that time: The Angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. But thou, O Lord. ¶ But if the Homily of the Sunday was read in the Nocturn, let there be said at the Pretiósa. the Gospel Dixit Jesus Pharisæis: Ego sum pastor bonus., which is placed on p. 1041 in the same Nocturn.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)"
+],
+[
+[
+"2027-04-13"
+],
+"Lau",
+"Memoria diei Octavæ S. Vinc",
+"Si Octava dies S. Vincentii impedita fuerit, de ipsa fiat Memoria in utrisque Vesperis et Laudibus.",
+"If the Octave day of Saint Vincent be impeded, let a Memoria be made of it at both Vespers and at Lauds.",
+"v1 pdf 1161-1164 (book pp. 1075-1078)"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"",
+"TEMPORE PASCHALI, in Octava die Annuntiationis fiat Officium ut pag. 1039. et sequentibus notatum est.",
+"IN PASCHAL TIME, on the Octave day of the Annunciation, let the Office be made as is noted on p. 1039 and following.",
+"v1 pdf 1115-1118 (book pp. 1029-1032)"
+],
+[
+[
+"2027-10-10"
+],
+"Ves",
+"Capitulum",
+"AD I. VESPERAS. ¶ Si Octava S. P. N. Francisci primas Vesperas a Capitulo habuerit, Capitulum, Hymnus, ℣., Antiphona ad Magnificat et Oratio dicantur ut in primis Vesperis Festi, pag. 854.",
+"AT I VESPERS. ¶ If the Octave of our holy Father Francis have I Vespers from the chapter, let the chapter, hymn, ℣., antiphon at the Magnificat and prayer be said as in I Vespers of the Feast, p. 854.",
+"v2 pdf 945-948 (book pp. 863-866)"
+],
+[
+[
+"2027-10-11"
+],
+"Mat",
+"<In I Nocturno",
+"¶ Quæ in tribus Nocturnis hic posita non sunt fiant ut in Festo.",
+"¶ Let the things which are not placed here in the three Nocturns be done as on the Feast.",
+"v2 pdf 945-948 (book pp. 863-866)"
+],
+[
+[
+"2027-10-11"
+],
+"Mat",
+"<In III Nocturno",
+"Homilia Dominicæ præcedentis. ¶ Si vero jam lecta fuerit, dicantur sequentes Lectiones.",
+"The homily of the Sunday before. ¶ But if they have already been read, let the following lessons be said.",
+"v2 pdf 945-948 (book pp. 863-866)"
+],
+[
+[
+"2027-10-21"
+],
+"Mat",
+"<In I Nocturno",
+"¶ In tribus Nocturnis Psalmi, Antiphonæ et ℣℣. ut in Communi plurimorum Martyrum, pag. 54*. et sequentibus; reliqua ut infra.",
+"¶ In the three Nocturns the psalms, antiphons and ℣℣. as in the Common of many Martyrs, p. 54* and following; the rest as below.",
+"v2 pdf 979-983 (book pp. 897-901)"
+],
+[
+[
+"2027-10-21"
+],
+"Lau",
+"",
+"AD LAUDES. Antiphonæ (quæ dicantur etiam ad Horas), Capitulum, Hymnus, ℣. et Antiphona ad Benedictus de Communi plurimorum Martyrum, pag. 61*.",
+"AT LAUDS. The antiphons (which are to be said also at the Hours), chapter, hymn, ℣. and antiphon at the Benedictus from the Common of many Martyrs, p. 61*.",
+"v2 pdf 979-983 (book pp. 897-901)"
+],
+[
+[
+"2027-10-28"
+],
+"Lau",
+"Oratio",
+"¶ Hæc Oratio dicatur etiam ad Tertiam, Sextam, Nonam et ij. Vesperas.",
+"¶ Let this prayer be said also at Terce, Sext, None and II Vespers.",
+"v2 pdf 1001-1004 (book pp. 919-922)"
+],
+[
+[
+"2027-11-09"
+],
+"Ves",
+"END",
+"¶ Crastina die, nisi sit impedita, celebretur Anniversarium Fratrum et Sororum defunctorum Ordinis nostri (quod primum diei proxime sequenti post festum S. Dionysii, et postmodum diei xvij. Octobris adscriptum fuerat) eo modo quo alia Anniversaria Ordinis per annum celebrantur.",
+"¶ On the morrow, unless it be impeded, let there be kept the Anniversary of the departed Brethren and Sisters of our Order (which had at first been assigned to the day next following the feast of Saint Dionysius, and afterwards to the 17th day of October), in the same way as the other Anniversaries of the Order are kept through the year.",
+"v2 pdf 1050 (book p. 968)"
+],
+[
+[
+"2027-11-11"
+],
+"Mat",
+"",
+"¶ Si infra Octavam S. Martini Officium de ipsa propter ejus translationem fieri contigerit, in Matutino dicatur Invitatorium: Regem Confessórum Dóminum * Veníte adorémus.",
+"¶ If within the Octave of Saint Martin the Office happen to be made of the Octave itself because of its transfer, let there be said at Matins the Invitatory: Regem Confessórum Dóminum * Veníte adorémus.",
+"v2 pdf 1051-1056 (book pp. 969-974)"
+],
+[
+[
+"2027-11-18"
+],
+"Lau",
+"Oratio",
+"In utrisque Vesperis et Laudibus fiat Memoria de Octava die S. Martini (nisi transferenda fuerit) ut sub titulo Eadem die xviij. Novembris. notatum est, pag. 988.",
+"At both Vespers and at Lauds let a Memoria be made of the Octave day of Saint Martin (unless it be to be transferred), as is noted under the title The same 18th day of November, p. 988.",
+"v2 pdf 1067-1070 (book pp. 985-988)"
+],
+[
+[
+"2027-11-20"
+],
+"Ves",
+"<Hymnus",
+"Hymnus. Hic genuflectitur usque ad Sumens illud Ave.",
+"Hymn. Here all kneel until Sumens illud Ave.",
+"v2 pdf 1073-1079 (book pp. 991-997)"
+],
+[
+[
+"2027-11-21"
+],
+"Mat",
+"<In I Nocturno",
+"¶ In tribus Nocturnis, Antiphonæ, Psalmi et Versiculi ut in Festis B. Mariæ V., pag. 2*. et sequentibus; cetera ut infra.",
+"¶ In the three Nocturns the antiphons, psalms and versicles as on the Feasts of the blessed Virgin Mary, p. 2* and following; the rest as below.",
+"v2 pdf 1073-1079 (book pp. 991-997)"
+],
+[
+[
+"2027-11-23"
+],
+"Mat",
+"<In I Nocturno",
+"¶ In tribus Nocturnis Antiphonæ, Psalmi et ℣℣. de Communi unius Martyris, pag. 39*. et sequentibus; cetera ut infra.",
+"¶ In the three Nocturns the antiphons, psalms and ℣℣. from the Common of one Martyr, p. 39* and following; the rest as below.",
+"v2 pdf 1084-1088 (book pp. 1002-1006)"
+],
+[
+[
+"2027-11-23"
+],
+"Ves",
+"",
+"¶ Ubi vero festum S. Clementis secundas Vesperas integras habere contigerit, Capitulum, Hymnus et ℣. dicantur de Communi unius Martyris, pag. 38*. Ad Magnificat Aña. Invenérunt., ut supra.",
+"¶ But where the feast of Saint Clement happens to have II Vespers whole, let the chapter, hymn and ℣. be said from the Common of one Martyr, p. 38*. At the Magnificat antiphon Invenérunt., as above.",
+"v2 pdf 1084-1088 (book pp. 1002-1006)"
+],
+[
+[
+"2027-11-25"
+],
+"Mat",
+"<In I Nocturno",
+"¶ In tribus Nocturnis, Antiphonæ, Psalmi et Versiculi de Communi unius Virginis, pag. 88* et sequentibus; cetera ut infra.",
+"¶ In the three Nocturns the antiphons, psalms and versicles from the Common of one Virgin, p. 88* and following; the rest as below.",
+"v2 pdf 1090-1096 (book pp. 1008-1014)"
+],
+[
+[
+"2027-12-02"
+],
+"Lau",
+"Memoria diei Octavæ S. Cath",
+"De Octava die S. Catharinæ Virginis et Martyris fiat Memoria in utrisque Vesperis et Laudibus B. Joannis a Vercellis, ut suo loco ponitur. Si tamen Dominica j. Adventus in die ij. Decembris evenerit, Memoria de Octava die S. Catharinæ fiat illo anno in Officio Dominicæ. Memoria vero de S. Bibiana Virgine et Martyre semper fiat in Officio B. Joannis ad j. Vesperas et Laudes.",
+"Of the Octave day of Saint Catharine, Virgin and Martyr, let a Memoria be made at both Vespers and at Lauds of blessed John of Vercelli, as is set down in its place. If however the first Sunday of Advent fall on the 2nd day of December, let the Memoria of the Octave day of Saint Catharine be made that year in the Office of the Sunday. But let the Memoria of Saint Bibiana, Virgin and Martyr, be made always in the Office of blessed John at I Vespers and Lauds.",
+"v1 pdf 777-780 (book pp. 691-694)"
+],
+[
+[
+"2027-12-06"
+],
+"Ves",
+"Memoria diei Octavæ S. And",
+"Post Memoriam de Adventu fiat Memoria de Octava S. Andreæ, ut infra sub titulo Eadem die vij. Decembris., nisi transferenda fuerit.",
+"After the Memoria of Advent let a Memoria be made of the Octave of Saint Andrew, as below under the title The same 7th day of December., unless it be to be transferred.",
+"v1 pdf 787-788 (book pp. 701-702)"
+],
+[
+[
+"2027-12-07"
+],
+"Lau",
+"Memoria diei Octavæ S. And",
+"In Laudibus post Memoriam de Adventu fiat Memoria de Octava S. Andreæ, ut infra, nisi transferenda fuerit.",
+"At Lauds after the Memoria of Advent let a Memoria be made of the Octave of Saint Andrew, as below, unless it be to be transferred.",
+"v1 pdf 787-788 (book pp. 701-702)"
+],
+[
+[
+"2027-12-23"
+],
+"Mat",
+"",
+"Quæ hic notata non sunt dicantur de Communi unius nec Virginis nec Martyris.",
+"Let the things which are not noted here be said from the Common of one woman neither Virgin nor Martyr.",
+"v2 pdf 1100-1101 (book pp. 1018-1019)"
+],
+[
+[
+"2027-06-24"
+],
+"Lau",
+"Versiculum in Duplicibus",
+"Ultima verba hujus Antiphonæ, scilicet Benedíctus Dóminus Deus Israel. hodie omittuntur in Cantico Zacharíæ, quod, præmissa dicta Antiphona, sic debet incipere: Quia visitávit et fecit redemptiónem plebis suæ. ¶ In Octava tamen die, Canticum Benedíctus. incipit modo consueto.",
+"The last words of this antiphon, that is, Benedíctus Dóminus Deus Israel. are to-day left out in the Canticle of Zachary, which, the said antiphon having been said first, must begin thus: Because he hath visited and wrought the redemption of his people. ¶ On the Octave day, however, the Canticle Benedíctus. begins in the accustomed way.",
+"v2 pdf 623",
+"visible"
+],
+[
+[
+"2027-06-06"
+],
+"Com",
+"Hymnus",
+"¶ Prædictæ Strophæ dicantur ad omnes Hymnos ejusdem metri.",
+"¶ Let the foregoing strophes be said at all hymns of the same metre.",
+"v2 pdf 470-476 (book pp. 388-394)"
+],
+[
+[
+"2027-09-22"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"Quando tamen hoc festum in aliqua Feria Quatuor Temporum venerit, Lectiones primi Nocturni erunt Exístimo. de Communi plurimorum Martyrum, pag. 55*.",
+"When however this feast comes on any feria of the Ember Days, the lessons of the first Nocturn shall be Exístimo. from the Common of many Martyrs, p. 55*.",
+"v2 pdf 883-884 (book pp. 801-802)"
+],
+[
+[
+"2027-11-01"
+],
+"Ves",
+"Vesperæ Defunctorum",
+"¶ Si in Hora canonica immediate præcedenti factæ sunt in choro Prostrationes, fiant quoque in Officio Defunctorum, etiam si solemne fuerit. Finita post Canticum Magníficat. in Vesperis, vel post Canticum Benedíctus. in Laudibus Antiphona, Fratres prostrati dicant secreto Pater noster. et voce mediocri Psalmum Lauda ánima mea. in Vesperis, in Laudibus vero Psalmum De profúndis. Post primam Orationem se erigant, et ad Pater noster. post Requiéscant in pace. iterum se prosternant.",
+"¶ If prostrations were made in choir at the canonical Hour immediately before, let them be made also in the Office of the Dead, even if it be solemn. When the antiphon after the Canticle Magníficat. at Vespers, or after the Canticle Benedíctus. at Lauds, is finished, let the brethren, prostrate, say in secret Pater noster. and in a middle voice the psalm Lauda ánima mea. at Vespers, but at Lauds the psalm De profúndis. After the first prayer let them rise, and at the Pater noster. after Requiéscant in pace. let them prostrate themselves again.",
+"v1 pdf 1480-1499 (book p. 174*-193*, through the double rule"
+],
+[
+[
+"2027-11-01"
+],
+"Ves",
+"Vesperæ Defunctorum",
+"¶ Si autem Prostrationes non fiant, inclinet Chorus contra Chorum ad utrumque Pater noster. et ad primam Orationem. Psalmus vero Lauda ánima mea. et Psalmus De profúndis. a Fratribus erectis toti dicendi sunt.",
+"¶ But if prostrations be not made, let choir bow towards choir at each Pater noster. and at the first prayer. But the psalm Lauda ánima mea. and the psalm De profúndis. are to be said whole by the brethren standing upright.",
+"v1 pdf 1480-1499 (book p. 174*-193*, through the double rule"
+],
+[
+[
+"2027-11-02"
+],
+"Mat",
+"",
+"¶ In tribus Nocturnis Psalmi, Antiphonæ et Versiculi ut in Officio Defunctorum, pag. 179*. et sequentibus; cetera ut infra.",
+"¶ In the three Nocturns the psalms, antiphons and versicles as in the Office of the Dead, p. 179* and following; the rest as below.",
+"v2 pdf 1020-1025 (book pp. 938-943)"
+],
+[
+[
+"2027-11-02"
+],
+"Mat",
+"Lectio j",
+"¶ Terminentur Lectiones sine Tu autem. et sine alia conclusione.",
+"¶ Let the lessons be ended without Tu autem. and without any other conclusion.",
+"v2 pdf 1020-1025 (book pp. 938-943)"
+],
+[
+[
+"2027-11-02"
+],
+"Mat",
+"",
+"Non dicatur Pater noster., neque Credo., neque Dómine lábia mea apéries., neque Deus in adjutórium., neque Veníte exsultémus., sed absolute inchoetur.",
+"Let there be said neither Pater noster., nor Credo., nor Dómine lábia mea apéries., nor Deus in adjutórium., nor Veníte exsultémus., but let it be begun absolutely.",
+"v1 pdf 1480-1499 (book p. 174*-193*, through the double rule"
+],
+[
+[
+"2027-11-02"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"¶ Sine benedictione, et sine titulo legantur omnes sequentes Lectiones.",
+"¶ Let all the following lessons be read without blessing and without title.",
+"v1 pdf 1480-1499 (book p. 174*-193*, through the double rule"
+],
+[
+[
+"2027-12-28"
+],
+"Com",
+"",
+"IN COMPLETORIO. ℟. In manus tuas. dicatur cum duplici Allelúia., etiamsi Dominica non fuerit.",
+"AT COMPLINE. ℟. Into thy hands is said with a double Alleluia, even when it is not a Sunday.",
+"vol. 1 p. 771, pdf 857"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"¶ Si vero legenda fuerit Homilia Dominicæ primæ post Octavam Paschæ, dabuntur Benedictiones et dicentur Lectiones cum Responsoriis, ut hic notatum est.",
+"¶ But if the Homily of the first Sunday after the Octave of Easter is to be read, let the blessings be given and the lessons said with the responsories as is noted here.",
+"vol. 1 p. 1041, pdf 1127"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Invitatorium",
+"¶ Hoc Invitatorium, et Psalmus Veníte. dicantur Dominicis diebus, usque ad Dom. j. Adventus exclusive, quando de Dominica agitur. ¶ In aliis etiam diebus, quando dicitur quodcumque Invitatorium, dicitur etiam Psalmus Veníte, exsultémus. modo quo supra. Postea dicatur Hymnus Nocte surgéntes., pag. 2.",
+"¶ Let this Invitatory, and the psalm Veníte. be said on Sundays, until the first Sunday of Advent exclusive, when the Office is of the Sunday. ¶ On other days also, when any Invitatory is said, the psalm Veníte, exsultémus. is said as well, in the way given above. Afterwards let the hymn Nocte surgéntes. be said, p. 2.",
+"vol. 2 p. 208, pdf 290"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Hymnus",
+"¶ Isti duo Hymni, Nocte surgéntes. ad Matutinum, et subsequens Ecce jam noctis. ad Laudes, dicantur omnibus Dominicis et Feriis, quando de Tempore agitur.",
+"¶ Let these two hymns, Nocte surgéntes. at Matins, and the next, Ecce jam noctis. at Lauds, be said on all Sundays and ferias, when the Office is of the Season.",
+"vol. 2 p. 208, pdf 290"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"<In I Nocturno",
+"Psalmi in Matutinis dicendi ponuntur per extensum in Psalterio, pagg. 4-15. in tria Nocturna divisi: quibus statim annectuntur Antiphonæ diversæ, pro qualitate Temporis super Psalmos in Dominicis dicendæ, et Versiculi.",
+"The psalms to be said at Matins are set down at length in the Psalter, pp. 4-15, divided into three nocturns: to which are joined at once the various antiphons to be said over the psalms on Sundays, according to the season, and the versicles.",
+"vol. 2 p. 208, pdf 290"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Lectio j||<h>Lectio j</h>",
+"¶ Et hoc semper observetur ante primam Lectionem, et quartam, et septimam. ¶ Jube domne benedícere. omnibus semper præmittitur Benedictionibus.",
+"¶ And let this always be observed before the first lesson, and the fourth, and the seventh. ¶ Jube domne benedícere. is always put before all the blessings.",
+"vol. 2 p. 208, pdf 290"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Lectio j||<r>℟.</r> Amen.",
+"¶ Hæc Benedictio et octo sequentes erunt dicendæ ante Lectiones Matutinarum eo ordine, quo positæ sunt, quandocumque novem dicuntur Lectiones; nisi quando Officium est de beata Virgine, cujus propriæ Benedictiones supra positæ sunt ante Psalterium, et nisi in Matut. pro Defunctis, in quibus nullæ dicuntur Benedictiones. Quando autem dicuntur tantum tres Lectiones, tunc etiam dicendæ sunt tantum tres Benedictiones, juxta ordinem Nocturnorum. Tres namque primæ dicentur Feria ij. et v., tres secundæ Feria iij. et vj., ultimæ vero tres Feria iv. et Sabbato. Idem servetur in Benedictionibus propriis de B. Maria Virgine. ¶ Quotiescumque autem in aliqua Feria legitur Homilia, toties dicendæ sunt Benedictiones iij. Nocturni, scilicet, Evangélica léctio. cum duabus sequentibus, sive communibus, sive propriis, si fiat de beata Maria Virgine. ¶ Titulus cuilibet Lectioni præfixus, legi semper debet, nisi cum notatur litteris rubeis.",
+"¶ This blessing and the eight which follow are to be said before the lessons of Matins in the order in which they are placed, whenever nine lessons are said; except when the Office is of the blessed Virgin, whose own blessings are placed above, before the Psalter, and except at Matins for the Dead, at which no blessings are said. But when only three lessons are said, then only three blessings also are to be said, according to the order of the nocturns. For the first three shall be said on Monday and Thursday, the second three on Tuesday and Friday, and the last three on Wednesday and Saturday. Let the same be kept with the proper blessings of the Blessed Virgin Mary. ¶ But as often as a homily is read on any feria, so often are the blessings of the third nocturn to be said, that is, Evangélica léctio. with the two which follow, whether the common ones, or the proper ones if the Office is of the blessed Virgin Mary. ¶ The title set before each lesson must always be read, except when it is marked in red letters.",
+"vol. 2 p. 208, pdf 290"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Lectio j",
+"¶ Per hanc clausulam Tu autem. terminantur semper omnes Lectiones, nisi in die Animarum, et Officio Defunctorum, et nisi ubi loco Tu autem. erit signatum ut dicatur: Hæc dicit Dóminus. etc.",
+"¶ With this ending, Tu autem., all lessons are always ended, except on All Souls' Day, and in the Office of the Dead, and except where it is marked that in place of Tu autem. there be said: Hæc dicit Dóminus. etc.",
+"vol. 2 p. 209, pdf 291"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Lectio vij||<h>Lectio vij</h>",
+"¶ Si non sequitur Homilia, Benedictio. Ille nos benedícat, qui sine fine vivit et regnat. ℟. Amen. ¶ Si autem sequatur Homilia sicut modo, Benedictio. Evangélica léctio sit nobis salus et protéctio. ℟. Amen.",
+"¶ If no homily follows, the blessing: May he bless us, who liveth and reigneth without end. ℟. Amen. ¶ But if a homily follows, as now, the blessing: May the reading of the Gospel be to us salvation and protection. ℟. Amen.",
+"vol. 2 p. 210, pdf 292"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"<Te Deum",
+"Deinde dicatur Canticum Te Deum., pag. 16.",
+"Then let the canticle Te Deum. be said, p. 16.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"Incipit",
+"¶ Canticum Te Deum. et ℣. ante Laudes Excélsus. dicantur, omnibus Dominicis a Dominica prima post Octavam Trinitatis usque ad Adventum exclusive, quando de Dominica agitur.",
+"¶ Let the canticle Te Deum. and the ℣. Excélsus. before Lauds be said on all Sundays from the first Sunday after the Octave of the Trinity until Advent exclusive, when the Office is of the Sunday.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"<Capitulum",
+"¶ Hæc Aña Regnávit Dóminus. sola dicatur in Laudibus super Psalmos in Dominica j. post Octavam Trinitatis ac deinceps usque ad Adventum exclusive, quando de Dominica agitur.",
+"¶ Let this antiphon Regnávit Dóminus. be said alone at Lauds over the psalms on the first Sunday after the Octave of the Trinity and from then on until Advent exclusive, when the Office is of the Sunday.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"<Capitulum",
+"¶ In Festis autem Simplicibus ac supra, in Dominicis infra Octavas Solemnes et in diebus Octavis Simplicibus ac supra dicantur in Laudibus quinque Antiphonæ super Psalmos; dicantur eædem Antiphonæ etiam ad Horas diei, scilicet ad Primam Antiphona prima Laudum, ad Tertiam secunda, ad Sextam tertia, ad Nonam quinta (quarta prætermissa).",
+"¶ But on Simplex feasts and above, on Sundays within Solemn Octaves and on Octave days Simplex and above, let five antiphons be said over the psalms at Lauds; let the same antiphons be said also at the Hours of the day, that is, at Prime the first antiphon of Lauds, at Terce the second, at Sext the third, at None the fifth (the fourth being left out).",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"<Capitulum",
+"¶ Psalmus Dóminus regnávit., Psalmus Jubiláte., Psalmus Deus misereátur nostri. et Psalmus Laudáte Dóminum in sanctis ejus. terminentur cum ℣. Glória Patri. Post reliquos vero Psalmos Laudum et post Canticum Benedícite. ℣. Glória Patri. non dicatur.",
+"¶ Let the psalm Dóminus regnávit., the psalm Jubiláte., the psalm Deus misereátur nostri. and the psalm Laudáte Dóminum in sanctis ejus. be ended with ℣. Glória Patri. But after the other psalms of Lauds and after the canticle Benedícite. let ℣. Glória Patri. not be said.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"<Capitulum",
+"¶ Quando prædicti Psalmi, quando vero alii in Laudibus, dicendi sint, in Psalterio, pag. 17. et alibi passim suis locis notatum est.",
+"¶ When the aforesaid psalms, and when others, are to be said at Lauds, is noted in the Psalter, p. 17, and elsewhere throughout in their own places.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"Capitulum",
+"¶ Hoc Capitulum Benedíctio. dicatur omnibus Dominicis a Dominica j. post Octavam Trinitatis usque ad Adventum exclusive, quando de Dominica agitur.",
+"¶ Let this chapter Benedíctio. be said on all Sundays from the first Sunday after the Octave of the Trinity until Advent exclusive, when the Office is of the Sunday.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"<Canticum: Benedictus",
+"¶ Hic ℣. in Dominicis dicatur ad Laudes in Dominica j. post Octavam Trinitatis ac deinceps in Dominicis usque ad Adventum exclusive, quando de Dominica agitur. Post ℣. statim sequitur Canticum Benedíctus., pag. 23. quod per totum annum quotidie dicitur in Laudibus.",
+"¶ Let this ℣. be said at Lauds on Sundays, on the first Sunday after the Octave of the Trinity and from then on on Sundays until Advent exclusive, when the Office is of the Sunday. After the ℣. there follows at once the canticle Benedíctus., p. 23, which is said daily at Lauds through the whole year.",
+"vol. 2 p. 212, pdf 294"
+],
+[
+[
+"2027-06-20"
+],
+"Lau",
+"<Memoria de Beata Maria",
+"¶ In omnibus Dominicis per totum annum, quando de simplici Dominica agitur, fiat Memoria de B. Maria Virgine in Laudibus, ut in Psalterio, pag. 23. notatum est; exceptis Dominicis infra Octavas Simplices ejusdem beatæ Virginis, in quibus Antiphona, ℣. et Oratio sunt de Octava.",
+"¶ On all Sundays through the whole year, when the Office is of the simple Sunday, let a Memoria be made of the Blessed Virgin Mary at Lauds, as is noted in the Psalter, p. 23; except on Sundays within the simple Octaves of the same blessed Virgin, on which the antiphon, ℣. and prayer are of the Octave.",
+"vol. 2 p. 213, pdf 295"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"Incipit",
+"Dicto secreto Pater noster. et Credo in Deum., inchoatur ℣. Deus in adjutórium. etc. ¶ Et sic ad alias Horas diei, nisi quod Credo in Deum. aliis Horis non præmittitur.",
+"When Pater noster. and Credo in Deum. have been said silently, the ℣. Deus in adjutórium. etc. is begun. ¶ And so at the other Hours of the day, except that Credo in Deum. is not put before the other Hours.",
+"vol. 2 p. 213, pdf 295"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"Hymnus",
+"¶ Prædictus Hymnus dicatur quotidie ad Primam, præterquam in die Animarum, in quo nec Hymni, nec Capitula, nec ℟℟. nec ℣℣. ad Horas dicuntur.",
+"¶ Let the aforesaid hymn be said daily at Prime, except on All Souls' Day, on which neither hymns, nor chapters, nor ℟℟. nor ℣℣. are said at the Hours.",
+"vol. 2 p. 214, pdf 296"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"<Capitulum",
+"¶ Psalmi isti et sequentium Horarum quotidie dicantur, terminando quemlibet (præterquam in die Animarum) per ℣. Glória Patri. Similiter Symbolum Quicúmque vult salvus esse. cum ℣. Glória Patri. dicatur in festo Trinitatis, et in omni Dominica, nisi festum Totum Duplex in ea evenerit.",
+"¶ Let these psalms and those of the Hours which follow be said daily, each being ended (except on All Souls' Day) with ℣. Glória Patri. Likewise let the Creed Quicúmque vult salvus esse. with ℣. Glória Patri. be said on the feast of the Trinity, and on every Sunday, unless a Totum Duplex feast falls on it.",
+"vol. 2 p. 214, pdf 296"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"Capitulum",
+"¶ Capitulum Regi sæculórum. dicatur ad Primam omnibus Dominicis et festis, etiam trium Lectionum, et per omnes Octavas, et in Officiis votivis, nisi in die Animarum.",
+"¶ Let the chapter Regi sæculórum. be said at Prime on all Sundays and feasts, even of three lessons, and through all Octaves, and in votive Offices, except on All Souls' Day.",
+"vol. 2 p. 214, pdf 296"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"<Confiteor",
+"¶ ℟. Jesu Christe. et ℣. Exsúrge. quotidie dicantur, nisi in die Animarum. ¶ ℣. Qui sedes. semper dicatur, nisi alius ℣. sit notatus. Deinde dicatur Confíteor. et Misereátur., sicut supra, pag. 206. de Completorio dictum est. ¶ Confíteor. in Prima semper dicatur.",
+"¶ Let ℟. Jesu Christe. and ℣. Exsúrge. be said daily, except on All Souls' Day. ¶ Let ℣. Qui sedes. always be said, unless another ℣. is noted. Then let Confíteor. and Misereátur. be said, as was said above, p. 206, of Compline. ¶ Let the Confíteor. always be said at Prime.",
+"vol. 2 p. 214, pdf 296"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"Oratio",
+"¶ Oratio In hac hora. semper dicatur quando dicitur Capitulum Regi sæculórum immortáli. ¶ Ad Tertiam autem, Sextam et Nonam, dicatur Oratio Dominicæ, vel festi, de quo agitur.",
+"¶ Let the prayer In hac hora. always be said when the chapter Regi sæculórum immortáli. is said. ¶ But at Terce, Sext and None let the prayer be said of the Sunday, or of the feast whose Office it is.",
+"vol. 2 p. 214, pdf 296"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"<Martyrologium",
+"AD PRETIOSA. Postea legatur Lectio de Martyrologio; qua finita, et responso Deo grátias., dicatur Pretiósa., ut pag. 25. notatum est, præter hic posita.",
+"AT THE PRETIOSA. Afterwards let the lesson of the Martyrology be read; and when it is ended, and Deo grátias. answered, let Pretiósa. be said, as is noted on p. 25, except what is placed here.",
+"vol. 2 p. 213, pdf 295"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"Lectio",
+"¶ De Evangelio occurrente legendum est omnibus diebus Dominicis, et festis Simplicibus et supra, et in die Octava Octavæ Simplicis, non vero infra Octavam Simplicem. Item quotidie infra Octavas Solemnes et Solemnissimas. Item in Commemoratione omnium Fidelium Defunctorum. Et in omni prædicto tempore semper legatur de Evangelio festi, nisi aliquando occurrat legi Hom. alterius Evangelii quam festi, de quo agitur: tunc enim in Pretiósa legetur illud Evangelium quod lectum est in Matutinis. Ceteris vero diebus legendum est de Constitutionibus.",
+"¶ The Gospel of the day is to be read on all Sundays, and on feasts Simplex and above, and on the Octave day of a simple Octave, but not within a simple Octave. Likewise daily within Solemn and Most solemn Octaves. Likewise on the Commemoration of all the Faithful Departed. And in all the aforesaid time let it always be read from the Gospel of the feast, unless it sometimes happen that the homily of another Gospel is read than that of the feast whose Office it is: for then at the Pretiósa that Gospel shall be read which was read at Matins. But on the other days the Constitutions are to be read.",
+"vol. 2 p. 213, pdf 295"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"<Commemoratio defunctorum",
+"¶ Si in Lectione Martyrologii, post Lectionem Evangelii vel Constitutionum recitatus fuerit Obitus alicujus Magistri Generalis, immediate post Fidélium ánimæ. (vel post ℟. Qui fecit cælum et terram., si Fidélium ánimæ. omittendum fuerit), dicatur pro ejus anima Psalmus 129. De profúndis., pag. 135. cum ℣. Réquiem ætérnam. et in fine ℣. A porta ínferi., Dóminus vobíscum., Oratio Deus qui inter apostólicos., Requiéscant in pace., ut pag. 27. notatum est.",
+"¶ If in the lesson of the Martyrology, after the lesson of the Gospel or of the Constitutions, the death of any Master General has been read, let there be said for his soul immediately after Fidélium ánimæ. (or after ℟. Qui fecit cælum et terram., if Fidélium ánimæ. is to be left out) Psalm 129 De profúndis., p. 135, with ℣. Réquiem ætérnam. and at the end ℣. A porta ínferi., Dóminus vobíscum., the prayer Deus qui inter apostólicos., Requiéscant in pace., as is noted on p. 27.",
+"vol. 2 p. 213, pdf 295"
+],
+[
+[
+"2027-06-20"
+],
+"Pri",
+"END",
+"¶ Quando Matutinæ cum Laudibus in sero dicuntur, tunc Pretiósa. reservetur in crastinum, et dicatur immediate post Primam.",
+"¶ When Matins with Lauds are said in the evening, then let the Pretiósa. be kept for the next day, and be said immediately after Prime.",
+"vol. 2 p. 213, pdf 295"
+],
+[
+[
+"2027-06-20"
+],
+"Non",
+"Hymnus",
+"¶ Prædicti tres Hymni ad Tertiam, Sextam et Nonam semper dicantur, nisi in die Animarum: Psalmi vero quotidie dicantur. Capitula quoque, ℟℟. et ℣℣. Horarum dicenda sunt omnibus Dominicis usque ad Adventum, quando de Dominica agitur.",
+"¶ Let the aforesaid three hymns at Terce, Sext and None always be said, except on All Souls' Day: but let the psalms be said daily. The chapters also, ℟℟. and ℣℣. of the Hours are to be said on all Sundays until Advent, when the Office is of the Sunday.",
+"vol. 2 p. 215, pdf 297"
+],
+[
+[
+"2027-06-20"
+],
+"Ves",
+"<Psalmi",
+"¶ Psalmi et Antiphonæ in hac Dominica et in aliis ad Vesperas dicendi quando de simplici Dominica agitur, ponuntur per extensum in Psalterio, pagg. 124-127. ¶ In reliquis vero festis, tam de Tempore quam de Sanctis, semper in secundis Vesperis dicenda est super Psalmos Antiphona prima Laudum.",
+"¶ The psalms and antiphons to be said at Vespers on this Sunday and on the others, when the Office is of the simple Sunday, are set down at length in the Psalter, pp. 124-127. ¶ But on the other feasts, both of the Season and of the Saints, at II Vespers the first antiphon of Lauds is always to be said over the psalms.",
+"vol. 2 p. 215, pdf 297"
+],
+[
+[
+"2027-06-20"
+],
+"Ves",
+"<A capítulo",
+"Capitulum Dóminus dírigat., Hymnus Lucis Creátor óptime. cum ℣. Dirigátur., pag. 127. ¶ Et dicantur omnibus Dominicis in secundis Vesperis, et per Ferias, quando de Tempore agitur.",
+"Chapter Dóminus dírigat., hymn Lucis Creátor óptime. with ℣. Dirigátur., p. 127. ¶ And let them be said on all Sundays at II Vespers, and on ferias, when the Office is of the Season.",
+"vol. 2 p. 215, pdf 297"
+],
+[
+[
+"2027-06-20"
+],
+"Ves",
+"<Conclusio",
+"Mem. B. Mariæ V. pag. 130.",
+"Memoria of the Blessed Virgin Mary, p. 130.",
+"vol. 2 p. 215, pdf 297"
+],
+[
+[
+"2027-06-20"
+],
+"Com",
+"",
+"Omnia fiant ut in Psalterio pag. 148. ac sequentibus; et post Añam Salva nos. in Dominicis non dicantur Preces.",
+"Let all be done as in the Psalter, p. 148 and following; and after the antiphon Salva nos. let the Preces not be said on Sundays.",
+"vol. 2 p. 215, pdf 297"
+],
+[
+[
+"2027-06-20"
+],
+"Com",
+"END",
+"AD LITANIAS SANCTORUM. De tempore et modo quo in Choro post Completorium dicendæ sunt Litaniæ Sanctorum dictum est in Rubricis generalibus § xxxviij. Litaniæ vero, cum Psalmo Deus in adjutórium. ante ipsas dicendo, ponuntur pag. 156. ¶ Circa Prostrationes super formas, quando sunt faciendæ, et quibus diebus intermittendæ, dicitur pariter in iisdem Rubricis generalibus.",
+"AT THE LITANY OF THE SAINTS. Of the time and the manner in which the Litany of the Saints is to be said in choir after Compline, it is said in the General Rubrics, § xxxviij. But the Litany, with the psalm Deus in adjutórium. to be said before it, is placed on p. 156. ¶ Of prostrations upon the forms, when they are to be made, and on what days omitted, it is said likewise in the same General Rubrics.",
+"vol. 2 p. 215, pdf 297"
+]
+],
+"not_placed": [
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio j",
+"¶ Si Feria secunda aut quinta fuerit, Benedictio j. Alma Virgo vírginum intercédat pro nobis ad Dóminum. ℟. Amen.",
+"¶ If it be Monday or Thursday, first blessing: May the gracious Virgin of virgins intercede for us with the Lord. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio j",
+"¶ Si Feria tertia aut sexta fuerit, Benedictio j. Ab hoste malígno erípiat nos Dei Génitrix Virgo. ℟. Amen.",
+"¶ If it be Tuesday or Friday, first blessing: May the Virgin Mother of God rescue us from the wicked enemy. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio j",
+"¶ Si Feria quarta aut Sabbatum fuerit, Benedictio j. Oret voce pia pro nobis Virgo María. ℟. Amen.",
+"¶ If it be Wednesday or Saturday, first blessing: May the Virgin Mary pray for us with loving voice. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio ij",
+"¶ Si Feria secunda aut quinta fuerit, Benedictio ij. Sancta Dei Génitrix sit nobis auxiliátrix. ℟. Amen.",
+"¶ If it be Monday or Thursday, second blessing: May the holy Mother of God be our helper. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio ij",
+"¶ Si Feria tertia aut sexta fuerit, Benedictio ij. Jesus Maríæ Fílius sit nobis clemens et propítius. ℟. Amen.",
+"¶ If it be Tuesday or Friday, second blessing: May Jesus the Son of Mary be merciful and gracious to us. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio iij",
+"¶ Si Feria secunda aut quinta fuerit, Benedictio iij. Nos cum Prole pia benedícat Virgo María. ℟. Amen.",
+"¶ If it be Monday or Thursday, third blessing: May the Virgin Mary bless us with her loving Child. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-04-12"
+],
+"Mat",
+"Lectio iij",
+"¶ Si Feria tertia aut sexta fuerit Benedictio iij. Stella María maris succúrrat píissima nobis. ℟. Amen.",
+"¶ If it be Tuesday or Friday, third blessing: May Mary, Star of the sea, most loving, help us. ℟. Amen.",
+"v1 pdf 1125-1128 (book pp. 1039-1042)",
+"belongs to the other form of the octave day of the Annunciation (without the homily of the Sunday), vol. 1 pp. 1039-1041"
+],
+[
+[
+"2027-02-15"
+],
+"Lau",
+"",
+"¶ Psalmi Laudum ut in Psalterio; et sic in Feriis usque ad Sabbatum sanctum exclusive. Super Psalmos Antiphonæ ut in Psalterio; et sic in Feriis usque ad Dominicam in Ramis palmarum. Capitulum Convertímini., pag. 60.; Hymnus Jam Christe., pag. 21.",
+"¶ The psalms of Lauds as in the Psalter; and so on ferias until Holy Saturday exclusive. Over the psalms the antiphons as in the Psalter; and so on ferias until Palm Sunday. Chapter Convertímini., p. 60; hymn Jam Christe., p. 21.",
+"v1 pdf 451-452 (book p. 365-366)",
+"ferias of Lent: in 2027 no day from 11 February to 13 March has the Office of the feria; from Passion Sunday other chapters and hymns"
+],
+[
+[
+"2027-02-15"
+],
+"Ter",
+"",
+"¶ Ad Horas diei Añæ et Capitula in Profestis diebus dicenda usque ad Dominicam in Passione ponuntur in Psalterio post Psalmos cujuslibet Horæ.",
+"¶ At the Hours of the day the antiphons and chapters to be said on ferial days until Passion Sunday are placed in the Psalter after the psalms of each Hour.",
+"v1 pdf 451-452 (book p. 365-366)",
+"ferias of Lent: in 2027 no day from 11 February to 13 March has the Office of the feria; from Passion Sunday other chapters and hymns"
+],
+[
+[
+"2027-02-15"
+],
+"Ves",
+"",
+"¶ Psalmi Vesperarum cum suis Antiphonis ut in Psalterio; et sic in Feriis usque ad Cenam Domini. Capitulum Convertímini., pag. 132; Hymnus Audi benígne., pag. 128.",
+"¶ The psalms of Vespers with their antiphons as in the Psalter; and so on ferias until the Supper of the Lord. Chapter Convertímini., p. 132; hymn Audi benígne., p. 128.",
+"v1 pdf 451-452 (book p. 365-366)",
+"ferias of Lent: in 2027 no day from 11 February to 13 March has the Office of the feria; from Passion Sunday other chapters and hymns"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"",
+"Historia Dómine ne in ira., hoc est Responsoria, quæ in hac Dominica dicuntur post Lectiones in Matutinis, legi debent Dominicis diebus ab Octava Epiphaniæ usque ad Septuagesimam exclusive; ℟℟. vero Ferialia infra Hebdomadam, cum de Feria agitur, tam dicto Tempore quam ab Octava Corporis Christi, usque ad Adventum Domini sunt dicenda: nisi quando nulla esset Dominica vacans, in qua dominicalis Historia recitari posset. Tunc enim eadem dominicalis Historia in tribus Feriis recitari debet, ut in Rubricis Generalibus dicitur, et in eis ℟℟. Ferialia dimitti.",
+"The History Dómine ne in ira., that is, the responsories which on this Sunday are said after the lessons at Matins, must be read on Sundays from the Octave of the Epiphany until Septuagesima exclusive; but the ferial ℟℟. through the week, when the Office is of the feria, are to be said both in the said Season and from the Octave of Corpus Christi until the Advent of the Lord: unless there be no vacant Sunday on which the Sunday History could be recited. For then the same Sunday History must be recited on three ferias, as is said in the general Rubrics, and on them the ferial ℟℟. be dropped.",
+"v1 pdf 375 (book p. 289)",
+"the first Sunday after the Octave of the Epiphany: in 2027 the feast of the Holy Name"
+],
+[
+[
+"2027-06-20"
+],
+"Mat",
+"Invitatorium",
+"Ad Matutinum. Hoc Invitatorium et Psalmus Veníte. dicantur Dominicis diebus ab Octava Epiphaniæ usque ad Septuagesimam exclusive, et ab Octava Trinitatis usque ad Adventum exclusive, quando de Dominica agitur. In aliis etiam diebus, quando dicitur quodcumque Invitatorium, dicatur etiam Psalmus Veníte, exsultémus. modo, quo supra.",
+"At Matins. Let this Invitatory and the psalm Veníte. be said on Sundays from the Octave of the Epiphany until Septuagesima exclusive, and from the Octave of the Trinity until Advent exclusive, when the Office is of the Sunday. On other days also, when any Invitatory is said, let the psalm Veníte, exsultémus. be said too, in the way as above.",
+"v1 pdf 376-388 (book p. 290-302)",
+"the first Sunday after the Octave of the Epiphany: in 2027 the feast of the Holy Name"
+],
+[
+[
+"2027-12-15"
+],
+"Mat",
+"",
+"¶ Prædicta tria ℟℟. et alia quæ sequuntur Feria sexta et Sabbato, dici tantum debent diebus, in quibus notata sunt: nisi in illis Octava dies Conceptionis vel festum Duplex aut Totum Duplex evenerit: tunc enim ℟℟. illius diei in quinta Feria dicentur. Homilia vero Feriæ in qua festum evenerit, omittatur.",
+"¶ The foregoing three ℟℟. and the others which follow on Friday and Saturday must be said only on the days on which they are noted: unless on those days there fall the Octave day of the Conception, or a Duplex or Totum Duplex feast: for then the ℟℟. of that day shall be said on Thursday. But let the Homily of the feria on which the feast falls be left out.",
+"v1 pdf 268-269 (book p. 182-183)",
+"the responsories of the Ember days of Advent: in 2027 none of the three days has the Office of the feria"
+],
+[
+[
+"2027-12-17"
+],
+"Lau",
+"Memoria Feriæ",
+"¶ Antiphonæ hic subjunctæ per sex Ferias proximas ante Vigiliam Nativitatis Domini dicantur ad Laudes tantum super Psalmos Feriales consuetos, quando de Tempore fit Officium.",
+"¶ Let the antiphons added here, for the six ferias next before the Vigil of the Nativity of the Lord, be said at Lauds only, over the accustomed ferial psalms, when the Office is of the Season.",
+"v1 pdf 273-274 (book p. 187-188)",
+"antiphons of Lauds on the six ferias before the Vigil of Christmas: in 2027 none of them has the Office of the feria"
+],
+[
+[
+"2027-05-09"
+],
+"Ves",
+"Oratio",
+"In Vesperis nihil fiat de Dominica.",
+"At Vespers let nothing be made of the Sunday.",
+"v1 pdf 632-633 (book p. 546-547)",
+"printed once, at the end of the Saturday, for the Vespers of 8 May, where it stands (vol. 1 p. 547, pdf 633)"
+]
+]
+}

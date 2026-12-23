@@ -74,12 +74,12 @@ for x in T.split('\n'):
 def prayer(n, p):
     if n > 1:      # 'Pro pluribus Magistris Oratio sic dicatur' (p. 27)
         return ('Deus, qui inter Apostólicos Sacerdótes fámulos tuos Sacerdotáli fecísti dignitáte vigére: præsta, quæsumus, ut eórum quoque perpétuo aggregéntur consórtio. Per Christum Dóminum nostrum.',
-                'O God, who didst raise thy servants to the priestly dignity among the Priests of apostolic order: grant, we beseech thee, that they may also be joined to their everlasting company. Through Christ our Lord.')
+                'O God, who didst make thy servants flourish among the apostolic Priests in the dignity of Priests: grant, we beseech thee, that they may be joined also to their everlasting company. Through Christ our Lord.')
     return ('Deus, qui inter Apostólicos Sacerdótes fámulum tuum %s fecísti dignitáte vigére: præsta, quæsumus, ut eórum quoque perpétuo aggregétur consórtio: Per Christum Dóminum nostrum.' % ('Pontificáli' if p else 'Sacerdotáli'),
-            'O God, who didst raise thy servant to the %s dignity among the Priests of apostolic order: grant, we beseech thee, that he may also be joined to their everlasting company. Through Christ our Lord.' % ('pontifical' if p else 'priestly'))
+            'O God, who didst make thy servant flourish among the apostolic Priests in the dignity of a %s: grant, we beseech thee, that he may be joined also to their everlasting company. Through Christ our Lord.' % ('Bishop' if p else 'Priest'))
 # the announcements of the four Anniversaries (vol. 1 pp. xxxiv-xxxvj): Latin line, English
-ANNIV = {'Anniversárium Patrum et Matrum. Novem Lectiones.': 'Anniversary of our Fathers and Mothers. Nine lessons.',
+ANNIV = {'Anniversárium Patrum et Matrum. <n>Novem Lectiones.</n>': 'Anniversary of the Fathers and Mothers. <n>Nine lessons.</n>',
          'Item Obitus venerábilis Fratris Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecúndi Magístri Ordinis.': 'Also the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.',
-         'Anniversárium ómnium sepultórum in Cœmetériis nostris. Novem Lectiones.': 'Anniversary of all who are buried in our cemeteries. Nine lessons.',
-         'Anniversárium familiárium et benefactórum Ordinis nostri. Novem Lectiones.': 'Anniversary of the household and benefactors of our Order. Nine lessons.',
-         'Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. Novem Lectiones.': 'Anniversary of all the Brothers and Sisters of our Order. Nine lessons.'}
+         'Anniversárium ómnium sepultórum in Cœmetériis nostris. <n>Novem Lectiones.</n>': 'Anniversary of all who are buried in our cemeteries. <n>Nine lessons.</n>',
+         'Anniversárium familiárium et benefactórum Ordinis nostri. <n>Novem Lectiones.</n>': 'Anniversary of the familiars and benefactors of our Order. <n>Nine lessons.</n>',
+         'Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. <n>Novem Lectiones.</n>': 'Anniversary of all the Brothers and Sisters of our Order. <n>Nine lessons.</n>'}

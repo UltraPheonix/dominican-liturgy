@@ -2405,12 +2405,16 @@ GHEAD9 = [
     ('Dixit Jesus discípulis suis: Cum persequéntur vos in civitáte', 'Léctio sancti Evangélii secúndum Matthæum. Cap. 10.'),      # vol. 2 pdf 565
     ('Sedénte Jesu super montem Olivéti', 'Léctio sancti Evangélii secúndum Matthæum. Cap. 24.'),      # vol. 2 pdf 589
     ('Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro', 'Léctio sancti Evangélii secúndum Matthæum. Cap. 13.'),      # vol. 1 pdf 813
+    ('Liber generatiónis Jesu Christi', 'Léctio sancti Evangélii secúndum Matthæum. Cap. 1.'),      # vol. 2 pdf 844
     ('Thomas unus ex Duódecim', 'Léctio sancti Evangélii secúndum Joánnem. Cap. 20.'),      # vol. 1 pdf 832
 ]
 def ghead9(g):
     t = nb(re.sub(r'^In illo témpore\s*:?\s*', '', re.sub(r'<[^>]+>', '', g or '')))
     return next((h for a, h in GHEAD9 if t.startswith(nb(a))), None)
 def lesson9r(n, txt, head=None, gospel=None, homily=None, bless=None, resp=None, tu_autem=True, close=None, extra=None, has_resp=True):
+    if gospel or homily:      # the source under the Father's name, r2 '_homsrc'
+        hs_ = next((x_ for x_ in R2_9['_homsrc']['t'] if nb(re.sub(r'<[^>]+>', '', txt or '')).startswith(nb(x_[0]))), None)
+        if hs_ and (hs_[1] or not homily) and '(' not in (homily or ''): homily = ('%s %s' % ((homily or hs_[1]).strip(), hs_[2])).strip()
     if not head and not gospel: head = next((h for a_, h, _p in R2_9['_heads']['t'] if nb(re.sub(r'<[^>]+>', '', txt or '')).startswith(nb(a_))), None)      # the heading of the lesson, r2 '_heads'
     la = ['<h>Lectio %s</h>' % ROMN[n]]
     if bless: la += [*JUBE9, '<r>Benedictio.</r> ' + BLESS_RE.sub('', bless), '<r>℟.</r> Amen.']
@@ -3034,7 +3038,7 @@ def vespers_compl9(d, ss, kk, e, w):
         V = [lib_row('incipit', lambda t, l: laus(t, l, ss))] + psalm_rows([[109], [110], [111], [129], [131]], g9(VT9['nat-1225'], 'v2', 'ants'))
         V.append(note9('Capitulum, Hymnus et quæ sequuntur de j. Vesperis S. Silvestri, ut die xxxj. Decembris notatum est.'))
         V.append(P9('<h>Capitulum Hymnus Versus</h>\n' + ph9('Capitulum, Hymnus, Versus de j. Vesperis S. Silvestri')))
-        V.append(gospel_row('m', None)); V.append(orblk9(None))
+        V.append(gospel_row('m', (PFIX.get('S. Silvéstri Papæ et Conf.') or {}).get('v1.magn'))); V.append(orblk9(None))      # 'Ad Magnificat Aña. Conféssor Dómini Silvéster', before and after the Canticle
         V += [comm9(c) for c in g9(VT9['nat-0101'], 'v1', 'commem')[1:] if False] + [comm9(c) for c in vc]
         V.append(conclusio9(False))
     elif kk == 'nat-0101':
@@ -3939,6 +3943,11 @@ def feast9(d, FX):
     # the Common's only where the page names them ('Lectiones Beátus vir. de Communi ...'; 'Post Cineres, Lectiones ... de Communi', i.e. from Ash Wednesday
     # to Easter), and where the feria has a homily (r2_rules.json, _noct1)
     if title in N3DOM9: E['_n1fer'] = True
+    # the page may give lessons of its own for one season only: S. Francis of Paula, 'IN I. NOCTURNO. Tempore Quadragesimæ. De libro Proverbiórum.' (vol. 1 p. 1042, pdf 1128): kept outside Lent
+    # (translated to June), the Scripture of the current feria (§ X n. 5); r2_rules.json, _noct1, k 'quad'
+    if (R2_9['_noct1'].get(title) or {}).get('k') == 'quad' and season(d)[0] not in ('cin', 'quad', 'pass') and not tp:
+        E['_n1fer'] = True
+        for n in ('1', '2', '3'): L_.pop(n, None); LH.pop(n, None)
     if not tp and '1' not in fl and not X.get('ok') and FX['fe']['rank'] in ('Totum Duplex', 'Duplex', 'Simplex', 'Solemnis') and '1' not in {str(n) for n in (LL or {}).get('own') or []} and not re.match(r'(?:Dies )?(?:[Ii]nfra )?Octava', title):
         n1 = R2_9['_noct1'].get(title); n1 = n1 if isinstance(n1, dict) else {}
         cin_ = season(d)[0] in ('cin', 'quad', 'pass')
@@ -4364,9 +4373,8 @@ def comm_eye9(entries, hour):
         if c['title'].startswith('Anniversárium'):
             # an Anniversary of the dead of the Order is an Office of the Dead said besides the Office of the day, not a Memoria: the
             # Memoriae of Rubr. gen. § XXXII (vol. 1 pp. lx-lxij) do not include it, and the Ordo 1913 gives none (5 Sept., 10 Nov.:
-            # 'In L. m. Ros.', 'In L ... m. SS. 4. Cor. et Theod.'; 'Omnia ut in Anniv. 4. Febr.'): a note at Lauds only
-            if hour == 'Laudes': out.append(note9('Hodie: %s (Officium Defunctorum, in præparatione).' % c['title']))
-            continue
+            # 'In L. m. Ros.', 'In L ... m. SS. 4. Cor. et Theod.'; 'Omnia ut in Anniv. 4. Febr.')
+            continue      # its Office stands after Compline: dead9
         if c.get('_vot'):      # a votive Office ends at None; when impeded, its Memoria (§ XXXII n. 7: at Lauds only, see VOTVESP9)
             if c['rank'] == 'Memoria' and (hour == 'Laudes' or VOTVESP9): out.append(votcomm9(c, hour))
             continue
@@ -5489,11 +5497,11 @@ def satmem9():
         ECAL[d] = vot_entries9(d, ECAL[d], 'Officium B. Mariæ Virginis in Sabbato', mem_only=True)
 # the four Anniversaries of the dead, as the list 'Anniversaria Defunctorum in toto Ordine celebranda' announces them (vol. 1 pp. xxxiv-xxxvj, pdf 38-40), and on 4 February the
 # Obitus of the Master that stands beside the first: {beginning of the calendar's title: (what the Lector says, its English, the Obitus' prayer said with it)}
-ANNIV9 = {'Anniversárium Patrum': ('Anniversárium Patrum et Matrum. Novem Lectiones.\nItem Obitus venerábilis Fratris Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecúndi Magístri Ordinis.',
-                                   'Anniversary of our Fathers and Mothers. Nine lessons.\nAlso the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.', True),
-          'Anniversárium sepult': ('Anniversárium ómnium sepultórum in Cœmetériis nostris. Novem Lectiones.', 'Anniversary of all who are buried in our cemeteries. Nine lessons.', False),
-          'Anniversárium Famili': ('Anniversárium familiárium et benefactórum Ordinis nostri. Novem Lectiones.', 'Anniversary of the household and benefactors of our Order. Nine lessons.', False),
-          'Anniversárium Ómnium': ('Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. Novem Lectiones.', 'Anniversary of all the Brothers and Sisters of our Order. Nine lessons.', False)}
+ANNIV9 = {'Anniversárium Patrum': ('Anniversárium Patrum et Matrum. <n>Novem Lectiones.</n>\nItem Obitus venerábilis Fratris Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecúndi Magístri Ordinis.',
+                                   'Anniversary of the Fathers and Mothers. <n>Nine lessons.</n>\nAlso the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.', True),
+          'Anniversárium sepult': ('Anniversárium ómnium sepultórum in Cœmetériis nostris. <n>Novem Lectiones.</n>', 'Anniversary of all who are buried in our cemeteries. <n>Nine lessons.</n>', False),
+          'Anniversárium Famili': ('Anniversárium familiárium et benefactórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of the familiars and benefactors of our Order. <n>Nine lessons.</n>', False),
+          'Anniversárium Ómnium': ('Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of all the Brothers and Sisters of our Order. <n>Nine lessons.</n>', False)}
 def annivmove9():
     """'Anniversarium quodlibet eo die, quo positum est in Breviario, debet celebrari : nisi in illo die occurrerit Dominica, aut festum de præcepto, vel Totum Duplex, quod ceteris ejusdem ritus in
     concomitantia sit præponendum, aut Feria iv. Cinerum : quo in casu Anniversarium transfertur in sequentem diem similiter non impeditam' (vol. 1 p. 175*, pdf 1481): of these only the Sunday and Ash
@@ -5506,6 +5514,15 @@ def annivmove9():
                 ECAL[d] = [x for x in ECAL[d] if x is not c]
                 if e in ECAL: ECAL[e] = ECAL[e] + [dict(c, _d=e) if '_d' in c else dict(c)]
 import obitus09
+def dead9(d, H):
+    """the Office of the Dead on the four Anniversaries, a section of its own after Compline as in the 1954 Office: 'Anniversarium quodlibet eo die, quo positum est in Breviario, debet celebrari', moved to the next free day
+    from a Sunday, a feast of precept, a Totum Duplex or Ash Wednesday (vol. 1 pp. 174*-175*, pdf 1480-1481); the rows, read on pp. 174*-193* (pdf 1480-1499), are fix/defunctorum09.json"""
+    if not any(c['title'].startswith('Anniversárium') for c in ECAL.get(d, [])): return
+    H['Defunctorum'] = []
+    for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix', 'defunctorum09.json'), encoding='utf-8'))['rows']:
+        k = [hashlib.sha1((('en' if i else '') + t).encode()).hexdigest()[:10] for i, t in enumerate(r)]
+        for x, t in zip(k, r): COMMON[x] = t
+        H['Defunctorum'].append(k)
 def annivprime9(d, H):
     """Prime of an Anniversary: 'antequam dicatur Commemoratio Fratrum, dicendum est : ... Anniversarium ... ut infra notatur. Et illico subjungat Lector Item Commemoratio Fratrum' (vol. 1 p. xxxiv, pdf 38);
     after Fidélium ánimæ 'dicatur ... Psalmus 129. De profúndis. (ut in Psalterio ad Vesperas Feriæ quartæ), cum Versu Réquiem ætérnam. et in fine ℣. A porta ínferi.'; 'Si recitatum fuerit Anniversarium, dicto
@@ -5850,7 +5867,7 @@ def main():
             H = {'Matutinum': matins(d, s, w), 'Laudes': lauds(d, s, w), 'Vespera': vespers(d, s, w), 'Completorium': compline(d, s, w)}
             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = little(d, s, w, h)
             t = title(d, s, wk, num)
-        rank = 'Psalterium et Proprium de Tempore (Sanctorale in præparatione)'
+        rank = 'Psalterium et Proprium de Tempore'
         cal = ECAL.get(d, [])
         if cal and prop and not hard_proper(d) and RV.get(cal[0]['rank'] or '', 0) >= 1:
             ss = 'nat' if s == 'nat' else ('pasch' if (d - easter(d.year)).days < 49 else 'pt')
@@ -6023,6 +6040,7 @@ def main():
             H['Prima'] = [mart9(d) if r[0] == MPH9 else r for r in H['Prima']]
             if any(r[0] == CONSTPH9 for r in H['Prima']): CDAYS9.append(d)
             annivprime9(d, H)
+        dead9(d, H)
         for h_ in list(H):      # an Hour showing a machine-read piece says which, and where it is printed (labels1909.json; Joseph, 12 Dec 2026: "Live now, marked")
             mk_ = sorted({c for r in H[h_] for c in MROWS9.get(r[0], ())})
             if mk_:

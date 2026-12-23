@@ -47,10 +47,10 @@
   "open": 85
  },
  "o09_parts": {
-  "rows": 51577,
-  "placeholder": 73,
+  "rows": 52270,
+  "placeholder": 68,
   "days": 426,
-  "days_with_placeholder": 26
+  "days_with_placeholder": 22
  },
  "o09_audit": {
   "ok": 51,
@@ -62,8 +62,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 92,
-  "open": 141
+  "done": 93,
+  "open": 140
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 643,
- "updated": "2026-12-23T12:38Z"
+ "version": 644,
+ "updated": "2026-12-23T12:59Z"
 }

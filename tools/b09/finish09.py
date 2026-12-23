@@ -226,7 +226,7 @@ def main():
                     A, E = a.split('\n'), b.split('\n')
                     if len(A) != len(E): st['pieces whose English had other lines'] += 1; E = E + [''] * (len(A) - len(E)) if len(E) < len(A) and False else ['' if not x.startswith('§') else x for x in A]
                     E = [y if y.startswith('§') or not x.startswith('§') else x for x, y in zip(A, E)]
-                    if A[0] in lit09.HEADS or A[0].startswith('<h>Psalmus 129. De prof') or (h == 'Prima' and A[0].endswith('A porta ínferi.')): seen[ky] = [Own(zip(A, E))]      # whole texts with their own English and endings: left as they are
+                    if h == 'Defunctorum' or A[0] in lit09.HEADS or A[0].startswith('<h>Psalmus 129. De prof') or (h == 'Prima' and A[0].endswith('A porta ínferi.')): seen[ky] = [Own(zip(A, E))]      # whole texts with their own English and endings: left as they are
                     else: seen[ky] = parts(cell([(x, y) for x, y in zip(A, E)], h, lambda *w: W.update([w])))
                 cells += seen[ky]
             # the prayers: first, between, last, up to each Conclusio

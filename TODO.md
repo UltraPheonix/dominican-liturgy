@@ -440,7 +440,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Mass page: links to the processions of St Dominic and the Assumption (js/app.js procOf; the booklets have their own list). Easter: at dawn and at Vespers, so it belongs to the Office page.
 - [ ] 1954 Office of the Dead on the Anniversaries: the notes of the choir from the Cæremoniale nn. 640, 1976-1978, as in the 1909 Office.
 - [ ] Booklets of All Souls: the priest's has 63 pages with all nine stations and their notes; ask Joseph whether four stations are enough there (js/booklet.js).
-- [ ] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer).
+- [x] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer). Done, v644 (July on with the days of July).
 - [ ] O sacrum convivium of the Office (data/chant/op/7187): B natural in seven places where the Processional has a flat: look at the page of the Antiphonary.
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
 - [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which

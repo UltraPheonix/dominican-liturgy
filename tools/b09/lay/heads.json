@@ -1,0 +1,1595 @@
+{
+"_about": "heads: first words of the lesson, heading, English, page of the 1909 Breviary; gospels: day, heading, English, first line; accents: words without their accent; words: exact phrases; sources: first words of a homily, its heading, the source the page prints after the Father's name; undo: pairs an earlier table had wrong; cut: words the page does not have",
+"heads": [
+[
+"Nicánor autem, ut cómperit",
+"De libro secúndo Machabæórum. Cap. 15.",
+"From the second book of Machabees, chapter 15",
+"vol. 2 pdf 564"
+],
+[
+"Finis legis",
+"De Epístola beáti Pauli Apóstoli ad Romános. Cap. 10.",
+"From the Epistle of blessed Paul the Apostle to the Romans, chapter 10",
+"vol. 2 pdf 557, 586"
+],
+[
+"Accínxit fortitúdine lumbos suos",
+"De libro Proverbiórum. Cap. 31.",
+"From the book of Proverbs, chapter 31",
+"vol. 1 pdf 769"
+],
+[
+"Serpens erat cállidior",
+"De libro Génesis. Cap. 3.",
+"From the book of Genesis, chapter 3",
+"vol. 1 pdf 792"
+],
+[
+"A Miléto Paulus",
+"De Actibus Apostolórum. Cap. 20.",
+"From the Acts of the Apostles, chapter 20",
+"vol. 2 pdf 499"
+],
+[
+"Stetit autem Sálomon ante altáre",
+"De libro tértio Regum. Cap. 8.",
+"From the third book of Kings, chapter 8",
+"vol. 1 pdf 804"
+],
+[
+"De virgínibus præcéptum",
+"De Epístola prima beáti Pauli Apóstoli ad Corínthios. Cap. 7.",
+"From the first Epistle of blessed Paul the Apostle to the Corinthians, chapter 7",
+"vol. 1 pdf 811; vol. 2 pdf 1212"
+],
+[
+"Et ego, cum veníssem ad vos",
+"De Epístola prima beáti Pauli Apóstoli ad Corínthios. Cap. 2.",
+"From the first Epistle of blessed Paul the Apostle to the Corinthians, chapter 2",
+"vol. 1 pdf 830"
+],
+[
+"Férculum fecit sibi",
+"De Cánticis canticórum. Cap. 3.",
+"From the Canticle of Canticles, chapter 3",
+"vol. 1 pdf 1188"
+],
+[
+"Et in conspéctu sedis",
+"De libro Apocalýpsis beáti Joánnis Apóstoli. Cap. 4.",
+"From the book of the Apocalypse of blessed John the Apostle, chapter 4",
+"vol. 1 pdf 1192"
+],
+[
+"Ego sapiéntia hábito",
+"De libro Proverbiórum. Cap. 8.",
+"From the book of Proverbs, chapter 8",
+"vol. 2 pdf 569, 850"
+],
+[
+"Cum dimíssa esset synagóga",
+"De Actibus Apostolórum. Cap. 13.",
+"From the Acts of the Apostles, chapter 13",
+"vol. 2 pdf 605"
+],
+[
+"Audíte, fílii, disciplínam patris",
+"De libro Proverbiórum. Cap. 4.",
+"From the book of Proverbs, chapter 4",
+"vol. 1 pdf 1076, 1128; vol. 2 pdf 610"
+],
+[
+"Sapiéntiam ómnium antiquórum",
+"De libro Ecclesiástici. Cap. 39.",
+"From the book of Ecclesiasticus. Chapter 39",
+"vol. 1 pdf 1077; vol. 2 pdf 682"
+],
+[
+"Factum est autem cum vidérem ego",
+"De Daniéle Prophéta. Cap. 8.",
+"From Daniel the Prophet, chapter 8",
+"vol. 1 pdf 1081"
+],
+[
+"Et factum est verbum Dómini ad me, dicens: Priúsquam",
+"De Jeremía Prophéta. Cap. 1.",
+"From Jeremias the Prophet, chapter 1",
+"vol. 2 pdf 620"
+],
+[
+"Quam pulchri sunt gressus",
+"De Cánticis canticórum. Cap. 7.",
+"From the Canticle of Canticles, chapter 7",
+"vol. 1 pdf 1132"
+],
+[
+"Néminem enim díligit Deus, nisi",
+"De libro Sapiéntiæ. Cap. 7. et cap. 8.",
+"From the book of Wisdom, chapter 7 and chapter 8",
+"vol. 1 pdf 1138"
+],
+[
+"Petrus autem et Joánnes ascendébant",
+"De Actibus Apostolórum. Cap. 3.",
+"From the Acts of the Apostles, chapter 3",
+"vol. 2 pdf 631"
+],
+[
+"Erant autem in ecclésia, quæ erat Antiochíæ",
+"De Actibus Apostolórum. Cap. 13.",
+"From the Acts of the Apostles, chapter 13",
+"vol. 2 pdf 639"
+],
+[
+"Ego Joánnes frater vester",
+"Ex libro Apocalýpsis beáti Joánnis Apóstoli. Cap. 1.",
+"From the book of the Apocalypse of blessed John the Apostle, chapter 1",
+"vol. 2 pdf 531"
+],
+[
+"Ego flos campi",
+"De Cánticis canticórum. Cap. 2.",
+"From the Canticle of Canticles. Chapter 2.",
+"vol. 2 pdf 648"
+],
+[
+"Justórum ánimæ in manu Dei",
+"De libro Sapiéntiæ. Cap. 3.",
+"From the book of Wisdom, chapter 3",
+"vol. 2 pdf 670"
+],
+[
+"Scimus enim quia lex spirituális",
+"De Epístola beáti Pauli Apóstoli ad Romános. Cap. 7.",
+"From the Epistle of blessed Paul the Apostle to the Romans, chapter 7",
+"vol. 2 pdf 550"
+],
+[
+"Osculétur me ósculo",
+"Incípiunt Cántica canticórum. Cap. 1.",
+"Here beginneth the Canticle of Canticles, chapter 1",
+"vol. 2 pdf 842"
+],
+[
+"Si spíritu vívimus",
+"De Epístola beáti Pauli Apóstoli ad Gálatas. Cap. 5. et cap. 6.",
+"From the Epistle of blessed Paul the Apostle to the Galatians, chapter 5 and chapter 6",
+"vol. 2 pdf 938"
+],
+[
+"Fidélis sermo: Si quis",
+"De Epístola prima beáti Pauli Apóstoli ad Timótheum. Cap. 3.",
+"From the first Epistle of blessed Paul the Apostle to Timothy, chapter 3",
+"vol. 2 pdf 1184"
+],
+[
+"Quæ mihi fuérunt lucra",
+"De Epístola beáti Pauli Apóstoli ad Philippénses. Cap. 3.",
+"From the Epistle of blessed Paul the Apostle to the Philippians, chapter 3",
+"vol. 2 pdf 1098"
+],
+[
+"Víduas honóra",
+"De Epístola prima beáti Pauli Apóstoli ad Timótheum. Cap. 5.",
+"From the first Epistle of blessed Paul the Apostle to Timothy, chapter 5",
+"vol. 2 pdf 1099"
+],
+[
+"Diligéntibus Deum",
+"De Epístola beáti Pauli Apóstoli ad Romános. Cap. 8.",
+"From the Epistle of blessed Paul the Apostle to the Romans, chapter 8",
+"vol. 1 pdf 1132"
+],
+[
+"Mihi autem absit gloriári",
+"De Epístola beáti Pauli Apóstoli ad Gálatas. Cap. 6.",
+"From the Epistle of blessed Paul the Apostle to the Galatians, chapter 6",
+"vol. 1 pdf 1132"
+],
+[
+"Tu autem assecútus es",
+"De Epístola secúnda beáti Pauli Apóstoli ad Timótheum. Cap. 3.",
+"From the second Epistle of blessed Paul the Apostle to Timothy, chapter 3",
+"vol. 2 pdf 500, 593"
+],
+[
+"Opórtet Epíscopum sine crímine",
+"De Epístola ad Titum. Cap. 1.",
+"From the Epistle to Titus, chapter 1",
+"vol. 2 pdf 876"
+],
+[
+"Tu autem lóquere quæ decent",
+"Cap. 2.",
+"Chapter 2",
+"vol. 2 pdf 876"
+],
+[
+"Cornélius Románus",
+"(Ex S. Cypriano, et Libro de Romanis Pontificibus.)",
+"(From Saint Cyprian, and the Book of the Roman Pontiffs)",
+"vol. 2 pdf 876"
+],
+[
+"Cypriánus Afer",
+"(Ex S. Gregorio Naz. et S. Hieronymo.)",
+"(From Saint Gregory Nazianzen and Saint Jerome)",
+"vol. 2 pdf 876"
+],
+[
+"Beátus homo qui audit me",
+"Cap. 8. et cap. 9.",
+"Chapter 8 and chapter 9",
+"vol. 2 pdf 570, 851"
+],
+[
+"Veheménter quidem nobis",
+"Sermo S. Bernárdi Abbátis. (Ex Sermone de 12. Stellis.)",
+"Sermon of Saint Bernard, Abbot. (From the Sermon on the 12 Stars)",
+"vol. 2 pdf 570"
+],
+[
+"Præsentíssimum Deíparæ",
+"(Ex publicis monumentis.)",
+"(From public records)",
+"vol. 2 pdf 571"
+],
+[
+"Gregórius Magnus Románus",
+"(Ex Joanne Diacono, aliisque, et ex Rom. Brev.)",
+"(From John the Deacon and others, and from the Roman Breviary)",
+"vol. 1 pdf 1051"
+],
+[
+"Basílius, nóbilis Cáppadox",
+"(Ex S. Gregorio Nazianzeno, S. Gregorio Nysseno, S. Ephrem Syro, et ex aliis bonis Auct.)",
+"(From Saint Gregory Nazianzen, Saint Gregory of Nyssa, Saint Ephrem the Syrian, and from other good authors)",
+"vol. 2 pdf 611"
+],
+[
+"Benedíctus Núrsiæ",
+"(Ex S. Greg. lib. 4. Dialog. et ex Brev. Rom.)",
+"(From Saint Gregory, book 4 of the Dialogues, and from the Roman Breviary)",
+"vol. 1 pdf 1077"
+],
+[
+"Ambrósius Sansedónius",
+"(Ex ejus vita, et prob. Auctor.)",
+"(From his life, and approved authors)",
+"vol. 1 pdf 1078"
+],
+[
+"Cumque adhuc lóquerer",
+"Cap. 9.",
+"Chapter 9",
+"vol. 1 pdf 1082"
+],
+[
+"Non árbitror Angelum",
+"Sermo sancti Bernárdi Abbátis. (Super Evang. Missus est.)",
+"Sermon of Saint Bernard, Abbot. (On the Gospel Missus est)",
+"vol. 1 pdf 1084"
+],
+[
+"Gervásius et Protásius",
+"(Ex sincerioribus Actis et Romano Breviario.)",
+"(From the more genuine Acts and the Roman Breviary)",
+"vol. 2 pdf 615"
+],
+[
+"Francíscus Paulæ",
+"(Ex Bulla Canonizationis ejus, et ex Rom. Brev.)",
+"(From the Bull of his Canonization, and from the Roman Breviary)",
+"vol. 1 pdf 1129"
+],
+[
+"Audíte ínsulæ",
+"De Isaía Prophéta. Cap. 49.",
+"From Isaias the Prophet, chapter 49",
+"vol. 2 pdf 620"
+],
+[
+"Consolámini, consolámini",
+"Cap. 40.",
+"Chapter 40",
+"vol. 2 pdf 620"
+],
+[
+"Post illum sacrosánctum",
+"Sermo sancti Augustíni Epíscopi. (Serm. 20. de Sanctis.)",
+"Sermon of Saint Augustine, Bishop. (Sermon 20 on the Saints)",
+"vol. 2 pdf 621"
+],
+[
+"Joánnes et Paulus fratres",
+"(Ex Romano Breviario.)",
+"(From the Roman Breviary)",
+"vol. 2 pdf 626"
+],
+[
+"Factus Epíscopus Ambrósius",
+"(Ex Paulino amanuensi S. Ambros. et aliis antiq. Patr.)",
+"(From Paulinus, secretary of Saint Ambrose, and other ancient Fathers)",
+"vol. 1 pdf 1139"
+],
+[
+"Ambrósius Epíscopus Mediol",
+"(Ex Paulino amanuensi S. Ambrosii et ex Rom. Brev.)",
+"(From Paulinus, secretary of Saint Ambrose, and from the Roman Breviary)",
+"vol. 1 pdf 788"
+],
+[
+"Omnium quidem sanctárum",
+"Sermo sancti Leónis Papæ. (Serm. 1. in natali Apost. Petri et Pauli.)",
+"Sermon of Saint Leo, Pope. (Sermon 1 on the birthday of the Apostles Peter and Paul)",
+"vol. 2 pdf 633"
+],
+[
+"Sæpe fúlgido cæli",
+"Sermo sancti Joánnis Chrysóstomi. (Homilia 8. de Laud. Pauli.)",
+"Sermon of Saint John Chrysostom. (Homily 8 on the Praises of Paul)",
+"vol. 2 pdf 640"
+],
+[
+"Quasnam vobis, o beáti",
+"Sermo sancti Joánnis Chrysóstomi. (Apud Metaphr. mense Jun.)",
+"Sermon of Saint John Chrysostom. (In Metaphrastes, in the month of June)",
+"vol. 2 pdf 663"
+],
+[
+"Quod fuit ab inítio",
+"Incipit Epístola prima beáti Joánnis Apóstoli. Cap. 1.",
+"Here beginneth the first Epistle of blessed John the Apostle. Chapter 1.",
+"vol. 2 pdf 532"
+],
+[
+"Joánnes Apóstolus, unus ex discípulis",
+"Ex libro sancti Hierónymi Presbyteri contra Joviniánum. Lib. 1.",
+"From the book of Saint Jerome, Priest, against Jovinian. Book 1",
+"vol. 2 pdf 532"
+],
+[
+"In quátuor Evangéliis",
+"Ex Tractátu S. Augustíni Epíscopi in Joánnem. (Tract. 36. in Joan.)",
+"From the Tractate of Saint Augustine, Bishop, on John. (Tractate 36 on John)",
+"vol. 2 pdf 533"
+],
+[
+"Tunc stabunt justi in magna",
+"Cap. 5.",
+"Chapter 5",
+"vol. 2 pdf 671"
+],
+[
+"Tolle crucem tuam",
+"(Ex Epist. 38. ad Lætum.)",
+"(From Letter 38, to Laetus)",
+"vol. 2 pdf 661"
+],
+[
+"Cum ad nos advenísset",
+"Sermo sancti Joánnis Chrysóstomi. (Apud Metaphr. mense Julio.)",
+"Sermon of Saint John Chrysostom. (In Metaphrastes, in the month of July)",
+"vol. 2 pdf 649"
+],
+[
+"Nox præcéssit",
+"Cap. 13.",
+"Chapter 13",
+"vol. 2 pdf 550"
+],
+[
+"Bonaventúra, Balneorégii",
+"(Ex Actis ejus integre conscriptis, et ex Romano Breviario.)",
+"(From his Acts written in full, and from the Roman Breviary)",
+"vol. 2 pdf 682"
+],
+[
+"Adest nobis, dilectíssimi, optátus",
+"Sermo sancti Augustíni Epíscopi. (Serm. 18. de Sanctis, qui est 2. de Annunt.)",
+"Sermon of Saint Augustine, Bishop. (Sermon 18 on the Saints, which is the 2nd on the Annunciation)",
+"vol. 2 pdf 843"
+],
+[
+"Intueámini fratres quanto",
+"Sermo sancti Bernárdi Abbátis. (Serm. de Nativit. B. Mariæ.)",
+"Sermon of Saint Bernard, Abbot. (Sermon on the Nativity of Blessed Mary)",
+"vol. 2 pdf 844"
+],
+[
+"Nicoláus de Tolentíno",
+"(Ex sancto Antonino et aliis Auct. et Rom. Brev.)",
+"(From Saint Antoninus and other authors, and the Roman Breviary)",
+"vol. 2 pdf 847"
+],
+[
+"Deridétur justi simplícitas",
+"Ex libro Morálium sancti Gregórii Papæ. (Lib. 10. c. 16. in c. 12. Job.)",
+"From the book of Morals of Saint Gregory, Pope. (Book 10, chapter 16, on chapter 12 of Job)",
+"vol. 2 pdf 560"
+],
+[
+"Et nomen, inquit, Vírginis",
+"Sermo sancti Bernárdi Abbátis. (Ex Hom. 2. super Missus est, circa finem.)",
+"Sermon of Saint Bernard, Abbot. (From Homily 2 on Missus est, near the end)",
+"vol. 2 pdf 851"
+],
+[
+"Fidélis fámulus Christ",
+"(Ex S. Bonaventura in Vita S. Francisci, cap. 13. De sacris Stigmatibus.)",
+"(From Saint Bonaventure, in the Life of Saint Francis, chapter 13, On the sacred Stigmata)",
+"vol. 2 pdf 874"
+],
+[
+"Scimus enim quóniam si terréstris",
+"Cap. 5.",
+"Chapter 5",
+"vol. 2 pdf 891"
+],
+[
+"Si gloriári opórtet",
+"Cap. 12.",
+"Chapter 12",
+"vol. 2 pdf 891"
+],
+[
+"Cum sanctíssimus Pater Domínicus, comítiis",
+"(Ex actis sinc. et prob. auct.)",
+"(From genuine acts and approved authors)",
+"vol. 2 pdf 590"
+],
+[
+"Bárbara Virgo Nicomed",
+"(Ex sincerioribus Actis, ex S. Joanne Damasceno, aliisque.)",
+"(From the more genuine Acts, from Saint John Damascene, and others)",
+"vol. 1 pdf 782"
+],
+[
+"Qualis et quanta esset",
+"Sermo sancti Hierónymi Presbyteri. (De Assumpt. B. M. V.)",
+"Sermon of Saint Jerome, Priest. (On the Assumption of the Blessed Virgin Mary)",
+"vol. 1 pdf 794"
+],
+[
+"Deíparæ autem Vírginis in sua",
+"(Ex Actis Pii Papæ Noni.)",
+"(From the Acts of Pope Pius the Ninth)",
+"vol. 1 pdf 795"
+],
+[
+"Ab antíquis tempóribus",
+"Ex Bulla dogmática Pii Papæ Noni.",
+"From the dogmatic Bull of Pope Pius the Ninth",
+"vol. 1 pdf 815"
+],
+[
+"Sapiéntia, quæ Dei erat",
+"Sermo sancti Bernárdi Abbátis. (Serm. 52. de divers.)",
+"Sermon of Saint Bernard, Abbot. (Sermon 52 on various subjects)",
+"vol. 1 pdf 806"
+],
+[
+"Missus est, inquit, Angelus ad",
+"(Ex hom. 2. super eodem loco.)",
+"(From homily 2 on the same place)",
+"vol. 1 pdf 808"
+],
+[
+"Et ingréssus Angelus ad eam, dixit",
+"(Ex Hom. 3. super eodem loco.)",
+"(From Homily 3 on the same place)",
+"vol. 1 pdf 808"
+],
+[
+"Lúcia Virgo Syracusána",
+"(Ex sinceris Actis et Rom. Brev.)",
+"(From the genuine Acts and the Roman Breviary)",
+"vol. 1 pdf 812"
+],
+[
+"Thomas Apóstolus, qui et Dídymus",
+"(Ex Sophron. ac Rom. Martyrol. et Brev.)",
+"(From Sophronius, and the Roman Martyrology and Breviary)",
+"vol. 1 pdf 831"
+],
+[
+"Scriptum est: Spíritus Dómini ornávit",
+"Sermo sancti Gregórii Papæ. (Homil. 30. in Evang. post medium.)",
+"Sermon of Saint Gregory, Pope. (Homily 30 on the Gospels, after the middle)",
+"vol. 1 pdf 831"
+],
+[
+"Geórgius génere Cáppadox",
+"(Ex probatis Auctoribus.)",
+"(From approved authors)",
+"vol. 1 pdf 1186"
+],
+[
+"Mílites corónam imposuérunt",
+"Sermo sancti Cyrílli Epíscopi Jerosolymitáni. (Catech. 13.)",
+"Sermon of Saint Cyril, Bishop of Jerusalem. (Catechesis 13)",
+"vol. 1 pdf 1188"
+],
+[
+"Alia quoque ratióne spíneam",
+"Sermo sancti Athanásii Epíscopi. (In Evang. De Passione et Cruce Domini.)",
+"Sermon of Saint Athanasius, Bishop. (On the Gospel, of the Passion and Cross of the Lord)",
+"vol. 1 pdf 1189"
+],
+[
+"Marcus, discípulus et intér",
+"Ex libro sancti Hierónymi Presbyteri de Scriptóribus ecclesiásticis.",
+"From the book of Saint Jerome, Priest, on ecclesiastical Writers",
+"vol. 1 pdf 1193"
+],
+[
+"Qui Sanctórum mérita religiósa",
+"Sermo sancti Joánnis Chrysóstomi. (Serm. de Mart.)",
+"Sermon of Saint John Chrysostom. (Sermon on the Martyrs)",
+"vol. 1 pdf 1195"
+],
+[
+"Romuáldus Ravénnæ ex illustríssima",
+"(Ex Actis ejus a B. Petro Damiano conscriptis, et ex Romano Breviario.)",
+"(From his Acts written by Blessed Peter Damian, and from the Roman Breviary)",
+"vol. 1 pdf 978"
+],
+[
+"Hermenegíldus rex, Leovigíldi",
+"Ex libro Dialogórum sancti Gregórii Papæ. (Lib. 3. cap. 31.)",
+"From the book of Dialogues of Saint Gregory, Pope. (Book 3, chapter 31)",
+"vol. 1 pdf 1174"
+],
+[
+"Antónius, Ulyssipóne in Lusitánia",
+"(Ex Romano Breviario.)",
+"(From the Roman Breviary)",
+"vol. 2 pdf 609"
+]
+],
+"gospels": [
+[
+"05-24",
+"<r>Léctio sancti Evangélii secúndum Lucam. Cap. 11.</r>",
+"<r>Lesson of the holy Gospel according to Luke, chapter 11</r>",
+"In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba, dixit illi: Beátus venter, qui te portávit. Et réliqua.",
+"At that time: As Jesus was speaking to the multitudes, a certain woman from the crowd, lifting up her voice, said to him: Blessed is the womb that bore thee. And the rest."
+],
+[
+"06-07",
+"<r>Léctio sancti Evangélii secúndum Matthæum. Cap. 5.</r>",
+"<r>Lesson of the holy Gospel according to Matthew, chapter 5</r>",
+"In illo témpore: Dixit Jesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Et réliqua.",
+"At that time: Jesus said unto his disciples: Ye are the salt of the earth: But if the salt have lost his savour, wherewith shall it be salted? And so on, and that which followeth."
+],
+[
+"06-11",
+"<r>Léctio sancti Evangélii secúndum Matthæum. Cap. 10.</r>",
+"<r>Lesson of the holy Gospel according to Matthew, chapter 10</r>",
+"In illo témpore: Dixit Jesus discípulis suis: Ecce ego mitto vos sicut oves in médio lupórum. Et réliqua.",
+"At that time: Jesus said to his disciples: Behold I send you as sheep in the midst of wolves. And so on."
+],
+[
+"06-14",
+"<r>Léctio sancti Evangélii secúndum Lucam. Cap. 14.</r>",
+"<r>Lesson of the holy Gospel according to Luke, chapter 14</r>",
+"In illo témpore: Dixit Jesus turbis: Si quis venit ad me, et non odit patrem suum, et matrem, et uxórem, et fílios, et fratres, et soróres, adhuc autem et ánimam suam, non potest meus esse discípulus. Et réliqua.",
+"At that time: Jesus said to the multitudes: If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea and his own life also, he cannot be my disciple. And the rest."
+],
+[
+"06-24",
+"<r>Léctio sancti Evangélii secúndum Lucam. Cap. 1.</r>",
+"<r>Lesson of the holy Gospel according to Luke, chapter 1</r>",
+"In illo témpore: Elisabeth implétum est tempus pariéndi, et péperit fílium. Et audiérunt vicíni, et cognáti ejus quia magnificávit Dóminus misericórdiam suam cum illa, et congratulabántur ei. Et réliqua.",
+"At that time: Elizabeth's full time of being delivered was come, and she brought forth a son. And her neighbours and kinsfolks heard that the Lord had shewed his great mercy towards her, and they congratulated with her. And the rest."
+],
+[
+"06-25",
+"<r>Léctio sancti Evangélii secúndum Matthæum. Cap. 13.</r>",
+"<r>Lesson of the holy Gospel according to Matthew, chapter 13</r>",
+"In illo témpore: Dixit Jesus turbis parábolam hanc: Símile est regnum cælórum grano sinápis, quod accípiens homo seminávit in agro suo. Et réliqua.",
+"At that time, Jesus said to the people a parable: The kingdom of heaven is like to a grain of mustard seed, which a man took and sowed in his field. And so on."
+],
+[
+"06-26",
+"<r>Léctio sancti Evangélii secúndum Lucam. Cap. 12.</r>",
+"<r>Lesson of the holy Gospel according to Luke, chapter 12</r>",
+"In illo témpore: Dixit Jesus discípulis suis: Atténdite a ferménto Pharisæórum, quod est hypócrisis. Et réliqua.",
+"At that time: Jesus said to his disciples: Beware ye of the leaven of the Pharisees, which is hypocrisy. And so on."
+],
+[
+"06-29",
+"<r>Léctio sancti Evangélii secúndum Matthæum. Cap. 16.</r>",
+"<r>Lesson of the holy Gospel according to Matthew, chapter 16</r>",
+"In illo témpore: Venit Jesus in partes Cæsaréæ Philíppi: et interrogábat discípulos suos, dicens: Quem dicunt hómines esse Fílium hóminis? Et réliqua.",
+"At that time, Jesus came into the coasts of Caesarea Philippi, and He asked His disciples, saying: Who do men say that I, the Son of Man, am? And so on."
+],
+[
+"06-30",
+"<r>Léctio sancti Evangélii secúndum Matthæum. Cap. 10.</r>",
+"<r>Lesson of the holy Gospel according to Matthew, chapter 10</r>",
+"In illo témpore: Dixit Jesus discípulis suis: Ecce ego mitto vos sicut oves in médio lupórum. Et réliqua.",
+"At that time: Jesus said to his disciples: Behold I send you as sheep in the midst of wolves. And so on."
+],
+[
+"06-17",
+"<r>Léctio sancti Evangélii secúndum Lucam. Cap. 1.</r>",
+"<r>Lesson of the holy Gospel according to Luke, chapter 1</r>",
+"In illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilææ, cui nomen Názareth, ad Vírginem desponsátam Viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et réliqua.",
+"At that time: The angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. And so forth."
+],
+[
+"09-08",
+"<r>Léctio sancti Evangélii secúndum Matthæum. Cap. 1.</r>",
+"<r>Lesson of the holy Gospel according to Matthew, chapter 1</r>",
+"Liber generatiónis Jesu Christi fílii David, fílii Abraham.",
+"",
+"vol. 2 pdf 844"
+]
+],
+"accents": {
+"viginti": "vigínti",
+"inenarrabilibus": "inenarrabílibus",
+"delicto": "delícto",
+"dicere": "dícere",
+"diligant": "díligant",
+"dicitur": "dícitur",
+"dimitti": "dimítti",
+"homicidam": "homicídam",
+"mirabilia": "mirabília",
+"fieri": "fíeri",
+"singula": "síngula",
+"fidei": "fídei",
+"filiis": "fíliis",
+"unius": "uníus",
+"diffugit": "diffúgit",
+"invocet": "ínvocet",
+"indicat": "índicat",
+"delicta": "delícta",
+"martyrum": "mártyrum",
+"filii": "fílii",
+"benedixit": "benedíxit",
+"interficeret": "interfíceret",
+"gloriosa": "gloriósa",
+"dubio": "dúbio",
+"enixe": "eníxe",
+"ideo": "ídeo",
+"filius": "fílius",
+"sacrificium": "sacrifícium",
+"benedictus": "benedíctus",
+"auditor": "audítor",
+"desiderans": "desíderans",
+"circumdas": "circúmdas",
+"instrue": "ínstrue",
+"commissa": "commíssa",
+"recipitur": "recípitur",
+"omnibus": "ómnibus",
+"accepisset": "accepísset",
+"confixis": "confíxis",
+"sanguine": "sánguine",
+"innocens": "ínnocens",
+"impetum": "ímpetum",
+"impetit": "ímpetit",
+"improbo": "ímprobo",
+"improbis": "ímprobis",
+"assidue": "assídue",
+"officiis": "offíciis",
+"servire": "servíre",
+"mulieres": "mulíeres",
+"benedicta": "benedícta",
+"officio": "offício",
+"antiquis": "antíquis",
+"iniquis": "iníquis",
+"facinori": "facínori",
+"subvenire": "subveníre",
+"obniti": "obníti",
+"subire": "subíre",
+"sequitur": "séquitur",
+"dividunt": "dívidunt",
+"impigre": "ímpigre",
+"inclyte": "ínclyte",
+"vindice": "víndice",
+"visibilium": "visibílium",
+"soliditas": "solíditas",
+"languent": "lánguent",
+"languens": "lánguens",
+"paradisi": "paradísi",
+"Intercessio": "Intercéssio",
+"Imitatores": "Imitatóres",
+"Verumtamen": "Verúmtamen",
+"Quadriennio": "Quadriénnio",
+"Hilarius": "Hilárius",
+"Paradisi": "Paradísi",
+"Dixitque": "Dixítque",
+"Videte": "Vidéte",
+"Beata": "Beáta",
+"Beati": "Beáti",
+"Descendit": "Descéndit",
+"Septuaginta": "Septuagínta",
+"Redemptor": "Redémptor",
+"Notandum": "Notándum",
+"Simile": "Símile",
+"Canite": "Cánite",
+"Nolite": "Nolíte",
+"Jejunium": "Jejúnium",
+"Similiter": "Simíliter",
+"Virtute": "Virtúte",
+"Reddidit": "Réddidit",
+"Justorum": "Justórum",
+"Supplicationem": "Supplicatiónem",
+"Fundamenta": "Fundaménta",
+"Beatum": "Beátum",
+"Prudentes": "Prudéntes",
+"Quotidie": "Quotídie",
+"Denique": "Dénique",
+"Glorioso": "Glorióso",
+"Spiritu": "Spíritu",
+"Catholicam": "Cathólicam",
+"Consummatus": "Consummátus",
+"Profunda": "Profúnda",
+"Sapientiam": "Sapiéntiam",
+"Magister": "Magíster",
+"Joannes": "Joánnes",
+"Pauperibus": "Paupéribus",
+"Multiplici": "Multíplici",
+"Sanguine": "Sánguine",
+"Martini": "Martíni",
+"Placuit": "Plácuit",
+"Dilectus": "Diléctus",
+"Profugum": "Prófugum",
+"Dubitari": "Dubitári",
+"Caveant": "Cáveant",
+"Solemnitas": "Solémnitas",
+"Francisca": "Francísca",
+"Henricus": "Henrícus",
+"Casimirus": "Casimírus",
+"Patritius": "Patrítius",
+"Barcinone": "Barcinóne",
+"Constantinopoli": "Constantinópoli",
+"consurrexistis": "consurrexístis",
+"fuisse": "fuísse",
+"eligere": "elígere",
+"adscripsit": "adscrípsit",
+"affixus": "affíxus",
+"passio": "pássio",
+"sanctorum": "sanctórum",
+"consistens": "consístens",
+"nequitia": "nequítia",
+"aliorum": "aliórum",
+"antea": "ántea",
+"filios": "fílios",
+"insigne": "insígne",
+"gloriosum": "gloriósum",
+"ipsius": "ipsíus",
+"muneribus": "munéribus",
+"quadraginta": "quadragínta",
+"divinitus": "divínitus",
+"effigiem": "effígiem",
+"filia": "fília",
+"martyris": "mártyris",
+"agricola": "agrícola",
+"liberat": "líberat",
+"septuaginta": "septuagínta",
+"reluctans": "relúctans",
+"iisdem": "iísdem",
+"didicisset": "didicísset",
+"circiter": "círciter",
+"omnipotens": "omnípotens",
+"convertisset": "convertísset",
+"octoginta": "octogínta",
+"filio": "fílio",
+"afflicta": "afflícta",
+"fecisset": "fecísset",
+"officium": "offícium",
+"discrimine": "discrímine",
+"cognovisset": "cognovísset",
+"disciplina": "disciplína",
+"perductus": "perdúctus",
+"nihilque": "nihílque",
+"indicto": "indícto",
+"concursu": "concúrsu",
+"deinde": "deínde",
+"sanctitatis": "sanctitátis",
+"pupillum": "pupíllum",
+"exinde": "exínde",
+"parietem": "paríetem",
+"triginta": "trigínta",
+"invicta": "invícta",
+"opinio": "opínio",
+"infirmi": "infírmi",
+"diligitis": "dilígitis",
+"diligere": "dilígere",
+"amictus": "amíctus",
+"dicerent": "dícerent",
+"diligat": "díligat",
+"invidia": "invídia",
+"ovile": "ovíle",
+"unicuique": "unicuíque",
+"singulos": "síngulos",
+"prospiciens": "prospíciens",
+"venire": "veníre",
+"resurrectione": "resurrectióne",
+"apostolica": "apostólica",
+"exemplum": "exémplum",
+"ambitum": "ámbitum",
+"fierent": "fíerent",
+"dicimus": "dícimus",
+"vestigia": "vestígia",
+"similiter": "simíliter",
+"inferis": "ínferis",
+"paterfamilias": "paterfamílias",
+"permagnificum": "permagníficum",
+"perniciem": "perníciem",
+"judicia": "judícia",
+"filium": "fílium",
+"conscribitur": "conscríbitur",
+"exivit": "exívit",
+"felices": "felíces",
+"limina": "límina",
+"civium": "cívium",
+"honorem": "honórem",
+"benigne": "benígne",
+"audito": "audíto",
+"gratia": "grátia",
+"utriusque": "utriúsque",
+"permisit": "permísit",
+"crucifixo": "crucifíxo",
+"coronatus": "coronátus",
+"graviter": "gráviter",
+"infirmior": "infírmior",
+"supplicia": "supplícia",
+"alleluia": "allelúia",
+"caritatis": "caritátis",
+"victimam": "víctimam",
+"invocant": "ínvocant",
+"semetipso": "semetípso",
+"intelligimus": "intellígimus",
+"generationes": "generatiónes",
+"amicis": "amícis",
+"diceret": "díceret",
+"benedicite": "benedícite",
+"sanctissimi": "sanctíssimi",
+"bonitatis": "bonitátis",
+"participes": "partícipes",
+"sustinui": "sustínui",
+"amica": "amíca",
+"coccinea": "coccínea",
+"benedicat": "benedícat",
+"maligno": "malígno",
+"dignissimam": "digníssimam",
+"virginei": "virgínei",
+"divinus": "divínus",
+"vigilant": "vígilant",
+"igitur": "ígitur",
+"diligunt": "díligunt",
+"vidisset": "vidísset",
+"exhibuit": "exhíbuit",
+"carissimi": "caríssimi",
+"compellor": "compéllor",
+"auxilium": "auxílium",
+"periculis": "perículis",
+"divini": "divíni",
+"custodiret": "custodíret",
+"accipiet": "accípiet",
+"beato": "beáto",
+"iniquitas": "iníquitas",
+"judicii": "judícii",
+"discipuli": "discípuli",
+"exires": "exíres",
+"officia": "offícia",
+"illico": "íllico",
+"hominibus": "homínibus",
+"sacrificii": "sacrifícii",
+"officii": "offícii",
+"venissent": "veníssent",
+"Carissimi": "Caríssimi",
+"Audistis": "Audístis",
+"Auditu": "Audítu",
+"beatum": "beátum",
+"insula": "ínsula",
+"amisisti": "amisísti",
+"Beatus": "Beátus",
+"afflictos": "afflíctos",
+"Mediolani": "Medioláni",
+"Benedictus": "Benedíctus",
+"Martyrum": "Mártyrum",
+"Variis": "Váriis",
+"Gaudete": "Gaudéte",
+"triumphali": "triumpháli",
+"ambitio": "ambítio",
+"Deinde": "Deínde",
+"Jacobus": "Jacóbus",
+"Bonaventura": "Bonaventúra",
+"Francisci": "Francísci",
+"quinquaginta": "quinquagínta",
+"Dominus": "Dóminus",
+"Habentes": "Habéntes",
+"Virginis": "Vírginis",
+"Margarita": "Margaríta",
+"concupivit": "concupívit",
+"Hieronymus": "Hierónymus",
+"Mulierem": "Mulíerem",
+"Joanna": "Joánna",
+"Jejuniis": "Jejúniis",
+"Collata": "Colláta",
+"dixerat": "díxerat",
+"Statimque": "Statímque",
+"Gratia": "Grátia",
+"Mulieres": "Mulíeres",
+"Habebat": "Habébat",
+"Pontifici": "Pontífici",
+"Devota": "Devóta",
+"Sanctorum": "Sanctórum",
+"Stephanus": "Stéphanus",
+"Soluta": "Solúta",
+"Positis": "Pósitis",
+"Peccatis": "Peccátis",
+"Doctrinam": "Doctrínam",
+"Spiritus": "Spíritus",
+"Pontificem": "Pontíficem",
+"Salvatorem": "Salvatórem",
+"Quicumque": "Quicúmque",
+"Quoniam": "Quóniam",
+"Sustulit": "Sústulit",
+"Divini": "Divíni",
+"Confitebor": "Confitébor",
+"Laudabit": "Laudábit",
+"Beatissimi": "Beatíssimi",
+"Virgines": "Vírgines",
+"Hodie": "Hódie",
+"salutationem": "salutatiónem",
+"spiritus": "spíritus",
+"Veneranda": "Veneránda",
+"exspectamus": "exspectámus",
+"Virginem": "Vírginem",
+"Melior": "Mélior",
+"Ludovicus": "Ludovícus",
+"Corpora": "Córpora",
+"Philippus": "Philíppus",
+"beatissima": "beatíssima",
+"Dominum": "Dóminum",
+"fieret": "fíeret",
+"clarissimum": "claríssimum",
+"Temporis": "Témporis",
+"filias": "fílias",
+"illius": "illíus",
+"Habitu": "Hábitu",
+"Beatissima": "Beatíssima",
+"stigmata": "stígmata",
+"Bonorum": "Bonórum",
+"Delatum": "Delátum",
+"spiritu": "spíritu",
+"Vincentii": "Vincéntii",
+"Nicolaus": "Nicoláus",
+"possessa": "posséssa",
+"Columba": "Colúmba",
+"Providens": "Próvidens",
+"Possidebat": "Possidébat",
+"colendam": "coléndam",
+"continuo": "contínuo",
+"Religiosis": "Religiósis",
+"Fidelis": "Fidélis",
+"crucifigi": "crucifígi",
+"Quemadmodum": "Quemádmodum",
+"teipsum": "teípsum",
+"Cornelius": "Cornélius",
+"imperat": "ímperat",
+"Discipuli": "Discípuli",
+"Franciscus": "Francíscus",
+"itaque": "ítaque",
+"plerique": "pleríque",
+"Religionem": "Religiónem",
+"Terrena": "Terréna",
+"etiam": "étiam",
+"Temporalis": "Temporális",
+"Sciendum": "Sciéndum",
+"Gloriam": "Glóriam",
+"Michael": "Míchael",
+"Venite": "Veníte",
+"Semitam": "Sémitam",
+"Sapientia": "Sapiéntia",
+"credidisti": "credidísti",
+"duplicia": "duplícia",
+"Cyprianus": "Cypriánus",
+"suavissimis": "suavíssimis",
+"reconciliet": "reconcíliet",
+"constringere": "constríngere",
+"indui": "índui",
+"discipulis": "discípulis",
+"relinquis": "relínquis",
+"libera": "líbera",
+"induit": "índuit",
+"mortifica": "mortífica",
+"melliflui": "mellíflui",
+"nimio": "nímio",
+"discipulum": "discípulum",
+"sanguinis": "sánguinis",
+"sedisset": "sedísset",
+"reliquimus": "relíquimus",
+"scilicet": "scílicet",
+"invitat": "invítat",
+"philosophiæ": "philosophíæ",
+"radice": "radíce",
+"iterum": "íterum",
+"honorifice": "honorífice",
+"spiritum": "spíritum",
+"sitient": "sítient",
+"vitia": "vítia",
+"propitius": "propítius",
+"nihilum": "níhilum",
+"litteris": "lítteris",
+"insignem": "insígnem",
+"annuam": "ánnuam",
+"similem": "símilem",
+"pestiferam": "pestíferam",
+"cogitatione": "cogitatióne",
+"suavitatis": "suavitátis",
+"cypressus": "cypréssus",
+"deinceps": "deínceps",
+"veniam": "véniam",
+"dividit": "dívidit",
+"mulieris": "mulíeris",
+"involvens": "invólvens",
+"viveret": "víveret",
+"viverent": "víverent",
+"invisens": "invísens",
+"inclytus": "ínclytus",
+"inclytæ": "ínclytæ",
+"audire": "audíre",
+"perfidiam": "perfídiam",
+"magistris": "magístris",
+"sanctarum": "sanctárum",
+"contingat": "contíngat",
+"prophetiæ": "prophetíæ",
+"superbiam": "supérbiam",
+"reliquit": "relíquit",
+"mulierem": "mulíerem",
+"mulierum": "mulíerum",
+"dicuntur": "dicúntur",
+"discipulus": "discípulus",
+"doctrina": "doctrína",
+"immorans": "ímmorans",
+"angelis": "ángelis",
+"privatis": "privátis",
+"audierat": "audíerat",
+"devotissimus": "devotíssimus",
+"magister": "magíster",
+"repulisset": "repulísset",
+"unusquisque": "unusquísque",
+"contradicit": "contradícit",
+"quousque": "quoúsque",
+"coaluisse": "coaluísse",
+"siquidem": "síquidem",
+"retinuit": "retínuit",
+"virgines": "vírgines",
+"venisset": "venísset",
+"prædicationem": "prædicatiónem",
+"rationem": "ratiónem",
+"constituisti": "constituísti",
+"doctrinam": "doctrínam",
+"persecutiones": "persecutiónes",
+"aromatizans": "aromatízans",
+"cælitibus": "cælítibus",
+"imprimis": "imprímis",
+"secutus": "secútus",
+"dilectissimi": "dilectíssimi",
+"benignus": "benígnus",
+"natalitia": "natalítia",
+"justitiæ": "justítiæ",
+"planities": "planíties",
+"adjutrici": "adjutríci",
+"immolat": "ímmolat",
+"longissime": "longíssime",
+"proficiscitur": "proficíscitur",
+"incisus": "incísus",
+"impie": "ímpie",
+"incredibili": "incredíbili",
+"potentissime": "potentíssime",
+"salutiferam": "salutíferam",
+"imperans": "ímperans",
+"sinistra": "sinístra",
+"voluitque": "voluítque",
+"amarissimi": "amaríssimi",
+"immortalisque": "immortalísque",
+"exprimeret": "exprímeret",
+"pariete": "paríete",
+"perniciose": "pernicióse",
+"instruit": "ínstruit",
+"innixus": "inníxus",
+"circumda": "circúmda",
+"describe": "descríbe",
+"dormieris": "dormíeris",
+"benignitatis": "benignitátis",
+"apparuisset": "apparuísset",
+"partitur": "partítur",
+"imprimisque": "imprimísque",
+"indolem": "índolem",
+"exauditor": "exaudítor",
+"ovili": "ovíli",
+"fixisset": "fixísset",
+"rigidus": "rígidus",
+"perduxisse": "perduxísse",
+"dupliciter": "duplíciter",
+"constitissent": "constitíssent",
+"incolunt": "íncolunt",
+"seditio": "sedítio",
+"offendisset": "offendísset",
+"expeditam": "expedítam",
+"inviti": "invíti",
+"evangelizat": "evangelízat",
+"contemptisque": "contemptísque",
+"necessitudinisque": "necessitudinísque",
+"debilium": "debílium",
+"diximus": "díximus",
+"discutit": "díscutit",
+"pertimuit": "pertímuit",
+"dulcoratis": "dulcorátis",
+"subigeret": "subígeret",
+"subindicat": "subíndicat",
+"demississimo": "demissíssimo",
+"maxillam": "maxíllam",
+"vestitum": "vestítum",
+"eruditos": "erudítos",
+"resplenduisse": "resplenduísse",
+"justificationes": "justificatiónes",
+"dirigi": "dírigi",
+"didicisse": "didicísse",
+"circumcisi": "circumcísi",
+"resurrexistis": "resurrexístis",
+"fuisset": "fuísset",
+"marito": "maríto",
+"ancillæ": "ancíllæ",
+"commiscet": "commíscet",
+"possitis": "possítis",
+"lætitiæ": "lætítiæ",
+"candidus": "cándidus",
+"reginæ": "regínæ",
+"benedictæ": "benedíctæ",
+"frequentiam": "frequéntiam",
+"imbuit": "ímbuit",
+"interficiet": "interfíciet",
+"cœnobio": "cœnóbio",
+"inviseret": "invíseret",
+"odisse": "odísse",
+"pietas": "píetas",
+"societas": "socíetas",
+"ceterique": "ceteríque",
+"magistros": "magístros",
+"innixa": "inníxa",
+"invenissent": "inveníssent",
+"genitrice": "genitríce",
+"accessisset": "accessísset",
+"intelligeret": "intellígeret",
+"defixus": "defíxus",
+"miseros": "míseros",
+"feminea": "femínea",
+"bibere": "bíbere",
+"baptismo": "baptísmo",
+"attigisset": "attigísset",
+"suscepissent": "suscepíssent",
+"contigisse": "contigísse",
+"firmius": "fírmius",
+"servio": "sérvio",
+"colueritis": "coluéritis",
+"intulit": "íntulit",
+"vineis": "víneis",
+"proinde": "proínde",
+"trajicere": "trajícere",
+"indignam": "indígnam",
+"aliisque": "aliísque",
+"seipsam": "seípsam",
+"ipsamet": "ípsamet",
+"epistolis": "epístolis",
+"transite": "transíte",
+"eucharistiam": "eucharístiam",
+"reliquias": "relíquias",
+"sacrisque": "sacrísque",
+"fuitque": "fuítque",
+"cinerum": "cínerum",
+"dominicæ": "domínicæ",
+"videamus": "videámus",
+"accipite": "accípite",
+"evangelista": "evangelísta",
+"concilii": "concílii",
+"episcopus": "epíscopus",
+"oportet": "opórtet",
+"Mariæ": "Maríæ",
+"Transite": "Transíte",
+"Genitricis": "Genitrícis",
+"Deiparam": "Deíparam",
+"Ludovice": "Ludovíce",
+"Dixerat": "Díxerat",
+"Philippinis": "Philippínis",
+"Eucharistiam": "Eucharístiam",
+"Reliquias": "Relíquias",
+"Crucifixi": "Crucifíxi",
+"Isaias": "Isaías",
+"Deiparæ": "Deíparæ",
+"Maximini": "Maximíni",
+"Sacrisque": "Sacrísque",
+"Nicomediæ": "Nicomedíæ",
+"Regulus": "Régulus",
+"Communitati": "Communitáti",
+"Fuitque": "Fuítque",
+"Valentini": "Valentíni",
+"Cinerum": "Cínerum",
+"Arii": "Aríi",
+"Dominicæ": "Domínicæ",
+"Augustini": "Augustíni",
+"Seditque": "Sedítque",
+"Videamus": "Videámus",
+"Spiritui": "Spirítui",
+"Dominici": "Domínici",
+"Evangelista": "Evangelísta",
+"Concilii": "Concílii",
+"Cyriaci": "Cyríaci",
+"Alberto": "Albérto",
+"Episcopus": "Epíscopus",
+"Imelda": "Imélda",
+"Oportet": "Opórtet",
+"Ipsius": "Ipsíus",
+"Martyris": "Mártyris",
+"Doctrina": "Doctrína",
+"Officium": "Offícium",
+"Officio": "Offício",
+"Filio": "Fílio",
+"Maria": "María",
+"Magistrum": "Magístrum",
+"Episcopum": "Epíscopum",
+"Siquidem": "Síquidem",
+"Circumda": "Circúmda",
+"Obaudite": "Obaudíte",
+"Accipite": "Accípite",
+"Domini": "Dómini"
+},
+"words": [
+[
+"<r>Lectio sancti Evangélii",
+"<r>Léctio sancti Evangélii"
+],
+[
+"<r>Homilia sancti",
+"<r>Homilía sancti"
+],
+[
+"<r>Homilia venerábilis",
+"<r>Homilía venerábilis"
+],
+[
+"Augustíni Episcopi",
+"Augustíni Epíscopi"
+],
+[
+"Ambrósii Episcopi",
+"Ambrósii Epíscopi"
+],
+[
+"Jérícho",
+"Jéricho"
+],
+[
+"terrae",
+"terræ"
+],
+[
+"adorémus,* Qui",
+"adorémus, * Qui"
+]
+],
+"only": {
+"mihiautemabsit": [
+"06-25"
+],
+"beatushomoquiauditme": [
+"05-24",
+"09-12"
+]
+},
+"english": {
+"Martyrologium Ordinis Prædicatorum, 1890: pdf 9 R-10 L (book p. 1-2).": "Martyrology of the Order of Preachers, 1890: pdf 9 R-10 L (book pp. 1-2).",
+"Te Jesu Súperi láudibus éfferant, Qui Clavórum áditus sígnaque Lánceæ In cælo rétines, vivus ubi ímperas Cum Patre atque Paráclito.": "Let those above extol thee, Jesus, with praises,<br> who in heaven keepest the openings of the Nails<br> and the marks of the Lance, where living thou reignest<br> with the Father and the Paraclete.",
+"Martyrologium Ordinis Prædicatorum, 1890: pdf 30 L-30 R (book p. 40-41).": "Martyrology of the Order of Preachers, 1890: pdf 30 L-30 R (book pp. 40-41).",
+"Martyrologium Ordinis Prædicatorum, 1890: pdf 33 R (book p. 47).": "Martyrology of the Order of Preachers, 1890: pdf 33 R (book p. 47).",
+"Romæ : sancti Joánnis ante portam Latínam. Qui ab Epheso jussu Domitiáni vinctus Romam perductus ; et judicánte senátu ante eámdem portam in ólei fervéntis dólium missus : púrior et vegétior inde éxiit, quam intrávit. Festum, Duplex. Antiochíæ : sancti Evodii. Qui, ut beátus Ignátius ad Antiochénses scribit, primus ibídem a sancto Petro Apóstolo ordinátus Epíscopus : glorióso martyrio vitam finívit. Cyréne : sancti Lúcii Epíscopi, quem in Actibus Apostolórum sanctus Lucas commémorat. In Africa : sanctórum mártyrum Heliodóri et Venústi, cum áliis septuagintaquínque. Damásci : natális beáti Joánnis Damascéni, sanctitáte et doctrína célebris. Qui pro cultu sanctárum imáginum verbo et scriptis advérsus Leónem Isáuricum strénue decertávit ; cujus jussu cum ei déxtera manus amputáta fuísset, imágini beátæ Maríæ Vírginis, quam defénderat, seípsum comméndans : prótinus déxteram íntegram sanámque recépit. Carrhis in Mesopotámia : sancti Protógenis Epíscopi. In Anglia : sancti Eadbérti Epíscopi Lindisfarnénsis, doctrína et pietáte insígnis. Item : Octáva sancti Petri Mártyris. Simplex.": "At Rome, Saint John before the Latin gate, who, by order of Domitian, was brought in chains from Ephesus to Rome, and, by the judgment of the senate, was cast before that same gate into a cask of boiling oil, and came out from it purer and more vigorous than he went in. A double feast. At Antioch, Saint Evodius, who (as blessed Ignatius writes to the Antiochenes), the first to be ordained Bishop there by Saint Peter the Apostle, ended his life by a glorious martyrdom. At Cyrene, Saint Lucius, Bishop, whom Saint Luke mentions in the Acts of the Apostles. In Africa, the holy martyrs Heliodorus and Venustus, with seventy-five others. At Damascus, the birthday of blessed John Damascene, famous for holiness and learning, who strove strenuously by word and writings for the veneration of the holy images against Leo the Isaurian; and when, by his order, his right hand had been cut off, commending himself to the image of the blessed Virgin Mary, which he had defended, he forthwith received back his right hand whole and sound. At Carrhae in Mesopotamia, Saint Protogenes, Bishop. In England, Saint Eadbert, Bishop of Lindisfarne, distinguished for teaching and piety. Likewise, the Octave of Saint Peter Martyr. Simple.",
+"Romæ : pássio sanctórum mártyrum Eustáchii, * et Theopístis uxóris ejus, cum duóbus filiis Agapíto et Theopísto. Qui sub Hadriáno imperatóre damnáti ad béstias, sed Dei ope ab iis nil læsi : in bovem æneum candéntem inclúsi martyrium consummárunt. Festum Duplex. Rhemis in Gállia : sancti Remígii Epíscopi et confessóris. Qui gentem Francórum convértit ad Christum, Clodovéo ipsórum rege sacro fonte Baptísmatis, et fidei Sacraméntis initiáto ; et cum annos plúrimos in Episcopátu explevísset : sanctitáte, et miraculórum virtúte conspícuus decéssit e vita Idibus Januárii. Ejus tamen festívitas hac die translatiónis recólitur. Memoria. Romæ : beáti Arétæ mártyris, et aliórum quingentórum quátuor. Tomis in Ponto : sanctórum mártyrum Prisci, Crescéntis, et Evágrii. Ulyssipóne in Lusitánia : sanctórum mártyrum Veríssimi, Máximæ et Júliæ sorórum ejus, qui in persecutióne Diocletiáni passi sunt. Tornáci : sancti Piatónis Presbyteri et mártyris. Qui cum beáto Quintíno, ejúsque sóciis ab Urbe Roma in Gálliam prædicatiónis causa perréxit : ac póstea in persecutióne Maximiáni consummáto martyrio migrávit ad Dóminum. Thessalónicæ : sancti Domníni mártyris, sub eódem Maximiáno. In portu Ganda : sancti Bavónis confessóris. Urbevéteri : sancti Sevéri Presbyteri et confessóris.": "At Rome, the passion of the holy martyrs Eustace, * and Theopistis his wife, with their two sons Agapitus and Theopistus. Who under the emperor Hadrian were condemned to the beasts, but by the help of God in nothing hurt by them; and, shut up in a glowing brazen ox, they completed their martyrdom. A double feast. At Rheims in Gaul, Saint Remigius, Bishop and confessor. Who converted the nation of the Franks to Christ, Clovis their king being initiated with the sacred font of Baptism, and the Sacraments of the faith; and when he had completed very many years in the Episcopate, conspicuous for holiness, and the power of miracles, he departed this life on the Ides of January. His feast, however, is kept on this day of his translation. Commemoration. At Rome, blessed Aretas, martyr, and five hundred and four others. At Tomi in Pontus, the holy martyrs Priscus, Crescens and Evagrius. At Lisbon in Lusitania, the holy martyrs Verissimus, Maxima and Julia his sisters, who suffered in the persecution of Diocletian. At Tournai, Saint Piat, Priest and martyr. Who with blessed Quentin, and his companions, went from the City of Rome into Gaul for the sake of preaching, and afterwards in the persecution of Maximian, having completed his martyrdom, passed to the Lord. At Thessalonica, Saint Domninus, martyr, under the same Maximian. At the port of Ghent, Saint Bavo, confessor. At Orvieto, Saint Severus, Priest and confessor."
+},
+"sources": [
+[
+"Duas vitas sibi divínitus prædicátas et",
+"Homilía sancti Augustíni Epíscopi.",
+"(Tract. 124. in Joan. post medium.)",
+"Homily of Saint Augustine, Bishop",
+"(Tractate 124 on John, after the middle)",
+"vol. 1 pdf 844"
+],
+[
+"Discípuli Dóminum intérrogant quando hæc fíerent,",
+"Homilía sancti Hilárii Epíscopi.",
+"(Com. in Matth. cap. 24.)",
+"Homily of Saint Hilary, Bishop",
+"(Commentary on Matthew, chapter 24)",
+"vol. 2 pdf 589"
+],
+[
+"Ave María, grátia plena, sanctis sánctior,",
+"Homilía sancti Germáni Epíscopi.",
+"(In Præsent. Deiparæ.)",
+"Homily of Saint Germanus, Bishop",
+"(On the Presentation of the Mother of God)",
+"vol. 1 pdf 797"
+],
+[
+"Ad se nobis veniéntibus Dóminus præcépit",
+"Homilía sancti Gregórii Papæ.",
+"(Homil. 32. in Evang.)",
+"Homily of Saint Gregory, Pope",
+"(Homily 32 on the Gospels)",
+"vol. 2 pdf 501"
+],
+[
+"Quæ est hæc Virgo tam venerábilis,",
+"Homilía sancti Bernárdi Abbátis.",
+"(Hom. 1. super Missus est.)",
+"Homily of Saint Bernard, Abbot",
+"(Homily 1 on Missus est)",
+"vol. 1 pdf 807"
+],
+[
+"Cælórum regnum, fratres caríssimi, idcírco terrénis",
+"Homilía sancti Gregórii Papæ.",
+"(Homil. 11. in Evang.)",
+"Homily of Saint Gregory, Pope",
+"(Homily 11 on the Gospels)",
+"vol. 1 pdf 1408"
+],
+[
+"Quid dicam, aut quid próloquar de",
+"Homilía sancti Epiphánii Epíscopi.",
+"(Orat. de Laud. S. Mariæ Deiparæ.)",
+"Homily of Saint Epiphanius, Bishop",
+"(Oration on the Praises of Saint Mary, Mother of God)",
+"vol. 1 pdf 817"
+],
+[
+"Non hoc casu, sed divína dispensatióne",
+"Homilía sancti Gregórii Papæ.",
+"(Homil. 26. in Evang. post medium.)",
+"Homily of Saint Gregory, Pope",
+"(Homily 26 on the Gospels, after the middle)",
+"vol. 1 pdf 832"
+],
+[
+"Obsérva, juxta Apóstolum scribéntem ad Corínthios,",
+"Homilía sancti Hierónymi Presbyteri.",
+"(Lib. 4. Comm. in c. 23. Matth.)",
+"Homily of Saint Jerome, Priest",
+"(Book 4 of the Commentary on chapter 23 of Matthew)",
+"vol. 1 pdf 837"
+],
+[
+"Intuere, o homo, consílium Dei: agnósce",
+"Homilía sancti Bernárdi Abbátis.",
+"(In Nativitate B. M. V.)",
+"Homily of Saint Bernard, Abbot",
+"(On the Nativity of the Blessed Virgin Mary)",
+"vol. 2 pdf 573"
+],
+[
+"Considerandum nobis est ut qui una",
+"Homilía sancti Gregórii Papæ.",
+"(Ex Hom. 17. in Lucæ 10. ante medium.)",
+"Homily of Saint Gregory, Pope",
+"(From Homily 17, on Luke 10, before the middle)",
+"vol. 1 pdf 1052"
+],
+[
+"Cum Dóminus omnem sollicitúdinem a discipulórum",
+"Homilía sancti Joánnis Chrysóstomi.",
+"(Hom. 34. in Matth. post initium.)",
+"Homily of Saint John Chrysostom",
+"(Homily 34 on Matthew, after the beginning)",
+"vol. 2 pdf 607"
+],
+[
+"Perfecta quidem renuntiátio in eo consístit,",
+"Homilía S. Basílii Epíscopi.",
+"(Lib. Regul. fusius explic. ad interrogat. 8.)",
+"Homily of Saint Basil, Bishop",
+"(Book of the Rules explained at length, to question 8)",
+"vol. 2 pdf 612"
+],
+[
+"Exordium Redemptiónis nostræ, fratres caríssimi, hodiérna",
+"Homilía venerábilis Bedæ Presbyteri.",
+"(Exposit. in Luc. lib. 1. cap. 1.)",
+"Homily of the Venerable Bede, Priest",
+"(Exposition of Luke, book 1, chapter 1)",
+"vol. 1 pdf 1087"
+],
+[
+"Peperit fílium Elísabeth, et congratulabántur vicíni.",
+"Homilía sancti Ambrósii Epíscopi.",
+"(Lib. 2. in Luc.)",
+"Homily of Saint Ambrose, Bishop",
+"(Book 2 on Luke)",
+"vol. 2 pdf 622"
+],
+[
+"Audístis fratres quemádmodum grano sinápis tota",
+"Homilía sancti Petri Chrysólogi.",
+"(In cap. 13. Matth.)",
+"Homily of Saint Peter Chrysologus",
+"(On chapter 13 of Matthew)",
+"vol. 1 pdf 1134"
+],
+[
+"De hoc ferménto Apóstolus præcipit: Itaque",
+"Homilía venerábilis Bedæ Presbyteri.",
+"(Lib. 4. in Luc. cap. 52.)",
+"Homily of the Venerable Bede, Priest",
+"(Book 4 on Luke, chapter 52)",
+"vol. 2 pdf 627"
+],
+[
+"Pulchre intérrogat, Quem dicunt hómines esse",
+"Homilía sancti Hierónymi Presbyteri.",
+"(Lib. 3. Comm. in Matth. cap. 16.)",
+"Homily of Saint Jerome, Priest",
+"(Book 3 of the Commentary on Matthew, chapter 16)",
+"vol. 2 pdf 634"
+],
+[
+"Sic dícere vidétur: Nolíte turbári, si",
+"Homilía sancti Joánnis Chrysóstomi.",
+"(Homilia 34. in Matth.)",
+"Homily of Saint John Chrysostom",
+"(Homily 34 on Matthew)",
+"vol. 2 pdf 641"
+],
+[
+"Quia díxerat Dóminus, Et tértia die",
+"Homilía sancti Hierónymi Presbyteri.",
+"(Lib. 1. Comm. in Matth. Cap. 20.)",
+"Homily of Saint Jerome, Priest",
+"(Book 1 of the Commentary on Matthew, chapter 20)",
+"vol. 2 pdf 533"
+],
+[
+"Contuendum est quia supérior venit ad",
+"Homilía sancti Ambrósii Epíscopi.",
+"(Lib. 1. Comm. in Luc. cap. 1.)",
+"Homily of Saint Ambrose, Bishop",
+"(Book 1 of the Commentary on Luke, chapter 1)",
+"vol. 2 pdf 650"
+],
+[
+"Durum vidétur et grave quod Dóminus",
+"Homilía sancti Augustíni Epíscopi.",
+"(Sermo 47. de diversis.)",
+"Homily of Saint Augustine, Bishop",
+"(Sermon 47, on various matters)",
+"vol. 2 pdf 660"
+],
+[
+"Cum sanctum Evangélium legerétur, audívimus navículam",
+"Homilía sancti Augustíni Epíscopi.",
+"(Serm. 14. de verbis Domini.)",
+"Homily of Saint Augustine, Bishop",
+"(Sermon 14 on the words of the Lord)",
+"vol. 2 pdf 664"
+],
+[
+"Animadvertat, quisquis delícias hujus sæculi et",
+"Homilía sancti Augustíni Epíscopi.",
+"(De Sermone Domini.)",
+"Homily of Saint Augustine, Bishop",
+"(On the Sermon of the Lord)",
+"vol. 2 pdf 673"
+],
+[
+"Considerandum nobis est, fratres caríssimi mei,",
+"Homilía sancti Gregórii Papæ.",
+"(Hom. 34. in Evang.)",
+"Homily of Saint Gregory, Pope",
+"(Homily 34 on the Gospels)",
+"vol. 2 pdf 552"
+],
+[
+"Ego autem dico vobis: Dilígite inimícos",
+"Homilía sancti Hierónymi Presbyteri.",
+"(Lib. 1. Comm. in Matth. c. 5.)",
+"Homily of Saint Jerome, Priest",
+"(Book 1 of the Commentary on Matthew, chapter 5)",
+"vol. 2 pdf 680"
+],
+[
+"Dóminus diem judícii osténdit, quæ abstrúsam",
+"Homilía sancti Hilárii Epíscopi.",
+"(Comment. in Matth. cap. 10. post med.)",
+"Homily of Saint Hilary, Bishop",
+"(Commentary on Matthew, chapter 10, after the middle)",
+"vol. 2 pdf 556"
+],
+[
+"In Isaía légimus: Generatiónem ejus quis",
+"Homilía sancti Hierónymi Presbyteri.",
+"(Lib. 1. in Matth.)",
+"Homily of Saint Jerome, Priest",
+"(Book 1 on Matthew)",
+"vol. 2 pdf 844"
+],
+[
+"Quemádmodum qui lúdicrum instítuit agónem, si",
+"Homilía sancti Joánnis Chrysóstomi.",
+"(Homil. 56. in Matth.)",
+"Homily of Saint John Chrysostom",
+"(Homily 56 on Matthew)",
+"vol. 2 pdf 875"
+],
+[
+"Congregátis ígitur plúribus turbis",
+"",
+"Homilía sancti Hilárii Epíscopi. (Comment. in Matth. cap. 5.)",
+"",
+"Homily of Saint Hilary, Bishop. (Commentary on Matthew, chapter 5)",
+"vol. 2 pdf 1179"
+]
+],
+"undo": [
+[
+"Máii(?!, vivíficæ)",
+"Maii",
+"vol. 1 pdf 1213, 1240, 1245, 1246, 1257, 1265, 1290, 1564; vol. 2 pdf 800: the page prints \"Maii\" (but vol. 2 pdf 789, 17 Aug., prints \"Máii\": it stays)"
+],
+[
+"eum prædícent in synagógis",
+"eum prædicent in synagógis",
+"vol. 2 pdf 282"
+],
+[
+"Eádem frugálitas",
+"Eadem frugálitas",
+"vol. 2 pdf 793"
+],
+[
+"innumeráque tum clericórum",
+"innumeraque tum clericórum",
+"vol. 1 pdf 1270"
+],
+[
+"debitáque judíciis",
+"debitaque judíciis",
+"vol. 2 pdf 690"
+],
+[
+"<r>Sermo sancti Bernárdi Abbátis\\. \\(Ex Sermone de 12\\. Stellis\\.\\)</r>",
+"<r>Sermo S. Bernárdi Abbátis. (Ex Sermone de 12. Stellis.)</r>",
+"vol. 2 pdf 570"
+],
+[
+"hæc eádem duplicitátis",
+"hæc éadem duplicitátis",
+"vol. 2 pdf 560"
+],
+[
+"Eádem Ancílla",
+"Eadem Ancílla",
+"vol. 2 p. 1038, pdf 1120"
+],
+[
+"eádem Virgo et Gé",
+"éadem Virgo et Gé",
+"vol. 2 pdf 1120"
+]
+],
+"cut": [
+[
+"In illo témpore: Elisabeth implétum",
+"At that time: Elizabeth's full time",
+"Elisabeth implétum",
+"Elizabeth's full time",
+"vol. 2 pdf 622"
+]
+]
+}

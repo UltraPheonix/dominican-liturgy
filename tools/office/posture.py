@@ -515,6 +515,7 @@ def main():
                 for r in rows:
                     for i in r:
                         if i in B: b2[i] = B[i]
+                        elif i in C: new[i] = C[i]          # (1909: what an earlier step has put into common.json; it was lost here, the English of the prayers and of Lesson iv, 23 Dec 2026)
                         if i in (d.get('k') or {}): k2[i] = d['k'][i]
                 continue
             cells = []; text = lambda h_: '\n'.join(B.get(r_[0], C.get(r_[0], '')) for r_ in d0h.get(h_, []))
