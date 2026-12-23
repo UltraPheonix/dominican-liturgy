@@ -22,8 +22,8 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 1	J1-501-10	cantatedeopsalmumdicitenominieiusiterfaciteeiquiascenditsuperoccasumdominusnomenilli	antiphons	1	1862, vol. I	p. 496	501	2027-01-03	2	1954+1909	The chant has the words of the Antiphonary: “Dómino” for “Deo”.
 1	J1-499-5	magnificatedominummecumetexaltemusnomeneiusinidipsum	antiphons	5	1862, vol. I	p. 494	499	2027-01-03	2	1954+1909	
 1	J1-499-2	memoreseruntnoministuidomineinomnigenerationeetgenerationem	antiphons	4	1862, vol. I	p. 494	499	2027-01-03	2	1954+1909	
-1	J1-235-4	rehodieiniordanebaptizatodominoapertisuntcaelietsicutcolumbasupereumspiritusmansitetvoxpatrisintonuit	Matins responsories	3	1862, vol. I	p. 230	235	2027-01-06	7	1954+1909	2 natural(s) of the book with nothing left to cancel left out
-1	J1-241-1	reilluminareilluminareierusalemquiavenitluxtua	Matins responsories	5	1862, vol. I	p. 236	241	2027-01-06	8	1954+1909	the flat of the book, which holds to the end of its line, written again 3 times, 1 natural(s) of the book with nothing left to cancel left out
+1	J1-235-4	rehodieiniordanebaptizatodominoapertisuntcaelietsicutcolumbasupereumspiritusmansitetvoxpatrisintonuit	Matins responsories	3	1862, vol. I	p. 230	235	2027-01-06	7	1954+1909	
+1	J1-241-1	reilluminareilluminareierusalemquiavenitluxtua	Matins responsories	5	1862, vol. I	p. 236	241	2027-01-06	8	1954+1909	the flat of the book, which holds to the end of its line, written again 3 times
 1	J1-888-7	alleluiastupebantomnesquieumaudiebantalleluiasuperprudentiaetresponsiseiusalleluiaalleluia	antiphons	5	1862, vol. I	supplement, p. 15	888	2027-01-09	2	1909	
 1	J1-887-3	hyiesumagistercordiumservosreplensdulcedinequitelaborantquaerereetinveniregestiunt	hymns	8	1862, vol. I	supplement, p. 14	887	2027-01-09	3	1909	
 1	J1-887-6	remansitpueriesusinierusalemetnoncognoveruntparenteseiusexistimantesillumesseincomitatuetrequirebanteumintercognatosetnotos	antiphons	6	1862, vol. I	supplement, p. 14	887	2027-01-09	1	1909	The chant has the words of the Antiphonary: “eum” for “illum”.
@@ -38,7 +38,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 1	J1-890-10	reremansitpueriesusinierusalemetnoncognoveruntparenteseiusexistimantesautemillumesseincomitatuveneruntiterdiei	Matins responsories	3	1862, vol. I	supplement, p. 17	890	2027-01-10	1	1909	
 1	J1-490-4	deditdominusfamulumsuuminbenedictioneminsaeculumsaeculidumdivinitusiuvanturquiinvocantnomeneius	antiphons	6	1862, vol. I	p. 485	490	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 4 times
 1	J1-485-7	exaudivitdominussanctumsuumdemontesanctosuoetsuscepiteuminsalutemetbenedictionemrudiumpopulorum	antiphons	1	1862, vol. I	p. 480	485	2027-01-11	1	1909	
-1	J1-483-2	hyadsacerdotisnovagundisalvifestadecursuredeuntisanniconfluatcanturesonanscanoroturbafidelis	hymns	1	1862, vol. I	p. 478	483	2027-01-11	1	1909	The chant has the words of the Antiphonary: “toto” for “cantu”.; the flat of the book, which holds to the end of its line, written again 1 times
+1	J1-483-2	hyadsacerdotisnovagundisalvifestadecursuredeuntisanniconfluatcanturesonanscanoroturbafidelis	hymns	1	1862, vol. I	p. 478	483	2027-01-11	1	1909	The chant has the words of the Antiphonary: “toto” for “cantu”.
 1	J1-484-5	hynoctisexcussomediaesoporeexcitetmentesfamulusbeatusinquedivinaspiagestalaudesoraresolvant	hymns	1	1862, vol. I	p. 479	484	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 1	J1-494-2	hypellitecaelorubicundusumbramlucifercrassamproperansreferreobdiemsanctibonagundisalvigaudiamundo	hymns	1	1862, vol. I	p. 489	494	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 2 times
 1	J1-493-13	inecclesiasanctorumlausdominietcanticumfrequenteturetcumgaudiovirisanctissimiannuacolaturmemoria	antiphons	6	1862, vol. I	p. 488	493	2027-01-11	2	1909	the flat of the book, which holds to the end of its line, written again 1 times
@@ -55,28 +55,28 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 1	J1-485-11	reabineuntisaetatisprimordioanimumsuumdeditgundisalvusadvirtutemetsapientiametpermansitilliusqueadconspectumdei	Matins responsories	1	1862, vol. I	p. 480	485	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 1	J1-489-6	recrevitabinfantiacumbeatoviromiseratioetdeuteromatrisegressaestcumillo	Matins responsories	4	1862, vol. I	p. 484	489	2027-01-11	1	1909	
 1	J1-491-0	redignampercepistidomineperegrinationempuerituietmisistiangelumtuumbonumanteme	Matins responsories	3	1862, vol. I	p. 486	491	2027-01-11	1	1909	
-1	J1-488-12	reeducatusindisciplinaetcorreptionedominigundisalvusaccepitarmaturamdei	Matins responsories	8	1862, vol. I	p. 483	488	2027-01-11	1	1909	2 natural(s) of the book with nothing left to cancel left out
+1	J1-488-12	reeducatusindisciplinaetcorreptionedominigundisalvusaccepitarmaturamdei	Matins responsories	8	1862, vol. I	p. 483	488	2027-01-11	1	1909	
 1	J1-488-6	reeffuditdominussuperservumsuumaquammundametspiritumsuumposuitinmedioeius	Matins responsories	7	1862, vol. I	p. 483	488	2027-01-11	1	1909	
 1	J1-492-2	reinrapidifluminisalveopericlitantiummisertuschristiservuspauperopibussedfidedivespontemnobilissimumaggressusest	Matins responsories	1	1862, vol. I	p. 487	492	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 1	J1-487-0	requiadiustitiamerudiuntmultosfulgebuntquasistellaeinperpetuasaeternitates	Matins responsories	1	1862, vol. I	p. 482	487	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 2 times
 1	J1-486-7	requibenepraesuntpresbyteriduplicihonorehabeanturmaximequilaborant	Matins responsories	3	1862, vol. I	p. 481	486	2027-01-11	1	1909	
-1	J1-491-7	resuscitavitdominussibisacerdotemfidelemquiiuxtacoreiusetanimameiusfecit	Matins responsories	8	1862, vol. I	p. 486	491	2027-01-11	1	1909	The chant has the words of the Antiphonary: “Dómino” for “Dómini”.; 3 natural(s) of the book with nothing left to cancel left out
+1	J1-491-7	resuscitavitdominussibisacerdotemfidelemquiiuxtacoreiusetanimameiusfecit	Matins responsories	8	1862, vol. I	p. 486	491	2027-01-11	1	1909	The chant has the words of the Antiphonary: “Dómino” for “Dómini”.
 1	J1-493-10	sacerdotesdominidominobenedicantetpresbyterorumnormamcelebrentgundisalvum	antiphons	5	1862, vol. I	p. 488	493	2027-01-11	1	1909	
 1	J1-485-0	tamquamlignumplantatumsecusdecursusaquarumfructumsalutiferumdeditgundisalvussuotempore	antiphons	1	1862, vol. I	p. 480	485	2027-01-11	1	1909	
 1	J1-492-10	testimoniasuafecitdominuscredibiliadumoperaquaefecitipseservuseiusfecitetillismaiorafacit	antiphons	1	1862, vol. I	p. 487	492	2027-01-11	3	1909	the flat of the book, which holds to the end of its line, written again 1 times
-1	J1-494-5	transcursovitaehuiuscurriculoconfessionissuaepraemiopotitusestincaelisetestinterrisgloriosumsepulcrumeius	antiphons	5	1862, vol. I	p. 489	494	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 2 times, 1 natural(s) of the book with nothing left to cancel left out
+1	J1-494-5	transcursovitaehuiuscurriculoconfessionissuaepraemiopotitusestincaelisetestinterrisgloriosumsepulcrumeius	antiphons	5	1862, vol. I	p. 489	494	2027-01-11	1	1909	the flat of the book, which holds to the end of its line, written again 2 times
 1	J2-730-2	laetabituriustusindominoetsperabitineoetlaudabunturomnesrecticorde	antiphons	1	1862, vol. II	p. *42	730	2027-01-14	1	1909	
 1	J2-235-7	remisericordiatuadominemagnaestsuperme	Matins responsories	1	1862, vol. II	p. 234	235	2027-01-15	17	1954	the flat of the book, which holds to the end of its line, written again 1 times
 1	J1-260-10	reabsconditamquamaurumpeccatameaetcelaviinsinumeoiniquitatemmeam	Matins responsories	6	1862, vol. I	p. 255	260	2027-01-17	2	1954	without the verse; the flat of the book, which holds to the end of its line, written again 1 times
-1	J1-257-10	readextrisestmihidominusnecommovear	Matins responsories	8	1862, vol. I	p. 252	257	2027-01-17	1	1954	The chant has the words of the Antiphonary: “quod” for “hoc”.; 1 natural(s) of the book with nothing left to cancel left out
+1	J1-257-10	readextrisestmihidominusnecommovear	Matins responsories	8	1862, vol. I	p. 252	257	2027-01-17	1	1954	The chant has the words of the Antiphonary: “quod” for “hoc”.
 1	J2-77-4	reclamaviintotocorde	Matins responsories	6	1862, vol. II	p. 76	77	2027-01-17	24	1954+1909	
 1	J1-259-0	rediligamtedominevirtusmea	Matins responsories	4	1862, vol. I	p. 254	259	2027-01-17	1	1954	the flat of the book, which holds to the end of its line, written again 1 times
-1	J1-259-4	redominiestterraetplenitudoeius	Matins responsories	8	1862, vol. I	p. 254	259	2027-01-17	1	1954	1 natural(s) of the book with nothing left to cancel left out
+1	J1-259-4	redominiestterraetplenitudoeius	Matins responsories	8	1862, vol. I	p. 254	259	2027-01-17	1	1954	
 1	J1-509-1	anulosuosubarrhavitmedominusmeusiesuschristusettamquamsponsamdecoravitmecorona	antiphons	7	1862, vol. I	p. 504	509	2027-01-21	2	1954+1909	
 1	J1-511-7	induitmedominuscycladeaurotextaetimmensismonilibusornavitme	antiphons	7	1862, vol. I	p. 506	511	2027-01-21	2	1954+1909	The chant has the words of the Antiphonary: “contéxta” for “texta”.
-1	J1-509-7	rediemfestumsacratissimaevirginiscelebremusqualiterpassasitbeataagnesadmemoriamrevocemustertiodecimoaetatissuaeannomortemperdiditetvitaminvenit	Matins responsories	8	1862, vol. I	p. 504	509	2027-01-21	2	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times, 2 natural(s) of the book with nothing left to cancel left out
-1	J1-514-4	reiamcorpuseiuscorporimeosociatumestetsanguiseiusornavitgenasmeas	Matins responsories	8	1862, vol. I	p. 509	514	2027-01-21	2	1954+1909	the book has the star before "cujus Pater féminam"; 1 natural(s) of the book with nothing left to cancel left out
-1	J1-514-11	repulchrafaciesedpulchriorfidebeataesagnesrespuensmundumlaetaberiscumangelis	Matins responsories	5	1862, vol. I	p. 509	514	2027-01-21	2	1954+1909	The chant has the words of the Antiphonary: “nobis ómnibus” for “ómnibus nobis”.; the flat of the book, which holds to the end of its line, written again 5 times, 1 natural(s) of the book with nothing left to cancel left out
+1	J1-509-7	rediemfestumsacratissimaevirginiscelebremusqualiterpassasitbeataagnesadmemoriamrevocemustertiodecimoaetatissuaeannomortemperdiditetvitaminvenit	Matins responsories	8	1862, vol. I	p. 504	509	2027-01-21	2	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times
+1	J1-514-4	reiamcorpuseiuscorporimeosociatumestetsanguiseiusornavitgenasmeas	Matins responsories	8	1862, vol. I	p. 509	514	2027-01-21	2	1954+1909	the book has the star before "cujus Pater féminam"
+1	J1-514-11	repulchrafaciesedpulchriorfidebeataesagnesrespuensmundumlaetaberiscumangelis	Matins responsories	5	1862, vol. I	p. 509	514	2027-01-21	2	1954+1909	The chant has the words of the Antiphonary: “nobis ómnibus” for “ómnibus nobis”.; the flat of the book, which holds to the end of its line, written again 4 times
 1	J1-522-1	iamtibifilicarissimediviniverbicuramcommiseramnuncquoqueprofidequaastamusresponsacommitto	antiphons	6	1862, vol. I	p. 517	522	2027-01-22	2	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times
 1	J1-525-0	nefariumtamenapudchristianorumprudentiamessecognoscedeitatiscultumabnegandoblasphemare	antiphons	8	1862, vol. I	p. 520	525	2027-01-22	2	1954+1909	
 1	J1-526-5	reagnosceovincentiinvictissimeprocuiusnominefideliterdecertasti	Matins responsories	1	1862, vol. I	p. 521	526	2027-01-22	2	1954+1909	The chant has the words of the Antiphonary: “parátam” for “præparátam”.; the flat of the book, which holds to the end of its line, written again 4 times
@@ -85,9 +85,9 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 1	J1-537-1	honorismuneranonaccepitnequeanimumilliusflecterepotuitinfulaautgratiaprincipis	antiphons	6	1862, vol. I	p. 532	537	2027-01-23	2	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times
 1	J1-532-3	hypulchraquaemundusperiturapanditfortiterspernensinhiansquecaelopraedicatorumiubilansadivitclaustraraymundus	hymns	2	1862, vol. I	p. 527	532	2027-01-23	2	1954+1909	
 1	J1-541-9	ovirgoodoctorovigilreconciliationisministerprecesnostrasbenignesuscipeetindignationemiudicisanobisaverte	antiphons	5	1862, vol. I	p. 536	541	2027-01-24	6	1909	the flat of the book, which holds to the end of its line, written again 2 times
-1	J1-542-1	piisraymundiprecibuseducnosdominededomoservitutispeccatiinlibertatemgloriaefiliorumtuorum	antiphons	1	1862, vol. I	p. 537	542	2027-01-24	5	1909	1 natural(s) of the book with nothing left to cancel left out
-1	J1-267-9	redixitdominusdeusnonestbonumhominemessesolum	Matins responsories	6	1862, vol. I	p. 262	267	2027-01-24	4	1954+1909	without the verse; 1 natural(s) of the book with nothing left to cancel left out
-1	J1-268-3	reimmisitdominussoporeminadamettulitunamdecostiseiusetaedificavitcostamquamtuleratdeadaminmulieremetadduxiteamadadamutvideretquidvocareteam	Matins responsories	5	1862, vol. I	p. 263	268	2027-01-24	4	1954+1909	the flat of the book, which holds to the end of its line, written again 13 times, 1 natural(s) of the book with nothing left to cancel left out
+1	J1-542-1	piisraymundiprecibuseducnosdominededomoservitutispeccatiinlibertatemgloriaefiliorumtuorum	antiphons	1	1862, vol. I	p. 537	542	2027-01-24	5	1909	
+1	J1-267-9	redixitdominusdeusnonestbonumhominemessesolum	Matins responsories	6	1862, vol. I	p. 262	267	2027-01-24	4	1954+1909	without the verse
+1	J1-268-3	reimmisitdominussoporeminadamettulitunamdecostiseiusetaedificavitcostamquamtuleratdeadaminmulieremetadduxiteamadadamutvideretquidvocareteam	Matins responsories	5	1862, vol. I	p. 263	268	2027-01-24	4	1954+1909	the flat of the book, which holds to the end of its line, written again 13 times
 1	J1-265-4	reinprincipiodeuscreavitcaelumetterrametspiritusdominiferebatursuperaquasetviditdeuscunctaquaefecerat	Matins responsories	1	1862, vol. I	p. 260	265	2027-01-24	3	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times
 1	J1-549-8	admanusautemillumtrahentesintroduxeruntdamascumeterattribusdiebusnonvidensetnonmanducavitnequebibit	antiphons	1	1862, vol. I	p. 544	549	2027-01-25	2	1954+1909	The chant has the words of the Antiphonary: “neque” for “et non”.
 1	J1-653-0	positisgenibusorabatdicenspatersivistransfercalicemistumameverumtamennonmeavoluntassedtuafiat	antiphons	7	1862, vol. I	p. 648	653	2027-01-25	1	1909	
@@ -112,7 +112,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-655-8	reexaudivitdominusdeprecationemmeam	Matins responsories	8	1862, vol. I	p. 650	655	2027-01-26	1	1909	
 2	J1-657-7	refiantaurestuaeauscultantesetoculituiaperti	Matins responsories	1	1862, vol. I	p. 652	657	2027-01-26	1	1909	
 2	J1-654-4	reinomnibusgratiasagite	Matins responsories	1	1862, vol. I	p. 649	654	2027-01-26	1	1909	
-2	J1-657-3	reoratiohumiliantissenubespenetrabit	Matins responsories	8	1862, vol. I	p. 652	657	2027-01-26	1	1909	1 natural(s) of the book with nothing left to cancel left out
+2	J1-657-3	reoratiohumiliantissenubespenetrabit	Matins responsories	8	1862, vol. I	p. 652	657	2027-01-26	1	1909	
 2	J1-662-2a	repatermi	Matins responsories	6	1862, vol. I	p. 657	662	2027-01-26	1	1909	
 2	J1-656-11	resimonsimoneccesatanasexpetivitvosutcribraretsicuttriticum	Matins responsories	4	1862, vol. I	p. 651	656	2027-01-26	1	1909	
 2	J1-658-8	reveniinaltitudinemmaris	Matins responsories	2	1862, vol. I	p. 653	658	2027-01-26	1	1909	
@@ -124,23 +124,23 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-659-5	venitiesuscumdiscipulissuisinvillamquaediciturgethsemanietdixitillissedetehicdonecvadamillucetorem	antiphons	2	1862, vol. I	p. 654	659	2027-01-26	3	1909	
 2	J1-588-2	omunusdeigratiaevincensquodvismiraculumpestiferaesuperbiaenunquampersensitstimulum	antiphons	4	1862, vol. I	p. 583	588	2027-01-28	5	1954+1909	
 2	J1-118-4	inmandatiseiuscupitnimis	antiphons	4	1862, vol. I	p. 113	118	2027-01-31	12	1909	
-2	J1-560-9	resuscipiensiesuminulnassuassimeonexclamavitetdixit	Matins responsories	6	1862, vol. I	p. 555	560	2027-02-02	2	1954+1909	the flat of the book, which holds to the end of its line, written again 5 times, 1 natural(s) of the book with nothing left to cancel left out
+2	J1-560-9	resuscipiensiesuminulnassuassimeonexclamavitetdixit	Matins responsories	6	1862, vol. I	p. 555	560	2027-02-02	2	1954+1909	the flat of the book, which holds to the end of its line, written again 5 times
 2	J1-566-4	agathalaetissimeetglorianteribatadcarceremquasiadepulasinvitataetagonemsuumdominoprecibuscommendabat	antiphons	7	1862, vol. I	p. 561	566	2027-02-05	2	1954+1909	
 2	J1-566-11	nisidiligenterperfeceriscorpusmeumacarnificibusattrectarinonpotestanimameainparadisumdominicumpalmaintraremartyrii	antiphons	4	1862, vol. I	p. 561	566	2027-02-05	2	1954+1909	The chant has the words of the Antiphonary: “martýrii introíre” for “intráre martyrii”.
-2	J1-565-2	revidistidomineetspectastiagonemmeumquomodopugnaviinstadiosedquianoluiobediremandatisprincipum	Matins responsories	5	1862, vol. I	p. 560	565	2027-02-05	2	1954+1909	the flat of the book, which holds to the end of its line, written again 3 times, 1 natural(s) of the book with nothing left to cancel left out
-2	J1-284-3	reclamorinquitdominussodomorumetgomorrhaevenitadme	Matins responsories	2	1862, vol. I	p. 279	284	2027-02-07	4	1954+1909	The chant has the words of the Antiphonary: “Gomorrhæórum” for “Gomórrhæ”, “stetit” for “stabat”.; 1 natural(s) of the book with nothing left to cancel left out
+2	J1-565-2	revidistidomineetspectastiagonemmeumquomodopugnaviinstadiosedquianoluiobediremandatisprincipum	Matins responsories	5	1862, vol. I	p. 560	565	2027-02-05	2	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times
+2	J1-284-3	reclamorinquitdominussodomorumetgomorrhaevenitadme	Matins responsories	2	1862, vol. I	p. 279	284	2027-02-07	4	1954+1909	The chant has the words of the Antiphonary: “Gomorrhæórum” for “Gomórrhæ”, “stetit” for “stabat”.
 2	J1-70-3	caelicaelorumlaudatedeum	antiphons	2	1862, vol. I	p. 65	70	2027-02-10	1	1909	
 2	J1-70-2	dominusiudicabitfinesterrae	antiphons	1	1862, vol. I	p. 65	70	2027-02-10	1	1909	
 2	J1-875-3a	ivimmaculatamvirginisconceptionemcelebremuschristumeiusfiliumadoremusdominum	invitatories	7	1862, vol. I	supplement, p. 2	875	2027-02-11	2	1954+1909	The chant has the words of the Antiphonary: “Conceptiónem Vírginis Maríæ” for “Vírginis Conceptiónem”.
 2	J1-578-5	sanctificavittabernaculumsuumaltissimusdeusinmedioeiusnoncommovebitur	antiphons	7	1862, vol. I	p. 573	578	2027-02-11	2	1954+1909	The chant has the words of the Antiphonary: “in te tabernáculum” for “tabernáculum”.
 2	J1-575-0	exsultavitanimameaindeomeoquiainduitmevestimentoiustitiaequasisponsamornatammonilibussuis	antiphons	8	1862, vol. I	p. 570	575	2027-02-12	1	1954	The chant has the words of the Antiphonary: “salútis et induménto justítiæ” for “justítiæ”.
 2	J1-580-7	annuntiaveruntcaeliiustitiameiusetvideruntomnespopuligloriamsanctitatiseius	antiphons	6	1862, vol. I	p. 575	580	2027-02-13	2	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times
-2	J1-575-7	hyovirgocuipraecordiasanctusperussitspiritusraptoquecordecarneodeditsupernovivere	hymns	6	1862, vol. I	p. 570	575	2027-02-13	2	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times, 1 natural(s) of the book with nothing left to cancel left out
+2	J1-575-7	hyovirgocuipraecordiasanctusperussitspiritusraptoquecordecarneodeditsupernovivere	hymns	6	1862, vol. I	p. 570	575	2027-02-13	2	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times
 2	J1-580-10	inconspectugentiumrevelavitdominusmirabiliasponsaesuae	antiphons	8	1862, vol. I	p. 575	580	2027-02-13	2	1954+1909	
 2	J1-575-4	ivregisponsovirginumexsultemussponsaevirginicatharinaeiubilemus	invitatories	3	1862, vol. I	p. 570	575	2027-02-13	2	1954+1909	
 2	J1-579-9	reinveniquemdiligitanimameafasciculusmyrrhaedilectusmeusinteruberameacommorabitur	Matins responsories	1	1862, vol. I	p. 574	579	2027-02-13	2	1954+1909	
 2	J1-678-4	delensquodadversusnoseratchirographumdecretiquoderatcontrariumnobisetipsumtulitdemedioaffigensilludcruci	antiphons	3	1862, vol. I	p. 673	678	2027-02-18	1	1909	
-2	J1-677-6	reunusmilitumlancealatuseiusaperuit	Matins responsories	6	1862, vol. I	p. 672	677	2027-02-18	2	1909	the flat of the book, which holds to the end of its line, written again 2 times
+2	J1-677-6	reunusmilitumlancealatuseiusaperuit	Matins responsories	6	1862, vol. I	p. 672	677	2027-02-18	2	1909	the flat of the book, which holds to the end of its line, written again 1 times
 2	J1-679-7	adiesumautemcumvenissentnonfregerunteiuscrurasedunusmilitumlancealatuseiusaperuit	antiphons	1	1862, vol. I	p. 674	679	2027-02-19	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 2	J1-680-2	aliascripturadicitvidebuntinquemtransfixerunt	antiphons	8	1862, vol. I	p. 675	680	2027-02-19	1	1909	
 2	J1-681-5	aspicientadmequemconfixeruntetplangenteumplanctuquasisuperunigenitum	antiphons	6	1862, vol. I	p. 676	681	2027-02-19	1	1909	
@@ -158,7 +158,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-686-8	rbquemtupercussistipersecutisunt	short responsories	6	1862, vol. I	p. 681	686	2027-02-19	1	1909	
 2	J1-680-4	readiesumautemcumvenissentutviderunteumiammortuumnonfregerunteiuscrura	Matins responsories	7	1862, vol. I	p. 675	680	2027-02-19	1	1909	
 2	J1-682-10	redicetureiquidsuntplagaeistaeinmediomanuumtuarumetdicet	Matins responsories	4	1862, vol. I	p. 677	682	2027-02-19	1	1909	
-2	J1-684-5	reeffundamsuperdomumdavidetsuperhabitatoresierusalemspiritumgratiaeetprecum	Matins responsories	8	1862, vol. I	p. 679	684	2027-02-19	1	1909	The chant has the words of the Antiphonary: “transfixérunt Et plangent super” for “confixérunt Et plangent”, “transfixérunt” for “confixérunt”.; the flat of the book, which holds to the end of its line, written again 2 times, 1 natural(s) of the book with nothing left to cancel left out
+2	J1-684-5	reeffundamsuperdomumdavidetsuperhabitatoresierusalemspiritumgratiaeetprecum	Matins responsories	8	1862, vol. I	p. 679	684	2027-02-19	1	1909	The chant has the words of the Antiphonary: “transfixérunt Et plangent super” for “confixérunt Et plangent”, “transfixérunt” for “confixérunt”.; the flat of the book, which holds to the end of its line, written again 1 times
 2	J1-683-9	refactasunthaecutscripturaimplereturosnoncomminuetisexeoetiterumaliascripturadicit	Matins responsories	7	1862, vol. I	p. 678	683	2027-02-19	1	1909	
 2	J1-681-0	reindieillaeritfonspatensdomuidavidethabitantibusierusalem	Matins responsories	3	1862, vol. I	p. 676	681	2027-02-19	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 2	J1-687-1a	reipsevulneratusest	Matins responsories	6	1862, vol. I	p. 682	687	2027-02-19	2	1909	
@@ -166,7 +166,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-682-5	requoniamcircumdederuntmecanesmulticonciliummalignantiumobseditme	Matins responsories	4	1862, vol. I	p. 677	682	2027-02-19	1	1909	The chant has the words of the Antiphonary: “consílium” for “concílium”.
 2	J1-685-0	tressuntquitestimoniumdantinterraspiritusaquaetsanguisethitresunumsunt	antiphons	3	1862, vol. I	p. 680	685	2027-02-19	2	1909	
 2	J1-752-4a~Desponsátio	desponsatioesthodiesanctaemariaevirginiscuiusvitainclytacunctasillustratecclesias	antiphons	7	1862, vol. I	p. *19	752	2027-02-20	2	1909	
-2	J2-707-1a~Desponsátio	desponsatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	antiphons	8	1862, vol. II	p. *19	707	2027-02-20	3	1909	1 natural(s) of the book with nothing left to cancel left out
+2	J2-707-1a~Desponsátio	desponsatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	antiphons	8	1862, vol. II	p. *19	707	2027-02-20	3	1909	
 2	J1-753-7a~Desponsatiónem	desponsationemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessit	antiphons	8	1862, vol. I	p. *20	753	2027-02-20	1	1909	
 2	J2-710-6~Desponsátio	desponsatiotuadeigenitrixvirgogaudiumannuntiavituniversomundoexteenimortusestsoliustitiaechristusdeusnosterquisolvensmaledictionemdeditbenedictionemetconfundensmortemdonavitnobisvitamsempiternam	antiphons	1	1862, vol. II	p. *22	710	2027-02-20	1	1909	
 2	J1-737-7a~Desponsatiónem	ivdesponsationemvirginismariaecelebremuschristumeiusfiliumadoremusdominum	invitatories		1862, vol. I	p. *4	737	2027-02-20	1	1909	
@@ -185,7 +185,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-693-9	convertistiplanctummeumingaudiummihiconscidistisaccummeumetcircumdedistimelaetitia	antiphons	3	1862, vol. I	p. 688	693	2027-02-26	1	1909	
 2	J1-695-11	cumcognovissetpilatusacenturionequodiammortuusessetdonavitcorpusiesu	antiphons	4	1862, vol. I	p. 690	695	2027-02-26	2	1909	the flat of the book, which holds to the end of its line, written again 1 times
 2	J1-695-9	hicaudacterintroivitadpilatumetpetiitcorpusiesu	antiphons	7	1862, vol. I	p. 690	695	2027-02-26	2	1909	
-2	J1-697-9	homoquidamdivesabarimathaeanomineiosephacceptocorporeiesuinvolvitilludinsindonemunda	antiphons	1	1862, vol. I	p. 692	697	2027-02-26	1	1909	1 natural(s) of the book with nothing left to cancel left out
+2	J1-697-9	homoquidamdivesabarimathaeanomineiosephacceptocorporeiesuinvolvitilludinsindonemunda	antiphons	1	1862, vol. I	p. 692	697	2027-02-26	1	1909	
 2	J1-696-5	hyiesudulcisamormeusacsipraesenssisaccedotecomplectorcumaffectutuorummemorvulnerum	hymns	2	1862, vol. I	p. 691	696	2027-02-26	1	1909	
 2	J1-689-3	hymysteriummirabilehaclucenobispanditurverusdeicumfiliusmortemcruentamsustinet	hymns	8	1862, vol. I	p. 684	689	2027-02-26	1	1909	
 2	J1-696-1	iosephautemmercatussindonemetdeponenseuminvolvitsindone	antiphons	4	1862, vol. I	p. 691	696	2027-02-26	1	1909	
@@ -203,7 +203,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-692-3	retulerunttunicamiosephfratreseiusetinsanguinehaediquemoccideranttinxeruntmittentesquiferrentadpatremetdicerent	Matins responsories	7	1862, vol. I	p. 687	692	2027-02-26	1	1909	
 2	J1-699-5	rubrumestindumentumtuumetvestimentatuasicutcalcantiumintorculari	antiphons	1	1862, vol. I	p. 694	699	2027-02-26	1	1909	The chant has the words of the Antiphonary: “Quare rubrum” for “Rubrum”.; the flat of the book, which holds to the end of its line, written again 2 times
 2	J1-691-9	tradiditinmortemanimamsuametipsepeccatamultorumtulit	antiphons	4	1862, vol. I	p. 686	691	2027-02-26	1	1909	
-2	J1-317-5	remeritohaecpatimurquiapeccavimusinfratremnostrumvidentesangustiamanimaeeiusdumdeprecareturnosetnonaudivimus	Matins responsories	8	1862, vol. I	p. 312	317	2027-02-28	4	1954+1909	1 natural(s) of the book with nothing left to cancel left out
+2	J1-317-5	remeritohaecpatimurquiapeccavimusinfratremnostrumvidentesangustiamanimaeeiusdumdeprecareturnosetnonaudivimus	Matins responsories	8	1862, vol. I	p. 312	317	2027-02-28	4	1954+1909	
 2	J1-698-8	dumincrucependeretunigenitusdeifiliusetabomnibussubsannareturmatereiusvirgomariaipsumverumdeumethominemcondolensvenerabatur	antiphons	2	1862, vol. I	p. 693	698	2027-03-04	1	1909	
 2	J1-698-2	regratificavitnosdeusindilectofiliosuo	Matins responsories	2	1862, vol. I	p. 693	698	2027-03-04	3	1909	
 2	J1-705-1	alligavitdominusplagampopulisuietpercussurameiussanavit	antiphons	1	1862, vol. I	p. 700	705	2027-03-05	2	1909	the flat of the book, which holds to the end of its line, written again 1 times
@@ -216,8 +216,8 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J1-700-6	reinprimogenitoexmortuiscomplacuitomnemplenitudinemdivinitatisinhabitareetpereumreconciliareomniainipsum	Matins responsories	2	1862, vol. I	p. 695	700	2027-03-05	1	1909	
 2	J1-703-6	remanifestataestgratiadeiperilluminationemsalvatorisnostriiesuchristi	Matins responsories		1862, vol. I	p. 698	703	2027-03-05	1	1909	without the verse; the flat of the book, which holds to the end of its line, written again 1 times
 2	J1-700-0	renosquialiquandoeramuslongefactisumuspropepersanguinemiesuchristi	Matins responsories	4	1862, vol. I	p. 695	700	2027-03-05	1	1909	
-2	J1-702-2	reperhominemmorsetperhominemresurrectiomortuorum	Matins responsories	8	1862, vol. I	p. 697	702	2027-03-05	1	1909	2 natural(s) of the book with nothing left to cancel left out
-2	J1-701-7	repermortemdestruxitiesuseumquimortishabebatimperium	Matins responsories	8	1862, vol. I	p. 696	701	2027-03-05	1	1909	1 natural(s) of the book with nothing left to cancel left out
+2	J1-702-2	reperhominemmorsetperhominemresurrectiomortuorum	Matins responsories	8	1862, vol. I	p. 697	702	2027-03-05	1	1909	
+2	J1-701-7	repermortemdestruxitiesuseumquimortishabebatimperium	Matins responsories	8	1862, vol. I	p. 696	701	2027-03-05	1	1909	
 2	J1-702-8	revidimusiesumpropterpassionemmortisgloriaethonorecoronatum	Matins responsories	4	1862, vol. I	p. 697	702	2027-03-05	1	1909	
 3	J1-699-8	torcularcalcavisolusetdegentibusnonfuitvirmecum	antiphons	2	1862, vol. I	p. 694	699	2027-03-05	1	1909	
 3	J1-701-4	vulnusetlivoretplagatumensnonestcircumligataneccuratamedicaminenequefotaoleo	antiphons	4	1862, vol. I	p. 696	701	2027-03-05	1	1909	
@@ -231,12 +231,12 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 3	J1-717-3	rbredemistinosdomineinsanguinetuo	short responsories	6	1862, vol. I	p. 712	717	2027-03-12	1	1909	
 3	J1-717-7	rbsanguisiesuchristifiliideiemundatnos	short responsories	6	1862, vol. I	p. 712	717	2027-03-12	1	1909	
 3	J1-717-9a	rechristusdilexitnosetlavitnos	Matins responsories	6	1862, vol. I	p. 712	717	2027-03-12	1	1909	
-3	J1-710-3	reiesusutsanctificaretpersuumsanguinempopulumextraportampassusest	Matins responsories	8	1862, vol. I	p. 705	710	2027-03-12	2	1954+1909	2 natural(s) of the book with nothing left to cancel left out
+3	J1-710-3	reiesusutsanctificaretpersuumsanguinempopulumextraportampassusest	Matins responsories	8	1862, vol. I	p. 705	710	2027-03-12	2	1954+1909	
 3	J1-717-3a	reredemistinosdomine	Matins responsories	6	1862, vol. I	p. 712	717	2027-03-12	1	1909	
 3	J1-717-7a	resanguisiesuchristifiliidei	Matins responsories	6	1862, vol. I	p. 712	717	2027-03-12	1	1909	
 3	J1-663-0	hymaerentesoculispargitelacrimasetlucturesonentintimacordiumillatasreferonuminiabimpiispoenasetferavulnera	hymns	3	1862, vol. I	p. 658	663	2027-03-14	2	1909	the flat of the book, which holds to the end of its line, written again 1 times
 3	J1-52-0	magisterdicittempusmeumpropeestapudtefaciopaschacumdiscipulismeis	antiphons	4	1862, vol. I	p. 47	52	2027-03-14	2	1909	
-3	J1-665-2	revineameaelectaegoteplantavidicitdominusettufactaesmihinimisamara	Matins responsories	8	1862, vol. I	p. 660	665	2027-03-14	2	1909	1 natural(s) of the book with nothing left to cancel left out
+3	J1-665-2	revineameaelectaegoteplantavidicitdominusettufactaesmihinimisamara	Matins responsories	8	1862, vol. I	p. 660	665	2027-03-14	2	1909	
 3	J1-387-3	alieniinsurrexeruntinmeetfortesquaesieruntanimammeam	antiphons	4	1862, vol. I	p. 382	387	2027-03-15	3	1954+1909	
 3	J1-668-0	conculcaveruntmeinimicimeitotadieadversummeomnescogitationeseoruminmalum	antiphons	8	1862, vol. I	p. 663	668	2027-03-15	1	1909	
 3	J1-674-5	consolantemmequaesivietnoninvenidederuntinescammeamfeletinsitimeapotaveruntmeaceto	antiphons	1	1862, vol. I	p. 669	674	2027-03-15	1	1909	
@@ -255,9 +255,9 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 3	J1-669-7	reegoduxiteperdesertumquadragintaannisetmannacibavite	Matins responsories	2	1862, vol. I	p. 664	669	2027-03-15	1	1909	
 3	J1-665-9	reegoeduxitedeaegyptodemersopharaoneinmarerubrumetantetepraeiviincolumnanubis	Matins responsories	3	1862, vol. I	p. 660	665	2027-03-15	1	1909	
 3	J1-670-5	reegoexaltavitemagnavirtute	Matins responsories	1	1862, vol. I	p. 665	670	2027-03-15	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
-3	J1-673-2	reegoplantavitevineammeamelectamettuconversaesinamaritudinem	Matins responsories	8	1862, vol. I	p. 668	673	2027-03-15	1	1909	The chant has the words of the Antiphonary: “te plantávi” for “plantávi te”.; 1 natural(s) of the book with nothing left to cancel left out
+3	J1-673-2	reegoplantavitevineammeamelectamettuconversaesinamaritudinem	Matins responsories	8	1862, vol. I	p. 668	673	2027-03-15	1	1909	The chant has the words of the Antiphonary: “te plantávi” for “plantávi te”.
 3	J1-669-0	reegoproptertechananaeorumregespercussietdeditibisceptrumregale	Matins responsories	7	1862, vol. I	p. 664	669	2027-03-15	1	1909	The chant has the words of the Antiphonary: “regem” for “reges”.
-3	J1-666-7	reegopropterteflagellaviaegyptumcumprimogenitissuis	Matins responsories	8	1862, vol. I	p. 661	666	2027-03-15	1	1909	1 natural(s) of the book with nothing left to cancel left out
+3	J1-666-7	reegopropterteflagellaviaegyptumcumprimogenitissuis	Matins responsories	8	1862, vol. I	p. 661	666	2027-03-15	1	1909	
 3	J1-672-2	reegotepotaviaquasalutisdepetra	Matins responsories	4	1862, vol. I	p. 667	672	2027-03-15	1	1909	The chant has the words of the Antiphonary: “salutári” for “salútis”.; the flat of the book, which holds to the end of its line, written again 1 times
 3	J1-676-5a	refactusestobediens	Matins responsories	6	1862, vol. I	p. 671	676	2027-03-15	1	1909	
 3	J1-676-1a	reoblatusest	Matins responsories	6	1862, vol. I	p. 671	676	2027-03-15	1	1909	
@@ -272,30 +272,30 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 3	J1-725-0	omniaexcelsatuaetfluctustuisupermetransierunt	antiphons	1	1862, vol. I	p. 720	725	2027-03-20	1	1909	
 3	J1-727-11	quemtupercussistidominepersecutisuntimpiietsuperdoloremmeumaddiderunt	antiphons	4	1862, vol. I	p. 722	727	2027-03-20	1	1909	
 3	J1-722-0	reabiectosubterunamarboremfilioabiitagarseditqueeregioneproculetdixitnonvidebomorientempuerum	Matins responsories	2	1862, vol. I	p. 717	722	2027-03-20	1	1909	
-3	J1-728-11	rechristobaiulantecrucemmulieressequebanturflentesadquasconversusait	Matins responsories	6	1862, vol. I	p. 723	728	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 3 times
-3	J1-723-1	recumessetinitinerisdiversoriomoysesvolebateumoccideredominusobfiliisuipraeputiumquodubiacutissimapetracircumcidittetigitpedeseiussephoradicens	Matins responsories	4	1862, vol. I	p. 718	723	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 1 times, 1 natural(s) of the book with nothing left to cancel left out
+3	J1-728-11	rechristobaiulantecrucemmulieressequebanturflentesadquasconversusait	Matins responsories	6	1862, vol. I	p. 723	728	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 4 times
+3	J1-723-1	recumessetinitinerisdiversoriomoysesvolebateumoccideredominusobfiliisuipraeputiumquodubiacutissimapetracircumcidittetigitpedeseiussephoradicens	Matins responsories	4	1862, vol. I	p. 718	723	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 3	J1-729-5	recumvidissetiesusmatremetdiscipulumquemdiligebatstantesiuxtacrucemdixitmatrisuaemuliereccefiliustuusdeindediscipulo	Matins responsories	2	1862, vol. I	p. 724	729	2027-03-20	1	1909	
-3	J1-728-4	reeccehicpositusestinruinametresurrectionemmultorumetinsignumcuicontradicetur	Matins responsories	5	1862, vol. I	p. 723	728	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 6 times, 1 natural(s) of the book with nothing left to cancel left out
+3	J1-728-4	reeccehicpositusestinruinametresurrectionemmultorumetinsignumcuicontradicetur	Matins responsories	5	1862, vol. I	p. 723	728	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 6 times
 3	J1-727-1	reflebatmatertobiaeirremediabilibuslacrimisatquedicebatheuheumefilimilumenoculorummeorumbaculussenectutismeae	Matins responsories	1	1862, vol. I	p. 722	727	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 3 times
 3	J1-726-0	renevocetismenoemihocestpulchramsedvocatememaraidestamaram	Matins responsories	6	1862, vol. I	p. 721	726	2027-03-20	1	1909	
-3	J1-726-6	reresphacrucifixisduobusfiliissuisinmontecoramdominociliciumsubstravitsibisuprapetrametnondimisitbestiaslacerareeos	Matins responsories	8	1862, vol. I	p. 721	726	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 1 times, 1 natural(s) of the book with nothing left to cancel left out
+3	J1-726-6	reresphacrucifixisduobusfiliissuisinmontecoramdominociliciumsubstravitsibisuprapetrametnondimisitbestiaslacerareeos	Matins responsories	8	1862, vol. I	p. 721	726	2027-03-20	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 3	J1-732-3	revirgomaterchristi	Matins responsories	6	1862, vol. I	p. 727	732	2027-03-20	1	1909	
 3	J1-732-6	revirgotuumfilium	Matins responsories	6	1862, vol. I	p. 727	732	2027-03-20	1	1909	
 3	J1-723-9	revoxinexcelsoauditaestlamentationisluctusetfletusrachelplorantisfiliossuos	Matins responsories		1862, vol. I	p. 718	723	2027-03-20	1	1909	the page prints t. 8; the notes (last note, tone of the verse) are of the mode 1: mode left open; the flat of the book, which holds to the end of its line, written again 1 times
 3	J1-727-8	tuesdeusfortitudomeaquaremerepulistietquaretristisincedodumaffligitmeinimicus	antiphons	8	1862, vol. I	p. 722	727	2027-03-20	1	1909	
 3	J1-720-5	usquequoexaltabiturinimicusmeussupermerespiceetexaudimedominedeusmeus	antiphons	5	1862, vol. I	p. 715	720	2027-03-20	1	1909	
-3	J1-346-2	reconclusitviasmeasinimicusinsidiatorfactusestmihisicutleoinabsconditoreplevitetinebriavitmeamaritudinededuxeruntinlacummortisvitammeametposueruntlapidemcontrame	Matins responsories	6	1862, vol. I	p. 341	346	2027-03-21	4	1954+1909	The chant has the words of the Antiphonary: “cánticum” for “meo cánticum”.
+3	J1-346-2	reconclusitviasmeasinimicusinsidiatorfactusestmihisicutleoinabsconditoreplevitetinebriavitmeamaritudinededuxeruntinlacummortisvitammeametposueruntlapidemcontrame	Matins responsories	6	1862, vol. I	p. 341	346	2027-03-21	4	1954+1909	The chant has the words of the Antiphonary: “cánticum” for “meo cánticum”.; the flat of the book, which holds to the end of its line, written again 37 times
 3	J1-123-3	clamavietexaudivitme	antiphons	4	1862, vol. I	p. 118	123	2027-03-22	1	1909	
 3	J2-96-4	beatusvirquiimplevitdesideriumsuum	antiphons	8	1862, vol. II	p. 95	96	2027-03-24	1	1909	
 3	J1-393-2	retradideruntmeinmanusimpiorumetinteriniquosproieceruntmeetnonpeperceruntanimaemeaecongregatisuntadversummefortes	Matins responsories	6	1862, vol. I	p. 388	393	2027-03-26	2	1954+1909	
-3	J1-400-11	reierusalemlugeetexuetevestibusiucunditatisinduerecinereetcilicio	Matins responsories	5	1862, vol. I	p. 395	400	2027-03-27	2	1954+1909	The chant has the words of the Antiphonary: “ac” for “et”.; 2 natural(s) of the book with nothing left to cancel left out
+3	J1-400-11	reierusalemlugeetexuetevestibusiucunditatisinduerecinereetcilicio	Matins responsories	5	1862, vol. I	p. 395	400	2027-03-27	2	1954+1909	The chant has the words of the Antiphonary: “ac” for “et”.
 3	J1-401-5	replangequasivirgoplebsmeaululatepastoresincinereetcilicio	Matins responsories	5	1862, vol. I	p. 396	401	2027-03-27	2	1954+1909	
 3	J2-113-2	vespereautemsabbatiquaelucescitinprimasabbativenitmariamagdaleneetalteramariavideresepulcrumalleluia	antiphons	8	1862, vol. II	p. 112	113	2027-03-27	2	1954+1909	
 3	J2-114-8	egodormivietsomnumcepietexsurrexiquiadominussuscepitmealleluiaalleluia	antiphons	8	1862, vol. II	p. 113	114	2027-03-28	4	1954+1909	The chant has the words of the Antiphonary: “resurréxi” for “exsurréxi”.
 3	J2-124-11	reexpurgatevetusfermentumutsitisnovaconspersioetenimpaschanostrumimmolatusestchristus	Matins responsories	1	1862, vol. II	p. 123	124	2027-03-30	4	1954+1909	
-3	J2-124-2	retuleruntdominummeumetnescioubiposuerunteumdiciteiangelusnolifleremaria	Matins responsories	8	1862, vol. II	p. 123	124	2027-03-30	4	1954+1909	2 natural(s) of the book with nothing left to cancel left out
-3	J2-126-0	reeccevicitleodetribuiudaradixdavidaperirelibrumetsolvereseptemsignaculaeius	Matins responsories	7	1862, vol. II	p. 125	126	2027-03-31	4	1954+1909	1 natural(s) of the book with nothing left to cancel left out
-3	J2-332-0a	repraedicatorovincentidoctormaximequemangelorumcumagminibustriumphantemfelicesanimaeprosequunturiucundislaudibus	Matins responsories	5	1862, vol. II	p. 331	332	2027-04-06	1	1909	The chant has the words of the Antiphonary: “ordínibus” for “agmínibus”.
+3	J2-124-2	retuleruntdominummeumetnescioubiposuerunteumdiciteiangelusnolifleremaria	Matins responsories	8	1862, vol. II	p. 123	124	2027-03-30	4	1954+1909	
+3	J2-126-0	reeccevicitleodetribuiudaradixdavidaperirelibrumetsolvereseptemsignaculaeius	Matins responsories	7	1862, vol. II	p. 125	126	2027-03-31	4	1954+1909	
+3	J2-332-0a	repraedicatorovincentidoctormaximequemangelorumcumagminibustriumphantemfelicesanimaeprosequunturiucundislaudibus	Matins responsories	5	1862, vol. II	p. 331	332	2027-04-06	1	1909	The chant has the words of the Antiphonary: “ordínibus” for “agmínibus”.; the flat of the book, which holds to the end of its line, written again 19 times
 3	J2-710-2	respeciosafactaesetsuavis	Matins responsories		1862, vol. II	p. *22	710	2027-04-06	25	1954+1909	
 3	J2-317-10	factumestcumdanielvisionemvideretetquaereretintelligentiamangeluseigabrielutdemonstraretapparuitalleluia	antiphons	4	1862, vol. II	p. 316	317	2027-04-07	2	1909	The chant has the words of the Antiphonary: “autem cum” for “cum”.
 3	J2-315-0	gabrielfacmeintelligerevisionemetdixitmihiangelusegoostendamquaefuturasuntmaledictionistemporequoniamtempusfinemhabetalleluia	antiphons	4	1862, vol. II	p. 314	315	2027-04-07	1	1909	
@@ -313,24 +313,24 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 3	J2-346-10	rededistimihiprotectionemsalutistuaeetdexteratuasuscepitme	Matins responsories	4	1862, vol. II	p. 345	346	2027-04-18	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 3	J2-344-7	refecitmedeusquasipatremregisetdominumuniversaedomuseius	Matins responsories	7	1862, vol. II	p. 343	344	2027-04-18	1	1909	
 3	J2-347-11	resiconsistantadversummecastranontimebitcormeum	Matins responsories	1	1862, vol. II	p. 346	347	2027-04-18	1	1909	without the verse; the flat of the book, which holds to the end of its line, written again 1 times
-3	J2-347-4	restatuetfiliossuossubtegmineilliusetsubramiseiusmorabiturprotegetursubtegmineilliusafervore	Matins responsories	8	1862, vol. II	p. 346	347	2027-04-18	1	1909	1 natural(s) of the book with nothing left to cancel left out
+3	J2-347-4	restatuetfiliossuossubtegmineilliusetsubramiseiusmorabiturprotegetursubtegmineilliusafervore	Matins responsories	8	1862, vol. II	p. 346	347	2027-04-18	1	1909	
 3	J2-338-0	vocataesthodieagnesadnuptiasagniaccumbitiniucunditatecumsponsosuoalleluia	antiphons	7	1862, vol. II	p. 337	338	2027-04-19	2	1909	The chant has the words of the Antiphonary: “allelúia accúmbit” for “accúmbit”.
 3	J2-382-4	ivadsuntdominicisertisolemnialaudemultipliciplaudatecclesiaalleluia	invitatories	4	1862, vol. II	p. 381	382	2027-04-24	2	1954+1909	
-3	J2-562-2	redulcelignumdulcesclavosdulcepondussustinuit	Matins responsories	8	1862, vol. II	p. 561	562	2027-05-03	4	1954+1909	The chant has the words of the Antiphonary: “sola digna” for “digna”.; 1 natural(s) of the book with nothing left to cancel left out
+3	J2-562-2	redulcelignumdulcesclavosdulcepondussustinuit	Matins responsories	8	1862, vol. II	p. 561	562	2027-05-03	4	1954+1909	The chant has the words of the Antiphonary: “sola digna” for “digna”.
 3	J2-565-2	reeccecrucemdominifugitepartesadversaevicitleodetribuiuda	Matins responsories	2	1862, vol. II	p. 564	565	2027-05-03	4	1954+1909	
 3	J2-375-5a	fidemzelansincathedraaeternaesapientiaeforticontrivitdexteracathedrampestilentiaealleluia	antiphons	1	1862, vol. II	p. 374	375	2027-05-05	2	1954+1909	
-3	J2-375-3	hynoctisfugetcaliginempiicoruscagloriadepellatetformidinemtantiducisvictoria	hymns	6	1862, vol. II	p. 374	375	2027-05-05	2	1954+1909	1 natural(s) of the book with nothing left to cancel left out
+3	J2-375-3	hynoctisfugetcaliginempiicoruscagloriadepellatetformidinemtantiducisvictoria	hymns	6	1862, vol. II	p. 374	375	2027-05-05	2	1954+1909	
 3	J2-375-0a	ivchristuminpiofamuloritecollaudemuspiuminchristodominopiecelebremusalleluia	invitatories	1	1862, vol. II	p. 374	375	2027-05-05	2	1954+1909	
 3	J2-377-7	rechristiplantasoscularifixascrucigestiitsedprovitasuicaripedesistaretrahit	Matins responsories	6	1862, vol. II	p. 376	377	2027-05-05	2	1954+1909	without the verse
 3	J2-152-4	revirigalilaeiquidadmiraminiaspicientesincaelum	Matins responsories	7	1862, vol. II	p. 151	152	2027-05-06	5	1954+1909	The chant has the words of the Antiphonary: “allelúia Quemádmodum” for “Quemádmodum”.
 3	J2-574-4	ivregemangelorumdominumveniteadoremusalleluia	invitatories	3	1862, vol. II	p. 573	574	2027-05-08	1	1954	
 3	J2-575-1a	michaelarchangeleveniinadiutoriumpopulodeialleluia	antiphons	2	1862, vol. II	p. 574	575	2027-05-08	1	1954	
 3	J2-391-5	nondormivitnequesoporatusestcumdominusadsacerdotiumcaputeiusexaltavitalleluia	antiphons	8	1862, vol. II	p. 390	391	2027-05-10	2	1954+1909	
-3	J2-392-2	reovirummirabilemquemtantasignorumpotestatedominusdecoravit	Matins responsories	8	1862, vol. II	p. 391	392	2027-05-10	2	1954+1909	The chant has the words of the Antiphonary: “Dóminus potestáte” for “potestáte Dóminus”.; the flat of the book, which holds to the end of its line, written again 1 times, 1 natural(s) of the book with nothing left to cancel left out
+3	J2-392-2	reovirummirabilemquemtantasignorumpotestatedominusdecoravit	Matins responsories	8	1862, vol. II	p. 391	392	2027-05-10	2	1954+1909	The chant has the words of the Antiphonary: “Dóminus potestáte” for “potestáte Dóminus”.; the flat of the book, which holds to the end of its line, written again 1 times
 3	J2-164-0	dominusincaeloalleluiaparavitsedemsuamalleluia	antiphons	6	1862, vol. II	p. 163	164	2027-05-15	2	1954+1909	
 3	J2-166-0	ivalleluiaspiritusdominireplevitorbemterrarumveniteadoremusalleluia	invitatories	5	1862, vol. II	p. 165	166	2027-05-16	2	1954+1909	
-3	J2-179-3	redisciplinametsapientiamdocuiteosdominusalleluiafirmavitinillisgratiamspiritussancti	Matins responsories	8	1862, vol. II	p. 178	179	2027-05-17	4	1954+1909	The chant has the words of the Antiphonary: “sui” for “Sancti”.; 1 natural(s) of the book with nothing left to cancel left out
-4	J2-178-4	reiamnondicamvosservossedamicosmeosquiaomniacognovistisquaeoperatussuminmediovestrialleluia	Matins responsories	8	1862, vol. II	p. 177	178	2027-05-17	4	1954+1909	1 natural(s) of the book with nothing left to cancel left out
+3	J2-179-3	redisciplinametsapientiamdocuiteosdominusalleluiafirmavitinillisgratiamspiritussancti	Matins responsories	8	1862, vol. II	p. 178	179	2027-05-17	4	1954+1909	The chant has the words of the Antiphonary: “sui” for “Sancti”.
+4	J2-178-4	reiamnondicamvosservossedamicosmeosquiaomniacognovistisquaeoperatussuminmediovestrialleluia	Matins responsories	8	1862, vol. II	p. 177	178	2027-05-17	4	1954+1909	
 4	J2-179-10	reultimofestivitatidiedicebatiesusquiinmecreditfluminadeventreeiusfluentaquaevivae	Matins responsories	1	1862, vol. II	p. 178	179	2027-05-17	1	1909	without the verse
 4	J2-179-10a	reultimofestivitatisdiedicebatiesusquiinmecreditfluminadeventreeiusfluentaquaevivae	Matins responsories	1	1862, vol. II	p. 178	179	2027-05-17	3	1954+1909	without the verse
 4	J2-181-2	reloquebanturvariislinguisapostolimagnaliadei	Matins responsories	2	1862, vol. II	p. 180	181	2027-05-18	4	1954+1909	The chant has the words of the Antiphonary: “allelúia magnália” for “magnália”.
@@ -358,12 +358,12 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 4	J2-403-1	iudicabitpopuluminiustitiaetpauperesiniudicio	antiphons	7	1862, vol. II	p. 402	403	2027-06-04	1	1909	
 4	J2-404-8	misericordiametveritatemdiligitdeusgratiametgloriamdabitdominus	antiphons	4	1862, vol. II	p. 403	404	2027-06-04	1	1909	
 4	J2-402-9	propterveritatemetmansuetudinemetiustitiamintendeprospereprocedeetregna	antiphons	7	1862, vol. II	p. 401	402	2027-06-04	1	1909	
-4	J2-404-2	reauferamcorlapideumdecarnevestraetdabovobiscorcarneum	Matins responsories	8	1862, vol. II	p. 403	404	2027-06-04	1	1909	1 natural(s) of the book with nothing left to cancel left out
-4	J2-406-8	rechristuspronobisanimamsuamposuit	Matins responsories	8	1862, vol. II	p. 405	406	2027-06-04	1	1909	1 natural(s) of the book with nothing left to cancel left out
+4	J2-404-2	reauferamcorlapideumdecarnevestraetdabovobiscorcarneum	Matins responsories	8	1862, vol. II	p. 403	404	2027-06-04	1	1909	
+4	J2-406-8	rechristuspronobisanimamsuamposuit	Matins responsories	8	1862, vol. II	p. 405	406	2027-06-04	1	1909	
 4	J2-401-12	redetnobisdominusvirtutecorroborariperspiritumeiusininterioremhominem	Matins responsories	7	1862, vol. II	p. 400	401	2027-06-04	1	1909	without the verse
 4	J2-231-10	reegodixidominemisereremei	Matins responsories		1862, vol. II	p. 230	231	2027-06-04	22	1954	the page prints t. 6; the notes (last note, tone of the verse) are of the mode 4: mode left open
 4	J2-410-3	refaccumservotuosecundummisericordiamtuam	Matins responsories	6	1862, vol. II	p. 409	410	2027-06-04	1	1909	
-4	J2-403-8	rehaurietisaquasingaudiodefontibussalvatorisetdicetisindieilla	Matins responsories	5	1862, vol. II	p. 402	403	2027-06-04	1	1909	The chant has the words of the Antiphonary: “illa die” for “die illa”.; the flat of the book, which holds to the end of its line, written again 2 times, 1 natural(s) of the book with nothing left to cancel left out
+4	J2-403-8	rehaurietisaquasingaudiodefontibussalvatorisetdicetisindieilla	Matins responsories	5	1862, vol. II	p. 402	403	2027-06-04	1	1909	The chant has the words of the Antiphonary: “illa die” for “die illa”.; the flat of the book, which holds to the end of its line, written again 2 times
 4	J2-403-3	reintroduxitmerexincellariasuaordinavitinmecaritatem	Matins responsories	1	1862, vol. II	p. 402	403	2027-06-04	1	1909	
 4	J2-407-4	remagnusdominusetlaudabilisnimis	Matins responsories	4	1862, vol. II	p. 406	407	2027-06-04	1	1909	the flat of the book, which holds to the end of its line, written again 1 times
 4	J2-409-6	remisericordiatuadomineplenaestterra	Matins responsories	6	1862, vol. II	p. 408	409	2027-06-04	1	1909	
@@ -386,12 +386,12 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 2	J2-700-6~Visitátio	revisitatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	Matins responsories	1	1862, vol. II	p. *12	700	2027-07-02	2	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times
 2	J2-701-20~Visitátio	revisitatiotuadeigenitrixvirgogaudiumannuntiavituniversomundo	Matins responsories		1862, vol. II	p. *13	701	2027-07-02	2	1954+1909	the page prints t. 8; the notes (last note, tone of the verse) are of the mode 1: mode left open; the flat of the book, which holds to the end of its line, written again 1 times
 4	J1-752-4~Visitátio	visitatioesthodiesanctaemariaevirginiscuiusvitainclytacunctasillustratecclesias	antiphons	7	1862, vol. I	p. *19	752	2027-07-02	4	1954+1909	
-2	J2-707-1a~Visitátio	visitatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	antiphons	8	1862, vol. II	p. *19	707	2027-07-02	6	1954+1909	1 natural(s) of the book with nothing left to cancel left out
+2	J2-707-1a~Visitátio	visitatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	antiphons	8	1862, vol. II	p. *19	707	2027-07-02	6	1954+1909	
 4	J1-753-7~Visitatiónem	visitationemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessitalleluia	antiphons	8	1862, vol. I	p. *20	753	2027-07-02	3	1954+1909	
 4	J2-869-2	hyhaeresumsurguntnovamonstracrescitmilitumchristipietasetardorscutaqueinvictaefideitenentesfortiterinstant	hymns	1	1862, vol. II	supplement, p. 33	869	2027-07-09	2	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times
 4	J2-875-10	iuxtaestdominusiisquitribulatosuntcordeethumilesspiritusalvabitredimetdominusanimasservorumsuorum	antiphons	7	1862, vol. II	supplement, p. 39	875	2027-07-09	1	1954	
 4	J2-868-5	ivdeumquisuosmartyresaeterniscoronisdecoravitveniteadoremus	invitatories	6	1862, vol. II	supplement, p. 32	868	2027-07-09	2	1954+1909	
-4	J2-871-11	reecceinimicituidominesonueruntetquioderuntteextuleruntcaputadversussanctostuos	Matins responsories	5	1862, vol. II	supplement, p. 35	871	2027-07-09	2	1954+1909	The chant has the words of the Antiphonary: “invocábimus” for “narrábimus”.; the flat of the book, which holds to the end of its line, written again 4 times, 2 natural(s) of the book with nothing left to cancel left out
+4	J2-871-11	reecceinimicituidominesonueruntetquioderuntteextuleruntcaputadversussanctostuos	Matins responsories	5	1862, vol. II	supplement, p. 35	871	2027-07-09	2	1954+1909	The chant has the words of the Antiphonary: “invocábimus” for “narrábimus”.; the flat of the book, which holds to the end of its line, written again 4 times
 4	J2-870-7	reobtulerunthostiamlaudissemperdeofructumlabiorumconfitentiumnominieius	Matins responsories	7	1862, vol. II	supplement, p. 34	870	2027-07-09	2	1954+1909	
 4	J2-456-5	etrespondensdixitillidominusunumestnecessemariaoptimamsibipartemelegitquaenonaufereturabea	antiphons	1	1862, vol. II	p. 455	456	2027-07-22	2	1954+1909	The chant has the words of the Antiphonary: “partem” for “sibi partem”.
 4	J2-451-6	relaeteturomnesaeculuminsolemnitatesanctaemariaemagdalenae	Matins responsories	1	1862, vol. II	p. 450	451	2027-07-22	2	1954+1909	without the verse; the flat of the book, which holds to the end of its line, written again 1 times
@@ -431,7 +431,7 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 4	J2-603-7	adoratedominumomnesangelieiusaudivitetlaetataestsion	antiphons	5	1862, vol. II	p. 601	603	2027-10-02	2	1954+1909	the flat of the book, which holds to the end of its line, written again 1 times
 4	J2-603-9	benedicitedominoomnesangelieiuspotentesvirtutefacientesverbumilliusadaudiendamvocemsermonumeius	antiphons	8	1862, vol. II	p. 601	603	2027-10-02	2	1954+1909	
 4	J2-599-2	deusmeusmisitangelumsuumetconclusitoraleonumetnonnocueruntmihi	antiphons	3	1862, vol. II	p. 597	599	2027-10-02	2	1954+1909	
-4	J2-602-2	reangelusdominidescenditcumazariaetsociiseiusinfornacemetexcussitflammamignisdefornace	Matins responsories	3	1862, vol. II	p. 600	602	2027-10-02	2	1954+1909	The chant has the words of the Antiphonary: “in” for “ejus in”.; the flat of the book, which holds to the end of its line, written again 2 times, 1 natural(s) of the book with nothing left to cancel left out
+4	J2-602-2	reangelusdominidescenditcumazariaetsociiseiusinfornacemetexcussitflammamignisdefornace	Matins responsories	3	1862, vol. II	p. 600	602	2027-10-02	2	1954+1909	The chant has the words of the Antiphonary: “in” for “ejus in”.; the flat of the book, which holds to the end of its line, written again 1 times
 4	J2-604-11	retudominequimisistiangelumtuumsubezechiaregeiudaetinterfecistidecastrissennacheribcentumoctogintaquinquemillia	Matins responsories	1	1862, vol. II	p. 602	604	2027-10-02	2	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times
 4	J2-512-2	speciosafactaestetsuavisindeliciisvirginitatisanctadeigenitrixquamvidentesfiliaesionvernanteminfloribusrosarumetliliisconvalliumbeatissimampraedicaveruntetreginaelaudaverunteam	antiphons	5	1862, vol. II	p. 511	512	2027-10-02	1	1909	The chant has the words of the Antiphonary: “es” for “est”, “tuis” for “virginitátis”.; the flat of the fourth line is printed a line too high (on the d): a misprint, read as the b flat of the other lines; the flat of the book, which holds to the end of its line, written again 6 times
 4	J2-592-14	militesplectentescoronamdespinisimposueruntsupercaputeius	antiphons	6	1862, vol. II	p. 590	592	2027-10-03	2	1954+1909	the clef of one line is misprinted; read by the custos before and after it; the flat of the book, which holds to the end of its line, written again 1 times
@@ -451,18 +451,17 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 4	J2-636-1	egressustobiasinvenitiuvenempraecinctumetquasiparatumadambulandumetignoransquodangelusessetsalutaviteum	antiphons	8	1862, vol. II	p. 634	636	2027-10-24	1	1909	The chant has the words of the Antiphonary: “Ingréssus” for “Egréssus”.
 4	J2-574-4a	ivregemarchangelorumdominumveniteadoremus	invitatories	3	1862, vol. II	p. 573	574	2027-10-24	1	1909	The chant has the words of the Antiphonary: “Angelórum” for “Archangelórum”.
 5	J2-636-11	reinillotemporeexauditaesuntprecesamboruminconspectugloriaesummidei	Matins responsories	7	1862, vol. II	p. 634	636	2027-10-24	1	1909	
-5	J2-263-3	relaudabilispopulusquemdominusexercituumbenedixitdicensopusmanuummearumtues	Matins responsories	8	1862, vol. II	p. 262	263	2027-10-31	2	1954+1909	The chant has the words of the Antiphonary: “es tu” for “tu es”.; 1 natural(s) of the book with nothing left to cancel left out
+5	J2-263-3	relaudabilispopulusquemdominusexercituumbenedixitdicensopusmanuummearumtues	Matins responsories	8	1862, vol. II	p. 262	263	2027-10-31	2	1954+1909	The chant has the words of the Antiphonary: “es tu” for “tu es”.
 5	J2-262-8	remisitdominusangelumsuumetconclusitoraleonumetnonmecontaminaverunt	Matins responsories	5	1862, vol. II	p. 261	262	2027-10-31	4	1954+1909	the flat of the book, which holds to the end of its line, written again 7 times
-5	J2-830-1	requandocaelimovendisuntetterra	Matins responsories		1862, vol. II	p. *142	830	2027-11-02	2	1954	without the verse
 5	J2-289-7	domiminenonnebonumsemenseminastiinagrotuoundeergohabetzizaniaetaitillishocfecitinimicushomo	antiphons	1	1862, vol. II	p. 288	289	2027-11-07	1	1909	The chant has the words of the Antiphonary: “Hoc” for “illis Hoc”.
 5	J2-657-5	dominequioperatisuntiustitiamhabitabuntintabernaculotuoetrequiescentinmontesanctotuo	antiphons	6	1862, vol. II	p. 655	657	2027-11-09	4	1954+1909	
-5	J2-757-7	resanctimeiquiincarnepositicertamenhabuistis	Matins responsories	8	1862, vol. II	p. *69	757	2027-11-09	4	1954+1909	The chant has the words of the Antiphonary: “isto sǽculo” for “carne pósiti”.; 1 natural(s) of the book with nothing left to cancel left out
+5	J2-757-7	resanctimeiquiincarnepositicertamenhabuistis	Matins responsories	8	1862, vol. II	p. *69	757	2027-11-09	4	1954+1909	The chant has the words of the Antiphonary: “isto sǽculo” for “carne pósiti”.
 5	J2-668-7	artusfebrefatiscentesspirituiservirecogebatstratoquesuoillonobiliciliciorecubansnecterramvidereiamdignatuscaelototusinhiabat	antiphons	6	1862, vol. II	p. 666	668	2027-11-11	4	1954+1909	The chant has the words of the Antiphonary: “in cínere et cilício” for “cilício”.
 5	J2-665-3	ivadoremuschristumregemquiaeternasanctummartinumcoronavitgloria	invitatories	1	1862, vol. II	p. 663	665	2027-11-11	4	1954+1909	
 1	J1-841-10~Elísabeth	regaudeamusomnesindominodiemfestumcelebrantessubhonorebeataeelisabeth	Matins responsories	7	1862, vol. I	p. *108	841	2027-11-19	2	1909	
 4	J1-737-7~Præsentatiónem	ivpraesentationemvirginismariaecelebremuschristumeiusfiliumadoremusdominum	invitatories		1862, vol. I	p. *4	737	2027-11-21	3	1954+1909	
 4	J1-752-4~Præsentátio	praesentatioesthodiesanctaemariaevirginiscuiusvitainclytacunctasillustratecclesias	antiphons	7	1862, vol. I	p. *19	752	2027-11-21	4	1909	
-5	J2-707-1~Præsentátio	praesentatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	antiphons	8	1862, vol. II	p. *19	707	2027-11-21	6	1909	1 natural(s) of the book with nothing left to cancel left out
+5	J2-707-1~Præsentátio	praesentatiogloriosaevirginismariaeexsemineabrahaeortaedetribuiudaclaraexstirpedavid	antiphons	8	1862, vol. II	p. *19	707	2027-11-21	6	1909	
 4	J1-753-7~Præsentatiónem	praesentationemhodiernamperpetuaevirginisgenitricisdeimariaesolemnitercelebremusquacelsitudothroniprocessitalleluia	antiphons	8	1862, vol. I	p. *20	753	2027-11-21	2	1909	
 5	J2-697-2~Præsentatiónem	regloriosaevirginismariaepraesentationemdignissimamrecolamus	Matins responsories	7	1862, vol. II	p. *9	697	2027-11-21	3	1954+1909	
 5	J2-696-2~Præsentatiónem	rehodiepraesentataestbeatavirgomariaexprogeniedavidperquamsalusmundicredentibusapparuit	Matins responsories	3	1862, vol. II	p. *8	696	2027-11-21	3	1954+1909	
@@ -473,13 +472,13 @@ group	file	key	kind	mode	book	page	pdf page	first day from 23 Dec 2026	days	Offi
 5	J2-678-10	domineiesuchristeseminatorcasticonsiliisuscipeseminumfructusquosincaeciliaseminasti	antiphons	8	1862, vol. II	p. 676	678	2027-11-22	3	1954+1909	
 5	J2-681-5	nosscientessanctumnomeneiusomninonegarenonpossumus	antiphons	7	1862, vol. II	p. 679	681	2027-11-22	3	1954+1909	The chant has the words of the Antiphonary: “nomen sanctum” for “sanctum nomen”.
 5	J2-680-7	recaeciliamintracubiculumoranteminvenitetiuxtaeamstantemangelumdomini	Matins responsories	3	1862, vol. II	p. 678	680	2027-11-22	3	1954+1909	
-5	J2-681-10	redomineiesuchristepastorboneseminatorcasticonsiliisuscipeseminumfructusquosincaeciliaseminasti	Matins responsories	8	1862, vol. II	p. 679	681	2027-11-22	3	1954+1909	4 natural(s) of the book with nothing left to cancel left out
-5	J2-687-0	rededistidominehabitaculummartyrituoclementiinmariinmodumtemplimarmoreiangelicismanibuspraeparatumiterpraebenspopuloterrae	Matins responsories		1862, vol. II	p. 685	687	2027-11-23	4	1954+1909	2 natural(s) of the book with nothing left to cancel left out
+5	J2-681-10	redomineiesuchristepastorboneseminatorcasticonsiliisuscipeseminumfructusquosincaeciliaseminasti	Matins responsories	8	1862, vol. II	p. 679	681	2027-11-22	3	1954+1909	
+5	J2-687-0	rededistidominehabitaculummartyrituoclementiinmariinmodumtemplimarmoreiangelicismanibuspraeparatumiterpraebenspopuloterrae	Matins responsories		1862, vol. II	p. 685	687	2027-11-23	4	1954+1909	
 5	J1-429-3	pudorebonorepletusdeifamulussumptibusdatisstuprinefasprohibuit	antiphons	3	1862, vol. I	p. 424	429	2027-12-06	3	1954+1909	
 5	J1-433-0	rebeatusnicolausiamtriumphopotitusnovitsuisfamulispraeberecaelestiacommodaquitotocordeposcunteiuslargitiones	Matins responsories	6	1862, vol. I	p. 428	433	2027-12-06	3	1954+1909	
-5	J1-429-7	reconfessordeinicolausnobilisprogeniesednobiliormoribusabipsopueriliaevosecutusdominum	Matins responsories	1	1862, vol. I	p. 424	429	2027-12-06	3	1954+1909	the flat of the book, which holds to the end of its line, written again 3 times, 1 natural(s) of the book with nothing left to cancel left out
+5	J1-429-7	reconfessordeinicolausnobilisprogeniesednobiliormoribusabipsopueriliaevosecutusdominum	Matins responsories	1	1862, vol. I	p. 424	429	2027-12-06	3	1954+1909	the flat of the book, which holds to the end of its line, written again 2 times
 5	J1-877-10	reelectameacandidasicutnixinlibanosicutfavusdistillanslabiaeius	Matins responsories	7	1862, vol. I	supplement, p. 4	877	2027-12-08	10	1954+1909	
 5	J1-444-10	cantatedominocanticumnovumquiamirabiliafecitdominusalleluia	antiphons	7	1862, vol. I	p. 439	444	2027-12-10	2	1909	
-5	J1-625-11	renasceturnobisparvulusetvocabiturdeusfortisipsesedebitsuperthronumdavidpatrissuietimperabit	Matins responsories	8	1862, vol. I	p. 620	625	2027-12-18	2	1909	The chant has the words of the Antiphonary: “vobis” for “nobis”.; 2 natural(s) of the book with nothing left to cancel left out
+5	J1-625-11	renasceturnobisparvulusetvocabiturdeusfortisipsesedebitsuperthronumdavidpatrissuietimperabit	Matins responsories	8	1862, vol. I	p. 620	625	2027-12-18	2	1909	The chant has the words of the Antiphonary: “vobis” for “nobis”.
 5	J1-185-3	remeoportetminuiillumautemcrescerequiautempostmevenitantemefactusest	Matins responsories	3	1862, vol. I	p. 180	185	2027-12-19	5	1954+1909	The chant has the words of the Antiphonary: “post” for “autem post”, “baptízo” for “baptizávi”.
 1	J1-841-10~Maríæ	regaudeamusomnesindominodiemfestumcelebrantessubhonorebeataemariae	Matins responsories	7	1862, vol. I	p. *108	841	2027-12-22	2	1909	
