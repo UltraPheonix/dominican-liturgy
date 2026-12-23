@@ -90,8 +90,13 @@ def cell(L, hour, warn):
                 m = re.match(r'^(<r>℣\.</r> .*?) (<r>℟\.</r> [^<]+)$', p)
                 if m: h = re.split(r' (?=<r>℟\.</r>)', q or ''); Y += [(m.group(1), h[0]), (m.group(2), h[1] if len(h) == 2 else PREP)]
                 else: Y.append((p, q))
+            # U+2064 at the end of a repetition (r2_rules.json, _r9def): 'Quando cæli. usque ad Dum véneris. exclusive.' (vol. 2 pp. 941-942, pdf 1023-1024): it ends there, though the ℟. goes on
+            EX = [p.replace('\u2064', '') for p, q in Y if '\u2064' in p]; Y = [(p.replace('\u2064', ''), q) for p, q in Y]
             x = F.responsory([(p, q or PREP) for p, q in Y])
             while F.NOTE: warn(*F.NOTE.pop())
+            for i_ in range(1, len(x or ())):
+                e_ = next((e for e in EX if x[i_][0].startswith(e.rstrip('.') + ': * ')), None)
+                if e_: x[i_] = (e_, re.sub(r'[:;,.]*$', '.', x[i_][1].split(' * ')[0]))
             if x is None: warn('RESP', ' || '.join(re.sub('<[^>]+>', '', p) for p, _ in L[k:z])[:240]); out += L[k:z]
             else:
                 if br:
@@ -274,10 +279,13 @@ def main():
                         if '✠' not in b and not b.startswith('§'): g = re.sub(r'(?<!\w)[✠✙+] ?', '', g)
                         if re.match(r'^<r>(?:Ant\.|[℣℟])', b) and ' * ' not in b: g = g.replace(' * ', ' ')
                         g = re.sub(r'\b([Aa])llel[uú][ij]{1,2}a\b', r'\1lleluia', g)
+                        b = re.sub(r'^(VIDI|POTEST|SIGNA|FILI|DOMINUS|IN)(?= [a-zæ])', lambda m: {'DOMINUS': 'Dóminus'}.get(m.group(1), m.group(1).capitalize()), b)      # the first word after a drop capital, printed in capitals (S. Francis Xavier, S. Zedislava, vol. 1)
+                        if b.startswith('In illo témpore :'): b = b.replace(' :', ':').replace('discipulis', 'discípulis')
                         Q.append((fl + b, fl + g if g.strip() else g))
                     Q = F.en_resp(Q)
                     while Q and not Q[0][0].strip(): Q.pop(0)
                     while Q and not Q[-1][0].strip(): Q.pop()
+                    if h == 'Matutinum' and Q and Q[0][0].startswith('<h>Lectio') and Q[-1][0].endswith('Convertímini ad me, et salvi éritis.'): Q.append(('<r>℟.</r> Deo grátias.', '<r>℟.</r> Thanks be to God.'))      # the answer after the close of the Prophets, vol. 1 p. 295 (S. Charles and six other feasts of November 2027 lacked it)
                     la, en = '\n'.join(a for a, _ in Q), '\n'.join(e for _, e in Q); i, j = hid(la), hid('en' + en)
                     if la == en: j = i
                     N[i], N[j] = la, en; done[ky] = [i, j]

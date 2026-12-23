@@ -471,9 +471,10 @@ def dead_(date, hour, cells, rite):
             else: at(a, 'Ad antiphonas et psalmos sedent; post ultimum psalmum, ad Réquiem ætérnam, surgunt, et stant chorus contra chorum.', 'All sit for the antiphons and psalms; after the last psalm, at Réquiem ætérnam, they rise and stand, choir facing choir.', '1977')
             at(a, 'Antiphonas inchoant Fratres utriusque chori a Cantoribus designati, incipiendo a senioribus; primum psalmum inchoat Cantor.', 'The friars of both choirs named by the cantors begin the antiphons, beginning with the seniors; the cantor begins the first psalm.', '1685', 'cf')
         v = first(r'^℣\. ')
-        if hour == 'Matutinum' and not head and v == 0 and len(P) == 2 and not P[0].startswith('℣. Et ne'): 
+        pn = len(P) > 2 and P[2].startswith('Pater noster')          # (since 23 Dec 2026 the Pater noster may stand written out in the same piece)
+        if hour == 'Matutinum' and not head and v == 0 and (len(P) == 2 or pn) and not P[0].startswith('℣. Et ne'):
             at(0, 'Versiculum dicunt duo.', 'Two say the versicle.', '1686', 'cf')
-            if not any(re.match(r'^<n>Pater noster', x) for c in range(cells.index(L_) + 1, min(cells.index(L_) + 3, len(cells))) for x, _ in cells[c]):          # 1909: the Pater noster stands only in a rubric of the Full rubrics
+            if not pn and not any(re.match(r'^<n>Pater noster', x) for c in range(cells.index(L_) + 1, min(cells.index(L_) + 3, len(cells))) for x, _ in cells[c]):          # 1909: the Pater noster stands only in a rubric of the Full rubrics
                 at(len(L), 'Ad Pater noster omnes profunde inclinant, detecto capite; ad Et ne nos surgunt.', 'At the Our Father all bow profoundly, heads uncovered; at Et ne nos they rise.', '665')
         k = first(r'^Pater noster\.?$')
         if hour == 'Matutinum' and k is not None: at(k, 'Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt.', 'All bow profoundly, heads uncovered; at Et ne nos they rise.', '665')

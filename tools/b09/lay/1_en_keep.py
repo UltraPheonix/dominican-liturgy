@@ -12,7 +12,7 @@ for f,s,X,L in rows(Z):
     for h,r,la,en in L:
         x,y=la.split('\n'),en.split('\n')
         if len(x)!=len(y): continue
-        if 'n preparation' not in en and '' not in y: G[la][en]+=1
+        if 'n preparation' not in en and '' not in y and all(re.findall('^(?:⟦.⟧)*(<.>|)',p)==re.findall('^(?:⟦.⟧)*(<.>|)',q) for p,q in zip(x,y)): G[la][en]+=1      # line for line: a piece whose English is shifted (26 Nov. 2027: a note twice, the answer lost) is not taken
         for p,q in zip(x,y):
             if q.strip() and 'n preparation' not in q and not p.startswith('§'): V[key(p,re.sub('<[^>]+>| .*','',x[0]))][q]+=1
 n=nd=0; ex=collections.Counter()

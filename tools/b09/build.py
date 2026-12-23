@@ -1236,8 +1236,9 @@ def effective_calendar():
     debent primo in dies Octavas Simplices, deinde in festa Simplicia'. So the year is reckoned twice: first with the vacant ferias alone, to its end, then with
     as many simple octave days on which no feast falls as feasts were left over (2027: four; 27 April and 1 July; which feasts Simplex give up their day the
     book does not say, and none does here). Not before 2027: the list of 2026 does not begin with the year (QSTART9)"""
-    y_ = TO.year; end_ = datetime.date(y_, 12, 31); SEATS17.clear(); SIMPDAY17.clear()
-    if y_ >= 2027:
+    SEATS17.clear(); SIMPDAY17.clear()
+    for y_ in range(2027, TO.year + 1):      # each year by itself: the waiting list ends with the year
+        end_ = datetime.date(y_, 12, 31)
         left_ = _calendar9(end_, None); SEATS17[y_] = left_
         # 'deinde in festa Simplicia': as many feasts Simplex give up their day as impeded feasts are still without one. The book does not say which; taken here: the last of the year, on which the Ordo O.P. let the transferred feast take the
         # day (S. Peter of Alcantara, 19 Oct. 1916: 'B. Mannis C. O. N. ... In L. m. S. Petri'; S. Didacus, 13 Nov. 1890, 1913, 1916: 'In L. m. Did.'), so that no other transferred feast is moved for them
@@ -1250,7 +1251,7 @@ def effective_calendar():
 def _calendar9(TO, ECAL):
     """the calendar entries of each date, with impeded Duplex and Totum Duplex feasts transferred to the next free day
     (Rubricae generales: translatio); a transferred feast is marked '(translatum)'"""
-    y17_ = max(SEATS17) if SEATS17 else 0; seats_ = SEATS17.get(y17_, 0)
+    seats_ = dict(SEATS17)
     d = min(QSTART9, FROM - datetime.timedelta(days=40)); pending = []      # always from the same day: the transfers do not depend on the days asked for
     while d <= TO + datetime.timedelta(days=1):
         s, wk, n, prop = season(d); w = (d.weekday() + 1) % 7
@@ -1281,11 +1282,11 @@ def _calendar9(TO, ECAL):
         real_ = octday_shift9(d, list(ents))      # with the octave days that follow a transferred feast
         free = not hard_proper(d) and w != 0 and not any(c['title'].startswith('Commemorátio Ómnium Fidélium') for c in ents) and not any(c['rank'] in ('Simplex', 'Duplex', 'Totum Duplex', 'Solemnis') and (prop or celebrable(d, s, w, RV[c['rank']])) for c in real_)
         # § XXIV n. 17: a simple octave day on which no feast falls (its own Office then has a Memoria, § XXI n. 7)
-        so_ = seats_ > 0 and d.year == y17_ and w != 0 and not hard_proper(d) and any(c['title'].startswith('Octava ') for c in real_) and all(c['title'].startswith('Octava ') and c['rank'] == 'Simplex' for c in real_ if RV.get(c['rank'] or '', 0) >= 1)
+        so_ = seats_.get(d.year, 0) > 0 and w != 0 and not hard_proper(d) and any(c['title'].startswith('Octava ') for c in real_) and all(c['title'].startswith('Octava ') and c['rank'] == 'Simplex' for c in real_ if RV.get(c['rank'] or '', 0) >= 1)
         so2_ = d in SIMPDAY17 and not hard_proper(d) and not any(RV.get(c['rank'] or '', 0) >= 3 for c in real_)
         if pending and (free or so_ or so2_) and (prop or celebrable(d, s, w, 3)):
             nx_ = next_transfer9(d, pending, prop)
-            if so_ and nx_ is not None: seats_ -= 1
+            if so_ and nx_ is not None: seats_[d.year] -= 1
             if nx_ is not None: pending.remove(nx_); ents = [nx_] + ents + nx_.pop('_annex', [])
             b_ = re.sub(r'\s*\(translatum\)', '', ents[0]['title']) if nx_ is not None else ''
             if b_ in OCTBASE9 and ents[0]['rank'] == 'Totum Duplex': OCTSHIFT9[(d.year, b_)] = d      # § XXIV n. 10: octaves9, octday_shift9

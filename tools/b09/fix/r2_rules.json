@@ -3122,6 +3122,7 @@
   "S. Jóachim Conf. Patris B. Maríæ Virg.": "Saint Joachim, Confessor, Father of the Blessed Virgin Mary"
  },
  "_en": {
+  "Quando cæli movéndi sunt, et terra.": "When the heavens and the earth shall be shaken.",
   "_about": "English for lines the 1909 rules add (read by en09.py after en_lines09.json): the filed English of tools/office/b24/en24.json for the same Latin where it is filed with one more sentence; the others translated by Claude, 22 Dec 2026, Scripture after the Douay (AI, as the page says of its English)",
   "De Epístola prima ad Corínthios. Cap. 3.": "From the first Epistle to the Corinthians. Chapter 3",
   "De Epístola prima ad Corínthios. Cap. 11.": "From the first Epistle to the Corinthians. Chapter 11",
@@ -3715,7 +3716,14 @@
   "Homilía sancti Augustíni Epíscopi. (Serm. 44. de verb. Domini, circa init.)": "Homily of Saint Augustine, Bishop. (Sermon 44 on the words of the Lord, near the beginning)",
   "Exáudi nos Deus salutáris noster: ut sicut de beátæ Pudentiánæ Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per Christum Dóminum nostrum.": "Graciously hear us, O God our Saviour: that, as we rejoice in the festival of blessed Pudentiana, thy Virgin, so we may be taught by the affection of loving devotion. Through Christ our Lord.",
   "Média nocte clamor factus est: Ecce sponsus venit, exíte óbviam ei.": "At midnight there was a cry made: Behold, the Bridegroom cometh, go ye out to meet him.",
-  "Hæc est Virgo sápiens, quam Dóminus vigilántem invénit.": "This is one of the wise virgins, whom the Lord found watching."
+  "Hæc est Virgo sápiens, quam Dóminus vigilántem invénit.": "This is one of the wise virgins, whom the Lord found watching.",
+  "Cum palma ad regna pervenérunt Sancti: corónas decóris meruérunt de manu Dómini.": "The Saints have attained unto the kingdom, with palms in their hands; they have earned crowns of Majesty from the Lord's hand.",
+  "Hi sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni.": "These are they which came out of great tribulation, and have washed their robes in the Blood of the Lamb.",
+  "In illo témpore: Dixit Jesus discípulis suis: Eúntes in mundum univérsum, prædicáte Evangélium omni creatúræ. Tu autem Dómine miserére nostri.": "At that time: Jesus said to his disciples: Go ye into the whole world, and preach the gospel to every creature. But thou, O Lord, have mercy upon us.",
+  "In illo témpore: Ascendénte Jesu in navículam, secúti sunt eum discípuli ejus: et ecce motus magnus factus est in mari, ita ut navícula operirétur flúctibus, ipse vero dormiébat. Tu autem Dómine miserére nostri.": "At that time: When Jesus entered into the boat, his disciples followed him: And behold a great tempest arose in the sea, so that the boat was covered with waves, but he was asleep. But thou, O Lord, have mercy upon us.",
+  "B. Alberti Magni Ep. et Conf. O.P.": "Blessed Albert the Great, Bishop and Confessor, of the Order of Preachers",
+  "In illo témpore: Respóndens Jesus discípulis suis, ait illis: Habéte fidem Dei. Amen dico vobis, quia quicúmque díxerit huic monti, Tóllere, et míttere in mare: et non hæsitáverit in corde suo, sed credíderit, quia quodcúmque díxerit fiat, fiet ei. Tu autem Dómine miserére nostri.": "At that time: Jesus answering his disciples, saith to them: Have the faith of God. Amen I say to you, that whosoever shall say to this mountain, Be thou removed and be cast into the sea, and shall not stagger in his heart, but believe, that whatsoever he saith shall be done; it shall be done unto him. But thou, O Lord, have mercy upon us.",
+  "Translátio S. Petri Mart. O.P. (translatum)": "The Translation of Saint Peter Martyr, of the Order of Preachers (transferred)"
  },
  "_mart": {
   "_about": "the Martyrology of 1890 on the days the Mutanda move: the slips pasted in this copy (Joseph: 9 Dec 2026, the slips are applied; 12 Dec, \"the 20 Feb slip read first, then the printed entry\", Francis de Capillas \"from the slip\"; 21 Dec, the Mutanda followed)",
@@ -6842,11 +6850,11 @@
   "la": [
    "<r>℟.</r> Líbera me Dómine de morte ætérna, in die illa treménda: * Quando cæli movéndi sunt, et terra: * Dum véneris judicáre sæculum per ignem.",
    "<r>℣.</r> Dies illa, dies iræ, calamitátis et misériæ, dies magna et amára valde.",
-   "<r>℟.</r> Quando cæli movéndi sunt, et terra.",
+   "<r>℟.</r> Quando cæli movéndi sunt, et terra.\u2064",
    "<r>℣.</r> Tremens factus sum ego, et tímeo, dum discússio vénerit, atque ventúra ira.",
    "<r>℟.</r> Dum véneris judicáre sæculum per ignem.",
    "<r>℣.</r> Quid ego misérrimus, quid dicam, vel quid fáciam, dum nil boni pérferam ante tantum Júdicem?",
-   "<r>℟.</r> Quando cæli movéndi sunt, et terra.",
+   "<r>℟.</r> Quando cæli movéndi sunt, et terra.\u2064",
    "<r>℣.</r> Nunc Christe te pétimus, miserére, quæsumus: qui venísti redímere pérditos, noli damnáre redémptos.",
    "<r>℟.</r> Dum véneris judicáre sæculum per ignem.",
    "<r>℣.</r> Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári: exáudi, exáudi me, ut ánimam meam in sinu Abrahæ Patriárchæ tui júbeas collocári.",
