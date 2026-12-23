@@ -173,6 +173,36 @@
   "part": "B",
   "tree": "wt-p",
   "file": "tools/proc/proc_data.py",
+  "place": "Corpus Christi, versicle: its chant",
+  "old": "  ('txt', '℣. Panem cæli dedit eis, allelúia.",
+  "new": "  ('gabc', 'tone_cc_versus', '', ''),\n  ('txt', '℣. Panem cæli dedit eis, allelúia.",
+  "why": "the only versicle of these sections without its tone; set by the rule of pp. 395-396 (new file)",
+  "page": 54
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Corpus Christi, prayer: its chant",
+  "old": "  ('txt', 'Orémus. Deus, qui nobis sub Sacraménto",
+  "new": "  ('gabc', 'mo_t_panem_or', '', ''),\n  ('txt', 'Orémus. Deus, qui nobis sub Sacraménto",
+  "why": "the same prayer with the same signs as p. 322: the file of proc3 serves (so proc3 must be joined first)",
+  "page": 54
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/tone_cc_versus.gabc",
+  "place": "new file",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/tone_cc_versus.gabc",
+  "why": "tone of the versicles, pp. 395-396",
+  "page": 54
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
   "place": "whole file (all is from the book of 1913)",
   "old": "ǽ",
   "new": "æ",
@@ -439,6 +469,230 @@
   "new": "/tmp/qc/out/revproc/newb/op-pange-iii.gabc",
   "why": "the flat stands on the page before the third note (lin-gua); in the file it stood on the first word and did not reach the second: the E was sung natural in all six stanzas. This file serves the Triduum page too",
   "page": "55"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "Jesu nostra redemptio, English, st. 2",
+  "old": "that Thou shouldst bear our sins, suffering a cruel death",
+  "new": "that Thou shouldst bear our crimes, suffering a cruel death",
+  "why": "nostra crímina: \"sins\" is milder",
+  "page": 316
+ },
+ {
+  "part": "A",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_book1.py",
+  "place": "Jesu nostra redemptio, English",
+  "old": "O Jesu, our redemption, our love and our desire, God, the Creator of all things, made Man in the end of time. 2. What mercy overcame Thee,",
+  "new": "Jesu, our redemption, our love and our desire: God, Creator of all things, man at the end of times: 2. What clemency overcame Thee,",
+  "why": "one English for one hymn; the wording of proc3 is the closer one (cleméntia, píetas, cogat)",
+  "page": "34-45"
+ },
+ {
+  "part": "A",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_book1.py",
+  "place": "Jesu nostra redemptio, English",
+  "old": "3. Piercing the bars of hell, redeeming Thy captives, Victor in noble triumph, seated at the Father’s right hand. 4. Let Thy very goodness constrain Thee to overcome our evils by sparing us, and, granting our prayers, to fill us with the sight of Thy face.",
+  "new": "3. Piercing the bars of hell, ransoming Thy captives, Conqueror in a noble triumph, sitting at the right hand of the Father: 4. Let Thy very pity compel Thee to overcome our evils by sparing us, and, our prayer granted, to fill us with Thy countenance.",
+  "why": "one English for one hymn; the wording of proc3 is the closer one (cleméntia, píetas, cogat)",
+  "page": "34-45"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "St Dominic, prayer, English",
+  "old": "O God, who hast deigned to enlighten Thy Church with the merits and the teaching of blessed Dominic, Thy Confessor, our Father: grant that by his intercession she may not be left without temporal help, and may ever go forward in spiritual growth.",
+  "new": "O God, who hast vouchsafed to enlighten Thy Church by the merits and teachings of blessed Dominic, Thy Confessor, our Father: grant that by his intercession she may not be left without temporal helps, and may ever advance in spiritual increase.",
+  "why": "one English for one prayer (as in the section of the Saints of the Order)",
+  "page": 324
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "Blessed Sacrament, prayer, English",
+  "old": "O God, who in this wonderful Sacrament hast left us a memorial of Thy Passion: grant us, we beseech Thee, so to venerate the sacred mysteries of Thy Body and Blood that we may ever feel within us the fruit of Thy redemption. Who livest and reignest world without end.",
+  "new": "O God, who under a wonderful Sacrament hast left us a memorial of Thy Passion: grant us, we beseech Thee, so to venerate the sacred mysteries of Thy Body and Blood, that we may ever feel within us the fruit of Thy redemption: who livest and reignest for ever and ever.",
+  "why": "sub Sacraménto mirábili; one English for one prayer (as in Corpus Christi)",
+  "page": 322
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "hymns, English of the stanzas Quæsumus and Glória tibi",
+  "old": "for everlasting ages. Amen.",
+  "new": "unto everlasting ages. Amen.",
+  "why": "one English for one stanza (as in the Saints of the Order)",
+  "page": "308-319",
+  "count": 3
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "hymns, English of Tu esto and Sis Jesu",
+  "old": "in Thee be our glory, through all ages for ever",
+  "new": "let our glory be in Thee through all ages for ever",
+  "why": "the same",
+  "page": "307-319",
+  "count": 2
+ },
+ {
+  "part": "A",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_saints.py",
+  "place": "Quæsumus Auctor, English",
+  "old": "We pray Thee, Author of all, in this Paschal joy, defend Thy people from every assault of death",
+  "new": "We beseech Thee, Author of all things, in this Paschal joy, from every assault of death defend Thy people",
+  "why": "quæsumus is \"we beseech\" everywhere else on the page; the same as in proc3",
+  "page": "96-123"
+ },
+ {
+  "part": "A",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_book1.py",
+  "place": "Quæsumus Auctor, English",
+  "old": "We pray Thee, Author of all, in this Paschal joy, defend Thy people from every assault of death",
+  "new": "We beseech Thee, Author of all things, in this Paschal joy, from every assault of death defend Thy people",
+  "why": "the same",
+  "page": "34-45",
+  "count": 2
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "Adoro te, st. 6, English",
+  "old": "can save the whole world from every sin.",
+  "new": "can save the whole world from all wickedness.",
+  "why": "ab omni scélere: \"sin\" is milder",
+  "page": "1930 p. 454"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "Glória Patri, English, 2 places",
+  "old": "As it was in the beginning, is now, and ever shall be, * world without end. Amen.",
+  "new": "As it was in the beginning, and now, and always, * and for ever and ever. Amen.",
+  "why": "exact, and one English on the page (as proc1)",
+  "page": 320
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "Glória Patri, English, Appendix",
+  "old": "As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+  "new": "As it was in the beginning, and now, and always, and for ever and ever. Amen.",
+  "why": "the same",
+  "page": "1930 p. 456"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "weekly procession, English, 2 places",
+  "old": "even the Masters and the actual Lectors, notwithstanding",
+  "new": "even the Masters and the Lectors in office, notwithstanding",
+  "why": "actuáles Lectóres are those who teach now; \"actual\" says something else in English",
+  "page": "301",
+  "count": 2
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "weekly procession, English",
+  "old": "may make ready what is needed.",
+  "new": "may make ready what is fitting.",
+  "why": "quæ sunt cóngrua",
+  "page": 301
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/proc_monthly.py",
+  "place": "Tantum ergo, English of the rubric",
+  "old": "Meanwhile the choir sings Tantum ergo, p. 56: the last two stanzas of the Pange lingua.",
+  "new": "Meanwhile the choir sings Tantum ergo, p. 56 (the last two stanzas of the hymn).",
+  "why": "what is ours stands in brackets",
+  "page": 321
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/gabc/ap_verum.gabc",
+  "place": "ap_verum",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newa/ap_verum.gabc",
+  "why": "flats: the book prints a flat once and it holds to the end of the staff (1930 p. 331, 1913 p. 329): B stood natural in the words after it (6 places); three strokes",
+  "page": "1930 p. 454"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/gabc/ap_tantum.gabc",
+  "place": "ap_tantum",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newa/ap_tantum.gabc",
+  "why": "flats: the book prints a flat once and it holds to the end of the staff (1930 p. 331, 1913 p. 329): B stood natural in the words after it (jubilátio)",
+  "page": "1930 p. 455"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/gabc/ap_adoremus.gabc",
+  "place": "ap_adoremus",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newa/ap_adoremus.gabc",
+  "why": "flats: the book prints a flat once and it holds to the end of the staff (1930 p. 331, 1913 p. 329): B stood natural in the words after it (ætérnum, Sacraméntum)",
+  "page": "1930 p. 456"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/gabc/ap_cor.gabc",
+  "place": "ap_cor",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newa/ap_cor.gabc",
+  "why": "flats: the book prints a flat once and it holds to the end of the staff (1930 p. 331, 1913 p. 329): B stood natural in the words after it (víctimam, adorémus)",
+  "page": "1930 p. 456"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/gabc/ap_salve.gabc",
+  "place": "ap_salve",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newa/ap_salve.gabc",
+  "why": "one stroke (after nostra)",
+  "page": "1930 p. 457"
+ },
+ {
+  "part": "A",
+  "tree": "wt-proc3",
+  "file": "tools/proc/gabc/mo_pas_exsurge.gabc",
+  "place": "mo_pas_exsurge",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newa/mo_pas_exsurge.gabc",
+  "why": "flats: the book prints a flat once and it holds to the end of the staff (1930 p. 331, 1913 p. 329): B stood natural in the words after it (obdórmis)",
+  "page": "326"
+ },
+ {
+  "part": "DECIDE",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Salve Regina, English",
+  "old": "Ant. Hail, holy Queen, Mother of mercy, our life, our sweetness and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy towards us; and after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.",
+  "new": "Ant. Hail, Queen, Mother of mercy; our life, our sweetness and our hope, hail. To thee we cry, exiled children of Eve. To thee we sigh, mourning and weeping in this vale of tears. Therefore, our advocate, turn thou those merciful eyes of thine upon us. And after this exile show us Jesus, the blessed fruit of thy womb. O merciful, O loving, O sweet Virgin Mary.",
+  "why": "the prayer-book English adds holy, poor, most gracious and leaves out the second salve; the new words are those proc3 gives for the Salve of 1930 (p. 457). Your decision on the Te Deum would ask for this",
+  "page": 90
  },
  {
   "part": "B-JOSEPH",

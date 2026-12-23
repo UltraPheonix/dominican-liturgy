@@ -88,6 +88,8 @@ def run(name,pages,specs,Z=.5,sel=None):
         o=Image.new('RGB',(W,h),'white'); y=0
         for i in cur: o.paste(i,(0,y)); y+=i.height
         f='tmp/%s_%d.png'%(name,n); o.save(f); print(f,o.size); n+=1;cur=[];h=0
+    SEL=os.environ.get('SEL','').split(',')
+    if SEL!=['']: ims=[i for i,c in zip(ims,crops) if '%d:%d'%(c[4],c[5]) in SEL]
     for i in ims:
         if h+i.height>1560: flush()
         cur.append(i);h+=i.height

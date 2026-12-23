@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..86506f88 100644
+index a28a89d0..16061c64 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -2371,6 +2371,15 @@ index a28a89d0..86506f88 100644
  def memorder9(rows):
      """Rubr. gen. § XXXIII n. 3 (vol. 1 p. lxij): 'Memoria de Cruce, Paschali tempore, fiat post omnes prænotatas Memorias. Memoria vero de
      beata Virgine, quæ fit Dominicis diebus, fit quovis tempore post omnes Memorias: sicut et Memoria de beata Virgine, quæ fit ab Octava
+@@ -4881,7 +5850,7 @@ def main():
+             H = {'Matutinum': matins(d, s, w), 'Laudes': lauds(d, s, w), 'Vespera': vespers(d, s, w), 'Completorium': compline(d, s, w)}
+             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = little(d, s, w, h)
+             t = title(d, s, wk, num)
+-        rank = 'Psalterium et Proprium de Tempore (Sanctorale in præparatione)'
++        rank = 'Psalterium et Proprium de Tempore'
+         cal = ECAL.get(d, [])
+         if cal and prop and not hard_proper(d) and RV.get(cal[0]['rank'] or '', 0) >= 1:
+             ss = 'nat' if s == 'nat' else ('pasch' if (d - easter(d.year)).days < 49 else 'pt')
 @@ -4895,11 +5864,11 @@ def main():
              fe, F, o, rk = FX['fe'], FX['F'], FX['o'], FX['rk']; fs = office_season(d, s); NF += 1
              E9 = EX9(d, FX)      # the Common and the feast's own pieces read by eye
