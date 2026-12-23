@@ -812,18 +812,18 @@
   // Ecce virgo, Postcommunio Gratiam tuam; the English after the St Dominic Missal (1959), pp. 1244-1247
   var C79_ADV = {
     or: ['Deus, qui de beátæ Maríæ Vírginis útero, Verbum tuum, Angelo nuntiánte, carnem suscípere voluísti: præsta supplícibus tuis; ut qui vere eam Genetrícem Dei crédimus, ejus apud te intercessiónibus adjuvémur. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
-      'O God, who willed that Your Word, at the tidings of an angel, should take flesh in the womb of the blessed virgin Mary; grant to us who beseech You, that we who truly believe her to be the mother of God, may be helped by her prayers to You: through the same Lord.'],
+      'O God, who willed that Your Word, at the tidings of an angel, should take flesh in the womb of the blessed virgin Mary; grant to us who beseech You, that we who truly believe her to be the mother of God, may be helped by her prayers to You: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.'],
     se: ['In méntibus nostris, quǽsumus Dómine, veræ fídei sacraménta confírma: ut qui concéptum de Vírgine, Deum verum et hóminem confitémur; per ejus salutíferæ resurrectiónis poténtiam, ad ætérnam mereámur perveníre lætítiam. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
-      'Strengthen our minds, we beseech You, O Lord, in the mysteries of the true faith, so that confessing Him, who was conceived of a virgin, to be true God and true man, we may, by the power of His saving resurrection, deserve to arrive at everlasting joy: through the same Lord.'],
+      'Strengthen our minds, we beseech You, O Lord, in the mysteries of the true faith, so that confessing Him, who was conceived of a virgin, to be true God and true man, we may, by the power of His saving resurrection, deserve to arrive at everlasting joy: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.'],
     pc: ['Grátiam tuam, quǽsumus Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
-      'Pour forth, we beseech You, O Lord, Your grace into our hearts; that we, to whom the incarnation of Christ Your Son was made known by the message of an angel, may, by His passion and cross, be brought to the glory of His resurrection: through the same Lord.']};
+      'Pour forth, we beseech You, O Lord, Your grace into our minds; that we, who have known the incarnation of Christ Your Son by the message of an Angel, may by His passion and cross be brought to the glory of His resurrection: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.']};
   // from Christmas to the Purification, the second form (M39 pp. 56*-57*: "II. A Nativitate Domini usque ad Purificationem":
   // Oratio Deus qui salutis aeternae, Secreta Muneribus nostris, Postcommunio Haec nos communio); English as in the
   // Orationes ad diversa (data/addiv.js bvmNat)
   var C79_NAT = {
     or: ['Deus, qui salútis ætérnæ, beátæ Maríæ virginitáte fecúnda, humáno géneri prǽmia præstitísti: tríbue quǽsumus, ut ipsam pro nobis intercédere sentiámus; per quam merúimus auctórem vitæ suscípere, Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'O God, who by the fruitful virginity of blessed Mary have bestowed on mankind the rewards of eternal salvation, grant, we beseech You, that we may feel her intercession for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.'],
-    se: ['Munéribus nostris, quǽsumus Dómine, precibúsque suscéptis, intercedénte beáta Dei genitríce María, et cæléstibus nos munda mystériis, et cleménter exáudi. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'Having received our gifts and prayers, O Lord, we beseech You, through the intercession of the blessed Mary, Mother of God, to cleanse us by these heavenly mysteries and mercifully to hear our cry: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.'],
-    pc: ['Hæc nos commúnio, Dómine, purget a crímine; et intercedénte beáta Vírgine Dei genitríce María, cæléstis remédii fáciat esse consórtes. Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'May this communion, O Lord, cleanse us from sin and by the intercession of the blessed virgin Mary, mother of God, make us partakers of the heavenly remedy: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.']
+    se: ['Munéribus nostris, quǽsumus Dómine, precibúsque suscéptis, intercedénte beáta Dei genitríce María, et cæléstibus nos munda mystériis, et cleménter exáudi. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'Having received our gifts and prayers, O Lord, we beseech You, through the intercession of the blessed Mary, Mother of God, to cleanse us by these heavenly mysteries and mercifully to hear us: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.'],
+    pc: ['Hæc nos commúnio, Dómine, purget a crímine; et intercedénte beáta Vírgine Dei genitríce María, cæléstis remédii fáciat esse consórtes. Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'May this communion, O Lord, cleanse us from crime, and by the intercession of the blessed virgin Mary, mother of God, make us partakers of the heavenly remedy: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.']
   };
   function inNatBVM(d) { if (!d) return false; var md = (d.getMonth() + 1) * 100 + d.getDate(); return md >= 1225 || md <= 202; }
   // the name of a Mass that depends on the date or the calendar: [Latin, English] or null
@@ -846,7 +846,7 @@
         var nat = !adv && inNatBVM(state.date);
         ['or', 'se', 'pc'].forEach(function (k) { o79[k] = adv ? C79_ADV[k] : nat ? C79_NAT[k] : o79.base79[k]; });
         o79.src = adv ? 'Missale O.P. (1939), pp. 54*-56* (De sancta Maria in Sabbato, I: in Adventu)' : nat ? 'Missale O.P. (1939), pp. 56*-57* (De sancta Maria in Sabbato, II: a Nativitate Domini usque ad Purificationem)' : o79.base79.src;
-        o79.en_src = adv ? {or: 'dm', se: 'dm', pc: 'dm'} : nat ? {or: 'dm', se: 'ai', pc: 'dm'} : o79.base79.en_src;
+        o79.en_src = adv ? {or: 'dm', se: 'dm', pc: 'dc'} : nat ? {or: 'dm', se: 'ai', pc: 'dc'} : o79.base79.en_src;
       }
     }
     // the names that depend on the date or the calendar, as titlesOf gives them
@@ -865,11 +865,12 @@
       ['or', 'se', 'pc'].forEach(function (k) { oJ[k] = fJ ? C79_NAT[k] : oJ.baseJ[k]; });
       if (fJ) oJ.se = [C79_NAT.se[0].replace('Per Dóminum nostrum', 'Per eúndem Dóminum nostrum'), C79_NAT.se[1].replace(/through our Lord Jesus Christ/, 'through the same Jesus Christ our Lord')];
       oJ.src = fJ ? 'Missale O.P. (1965), pp. 21-22 ("Diebus ferialibus a 2 ad 5 ianuarii")' : oJ.baseJ.src;
-      oJ.en_src = fJ ? {or: 'dm', se: 'ai', pc: 'dm'} : oJ.baseJ.en_src;
+      oJ.en_src = fJ ? {or: 'dm', se: 'ai', pc: 'dc'} : oJ.baseJ.en_src;
     }
     var x = window.ORATIONS && ORATIONS[state.key]; if (!x || !x.tp) return;
-    if (!x.base) x.base = {or: x.or, se: x.se, pc: x.pc};
+    if (!x.base) x.base = {or: x.or, se: x.se, pc: x.pc, en_src: x.en_src};
     var tp = paschal(); ['or', 'se', 'pc'].forEach(function (k) { x[k] = tp && x.tp[k] ? x.tp[k] : x.base[k]; });
+    x.en_src = tp && x.tp.en_src ? x.tp.en_src : x.base.en_src;   // the Paschal prayers have their own source line
   }
   // 1960, R. 429: "In Missis conventualibus semper dici debent omnes lectiones cum suis orationibus et versibus; in ceteris
   // Missis ... dici potest tantum prima oratio ... et prima lectio cum suis versibus, deinde ... secunda oratio (quae sabbato
@@ -3638,7 +3639,7 @@
     if (it.k === 'se' && isSung() && !it.more) {
       // said in a low voice as far as "Deus"; "Per omnia saecula saeculorum" is sung aloud at the beginning of the Preface
       // the printed pointing before "per ómnia" is kept ("Deus: per ómnia" -> "Deus:"; a comma where there is none)
-      var sl = it.x[0].replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }), se = it.x[1].replace(/,?\s*world without end\.?\s*$/i, ',');
+      var sl = it.x[0].replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }), se = it.x[1].replace(/,?\s*(?:world without end|forever and ever)\.?\s*$/i, ',');
       box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: sl}), el('p', {class: 'en-text', lang: 'en'}, [se, enSrc(it.es)]), ]));
       return box;
     }
@@ -3652,7 +3653,7 @@
   var NTH = {2: '2nd', 3: '3rd'};
   function moreText(it, sung) {
     var p = it.p, la = p.la, en = p.en, lc = it.last ? p.lc : '', ec = it.last ? p.ec : '';
-    if (it.k === 'se' && sung && it.last) { lc = lc.replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }); ec = ec.replace(/,?\s*world without end\.?\s*$/i, ','); }   // as above: no "Deus:,"
+    if (it.k === 'se' && sung && it.last) { lc = lc.replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }); ec = ec.replace(/,?\s*(?:world without end|forever and ever)\.?\s*$/i, ','); }   // as above: no "Deus:,"
     if (lc) { la = la.replace(/\s+$/, '') + ' ' + lc; en = en.replace(/[\s.;:,]+$/, '') + (p.cont ? ', ' : '; ') + ec.charAt(0).toLowerCase() + ec.slice(1); }
     else { la = la.replace(/[\s:;,]+$/, '') + (/[.!?]$/.test(la.trim()) ? '' : '.'); en = en.replace(/[\s:;,.]+$/, '') + '.'; }
     return {la: la, en: en, label: (NTH[it.extra] || it.extra + 'th') + ' prayer · ' + p.title};

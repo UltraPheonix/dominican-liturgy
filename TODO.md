@@ -406,7 +406,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
 
 - [x] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted. Done, v639: 45 readings.
-- [ ] English of the Mass exact (delivery 1 live since v647: the 54 + 145 worst and the Holy Week prayers); the five prayers that had the English of another prayer are right since v639; the rest is being done (/tmp/qc/MASS_BRIEF.md).
+- [x] English of the Mass exact: 1,149 prayers and 261 readings live since v647 and v649, all read by a second reader. - [ ] still open: 63 texts that have one English in the Mass and another in the Office (tools: office_to_follow.tsv of 23 Dec), to be made one.
 
 ## 9. Booklets and printing
 - [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).
