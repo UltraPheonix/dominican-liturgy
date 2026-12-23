@@ -1,0 +1,493 @@
+[
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Ascension, rubric of the 1st station",
+  "old": "ante exterióre introitum Ecclésiæ",
+  "new": "ante exteriórem introitum Ecclésiæ",
+  "why": "the page has exteriorem",
+  "page": 47
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Salve Regina, Latin",
+  "old": "nobis post hoc exsílium osténde",
+  "new": "nobis post hoc exílium osténde",
+  "why": "the page prints exílium (so the chant already)",
+  "page": 90
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Lauda Sion, Latin",
+  "old": "coherédes",
+  "new": "cohærédes",
+  "why": "the page prints cohærédes",
+  "page": 65
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Sacris solemniis, st. 4",
+  "old": "Omnes ex eo bibite.",
+  "new": "Omnes ex eo bíbite.",
+  "why": "accent on the page",
+  "page": 58
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Sacris solemniis, st. 5",
+  "old": "Sic sacrificium istud instítuit, Cujus officium commítti",
+  "new": "Sic sacrifícium istud instítuit, Cujus offícium commítti",
+  "why": "accents on the page",
+  "page": 58
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Sacris solemniis, st. 7",
+  "old": "Sic nos tu visita, sicut",
+  "new": "Sic nos tu vísita, sicut",
+  "why": "accent on the page",
+  "page": 59
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Verbum supernum, st. 2",
+  "old": "Se trádidit discipulis.",
+  "new": "Se trádidit discípulis.",
+  "why": "accent on the page",
+  "page": 60
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Rogations, Exsurge, Latin",
+  "old": "annuntiavérunt nobis. Glória Patri. Sicut erat. Repetitur Exsúrge.",
+  "new": "annuntiavérunt nobis. Glória Patri, et Fílio, et Spirítui sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen. Repetitur Exsúrge.",
+  "why": "the page prints it whole, under its notes",
+  "page": 124
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Rogations, Exsurge, English",
+  "old": "our fathers have declared to us. Glory be. As it was. Arise is repeated.",
+  "new": "our fathers have declared to us. Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, and now, and always, and for ever and ever. Amen. Arise is repeated.",
+  "why": "whole, as the Latin",
+  "page": 124
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Purification, Nunc dimittis, Latin",
+  "old": "Lumen. ℣. Glória Patri. Lumen. ℣. Sicut erat. Lumen.",
+  "new": "Lumen. ℣. Glória Patri, et Fílio, et Spirítui sancto. Lumen. ℣. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen. Lumen.",
+  "why": "the page prints both verses whole, under their notes",
+  "page": 68
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Purification, Nunc dimittis, English",
+  "old": "A light. ℣. Glory be. A light. ℣. As it was. A light.",
+  "new": "A light. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. A light. ℣. As it was in the beginning, and now, and always, and for ever and ever. Amen. A light.",
+  "why": "whole, as the Latin",
+  "page": 68
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Pange lingua, st. 5, English",
+  "old": "Down in adoration falling, let us venerate so great a Sacrament; let the ancient rite give way to the new; let faith supply what the senses fail to grasp.",
+  "new": "Therefore let us, bowed low, venerate so great a Sacrament; and let the ancient teaching give place to the new rite; let faith supply for the failing of the senses.",
+  "why": "exact (Tantum ergo … cérnui; documéntum; Sénsuum deféctui); the same words as in the section of the Blessed Sacrament (proc3)",
+  "page": 56
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Corpus Christi, rubric, English",
+  "old": "is kept (Appendix, p. 320).",
+  "new": "is kept (p. 320: the section The Blessed Sacrament, below).",
+  "why": "p. 320 is no appendix; the section now stands on this page (if proc3 goes live)",
+  "page": 52
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Purification, English of the rubric",
+  "old": "When the antiphon is finished, the candle-bearers, the cantor prompting them, say:",
+  "new": "When the antiphon is finished, the candle-bearers, the cantor giving them the note, say:",
+  "why": "one English for Cantore eis deferente on the whole page",
+  "page": 72
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Ascension, English of the rubric",
+  "old": "the candle-bearers, the cantor prompting them, say the following versicle:",
+  "new": "the candle-bearers, the cantor giving them the note, say the following versicle:",
+  "why": "the same",
+  "page": 50
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Litany of Loreto, prayer Gratiam, English",
+  "old": "be brought to the glory of His Resurrection.",
+  "new": "be brought to the glory of the resurrection.",
+  "why": "ad resurrectiónis glóriam: no \"His\"",
+  "page": 95
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Litany of Loreto, list",
+  "old": " ('*', 'Added after 1913 (typed into the scanned copy):', '*', 'Added after 1913 (typed into the scanned copy):'),\n ('Regína in cælum",
+  "new": " ('*', 'Added in the Processionarium of 1930, p. 94:', '*', 'Added in the Processionarium of 1930, p. 94:'),\n ('Regína sacratíssimi Rosárii,', ORA2[0], 'Queen of the most holy Rosary,', ORA2[1]),\n ('Regína pacis,', ORA2[0], 'Queen of peace,', ORA2[1]),\n ('*', 'Added after 1913 (typed into the scanned copy):', '*', 'Added after 1913 (typed into the scanned copy):'),\n ('Regína in cælum",
+  "why": "the next edition of the same book has these two; \"nothing left out\"",
+  "page": "1930 p. 94"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "whole file (all is from the book of 1913)",
+  "old": "ǽ",
+  "new": "æ",
+  "why": "your decision (3): the type of 1913 prints no accent on æ (seen on pp. 50, 67, 72, 90, 95, 128); proc1, proc2 and proc3 write it so already. Replace ALL",
+  "page": "50-131",
+  "count": 29
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/asc_viri.gabc",
+  "place": "asc_viri",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/asc_viri.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; one liquescent",
+  "page": "46-47"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/asc_omnis.gabc",
+  "place": "asc_omnis",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/asc_omnis.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "48"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/asc_nonconturbetur.gabc",
+  "place": "asc_nonconturbetur",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/asc_nonconturbetur.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; flats to the end of the staff (5 places were sung B natural)",
+  "page": "48-49"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/asc_orex.gabc",
+  "place": "asc_orex",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/asc_orex.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "50"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_respexit.gabc",
+  "place": "cc_respexit",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_respexit.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "51-52"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_accepit.gabc",
+  "place": "cc_accepit",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_accepit.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "52-53"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_unus.gabc",
+  "place": "cc_unus",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_unus.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; the page has a NATURAL before par(ticipámus) and before (páu)pe(ri), the file had a flat: both were sung wrong",
+  "page": "53-54"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_osacrum.gabc",
+  "place": "cc_osacrum",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_osacrum.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; the flat before (al)le(lúia) was missing and four flats to the end of the staff",
+  "page": "54"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_osacrum_sine.gabc",
+  "place": "cc_osacrum_sine",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_osacrum_sine.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "54"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_pange_v.gabc",
+  "place": "cc_pange_v",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_pange_v.gabc",
+  "why": "the stroke after each first and fourth line stands from line 2 to line 4 region (middle), not at the bottom",
+  "page": "56"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_sacris.gabc",
+  "place": "cc_sacris",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_sacris.gabc",
+  "why": "words only: sacrifícium, offícium, bíbite, vísita; all notes and strokes were right",
+  "page": "58-59"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_verbum.gabc",
+  "place": "cc_verbum",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_verbum.gabc",
+  "why": "words only: discípulis; all notes and strokes were right",
+  "page": "60"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_lauda.gabc",
+  "place": "cc_lauda",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_lauda.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page (48 strokes); ce-na, ce-næ as printed",
+  "page": "61-65"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/cc_oquam.gabc",
+  "place": "cc_oquam",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/cc_oquam.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "65-66"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/pur_lumen.gabc",
+  "place": "pur_lumen",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/pur_lumen.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; double bar after sancto",
+  "page": "67-68"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/pur_ave.gabc",
+  "place": "pur_ave",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/pur_ave.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; flat again after the stroke in plena",
+  "page": "69"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/pur_adorna.gabc",
+  "place": "pur_adorna",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/pur_adorna.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; the stroke before mundi was missing; por(ta) has a liquescent at its end",
+  "page": "69-70"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/pur_responsum.gabc",
+  "place": "pur_responsum",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/pur_responsum.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "70-71"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/pur_hodie.gabc",
+  "place": "pur_hodie",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/pur_hodie.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "72"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/salve_regina.gabc",
+  "place": "salve_regina",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/salve_regina.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "89-90"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/inviolata.gabc",
+  "place": "inviolata",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/inviolata.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "94-95"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/rog_exsurge.gabc",
+  "place": "rog_exsurge",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/rog_exsurge.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; the stroke in the last allelúia was missing",
+  "page": "124-125"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/lit_miserere.gabc",
+  "place": "lit_miserere",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/lit_miserere.gabc",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page",
+  "page": "126"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/lor_agnus.gabc",
+  "place": "lor_agnus",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/lor_agnus.gabc",
+  "why": "the note of qui, hidden in our copy of 1913, from the Processionarium of 1930, p. 94, which prints the same melody whole",
+  "page": "93"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/lor_invocation_regina.gabc",
+  "place": "lor_invocation_regina",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/lor_invocation_regina.gabc",
+  "why": "two invocations of the edition of 1930 added, on the same formula",
+  "page": "1930 p. 94"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "gabc/op-pange-iii.gabc",
+  "place": "Pange lingua, mode 3",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb/op-pange-iii.gabc",
+  "why": "the flat stands on the page before the third note (lin-gua); in the file it stood on the first word and did not reach the second: the E was sung natural in all six stanzas. This file serves the Triduum page too",
+  "page": "55"
+ },
+ {
+  "part": "B-JOSEPH",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/ex_ecclesia.gabc",
+  "place": "versicle that ends on a monosyllable (nos, te)",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb_decide/ex_ecclesia.gabc",
+  "why": "p. 396 \"Item alia differentia\" prints this ending (mandávit de te: G F, up to the tenor) and pp. 132-134 print its sign, the colon, after just these versicles. The site has sung them straight on (Joseph, 27 Nov, on the word that the book has no example): he must be told",
+  "page": "132-134, 396"
+ },
+ {
+  "part": "B-JOSEPH",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/ex_pestilentia.gabc",
+  "place": "versicle that ends on a monosyllable (nos, te)",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb_decide/ex_pestilentia.gabc",
+  "why": "p. 396 \"Item alia differentia\" prints this ending (mandávit de te: G F, up to the tenor) and pp. 132-134 print its sign, the colon, after just these versicles. The site has sung them straight on (Joseph, 27 Nov, on the word that the book has no example): he must be told",
+  "page": "132-134, 396"
+ },
+ {
+  "part": "B-JOSEPH",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/ex_rege.gabc",
+  "place": "versicle that ends on a monosyllable (nos, te)",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb_decide/ex_rege.gabc",
+  "why": "p. 396 \"Item alia differentia\" prints this ending (mandávit de te: G F, up to the tenor) and pp. 132-134 print its sign, the colon, after just these versicles. The site has sung them straight on (Joseph, 27 Nov, on the word that the book has no example): he must be told",
+  "page": "132-134, 396"
+ },
+ {
+  "part": "B-JOSEPH",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/ex_turcas.gabc",
+  "place": "versicle that ends on a monosyllable (nos, te)",
+  "old": "(whole file)",
+  "new": "/tmp/qc/out/revproc/newb_decide/ex_turcas.gabc",
+  "why": "p. 396 \"Item alia differentia\" prints this ending (mandávit de te: G F, up to the tenor) and pp. 132-134 print its sign, the colon, after just these versicles. The site has sung them straight on (Joseph, 27 Nov, on the word that the book has no example): he must be told",
+  "page": "132-134, 396"
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/gabc/*.gabc (ani_ev5 ani_or1 ani_or2 ani_or5 ani_or6 ex_ecclesia ex_orationes ex_papa ex_pestilentia ex_rege lit_libera lit_sancti tone_asc_oratio tone_lor_gratiam tone_pur_erudi tone_salve_concede tone_salve_dominici)",
+  "place": "17 files, 21 places",
+  "old": "ǽ",
+  "new": "æ",
+  "why": "your decision (3), replace ALL; check gen_tones.js, gen_ex.js if they write these files again",
+  "page": "as the pages print"
+ }
+]

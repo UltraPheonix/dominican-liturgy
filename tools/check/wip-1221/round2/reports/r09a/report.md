@@ -349,3 +349,14 @@ Built with the generator of D2p1b (rev09b's corrections, /tmp/wt-a's changes, Li
 
 Not done, listed: 10 Nov Anniversary of the Brethren and Sisters stands as a note (the Office of the Dead is the lead's section). 10 Nov 2026 (past) Matins lesson i mixes the Gospel and homily of the Common with Romans 8; 17 Dec 2026 (past) lessons i-ii give the blessing twice.
 The asterisk at "Lectio j. *", "Lectio iv. *", "Lectio vj. *" of the feasts of 21 March to 4 April (vol. 1 pdf 1076-1078, 1129, 1139): no explanation found in the book; without effect in 2027, these feasts being kept outside Lent and Paschal time.
+
+Checks of D2p3: two builds identical (second hash seed, shuffled lists); 858 tests of rub09, part09a, c, d: 850 met (6 name a day from which the feast has moved, 1 test was wrong itself, 1 is the note of 10 Nov); 8,181 tests of Obits, Litany, Ad Disciplinas; 87 Gospels all with heading; no line without English except the note of 10 Nov; qc_office: the faults of the two Dedications gone, no new kind; browser 9 days, 3 groups, problems 0. Not done: the whole read word by word beside the page (read whole: the Rosary; the rest by the eye files of earlier readers).
+
+heads/add_heads.py TREE --write: for the days 23 Dec 2026 to 30 Sept 2027 (live0, D2p1b, D2p2): 69 headings of lessons, 10 of Gospels (it takes the place of D2p1b/headings), 447 pieces with accents, English of 6 lines (31 Dec, 18 and 22 Feb, 3 Mar, 5 May, 30 Sept). A second run changes nothing. Later rebuilds give the same from r2_rules.json (_heads, _accents, _en).
+
+## Rubrics read from the pages that stood on no day (23 December 2026)
+
+Count over the finished days (live0, D2p1b, D2p2, D2p3): 1,539 rubrics stand in tools/b09/fix/*.json, 1,357 of them on no day (some twice in the files). Now:
+- 237 placed, 258 places, by rubrics/add_rubrics.py TREE --write (table rubrics09.json: dates, Hour, place, Latin of the book, my English, page). They are notes of the "Full rubrics" view; one is always shown: 24 June, Lauds, "Ultima verba hujus Antiphonæ, scilicet Benedíctus Dóminus Deus Israel. hodie omittuntur in Cantico Zacharíæ ..." (vol. 2 p. 541, pdf 623 [img]), because it changes what is said.
+- 1,116 not placed, each listed with its reason in rubrics/not_placed.tsv: 637 only name a piece or its page, and the piece itself stands on the day; 158 belong to the Commons; 104 are for a case or season that does not occur 23 Dec 2026 - 31 Dec 2027; 104 are a reader's own note; 71 votive and daily Offices (none on any day of 2027); 26 of the rites; 16 of the Office of the Dead.
+The Latin is as the earlier readers took it from the page; I saw again on the page only that of 24 June. General rubrics of the Sunday printed at the first Sunday after the Octave of the Epiphany stand on 20 June, the first Sunday in 2027 whose Office is of the Sunday in ordinary time.
