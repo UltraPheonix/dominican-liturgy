@@ -212,7 +212,7 @@
     if (!e || !cur) return;
     lit = Array.prototype.slice.call(cur.box.querySelectorAll('.pn' + e.pi + (e.syl >= 0 ? ', .pw' + e.syl : '')));
     lit.forEach(function (n) { n.classList.add('pl-on'); });
-    var ln = lit[0] && (lit[0].closest('.jd svg') || lit[0].closest('.line'));      // (.jd: the notation of 1862, js/jandel.js)
+    var ln = lit[0] && lit[0].closest('.line');
     if (ln && Date.now() - userScrolled > 2500) {
       var r = ln.getBoundingClientRect(), dock = ui.box.getBoundingClientRect(), top = 90, bottom = Math.min(innerHeight, dock.top) - 16;
       if (r.top < top || r.bottom > bottom) {

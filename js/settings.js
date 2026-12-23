@@ -91,8 +91,14 @@
     row('Night', 'Follows your phone or computer', night),
     row('Animations', 'The curtain between pages, the tour, the chants as they load', toggle('anim', get('anim') !== 'off', function (on) {
       put('anim', on ? '' : 'off'); html.classList.toggle('no-anim', !on);
-    })),
-    row('Play buttons on chants', 'A Play button by each chant, to hear it on an organ or flute in the key you choose', toggle('playBtns', get('playBtns') !== '0', function (on) {
+    }))]);
+
+  // ---- chant (Joseph, 23 Dec 2026: "separate them as global settings for the website, whether you want the Jandel style or the Solesmes
+  // style technically, or you want the new style visually or the old style visually"; js/jandel.js)
+  var sung = group('Chant', [
+    row('Rhythm', 'Solesmes: equal notes. Jandel: long and short notes, as in the books of 1862', choice('chantRhythm', [['', 'Solesmes'], ['1862', 'Jandel']], get('chantRhythm') === '1862' ? '1862' : '', null, 'Rhythm of the chant')),
+    row('Look', 'The notes drawn as in the later books, or as in the books of 1862', choice('chantLook', [['', 'New'], ['old', 'Old']], get('chantLook') === 'old' ? 'old' : '', null, 'Look of the chant')),
+    row('Play buttons', 'A Play button by each chant, to hear it on an organ or flute in the key you choose', toggle('playBtns', get('playBtns') !== '0', function (on) {
       put('playBtns', on ? '1' : '0'); if (window.OPPlay && OPPlay.buttons) OPPlay.buttons(on);
     }))]);
 
@@ -118,7 +124,7 @@
       location.reload();
     }, null, 'set-danger')]);
 
-  [reading, appear, app, help, dev].forEach(function (g) { root.appendChild(g); });
+  [reading, appear, sung, app, help, dev].forEach(function (g) { root.appendChild(g); });
   root.appendChild(el('p', {class: 'set-foot', text: 'The Mass, the Office, Holy Week and the booklets each keep their own settings, under Settings at the top of that page.'}));
   if (!saved.parentNode) d.body.appendChild(saved);
   }
@@ -129,7 +135,7 @@
   // ... Settings for the mass and stuff should be in the button in the top right")
   var GEAR = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4L10.6 6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
   var panel = null, dirty = {};
-  var REDRAW = /^(calendar|enMode|textSize)$/;
+  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook)$/;
   function openPanel() {
     if (!panel) {
       var back = el('div', {class: 'us-back hide-print'});

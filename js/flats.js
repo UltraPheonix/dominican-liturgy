@@ -8,6 +8,17 @@
 (function () {
   'use strict';
   var X = window.exsurge; if (!X || !X.Gabc || X.Gabc.opFlats) return;
+  // the notation chosen in Settings (chantRhythm, chantLook: js/jandel.js), loaded only when it is not the usual one; the pages wait for
+  // X.opReady before they draw
+  try {
+    if (localStorage.getItem('officeStyle') === '1862') { localStorage.setItem('chantRhythm', '1862'); localStorage.setItem('chantLook', 'old'); }      // (the one setting of 23 Dec 2026, now two)
+    localStorage.removeItem('officeStyle');
+    if (localStorage.getItem('chantRhythm') === '1862' || localStorage.getItem('chantLook') === 'old') X.opReady = new Promise(function (ok) {
+      var j = document.createElement('script'); j.src = 'js/jandel.js'; j.onerror = ok;
+      j.onload = function () { if (window.Jandel && Jandel.on()) Jandel.load().then(ok, ok); else ok(); };
+      document.head.appendChild(j);
+    });
+  } catch (e) {}
   var CLEF = /^\s*([cf])(b?)(\d)\s*$/, NOTE = /^[a-mA-M]$/;
   function height(c) { var y = 2 * (+c[3] - 1); return c[1] === 'c' ? y - 1 : y + 3; }          // of B, in half spaces; d = 0
   function walk(gabc) {

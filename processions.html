@@ -1851,7 +1851,7 @@ al(f)le(f!hj;6kjj;ixigh;4ixjvIH/fgf;fh!jv;6kjj;ixigh;4ixjvIH/fgffv;ixgiHGh)lú(f
   // ---- the notes: those of the procession (or of the fold) that is open
   var G = all('.pc-gabc').map(function (b, i) { b.setAttribute('data-i', i); return b.querySelector('script').textContent; });   // (kept: the drawing takes the place of the score)
   function score(b) { var g = G[+b.getAttribute('data-i')]; return window.OPNames && OPNames.gabc ? OPNames.gabc(g) : g; }
-  function opts(b, x) { var o = {label: b.getAttribute('data-label') || '', mode: b.getAttribute('data-mode') || '', keepTP: true, dropCap: !!b.getAttribute('data-label')}; Object.keys(x || {}).forEach(function (k) { o[k] = x[k]; }); return o; }
+  function opts(b, x) { var o = {label: b.getAttribute('data-label') || '', mode: b.getAttribute('data-mode') || '', keepTP: true, dropCap: !!b.getAttribute('data-label'), mel: !!b.getAttribute('data-label')}; Object.keys(x || {}).forEach(function (k) { o[k] = x[k]; }); return o; }
   function notes(r) { if (S.chant === 'no') return; all('.pc-gabc', r).forEach(function (b) { if (b.__done || b.closest('details:not([open])')) return; b.__done = true; OPChant.render(b, score(b), opts(b)); }); }
   all('.pc-fold').forEach(function (f) { f.addEventListener('toggle', function () { if (f.open) notes(f); }); });
 

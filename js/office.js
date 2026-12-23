@@ -803,12 +803,12 @@
         if (ws && window.OPPsalm) g = OPChant.hymn(g, JSON.parse(ws), box.getAttribute('data-own'), box.getAttribute('data-noamen')) || g;
         if (kind === 'st') {
           var sg = window.OPPsalm && OPChant.strophe(g, box.getAttribute('data-st1'), box.getAttribute('data-st'));
-          if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true});
+          if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true, mel: true});
           else box.outerHTML = drawLine(box.getAttribute('data-st'));          // a strophe whose syllables do not fit the notes stays in letters
           return;
         }
         var ro = {mode: box.getAttribute('data-mode'), label: LABEL[kind], keepTP: tp, dropCap: kind !== 'rb' && kind !== 'ben' && kind !== 'ln'};
-        if (window.Jandel && Jandel.marked(g)) Jandel.show(box, g, ro); else OPChant.render(box, g, ro);
+        ro.mel = kind !== 'ln' && kind !== 'ben'; OPChant.render(box, g, ro);      // (a melody, not a common tone: js/jandel.js)
       }).catch(function () { box.textContent = ''; });
     });
   }
@@ -1052,7 +1052,7 @@
     main.innerHTML = '<div class="o-skel" aria-label="Loading"><i class="h"></i><i></i><i></i><i class="s"></i><i class="h"></i><i></i><i></i><i></i><i class="s"></i></div>';
     loading(true);
     Promise.all([getJSON(BASE + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(BASE + 'common.json'),
-      state.chant && window.Jandel && Jandel.on() ? Jandel.load() : null,
+      state.chant && window.exsurge ? exsurge.opReady : null,
       state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null,
       state.chant && (state.lang === 'en' || readEnOn()) ? enLoad() : null])
       .then(function (r) {
@@ -1156,7 +1156,6 @@
     [['#nextHr', 'next'], ['#allHy', 'allHy'], ['#allPs', 'allPs']].forEach(function (x) { if ($(x[0])) $(x[0]).checked = state[x[1]]; });
     var ch = $('#chant');
     if (ch) ch.checked = state.chant;
-    if ($('#j62')) $('#j62').checked = !!(window.Jandel && Jandel.on());
   }
 
   function setHash() {
@@ -1218,11 +1217,6 @@
     if (ch) ch.addEventListener('change', function () {
       state.chant = this.checked;
       try { localStorage.setItem('officeChant', state.chant ? '1' : '0'); } catch (er) {}
-      draw();
-    });
-    var js = $('#j62');
-    if (js) js.addEventListener('change', function () {                  // the later books' notes, or those of 1862 (js/jandel.js)
-      try { localStorage.setItem('officeStyle', this.checked ? '1862' : ''); } catch (er) {}
       draw();
     });
     if (pr) pr.addEventListener('change', function () {

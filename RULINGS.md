@@ -194,3 +194,9 @@
 - 15:43 "Can you do a quality control check of all the reading tones, and chant tones that are standardized like for collects, readings in English and Latin, and etc" "And send me some samples". The tones are read against the Processionarium of 1913 pp. 389-429.
 - 15:45 "Also when the psalms and readings are in English for the office they still should have chant, we literally have a tool for that": the Office's English is sung on the tones (js/entones.js), marked as our adaptation.
 - Lead's decision, 23 Dec (open for Joseph): in Passiontide the hymns of the little Hours of the 1954 Office go to the tune of Vexilla Regis on the weekdays too: "Ad Horas tonus Hymni Vexilla Regis, ut in Vesperis, pag. 77, usque ad Cenam Domini" (Antiphonarium 1933, p. 452); pp. 451-452 use the same words of the versicle and hymn of Lauds, which are said every day.
+
+## 23 Dec 2026, evening (Joseph)
+- 20:41 "Yes I do": the chants of the later books may be drawn in the style of 1862 by that book's rule, with a small line that says it is not printed that way.
+- 21:20 "when the old style is turned on, make sure all the chant is rendered in that old style if possible, just visiually for stuff like psalm tones, but for anitphons and complex chants it should be techincal as well".
+- 21:28 "see if you can draw the old style of chant technically and the new style visually and vice versa. And then I want to separate them as global settings for the website, whether you want the Jandal style or the Salem [Solesmes] style technically, or you want the new style visually or the old style visually."
+- 21:51 "verify that everything looks nice and isnt too cluttered"; 21:53 "you can always change UI to make it more functional and better, make sure it looks really pretty".

@@ -455,8 +455,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group in about 60 places, and the small bars left out; the PDFs are exact (text and rows).
 - [ ] gabc/op-hy-sacris-solemniis is the ROMAN melody ("the Dominican one not being on GregoBase"): put the Order's in its place (Processionarium / Antiphonary 1933) or take it out of the Library.
 - [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).
-- [ ] The notation of 1862 in the booklets and in the Library; the last doubtful tails (about 1 in 100).
-- [ ] ASK JOSEPH: the chants of the later books drawn in the 1862 style by that book's rule, each with a line that says so (asked 23 Dec 2026, 20:08, no answer yet).
+- [x] The notation of 1862 on every page, and the chants of the later books in it by the book's rule (Joseph: "Yes I do", 23 Dec 2026, 20:41): v660, as two settings, Rhythm and Look.
+- [ ] The last doubtful tails of the 1,378 pieces of 1862 (about 1 in 100).
+- [ ] Words of the scores (tools/chant/word_check.py): "missisunt" with one note for two syllables (Ta3-255), "probérunt" for probavérunt (Ta1-1074): look at the page. English-style syllables in some GregoBase scores ("Vener-unt", "sap-i-en-tiam", 113xx): set the consonant with the vowel after it.
 - [x] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer). Done, v644 (July on with the days of July).
 - [x] O sacrum convivium of the Office (op/7187): the flat of the page (Antiphonary 1862 t. II p. 221) stands again at its seven notes: v648.
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)

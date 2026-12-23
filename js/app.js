@@ -281,7 +281,7 @@
   // drawn, at about this width, is kept on the phone, and its box holds that height from the moment it is made, before its
   // file is even read (the first time a chant is ever shown, the estimate in renderInto, as before)
   var CHH = (function () { try { return JSON.parse(localStorage.getItem('chH') || '{}'); } catch (e) { return {}; } })(), chhT = 0;
-  function chhKey(id, w) { return id + '@' + Math.round((w || window.innerWidth) / 40); }
+  function chhKey(id, w) { return id + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
   function chHold(box, id) {
     box.setAttribute('data-chid', id);
     var w = box.clientWidth || (document.getElementById('mass') || {}).clientWidth || Math.min(760, window.innerWidth - 32), h = CHH[chhKey(id, w)];
@@ -338,7 +338,7 @@
     ctxt.textColor = 'currentColor';
     ctxt.staffLineColor = ctxt.neumeLineColor = ctxt.dividerLineColor = 'currentColor';
     ctxt.negativeFillColor = 'var(--paper, #fff)';
-    ctxt.setFont(o.font || "'Crimson Text', serif", o.size || 19.2 / 0.9);
+    ctxt.setFont(o.font || "'Crimson Text', 'Hw Cross', serif", o.size || 19.2 / 0.9);
     ctxt.spaceBetweenSystems = 0;
     ctxt.textStyles.dropCap.size = o.dropSize || 64;
     if (o.dropFont) ctxt.textStyles.dropCap.font = o.dropFont;
@@ -448,6 +448,7 @@
     gabc = tidyGabc(seasonalGabc(gabc, part));
     return gabc
       // verbatim LaTeX the renderer cannot read: accented y, emphasised rubrics, braces
+      .replace(/(?:<c>)?<v>\\gre(?:alt)?cross<\/v>(?:<\/c>)?/g, '^✠^')      // the cross before the part sung again after the Glória Patri (Antiph. 1933, p. 335)
       .replace(/<v>\\'y<\/v>/g, 'ý').replace(/<v>\\'Y<\/v>/g, 'Ý').replace(/<v>([A-Za-z])<\/v>/g, '$1')
       .replace(/<v>\\emph\{([^}]*)\}<\/v>/g, '<i>$1</i>')
       .replace(/<i>\{([^}]*)\}<\/i>/g, '<i>$1</i>')
@@ -523,14 +524,17 @@
   }
   function flushLazy() { return Promise.all(lazyPend.slice().map(flushOne)); }
   window.addEventListener('beforeprint', function () { flushLazy(); });
+  var MELODY = /^(Introitus|Graduale|Responsorium|Alleluia|Offertorium|Communio|Hymnus|Tractus|Sequentia|Antiphona|Improperia|Kyri|Gloria|Credo|Sanctus|Agnus|Ite|Benedicamus|Ordinarium|Canticum)/;
   function renderNow(container, body, header, part, o) {
     o = o || {};
     if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);   // the Pope's name sung for N. (js/names.js; Joseph, 3 Dec 2026)
     // one layout at a time keeps the page responsive and the order stable
-    renderQueue = renderQueue.then(function () {
+    renderQueue = renderQueue.then(function () { return exsurge.opReady; }).then(function () {
       return new Promise(function (resolve) {
         try {
-          var ctxt = makeContext(o);
+          var ctxt = makeContext(o), hd = header || {}, anno = !o.noAnno && PART_ABBR[part];
+          // for the notation chosen in Settings (js/jandel.js): a melody has long and short notes of its own, a common tone has not
+          ctxt.op = {mel: o.mel != null ? o.mel : !!part || (MELODY.test(hd['office-part'] || '') && !/^(Ad (Orat|Evang|Praef|Pater|Pax)|Pater noster|Pax Domini|In fine|Exaudi nos: the verses)/.test(hd.name || '')), label: anno, mode: ROMAN[parseInt(hd.mode, 10)], lines: o.lines, red: o.rubric, capColor: o.dropColor, capSize: o.dropSize};
           var gabc = exsurgeGabc(body, part);
           var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, gabc);
           var dropCap = o.noDrop ? false : header['initial-style'] !== '0';
@@ -605,6 +609,7 @@
               // the last line's staff stops at the final bar, as in the printed books (exsurge draws it across the whole width,
               // which left an empty staff running on after the chant; Joseph, 5 Dec 2026: "it needs a lot of polish")
               if (!BOOKP) trimStaff(lines[lines.length - 1], container, lines.length);
+              if (window.Jandel && !BOOKP) Jandel.after(container, score);
             } catch (e) { showError(container, e); }
             resolve();
           });
@@ -2996,7 +3001,7 @@
       var pc = respPiece(fix ? fix(body) : body, txt); if (!pc) return asText();
       var nl = pc.replace(/<[^>]+>|\([^)]*\)/g, '').length, nn = (pc.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
       var mw = document.getElementById('mass'), cw = Math.min(((mw && mw.clientWidth) || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
-      var wd = Math.min(cw, 70 + nl * 13 + nn * 9); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
+      var wd = Math.min(cw, 70 + nl * 13 + nn * (window.exsurge && exsurge.opReady ? 15 : 9)); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
       // once drawn, the staff stops at the final bar (exsurge draws its lines across the whole width)
       var mo = new MutationObserver(function () {
         var svg = cb.querySelector('svg'); if (!svg) return; mo.disconnect();

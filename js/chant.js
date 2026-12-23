@@ -12,7 +12,7 @@
     ctxt.textColor = 'currentColor';
     ctxt.staffLineColor = ctxt.neumeLineColor = ctxt.dividerLineColor = 'currentColor';
     ctxt.negativeFillColor = 'var(--paper, #fff)';
-    ctxt.setFont("'Crimson Text', serif", 19.2 / 0.9);
+    ctxt.setFont("'Crimson Text', 'Hw Cross', serif", 19.2 / 0.9);
     ctxt.spaceBetweenSystems = 0;
     ctxt.textStyles.dropCap.size = 56;
     ctxt.textStyles.annotation.size = 12.8;
@@ -43,6 +43,7 @@
     // the Roman books print the psalm ending (E u o u a e) after the antiphon: the psalm tone is shown with the psalm itself
     gabc = gabc.replace(/\s*E\([^)]*\)\s*u\([^)]*\)\s*o\([^)]*\)\s*u\([^)]*\)\s*a\([^)]*\)\s*e\.?\([^)]*\)(\s*\([:;,]*\))?/g, '');
     return gabc.replace(/([A-Za-zÀ-ÿǽǼ])-\(/g, '$1(').replace(/(?:\(::\)\s*){2,}/g, '(::) ')      // (the hyphens are drawn where they are needed)
+      .replace(/(?:<c>)?<v>\\gre(?:alt)?cross<\/v>(?:<\/c>)?/g, '^✠^')      // the cross before the part sung again after the Glória Patri (Antiph. 1933, p. 335)
       .replace(/<v>\\'y<\/v>/g, 'ý').replace(/<v>\\'Y<\/v>/g, 'Ý').replace(/<v>([A-Za-z])<\/v>/g, '$1')
       .replace(/<v>\\emph\{([^}]*)\}<\/v>/g, '<i>$1</i>')
       .replace(/<i>\{([^}]*)\}<\/i>/g, '<i>$1</i>')
@@ -154,7 +155,7 @@
   var queue = Promise.resolve();
   // draw one chant now (in turn with the others): GABC → exsurge → one SVG per staff line
   function draw(container, gabc, opts) {
-    queue = queue.then(function () {
+    queue = queue.then(function () { return window.exsurge && exsurge.opReady; }).then(function () {
       return new Promise(function (resolve) {
         if (!container.isConnected) { resolve(); return; }
         try {
@@ -167,6 +168,7 @@
             try {
               score.layoutChantLines(ctxt, width);
               place(container, score.createSvgNodeForEachLine(ctxt));
+              if (window.Jandel) Jandel.after(container, score);
             } catch (e) { showError(container, e); unwait(container); }
             resolve();
           });
@@ -175,7 +177,9 @@
     });
     return queue;
   }
+  // opts.mel: a melody, not a common tone (the notation of 1862 gives it long and short notes; js/jandel.js)
   function makeScore(ctxt, gabc, opts) {
+    ctxt.op = {mel: !!opts.mel, en: !!opts.en, label: opts.label, mode: opts.mode};
     var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
     var dropCap = opts.dropCap !== false;
     var score = new exsurge.ChantScore(ctxt, mappings, dropCap);

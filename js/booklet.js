@@ -231,7 +231,7 @@
   function chantCtx(o) {
     var w = o.width;
     return {font: "'EB Garamond', serif", size: (o.size || 17) * CS, dropSize: (o.drop || 50) * CS, dropFont: "'EB Garamond', serif", dropColor: GOLD,
-      rubric: BOOK === 'priest' || STYLE === 'disegno' ? RED : GOLD, lines: LINES || GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop};
+      rubric: BOOK === 'priest' || STYLE === 'disegno' ? RED : GOLD, lines: LINES || GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop, mel: o.mel};
   }
   // placeholder unit; the lines become units of their own after drawing
   function chant(id, o) {
@@ -254,7 +254,7 @@
     o = o || {};
     var box = el('div', {class: 'b-chant'}), u = U(box); u.chant = true;
     var w = o.width || colWidth();
-    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: !o.dropCap})));
+    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: !o.dropCap, mel: !!o.mel})));
     return u;
   }
   // a manuscript initial in place of the drawn initial letter
@@ -547,7 +547,7 @@
     o = o || {};
     var box = el('div', {class: 'b-chant'}), u = U(box); u.chant = true;
     var w = colWidth();
-    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: !drop}))
+    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: !drop, mel: !!drop}))
       .catch(function (e) { box.appendChild(el('p', {class: 'b-err', text: 'A chant could not be drawn: ' + e.message})); }));
     return u;
   }
@@ -1429,13 +1429,15 @@
     }
     return el('div', {class: 'b-cover'}, kids);
   }
+  // the long and short notes chosen in Settings (js/jandel.js): said once, where the books are named
+  function jandel1862() { try { return localStorage.getItem('chantRhythm') === '1862' ? ', with long and short notes as in the books of 1862 (where a chant is not in ours, by their habit)' : ''; } catch (e) { return ''; } }
   // the cover of a booklet of the Hours alone: what it is, the day, the Hours in it, the books it is from
   function officeCover(d, name, la) {
     var hrs = OHALL.map(function (h) { return HLA[h] || h; }).join(' · ');
     var band = el('div', {class: 'c-band'}, [el('div', {class: 'c-date', text: dateLine(d)}), el('div', {class: 'c-feast', text: name}),
       el('div', {class: 'c-la', text: la}), el('div', {class: 'c-rank', text: hrs})]);
     var src = OFFICE === '1909' ? 'Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909)' : 'Breviarium and Antiphonarium S. Ordinis Prædicatorum (before 1955)';
-    var chantNote = /[?&]och=0\b/.test(location.search) ? '' : '; the chant from the Antiphonarium O.P. (1933)';
+    var chantNote = /[?&]och=0\b/.test(location.search) ? '' : '; the chant from the Antiphonarium O.P. (1933)' + jandel1862();
     if (BOOK === 'cong') {
       var hEn = OHALL.map(function (h) { return HNAME[h] || h; });
       var list = hEn.length > 1 ? hEn.slice(0, -1).join(', ') + ' and ' + hEn[hEn.length - 1] : hEn[0] || 'the Hours';
@@ -1463,7 +1465,7 @@
     if (SET) return;   // (the set prints one page of credits for the whole week)
     var t = [
       ['Texts', 'Order of Mass and rubrics after the Missale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1939); proper texts from the Graduale O.P. (1950) and the St Dominic Missal (1959), its English of the prayers corrected where it did not say what the Latin says; Epistle and Gospel from the Vulgate, in English from the Douay-Rheims Bible. The English of the chants is the Douay-Rheims where the chant is Scripture; other English translations are AI translations, not yet checked by a human translator.'],
-      ['Chant', 'Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950), GABC from GregoBase; the priest’s chants (Preface, Pater noster, Pax) transcribed from the Missale O.P., Appendix. Engraved with Exsurge.'],
+      ['Chant', 'Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950), GABC from GregoBase; the priest’s chants (Preface, Pater noster, Pax) transcribed from the Missale O.P., Appendix' + jandel1862() + '. Engraved with Exsurge.'],
       ['Art', 'All images public-domain works from the open-access collection of The Art Institute of Chicago (CC0): Neri da Rimini, antiphonary leaves with St Dominic and the angel in initials (c. 1300); G. B. Tiepolo, Virgin and Child with SS Dominic and Hyacinth; Lo Spagna, St Catherine of Siena; A. Vivarini, St Peter Martyr; Sano di Pietro, Virgin and Child with saints and angels; A. Dürer, The Last Supper; M. Raimondi, St Paul preaching; J. de Gheyn II, St Matthew; P. Farinati, St John; Giovanni di Paolo’s circle, Crucifixion; a French prayer-book leaf (c. 1500) for the Canon border.'],
       ['Please note', 'This is to be used for private devotion and as a useful resource, not as an authoritative liturgical text. Please consult actual liturgical texts if celebrating the Dominican rite. A private project, not affiliated with the Order of Preachers. Liturgical books of the Order: Dominican Liturgy Publications (lulu.com/spotlight/athompsonatdsptdotcom).'],
       ['Edition', (STYLE === 'disegno' ? 'Set in EB Garamond.' : 'Set in EB Garamond. Colours of Providence College: Providence Black and Providence Gold.') + ' Generated by dominicanrite.com for ' + dateLine(S.date) + '.']];

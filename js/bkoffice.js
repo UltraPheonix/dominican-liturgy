@@ -247,7 +247,7 @@
         if (window.OPChant && OPChant.prepare) src = OPChant.prepare(src, g.tp);
         if (g.kind === 'an') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; }
         if (reused(k, 'c:' + book + ':' + src, la.slice(g.s, Math.max(g.e, g.s + 1)), 350)) { i = g.e; continue; }
-        k.gabc(src, {dropCap: g.kind !== 'rb' && g.kind !== 'ben' && g.kind !== 'ln'});
+        k.gabc(src, {dropCap: g.kind !== 'rb' && g.kind !== 'ben' && g.kind !== 'ln', mel: g.kind !== 'ben' && g.kind !== 'ln'});
         if (g.roman) k.rubric('Roman melody (Antiphonale Romanum, 1912): the Dominican one is not yet transcribed here.', {left: true});
         if (paired) {
           var tr = en.slice(g.s, g.e).filter(function (x) { return x.trim(); }).map(function (x) { var s0 = split(x); return (s0.mk ? s0.mk + ' ' : '') + s0.t; }).join(g.kind === 'hy' ? ' / ' : ' ');   // a hymn's lines kept apart
