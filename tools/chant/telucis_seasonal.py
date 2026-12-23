@@ -99,9 +99,25 @@ def build_text(key, mel, extra):
     body = ' '.join(out) + ' A(ded)men.(cd) (::)'
     open(os.path.join(OUT, 'C49-telucis-%s.gabc' % key), 'w').write('name:Te lucis ante terminum;\noffice-part:Hymnus;\nmode:1;\nbook:Completorium O.P. 1949, pp. 72-73 (transcribed from the page);\n%%\n' + body + '\n')
 build_text('scj', SCJ_MEL, [CORDE])
-# Epiphany (pp. 42-44): the Christmas tune, with 'Qui apparuisti hodie' (the extra syllable repeats the first note)
-nat = open(os.path.join(OUT, 'C49-telucis-nat.gabc')).read()
-epi = nat.replace('Qui(g) na(hj)tus(j) es(ji) de(hg) Vír(hi)gi(i)ne,(i)', 'Qui(g) ap(g)pa(hj)ru(j)í(ji)sti(hg) hó(hi)di(i)e,(i)')
-assert epi != nat
-open(os.path.join(OUT, 'C49-telucis-epi.gabc'), 'w').write(epi)
+# Christmas (pp. 38-39) and Epiphany (pp. 42-43): the melody of A solis ortus (Antiph. 1933; Completorium 1911 pp. 41-44 the same).
+# Read again on the pages of 1949 and 1911 on 23 Dec 2026: the older transcription had 'tér' and the third line wrong. The extra
+# syllables ('Qui ap-', 'tre et') have a note of their own in both books.
+NAT = [['d', 'e', 'f', 'gh', 'd', 'e!fg', 'fe', 'e'], ['g', 'hj', 'j', 'ji', 'hg', 'hi', 'i', 'i'], ['h', 'h!jk', 'j', 'ji', 'hg', 'h', 'gf', 'ed!f!gh'], ['d', 'e', 'f', 'gh', 'gf', 'g', 'fe', 'e']]
+def nat_tune(key, qui, pages):
+    G3 = "Gló-ri-a ti-bi, Dó-mi-ne, %s Cum Pa-tre et San-cto Spí-ri-tu, In sem-pi-tér-na sǽ-cu-la." % qui
+    out = []
+    for si, st in enumerate([S1, S2, G3]):
+        syl = [x + (' ' if i == len(w.split('-')) - 1 else '') for w in st.split() for i, x in enumerate(w.split('-'))]
+        L = [list(l) for l in NAT]
+        if si == 2:
+            if key == 'epi': L[1].insert(1, 'g')
+            L[2].insert(3, 'j')
+        assert len(syl) == sum(map(len, L)), (key, si, len(syl)); it = iter(syl); t = []
+        for li, l in enumerate(L):
+            for n in l: x = next(it); t.append(x.rstrip() + '(' + n + ')' + (' ' if x.endswith(' ') else ''))
+            t.append(['(::) ', '(:) ', '(;) ', '(::) '][li])
+        out.append(('%d. ' % (si + 1) if si else '') + ''.join(t).strip())
+    open(os.path.join(OUT, 'C49-telucis-%s.gabc' % key), 'w', encoding='utf-8').write('name: Te lucis ante terminum;\noffice-part: Hymnus;\nmode: 4;\nbook: Completorium O.P. (Suarez, 1949), %s (transcribed from the page);\n%%%%\n(c4) ' % pages + ' '.join(out) + ' A(efe)men.(de) (::)\n')
+nat_tune('nat', 'Qui na-tus es de Vír-gi-ne,', 'pp. 38-39: In Nativitate Domini')
+nat_tune('epi', 'Qui ap-pa-ru-í-sti hó-di-e,', 'pp. 42-43: In Epiphania Domini')
 print('ok')
