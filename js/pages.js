@@ -318,6 +318,7 @@
     });
     var keepLang = el('div', {hidden: ''}); if (segLang) keepLang.appendChild(segLang); if (rdBox) keepLang.appendChild(rdBox.closest('label') || rdBox);
     var chantRow = pair('Chant', chant, 'Off', 'On');
+    var jdRow = pair('Chant style', d.getElementById('j62'), 'Later books', '1862 (Jandel)');
     var hyRow = pair('Hymn in notes', d.getElementById('allHy'), 'First verse', 'Every verse');
     var psRow = pair('Psalms in notes', d.getElementById('allPs'), 'First verse', 'Every verse');
     var prRow = pair('Priest or deacon', priest, 'Not present', 'Presiding');
@@ -332,14 +333,14 @@
       var r09 = riteSel && riteSel.value === '1909', lang = segVal(segLang, 'tap'), ch = !!(chant && chant.checked);
       var now = lang === 'tap' && rdBox && rdBox.checked ? 'read' : lang;
       Array.prototype.forEach.call(lang4.children, function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === now ? 'true' : 'false'); });
-      [hyRow, psRow].forEach(function (x) { if (x) x.style.display = ch ? '' : 'none'; });
+      [jdRow, hyRow, psRow].forEach(function (x) { if (x) x.style.display = ch ? '' : 'none'; });
       syncBrev();
     }
     var body = el('div', {class: 'tm-body'}, [
       el('section', {class: 'grp grp-plain grp-one'}, [el('div', {class: 'gp-card'}, [
         flat('Breviary', [brevSeg]),
         segLang ? flat('Language', [lang4, keepLang]) : null,
-        chantRow, hyRow, psRow, prRow, alRow, nxRow, frRow].filter(Boolean))]),
+        chantRow, jdRow, hyRow, psRow, prRow, alRow, nxRow, frRow].filter(Boolean))]),
       group('', [
         row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
     ].filter(Boolean));

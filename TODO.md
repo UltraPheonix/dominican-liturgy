@@ -454,7 +454,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off).
 - [ ] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group in about 60 places, and the small bars left out; the PDFs are exact (text and rows).
 - [ ] gabc/op-hy-sacris-solemniis is the ROMAN melody ("the Dominican one not being on GregoBase"): put the Order's in its place (Processionarium / Antiphonary 1933) or take it out of the Library.
-- [ ] SWITCH FOR THE NOTATION OF 1862 (Jandel: long, square, diamond), asked by a visitor and by Joseph, 23 Dec 2026: the pieces of 1862 with their tails as printed, offered beside the later books' notes, in the Office's Settings.
+- [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).
+- [ ] The notation of 1862 in the booklets and in the Library; the last doubtful tails (about 1 in 100).
+- [ ] ASK JOSEPH: the chants of the later books drawn in the 1862 style by that book's rule, each with a line that says so (asked 23 Dec 2026, 20:08, no answer yet).
 - [x] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer). Done, v644 (July on with the days of July).
 - [x] O sacrum convivium of the Office (op/7187): the flat of the page (Antiphonary 1862 t. II p. 221) stands again at its seven notes: v648.
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
