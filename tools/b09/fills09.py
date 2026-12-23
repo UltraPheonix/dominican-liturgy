@@ -49,21 +49,26 @@ def take(live, build):
             if got: F[key] = {'day': q[0], 'gaps': got}; n += 1
             else: left.append(f[-10:-5] + ' ' + key)
     json.dump(F, open(FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True); print('taken', n, 'filed', len(F), 'left', len(left)); print('\n'.join(left[:80]))
+x_new = lambda A, la: '\n'.join(A) != la
 def put(tree, a='0', b='9'):
-    C, FS = load(tree); F = json.load(open(FILE, encoding='utf-8')); n = 0
+    C, FS = load(tree); F = json.load(open(FILE, encoding='utf-8')); n = 0; R3 = os.path.join(HERE, 'fix', 'fills_r3.json')      # fills_r3.json: the pieces of 22 Dec 2026 (gaps09, read again by revgaps)
+    if FILE.endswith('fills_r2.json') and os.path.exists(R3): F.update(json.load(open(R3, encoding='utf-8')))
     for f in FS:
         ds = f[-15:-5].replace('/', '-')
         if not a <= ds <= b: continue
         D = json.load(open(f, encoding='utf-8')); B = D.setdefault('b', {}); ch = False
         for h, head, k, r, la, en in list(rows(D, C)):
             q = F.get('%s|%s|%s|%d' % (who(D, f, head), h, head, k)) if GAP in la else None
-            if not q: continue
+            if not q or q.get('only', ds) != ds: continue      # 'only': a text that belongs to the day (Scripture of the feria, homily of the Sunday), not to the feast
             A, E = la.split('\n'), en.split('\n'); same = len(A) == len(E); G = [i for i, x in enumerate(A) if GAP in x]
             for j in reversed(range(len(G))):
                 g = q['gaps'].get(str(j))
                 if not g: continue
                 A[G[j]:G[j] + 1] = [acc09.acc(x) for x in g[0]]
                 if same: E[G[j]:G[j] + 1] = g[1] or ['English in preparation'] * len(g[0])
+            if q.get('end') and x_new(A, la):      # 'end': the antiphon said again after its canticle
+                A += q['end'][0]
+                if same: E += q['end'][1]
             x, y = '\n'.join(A), '\n'.join(E) if same else en
             if x == la: continue
             r[:] = [hid(x), hid('en' + y)]; B[r[0]] = x; B[r[1]] = y; n += 1; ch = True

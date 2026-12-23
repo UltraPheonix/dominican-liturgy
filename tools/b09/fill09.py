@@ -16,7 +16,7 @@ EV = re.compile(r'(?i)(?:L[eé]ctio sancti Evang[eé]lii )?sec[uú]ndum (Matth[�
 NAME = {'matthaeum': 'Matthæum', 'marcum': 'Marcum', 'lucam': 'Lucam', 'ioannem': 'Joánnem'}
 def titles(day): return [t.split(' ~ ')[0] for t in day.get('t') or []]
 def same(a, b):
-    a, b = (re.sub(r'\b(s|ss|b|bb|ord|praed|op|conf\w*|virg\w*|mart\w*|episc?\w*|et|totum|duplex|simplex|oratio|soc\w*)\b', ' ', K(x)).split() for x in (a, b))
+    a, b = (re.sub(r'\b(s|ss|b|bb|ord|praed|op|conf\w*|virg\w*|mart\w*|ep|episc?\w*|et|eccl|doct|papae|pp|abb\w*|vid\w*|totum|dup\w*|simplex|oratio|soc\w*)\b', ' ', K(x)).split() for x in (a, b))
     return bool(a and b) and sum(1 for w in a if difflib.get_close_matches(w, b, 1, 0.8)) >= max(1, len(a) * 0.6)
 GOS = json.load(open(os.path.join(HERE, 'read09', 'gospels1909.json'), encoding='utf-8'))          # the Gospels as the 1909 book heads them: their first words -> [[Evangelist, chapter, vol., scan]]
 def heading(t):
@@ -129,6 +129,7 @@ def paschal(date, day, G, st, seen):
             if len(L) > 1 and re.search(r'Beata Maria|Beáta María', L[0] + L[1]): continue
             N = []
             for k, x in enumerate(L):
+                if x.startswith('<r>℣') and 'Glória Patri' not in x and any('Glória Patri' in y for y in L[k + 1:k + 4]) and any(y.startswith('<r>℟') and '*' in y for y in L[:k]): N.append((x, k)); continue      # the Verse of a responsory, long or short, has no Allelúia: only the Responsories, Antiphons and Versicles 'in fine' (vol. 1 p. 508, pdf 594; p. 1037, pdf 1123: 'V. Ideóque quod nascétur ex te Sanctum vocábitur Fílius Dei. — Spíritus sanctus.')
                 if x.startswith('<r>℣') and not (k + 1 < len(L) and L[k + 1].startswith('<r>℟') and len(x) < 110) or x.startswith('<r>℟') and not (k and L[k - 1].startswith('<r>℣') and len(L[k - 1]) < 110 and len(x) < 110): N.append((x, k)); continue          # the verse of a responsory
                 if re.match(r'^<r>(Ant|℣|℟)\.</r> ', x) and not re.search('allel[uú]', x, re.I) and not ORDV.search(x) and '*' not in x and 'præparatione' not in x:
                     y = re.sub(r'\s*[.:;,]?\s*$', '', x) + ', allelúia.'; seen[y[:70]] += 1; N.append((y, None))

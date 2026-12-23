@@ -635,8 +635,14 @@
     var vs = shape(verses(t), false), g = '(f3) ';
     vs.forEach(function (v, vi) {
       var lastV = vi === vs.length - 1, q = v[v.length - 1].p === '?';
+      // the end of the reading has two parts with a short pause, and the second "takes in few words" (p. 418, 6°; p. 426): a last member
+      // of four words or fewer after a colon or semicolon is itself the second part, and the member before it the first
+      // (…quasi quátuor míllia: et dimísit eos.); before, the first part was lost or both stood in those few words (23 Dec 2026)
+      var two = !EN && lastV && !q && v.length > 1 && v[v.length - 1].t.trim().split(/\s+/).length <= 4;
       v.forEach(function (m, mi) {
+        if (two && mi === v.length - 2) { g += part1(m.t) + ' (,) '; return; }
         if (mi < v.length - 1) { g += medE(m.t) + ' (;) '; return; }
+        if (two) { g += conclusion2(m.t) + ' (::)'; return; }
         if (q) g += questE(m.t) + (lastV ? ' (::)' : ' (:) ');
         else if (lastV) g += finalE(m.t) + ' (::)';
         else g += (gospel ? semiL(m.t) : termE(m.t)) + ' (:) ';

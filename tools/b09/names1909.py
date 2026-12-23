@@ -61,7 +61,7 @@ def names(title):
     m = re.search(r'(?:^|\s)(SS?|BB?)\.\s+(.*)$', t)
     if not m: return []
     body = m.group(2)
-    if re.match(r'(?:\w\.|Angel|Corón|Nómin|Salvat|Michaél|Gabriél|Raphaél|Ómnium|Innocéntium|Stigmat|Cordis|Trinit)', body): return []
+    if re.match(r'(?:\w\.|Angel(?!æ )|Corón|Nómin|Salvat|Michaél|Gabriél|Raphaél|Ómnium|Innocéntium|Stigmat|Cordis|Trinit)', body): return []
     r = RANK.search(' ' + body)
     head = (' ' + body)[:r.start()].strip() if r else body
     tail = (' ' + body)[r.start():] if r else ''

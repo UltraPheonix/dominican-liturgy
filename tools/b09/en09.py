@@ -7,7 +7,10 @@ import glob, hashlib, json, os, re
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); D9 = os.environ.get('D9') or R + '/data/office1909'
 T = dict({k: v for k, v in json.load(open(R + '/tools/b09/fix/r2_rules.json', encoding='utf-8')).get('_en', {}).items() if k != '_about'}, **json.load(open(R + '/tools/b09/fix/en_lines09.json', encoding='utf-8'))['lines'])      # the lines the rules of the second round add, then the corrections
 U = json.load(open(R + '/tools/b09/fix/r2_rules.json', encoding='utf-8')).get('_en_fill', {})      # only where the line stands without English
-import sys; sys.path.insert(0, R + '/tools/b09'); import acc09
+import sys; sys.path.insert(0, R + '/tools/b09'); import acc09, finish09, obitus09
+for _l, _e, _n, _p in obitus09.OBITS.values(): T.setdefault(_l, _e); T.setdefault('Item ' + _l, 'Also ' + _e[0].lower() + _e[1:])      # the Obits of the Masters at Prime (vol. 1 pp. xxxiv-xxxvj)
+for _l, _e in obitus09.ANNIV.items(): T.setdefault(_l, _e)
+TT = {k: v for k, v in finish09.TT.items()}
 T = {acc09.acc(k): v for k, v in T.items()}; U = {acc09.acc(k): v for k, v in U.items()}      # the keys as the texts stand after acc09.py
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 EV = {'Matthæum': 'Matthew', 'Matthǽum': 'Matthew', 'Marcum': 'Mark', 'Lucam': 'Luke', 'Joánnem': 'John'}
@@ -22,6 +25,10 @@ def english(x, y):
     if t in U and 'English in preparation' in y: return a + U[t] + z
     m = re.match(r'^Secúndum (Matth[æǽ]um|Marcum|Lucam|Joánnem)\. Cap\. (\d+)\.$', t)
     if m and re.search(r'Sec[uú]ndum|English in prep', y): return '%sAccording to %s. Chapter %s%s' % (a, EV[m.group(1)], m.group(2), z)
+    # 'A capítulo de sequénti: ...', the note at the divided Vespers, stood in Latin in the English column
+    m = re.match(r'^A capítulo de sequénti: (.*?)( \(translatum\))?\.$', t)
+    if m: return a + 'From the chapter, of the following: %s%s.' % (re.sub(r'^the ', 'the ', finish09.title_en(m.group(1)) or finish09.title_en(m.group(1) + '.') or m.group(1)), ' (transferred)' if m.group(2) else '') + z
+    if t == 'A capítulo de Dominica.': return a + 'From the chapter, of the Sunday.' + z
     m = re.match(r'^(Martyrologium Ordinis Prædicatorum, 1890|Constitutiones, in Martyrologio O\.P\. 1890)([:,] (?:IA copy )?pdf .*)$', t)          # the source line under the Martyrology and the Constitutions
     if m: return a + ('Martyrology of the Order of Preachers, 1890' if m.group(1)[0] == 'M' else 'Constitutions, in the Martyrology O.P. 1890') + m.group(2) + z
     if t == 'Deo grátias.' and y == x: return a + 'Thanks be to God.' + z

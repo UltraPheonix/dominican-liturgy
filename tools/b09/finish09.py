@@ -158,6 +158,14 @@ def reopen(t):
         m = re.search(r'(?<=[.:;,!?] )' + a + US9, t)
         if m: return t[:m.start()] + (b or ('Per eúmdem' if m.group(2) else 'Per Dóminum')) + (' in unitáte ejúsdem' if m.group(m.lastindex or 0) == 'ejúsdem ' else '') + '.'
     return t
+# the heading of a Memoria that stands bare as 'Memoria' says of whom it is, by the first words of its antiphon (second reader, 22 Dec. 2026)
+MEMHD9 = [('Vidéntes stellam Magi|Fontes aquárum', 'de Octava Epiphaniæ', 'of the Octave of the Epiphany'), ('Regína cæli lætáre|Beáta Dei Génitrix María', 'B. Maríæ Vírginis', 'of the Blessed Virgin Mary'),
+          ('Cum vénerit Paráclitus, quem|Hæc locútus sum vobis', 'Domínicæ infra Octavam Ascensiónis', 'of the Sunday within the Octave of the Ascension'),
+          ('Benedícta sit creátrix|Te Deum Patrem ingénitum', 'de Octava SS. Trinitátis', 'of the Octave of the Most Holy Trinity'), ('Homo quidam fecit|Exi cito in platéas', 'Domínicæ', 'of the Sunday'),
+          ('Petre amas me', 'S. Petri Apóstoli', 'of Saint Peter the Apostle'), ('Tu principátum tenes', 'S. Stéphani Protomártyris', 'of Saint Stephen the first Martyr'),
+          ('Nésciens Mater Virgo|Gaudeámus omnes fidéles', 'de Nativitáte Dómini', 'of the Nativity of the Lord'), ('Hic est vere Martyr', 'S. Thomæ Epíscopi et Mártyris', 'of Saint Thomas, Bishop and Martyr'),
+          ('Erant Joseph et María', 'Domínicæ infra Octavam Nativitátis', 'of the Sunday within the Octave of the Nativity')]
+MEMHD9 += [('Qui exáltat húmiles Pium', 'S. Pii Quinti Papæ et Conf. O.P.', 'of Saint Pius V, Pope and Confessor, O.P.')]
 def parts(L):
     """a piece that holds several (lesson and responsory; chapter, responsory and versicle) in its parts, as in the 1954 Office"""
     L = [x if not re.match(r'^<h>(?:Lectio|Responsorium) [ivx]+</h>$', x[0]) else (re.sub(r'i</h>$', 'j</h>', x[0]), x[1]) for x in L]
@@ -167,6 +175,11 @@ def parts(L):
         q = mem_title(m.group(1))
         if q: L[:2] = [('<h>%s</h>' % q[0], '<h>%s</h>' % q[1])]
         else: NOT[m.group(1)] += 1
+    if L and L[0][0] == '<h>Memoria</h>':
+        an = next((re.sub(r'</?c>', '', x[0])[len('<r>Ant.</r> '):] for x in L if x[0].startswith('<r>Ant.</r> ')), ''); x = next((x for x in MEMHD9 if re.match(x[0], an)), None)
+        if x:
+            if m and re.match(r'Dominica infra|Ad Memoriam|S\. |Memoria de', m.group(1)): L = [L[0]] + L[2:]      # the old heading, said whole in the new one
+            L[0] = ('<h>Memoria %s</h>' % x[1], '<h>Commemoration %s</h>' % x[2])
     out = [[]]; h = plain(L[0][0]) if L else ''
     if h in ('capitulum responsorium versus', 'capitulum hymnus versus', 'responsorium versus'):
         L[0] = ('<h>Capitulum</h>', '<h>Chapter</h>') if h.startswith('cap') else L[0]
@@ -183,6 +196,8 @@ def parts(L):
         while x and not x[0][0].strip(): x.pop(0)
         while x and not x[-1][0].strip(): x.pop()
     return [x for x in out if x]
+import lit09
+class Own(list): pass
 def main():
     check = '--check' in sys.argv; verb = '-v' in sys.argv; base = os.environ.get('F9_BASE') or R + '/data/office1909'
     C = json.load(open(base + '/common.json', encoding='utf-8')); W = collections.Counter()
@@ -211,10 +226,11 @@ def main():
                     A, E = a.split('\n'), b.split('\n')
                     if len(A) != len(E): st['pieces whose English had other lines'] += 1; E = E + [''] * (len(A) - len(E)) if len(E) < len(A) and False else ['' if not x.startswith('§') else x for x in A]
                     E = [y if y.startswith('§') or not x.startswith('§') else x for x, y in zip(A, E)]
-                    seen[ky] = parts(cell([(x, y) for x, y in zip(A, E)], h, lambda *w: W.update([w])))
+                    if A[0] in lit09.HEADS or A[0].startswith('<h>Psalmus 129. De prof') or (h == 'Prima' and A[0].endswith('A porta ínferi.')): seen[ky] = [Own(zip(A, E))]      # whole texts with their own English and endings: left as they are
+                    else: seen[ky] = parts(cell([(x, y) for x, y in zip(A, E)], h, lambda *w: W.update([w])))
                 cells += seen[ky]
             # the prayers: first, between, last, up to each Conclusio
-            P = [(c, k) for c, L in enumerate(cells) for k in range(1, len(L)) if plain(L[k - 1][0]) == 'oremus' and not L[k][0].startswith('⟦') and plain(L[0][0]) != 'salve regina']
+            P = [(c, k) for c, L in enumerate(cells) for k in range(1, len(L)) if not isinstance(L, Own) and plain(L[k - 1][0]) == 'oremus' and not L[k][0].startswith('⟦') and plain(L[0][0]) != 'salve regina']
             sets = []
             for c, k in P:
                 if sets and not any(plain(cells[z][0][0]).startswith(('conclusio', 'ad pretiosa', 'commemoratio def')) for z in range(sets[-1][-1][0] + 1, c + 1)): sets[-1].append((c, k))
@@ -223,6 +239,8 @@ def main():
             rows2 = []
             for c, L in enumerate(cells):
                 sig = tuple((k, LONG[(c, k)]) for k in range(len(L)) if (c, k) in LONG); ky = (id(L), sig)
+                if ky not in done and isinstance(L, Own):
+                    la, en = '\n'.join(a for a, _ in L), '\n'.join(e for _, e in L); i, j = hid(la), hid('en' + en); N[i], N[j] = la, en; done[ky] = [i, j]
                 if ky not in done:
                     M = []
                     for k, (a, e) in enumerate(L):
@@ -264,6 +282,15 @@ def main():
                     if la == en: j = i
                     N[i], N[j] = la, en; done[ky] = [i, j]
                 rows2.append(done[ky])
+            if h == 'Completorium':      # Saturday: the Litany of Our Lady after the Salve Regína with its ℣. and prayer, 'Postea dicatur Antiphona ... de S. P. Dominico' (vol. 1 pp. 154, 156, pdf 240, 242)
+                i = next((i for i, r in enumerate(rows2) if N.get(r[0], '').startswith('<h>Litaniæ beatæ Mariæ Virginis</h>')), None)
+                if i:
+                    la, en = N[rows2[i - 1][0]], N[rows2[i - 1][1]]; a, b = '<n>De S. P. N. Dominico:</n>', '<n>Of our holy Father Dominic:</n>'
+                    assert la.startswith('<h>Salve Regina</h>') and la.count(a) == 1 and en.count(b) == 1, f
+                    P = []
+                    for l_, e_ in ((la.split(a)[0].rstrip(), en.split(b)[0].rstrip()), ('<h>De S. P. N. Dominico</h>' + la.split(a)[1], '<h>Of our holy Father Dominic</h>' + en.split(b)[1])):
+                        P.append([hid(l_), hid('en' + e_)]); N[P[-1][0]], N[P[-1][1]] = l_, e_
+                    rows2[i - 1:i + 1] = [P[0], rows2[i], P[1]]
             D['h'][h] = rows2
         D['b'] = {}
         if not check: json.dump(D, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
