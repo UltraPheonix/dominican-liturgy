@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..bfa44890 100644
+index a28a89d0..d61e57a4 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -179,7 +179,9 @@ def VTP(d, k):
@@ -2263,9 +2263,9 @@ index a28a89d0..bfa44890 100644
 +# the four Anniversaries of the dead, as the list 'Anniversaria Defunctorum in toto Ordine celebranda' announces them (vol. 1 pp. xxxiv-xxxvj, pdf 38-40), and on 4 February the
 +# Obitus of the Master that stands beside the first: {beginning of the calendar's title: (what the Lector says, its English, the Obitus' prayer said with it)}
 +ANNIV9 = {'Anniversárium Patrum': ('Anniversárium Patrum et Matrum. <n>Novem Lectiones.</n>\nItem Obitus venerábilis Fratris Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecúndi Magístri Ordinis.',
-+                                   'Anniversary of our Fathers and Mothers. <n>Nine lessons.</n>\nAlso the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.', True),
++                                   'Anniversary of the Fathers and Mothers. <n>Nine lessons.</n>\nAlso the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.', True),
 +          'Anniversárium sepult': ('Anniversárium ómnium sepultórum in Cœmetériis nostris. <n>Novem Lectiones.</n>', 'Anniversary of all who are buried in our cemeteries. <n>Nine lessons.</n>', False),
-+          'Anniversárium Famili': ('Anniversárium familiárium et benefactórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of the household and benefactors of our Order. <n>Nine lessons.</n>', False),
++          'Anniversárium Famili': ('Anniversárium familiárium et benefactórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of the familiars and benefactors of our Order. <n>Nine lessons.</n>', False),
 +          'Anniversárium Ómnium': ('Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of all the Brothers and Sisters of our Order. <n>Nine lessons.</n>', False)}
 +def annivmove9():
 +    """'Anniversarium quodlibet eo die, quo positum est in Breviario, debet celebrari : nisi in illo die occurrerit Dominica, aut festum de præcepto, vel Totum Duplex, quod ceteris ejusdem ritus in
@@ -376954,7 +376954,7 @@ index 8ae2d05f..deafc462 100644
  def main():
      n = 0; no = []
 diff --git a/tools/office/posture.py b/tools/office/posture.py
-index db78ff04..b0091cda 100644
+index db78ff04..81c0437f 100644
 --- a/tools/office/posture.py
 +++ b/tools/office/posture.py
 @@ -377,7 +377,10 @@ def day_(date, hour, cells, pr, rite, title=''):
@@ -376969,7 +376969,7 @@ index db78ff04..b0091cda 100644
              at(top, 'Prostrati usque ad ultimam orationem inclusive.' if pr else 'Genuflexi usque ad ultimam orationem inclusive.', 'All prostrate, to the last prayer inclusive.' if pr else 'All kneel, to the last prayer inclusive.', '675')
              at(top, 'Caput discooperiunt usque ad Sancta María, et ab Agnus Dei usque ad finem.', 'They uncover the head until Sancta María, and from Agnus Dei to the end.', '678')
          if mart and rite == '1909':                                       # the solemn lessons of the Martyrology of 1890; those of 1925: martyr54.py. The two rubrics of the book stand in the text
-@@ -508,6 +511,12 @@ def main():
+@@ -508,6 +511,13 @@ def main():
          nx = D.get((datetime.date.fromisoformat(date) + datetime.timedelta(1)).isoformat()); B = d.get('b') or {}; b2 = {}; k2 = {}; before = json.dumps(d, ensure_ascii=False, sort_keys=True)
          d0h = dict(d['h'])
          for hour, rows in d0h.items():
@@ -376977,6 +376977,7 @@ index db78ff04..b0091cda 100644
 +                for r in rows:
 +                    for i in r:
 +                        if i in B: b2[i] = B[i]
++                        elif i in C: new[i] = C[i]          # (1909: what an earlier step has put into common.json; it was lost here, the English of the prayers and of Lesson iv, 23 Dec 2026)
 +                        if i in (d.get('k') or {}): k2[i] = d['k'][i]
 +                continue
              cells = []; text = lambda h_: '\n'.join(B.get(r_[0], C.get(r_[0], '')) for r_ in d0h.get(h_, []))

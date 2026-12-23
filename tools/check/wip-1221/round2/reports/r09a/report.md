@@ -388,3 +388,13 @@ Delivery R4 (over origin/main v640): `bash R4/run_r4.sh TREE`, then tools/office
 Tested on a copy of v640: 52 headings, 12 sources of homilies, 12 headings of Gospels, 254 pieces with accents, 196 rubrics placed, none without place; posture.py changes nothing after it; qc_office: no new kind of fault, 5 marks "in præparatione" fewer (the one rubric "always shown" more is that of 24 June, the "Alleluia in one only" on 7 Jan is a misreading of a rubric); browser: Office of the Dead on 4 Feb and 12 July in both views, Lauds 12 and 13 July, Matins 21 and 24 June: no empty box, no mark left, the button "Office of the Dead" only on its days.
 Not done: the rubrics of rubrics09.json are still laid by the script, not by the generator.
 The whole year (23 Dec 2026 to 31 Dec 2027) built anew with the tools of R4 and set beside the finished days, line by line, without regard to accents and points: nothing differs but the verses of hymns that apply_la.py puts in order, 14 misprints of the machine that it corrects (3, 5, 12, 15, 20 March), and the three headings of 24 April (S. Corona spinea), now in fix/fills_r3.json.
+
+## R4 after the second reader (rev641), 23 December, commit in /tmp/wt-c1
+All rows of fixes.tsv that begin with B, seen on the pages named there (pdf 290-297 of vol. 2, 374, 375, 385, 389, 1480-1499 of vol. 1; Cæremoniale nn. 640, 1976-1978):
+- Office of the Dead: English whole on the five days, the day files equal to fix/defunctorum09.json letter by letter after the whole chain; the notes of the choir by nn. 640 (Anniversaries), 1976, 1977b, 1978c, 1978d; those of All Souls (nn. 1685, 1686) out; "familiars", "the gate of hell", "Canticum Ezechiæ Regis"; the prayers in the lead's exact English.
+- 3_add_rubrics.py: "<" (before a piece) and "piece||line" (inside a piece); a rubric laid by it is never taken for a place. 34 rubrics moved; 15 that belong to no day of 2027 stand in not_placed with the reason; 9 May out.
+- 20 June: the rubrics now come from the Sunday's own pages, vol. 2 pp. 208-215 (34 of them), not from vol. 1 pp. 298-303.
+- 15 January: the three lessons of 1 Corinthians 6 under their rubric (vol. 1 pp. 288-289), English Douay-Rheims.
+- "Novem Lectiones." a rubric on 9 Nov 2026 and 3 Feb 2027; 11 July, 5 Sept, 9 Nov 2027 come with their deliveries.
+The tools of the laying stand in tools/b09/lay (run_r4.sh).
+Not right in the reviewers' lists: 17 August "Máii" (rev09c row 91): the page prints the accent (vol. 2 p. 707, pdf 789, seen at 330 dpi).
