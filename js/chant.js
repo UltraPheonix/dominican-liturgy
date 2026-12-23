@@ -363,12 +363,14 @@
     var m;
     if (w === 'R') { m = /<sp>V\/?<\/sp>\.?|℣\.?|<i>=<\/i>/.exec(g); return m ? g.slice(0, m.index) : g; }
     if (w === 'g') {
-      m = /(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\(::\))?\s*Gl[óo]\(/.exec(g);
-      return m ? g.slice(0, m.index) + '(::)' : g;
+      m = /<sp>V\/?<\/sp>|℣|<i>=<\/i>/.exec(g); var vg = m ? m.index + m[0].length : 0;      // (a responsory may itself begin with "Glória", and so may its verse)
+      m = /(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\(::\))?\s*Gl[óo]\(/.exec(g.slice(vg + 40));
+      return m ? g.slice(0, vg + 40 + m.index) + '(::)' : g;
     }
     // "q": without the first word of the Glória Patri, printed after the verse (the whole of it follows in its own tone; or it is not sung)
     if (w === 'q') {
       m = /<sp>V\/?<\/sp>|℣|<i>=<\/i>/.exec(g); var v0 = m ? m.index + m[0].length : 0;
+      m = /^\.?\s*(?:\((?:::|:|;)?\))?\s*Gl[óo]\([^)]*\)\s*ri\([^)]*\)\s*a\(/.exec(g.slice(v0)); if (m) v0 += m[0].length;   // the verse itself begins "Glória in excélsis" (Christmas)
       m = /\s*(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\((?:::|z0?::?c?\d?)\))?\s*Gl[óo]\([^)]*\)\s*ri\([^)]*\)\s*a[.,…]*\(/.exec(g.slice(v0));
       return m ? g.slice(0, v0 + m.index) + ' (::)' : g;
     }

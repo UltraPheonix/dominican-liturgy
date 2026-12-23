@@ -42,7 +42,8 @@
         .concat(Object.keys(hymns).map(function (f) { return get('gabc/op-hyf-' + (f === 'pange-passio' ? '' : 'o') + f + '.gabc', 'hyf:' + f); }))).then(function () {
         names.forEach(function (h) { var H = got[h]; if (H && H.src && SRC.indexOf(H.src) < 0) SRC.push(H.src); });
         window.__bkOfficeSrc = SRC;
-        return {before: function (k) { if (draw(k, oh[0] || [], got, gabc, book)) k.section(book === 'priest' ? 'two' : 'one'); },   // (the Mass after it in its own columns)
+        var one = names.map(function (h) { return got[h]; }).filter(function (H) { return H && H.title; })[0] || {};   // the Office's own title, for a booklet of the Hours alone
+        return {title: one.title || '', rank: one.rank || '', before: function (k) { if (draw(k, oh[0] || [], got, gabc, book)) k.section(book === 'priest' ? 'two' : 'one'); },   // (the Mass after it in its own columns)
         after: function (k) { draw(k, oh[1] || [], got, gabc, book); }};
       });
     });

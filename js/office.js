@@ -779,7 +779,8 @@
   }
   var LABEL = {an: 'Ant.', hy: 'Hymn.', rb: 'R. br.', re: 'R.'};
   function chantDiv(g) {
-    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>';
+    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>' +
+      (/^r[eb]$/.test(g.kind) && chantMap[g.key] && chantMap[g.key][6] ? '<p class="o-note">' + esc(chantMap[g.key][6]) + '</p>' : '');
     if (g.gabc || g.ben) {
       if (g.ben === null) return '';
       if (g.ben && g.ben.id) return '<div class="chant o-chant" data-id="' + g.ben.id + '" data-mode="" data-tp="0" data-kind="ben"></div>';

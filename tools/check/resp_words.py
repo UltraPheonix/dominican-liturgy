@@ -16,8 +16,10 @@ def score(i):
     g = open(p, encoding='utf-8').read().split('%%')[-1]
     if len(q) > 1: g = re.sub(r'<i>\s*N\.?\s*</i>\.?', q[1], g)
     return g
-def words(g): return re.sub(r'<(?!sp)[^>]*>', '', re.sub(r'\([^)]*\)', '', g))
-def respond(g): return K(words(re.split(r'<sp>V/?</sp>\.?|<i>℣</i>\.?|℣\.?|<i>=</i>|Gl[óo]\(', g, maxsplit=1)[0]))
+def words(g):
+    g = re.sub(r'(<i>)?\s*(T\. ?P\.?|Temp\. ?(Pasch|Resurr)[a-z]*\.?|Ps\.|Cant\.)\s*(</i>)?\.?.*$', '', g, flags=re.S)      # the end in Eastertide, the psalm
+    return re.sub(r'<(?!sp)[^>]*>', '', re.sub(r'\([^)]*\)', '', g))
+def respond(g): return K(words(re.split(r'<sp>V/?</sp>\.?|<i>℣</i>\.?|℣\.?|<i>=</i>|(?<=\) )Gl[óo]\([^)]*\)ri\([^)]*\)a[,.]?\([^)]*\)(?=\s*(?:P[aá]|\(|\*|$))', g, maxsplit=1)[0]))
 bad = collections.OrderedDict(); n = 0
 for base in ('office', 'office1909'):
     C = json.load(open(W + 'data/%s/common.json' % base, encoding='utf-8')); C = C.get('b', C)
@@ -55,5 +57,5 @@ for x, d in bad.items():
         r = re.sub(r'^sp(r|v)', '', re.sub(r'(tpalleluia(alleluia)?|spgreatlcrosssp|spgrealtcrosssp)$', '', r)).replace('spgrealtcrosssp', '')
         r = re.sub(r'^(iesuchriste.*)(iesuchriste|iesu)$', r'\1', re.sub(r'^(inmanus.*)inmanus$', r'\1', r))
     e = ed(S(r), S(x[1]))
-    if e: R.append((e, len(d), d[0][:3], d[0][3][:150], x[2], r[:150]))
+    if e: R.append((e, len(d), d[0][:3], d[0][3][:400], x[2], r[:400], 'noted' if len(M[x[0]]) > 6 and M[x[0]][6] else 'NOT NOTED'))
 for x in sorted(R, reverse=True): print(*x, sep=' | ')

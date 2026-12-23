@@ -1403,7 +1403,7 @@
   // ================================================================== covers, credits
   function cover() {
     var d = S.date, name = feastEnglish(), la = feastLatin();
-    if (ONLYOFF) return officeCover(d, name, la);
+    if (ONLYOFF) return OFF && OFF.title ? officeCover(d, OFF.title, OFF.rank) : officeCover(d, name, la);   // (the day of the Office, not that of the Mass: a feast of the Office may have the Mass of the Sunday)
     var band = el('div', {class: 'c-band'}, [el('div', {class: 'c-date', text: dateLine(d)}), el('div', {class: 'c-feast', text: name}),
       el('div', {class: 'c-la', text: la}), el('div', {class: 'c-rank', text: rankLine()})]);
     var kids = [];
@@ -1833,7 +1833,7 @@
         area.remove();
         if (!CHECK) held.forEach(function (x) { x[0].appendChild(x[1]); });
         // footers and contents
-        var foot = (ONLYOFF ? (BOOK === 'cong' ? 'The Divine Office · ' : 'Officium · ') : ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '')) + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
+        var foot = (ONLYOFF ? (BOOK === 'cong' ? 'The Divine Office · ' : 'Officium · ') : ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '')) + (ONLYOFF && OFF && OFF.title ? OFF.title : feastEnglish()) + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
         if (SHEET) foot = 'Dominican Rite · dominicanrite.com · ' + feastEnglish();
         pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, BIG ? [foot] : [foot, el('span', {class: 'dot', text: ' • '}), String(i + (SHEET ? 1 : 2))])); });
         // the Choir book layout: at the head of each page the part it is in (the last heading before or on it) and its number
