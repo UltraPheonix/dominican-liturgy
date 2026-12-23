@@ -638,7 +638,17 @@
     segs = segs.filter(function (g) { return !g.no && (chantMap[g.key] || g.file); });
     if (toneCtx && toneCtx.hour === 'Completorium') segs.forEach(function (g) {
       var tl = /^hytelucisanteterminum/.test(g.key) && teLucisTune(toneCtx, state.date);   // the key is the whole first strophe where the text has it on one line
-      if (tl) { g.file = 'C49-telucis-' + tl; g.mode = TLMODE[tl] || ''; }
+      if (tl) {
+        g.file = (/^(pas|pmt)$/.test(tl) ? 'C11' : 'C49') + '-telucis-' + tl; g.mode = TLMODE[tl] || '';
+        // the page's own words, strophe by strophe (the last strophes change with the feast), to the notes of the first
+        var ws = [[]];
+        lines.slice(g.s, g.e).forEach(function (l) {
+          var p = plain(l).trim();
+          if (!p) ws.push([]); else if (!/^<[rhn]>/.test(l.trim()) && !/^Amen\.?$/.test(p)) ws[ws.length - 1].push(l.trim());
+        });
+        ws = ws.filter(function (w) { return w.length; }).map(function (w) { return w.join('<br>'); });
+        if (ws.length > 2) { g.words = ws; g.own = tl === 'cc' && state.rite === '1909' ? 'next' : 'dup'; }
+      }
       if (g.key === 'rbinmanustuasdominecommendospiritummeum' && lentResp(curDay) === 'manusPass') { g.file = 'C49-inmanus-pass'; g.mode = '4'; g.kind = 'rb'; }
       if (g.kind === 'an' && g.key === 'alleluiaalleluiaalleluia') { g.file = '6913'; g.mode = '8'; }   // C49 p. 63 (Antiphonarium 1933)
       if (/^hyiesunostraredemptio/.test(g.key)) {   // Paschaltide hymn: stanzas 5-6 by period (C49 pp. 64-66)
@@ -680,8 +690,10 @@
     var n = String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae');
     return /B(eatae|\.) ?(M\. ?V\.|Mariae (V\.|Virg|~|$))|Mariae Virgin|Sanctae Mariae (in )?Sabbato|Immaculat|Septem Dolor|Rosarii|Nominis Mariae|Mariae ad Nives|Domus Lauretan/.test(n) && !/(Matris|Patris|Sponsi|Servorum) B\./.test(n);
   }
-  var TLMODE = {crc: '6', tom: '1', pb: '8', mm: '2', spd: '7', domtr: '7', mdol: '2', ros: '6', ang: '8', fra: '5', ter: '2', ck: '1', os: '1', alb: '8', adv: '4', sab: '8', dom: '8', fer: '8', i: '7', tdii: '4', td: '7', d: '3', sd: '8', nat: '4', epi: '4', hn: '4', hf: '2', tri: '1', cc: '8', scj: '1', bvma: '1', bvmb: '2'};
+  var TLMODE = {aug: '8', ber: '6', med: '8', pas: '1', pmt: '1', crc: '6', tom: '1', pb: '8', mm: '2', spd: '7', domtr: '7', mdol: '2', ros: '6', ang: '8', fra: '5', ter: '2', ck: '1', os: '1', alb: '8', adv: '4', sab: '8', dom: '8', fer: '8', i: '7', tdii: '4', td: '7', d: '3', sd: '8', nat: '4', epi: '4', hn: '4', hf: '2', tri: '1', cc: '8', scj: '1', bvma: '1', bvmb: '2'};
   function teLucisTune(ctx, date) {
+    // 1909: the tune is chosen by the Completorium of 1911 and stands in the day's file (tools/office/telucis09.py)
+    if (state.rite === '1909') return curDay && curDay.tl ? curDay.tl[0] : null;
     var t = ctx.title || '', y = date.getFullYear(), md = (date.getMonth() + 1) * 100 + date.getDate(), wd = date.getDay();
     var E = (function () { var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25),
       g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7,
@@ -698,18 +710,29 @@
     var hf = (function () { for (var k = 7; k <= 12; k++) if (new Date(y, 0, k).getDay() === 0) return k; return 12; })();
     if (/Nominis Jesu/.test(t) || md === 100 + hn || md === 100 + hn - 1) return 'hn';
     if (/Famili(æ|ae)/.test(t) || md === 100 + hf || md === 100 + hf - 1) return 'hf';
-    if (f >= 55 && f <= 58) return 'tri';                      // both Compline of Trinity Sunday, and Monday and Tuesday after
-    if (f >= 59 && f <= 66) return 'cc';                       // Corpus Christi and its octave
-    if (f >= 67 && f <= 75) return 'scj';                      // the Sacred Heart and its octave
+    // within the Octaves: 'si proprium ejusdem metri cantum habuerit, ipse quotidie cantetur, etiam in festis Sanctorum quae tono proprio
+    // caruerint, nisi I classis fuerint, aut nisi aliter notetur' (p. 17)
+    var first = /(^|[^I])I\.? classis/.test(t), upper = first || /(^|[^I])II\.? classis/.test(t), sunday = /^Dominica/.test(t);
     // the saints (pp. 83-117): the tune of the feast's own hymn
-    var SAINTS = [[/Catharin(æ|ae) de Ricci/, 'crc'], [/Thom(æ|ae) (de )?Aquin/, 'tom'], [/Pretiosissimi Sanguinis/, 'pb'], [/Mari(æ|ae) Magdalen/, 'mm'],
-                  [/Transfiguratione/, 'domtr'], [/(S\. P\. N\.|Sancti Patris Nostri) Dominici|S\. Dominici Confessoris|Translatione S\. P\. N\. Dominici/, 'spd'],
-                  [/Septem Dolor|Compassione/, 'mdol'], [/Rosarii/, 'ros'], [/Angelorum Custodum/, 'ang'], [/Christi Regis/, 'ck'],
-                  [/Omnium Sanctorum/, 'os'], [/Alberti Magni/, 'alb']];
+    var SAINTS = [[/Catharin(æ|ae) de Ric/, 'crc'], [/Thom(æ|ae) (de )?Aq/, 'tom'], [/Pretiosissimi Sanguinis/, 'pb'], [/Mari(æ|ae) Magdalen/, 'mm'],
+                  [/Transfiguratio/, 'domtr'], [/(S\. P\. N\.|Sancti Patris Nostri) Dominici|S\. Dominici Confessoris/, 'spd'],
+                  [/S\. P\. N?\.? ?Francisci/, 'fra'], [/Teresi(æ|ae) Virg/, 'ter'], [/^S\. Augustini Ep|Ros(æ|ae) a Lima/, 'aug'], [/Ludovici Bertrand/, 'ber'],
+                  [/Mediatric/, 'med'], [/Septem Dolor|Compassione/, 'mdol'], [/Rosarii/, 'ros'], [/Angelorum Custodum/, 'ang'], [/Christi Regis/, 'ck'],
+                  [/Omnium Sanctorum/, 'os'], [/Alberti Magni|Septem .*Fundator/, 'alb']];
     for (var si = 0; si < SAINTS.length; si++) if (SAINTS[si][0].test(t)) return SAINTS[si][1];
-    if (md === 1004 && /Francisci/.test(t)) return 'fra';
-    if (md === 1015 && /Teresi/.test(t)) return 'ter';
-    if (md >= 1101 && md <= 1108) return 'os';                    // through the octave of All Saints, saints' feasts included
+    if (first && f >= 59 && f <= 75 && /Joannis Bapt|Petri et Pauli/.test(t)) return 'i';      // pp. 94-95: their own tone, with the Octave's last strophe
+    if (f >= 55 && f <= 58) return 'tri';                      // both Compline of Trinity Sunday, and Monday and Tuesday after (p. 70)
+    if (f >= 59 && f <= 66) return 'cc';                       // Corpus Christi and its octave (p. 71)
+    if (f >= 67 && f <= 75 && !isMary(t)) return 'scj';        // the Sacred Heart and its octave (p. 72)
+    if (md >= 1101 && md <= 1108) return 'os';                 // through the octave of All Saints, saints' feasts included (p. 115)
+    if (md >= 803 && md <= 811 && !first) return 'spd';        // 'per totam Octavam S. P. N. Dominici, etiam in festis Sanctorum' (p. 98)
+    var ro = (function () { for (var k = 1; k <= 7; k++) if (new Date(y, 9, k).getDay() === 0) return k; return 7; })();
+    if (md >= 1000 + ro && md <= 1007 + ro && !first) return 'ros';
+    // the octaves of the Assumption and of the Immaculate Conception: 'Hymnus cantetur pro qualitate festi vel diei' (pp. 74-76), I and II
+    // class and the octave day one tone, the rest the other; 'nisi Vesperae praecedentes de Tempore fuerint in Sabbato vel in Dominica'
+    if ((md >= 815 && md <= 822 || md >= 1208 && md <= 1215) && !sunday) return upper || /Dies Octava/.test(t) ? 'bvma' : 'bvmb';
+    if (sunday && md >= 1208 && md <= 1215) return 'adv';
+    if (sunday && md >= 815 && md <= 822) return wd === 6 ? 'sab' : 'dom';
     // Christmastide (pp. 36-39: the Christmas tune with 'Gloria tibi, Domine, qui natus es de Virgine') from the eve;
     // Epiphany and its octave (pp. 42-44: the same tune, 'qui apparuisti hodie'), from the eve
     if (md >= 1224 || md <= 104) return 'nat';
@@ -730,7 +753,7 @@
   }
   var LABEL = {an: 'Ant.', hy: 'Hymn.', rb: 'R. br.', re: 'R.'};
   function chantDiv(g) {
-    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"></div>';
+    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>';
     if (g.gabc || g.ben) {
       if (g.ben === null) return '';
       if (g.ben && g.ben.id) return '<div class="chant o-chant" data-id="' + g.ben.id + '" data-mode="" data-tp="0" data-kind="ben"></div>';
@@ -748,7 +771,8 @@
     });
     Array.prototype.forEach.call(main.querySelectorAll('.o-chant[data-id]'), function (box) {
       OPChant.score(box.getAttribute('data-id'), getText).then(function (g) {
-        var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1';
+        var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1', ws = box.getAttribute('data-words');
+        if (ws && window.OPPsalm) g = OPChant.hymn(g, JSON.parse(ws), box.getAttribute('data-own')) || g;
         if (kind === 'st') {
           var sg = window.OPPsalm && OPChant.strophe(g, box.getAttribute('data-st1'), box.getAttribute('data-st'));
           if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true});
@@ -1260,7 +1284,7 @@
           }
           var segs = o.chant ? chantSegs(la.lines, la.head).map(function (g) {
             var m = chantMap && chantMap[g.key];
-            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (g.ben && g.ben.id) || (m && m[0]) || null, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? (g.tp === undefined ? true : !!g.tp) : !!(m && m[2]), gabc: g.gabc || (g.ben && !g.ben.id && g.ben.gabc) || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
+            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (g.ben && g.ben.id) || (m && m[0]) || null, words: g.words || null, own: g.own || null, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? (g.tp === undefined ? true : !!g.tp) : !!(m && m[2]), gabc: g.gabc || (g.ben && !g.ben.id && g.ben.gabc) || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
           }).filter(function (g) { return (g.file || g.gabc) && g.kind !== 'st'; }) : [];
           var kc = rite === '1954' && day.k && day.k[row[0]];
           return {head: la.head, headEn: en.head, la: la.lines, en: en.lines, segs: segs, cite: kc || ''};

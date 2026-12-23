@@ -8,4 +8,6 @@ python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
 python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"
 python3 tools/office/typo.py "$1"      # one typography (no space before : ;, æ and œ), last of all
 python3 tools/office/eve_titles.py "$1"      # which Office Vespers and Compline are of (tv)
+[ "$1" = 1954 ] && python3 tools/office/scj54.py      # the last strophe of the hymns in the Octave of the Sacred Heart (needs tv)
+[ "$1" = 1909 ] && python3 tools/office/telucis09.py   # the tune of Te lucis, by the Completorium of 1911 (needs tv)
 python3 tools/chant/pointing/pointing.py   # where the voice bends in the prayers (data/pointing.js); it lists prayers without a pointing

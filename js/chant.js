@@ -397,13 +397,15 @@
   // strophe(g, first, text): the notes of the first strophe (g, whose words are `first`) under the words of another one. Each line
   // must have as many sung syllables as the same line of the first, a vowel (or vowel + m) before a vowel being left out as in
   // the books (it is then printed small); otherwise null: nothing is stretched or squeezed.
-  function strophe(g, first, text) {
+  // own: the vowel left out has a note of its own, as the Completoria of 1911 and 1949 print it ('Cum Pa-tre et San-cto'): 'dup',
+  // the (first) note of the syllable it runs into; 'next', the two take their note and the one after (Corpus Christi, 1911 p. 86)
+  function strophe(g, first, text, own) {
     var P = window.OPPsalm, VW = /[aeiouyæœáéíóúýǽ]/i, clef = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0];
     var lines = function (t) { return String(t).split(/<br>\s*/).map(function (l) { return l.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); }).filter(Boolean); };
     var syl = function (l) { return P.analyse(l).map(function (s) { return {t: s.t, last: s.last, el: false}; }); };
     var elide = function (a, n) {                                   // n vowels to leave out
       for (var i = 0; i < a.length - 1 && n > 0; i++)
-        if (a[i].last && /[aeiouyæœáéíóúýǽ]m?$/i.test(a[i].t) && /^h?[aeiouyæœáéíóúýǽ]/i.test(a[i + 1].t)) { a[i].el = true; n--; }
+        if (a[i].last && /[aeiouyæœáéíóúýǽ]m?[,.;:]?$/i.test(a[i].t) && /^h?[aeiouyæœáéíóúýǽ]/i.test(a[i + 1].t)) { a[i].el = true; n--; }
       return n === 0;
     };
     // the notes: one group for each sung syllable, with the bar after it
@@ -423,18 +425,38 @@
     // the elisions of the first strophe
     for (var i = 0; i < F.length && tot > N.length; i++) { for (var q = 0; q < 4 && tot > N.length; q++) { var f2 = F[i].filter(function (s) { return s.el; }).length; F[i].forEach(function (s) { s.el = false; }); if (elide(F[i], f2 + 1)) tot--; else { F[i].forEach(function (s) { s.el = false; }); elide(F[i], f2); break; } } }
     if (tot !== N.length) return null;
-    var out = clef + ' ', k = 0;
+    var out = clef + ' ', k = 0, held = false;
     for (i = 0; i < L.length; i++) {
       var need = F[i].filter(function (s) { return !s.el; }).length;
       if (L[i].length < need || L[i].length > need && !elide(L[i], L[i].length - need)) return null;
       var pre = '';
       L[i].forEach(function (s) {
+        if (s.el && own) { out += s.t + '(' + (own === 'next' ? N[k].n : (/[a-m]/i.exec(N[k].n.replace(/[a-m][xy#]/g, '')) || [''])[0]) + ') '; if (own === 'next') { k++; held = true; } return; }
         if (s.el) { var v = /^(.*?)([aeiouyæœáéíóúýǽ]m?)$/i.exec(s.t); pre += v ? v[1] + '<i>' + v[2] + '</i> ' : s.t + ' '; return; }
-        out += pre + s.t + '(' + N[k].n + ')' + (s.last ? ' ' : '') + (N[k].bar ? N[k].bar + ' ' : ''); pre = ''; k++;
+        out += pre + s.t + '(' + N[k].n + ')' + (s.last ? ' ' : '') + (N[k].bar && !held ? N[k].bar + ' ' : ''); pre = ''; if (held) held = false; else k++;
       });
     }
     return out.replace(/\s+/g, ' ').replace(/(\((?:::|:|;|,)\d?\))?\s*$/, ' (::)');
   }
 
-  window.OPChant = {strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
+  // the whole hymn: the page's strophes, one after another, to the notes of the score's first strophe, and its Amen; null if one does not fit
+  function hymn(g, words, own) {
+    var c = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0], cut = g.search(/\s2\. /), one = cut > 0 ? g.slice(0, cut) : g, out = [],
+        am = /A\(([^()]*)\)\s*men\.?\(([^()]*)\)[^A]*$/.exec(g);
+    var top = 3 + 2 * (c.replace(/[^1-4]/g, '') - 1) + (/f/.test(c) ? 3 : -1), bs = [top - 7, top].filter(function (n) { return n >= 0 && n < 13; }).map(function (n) { return 'abcdefghijklm'.charAt(n); });   // the letters of B under this clef
+    for (var i = 0; i < words.length; i++) {
+      var s = strophe(one, words[0], words[i], own); if (!s) return null;
+      s = s.slice(s.indexOf(c) + c.length).trim();
+      // a strophe ended with a flat B: the first natural B of the next one says so (tools/chant/FLATS.md)
+      if (i) bs.forEach(function (l) {
+        var last = (out.join(' ').match(new RegExp(l + '[xy]', 'g')) || []).pop();
+var done = last !== l + 'x', at = new RegExp('[' + l + l.toUpperCase() + ']');
+        s = s.replace(/\(([^()]*)\)/g, function (all, n) { if (done || !at.test(n)) return all; done = true; return '(' + (new RegExp(l + '[xy]').test(n) ? n : n.replace(at, l + 'y$&')) + ')'; });
+      });
+      out.push((i ? (i + 1) + '. ' : '') + s);
+    }
+    return c + ' ' + out.join(' ') + (am ? ' A(' + am[1] + ')men.(' + am[2] + ') (::)' : '');
+  }
+
+  window.OPChant = {hymn: hymn, strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
 })();

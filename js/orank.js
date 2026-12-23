@@ -540,7 +540,7 @@
   function teLucis(cel, d) {
     if (cel.cls === 'TD1') return 'i';                                                    // ¶ I, p. 13
     if (cel.inSolOct && !/^(TD1)$/.test(cel.cls)) return cel.cls === 'OCTD' ? 'td' : 'd'; // pp. 17-18: within a solemn octave
-    if (cel.cls === 'TD2' || (cel.cls === 'TD' && APOST.test(cel.title))) return 'tdii';  // ¶ II, p. 14
+    if (cel.cls === 'TD2' || (cel.cls === 'TD' && APOST.test(cel.title) && !/^Dedicatio/.test(cel.title))) return 'tdii';  // ¶ II, p. 14 (the Dedication of the Apostles' basilicas is no feast of the Apostles)
     if (cel.cls === 'TD') return 'td';                                                    // ¶ III, p. 15
     if (cel.cls === 'D') return 'd';                                                      // ¶ IV, p. 16
     if (cel.cls === 'OCTD') return /solemn/.test(cel.grade) ? 'td' : 'd';                 // p. 18: octave days
