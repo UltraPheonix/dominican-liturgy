@@ -1,0 +1,130 @@
+live sections 9 new 27 gone: set()
+
+## ascensio live items 34 new 34
+   p:la | [Galilǽi] -> [Galilæi]
+  CHANT VIriGalilæi,quidadmiráminiaspicién | words same | square notes CHANGED [] -> [~] | flats/naturals 0 -> 0
+   p:la | [Galilǽi,] -> [Galilæi,]
+   p:la | [exterióre] -> [exteriórem]
+  CHANT OMnispulchritúdoDóminiexaltátaests | words same | square notes same | flats/naturals 5 -> 5
+  CHANT NONconturbéturcorvestrum,egovadoad | words same | square notes same | flats/naturals 8 -> 13
+  CHANT OREXglóriæ,Dóminevirtútum,quitrium | words same | square notes same | flats/naturals 1 -> 1
+   p:en | [prompting them,] -> [giving them the note,]
+  CHANT Orémus.Deus,cujusFíliusinaltacælór | words [quǽsumus,] -> [quæsumus,]; [sǽcula] -> [sæcula] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus,] -> [quæsumus,]; [sǽcula] -> [sæcula]
+   added: {}
+
+## corpus live items 62 new 66
+   p:en | [46 (above),] -> [46,]
+   p:en | [kept (Appendix,] -> [kept,]; [320).] -> [320.]
+  CHANT REspexitEliasadcaputsuumsubcineríc | words same | square notes CHANGED [/] -> [] | flats/naturals 1 -> 1
+  CHANT ACcepitJesuscálicem,postquamcenávi | words same | square notes same | flats/naturals 5 -> 5
+  CHANT Unuspanis,etunumcorpusmultisumus,* | words same | square notes same | flats/naturals 7 -> 7
+  CHANT Osacrumconvívium,inquoChristussúmi | words same | square notes same | flats/naturals 5 -> 10
+   p:en | [(the book prints this ending, p.] -> [(p.]
+   p:la | [quǽsumus,] -> [quæsumus,]; [sǽcula] -> [sæcula]
+   GONE p:en | Hymn, mode 3 (p. 55; the notes as in the Triduum O.P. 1927, pp. 72-74)
+  CHANT PangelinguagloriósiCórporismystéri | words same | square notes same | flats/naturals 14 -> 14
+   p:en | [Down in adoration falling,] -> [Therefore]; [us] -> [us, bowed low,]; [] -> [and]; [rite] -> [teaching]; [way] -> [place]; [new;] -> [new rite;]; [what] -> [for]; [senses fail to grasp.] -> [failing of the senses.]
+  CHANT PangelinguagloriósiCórporismystéri | words same | square notes same | flats/naturals 2 -> 2
+   GONE p:en | Hymn, mode 7 (pp. 57-59; the book prints all seven stanzas under the notes)
+  CHANT SAcrissolémniisjunctasintgáudia,Et | words [bibite.] -> [bíbite.]; [sacrificium] -> [sacrifícium]; [officium] -> [offícium]; [visita,] -> [vísita,] | square notes same | flats/naturals 4 -> 4
+   p:la | [bibite.] -> [bíbite.]; [sacrificium] -> [sacrifícium]; [officium] -> [offícium]; [visita,] -> [vísita,]
+   GONE p:en | Hymn, mode 8 (pp. 59-61; the book prints all six stanzas under the notes)
+  CHANT Verbumsupérnumpródiens,NecPatrisli | words [discipulis.] -> [discípulis.] | square notes same | flats/naturals 0 -> 0
+   p:la | [discipulis.] -> [discípulis.]
+   p:en | [61-65; the notes as in the Graduale O.P. 1950, p. 269)] -> [61-65)]
+  CHANT LaudaSionSalvatórem,laudaducemetpa | words [cœnæ,] -> [cenæ,]; [cœna] -> [cena] | square notes same | flats/naturals 3 -> 3
+   p:la | [coherédes] -> [cohærédes]
+  CHANT Oquamsuávisest,Dómine,Spíritustuus | words same | square notes same | flats/naturals 0 -> 0
+   added: {'p': 2, 'gabc': 2, 'p:en': 3}
+
+## purificatio live items 44 new 45
+  CHANT Lumenadrevelatiónemgéntium,etglóri | words same | square notes same | flats/naturals 0 -> 0
+   p:la | [Patri.] -> [Patri, et Fílio, et Spirítui sancto.]; [erat.] -> [erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]
+   p:en | [be.] -> [be to the Father, and to the Son, and to the Holy Ghost.]; [was.] -> [was in the beginning, and now, and always, and for ever and ever. Amen.]
+  CHANT Avegrátiaplena,DeiGénitrixVirgo:ex | words same | square notes same | flats/naturals 4 -> 5
+   p:la | [Lætáre tu,] -> [Lætáre, tu]
+  CHANT Adornathálamumtuum,Sion,etsúscipeR | words [] -> [Adorna]; [A dor na] -> [thálamum tuum,]; [thá la mum tu um,  Si on,] -> [Sion,]; [sús ci pe] -> [súscipe]; [Re gem] -> [Regem]; [Chri stum:] -> [Christum:]; [am plé cte re] -> [ampléctere]; [Ma | square notes CHANGED [] -> [f ~] | flats/naturals 0 -> 0
+   p:la | [génitum:] -> [génitum,]
+  CHANT ResponsumaccépitSímeonaSpíritusanc | words same | square notes same | flats/naturals 0 -> 0
+  CHANT HodiebeátaVirgoMaria,PúerumJesumpr | words same | square notes same | flats/naturals 0 -> 0
+   p:en | [prompting them,] -> [giving them the note,]
+  CHANT Orémus.Erúdi,quǽsumus,Dómine,plebe | words [quǽsumus,] -> [quæsumus,] | square notes same | flats/naturals 1 -> 1
+   p:la | [quǽsumus,] -> [quæsumus,]
+   added: {'p': 1}
+
+## salve live items 25 new 26
+  CHANT SalveRegína,Matermisericórdiæ:Vita | words same | square notes same | flats/naturals 3 -> 3
+   p:la | [exsílium] -> [exílium]
+   p:en | [holy] -> []; [mercy,] -> [mercy;]; [hope.] -> [hope, hail.]; [do] -> []; [poor banished] -> [exiled]; [Eve; to] -> [Eve. To]; [do] -> []; [send up our sighs,] -> [sigh,]; [valley] -> [vale]; [Turn then, most gracious] -> [Therefore, our]; [thine] -> [turn thou those merciful]; [mercy towards us; and] -> [thine upon us. And]; [our] -> []; [unto] -> []; [] -> [Jesus,]; [womb, Jesus.] -> [womb.]; [clement,] -> [merciful,]
+  CHANT Orémus.Concédenosfámulostuos,quǽsu | words [quǽsumus] -> [quæsumus] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus] -> [quæsumus]
+  CHANT OlumenEcclésiæ,Doctorveritátis,Ros | words same | square notes same | flats/naturals 5 -> 9
+  CHANT Orémus.Concéde,quǽsumusomnípotensD | words [quǽsumus] -> [quæsumus] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus] -> [quæsumus]
+   added: {'p': 1}
+
+## lauretanae live items 155 new 161
+   h3 | [chant: each invocation set to its formula as the book lines it up under the notes] -> [chant]
+  CHANT RegínaAngelórum,R/.orapronobis.Reg | words [] -> [in the Processionarium of 1930, p. 94: Regína sacratíssimi Rosárii,  R/. ora pro nobis.  Regína pacis,  R/. ora pro nobis.  Added] | square notes CHANGED [] -> [j j h i j j j h g f g h j]; [] -> [j j j j j h i j j h g f g h] | flats/naturals 0 -> 0
+  CHANT %"qui":itsnoteishiddeninthescanund | words [] -> [in our copy of 1913]; [is hidden in the scan] -> [lies]; [not transcribed. The top] -> [it is taken from the Processionarium O.P.]; [] -> [1930, p. 94, which prints]; [flat and of the pes on "D | square notes CHANGED [] -> [j]; [] -> [j]; [] -> [j] | flats/naturals 4 -> 5
+   h3 | [full (texts)] -> [Latin and English]
+  CHANT Inviolata,intáctaetcastaesMaría,Qu | words same | square notes same | flats/naturals 0 -> 0
+   p:la | [sǽcula.] -> [sæcula.]
+  CHANT Reginacælilætáre,allelúia:quiaquem | words same | square notes same | flats/naturals 5 -> 17
+  CHANT Orémus.Grátiamtuam,quǽsumusDómine, | words [quǽsumus] -> [quæsumus] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus] -> [quæsumus]
+   p:en | [His Resurrection.] -> [the resurrection.]
+   added: {'p:la': 3, 'p:en': 3}
+
+## rogationes live items 18 new 19
+  CHANT EXSURGE,Dómine,ádjuvanos:etlíberan | words same | square notes CHANGED [/] -> [] | flats/naturals 0 -> 0
+   p:la | [Patri.] -> [Patri, et Fílio, et Spirítui sancto.]; [erat.] -> [erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.]
+   p:en | [be.] -> [be to the Father, and to the Son, and to the Holy Ghost.]; [was.] -> [was in the beginning, and now, and always, and for ever and ever. Amen.]
+   added: {'p': 1}
+
+## litaniae live items 311 new 311
+   GONE h3 | Litaníæ in cantu (pp. 126-130)The Litany in chant: the invocations given as text in the book are set to the formula printed for their kind
+  CHANT Paterdecælis,Deus,miserérenobis.R/ | words same | square notes same | flats/naturals 0 -> 0
+  CHANT SancteJoánnesBaptísta,R/.Orapronob | words [Bartholomǽe,] -> [Bartholomæe,]; [Matthǽe,] -> [Matthæe,]; [Thaddǽe,] -> [Thaddæe,] | square notes same | flats/naturals 0 -> 0
+  CHANT Adamnatióneperpétua,R/.Líberanos,D | words [dǽmonum,] -> [dæmonum,] | square notes same | flats/naturals 1 -> 1
+   h3 | [full (texts)] -> [Latin and English]
+   p:la | [Bartholomǽe,] -> [Bartholomæe,]
+   p:la | [Matthǽe,] -> [Matthæe,]
+   p:la | [Thaddǽe,] -> [Thaddæe,]
+   p:la | [dǽmonum,] -> [dæmonum,]
+   added: {'h3': 1}
+
+## extraordinariae live items 59 new 68
+  CHANT Orémus.Concédenosfámulostuos,quǽsu | words [quǽsumus,] -> [quæsumus,] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus,] -> [quæsumus,]
+  CHANT V/.Ádjuvanos,Deussalutárisnoster.R | words [quǽsumus,] -> [quæsumus,] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus,] -> [quæsumus,]
+  CHANT V/.Exsúrge,Dómine,ádjuvanos.R/.Etl | words [quǽsumus,] -> [quæsumus,] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus,] -> [quæsumus,]
+  CHANT V/.OrémusproDóminoPapa.R/.Dóminusc | words [quǽsumus,] -> [quæsumus,] | square notes same | flats/naturals 0 -> 0
+   p:la | [quǽsumus,] -> [quæsumus,]
+  CHANT V/.Salvumfacservumtuum.R/.Deusmeus | words [Quǽsumus,] -> [Quæsumus,] | square notes same | flats/naturals 1 -> 1
+   p:la | [Quǽsumus,] -> [Quæsumus,]
+   added: {'p': 1, 'h3': 8}
+
+## defuncti live items 131 new 176
+   GONE p note | The words of the responsories are given here; their notes (Processionarium, pp. 245-262 and 285-288) are not yet typeset on this page. The stations follow the Processionarium, pp. 292-300; the Cæremoniale O.P. 1869 gives the same rite (nn. 1689-1693), and the Mass page shows this procession after th
+   p:la | [quǽsumus] -> [quæsumus]; [sǽculo] -> [sæculo]
+   p:en | [kinsfolk] -> [familiars]
+   p:la | [sǽculum] -> [sæculum]
+   p:la | [sǽcula] -> [sæcula]
+   p:la | [sǽculum] -> [sæculum]
+   p:la | [quǽsumus] -> [quæsumus]
+   p:la | [quǽsumus,] -> [quæsumus,]
+   p:en | [(Processionarium, p. 286.)] -> [(p. 286)]
+   p:en | [(Processionarium, p. 286.)] -> [(p. 286)]
+   p:la | [sǽculum] -> [sæculum]; [quǽsumus:] -> [quæsumus:]
+   p:en | [(Processionarium, p. 288.)] -> [(p. 288)]
+   p:en | [(Processionarium, p. 288.)] -> [(p. 288)]
+   p:en | [(Processionarium, p. 289.)] -> [(p. 289)]
+   p:la | [Responso Amen., Sacerdos et Ministri in Sacristiam vadant. Tunc, si Statio ista facta non fuerit in Choro, Conventu accedente ad Chorum, Cantor incipiat Ps. De profúndis., pag. 236., et] -> [Et]
+   p:en | [] -> [the]; [profundis (p. 236), and the friars continue it, ending it with Requiem. If they are far from the choir, the cantor begins the psalm Miserere mei Deus (p. 264) instead of De] -> []; [] -> [p. 236,]; [the same way. (Processionarium, pp. 291-292.)] -> [this way: (pp. 291-292)]
+   added: {'gabc': 42, 'p:la': 2, 'p:en': 2}
+
+changed or gone: 100
