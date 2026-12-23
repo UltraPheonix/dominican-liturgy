@@ -2671,7 +2671,7 @@ index 40fa24f3..1e2addae 100644
              K_ = t.split('\n'); j = next(k for k, x_ in enumerate(K_) if PREPG in x_); Y = y.split('\n')          # the lines of the cell; the Gospel in place of the gap
              put(d, r, G, [(x_, k) for k, x_ in enumerate(K_[:j])] + [(x_, None) for x_ in Y[j:len(Y) - (len(K_) - j - 1)]] + [(x_, j + 1 + k) for k, x_ in enumerate(K_[j + 1:])], st)
 diff --git a/tools/b09/finish09.py b/tools/b09/finish09.py
-index ce08eeb6..c42743de 100644
+index ce08eeb6..4d2325b3 100644
 --- a/tools/b09/finish09.py
 +++ b/tools/b09/finish09.py
 @@ -22,13 +22,14 @@ def from_cue(resp, cue):
@@ -2824,7 +2824,16 @@ index ce08eeb6..c42743de 100644
                              if x: a, e = fl + x[0], fl + x[1]; st['endings'] += 1
                              if not (k + 1 < len(L) and plain(L[k + 1][0]) == 'amen') and F.FULL.search(body if not x else x[0]): M.append((a, e)); a, e = fl + F.AM[0], fl + F.AM[1]
                          M.append((a, e))
-@@ -236,6 +282,15 @@ def main():
+@@ -228,6 +274,8 @@ def main():
+                         if '✠' not in b and not b.startswith('§'): g = re.sub(r'(?<!\w)[✠✙+] ?', '', g)
+                         if re.match(r'^<r>(?:Ant\.|[℣℟])', b) and ' * ' not in b: g = g.replace(' * ', ' ')
+                         g = re.sub(r'\b([Aa])llel[uú][ij]{1,2}a\b', r'\1lleluia', g)
++                        b = re.sub(r'^(VIDI|POTEST|SIGNA|FILI|DOMINUS|IN)(?= [a-zæ])', lambda m: {'DOMINUS': 'Dóminus'}.get(m.group(1), m.group(1).capitalize()), b)      # the first word after a drop capital, printed in capitals (S. Francis Xavier, S. Zedislava, vol. 1)
++                        if b.startswith('In illo témpore :'): b = b.replace(' :', ':').replace('discipulis', 'discípulis')
+                         Q.append((fl + b, fl + g if g.strip() else g))
+                     Q = F.en_resp(Q)
+                     while Q and not Q[0][0].strip(): Q.pop(0)
+@@ -236,6 +284,15 @@ def main():
                      if la == en: j = i
                      N[i], N[j] = la, en; done[ky] = [i, j]
                  rows2.append(done[ky])
