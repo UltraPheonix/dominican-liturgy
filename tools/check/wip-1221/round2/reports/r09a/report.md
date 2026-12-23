@@ -368,3 +368,23 @@ Browser for the rubrics: 9 days, 3 groups, problems 0; in the normal view they d
 2. Which Simplex feasts give up their day when Duplex feasts find no free day (§ XXIV n. 17).
 3. The Office of the Dead on the four Anniversaries in the 1909 Office (4 Feb, 12 July, 6 Sept, 10 Nov).
 4. Whether the 637 directions that only name a piece or its page shall also be printed on the days.
+
+## R4: the second reader's rows (rev09c, part A), and the Office of the Dead (23 December 2026)
+
+| finding | § and page | file | dates |
+|---|---|---|---|
+| S. Francis of Paula: lessons j-iij were Proverbs 4, which the page gives only "Tempore Quadragesimæ"; now 1 Kings 16, the Scripture of the feria, with its heading; the responsories stay those of the Common, since the page orders no others | vol. 1 p. 1042, pdf 1128 [img]; vol. 2 p. 226, pdf 308 [img]; § X nn. 5-8, pdf 45-46 [img] | r2_rules.json _noct1 (k: quad), _feria pt3-1; R4/4_june21.py | 21 June |
+| the same direction on other feasts: every feast that is kept in 2027 on another day than its own, and every "Tempore ..." or "In Quadragesima" over a Nocturn (vol. 1 pdf 1036, 1046, 1048, 1054, 1128, 1174; vol. 2 has none): no other is wrong | those pages | - | - |
+| accents wrongly put by the table: Maii (nine days), prædicent (3 June), Eadem (19 Aug), innumeraque (25 May), debitaque (19 July): taken back. 17 Aug prints "Máii" and keeps it (vol. 2 p. 707, pdf 789 [img]) | fixes.tsv rows 1-4 | r2_rules.json _accents; R4/heads.json undo | as named |
+| headings: S. Romuald, S. Hermenegild, S. Anthony; Gospel of 8 Sept; homily of S. Hilary "Congregátis ígitur" | vol. 1 pdf 978, 1174; vol. 2 pdf 609, 844, 1179 | r2_rules.json _heads, _homsrc; build.py GHEAD9; R4/heads.json | 7, 15 April, 13 June, 8 Sept, 11 July, 20 Oct, 6 Nov |
+| the source printed after the Father's name: the 21 days of fixes.tsv, and ten more found by a search of the whole year (27 Dec 2026, 26 and 27 Dec 2027, 13 Nov, 8, 9, 10, 13, 15, 21 Dec). 16 Oct (S. Bruno, vol. 2 pdf 565) prints none | each with its page in R4/heads.json, sources | r2_rules.json _homsrc | 34 places |
+| 24 June, lesson vij: no "In illo témpore:" | vol. 2 pdf 622 [img] | r2_rules.json, Natívitas S. Joánnis Baptístæ | 24 June |
+| Office of the Dead on the four Anniversaries, a section of its own after Compline; all rubrics of pp. 174*-193*; the prayers in the order of the page (for one dead; on every Anniversary; in the ordinary Office), what does not touch an Anniversary in "Full rubrics" | vol. 1 pp. 174*-193*, pdf 1480-1499 [img of 1480, 1481, 1483, 1484, 1487, 1492, 1497-1499 seen by me; the rest read by revgaps] | build.py dead9, finish09.py, fix/defunctorum09.json; R4/5_dead.py | 10 Nov 2026; 4 Feb, 12 July, 6 Sept, 10 Nov 2027 |
+| the notes "(Officium Defunctorum, in præparatione)" are out | - | build.py comm_eye9 | the same |
+| older English that came back with D2p2 and D2p3 (580 pieces, 155 days) replaced by the English that stood approved in the tree before | - | R4/1_en_keep.py | July to December |
+| 30 Dec 2027, Vespers: the antiphon of S. Silvester was not repeated after the Magnificat | vol. 1 p. 222, pdf 308, sends to his I Vespers | build.py (nat-1230); R4/6_small.py | 30 Dec 2027 |
+
+Order, over the tree with D2p1b and live0: keep a copy of data/office1909 (REF); lay D2p2 and D2p3; then `bash R4/run_all.sh TREE REF` (it takes the place of heads/ and rubrics/); then tools/office/posture.py 1909. A second run changes no text. The rows of rev09c on D2p2 come after it, or 1_en_keep.py would undo his English.
+Tested on a copy of /tmp/wt-b: 311 Gospels, none without heading; no homily without its printed source; Office of the Dead in the browser on 4 Feb and 12 July, both views, no empty box, no mark left; qc_office: the faults that are more than in the live tree are its own misreadings (De profúndis at Prime for the Obits; the lessons of the Prophets in November that end "Convertímini ad me", as the book has them; the marked Mass at Christmas Lauds).
+Not done: the rubrics of rubrics09.json are still laid by the script, not by the generator.
+The whole year (23 Dec 2026 to 31 Dec 2027) built anew with the tools of R4 and set beside the finished days, line by line, without regard to accents and points: nothing differs but the verses of hymns that apply_la.py puts in order, 14 misprints of the machine that it corrects (3, 5, 12, 15, 20 March), and the three headings of 24 April (S. Corona spinea), now in fix/fills_r3.json.

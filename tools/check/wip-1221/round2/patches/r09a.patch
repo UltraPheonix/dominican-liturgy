@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..49ebbdf0 100644
+index a28a89d0..bae14b3a 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -231,13 +231,13 @@ def inline_old(t):
@@ -977,6 +977,15 @@ index a28a89d0..49ebbdf0 100644
      if kk == 'nat-inv' and d.day == 10:     # nat-0110: B. Gundisalvi 'carebit j. Vesperis, de quibus fiet sola Memoria in ij. Vesperis Inventionis Domini'
          g_ = [c for c in ECAL.get(d + datetime.timedelta(days=1), []) if c['title'].startswith('B. Gundisálvi')]
          G_ = PFIX.get('B. Gundisálvi Conf. O.P.') or {}
+@@ -2683,7 +3038,7 @@ def vespers_compl9(d, ss, kk, e, w):
+         V = [lib_row('incipit', lambda t, l: laus(t, l, ss))] + psalm_rows([[109], [110], [111], [129], [131]], g9(VT9['nat-1225'], 'v2', 'ants'))
+         V.append(note9('Capitulum, Hymnus et quæ sequuntur de j. Vesperis S. Silvestri, ut die xxxj. Decembris notatum est.'))
+         V.append(P9('<h>Capitulum Hymnus Versus</h>\n' + ph9('Capitulum, Hymnus, Versus de j. Vesperis S. Silvestri')))
+-        V.append(gospel_row('m', None)); V.append(orblk9(None))
++        V.append(gospel_row('m', (PFIX.get('S. Silvéstri Papæ et Conf.') or {}).get('v1.magn'))); V.append(orblk9(None))      # 'Ad Magnificat Aña. Conféssor Dómini Silvéster', before and after the Canticle
+         V += [comm9(c) for c in g9(VT9['nat-0101'], 'v1', 'commem')[1:] if False] + [comm9(c) for c in vc]
+         V.append(conclusio9(False))
+     elif kk == 'nat-0101':
 @@ -2710,6 +3065,7 @@ def vespers_compl9(d, ss, kk, e, w):
          ps = psnums9(g9(F_, 'v2', 'psalms')) or [None] * 5
          single = g9(F_, 'v2', 'ant')
