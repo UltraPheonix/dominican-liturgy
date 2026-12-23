@@ -1,0 +1,84 @@
+/* Flats and naturals by the line, as the Order's books print them (js/flats.js; tools/chant/FLATS.md).
+   "Signum b molle ... Effectus autem ejusmodi signi se extendit usque ad finem lineæ, nisi prius ♮ quadro evictus fuerit"
+   (Processionarium O.P. 1913, De cantu; so also 1930): a flat holds to the end of the printed line, unless a natural takes it
+   away. exsurge follows the Roman use: there a flat ends at the next bar or word. On a screen the lines also fall elsewhere than
+   in the book. So the signs in our files say how every B sounds, and this file turns them into signs that are drawn only where
+   the line needs them: one flat before the first flat B of a line, one natural when the B is natural again on that line.
+   What sounds is not changed. A file in which some B could be read in both ways is left as it is. */
+(function () {
+  'use strict';
+  var X = window.exsurge; if (!X || !X.Gabc || X.Gabc.opFlats) return;
+  var CLEF = /^\s*([cf])(b?)(\d)\s*$/, NOTE = /^[a-mA-M]$/;
+  function height(c) { var y = 2 * (+c[3] - 1); return c[1] === 'c' ? y - 1 : y + 3; }          // of B, in half spaces; d = 0
+  function walk(gabc) {
+    var ok = true, flat = false, h = null, roman = {}, line = {}, first = true;
+    var out = gabc.replace(/([^()]*)\(([^()]*)\)/g, function (all, text, notes) {
+      var c = CLEF.exec(notes);
+      if (c) { h = c[2] ? null : height(c); roman = {}; line = {}; first = false; return all; }       // a flat at the clef: all is said
+      var t = text.replace(/<[^>]*>/g, '');
+      if (!first && /^\s/.test(t) && t.trim()) roman = {};
+      first = false;
+      if (/[cf]b?\d/.test(notes.replace(/[;,]\d/g, ''))) ok = false;                              // a clef among the notes: not touched
+      var parts = notes.split(/([\/ `,;:]+)/), i, p, q, k, g, at, made;
+      for (i = 0; i < parts.length; i++) {
+        p = parts[i];
+        if (!p) continue;
+        if (i % 2) { if (/[:;,]/.test(p)) roman = {}; continue; }
+        g = p.match(/\[[^\]]*\]|[a-m][xyXY#]|[a-mA-M]|[^]/g); made = {};
+        for (q = 0; q < g.length; q++) {
+          if (/^[a-m][xyXY]$/.test(g[q])) {
+            k = g[q].charAt(0); roman[k] = line[k] = g[q].charAt(1).toLowerCase(); made[k] = 1;
+            if (roman[k] === 'x') flat = true;
+            if (h !== null && (k.charCodeAt(0) - 100 - h) % 7 === 0) g[q] = k + g[q].charAt(1).toUpperCase();
+          } else if (NOTE.test(g[q])) {
+            k = g[q].toLowerCase();
+            if (h === null || (k.charCodeAt(0) - 100 - h) % 7) continue;
+            if ((roman[k] || 'y') !== (line[k] || 'y')) ok = false;
+            if (!made[k] && line[k]) {
+              for (at = 0; at < q && !NOTE.test(g[at]); at++) if (/^[a-m][XY]$/.test(g[at])) break;
+              g.splice(at, 0, k + line[k].toUpperCase()); q++;
+            }
+            made[k] = 1;
+          }
+        }
+        parts[i] = g.join('');
+      }
+      return text + '(' + parts.join('') + ')';
+    });
+    return ok && flat ? out : gabc;
+  }
+  function soft(gabc) {
+    if (typeof gabc !== 'string' || !/\([^()]*[a-m]x/.test(gabc)) return gabc;
+    var i = gabc.lastIndexOf('%%'), head = i < 0 ? '' : gabc.slice(0, i + 2);
+    try { return head + walk(gabc.slice(head.length)); } catch (e) { return gabc; }
+  }
+  // a long group is drawn as several neumes, and a line may end between two of them: each neume with a B has its own sign
+  function between(maps) {
+    var ref = null, key = false;
+    maps.forEach(function (m) {
+      var N = m.notations || [], i, j, n, k, t, s;
+      for (i = 0; i < N.length; i++) {
+        n = N[i];
+        if (n.isClef) { key = !!n.defaultAccidental; continue; }
+        if (n.isAccidental) { if (n.soft) ref = n; continue; }
+        if (!ref || key || !i || !n.notes || n.firstOfParentheses || N[i - 1].isAccidental) continue;
+        for (j = 0; j < n.notes.length; j++) {
+          k = n.notes[j]; t = k.pitch && k.pitch.step;
+          if (t !== X.Step.Ti && t !== X.Step.Te) continue;
+          s = new X.Accidental(k.staffPosition, t === X.Step.Te ? X.AccidentalType.Flat : X.AccidentalType.Natural, true);
+          s.pitch = ref.pitch; s.trailingSpace = ref.trailingSpace; s.sourceIndex = k.sourceIndex; s.sourceLength = 0;
+          N.splice(i, 0, s); i++;
+          break;
+        }
+      }
+    });
+    return maps;
+  }
+  var plain = X.Gabc.createMappingsFromSource;
+  X.Gabc.createMappingsFromSource = function (ctxt, source) {
+    var a = Array.prototype.slice.call(arguments); a[1] = soft(source);
+    var m = plain.apply(X.Gabc, a);
+    return a[1] === source ? m : between(m);
+  };
+  X.Gabc.opFlats = {soft: soft, between: between, plain: plain};
+})();

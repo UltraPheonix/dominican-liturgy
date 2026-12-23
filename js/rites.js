@@ -175,7 +175,7 @@
   }
   function libs() {   // what draws the notes, read when a rite with chant is opened
     var one = function (u) { return new Promise(function (ok, no) { var x = el('script', {src: u}); x.onload = ok; x.onerror = no; d.head.appendChild(x); }); };
-    return LIBS || (LIBS = (window.exsurge ? Promise.resolve() : one('js/exsurge.min.js')).then(function () { return window.OPPlay ? 0 : one('js/play.js'); }).then(function () { return window.OPChant ? 0 : one('js/chant.js'); }).catch(function (e) { LIBS = null; throw e; }));
+    return LIBS || (LIBS = (window.exsurge ? Promise.resolve() : one('js/exsurge.min.js')).then(function () { return one('js/flats.js'); }).then(function () { return window.OPPlay ? 0 : one('js/play.js'); }).then(function () { return window.OPChant ? 0 : one('js/chant.js'); }).catch(function (e) { LIBS = null; throw e; }));
   }
   function notes(b, k, o) {   // k: the score and its strophe or verse
     var q = k.split('.'), x = SC[q[0]], i = +(q[1] || 0), g = x.v[i]; if (!/^\([cf]/.test(g)) g = /^\([cf]b?\d\)/.exec(x.v[0])[0] + ' ' + g;

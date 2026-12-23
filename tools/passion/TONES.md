@@ -317,3 +317,5 @@ the book names) decide which printed shape is the rule. No note comes from the T
 ## Measuring helpers (used above)
 - notes: `python3 tools/handoff/scratch/omr/notes.py PAGE.png x0,y0,x1,y1` (prints staff line y's and x:letter)
 - text extents: tools/passion/words.py PAGE.png x0,y0,x1,y1 GAP OFFSET (x-extent of each printed word/syllable)
+
+After gen_passion: `python3 tools/chant/flats_cadence.py --write` (the flat holds over the words of a cadence; tools/chant/FLATS.md).
