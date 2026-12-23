@@ -2,7 +2,7 @@ import pymupdf,glob,re,sys,json,unicodedata
 v,a,b=sys.argv[1],int(sys.argv[2]),int(sys.argv[3])
 d=pymupdf.open(glob.glob('/mnt/user-data/uploads/black-and-white version/*%s*'%{'1':'prior','2':'posterior'}[v])[0])
 fo=lambda s:re.sub('[^a-z]','',''.join(c for c in unicodedata.normalize('NFD',s.lower().replace('æ','ae').replace('œ','oe').replace('j','i').replace('v','u')) if not unicodedata.combining(c)))
-B='/tmp/wt-c1/data/office1909'; S=[]
+B='/tmp/wt-push2/data/office1909'; S=[]
 C=json.load(open(B+'/common.json')); S+=[fo(re.sub('<[^>]+>|⟦[^⟧]*⟧','',x)) for x in C.values() if isinstance(x,str)]
 for f in glob.glob(B+'/202?/*.json'): S+=[fo(re.sub('<[^>]+>|⟦[^⟧]*⟧','',x)) for x in (json.load(open(f)).get('b') or {}).values() if isinstance(x,str)]
 K=set(); n=9

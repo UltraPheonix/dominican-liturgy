@@ -153,7 +153,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       them at I Vespers and Lauds; the build puts them at Lauds and II Vespers (and the page prints "In j. Vesperis et Laudibus
       Memoria S. Callisti", v2 pdf 966). Settled 16 Dec (the page and the Ordo agree): fix the build to put them at I Vespers and Lauds.
 - [ ] St Paul of the Cross, Paschal form: lesson j not printed on its pages (v1 pdf 1198): find where the book sends it.
-- [ ] Machine texts: same typography as the texts read by eye (": " not " : ", ordinary case for the first word).
+- [x] Machine texts: same typography as the texts read by eye (": " not " : ", ordinary case for the first word): v647, tools/office/typo.py.
 - [ ] Lessons still missing are mostly the Commons' other lessons (Lent "Post Cineres" lessons, other Gospels), "de Scriptura
       currente", octave days and Tempora: not in the feasts' own pages; need build work, not labels.
 - [ ] Remove each "in præparatione" placeholder as its part lands (419 of 426 days had at least one on 12 Dec).
@@ -406,7 +406,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
 
 - [x] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted. Done, v639: 45 readings.
-- [ ] English of the Mass exact (work begun: wip massen); the five prayers that had the English of another prayer are right since v639; the rest is being done (/tmp/qc/MASS_BRIEF.md).
+- [ ] English of the Mass exact (delivery 1 live since v647: the 54 + 145 worst and the Holy Week prayers); the five prayers that had the English of another prayer are right since v639; the rest is being done (/tmp/qc/MASS_BRIEF.md).
 
 ## 9. Booklets and printing
 - [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).

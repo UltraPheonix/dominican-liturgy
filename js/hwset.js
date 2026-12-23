@@ -474,7 +474,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.hws-pages img'), function (im) { var k = (im.getAttribute('src') || '').replace(/^art\/|\.jpg$/g, ''); if (ART[k]) art.push(k); });
     var t = [
       ['Texts', 'The rites of Holy Week ' + (hw === '1959' ? 'as reformed in 1959 (Ordo Hebdomadæ Sanctæ, as given on this site)' : 'after the Missale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1939), with Tenebræ and the Hours of Maundy Thursday from the Ecclesiasticum Officium (1927)') +
-        '; the Order of Mass and the propers after the Missale O.P. (1939), the Graduale O.P. (1950) and the St Dominic Missal; Epistle and Gospel from the Vulgate, in English from the Douay-Rheims Bible. English translations not from Scripture are AI translations, not yet checked by a human translator.'],
+        '; the Order of Mass and the propers after the Missale O.P. (1939), the Graduale O.P. (1950) and the St Dominic Missal (1959), its English of the prayers corrected where it did not say what the Latin says; Epistle and Gospel from the Vulgate, in English from the Douay-Rheims Bible. English translations not from Scripture are AI translations, not yet checked by a human translator.'],
       ['Chant', 'Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950), GABC from GregoBase; the lessons, Passions and orations in the tones of the Processionarium O.P. (1913) and the Missale O.P., Appendix; the chants of the Office as on this site’s Office page. Engraved with Exsurge.']
     ];
     if (hrs.length && B.id !== 'read') t.push(['The Office', 'The Office of ' + off + '. ' + srcs.join(' ')]);

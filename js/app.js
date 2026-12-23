@@ -3175,8 +3175,8 @@
   // Missale O.P. 1939, Rubr. gen. X-XI: the priest adds a 2nd and 3rd prayer (Collect, Secret and Postcommunion alike):
   // of the season (Orationes ad supplendum numerum ternarium), from the Orationes ad diversa, or a commemoration.
   // "Orémus" only before the first and the second; only the first and the last keep their conclusion.
-  var CONCL_LA = /\s*(Per (?:Dóminum|eúndem|eúmdem|Christum)|Qui (?:vivis|tecum|vivit)|qui tecum vivit|Dóminum nostrum I[eé]sum Christum Fílium tuum: Qui)\b(?!.*\b(?:Per Dóminum|Per eúndem|Qui vivis)\b).*$/;
-  var CONCL_EN = /[;:,.]?\s*(?:through|who (?:live|lives|livest|liveth)|Who (?:live|lives|livest|liveth)|Through|our Lord Jesus Christ, Your Son, who|our Lord Jesus Christ, thy Son)\b(?!.*\b(?:[Tt]hrough|[Ww]ho liv)).*$/;
+  var CONCL_LA = /\s*(Per (?:Dóminum|eúndem|eúmdem|Christum)|Qui (?:vivis|tecum|vivit|cum eódem)|qui tecum vivit|Dóminum nostrum I[eé]sum Christum Fílium tuum: Qui)\b(?!.*\b(?:Per Dóminum|Per eúndem|Qui vivis)\b).*$/;
+  var CONCL_EN = /[;:,.]?\s*(?:[Tt]hrough (?:our Lord|the same (?:our )?(?:Lord|Christ|Jesus Christ)|Jesus Christ|Christ our Lord)\b(?!.*\b[Tt]hrough (?:our Lord|the same (?:our )?(?:Lord|Christ|Jesus Christ)|Jesus Christ|Christ our Lord)\b)|[Ww]ho (?:live|lives|livest|liveth|with the same God the Father)\b(?!.*\b(?:[Tt]hrough (?:our Lord|the same (?:our )?(?:Lord|Christ|Jesus Christ)|Jesus Christ|Christ our Lord)|[Ww]ho liv))).*$/;
   function splitConcl(la, en) {
     var a = CONCL_LA.exec(la), b = CONCL_EN.exec(en || '');
     return {la: a ? la.slice(0, a.index).trim() : la, lc: a ? a[0].trim() : '', en: b ? en.slice(0, b.index).trim() : (en || ''), ec: b ? b[0].replace(/^[;:,.]?\s*/, '') : '', s: 'or'};
@@ -3566,8 +3566,9 @@
       return OPMassTones.oration(la, {noOremus: !oremus});
     } catch (e) { console.warn('tone', e); return null; }
   }
-  // where the English of a prayer or reading comes from (en_src): 'dm' the St Dominic Missal (1959), 'ai' an AI translation
-  function enSrc(s) { return s === 'ai' ? el('span', {class: 'tr-src tr-ai', text: 'AI translation'}) : (s === 'dm' ? el('span', {class: 'tr-src', text: 'After the St Dominic Missal (1959)'}) : null); }
+  // where the English of a prayer or reading comes from (en_src): 'dm' the St Dominic Missal (1959), 'dc' the same corrected where it did not say
+  // what the Latin says (23 Dec 2026: the words of the Office where the Latin is the same), 'ai' an AI translation
+  function enSrc(s) { return s === 'ai' ? el('span', {class: 'tr-src tr-ai', text: 'AI translation'}) : (s === 'dm' || s === 'dc' ? el('span', {class: 'tr-src', text: 'After the St Dominic Missal (1959)' + (s === 'dc' ? ', corrected to the Latin' : '')}) : null); }
   var PRE_EN = {'Dóminus vobíscum.': 'The Lord be with you.', 'Orémus.': 'Let us pray.', 'Flectámus génua.': 'Let us kneel.', 'Leváte.': 'Arise.'};
   // ℟. Amen after a prayer: in notes in the pews at a sung Mass (from the prayer's tone, og), otherwise as text
   function amenLine(og) {
@@ -3652,7 +3653,7 @@
   function moreText(it, sung) {
     var p = it.p, la = p.la, en = p.en, lc = it.last ? p.lc : '', ec = it.last ? p.ec : '';
     if (it.k === 'se' && sung && it.last) { lc = lc.replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }); ec = ec.replace(/,?\s*world without end\.?\s*$/i, ','); }   // as above: no "Deus:,"
-    if (lc) { la = la.replace(/[\s.]+$/, '') + ' ' + lc; en = en.replace(/[\s.;:,]+$/, '') + (p.cont ? ', ' : '; ') + ec.charAt(0).toLowerCase() + ec.slice(1); }
+    if (lc) { la = la.replace(/\s+$/, '') + ' ' + lc; en = en.replace(/[\s.;:,]+$/, '') + (p.cont ? ', ' : '; ') + ec.charAt(0).toLowerCase() + ec.slice(1); }
     else { la = la.replace(/[\s:;,]+$/, '') + (/[.!?]$/.test(la.trim()) ? '' : '.'); en = en.replace(/[\s:;,.]+$/, '') + '.'; }
     return {la: la, en: en, label: (NTH[it.extra] || it.extra + 'th') + ' prayer · ' + p.title};
   }
@@ -3661,7 +3662,7 @@
     if (it.extra === 2) box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: 'Orémus.'}), el('p', {class: 'en-text', lang: 'en', text: 'Let us pray.'})]));
     box.appendChild(el('p', {class: 'o-xlab', text: (NTH[it.extra] || it.extra + 'th') + ' prayer · ' + p.title}));
     var mt = moreText(it, isSung()), la = mt.la, en = mt.en;
-    var src = p.s === 'ai' ? el('span', {class: 'tr-src tr-ai', text: 'AI translation'}) : (p.s === 'dm' ? el('span', {class: 'tr-src', text: 'After the St Dominic Missal (1959)'}) : null);
+    var src = enSrc(p.s);
     // at a sung Mass the Collect and Postcommunion are sung in the tone of the prayers (Harrison 1920, pp. 66-67), Orémus
     // before the second, the conclusion and Amen only on the last; the Secret is said in a low voice
     var og = null;
