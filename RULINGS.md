@@ -200,3 +200,7 @@
 - 21:20 "when the old style is turned on, make sure all the chant is rendered in that old style if possible, just visiually for stuff like psalm tones, but for anitphons and complex chants it should be techincal as well".
 - 21:28 "see if you can draw the old style of chant technically and the new style visually and vice versa. And then I want to separate them as global settings for the website, whether you want the Jandal style or the Salem [Solesmes] style technically, or you want the new style visually or the old style visually."
 - 21:51 "verify that everything looks nice and isnt too cluttered"; 21:53 "you can always change UI to make it more functional and better, make sure it looks really pretty".
+
+## 23 Dec 2026, night: the look by the figures (Joseph)
+- 22:48 "you are full liberty, and were designing it to be functional and perfect"; 22:51 "look at the data and figure out on what devices to most people use each thing in each section of the website ... It feels very bloated"; 22:56 "do a whole UI check, change whatever you want"; 23:00 "Go as in depth into the data of the website, and let's really build based on that"; 23:14 "Make the website as efficient as possible".
+- So: nothing is deleted from the site, but a page shows first what the visitors open from it; a link stands once.

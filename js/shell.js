@@ -23,13 +23,22 @@
   if (LIB.indexOf(path) >= 0) {
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
-    // each with a short name for a phone, where the row wraps onto two lines instead of running past the edge (11 Dec 2026)
-    [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics of the Missal', 'Rubrics'], ['breviary-rubrics.html', 'Rubrics of the Breviary', 'Breviary'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale'],
-     ['processions.html', 'Processionarium', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources', 'About'], ['status.html', 'Project status', 'Status']].forEach(function (t) {
-      var a = el('a', {href: t[0]}); a.innerHTML = t[2] ? '<span class="lf">' + t[1] + '</span><span class="ls">' + t[2] + '</span>' : t[1];
-      if (t[0] === path) a.setAttribute('aria-current', 'page');
-      sub.appendChild(a);
-    });
+    // (24 Dec 2026, Joseph: "It feels very bloated": the row ran to eleven names, four of them on a phone's screen. The three books of
+    // rubrics are one name, with their own small row under it; About and Status, which are not books, are a pair of their own,
+    // opened from the foot of a page and from Settings, Help.)
+    var RUBS = [['rubrics.html', 'Of the Missal', 'Missal'], ['breviary-rubrics.html', 'Of the Breviary', 'Breviary'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale']];
+    var OURS = [['about.html', 'About &amp; sources', 'About'], ['status.html', 'Project status', 'Status']];
+    var isOf = function (L) { return L.some(function (t) { return t[0] === path; }); };
+    var names = function (nav, L, on) {
+      L.forEach(function (t) {
+        var a = el('a', {href: t[0]}); a.innerHTML = t[2] ? '<span class="lf">' + t[1] + '</span><span class="ls">' + t[2] + '</span>' : t[1];
+        if (t[0] === on) a.setAttribute('aria-current', 'page');
+        nav.appendChild(a);
+      });
+    };
+    names(sub, isOf(OURS) ? OURS : [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics'],
+      ['processions.html', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['holyweek.html', 'Holy Week']], isOf(RUBS) ? 'rubrics.html' : path);
+    if (isOf(RUBS)) { var sub2 = el('nav', {class: 'lib-sub hide-print', 'aria-label': 'The books of rubrics'}); names(sub2, RUBS, path); inner.insertBefore(sub2, inner.firstChild); }
     inner.insertBefore(sub, inner.firstChild);
     if (path === 'booklet.html' && window === window.top) {   // (not in the preview, which is this page again in a frame) the Booklets, a tab of the Library since 22 Dec 2026: the row stands over the maker of the booklets, which js/booklet.js puts in after the page is read
       var over = function () { var b = d.getElementById('bld'); if (!b) return false; sub.classList.add('bk-nav'); b.parentNode.insertBefore(sub, b); return true; };
@@ -576,8 +585,9 @@
     d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawHours(); });
     setInterval(drawHours, 60000);
     // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
-    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic81782'],
-      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic14691'], ['processions.html', 'Processions', 'aic16231']];
+    // (24 Dec 2026: in the order in which the visitors open them; seven, as the days of the week above them on a computer)
+    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['booklet.html', 'Booklets', 'aic45507'], ['rubrics.html', 'Rubrics', 'aic81782'], ['psalms.html', 'Psalm tones', 'aic71543'],
+      ['prayers.html', 'Prayers of the Priest', 'aic14691'], ['processions.html', 'Processions', 'aic16231'], ['holyweek.html', 'Holy Week', 'aic105719']];
     var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
     var brow = el('div', {class: 'ph-brow'});
     BOOKS.forEach(function (b) {
@@ -601,10 +611,8 @@
       day.style.setProperty('--art', 'url("art/pd/' + f + '.jpg")');
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
-    // the foot of every other page (About, the note that this is not an authoritative text), here as one quiet line
-    var foot = el('p', {class: 'ph-foot hide-print'}, ['For private devotion, not an authoritative liturgical text. ', el('a', {href: 'about.html#disclaimer', text: 'About'}),
-      ' · ', el('a', {href: 'about.html#support', text: 'Books & support the Order'})]);
-    main.appendChild(foot);
+    // the foot stands in today.html itself, once; its Report an error presses the site's own button
+    var rep = d.getElementById('tdRep'); if (rep) rep.addEventListener('click', function () { var b = d.getElementById('reportBtn'); if (b) b.click(); });
     // the colour of the day, for the day's card (from the dot that js/today.js draws on the rank line)
     var day = d.getElementById('tdDay'), rank = d.getElementById('tdRank');
     function lit() {
@@ -939,7 +947,7 @@
   if (!/[?&]b=/.test(location.search)) (function () {
     var TODAY = path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches;
     // Today on a laptop shows the week as painted cards too (Joe, 17 Dec 2026: "as amazing as the phone")
-    var DESK = path === 'today.html' && window.matchMedia && matchMedia('(min-width: 1000px)').matches;
+    var DESK = path === 'today.html' && window.matchMedia && matchMedia('(min-width: 768px)').matches;
     // (Joseph, 17 Dec 2026: "Just push the phone version"): the day's painting and colours go live on a phone only;
     // a computer or tablet keeps the site's own look until he says otherwise
     var PH = window.matchMedia ? matchMedia('(max-width: 767px)') : null, meta0 = d.querySelector('meta[name="theme-color"]');
@@ -959,7 +967,7 @@
       aic81782: ['The Last Supper', 'after Raphael'], aic25770: ['The Crucifixion', 'Francescuccio Ghissi'], aic19559: ['The Lamentation', 'Albrecht Dürer'],
       aic3852: ['Christ blessing', 'Martin Schongauer'], aic16434: ['Virgin and Child with Saints Dominic and Hyacinth', 'Giovanni Battista Tiepolo'],
       aic6993: ['The Vision of Saint Dominic', 'attributed to Luca Giordano'], aic3675: ['Saint Peter Martyr', 'metal cut, c. 1450'],
-      aic68: ['Saint John the Evangelist', 'Paolo Farinati'], aic4214: ['The Prophet Moses', 'Baccio Baldini'], aic14691: ['A bishop at Mass', 'Master Honoré'],
+      aic68: ['Saint John the Evangelist', 'Paolo Farinati'], aic4214: ['The Prophet Moses', 'Baccio Baldini'], aic14448: ['The Nativity', 'Albrecht Dürer'], aic14691: ['A bishop at Mass', 'Master Honoré'],
       aic95393: ['The Annunciation, from a choir book', 'Italian, 15th century']};
     // [test on the day, picture, why it goes with the day]
     var RULES = [

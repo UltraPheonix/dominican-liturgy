@@ -111,6 +111,8 @@
     window.OPTour ? act('Take the tour', 'A short walk through the whole site', function () { if (panel && panel.classList.contains('on') && closePanel('tour')) return; setTimeout(OPTour.start, 300); }) : null,
     window.OPWelcome ? act('Starting choices', 'Who you are, the language, text size and calendar, as on your first visit', function () { if (panel && panel.classList.contains('on') && closePanel()) return; setTimeout(function () { OPWelcome.open(false); }, 320); }) : null,
     act('What’s new', 'This week’s new features', function () { put('seenNew', ''); try { sessionStorage.removeItem('fbAsked'); } catch (e) {} location.reload(); }),
+    act('About this site', 'The books it comes from, who made it, and how to support it', null, 'about.html'),
+    act('Project status', 'What is finished and what is still being checked', null, 'status.html'),
     act('Send feedback', 'What you like, what you would change or add', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Feedback on dominicanrite.com')),
     act('Report an error', 'In a text, a chant, a rubric or the calendar', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Error on dominicanrite.com'))].filter(Boolean));
 

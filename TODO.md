@@ -515,3 +515,8 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Later uses of logins: settings, favourite saints and booklet choices synced across devices.
 - [x] 1862 Antiphonary: groups 2-5 of the new chants (366 texts, 355 scores): on the site, v656. Every note (36,497) measured again on the page by a second program (tools/chant/chk62.py), about 60 pieces looked through by eye.
 - [ ] 1862 Antiphonary, left: 39 doubtful texts (/tmp/qc/out/chants2/doubtful.tsv), 169 not in the book (not_in_book.tsv: newer pieces; other Dominican books?); 43 notes in 31 GregoBase files that differ from the page of 1862 (gregobase_notes.tsv; which book is right for each?). Of the 7 'errors in the Office's own words' (site_text.tsv) "felícis soror" is what both Breviaries print, five are no longer on the site; "Sacris solémnis" is what 1924 prints on pp. 717 and 733, "solémniis" on p. 742 (the right word): correct it with a note.
+
+## THE LOOK AND SPEED BY THE FIGURES (Joseph, 23 Dec 2026, 22:48-23:14)
+- [x] What the visitors open, by device and page (Cloudflare Web Analytics); Today, the Library's row, the jumps, the feedback card: v662.
+- [ ] Speed: what each page downloads and works out (the Mass, the Office and Today first); the day arrows and the Hours, the most used buttons of the site.
+- [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).

@@ -196,8 +196,8 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   var TPAGES = [
     {id: 'today', name: 'Today', url: function () { return 'today.html'; }, test: /today\.html$/, steps: [
       [null, 'A quick tour', 'A few short stops: Today, the Mass, the Office, Booklets and the library. Next moves on; Skip tour leaves at any time.', {r: {priest: 'Made for you as a priest: the whole Mass with its rubrics, Practice to prepare, and the priest’s missal to print.', choir: 'Made for you in the choir: the sung propers in order with their chant, and the choir book to print.', pews: 'Made for you in the pews: the Ordinary and the responses to sing, in their notes, and the rest to read in Latin and English.', friar: 'Made for you as a friar: the Mass with the friars’ rubrics, and every Hour of the Office.'}}],
-      ['.ph-now, .td-next', 'Now and next', 'The Hour for this time of day comes first, with its button, and the day’s Mass under it. Each opens already set for today.'],
-      ['.td-box', 'Ask anything', 'Type as you would say it: “next Sunday”, “Vespers tonight”, a feast, a chant or a saint. A tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}]]},
+      ['.ph-now', 'Now, and the Mass', 'The Hour for this time of day comes first, with its button, and the day’s Mass under it. Each opens already set for today.'],
+      ['.srch-btn', 'Ask anything', 'Type as you would say it: “next Sunday”, “Vespers tonight”, a feast, a chant or a saint. A tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}]]},
     {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
       ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric, in Latin and English, with its chant. ‹ and › change the day; tap the date for any day.'],
       ['.who, .tm-chip', 'Your part', 'Choose Priest, Choir, In the pews or Friar, and the page shows what that person needs. Low, Sung or Solemn, the language and the rest are here too.', {r: {priest: 'You chose Priest: the whole Mass with its rubrics.', choir: 'You chose Choir: the sung propers, in order.', pews: 'You chose In the pews: the Ordinary and the responses to sing, and the rest to read.', friar: 'You chose Friar: the Mass with the friars’ rubrics.'}}]]},
@@ -909,10 +909,14 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }
     // ... but only on about one visit in four (Joseph, 11 Dec 2026: "only comes up maybe 25% of the time"): the roll is made
     // once a visit, and a visit that rolled against it is left alone to its end
+    // ... and, closed or answered, not again for sixty days (24 Dec 2026, from the visitors' figures: closing this card was among the
+    // most frequent taps on Today); Settings, Help has it always
+    try { if (Date.now() - (+localStorage.getItem('fbLast') || 0) < 60 * 864e5) return; } catch (e) { return; }
     try { if (!sessionStorage.getItem('fbRoll')) sessionStorage.setItem('fbRoll', Math.random() < .25 ? 'ask' : 'no'); if (sessionStorage.getItem('fbRoll') !== 'ask') return; } catch (e) { return; }
     if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
     setTimeout(function () {
       if (document.getElementById('fbCard') || newShown || document.querySelector('.tour, .wel') || tState()) return;
+      try { localStorage.setItem('fbLast', String(Date.now())); } catch (e) {}
       var done = function () { try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
       var c = document.createElement('aside');
       c.id = 'fbCard'; c.className = 'fb-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'fbTitle');
@@ -1159,6 +1163,20 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     (document.querySelector('.content') || document.body).appendChild(f);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', siteFoot); else siteFoot();
+
+  // A page that its scripts build (Today, the Mass, Holy Week, the Ordo) is shown when it is built, not while it is being built
+  // (24 Dec 2026, from the visitors' figures: the page jumped under the reader on half the visits from a computer). The head
+  // of the page puts html.wait on; the menu stands meanwhile, and after twelve seconds the page is shown as it is.
+  (function () {
+    var h = document.documentElement, n = 0;
+    if (!h.classList.contains('wait')) return;
+    function look() {
+      var m = document.getElementById('mass');
+      if (m && !(m.firstElementChild && !m.querySelector('.loading')) && n++ < 150) { setTimeout(look, 30); return; }
+      requestAnimationFrame(function () { setTimeout(function () { h.classList.remove('wait'); }, 0); });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', look); else look();
+  })();
 
   // Cloudflare Web Analytics: anonymous page counts, no cookies (see About). Added here so that every page that loads ui.js
   // is counted without editing each page; not on a local copy.
