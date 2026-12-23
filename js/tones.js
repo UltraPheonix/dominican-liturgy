@@ -310,10 +310,10 @@
       }
       // a lesson: its title ("De Isaía Prophéta", "Homilía sancti Augustíni Epíscopi"), its text, Tu autem and Deo grátias; the chapter
       // of Scripture and what stands in brackets is not read aloud
-      // the Lamentations of the Triduum have a melody of their own, not the tone of a lesson: with its notes where it has been read (Holy
-      // Thursday, Officium Triduo ante Pascha 1927 pp. 7-13), else in letters
+      // the Lamentations of the Triduum have a melody of their own, not the tone of a lesson (Officium Triduo ante Pascha 1927, pp. 7-13,
+      // 139-145 and 217-223; tools/chant/lament). The Holy Week book of 1890 prints no notes; its words are the same, so the 1909 Office has these too
       if (ctx.hour === 'Matutinum' && /^Lectio (j|ij|iij)$/.test((head || '').trim()) && /in Cena D|Parasc[eé]ve|Sabbato Sancto/i.test(ctx.title || '') && plain(l) && !/^<n>/.test(l)) {
-        if (ctx.rite !== '1909' && /in Cena D/i.test(ctx.title)) segs.push({s: i, e: n, kind: 'les', file: 'op-ten-h-l0' + {j: 1, ij: 2, iij: 3}[head.trim().split(' ')[1]]});
+        segs.push({s: i, e: n, kind: 'les', file: 'op-ten-h-l0' + ({j: 1, ij: 2, iij: 3}[head.trim().split(' ')[1]] + (/in Cena D/i.test(ctx.title) ? 0 : /Parasc[eé]ve/i.test(ctx.title) ? 3 : 6))});
         return segs;
       }
       if (/^Lectio|^Evangelium|^Martyrolog|^Commemoratio [Dd]ef/.test(head || '') && plain(l) && !isV(l) && !isR(l) && !/^<[nh]>/.test(l)) {
