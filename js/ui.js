@@ -1172,7 +1172,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     if (!h.classList.contains('wait')) return;
     function look() {
       var m = document.getElementById('mass');
-      if (m && !(m.firstElementChild && !m.querySelector('.loading')) && n++ < 150) { setTimeout(look, 30); return; }
+      if (m && !(m.firstElementChild && !m.querySelector(':scope > .loading')) && n++ < 150) { setTimeout(look, 30); return; }
       requestAnimationFrame(function () { setTimeout(function () { h.classList.remove('wait'); }, 0); });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', look); else look();

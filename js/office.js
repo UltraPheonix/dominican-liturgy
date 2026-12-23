@@ -1264,9 +1264,15 @@
       draw();
     });
     if (window.matchMedia && matchMedia('(max-width: 960px)').matches) Array.prototype.forEach.call(document.querySelectorAll('.side .collapse'), function (x) { x.removeAttribute('open'); });
-    if (window.OPCal && $('#cal')) state.cal = OPCal($('#cal'), {date: state.date, onPick: function (d) { state.date = d; go(); }});
-    $('#prevDay').addEventListener('click', function () { state.date = addDays(state.date, -1); go(); });
-    $('#nextDay').addEventListener('click', function () { state.date = addDays(state.date, 1); go(); });
+    if (window.OPCal && $('#cal')) state.cal = OPCal($('#cal'), {date: state.date, lazy: true, onPick: function (d) { state.date = d; go(); }});
+    // the new date stands at once, the Hour of it is drawn a moment after; several presses in a row are one drawing (24 Dec 2026)
+    var stepT = 0, stepDay = function (n) {
+      state.date = addDays(state.date, n); $('#dayMeta').textContent = shortDate(state.date);
+      if (stepT) return;
+      stepT = 1; requestAnimationFrame(function () { setTimeout(function () { stepT = 0; go(); }, 0); });
+    };
+    $('#prevDay').addEventListener('click', function () { stepDay(-1); });
+    $('#nextDay').addEventListener('click', function () { stepDay(1); });
     $('#date').addEventListener('change', function () { var d = parseIso(this.value); if (d) { state.date = d; go(); } });
     window.addEventListener('hashchange', function () { readHash(); draw(); });
     getJSON(BASE + 'range.json').then(function (r) { range = r; }).catch(function () {}).then(function () { setHash(); draw(); });

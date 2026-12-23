@@ -1,5 +1,6 @@
 /* A month calendar for the side column, shared by the Mass and Office pages.
-   OPCal(box, {date, onPick(date), dot(date) -> CSS colour or ''}) ; returns {set(date)} */
+   OPCal(box, {date, onPick(date), dot(date) -> CSS colour or '', lazy: true}) ; returns {set(date)}.
+   lazy: drawn only when it comes on the screen (the colour of 42 days was worked out at every opening of the Mass, 24 Dec 2026) */
 (function () {
   'use strict';
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -37,10 +38,15 @@
       draw();
       if (opts.onPick) opts.onPick(sel);
     });
-    draw();
+    var seen = false, due = false;
+    function want() { if (!opts.lazy || seen || typeof IntersectionObserver !== 'function') { due = false; draw(); } else due = true; }
+    if (opts.lazy && typeof IntersectionObserver === 'function') new IntersectionObserver(function (es) {
+      seen = es[es.length - 1].isIntersecting; if (seen && due) { due = false; draw(); }
+    }).observe(box);
+    want();
     return {
-      set: function (d) { sel = d; view = new Date(d.getFullYear(), d.getMonth(), 1); draw(); },
-      redraw: draw
+      set: function (d) { sel = d; view = new Date(d.getFullYear(), d.getMonth(), 1); want(); },
+      redraw: want
     };
   };
 })();

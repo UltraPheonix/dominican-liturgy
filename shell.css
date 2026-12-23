@@ -2125,12 +2125,12 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-library main.lbx .lbx-card-all, body.ph-library main.lbx .lbx-card:nth-child(6):last-child { grid-column: 1 / -1; min-height: 150px; }
   body.ph-library main.lbx .lbx-card > .lg { order: 0; } body.ph-library main.lbx .lbx-card > .lbx-cd { order: 1; }
   body.ph-library main.lbx .lbx-card-all .lbx-cd { display: block; font: italic 14px/1.3 var(--serif); color: rgba(255, 255, 255, .85); white-space: normal; }
-  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45517.jpg); }
-  body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic14691.jpg); }   /* Mass propers: a bishop at Mass */
-  body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.jpg); }   /* Ordinary: a leaf of a Gradual */
-  body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/aic45507.jpg); }   /* Hymns: a sung leaf to Saint Dominic */
-  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/aic55565.jpg); }   /* Office: Saint Dominic at his book */
-  body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.jpg); }   /* Priest & rites: a processional cross */
+  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45517.webp); }
+  body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic14691.webp); }   /* Mass propers: a bishop at Mass */
+  body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.webp); }   /* Ordinary: a leaf of a Gradual */
+  body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/aic45507.webp); }   /* Hymns: a sung leaf to Saint Dominic */
+  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/aic55565.webp); }   /* Office: Saint Dominic at his book */
+  body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.webp); }   /* Priest & rites: a processional cross */
   body.ph-app main.lbx .lbx-h2 { margin-top: 6px; }
 }
 @media (max-width: 767px) {
@@ -2173,7 +2173,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-app .hw-dlab .hw-dd { font: 500 13px/1.2 var(--ui) !important; color: var(--muted); letter-spacing: 0 !important; }
   html body.ph-holyweek .hws-promo { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 0;
     min-height: 168px; padding: 16px 18px; margin: 4px 0 16px; border: 0; border-radius: 20px; overflow: hidden; color: #fff;
-    background: linear-gradient(180deg, rgba(18, 9, 4, .05) 0%, rgba(18, 9, 4, .45) 45%, rgba(18, 9, 4, .88) 100%), url(art/pd/thumb/aic105719.jpg) center 22% / cover no-repeat, #3a2a22;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .05) 0%, rgba(18, 9, 4, .45) 45%, rgba(18, 9, 4, .88) 100%), url(art/pd/thumb/aic105719.webp) center 22% / cover no-repeat, #3a2a22;
     box-shadow: 0 8px 22px rgba(40, 25, 10, .18); }
   html body.ph-holyweek .hws-promo > img { display: none; }
   html body.ph-holyweek .hws-promo-t { display: flex; flex-direction: column; gap: 2px; }
@@ -2505,13 +2505,13 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
     border-radius: 18px !important; scroll-snap-align: start; text-align: left; color: #fff !important; font: 500 18px/1.1 var(--serif) !important; letter-spacing: 0 !important;
     background: linear-gradient(180deg, rgba(20, 10, 4, 0) 40%, rgba(20, 10, 4, .85) 100%), var(--tile) center 30% / cover no-repeat, #3a2a20 !important;
     box-shadow: 0 8px 20px rgba(40, 20, 5, .16); text-shadow: 0 1px 8px rgba(0, 0, 0, .4); }
-  html body.ph-library main.lbx .lbx-yb:nth-child(1) { --tile: url(art/pd/thumb/aic45447.jpg); }    /* Advent: the Annunciation */
-  html body.ph-library main.lbx .lbx-yb:nth-child(2) { --tile: url(art/pd/thumb/aic184371.jpg); }   /* Christmas: the Nativity */
-  html body.ph-library main.lbx .lbx-yb:nth-child(3) { --tile: url(art/pd/thumb/aic11056.jpg); }    /* Lent: Calvary */
-  html body.ph-library main.lbx .lbx-yb:nth-child(4) { --tile: url(art/pd/thumb/aic3852.jpg); }     /* Easter: Christ blessing */
-  html body.ph-library main.lbx .lbx-yb:nth-child(5) { --tile: url(art/pd/thumb/aic71543.jpg); }    /* after Pentecost: a leaf of a Gradual */
-  html body.ph-library main.lbx .lbx-yb:nth-child(6) { --tile: url(art/pd/thumb/aic3675.jpg); }     /* Saints: St Peter Martyr */
-  html body.ph-library main.lbx .lbx-yb:nth-child(7) { --tile: url(art/pd/thumb/aic68.jpg); }       /* Commons: St John the Evangelist */
+  html body.ph-library main.lbx .lbx-yb:nth-child(1) { --tile: url(art/pd/thumb/aic45447.webp); }    /* Advent: the Annunciation */
+  html body.ph-library main.lbx .lbx-yb:nth-child(2) { --tile: url(art/pd/thumb/aic184371.webp); }   /* Christmas: the Nativity */
+  html body.ph-library main.lbx .lbx-yb:nth-child(3) { --tile: url(art/pd/thumb/aic11056.webp); }    /* Lent: Calvary */
+  html body.ph-library main.lbx .lbx-yb:nth-child(4) { --tile: url(art/pd/thumb/aic3852.webp); }     /* Easter: Christ blessing */
+  html body.ph-library main.lbx .lbx-yb:nth-child(5) { --tile: url(art/pd/thumb/aic71543.webp); }    /* after Pentecost: a leaf of a Gradual */
+  html body.ph-library main.lbx .lbx-yb:nth-child(6) { --tile: url(art/pd/thumb/aic3675.webp); }     /* Saints: St Peter Martyr */
+  html body.ph-library main.lbx .lbx-yb:nth-child(7) { --tile: url(art/pd/thumb/aic68.webp); }       /* Commons: St John the Evangelist */
 }
 
 /* ==== Settings on a phone, laid out like the phone's own Settings (js/shell.js adds the icons) ==== */
@@ -2561,7 +2561,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-holyweek-set .content, html body.ph-holyweek-set .content > .inner { padding-top: 0 !important; }
   html body.ph-holyweek-set .hws-intro { margin: 0 -18px 22px; padding: calc(env(safe-area-inset-top, 0px) + 220px) 24px 26px; border-radius: 0 0 28px 28px; color: #fff;
     background: linear-gradient(180deg, rgba(18, 9, 4, .4) 0%, rgba(18, 9, 4, 0) 22%, rgba(18, 9, 4, .2) 45%, rgba(18, 9, 4, .9) 82%, rgba(18, 9, 4, .96) 100%),
-      url(art/pd/aic25770.jpg) center 22% / cover no-repeat, #3a2a20; box-shadow: 0 14px 30px rgba(30, 15, 5, .18); }
+      url(art/pd/w/aic25770.webp) center 22% / cover no-repeat, #3a2a20; box-shadow: 0 14px 30px rgba(30, 15, 5, .18); }
   html body.ph-holyweek-set .hws-intro h1 { display: block; margin: 0 0 10px; font: 500 36px/1.05 var(--serif); color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
   html body.ph-holyweek-set .hws-kicker { color: rgba(255, 255, 255, .82) !important; }
   html body.ph-holyweek-set .hws-intro .bld-lead { color: rgba(255, 255, 255, .86) !important; font-size: 15.5px; }

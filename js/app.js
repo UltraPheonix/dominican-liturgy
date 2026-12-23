@@ -282,9 +282,17 @@
   // file is even read (the first time a chant is ever shown, the estimate in renderInto, as before)
   var CHH = (function () { try { return JSON.parse(localStorage.getItem('chH') || '{}'); } catch (e) { return {}; } })(), chhT = 0;
   function chhKey(id, w) { return id + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
+  // the width of the Mass's column, measured once for a whole drawing (24 Dec 2026): asked again for every chant while the page was
+  // being built, it made the browser lay the page out again each time (two fifths of the time of a new day on a phone)
+  var MW = 0;
+  function massW() {
+    if (!MW) { MW = (document.getElementById('mass') || {}).clientWidth || 0; setTimeout(function () { MW = 0; }, 0); }
+    return MW;
+  }
+  function boxW(box) { return (box.isConnected ? box.clientWidth : 0) || massW(); }
   function chHold(box, id) {
     box.setAttribute('data-chid', id);
-    var w = box.clientWidth || (document.getElementById('mass') || {}).clientWidth || Math.min(760, window.innerWidth - 32), h = CHH[chhKey(id, w)];
+    var w = boxW(box) || Math.min(760, window.innerWidth - 32), h = CHH[chhKey(id, w)];
     if (h && !box.querySelector('svg')) box.style.minHeight = h + 'px';
     return h;
   }
@@ -491,10 +499,11 @@
       // a waiting chant keeps about its height, so the page has its length and only what is near the screen is drawn
       // (the height foreseen from the length of the chant and the width of the column: about one staff of 70 px for every
       // 1.3 px of width in characters of GABC; Joseph, 4 Dec 2026: "No jumping while chant loads")
-      if (!container.querySelector('svg') && container.getAttribute('data-chid') && CHH[chhKey(container.getAttribute('data-chid'), container.clientWidth)]) {
-        container.classList.add('chant-wait'); container.style.minHeight = CHH[chhKey(container.getAttribute('data-chid'), container.clientWidth)] + 'px';
+      var kept = !container.querySelector('svg') && container.getAttribute('data-chid') && CHH[chhKey(container.getAttribute('data-chid'), boxW(container))];
+      if (kept) {
+        container.classList.add('chant-wait'); container.style.minHeight = kept + 'px';
       } else if (!container.querySelector('svg')) {
-        var mw = document.getElementById('mass'), cw = container.clientWidth || (mw && mw.clientWidth) || Math.min(760, window.innerWidth - 32);
+        var cw = boxW(container) || Math.min(760, window.innerWidth - 32);
         var bt = String(body || ''), txt = bt.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (bt.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
         container.dataset.ln = txt + ',' + nts + ',' + cw;
         container.classList.add('chant-wait');
@@ -3000,7 +3009,7 @@
     var go = function (body) {
       var pc = respPiece(fix ? fix(body) : body, txt); if (!pc) return asText();
       var nl = pc.replace(/<[^>]+>|\([^)]*\)/g, '').length, nn = (pc.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
-      var mw = document.getElementById('mass'), cw = Math.min(((mw && mw.clientWidth) || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
+      var cw = Math.min((massW() || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
       var wd = Math.min(cw, 70 + nl * 13 + nn * (window.exsurge && exsurge.opReady ? 15 : 9)); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
       // once drawn, the staff stops at the final bar (exsurge draws its lines across the whole width)
       var mo = new MutationObserver(function () {
@@ -4447,6 +4456,15 @@
     Array.prototype.forEach.call(document.querySelectorAll('#dateResults .alt'), function (b) { b.classList.toggle('win', b.getAttribute('data-k') === k); });
   }
   function shiftDay(n) { onDate(addDays(state.date || new Date(), n)); }
+  // ‹ and ›, the most used buttons of the site (the visitors' figures, 24 Dec 2026): the new date stands at once, the Mass of it is
+  // drawn a moment after, and several presses in a row are one drawing, not one each
+  var stepN = 0, stepT = 0;
+  function dayWords(d) { return WEEKDAYS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()].slice(0, 3) + ' ' + d.getFullYear() + (diffDays(d, new Date()) === 0 ? ' · Today' : ''); }
+  function stepDay(n) {
+    stepN += n; var e = document.getElementById('dayDate'); if (e) e.textContent = dayWords(addDays(state.date || new Date(), stepN));
+    if (stepT) return;
+    stepT = 1; requestAnimationFrame(function () { setTimeout(function () { var k = stepN; stepN = 0; stepT = 0; if (k) shiftDay(k); else drawRing(); }, 0); });
+  }
 
   function fillOrdinarySelects() {
     var nums = [];
@@ -4652,13 +4670,13 @@
     fillOrdinarySelects();
     $('#selMass').addEventListener('change', function (e) { if (e.target.value) showMass(e.target.value); });
     $('#date').addEventListener('change', function (e) { if (e.target.value) onDate(fromIso(e.target.value)); });
-    $('#prevDay').addEventListener('click', function () { shiftDay(-1); });
+    $('#prevDay').addEventListener('click', function () { stepDay(-1); });
     if ($('#btnToday')) $('#btnToday').addEventListener('click', function () { var t0 = new Date(); t0.setHours(0, 0, 0, 0); onDate(t0); if (state.cal && state.cal.set) state.cal.set(t0); });
-    $('#nextDay').addEventListener('click', function () { shiftDay(1); });
+    $('#nextDay').addEventListener('click', function () { stepDay(1); });
     if (window.matchMedia && matchMedia('(max-width: 960px)').matches) Array.prototype.forEach.call(document.querySelectorAll('.side .collapse'), function (x) { x.removeAttribute('open'); });
     if (window.OPCal && $('#cal')) {
       state.cal = OPCal($('#cal'), {
-        date: new Date(),
+        date: new Date(), lazy: true,
         onPick: function (d) { onDate(d); },
         dot: function (d) { var w = massesOf(d).win, c = w ? massColor(w, d) : ''; return c === 'black' ? '#7a7a7a' : (c ? COLORS[c] : ''); }
       });
@@ -4825,6 +4843,8 @@
     } else onDate(h && h.opts.d ? fromIso(h.opts.d) : new Date());
   }
   // the chant is measured with the page's fonts, so wait for them
+  // (Today and the Daily Ordo load this file for its calendar only: no chant is drawn there, so no fonts of the chant are fetched)
+  if (!BOOKP && !document.getElementById('selMass')) { start(); return; }
   var fonts = ['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'];
   Promise.all(fonts.map(function (f) { return document.fonts ? document.fonts.load(f) : null; })).then(start, start);
 })();

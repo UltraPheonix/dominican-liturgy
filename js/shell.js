@@ -425,13 +425,13 @@
       [/Sancti Dominici|S\. Dominici|Saint Dominic/i, 'aic6993'], [/Requiem|Defunct|Dead/i, 'aic19559'], [/Corpus Christi|Sacratissimi|Eucharist/i, 'aic81782'],
       [/Beat(a|æ|ae) Mari|Blessed Virgin|Our Lady|Annuntiat|Assumpt|Immaculat|Rosar/i, 'aic16434']];
     function art() {
-      if (!window.OPDayPicture) return;   // (it stands further down in this file)
+      if (!window.OPDayPicture || !mh.textContent.trim()) return;   // (it stands further down in this file; and not before the feast is there: a picture chosen from nothing was downloaded and thrown away)
       var w = mh.textContent, f = 'aic14691', v = (d.getElementById('date') || {}).value || '', t = /^\d{4}-\d\d-\d\d$/.test(v) ? new Date(+v.slice(0, 4), v.slice(5, 7) - 1, +v.slice(8)) : null, own = null;
       // the Mass of the day has the day's own picture, the same as Today and every other page (Joseph, 22 Dec 2026); a votive Mass or another day's, one from its name
       try { own = t && window.ProprOP && ProprOP.dayInfo ? (ProprOP.dayInfo(t) || {}).la : null; } catch (e) {}
       if (t && (!own || w.indexOf(own) >= 0)) f = OPDayPicture(t);
       else for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
-      var u = 'url("art/pd/' + f + '.jpg")';
+      var u = 'url("art/pd/w/' + f + '.webp")';
       if (mh.style.getPropertyValue('--art') !== u) mh.style.setProperty('--art', u);
     }
     setTimeout(art, 0);
@@ -547,7 +547,7 @@
       var head = d.querySelector('.mass-head'); if (!head) return;
       var w = (lab ? lab.textContent : '') + ' ' + head.textContent, f = 'aic105719';
       for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
-      var u = 'url("art/pd/' + f + '.jpg")';
+      var u = 'url("art/pd/w/' + f + '.webp")';
       if (head.style.getPropertyValue('--art') !== u) head.style.setProperty('--art', u);
       // on a phone the set's card comes right under the cover, not above it
       var promo = d.querySelector('.hws-promo');
@@ -591,24 +591,20 @@
     var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
     var brow = el('div', {class: 'ph-brow'});
     BOOKS.forEach(function (b) {
-      var img = el('img', {src: 'art/pd/thumb/' + b[2] + '.jpg', alt: '', loading: 'lazy', decoding: 'async'});
+      var img = el('img', {src: 'art/pd/thumb/' + b[2] + '.webp', alt: '', loading: 'lazy', decoding: 'async'});
       brow.appendChild(el('a', {class: 'ph-book', href: b[0]}, [img, el('span', {class: 'ph-bt', text: b[1]})]));
     });
     ex.appendChild(brow);
     var sup = main.querySelector('.td-support');
     main.insertBefore(hrs, sup); main.insertBefore(ex, sup);
     drawHours();
-    // the picture of the season behind the day's card (public-domain works, art/pd/CREDITS.md), chosen from the day's own names
-    var ART = [[/post Epiphan|after Epiphany|post Pentecost|after Pentecost/i, 'aic16434'], [/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
-      [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
-      [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852']];
+    // the day's own picture behind the day's card, as on every page (public-domain works, art/pd/CREDITS.md)
     var title = d.getElementById('tdTitle'), en = d.getElementById('tdEn');
     function art() {
       if (!day) return;
-      var words = (title ? title.textContent : '') + ' ' + (en ? en.textContent : ''), f = 'aic16434';
-      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(words)) { f = ART[i][1]; break; }
-      if (window.OPDayPicture) f = OPDayPicture(window.OPPlace ? OPPlace.now() : new Date());   // the day's own picture, as on every page
-      day.style.setProperty('--art', 'url("art/pd/' + f + '.jpg")');
+      if (!window.OPDayPicture) return;   // (it stands further down in this file)
+      var f = OPDayPicture(window.OPPlace ? OPPlace.now() : new Date());
+      day.style.setProperty('--art', 'url("art/pd/w/' + f + '.webp")');
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
     // the foot stands in today.html itself, once; its Report an error presses the site's own button
@@ -621,7 +617,7 @@
       if (!c || dot.style.visibility === 'hidden') { day.style.removeProperty('--lit'); return; }
       day.style.setProperty('--lit', dot.classList.contains('white') ? '#b8933a' : c);   // (white: the gold of the vestments, so it shows)
     }
-    lit(); art();
+    lit(); setTimeout(art, 0);
     if (rank && window.MutationObserver) new MutationObserver(lit).observe(rank, {childList: true});
 
     // ---- the day as one timeline (Joe, 16 Dec 2026: "I'm asking you to redesign"): on a phone, Today is the day itself. Under the
@@ -842,7 +838,7 @@
       if (!cards || home.querySelector('.ph-lseas')) return;
       var name = season(new Date()), yb = [].filter.call(home.querySelectorAll('.lbx-yb'), function (b) { return b.textContent.trim() === name; })[0];
       if (!yb) return;
-      var hero = el('button', {type: 'button', class: 'ph-lseas', style: '--tile:url(art/pd/thumb/' + ART[name] + '.jpg)'}, [
+      var hero = el('button', {type: 'button', class: 'ph-lseas', style: '--tile:url(art/pd/thumb/' + ART[name] + '.webp)'}, [
         el('span', {class: 'ph-lseas-k', text: 'In season'}), el('span', {class: 'ph-lseas-t', text: 'Chants for ' + (name === 'After Pentecost' ? 'the time after Pentecost' : name)}),
         el('span', {class: 'ph-lseas-go', text: 'Open'})]);
       hero.addEventListener('click', function () { yb.click(); });
@@ -929,7 +925,7 @@
       if (d.querySelector('.ph-bcov h1')) return true;
       var old = d.querySelector('.ph-bcov'); if (old) old.remove();
       var h = [].filter.call(d.querySelectorAll('.content h1, main h1'), function (x) { return !x.closest('.top'); })[0]; if (!h) return false;
-      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.jpg)' + (c[2] ? ';--pos:' + c[2] : '')}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
+      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.webp)' + (c[2] ? ';--pos:' + c[2] : '')}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
       h.parentNode.insertBefore(cov, h); cov.appendChild(h);
       d.body.classList.add('ph-libbook');
       return true;
@@ -1060,7 +1056,7 @@
         a.setAttribute('data-th', '');
         if (!t) return;
         var f = pick(t)[0][1], hs = hsl(PAL[f] || '#968f76');
-        a.style.setProperty('--wd-art', 'url("art/pd/thumb/' + f + '.jpg")');
+        a.style.setProperty('--wd-art', 'url("art/pd/thumb/' + f + '.webp")');
         a.style.setProperty('--wd-h', String(Math.round(hs[0])));
       });
     }
@@ -1072,8 +1068,8 @@
       var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
       var sat = Math.min(.55, Math.max(.32, s * 2.6));
       var root = d.documentElement.style;
-      root.setProperty('--th-art', 'url("art/pd/' + r[1] + '.jpg")');
-      root.setProperty('--th-thumb', 'url("art/pd/thumb/' + r[1] + '.jpg")');
+      root.setProperty('--th-art', 'url("art/pd/' + (phone() && !TODAY ? 'thumb/' : 'w/') + r[1] + '.webp")');
+      root.setProperty('--th-thumb', 'url("art/pd/thumb/' + r[1] + '.webp")');
       root.setProperty('--th-h', String(h));
       root.setProperty('--th-s', Math.round(sat * 100) + '%');
       body.classList.add('th-day');

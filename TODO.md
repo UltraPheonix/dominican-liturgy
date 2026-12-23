@@ -518,5 +518,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 
 ## THE LOOK AND SPEED BY THE FIGURES (Joseph, 23 Dec 2026, 22:48-23:14)
 - [x] What the visitors open, by device and page (Cloudflare Web Analytics); Today, the Library's row, the jumps, the feedback card: v662.
-- [ ] Speed: what each page downloads and works out (the Mass, the Office and Today first); the day arrows and the Hours, the most used buttons of the site.
+- [x] Speed, first part: the paintings (404 KB to 140 KB and less), no picture or font fetched for nothing, the day arrows (0.55 s to 0.15 s on a slowed phone), one measure a drawing: v663.
+- [ ] Speed, second part: data/orations.js (195 KB compressed) and data/masses.js (160 KB) by season as data/r33 is; shell.css without its comments (71 to 51 KB); art/pd/thumb/*.jpg away after 31 Dec 2026.
 - [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).
