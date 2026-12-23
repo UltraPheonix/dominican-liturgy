@@ -108,7 +108,7 @@
     'holy thursday': 'cena domini coena', 'maundy': 'cena domini coena', 'good friday': 'parasceve', 'holy saturday': 'sabbato sancto', mary: 'maria mariae bmv', 'our lady': 'mariae bmv',
     dominic: 'dominici dominicus', thomas: 'thomae', 'all saints': 'omnium sanctorum', 'all souls': 'defunctorum', requiem: 'defunctorum requiem', dead: 'defunctorum',
     'corpus christi': 'corporis christi', trinity: 'trinitatis', sunday: 'dominica', vespers: 'vesperae vespera', compline: 'completorium', lauds: 'laudes', matins: 'matutinum'};
-  var KINDS = [['', 'All'], ['Mass', 'Masses'], ['Chant', 'Chants'], ['Rubric', 'Rubrics'], ['Cæremoniale', 'Cæremoniale'], ['Hour', 'Office'], ['Psalm tone', 'Psalms'], ['Page', 'Pages']];
+  var KINDS = [['', 'All'], ['Mass', 'Masses'], ['Chant', 'Chants'], ['Rubric', 'Rubrics'], ['Cæremoniale', 'Cæremoniale'], ['Hour', 'Office'], ['Rite', 'Rites'], ['Blessing', 'Blessings'], ['Psalm tone', 'Psalms'], ['Page', 'Pages']];
   var kindNow = '';
   function lev1(a, b2) {
     if (a === b2) return true;

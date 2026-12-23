@@ -1272,7 +1272,8 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
 (function () {
   function setTop() {
     var t = document.querySelector('.top'); if (!t) return;
-    document.documentElement.style.setProperty('--toph', t.getBoundingClientRect().height + 'px');
+    var h = t.getBoundingClientRect().height; if (h > innerHeight / 2) h = 0;   // on a computer .top is the column at the side: nothing is pinned over the page, and a link to a place stopped a whole screen above it
+    document.documentElement.style.setProperty('--toph', h + 'px');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setTop); else setTop();
   window.addEventListener('load', setTop); window.addEventListener('resize', setTop); window.addEventListener('orientationchange', setTop);

@@ -53,7 +53,29 @@ for f, kind in (('processions.html', 'Procession'), ('prayers.html', 'Prayers'))
     s = open(os.path.join(R, f), encoding='utf8').read()
     for m in re.finditer(r'<h2 class="pr-ph" id="([^"]+)">([^<]*)', s):
         out.append([kind, m.group(2).strip(), '', f + '#' + m.group(1)])
-for t, u in (('Office', 'office.html'), ('Holy Week', 'holyweek.html'), ('Booklets', 'booklet.html'), ('About this site', 'about.html')):
+# the rites and the blessings, by the names of their own page (js/rites.js HOME and NAME58), with the Latin titles of the books
+try:
+    J = open(os.path.join(R, 'js/rites.js'), encoding='utf8').read()
+    home = J[J.index('  var HOME = [') + 13:J.index(']]]];', J.index('  var HOME = [')) + 4]
+    names = J[J.index('  var NAME58 = {') + 15:J.index('};', J.index('  var NAME58 = {')) + 1]
+    X = node_json("console.log(JSON.stringify([%s,%s]))" % (home, names))
+    lat = {}
+    for f in sorted(os.listdir(os.path.join(R, 'data/rites'))):
+        D = json.load(open(os.path.join(R, 'data/rites', f), encoding='utf8'))
+        if isinstance(D, dict) and isinstance(D.get('title'), dict): lat[D['id']] = D['title']['la']
+    for g, rows in X[0]:
+        for r in rows:
+            i = r[0].lstrip('#'); l = lat.get({'veil': 'veiling'}.get(i, i), '')
+            out.append(['Rite', r[1], ' · '.join(x for x in (l, r[2]) if x), r[0] if r[0][0] != '#' else 'rites.html' + r[0]])
+    B = json.load(open(os.path.join(R, 'data/rites/blessings.json'), encoding='utf8')); seen = set()
+    for E in B['editions'].values():
+        for q in E['parts']:
+            if q['id'] in seen: continue
+            seen.add(q['id']); n = X[1].get(q['id']) or q['en']
+            out.append(['Blessing', n, ' · '.join([q['la']] + ([q['en']] if q['en'] != n else [])), 'rites.html#blessings-' + q['id']])
+except Exception as e:
+    print('rites skipped:', e)
+for t, u in (('Office', 'office.html'), ('Holy Week', 'holyweek.html'), ('Booklets', 'booklet.html'), ('Sacraments + Rites', 'rites.html'), ('Blessings', 'rites.html#blessings'), ('Emergency: absolution, anointing, baptism', 'emergency.html'), ('About this site', 'about.html')):
     out.append(['Page', t, '', u])
 open(os.path.join(R, 'data/search.js'), 'w', encoding='utf8').write(
     '/* Search index for the search box; built by tools/search/build_search.py. */\nwindow.SEARCH = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
