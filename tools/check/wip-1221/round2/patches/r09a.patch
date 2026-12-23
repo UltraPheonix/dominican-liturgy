@@ -1,5 +1,5 @@
 diff --git a/tools/b09/build.py b/tools/b09/build.py
-index a28a89d0..a6b7dc72 100644
+index a28a89d0..bfa44890 100644
 --- a/tools/b09/build.py
 +++ b/tools/b09/build.py
 @@ -179,7 +179,9 @@ def VTP(d, k):
@@ -92,7 +92,7 @@ index a28a89d0..a6b7dc72 100644
 +def bvmoct9(d):
 +    """a Sunday 'de ea' within a simple octave of Our Lady (a solemn one counts as simple in Advent and from Septuagesima to Easter, § XXII n. 5, vol. 1 p. xlix, pdf 55) has no other Memoria of her:
 +    § XXXII n. 8 (p. lxj, pdf 67) 'Exceptis Dominicis infra Octavas Simplices beatæ Virginis'; Ordos 1884, 1890, 1913, 14 Dec.: 'In L. m. oct.' (vol. 1 pdf 67)"""
-+    return any(0 < (d - O['bd']).days < 7 and re.search(r'B\. ?M(?:aríæ|\.)', O['base']) for O in octaves9(d.year))
++    return any(0 < (d - O['bd']).days < 7 and re.search(r'B\. ?M(?:aríæ|\.)', O['base']) and not re.search(r'Sponsi|Patris|Matris', O['base']) for O in octaves9(d.year))
  def memoria_row(hour, s):
      rows = []
      if s == 'pasch':
@@ -2262,11 +2262,11 @@ index a28a89d0..a6b7dc72 100644
          ECAL[d] = vot_entries9(d, ECAL[d], 'Officium B. Mariæ Virginis in Sabbato', mem_only=True)
 +# the four Anniversaries of the dead, as the list 'Anniversaria Defunctorum in toto Ordine celebranda' announces them (vol. 1 pp. xxxiv-xxxvj, pdf 38-40), and on 4 February the
 +# Obitus of the Master that stands beside the first: {beginning of the calendar's title: (what the Lector says, its English, the Obitus' prayer said with it)}
-+ANNIV9 = {'Anniversárium Patrum': ('Anniversárium Patrum et Matrum. Novem Lectiones.\nItem Obitus venerábilis Fratris Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecúndi Magístri Ordinis.',
-+                                   'Anniversary of our Fathers and Mothers. Nine lessons.\nAlso the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.', True),
-+          'Anniversárium sepult': ('Anniversárium ómnium sepultórum in Cœmetériis nostris. Novem Lectiones.', 'Anniversary of all who are buried in our cemeteries. Nine lessons.', False),
-+          'Anniversárium Famili': ('Anniversárium familiárium et benefactórum Ordinis nostri. Novem Lectiones.', 'Anniversary of the household and benefactors of our Order. Nine lessons.', False),
-+          'Anniversárium Ómnium': ('Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. Novem Lectiones.', 'Anniversary of all the Brothers and Sisters of our Order. Nine lessons.', False)}
++ANNIV9 = {'Anniversárium Patrum': ('Anniversárium Patrum et Matrum. <n>Novem Lectiones.</n>\nItem Obitus venerábilis Fratris Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecúndi Magístri Ordinis.',
++                                   'Anniversary of our Fathers and Mothers. <n>Nine lessons.</n>\nAlso the obit of the venerable Brother Vincent Ajello of Lucania in the kingdom of Naples, seventy-second Master of the Order.', True),
++          'Anniversárium sepult': ('Anniversárium ómnium sepultórum in Cœmetériis nostris. <n>Novem Lectiones.</n>', 'Anniversary of all who are buried in our cemeteries. <n>Nine lessons.</n>', False),
++          'Anniversárium Famili': ('Anniversárium familiárium et benefactórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of the household and benefactors of our Order. <n>Nine lessons.</n>', False),
++          'Anniversárium Ómnium': ('Anniversárium ómnium Fratrum et Sorórum Ordinis nostri. <n>Novem Lectiones.</n>', 'Anniversary of all the Brothers and Sisters of our Order. <n>Nine lessons.</n>', False)}
 +def annivmove9():
 +    """'Anniversarium quodlibet eo die, quo positum est in Breviario, debet celebrari : nisi in illo die occurrerit Dominica, aut festum de præcepto, vel Totum Duplex, quod ceteris ejusdem ritus in
 +    concomitantia sit præponendum, aut Feria iv. Cinerum : quo in casu Anniversarium transfertur in sequentem diem similiter non impeditam' (vol. 1 p. 175*, pdf 1481): of these only the Sunday and Ash
@@ -2581,7 +2581,7 @@ index a28a89d0..a6b7dc72 100644
              mk_ = sorted({c for r in H[h_] for c in MROWS9.get(r[0], ())})
              if mk_:
 diff --git a/tools/b09/en09.py b/tools/b09/en09.py
-index f393aa77..bb34a391 100644
+index f393aa77..cffea2be 100644
 --- a/tools/b09/en09.py
 +++ b/tools/b09/en09.py
 @@ -5,7 +5,13 @@ headings of the Gospel at the Pretiosa ("Secúndum Lucam. Cap. 1."), which stood
@@ -2593,7 +2593,7 @@ index f393aa77..bb34a391 100644
 +U = json.load(open(R + '/tools/b09/fix/r2_rules.json', encoding='utf-8')).get('_en_fill', {})      # only where the line stands without English
 +import sys; sys.path.insert(0, R + '/tools/b09'); import acc09, finish09, obitus09
 +for _l, _e, _n, _p in obitus09.OBITS.values(): T.setdefault(_l, _e); T.setdefault('Item ' + _l, 'Also ' + _e[0].lower() + _e[1:])      # the Obits of the Masters at Prime (vol. 1 pp. xxxiv-xxxvj)
-+for _l, _e in obitus09.ANNIV.items(): T.setdefault(_l, _e)
++for _l, _e in obitus09.ANNIV.items(): T.setdefault(re.sub('</?n>', '', _l), _e)      # 'Novem Lectiones.' is a rubric: <n>
 +TT = {k: v for k, v in finish09.TT.items()}
 +T = {acc09.acc(k): v for k, v in T.items()}; U = {acc09.acc(k): v for k, v in U.items()}      # the keys as the texts stand after acc09.py
  hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
