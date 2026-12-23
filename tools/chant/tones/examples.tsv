@@ -1,0 +1,340 @@
+page	tone	words	notes of the page (read on the picture)	notes of the program	result	whose fault, why
+402-403	chapter	Ecce dies véniunt, dicit Dóminus: et suscitábo David germen justum; et regnábit rex et sápiens erit: et fáciet judícium et justítiam in terra.	h h h h h h h g f h h h | h h h h h h h h h h f | h h h h h h h g f h h | h… f	h h h h h h h g f h… f h h h h h h h g f h… f	same	
+403	chapter	Multifáriam multísque modis olim Deus loquens Pátribus in Prophétis; novíssime diébus istis locútus est nobis in Fílio: quem constítuit herédem universórum, per quem fecit et sǽcula.	h… f | h… g f h h h | h… f f	h… f h… g f h… f f	same	
+403-404	chapter	Surge, illumináre Jerúsalem: quia venit lumen tuum, et glória Dómini super te orta est.	h h h h h h h h g f h | h… f g	h h h h h h g f h… f f	DIFFERS	program: tones.js chapter() has not the rule for monosyllables and Hebrew names, and divides at "?" (p. 402). Hebrew name at the mediation; monosyllable at the end
+404	chapter	Benedíctio et cláritas et sapiéntia et gratiárum áctio; honor virtus et fortitúdo Deo nostro: in sǽcula sæculórum. Amen.	h… f f | h h h h h h h h h g f h h | h h h h h h h h f g	h… f f h h h h h h h h h g f h h h h h h h h h h h f	DIFFERS	program: tones.js chapter() has not the rule for monosyllables and Hebrew names, and divides at "?" (p. 402). Amen as a Hebrew word
+404	chapter	Mulíerem fortem quis invéniet? Procul et de últimis fínibus prétium ejus; confídit in ea cor viri sui: et spóliis non indigébit.	h h h h h h h h h h h | h… f | h h h h h h h g f h h | h h h h h h h h f	h h h h h h g f h… f h h h h h h h g f h h h h h h h h h h f	DIFFERS	program: tones.js chapter() has not the rule for monosyllables and Hebrew names, and divides at "?" (p. 402). no inflexion at the question mark
+405	II	Concéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis salúte gaudére:	h… g g h h	h… g g h h	same	
+405-406	II	et gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia;	h… g g	h… g g	same	
+406	II	et ætérna pérfrui lætítia:	g g h h h g g g h h h	h h h h h g g g h h h	DIFFERS	program: "et æ-" on MI on the page (tone II only; in tone III, p. 407, the same words have FA); rule 2° p. 405 "flectendo in mi syllabas inter ultimum et sequentem accentum"; the same notes in the Processionarium of 1930 p. 418
+406	II	Per Dóminum nostrum Jesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.	h… g | h… g g h h | h i h h h g g g h hg g	h… g h… g g h h h i h h h g g g h hg g	same	
+406	II	Per Christum Dóminum nostrum.	h i h h g g h h	h i h h g g h h	same	
+406	II	Qui vivis et regnas per ómnia sǽcula sæculórum.	h h h h h h h i h h h h h g g h h	h h h h h h h i h h h h h g g h h	same	
+407	III	Concéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis salúte gaudére:	h… g f h h	h… g f h h	same	
+407	III	et gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia;	h… f f	h… f f	same	
+407	III	et ætérna pérfrui lætítia:	h h h h h g g f h h h	h h h h h g g f h h h	same	
+408	III	Per Dóminum nostrum Jesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.	h… f | h… g f h h | h h h h h h h h h h f	h… f h… g f h… f	same	the page prints "Per Dóminum... Fílium tuum"
+408	III	Per Christum Dóminum nostrum.	h h h h h h h f	h h h h h h h f	same	
+409	IV blessing	Nos cum Prole pia benedícat Virgo María.	h h h h h f | h h h h h h h h f	h h h h h f h h h h h h h h f	same	
+409	IV flex	Ecce vénio cito;	g g h h h h f	h h h h h h f	DIFFERS	OPEN: "Ecce" on MI on the page; no rule says why; the edition of 1930 (p. 422) has the same notes
+409	IV med	et merces mea mecum est:	h h h h h g f h	h h h h h g f h	same	
+409	IV med	Fíliis Israel:	h h h g f h	h h h g f h	same	
+409	IV med	De radíce Jesse:	h h h g f h	h h h g f h	same	
+409-410	IV med	Terra autem erat inánis et vácua:	h h h h h h h h g f h h h	h h h h h h h h g f h h h	same	
+410	IV flex	Pópulus qui ambulábat in ténebris;	h h h h h h h h h h f f	h h h h h h h h h h f f	same	
+410	IV med	vidit lucem magnam:	h h g f h h	h h g f h h	same	
+410	IV med	In Hispánia:	g f h h h	g f h h h	same	
+410	IV med	Et álibi:	f h h h	f h h h	same	
+410	IV end	Frater Joánnes.	h h f g c	h h f g c	same	
+410	IV end	Grátia plena.	h f f g c	h f f g c	same	
+410	IV end	Translátus ad túmulum.	h h h f g c c	h h h f g c c	same	
+410	IV end	Fortes in fide.	h h f g c	h h f g c	same	
+410	IV end	Nihil enim sunt dies mei.	h h h h h h f g c	h h h h h h f g c	same	
+410	IV end	Dóminus Deus.	h f f g c	h f f g c	same	
+410	IV end	Fíliis Israel.	h h h h f g	h h h h f g	same	
+410	IV end	Conversátus est.	h h h f g	h h h f g	same	
+410	IV end	Miséricors est.	h h f f g	h h f f g	same	
+410	IV end	Peccávi.	f g c	f g c	same	
+410	IV end	Absit.	g c	g c	same	
+411	IV end	Torquéntes cor meum.	h h h h g c	h h h h g c	same	
+411	IV end	Et non álius.	h h g c c	h h g c c	same	
+411	IV end	Jesus Christus.	h h g c	h h g c	same	
+411	IV end	Ad Nathan, dicens.	h h h g c	h h h g c	same	
+411	IV end	Apud te est.	h h f g	h h f g	same	
+411	IV end	Hæc dicit Dóminus:	h h f g c c	h h f g c c	same	
+411	IV end	Et dixit ad me:	h h h f g	h h h f g	same	
+411	VI, n. 7	Et non dixit ei Jesus: non móritur: sed sic eum volo manére donec véniam, quid ad te? Hic est.	h h h h h f f h h g g h | h… g	h h h f h g g h h g g h… g g gh	DIFFERS	program: rule 7° is missing: words not spoken: no ending before them, no question tone (n. 7)
+412	IV, n. 8	Tunc ábiit, inquit.	h h f f g c	h h f f g c	same	
+412	IV med	Non invitátus a princípibus:	h h h h h g f h h h	h h h h h g f h h h	same	
+412	IV end	sponte procéssit.	h h f g c	h h f g c	same	
+412	IV end	Unus de duódecim.	h h h f g c c	h h h f g c c	same	
+412	IV med	Septuagínta discípulis:	h h h h g f h h h	h h h h g f h h h	same	
+412	IV end	non tam interióra commíssa sunt.	h h h h h h h h h f g	h h h h h h h h h f g	same	
+412	IV, n. 9	Quid est homo quia magníficas eum; aut quid appónis erga eum cor tuum? Et dixit.	h h h h h h h h h h h f | h h h h h h h h g f g h	h h h h h h h h h h h f h h h h h h h h g f g h	same	
+412	IV, n. 9	Quare de vulva eduxísti me?	h h h h h h h g f gh	h h h h h h h g f gh	same	
+412	IV, n. 9	Quæ?	gh	gh	same	
+412-413	IV, n. 9	Numquid non est Deus in Israel, ut eátis ad consuléndum Beélzebub deum Acharon?	h… g f gh	h… g f gh	same	
+413	IV, n. 10	Tu autem Dómine miserére nostri.	h h h h f f h h h f g c	h h h h f f h h h f g c	same	
+413	IV, n. 10	Hæc dicit Dóminus Deus: convertímini ad me, et salvi éritis.	h h h h h h h f | h h h h g f h | h h f g c d	h h h h g f h h h h h h h h h h h f g c c	DIFFERS	program: takes "Hæc dicit Dóminus Deus:" as the end of a verse; the book has flexio, mediatio, end. Page: last note d in 1913 is a slip (1930 p. 426: c c)
+413	IV, n. 11	Dicit Dóminus omnípotens.	h h h h h h g g g	h h h h h h g g g	same	
+413	IV, n. 11	In sempitérnum.	h h h g g	h h h g g	same	
+413	IV, n. 11	Fíliis Israel.	h h h h h g	h h h h h g	same	
+413	IV, n. 11	Conversátus est.	h h h h g	h h h h g	same	
+413	IV, n. 11	Ab omni ópere quod patrárat.	h h h h h h h h g g	h h h h h h h h g g	same	
+414	V med	Léctio Epístolæ beáti Pauli apóstoli:	h h h h h h h h h f h g g g g h	h h h h h h h h h f h g g g g h	same	
+414	V med	Doctrínam scripta sunt:	h h f h g h	h h f h g h	same	
+414	V med	Secúndum Jesum Christum:	h h f f h g h	h h f f h g h	same	
+414	V med	Ex tribu Gad:	f h g h	f h g h	same	
+414	V med	Qui timet Deum:	h h g g h	h h g g h	same	
+414	V med	Quod si spíritu ducímini:	h h h g g g g g h	h f h g g g g g h	DIFFERS	program: medE, list UNACC: "si" on FA
+414	V med	Quámobrem assentíre nobis:	h h h f f h g g h	h f f f f h g g h	DIFFERS	program: "-obrem" on FA: read as Quam ob rem (the same in 1930, p. 427)
+414	V med	Autem factus sum vir:	h f h g g h	h h h f h h	DIFFERS	program: medE: the two monosyllables "sum vir": the penultimate accent is "fac-"
+414	V med	Vox quidem vox Jacob est:	h h f h h g h	h h h h f h h	DIFFERS	program: medE: before a last monosyllable the penultimate accent must leave a syllable between; Jacob is then Já-cob
+414	V med	Jacob autem:	f h g h	f h g h	same	
+414	V med	Lux vera:	h g h	h g h	same	
+415	V med	Nota sit ómnibus homínibus:	h f h h g g g g g h	h f h h g g g g g h	same	
+415	V med	Jerúsalem líbera est:	f f f h h g g h	f f f h h g g h	same	
+415	V med	Sina enim mons est in Arábia:	h h h f h h h g g g h	h h h f h h h g g g h	same	
+415	V med	Sed qui de ancílla:	h h h g g h	f h h g g h	DIFFERS	program: medE, list UNACC: "Séd" and "dé" printed with the accent
+415	V med	Qui exhortátur:	h h g g h	h h g g h	same	
+415	V med	Olei non est imminútus:	h f f h h h g g h	h f f h h h g g h	same	
+415	V med	Ex tribu Néphtali:	h h f h g h	h h f h g h	same	
+415	V med	Tu autem permanébis:	h h f h g g h	h h f h g g h	same	
+415	V med	Sive ministérium:	h f h g g g h	h f h g g g h	same	
+415	V med	Vobismetípsis:	f h g g h	f h g g h	same	
+415	V med	Et radicávi in pópulo honorificáto:	h h h h h h h f f f f h g g h	h h h h h h h f f f f h g g h	same	
+415-416	V med	Ut fáciam voluntátem meam:	h h f f f f h g g h	h h f f f f h g g h	same	the page has only 9 notes for 10 syllables (one of the four RE is wanting)
+416	V med	Zorobábel autem:	f f f h g h	f f h g g h	DIFFERS	spelling: the Missal prints Zorobábel; the page sings Zoroba-bél (Hebrew name): not in the list HEB/FINAL
+416	V med	Ad eum extra castra:	h h f h g g h	h h f h g g h	same	
+416	V med	Quem fécerat ad loquéndum:	h h f f h g g h	h h f f h g g h	same	
+416	V med	Moraréntur in Sichem:	h h h f h g h	h h h f h g h	same	
+416	V med	Fratres:	g h	f h	DIFFERS	program: medE: one accent only: MI, not RE (pp. 416, 419, 423, 427; Processionarium 1930 p. 429)
+416	V med	Qui gloriátur:	h h g g h	h h g g h	same	
+416	V med	hortámur vos:	f h g h	f h g h	same	
+416	V med	Caríssimi:	g g g h	f f f h	DIFFERS	program: medE: one accent only: MI, not RE (pp. 416, 419, 423, 427; Processionarium 1930 p. 429)
+416	V med	Omne quod natum est ex Deo:	h h h h f h g g h	h h h h f h g g h	same	
+416	V med	In diébus illis:	f f h g g h	f f h g g h	same	
+416	V med	Erat vir in Babylóne:	h h h f h g g h	h h h f h g g h	same	
+416	V med	Et hoc mandátum habémus ab eo:	h h h h f f h g g g h	h h h h f f h g g g h	same	
+416-417	V, end of the piece	Et hoc mandátum habémus ab eo: ut qui díligit Deum; díligat et fratrem suum.	h h h h f f h g g g h | h h h f f fh h | h h h h h g h h	h h h h f f h g g g h h h h f f fh h h h h h h g h h	same	
+417	V end	Ad Romános.	hi g f g	hi g f g	same	
+417	V end	Ad Corínthios.	hi g f f g	hi g f f g	same	
+417	V end	Ad Titum.	hi f g	hi f g	same	
+417	V end	Ad Gálatas.	hi f f g	hi f f g	same	
+417	V end	Petri apóstoli.	hi h g f f g	hi h g f f g	same	
+417	V end	Joánnis apóstoli.	h hi h g f f g	h hi h g f f g	same	
+417	V end	Léctio Amos prophétæ.	h h h h hi g f g	h h h h hi g f g	same	
+417	V end	Isaíæ prophétæ.	h h hi h g f g	h h hi h g f g	same	
+417	V end	Léctio libri Génesis.	h h h hi g f f g	h h h hi g f f g	same	
+417	V end	Libri Sapiéntiæ.	h h hi g f f g	h h hi g f f g	same	
+417	V end	Hæc dicit Dóminus:	h hi g f f g	h hi g f f g	same	
+417	V end	Hæc dicit Dóminus Deus.	h h h hi h g f g	h h h hi h g f g	same	
+417	V end	Invéntus est justus.	h h h hi f g	h h h hi f g	same	
+417	V end	Dissipatárum.	h hi g f g	h hi g f g	same	the page has two notes on the last syllable (f g); the next example, of the same form, has one: a slip
+417	V end	Sobrietátem.	h hi g f g	h hi g f g	same	
+417	V end	Os suum.	hi f g	hi f g	same	
+417	V end	Illum in nube.	hi h g f g	hi h g f g	same	
+417	V end	Duódecim míllia signáti.	h h h h hi h h g f g	h h h h hi h h g f g	same	
+417	V end	Qui dixit.	hi f g	hi f g	same	
+418	V end	et ego.	hi f g	hi f g	same	
+418	V end	Hæc et metet.	hi g f g	hi g f g	same	
+418	V end	Quærens quem dévoret.	h h hi f f g	h h hi f f g	same	
+418	V end	Spem non habent.	h hi f g	h hi f g	same	
+418	V end	Dóminus est.	hi f f g	hi f f g	same	
+418	V end	Ad Achaz dicens.	h h hi f g	h h hi f g	same	
+418	V end	In Israel.	h hi f g	h hi f g	same	
+418	V end	In Jerúsalem.	h h hi f g	hi f f f g	DIFFERS	program: termE puts the elevation on "In"; the Hebrew name has two accents (Je-rú-sa-lém), the elevation is on "rú" (p. 415, 418; 1930 p. 431)
+418	V end	Sed dico.	hi f g	hi f g	same	
+418	V med	Hebrǽi sunt:	f h g h	f h g h	same	
+418	V, n. 5	Numquid non audiérunt?	g g g g g g h	g g g g g g h	same	
+418	V, n. 5	Operári solet ímpius:	h h h f h g g g h	h h h f h g g g h	same	
+418	V, n. 5	Si Deus pro nobis:	h h g g g h	f h g g g h	DIFFERS	program: medE, list UNACC: "si" on FA
+418	V, n. 5	quis contra nos?	g g g gh	g g g gh	same	
+418	V, n. 5	Quis enim es tu?	g g g g gh	g g g g gh	same	
+418	V, n. 5	Laudo vos?	g g gh	g g gh	same	
+419	V, n. 6	Illíus enarrábit, omnis ecclésia sanctórum.	h h f f f fh h h h h h h h g h h	h h f f f fh h h h h h h h g h h	same	no comma on the page
+419	V, n. 6	Sed in ázymis sinceritátis, et veritátis.	h h h f f f f f fh h h h g h h	h h h f f f f f fh h h h g h h	same	
+419	V, n. 6	Per Jesum Christum Dóminum nostrum.	h h h fh h h g g h h	h h h fh h h g g h h	same	
+419	V, n. 6	In Christo Jesu Dómino nostro.	h h f f fh h g g h h	h h f f fh h g g h h	same	
+419-421	V, Epistle I (2 Tim. 4)	Testíficor coram Deo et Jesu Christo, qui judicatúrus est vivos et mórtuos, per advéntum ipsíus et regnum ejus:	h… f f h g g h	h… f f h g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	prǽdica verbum, insta opportúne importúne.	h h h h h h h h h h h hi g f g	h h h h h h h h h h h hi g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Árgue, óbsecra, íncrepa:	h f f h g g g g h	h f h g g g g h	DIFFERS	program: psalm.js isV: "gu" before a vowel is consonantal only after n; Ár-gu-e has three syllables (p. 420)
+419-421	V, Epistle I (2 Tim. 4)	in omni patiéntia et doctrína.	h h h h h h h h hi g f g	h h h h h h h h hi g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Erit enim tempus cum sanam doctrínam non sustinébunt:	h h h h h h h h h h h f h h g g h	h h h h h h h h h h h f h h g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	sed ad sua desidéria coacervábunt sibi magístros pruriéntes áuribus.	h… hi g f f g	h… hi g f f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Et a veritáte quidem audítum avértent:	h h h h h h h f f h g g g h	h h h h h h h f f h g g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	ad fábulas autem converténtur.	h h h h h h hi g f g	h h h h h h hi g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Tu vero vígila:	h h g g g h	h h g g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	in ómnibus labóra.	h hi h h g f g	h hi h h g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Opus fac Evangelístæ, ministérium tuum imple:	h h h h h h h h h h h f f h g g h	h h h h h h h h h h h f f h g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	sóbrius esto.	hi h g f g	hi h g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Ego enim jam delíbor:	h h h f h g g h	h h h f h g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	et tempus resolutiónis meæ instat.	h h h h h h h h h hi g f g	h h h h h h h h h hi g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	Bonum certámen certávi:	h f f h g g g h	h f f h g g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	cursum consummávi, fidem servávi.	h h h h h h hi h g f g	h h h h h h hi h g f g	same	
+419-421	V, Epistle I (2 Tim. 4)	In réliquo repósita est mihi coróna justítiæ:	h h h h h h h h h h f f h g g g g h	h h h h h h h h h h f f h g g g g h	same	
+419-421	V, Epistle I (2 Tim. 4)	quam reddet mihi Dóminus in illa die justus judex.	h… hi g f g	h… hi g f g	same	
+419	V, Epistle I	Caríssime:	g g g h	f f f h	DIFFERS	program: medE: one accent only: MI, not RE (pp. 416, 419, 423, 427; Processionarium 1930 p. 429)
+421	V, end of the piece	Non solum autem mihi: sed et iis qui díligunt advéntum ejus.	h h h h f fh h | h h h h h h h h h h h g h h	h h f h g g h h h h h h fh h h h h g h h	DIFFERS	program: finalE / readingProc (division of the last sentence): the colon is the short pause between the two parts; no mediation
+422	V, Epistle II (Eccli. 31)	Léctio libri Sapiéntiæ.	h h h h h hi g f f g	h h h h h hi g f f g	same	
+422	V, Epistle II (Eccli. 31)	Beátus vir qui invéntus est sine mácula:	h h h h h h h f h h g g g h	h h h h h h h f h h g g g h	same	
+422	V, Epistle II (Eccli. 31)	et qui post aurum non ábiit, nec sperávit in pecúnia et thesáuris.	h… hi g f g	h… hi g f g	same	
+422	V, Epistle II (Eccli. 31)	Quis est hic et laudábimus eum?	g g g g g g g g g h	g g g g g g g g g h	same	
+422	V, Epistle II (Eccli. 31)	Fecit enim mirabília in vita sua.	h h h h h h h h h h hi g f g	h h h h h h h h h h hi g f g	same	
+422	V, Epistle II (Eccli. 31)	Qui probátus est in illo et perféctus est:	h h h h h h h f f f h g h	h h h h h h h f f f h g h	same	
+422	V, Epistle II (Eccli. 31)	erit illi glória ætérna.	h h h h hi h h g f g	h h h h hi h h g f g	same	
+422	V, Epistle II (Eccli. 31)	Qui pótuit tránsgredi et non est transgréssus:	h h h h h f f f h h g g h	h h h h h f f f h h g g h	same	
+422	V, Epistle II (Eccli. 31)	fácere mala et non fecit.	h h h h h h hi f g	h h h h h h hi f g	same	
+422	V, Epistle II (Eccli. 31)	Ídeo stabilíta sunt bona illíus in Dómino:	h h h h h h h h h f f h g g g g h	h h h h h h h h h f f h g g g g h	same	
+422-423	V, end of the piece	et eleemósynas illíus enarrábit omnis ecclésia sanctórum.	h h h h h h h h h f f f fh h h h h h h h g h h	h… f fh h h h h h g h h	DIFFERS	program: finalE / readingProc (division of the last sentence): where the pause falls is a matter of sense: after "enarrábit"
+423	V, Epistle III (2 Cor. 10)	ad Corínthios.	hi g f f g	hi g f f g	same	
+423	V, Epistle III (2 Cor. 10)	Fratres:	g h	f h	DIFFERS	program: medE: one accent only: MI, not RE (pp. 416, 419, 423, 427; Processionarium 1930 p. 429)
+423-424	V, Epistle III (2 Cor. 10)	Qui gloriátur:	h h g g h	h h g g h	same	
+423-424	V, Epistle III (2 Cor. 10)	in Dómino gloriétur.	h h h h hi g f g	h h h h hi g f g	same	
+423-424	V, Epistle III (2 Cor. 10)	Non enim qui seípsum comméndat ille probátus est:	h h h h h h h h h h h f f h g h	h h h h h h h h h h h f f h g h	same	
+423-424	V, Epistle III (2 Cor. 10)	sed quem Deus comméndat.	h h hi h g f g	h h hi h g f g	same	
+423-424	V, Epistle III (2 Cor. 10)	Útinam sustinerétis módicum quid insipiéntiæ meæ:	h… f f f h g g g h	h… f f f h g g g h	same	
+423-424	V, Epistle III (2 Cor. 10)	sed et supportáte me.	h h h h hi f g	h h h h hi f g	same	
+423-424	V, Epistle III (2 Cor. 10)	Ǽmulor enim vos:	h f f h g h	h f f h g h	same	
+423-424	V, Epistle III (2 Cor. 10)	Dei æmulatióne.	h h h h hi g f g	h h h h hi g f g	same	
+424	V, end of the piece	Despóndi enim vos uni viro vírginem castam exhibére Christo.	h h h h h h h h h h h f f fh h h h h g h h	h h h h h h h h h h h f f fh h h h h g h h	same	
+424	VI med	In illo témpore:	f h g g g h	f h g g g h	same	
+424	VI med	Loquénte Jesu ad turbas:	h h f f h g g h	h h f f h g g h	same	
+425	VI med	Hosanná fílio David:	f f h h g g g h	f f h h g g g h	same	
+425	VI med	Amen dico vobis:	f h h g g h	f h h g g h	same	
+425	VI med	Amen amen dico vobis:	h h f h h g g h	h h f h h g g h	same	
+425	VI med	Homo in Jerúsalem:	h f f f h g h	h f h g g g h	DIFFERS	program: medAccents: a Hebrew name of four syllables needs its second accent (Je-rú-sa-lém), p. 415
+425	VI med	Cui nomen Názareth:	h h h f h g h	h h h f h g h	same	
+425	VI med	Si fuísses hic:	h f h g h	f f h g h	DIFFERS	program: medE, list UNACC: "si" on FA
+425	VI med	Sed et nunc scio:	h f h g h	f f h g h	DIFFERS	program: medE, list UNACC: "sed" on FA
+425	VI med	In castéllum quod contra vos est:	h h h f h h g g h	h h h h h h f h h	DIFFERS	program: medE: the two monosyllables "vos est": the penultimate accent is "con-"
+425	VI med	Hómini negotiatóri:	h f f f f h g g h	h f f f f h g g h	same	
+425	VI med	Álios septuagínta duos:	h f f f f f h g g h	h f f f f f h g g h	same	
+425	VI med	Isaac autem:	f f h g h	f f h g h	same	
+425	VI end	Génuit Jacob.	h h h h g	h h h h g	same	
+425	VI end	Dicunt ei.	h h g g	h h g g	same	
+425	VI end	Étiam.	g g g	g g g	same	
+425	VI end	Ait Discípulis suis.	h h h h h h g g	h h h h h h g g	same	
+425	VI end	Et dixit.	h g g	h g g	same	
+425	VI end	Non sum.	h g	h g	same	
+426	VI end	Et respóndit.	h h g g	h h g g	same	
+426	VI end	Non.	g	g	same	
+425	VI question	Elías es tu?	g g g g gh	g g g g gh	same	
+426	VI question	Prophéta es tu?	g g g g gh	g g g g gh	same	
+426	VI question	Cujus fílius es?	g g g g g gh	g g g g g gh	same	
+426	VI question	Quid dicis de teípso?	g g g g g g h	g g g g g g h	same	
+426	VI question	Quem quǽritis?	g g g h	g g g h	same	
+426	VI question	Ubi est qui natus est Rex Judæórum?	g g g g g g g g g g g h	g g g g g g g g g g g h	same	
+426	VI, end of the piece	Quanto magis pater vester de cœlo dabit spíritum bonum peténtibus se.	h… f f fh h h h g g h	h… f f fh h h h g g h	same	
+426	VI, end of the piece	De qua natus est Jesus qui vocátur Christus.	h h h h h f fh h h h g h h	h h h h h f fh h h h g h h	same	
+427-428	VI, Gospel I (John 21)	In illo témpore:	f h g g g h	f h g g g h	same	
+427-428	VI, Gospel I (John 21)	Dixit Jesus Petro.	h h h h g g	h h h h g g	same	
+427-428	VI, Gospel I (John 21)	Séquere me.	h h h g	h h h g	same	
+427-428	VI, Gospel I (John 21)	Convérsus Petrus:	f h g g h	f h g g h	same	
+427-428	VI, Gospel I (John 21)	vidit illum discípulum quem diligébat Jesus, sequéntem, qui et recúbuit in cena super pectus ejus, et dixit, Dómine quis est qui tradet te.	h… g	h… g	same	
+427-428	VI, Gospel I (John 21)	Hunc ergo cum vidísset Petrus:	h h h h f h g g h	h h f f f h g g h	DIFFERS	program: medE, list UNACC: "cum" on FA (the conjunction "when")
+427-428	VI, Gospel I (John 21)	dixit Jesu.	h h h g	h h h g	same	
+427-428	VI, Gospel I (John 21)	Dómine:	g g h	f f h	DIFFERS	program: medE: one accent only: MI, not RE (pp. 416, 419, 423, 427; Processionarium 1930 p. 429)
+427-428	VI, Gospel I (John 21)	Hic autem quid?	g g g gh	h h h gh	DIFFERS	program: questE starts at the question word; on the page the words of the same phrase before it are on MI too. 
+427-428	VI, Gospel I (John 21)	Dicit ei Jesus.	h h h h h g	h h h h h g	same	
+427-428	VI, Gospel I (John 21)	Sic eum volo manére:	h h f h g g g h	h h f h g g g h	same	
+427-428	VI, Gospel I (John 21)	donec véniam.	h h g g g	h h g g g	same	
+427-428	VI, Gospel I (John 21)	Quid ad te?	g g gh	g g gh	same	
+427-428	VI, Gospel I (John 21)	Tu me séquere.	h h g g g	h h g g g	same	
+427-428	VI, Gospel I (John 21)	Exívit ergo sermo iste inter fratres:	h h h h h h h h f h g g h	h h h h h h h h f h g g h	same	
+427-428	VI, Gospel I (John 21)	quia discípulus ille non móritur.	h h h h h h h h h g g g	h h h h h h h h h g g g	same	
+427-428	VI, Gospel I (John 21)	Et non dixit ei Jesus, Non móritur:	h h h h h f f h h g g h	h h h h h f f h h g g h	same	
+427-428	VI, Gospel I (John 21)	Hic est discípulus, ille, qui testimónium pérhibet de his:	h… f f h g g g h	h… f f h g g g h	same	
+427-428	VI, Gospel I (John 21)	et scripsit hæc.	h h h g	h h h g	same	
+428	VI, end of the piece	Et scimus: quia verum est testimónium ejus.	f fh h | h h h h h h h h g g h h	f f h h f fh h h h h h g g h h	DIFFERS	program: finalE / readingProc (division of the last sentence): the colon is the short pause between the two parts; no mediation
+428-430	VI, Gospel II (Luke 12)	Dixit Jesus discípulis suis.	h h h h h h h h g g	h h h h h h h h g g	same	
+428-430	VI, Gospel II (Luke 12)	Sint lumbi vestri præcíncti:	h h f h g g g h	h h f h g g g h	same	
+428-430	VI, Gospel II (Luke 12)	et lucérnæ ardéntes in mánibus vestris.	h h h h h h h h h h h g g	h h h h h h h h h h h g g	same	
+428-430	VI, Gospel II (Luke 12)	Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis:	h… f f f h g g g g h	h… f f f h g g g g h	same	
+428-430	VI, Gospel II (Luke 12)	ut cum vénerit et pulsáverit, conféstim apériant ei.	h… g g	h… g g	same	
+428-430	VI, Gospel II (Luke 12)	Beáti servi illi:	h h f h g g h	h h f h g g h	same	
+428-430	VI, Gospel II (Luke 12)	quos cum vénerit dóminus invénerit vigilántes.	h… g g	h… g g	same	
+428-430	VI, Gospel II (Luke 12)	quod præcínget se, et fáciet illos discúmbere, et tránsiens ministrábit illis.	h… g g	h… g g	same	
+428-430	VI, Gospel II (Luke 12)	Et si vénerit in secúnda vigília, et si in tértia vigília vénerit, et ita invénerit:	h… f f f h g g g g h	h… f f f h g g g g h	same	
+428-430	VI, Gospel II (Luke 12)	beáti sunt servi illi.	h h h h h h g g	h h h h h h g g	same	
+428-430	VI, Gospel II (Luke 12)	Hoc autem scitóte:	h h g g g h	h h g g g h	same	
+428-430	VI, Gospel II (Luke 12)	quóniam si sciret paterfamílias, qua hora fur veníret, vigiláret útique et non síneret pérfodi domum suam.	h… g g	h… g g	same	
+428-430	VI, Gospel II (Luke 12)	Et vos estóte paráti:	h h f h g g g h	h h f h g g g h	same	
+430	VI, end of the piece	Et vos estóte paráti: quia qua hora non putátis Fílius hóminis véniet.	h h f h g g g h | h h h h h h f fh h | h h h h g g h h h	h h f h g g g h h h h h h h h h f fh h h h g g h h h	DIFFERS	program: medE: where the pause falls is a matter of sense: after "putátis"
+430-432	VI, Gospel III (Matt. 5)	Vos estis sal terræ.	h h h h g g	h h h h g g	same	
+430-432	VI, Gospel III (Matt. 5)	Quod si sal evanúerit:	h h h h g g g h	h f h h g g g h	DIFFERS	program: medE, list UNACC: "si" on FA
+430-432	VI, Gospel III (Matt. 5)	in quo saliétur?	g g g g g h	h g g g g h	DIFFERS	program: questE starts at the question word; on the page the words of the same phrase before it are on MI too. the preposition before the question word also on MI
+430-432	VI, Gospel III (Matt. 5)	Ad níhilum valet ultra:	h h f f h g g h	h h f f h g g h	same	
+430-432	VI, Gospel III (Matt. 5)	nisi ut mittátur foras, et conculcétur ab homínibus.	h… g g g	h… g g g	same	
+430-432	VI, Gospel III (Matt. 5)	Vos estis lux mundi.	h h h h g g	h h h h g g	same	
+430-432	VI, Gospel III (Matt. 5)	Non potest cívitas abscóndi supra montem pósita:	h h h h h h h h f f f h g g g h	h h h h h h h h h h f h g g g h	DIFFERS	program: medE, list UNACC: "supra" on RE: a preposition of two syllables without accent
+430-432	VI, Gospel III (Matt. 5)	neque accéndunt lucérnam et ponunt eam sub módio, sed super candelábrum, ut lúceat ómnibus qui in domo sunt.	h… g	h… g	same	
+430-432	VI, Gospel III (Matt. 5)	Sic lúceat lux vestra coram homínibus:	h h h h h h f h g g g g h	h h h h h h f h g g g g h	same	
+430-432	VI, Gospel III (Matt. 5)	ut vídeant ópera vestra bona, et gloríficent Patrem vestrum, qui in cœlis est.	h… g	h… g	same	
+430-432	VI, Gospel III (Matt. 5)	Nolíte putáre:	f h g g g h	f h g g g h	same	
+430-432	VI, Gospel III (Matt. 5)	quóniam veni sólvere Legem aut Prophétas.	h… g g	h… g g	same	
+430-432	VI, Gospel III (Matt. 5)	Non veni sólvere:	h h g g g h	h h g g g h	same	
+430-432	VI, Gospel III (Matt. 5)	sed adimplére.	h h h g g	h h h g g	same	
+430-432	VI, Gospel III (Matt. 5)	Amen, quippe dico vobis:	h h h f h g g h	h h h f h g g h	same	
+430-432	VI, Gospel III (Matt. 5)	donec tránseat cœlum et terra, jota unum aut unus apex non præteríbit a Lege, donec ómnia fiant.	h… g g	h… g g	same	
+430-432	VI, Gospel III (Matt. 5)	Qui ergo sólverit unum de mandátis istis mínimis, et docúerit sic hómines:	h… f f h g g h	h… f f h g g h	same	
+430-432	VI, Gospel III (Matt. 5)	mínimus vocábitur in regno cœlórum.	h h h h h h h h h h h g g	h h h h h h h h h h h g g	same	
+432	VI, end of the piece	Qui autem fécerit et docúerit: hic magnus vocábitur in regno cœlórum.	h h h h f f h g g g h | h h f f fh h h | h h h g h h	h h h h f f h g g g h h h f f fh h h h h h g h h	same	the page has no sign after "docúerit" but the mediation is written
+433-435	VI, Gospel IV (Matt. 25)	Dixit Jesus discípulis suis parábolam hanc.	h… g	h… g	same	
+433-435	VI, Gospel IV (Matt. 25)	Símile est regnum cœlórum decem virgínibus:	h h h h h h h h f h g g g g h	h h h h h h h h f h g g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	quæ accipiéntes lámpades suas exiérunt óbviam sponso et sponsæ.	h… g g	h… g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Quinque autem ex eis erant fátuæ:	h h h h h h f h g g g h	h h h h h h f h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	et quinque prudéntes.	h h h h g g	h h h h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Sed quinque fátuæ:	h h g g g h	f h g g g h	DIFFERS	program: medE, list UNACC: "sed" on FA
+433-435	VI, Gospel IV (Matt. 25)	accéptis lampádibus non sumpsérunt óleum secum.	h… g g	h… g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Prudéntes vero:	f h g g h	f h g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	accepérunt óleum in vasis suis cum lampádibus.	h… g g g	h… g g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Moram autem faciénte sponso:	h h h f f f h g g h	h h h f f f h g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	dormitavérunt omnes et dormiérunt.	h h h h h h h h h h g g	h h h h h h h h h h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Média autem nocte clamor factus est:	h h h h h h h h f h g h	h h h h h h h h f h g h	same	
+433-435	VI, Gospel IV (Matt. 25)	Ecce sponsus venit, exíte óbviam ei.	h… g g	h… g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Tunc surrexérunt omnes vírgines illæ:	h h h h h h f h g g g h	h h h h h h f h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	et ornavérunt lámpades suas.	h h h h h h h h g g	h h h h h h h h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Fátuæ autem:	h g g g h	h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	sapiéntibus dixérunt.	h h h h h h g g	h h h h h h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Date nobis de óleo vestro:	h h h f f h g g g h	h h h f f h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	quia lámpades nostræ exstinguúntur.	h h h h h h h h h g g	h h h h h h h h h g g	same	the page writes "-gu-ún-tur" with one note more (g) on "gu"
+433-435	VI, Gospel IV (Matt. 25)	Respondérunt prudéntes:	f f h g g g h	f f h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	dicéntes.	h g g	h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Ne forte non suffíciat nobis et vobis:	h h h h h h f f h g g g h	h h h h h h f f h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	ite pótius ad vendéntes et émite vobis.	h… g g	h… g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Dum autem irent émere:	h h f h g g g h	h h f h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	venit sponsus.	h h g g	h h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Et quæ parátæ erant intravérunt cum eo ad núptias:	h h h h h h h h h h f f h g g g g h	h h h h h h h h h h f f h g g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	et clausa est jánua.	h h h h g g g	h h h h g g g	same	
+433-435	VI, Gospel IV (Matt. 25)	Novíssime vero véniunt et réliquæ vírgines:	h h h h h h h f f f h g g g g h	h h h h h h h f f f h g g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	Dómine, Dómine:	h g g g g h	h g g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	áperi nobis.	h h h g g	h h h g g	same	
+433-435	VI, Gospel IV (Matt. 25)	At ille respóndens:	h h g g g h	h h g g g h	same	
+433-435	VI, Gospel IV (Matt. 25)	ait.	g g	g g	same	
+433-435	VI, Gospel IV (Matt. 25)	néscio vos.	h h h g	h h h g	same	
+435	VI, end of the piece	Vigiláte ítaque: quia nescítis diem neque horam.	h h h f fh h h | h h h h h h h h g h h	f f h g g g h h h h h f fh h h g h h	DIFFERS	program: finalE / readingProc (division of the last sentence): the colon is the short pause between the two parts; no mediation
+395	versicle solemn	Roráte cæli désuper et nubes pluant justum.	h… g h g f e f g h f	h… g h g f e f g h g	DIFFERS	program: versicle(): last note of the melisma is RE (f), not MI (g). the same in the Processionarium of 1930 p. 406, the Antiphonarium of 1933 p. 5
+395	versicle solemn	Ángelis suis Deus mandávit de te.	h h h h h h h h h h h g h g f e f g h f	h h h h h h h h h h g h g f e f g h g	DIFFERS	program: versicle(): last note of the melisma is RE (f), not MI (g). 
+395	versicle solemn	Dicet Dómino: Suscéptor meus es tu.	h h h h h h h h h h h g h g f e f g h f	h h h h h h h h h h g h g f e f g h g	DIFFERS	program: versicle(): last note of the melisma is RE (f), not MI (g). printed under the notes of "Ángelis suis"
+Compl. 1911 p. 14	versicle solemn	Sub umbra alárum tuárum prótege nos.	h… g h g f e f g h f	h h h h h h h h h h h g h g f e f g h g	DIFFERS	program: versicle(): last note of the melisma is RE (f), not MI (g). 
+395	versicle dead	Exsúrge, Dómine.	h h h g g g	h h h h g h g f e f g h g	DIFFERS	program: there is no tone 2° (a semitone down); the site gives the solemn versicle. before the lessons of the Triduum
+395	versicle dead	Et júdica causam meam.	h h h h h h g g	h h h h h h g h g f e f g h g	DIFFERS	program: there is no tone 2° (a semitone down); the site gives the solemn versicle. 
+395	versicle dead	A porta ínferi.	h h h g g g	h h h h g h g f e f g h g	DIFFERS	program: there is no tone 2° (a semitone down); the site gives the solemn versicle. before the lessons of the Office of the Dead
+395	versicle dead	Érue Dómine ánimas eórum.	h h h h h h h h h h g g	h h h h h h h h h h g h g f e f g h g	DIFFERS	program: there is no tone 2° (a semitone down); the site gives the solemn versicle. 
+395	versicle simple	Dignáre me laudáre te Virgo sacráta.	h… f	h… f	same	
+395-396	versicle simple	Da mihi virtútem contra hostes tuos.	h h h h h h h h h h h f	h h h h h h h h h h h f	same	
+396	versicle simple	Dícite in natiónibus, allelúia.	h… f	h… f	same	
+396	versicle simple	Ángelis suis Deus mandávit de te.	h h h h h h h h h g f h	h h h h h h h h h h h f	DIFFERS	program: versicle(): "Item alia differentia", MI RE FA on the last three syllables when a monosyllable or Hebrew name ends it, is missing
+396	versicle simple	Vitam ætérnam. Amen.	h h h h g f h	h h h h h h f	DIFFERS	program: versicle(): "Item alia differentia", MI RE FA on the last three syllables when a monosyllable or Hebrew name ends it, is missing
+Compl. 1911 p. 26	versicle simple	Ora pro nobis beáte Pater Domínice.	h… f f	h… f f	same	
+Compl. 1911 p. 17	versicle simple	Et ne nos indúcas in tentatiónem.	h h h h h h h h h h h f	h h h h h h h h h h h f	same	
+389	fixed	Convérte nos Deus salutáris noster. Et avérte iram tuam a nobis.	h h h h h h h h h h g h h h h h h h h h h g h	h h h h h h h h h h g h h h h h h h h h h g h	same	
+389	fixed	Dómine lábia mea apéries. Et os meum annuntiábit laudem tuam.	h h h h h h h h h g g h | h h h h h h h h h h h g h	h h h h h h h h h g g h… g h	same	
+389-390	fixed	Deus in adjutórium ... Dómine ad adjuvándum ... Glória Patri ... Amen.	h h h h h i h h h h h g h | h h h h h h h h h h h g h | h h h h h h h g g | g g g g g g h | h… g | g g h h h h h h h h g	h h h h h i h h h h h g h h h h h h h h h h h g h h h h h h h h g g g g g g g g h… g g g h h h h h h h h g	same	
+390	fixed	Allelúia.	h hi hg g	h hi hg g	same	
+390	fixed	Laus tibi Dómine, rex ætérnæ glóriæ.	h h h h g g | g g h h h g g	h h h h g g g g h h h g g	same	
+401	fixed	Benedicámus Dómino. Deo grátias.	h h h h h h f f g g g g h	h h h h h h f f g g g g h	same	
+404	fixed	Dóminus vobíscum. Et cum spíritu tuo.	g h h gh hg g | g h h g g h h	g h h gh hg g g h h g g h h	same	
+405	fixed	Orémus.	h gh h	h gh h	same	
+407	fixed	Dóminus vobíscum. Et cum spíritu tuo.	h h h h h f | g g g g g g h	h h h h h f g g g g g g h	same	
+407	fixed	Orémus.	h h f	h h f	same	
+401	fixed	Amen.	g h	g h	same	
+408	fixed	Jube Domne benedícere.	g g h h h f g c c	g g h h h f g c c	same	
+413	fixed	Deo grátias.	g g g g h	g g g g h	same	
+Compl. 1911 p. 1	fixed	Noctem quiétam et finem perféctum tríbuat nobis omnípotens et miséricors Dóminus. Amen.	h h h h h h h h h h f | h… f f | g h	h… f h… f f g h	DIFFERS	1911: the flexio after "perféctum"; the site has it after "tríbuat" (said to be the book of 1949)
+Compl. 1911 p. 2	fixed	Fratres: Sóbrii estóte et vigiláte ... fortes in fide. Tu autem ... Deo grátias.	h… f | h… g f h h h | h h h h h h h h f g c | h h h h f f h h h f g c | g g g g h	h… f h… g f h h h h h h h h h h h f g c h h h h f f h h h f g c g g g g h	same	
+Compl. 1911 p. 2	fixed	Adjutórium nostrum in nómine Dómini. Qui fecit cælum et terram.	h… f f | h h h h h h h f	h… f f h h h h h h h f	same	
+Compl. 1911 pp. 16-17	fixed	Kýrie eléison. Christe eléison. Kýrie eléison.	g g g g gh i | g g g gh i | h h h h hg g	h h h h h i h h h h i h h h h hg g	DIFFERS	see the report
+405	fixed	Flectámus génua. Leváte.	f h i i h h | f hi i	f h i i h h f hi i	same	
+405	fixed	Humiliáte cápita vestra Deo.	h h h h h h f f fh g h h	h h h h h h f f fh g h h	same	
+424	fixed	Sequéntia sancti Evangélii secúndum Matthǽum. Glória tibi, Dómine.	h h h h h f h g g g h | h h h h g g | h h h h h g g g	h h h h h f h g g g h h h h h g g h h h h h g g g	same	
+424	fixed	(Sequéntia ...) secúndum Lucam.	h h h h h f h g g g h | h h h g g | h h h h h g g g	h h h h h f h g g g h h h h g g h h h h h g g g	same	
+426-427	fixed	Sequéntia sancti Evangélii secúndum Joánnem.	h h h h h f h g g g h | h h h h g g | h h h h h g g g	h h h h h f h g g g h h h h h g g h h h h h g g g	same	
+399; 1933 p. 11	Benedicámus	score 4206 (I class)	(read on the picture against the GABC)	the same, note by note	same	
+399; 1933 p. 11	Benedicámus	score 4227 (feasts of our Lady)	(read on the picture against the GABC)	the same	same	
+399; 1933 p. 11	Benedicámus	score 7984 (II class; 1913: Solemnissimis et Solemnibus)	(read on the picture against the GABC)	the same	same	
+399; 1933 p. 12	Benedicámus	score 7985 (Totis Duplicibus)	(read on the picture against the GABC)	notes the same; in the response De-o the score has a natural (iyfg!hi)	DIFFERS	GregoBase score: no natural on the page; the flat at the head of the line holds to its end, so SI flat in the response too: write (fg!hi) with the flat
+400; 1933 p. 12	Benedicámus	score 7986 (Duplicibus, Sundays)	(read on the picture against the GABC)	notes the same; in the response De-o the score has a natural (iyhi)	DIFFERS	GregoBase score: as above
+400; 1933 p. 12	Benedicámus	score 7993 (Simplicibus)	(read on the picture against the GABC)	the same	same	
+400; 1933 p. 12	Benedicámus	score 7994 (feria)	(read on the picture against the GABC)	the same	same	

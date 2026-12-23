@@ -387,7 +387,7 @@
   }
   function score(id, get) {
     var q = String(id).split('!'), p = q[0].split('~');
-    return get('data/chant/op/' + p[0] + '.gabc').then(function (g) {
+    return get((/^op/.test(p[0]) ? 'gabc/' : 'data/chant/op/') + p[0] + '.gabc').then(function (g) {
       if (p[1]) g = g.replace(/<i>\s*N\.?\s*<\/i>\.?/g, p[1]);
       return q[1] ? part(g, q[1]) : g;
     });

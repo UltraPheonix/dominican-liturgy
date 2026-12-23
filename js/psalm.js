@@ -47,7 +47,7 @@
     var c = w.charAt(i);
     if (VOW.indexOf(c) < 0) return false;
     var b = base(c), prev = i > 0 ? base(w.charAt(i - 1)) : '', nxt = w.charAt(i + 1);
-    if (b === 'u' && (prev === 'q' || prev === 'g') && nxt && VOW.indexOf(nxt) >= 0 && i >= 1) return false;
+    if (b === 'u' && (prev === 'q' || (prev === 'g' && i >= 2 && base(w.charAt(i - 2)) === 'n')) && nxt && VOW.indexOf(nxt) >= 0) return false;   // san-guis, lin-gua; but ár-gu-e (Processionarium 1913 p. 420), ár-gu-as, ex-í-gu-us
     // consonantal i after a prefix: ad-iútor, con-iúnx, in-iústus, ab-iéctus, ob-iécit, sub-iéctus, re-iécit
     if (b === 'i' && nxt && VOW.indexOf(nxt) >= 0 && /^(ad|con|in|ob|sub|ab|re)$/i.test(w.slice(0, i).normalize('NFD').replace(/[\u0300-\u036f]/g, ''))) return false;
     var pv = i > 0 && VOW.indexOf(w.charAt(i - 1)) >= 0 && !(prev === 'u' && i >= 2 && /[qg]/.test(base(w.charAt(i - 2))));

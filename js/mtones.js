@@ -210,7 +210,9 @@
   var FA = 'h', MI = 'g', RE = 'f', SOL = 'i', LA = 'c';
   // prepositions and conjunctions "quæ ex se accentum non habent" (p. 416); other monosyllables are accented
   // (p. 411 cor méum, non áliud; p. 418 Spem non habent, quem dévoret; p. 426 peténtibus se)
-  var UNACC = /^(in|ad|ab|abs|a|e|ex|de|cum|per|pro|sub|super|præ|ob|post|et|ac|atque|ut|nec|neque|si|sed|aut|vel|ne|nam|seu|sive|dum)$/i;
+  var UNACC = /^(in|ad|ab|abs|a|e|ex|de|cum|per|pro|sub|super|præ|ob|post|et|ac|atque|ut|nec|neque|aut|vel|ne|nam|seu|sive|dum)$/i;
+  // prepositions of two syllables have no accent of their own either (p. 416; p. 431 "abscón-di su-pra món-tem", all on RE)
+  var PREP2 = /^(supra|super|infra|intra|extra|contra|inter|ante|apud|circa|juxta|iuxta|propter|coram|sine|ultra|erga|prope)$/i;
   // Hebrew names, accented on the last syllable when the Missal prints no accent on them (pp. 409-425)
   var HEB = {jesus: 1, jesu: 1, jesum: 1, iesus: 1, iesu: 1, iesum: 1, israel: ['Is', 'ra', 'el'], david: 1, jacob: 1, iacob: 1,
     sion: 1, nathan: 1, jesse: 1, iesse: 1, aaron: ['A', 'a', 'ron'], edom: 1, bosra: 1, ephraim: ['E', 'phra', 'im'],
@@ -284,6 +286,10 @@
   var SAYS = /\b(dicit|dixit|dixérunt|dixerunt|dicunt|dicens|dicéntes|dicentes|ait|aiunt|inquit|respóndit|respondit|respondérunt|respondens|respóndens|clamábant|clamavérunt|clamávit|loquútus|locútus|dícite|dicite|dicat|dicam|dico|dicébant|interrogávit|exclamávit|orávit|dicéntem|scriptum est|clamans|clamávit)\b[^:]*:$/i;
   // English: the words that bring in direct speech in the Douay
   var SAYS_EN = /\b(saith|said|saying|says|say|sayest|answered|answering|answereth|cried|crying|crieth|spoke|spake|speaking|asked|asking|commanded|it is written)\b[^:]*:$/i;
+  // words not spoken, or already told (n. 7, p. 411): no ending before them and no question tone. The place which the book gives:
+  // John 21, 20 and 23 (St John, 27 December; the whole Gospel with its notes, pp. 427-428)
+  var TOLD = [[/(et dixit[,:]\s*Dómine,?\s+quis est,?\s+qui tradet te)\s*\?/gi, '$1.'], [/(non dixit ei Jesus)\s*[:,]\s*(Non móritur:\s*sed)\s*[:,]?\s*(sic eum volo manére,?\s+donec véniam)\s*[:,]?\s*(quid ad te)\s*\?/gi, '$1, $2, $3, $4.']];
+  function told(t) { TOLD.forEach(function (x) { t = t.replace(x[0], x[1]); }); return t; }
   function speech(member, next) { return !!next && (EN ? SAYS_EN : SAYS).test(member) && /^[A-ZÀ-ÝÆŒǼ]/.test(next.replace(/^[^A-Za-zÀ-ÿǽ]+/, '')); }
   // a conclusion run into the prayer ("…adoráre Dóminum nostrum Jesum Christum Fílium tuum: qui tecum vivit…"): the
   // body then ends on the flexio of "Fílium tuum" (p. 406)
@@ -331,10 +337,17 @@
   // the inflexions alternate back from the end, which always has the elevatio (p. 405, 2°); with byMarks the book's
   // own pointing decides: ";" (or the flex sign †) a flexio, ":" an elevatio (as printed in Proc. pp. 20-21, Triduum 1927)
   function body(members, III, byMarks, endFlex) {
-    var g = '';
+    var g = '', flexed = false;
     members.forEach(function (x, i) {
       var back = members.length - 1 - i, elev = byMarks ? ((back === 0 && !endFlex) || x.p !== ';') : (back % 2 === 0) !== !!endFlex;
-      g += (elev ? elevO(x.t, III) : flexO(x.t, III)) + (elev ? ' (;) ' : ' (,) ');
+      var m = elev ? elevO(x.t, III) : flexO(x.t, III);
+      // tone II: the flexio puts on MI "syllabas inter ultimum et sequentem accentum" (p. 405, 2°), so also the unaccented syllables that
+      // open the next member: tristí-ti-a; et æ-tér-na (p. 406; Processionarium 1930 p. 418). Not in tone III (p. 407)
+      if (!III && flexed) {
+        var lead = 0, sy = syls(x.t); while (lead < sy.length && !sy[lead].a) lead++;
+        for (var q = 0, at = 0; q < lead; q++) { at = m.indexOf('(h)', at); if (at < 0) break; m = m.slice(0, at) + '(g)' + m.slice(at + 3); at += 3; }
+      }
+      flexed = !elev; g += m + (elev ? ' (;) ' : ' (,) ');
     });
     return g;
   }
@@ -369,6 +382,29 @@
     g += elevO(last, III) + ' (;) ';       // II sanc(g)ti(g) Dé(h)us(h) :  III sanc(g)ti(f) Dé(h)us(h) :
     return g + TERM;
   }
+  // the members of a prayer of the Office by the Missal's pointing (data/pointing.js, made by tools/chant/pointing): each sentence is
+  // looked up by its letters; one that is not there is cut where the Breviary has ":" (elevatio) and ";" (flexio)
+  function pointKey(ws) {
+    var s = ws.join('').toLowerCase().replace(/æ/g, 'ae').replace(/ǽ/g, 'ae').replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/j/g, 'i').replace(/[^a-z]/g, ''), h = 2166136261;
+    for (var i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619) >>> 0;
+    return h.toString(36);
+  }
+  function byPoints(b, table) {
+    var ws = b.split(' '), sent = [], cur = [], o = [];
+    ws.forEach(function (w, i) { cur.push(w); if (/[a-zà-ÿǽ]\.$/.test(w) && i < ws.length - 1 && /^[A-ZÀ-ÝÆ]/.test(ws[i + 1])) { sent.push(cur); cur = []; } });
+    if (cur.length) sent.push(cur);
+    sent.forEach(function (sw) {
+      var e = table[pointKey(sw)], mk = {}, n = -1, m = [];
+      if (e != null) e.replace(/(\d+)([;:])/g, function (x, k, p) { mk[k] = p; return x; });
+      sw.forEach(function (w, i) {
+        if (/[A-Za-zÀ-ÿǽǼ]/.test(w)) n++;
+        m.push(w);
+        var p = e != null ? (/[A-Za-zÀ-ÿǽǼ]/.test(w) && mk[n]) : (/[:;]$/.test(w) && w.slice(-1));
+        if (p || i === sw.length - 1) { o.push({t: m.join(' '), p: i === sw.length - 1 ? '.' : p}); m = []; }
+      });
+    });
+    return o;
+  }
   function orationProc(text, o) {
     o = o || {};
     var III = o.tone === 'hours' || o.tone === 'III';
@@ -383,9 +419,9 @@
     if (orem) g += III ? 'O(h)ré(h)mus.(f) (::) ' : 'O(h)ré(gh)mus.(h) (::) ';
     if (o.flectamus) g += 'Flec(f)tá(h)mus(i) gé(i)nu(h)a.(h) (::) Le(f)vá(hi)te.(i) (::) ';
     // the body: commas take no inflexion; ; and : and a full stop inside the prayer divide it (p. 405, 2°)
-    var ms = pieces(b, ':;.?!');
-    if (ms.length > 1 && ms[ms.length - 1].t.split(' ').length < 3) { var z = ms.pop(); ms[ms.length - 1].t += ' ' + z.t; }
-    g += body(ms, III, o.pointing === 'book', o.final === 'flex' || midFlex);
+    var ms = o.points ? byPoints(b, o.points) : pieces(b, ':;.?!');
+    if (!o.points && ms.length > 1 && ms[ms.length - 1].t.split(' ').length < 3) { var z = ms.pop(); ms[ms.length - 1].t += ' ' + z.t; }
+    g += body(ms, III, o.pointing === 'book' || !!o.points, o.final === 'flex' || midFlex);
     if (c) {
       g += conclO(c, III) + ' (::)';
       if (o.amen !== false && !/\bDeus\.$/.test(c)) g += ' <sp>R/</sp>. A(g)men.(h) (::)';   // "...Deus." : Per ómnia follows in the Preface tone
@@ -571,23 +607,33 @@
     var n = ws.length, wa = s[ws[0]].wa, sec = false;
     // a Hebrew name of three syllables: both its first and its last syllable (Néphta-lì, p. 415)
     if (s[ws[0]].h3) { s[ws[0]].a = true; s[ws[2]].a = true; return; }
-    if (wa >= 2 && ((s[ws[0]].heb && n === 3) || (n - wa === 2 && n >= 4) || (n - wa === 3 && n >= 5))) { s[ws[0] + wa - 2].a = true; sec = true; }
+    if (wa >= 2 && ((s[ws[0]].heb && n - wa === 1 && n >= 3) || (n - wa === 2 && n >= 4) || (n - wa === 3 && n >= 5))) { s[ws[0] + wa - 2].a = true; sec = true; }
     var p = ws[0] - 1;
     if (!sec && p >= 0 && s[p].mono && !s[p].a && wa >= 1) s[p].a = true;
   }
+  // "cum" = when (Hunc er-go cum vi-dís-set, p. 427: on FA) or with (in-tra-vé-runt cum é-o, p. 435: on RE): the next word is a verb
+  function cumConj(w) { return /(ss|r|rin|mer|er)(em|es|et|it|int|ent|imus|émus|étis|ítis|éntur|étur|ísset|íssent)$|^(autem|ergo|enim|vero|esset|essent|sit|sint)$/i.test(bare(w || '')); }
   // MEDIATION (p. 414): the penultimate accent FA, MI to the last syllable, which is FA; the accents just before the
   // penultimate stay FA, the unaccented syllables before them RE
   function medE(t) {
     var s = syls(t); medAccents(s);
     var n = fill(s, FA), a = accs(s), L = s.length - 1, i;
-    // one accent only (Fratres :, Caríssimi :): RE up to the last syllable, which is FA (p. 416)
-    if (a.length < 2) { for (i = 0; i < L; i++) n[i] = RE; return out(s, n); }
-    var A1 = a[a.length - 2];
+    // one accent only (Fratres :, Caríssimi :, Dómine :): MI up to the last syllable, which is FA (pp. 416, 419, 423, 427)
+    if (a.length < 2) { for (i = 0; i < L; i++) n[i] = MI; return out(s, n); }
+    var k = a.length - 2;
+    // a syllable must lie between the penultimate accent and the last syllable, when that is accented: "Autem fáctus sum vir",
+    // "quod cóntra vos est" (pp. 414, 425); a Hebrew name of two syllables there goes back to its first: "vox Jácob ést" (p. 414)
+    if (!EN && a[a.length - 1] === L && a[k] === L - 1) {
+      if (s[a[k]].heb && s[a[k]].wn === 2 && a[k] > 0) a[k]--; else if (k > 0) k--;
+    }
+    var A1 = a[k], words = t.trim().split(/\s+/).filter(function (w) { return /[A-Za-zÀ-ÿǼǽ]/.test(w); });
+    // accented for the run before the penultimate accent: not the prepositions of two syllables; "cum" when it is not a preposition
+    var ac = function (x) { var w = bare(words[x.w] || ''); return EN ? x.a : x.a ? !PREP2.test(w) : (/^cum$/i.test(w) && cumConj(words[x.w + 1])); };
     for (i = A1 + 1; i < L; i++) n[i] = MI;
     i = A1 - 1;
-    while (i >= 0 && s[i].a) i--;
+    while (i >= 0 && ac(s[i])) i--;
     // English: at most the two unstressed syllables just before (its little words would make a long fall: "of you that hath an")
-    for (var re = 0; i >= 0 && !s[i].a && (!EN || re < 2); i--, re++) n[i] = RE;
+    for (var re = 0; i >= 0 && !ac(s[i]) && (!EN || re < 2); i--, re++) n[i] = RE;
     return out(s, n);
   }
   // the accent before the last one, or an adventitious one two syllables back (one, at the start)
@@ -622,15 +668,23 @@
   }
   // QUESTION (p. 418, 5°): from the interrogative word on MI, the last syllable FA; a final monosyllable or Hebrew MI-FA
   var QW = /^(quis|quid|cur|quómodo|quomodo|quáre|quare|númquid|numquid|nonne|nónne|ubi|úbi|unde|únde|quando|quándo|quantum|quántum|quot|quare|utquid|ut quid|quem|quam|quæ|quo|qua|cujus|cuius|cui|quibus|qualis|quális|quómodo|an|quóusque|quousque|quámdiu|quamdiu|úsquequo|usquequo)$/i;
+  // the words that only ask come before those that are more often relative (…discípulum, quem diligébat Jesus… quis est qui tradet te?)
+  var QW1 = /^(quis|quid|cur|qu[oó]modo|qu[aá]re|n[uú]mquid|n[oó]nne|[uú]bi|[uú]nde|qu[aá]ndo|qu[aá]ntum|quot|[uú]tquid|an|qu[oó]usque|qu[aá]mdiu|[uú]squequo)$/i;
   var QW_WH = /^(who|whom|whose|what|which|why|how|where|whence|whither|when|wherefore)$/;
   var QW_EN = /^(who|whom|whose|what|which|why|how|where|whence|whither|when|wherefore|is|are|art|was|were|dost|doth|did|do|does|hast|hath|have|has|shall|shalt|will|wilt|can|canst|may|should|would|wouldst|must|am|knowest|know|seest|see|believest|lovest)$/;
   function questE(t) {
     var s = syls(t), n = fill(s, FA), L = s.length - 1, st = 0, ws = t.split(' ');
+    var strong = !EN && ws.some(function (w) { return QW1.test(bare(w)); });
     for (var k = 0; k < ws.length; k++) {
       var wk = bare(ws[k]).toLowerCase();
       // English: a question word (who, what, why…) anywhere; a verb that asks (is, hast, doth…) only at the head of the
       // question, after a name or a vocative at most ("Lord, is it I?"), not inside it ("because I have found")
-      if (EN ? (QW_WH.test(wk) || (QW_EN.test(wk) && k <= 3)) : QW.test(wk)) { st = k; break; }
+      if (EN ? (QW_WH.test(wk) || (QW_EN.test(wk) && k <= 3)) : (strong ? QW1 : QW).test(wk)) {
+        st = k;
+        // what stands before the question word in the same phrase goes with it: "in quo saliétur?" (p. 430), "Hic autem quid?" (p. 427)
+        if (!EN) while (st > 0 && !/[,;:]$/.test(ws[st - 1])) st--;
+        break;
+      }
     }
     for (var i = 0; i <= L; i++) if (s[i].w >= st) n[i] = MI;
     n[L] = s[L].a && (s[L].mono || s[L].heb) ? MI + FA : FA;
@@ -643,7 +697,7 @@
     var words = t.split(' '), cut = -1, k;
     // English (BETA): at the last comma, however long the rest (Joseph, 3 Dec 2026, 23:37: "the movement should be before
     // hope earlier in the sentence": "…abound in hope, | and in the power of the Holy Ghost.")
-    for (k = words.length - 2; k >= 1; k--) if (/[,;:]$/.test(words[k])) { if (EN || words.length - 1 - k <= 4) cut = k + 1; break; }
+    for (k = words.length - 2; k >= 1; k--) if (/[,;:]$/.test(words[k])) { if (EN || words.length - 1 - k <= 7) cut = k + 1; break; }
     if (cut < 0) { cut = words.length - 2; if (cut >= 1 && syls(words[cut - 1]).length === 1 && !/[,;:]$/.test(words[cut - 1])) cut--; }
     if (cut < 1) return conclusion2(t);
     return part1(words.slice(0, cut).join(' ')) + ' (,) ' + conclusion2(words.slice(cut).join(' '));
@@ -666,14 +720,15 @@
     return out(s, n);
   }
   function readingProc(text, gospel) {
-    var t = plain(text).replace(/\s*\d+\s*/g, ' ').trim();
+    var t = plain(text).replace(/\s*\d+\s*/g, ' ').trim(); if (!EN) t = told(t);
     var vs = shape(verses(t), false), g = '(f3) ';
     vs.forEach(function (v, vi) {
       var lastV = vi === vs.length - 1, q = v[v.length - 1].p === '?';
       // the end of the reading has two parts with a short pause, and the second "takes in few words" (p. 418, 6°; p. 426): a last member
       // of four words or fewer after a colon or semicolon is itself the second part, and the member before it the first
       // (…quasi quátuor míllia: et dimísit eos.); before, the first part was lost or both stood in those few words (23 Dec 2026)
-      var two = !EN && lastV && !q && v.length > 1 && v[v.length - 1].t.trim().split(/\s+/).length <= 4;
+      var lw = v[v.length - 1].t.trim().split(/\s+/).length;
+      var two = !EN && lastV && !q && v.length > 1 && (lw <= 4 || (v.length === 2 && lw <= 7 && syls(v[0].t).length <= 8));
       v.forEach(function (m, mi) {
         if (two && mi === v.length - 2) { g += part1(m.t) + ' (,) '; return; }
         if (mi < v.length - 1) { g += medE(m.t) + ' (;) '; return; }

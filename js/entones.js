@@ -67,7 +67,7 @@
   function bad(x) { return !x || /in preparation/i.test(x); }
   function gabc(g, la, en, ctx) {
     var M = window.OPMassTones, L = [], E = [], i, t, g0 = '';
-    for (i = g.s; i < g.e; i++) { if (bad(en[i]) && plain(la[i])) return null; L.push(la[i]); E.push(en[i]); }
+    for (i = g.s; i < g.e; i++) { if (g.kind === 'or' && /^<n>/.test(la[i])) continue; if (bad(en[i]) && plain(la[i])) return null; L.push(la[i]); E.push(en[i]); }
     if (!window.OPEnglish || !M || !M.orationProcEn) return null;
     if (g.kind === 'cap') {
       if (E.length !== 2) return null;

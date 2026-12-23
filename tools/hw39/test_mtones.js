@@ -61,8 +61,8 @@ eq(P.medE,'Ex tribu Néphtali:','h h f h g h','E med Néphtali');
 eq(P.medE,'Tu autem pérmanébis:','h h f h g g h','E med pérmanébis');
 eq(P.medE,'Sive ministérium:','h f h g g g h','E med ministérium');
 eq(P.medE,'Quem fécerat ad loquéndum:','h h f f h g g h','E med ad loquéndum');
-eq(P.medE,'Fratres:','f h','E med Fratres');
-eq(P.medE,'Caríssimi:','f f f h','E med Caríssimi');
+eq(P.medE,'Fratres:','g h','E med Fratres');        // Processionarium 1913 pp. 416, 423 (1930 p. 429): MI, not RE
+eq(P.medE,'Caríssimi:','g g g h','E med Caríssimi');
 eq(P.termE,'Ad Romános.','hi g f g','E term Romános');
 eq(P.termE,'Ad Títum.','hi f g','E term Títum');
 eq(P.termE,'Petri apóstoli.','hi h g f f g','E term Petri apóstoli');

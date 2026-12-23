@@ -1,0 +1,62 @@
+page	rule in the book's words	in the program	where in the code	example that shows it / what is missing
+389	Modus inchoandi Horas: Convérte nos; Dómine lábia; Deus in adjutórium; Glória Patri	yes	tones.js FIXED.converte, labia, deus	all notes the same
+390	Allelúia; Temp. Septuag. Laus tibi Dómine, rex ætérnæ glóriæ	yes	FIXED.alleluia, laus	all notes the same
+395	1° Subscripto modo dicantur Versiculi in Vesperis, in Laudibus et in Completorio post Hymnum, et in Matutinis ante Lectiones, et in Horis post Responsoria	otherwise	tones.js versicle(), solemn	the last note of the melisma is RE; the site sings MI: justum(g. hGFE/fg/hg.) for (g. hGFE/fg/hf.)
+395	2° Subscripto modo cantantur Versiculi in Triduo ante Pascha et in Officio Defunctorum ante Lectiones Nocturnorum tantum	no	tones.js segments(), solV	A porta ínferi: a semitone down on the last accent and after it; the site gives the solemn versicle
+395	3° ... ad Memorias et ante Laudes, et in Processionibus, et quotiescumque dicitur V. a Sacerdote	partly	tones.js segments(), solV	yes at memorials, before Lauds, Preces; solemn by mistake: V. after the O lumen and the Litany on Saturdays at Compline, A porta ínferi at Prime, Requiéscant in pace (Office of the Dead, 1909), Pretiósa in the Triduum (1954)
+396	Item alia differentia (Ángelis suis ... de te; Vitam ætérnam. Amen)	partly	FIXED.vitamC yes; versicle() no	Et judícia tua adjuvábunt me: the site h h f for g f h
+399-400	Modus cantandi Benedicámus in Vesperis et Laudibus (extra Tempus Paschale), by rank	no in effect	office.js makeToneCtx; tones.js benedicamus()	the rank is read from "I. classis" with a point; the titles have "I classis" (1954) or "Totum Duplex" (1909): every feast gets the ferial melody 7994
+400	Totis Duplicibus communibus, Dominicis ... item in Sabbatis ad Vesperas	partly	benedicamus()	Sundays yes (1909); Saturdays at Vespers no; in 1954 the greater Sundays have the melody of the Totum Duplex (Antiphonarium 1933 p. 12): site 7986 for 7985
+400-401	Tempore Paschali: Benedicámus Dómino, allelúia, allelúia; feria: Benedicámus Dómino, allelúia	no	benedicamus(): null	text only; both melodies are printed (1913 pp. 400-401; Antiphonarium 1933 pp. 12-13)
+401	In fine Horarum: Benedicámus Dómino. Deo grátias	yes	FIXED.benFin	all notes the same
+401	Modus cantandi Amen: 1° Post Hymnos	not checked	-	the hymns come from the scores, not from js/tones.js
+401	2° In fine Orationum et Benedictionum	partly	FIXED.amen	A(g)men(h) yes; after Fidélium ánimæ the site sings A(h)men(f)
+402	Capitula, pro sensu verborum, in duo, tria vel quatuor membra sunt dividenda	partly	tones.js chapter(), members()	divided at colon and semicolon only: 102 of 269 chapters (1909) and 94 of 245 (1954) have one member and so no mediatio; 51 and 39 have a full stop inside that gets no inflexion
+402	Extrema Capituli dictio post suum accentum flectitur in nota re ... geminatur autem nota re, si ... accentum in antepenultima	yes	chapter(), FLEX	terra, sǽcula
+402	Si autem extrema Capituli dictio monosyllaba fuerit aut hebraica, duæ ultimæ syllabæ canentur in notis re-mi (orta est, Jerusalem)	no	chapter()	orta(f) est(g), A(f)men(g); the site: f f, h f
+402	Secundum a fine Capituli membrum terminatur in notis mi re fa, si ejus extrema dictio monosyllaba fuerit aut hebraica	no	chapter(), ELEV	Jerú(g)sa(f)lem(h); the site re(g) Je(f) rú(h)salem
+402	... mi re fa fa (Sápiens erit), mi re fa fa fa (Fílio)	yes	ELEV	same
+402	Tertium a fine Capituli membrum (nisi ... monosyllaba fuerit aut hebraica) flectitur in nota re; De quarto a fine ... quod de secundo	partly	chapter()	alternation yes; the exception (no flexio on a monosyllable or Hebrew name) no
+402	Ad punctum interrogativum in Capitulo non fit modulatio interrogativa Lectionis	otherwise	members() divides at "?"	Mulíerem fortem quis invéniet? is all on FA; the site makes a mediatio there and shifts the rest
+402	Non succedat flexio flexioni neque mediatio mediationi. In fine respondeatur Deo grátias	yes	chapter()	same
+404	II. Ante Orationem: Dóminus vobíscum, Orémus	yes	FIXED.dvSol, oremusSol; mtones.js orationProc dv	all notes the same
+405	Flectámus génua. Leváte. / Humiliáte cápita vestra Deo	yes	mtones.js orationProc flectamus; gabc/op-m39-flectamus, op-m39-humiliate	all notes the same
+405	2° Altera fit ad signum [flexa] (vel in Missali ad punctum cum virgula ;) ... altera vero ad duo puncta	partly	mtones.js body(): alternates back from the end, does not read the signs	Mass: agrees with the signs in 825 of 843 prayers. Office: the Breviary has no ";", so the colon gets a flexio where the book has the elevatio (office_pointing.tsv)
+405	flectendo in mi syllabas inter ultimum et sequentem accentum	partly	flexO(), body()	tristíti-a; et æ-tér-na: "et æ-" on MI too (p. 406; 1930 p. 418); the site goes back to FA at once
+405	flectendo prius duas (vel tres, si tertia ante accentum sit dactylica) syllabas in mi, ante ultimum accentum	yes	elevO()	gaudére; pérfrui lætítia
+405	in principio orationis elevatio, versus medium flexio, et in fine semper elevatio; sicque alternatim	yes, on the signs it gets	body()	see above for the Office
+406	3° Conclusiones: Per Dóminum ...; Qui vivis et regnas cum Deo Patre; in ...	yes	conclO(), expandConcl()	all notes the same
+406	4° Ad memorias: Per Christum Dóminum nostrum; Qui vivis et regnas per ómnia	yes	conclO()	all notes the same
+407	III. ad Horas, et quotiescumque aliquæ aliæ Orationes quæ non sunt de corpore Officii et Missæ	partly	tones.js segments(): ctx.solemn	the prayers after Fidélium (Prótege, Concéde, Ecclésiæ tuæ) at Lauds and Vespers get tone II; at the other Hours III
+407-408	tone III: Dóminus vobíscum, Orémus, the two inflexions, conclusions	yes	elevO, flexO, conclO with III	all notes the same; but Vísita, quǽsumus (Compline, every day) does not use them
+408	Quando Episcopus celebrat: Humiliáte vos ad benedictiónem	no	-	page: h h h h f fh | h h h h g h h; not on the site as far as I found
+408	IV. 1° Jube Domne benedícere	yes	FIXED.iube	all notes the same
+409	Ante Prandium vel Cenam: Benedícite	not looked for	-	page: all on FA
+409	2° Benedictio cantatur flectendo syllabas post accentum de fa in re, in medio et in fine	yes	tones.js blessing()	Nos cum Prole pia | benedícat Virgo María; Noctem quiétam: 1911 has the middle at "perféctum"
+409	3° Regulariter Versus Lectionis subdividitur in tres partes ... Si sententia fuerit brevis omittitur flexio, si brevior omittitur etiam mediatio ... iterari possunt	yes	mtones.js verses(), shape(), lessonProc()	where a comma divides is the program's choice (nearest the middle)
+409-410	flexio and mediatio of the lessons, as for the chapters, with monosyllables and Hebrew names	yes	flexL(), medL()	10 of 11 examples; Ecce vénio cito has "Ecce" on MI in both editions: open
+410	4° Terminatur Versus ... flectitur primum de fa in re syllaba accentu non signata quæ præcedit ultimum accentum (cum altera præcedente si dactylica fuerit)	yes	termL()	11 of 11 examples
+411	5° Non flectitur syllaba præcedens ultimum accentum si ipsa fuerit accentu signata; Si autem ultima syllaba fuerit accentu signata, syllaba præcedens semper flectitur	yes	termL()	5 of 5
+411	6° Item Terminatio fit ad duplex punctum quando auctor libri ... refert directe verba personæ loquentis	yes	speech(), SAYS	Hæc dicit Dóminus; Et dixit ad me
+411	7° Si quis vero refert verba vel non prolata, vel jam antea dicta, tunc neque terminatio ... neque modo interrogativo	no	-	Gospel of 27 December (John 21): both places
+412	8° Item Terminatio fit post verba S. Scripturæ infra Commentaria vel Homilias SS. Patrum citata, etsi sententia nondum fuerit finita	no	-	Tunc ábiit, inquit. | the texts of the Office do not mark the quotations; only a reader can add it
+412	9° Interrogationes: non fit in ea mediatio sed tantum flexio ... eadem inflexio ac supra in mediatione, excepto quod syllaba accentu signata elevetur tantum in mi; monosyllaba aut hebraica: duæ notæ conjunguntur	yes	questL(), lessonProc()	4 of 4
+413	10° Fines Lectionum: Tu autem	yes	FIXED.tuAutem	same
+413	10° Hæc dicit Dóminus Deus [flexa] Convertímini ad me : et salvi éritis	no	lessonProc()	the site: De(g)us(c), "Convertímini ad me" all on FA, é(g)ri(g)tis(g); 66 lessons of 2027 in the 1909 Office, 104 in the 1954
+413	11° Quando Lectio non terminatur per Tu autem neque per Hæc dicit, tunc finis cantatur flectendo ad ipsum accentum ultimum uno semitonio	yes	semiL()	5 of 5
+414	V. 1° non fit flexio ... sed tantum mediatio in medio Versus, et terminatio in fine	yes	readingProc()	same
+414	2° flectuntur de fa in re syllabæ accentu non signatæ quæ præcedunt immediate penultimum accentum ... deinde flectuntur in mi syllabæ intermediæ	yes	medE()	but see the words without accent, the last monosyllables, one accent only
+414	Omnes accentus, qui immediate præcedunt penultimum accentum, etsi secundarium, simul eleventur in fa	yes	medE()	Sina enim mons est in Arábia
+414, 425	(examples) factus sum vir; contra vos est; vox Jacob est	no	medE()	before a last monosyllable the penultimate accent leaves at least one syllable between
+415	Verba hebraica trium syllabarum, vel verba latina penultimæ longæ quatuor ... quinque ... habeant duos accentus, si sint in fine mediationis	partly	medAccents()	yes, except Hebrew names of four syllables (Jerúsalem)
+415	tamen numquam tertium accentum recipiant; unum tantum accentum, si non sunt in fine	yes	medAccents()	honoríficáto; voluntátem meam
+416	Verba quæ ex se accentum non habent (Præpositiones et Conjunctiones) debent accipere, si stant ante verbum finale unius accentus, supposito quod una saltem syllaba sit inter utrumque accentum	yes	medAccents()	éxtra cástra, ád loquéndum
+414-435	(examples) which words have no accent	partly	UNACC	si, sed, cum = when stand on FA (8 examples); supra, a preposition of two syllables, on RE (1 example): the list has them the other way
+416	Initia, puta Fratres : Caríssimi : In diébus illis : non impediunt, quominus fiat in eadem sententia mediatio	otherwise	medE(), a.length < 2	Fra(g)tres(h), Ca(g)rís(g)si(g)mi(h): MI; the site sings RE: 124 Epistles begin so
+416	Modulationes finales Epistolarum non impediunt, quominus ante ipsas in eadem sententia fiat mediatio	yes	readingProc()	Et hoc mandátum habémus ab eo
+417	4° Finales communes: fit elevatio vocis ad penultimum accentum	yes	termE()	46 of 47; In Jerúsalem wrong since the last change (test_mtones.js fails on it)
+418	5° Interrogationes incipiunt in nota mi, ad particulam interrogativam ... usque ad ultimam syllabam, quæ elevatur in fa; monosyllaba: mi et fa conjunguntur	partly	questE()	"in quo saliétur", "Hic autem quid": the words of the same phrase before the particle are on MI too; a relative word (quem, quæ, quo) must not start the question when quis, quid ... follows
+418	Ante particulam interrogativam licet facere mediationem	yes	readingProc()	Si Deus pro nobis : quis contra nos?
+418-419	6° Modulatio finalis ... in duas partes per brevem pausam distinctas ... Secunda autem pars, post pausam, pauca verba complectitur	partly	finalE(), readingProc() two	both formulas right; the place of the pause: the book takes a colon or comma with 5 and 7 words after it (three of seven pieces), the program only up to 4
+424	VI. 1° Omnia ut supra in Epistolis, excepta terminatione Versuum ... flectendo uno semitonio	yes	semiL()	50 of 50 endings the same
+424, 426	Dóminus vobíscum; Sequéntia sancti Evangélii; Glória tibi, Dómine	yes	sequentia()	Matthǽum, Lucam, Joánnem printed and the same; Marcum not printed

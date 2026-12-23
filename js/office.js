@@ -165,11 +165,11 @@
     ea: ['Ecce ancílla Dómini: fiat mihi secúndum verbum tuum.', 'Behold the handmaid of the Lord: be it done unto me according to thy word.']
   };
   function maryAnts(day) {
-    var d = state.date; if (!d || !day) return null;
-    var title = makeToneCtx(day, 'Completorium').title; if (!BVM.test(title) && !/Purificatione|Annuntiatione/.test(title)) return null;
+    var d = state.date; if (!d || !day || state.rite === '1909') return null;      // (the texts of 1909 have their own antiphons already)
+    var title = makeToneCtx(day, 'Completorium').title; if (!isMary(title)) return null;
     var md = (d.getMonth() + 1) * 100 + d.getDate(), f = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - easterOf(d.getFullYear())) / 864e5);
-    if (/Purificatione/.test(title) || md === 202 || md === 201) return {ps: 'sdg'};
-    if (/Annuntiatione/.test(title) || md === 325 || md === 324) return {ps: 'ev', nd: 'ea'};
+    if (/Purificatio/.test(title) || md === 202 || md === 201) return {ps: 'sdg'};
+    if (/Annuntiatio/.test(title) || md === 325 || md === 324) return {ps: 'ev', nd: 'ea'};
     var sub = /Assumpt|Nominis Mari|Septem Dolor|Mediatric/.test(title) || [814, 815, 911, 912, 914, 915, 530, 531].indexOf(md) >= 0 || f === -10 || f === -9;
     return {ps: 'vm', nd: sub ? 'st' : null};
   }
@@ -656,11 +656,14 @@
   }
   var toneCtx = null, curDay = null;
   function makeToneCtx(day, hour) {
-    var title = titleOf(day, hour), m = /\b(I{1,3}|IV)\. classis/.exec(title);
+    var title = titleOf(day, hour), m = /\b(I{1,3}|IV)\.? classis/.exec(title);
     var rank = m ? {I: 1, II: 2, III: 3, IV: 4}[m[1]] : 4;
     return {hour: hour, title: title, solemn: hour === 'Laudes' || hour === 'Vespera', priest: state.priest, rank: rank,
-            sunday: /^Dominica/.test(title), bvm: /Mari[æa]|B\. ?M\. ?V|Beatæ Vírginis/i.test(title),
-            bvmSat: /Sancta Maria Sabbato|Sanctæ Mariæ in Sabbato/i.test(title)};
+            sunday: /^Dominica/.test(title), bvm: isMary(title),
+            bvmSat: /Sancta Maria Sabbato|Sanctæ Mariæ in Sabbato/i.test(title),
+            // for the melody of Benedicámus Dómino (js/tones.js benId)
+            rite: state.rite, md: state.date ? (state.date.getMonth() + 1) * 100 + state.date.getDate() : 0, wd: state.date ? state.date.getDay() : -1,
+            inSol: (function () { var r = ork(); return !!(r && r.inSolemnOctave); })()};
   }
 
   // Te lucis at Compline: the tune by rank and season (Completorium O.P. 1949, pp. 9-17). The old ranks are read from the title
@@ -672,7 +675,11 @@
       m = Math.floor((a + 11 * h + 22 * l) / 451), mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1;
     return new Date(y, mo - 1, da, 12);
   }
-  var BVM = /B(eat(æ|ae)|\.)\s*Mari(æ|ae)|Mari(æ|ae) Virgin|Sanct(æ|ae) Mari(æ|ae) (in )?Sabbato|Immaculat|Septem Dolor/;
+  // a feast of Our Lady: not St Joseph ("Sponsi B. Mariæ V."), her parents, the Servites, nor a Blessed Mary of the Order
+  function isMary(t) {
+    var n = String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae');
+    return /B(eatae|\.) ?(M\. ?V\.|Mariae (V\.|Virg|~|$))|Mariae Virgin|Sanctae Mariae (in )?Sabbato|Immaculat|Septem Dolor|Rosarii|Nominis Mariae|Mariae ad Nives|Domus Lauretan/.test(n) && !/(Matris|Patris|Sponsi|Servorum) B\./.test(n);
+  }
   var TLMODE = {crc: '6', tom: '1', pb: '8', mm: '2', spd: '7', domtr: '7', mdol: '2', ros: '6', ang: '8', fra: '5', ter: '2', ck: '1', os: '1', alb: '8', adv: '4', sab: '8', dom: '8', fer: '8', i: '7', tdii: '4', td: '7', d: '3', sd: '8', nat: '4', epi: '4', hn: '4', hf: '2', tri: '1', cc: '8', scj: '1', bvma: '1', bvmb: '2'};
   function teLucisTune(ctx, date) {
     var t = ctx.title || '', y = date.getFullYear(), md = (date.getMonth() + 1) * 100 + date.getDate(), wd = date.getDay();
@@ -709,15 +716,15 @@
     if (md >= 105 && md <= 113) return 'epi';
     // feasts of Our Lady (pp. 74-80): I and II class and an octave day, one tune; Totum Duplex, within an octave
     // and her Saturday office, the other; both with the stanza 'Maria, Mater gratiae'
-    if (BVM.test(t)) return /(^|[^I])I{1,2}\. classis/.test(t) ? 'bvma' : 'bvmb';
+    if (isMary(t)) return /(^|[^I])I{1,2}\.? classis|Dies Octava/.test(t) ? 'bvma' : 'bvmb';
     // the 1954 Office: the tune by the pre-1955 rank of the Office whose Vespers precede Compline (C49 pp. 13-18; js/orank.js)
     var rk = ork(date);
     if (rk && rk.completorium.teLucis) return rk.completorium.teLucis;
     if (rk && /^(SUN|SUN1|SUN2|FER|FERM)$/.test(rk.cls)) tempore = true, old = null;
     if (tempore && !old) return advent ? (wd === 6 || wd === 0 ? 'adv' : 'fer') : perAnnum ? (wd === 6 ? 'sab' : wd === 0 ? 'dom' : 'fer') : null;
-    if (/(^|[^I])I\. classis/.test(t)) return 'i';
+    if (/(^|[^I])I\.? classis/.test(t)) return 'i';
     {
-      if (old) return old[0] === 'Totum Duplex' ? (/II\. classis|Apostol/.test(t) ? 'tdii' : 'td') : old[0] === 'Duplex' ? 'd' : 'sd';
+      if (old) return old[0] === 'Totum Duplex' ? (/II\.? classis|Apostol/.test(t) ? 'tdii' : 'td') : old[0] === 'Duplex' ? 'd' : 'sd';
       return ctx.rank === 2 ? 'tdii' : ctx.rank === 3 ? 'd' : 'sd';
     }
   }
@@ -849,7 +856,7 @@
   var enSung = false;
   // the rubrics that stand between the lines of the opening of an Hour (bowing at the Glória Patri; from Septuagesima): over its score
   function hasNote(g, L) { return L.slice(g.s, g.e).some(function (x) { return /^<n>/.test(x); }); }
-  function inNotes(g, L) { return g.kind === 'inc' ? L.slice(g.s, g.e).filter(function (x) { return /^<n>(?!\d+:\d+)/.test(x); }).map(drawLine).join('') : ''; }
+  function inNotes(g, L) { return g.kind === 'inc' || g.kind === 'or' ? L.slice(g.s, g.e).filter(function (x) { return /^<n>(?!\d+:\d+)/.test(x); }).map(drawLine).join('') : ''; }
   function enTone(g, la, en) { try { return OPEnTones.gabc(g, la, en, toneCtx || {}); } catch (e) { return null; } }
   // the English on the tones: the syllables and stresses, loaded only when the Office is sung in English
   var enLoading = null;
@@ -917,7 +924,7 @@
         if (g) {
           if (g.kind === 'an') { ps.ant = /^Invitatorium/.test(la.head || '') ? null : g.key; ps.first = true; }
           out += inNotes(g, paired && hasNote(g, en.lines) ? en.lines : la.lines) + chantDiv(g.eng ? {gabc: g.eng, kind: g.kind} : g);
-          if (paired) out += '<div class="o-tr">' + (g.eng ? la : en).lines.slice(g.s, g.e).filter(function (x) { return x.trim() && !(g.kind === 'inc' && /^<n>(?!\d+:\d+)/.test(x)); }).map(fmt).join('<br>') + '</div>';
+          if (paired) out += '<div class="o-tr">' + (g.eng ? la : en).lines.slice(g.s, g.e).filter(function (x) { return x.trim() && !((g.kind === 'inc' || g.kind === 'or') && /^<n>(?!\d+:\d+)/.test(x)); }).map(fmt).join('<br>') + '</div>';
           i = g.e - 1;
           continue;
         }
@@ -1008,7 +1015,7 @@
         var hour = state.hour, h = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0];
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
-        if (state.rite === '1909' && /§/.test(t[1] || '')) $('#dayRank').innerHTML = rubLinks(esc(t[1]), '1909'); else $('#dayRank').textContent = t[1] || '';
+        if (state.rite === '1909' && /§/.test(t[1] || '')) $('#dayRank').innerHTML = rubLinks(esc(t[1]), '1909'); else $('#dayRank').textContent = (t[1] || '') + (state.rite === '1909' && /^(Vespera|Completorium)$/.test(hour) && day.tv && day.tv.length && day.tv[0] !== day.t[0] ? ' · I Vespers' : '');
         // the 1954 Office: the pre-1955 rank (js/orank.js); where the day's text still keeps another Office (the data were built on
         // the 1962 calendar), say so above the Hour
         var rk = ork(), note = '';

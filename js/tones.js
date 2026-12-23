@@ -48,6 +48,8 @@
       "<sp>R/</sp>. Qui(h) fe(h)cit(h) cæ(h)lum(h) et(h) ter(h)ram.(f) (::)",
     iubeD: "(f3) <sp>V/</sp>. Ju(g)be,(g) Dó(h)mi(h)ne,(h) be(h)ne(f)dí(g)ce(c)re.(c) (::)",
     // Regulae 1965 p. 43 (= C49 p. 2; Processionarium 1913 p. 412): the end of every lesson
+    // Processionarium 1913 p. 413, 10° (= 1930 p. 426): the end of the lessons of the Prophets
+    haecDicit: "Hæc(h) di(h)cit(h) Dó(h)mi(h)nus(h) De(h)us:(f) (,) Con(h)ver(h)tí(h)mi(h)ni(g) ad(f) me,(h) (;) et(h) sal(h)vi(f) é(g)ri(c)tis.(c) (::)",
     tuAutem: "<sp>V/</sp>. Tu(h) au(h)tem,(h) Dó(h)mi(f)ne,(f) (,) mi(h)se(h)ré(h)re(f) no(g)stri.(c) (::)",
     deoGr: "<sp>R/</sp>. De(g)o(g) grá(g)ti(g)as.(h) (::)",
     benFin: "(f3) <sp>V/</sp>. Be(h)ne(h)di(h)cá(h)mus(h) Dó(h)mi(f)no.(f) (::) <sp>R/</sp>. De(g)o(g) grá(g)ti(g)as.(h) (::)"
@@ -80,14 +82,26 @@
     return out;
   }
   var FLEX = "'h fr f", ELEV = "g f 'h hr h";
-  // chapter: alternate flexio and elevatio, the last being a flexio
+  // chapter (Processionarium 1913 pp. 402-404): members at colons and semicolons, never at a question mark ("Ad punctum
+  // interrogativum in Capitulo non fit modulatio"; Mulíerem fortem quis invéniet? Procul...), alternately flexio and mediatio back
+  // from the end. Flexio inside: none after a monosyllable or a Hebrew name; mediatio: MI RE FA on the last three syllables there
+  // (Je-rú-sa-lém); the end: RE MI on the last two there (or-ta est, A-men)
   function chapter(text) {
-    var ms = members(text), g = '(f3) ';
-    ms.forEach(function (m, i) {
-      var fromEnd = ms.length - 1 - i, cad = fromEnd % 2 === 0 ? FLEX : ELEV;
-      g += recite(m, cad, 'h') + (fromEnd === 0 ? ' (::) ' : (cad === FLEX ? ' (;) ' : ' (:) '));
+    var M = window.OPMassTones && window.OPMassTones._proc, t = plain(text), ms = [], re = /[^:;]+[:;]?/g, m, g = '(f3) ';
+    while ((m = re.exec(t))) if (/[A-Za-zÀ-ÿ]/.test(m[0])) ms.push(m[0].trim());
+    ms.forEach(function (x, i) {
+      var back = ms.length - 1 - i, fl = back % 2 === 0;
+      if (back === 0) g += endCh(x, M) + ' (::) ';
+      else g += (M ? (fl ? M.flexL(x) : M.medL(x)) : recite(x, fl ? FLEX : ELEV, 'h')) + (fl ? ' (;) ' : ' (:) ');
     });
     return g + '<sp>R/</sp>. De(g)o(g) grá(g)ti(g)as.(h.) (::)';
+  }
+  // the end of a chapter: flexio, but RE MI on the last two syllables of a monosyllable or a Hebrew name (Amen is one)
+  function endCh(x, M) {
+    if (!M) return recite(x, FLEX, 'h');
+    var s = M.syls(x), L = s.length - 1;
+    if (L >= 1 && (s[L].mono || (s[L].a && s[L].heb))) return s.map(function (y, i) { return y.t + '(' + (i === L ? 'g' : i === L - 1 ? 'f' : 'h') + ')' + (y.last ? ' ' : ''); }).join('').trim();
+    return M.flexL(x);
   }
   // the body of a prayer: alternate flexio and elevatio, the last being an elevatio
   function prayerBody(text) {
@@ -124,7 +138,15 @@
     var sc = function (x) { return x && x.replace(/sæcula (?=sæcul)/g, 'sǽcula '); };
     body = sc(body); concl = sc(concl);
     var T = window.OPMassTones;                               // (Vísita, quǽsumus is pointed as C49 p. 20 prints it)
-    if (T && T.orationProc && !/^Vísita/.test(body)) return T.orationProc(body + (concl ? ' ' + concl : ''), {tone: solemn ? 'mass' : 'hours', oremus: !!orem}).replace(/^\(f3\) /, '');
+    // Vísita, quǽsumus: its own pointing, with its notes in the Completorium of 1911, pp. 15-16 (flexio istam, elevatio repélle, flexio
+    // custódiant, elevatio semper), the conclusion in the same line or not
+    if (T && T.orationProc && /^Vísita/.test(body)) {
+      var vb = (body + (concl ? ' ' + concl : '')).replace(/istam,/, 'istam;').replace(/repélle[;:,]/, 'repélle:').replace(/custódiant,/, 'custódiant;').replace(/semper[.,:]/, 'semper:');
+      return T.orationProc(vb, {tone: 'hours', oremus: !!orem, pointing: 'book'}).replace(/^\(f3\) /, '');
+    }
+    // the three prayers after Fidélium at Lauds and Vespers are not "de corpore Officii" (p. 407): the tone of the Hours
+    if (/^Prótege,? Dómine,? fámulos tuos subsídiis/.test(body)) solemn = false;
+    if (T && T.orationProc) return T.orationProc(body + (concl ? ' ' + concl : ''), {tone: solemn ? 'mass' : 'hours', oremus: !!orem, points: window.OPPoint || {}}).replace(/^\(f3\) /, '');
     return (orem ? (solemn ? FIXED.oremusSol : FIXED.oremusSim).replace(/^\(f3\) /, '') + ' ' : '') + prayerBody(body) + (concl ? conclusion(concl, solemn) : FIXED.amen);
   }
   // a lesson (Regulae p. 40: "Tono Lectionis cantantur Lectiones in Officio et in Missa, Martyrologium et Lectiones in mensa")
@@ -143,12 +165,20 @@
     var words = plain(text).split(/\s+/), wc = syl.slice(0, cut).filter(function (s) { return s.last; }).length;
     return '(f3) ' + recite(words.slice(0, wc).join(' '), "'h fr f", 'h') + ' (;) ' + recite(words.slice(wc).join(' '), "'h fr f", 'h') + ' (::) ' + FIXED.amen;
   }
+  // versicles (Processionarium 1913 pp. 395-396; 1930 pp. 406-407; Antiphonarium 1933 p. 5). solemn: after the hymn at Lauds, Vespers and
+  // Compline, before the lessons of Matins, after the responsories of the Hours: MI on the last syllable, then FA MI RE DO RE MI FA RE.
+  // 'dead': before the lessons in the Triduum and in the Office of the Dead: a semitone down on the last accent and after it. Otherwise
+  // simple: RE after the last accent; when a monosyllable or a Hebrew name ends it ("Item alia differentia") MI RE FA
   function versicle(v, r, solemn) {
-    var tail = solemn ? 'g. hGFE/fg/hg.' : null;
-    var cad = solemn ? null : "'h fr f";
-    var g = '(f3) <sp>V/</sp>. ' + recite(v, cad, 'h', {tail: tail}) + ' (::)';
-    if (r) g += ' <sp>R/</sp>. ' + recite(r, cad, 'h', {tail: tail}) + ' (::)';
-    return g;
+    var M = window.OPMassTones && window.OPMassTones._proc;
+    function one(x) {
+      if (/^Amen\.?$/.test(plain(x))) return 'A(g)men.(h)';                        // "In fine Orationum et Benedictionum", p. 401
+      if (solemn === true) return recite(x, null, 'h', {tail: 'g.,hGFE/fg/hf.'});
+      if (M && solemn === 'dead') return M.semiL(plain(x));
+      if (M) { var s = M.syls(plain(x)), L = s[s.length - 1]; if (L && L.a && (L.mono || L.heb)) return M.medL(plain(x)); }
+      return recite(x, "'h fr f", 'h');
+    }
+    return '(f3) <sp>V/</sp>. ' + one(v) + ' (::)' + (r ? ' <sp>R/</sp>. ' + one(r) + ' (::)' : '');
   }
 
   // ---------------------------------------------------------------- segments of a Latin cell
@@ -238,6 +268,8 @@
         if (j < n && (/Orémus/.test(plain(lines[j])) || noOr)) {
           var k = noOr ? j : j + 1, bodyTxt = [], concl = null;
           while (k < n && !isR(lines[k]) && plain(lines[k])) {
+            if (/^<n>/.test(lines[k])) { k++; continue; }                    // a rubric between the prayers is shown, not sung
+            if (/^<r>[^<]*<\/r>$/.test(lines[k])) break;                       // prayers to choose from, each under its heading: in letters
             var pl = plain(lines[k]);
             if (/^(Per |Qui vivis|Qui tecum|Qui cum Patre|Qui vivit)/.test(pl) && /sæculórum|nostrum\.?$/.test(pl)) concl = pl;
             else bodyTxt.push(pl);
@@ -254,6 +286,8 @@
       if (/^(<c>O<\/c>)?rémus\.?$|^Orémus\.?$/.test(plain(l)) || plain(l) === 'Orémus.') {
         var k2 = i + 1, bt = [], cc = null;
         while (k2 < n && !isR(lines[k2]) && plain(lines[k2])) {
+          if (/^<n>/.test(lines[k2])) { k2++; continue; }
+          if (/^<r>[^<]*<\/r>$/.test(lines[k2])) break;
           var p2 = plain(lines[k2]), mi = /^(.*[:;,.]) (Qui vivis et regnas in sǽcula sæculórum\.)$/.exec(p2);
           if (mi) { bt.push(mi[1]); cc = mi[2]; k2++; continue; }
           if (/^(Per |Qui vivis|Qui tecum|Qui cum Patre|Qui vivit)/.test(p2) && /sæculórum|nostrum\.?$/.test(p2)) cc = p2; else bt.push(p2);
@@ -266,8 +300,8 @@
         }
       }
       // Benedicamus Domino
-      if (isV(l) && /^Benedicámus Dómino\.?$/.test(t) && i + 1 < n && isR(lines[i + 1])) {
-        var bq = benedicamus(ctx);
+      if (isV(l) && /^Benedicámus Dómino(\.?|(, allelúia){1,2}\.?)$/.test(t) && i + 1 < n && isR(lines[i + 1])) {
+        var bq = benedicamus(ctx, t);
         if (bq) { segs.push({s: i, e: i + 2, kind: 'ben', ben: bq}); i++; continue; }
       }
       // the chapter, under its reference
@@ -276,10 +310,16 @@
       }
       // a lesson: its title ("De Isaía Prophéta", "Homilía sancti Augustíni Epíscopi"), its text, Tu autem and Deo grátias; the chapter
       // of Scripture and what stands in brackets is not read aloud
+      // the Lamentations of the Triduum have a melody of their own, not the tone of a lesson: with its notes where it has been read (Holy
+      // Thursday, Officium Triduo ante Pascha 1927 pp. 7-13), else in letters
+      if (ctx.hour === 'Matutinum' && /^Lectio (j|ij|iij)$/.test((head || '').trim()) && /in Cena D|Parasc[eé]ve|Sabbato Sancto/i.test(ctx.title || '') && plain(l) && !/^<n>/.test(l)) {
+        if (ctx.rite !== '1909' && /in Cena D/i.test(ctx.title)) segs.push({s: i, e: n, kind: 'les', file: 'op-ten-h-l0' + {j: 1, ij: 2, iij: 3}[head.trim().split(' ')[1]]});
+        return segs;
+      }
       if (/^Lectio|^Evangelium|^Martyrolog|^Commemoratio [Dd]ef/.test(head || '') && plain(l) && !isV(l) && !isR(l) && !/^<[nh]>/.test(l)) {
         var ti = /^<r>([^<]*)<\/r>$/.exec(l.trim());
         if (ti) {
-          if (/^(De |Ex |Léctio|Lectio |Incip|Sermo|Homil|Secúndum |Sequéntia|Séquitur)/.test(ti[1]) && lesson(ti[1])) segs.push({s: i, e: i + 1, kind: 'les', gabc: lesson(ti[1])});
+          if (/^(De |Ex |Léctio|Lectio |Incip|Sermo|Homil|Secúndum |Sequéntia|Séquitur)/.test(ti[1]) && lesson(ti[1])) segs.push({s: i, e: i + 1, kind: 'les', gabc: lesson(ti[1].replace(/\.?\s+(?:Cap|C|c)\.\s.*$/, '.'))});
           continue;
         }
         var txt = plain(l), ta = /^(.*?)\s*Tu autem,? Dómine,? miserére nostri\.$/.exec(txt), nx = i + 1, q, more = false, g0;
@@ -287,7 +327,9 @@
         if (ta) txt = ta[1];
         if (!txt) { segs.push({s: i, e: i + 1, kind: 'les', gabc: '(f3) ' + FIXED.tuAutem}); continue; }
         var isTu = q < n && /^Tu autem/.test(body(lines[q] || '')), dg = q < n && isR(lines[q]) && /Deo grátias/.test(body(lines[q]));
-        g0 = lesson(txt, !more && !ta && !isTu);
+        var hd = /^(.*?)\s*Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis\.$/.exec(txt);
+        if (hd) g0 = (hd[1] ? lesson(hd[1], false) + ' ' : '(f3) ') + FIXED.haecDicit;
+        else g0 = lesson(txt, !more && !ta && !isTu);
         if (!g0) continue;
         if (ta) g0 += ' ' + FIXED.tuAutem;
         if (dg && q === nx) { g0 += ' ' + FIXED.deoGr; nx++; }
@@ -299,24 +341,56 @@
         // Regulae 1965 p. 30: the solemn tone after the hymn at Lauds, Vespers and Compline, before the lessons of Matins and after the
         // short responsory; the simple one for Memoriae, before Lauds, in processions and whenever a priest says it
         var solV = !inComm && !/^(Incipit|Invitatorium|Versus ante|Memoria|Commemoratio|Conclusio|Ad Pretiosa|Preces|Oratio|Salve Regina|Lectio|Quando)/.test(head || '');
+        // at Prime only the versicle of the short responsory, at Compline only that of the hymn: the others are the Hebdomadary's or belong to
+        // the procession ("Ora pro nobis, beáte Pater Domínice", Completorium 1911 p. 26)
+        if (ctx.hour === 'Prima' && !/^Exsúrge,? Dómine,? ádjuva nos/.test(t)) solV = false;
+        if (ctx.hour === 'Completorium' && !/^Custódi nos/.test(t)) solV = false;
+        if (solV && (ctx.hour === 'Defunctorum' || (ctx.hour === 'Matutinum' && /in Cena D[oó]mini|in Parasc[eé]ve|S[aá]bbato Sancto|Fid[eé]lium Defunct/.test(ctx.title || '')))) solV = /^Requiéscant/.test(t) ? false : 'dead';
         segs.push({s: i, e: i + 2, kind: 'vs', gabc: versicle(t, body(lines[i + 1]), solV)}); i++; continue;
       }
       if (isV(l) && /^Fidélium ánimæ/.test(t) && i + 1 < n && isR(lines[i + 1])) {
+        if (ctx.hour === 'Completorium' && ctx.rite === '1909') { i++; continue; }      // "dicatur sine nota" (Completorium 1911 p. 27)
         segs.push({s: i, e: i + 2, kind: 'vs', gabc: versicle(t, body(lines[i + 1]), false)}); i++; continue;
       }
     }
     return segs;
   }
-  function benedicamus(ctx) {
+  // Eastertide (Processionarium 1913 pp. 400-401 = Antiphonarium 1933 pp. 12-13): with two Alleluias on feasts from the Simplex up, on
+  // Sundays and within the solemn octaves; with one on ferias, feasts of three lessons and within the other octaves. The text of the day
+  // says which
+  var BENP = {
+    two: '(c4) <sp>V/</sp>. Be(g)ne(g)di(g)cá(g)mus(g) Dó(g)mi(g)no,(h) (;) al(g)le(f)lú(g)ia,(h) (;) al(h)le(gjIHG/h)lú(f)ia.(g) (::) <sp>R/</sp>. De(g)o(g) grá(g)ti(g)as,(h) (;) al(g)le(f)lú(g)ia,(h) (;) al(h)le(gjIHG/h)lú(f)ia.(g) (::)',
+    one: '(f3) <sp>V/</sp>. Be(f)ne(g)di(h)cá(ij)mus(i) Dó(hg)mi(fg)no,(gvFE) (;) al(f)le(fhf)lú(g)ia.(g) (::) <sp>R/</sp>. De(f!gh/ij)o(i) grá(hg)ti(fg)as,(gvFE) (;) al(f)le(fhf)lú(g)ia.(g) (::)'
+  };
+  // 1909: the feasts equal to those of the I and of the II class (Breviary 1909, Rubr. gen. § XI n. 2, pp. xlij-xliij; the octaves § XVIII, pp. xlvj-xlvij)
+  var F09_1 = /^(In )?(Nativitate Domini|Epiphania Domini|die sancto Pasch|Dominica Pentecostes|Festo SS\. Trinitatis|Festo Corporis Christi|Ascensione Domini)|^Festum SS\. Cordis Jesu|^Purific[aá]tio B|^Annunti[aá]tio B|^Ass[uú]mptio B|Rosarii B|^Conc[eé]ptio immacul|^Nat[ií]vitas S\. Jo[aá]nnis Bapt|^S\. Joseph Conf\. Sponsi|^SS\. Petri et Pauli Ap|^S\. P\. N\. (Dom[ií]nici|Franc[ií]sci) Conf\.|^S\. Thom[æǽ] Aquin[aá]tis Conf|[ÓO]mnium Sanct[oó]rum ~|Dedicati/;
+  var F09_2 = /Circumcisione|Ap[oó]st|Evangel[ií]st|SS\. Innoc[eé]nti|Patrocinium S\. Joseph|^S\. Annæ|^S\. J[oó]a[cƈ]him|^Exalt[aá]tio sanct|^Feria (Secunda|Tertia) \[?infra Hebdomadam (Pasch|Pentec)|^S\. August[ií]ni Ep|^S\. Cathar[ií]næ|^Nat[ií]vitas B|^Visit[aá]tio B|^S\. Laur[eé]ntii|^S\. Mart[ií]ni|^S\. Micha[eé]lis|^S\. Mar[ií]æ Magdal|^S\. Petri M[aá]rtyris|^SS\. Jo[aá]nnis O\.P|^S\. Pii Quinti|^S\. Anton[ií]ni|^S\. Vinc[eé]ntii|^S\. Hyac[ií]nthi|^S\. Raym[uú]ndi Conf|^S\. Ludov[ií]ci Bertr|^S\. Agn[eé]tis de Monte|^S\. Rosæ|^S\. St[eé]phani/;
+  var F09_BVM = /B\. ?Mar[ií]æ|B\. ?M\. ?V|Dom[uú]s Laur|Comp[aá]ssio B/, F09_NOT = /Aux[ií]lium|N[oó]minis Mar|Purissimi Cordis|Carm[eé]lo|Merc[eé]de|Sponsi|Patris B|Matris B/;
+  // which melody: 1909, Processionarium 1913 pp. 399-400; 1954, Antiphonarium 1933 pp. 11-12
+  function benId(ctx) {
+    var p = String(ctx.title || '').split('~'), t = p[0].trim(), rk = (p[1] || '').trim(), full = t + ' ~ ' + rk, ves = ctx.hour === 'Vespera', md = ctx.md || 0, wd = ctx.wd;
+    if (ctx.rite === '1909') {
+      var td = /^Totum/i.test(rk);
+      if ((td && F09_1.test(full) && !/Translat|Octava/i.test(t.replace('(translatum)', ''))) ) return BEN.II;                        // "In festis Solemnissimis et Solemnibus"
+      var natOct = (md >= 1226 && md <= 1231) || md === 101, except = /^S\. St[eé]phani|^S\. Jo[aá]nnis Ap/.test(t);
+      if (td && !(natOct && !except && md !== 101) && !/Transl[aá]tio|Commemor[aá]tio|Invent|Appar[ií]tio/.test(t) && (F09_2.test(t) || (F09_BVM.test(t) && !F09_NOT.test(t)))) return BEN.domMaior;   // Apostles, "et in ceteris ejusdem dignitatis"
+      if (td || /^Dominica|Octava Epiphani|Solemnissimum|infra Oct\. (Corp|Nativ)|^In Octava|^Octava .*~ Solemnis/.test(full) && !/Octava S\. (Steph|Joan)|Octava SS\. Innoc/.test(t) || natOct || (ves && wd === 6)) return BEN.III;
+      if (/^(Duplex|Simplex)|Infra Octavam Solemnem/.test(rk) || ctx.inSol || (md >= 102 && md <= 112)) return BEN.simplex;
+      return BEN.feria;
+    }
+    if (/^Dominica (major|minor)/.test(rk)) return /major/.test(rk) || ctx.inSol ? BEN.domMaior : BEN.domMinor;
+    if (/\bI classis/.test(rk)) return ctx.bvm ? BEN.BVM : BEN.I;
+    if (/\bII classis/.test(rk)) return BEN.II;
+    if (/^Totum Duplex|^Dies Octava \(solemn/.test(rk)) return BEN.domMaior;
+    if (/^Duplex|^Infra Octavam \(solemn/.test(rk) || ctx.inSol) return BEN.III;
+    if (/^(Semiduplex|Simplex|Dies Octava|Infra Octavam)|in Sabbato/.test(rk)) return BEN.simplex;
+    return BEN.feria;
+  }
+  function benedicamus(ctx, t) {
     if (!ctx.solemn) return {gabc: FIXED.benFin};
-    if (ctx.paschal) return null;                       // the Paschal forms are not yet transcribed: text
-    var r = ctx.rank;
-    if (r === 1) return {id: ctx.bvm ? BEN.BVM : BEN.I};
-    if (ctx.sunday) return {id: r === 1 ? BEN.domMaior : BEN.domMinor};
-    if (r === 2) return {id: BEN.II};
-    if (r === 3) return {id: ctx.bvmSat ? BEN.simplex : BEN.III};
-    return {id: BEN.feria};
+    if (/allelúia/i.test(t || '')) return {gabc: /allelúia\W+allelúia/i.test(t) ? BENP.two : BENP.one};
+    return {id: benId(ctx)};
   }
 
-  window.OPTones = {segments: segments, FIXED: FIXED, BEN: BEN, recite: recite, chapter: chapter, versicle: versicle, conclusion: conclusion};
+  window.OPTones = {segments: segments, benId: benId, FIXED: FIXED, BEN: BEN, recite: recite, chapter: chapter, versicle: versicle, conclusion: conclusion};
 })();
