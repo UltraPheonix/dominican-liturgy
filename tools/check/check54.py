@@ -789,7 +789,7 @@ def _(c, r, h, txt):
     for x in c.R[h]:
         src = c.day.get('k', {}).get(x['key'], '')
         for part in re.split(r';|\u2014|—', src):
-            if re.search(r'1962|1909|Ordo|Martyrolog', part): continue          # citations of other books
+            if re.search(r'1962|1909|1933|Antiphonar|Ordo|Martyrolog', part): continue          # citations of other books
             for m in re.finditer(r'\bpp?\. ?\[?(\d+\*?)\]?(?:-\[?\d+\*?\]?)? \(pdf (\d+)', part):
                 want = PAGEHEAD.get(m.group(2))
                 if want and want != m.group(1): bad.append('%s: p. %s (pdf %s), the page prints %s' % (x['key'], m.group(1), m.group(2), want))

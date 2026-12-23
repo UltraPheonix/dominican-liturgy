@@ -385,7 +385,7 @@
   // a psalm's Glória Patri (with its mediant *): printed as two more verses of the psalm, not as ℣. / ℟. (Joseph, 11 Dec 2026:
   // the psalms looked cluttered); a responsory's Glória Patri has no * and keeps its ℣.
   // (17 Dec 2026, Joseph: "the glory be on all the psalms should be indented like the psalms": with or without its sign, in both Offices)
-  var GP = /^(?:<r>[℣℟]\.<\/r>\s*)?((?:Glória Patri|Sicut erat|Glory be|As it was)[^\n]* \* .*)$/;
+  var GP = /^(?:<r>[℣℟]\.<\/r>\s*)?((?:Glória Patri(?!, genit)|Sicut erat|Glory be|As it was)[^\n]* \* .*)$/;
   function lineClass(l) {
     if (/^<n>\d+:\d+/.test(l)) return 'o-l vs';
     if (l.charAt(0) === '\u2060') return 'o-l vs';
@@ -536,8 +536,12 @@
     if (!m) { bans.push([i, e]); return e; }                 // no melody yet: words alone (its verse is not sung as a versicle)
     if (m.length < 8) { segs.push({s: i, e: e, kind: kind, key: key}); return e; }
     var sv = String(m[7] || '').split('|'), ok = v >= 0 && near(sv[0], spell(vk)), id = m[0];
-    if (!ok) { segs.push({s: i, e: i + 1, kind: kind, key: key, file: id + '!R', mode: m[1], tp: m[2]}); bans.push([i + 1, e]); }
-    else if (gl >= 0 && sv[1] !== 'G') { segs.push({s: i, e: gl, kind: kind, key: key}); bans.push([gl, e]); }
+    // the Glória Patri, where the score prints only its first word: the common tone of the responsories (Antiph. 1933 pp. 2-4;
+    // Processionarium 1913 pp. 390-392, 397-398), entry[8], chosen by tools/chant/gloria33.py; the last repetition stays in letters
+    var glo = function () { if (gl >= 0 && m[8]) { segs.push({s: gl, e: gl + 1, kind: 'ln', key: 'gl' + m[8], file: 'A33-gloria-' + m[8], mode: String(m[8]).replace(/\D/g, '')}); bans.push([gl + 1, e]); } else if (gl >= 0) bans.push([gl, e]); };
+    if (!ok) { segs.push({s: i, e: i + 1, kind: kind, key: key, file: id + '!R', mode: m[1], tp: m[2]}); if (sv[1] === 'G' || gl < 0) bans.push([i + 1, e]); else { bans.push([i + 1, gl]); glo(); } }
+    else if (gl >= 0 && sv[1] !== 'G') { segs.push({s: i, e: gl, kind: kind, key: key, file: id + '!q', mode: m[1], tp: m[2]}); glo(); }
+    else if (gl < 0 && sv[1] !== 'G') segs.push({s: i, e: e, kind: kind, key: key, file: id + '!q', mode: m[1], tp: m[2]});
     else if (gl < 0 && sv[1] === 'G') segs.push({s: i, e: e, kind: kind, key: key, file: id + '!g', mode: m[1], tp: m[2]});
     else segs.push({s: i, e: e, kind: kind, key: key});
     return e;
@@ -578,7 +582,8 @@
         var j = hymnAt;
         while (j < lines.length && (!lines[j].trim() || /^<n>[\s\S]*<\/n>$/.test(lines[j].trim()))) j++;   // a rubric before the hymn stays as text
         if (j < lines.length) {
-          var end = j, hk = 'hy' + K(plain(lines[j])), whole = chantMap[hk] && chantMap[hk][3];
+          var end = j, hk = 'hy' + K(plain(lines[j])), whole = chantMap[hk] && chantMap[hk][3], ht = hymnTune(lines, j, hk);
+          if (ht) { segs.push(ht); i = ht.e - 1; hymnAt = -1; continue; }
           if (whole) {
             while (end < lines.length && !/^Amen\.?$/.test(plain(lines[end]).trim()) && !/^<r>℣\.<\/r>/.test(lines[end])) end++;
             if (end < lines.length && /^Amen/.test(plain(lines[end]).trim())) end++;
@@ -664,6 +669,27 @@
     }
     return segs;
   }
+  // The tune of the hymn by the Hour, the season, the rank and the octave (Antiphonarium O.P. 1933, pp. 14-15): the day's file
+  // names it ("ht", tools/office/hymntones54.js) and the page's own strophes are set under it; the first alone, or every one
+  // where the setting asks it or the book writes the hymn out in full.
+  function hymnTune(lines, j, hk) {
+    var t = state.rite === '1954' && toneCtx && curDay && curDay.ht && curDay.ht[toneCtx.hour];
+    if (!t || hk.slice(2).indexOf(t[3]) !== 0 || !window.OPPsalm) return null;
+    var ws = [], cur = [], ends = [], k = j, flush = function (e) { if (cur.length) { ws.push(cur.join('<br>')); ends.push(e); cur = []; } };
+    for (; k < lines.length; k++) {
+      var p = plain(lines[k]).trim(), l = lines[k].trim();
+      if (!p) { flush(k); continue; }
+      if (/^Amen\.?$/.test(p)) { flush(k); k++; break; }
+      if (/^<h>(?!.<\/h>)/.test(l) || /^<r>/.test(l)) break;
+      if (/^<n>[\s\S]*<\/n>$/.test(l)) continue;
+      if (/<br>/.test(l)) flush(k);
+      cur.push(l); if (/<br>/.test(l)) flush(k + 1);
+    }
+    flush(k);
+    if (!ws.length) return null;
+    var full = state.allHy || (chantMap[hk] && chantMap[hk][3]);
+    return {s: j, e: full ? k : ends[0], kind: 'hy', key: hk, file: t[0], mode: t[1], words: full ? ws : ws.slice(0, 1), own: 'dup', noAmen: !full};
+  }
   var toneCtx = null, curDay = null;
   function makeToneCtx(day, hour) {
     var title = titleOf(day, hour), m = /\b(I{1,3}|IV)\.? classis/.exec(title);
@@ -714,7 +740,7 @@
     // caruerint, nisi I classis fuerint, aut nisi aliter notetur' (p. 17)
     var first = /(^|[^I])I\.? classis/.test(t), upper = first || /(^|[^I])II\.? classis/.test(t), sunday = /^Dominica/.test(t);
     // the saints (pp. 83-117): the tune of the feast's own hymn
-    var SAINTS = [[/Catharin(æ|ae) de Ric/, 'crc'], [/Thom(æ|ae) (de )?Aq/, 'tom'], [/Pretiosissimi Sanguinis/, 'pb'], [/Mari(æ|ae) Magdalen/, 'mm'],
+    var SAINTS = [[/Margarit(æ|ae) ab Hung/, 'aug'], [/Catharin(æ|ae) de Ric/, 'crc'], [/Thom(æ|ae) (de )?Aq/, 'tom'], [/Pretiosissimi Sanguinis/, 'pb'], [/Mari(æ|ae) Magdalen/, 'mm'],
                   [/Transfiguratio/, 'domtr'], [/(S\. P\. N\.|Sancti Patris Nostri) Dominici|S\. Dominici Confessoris/, 'spd'],
                   [/S\. P\. N?\.? ?Francisci/, 'fra'], [/Teresi(æ|ae) Virg/, 'ter'], [/^S\. Augustini Ep|Ros(æ|ae) a Lima/, 'aug'], [/Ludovici Bertrand/, 'ber'],
                   [/Mediatric/, 'med'], [/Septem Dolor|Compassione/, 'mdol'], [/Rosarii/, 'ros'], [/Angelorum Custodum/, 'ang'], [/Christi Regis/, 'ck'],
@@ -753,7 +779,7 @@
   }
   var LABEL = {an: 'Ant.', hy: 'Hymn.', rb: 'R. br.', re: 'R.'};
   function chantDiv(g) {
-    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>';
+    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>';
     if (g.gabc || g.ben) {
       if (g.ben === null) return '';
       if (g.ben && g.ben.id) return '<div class="chant o-chant" data-id="' + g.ben.id + '" data-mode="" data-tp="0" data-kind="ben"></div>';
@@ -772,7 +798,7 @@
     Array.prototype.forEach.call(main.querySelectorAll('.o-chant[data-id]'), function (box) {
       OPChant.score(box.getAttribute('data-id'), getText).then(function (g) {
         var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1', ws = box.getAttribute('data-words');
-        if (ws && window.OPPsalm) g = OPChant.hymn(g, JSON.parse(ws), box.getAttribute('data-own')) || g;
+        if (ws && window.OPPsalm) g = OPChant.hymn(g, JSON.parse(ws), box.getAttribute('data-own'), box.getAttribute('data-noamen')) || g;
         if (kind === 'st') {
           var sg = window.OPPsalm && OPChant.strophe(g, box.getAttribute('data-st1'), box.getAttribute('data-st'));
           if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true});
@@ -849,7 +875,8 @@
   }
 
   // a psalm or canticle verse (or its doxology)
-  function isVerse(l) { return /^<n>\d+:\d+[a-z]?<\/n>/.test(l) || l.charAt(0) === '\u2060' || GP.test(l) || /^<r>[℣℟]\.<\/r>\s*(Glória Patri|Sicut erat)/.test(l); }
+  // ("℣. Glória Patri" without the star is the verse of a responsory: it has its own tones, never the psalm's)
+  function isVerse(l) { return /^<n>\d+:\d+[a-z]?<\/n>/.test(l) || l.charAt(0) === '\u2060' || GP.test(l); }
   function verseAttrs(l, ps, la) {
     var t = plain(l.replace(/^<n>[^<]*<\/n>\s*/, '').replace(/^<r>[℣℟]\.<\/r>\s*/, '')).trim();
     var num = (/^(<n>[^<]*<\/n>|<r>[℣℟]\.<\/r>)\s*/.exec(l) || ['', ''])[1];

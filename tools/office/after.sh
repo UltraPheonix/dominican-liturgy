@@ -2,12 +2,13 @@
 # after finish24.py (1954) or finish09.py (1909): the corrections settled on the page images, the numbers of the English, the rubrics of bearing.
 # en_fix.py: the English corrected by the Latin line (tools/office/en_fix.json).  Every step may be run again: a second run changes nothing.   tools/office/after.sh 1954|1909
 set -e; cd "$(dirname "$0")/../.."
-[ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py && python3 tools/office/pretiosa54.py && python3 tools/office/obitus54.py   # the Gospel of the Pretiosa: Martyrologium 1925 pp. 338-395
+[ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py && python3 tools/office/pretiosa54.py && python3 tools/office/obitus54.py && python3 tools/office/offices33.py   # the Gospel of the Pretiosa: Martyrologium 1925 pp. 338-395
 python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
 [ "$1" = 1909 ] && python3 tools/b09/acc09.py && python3 tools/b09/en09.py      # acc09: the words of the texts said every day, as the page of 1909 has them
 python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"
 python3 tools/office/typo.py "$1"      # one typography (no space before : ;, æ and œ), last of all
 python3 tools/office/eve_titles.py "$1"      # which Office Vespers and Compline are of (tv)
 [ "$1" = 1954 ] && python3 tools/office/scj54.py      # the last strophe of the hymns in the Octave of the Sacred Heart (needs tv)
+[ "$1" = 1954 ] && node tools/office/hymntones54.js   # the tune of each hymn by Hour, season, rank and octave (Antiph. 1933, pp. 14-15)
 [ "$1" = 1909 ] && python3 tools/office/telucis09.py   # the tune of Te lucis, by the Completorium of 1911 (needs tv)
 python3 tools/chant/pointing/pointing.py   # where the voice bends in the prayers (data/pointing.js); it lists prayers without a pointing

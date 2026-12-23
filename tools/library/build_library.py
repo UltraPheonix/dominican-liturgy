@@ -108,7 +108,7 @@ for key, v in OF.items():
     cid = str(v[0]).split('~')[0]; f = 'data/chant/op/%s.gabc' % cid
     if not os.path.exists(f) or ('o' + cid) in seen: continue
     seen.add('o' + cid)
-    typ = KIND.get(key[:2], 'Antiphona')
+    typ = 'Responsorium breve' if '-br-' in cid else KIND.get(key[:2], 'Antiphona')
     if key[:2] in KIND and not key[2:]: typ = 'Antiphona'
     gb = cid if re.match(r'^\d+$', cid) else ''
     add('o' + cid, lyrics(f), typ, v[1] if v[1] not in ('0', '') else '', ('GregoBase, Dominican version' if gb else 'Dominican books, transcribed here'), gb, f, [['_page', 'office.html']], '')
@@ -124,6 +124,21 @@ add('oTa1-5', 'Te Deum laudámus', 'Hymnus', '4', 'Antiphonarium O.P. (1933), pp
 add('op13-tedeum', 'Te Deum laudámus', 'Hymnus', '4', 'Processionarium O.P. (1913), pp. 120-123', '', 'gabc/op13-tedeum.gabc', [['_page', 'rites.html']], TDEN, 'The same notes as in the Antiphonary of 1933; the small strokes between the words are those of the book of 1913.')
 for cid, typ in (('6913', 'Antiphona'), ('C49-inmanus-pass', 'Responsorium breve')):
     if 'o' + cid not in seen: add('o' + cid, lyrics('data/chant/op/%s.gabc' % cid), typ, '8' if cid == '6913' else '4', 'GregoBase, Dominican version' if cid == '6913' else 'Dominican books, transcribed here', cid if cid == '6913' else '', 'data/chant/op/%s.gabc' % cid, [['_page', 'office.html']], '')
+# the tones of the Glória Patri in the responsories and the tunes of the hymns by Hour, season and rank (tools/chant/gloria33.py, hymn_tunes33.py), Antiphonary of 1933
+GLEN = 'Glory be to the Father, and to the Son, and to the Holy Ghost.'
+for k, w in [(str(i), 'in the great responsories, mode ' + 'I II III IV V VI VII VIII'.split()[i - 1]) for i in range(1, 9)] + [('br4', 'in the short responsories, mode IV'), ('br6a', 'in the short responsories, mode VI, with Allelúia'), ('br6', 'in the short responsories, mode VI, without Allelúia')]:
+    f = 'data/chant/op/A33-gloria-%s.gabc' % k
+    add('oA33-gloria-' + k, 'Glória Patri, ' + w.split(', ')[0].replace('in the great responsories', 'in Responsóriis prolíxis').replace('in the short responsories', 'in Responsóriis brévibus'), 'Toni Communes', re.sub(r'\D', '', k), 'Antiphonarium O.P. (1933), %s' % ('p. 4' if k[:2] == 'br' else 'pp. 2-4'), '', f, [['_page', 'office.html']], GLEN, 'The verse Glória Patri ' + w + '. The Processionarium of 1913 has the same notes.')
+have = {x[0] for x in out}
+HYEN = {'ant': 'That we may sing more fully the glory of Antoninus, breathe now upon our hearts, O almighty God.', 'ave': 'Hail, thou star of ocean, kindly Mother of God, and ever Virgin, happy gate of heaven.',
+        'comp': 'While the crime of Adam is loosed by the flowing of the blood of Christ, the pleasure of Eve is paid for by the weeping of the Virgin Mary.', 'dom6': 'O mighty Ruler, God of truth, who orderest the changes of things, who givest the morning its brightness, and the noonday its fires:',
+        'ecd': 'Behold, now the shadow of night groweth thin, the glowing dawn of light shineth: with all our strength let us all entreat the Almighty.', 'istd': 'This hallowed Confessor of the Lord was sober, chaste and quiet, while this present life quickened the limbs of his body.',
+        'pam': 'Now that the star of light has risen, let us humbly pray to God that in the deeds of the day he may keep us from harm.', 'smd': 'The glorious joys of the merits of the Saints let us sing, O companions, and their valiant deeds: for our heart burneth to set forth in song that most excellent race of conquerors.'}
+HYEN['issd'] = HYEN['istd']
+for f in sorted(glob.glob('data/chant/op/A33-hy-*.gabc')):
+    h = gabc_header(f); gid = {'pam': 5653, 'dom6': 9902, 'ant': 5548, 'comp': 5681, 'istd': 6414, 'issd': 6944, 'smd': 6588, 'ave': 10008, 'ecd': 6808}.get(os.path.basename(f)[7:-5])
+    if gid and str(gid) not in have and 'o%d' % gid not in have:
+        add('o' + os.path.basename(f)[:-5], lyrics(f), 'Hymnus', h.get('mode', ''), 'Antiphonarium O.P. (1933)', str(gid), f, [['_page', 'office.html']], HYEN[os.path.basename(f)[7:-5]], 'One strophe, for its melody: ' + h.get('name', '') + '.')
 VCEN = ' '.join(l['en'] for l in [q for q in json.load(open('data/rites/habit.json', encoding='utf-8'))['editions']['1930']['parts'] if q['id'] == 'ves'][0]['lines'] if l.get('hy')).replace(' / ', ' ')
 for x in out:
     if x[0] == 'o7240': x[8] = VCEN; x[7] = [['_page', 'office.html'], ['_page', 'rites.html']]

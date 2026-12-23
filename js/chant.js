@@ -357,7 +357,7 @@
     });
   }
   // a score of the Office by its ID. "7239~Vincénti" = the score in which the Antiphonary prints "N.", with the Saint's name set
-  // under the notes of "N."; "ID!R" = a responsory without its verse, "ID!g" = without its Glória Patri, "ID!2" = the second
+  // under the notes of "N."; "ID!R" = a responsory without its verse, "ID!g" = without its Glória Patri, "ID!q" = without the first word of it, "ID!2" = the second
   // half of an invitatory, from the star, "ID!k.from.n" = n letters of its text (the parts js/office.js asks for)
   function part(g, w) {
     var m;
@@ -365,6 +365,12 @@
     if (w === 'g') {
       m = /(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\(::\))?\s*Gl[óo]\(/.exec(g);
       return m ? g.slice(0, m.index) + '(::)' : g;
+    }
+    // "q": without the first word of the Glória Patri, printed after the verse (the whole of it follows in its own tone; or it is not sung)
+    if (w === 'q') {
+      m = /<sp>V\/?<\/sp>|℣|<i>=<\/i>/.exec(g); var v0 = m ? m.index + m[0].length : 0;
+      m = /\s*(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\((?:::|z0?::?c?\d?)\))?\s*Gl[óo]\([^)]*\)\s*ri\([^)]*\)\s*a[.,…]*\(/.exec(g.slice(v0));
+      return m ? g.slice(0, v0 + m.index) + ' (::)' : g;
     }
     if (w.charAt(0) === 'k') {                                  // "k.0.114": the 114 letters from the first on (a verse of Veníte)
       var q = w.split('.'), n0 = +q[1], n1 = n0 + +q[2], c0 = /\([cf]b?[1-4]\)/.exec(g), o = '', at = 0, r2 = /([^()]*)(\([^()]*\))/g, x2;
@@ -440,7 +446,7 @@
   }
 
   // the whole hymn: the page's strophes, one after another, to the notes of the score's first strophe, and its Amen; null if one does not fit
-  function hymn(g, words, own) {
+  function hymn(g, words, own, noAmen) {
     var c = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0], cut = g.search(/\s2\. /), one = cut > 0 ? g.slice(0, cut) : g, out = [],
         am = /A\(([^()]*)\)\s*men\.?\(([^()]*)\)[^A]*$/.exec(g);
     var top = 3 + 2 * (c.replace(/[^1-4]/g, '') - 1) + (/f/.test(c) ? 3 : -1), bs = [top - 7, top].filter(function (n) { return n >= 0 && n < 13; }).map(function (n) { return 'abcdefghijklm'.charAt(n); });   // the letters of B under this clef
@@ -455,7 +461,7 @@ var done = last !== l + 'x', at = new RegExp('[' + l + l.toUpperCase() + ']');
       });
       out.push((i ? (i + 1) + '. ' : '') + s);
     }
-    return c + ' ' + out.join(' ') + (am ? ' A(' + am[1] + ')men.(' + am[2] + ') (::)' : '');
+    return c + ' ' + out.join(' ') + (am && !noAmen ? ' A(' + am[1] + ')men.(' + am[2] + ') (::)' : '');
   }
 
   window.OPChant = {hymn: hymn, strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};

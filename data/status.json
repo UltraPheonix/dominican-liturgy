@@ -6,8 +6,8 @@
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 43192,
-  "eye": 2074,
+  "machine": 43129,
+  "eye": 2142,
   "missing": 2
  },
  "o54_audit": {
@@ -62,8 +62,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 100,
-  "open": 146
+  "done": 102,
+  "open": 148
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 656,
- "updated": "2026-12-23T18:31Z"
+ "version": 657,
+ "updated": "2026-12-23T19:24Z"
 }
