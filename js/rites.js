@@ -179,7 +179,7 @@
   }
   function notes(b, k, o) {   // k: the score and its strophe or verse
     var q = k.split('.'), x = SC[q[0]], i = +(q[1] || 0), g = x.v[i]; if (!/^\([cf]/.test(g)) g = /^\([cf]b?\d\)/.exec(x.v[0])[0] + ' ' + g;
-    return OPChant.render(b, g, Object.assign({dropCap: !i && !x.plain, mode: i ? '' : x.mode, label: '', keepTP: true, mel: !!x.mode}, o || {}));
+    return OPChant.render(b, g, Object.assign({dropCap: !i && !x.plain, mode: i ? '' : x.mode, label: '', keepTP: true, mel: !!x.mode, quiet: i > 0}, o || {}));
   }
   function plain(b) { var w = b.closest('.rt-gl'); if (w) w.classList.add('rt-nog'); }   // (the notes could not be drawn: the words stand)
   function want(b) { libs().then(function () { var x = b.querySelector('.rt-score'), f = b.closest('details'), go = function () { if (!x.childNodes.length) notes(x, x.getAttribute('data-g')); }; if (f && !f.open) f.addEventListener('toggle', go); else go(); }).catch(function () { plain(b.querySelector('.rt-score')); }); }

@@ -179,7 +179,7 @@
   }
   // opts.mel: a melody, not a common tone (the notation of 1862 gives it long and short notes; js/jandel.js)
   function makeScore(ctxt, gabc, opts) {
-    ctxt.op = {mel: !!opts.mel, en: !!opts.en, label: opts.label, mode: opts.mode};
+    ctxt.op = {mel: !!opts.mel, quiet: !!opts.quiet, en: !!opts.en, label: opts.label, mode: opts.mode};
     var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
     var dropCap = opts.dropCap !== false;
     var score = new exsurge.ChantScore(ctxt, mappings, dropCap);

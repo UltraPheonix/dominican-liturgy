@@ -803,7 +803,7 @@
         if (ws && window.OPPsalm) g = OPChant.hymn(g, JSON.parse(ws), box.getAttribute('data-own'), box.getAttribute('data-noamen')) || g;
         if (kind === 'st') {
           var sg = window.OPPsalm && OPChant.strophe(g, box.getAttribute('data-st1'), box.getAttribute('data-st'));
-          if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true, mel: true});
+          if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true, mel: true, quiet: true});
           else box.outerHTML = drawLine(box.getAttribute('data-st'));          // a strophe whose syllables do not fit the notes stays in letters
           return;
         }

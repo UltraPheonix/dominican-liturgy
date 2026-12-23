@@ -182,7 +182,7 @@
     var up = (hi - 6) * U + 14, dn = Math.max(-lo * U + 22, 30), H = up + 6 * U + dn + 8, out = [];
     function r(v) { return Math.round(v * 100) / 100; }
     var line = function (x1, y1, x2, y2, w, c) { return '<line x1="' + r(x1) + '" y1="' + r(y1) + '" x2="' + r(x2) + '" y2="' + r(y2) + '" stroke="' + (c ? SL : ink) + '" stroke-width="' + w + '"' + (c ? ' class="' + c + '"' : '') + '/>'; };
-    function text(x, y, s, fill, size, it, c) { return '<text class="' + (c || 'lyric') + '" x="' + r(x) + '" y="' + r(y) + '" font-size="' + (size || FS) + '"' + (fill ? ' fill="' + fill + '"' : ' fill="' + ink + '"') + (it ? ' font-style="italic"' : '') + ' style="font-family:' + FONT + '">' + esc(s) + '</text>'; }
+    function text(x, y, s, fill, size, it, c) { return '<text class="' + (c || 'lyric') + '" x="' + r(x) + '" y="' + r(y) + '" font-size="' + (size || FS) + '"' + (fill ? ' fill="' + fill + '"' : ' fill="' + ink + '"') + (it ? ' font-style="italic"' : '') + ' style="font-family:' + FONT + (fill ? ';fill:' + fill : '') + '">' + esc(s) + '</text>'; }
     function flat(ax, ay) { return '<path d="M' + r(ax) + ' ' + r(ay - 12) + 'v16.5c5.4 -2.2 7.6 -5.4 6.4 -8.4c-1.2 -2.2 -4.4 -1.2 -6.4 2.2" fill="none" stroke="' + ink + '" stroke-width="1.15"/>'; }
     L.forEach(function (ln, li) {
       var y0 = up + 6 * U, Y = function (p) { return y0 - p * U; }, X0 = ln.x0, end = li === L.length - 1, wd = end ? Math.min(W, X0 + ln.w + 2) : W, x = X0 + CF, s = '', base = y0 + dn;
@@ -232,7 +232,7 @@
   }
   // ---------- the two settings, put into exsurge
   var maps0 = X.Gabc.createMappingsFromSource, S = X.ChantScore.prototype, svgs0 = S.createSvgNodeForEachLine;
-  // ctxt.op, given by the page: mel (a melody, not a common tone), en, label, mode
+  // ctxt.op, given by the page: mel (a melody, not a common tone), quiet (a later strophe: the word stands under the first), en, label, mode
   X.Gabc.createMappingsFromSource = function (ctxt, gabc) {
     var o = ctxt.op || {}, src = String(gabc), txt = clean(src), P = null, J = null;
     try { P = parse(src, o.en, o.mel); if (!P.own && !LOOK) { J = later(src, P); txt = J.g; } } catch (e) { P = null; if (window.console) console.warn(e); }
@@ -267,7 +267,7 @@
     var j = this.mappings && this.mappings.__jd, N = j ? notesOf(this) : [];
     this.opNote = false;
     if (!j || N.length !== j.P.n) return svgs0.apply(this, arguments);
-    this.opNote = !j.P.own && !j.P.exact;
+    this.opNote = !j.P.own && !j.P.exact && !j.o.quiet;
     if (LOOK) return old(this, ctxt, j, N, svgs0.apply(this, arguments));
     if (j.J && !this.__jt) {
       this.__jt = true;
