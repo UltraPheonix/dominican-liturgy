@@ -5,7 +5,22 @@
   // The Introit sung in full: antiphon, psalm verse, the whole Glória Patri in the Introit tone of its mode (Graduale O.P. pp. IX-XI,
   // data/introit_gp.js), then the antiphon again. In Passiontide and at Masses for the dead there is no Glória Patri: the antiphon is
   // repeated straight after the verse. The books print only "Glória Patri. E u o u a e"; GregoBase files differ in how they mark the verse.
+  // Gaudeámus of our Lady (Graduale O.P. 1950, p. 566): the book prints it with "Nativitáte" and, after the Introit, the notes of the
+  // other feasts' words: "* Præsentatióne. * Visitatióne. * Assumptióne. In ceteris vero: * Solemnitáte." The word of the day's feast
+  // in its place, the others left out (23 Dec 2026: every feast had "Nativitáte", or its text without notes)
+  var GAUD = {S0908: 0, S1121: 'Præsentatióne', S0702: 'Visitatióne', S0815: 'Assumptióne'};
+  function gaudWord(key) { return key in GAUD ? GAUD[key] || 'Nativitáte' : 'Solemnitáte'; }
+  function gaudeamus(body, key) {
+    var i = body.search(/\*\(\) ?Na\(/), j = body.search(/\(::\)\s*\* ?Pr[æǽ]\(/); if (!key || i < 0 || j < 0) return body;
+    var alts = body.slice(j).split(/\*(?:\(\))?/).map(function (x) { return x.replace(/^\s*\(::\)\s*/, '').replace(/\(::\)[\s\S]*$/, '').trim(); }), w = gaudWord(key);
+    var m = /\*\(\) ?(Na\([^)]*\)ti\([^)]*\)vi\([^)]*\)t[áa]\([^)]*\)te\.?\([^)]*\))/.exec(body); if (!m) return body;
+    var plain = function (x) { return x.replace(/\([^)]*\)/g, '').replace(/[.\s]/g, ''); }, alt = w === 'Nativitáte' ? m[1] : alts.filter(function (x) { return plain(x) === w; })[0];
+    if (!alt) return body;
+    alt = alt.replace(/\.\(/, '(').replace(/^So\(/, 'so(');
+    return body.slice(0, i) + alt + body.slice(i + m[0].length, j) + '(::)';
+  }
   function fullIntroit(body, header, key) {
+    body = body && gaudeamus(body, key);
     var GP = window.INTROIT_GP; if (!GP || !body) return body;
     var clef = (/^\s*\(([cf]b?[1-4])\)/.exec(body) || [])[1]; if (!clef) return body;
     if (/repetitur|<i>[^<]*(Ant|Repet)\.?<\/i>/i.test(body)) return body;                   // the book already shows the repetition
@@ -40,6 +55,6 @@
     inc = inc.replace(/^(\s*)([^\s(]+)\(/, '$1<i>Ant.</i>() $2(');
     return verse + (noGP ? '' : ' ' + gp.replace(/\s+$/, '')) + (gpClef && gpClef !== clef && !noGP ? ' (' + clef + ') ' : ' ') + inc;
   }
-  window.OPIntroit = {full: fullIntroit};
+  window.OPIntroit = {full: fullIntroit, gaudWord: gaudWord};
 
 })();

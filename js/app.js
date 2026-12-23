@@ -2283,7 +2283,7 @@
     }
     // in the pews with the Ordinary turned off (Settings): the Proper alone, without the Order of Mass, the sung Ordinary
     // and the Preface, nor the Asperges (js/shell.js, localStorage 'pewsOrd')
-    var propOnly = pewsView() && (propView() || (function () { try { return localStorage.getItem('pewsOrd') === 'off'; } catch (e) { return false; } })());
+    var propOnly = propAlone = pewsView() && (propView() || (function () { try { return localStorage.getItem('pewsOrd') === 'off'; } catch (e) { return false; } })());
     if (!(HWP && window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key])) main.appendChild(el('h2', {class: 'caps-head', id: 'chants', text: state.ordo && !propOnly ? 'Ordo et Proprium Missae' : 'Proprium Missae'}));
     if (ord.as && !propOnly) { if (state.ordo && window.ORDO && ORDO.rAs) { var asr = drawSection({la: '', en: '', lines: secLines(ORDO.rAs), k: 'rAs', strip: 1}, R); if (asr) main.appendChild(asr); } main.appendChild(drawOrdinary('as', ord.as)); }
     var readHead = false;
@@ -3595,13 +3595,15 @@
     if (pg) box.appendChild(el('p', {class: 'o-hint', text: 'Missale O.P. (1939), ' + pg[0]}));
     return box;
   }
+  var propAlone = false;          // the Proper alone, without the Order of Mass (drawMass)
   function drawOratio(it) {
     if (it.inter) return drawInter(it);
     if (it.extra) return drawMore(it);
     var name = {or: ['Oratio', 'Collect'], se: ['Secreta', 'Secret'], pc: ['Postcommunio', 'Postcommunion'], sp: ['Oratio super populum', 'Prayer over the People']}[it.k];
     var box = el('section', {class: 'part ordo oratio', 'data-part': 'oratio', 'data-k': it.k});
     // with the Order of Mass shown, the Collect and Postcommunion go under its heading (Oratio, Postcommunio)
-    if (!(state.ordo && window.ORDO && (it.k === 'or' || it.k === 'pc'))) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: name[0]}), el('span', {class: 'incipit', text: it.k === 'sp' && it.x[2] ? name[1] + ' · ' + it.x[2] : name[1]})]));
+    // (not on the propers page, where the Order of Mass and its headings are left out: the Collect stood there without a name; Joe, 22 Dec 2026)
+    if (propAlone || !(state.ordo && window.ORDO && (it.k === 'or' || it.k === 'pc'))) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: name[0]}), el('span', {class: 'incipit', text: it.k === 'sp' && it.x[2] ? name[1] + ' · ' + it.x[2] : name[1]})]));
     else box.classList.add('cont');
     if (it.unica) box.appendChild(el('p', {class: 'o-xlab', text: 'With the prayer ' + it.unica.replace(/^Commemoration: /, '') + ', under one conclusion (R. 406)'}));
     // Missale O.P. 1939 (Feria IV Cinerum): "Flectamus genua, et Levate, quotidie in Quadragesima in Missa de tempore:
@@ -4146,6 +4148,8 @@
     slot.appendChild(chantBox);
     var trc = c.id && (D.trans[c.id] || D.trans[String(c.id)]);
     var trDiv = null;
+    // the word of the feast in the English of Gaudeámus too
+    if (part === 'in' && String(c.id) === '4289' && trc && window.OPIntroit && OPIntroit.gaudWord) trc = Object.assign({}, trc, {t: trc.t.replace('Nativity', {'Præsentatióne': 'Presentation', 'Visitatióne': 'Visitation', 'Assumptióne': 'Assumption', 'Solemnitáte': 'solemnity'}[OPIntroit.gaudWord(state.key)] || 'Nativity')});
     if (trc && trc.t) { slot.classList.add('m-pair'); trDiv = el('div', {class: 'm-tr hide-print'}, trimTPText(trc.t).split(/(℣\.|℟\.)/).map(function (x) { return /^[℣℟]\.$/.test(x) ? el('span', {class: 'r', text: x}) : x; }).concat([trSrc(trc)])); slot.appendChild(trDiv); }
     slot.appendChild(editor);
     if (state.edit) slot.appendChild(el('p', {class: 'meta hide-print'}, [info]));
@@ -4156,6 +4160,7 @@
     // 1939: an Introit the Missal prints with the saint's name (Gaudeamus ... sub honore beatae N.) whose melody no Dominican book
     // prints with that name: the Missal's text, unnotated (Joseph's ruling 27 Nov 22:15; masses.js parts.in[i].m39text)
     var m39o = part === 'in' && c.id && !state.edit && ((D.masses[state.key].parts.in || []).filter(function (x) { return x.id === c.id && x.m39text; })[0] || {});
+    if (String(c.id) === '4289' && window.OPIntroit && OPIntroit.gaudWord) m39o = {};          // (Gaudeámus of our Lady: the Graduale has the notes of each feast's word, js/introit.js)
     var m39t = c.vtext || m39o && m39o.m39text, m39en = c.vtext ? c.ven : m39o && m39o.m39en;
     if (m39t) {
       if (trDiv) { slot.removeChild(trDiv); slot.classList.remove('m-pair'); trDiv = null; }
@@ -4203,7 +4208,7 @@
         var tx = gabcText(seasonalGabc(shown(), part)).replace(/^(\S)(\S*)/, function (a, f, r) { return f + r.toLowerCase(); })
           .replace(/Ant\.\s*([A-ZÁÉÍÓÚÆŒ]+)\s*$/, function (a, w) { return 'Ant. ' + w.charAt(0) + w.slice(1).toLowerCase(); });
         var antw = tx.split('℣.')[0].trim().split(/\s+/).slice(0, 3).join(' ').replace(/[,.;:]$/, '');
-        tx = tx.replace(/Ant\.\s*\S+\s*$/, 'Ant. ' + antw + '…');
+        tx = tx.replace(/Ant\.\s*[^℣]*$/, 'Ant. ' + antw + '…');          // (the repeat by its first words, however long the intonation in the book)
         var lp = el('p', {class: 'la', lang: 'la'});
         // the book's own directions in the chant (sine Gloria Patri, repetitur…) stay red, as rubrics
         tx.split(/(℣\.|℟\.|Ant\.|sine Gl[oó]ria Patri,?\s*sed repetitur:?|sine Gl[oó]ria Patri\.?|(?:et )?repetitur:?|Ps\.)/).forEach(function (x) {
