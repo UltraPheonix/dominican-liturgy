@@ -203,6 +203,26 @@
   "part": "B",
   "tree": "wt-p",
   "file": "tools/proc/proc_data.py",
+  "place": "Purification, Ave gratia plena, Latin",
+  "old": "Lætáre tu, sénior juste",
+  "new": "Lætáre, tu sénior juste",
+  "why": "the comma of the page",
+  "page": 69
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
+  "place": "Purification, Adorna, Latin",
+  "old": "ante lucíferum génitum: quem accípiens",
+  "new": "ante lucíferum génitum, quem accípiens",
+  "why": "the page has a comma",
+  "page": 70
+ },
+ {
+  "part": "B",
+  "tree": "wt-p",
+  "file": "tools/proc/proc_data.py",
   "place": "whole file (all is from the book of 1913)",
   "old": "ǽ",
   "new": "æ",
@@ -367,7 +387,7 @@
   "place": "pur_ave",
   "old": "(whole file)",
   "new": "/tmp/qc/out/revproc/newb/pur_ave.gabc",
-  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; flat again after the stroke in plena",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; flat again after the stroke in plena; the syllables stood each as a word of its own (A ve grá ti a): joined",
   "page": "69"
  },
  {
@@ -377,7 +397,7 @@
   "place": "pur_adorna",
   "old": "(whole file)",
   "new": "/tmp/qc/out/revproc/newb/pur_adorna.gabc",
-  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; the stroke before mundi was missing; por(ta) has a liquescent at its end",
+  "why": "strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page; the stroke before mundi was missing; por(tat) has a liquescent at its end; the syllables joined to words; Fílium",
   "page": "69-70"
  },
  {

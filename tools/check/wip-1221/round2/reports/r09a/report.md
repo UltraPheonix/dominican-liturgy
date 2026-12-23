@@ -360,3 +360,11 @@ Count over the finished days (live0, D2p1b, D2p2, D2p3): 1,539 rubrics stand in 
 - 237 placed, 258 places, by rubrics/add_rubrics.py TREE --write (table rubrics09.json: dates, Hour, place, Latin of the book, my English, page). They are notes of the "Full rubrics" view; one is always shown: 24 June, Lauds, "Ultima verba hujus Antiphonæ, scilicet Benedíctus Dóminus Deus Israel. hodie omittuntur in Cantico Zacharíæ ..." (vol. 2 p. 541, pdf 623 [img]), because it changes what is said.
 - 1,116 not placed, each listed with its reason in rubrics/not_placed.tsv: 637 only name a piece or its page, and the piece itself stands on the day; 158 belong to the Commons; 104 are for a case or season that does not occur 23 Dec 2026 - 31 Dec 2027; 104 are a reader's own note; 71 votive and daily Offices (none on any day of 2027); 26 of the rites; 16 of the Office of the Dead.
 The Latin is as the earlier readers took it from the page; I saw again on the page only that of 24 June. General rubrics of the Sunday printed at the first Sunday after the Octave of the Epiphany stand on 20 June, the first Sunday in 2027 whose Office is of the Sunday in ordinary time.
+The mark "(Sanctorale in præparatione)" stood in the title of 21 Sundays and ferias of 2027 and is no longer true: taken out of build.py, and out of the days by heads/add_heads.py.
+Browser for the rubrics: 9 days, 3 groups, problems 0; in the normal view they do not show and leave no empty box (seen 20 June Lauds in both views).
+
+## For Joseph (left open)
+1. S. Michael on 8 May by vol. 1 pdf 1231-1233, against the answer of 18 December.
+2. Which Simplex feasts give up their day when Duplex feasts find no free day (§ XXIV n. 17).
+3. The Office of the Dead on the four Anniversaries in the 1909 Office (4 Feb, 12 July, 6 Sept, 10 Nov).
+4. Whether the 637 directions that only name a piece or its page shall also be printed on the days.

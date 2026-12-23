@@ -32,6 +32,8 @@ T('B',P,'Litany of Loreto, list'," ('*', 'Added after 1913 (typed into the scann
 T('B',P,'Corpus Christi, versicle: its chant',"  ('txt', '℣. Panem cæli dedit eis, allelúia.","  ('gabc', 'tone_cc_versus', '', ''),\n  ('txt', '℣. Panem cæli dedit eis, allelúia.",'the only versicle of these sections without its tone; set by the rule of pp. 395-396 (new file)',54)
 T('B',P,'Corpus Christi, prayer: its chant',"  ('txt', 'Orémus. Deus, qui nobis sub Sacraménto","  ('gabc', 'mo_t_panem_or', '', ''),\n  ('txt', 'Orémus. Deus, qui nobis sub Sacraménto",'the same prayer with the same signs as p. 322: the file of proc3 serves (so proc3 must be joined first)',54)
 G('B','tools/proc/gabc/tone_cc_versus.gabc','new file','newb/tone_cc_versus.gabc','tone of the versicles, pp. 395-396',54)
+T('B',P,'Purification, Ave gratia plena, Latin','Lætáre tu, sénior juste','Lætáre, tu sénior juste','the comma of the page',69)
+T('B',P,'Purification, Adorna, Latin','ante lucíferum génitum: quem accípiens','ante lucíferum génitum, quem accípiens','the page has a comma',70)
 T('B',P,'whole file (all is from the book of 1913)','ǽ','æ','your decision (3): the type of 1913 prints no accent on æ (seen on pp. 50, 67, 72, 90, 95, 128); proc1, proc2 and proc3 write it so already. Replace ALL',"50-131",n=open(WT['wt-p']+P,encoding='utf8').read().count('ǽ'))
 # ---------- B chants
 S='strokes: every short stroke stood at the top of the staff or as another kind; now each has the length and place of the page'
@@ -39,7 +41,7 @@ for n,pg,w in (('asc_viri','46-47',S+'; one liquescent'),('asc_omnis','48',S),('
  ('cc_respexit','51-52',S),('cc_accepit','52-53',S),('cc_unus','53-54',S+'; the page has a NATURAL before par(ticipámus) and before (páu)pe(ri), the file had a flat: both were sung wrong'),
  ('cc_osacrum','54',S+'; the flat before (al)le(lúia) was missing and four flats to the end of the staff'),('cc_osacrum_sine','54',S),('cc_pange_v','56','the stroke after each first and fourth line stands from line 2 to line 4 region (middle), not at the bottom'),
  ('cc_sacris','58-59','words only: sacrifícium, offícium, bíbite, vísita; all notes and strokes were right'),('cc_verbum','60','words only: discípulis; all notes and strokes were right'),('cc_lauda','61-65',S+' (48 strokes); ce-na, ce-næ as printed'),('cc_oquam','65-66',S),
- ('pur_lumen','67-68',S+'; double bar after sancto'),('pur_ave','69',S+'; flat again after the stroke in plena'),('pur_adorna','69-70',S+'; the stroke before mundi was missing; por(ta) has a liquescent at its end'),('pur_responsum','70-71',S),('pur_hodie','72',S),
+ ('pur_lumen','67-68',S+'; double bar after sancto'),('pur_ave','69',S+'; flat again after the stroke in plena; the syllables stood each as a word of its own (A ve grá ti a): joined'),('pur_adorna','69-70',S+'; the stroke before mundi was missing; por(tat) has a liquescent at its end; the syllables joined to words; Fílium'),('pur_responsum','70-71',S),('pur_hodie','72',S),
  ('salve_regina','89-90',S),('inviolata','94-95',S),('rog_exsurge','124-125',S+'; the stroke in the last allelúia was missing'),('lit_miserere','126',S),
  ('lor_agnus','93','the note of qui, hidden in our copy of 1913, from the Processionarium of 1930, p. 94, which prints the same melody whole'),('lor_invocation_regina','1930 p. 94','two invocations of the edition of 1930 added, on the same formula')):
     G('B','tools/proc/gabc/'+n+'.gabc',n,'newb/'+n+'.gabc',w,pg)

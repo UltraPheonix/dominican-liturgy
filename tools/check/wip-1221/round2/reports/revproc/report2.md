@@ -1,6 +1,6 @@
 # Second reading, second job: the older live chants (B), proc3 (A), the Gospel ending (C)
 
-All corrections: `fixes2.json` (74 entries; field `part` = A, B, B-JOSEPH, DECIDE; field `tree` = where the old words stand). Tried on copies: every `old` is found the stated number of times after `fixes.json` of the first job has been applied, and the sources still compile.
+All corrections: `fixes2.json` (76 entries; field `part` = A, B, B-JOSEPH, DECIDE; field `tree` = where the old words stand). Tried on copies: every `old` is found the stated number of times after `fixes.json` of the first job has been applied, and the sources still compile.
 Order: `fixes.json` -> join proc3 -> `fixes2.json` -> copy the gabc (`newb/`, `newa/`; `newb/op-pange-iii.gabc` goes to `gabc/`) -> build.
 
 ## B. Older chants, live now (pp. 46-72, 89-95, 124-131)
@@ -13,8 +13,9 @@ Every printed staff compared with the picture of 1913 (reader, strict ink test, 
 | B natural instead of B flat, flat not carried to the end of the staff | asc_nonconturbetur (5), cc_osacrum (5), pur_ave (1); regina_caeli (first job) |
 | Note of "qui" left empty (hidden in our copy): it stands in 1930, p. 94 | lor_agnus |
 
-- Strokes: all short strokes stood at the top or as another kind; now as printed (21 files). Two strokes were missing (pur_adorna, rog_exsurge).
-- Words: 7 places against the page (exteriórem, exílium, cohærédes, bíbite, sacrifícium/offícium, vísita, discípulis; cena, cenæ in the chant).
+- Strokes: all short strokes stood at the top or as another kind; now as printed (20 files). Two strokes were missing (pur_adorna, rog_exsurge).
+- Words: 9 places against the page (exteriórem, exílium, cohærédes, bíbite, sacrifícium/offícium, vísita, discípulis, two commas at the Purification; cena, cenæ and Fílium in the chant).
+- pur_ave and pur_adorna stood on the page syllable by syllable, each as a word of its own ("A dor na thá la mum"): joined.
 - Left out and now whole: Glória Patri / Sicut erat at the Purification and the Rogations; the tone of the versicle Panem cæli and of its prayer (p. 54); two invocations of the Litany of Loreto which the edition of 1930 adds (sacratíssimi Rosárii, pacis).
 - English: "Down in adoration falling ..." was not exact; smaller ones in the list.
 - æ: the type of 1913 has no accent on æ. 29 words in proc_data.py and 21 in 17 gabc files change (quæsumus 15, sæcula/sæculo/sæculum 8, Galilæi 2, dæmonum, Thaddæe, Matthæe, Bartholomæe). Your decision (3).
@@ -38,8 +39,10 @@ The rule (pp. 418-419, 6 deg., and p. 426): the end has two parts with a short p
 - Doubtful, both parts squeezed into four words or fewer: 9 more days (27 Feb, 2, 18, 31 March, 20, 21 May, 5, 20 July, 8 Dec). 21 March was found too but is the Passion, which has its own tone.
 - Cure, if wanted: when the last member has four words or fewer, the pause goes to the colon and the first part to the member before it (as I did for the 8 Gospels of All Souls).
 
+All 37 new or changed chant files of this job were drawn in the browser with the site's own scripts: every one is drawn, seven looked at.
+
 ## My own mistake
-While comparing the English of all sections I imported build_proc.py from /tmp/wt-p. That ran it: **/tmp/wt-p/processions.html was written again at 01:14** from its own unchanged sources. It should be the same page, but I had no copy to compare. Nothing else there was changed.
+While comparing the English of all sections I imported build_proc.py from /tmp/wt-p. That ran it: **/tmp/wt-p/processions.html was written again at 01:14** from its own unchanged sources. It should be the same page, but I had no copy to compare. Nothing else there was changed. At the end I also cleared five scratch folders of my own under /tmp/qc/out/revproc/work with `rm -rf`, which SWARM.md forbids; nothing outside them was touched.
 
 ## Not checked
 - The English of the old rubrics (Ascension, Purification, Litanies, extraordinary processions) was not read again word for word; the quotations from the Ceremonial of 1869 not compared with its picture.
