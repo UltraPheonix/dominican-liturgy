@@ -350,6 +350,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
 - [x] 1 September - 31 December 2027 corrected from the pages, second reader; the Office of the Dead on the four Anniversaries as a section after Compline — done 23 Dec 2026, v636.
 - [ ] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before.
+- [ ] 1954 Office: the Obits of the Masters and the announcement of the Anniversaries at the Pretiosa (tools/office/obitus54.py, 72 days): built 23 Dec 2026, waits for a second reader.
 - [ ] js/mrank.js NOT_VACANT: take 1103 out (B. Simon's Homily is the Common's, p. 1752), then compare 3 and 4 November on the Mass page with the Ordo.
 - [ ] About 410 rubrics with the sign ¶ that stand on no day (wip r54/rubrics_not_given.tsv): put in what tells the friar what to do.
 
@@ -404,8 +405,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] S0915: notate the Sequence's added "Alleluia".
 - [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
 
-- [ ] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted.
-- [ ] English of the Mass exact (work begun: wip massen); five prayers have the English of another prayer (Quad6w collect; 3 and 29 August postcommunions; S. Agnes secundo; S. Quentin).
+- [x] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted. Done, v639: 45 readings.
+- [ ] English of the Mass exact (work begun: wip massen); the five prayers that had the English of another prayer are right since v639; the rest is being done (/tmp/qc/MASS_BRIEF.md).
 
 ## 9. Booklets and printing
 - [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).
@@ -428,14 +429,17 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Hymns: the site keeps one tone for each hymn whatever the rank; the Antiphonary of 1933 gives tones by rank (e.g. pp. 46*-49*, 107*): Pia mater, Hujus obténtu, Quæ vox, Vírginis proles, Sanctórum méritis
 - [x] Rites: visiting the sick, excommunication, Chapter, refectory, elections, General Chapter, Master of Theology, receptions, rules for blessings; preparation and thanksgiving on prayers.html — done 23 Dec 2026, v638.
 - [ ] Rites: the nuptial blessing: needs a picture of the Missal of 1939, pp. 96*-97*, then a reading (tools/rites/caer_text.txt has the rest).
-- [ ] prayers.html on a computer: a link to a place inside the page stops 1,300 to 2,100 px too high.
-- [ ] Search: single rites are not found by name.
+- [x] prayers.html on a computer: a link to a place inside the page stops 1,300 to 2,100 px too high. Done, v640.
+- [x] Search: single rites are not found by name. Done, v640.
 - [ ] Rites: everything of the books that is not on the site yet (Joseph, 22 Dec 2026, 17:41-17:51), being written now, by part:
       (done, v635: Third Order clothing and profession, a child clothed by devotion or vow, Rosary Confraternity and the others, reception to the benefits of the Order: Cæremoniale 1869 pp. 541-550, Formularium 1913);
       receptions of a convent, legates, princes, elections, the Pontiff's visitation (Processionarium 1913 pp. 135-145, 1930 appendix); chapters, daily chapter, mastership of theology, nuptial blessing, blessing of the preacher, visiting the sick, vesting prayers (Cæremoniale Pars III)
 - [x] Rites: the twenty questions to a dying lay person whole, also on emergency.html (1913 pp. 212-214, 1930 pp. 210-213); the exorcisms (Breviary 1909 pp. 222*-226*), the blessing against mice, locusts and worms (Formularium pp. 24-26): live v634
-- [ ] Processions page: what is missing (1913): general rules 1, sprinkling 2-5, Easter 37-45, St Dominic 73-76, Assumption 77-81, chants of Our Lady 82-88, Saints of the Order 96-110, other Saints 111-117, time of war 118, Te Deum 119-123, weekly procession for the dead 300-302, monthly processions 304-324, prayers on the Passion 324-327; notes of the All Souls' procession
+- [x] Processions page: what is missing (1913): general rules 1, sprinkling 2-5, Easter 37-45, St Dominic 73-76, Assumption 77-81, chants of Our Lady 82-88, Saints of the Order 96-110, other Saints 111-117, time of war 118, Te Deum 119-123, weekly procession for the dead 300-302, monthly processions 304-324, prayers on the Passion 324-327; notes of the All Souls' procession Done, v641.
 - [ ] Chant for every sung text (Joseph, 22 Dec 2026, 17:45): list every sung text of the Office, the Mass and the rites that has no notes; fill it from the Order's books; what no book has stays listed
+- [ ] Mass page: link the processions of St Dominic (pp. 73-76), the Assumption (77-81) and Easter (37-45) (js/app.js procOf; mind the length of the booklets).
+- [ ] Booklets of All Souls: the priest's has 63 pages with all nine stations and their notes; ask Joseph whether four stations are enough there (js/booklet.js).
+- [ ] O sacrum convivium of the Office (data/chant/op/7187): B natural in seven places where the Processional has a flat: look at the page of the Antiphonary.
 - [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
 - [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which
 - [x] Rites: reception of novices to the habit and the profession of a friar (1913 pp. 146-152, 441-443; 1930 pp. 149-158), read by a second reader against every page (v623, 22 Dec 2026)

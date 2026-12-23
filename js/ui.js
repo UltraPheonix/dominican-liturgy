@@ -574,7 +574,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
           '<button type="button" class="wel-go">Continue</button></section>' +
         // 4: where you are
         '<section class="wel-p"><p class="wel-k">Step 4 of 4</p><h2 class="wel-h">Where are you?</h2>' +
-          '<p class="wel-t">For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this phone.</p>' +
+          '<p class="wel-t">For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this device.</p>' +
           '<button type="button" class="wel-loc">' + ico('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>') + '<b>Use my location</b></button>' +
           '<p class="wel-locmsg" aria-live="polite"></p>' +
           '<h3 class="wel-q">Or choose your country</h3><select class="wel-pick" aria-label="Country"><option value="">Loading the countries…</option></select>' +
@@ -935,7 +935,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     var c = document.createElement('aside');
     c.id = 'plcCard'; c.className = 'fb-card plc-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'plcTitle');
     c.innerHTML = '<button type="button" class="fb-x" aria-label="Close">×</button><h2 id="plcTitle">Where are you?</h2>' +
-      '<p>For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this phone.</p>' +
+      '<p>For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this device.</p>' +
       '<button type="button" class="wel-loc"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><b>Use my location</b></button>' +
       '<p class="wel-locmsg" aria-live="polite"></p><select class="wel-pick" aria-label="Or choose your country"><option value="">Loading the countries…</option></select>' +
       '<div class="fb-row"><button type="button" class="fb-yes plc-ok">Done</button><button type="button" class="fb-no">Not now</button></div>';

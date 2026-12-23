@@ -19,6 +19,8 @@ function syls(text, needAcc) {
     const parts = w.indexOf('|') >= 0 ? w.split('|') : P.syllabify(w);
     let acc = -1;
     parts.forEach((p, i) => { if (ACUTE.test(p)) acc = i; });
+    // the type of 1913 has no accent on æ: a longer word without an acute has it there (Bartholomæe, quæsumus, dæmonum)
+    if (acc < 0 && parts.length > 2) parts.forEach((p, i) => { if (/[æÆ]/.test(p)) acc = i; });
     if (acc < 0 && parts.length === 2) acc = 0;
     if (acc < 0 && parts.length >= 3 && needAcc && wi === words.length - 1) throw new Error('unmarked accent: ' + w + ' in ' + text);
     parts.forEach((p, i) => out.push({t: p, word: wi, first: i === 0, last: i === parts.length - 1, acc: i === acc, mono: parts.length === 1}));
@@ -98,7 +100,7 @@ const regina = laur.slice(iC, iZ);
 file('lor_invocation_regina', {name: 'Litaniae Lauretanae B. M. V.: Regina Angelorum ... Regina in caelum assumpta, ora pro nobis', 'office-part': 'Litaniae', mode: '6',
   book: BOOK('p. 93'), transcriber: TR,
   commentary: 'set to the formula printed on p. 93 (Regina Angelorum, ora pro nobis), every invocation as the book lines its syllables up under those notes: recitation on C (do, on the 4th line), the two syllables before the last accent on A and B, the accent and what follows on C. Regina in caelum assumpta (added 1950) is typed on a slip pasted into the scanned copy, not printed in 1913; it is set to the same formula and labelled'},
-  '(c4) ' + regina.map((r, i) => (r[0].startsWith('Regína in') ? '<i>Added after 1913, typed into the scanned copy:</i>() ' : '') + F.laurC(r[0]) + ' (::) ' + RESP.laurC + ' (::)').join(' '));
+  '(c4) ' + regina.map((r, i) => (r[0].startsWith('Regína sacratíssimi') ? '<i>Added in the Processionarium of 1930, p. 94:</i>() ' : r[0].startsWith('Regína in') ? '<i>Added after 1913, typed into the scanned copy:</i>() ' : '') + F.laurC(r[0]) + ' (::) ' + RESP.laurC + ' (::)').join(' '));
 
 // ------------------------------------------------------------------ Litaniae Sanctorum (pp. 126-130)
 const S = DATA.sanct, idx = p => S.findIndex(p);
@@ -106,7 +108,7 @@ const sTr = S.slice(idx(r => r[0].startsWith('Pater de')), idx(r => r[0].startsW
 file('lit_miserere', {name: 'Litaniae Sanctorum: Pater de caelis Deus ... Sancta Trinitas unus Deus, miserere nobis', 'office-part': 'Litaniae', mode: '',
   book: BOOK('p. 126', 'Litaniae Sanctorum'), transcriber: TR,
   commentary: 'p. 126 notates Pater de caelis Deus, miserere nobis and gives the other three as text under it, with R/. Pater., etc.: the choir repeats the whole invocation. Each is set to the formula printed on p. 126 (recitation on G, De- of Deus on A), and the repetition written out'},
-  '(c4) ' + sTr.map(r => { const a = F.trinity(r[0]) + ' (;) ' + RESP.miserere; return a + ' (::) <sp>R/</sp>. ' + a + ' (::)'; }).join(' '));
+  '(c4) ' + sTr.map(r => { const a = F.trinity(r[0]) + ' (;4) ' + RESP.miserere; return a + ' (::) <sp>R/</sp>. ' + a + ' (::)'; }).join(' '));
 const iM = idx(r => r[0].startsWith('Sancta María')), iMi = idx(r => r[0].startsWith('Sancte Míchaël')), iAng = idx(r => r[0].startsWith('Omnes sancti Ángeli'));
 file('lit_ora', {name: 'Litaniae Sanctorum: Sancta Maria, Sancta Dei Genitrix, Sancta Virgo virginum, ora pro nobis', 'office-part': 'Litaniae', mode: '',
   book: BOOK('p. 126', 'Litaniae Sanctorum'), transcriber: TR,

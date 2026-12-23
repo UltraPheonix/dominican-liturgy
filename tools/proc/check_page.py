@@ -1,4 +1,5 @@
-"""Browser check of processions.html: every section's chants drawn (an svg in each .pc-gabc), no page or console errors,
+"""Superseded on 23 Dec 2026 by tools/check/proc_ui.js: a procession is drawn only when it is opened now, and this check waits for all of them.
+Browser check of processions.html: every section's chants drawn (an svg in each .pc-gabc), no page or console errors,
 390x844 and 1300x900, both calendars. Screenshots of chosen chants: SHOT=cc_sacris,cc_verbum (by the gabc's first words).
 Run under the lock:  flock /tmp/browser.lock python3 tools/proc/check_page.py   (Mass helper C, 3 Dec 2026)"""
 import asyncio, os, sys

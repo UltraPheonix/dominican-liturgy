@@ -2,7 +2,7 @@
 """Build data/search.js, the index the search box (js/shell.js) loads on first use.
 Entries: [kind, title, subtitle, url]. Sources: the Masses (data/masses.js), the Kyriale chants, the rubrics and the
 Caeremoniale (rubrics.html section heads and paragraphs, data/rubtext.js), the Processionarium and the prayers."""
-import json, os, re, subprocess
+import html, json, os, re, subprocess
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def node_json(js):
     return json.loads(subprocess.check_output(['node', '-e', js], cwd=R))
@@ -49,10 +49,17 @@ try:
         out.append([kind, (head + ' ' + num).strip(), txt, rubpage(pid)])
 except Exception as e:
     print('rubtext skipped:', e)
-for f, kind in (('processions.html', 'Procession'), ('prayers.html', 'Prayers')):
-    s = open(os.path.join(R, f), encoding='utf8').read()
-    for m in re.finditer(r'<h2 class="pr-ph" id="([^"]+)">([^<]*)', s):
-        out.append([kind, m.group(2).strip(), '', f + '#' + m.group(1)])
+def processions():   # each procession, with its name in English, and what is folded in it under a name of its own (a Saint, an antiphon)
+    s, r = html.unescape(re.sub(r'<script.*?</script>', '', open(os.path.join(R, 'processions.html'), encoding='utf8').read(), flags=re.S)), []
+    for x in re.split(r'(?=<section class="pc-sec")', s)[1:]:
+        name, i, la = re.match(r'<section class="pc-sec" data-name="([^"]*)">\s*<h2 class="pr-ph" id="([^"]+)">([^<]*)', x).groups()
+        r.append(['Procession', la.strip(), name, 'processions.html#' + i])
+        for j, l, e in re.findall(r'<details class="rt-fold pc-fold"><summary><h3 class="pc-h" id="([^"]+)"><span class="pr-h-la" lang="la">([^<]*)</span>(?:<span class="pr-h-en">([^<]*))?', x):
+            if i != 'lauretanae' and j != 'nomen-10': r.append(['Procession', l.strip(), re.sub(r' (· |\()pp?\. .*$', '', e) + (' · ' + name if i == 'bmv' else ''), 'processions.html#' + j])
+    return r
+out += processions()
+for m in re.finditer(r'<h2 class="pr-ph" id="([^"]+)">([^<]*)', open(os.path.join(R, 'prayers.html'), encoding='utf8').read()):
+    out.append(['Prayers', m.group(2).strip(), '', 'prayers.html#' + m.group(1)])
 # the rites and the blessings, by the names of their own page (js/rites.js HOME and NAME58), with the Latin titles of the books
 try:
     J = open(os.path.join(R, 'js/rites.js'), encoding='utf8').read()

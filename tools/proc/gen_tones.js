@@ -57,7 +57,9 @@ function prayer(parts, oremus = true) {
   });
   return g + AMEN;
 }
-function inData(t) { if (!TEXTS.some(x => x.includes(t))) { console.error('NOT IN proc_data:', t); process.exit(1); } }
+// the type of 1913 prints no accent on æ, and so does the page: the accent stands here only so that the tone finds the syllable
+const ae = t => t.replace(/ǽ/g, 'æ').replace(/Ǽ/g, 'Æ');
+function inData(t) { if (!TEXTS.some(x => x.includes(ae(t)))) { console.error('NOT IN proc_data:', t); process.exit(1); } }
 function check(name, parts, full) {
   const joined = 'Orémus. ' + parts.map(p => p[0]).join(' ') + ' ℟. Amen.';
   if (joined !== full) { console.error('TEXT MISMATCH', name); process.exit(1); }
@@ -66,6 +68,7 @@ function check(name, parts, full) {
 const VTONE = 'Versicle: Art. II § IV 3° (pp. 395-396: "Subscripto modo dicantur Versiculi ad Memorias et ante Laudes, et in Processionibus, et quotiescumque dicitur V. a Sacerdote"): tenor h, the syllables after the last accent of the versicle (marked with the flexa sign in the text) fall to f, as in the example Dignáre me laudáre te, Virgo sacráta. R. Da mihi virtútem contra hostes tuos; alleluia after the short stroke (divisio minima) printed in the example Dícite in natiónibus, allelúia (p. 396). Proparoxytone endings: both syllables after the accent fall (the flexa as defined in Art. III § I, p. 402: geminatur nota re). F clef on the 3rd line as printed.';
 const OTONE = 'Prayer: Art. III § III, pp. 407-408 ("Modus cantandi Orationes ad Horas, et quotiescumque aliquae aliae Orationes quae non sunt de corpore Officii et Missae cantandae fuerint"), applied after its printed example Concéde nos fámulos tuos (p. 407) and conclusions (p. 408): Orémus h h f; tenor h; at the flexa (the sign after the word in the text of this page) the syllables after the last accent fall to f; at the metrum (colon in the text of this page) the two syllables before the last accent (three if the third ends a dactyl, Art. III § II 2°, p. 405) on g, the last of them on f, the accent and the rest on h; R. Amen g h (p. 401, VII 2°; p. 408). Bars as printed in those examples: a full bar after the flexa and after the metrum, a double bar at the end. The inflexions fall where this page marks them, not where the site text has its punctuation. F clef on the 3rd line as printed.';
 function write(file, name, part, pageNote, tone, gabc) {
+  gabc = ae(gabc);
   const head = `name:${name};\noffice-part:${part};\nmode:;\nbook:Processionarium O.P. (Cormier), 1913, ${pageNote.replace(/;/g, ',')};\n` +
     `commentary:${tone.replace(/;/g, ',')};\ntranscriber:the tone of the Processionarium O.P. 1913 applied to this text for this site (the book prints no melody with this text);\n%%\n`;
   fs.writeFileSync(OUT + file + '.gabc', head + gabc + '\n');

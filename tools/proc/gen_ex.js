@@ -98,7 +98,10 @@ const MONONOTE = {
   recto: ' This line ends on a monosyllable and the book prints a colon, not the flexa sign, after it: sung on the tenor throughout without a fall (reading chosen by the site; the tone of p. 395 gives no example of this ending).',
   fall: ' This line ends on a monosyllable and the book prints a colon, not the flexa sign, after it: only the monosyllable falls to f (reading chosen by the site; the tone of p. 395 gives no example of this ending).',
 };
+// the type of 1913 prints no accent on æ, and so does the page: the accent stands here only so that the tone finds the syllable
+const ae = t => t.replace(/ǽ/g, 'æ').replace(/Ǽ/g, 'Æ');
 function write(file, name, part, pageNote, tone, gabc, draft) {
+  gabc = ae(gabc);
   const head = `name:${draft ? 'DRAFT (monosyllable versicle ending not decided; not wired in) ' : ''}${name};\noffice-part:${part};\nmode:;\nbook:Processionarium O.P. (Cormier), 1913, ${pageNote};\n` +
     `commentary:${tone.replace(/;/g, ',')};\ntranscriber:the tone printed in the Processionarium O.P. 1913 applied to this text for this site (the book prints this text without notes);\n%%\n`;
   fs.writeFileSync(OUT + file + '.gabc', head + gabc + '\n');
@@ -145,7 +148,7 @@ if (process.argv.includes('--print')) { Object.entries(TXT).forEach(([k, v]) => 
 // is written there with '.' ends, as here)
 const items = JSON.parse(cp.execFileSync('python3', ['-c',
   'import sys, json; sys.path.insert(0, sys.argv[1]); import proc_data as d; print(json.dumps([x for x in d.S["extraordinariae"]["items"] if x[0] == "txt"]))', H]).toString());
-Object.entries(TXT).forEach(([k, v]) => { if (!items.some(x => x[1] === v)) { console.error('NOT IN proc_data (extraordinariae):', k, '\n  ', v); process.exitCode = 1; } });
+Object.entries(TXT).forEach(([k, v]) => { if (!items.some(x => x[1] === ae(v))) { console.error('NOT IN proc_data (extraordinariae):', k, '\n  ', v); process.exitCode = 1; } });
 if (process.exitCode) process.exit(1);
 
 // ------------------------------------------------------------------ the files
