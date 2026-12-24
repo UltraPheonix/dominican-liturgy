@@ -63,7 +63,7 @@
  "mass_missing_prayers": 26,
  "todo": {
   "done": 128,
-  "open": 134
+  "open": 135
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 676,
- "updated": "2026-12-24T10:28Z"
+ "version": 677,
+ "updated": "2026-12-24T10:59Z"
 }

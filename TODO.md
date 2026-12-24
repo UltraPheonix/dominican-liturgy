@@ -59,6 +59,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] 17 Dec 2026 (propria-v524): English for the 1954 days, step 1 (the daily lines). tools/office/b24/en24.json (site English
       eye-checked, Douay-Rheims, 1959 Missal, AI marked); english() reads it after the day's own former file; 25,813 lines of the
       77 live b24a days filled by script (Latin unchanged). Step 2 done 17 Dec (propria-v526): December, 729 more lines. Next: January (see NOW § 8).
+- [ ] CHANT, first thing: compare the words under every Mass chant with the page of the Graduale of 1950 (Vision reading in /tmp/lap/g50; the Good Friday Tract had "fuerint" for "fuerit"): a wrong word that is itself a word is not found by the word list.
 - [ ] english(): make the English look-up deterministic (sorted, the day's own orig/ file first); today it follows the disk's
       glob order, so a fresh clone or the laptop could give other English for ~19 lines. Also: where no English exists, never put
       the Latin in the English column (01-30 Matins "Spécie tua").

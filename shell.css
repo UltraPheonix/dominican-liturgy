@@ -3791,3 +3791,5 @@ body.shell .date-pop .date-today { margin-top: 8px; min-height: 44px; border: 0;
 body.pg-lib .lib-toc + .pr-about, .lib-toc + script + .pr-about { margin-top: -14px; }
 .pr-about > div { padding: 4px 16px 14px; border-top: 1px solid var(--line); }
 body.pg-lib .prose .pr-about .ai-note, body.pg-lib .prose .pr-about .pr-src { background: none; border: 0; box-shadow: none; padding: 0; margin: 10px 0 0; }
+/* Holy Week on a phone: a chant's label is its name alone; the tone and the book stay on the computer */
+body.ph-app .hw-cn { display: none; }

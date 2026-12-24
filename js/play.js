@@ -519,7 +519,8 @@
         // beside a line that already names the chant, when there is one: the Library's line under the title, an Office
         // psalm's tone; otherwise on a line of its own above the chant, so that it never sits on the notes or the words
         var prev = box.previousElementSibling, tone = prev && prev.querySelector && prev.querySelector('.o-tone');
-        if (prev && prev.classList.contains('lbx-sub') && !prev.querySelector('.pl-btn')) { prev.classList.add('pl-has'); prev.appendChild(b); }
+        if (prev && prev.classList.contains('hw-chant-n') && !prev.querySelector('.pl-btn')) { prev.classList.add('pl-has'); prev.appendChild(b); b.classList.add('pl-push'); }   // a Holy Week chant: on the line of its name
+        else if (prev && prev.classList.contains('lbx-sub') && !prev.querySelector('.pl-btn')) { prev.classList.add('pl-has'); prev.appendChild(b); }
         else if (tone && !tone.parentNode.querySelector('.pl-btn')) { b.classList.add('pl-inline'); box.__plTone = tone.parentNode; tone.parentNode.insertBefore(b, tone.nextSibling); }
         else { var row = el('div', {class: 'pl-row hide-print'}, [b]); box.parentNode.insertBefore(row, box); }
       }

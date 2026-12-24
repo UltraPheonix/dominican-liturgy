@@ -339,7 +339,10 @@ body:not(.en-tap) .tap-hint { display: none; }
 @media print { .fb-card { display: none !important; } }
 
 .hw-chant { margin: 10px 0 14px; }
-.hw-chant-n { font-family: var(--caps); letter-spacing: .1em; font-size: 14px; color: var(--rubric); margin: 0 0 2px; }
+.hw-chant-n { font-family: var(--caps); letter-spacing: .06em; font-size: 15px; line-height: 1.35; color: var(--rubric); margin: 0 0 2px; }
+.hw-chant-n.pl-has { display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; }
+.hw-cn { font: 400 12.5px/1.4 var(--sans, system-ui, sans-serif); letter-spacing: 0; color: var(--muted); }
+@media screen { .hw-sung > .la, .hw-dup { display: none; } .hw-sung { grid-template-columns: 1fr; } }
 
 /* ================================================================ layout: top bar, Options sheet, day bar */
 .top { position: sticky; top: 0; z-index: 40; background: var(--cappa); color: var(--cappa-ink); }

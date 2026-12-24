@@ -209,7 +209,7 @@
     else if (dS <= 7) skey = 'Pent24';
     else if (n >= 24) skey = 'Epi' + Math.max(3, Math.min(6, 8 - Math.round(dS / 7))) + 'r';
     else skey = 'Pent' + Math.min(n, 23);
-    if (dow === 0) set(skey, 'Dominica ' + n + ' post Pentecosten', 'II', P.sundayII, 'sunday', true);
+    if (dow === 0) set(skey, 'Dominica ' + (['', 'X', 'XX'][Math.floor(n / 10)] + ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][n % 10]) + ' post Pentecosten', 'II', P.sundayII, 'sunday', true);
     else { set(skey, 'Feria', 'IV', P.feriaIV, 'feria'); t.label = n === 1 ? 'Missa de Dominica I post Pentecosten' : 'Missa dominicae praecedentis'; }
     // R. 24 b: the September Ember days, II class, commemorated only in the Mass (R. 102 d); Wednesday, Friday and Saturday
     // after the third Sunday of September (Ordo 2026: 23, 25, 26 Sept.)

@@ -845,7 +845,18 @@
   // the name of a Mass that depends on the date or the calendar: [Latin, English] or null
   function dateTitle(key, d) {
     // 1960 has no octave of Corpus Christi (Missale O.P. 1965, p. 203)
-    if (key === 'Pent2' && cal60()) return ['Dominica II post Pentecosten', '2nd Sunday after Pentecost'];
+    // 1960 counts the Sundays from the feasts themselves, as the Today page names them (js/mrank60.js); 1939 counts them from their octaves (js/cal.js)
+    if (cal60()) {
+      if (key === 'Jan1') return ['Octava Nativitatis Domini', 'Octave Day of Christmas'];   // R. 60, 84 n. 5; 1939 keeps "In Circumcisione Domini"
+      if (key === 'Pasc6') return ['Dominica post Ascensionem', 'Sunday after the Ascension'];
+      var ROM60 = function (n) { return ['', 'X', 'XX'][Math.floor(n / 10)] + ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][n % 10]; };
+      var q60 = /^(Epi)([2-6])$/.exec(key) || /^(Pasc)([2-5])$/.exec(key) || /^(Pent)([2-9]|1\d|2[0-3])$/.exec(key), n60 = q60 && +q60[2], w60 = q60 ? q60[1] : 'Pent';
+      if (!q60 && /^(Epi\dr|Pent24)$/.test(key) && d) {   // the Sundays of the Epiphany resumed, and the last: numbered on from Pentecost
+        n60 = Math.floor((diffDays(d, easter(d.getFullYear())) - 49) / 7);
+      }
+      if (n60) return ['Dominica ' + ROM60(n60) + {Epi: ' post Epiphaniam', Pasc: ' post Pascha', Pent: ' post Pentecosten'}[w60],
+        n60 + (n60 > 10 && n60 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n60 % 10] || 'th') + ' Sunday after ' + {Epi: 'Epiphany', Pasc: 'Easter', Pent: 'Pentecost'}[w60]];
+    }
     if (key === 'Dec25_3' && d && d.getMonth() === 11 && d.getDate() > 25) return ['Die infra Octavam Nativitatis Domini', 'Day within the Octave of Christmas'];   // M39 p. 28
     return null;
   }
@@ -866,7 +877,7 @@
       }
     }
     // the names that depend on the date or the calendar, as titlesOf gives them
-    ['Pent2', 'Dec25_3'].forEach(function (k) {
+    Object.keys(D.masses || {}).filter(function (k) { return /^(Jan1|Epi[2-6]r?|Pasc[2-6]|Pent\d+|Dec25_3)$/.test(k); }).forEach(function (k) {
       var m2 = D.masses && D.masses[k]; if (!m2) return;
       if (!m2.base) m2.base = {title: m2.title, en: m2.en, name_en: m2.name_en};
       var t2 = state.key === k ? dateTitle(k, state.date) : null;
@@ -1478,6 +1489,7 @@
   // a feast or votive Mass of Our Lady
   function isMarian(key) {
     var m = D.masses[key] || {}, t = titleText(key).replace(/^.*?—\s*/, '');
+    if (key === 'Epi1') return false;                                         // the Holy Family, "Jesu, Mariæ, Joseph" in its title: a feast of our Lord
     if (key === 'C79s' || key === 'C82s') return true;
     if (/^S\.\s*Mari(æ|ae)\s+ad Nives/i.test(t)) return true;                  // Our Lady of the Snows
     if (/^B\.\s*Mari(æ|ae)\s+(Virg|V\.)/i.test(t)) return true;               // B. Mariæ Virg. Reginæ, …
@@ -3717,8 +3729,33 @@
     box.innerHTML = ''; box.appendChild(el('p', {class: 'loading', text: 'Loading…'})); chHold(box, id);
     // window.OPGabcFilter (js/hwnames.js) may put a typed name into the GABC, or choose another file, before drawing
     loadGabc(id).then(function (text) { return window.OPGabcFilter ? window.OPGabcFilter(id, text) : text; })
-      .then(function (text) { box.innerHTML = ''; var g = splitGabc(text); renderInto(box, g.body, g.header, wrap.getAttribute('data-p') || undefined); })
+      .then(function (text) { box.innerHTML = ''; var g = splitGabc(text); renderInto(box, g.body, g.header, wrap.getAttribute('data-p') || undefined); hwSung(wrap, g.body); })
       .catch(function (e) { showError(box, e); });
+  }
+  // the words of a score are not printed a second time under it: a line after it whose Latin is all in the score keeps only its
+  // English (class hw-sung, style.css). A line with a rubric or a cross that the score has not stays whole.
+  function hwSung(wrap, body) {
+    var fold = function (t) { return String(t).toLowerCase().replace(/ǽ|æ/g, 'ae').replace(/œ́|œ/g, 'oe').replace(/j/g, 'i').normalize('NFD').replace(/[^a-z]/g, ''); };
+    var sung = fold(body.replace(/<sp>'?(ae|oe)<\/sp>/g, '$1').replace(/<v>[\s\S]*?<\/v>|<sp>[\s\S]*?<\/sp>/g, '').replace(/\([^)]*\)/g, '').replace(/<[^>]+>/g, '')), at = 0, crosses = (body.match(/✠|\+/g) || []).length;
+    for (var r = wrap.nextElementSibling; r && r.classList.contains('hw-t'); r = r.nextElementSibling) {
+      var la = r.querySelector('.la'); if (!la) break;
+      var rub = [].filter.call(la.querySelectorAll('.r'), function (x) { return !x.classList.contains('ini') && !/^[\s℣℟.*]*$/.test(x.textContent) && !(crosses && /^\s*✠\s*$/.test(x.textContent)); });
+      var w = fold(la.textContent.replace(/[℣℟]\.?/g, '')), k = w ? sung.indexOf(w, at) : -1;
+      if (rub.length || k < 0) break;
+      at = k + w.length; r.classList.add('hw-sung');
+    }
+    // the Missal's text printed before its own chant (the Tracts of Good Friday): its title stays, the words are in the score
+    var pr = wrap.previousElementSibling, pla = pr && pr.classList.contains('hw-t') && pr.querySelector('.la');
+    if (pla && !pla.querySelector('.hw-dup')) {
+      var ti = [], tx = []; [].forEach.call(pla.childNodes, function (x) { (x.nodeType === 1 && x.classList.contains('r') && !x.classList.contains('ini') && !/^[\s℣℟.*]*$/.test(x.textContent) ? ti : tx).push(x); });
+      var pw = fold(tx.map(function (x) { return x.textContent; }).join('').replace(/[℣℟]\.?/g, ''));
+      if (ti.length === 1 && ti[0] === pla.firstChild && pw.length > 30 && sung.indexOf(pw) === 0) { var du = el('span', {class: 'hw-dup'}); tx.forEach(function (x) { du.appendChild(x); }); pla.appendChild(du); }
+    }
+  }
+  // a chant's label: its name in red; the tone and the book after it, small and grey (not on a phone)
+  function hwLabel(n) {
+    var m = /^(.*?)((?: · in the [^(]*?| in tono [^(]*?)?(?:\s*\((?:Processionarium|Proc\.|Missale|Graduale)[^)]*\))?)$/.exec(n);
+    return el('p', {class: 'hw-chant-n'}, [el('span', {text: m ? m[1] : n}), m && m[2] ? el('span', {class: 'hw-cn', text: ' ' + m[2].replace(/^\s*·?\s*/, '')}) : null]);
   }
   // draw a Holy Week chant again (js/hwnames.js, when the name typed beside it changes)
   window.OPHwRedraw = function (wrap) { wrap.removeAttribute('data-done'); hwGo(wrap); };
@@ -3731,7 +3768,7 @@
   function hwChant(b) {
     var c = b.t === 'G' ? {id: b.id} : (state.parts[b.p] || [])[b.i];
     if (!c || !c.id) return null;
-    var wrap = el('div', {class: 'hw-chant', 'data-id': c.id, 'data-p': b.p || ''}, [b.n ? el('p', {class: 'hw-chant-n', text: b.n}) : null, el('div', {class: 'chant'})]);
+    var wrap = el('div', {class: 'hw-chant', 'data-id': c.id, 'data-p': b.p || ''}, [b.n ? hwLabel(b.n) : null, el('div', {class: 'chant'})]);
     // the Passion's Eli / Eloi in the book's two printed forms (Proc. p. 438; Joseph, Q12: offer both)
     if (b.alt) {
       var lab = ['Vel: the second printed form (Proc. p. 438)', 'The first printed form (Proc. p. 438)'];
@@ -3926,7 +3963,7 @@
        en: 'Let us pray. Hear us, O holy Lord, almighty Father, everlasting God: and vouchsafe to send Thy holy Angel from heaven, to guard, cherish, protect, visit and defend all that dwell in this house. Through Christ our Lord.'},
       {la: '℟. Amen.', en: '℟. Amen.'}];
     var box = el('div', {class: 'asp-after'});
-    box.appendChild(el('p', {class: 'hint rubric', text: 'When the antiphon is finished, the priest, standing before the steps, says (Missale O.P. 1939, p. 33: “Postea dicat Sacerdos”; p. 40, De officio ministrorum altaris 2: “stando ante gradus presbyterii … dicat ℣. Ostende nobis, etc. Dominus vobiscum. Oremus. Exaudi nos”):'}));
+    box.appendChild(el('p', {class: 'hint rubric', title: 'Missale O.P. 1939, p. 33: “Postea dicat Sacerdos”; p. 40, De officio ministrorum altaris 2: “stando ante gradus presbyterii … dicat ℣. Ostende nobis, etc. Dominus vobiscum. Oremus. Exaudi nos”', text: 'When the antiphon is finished, the priest, standing before the steps, says:'}));
     var mk = function (t, cls, lang) {
       var m = /^(℣\.|℟\.)\s*/.exec(t);
       return el('p', {class: cls, lang: lang}, m ? [el('span', {class: 'o-mark', text: m[1] + ' '}), t.slice(m[0].length)] : [t]);

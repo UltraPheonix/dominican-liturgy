@@ -62,7 +62,8 @@
   function la(t) {
     if (!t) return t;
     return String(t)
-      .replace(/(Dominica\s+)?([IVXL]+|\d+)(\s+et\s+[Uu]ltima)?\s+[Pp]ost\s+(Pentecosten|Epiphaniam|Pascha)\b/g, function (m, dom, n, ult, s) {
+      .replace(/(Dominica\s+|Feria\s+)?([IVXL]+|\d+)(\s+et\s+[Uu]ltima)?\s+[Pp]ost\s+(Pentecosten|Epiphaniam|Pascha)\b/g, function (m, dom, n, ult, s) {
+        if (/^Feria/.test(dom || '')) return m;   // "Feria II post Pascha": the days of the Octave
         var S = SEASON[s.toLowerCase()], k = num(n) - S[0];
         if (ult && S[0] === 2) return (dom || '') + 'ultima ' + S[1];
         if (s.toLowerCase() === 'pentecosten' && k === 0) return 'Dominica infra Octavam Corporis Christi';
