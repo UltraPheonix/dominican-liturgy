@@ -472,7 +472,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Library: the hymns sung whole have the Order's own words (Joseph, 22 Dec 2026: "Make sure that all the chant also makes it on the library") — done v626
 - [x] Rites: the notes of what is sung; English names turned into Latin (Joseph, 22 Dec 2026) — done v625
 - [x] Library: 27 whole hymns (gabc/op-hyf-*) whose later strophes are Divinum Officium's words: set the words of the Order's Breviaries (tools/hymns/build_full.py) **(v640 and before: 76 of the 78 have the words of the Order's Breviaries; two (St Albert, 15 Nov; the Doctors' second hymn) are not in the two Offices and keep the older source, named in the file.)**
-- [ ] Chant: 282 places where a bar stands inside a word in the pieces read from the Antiphonary of 1862 (tools/chant/split_words.txt): look at the page
+- [x] Chant: places where a bar stands inside a word in the pieces read from the Antiphonary of 1862 (tools/chant/split_words.txt): 214 had been joined already, the others looked at on the page (v689); most are true (a bar in a long melisma)
 - [x] Blessings: prayers for visiting the sick (Formularium pp. 53-63); unclothing a child of the habit (pp. 97-98) **(visit.json compared with the Formularium pp. 53-63 on 24 Dec: the same rite, both forms; #child has the taking off of the habit.)**
 - [x] Rites: veiling of nuns from the Processionarium of 1913, pp. 152-162, with its seven chants (v628, tools/rites/veil.py; read a second time on the pages by another reader).
 - [ ] Rites: the nuns' own ceremonial to be found (1930 p. 158: "Cæremoniale de Receptione ad habitum et Professione pro Monialibus et Sororibus ejusdem Ordinis"; ask Joseph before any download)
