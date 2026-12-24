@@ -497,8 +497,8 @@
     if (!BOOKP && !o.now && typeof IntersectionObserver === 'function') {
       container.__pend = [body, header, part, o];
       // a waiting chant keeps about its height, so the page has its length and only what is near the screen is drawn
-      // (the height foreseen from the length of the chant and the width of the column: about one staff of 70 px for every
-      // 1.3 px of width in characters of GABC; Joseph, 4 Dec 2026: "No jumping while chant loads")
+      // (the height foreseen from the length of the chant and the width of the column: one staff of 82 to 86 px for every 5 px of
+      // words and 6.5 px of notes, measured on the chants of Christmas, 24 Dec 2026; Joseph, 4 Dec 2026: "No jumping while chant loads")
       var kept = !container.querySelector('svg') && container.getAttribute('data-chid') && CHH[chhKey(container.getAttribute('data-chid'), boxW(container))];
       if (kept) {
         container.classList.add('chant-wait'); container.style.minHeight = kept + 'px';
@@ -507,7 +507,9 @@
         var bt = String(body || ''), txt = bt.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (bt.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
         container.dataset.ln = txt + ',' + nts + ',' + cw;
         container.classList.add('chant-wait');
-        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 9 + nts * 4) / Math.max(280, cw))) * (cw < 500 ? 72 : 76)) + 'px';
+        // (a column wider than 720 px shows the staves drawn at 720 a little larger: as many lines, each taller)
+        var big = Math.max(1, cw / 720);
+        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 5 + nts * 6.5) / Math.max(280, cw / big) - .15)) * (cw < 500 ? 82 : 86) * big) + 'px';
       }
       if (lazyPend.indexOf(container) < 0) lazyPend.push(container);
       if (!lazyIO) lazyIO = new IntersectionObserver(function (es) {

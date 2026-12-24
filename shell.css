@@ -57,8 +57,7 @@ body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
   body.shell .srch-btn kbd { margin-left: auto; }
   /* the basic rubrics stay in the text; the full rubric, when opened, goes in a column beside it (Joseph, 3 Dec 2026) */
   body.shell .content > .inner { max-width: 1060px; }
-  body.shell #mass { padding-right: 290px; }
-  body.shell #mass details.rx[open] > .rx-full { float: right; clear: right; width: 262px; margin: 0 -290px 12px 0; font-size: 14px; line-height: 1.45; }
+  /* (the Mass takes the whole column, 24 Dec 2026: a third of it stood empty on a computer, kept for the full rubric when it was opened; it opens under its line now, as on a phone) */
   /* the column sits outside the fold's own box, so the fold must not clip it, or a tap opens nothing (Joseph, 5 Dec 2026: "Tapping to expand the rubrics is broken") */
   body.shell #mass details.o-rub.rx::details-content { overflow: visible; }
   body.shell #mass details.rx[open] > .rx-full { animation: gFade .2s ease-out; }
@@ -3495,7 +3494,7 @@ html body .tour-row .tour-skip[hidden] { display: none; }
   /* the reading pages: a painted band at the top, fading into the page */
   html.th-day body.shell:not(.pg-today):not(.builder) .content { position: relative; isolation: isolate; }
   html.th-day body.shell:not(.pg-today):not(.builder) .content::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: 340px; pointer-events: none;
-    background: var(--th-art) center 30% / cover no-repeat; opacity: .42;
+    background: var(--th-art) center 30% / cover no-repeat; opacity: .3;
     -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .7) 45%, transparent 100%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .7) 45%, transparent 100%); }
   html.th-day body.shell:not(.pg-today):not(.builder) .content::after { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: 340px; pointer-events: none;
     background: linear-gradient(180deg, color-mix(in srgb, var(--paper) 18%, transparent) 0%, transparent 30%, var(--paper) 100%); }
@@ -3743,3 +3742,12 @@ body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important
   .lib-sub { gap: 20px; margin: -6px 0 14px; padding: 0 2px; } .lib-sub a { min-height: 40px; display: inline-flex; align-items: center; box-sizing: border-box; font-size: 15px; }
   .lib-sub .lf { display: none; } .lib-sub .ls { display: inline; }
 }
+/* a day with one Mass has nothing to choose: its empty row on the Booklets page of a phone goes (24 Dec 2026) */
+@media (max-width: 767px) { html body.ph-booklet .ph-bkmass:has(> .bv-sel[hidden]) { display: none !important; } }
+/* the date pill of a phone: one piece, without a seam where its three parts blurred the picture each by itself (24 Dec 2026) */
+@media (max-width: 767px) {
+  html body:is(.ph-index, .ph-office, .ph-holyweek) :is(.daybar, .hw-daybar) :is(.day-step, .day-d, .hw-dlab) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: rgba(24, 13, 7, .5) !important; }
+}
+@media (max-width: 767px) { html body.ph-holyweek .hw-pick { margin-bottom: 0 !important; } }   /* (left a pale strip over the picture) */
+/* the words of the Mass on a computer: the chant takes the whole column, a line of reading no more than about ninety letters (24 Dec 2026) */
+@media screen and (min-width: 1000px) { body.shell:is(.en-tap, .en-only):not(.practice) #mass .part > :is(.r-cols, .o-rub, .said, .hint, .reading) { max-width: 720px; } }   /* (Latin and English side by side need it all) */

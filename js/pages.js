@@ -273,7 +273,7 @@
     function chipText() {
       var r = riteSel && riteSel.value === '1909' ? '1909' : '1954';
       if (!riteSet && r === '1954') { try { if (localStorage.getItem('officeRite') === '1909') r = '1909'; } catch (e) {} }
-      return 'Office ' + r + (chant && chant.checked ? ' · Chant' : ''); }
+      return (window.innerWidth < 600 ? '' : 'Office ') + r + (chant && chant.checked ? ' · Chant' : ''); }   // (on a phone the word was cut short; the page says Office already)
     var chip = chipFor(bar, chipText());
     [chant, riteSel].forEach(function (x) { if (x) x.addEventListener('change', function () { chip.querySelector('.tm-l').textContent = chipText(); }); });
     // office.js sets the rite (from the last visit) after this runs: read it again once it has

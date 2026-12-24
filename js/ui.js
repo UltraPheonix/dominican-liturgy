@@ -1168,11 +1168,13 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   // (24 Dec 2026, from the visitors' figures: the page jumped under the reader on half the visits from a computer). The head
   // of the page puts html.wait on; the menu stands meanwhile, and after twelve seconds the page is shown as it is.
   (function () {
-    var h = document.documentElement, n = 0;
+    var h = document.documentElement, n = 0, k = 0;
     if (!h.classList.contains('wait')) return;
     function look() {
       var m = document.getElementById('mass');
       if (m && !(m.firstElementChild && !m.querySelector(':scope > .loading')) && n++ < 150) { setTimeout(look, 30); return; }
+      // (on a first visit the chants' files come a moment after the page: until the first three have their room, for half a second at most)
+      if (m && k++ < 16 && Array.prototype.slice.call(m.querySelectorAll('.chant'), 0, 3).some(function (c) { return !c.style.minHeight && !c.querySelector('svg'); })) { setTimeout(look, 30); return; }
       requestAnimationFrame(function () { setTimeout(function () { h.classList.remove('wait'); }, 0); });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', look); else look();
