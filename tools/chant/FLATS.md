@@ -31,6 +31,7 @@ AND the flat again at the head of the new line (pdf 1: 17, 254, 346 ...; ten pla
 The same reading showed 27 wrong notes in 21 of these files (list in tools/chant/g50/notes.txt); mended after the page.
 As printed, though a sister piece differs: 5315 "di-lé-xi" (p. 466), the second low B stands on a new line without a sign: natural; in 4854 and 6142 it
 stands on the same line: flat.
+**Done (v673)**: the B's of the other 683 chants of the Graduale of 1950 read too (6,501): one differed (Kyrie of the ferias, 7979: the flat stands only at the last "eléison").
 **Open**: chants of the Graduale of 1928 only (op-g28-*, 27 files), a few of the 1862 books (J2-, 5 files).
 
 **Where the file keeps the melody of the book against the bare line** (the page leaves a sign out, the same melody has it elsewhere):

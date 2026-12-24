@@ -1,9 +1,9 @@
 from al50 import *
 FIX={'gabc/5072.gabc':(446,'',4),'gabc/5102.gabc':(503,'',4)}
-OV={'gabc/op-g50-o-patriarcha-al.gabc':(2,195),'gabc/op-g50-quasi-stella-fr-gr.gabc':(2,195),'gabc/op-g50-sanctitatis-se.gabc':(2,196),'gabc/op-g50-angeli-co.gabc':(2,214),'gabc/5877.gabc':(1,375)}
+OV={'gabc/op-g50-o-patriarcha-al.gabc':(2,195),'gabc/op-g50-quasi-stella-fr-gr.gabc':(2,195),'gabc/op-g50-sanctitatis-se.gabc':(2,196),'gabc/op-g50-angeli-co.gabc':(2,214),'gabc/5877.gabc':(1,375),'gabc/op-g50-circumduxit-co.gabc':(2,193),'gabc/op-g50-magnificat-of.gabc':(2,192),'gabc/4292.gabc':(2,194),'gabc/op-g50-ego-autem-oliva-in.gabc':(2,178),'gabc/7303.gabc':(2,364,1),'gabc/7321.gabc':(2,374,1),'gabc/7309.gabc':(2,367,2),'gabc/7324.gabc':(2,374,2),'gabc/7979.gabc':(2,374,2)}
 def best(f,M,P):
     k=tuple(P[f])
-    if f in OV: return run(W+f,k,{k:OV[f]},span=6)
+    if f in OV: return run(W+f,k,{k:OV[f][:2]},span=OV[f][2] if len(OV[f])>2 else 6)
     if k not in M: return None
     r=run(W+f,k,M)
     if r['q']<.965:
