@@ -456,7 +456,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] FLATS BY THE LINE (Joseph, 23 Dec 2026, 14:25): rule, method, tools and lists in tools/chant/FLATS.md. Done in v650 for the Office (1933, 1936, Nocturnale, Thompson), the Passions, the Triduum of 1927 and the hymns sung whole. Done in v672: 318 Mass chants of the Graduale of 1950 (tools/chant/g50). Left: the 27 files of the Graduale of 1928 (op-g28-*) and 5 pieces of 1862 (J2-).
 - [x] MASS CHANTS SET AGAINST THE PAGE: v672 (318 chants) and v673 (the other 683 of the Graduale of 1950): 88 mistakes mended, tools/chant/g50/notes.txt.
 - [ ] Mass chants: liquescent half-notes and bars not yet set against the page; the 27 of the Graduale of 1928 and 5 of 1862 not yet at all.
-- [ ] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off).
+- [x] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off). Done in v690.
+- [ ] The other chants of the Triduum of 1927 (Lamentations, lessons, Mandatum, litany, Exsultet, Good Friday, prayers: some 100 pieces with notes of their own): the same check with tools/chant/abl/second.
 - [x] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group, and the small bars left out: v683.
 - [x] gabc/op-hy-sacris-solemniis (the Roman melody) taken out; the Order's own from the Processionarium of 1913 (P13-hy-sacris) stands in the Library and the Office (v682).
 - [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).
