@@ -10,3 +10,5 @@ and the nine responsories of Matins also on their other printing, pp. 8-34. Path
   all 154 staves were looked at one by one. A syllable's first note stands over its vowel.
 - `off.py` the copies in data/chant/op (Office): the same notes, with the bars of pp. 8-34 (at Matins the book divides more often than at the washing).
 Result: 24 of the 42 mended.
+
+The other chants of the book (v691): `run4.py`, `run5.py`, `run6.py` (which piece on which pages), `ov4.py` (every staff with our letters on it), `wh4.py` (a place enlarged), `hw2.js` (holyweek.html: every score drawn). 47 mended.

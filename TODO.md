@@ -457,7 +457,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] MASS CHANTS SET AGAINST THE PAGE: v672 (318 chants) and v673 (the other 683 of the Graduale of 1950): 88 mistakes mended, tools/chant/g50/notes.txt.
 - [ ] Mass chants: liquescent half-notes and bars not yet set against the page; the 27 of the Graduale of 1928 and 5 of 1862 not yet at all.
 - [x] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off). Done in v690.
-- [ ] The other chants of the Triduum of 1927 (Lamentations, lessons, Mandatum, litany, Exsultet, Good Friday, prayers: some 100 pieces with notes of their own): the same check with tools/chant/abl/second.
+- [x] (v691) The other chants of the Triduum of 1927 (Lamentations, lessons, Mandatum, litany, Exsultet, Good Friday, prayers: some 100 pieces with notes of their own): the same check with tools/chant/abl/second.
 - [x] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group, and the small bars left out: v683.
 - [x] gabc/op-hy-sacris-solemniis (the Roman melody) taken out; the Order's own from the Processionarium of 1913 (P13-hy-sacris) stands in the Library and the Office (v682).
 - [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).

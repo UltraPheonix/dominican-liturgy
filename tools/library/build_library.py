@@ -78,7 +78,8 @@ for f in sorted(glob.glob('gabc/op*.gabc')):
     cid = os.path.basename(f)[:-5]
     if cid in seen or cid == 'op13-tedeum' or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
     h = gabc_header(f); typ = h.get('office-part', '')
-    if not typ or typ in SKIP: continue
+    if not typ or (typ in SKIP and not re.match(r'^op-ten-h-l0[1-9]$', cid)): continue      # the Lamentations have a melody of their own
+    if re.match(r'^op-ten-h-l0[1-9]$', cid): typ = 'Lamentatio'
     if re.search(r'-vel$', cid): continue
     pg = next((p for r, p in PAGE if re.search(r, cid)), 'index.html')
     src = (h.get('book') or 'Dominican books').split(';')[0]

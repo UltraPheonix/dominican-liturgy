@@ -21,11 +21,11 @@
   var ORDER = ['Introitus', 'Graduale (Responsorium)', 'Alleluia', 'Tractus', 'Sequentia', 'Offertorium', 'Communio',
     'Kyrie', 'Gloria', 'Credo', 'Sanctus', 'Agnus Dei', 'Ite missa est', 'Benedicamus Domino', 'Kyriale', 'Ordinarium', 'Toni Communes',
     'Praefatio', 'Pater noster', 'Pax Domini', 'Antiphona', 'Antiphona (versus)', 'Responsorium', 'Responsorium breve', 'Hymnus', 'Canticum',
-    'Versus', 'Litaniae', 'Improperia', 'Praeconium paschale', 'Passio'];
+    'Versus', 'Litaniae', 'Improperia', 'Praeconium paschale', 'Passio', 'Lamentatio'];
   var EN = {'Introitus': 'Introit', 'Graduale (Responsorium)': 'Gradual', 'Alleluia': 'Alleluia', 'Tractus': 'Tract', 'Sequentia': 'Sequence',
     'Offertorium': 'Offertory', 'Communio': 'Communion', 'Antiphona': 'Antiphon', 'Responsorium': 'Responsory', 'Responsorium breve': 'Short responsory',
     'Hymnus': 'Hymn', 'Praefatio': 'Preface', 'Litaniae': 'Litany', 'Improperia': 'Reproaches', 'Praeconium paschale': 'Exsultet',
-    'Passio': 'Passion', 'Versus': 'Verses', 'Toni Communes': 'Common tones', 'Ordinarium': 'Ordinary', 'Kyriale': 'Kyriale', 'Canticum': 'Canticle'};
+    'Passio': 'Passion', 'Lamentatio': 'Lamentation', 'Versus': 'Verses', 'Toni Communes': 'Common tones', 'Ordinarium': 'Ordinary', 'Kyriale': 'Kyriale', 'Canticum': 'Canticle'};
   // the books, gathered as a reader would look for them (the full source stays on each chant's page)
   function bookOf(src) {
     var t = String(src || '');
@@ -43,7 +43,7 @@
   var GROUPS = [['mass', 'Mass propers', ['Introitus', 'Graduale (Responsorium)', 'Alleluia', 'Tractus', 'Sequentia', 'Offertorium', 'Communio']],
     ['ord', 'Ordinary', ['Kyrie', 'Gloria', 'Credo', 'Sanctus', 'Agnus Dei', 'Ite missa est', 'Benedicamus Domino', 'Kyriale', 'Ordinarium']],
     ['hy', 'Hymns', ['Hymnus']],
-    ['off', 'Office', ['Antiphona', 'Antiphona (versus)', 'Responsorium', 'Responsorium breve', 'Canticum', 'Versus']],
+    ['off', 'Office', ['Antiphona', 'Antiphona (versus)', 'Responsorium', 'Responsorium breve', 'Canticum', 'Versus', 'Lamentatio']],
     ['rites', 'Priest & rites', ['Praefatio', 'Pater noster', 'Pax Domini', 'Toni Communes', 'Litaniae', 'Improperia', 'Praeconium paschale', 'Passio']]];
   // the chants of St Thomas Aquinas, O.P. (the Office and Mass of Corpus Christi), named as his wherever they appear
   var AQUINAS = /^(pange lingua(?!.*(praelium|proelium|lauream))|tantum ergo|lauda sion|verbum supernum prodiens|sacris solemniis|adoro te)/;
