@@ -343,7 +343,7 @@
       if (c && !/rgba\(0, 0, 0, 0\)/.test(c)) mh.style.setProperty('--lit', c);
       var h = mh.querySelector('.mass-head'); if (!h) return;
       var k = h.querySelector('.ph-kick'); if (!k) { k = el('p', {class: 'ph-kick hide-print'}); h.insertBefore(k, h.firstChild); }
-      var t = pills.textContent.trim(); if (k.textContent !== t) k.textContent = t;
+      var t = pills.textContent.trim().replace(/\s*·\s*per annum$/i, ''); if (k.textContent !== t) k.textContent = t;
     }
     sync();
     new MutationObserver(sync).observe(pills, {childList: true, subtree: true, characterData: true, attributes: true});
@@ -419,20 +419,15 @@
   // art/pd/CREDITS.md; chosen from the feast's own names)
   if (path === 'index.html' || path === '') (function () {
     var mh = d.getElementById('mhead'); if (!mh) return;
-    var ART = [[/post Epiphan|after Epiphany|post Pentecost|after Pentecost/i, 'aic14691'], [/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
-      [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
-      [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852'],
-      [/Sancti Dominici|S\. Dominici|Saint Dominic/i, 'aic6993'], [/Requiem|Defunct|Dead/i, 'aic19559'], [/Corpus Christi|Sacratissimi|Eucharist/i, 'aic81782'],
-      [/Beat(a|æ|ae) Mari|Blessed Virgin|Our Lady|Annuntiat|Assumpt|Immaculat|Rosar/i, 'aic16434']];
     function art() {
       if (!window.OPDayPicture || !mh.textContent.trim()) return;   // (it stands further down in this file; and not before the feast is there: a picture chosen from nothing was downloaded and thrown away)
-      var w = mh.textContent, f = 'aic14691', v = (d.getElementById('date') || {}).value || '', t = /^\d{4}-\d\d-\d\d$/.test(v) ? new Date(+v.slice(0, 4), v.slice(5, 7) - 1, +v.slice(8)) : null, own = null;
+      var w = mh.textContent, f = '', v = (d.getElementById('date') || {}).value || '', t = /^\d{4}-\d\d-\d\d$/.test(v) ? new Date(+v.slice(0, 4), v.slice(5, 7) - 1, +v.slice(8)) : null, own = null;
       // the Mass of the day has the day's own picture, the same as Today and every other page (Joseph, 22 Dec 2026); a votive Mass or another day's, one from its name
       try { own = t && window.ProprOP && ProprOP.dayInfo ? (ProprOP.dayInfo(t) || {}).la : null; } catch (e) {}
       if (t && (!own || w.indexOf(own) >= 0)) f = OPDayPicture(t);
-      else for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
-      var u = 'url("art/pd/w/' + f + '.webp")';
-      if (mh.style.getPropertyValue('--art') !== u) mh.style.setProperty('--art', u);
+      else f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]);
+      var u = 'url("art/pd/w/' + (f || 'aic14691') + '.webp")';
+      if (mh.style.getPropertyValue('--art') !== u) { mh.style.setProperty('--art-pos', OPPicturePlace(f)); mh.style.setProperty('--art', u); }
     }
     setTimeout(art, 0);
     new MutationObserver(art).observe(mh, {subtree: true, childList: true, characterData: true});
@@ -537,23 +532,20 @@
   })();
 
   // ---- Holy Week on a phone opens, as the Mass does, on a picture: the one that belongs to the day (public-domain works,
-  // art/pd/CREDITS.md): the Man of Sorrows for Palm Sunday, Calvary for the first days, the Last Supper for Thursday,
-  // the Crucifixion for Friday, the Lamentation for Saturday
+  // art/pd/CREDITS.md; js/art.js)
   if (path === 'holyweek.html') (function () {
     var lab = d.querySelector('.hw-dn'), box = d.querySelector('.content > .inner'); if (!box) return;
-    var ART = [[/Palm/i, 'aic105719'], [/Thursday|Cena|Coena/i, 'aic81782'], [/Friday|Parasceve/i, 'aic25770'], [/Saturday|Sabbato|Vigil/i, 'aic19559'],
-      [/Easter|Pasch/i, 'aic3852'], [/Monday|Tuesday|Wednesday/i, 'aic11056']];
     function art() {
       var head = d.querySelector('.mass-head'); if (!head) return;
-      var w = (lab ? lab.textContent : '') + ' ' + head.textContent, f = 'aic105719';
-      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
+      if (!window.OPMassPicture) return;   // (it stands further down in this file)
+      var f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]) || OPMassPicture('Quad6');
       var u = 'url("art/pd/w/' + f + '.webp")';
-      if (head.style.getPropertyValue('--art') !== u) head.style.setProperty('--art', u);
+      if (head.style.getPropertyValue('--art') !== u) { head.style.setProperty('--art-pos', OPPicturePlace(f)); head.style.setProperty('--art', u); }
       // on a phone the set's card comes right under the cover, not above it
       var promo = d.querySelector('.hws-promo');
       if (promo && matchMedia('(max-width: 767px)').matches && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
     }
-    art();
+    setTimeout(art, 0);
     new MutationObserver(art).observe(box, {subtree: true, childList: true, characterData: true});
   })();
 
@@ -604,7 +596,7 @@
       if (!day) return;
       if (!window.OPDayPicture) return;   // (it stands further down in this file)
       var f = OPDayPicture(window.OPPlace ? OPPlace.now() : new Date());
-      day.style.setProperty('--art', 'url("art/pd/w/' + f + '.webp")');
+      day.style.setProperty('--art-pos', OPPicturePlace(f)); day.style.setProperty('--art', 'url("art/pd/w/' + f + '.webp")');
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
     // the foot stands in today.html itself, once; its Report an error presses the site's own button
@@ -954,100 +946,27 @@
       Array.prototype.forEach.call(d.querySelectorAll('.th-rail, .th-set'), function (f) { f.parentNode.removeChild(f); });
       var m = d.querySelector('meta[name="theme-color"]'); if (m && meta0 !== null) m.setAttribute('content', meta0);
     }
-    var PAL = {aic105719: '#b9906d', aic11056: '#aaa892', aic14448: '#beb5a6', aic14691: '#7a5e36', aic16231: '#b58b50', aic16434: '#806949',
-      aic184371: '#8d5d43', aic19559: '#a9a590', aic25770: '#917240', aic3675: '#c1bda2', aic3852: '#bbb89f', aic4214: '#bab09f',
-      aic45447: '#968f76', aic45507: '#a89981', aic45517: '#c1a785', aic55565: '#cea77c', aic68: '#b5af9b', aic6993: '#b8af8e',
-      aic7076: '#c8b385', aic71543: '#a45d1e', aic81258: '#b6ab98', aic81782: '#6c5637', aic95393: '#895936'};
-    var WHO = {aic45447: ['The Annunciation', 'Federico Barocci'], aic71543: ['A prophet, from a Gradual', 'Silvestro dei Gherarducci'],
-      aic184371: ['The Nativity', 'Fra Bartolommeo, O.P.'], aic11056: ['Calvary', 'Albrecht Dürer'], aic105719: ['Man of Sorrows', 'Woodcut, 1465/70'],
-      aic81782: ['The Last Supper', 'after Raphael'], aic25770: ['The Crucifixion', 'Francescuccio Ghissi'], aic19559: ['The Lamentation', 'Albrecht Dürer'],
-      aic3852: ['Christ blessing', 'Martin Schongauer'], aic16434: ['Virgin and Child with Saints Dominic and Hyacinth', 'Giovanni Battista Tiepolo'],
-      aic6993: ['The Vision of Saint Dominic', 'attributed to Luca Giordano'], aic3675: ['Saint Peter Martyr', 'metal cut, c. 1450'],
-      aic68: ['Saint John the Evangelist', 'Paolo Farinati'], aic4214: ['The Prophet Moses', 'Baccio Baldini'], aic14448: ['The Nativity', 'Albrecht Dürer'], aic14691: ['A bishop at Mass', 'Master Honoré'],
-      aic95393: ['The Annunciation, from a choir book', 'Italian, 15th century']};
-    // [test on the day, picture, why it goes with the day]
-    var RULES = [
-      [function (t, x) { return t.getMonth() === 11 && t.getDate() === 24; }, 'aic14448', 'The Vigil of the Nativity.'],
-      [function (t, x) { return /Thomas,? (the )?Apostle/i.test(x.en || ''); }, 'aic3852', 'Saint Thomas the Apostle: the Gospel is the risen Lord showing him his wounds.'],
-      [function (t, x) { return t.getMonth() === 11 && t.getDate() >= 17 && /Ember Saturday|4th Sunday|Fourth Sunday/i.test(x.en || ''); }, 'aic71543',
-        'The Gospel is John the Baptist, the voice in the wilderness that the prophet Isaiah foretold.'],
-      [function (t, x) { return t.getMonth() === 11 && t.getDate() >= 17 && t.getDate() <= 24; }, 'aic45447',
-        'From 17 December the O antiphons are sung at Vespers, and this week’s Gospels are the Annunciation and the Visitation.'],
-      [function (t, x) { return /^Adv/.test(x.key || ''); }, 'aic71543', 'Advent: the prophets foretell his coming.'],
-      [function (t, x) { return /Nativ|Christmas/i.test(x.en || ''); }, 'aic184371', 'The Nativity of the Lord.'],
-      [function (t, x) { return /John.*Evangelist/i.test(x.en || ''); }, 'aic68', 'Saint John, Apostle and Evangelist.'],
-      [function (t, x) { return /Dominic/i.test(x.en || ''); }, 'aic6993', 'Our holy father Dominic.'],
-      [function (t, x) { return /Peter Martyr/i.test(x.en || ''); }, 'aic3675', 'Saint Peter Martyr.'],
-      [function (t, x) { return /Annunciation/i.test(x.en || ''); }, 'aic45447', 'The Annunciation of the Lord.'],
-      [function (t, x) { return /Blessed Virgin|Our Lady|Rosary|Assumption|Immaculate/i.test(x.en || ''); }, 'aic16434', 'A feast of Our Lady.'],
-      [function (t, x) { return /Corpus Christi/i.test(x.en || '') || x.key === 'Quad6h'; }, 'aic81782', 'The Lord’s Supper.'],
-      [function (t, x) { return x.key === 'Quad6f'; }, 'aic25770', 'Good Friday: the Crucifixion.'],
-      [function (t, x) { return x.key === 'Quad6s'; }, 'aic19559', 'Holy Saturday: the Lord in the tomb.'],
-      [function (t, x) { return /^Quad[56]/.test(x.key || ''); }, 'aic105719', 'Passiontide.'],
-      [function (t, x) { return /^Quad/.test(x.key || '') || /Lent|Ash Wednesday|Septuagesima|Sexagesima|Quinquagesima/i.test(x.en || ''); }, 'aic11056', 'Lent: the road to Calvary.'],
-      [function (t, x) { return /^(Pasc|Asc)/.test(x.key || '') || x.key === 'Pent0'; }, 'aic3852', 'Eastertide: the risen Christ.'],
-      [function (t, x) { return /^Pent\d/.test(x.key || ''); }, 'aic3852', 'The time after Pentecost: Christ teaching and blessing.'],
-      [function (t, x) { return /^(Nat|Epi)/.test(x.key || ''); }, 'aic184371', 'Christmastide.'],
-      [function () { return true; }, 'aic14691', 'The Mass of the day.']];
+    // the pictures, their names and colours, which day and which Mass has which, and why: js/art.js (tools/theme/art.py)
+    var ART = window.OPArt || {P: {}, R: [], K: {}, from: ''}, LAST = [['', 'aic14691', 'The Mass of the day.'], {key: ''}];
+    function who(f) { return ART.P[f] || ['', '', '#968f76']; }
+    function ruleOf(k) { var r = ART.R[k]; return r ? ['', r[0], r[1]] : null; }
     function hsl(hex) {
       var r = parseInt(hex.slice(1, 3), 16) / 255, g = parseInt(hex.slice(3, 5), 16) / 255, b = parseInt(hex.slice(5, 7), 16) / 255;
       var mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, h = 0, s = 0, dd = mx - mn;
       if (dd) { s = dd / (1 - Math.abs(2 * l - 1)); h = mx === r ? ((g - b) / dd) % 6 : mx === g ? (b - r) / dd + 2 : (r - g) / dd + 4; h = (h * 60 + 360) % 360; }
       return [h, s];
     }
-    // where a page has no calendar of its own (the books, Settings), the day is worked out from the date alone: Easter, and the
-    // seasons and the few feasts that have their own picture (the pages that have the calendar ask it, and those are the same days)
-    function easter(y) {
-      var a = y % 19, b = Math.floor(y / 100), c = y % 100, dd = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
-        h = (19 * a + b - dd - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
-        n = h + l - 7 * m + 114;
-      return new Date(y, Math.floor(n / 31) - 1, n % 31 + 1);
-    }
-    function guess(t) {
-      var y = t.getFullYear(), mo = t.getMonth() + 1, da = t.getDate(), md = mo * 100 + da;
-      var DAY = 864e5, e = Math.round((t - easter(y)) / DAY);
-      var FIX = {1225: 'The Nativity of the Lord', 1227: 'Saint John, Apostle and Evangelist', 325: 'The Annunciation', 804: 'Our Holy Father Dominic',
-        429: 'Saint Peter Martyr', 815: 'The Assumption of the Blessed Virgin Mary', 1208: 'The Immaculate Conception', 1007: 'The Most Holy Rosary'};
-      var adv = new Date(y, 10, 27); adv.setDate(27 + (7 - adv.getDay()) % 7);
-      var key = '';
-      if (md >= 1225 || md <= 113) key = 'Nat';
-      else if (t >= adv) key = 'Adv';
-      else if (e === -3) key = 'Quad6h'; else if (e === -2) key = 'Quad6f'; else if (e === -1) key = 'Quad6s';
-      else if (e >= -14 && e < 0) key = 'Quad5';
-      else if (e >= -46 && e < -14) key = 'Quad1';
-      else if (e >= -63 && e < -46) key = 'Septuag';
-      else if (e >= 0 && e < 49) key = 'Pasc';
-      else if (e === 49) key = 'Pent0';
-      else if (e === 60) return {key: 'Pent1', en: 'Corpus Christi'};
-      else if (e > 49) key = 'Pent' + Math.ceil((e - 49) / 7);
-      else key = 'Post';
-      var en = FIX[md] || (key === 'Septuag' ? 'Septuagesima' : '');
-      if (en && /^Quad[56]/.test(key) && md === 325) en = '';
-      return {key: key, en: en};
-    }
-    // the picture of each day, the same on every page, in both calendars; a day outside these years is worked out as before
-    var TH_DAYS = {from: '2026-11-01', c1960: 'TTRTTPTSTSTHTTSSTTTTTRTTTRRTETETTTEETKEETEEEEEDDCCBCCAFTFTFFFFTSFFSSSTSSSTTTTSTSTTTTPTPTTTTPTTPTTTPTTPPPPPPPPPPPPTPTPPPPPPPPPPPTPPPPPOOOOOKOOOOOLMNQQQQQQQQJQQQQTQQQQQQTQQTTQQTQQQTITTQQTQQTTQTTQQQQQRRRRRRRTTTLTTRTRRTTTRRRRRTTRTRRRTTRRRTFRTRTTTTTTRTTRRTTRTRTTRTRTTRTRTRTTRTRTRTRHKTTRTTRTRKKTTRRTTRRTTRTTRTTRTTTRRRFRTTRRTTTRTRTTTRTTRTRTTRTRTTTKTTRRRRTTTRTTRRRTRRRRTRTTTTSTTPSSTSTHTSTSTTTTRTTTTRREETETTTETTKEETETEEEDCCCBCCAFFTTFFFFSFFFSSTSSSSTTTSTTSTTTSSTSTTTSTTTSTTSTTTTKTPTTPPPTPPTTPTTPPPPPPPPPTPPPPPPPPPPPPKPPPPJPPPPPPPOOOTOOOOOOOLMNQQQQQQQQTTQQTIQTTQTTTQTTTTQTQTQQTTTQQQQQTTQQQTQQQQRRRRRRRTTTLTTRRRRRTFRTRTTTTRTRTRRTRTTTRTTRRTTTRTRRTTTRTRTRTRHKTTRTTRTRKKTTRTRTKRTTTRTTTTRTRRRRRFTRRTRTTTRTTTTTTRRRTRTTRTTTTTKRTRRRRTRRRTTRTRRTRRRTTRRTTRTRPRRTRTRTRTRTTSTTTTTTRRRRTRTETETTKEETETEEEDDDDBDCAFTTTFFF', c1939: 'TTTTTPRSTTTHTTTSTTTTTRTTTTTTETTTTTKEKKKKTKEKKEDDCCBDDAFTTTTFTFTSTTSSSSSSSSSTTSTTTTTTPTTTTTTPTTTTTTPTTPPPTPPPPPPPPPPTPPPPPPPPPPPTPPPPPOOOOOKOOOOOLMNQQQQQQQQTJTQTTQTTQQQTQQTQTTTTQTTITTQTTTQTTQTTTQTQQRRRRRRRTRTLLLLLLLLTKRTTTHTTRTTTRTTRTTTFFTRTTTTTTRTTTTTTRTTTTKTRTTTTTTTTTRTTTRTTHKTTRTTHTTKKTTRTTTKTTTRTTRTTTTTTRTRFTPTRTTTTTTRTTTTKHRTTTTTTKTTTRTTTTRTTTTRTTTTTTRTTTTTTTTTTSTPSTTTTHTSTTTTTTRTTTTTTETTTTTTETKKKKTETKETDCCDBDDAFTTTTFTFSTTTSSSSSSSSTTSTTTTTTTTTSTTTSTTTTTTSTTTTKTPTTTTTTPTTTTTTPTTPPPPPPTPPPPPPPPPPPPKPPPPJPPPPPPPOOOTOOOOOOOLMNQQQQQQQQTTTTTITTQQTTTQTTTTTTQTTTTTTQTTQQTTQTTTQTQQRRRRRRRTTTLLLLLLLLTFRTTTTTTTTRTTTTTTTTTTRRTTTTTTRTTTTTTRTTTTHKTTTRTHTRKKTTTTRTKTTTTRTTTTTTTTRTRFTRTTTTTTRTTTTTTRHTTTTTKTRTTTTRTTTTTTRTRTTRTTTTRTTTTRTTTTTRPTTTTTHTRTTTTSTTTTTTRTRTTTTETTTKKKETKTKKTDDDDBDCAFTTTTFF'};   // (tools/theme/day_pictures.js)
-    function known(t) {
-      if (!TH_DAYS.from) return null; var c = ''; try { c = localStorage.getItem('calendar') || ''; } catch (e) {}
-      var f = TH_DAYS.from.split('-'), n = Math.round((Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(+f[0], f[1] - 1, +f[2])) / 864e5), k = (TH_DAYS[c === '1939' ? 'c1939' : 'c1960'] || '').charCodeAt(n) - 65;
-      return n >= 0 && RULES[k] ? k : null;
-    }
     var body = d.body, done = '';
-    // a page with the calendar keeps its choice for the day, so a page without one shows the same picture
-    function ymd(t) { return t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate(); }
     function pick(t) {
-      var kn = known(t); if (kn !== null) return [RULES[kn], {key: 't' + kn}];
-      var P = window.ProprOP, x, i, mem = {}, real = !!(P && P.dayInfo);
-      try { mem = JSON.parse(localStorage.getItem('thPick2') || '{}') || {}; } catch (e) {}
-      try { x = real ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); real = false; }
-      if (!real && mem[ymd(t)] != null && RULES[mem[ymd(t)]]) return [RULES[mem[ymd(t)]], {key: 'm' + mem[ymd(t)]}];
-      for (i = 0; i < RULES.length - 1; i++) { try { if (RULES[i][0](t, x)) break; } catch (e) {} }
-      if (real && mem[ymd(t)] !== i) {
-        mem[ymd(t)] = i; var ks = Object.keys(mem); if (ks.length > 40) ks.slice(0, ks.length - 40).forEach(function (k) { delete mem[k]; });
-        try { localStorage.setItem('thPick2', JSON.stringify(mem)); } catch (e) {}
-      }
-      return [RULES[i], x];
+      var c = ''; try { c = localStorage.getItem('calendar') || ''; } catch (e) {}
+      var f = (ART.from || '2026-11-01').split('-'), n = Math.round((Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(+f[0], f[1] - 1, +f[2])) / 864e5);
+      var k = n < 0 ? NaN : parseInt((ART[c === '1939' ? 'c1939' : 'c1960'] || '').substr(2 * n, 2), 36), r = ruleOf(k);
+      // a day outside the years of js/art.js: the picture of its Mass, where the page has the calendar
+      if (!r) { try { k = ART.K[(ProprOP.dayInfo(t) || {}).key]; r = ruleOf(k); } catch (e) {} }
+      return r ? [r, {key: 't' + k}] : LAST;
     }
+    window.OPMassPicture = function (key) { var r = ruleOf(ART.K[key]); return r ? r[1] : ''; };
+    window.OPPicturePlace = function (f) { return who(f)[3] || '50% 25%'; };
     window.OPDayPicture = function (t) { return pick(new Date(t.getFullYear(), t.getMonth(), t.getDate()))[0][1]; };
     // each day of the week on its own picture
     function week() {
@@ -1055,8 +974,9 @@
         var m = /[&?#]d=(\d{4})-(\d\d)-(\d\d)/.exec(a.getAttribute('href') || ''), t = m ? new Date(+m[1], m[2] - 1, +m[3]) : null;
         a.setAttribute('data-th', '');
         if (!t) return;
-        var f = pick(t)[0][1], hs = hsl(PAL[f] || '#968f76');
+        var f = pick(t)[0][1], hs = hsl(who(f)[2]);
         a.style.setProperty('--wd-art', 'url("art/pd/thumb/' + f + '.webp")');
+        a.style.setProperty('--wd-pos', OPPicturePlace(f));
         a.style.setProperty('--wd-h', String(Math.round(hs[0])));
       });
     }
@@ -1065,10 +985,11 @@
       var pr = pick(t), r = pr[0], x = pr[1];
       if (TODAY || DESK) week();
       if (done === r[1] + x.key && (!TODAY || d.querySelector('.ph-thcap'))) return;
-      var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
+      var hs = hsl(who(r[1])[2]), h = Math.round(hs[0]), s = hs[1];
       var sat = Math.min(.55, Math.max(.32, s * 2.6));
       var root = d.documentElement.style;
       root.setProperty('--th-art', 'url("art/pd/' + (phone() && !TODAY ? 'thumb/' : 'w/') + r[1] + '.webp")');
+      root.setProperty('--th-pos', OPPicturePlace(r[1]));
       root.setProperty('--th-thumb', 'url("art/pd/thumb/' + r[1] + '.webp")');
       root.setProperty('--th-h', String(h));
       root.setProperty('--th-s', Math.round(sat * 100) + '%');
@@ -1076,7 +997,7 @@
       d.documentElement.classList.add('th-day');
       bar(h);
       // the day's picture, named, wherever a page has room for it (the menu, Settings, the side of a computer's page)
-      Array.prototype.forEach.call(d.querySelectorAll('.th-name'), function (n) { var w = WHO[r[1]] || ['', '']; n.textContent = w[0] + (w[1] ? ' · ' + w[1] : ''); });
+      Array.prototype.forEach.call(d.querySelectorAll('.th-name'), function (n) { var w = who(r[1]); n.textContent = w[0] + (w[1] ? ' · ' + w[1] : ''); });
       figs(r);
       if (!TODAY) { done = r[1] + x.key; return; }
       body.classList.add('ph-themed');
@@ -1087,12 +1008,12 @@
         var wk = d.querySelector('.ph-week'); if (wk && wk.parentNode) wk.parentNode.insertBefore(cap, wk); else return;
       }
       done = r[1] + x.key;
-      var w = WHO[r[1]] || ['', ''];
+      var w = who(r[1]);
       cap.querySelector('b').textContent = w[0]; cap.querySelector('.ph-thby').textContent = w[1]; cap.querySelector('.ph-thwhy').textContent = r[2];
     }
     // the day's picture, named: at the foot of the computer's rail, and at the head of Settings with why it is the day's
     function figs(r) {
-      var w = WHO[r[1]] || ['', ''];
+      var w = who(r[1]);
       var tools = d.querySelector('body.shell .top-tools'), f = d.querySelector('.th-rail');
       if (tools && !f) {
         f = el('figure', {class: 'th-rail hide-print'}, [el('span', {class: 'th-railpic', 'aria-hidden': 'true'}),

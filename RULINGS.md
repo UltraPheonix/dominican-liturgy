@@ -204,3 +204,4 @@
 ## 23 Dec 2026, night: the look by the figures (Joseph)
 - 22:48 "you are full liberty, and were designing it to be functional and perfect"; 22:51 "look at the data and figure out on what devices to most people use each thing in each section of the website ... It feels very bloated"; 22:56 "do a whole UI check, change whatever you want"; 23:00 "Go as in depth into the data of the website, and let's really build based on that"; 23:14 "Make the website as efficient as possible".
 - So: nothing is deleted from the site, but a page shows first what the visitors open from it; a link stands once.
+- 23:14 "Make the website as efficient as possible"; 23:55 "Please download more photos and art, art should be matched to the day the best it can and fit the theme" (public domain only, each with its credit in art/pd/CREDITS.md); 23:57 "Really work on the phone view".

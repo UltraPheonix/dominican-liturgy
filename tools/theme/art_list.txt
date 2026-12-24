@@ -1,0 +1,171 @@
+# The pictures of the days: id | title | artist | crop (left top right bottom, in per cent) | place kept in sight. The number is the museum's own: aic Art Institute of Chicago,
+# cma Cleveland Museum of Art, met Metropolitan Museum of Art (all public domain, CC0; art/pd/CREDITS.md). Made into js/art.js by art.py.
+aic7579 | The stoning of Saint Stephen | Master of Jacques de Besançon
+cma130386 | The Holy Innocents, from a psalter | c. 1260 | 5 3 95 97
+met668704 | The Circumcision | François-Germain Aliamet
+met437212 | The Adoration of the Magi | Antwerp, 16th century
+met437736 | Christ among the doctors | Catalan, 15th century
+aic16275 | The Holy Family | German, c. 1450
+cma127746 | The Baptism of Christ | Jacopo Tintoretto |  | 40% 40%
+met436801 | The marriage feast at Cana | Juan de Flandes
+met670694 | The workers in the vineyard | Hans Schäufelein
+met670693 | The parable of the sower | Hans Schäufelein
+met670695 | The parable of the weeds | Hans Schäufelein
+met436572 | Christ healing the blind | El Greco |  | 22% 40%
+cma131791 | The conversion of Saint Paul | Jacob Jordaens
+met471941 | Saint Agnes | Austrian glass, 14th century
+aic111660 | Saint Sebastian | Spanish, c. 1495 | 9 6 91 95
+met437298 | The Presentation in the Temple | Álvaro Pires |  | 62% 40%
+met466631 | The Presentation in the Temple | Master of Bagnacavallo
+aic35229 | Saint Agatha | Vergós workshop
+aic236975 | Saint Jerome in penitence | Master of the Lille Adoration
+met372541 | Christ and the centurion | Giuseppe Passeri
+aic80577 | The Sermon on the Mount | Jacques Callot | 3 3 97 88
+aic136062 | Christ walking on the water | Domenico Campagnola
+met471907 | The temptation of Christ | Spanish fresco, 12th century |  | 50% 30%
+cma130954 | The Last Judgment | c. 1330
+met436794 | The Last Judgment | Joos van Cleve
+aic48992 | Christ driving out the money changers | Rembrandt |  | 50% 45%
+met670698 | The woman of Canaan | Hans Schäufelein
+met633161 | Christ healing the paralytic | Niccolò Vicentino
+aic27576 | The Transfiguration | Albrecht Altdorfer
+met458955 | Saint Peter | Lippo Memmi
+met437678 | Saint Matthias | Simone Martini
+cma118679 | Lazarus and the rich man | Jacopo Bassano |  | 70% 40%
+cma104116 | The return of the prodigal son | Rembrandt
+met670700 | Christ healing the possessed | Hans Schäufelein
+met436199 | Christ healing the sick | Christian Dietrich |  | 60% 40%
+met702752 | The woman of Samaria | Benedetto Luti
+cma97146 | The woman taken in adultery | Sebastiano Ricci |  | 55% 40%
+met437821 | The miracle of the loaves | Jacopo Tintoretto | 2 12 98 88 | 32% 50%
+met435617 | Saint Thomas Aquinas | Bartolomeo degli Erri |  | 50% 70%
+aic273339 | The widow’s son at Naim | Jacob Matham
+aic49000 | The raising of Lazarus | Rembrandt
+aic65509 | The feast in the house of Simon | El Greco
+met459063 | The Virgin and Child with Saint Joseph | Netherlandish, 16th century |  | 60% 40%
+met461036 | The entry into Jerusalem | Southern Netherlands, c. 1485 | 13 6 80 54
+aic80538 | Saint Mary Magdalene | Master of the Female Half-Lengths
+cma153927 | Saint Mary Magdalene | Simon Vouet
+cma108995 | The agony in the garden | Timoteo Viti
+cma163805 | The betrayal of Christ | Maître François | 20 4 82 46 | 50% 35%
+cma78982 | The Resurrection | Johann König
+aic31173 | The Resurrection | Samuel van Hoogstraten
+met437871 | The supper at Emmaus | Velázquez |  | 8% 30%
+met466576 | The miraculous draught of fishes | after a Byzantine mosaic |  | 62% 50%
+aic16207 | Noli me tangere | Perugino |  | 12% 40%
+aic87643 | The two disciples at the tomb | Henry Ossawa Tanner
+cma129798 | The three Marys at the tomb | from an antiphonary, c. 1290
+met670705 | The incredulity of Saint Thomas | Hans Schäufelein
+met387433 | Doubting Thomas | Albrecht Dürer
+met368563 | The Good Shepherd | Gottfried Eichler | 10 9 90 91
+aic23354 | The head of Christ crowned with thorns | Hans Sebald Beham
+aic158137 | The death of Saint Peter Martyr | Giovanni Girolamo Savoldo |  | 30% 40%
+aic25778 | Saint Catherine of Siena | Lo Spagna |  | 50% 5%
+aic85270 | A Dominican sister before Our Lady | Tuscan drawing
+met436835 | The Ascension | Hans Süss von Kulmbach
+aic60514 | A bishop saint | Bartolomé Bermejo
+met459003 | Saint Philip | Spinello Aretino |  | 50% 10%
+aic41217 | Pentecost | workshop of Bernard van Orley
+cma136507 | The Trinity | Laurent Girardin
+met436054 | Saint Dominic | Carlo Crivelli |  | 50% 0%
+met435616 | Saint Dominic raising Napoleone Orsini | Bartolomeo degli Erri |  | 92% 50%
+met712539 | Saint Philip Neri | Carlo Dolci
+met437527 | The glorification of the Eucharist | Peter Paul Rubens
+met337750 | The Sacred Heart | German woodcut, c. 1485
+met382276 | The marriage feast | John Everett Millais
+cma124076 | The coronation of the Virgin | Fra Angelico, O.P. |  | 70% 30%
+met382277 | The lost sheep | John Everett Millais
+met437351 | Paul and Barnabas at Lystra | Jacob Pynas |  | 60% 40%
+met632772 | The miraculous draught of fishes | Niccolò Vicentino |  | 70% 50%
+met458977 | The angel and Zachary | Giovanni di Paolo
+cma148301 | The birth of John the Baptist | Juan de Flandes |  | 50% 60%
+aic11784 | Saints Peter and Paul | from a choirbook, 14th century |  | 50% 40%
+met437065 | Saint Paul | Lippo Memmi
+met435760 | The Man of Sorrows | Aelbert Bouts
+cma128075 | The Visitation | c. 1540
+cma130650 | The Visitation | Boucicaut Master | 27 11 84 56
+cma111479 | Saint James the Greater | Noël-Nicolas Coypel
+met436244 | Saint Anne with the Virgin and Child | Albrecht Dürer
+met663122 | Christ with Martha and Mary | French, 18th century
+met670826 | Christ healing the deaf-mute | Hans Schäufelein
+met436302 | The Good Samaritan | Domenico Fetti
+aic16295 | The Virgin and Child | Hans Memling
+met436990 | The martyrdom of Saint Lawrence | Master of the Acts of Mercy
+met437064 | Saint Clare | Lippo Memmi
+aic87479 | The Assumption | El Greco |  | 50% 12%
+met633689 | Christ healing the lepers | Niccolò Vicentino |  | 60% 50%
+cma139259 | Our Lady and Saint Bernard | from the Hours of Queen Isabella | 22 5 90 72
+met437677 | Saint Bartholomew | Simone Martini
+cma131667 | Saint Augustine | Master of the Murano Gradual
+aic102090 | The beheading of John the Baptist | Master of Palanquinos
+aic20534 | Roses in a bowl | Henri Fantin-Latour |  | 50% 50%
+met435848 | The birth of the Virgin | Fra Carnevale, O.P.
+aic56133 | Christ on the Cross | Flemish, 16th century
+aic110673 | The Sorrowful Mother | workshop of Dieric Bouts
+aic16250 | Pietà | after Cosimo Tura
+met436643 | The calling of Saint Matthew | Jan van Hemessen |  | 35% 30%
+met437729 | Saint Michael the Archangel | Ignacio de Ries
+cma140149 | The Archangel Michael | Fra Filippo Lippi | 14 4 88 98
+cma136680 | Saint Jerome | Jusepe de Ribera
+aic100342 | Saint Francis | Peter Paul Rubens
+met436511 | Saint Catherine’s miraculous Communion | Giovanni di Paolo
+met437216 | The fifteen mysteries of the Rosary | Netherlandish, c. 1515
+met771092 | Saint Teresa of Avila | Pierre van Schuppen
+aic29277 | The tribute money | Rembrandt |  | 45% 40%
+aic190405 | Saint Luke drawing Our Lady | Girolamo da Carpi
+met198906 | The healing of Jairus’ daughter | stained glass, c. 1520
+met437222 | Saint Ursula and her maidens | Niccolò di Pietro
+aic18170 | Saint Simon | Master F.V.B.
+cma124137 | Christ in majesty | from a psalter, c. 1235
+met437607 | Paradise | Carlo Saraceni
+met232207 | Our Lady of the Rosary with Dominican saints | Mexican, 18th century
+cma109283 | The Mass for the Dead, from a gradual | Jacopo d’Argenta, c. 1480
+aic67362 | Saint Martin and the beggar | El Greco
+met337753 | Saint Elizabeth of Hungary | woodcut, c. 1470
+cma136189 | The Presentation of Our Lady | Albrecht Dürer
+met436198 | Saint Cecilia | Abraham van Diepenbeeck
+aic100346 | Saint Catherine of Alexandria | Jean Bellegambe |  | 50% 0%
+met436577 | Saint Andrew | El Greco
+met815768 | Saint Francis Xavier baptizing | 18th century | 4 2 96 84
+met459258 | Saint Nicholas of Bari | Pietro di Giovanni d’Ambrogio | 15 2 86 98
+cma144588 | Saint Ambrose | Francisco de Goya
+cma135659 | The Immaculate Conception | Bartolomé Esteban Murillo
+aic35226 | Saint Lucy | Vergós workshop
+cma142476 | John the Baptist | Robert Campin
+aic105704 | John the Baptist preaching | Jean-Baptiste Deshays
+aic6831 | John the Baptist in the wilderness | Diego Velázquez
+cma126808 | The tree of Jesse, from an antiphonary | c. 1120
+cma143784 | The adoration of the shepherds | Carlo Dolci
+met459007 | The Nativity | Lorenzo Monaco |  | 45% 50%
+aic16327 | The Annunciation | Jean Hey
+cma122338 | The Annunciation | Albrecht Bouts
+aic80530 | The Virgin and Child with an angel | Sandro Botticelli
+aic111456 | The Virgin and Child | Jan Gossart
+aic16257 | The Virgin and Child crowned by angels | Colyn de Coter
+aic80526 | The Virgin and Child with two angels | Sandro Botticelli | 9 7 91 93
+aic82511 | Icon of the Virgin and Child | Cretan, c. 1500 | 9 9 91 90
+aic16303 | The Virgin and Child | workshop of Rogier van der Weyden
+met436414 | The martyrdom of two saints | Northern French, 15th century
+aic80906 | Two saints and two bishops | from a choirbook, Siena
+cma105928 | Saint Gregory celebrating Mass | from a choirbook, c. 1300 | 18 2 99 98
+cma129220 | The Mass of Saint Gregory | Hans Baldung
+aic25774 | Our Lady with Saint Dominic and other saints | Ugolino di Nerio | 8 5 92 95
+aic234781 | Christ carrying the Cross | Sebastiano del Piombo |  | 35% 20%
+aic59897 | Christ carrying the Cross | Master of the Worcester Panel |  | 50% 35%
+met437913 | Saint Mark | Bartolomeo Vivarini
+met400383 | Saint Vincent Ferrer | Andrea Procaccini | 2 1 98 92
+aic148802 | Saint Joseph and the sleeping Child | Bartolomé Esteban Murillo | 5 10 95 88
+aic11056 | Calvary | Albrecht Dürer
+aic105719 | The Man of Sorrows | Woodcut, c. 1465
+aic81782 | The Last Supper | after Raphael
+aic25770 | The Crucifixion | Francescuccio Ghissi
+aic19559 | The Lamentation | Albrecht Dürer
+aic3852 | Christ blessing | Martin Schongauer
+aic16434 | The Virgin and Child with Saints Dominic and Hyacinth | Giovanni Battista Tiepolo
+aic6993 | The Vision of Saint Dominic | attributed to Luca Giordano
+aic68 | Saint John the Evangelist | Paolo Farinati
+aic14691 | A bishop at Mass | Master Honoré
+aic14448 | The Nativity | Albrecht Dürer
+aic184371 | The Nativity | Fra Bartolommeo, O.P.
+aic45447 | The Annunciation | Federico Barocci
+aic71543 | A prophet, from a gradual | Silvestro dei Gherarducci
