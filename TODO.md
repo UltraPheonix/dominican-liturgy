@@ -430,7 +430,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Rites: "Wear / Have ready / Who may give it" read by a second reader (v631)
 - [ ] Hymns: the site keeps one tone for each hymn whatever the rank; the Antiphonary of 1933 gives tones by rank (e.g. pp. 46*-49*, 107*): Pia mater, Hujus obténtu, Quæ vox, Vírginis proles, Sanctórum méritis
 - [x] Rites: visiting the sick, excommunication, Chapter, refectory, elections, General Chapter, Master of Theology, receptions, rules for blessings; preparation and thanksgiving on prayers.html — done 23 Dec 2026, v638.
-- [ ] Rites: the nuptial blessing: needs a picture of the Missal of 1939, pp. 96*-97*, then a reading (tools/rites/caer_text.txt has the rest).
+- [x] Rites: the nuptial blessing: needs a picture of the Missal of 1939, pp. 96*-97*, then a reading (tools/rites/caer_text.txt has the rest). **Done v678: the Missal was here all the time (M39.pdf, HANDOFF.md § Missal PDF); pp. 95*-97*, 48 and the page before the Kalendar read by eye; rites.html#nuptial.**
 - [x] prayers.html on a computer: a link to a place inside the page stops 1,300 to 2,100 px too high. Done, v640.
 - [x] Search: single rites are not found by name. Done, v640.
 - [ ] Rites: everything of the books that is not on the site yet (Joseph, 22 Dec 2026, 17:41-17:51), being written now, by part:

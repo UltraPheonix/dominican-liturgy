@@ -6,7 +6,7 @@
 //   print  the print view of each, as it opens and with the rubrics in full: marks, empty lines, notes drawn; and all the rites together
 const {chromium}=require('playwright');const NEWS=JSON.parse(require('fs').readFileSync(__dirname+'/../../data/whatsnew.json','utf8')).id;   // (the window “What’s new” is not to stand over the page)
 const PORT=process.argv[2]||8791,MODE=process.argv[3]||'sick',BASE='http://127.0.0.1:'+PORT+'/rites.html',DARK=process.env.DARK?'dark':'light';
-const NEW=(process.argv[4]||'visit,excom,chapter,refectory,prior,master,gencap,magister,convent,legate,prelate,prince,rules').split(',');
+const NEW=(process.argv[4]||'nuptial,visit,excom,chapter,refectory,prior,master,gencap,magister,convent,legate,prelate,prince,rules').split(',');
 if(MODE==='sick')(async()=>{const b=await chromium.launch();const bad=[];let n=0;
 const base={era:'new',rub:'short',sex:'m',num:'one',via:'viat',prot:'no',dead:'rel',dig:'no',recv:'nave',pra:'a',fill:'no',conf:'yes',aft:'d'};
 const S=[];for(const era of ['new','old'])for(const rub of ['short','full']){for(const sex of ['m','f'])for(const num of ['one','more'])for(const via of ['viat','ord'])S.push(['viaticum',{era,rub,sex,num,via}]);for(const sex of ['m','f'])for(const prot of ['yes','no'])S.push(['commendation',{era,rub,sex,prot}]);

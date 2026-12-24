@@ -75,6 +75,8 @@ RITE = {
  'magister': dict(who='The Promoter: the Provincial, or some grave Father', have='A ring and a black biretta; the letters of institution; letters patent for the new Master'),
  'excom': dict(who='A priest who has leave from him who can give it', have='A discipline or a rod'),
  'excom@era=new': dict(who='A priest to whom the Superior has given power to absolve from the excommunication', have='A rod or cords'),
+ # (Missale 1939, pp. 48, 95*-97*)
+ 'nuptial': dict(who='The priest who says the Mass', have='Holy water', note='Only within Mass. Without leave of the Ordinary, not from the first Sunday of Advent to Christmas Day, nor from Ash Wednesday to Easter Sunday.'),
  'visit': dict(who='The elder of the friars, who must be a priest', have='Holy water'),
  # (Formularium 1913, pp. 74, 76, 81-82; Cæremoniale 1869, nn. 1812-1815)
  'third': dict(who='A priest who has faculty from the Master General or the Provincial', wear='The cappa of the Order and a stole', have='The habit, laid at the Epistle side; two candles lighted on the altar, a candle and holy water carried by the server; where it is the custom, a lighted candle for each one received'),

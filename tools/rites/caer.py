@@ -1,5 +1,5 @@
 # The rites of the Caeremoniale of 1869 (Pars IV, cap. II, art. II § VII, III, IV and V): the daily Chapter, the General Chapter, the elections, the absolution from excommunication in the external forum,
-# the promotion to Master of Sacred Theology, visiting the sick, the blessing of bride and groom (not on the site yet: HELD), the table in the refectory, and the rules on blessings and relics. The text stands in caer_text.txt (its marks are
+# the promotion to Master of Sacred Theology, visiting the sick, the blessing of bride and groom, the table in the refectory, and the rules on blessings and relics. The text stands in caer_text.txt (its marks are
 # explained at its head); this file puts it into the lines js/rites.js reads (keys as in anointing.py) and holds the chant. 22 Dec 2026.
 # The Caeremoniale is one book for both Offices; the prayers that it names by their first words stand whole from the Breviary of the edition chosen (1909 or 1924), never mixed. A line that is not from the book of its rite has ref=1.
 import json, os, re, subprocess, sys
@@ -18,7 +18,7 @@ CONF = {   # rite: the book of its own (the lines from any other book are ref), 
  'excom': ('CF', {'1869': ('1869', 'old', CAE + '; its versicles and prayer whole from the Formularium of 1913'), '1913': ('1913', 'new', blessings.BOOK['F'])}, []),
  'magister': ('C', {'1869': ('1869', 'old', CAE)}, []),
  'visit': ('S', TWO(''), SWS([('vis', 'whole vin'), ('gos', 'joa mar')])),
- 'nuptial': ('C', {'1869': ('1869', 'old', CAE + '; the prayers from the Missale juxta ritum Sacri Ordinis Prædicatorum, Rome 1939')}, []),
+ 'nuptial': ('C', {'1869': ('1869', 'old', CAE + '; the prayers, and the rules on when it may be given, from the Missale juxta ritum Sacri Ordinis Prædicatorum, Rome 1939, pp. 48 and 95*-97*')}, []),
  'refectory': ('C', TWO(), SWS([('meal', 'dinner fast supper coll'), ('tri', 'no yes'), ('pas', 'no yes')])),
  'rules': ('C', {'1869': ('1869', 'old', CAE)}, [])}
 PER, PERE = blessings.END['Pd'][len('Per Dóminum '):-1], blessings.END['Pde']
@@ -53,7 +53,8 @@ def src(mark, ed):
         n, p = r.split('.'); a = p.split('-')
         return 'Cæremoniale 1869, n. %s, %s (pdf %s)' % (n, ('p. ' if len(a) == 1 else 'pp. ') + p, '-'.join(str(int(x) + 27) for x in a))
     if k == 'F': a = r.split('-'); return 'Formularium 1913, %s (pdf %d)' % (('p. ' if len(a) == 1 else 'pp. ') + r, (int(a[0]) - int(a[0]) % 2 + 6) // 2)
-    if k == 'M': a = r.split('-'); return 'Missale 1939, %s (pdf %s)' % (('p. ' if len(a) == 1 else 'pp. ') + '-'.join(x + '*' for x in a), '-'.join(str(int(x) + 322) for x in a))
+    if k == 'N': return {'0': 'Missale 1939, De nuptiarum celebratione, before the Kalendar (pdf 5)', '48': 'Missale 1939, Rubricæ generales Missarum, tit. V n. 3, p. 48 (pdf 26)'}[r]
+    if k == 'M': a = r.split('-'); return 'Missale 1939, %s (pdf %s)' % (('p. ' if len(a) == 1 else 'pp. ') + '-'.join(x + '*' for x in a), '-'.join(str(int(x) // 2 + 368) for x in a[:1]))   # (two pages of the book on each page of the scan)
     if k == 'P': return 'Processionarium 1913, p. %s (pdf %d)' % (r, int(r) + 16)
     a, b = r.split('.')
     if b == '0': ed = '1909'
@@ -171,8 +172,8 @@ def read():
         out.append(dict(id=rid, title=dict(la=r['la'], en=r['en']), sw=CONF[rid][2], editions=eds))
     return out
 ALL = read(); ELECT = {r['id']: r for r in ALL if r['id'] in ('master', 'prior')}
-# not on the site: the prayers for bride and groom come from the machine text of the Missal of 1939 and have not been read on its pages (96*-97*). When they have been, take the rite out of HELD, and give it its place in js/rites.js.
-HELD = [r for r in ALL if r['id'] == 'nuptial']
+# (the prayers for bride and groom: read on the pages of the Missal of 1939, pp. 95*-97*, on 24 Dec 2026, with its rules on when the blessing may be given)
+HELD = []
 RITES = [r for r in ALL if r['id'] not in ELECT and r not in HELD]
 # ---------------------------------------------------------------- the chant
 # The psalms at the Pretiosa, for the benefactors, and before and after table have one tone (Processionarium 1913, p. 388, "Sequenti modo cantantur Psalmi in Pretiosa, in Precibus pro Benefactoribus, ante et post mensam ..."):
