@@ -115,12 +115,14 @@ var HY = [
   [/^avemarisstella/, function (c) { return c.cls === 'BVM' ? ['avesab', 'p. 130*'] : ['ave', 'p. 5*']; }],
   [/^eccei?amnoctistenuatur/, function (c) { return /^SUN/.test(c.cls) ? ['ecd', 'p. 24'] : ['ecf', 'p. 140']; }],
   [/^luciscreatoroptime/, function (c, d, H, own) { return /^SUN/.test(c.cls) || own.getDay() === 0 ? ['dom', 'p. 74'] : ['fer2', 'p. 166']; }]];
-// Matins: the hymn of Christmas as the Matutinum of 1936 prints it, every strophe to its notes (the Antiphonary of 1862, t. I p. 194, has a flat at
-// 'Solus', which 1936 leaves out); the hymn of the Holy Innocents to the tune of its Common at Vespers ("Ad Matut. ... Hymnus Sanctorum, ut
-// supra", Antiphonary of 1862, t. I p. *58; p. 468: 'Hymnus ibid. incipiendo ad stropham Quæ vox'). The other hymns of Matins keep the
-// melody tied to their words.
+// Matins. The hymns of the Commons take the tune of their Vespers, by the rank of the day: "Hymnus Iste Confessor, ut supra ad Vesperas, pro
+// qualitate diei" (Antiphonary of 1862, t. I p. *76), "Hymnus Sanctorum, ut supra" (*58), "Virginis proles, ut supra" (*96), "Hujus obtentu, ut
+// supra" (*108), "Exultet, ut supra" (*26); the Holy Innocents "ibid., incipiendo ad stropham Quæ vox" (p. 468). Quem terra: the Matutinum of
+// 1936, p. 186, prints the first tone of Our Lady (Antiph. 1933, p. 8*), and the other tone is for the lesser feasts (p. 9*; 1862, t. I p. *117:
+// "Hymnus Quem terra, cum 2º tono"). The hymn of Christmas as the Matutinum of 1936 prints it, every strophe to its notes (the Antiphonary of
+// 1862, t. I p. 194, has a flat at 'Solus', which 1936 leaves out). The other hymns of Matins keep the melody tied to their words.
 var MAT = [[/^christeredemptoromniumexpatre/, function () { return ['m36nat', 'Matutinum 1936, p. 25', 1]; }],
-  [/^quaevoxquaepoterit/, function (c) { return TD.test(c.cls) ? ['smtd', 'p. 60*'] : ['smd', 'p. 62*']; }]];
+  [/^quemterrapontus/, function (c, d, H) { return isBVM(c.title || '') || c.cls === 'BVM' ? iamb(c, d, H) : ['bvmb', 'p. 9*']; }]].concat(HY);
 F.m36nat = ['M36-hy-nat', '1'];
 F.fer2 = ['C49-telucis-fer', '8'];      // Lucis Creator on the weekdays, p. 166: the melody of Te lucis on the weekdays
 var n = 0, ch = 0, tab = {};

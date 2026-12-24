@@ -44,4 +44,4 @@ for f in sorted(glob.glob(W+'data/chant/op/*.gabc')+glob.glob(W+'gabc/*.gabc')):
         elif ab and any(1 for z in D if z.startswith(n)) : kind='abbreviation'
         out.append((kind,i,w,near,bool(used.get(i))))
 C=collections.Counter((o[0],o[4]) for o in out); print(len(D),C)
-json.dump(out,open(sys.argv[1] if len(sys.argv)>1 else 'words.json','w'),ensure_ascii=False)
+json.dump(out,open(sys.argv[1] if len(sys.argv)>1 else '/tmp/words.json','w'),ensure_ascii=False)
