@@ -93,6 +93,8 @@ OWN24 = {('438',): 'the stop at the end of the strophe, a comma on the page (p. 
 # a space before a stop: the reader gave the wide setting of a justified line ("tenére : ut" at the end of a full line, beside "florébit: sicut" and "ádditur: Et", p. 95*, pdf 1995); the book has none
 SPACE = re.compile(r'(?<=[a-zà-ÿæœǽ]) (?=[:;,!?](?:[ \n<]|$))')
 pl = lambda x: re.sub(r'<[^>]+>|⟦\w*⟧', '', x).strip()
+# the accents the reading had lost, each found in the same passage of the page (24 Dec 2026)
+FIX += [tuple(x) for x in json.load(open(os.path.join(R, 'tools/office/b24/fix/accents24.json'), encoding='utf-8'))]
 def ends(w):
     out = [re.sub(r',?$', '.', l, count=1) if pl(l) in ENDS else l for l in w.split('\n')]          # (count: a comma at the end gave two stops)
     return '\n'.join(out), sorted({ENDS[pl(l)] for l in w.split('\n') if pl(l) in ENDS})

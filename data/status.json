@@ -6,7 +6,7 @@
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 43129,
+  "machine": 43123,
   "eye": 2142,
   "missing": 2
  },
@@ -62,8 +62,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 108,
-  "open": 154
+  "done": 125,
+  "open": 137
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -111,51 +111,51 @@
    ],
    [
     "Advent Sundays and feasts in Advent",
-    "y"
+    "g"
    ],
    [
     "Christmas to the Epiphany octave",
-    "y"
+    "g"
    ],
    [
     "Saints' Offices of every rank, with the Commons",
-    "y"
+    "g"
    ],
    [
     "Sundays and ferias after Epiphany",
-    "y"
+    "g"
    ],
    [
     "Septuagesima to Lent",
-    "r"
+    "g"
    ],
    [
     "Lent and Passiontide",
-    "r"
+    "g"
    ],
    [
     "Holy Week and the Triduum",
-    "r"
+    "g"
    ],
    [
     "Easter and Paschaltide",
-    "r"
+    "g"
    ],
    [
     "Ascension, Pentecost and their octaves",
-    "r"
+    "g"
    ],
    [
     "Corpus Christi and Sundays after Pentecost",
-    "r"
+    "g"
    ],
    [
     "Our Lady on Saturday, vigils and octaves",
-    "r"
+    "g"
    ],
    [
     "Advent before 17 Dec",
-    "r"
+    "g"
    ]
   ],
   "o54_audit_questions": {
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 674,
- "updated": "2026-12-24T09:25Z"
+ "version": 675,
+ "updated": "2026-12-24T10:11Z"
 }

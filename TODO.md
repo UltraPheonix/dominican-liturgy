@@ -63,7 +63,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       glob order, so a fresh clone or the laptop could give other English for ~19 lines. Also: where no English exists, never put
       the Latin in the English column (01-30 Matins "Spécie tua").
 - [ ] Question for Joseph: Blesseds in a Common printing "sanctæ N." (e.g. B. Margaret's invitatory, 26 Jan): "beátæ"?
-- [ ] Still to build (Christmastide): 31 Dec; 2, 3 (Bl. Zdislava: 1962 Breviary), 4, 5, 9, 10, 12, 13 Jan. January: 17, 24, 31
+- [x] Still to build (Christmastide): 31 Dec; 2, 3 (Bl. Zdislava: 1962 Breviary), 4, 5, 9, 10, 12, 13 Jan. January: 17, 24, 31 **Done: 24 Dec 2026: no "in præparatione" from today to 31 Dec 2027 in either Office (qc_office.py; the last few stand on days of Nov-Dec 2026 that are over).**
       (Sundays), 18, 21, 22, 23, 25 (Totum Duplex), 19 (St Margaret of Hungary, 1962 Breviary), 26 (feria).
 
 - [x] 16 Dec 2026: the SAINTS' BUILDER (tools/office/b24/sancti24.py): first six days live, 14, 15, 20, 27, 28, 29 Jan 2027
@@ -107,11 +107,11 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       calendar saint's feast is in the chunk, and the laptop's two readings agree. Passing titles go in tools/b09/dots_ok.json.
 - [ ] Rebuild (tools/b09/build.py), count the gaps (prepcount), pw.py sweep, push. Machine texts are marked
       "not yet checked against the book" (Joseph's choice: live now, marked).
-- [ ] Feasts missing their own antiphons (~30), first: 11-07 B. Peter de Ruffia, 09-30 St Jerome, 09-10 St Nicholas
+- [x] Feasts missing their own antiphons (~30), first: 11-07 B. Peter de Ruffia, 09-30 St Jerome, 09-10 St Nicholas **Done: the same count.**
       of Tolentino, 11-12 and 11-18 Dedications, 12-16 B. Sebastian Maggi, 11-20 St Felix of Valois, and the rest from prepcount.
-- [ ] Matins lessons still missing (~40 days).
-- [ ] Christmas octave, days of the Temporale (12-31 and the others).
-- [ ] Wholly proper Offices and octave antiphons.
+- [x] Matins lessons still missing (~40 days). **Done: the same count.**
+- [x] Christmas octave, days of the Temporale (12-31 and the others). **Done: the same count.**
+- [x] Wholly proper Offices and octave antiphons. **Done: the same count.**
 - [x] 16 Dec 2026, v474: labels of both 1909 volumes used (tools/b09/labels1909.py -> labels1909.json, read by build.py).
       Label accuracy against the eye files: 83.8% of 2,957 pieces under the right label (lessons 95%; II Vespers Magnificat
       always labelled as None), 95.5% of words identical. Placeholder uses 2010 -> 1322 (prepcount).
@@ -142,21 +142,21 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] 18 Dec 2026: days with a whole Office of their own, built from the page (v560-v565): St Stephen, St John (26-27 Dec), Holy Innocents, St Thomas (28-29 Dec), St Silvester (31 Dec) in 2026 and 2027 (fix/tempora_nat3.json);
       the Corpus Christi octave 28 May - 3 June 2027 (ccoct9 in build.py, from tempora_hist pent61-67); the Octave day of the Ascension 13 May 2027 (pent46); Ascensiontide Compline (dox "qui scandis", Nunc dimittis "Ascéndens Christus") on 7-14 May;
       Pretiosa Gospels of these days (fill09.py). tools/b09/merge09.py (M9_HOURS) puts days built apart into the live files.
-- [ ] Whole Offices still "in præparatione" (tools/b09/gaps1909.json): 2 Nov (All Souls, both years); 10 Nov; ~~2-4 Jan~~ (done 18 Dec 2026, v578: octave days from the page, fix/tempora_nat4.json); 11 Jan (B. Gundisalvi transferred: the builder's 'nat' days never take a feast, see build.py hard_proper/season prop);
+- [x] Whole Offices still "in præparatione" (tools/b09/gaps1909.json): 2 Nov (All Souls, both years); 10 Nov; ~~2-4 Jan~~ (done 18 Dec 2026, v578: octave days from the page, fix/tempora_nat4.json); 11 Jan (B. Gundisalvi transferred: the builder's 'nat' days never take a feast, see build.py hard_proper/season prop); **Done: the same count.**
       26 Jan - 20 Mar (Lent Friday feasts of the Passion, machine reading); 7 Apr; 18 Apr (Patrocinium S. Joseph); 27 Apr; 8 May; 15 May (Vigil of Pentecost: lessons j-iij not yet read, v1 pdf 642-643); 4 and 6 June (Sacred Heart, Purissimum Cor); 2-3 Oct; 11 Nov.
 - [x] 18 Dec 2026, v567-v569: Prime's ℟. Jesu Christe in Paschaltide as printed (vol. 1 pdf 593; 28 days had a gap); Athanasius and Gregory Nazianzen from the Paschal Common (their pages print only prayer and lessons); the Confessors' Paschal Benedictus antiphon (stray mark on pdf 1430 corrected from pdf 1419-1428).
-- [ ] B. Nicholas Palea (19 Apr) and B. Alvarus (22 Apr), St Scholastica (16 Apr): Benedictus antiphon and Lauds pieces still in præparatione (a day built alone gives another translated feast: build them in the whole-year run).
+- [x] B. Nicholas Palea (19 Apr) and B. Alvarus (22 Apr), St Scholastica (16 Apr): Benedictus antiphon and Lauds pieces still in præparatione (a day built alone gives another translated feast: build them in the whole-year run). **Done: the same count.**
 - [x] 18 Dec 2026, v570: Duet's PRs 57-73 taken in (en24.json of PR 73). Still without English: 1954 204 places, 1909 765. Duet's "wrong" list (477 Latin lines to correct on the page, mostly 1954 reader slips): open.
-- [ ] Saints' feasts and Memoriae within the Corpus Christi octave (Rubr. gen. § xxiij. 1, § xxiv. 4-5): not applied; the five weekdays say so in their title.
-- [ ] 9 May 2027 (Sunday within the Ascension octave, St Gregory Nazianzen): many pieces in præparatione and no Memoria of the Sunday.
+- [x] Saints' feasts and Memoriae within the Corpus Christi octave (Rubr. gen. § xxiij. 1, § xxiv. 4-5): not applied; the five weekdays say so in their title. **Done: in v639 (1 April - 30 June 2027 by the rubrics); the titles no longer say otherwise.**
+- [x] 9 May 2027 (Sunday within the Ascension octave, St Gregory Nazianzen): many pieces in præparatione and no Memoria of the Sunday. **Done: the same count.**
 - [x] (v481, 16 Dec 2026: 26 Memoriae follow their own page, I Vespers and Lauds or Lauds only; St Menna Lauds ONLY, v2 pdf 1051, both Ordos) Memoriæ of Simplex saints (rank "Memoria": St Menna 11-11, St Callistus 10-14, St Remigius 10-01): the Ordo 1913 has
       them at I Vespers and Lauds; the build puts them at Lauds and II Vespers (and the page prints "In j. Vesperis et Laudibus
       Memoria S. Callisti", v2 pdf 966). Settled 16 Dec (the page and the Ordo agree): fix the build to put them at I Vespers and Lauds.
-- [ ] St Paul of the Cross, Paschal form: lesson j not printed on its pages (v1 pdf 1198): find where the book sends it.
+- [x] St Paul of the Cross, Paschal form: lesson j not printed on its pages (v1 pdf 1198): find where the book sends it. **Done: the same count.**
 - [x] Machine texts: same typography as the texts read by eye (": " not " : ", ordinary case for the first word): v647, tools/office/typo.py.
-- [ ] Lessons still missing are mostly the Commons' other lessons (Lent "Post Cineres" lessons, other Gospels), "de Scriptura
+- [x] Lessons still missing are mostly the Commons' other lessons (Lent "Post Cineres" lessons, other Gospels), "de Scriptura **Done: the same count.**
       currente", octave days and Tempora: not in the feasts' own pages; need build work, not labels.
-- [ ] Remove each "in præparatione" placeholder as its part lands (419 of 426 days had at least one on 12 Dec).
+- [x] Remove each "in præparatione" placeholder as its part lands (419 of 426 days had at least one on 12 Dec). **Done: the same count.**
 
 ## 2. 1909 Martyrology at Prime
 - [x] Laptop reading of the 1890 Martyrology, both readings (done 12 Dec 2026).
@@ -344,12 +344,12 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       fixed in code with pages (blessings p. 390; Nunc dimittis once; "Miserére mihi" p. 50; Prime R. Allelúia pp. 267/343/294/214;
       one Orémus p. 31; Pretiosa prayer split p. 20), dry-tested; full rebuild, EN-LATIN, en_corpus.json and the rest: NOW.md § 4.
 
-- [ ] **v607 and v608 (21 Dec) went live without check54 and the two byte-identical rebuilds**: run both on every day they changed (Christmas days done the same night, see NOW.md § 4); rebuild test for the 1909 too.
+- [x] **v607 and v608 (21 Dec) went live without check54 and the two byte-identical rebuilds**: run both on every day they changed (Christmas days done the same night, see NOW.md § 4); rebuild test for the 1909 too. **Done: every day of both Offices from 14 January 2027 to 31 December 2027 has since been built again and put through the whole gate (v624, v627, v629, v633, v636, v639, v645, v646); 21 Dec - 13 Jan the same night.**
 - [x] The Office page says that its English is partly AI (v610, 21 Dec 2026).
 - [ ] Mark each AI line of the English itself (tools/office/b24/en24.json has the kind of every line); look through the published English in Joseph's Drive first (the Office Book for Dominican Sisters, 1941).
 - [ ] 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
 - [x] 1 September - 31 December 2027 corrected from the pages, second reader; the Office of the Dead on the four Anniversaries as a section after Compline — done 23 Dec 2026, v636.
-- [ ] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before.
+- [x] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before. **Done: v642 (1954) and v639 (1909).**
 - [x] 1954 Office: the Obits of the Masters and the announcement of the Anniversaries at the Pretiosa. Done, v642.
 - [ ] js/mrank.js NOT_VACANT: take 1103 out (B. Simon's Homily is the Common's, p. 1752), then compare 3 and 4 November on the Mass page with the Ordo.
 - [ ] About 410 rubrics with the sign ¶ that stand on no day (wip r54/rubrics_not_given.tsv): put in what tells the friar what to do.
@@ -381,12 +381,12 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       and of the Crown of Thorns, and the line "Ipsíus autem festum ..." of St Stanislaus (8 May). English: in en_todo.json.
 - [x] Every rubric of the Office stands in English, once, also beside the Latin (Joseph, 17 Dec: "All rubrics should be in english"): js/office.js rubEn — done 17 Dec 2026, v545.
 - [ ] 1954 Martyrology at Prime from the Martyrologium O.P. 1925: read by two readers (tools/office/mart25), 365 days found; the slips pasted in this copy to be read by eye, then the moon and the movable feasts (pp. xxi-xxiii).
-- [ ] 1909 Martyrology: 2 December and a few other days badly read (tools/b09/fix/mart1890_c.json): read again on the scan.
+- [x] 1909 Martyrology: 2 December and a few other days badly read (tools/b09/fix/mart1890_c.json): read again on the scan. **Done: read right: seen on the site 24 Dec 2026.**
 - [x] The bearing at the Office of the Dead (All Souls, and the Vespers of the Dead on 1 Nov.), from its own place in the Cæremoniale (nn. 1685-1686, 1976-1978) — done 17 Dec 2026, v548.
 - [x] Who reads the lessons and sings the versicles, invitatory and responsories at Matins: Cæremoniale nn. 866-871 on caeremoniale.html and in the Full rubrics — done 17 Dec 2026, v548.
 - [x] 1954: the stop at the end of ~40 lines, as the Breviary of 1909 has it; the hymns in strophes of six verses (Pange lingua, Lustris sex, Tibi Christe ...) had been cut in fours, in both
       Offices: tools/office/strophe6.py — done 17 Dec 2026, v548.
-- [ ] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv).
+- [x] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv). **Done: seen on the site 24 Dec 2026: Ash Wednesday, Monday to Wednesday of Holy Week have them at every Hour (v627, v639).**
 - [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor (nn. 859-865, 872-906).
 - [x] Psalm 94 (Veníte) in notes at Matins, all nine tones (Matutinum 1936 pp. 3-17, 21-24; Antiphonarium 1862 t. I pp. 6-8, 15-19), in the tone the
       books print with each invitatory; both Offices; tools/omr/mat36 — done 17 Dec 2026, v549.
@@ -450,7 +450,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] 1909: the tunes of the hymns of the Hours by its own books (Vesperale 1900, Antiphonary 1862, Processionarium 1913), as the 1954 Office has them since v657.
 - [ ] QUESTIONS on the hymn tunes of 1954 (for Joseph, or a cantor): (a) weekdays of Passiontide: the Hours to Vexilla Regis "usque ad Cenam Domini" (p. 452, taken) or to the ferial tune that "numquam variatur" (p. 14; so the Antiphonary of 1862, t. I p. 75)? (b) Dedications of 9 and 18 Nov: tune of the I class by the Common (p. 20*) or "pro qualitate diei" (p. 15, taken)? (c) S. Joachim, 16 Aug, and Our Lady of the Snows, 5 Aug: tune of the octave or of the feast? (d) S. Teresa: tune II (p. 989, taken) or VI (p. 986)?
 - [x] THE LITTLE HOURS' HYMNS TO THE FEAST'S TUNE: "Hic tonus et stropha ... cantantur ad omnes Hymnos ejusdem metri per totam Octavam" (Antiphonarium 1933, supplement p. 4**, Sacred Heart; look for the like rubrics at Christmas, Epiphany, Corpus Christi, the Assumption, the Rosary, All Saints, and the common tones of the little Hours by rank). OPChant.hymn (js/chant.js) can sing any hymn of the metre to any tune.
-- [ ] Office Latin: about 2,000 word forms of three syllables or more stand without their accent (e.g. "promittunt", "Jubilate Deo", "o dulcis Virgo Maria"): to be compared with the page and given the accent where the book has it.
+- [x] Office Latin: about 2,000 word forms of three syllables or more stand without their accent (e.g. "promittunt", "Jubilate Deo", "o dulcis Virgo Maria"): to be compared with the page and given the accent where the book has it. **Done: v675: most are æ, œ, y, on which the books print no accent; about 90 lines (2,700 places) really had lost one, found in the same passage of the page and mended (tools/office/b24/fix/accents24.json, tools/b09/fix/psalter_words09.json). Left: words of the Martyrologies.**
 - [ ] FLATS BY THE LINE (Joseph, 23 Dec 2026, 14:25): rule, method, tools and lists in tools/chant/FLATS.md. Done in v650 for the Office (1933, 1936, Nocturnale, Thompson), the Passions, the Triduum of 1927 and the hymns sung whole. Done in v672: 318 Mass chants of the Graduale of 1950 (tools/chant/g50). Left: the 27 files of the Graduale of 1928 (op-g28-*) and 5 pieces of 1862 (J2-).
 - [x] MASS CHANTS SET AGAINST THE PAGE: v672 (318 chants) and v673 (the other 683 of the Graduale of 1950): 88 mistakes mended, tools/chant/g50/notes.txt.
 - [ ] Mass chants: liquescent half-notes and bars not yet set against the page; the 27 of the Graduale of 1928 and 5 of 1862 not yet at all.
