@@ -152,10 +152,19 @@
     });
   }
 
+  // the words are measured with the chant's own letters: a chant drawn before these have come was measured with the
+  // browser's Times, and its words then stood with small gaps and overlaps (Joseph, 24 Dec 2026: "looks very wrong")
+  var letters = null;
+  function lettersReady() {
+    if (!letters) letters = !(document.fonts && document.fonts.load) ? Promise.resolve() : Promise.race([
+      Promise.all(['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'].map(function (f) { return document.fonts.load(f); })).catch(function () {}),
+      new Promise(function (r) { setTimeout(r, 8000); })]);
+    return letters;
+  }
   var queue = Promise.resolve();
   // draw one chant now (in turn with the others): GABC → exsurge → one SVG per staff line
   function draw(container, gabc, opts) {
-    queue = queue.then(function () { return window.exsurge && exsurge.opReady; }).then(function () {
+    queue = queue.then(function () { return window.exsurge && exsurge.opReady; }).then(lettersReady).then(function () {
       return new Promise(function (resolve) {
         if (!container.isConnected) { resolve(); return; }
         try {
