@@ -60,6 +60,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       eye-checked, Douay-Rheims, 1959 Missal, AI marked); english() reads it after the day's own former file; 25,813 lines of the
       77 live b24a days filled by script (Latin unchanged). Step 2 done 17 Dec (propria-v526): December, 729 more lines. Next: January (see NOW § 8).
 - [x] CHANT: the words under every Mass chant compared with the Graduale of 1950 (984 chants; every difference looked at on the page): 14 scores corrected (v681). What the book itself prints is kept (e.g. "gló-ri-o-se", "Be-né-dic", "circumdá-bant", "hýssopo", "Tri-bu-lá-ti-o-nes").
+- [ ] CHANT, UNDERLAY OF THE "Ta" SCORES (Fr Thompson's Antiphonale, read from the PDF): in about 70 pieces used in the Offices two syllables stand on one group ("eius, (hi/h)", "ánimam meam.(g)") and four have a syllable twice (Ta3-846, Ta4-998, Ta3-215, Ta2b-70). List: python3 of /tmp/qc/w50/twov.json. Split where the groups are printed apart; the others against the page of the Antiphonary (1933, 1862).
 - [x] english(): make the English look-up deterministic (sorted, the day's own orig/ file first); today it follows the disk's
       glob order, so a fresh clone or the laptop could give other English for ~19 lines. Also: where no English exists, never put
       the Latin in the English column (01-30 Matins "Spécie tua"). **(after.sh and en_in.py give the same files at every run (checked again 24 Dec); no Latin stands in the English column.)**
@@ -457,7 +458,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Mass chants: liquescent half-notes and bars not yet set against the page; the 27 of the Graduale of 1928 and 5 of 1862 not yet at all.
 - [ ] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off).
 - [ ] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group in about 60 places, and the small bars left out; the PDFs are exact (text and rows).
-- [ ] gabc/op-hy-sacris-solemniis is the ROMAN melody ("the Dominican one not being on GregoBase"): put the Order's in its place (Processionarium / Antiphonary 1933) or take it out of the Library.
+- [x] gabc/op-hy-sacris-solemniis (the Roman melody) taken out; the Order's own from the Processionarium of 1913 (P13-hy-sacris) stands in the Library and the Office (v682).
 - [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).
 - [x] The notation of 1862 on every page, and the chants of the later books in it by the book's rule (Joseph: "Yes I do", 23 Dec 2026, 20:41): v660, as two settings, Rhythm and Look.
 - [ ] The last doubtful tails of the 1,378 pieces of 1862 (about 1 in 100).

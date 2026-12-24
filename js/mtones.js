@@ -222,7 +222,7 @@
     gabbatha: 1, golgotha: 1, cedar: 1, jordan: 1, iordan: 1, achaz: 1, sabbath: 1};
   // printed with an accent in the Missal but sung with the Hebrew final accent (Proc. p. 418 Jerúsa-lém, p. 425)
   var FINAL = {jerusalem: 1, ierusalem: 1};
-  var ACUTE = /[áéíóúýǽÁÉÍÓÚÝǼ]/;
+  var ACUTE = /[áéíóúýǽÁÉÍÓÚÝǼ]|[œŒ]\u0301/;
   function bare(w) { return w.replace(/[^A-Za-zÀ-ÿæœǽÆŒǼ]/g, ''); }
   function fold(w) { return bare(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ë/g, 'e'); }
   function plain(t) {

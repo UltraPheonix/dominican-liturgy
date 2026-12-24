@@ -36,6 +36,18 @@ P33 = [('A33-bmv-' + i, m, k, b % w, 'Antiphonarium O.P. 1933, p. ' + pg) for b,
  (TUA, '1', '15*', [('tua-nat', 'nativitastuadeigenitrix', 'Na(d)tí(dc)vi(f)tas(g)'), ('tua-vis', 'visitatiotuadeigenitrix', 'Vi(d)si(d)tá(dc)ti(f)o(g)'), ('tua-prs', 'praesentatiotuadeigenitrix', 'Præ(d)sen(d)tá(dc)ti(f)o(g)'), ('tua-sol', 'solemnitastuadeigenitrix', 'So(d)lém(dc)ni(f)tas(g)')]),
  (HOD, '8', '9*-10*', [('hod-nat', 'nativitatemhodiernamperpetuae', 'Na(e)ti(e)vi(e)tá(e)tem(ef)'), ('hod-sol', 'solemnitatemhodiernamperpetuae', 'So(e)lem(e)ni(e)tá(e)tem(ef)')]),
  (GLO, '8', '14*', [('glo-nat', 'nativitasgloriosaevirginismariaeexsemine', 'Na(g)tí(g)vi(g)tas(gd)')])) for i, k, w in L]
+# 24 Dec 2026, second batch: antiphons of the Antiphonarium of 1933 and the responsory of the Epiphany in the Matutinum of 1936
+P33 += [
+ ('A33-ant-filipraebe', '1', 'filipraebemihicortuum', '(c4) Fi(fg)li,(g) (::) præ(f)be(g) mi(h)hi(gf) cor(gh) tu(fe)um,(d) (;) et(ge~) ó(gh)cu(g)li(f) tu(fg)i(f) (;) cu(f)stó(g)di(f)ant(ef) vi(g)as(fe) me(d)as.(d) (::)', 'Antiphonarium O.P. 1933, p. 7**'),
+ ('A33-ant-haurietis', '5', 'alleluiahaurietisingaudio', '(c3) Al(h)le(h)lú(iji/ih~)ia,(hi) (::) Hau(f)ri(f)é(f)tis(f) in(e) gáu(f)di(e)o,(d) al(e)le(ef)lú(d)ia,(d) (:) de(f) fón(f)ti(f)bus(f) Sal(e)va(d)tó(e)ris,(f) (;) al(h)le(h)lú(hih/hg~)ia,(f) (;) al(f)le(gxegFEf)lú(d)ia.(d) (::)', 'Antiphonarium O.P. 1933, p. 5**'),
+ ('A33-ant-laetarebarc', '1', 'laetareetgaudebarcinonensis', '(c4) Læ(df/fED)tá(cd)re(d) (::) et(f) gau(ixghi)de(h) Bar(g)ci(h)no(g)nén(fe)sis(d) Ec(efe)clé(d)si(cd)a:(d) (:) sed(f) tu(f) ma(gh)gis(h) plau(jIGgfg)de,(h) (;) Præ(f)di(gh)ca(g)tó(fe)rum(d) fa(efe)mí(d)li(cd)a:(d) (:) qui(h)a(ghGF) hó(fe)di(gh)e,(h) (;) in(h) cæ(jk)lé(kj)sti(k) cú(lk)ri(jIH)a,(gh) (;) bi(jIG)na(hg) Ray(fe)mún(g>)dus(h) (;) co(c)ro(df)ná(ghg)tur(fED) gló(efd)ri(cd)a.(d) (::)', 'Antiphonarium O.P. 1933, p. 679'),
+ ('M36-re-omnessaba', '7', 'reomnesdesabavenientaurumetthus', '(c2) Om(ge/fg)nes(gf/ghg) (::) de(f) Sa(gi)ba(hiHF) vé(gi)ni(hiHGh)ent,(hg) (;) au(ghih/ih/hg~)rum(hg) (;) et(e) thus(ge) de(gf/fED)fe(efgf)rén(fEDf)tes,(cd/fc/dc/cb) *(:) Et(db) lau(c)dem(df) Dó(fEDdgf/gh)mi(g)no(g) (;) an(g)nun(g)ti(ge/fgFED/efED)án(cdeDCd)tes.(dc) <sp>V/</sp>.(::) Re(ghiHG)ges(fgf/fe) Thar(f)sis,(f) et(f) ín(fg)su(f)læ(f) (;) mú(ge)ne(fg)ra(fg) óf(g)fe(ghi)rent:(hg) (:) Re(fgf/fe)ges(fg) A(gh)ra(g)bum(g) et(g) Sa(g)ba(g) (;) do(hghGF)na(fe) ad(fghg/hih)dú(gfghgh)cent.(gFE/fe) *(::) Et(db) lau(c)dem.(df) (::)', 'Matutinum O.P. 1936, p. 59')]
+# hymns: [score, mode, letters of the first strophe, whole?, note]. The scores with every strophe were laid out from the first by js/chant.js
+# (OPChant.hymn) and set against each printed strophe; the vowels left out as each book prints them (1933: small, with a note of its own).
+# 1862 has the first strophe alone; its melody of Sacris solemniis differs a little (iji for ij ih) and serves the 1909 Office.
+HY = [('M36-hy-asc', '7', 'hyiamchristusastraascenderat', 1, ''), ('M36-hy-thomas', '1', 'hythomasinsignisgenere', 1, ''), ('J1-31-6', '2', 'hysummilargitorpraemii', 0, ''),
+ ('J2-205-2', '7', 'hysacrissolemniisiunctasint', 0, ''), ('P13-hy-sacris', '7', 'hysacrissolemnisiunctasint', 1, 'The chant has the word of the Processionarium: “solémniis” for “solémnis”.'),
+ ('A33-hy-enut', '1', 'hyenutsuperbacriminum', 1, ''), ('A33-hy-corarca', '1', 'hycorarcalegemcontinens', 1, '')]
 def main():
     sys.path.insert(0, W + 'tools/chant'); import match_offices as MO
     K = MO.K; O = json.load(open(W + 'data/chant/office.json', encoding='utf-8')); keys = list(MO.pieces()); u = lambda k: k.replace('v', 'u'); w = '--write' in sys.argv
@@ -52,9 +64,17 @@ def main():
         print(k[:90], e)
         if w: open(W + 'data/chant/op/%s.gabc' % i, 'w', encoding='utf-8').write(g + '\n'); O[k] = e
     for i, mode, key, g, bk in P33:
-        c = [k for k in keys if k.startswith(key)]; assert len(c) == 1, (key, c); k = c[0]; assert MO.K(MO.lyrics(g)) == k, (k, MO.lyrics(g))
-        e = [i, mode, 0, 1, '']; print(k[:70], e)
-        if w: open(W + 'data/chant/op/%s.gabc' % i, 'w', encoding='utf-8').write('name:%s;\noffice-part:Antiphona;\nmode:%s;\nbook:%s (read on the page);\n%%%%\n%s\n' % (re.sub(r'\([^)]*\)', '', g.split('(::)')[0]).strip(), mode, bk, g)); O[k] = e
+        c = [k for k in keys if k.startswith(key)]; assert len(c) == 1, (key, c); k = c[0]; resp = k.startswith('re')
+        assert (resp and 're' + MO.K(MO.lyrics(re.split(r'\*\(:+\)', g)[0])) == k) or MO.K(MO.lyrics(g)) == k, (k, MO.lyrics(g))
+        for x in re.findall(r'\(([^)]*)\)', g): assert re.match(r'^(?:[cf][b]?[1-4]|::|:|;\d?|(?:[a-mA-M]|[g-m][xy]|[~<>!]|/)+)$', x), (i, x)
+        e = [i, mode, 0, 1, ''] + ([0, 0, MO.verse_of(g)] if resp else []); print(k[:70], e)
+        if w: open(W + 'data/chant/op/%s.gabc' % i, 'w', encoding='utf-8').write('name:%s;\noffice-part:%s;\nmode:%s;\nbook:%s (read on the page);\n%%%%\n%s\n' % (re.sub(r'\([^)]*\)', '', g.split('(::)')[0]).strip(), 'Responsorium' if resp else 'Antiphona', mode, bk, g)); O[k] = e
+    for i, mode, key, whole, note in HY:
+        c = [k for k in keys if k.startswith(key)]; assert len(c) == 1, (key, c); k = c[0]; g = open(W + 'data/chant/op/%s.gabc' % i, encoding='utf-8').read().split('%%')[-1]
+        g1 = re.split(r'\s2\. ', g)[0]; a, b = MO.K(MO.lyrics(re.sub(r'</?i>', '', g1))), k[2:]; assert a == b or note, (k, a)
+        O[k] = [i, mode, 0, 1, ''] + ([0, note] if note else []) if whole else [i, mode, 0]; print(k[:70], O[k])
+    # "O magnum pietátis opus", Antiphonarium 1933 (score 5658): the book prints "fuit, allelúia. Post Trin. fuit."; in the file the ending with Allelúia stands after T. P., as in the others
+    k = 'omagnumpietatisopusmorsmortuatuncestinlignoquandomortuavitafuitalleluia'; assert k in keys; O[k] = ['5658', '7', 1, 1, '']; print(k, O[k])
     # endings in Paschaltide, as printed: "Grátia super grátiam" t. II p. *113 ("T. P. mæ, allelúia"), "Et ipse Jesus" t. II p. 350 ("T. P. Joseph, allelúia")
     for i, md, a, b, end in (('J2-801-2', '5', 'gratiasupergratiammulier', 'animaealleluia', 'mæ,(de) (;) al(f)le(e)lú(d)ia.(d) (::)'), ('J2-351-2', '1', 'etipseiesuserat', 'iosephalleluia', 'Jo(d)seph,(dc) (;) al(d)le(efe)lú(d)ia.(d) (::)')):
         f = W + 'data/chant/op/%s.gabc' % i; g = open(f, encoding='utf-8').read().rstrip(); k = [k for k in keys if k.startswith(a) and k.endswith(b)]; assert len(k) == 1, k

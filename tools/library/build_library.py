@@ -216,9 +216,18 @@ def office_english():
                         if re.match(r'<r>℟\.', a) and k + 1 < len(la) and re.match(r'<r>℣\.', la[k + 1]) and len(letters(a)) > 17: Q.setdefault(letters(a), (b + ' ' + en[k + 1], a))
                         elif len(letters(a)) > 8: A.setdefault(letters(re.sub(r'^<r>[^<]*</r>\s*', '', a)), (b, a))
     return A, Q
+# a key of office.json that begins with "re", "hy" or "rb" is a responsory, a hymn or a short responsory only when that is a mark: "Revértere in terram", "Regnávit Dóminus", "Hymnum
+# cantáte" are antiphons (found 24 Dec 2026: 60 antiphons stood in the Library as responsories): the Office's own line says which
+A, Q = office_english(); TIED = {}
+for k_, v_ in OF.items(): TIED.setdefault('o' + str(v_[0]).split('~')[0], []).append(k_)
+QALL, ntyp = set(Q), 0
+for x in out:
+    if x[2] not in ('Responsorium', 'Hymnus', 'Responsorium breve') or x[0] not in TIED or '-br-' in x[0]: continue
+    if all(t in A and t[2:] not in A and not any(q.startswith(t[2:][:40]) for q in QALL) for t in TIED[x[0]]): x[2] = 'Antiphona'; ntyp += 1
+print('antiphons that had been called responsories or hymns', ntyp)
 need = [x for x in out if not x[8]]
 if need:
-    A, Q = office_english(); QK = sorted(Q, key=len, reverse=True)
+    QK = sorted(Q, key=len, reverse=True); AK = sorted((k for k in A if len(k) > 30), key=len, reverse=True)
     def words_of(f):
         b = open(f, encoding='utf-8').read().split('%%')[-1]; b = re.sub(r"<sp>'?(ae|æ)</sp>", 'æ', b); b = re.sub(r'<sp>(oe|œ)</sp>', 'œ', b); b = re.sub(r'<eu>.*?</eu>', '', b); b = re.sub(r'<sp>.*?</sp>', '', b)
         b = re.sub(r'<v>[^<]*?(ae|oe)[^<]*</v>', r'\1', b); return re.sub(r'\([^)]*\)', '', b)
@@ -227,12 +236,26 @@ if need:
         k = letters(re.split(r'T\.? ?P\.', re.sub(r'<[^>]+>', '', words_of(x[6])))[0]); k = re.sub(r'euouae$', '', k); en = None
         if x[2] in ('Responsorium', 'Responsorium breve'): q = next((q for q in QK if k.startswith(q)), None); en = Q.get(q)
         else: en = A.get(k) or A.get(re.sub(r'(alleluia)+$', '', k)) if 'alleluia' not in k[-8:] else A.get(k)
+        if not en:       # by the words of the Office that the chant is tied to (data/chant/office.json): the score's own words may differ a little
+            for t in TIED.get(x[0], []):
+                u = (t[2:] if x[2] != 'Antiphona' and t[:2] in KIND or t[:2] == 'iv' and x[2] == 'Antiphona' else t).split('_')[0]
+                en = A.get(u) or Q.get(u) or Q.get(next((q for q in QK if u.startswith(q)), None)) or A.get(next((q for q in AK if u.startswith(q)), None) if x[2] == 'Hymnus' else None)
+                if not en and len(u) > 24: en = Q.get(next((q for q in QK if q.startswith(u)), None)) or A.get(next((q for q in AK if q.startswith(u)), None))
+                if en: break
         if en:
             en, la = en
             if re.match(r'^oT?[JN]', x[0]) or x[0][1:3] in ('Ta',):   # (the first words as the Office has them: the reader of the staves cut some words in two)
                 w = re.sub(r'<[^>]+>|⟦[^⟧]*⟧|⟨[^⟩]*⟩|\*', '', re.sub(r'^\s*<r>[^<]*</r>', '', la)).split(); x[1] = ' '.join(w[:7]).rstrip(',;:.') + ('…' if len(w) > 7 else '')
             en = re.sub(r'<r>℣\.</r>', '℣.', en); en = re.sub(r'<[^>]+>', '', en).replace(' / ', ' ').replace(' * ', ' '); en = re.sub(r'⟦[^⟧]*⟧|⟨[^⟩]*⟩', '', en)
             x[8] = re.sub(r'\s+', ' ', re.sub(r'^\s*℟\.(br\.)?\s*', '', en)).strip(); x[8] = re.sub(r'^Ant\.\s*', '', x[8]); ensrc[x[0]] = 'of'
+# names: no marks of the engraver, no "Ant.", and where the score gives two readings of a word, the words of the Office
+for x in out:
+    if x[0][0] != 'o' or x[0][:2] == 'op': continue
+    x[1] = re.sub(r',(?=[a-zà-ÿ])', ', ', re.sub(r'\s*\*\s*', ' ', re.sub(r'\\greheightstar\s*', '', re.sub(r'^Ant\.\s*', '', x[1])))).replace('  ', ' ')
+    if ')' in x[1]:
+        la = next((A[t][1] for t in TIED.get(x[0], []) if t in A), None)
+        if la: w = re.sub(r'<r>[^<]*</r>|<[^>]+>|⟦[^⟧]*⟧|⟨[^⟩]*⟩|\*', '', la).split(); x[1] = ' '.join(w[:7]).rstrip(',;:.') + ('…' if len(w) > 7 else '')
+        else: print('NAME', x[0], x[1])
 print('English', sum(1 for x in out if x[8]), 'of', len(out), {k: list(ensrc.values()).count(k) for k in ('do', 'ai', 'of')})
 
 types = {}

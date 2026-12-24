@@ -41,7 +41,7 @@
 
   // ---------------------------------------------------------------- syllables and accents
   var VOW = 'aeiouyæœáéíóúýǽëAEIOUYÆŒÁÉÍÓÚÝǼË';
-  var ACUTE = /[áéíóúýǽÁÉÍÓÚÝǼ]/;
+  var ACUTE = /[áéíóúýǽÁÉÍÓÚÝǼ]|[œŒ]\u0301/;      // (œ with its accent is two signs: prœ́lia, Berœ́am)
   function base(c) { return c.normalize('NFD').charAt(0).toLowerCase(); }
   function isV(w, i) {
     var c = w.charAt(i);
