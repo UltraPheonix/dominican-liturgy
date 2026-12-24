@@ -68,7 +68,7 @@ def main():
         c = [k for k in keys if (k == key[:-1] if key.endswith('$') else k.startswith(key))]
         if len(c) != 1: print('KEY', i, key, [x[:70] for x in c]); bad += 1; continue
         k = c[0]; resp = k.startswith('re') and '*(:' in g; L = MO.lyrics(g, True); a = MO.K(k[2:] if k[:2] in ('hy', 'rb', 'iv') and not k.startswith('ipse') or resp else k)      # (an antiphon may begin with Re-: Récipe me)
-        for x in re.findall(r'\(([^)]*)\)', g): assert re.match(r'^(?:[cf][b]?[1-4]|::|:|;|(?:[a-mA-M]|[g-m][xy]|exe|exed|/)+)$', x), (i, x)
+        for x in re.findall(r'\(([^)]*)\)', g): assert re.match(r'^(?:[cf][b]?[1-4]|::|:|;|(?:[a-mA-M]~?|[g-m][xy]|exe|exed|/)+)$', x), (i, x)
         assert g.count('(') == g.count(')')
         q = MO.lyrics(re.split(r'\*\(:+\)', g)[0], True) if resp else L
         if not (a == q or a.startswith(q) and resp) and not note: print('WORDS', i, '\n  ', a, '\n  ', q); bad += 1
