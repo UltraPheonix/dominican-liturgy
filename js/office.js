@@ -687,7 +687,7 @@
     }
     flush(k);
     if (!ws.length) return null;
-    var full = state.allHy || (chantMap[hk] && chantMap[hk][3]);
+    var full = state.allHy || t[4] || (chantMap[hk] && chantMap[hk][3]);
     return {s: j, e: full ? k : ends[0], kind: 'hy', key: hk, file: t[0], mode: t[1], words: full ? ws : ws.slice(0, 1), own: 'dup', noAmen: !full};
   }
   var toneCtx = null, curDay = null;

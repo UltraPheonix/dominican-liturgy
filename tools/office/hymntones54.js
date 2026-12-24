@@ -115,22 +115,29 @@ var HY = [
   [/^avemarisstella/, function (c) { return c.cls === 'BVM' ? ['avesab', 'p. 130*'] : ['ave', 'p. 5*']; }],
   [/^eccei?amnoctistenuatur/, function (c) { return /^SUN/.test(c.cls) ? ['ecd', 'p. 24'] : ['ecf', 'p. 140']; }],
   [/^luciscreatoroptime/, function (c, d, H, own) { return /^SUN/.test(c.cls) || own.getDay() === 0 ? ['dom', 'p. 74'] : ['fer2', 'p. 166']; }]];
+// Matins: the hymn of Christmas as the Matutinum of 1936 prints it, every strophe to its notes (the Antiphonary of 1862, t. I p. 194, has a flat at
+// 'Solus', which 1936 leaves out); the hymn of the Holy Innocents to the tune of its Common at Vespers ("Ad Matut. ... Hymnus Sanctorum, ut
+// supra", Antiphonary of 1862, t. I p. *58; p. 468: 'Hymnus ibid. incipiendo ad stropham Quæ vox'). The other hymns of Matins keep the
+// melody tied to their words.
+var MAT = [[/^christeredemptoromniumexpatre/, function () { return ['m36nat', 'Matutinum 1936, p. 25', 1]; }],
+  [/^quaevoxquaepoterit/, function (c) { return TD.test(c.cls) ? ['smtd', 'p. 60*'] : ['smd', 'p. 62*']; }]];
+F.m36nat = ['M36-hy-nat', '1'];
 F.fer2 = ['C49-telucis-fer', '8'];      // Lucis Creator on the weekdays, p. 166: the melody of Te lucis on the weekdays
 var n = 0, ch = 0, tab = {};
 fs.readdirSync(DIR).filter(function (y) { return /^\d{4}$/.test(y); }).forEach(function (y) {
   fs.readdirSync(DIR + '/' + y).sort().forEach(function (fn) {
     var p = DIR + '/' + y + '/' + fn, raw = fs.readFileSync(p, 'utf8'), D = JSON.parse(raw), iso = y + '-' + fn.slice(0, 5), q = iso.split('-').map(Number), d = new Date(q[0], q[1] - 1, q[2]), ht = {}, day = O.day(d);
-    ['Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera'].forEach(function (H) {
+    ['Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera'].forEach(function (H) {
       (D.h[H] || []).forEach(function (r) {
         var L = ((D.b && D.b[r[0]]) || C[r[0]] || '').split('\n');
         L.forEach(function (l, i) {
           if (!/^<[rh]>Hymnus<\/[rh]>/.test(l.trim())) return;
           var j = i + 1; while (j < L.length && (!L[j].trim() || /^⟦/.test(L[j].trim()) || /^<n>[\s\S]*<\/n>$/.test(L[j].trim()))) j++;
-          var k = key(plain(L[j] || '')), h = HY.filter(function (x) { return x[0].test(k); })[0]; n++;
+          var k = key(plain(L[j] || '')), h = (H === 'Matutinum' ? MAT : HY).filter(function (x) { return x[0].test(k); })[0]; n++;
           if (!h) return;
           var next = H === 'Vespera' && day.vesperae.of === 'next', dd = next ? add(d, 1) : d, cel = O._celebration(dd);
           var a = h[1](cel, dd, H, d), s = F[a[0]]; if (!s) throw new Error(a[0]);
-          ht[H] = [s[0], s[1], a[1], k.slice(0, 14)];
+          ht[H] = [s[0], s[1], a[1], k.slice(0, 14)].concat(a[2] ? [1] : []);   // (1: the book writes every strophe to its notes)
           (tab[a[0]] = tab[a[0]] || []).push(iso + ' ' + H.slice(0, 2) + ' ' + cel.cls + ' ' + cel.title);
           if (LIST) console.log([iso, H, k.slice(0, 18), a[0], a[1], cel.cls + (cel.grade ? '/' + cel.grade : ''), cel.title, cel.inSolOct ? 'oct ' + cel.solOctTitle : ''].join('\t'));
         });

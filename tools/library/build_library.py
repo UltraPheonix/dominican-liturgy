@@ -139,6 +139,8 @@ for f in sorted(glob.glob('data/chant/op/A33-hy-*.gabc')):
     h = gabc_header(f); gid = {'pam': 5653, 'dom6': 9902, 'ant': 5548, 'comp': 5681, 'istd': 6414, 'issd': 6944, 'smd': 6588, 'ave': 10008, 'ecd': 6808}.get(os.path.basename(f)[7:-5])
     if gid and str(gid) not in have and 'o%d' % gid not in have:
         add('o' + os.path.basename(f)[:-5], lyrics(f), 'Hymnus', h.get('mode', ''), 'Antiphonarium O.P. (1933)', str(gid), f, [['_page', 'office.html']], HYEN[os.path.basename(f)[7:-5]], 'One strophe, for its melody: ' + h.get('name', '') + '.')
+# the hymn of Matins at Christmas in the Matutinum of 1936 (the 1862 book's own reading of it is tied to the words: J1-199-1)
+add('oM36-hy-nat', lyrics('data/chant/op/M36-hy-nat.gabc'), 'Hymnus', '1', 'Matutinum O.P. (1936), pp. 25-26', '', 'data/chant/op/M36-hy-nat.gabc', [['_page', 'office.html']], 'O Christ, Redeemer of all, only Son of the Father, alone born of the Father ineffably before all beginning.', 'At Matins of Christmas. The Antiphonary of 1862 has a flat at “Solus”.')
 VCEN = ' '.join(l['en'] for l in [q for q in json.load(open('data/rites/habit.json', encoding='utf-8'))['editions']['1930']['parts'] if q['id'] == 'ves'][0]['lines'] if l.get('hy')).replace(' / ', ' ')
 for x in out:
     if x[0] == 'o7240': x[8] = VCEN; x[7] = [['_page', 'office.html'], ['_page', 'rites.html']]
