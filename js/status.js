@@ -125,7 +125,7 @@ var N = [
  ['ordo', 'o54', 'y', 'Checked against the Ordo of 1944', 'Day by day.', ['engine']],
  ['post24', 'o54', 'r', 'Feasts added after 1924', 'From the 1933 Antiphonary, 1936 Matutinum, 1939 Missal.', ['days']],
  ['proof', 'o54', 'r', 'Proofreading against the page', 'Differences from the old text, then samples.', ['days']],
- ['c1', 'chant', 'g', 'Mass chant', 'Typeset chant for propers and Ordinary; play aloud. Since 24 December a flat holds to the end of the line, as the Order’s books say, read from the Graduale of 1950; the words and the pause strokes of the Mass chants compared with that book, and the chants of the Graduale of 1928 note by note with theirs.', ['m2']],
+ ['c1', 'chant', 'g', 'Mass chant', 'Typeset chant for propers and Ordinary; play aloud. Since 24 December a flat holds to the end of the line, as the Order’s books say, read from the Graduale of 1950; the words, the pause strokes and the small notes of the Mass chants compared with that book, and the chants of the Graduale of 1928 note by note with theirs.', ['m2']],
  ['c2', 'chant', 'g', 'Chant reader', 'Trained on the laptop: 99.86% of notes right; reads the 1862 Antiphonary.', []],
  ['c4', 'chant', 'y', 'Lauds to Compline chant', '96 in 100 antiphons in notes; left: pieces newer than 1862 and some proper hymns.', ['c2', 'a4', 'days']],
  ['c5', 'chant', 'y', 'Matins chant', 'Psalm 94 in all its tones; 94 in 100 responsories in notes.', ['c4']],

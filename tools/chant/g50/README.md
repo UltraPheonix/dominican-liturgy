@@ -23,6 +23,14 @@ shows every note that is not on the page. The scans (two PDFs) and the Mac's rea
 `bars_show.py` / `bars_show2.py` make sheets of cut-outs of one kind of difference; `bars_see.py`, `bars_big.py` enlarge a place.
 Left as they are, because the print is broken there and ours is one of the possible shapes: 4295, 4762, 4872, 4880, 4900, 5009, 5170, 5336,
 5620, 5706, 5784, 5861, 6145, 6155, 6179, 6227, 6256, 6261, 6283, 6294, 6556, 6650, 6712, 6865, 6869, 7096, 7231, 7297, 7304, 7306, 7542, 7870, 8003, 8151.
-To do: the files the reader could not lay on their page (4292, 5072, 5102, 5710, 5742, 6111, 6336, 6843, 6847, 6895, 6938, 7303, 7321, 7324,
-7979, 8039 and op-g50: circumduxit-co, ego-autem-oliva-in, jam-hiems-tr, laudes-ergo, magnificat-of, o-patriarcha-al, quasi-stella-fr-gr,
-sanctitatis-se); the small ornamental notes (liquescents).
+The 24 files that the reader had not laid (v695): their page in the scan was not where the page number put it (inserted leaves 586¹-586⁶, headers with an
+older number). `small_lay2.py` looks for the page; `pages_fixed.json` keeps it. 19 lie on their page at .99-1; the five short pieces of the Kyriale (7303, 7321,
+7324, 7979, 8039: one line of notes under two texts) were read by eye. Their strokes were all still in the general form and are now as printed; in
+op-g50-quasi-stella-fr-gr three notes (j I H, end of p. 588) were missing and are put in; 7979 had a double bar that is not in the book.
+
+## The small ornamental notes (liquescents), 24 Dec 2026, v695
+`small_pair.py` measures the second note of every pair of notes that ends a neume: small on the page = 9-15 px wide, full = 17-27. 38,600 pairs. In the chants
+from GregoBase not one of the pairs was wrong. In our own transcriptions (op-g50-*) 38 small notes had been written full, or not at all: `small_ends.py`
+makes a sheet of every closed syllable of them (521 + 508 places, all looked at). `small_miss.py` looks for small notes on the page that the file does not have;
+`small_extra.py` for full notes that the file does not have. In the Dominican books there is no quilisma: `w` is always a mistake.
+Not from the book, taken off the site: gabc/4215 (Laetabundus with words changed in 1985); the book has "esse cæca" and "gens misera" (4214).
