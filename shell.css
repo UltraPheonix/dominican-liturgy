@@ -3776,7 +3776,7 @@ body.shell .date-pop .date-today { margin-top: 8px; min-height: 44px; border: 0;
   html body.ph-index #mhead > .mass-head { position: relative; }
   html body.ph-index #mhead { position: relative; isolation: isolate; overflow: clip; }
   html body.ph-index #mhead > .mass-head::before { content: ""; position: absolute; z-index: -1; pointer-events: none; left: -24px; right: -24px; top: -46px; bottom: -400px;
-    background: linear-gradient(180deg, rgba(18, 9, 4, 0) 0, rgba(18, 9, 4, .5) 62px, rgba(18, 9, 4, .62) 160px, rgba(18, 9, 4, .62) 100%); }
+    background: linear-gradient(180deg, rgba(18, 9, 4, 0) 0, rgba(18, 9, 4, .36) 64px, rgba(18, 9, 4, .42) 170px, rgba(18, 9, 4, .3) 100%); }
   html body.ph-app #mhead :is(h1, .en, .ph-kick) { text-shadow: 0 1px 10px rgba(18, 9, 4, .55); }
   html body.ph-app.pg-today .td-day :is(.td-date, .td-title, #tdEn) { text-shadow: 0 1px 12px rgba(18, 9, 4, .6); }
   html body.ph-app #mhead .proc-link, html body.ph-app #mhead .proc-line { color: rgba(255, 255, 255, .8); }
