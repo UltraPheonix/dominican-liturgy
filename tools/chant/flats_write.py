@@ -39,6 +39,7 @@ def fix(body,want):
             if not part or part[0] in SEP:
                 if any(q in ':;,' for q in part): st={}
                 nb.append(part); continue
+            if re.fullmatch(r'[cf]b?[1-4]',part): cl=part; st={}; ps={}; nb.append(part); continue      # a new clef in the middle: (z0::c3)
             toks=re.findall(r'[a-m][xy#]|[a-mA-M]|.',part); g=[]; ins=None
             for q in toks:
                 if re.match(r'^[a-m][xy#]$',q):

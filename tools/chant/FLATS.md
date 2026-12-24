@@ -25,7 +25,13 @@ the Antiphonary of 1862 (t. I p. 376) breaks the line before *vené-runt* and pr
 the Matutinum of 1936 (10), the Nocturnale (47, by the rows of its PDFs), Thompson's Antiphonary (20, the same; compared with the
 books of the Order where they have the piece), the Passions (171 files), the Tenebrae lessons, the washing of the altars, the Exsultet,
 the Mandatum, the Pange lingua (Triduum 1927), the hymns sung whole.
-**Open**: the Mass chants (Graduale 1950/1928: 346 files; the book is needed for its lines), the pieces of 1862 (files J1-, J2-, 1862).
+**Done (v672)**: 318 Mass chants after the Graduale of 1950 (tools/chant/g50, every B from the signs on its printed line: 732 of 4,221
+changed their sound, nearly all to flat). The book itself shows the rule: where the next line begins with a flat B, it prints a small flat beside the custos
+AND the flat again at the head of the new line (pdf 1: 17, 254, 346 ...; ten places in these chants), which it would not need if the first one held on.
+The same reading showed 27 wrong notes in 21 of these files (list in tools/chant/g50/notes.txt); mended after the page.
+As printed, though a sister piece differs: 5315 "di-lé-xi" (p. 466), the second low B stands on a new line without a sign: natural; in 4854 and 6142 it
+stands on the same line: flat.
+**Open**: chants of the Graduale of 1928 only (op-g28-*, 27 files), a few of the 1862 books (J2-, 5 files).
 
 **Where the file keeps the melody of the book against the bare line** (the page leaves a sign out, the same melody has it elsewhere):
 - 6781 "Elégit Maríam Deus" p. 639: "Ma-rí-" natural. 7121 "O beáta Cæcília" pp. 1041-42: last "Glória" natural.

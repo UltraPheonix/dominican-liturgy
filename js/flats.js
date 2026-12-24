@@ -29,12 +29,13 @@
       var t = text.replace(/<[^>]*>/g, '');
       if (!first && /^\s/.test(t) && t.trim()) roman = {};
       first = false;
-      if (/[cf]b?\d/.test(notes.replace(/[;,]\d/g, ''))) ok = false;                              // a clef among the notes: not touched
       var parts = notes.split(/([\/ `,;:]+)/), i, p, q, k, g, at, made;
       for (i = 0; i < parts.length; i++) {
         p = parts[i];
         if (!p) continue;
         if (i % 2) { if (/[:;,]/.test(p)) roman = {}; continue; }
+        c = CLEF.exec(p); if (c) { h = c[2] ? null : height(c); roman = {}; line = {}; continue; }      // a new clef in the middle of the line, (z0::c3): as at the head of a line
+        if (/[cf]b?[1-4](?!\d)/.test(p)) ok = false;                                               // (a clef not set apart by a bar: not touched)
         g = p.match(/\[[^\]]*\]|[a-m][xyXY#]|[a-mA-M]|[^]/g); made = {};
         for (q = 0; q < g.length; q++) {
           if (/^[a-m][xyXY]$/.test(g[q])) {
