@@ -656,7 +656,7 @@
     draw(true); var x = q && d.getElementById(q[0]); if (x) window.scrollBy(0, x.getBoundingClientRect().top - q[1]);
     var f = open && d.querySelector('#rites .rt-rows .rt-row:last-child [aria-checked="true"]'); if (f) f.focus({preventScroll: true});
   }
-  function fail() { box.innerHTML = ''; box.appendChild(el('p', {class: 'rt-hint', text: 'The rites could not be loaded. Check the connection and open the page again.'})); }
+  function fail() { box.style.minHeight = ''; box.innerHTML = ''; box.appendChild(el('p', {class: 'rt-hint', text: 'The rites could not be loaded. Check the connection and open the page again.'})); }
   // a rite is read when it is first opened (the Commendation and the Burial are half a megabyte each)
   var FIRST = null, turn = 0, ALL = ['penance', 'anointing', 'viaticum', 'commendation', 'burial', 'habit', 'profession', 'veiling', 'third', 'child', 'tertiaries', 'rosary', 'confrat', 'imelda', 'benefits', 'blessings', 'visit', 'chapter', 'gencap', 'excom', 'nuptial', 'magister', 'refectory', 'rules', 'convent', 'legate', 'prince', 'prelate', 'master', 'prior'];
   function load(F) { return Promise.all(F.map(function (f) { return DATA[f] ? null : get('data/rites/' + f + '.json').then(function (x) { DATA[f] = x; }); })); }
@@ -668,12 +668,14 @@
     if (id === 'election') id = 'master';   // (the elections are two rites)
     if (!tabOf(id)) id = '';   // the first page: what the rites are for
     var t = tabOf(id), show = function () {
+      setTimeout(function () { box.style.minHeight = ''; }, 0);   // (rites.html holds the room until something stands here)
       if (!id) { cur = ''; bl = ''; open = false; H.classList.remove('rt-open'); home(); awake(); window.scrollTo(0, 0); return; }
       var b1 = id === 'blessings' && DATA.blessings.editions['1909'].parts.some(function (p) { return p.id === sec; }) ? sec : ''; if (id === 'blessings') sec = '';
       if (cur !== id || (id === 'blessings' && b1 !== bl)) { cur = id; bl = id === 'blessings' ? b1 : bl; open = false; H.classList.remove('rt-open'); if (bl && id === 'blessings') { seen = [bl].concat(seen.filter(function (x) { return x !== bl; })).slice(0, 6); try { localStorage.setItem('blSeen', JSON.stringify(seen)); } catch (e) {} } draw(false); if (!sec) window.scrollTo(0, 0); }
       var q = sec && d.getElementById(id + '-' + sec); if (q) q.scrollIntoView();
     };
     if (!FIRST) FIRST = Promise.all([get('data/rites/need.json').then(function (x) { NEED = x; }).catch(function () {}), get('data/rites/names.json').then(function (x) { FORMS = x; }).catch(function () {}), get('data/rites/chant.json').then(function (x) { SC = x; }).catch(function () {}), get('data/rites/psalms.json').then(function (x) { PS = x; })]);   // (without the names the Latin of a name is typed by hand)
+    if (!id) { ++turn; FIRST.catch(function () {}); show(); return; }   // the list of the rites needs none of these files
     var me = ++turn; Promise.all([FIRST, load(id ? [t.file] : [])]).then(function () { if (me === turn) show(); }).catch(function (e) { FIRST = PS ? FIRST : null; fail(e); });
   }
   box.addEventListener('click', function (e) {   // Latin alone: a tap on a line shows its English, as in the Office

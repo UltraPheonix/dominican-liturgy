@@ -7,6 +7,15 @@
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(sessionStorage.getItem('vt')){sessionStorage.removeItem('vt');document.write('<link rel="expect" href="#vt-ready" blocking="render">')}if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z);if(localStorage.getItem('railCollapsed')==='1')h.classList.add('rail-closed')}catch(e){}</script>
   <meta name="description" content="The Divine Office of the Dominican Rite for any day, in Latin and English, from the Breviarium S.O.P. (1962).">
+<script>/* The day's Office is asked for before the style sheets and the scripts (js/office.js getJSON takes it from OPE): the days there are, the day, its
+  common texts, and then the psalms of the Hour that will be shown first. */
+  try{(function(){var E=window.OPE={},L=localStorage,b=L.getItem('officeRite')==='1909'?'data/office1909/':'data/office/',m=/^#(\w+)(?:&d=(\d{4})-(\d\d-\d\d))?/.exec(location.hash),t=new Date(),n=t.getHours(),
+  p=function(x){return(x<10?'0':'')+x},H=['Matutinum','Laudes','Prima','Tertia','Sexta','Nona','Vespera','Completorium'],h=m&&H.indexOf(m[1])>=0?m[1]:H[n<5?0:n<8?1:n<9?2:n<11?3:n<14?4:n<16?5:n<20?6:7],
+  g=function(u){return E[u]=fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})};
+  g(b+'range.json').catch(function(){});
+  if(L.getItem('officeChant')==='1')['js/exsurge.min.js','js/flats.js','js/play.js','js/chant.js','js/psalm.js','data/pointing.js','js/mtones.js','js/tones.js'].forEach(function(u){var l=document.createElement('link');l.rel='preload';l.as='script';l.href=u;document.head.appendChild(l)});
+  Promise.all([g(b+(m&&m[2]?m[2]+'/'+m[3]:t.getFullYear()+'/'+p(t.getMonth()+1)+'-'+p(t.getDate()))+'.json'),g(b+'common.json')]).then(function(r){var D=r[0],B=D.b||{},C=r[1],s={};(D.h[h]||[]).forEach(function(w){w.forEach(function(i){
+  String(B[i]||C[i]||'').replace(/^§(\d\d)\./gm,function(q,k){if(!s[k]){s[k]=1;g(b+'psalter/'+k+'.json').catch(function(){})}})})})}).catch(function(){})})()}catch(e){}</script>
   <link rel="stylesheet" href="versiculum.css">
   <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -100,13 +109,6 @@
     </div>
   </div>
 
-  <script src="js/exsurge.min.js" defer></script><script src="js/flats.js" defer></script>
-  <script src="js/play.js" defer></script>
-  <script src="js/chant.js" defer></script>
-  <script src="js/psalm.js" defer></script>
-  <script src="data/pointing.js" defer></script>
-  <script src="js/mtones.js" defer></script>
-  <script src="js/tones.js" defer></script>
   <script src="js/ui.js"></script>
   <script src="js/cal.js"></script>
   <script src="data/bishops.js"></script>

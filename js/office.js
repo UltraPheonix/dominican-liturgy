@@ -70,7 +70,9 @@
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function getJSON(url) {
     if (!cache[url]) {
-      cache[url] = fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+      var early = window.OPE && OPE[url]; if (early) delete OPE[url];      // asked for at the head of office.html
+      var ask = function () { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
+      cache[url] = early ? early.catch(ask) : ask();
       cache[url].catch(function () { delete cache[url]; });
     }
     return cache[url];
@@ -338,9 +340,9 @@
       '<n>Then the Creed is said silently; the Hebdomadarian, standing upright and turned to the altar, aloud:</n>\n' +
       '<r>℣.</r> The resurrection of the body.\n<r>℟.</r> And life everlasting. Amen.\n<r>℣.</r> Vouchsafe, O Lord, this night.\n<r>℟.</r> To keep us without sin.'
   };
-  function neededShards(day) {
+  function neededShards(day, hour) {      // of one Hour, or of the whole day
     var need = {};
-    Object.keys(day.h).forEach(function (h) {
+    (hour && day.h[hour] ? [hour] : Object.keys(day.h)).forEach(function (h) {
       rowsOf(day, h).forEach(function (row) {
         row.forEach(function (id) {
           blockText(id, day).replace(/^§(\d\d)\./gm, function (m, s) { need[s] = 1; return m; });
@@ -917,6 +919,18 @@
   function enTone(g, la, en) { try { return OPEnTones.gabc(g, la, en, toneCtx || {}); } catch (e) { return null; } }
   // the English on the tones: the syllables and stresses, loaded only when the Office is sung in English
   var enLoading = null;
+  // the scripts that draw and play the chant, only where the chant is shown
+  var libs = null;
+  function chantLibs() {
+    if (window.exsurge && window.OPChant && window.OPTones) return exsurge.opReady;
+    if (!libs) {
+      libs = Promise.all(['js/exsurge.min.js', 'js/flats.js', 'js/play.js', 'js/chant.js', 'js/psalm.js', 'data/pointing.js', 'js/mtones.js', 'js/tones.js'].map(function (u) {
+        return new Promise(function (ok, no) { var x = document.createElement('script'); x.src = u; x.async = false; x.onload = ok; x.onerror = no; document.body.appendChild(x); });
+      })).then(function () { return exsurge.opReady; });
+      libs.catch(function () { libs = null; });
+    }
+    return libs;
+  }
   function enLoad() {
     if (enLoading) return enLoading;
     var add = function (src) { return new Promise(function (ok, no) { var x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = no; document.head.appendChild(x); }); };
@@ -1055,15 +1069,18 @@
     main.innerHTML = '<div class="o-skel" aria-label="Loading"><i class="h"></i><i></i><i></i><i class="s"></i><i class="h"></i><i></i><i></i><i></i><i class="s"></i></div>';
     loading(true);
     Promise.all([getJSON(BASE + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(BASE + 'common.json'),
-      state.chant && window.exsurge ? exsurge.opReady : null,
+      state.chant ? chantLibs() : null,
       state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null,
       state.chant && (state.lang === 'en' || readEnOn()) ? enLoad() : null])
       .then(function (r) {
         var day = r[0];
         if (r[1]) common = r[1];
-        return Promise.all(neededShards(day).filter(function (s) { return !shards[s]; }).map(function (s) {
-          return getJSON(BASE + 'psalter/' + s + '.json').then(function (j) { shards[s] = j; });
-        })).then(function () { return day; });
+        var base = BASE, get = function (hour) { return Promise.all(neededShards(day, hour).filter(function (s) { return !shards[s]; }).map(function (s) {
+          return getJSON(base + 'psalter/' + s + '.json').then(function (j) { if (base === BASE) shards[s] = j; });
+        })); };
+        // the psalms of the other Hours, once this one stands
+        setTimeout(function () { if (base === BASE && common && iso(state.date) === key) get().catch(function () {}); }, 2500);
+        return get(day.h[state.hour] ? state.hour : 'Vespera').then(function () { return day; });
       })
       .then(function (day) {
         if (iso(state.date) !== key) return;

@@ -570,7 +570,7 @@
       nav.appendChild(at < ids.length - 1 ? go(ids[at + 1], 'Next ›', 'next') : el('span'));
       main.appendChild(nav);
     }
-    fetch(c.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (g) {
+    fetch(c.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (g) { return window.OPScores ? OPScores.then(function () { return g; }) : g; }).then(function (g) {
       src.textContent = g;
       score.innerHTML = '';
       var body = g.indexOf('%%') >= 0 ? g.split('%%').slice(1).join('%%') : g;
