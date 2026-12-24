@@ -32,7 +32,10 @@ The same reading showed 27 wrong notes in 21 of these files (list in tools/chant
 As printed, though a sister piece differs: 5315 "di-lé-xi" (p. 466), the second low B stands on a new line without a sign: natural; in 4854 and 6142 it
 stands on the same line: flat.
 **Done (v673)**: the B's of the other 683 chants of the Graduale of 1950 read too (6,501): one differed (Kyrie of the ferias, 7979: the flat stands only at the last "eléison").
-**Open**: chants of the Graduale of 1928 only (op-g28-*, 27 files), a few of the 1862 books (J2-, 5 files).
+**Done (v694)**: the Graduale of 1928 (tools/chant/g28read).
+**Done (v696)**: the pieces of 1862 (J1-, J2-, 717 with a flat): every B that is natural after a flat on the same printed line was compared with the natural
+sign on the page; five B's without one became flat: J1-570-5 (S. Agatha, "in-voco", "carná-lem"), J1-678-1 ("viví-fi-cum"), J2-293-1 ("De-i"; the book prints
+the flat again before "por-ta" on the same line, though it still holds). Nothing is open now.
 
 **Where the file keeps the melody of the book against the bare line** (the page leaves a sign out, the same melody has it elsewhere):
 - 6781 "Elégit Maríam Deus" p. 639: "Ma-rí-" natural. 7121 "O beáta Cæcília" pp. 1041-42: last "Glória" natural.
