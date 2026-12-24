@@ -143,6 +143,7 @@ CH['veniF'] = dict(CH['veni13'], v=list(CH['veni13']['v'])); CH['tdF'] = dict(CH
 def tie(rite):
     """the lines of a rite get their notes: g = the notes stand for the Latin; s = the notes are offered below it"""
     n = 0
+    if rite['id'] == 'burial': burial_chant.tie(rite); CH.update(burial_chant.CH)   # (it puts the letters and stops of the line into the score itself, and stops if a word differs)
     for ed, e in rite['editions'].items():
         for p in e['parts']:
             hy = td = 0; seen = {}
@@ -158,14 +159,16 @@ def tie(rite):
                 k = l.get('g') or l.get('s')
                 if not k: continue
                 n += 1; k, i = (k.split('.') + ['0'])[:2]
+                if k.startswith('bur'): assert k in CH; continue
                 if l.get('g') and not k.startswith(('vel', 'cap', 'rec')): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
                 a, b = say(CH[k]['v'][int(i)].replace('*(', '(')), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
                 assert a == b, (rite['id'], p['id'], k, i, a, b)
             assert hy in (0, 7) and td in (0, 29), (hy, td)
     return n
-import caer
+import burial_chant, caer
 CH.update(caer.build_chant())   # the tones and antiphons of the rites of the Cæremoniale
 def files():
+    burial_chant.files(W)
     json.dump(CH, open(os.path.join(W, 'data/rites/chant.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     head = lambda name, part, mode, book, note: 'name:%s;\noffice-part:%s;\nmode:%s;\nbook:%s;\ntranscriber:Read from the pages for dominicanrite.com, 22 December 2026;\ncommentary:%s;\n%%%%\n' % (name, part, mode, book, note)
     w = lambda f, t: open(os.path.join(W, f), 'w', encoding='utf-8').write(t + '\n')

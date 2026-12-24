@@ -562,8 +562,9 @@ def edition(a):
         L('P', 'Fac, ‹quæsumus¦quǽsumus›, Dómine, hanc cum {servo tuo defúncto|ancílla tua defúncta} misericórdiam † ut factórum suórum in pœnis non recípiat vicem, {qui|quæ} tuam in votis ténuit voluntátem: et quia hic {illum|illam} vera fides junxit fidélium turmis † illic {eum|eam} miserátio tua sóciet Angélicis Choris: ' + XT,
           'Show, we beseech thee, O Lord, this mercy to {thy dead servant|thy dead handmaid}: that {he|she}, who in {his|her} desires held fast to thy will, may not receive in punishment the return of {his|her} deeds; and that, as here true faith joined {him|her} to the company of the faithful, so there thy mercy may give {him|her} fellowship with the choirs of Angels. ' + XTE, B(196, 194), fix=None if a else 'The book prints “societ”, without the accent.'),
         am(B(196, 194)),
-        R('Oratione finita, dicat Sacerdos alta voce: *Pater noster.* Quo audito dicant illud omnes in silentio. Et eo finito subjungat Sacerdos:', 'When the prayer is finished, let the priest say in a raised voice: *Our Father.* When they hear this, let all say it in silence. And when it is finished, let the priest add:', B(196, 194),
-          sh='When the prayer is finished, the priest says in a raised voice, on the notes that the book gives, *Pater noster.* When they hear this, all say it in silence:'),
+        R('Oratione finita, dicat Sacerdos alta voce:', 'When the prayer is finished, let the priest say in a raised voice:', B(196, 194), sh='When the prayer is finished, the priest says in a raised voice, on these notes:'),
+        L('V', 'Pater noster.', 'Our Father.', B(196, 194), nomark=1),
+        R('Quo audito dicant illud omnes in silentio. Et eo finito subjungat Sacerdos:', 'When they hear this, let all say it in silence. And when it is finished, let the priest add:', B(196, 194), sh='When they hear this, all say it in silence:'),
         pater(),
         short('When it is finished, the priest adds:', B(196, 194))]
         + ne(B(196, 194)) + porta(B(196, 194)) + dom(B(196, 194)) + [orem(B(197, 195))] + person(B([197] * 6, [195] * 6), 2) + [am(B(197, 195))], AS)
@@ -1007,7 +1008,8 @@ def edition(a):
         reqv(note='The repeat after this verse is not printed with it. It is the one that the book names for the exequies at a grave (‹p. 303¦p. 301›).'),
         R('Finita repetitione Responsorii, Cantores incipiant: ‹*Kyrie eléison.*,¦*Kýrie, eléison,*› et Conventus prosequatur ‹*Christe....*¦*Christe...*›', 'When the repeat of the responsory is finished, let the cantors begin: *Lord, have mercy*, and let the community go on with *Christ, have mercy.*', B(288, 286), sh='When the repeat of the responsory is finished, the cantors begin, and the community goes on:'),
         kyr2(),
-        R('Post ‹*Kyrie eléison.*,¦*Kýrie, eléison,*› Sacerdos dicat alta voce:', 'After *Lord, have mercy* let the priest say in a raised voice:', B(288, 286), sh='Then the priest says in a raised voice, on the notes that the book gives, *Pater noster,* and all say it in silence:'),
+        R('Post ‹*Kyrie eléison.*,¦*Kýrie, eléison,*› Sacerdos dicat alta voce:', 'After *Lord, have mercy* let the priest say in a raised voice:', B(288, 286), sh='Then the priest says in a raised voice, on these notes:'),
+        L('V', 'Pater noster.', 'Our Father.', B(289, 286), nomark=1), short('All say it in silence:', B(289, 286)),
         pater(), quod('When it is finished, the priest adds:')]
         + ne(B(289, 286)) + porta(B(289, 286), many=1, com=0) + dom(B(289, 287)) + [orem(B(289, 287)),
         R('Orationes vero hoc ordine dicantur:', 'And let the prayers be said in this order:', B(289, 287), sh='The prayers are said in this order:'),

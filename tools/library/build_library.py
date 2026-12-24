@@ -76,7 +76,7 @@ PAGE = [(r'^op-(hw|ash|mand|abl|lit|exsultet|vexilla|pange|tantum)|^op13|^op39|^
         (r'^op-g28|^op-g50|^op-m39|^opX|^op-pax|^op-pater|^op59', 'index.html')]
 for f in sorted(glob.glob('gabc/op*.gabc')):
     cid = os.path.basename(f)[:-5]
-    if cid in seen or cid == 'op13-tedeum' or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
+    if cid in seen or cid == 'op13-tedeum' or cid.startswith('op30-') or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
     h = gabc_header(f); typ = h.get('office-part', '')
     if not typ or (typ in SKIP and not re.match(r'^op-ten-h-l0[1-9]$', cid)): continue      # the Lamentations have a melody of their own
     if re.match(r'^op-ten-h-l0[1-9]$', cid): typ = 'Lamentatio'
@@ -123,6 +123,12 @@ TDL = [l for l in json.load(open('data/rites/habit.json', encoding='utf-8'))['ed
 TDEN = ' '.join(l['en'] for l in TDL if l.get('ve'))
 add('oTa1-5', 'Te Deum laudámus', 'Hymnus', '4', 'Antiphonarium O.P. (1933), pp. 140*-143*', '', 'data/chant/op/Ta1-5.gabc', [['_page', 'office.html'], ['_page', 'rites.html']], TDEN, 'All kneel at the verse Te ergo quǽsumus.')
 add('op13-tedeum', 'Te Deum laudámus', 'Hymnus', '4', 'Processionarium O.P. (1913), pp. 120-123', '', 'gabc/op13-tedeum.gabc', [['_page', 'rites.html']], TDEN, 'The same notes as in the Antiphonary of 1933; the small strokes between the words are those of the book of 1913.')
+# the burial (tools/rites/burial_chant.py): what stands in no other book of the site
+BUR = {l['g'][5:-2]: l for p in json.load(open('data/rites/burial.json', encoding='utf-8'))['editions']['1930']['parts'] for l in p['lines'] if l.get('g')}
+for f, K in (('subvenite', 'subvenite chorus'), ('antequam', 'antequam commissa'), ('clementissime', 'clem clemb clemc domine'), ('libera', 'libera dies tremens quid nunc creator')):
+    f = 'op30-' + f; h = gabc_header('gabc/%s.gabc' % f)
+    en = ' '.join(('℣. ' if BUR[k].get('lab') == '℣.' else '') + re.sub(r'\{([^|{}]*)\|[^{}]*\}', r'\1', BUR[k]['en']) for k in K.split())
+    add(f, h['name'], h['office-part'], h['mode'], h['book'], '', 'gabc/%s.gabc' % f, [['_page', 'rites.html#burial']], re.sub(r'\[\+|\]| ⁎+', '', en).replace('  ', ' '), h['commentary'] + '.')
 for cid, typ in (('6913', 'Antiphona'), ('C49-inmanus-pass', 'Responsorium breve')):
     if 'o' + cid not in seen: add('o' + cid, lyrics('data/chant/op/%s.gabc' % cid), typ, '8' if cid == '6913' else '4', 'GregoBase, Dominican version' if cid == '6913' else 'Dominican books, transcribed here', cid if cid == '6913' else '', 'data/chant/op/%s.gabc' % cid, [['_page', 'office.html']], '')
 # the tones of the Glória Patri in the responsories and the tunes of the hymns by Hour, season and rank (tools/chant/gloria33.py, hymn_tunes33.py), Antiphonary of 1933
@@ -198,6 +204,7 @@ for x in out:
 ENX = json.load(open('tools/library/en_extra.json', encoding='utf-8')) if os.path.exists('tools/library/en_extra.json') else {}
 ensrc = {}
 for x in out:
+    if x[0].startswith('op30-'): ensrc[x[0]] = 'ai'      # (the English of the burial on rites.html)
     if not x[8] and x[0] in ENX:
         x[8] = ENX[x[0]][0]
         if ENX[x[0]][1] in ('do', 'ai'): ensrc[x[0]] = ENX[x[0]][1]

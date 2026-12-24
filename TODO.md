@@ -466,7 +466,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Words of the scores (tools/chant/word_check.py): "missisunt" with one note for two syllables (Ta3-255), "probérunt" for probavérunt (Ta1-1074): look at the page. English-style syllables in some GregoBase scores ("Vener-unt", "sap-i-en-tiam", 113xx): set the consonant with the vowel after it.
 - [x] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer). Done, v644 (July on with the days of July).
 - [x] O sacrum convivium of the Office (op/7187): the flat of the page (Antiphonary 1862 t. II p. 221) stands again at its seven notes: v648.
-- [ ] Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
+- [x] (v692) Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)
 - [ ] Rites: burial 1930 p. 222 names Ps. 148 where the Lauds of the Dead (p. 268) have only Ps. 150: both are given with a note; a Dominican should say which
 - [x] Rites: reception of novices to the habit and the profession of a friar (1913 pp. 146-152, 441-443; 1930 pp. 149-158), read by a second reader against every page (v623, 22 Dec 2026)
 - [x] Rites: blessings, before the next rites (Joseph, 22 Dec 2026: "Can you put blessings on there before the next rites and stuff") — done 22 Dec 2026, v625

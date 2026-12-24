@@ -146,7 +146,7 @@
   // the words of every chant, gathered when they are first needed (not while the page is being drawn)
   var indexed = false;
   function ensureIndex() { if (!indexed) { C.forEach(index); indexed = true; } }
-  var PAGE = {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions'};
+  var PAGE = {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions', 'rites.html': 'The rites', 'rites.html#burial': 'The burial'};
   function has(words, w) { var s = words._s || (words._s = ' ' + words.join(' ')); return s.indexOf(' ' + w) >= 0; }   // the words, joined once
   function hasNear(words, w) {   // one letter wrong, missing or extra, at the start of a word
     if (w.length < 4) return has(words, w);
@@ -541,7 +541,7 @@
     if (uses.length || pg) {
       var ul = el('div', {class: 'lbx-uses'});
       uses.forEach(function (u) { ul.appendChild(el('a', {href: 'index.html#' + u[0], text: u[1]})); });
-      if (pg) ul.appendChild(el('a', {href: pg[1], text: {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions'}[pg[1]] || pg[1]}));
+      if (pg) ul.appendChild(el('a', {href: pg[1], text: {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions', 'rites.html': 'The rites', 'rites.html#burial': 'The burial'}[pg[1]] || pg[1]}));
       row('Sung at', ul);
     }
     main.appendChild(meta);

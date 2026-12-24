@@ -154,7 +154,7 @@
     return b;
   }
   function pair(c, l, n) {
-    var m = MARK[l.k] || l.lab || '', cls = m ? ' rt-hang' + (l.lab ? ' rt-hant' : '') : '', pre = m ? '<span class="rt-m">' + m + '</span>' : '';
+    var m = l.nomark ? '' : MARK[l.k] || l.lab || '', cls = m ? ' rt-hang' + (l.lab ? ' rt-hant' : '') : '', pre = m ? '<span class="rt-m">' + m + '</span>' : '';
     var one = function (L) {
       var a = L === 'en' ? l.afteren || '' : l.after || '', w = L === 'en' && l.wh && !c.full ? txt(c, l.wh, 'en') : '';
       return pre + txt(c, l[L], L) + (w ? ': ' + w : '') + (a ? ' <span class="rt-cite">' + esc(a) + '</span>' : '') + (l.k === 'R' && l.ref ? ' <span class="rt-cite">(' + shortPg(l.src) + ')</span>' : '') + fn(c, n);
@@ -170,17 +170,18 @@
   }
   // ---- the chant (tools/rites/chant.py). Where the book has something sung, its notes stand in place of the Latin; where it has an antiphon said by the priest, and the Order's books have a melody for it, the notes are folded below
   var SC = null, PRE = {}, LIBS = null;
-  function sung(c, l) { return !!(l.g && SC && c.L !== 'en' && c.o.chant !== 'no' && (!c.print || PRE[l.g])); }
+  function sung(c, l) { return !!(l.g && SC && c.L !== 'en' && c.o.chant !== 'no' && (!c.print || PRE[gk(c, l)])); }
+  function gk(c, l) { var q = l.g.split('.'); return SC[q[0]] && /\{/.test(SC[q[0]].v[+(q[1] || 0)]) ? l.g + '@' + form(c.t, c.o) : l.g; }   // (a score with a word that changes with the person: {tó|trí|...})
   function score(c, l, n) {
-    return '<div class="rt-pair rt-sung"><div class="rt-la" lang="la"><div class="chant rt-score" data-g="' + l.g + '">' + (c.print ? PRE[l.g] : '') + '</div><p class="rt-words">' + txt(c, l.la, 'la') + '</p>' + (n ? '<p class="rt-gn">' + fn(c, n) + '</p>' : '') + '</div><p class="rt-en" lang="en">' + txt(c, l.en, 'en') + fn(c, n) + '</p></div>';
+    return '<div class="rt-pair rt-sung"><div class="rt-la" lang="la"><div class="chant rt-score" data-g="' + gk(c, l) + '">' + (c.print ? PRE[gk(c, l)] : '') + '</div><p class="rt-words">' + txt(c, l.la, 'la') + '</p>' + (n ? '<p class="rt-gn">' + fn(c, n) + '</p>' : '') + '</div><p class="rt-en" lang="en">' + txt(c, l.en, 'en') + fn(c, n) + '</p></div>';
   }
   function libs() {   // what draws the notes, read when a rite with chant is opened
     var one = function (u) { return new Promise(function (ok, no) { var x = el('script', {src: u}); x.onload = ok; x.onerror = no; d.head.appendChild(x); }); };
     return LIBS || (LIBS = (window.exsurge ? Promise.resolve() : one('js/exsurge.min.js')).then(function () { return one('js/flats.js'); }).then(function () { return window.OPPlay ? 0 : one('js/play.js'); }).then(function () { return window.OPChant ? 0 : one('js/chant.js'); }).catch(function (e) { LIBS = null; throw e; }));
   }
   function notes(b, k, o) {   // k: the score and its strophe or verse
-    var q = k.split('.'), x = SC[q[0]], i = +(q[1] || 0), g = x.v[i]; if (!/^\([cf]/.test(g)) g = /^\([cf]b?\d\)/.exec(x.v[0])[0] + ' ' + g;
-    return OPChant.render(b, g, Object.assign({dropCap: !i && !x.plain, mode: i ? '' : x.mode, label: '', keepTP: true, mel: !!x.mode, quiet: i > 0}, o || {}));
+    var f = k.split('@'), q = f[0].split('.'), x = SC[q[0]], i = +(q[1] || 0), g = x.v[i].replace(/\{([^{}]*)\}/g, function (m, t) { return t.split('|')[+(f[1] || 0)]; }); if (!/^\([cf]/.test(g)) g = /^\([cf]b?\d\)/.exec(x.v[0])[0] + ' ' + g;
+    return OPChant.render(b, g, Object.assign({dropCap: !i && !x.plain, mode: i ? '' : x.mode, label: i ? '' : x.lab || '', keepTP: true, mel: !!x.mode, quiet: i > 0}, o || {}));
   }
   function plain(b) { var w = b.closest('.rt-gl'); if (w) w.classList.add('rt-nog'); }   // (the notes could not be drawn: the words stand)
   function want(b) { libs().then(function () { var x = b.querySelector('.rt-score'), f = b.closest('details'), go = function () { if (!x.childNodes.length) notes(x, x.getAttribute('data-g')); }; if (f && !f.open) f.addEventListener('toggle', go); else go(); }).catch(function () { plain(b.querySelector('.rt-score')); }); }
@@ -189,10 +190,10 @@
     w.appendChild(x); w.addEventListener('toggle', function () { if (w.open && !x.childNodes.length) libs().then(function () { notes(x, k); }).catch(function () { x.textContent = 'The notes could not be loaded. Check the connection and try again.'; }); }); return w;
   }
   function predraw(all) {   // for the print: the notes at the width of the page, made while the print window is open (the pages must be ready in the tap itself)
-    var T1 = TABS.filter(function (t) { return (t.cae || ORD.test(t.id)) && (all || t.id === cur); });   // (of these only what the rite shows, as it is set)
+    var T1 = TABS.filter(function (t) { return (t.cae || t.id === 'burial' || ORD.test(t.id)) && (all || t.id === cur); });   // (of these only what the rite shows, as it is set)
     if (!SC || !(all || cur === 'habit' || cur === 'veil' || HYMN.test(cur) || T1.length)) return Promise.resolve(); var y = S.era === 'new' ? '30' : '13', V = Object.keys(SC).filter(function (k) { return /^vel/.test(k); }), ks = [], need = {};
     V = T1.length && !all ? [] : cur === 'veil' && !all ? V : HYMN.test(cur) && !all ? ['veniF', 'tdF'] : ['veni' + y, 'td' + y].concat(all ? V.concat(['veniF', 'tdF']) : []);
-    T1.forEach(function (t) { if (DATA[t.file]) partsOf(t, S).forEach(function (p) { linesOf({t: t, o: S, full: S.rub === 'full', print: 1, notes: []}, p).forEach(function (l) { if (l.g && !need[l.g]) { need[l.g] = 1; ks.push(l.g); } }); }); });
+    T1.forEach(function (t) { if (DATA[t.file]) partsOf(t, S).forEach(function (p) { var c = {t: t, o: S, full: S.rub === 'full', print: 1, notes: []}; linesOf(c, p).forEach(function (l) { var k = l.g && gk(c, l); if (k && !need[k]) { need[k] = 1; ks.push(k); } }); }); });
     return libs().then(function () {
       var h = el('div', {class: 'rt-draw', 'aria-hidden': 'true'}); d.body.appendChild(h); var p = Promise.resolve();
       V.forEach(function (k) { SC[k].v.forEach(function (g, i) { ks.push(k + '.' + i); }); });
@@ -356,6 +357,7 @@
       if (S.dead === 'rel' || S.dead === 'extf') add(row('fill', 'After the psalms', [['no', 'The grave still being filled'], ['yes', 'The grave already filled']]));
       if (S.dead === 'chi') add(row('conf', 'Psalm 137 and its prayer', [['yes', 'With Psalm 137'], ['no', 'Without Psalm 137']]));
       else add(row('aft', 'The later exequies are', [['d', 'On the 7th or 30th day'], ['ann', 'On the anniversary'], ['anns', 'On the anniversary of several']]));
+      add(row('chant', 'What is sung', [['yes', 'With notes'], ['no', 'Words only']]));
     } else if (t.id === 'third') {
       var old3 = S.era === 'old'; add(row('act', 'What is done', [['hab', 'Clothing with the habit'], ['prof', 'Profession'], ['both', 'Some clothed, others professed']])); if (S.act === 'hab') S.dele = 'no';
       add(row('sex', S.num === 'more' ? 'They are' : 'The one received is', S.num === 'more' ? [['m', 'Brothers'], ['f', 'Sisters']] : [['m', 'A brother'], ['f', 'A sister']])); add(row('num', 'How many', ONE));
@@ -576,7 +578,7 @@
     if (t.id === 'confession') add('<b>Vestments.</b> The violet stole and the cappa: Cæremoniale, nn. ' + DATA.penance.caer.map(function (x) { return '<a href="caeremoniale.html#caer-' + x[0] + '">' + x[0] + '</a>'; }).join(', ') + '.');
     if (bles) add('<b>What the book shortens.</b> Where it prints only the first words of a versicle or of an ending (“Adjutórium nostrum, etc.”, “Per Christum”), or leaves out the answer, the rest stands here in full, as the Order’s books print it elsewhere.');
     if (own) add('<b>Accents.</b> The addresses are printed without accents, because they are spoken and not sung; they stand so here.' + (t.id === 'habit' ? ' The notes of the hymn and of the Te Deum were read from these pages. The books print the notes of the hymn with its first strophe, and the others are sung to the same notes; the Amen is as in the Antiphonary of 1933 (p. 13).' : ''));
-    if (t.file === 'burial') add('<b>Chant.</b> The book gives notes for the responsories and antiphons; they are not here yet.');
+    if (t.file === 'burial') add('<b>Chant.</b> The notes were read from the pages of this book, with its bars. After a verse the book prints only the first word of the repeat; here the repeat stands whole, with the notes that it has in the responsory. Of a psalm the book gives the notes of the first verse; the others are sung in the same way, and the voice falls at the sign †.');
     if ((cae && !/^(magister|rules|visit|nuptial)$/.test(t.id) && !(t.id === 'excom' && S.era === 'new')) || (ELEC.test(t.id) && S.bke === 'cae')) add('<b>What the book shortens.</b> The Cæremoniale names most prayers and versicles only by their first words. They stand here whole, from the books named above; every line says its page when the rubrics are shown in full.');
     if (/^(chapter|refectory)$/.test(t.id)) add('<b>Chant.</b> The psalms at the Pretiosa, for the benefactors, and before and after table have one tone (Processionarium 1913, p. 388). Its rule: “Eadem fit flexio in medio et in fine Versus, descendendo de fa in re post ultimum accentum: si vero vox hebraica aut monosyllaba sit in medio vel in fine Versus, flexis duabus syllabis ante illam, ipsa elevetur in fa.” (The same fall is made in the middle and at the end of the verse, going down from fa to re after the last accent; but if a Hebrew word or a word of one syllable stands in the middle or at the end of the verse, the two syllables before it fall, and it rises to fa.) The book prints notes for a few words only; the verses here are set by this rule. The versicles have the same fall (pp. 395–396, “quotiescumque dicitur ℣. a Sacerdote”); the prayers have the tone of the prayers at the Hours (pp. 407–408); *Jube Domne*, *Benedícite* and *Tu autem* are as printed (pp. 408–409, 413).'.replace(/\*([^*]+)\*/g, '<i>$1</i>')
       + (t.id === 'refectory' ? ' Without notes: the verses before and after the meal, the blessings of the Reader and of the drink, and “Benedicámus Dómino”, for which no page we have shows the notes or the place of the fall.' : ' Without notes: the blessing “Reguláribus disciplínis”, and what the Prelate says in plain speech.'));
