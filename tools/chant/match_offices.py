@@ -121,7 +121,7 @@ def verses(P, M, add, SRC, st):
     ALL = None
     for k, (kind, w, t, hs, n, f) in P.items():
         if kind not in ('re', 'rb') or not (k in M or k in add): continue
-        e = list(add.get(k) or M[k]); v = verse_of(sc(e)); e += [0, 0, 0][:max(0, 7 - len(e))]; e = e[:7] + [v]
+        e = list(add.get(k) or M[k]); v = verse_of(sc(e)); e += [1, '', 0, 0][len(e) - 3:] if len(e) < 7 else []; e = e[:7] + [v] + (e[8:] if len(e) > 8 and e[7] == v else [])       # (field 8: the tone of the Gloria, gloria33.py)
         if e != M.get(k): add[k] = e
         for b in VR.get(k, {}):
             if same_verse(v, b): st[(kind, 'verse', 'had')] += 1; continue
@@ -136,7 +136,7 @@ def verses(P, M, add, SRC, st):
 def main(a):
     M = json.load(open(MAP, encoding='utf-8')); P = pieces(); write = '--write' in a
     byid = {}
-    for v in M.values(): byid.setdefault(v[0], v)
+    for v in M.values(): byid.setdefault(v[0], list(v) + [0, 1, ''][len(v) - 2:] if len(v) < 5 else v)       # (the entries of 1862 are short)
     LY = {}; NT = {}; EL = {}; NM = {}         # the letters of each score; without its ending of Paschaltide; before and after "N."
     def named(i, g):
         x = NAME.split(g.split('%%', 1)[-1])
@@ -154,14 +154,16 @@ def main(a):
         SRC[i] = x; rank[i] = next((n for n, q in enumerate(PRI) if q in x['book']), 9) + 1
     # a responsory is never drawn with an antiphon of the same words: the score must be a responsory (GregoBase's kind) or have a verse
     op = {str(x['id']): x['op'] for x in (json.load(open(gf, encoding='utf-8')) if os.path.exists(gf) else [])}
-    resp = lambda i: op.get(i.split('~')[0], SRC.get(i, {}).get('op')) in ('re', 'rb') or bool(verse_of(open(os.path.join(R, 'data/chant/op', i.split('~')[0] + '.gabc'), encoding='utf-8').read()) if os.path.exists(os.path.join(R, 'data/chant/op', i.split('~')[0] + '.gabc')) else '')
+    # the responsories of the Antiphonary of 1862 were read with the book's own sign ("℟.") beside the staff: a tie made there stands, verse or no verse
+    JR = {v[0].split('~')[0] for k, v in M.items() if k[:2] in ('re', 'rb') and v[0][0] == 'J'}; STAR = {k.split('*')[0] for k in M if '*' in k}
+    resp = lambda i: i.split('~')[0] in JR or op.get(i.split('~')[0], SRC.get(i, {}).get('op')) in ('re', 'rb') or bool(verse_of(open(os.path.join(R, 'data/chant/op', i.split('~')[0] + '.gabc'), encoding='utf-8').read()) if os.path.exists(os.path.join(R, 'data/chant/op', i.split('~')[0] + '.gabc')) else '')
     for k in [k for k, v in M.items() if k[:2] in ('re', 'rb') and not k.startswith(('regn', 'rex')) and (k in P and P[k][0] in ('re', 'rb') or '_' in k) and not resp(v[0])]: print('not a responsory, untied:', k[:50], M.pop(k)[0])
     # an invitatory and an antiphon of the same words have each its own melody: the invitatories of the books end with the cue "Ps. Veníte"
     isinv = {i: bool(re.search(r'Ven[ií]te\.?$', re.sub(r'\([^)]*\)|<[^>]*>', '', g.split('%%')[-1]).strip())) for i, g in [(str(x['id']), x['gabc']) for x in (json.load(open(gf, encoding='utf-8')) if os.path.exists(gf) else [])]}
     isinv.update({i: True for i, x in SRC.items() if x.get('inv')})
     for k in [k for k, v in M.items() if k in P and P[k][0] == 'an' and isinv.get(v[0])]: M.pop(k)
     if '--ties' in a:
-        gone = [k for k in M if k.split('_')[0] not in P]; left = {k: x for k, x in P.items() if k not in M}; moved = 0
+        gone = [k for k in M if re.split('[_*]', k)[0] not in P]; left = {k: x for k, x in P.items() if k not in M}; moved = 0
         for k in gone:
             c = difflib.get_close_matches(k, [q for q in left if q[:2] == k[:2]], 1, 0.9)
             if write and c and c[0][2:] and difflib.SequenceMatcher(None, k, c[0]).ratio() > 0.95 and c[0] not in M: M[c[0]] = M.pop(k); moved += 1
@@ -170,12 +172,19 @@ def main(a):
         print('%d ties, %d texts not in the Offices, %d ties moved' % (len(M), len(gone), moved)); return
     idx = collections.defaultdict(list)
     for i, k in LY.items(): idx[k[:6]].append(i); (idx[SPELL(k)[:6]].append(i) if SPELL(k)[:6] != k[:6] else 0)
+    def whole_resp(i, y):
+        """the score's responsory must end where the text's ends: "Tristis est * Anima mea" (a short responsory) is not "Tristis est anima mea usque ad mortem";
+        and "Panem cæli * Dedit eis" is not "Panem cæli dedit eis * Allelúia, allelúia" (the book divides and sings them otherwise)"""
+        f = os.path.join(R, 'data/chant/op', i.split('~')[0] + '.gabc'); g = SRC[i]['gabc'] if i in SRC else mended(i, open(f, encoding='utf-8').read())
+        r = SPELL(Y(lyrics('%%' + VSIGN.split(re.split(r'<i>\s*T\.\s*P\.\s*</i>', g.split('%%', 1)[-1])[0])[0], True)))
+        return len(r) - len(SPELL(y)) < 5
     tp = lambda k: re.sub(r'(alleluia)+$', '', k); add = {}; used = {}; st = collections.Counter(); ex = {}
     for k, (kind, w, t, hs, n, f) in P.items():
         q = 'Matins' if hs == {'Matutinum'} else 'day'; st[(kind, q, 'texts')] += 1
+        if k in STAR: st[(kind, q, 'had')] += 1; continue           # two endings, each with its own tie ("key*first letters after the star")
         if k in M:
             st[(kind, q, 'had')] += 1
-            if kind == 'hy' and not M[k][3] and len(M[k]) < 6 and M[k][0].split('~')[0] in LY: add[k] = M[k][:5] + [len(EL[M[k][0]])]
+            if kind == 'hy' and len(M[k]) > 3 and not M[k][3] and len(M[k]) < 6 and M[k][0].split('~')[0] in LY: add[k] = M[k][:5] + [len(EL[M[k][0]])]
             continue
         y = Y(w); c = []
         if kind in ('re', 'rb'):        # the responsory begun again at the end of the line ("... miserére nobis. Jesu Christe.")
@@ -190,14 +199,15 @@ def main(a):
             if kind == 'iv': g = re.sub('(ps)?venite$', '', g); ok = g == y or NT[i] == y or re.sub('(ps)?venite$', '', NT[i]) == y or tp(y) == tp(g)
             elif kind == 'an': ok = g == y or NT[i] == y or len(tp(y)) > 14 and tp(y) in (tp(g), tp(NT[i]))
             elif kind == 'hy': ok = len(g) > 40 and (y.startswith(g) or g.startswith(y) or g.startswith(y[:len(g) - 4]) )
-            else: ok = len(y) > 12 and g.startswith(y)
+            else: ok = len(y) > 12 and g.startswith(y) and whole_resp(i, y)
             if not ok:                  # the same words, spelled as the Antiphonary spells them
                 ys, gs, ge, gt = SPELL(y), SPELL(g), SPELL(EL[i]), SPELL(NT[i])
                 if kind == 'iv': gs, ge, gt = (re.sub('(ps)?venite$', '', q) for q in (gs, ge, gt)); ok = tp(ys) in (tp(gs), tp(gt), tp(ge))
                 elif kind == 'an': ok = len(tp(ys)) > 14 and tp(ys) in (tp(gs), tp(gt), tp(ge))
                 elif kind == 'hy': ok = len(gs) > 40 and any(ys.startswith(q) or q.startswith(ys) or q.startswith(ys[:len(q) - 4]) for q in (gs, ge))
-                else: ok = len(ys) > 12 and (gs.startswith(ys) or ge.startswith(ys))
+                else: ok = len(ys) > 12 and (gs.startswith(ys) or ge.startswith(ys)) and whole_resp(i, y)
                 sp = ok
+            if ok and kind == 'an' and NT[i].endswith('alleluia') and not y.endswith('alleluia'): ok = False      # an Allelúia the text has not (a score of Eastertide)
             if ok and (i not in SRC or SRC[i]['op'] == kind or kind == 'iv' or {SRC[i]['op'], kind} == {'re', 'rb'}) and (kind not in ('re', 'rb') or resp(i)): c.append((y not in (g, NT[i]) and kind == 'an' or sp, rank[i], len(g), i))
         if not c and kind != 'hy':      # a score with "N.": the name of this text under it ("7239~Vincénti")
             for i, (p, z, zt) in NM.items():

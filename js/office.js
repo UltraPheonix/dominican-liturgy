@@ -530,6 +530,9 @@
     while (e < lines.length && lines[e].trim() && RL.test(lines[e]) && / \* /.test(lines[e])) e++;
     if (e < lines.length && V.test(lines[e]) && !GL.test(lines[e])) { v = e++; while (e < lines.length && RL.test(lines[e])) e++; }
     if (e < lines.length && GL.test(lines[e])) { gl = e++; while (e < lines.length && RL.test(lines[e])) e++; }
+    // a responsory printed with two endings ("Veni sponsa Christi": sánguinem tuum fudísti, or sǽculum contempsísti): by its words after the star
+    var st = key + '*' + K(plain(lines[i]).split('*')[1] || '').slice(0, 24);
+    if (chantMap[st]) key = st;
     var vk = v < 0 ? '' : K(plain(lines[v]).slice(2)), own = key + '_' + vk.slice(0, 24);
     if (vk && chantMap[own]) key = own;
     var m = chantMap[key];
