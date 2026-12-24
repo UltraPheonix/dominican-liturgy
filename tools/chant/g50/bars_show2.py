@@ -1,0 +1,1 @@
+import sys,re; s=open('/tmp/qc/mb/show.py').read().replace("if kind=='*' or (''.join(o[1]) or '-')+'|'+(''.join(z[0] for z in o[2]) or '-')==kind]","if re.fullmatch(kind,(''.join(o[1]) or '-')+'|'+(''.join(z[0] for z in o[2]) or '-'))]"); exec(s)

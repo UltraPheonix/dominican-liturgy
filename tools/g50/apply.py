@@ -30,7 +30,7 @@ FIX = {
   'S0908': ({'in': [4289], 'al': [7550]}, 'G50 p. 566-567: Officium Gaudeamus (Nativitate); Alleluia V. Nativitas gloriosae'),
   'S0815': ({'in': [4289], 'gr': [6293]}, 'G50 p. 548: Missa Gaudeamus, ut in Nativitate ejusdem, cum nomine Assumptionis, praeter Alleluia Hodie Maria'),
   'S0805': ({'al': ['7550s'], 'of': [8151], 'co': [7543]}, 'G50 p. 539: Missa Gaudeamus, ut in Nativitate B. M. V., cum nomine Solemnitatis'),
-  'S0722': ({'in': [4291]}, 'G50 p. 526: Officium Gaudeamus, pag. 51*'),
+  'S0722': ({'in': ['op-g50-gaudeamus-magdalenae']}, 'G50 p. 526: Officium Gaudeamus, pag. 51*, with the name as p. 52* (tools/g50/gaudeamus_names.py)'),
   'S0611': ({'of': [6618]}, 'G50 p. 489: Offertorium In omnem, pag. 5*'),
   'S0605b': ({'gr': [7142], 'co': [5854]}, 'G50 p. 488: Post Trinitatem Responsorium Domine, pag. 40*; Communio Beatus servus, pag. 32*'),
   'S0626': ({'gr': [6309]}, 'G50 p. 499: Responsorium Ecce quam bonum, pag. 348'),
