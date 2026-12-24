@@ -67,13 +67,14 @@ def main():
     for i, mode, key, g, note in P:
         c = [k for k in keys if (k == key[:-1] if key.endswith('$') else k.startswith(key))]
         if len(c) != 1: print('KEY', i, key, [x[:70] for x in c]); bad += 1; continue
-        k = c[0]; resp = k.startswith('re'); L = MO.lyrics(g, True); a = MO.K(k[2:] if k[:2] in ('hy', 're', 'rb', 'iv') and not k.startswith('ipse') else k)
+        k = c[0]; resp = k.startswith('re') and '*(:' in g; L = MO.lyrics(g, True); a = MO.K(k[2:] if k[:2] in ('hy', 'rb', 'iv') and not k.startswith('ipse') or resp else k)      # (an antiphon may begin with Re-: Récipe me)
         for x in re.findall(r'\(([^)]*)\)', g): assert re.match(r'^(?:[cf][b]?[1-4]|::|:|;|(?:[a-mA-M]|[g-m][xy]|exe|exed|/)+)$', x), (i, x)
         assert g.count('(') == g.count(')')
         q = MO.lyrics(re.split(r'\*\(:+\)', g)[0], True) if resp else L
         if not (a == q or a.startswith(q) and resp) and not note: print('WORDS', i, '\n  ', a, '\n  ', q); bad += 1
         if k in O: print('HAS', i, k[:50], O[k][:3])
         e = [i, mode, 0, 1, '', 0, note or 0] + ([MO.verse_of(g)] if resp else ['', 'br6'] if k.startswith('rb') and mode == '6' else []) if resp or note or k.startswith('rb') else [i, mode, 0] if k.startswith('hy') else [i, mode, 0, 1, '']
+        if k.endswith('alleluia') and 'T. P.' in g: e[2] = 1
         print(i, mode, k[:46], e[2:])
         if w and not bad: open(W + 'data/chant/op/%s.gabc' % i, 'w', encoding='utf-8').write(g + '\n'); O[k] = e
     for i, mode, g in TUNES:
