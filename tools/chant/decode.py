@@ -40,6 +40,14 @@ def decode_book(book, pages=None):
                 elif g['t']=='flat': els.append({'k':'flat','x':x+g['x']*sc,'p':g['p']})
                 elif g['t']=='bar': els.append({'k':'bar','x':x+0.05*size,'b':g['b']})
                 elif g['t']=='acc': els.append({'k':'acc','x':x+g['x']*sc})
+            # a half bar built of the stroke pieces that also join notes: strokes one over the other with no note beside them
+            cx=collections.Counter()
+            for x,size,g in sorted(v,key=lambda t:t[0]):
+                if g['t']=='connector': cx[next((q for q in cx if abs(q-x)<=1.2),x)]+=1
+            nx=[e['x'] for e in els if e['k'] in('n','bar')]
+            for q,m in cx.items():
+                f_=v[0][1]/40
+                if m>=2 and all((q-n_>=5.5*f_) if n_<=q else (n_-q>=4.5*f_) for n_ in nx): els.insert(next((z for z,e in enumerate(els) if e['x']>q),len(els)),{'k':'bar','x':q+0.05*v[0][1],'b':';','c':m})
             if not any(e['k']=='n' for e in els): continue
             systems.append({'half':h,'y':y,'size':v[0][1],'els':els,'x0':min(t[0] for t in v),'x1':max(t[0] for t in v)})
         # text lines
