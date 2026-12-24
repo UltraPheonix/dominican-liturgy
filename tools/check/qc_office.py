@@ -51,7 +51,7 @@ def main():
                         if 'f' not in fl and not (sp and b.startswith('<n>')):
                             for k, rx in ABBR:
                                 if re.search(rx, re.sub(r'<[^>]+>', '', b).replace('S. P. N. ', '').replace('D. N. J. C.', '')) and not re.search(r'Per Christum Dóminum nostrum\.$|Per eúmdem Christum Dóminum nostrum\.$', b) and not (b.startswith('<h>') or (k.startswith('ut ') and sp)): note(k, b, at)
-                        if b.startswith('<n>') and 'f' not in fl and not re.match(r'^<n>\d', b) and not sp and not KEEP.search(na(b)) and 'præparatione' not in b and not BEAR(b): note('a rubric always shown', b, at)
+                        if b.startswith('<n>') and 'f' not in fl and 'an' not in fl and not re.match(r'^<n>\d', b) and not sp and not KEEP.search(na(b)) and 'præparatione' not in b and not BEAR(b): note('a rubric always shown', b, at)
                         if not same and len(L) == len(E) and e.strip():
                             if flag(e) != fl: note('Latin and English: other options', b, at)
                             if sign(l) != sign(e): note('Latin and English: other signs', b[:70] + ' ## ' + e[:70], at)
@@ -89,8 +89,8 @@ def main():
                         else: op = t; ps = 0
                     elif re.match(r'^<r>(?:Psalmus|Canticum)\b', x) or x.startswith('§'):
                         if x.startswith('§') or True: ps += x.startswith('§')
-                        if x.startswith('§') and op is None and not sp_ and '116' not in flat[i - 1][0] and not any('præparatione' in y[0] for y in flat[max(0, i - 60):i]): note('a psalm without its antiphon', (flat[i - 1][0])[:80], at_)
-                        if x.startswith('§') and not sp_:
+                        if x.startswith('§') and op is None and not sp_ and not re.search(r'116|<r>Psalmus 129</r>', flat[i - 1][0]) and not any('præparatione' in y[0] for y in flat[max(0, i - 60):i]): note('a psalm without its antiphon', (flat[i - 1][0])[:80], at_)
+                        if x.startswith('§') and not sp_ and '<r>Psalmus 129</r>' not in flat[i - 1][0]:      # De profundis for the dead at the Pretiosa: no antiphon, Réquiem ætérnam at the end
                             nx = [na(y[0]) for y in flat[i + 1:i + 4]]
                             if not any(y.startswith('gloria patri') for y in nx) and not any(y.startswith('non dicatur gloria') or 'non dicitur gloria' in y or 'nunquam dicitur' in y for y in nx): rite == '1954' and note('a psalm without Glória Patri', flat[i - 1][0][:80], at_)
                     elif x.startswith('<h>') and ps and op is not None and not sp_ and 'Symbolum' not in x: note('a psalm whose antiphon is not repeated', op[:100], at_); op = None; ps = 0

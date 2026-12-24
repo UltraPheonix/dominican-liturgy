@@ -519,6 +519,7 @@ def main():
                         elif i in C: new[i] = C[i]          # (1909: what an earlier step has put into common.json; it was lost here, the English of the prayers and of Lesson iv, 23 Dec 2026)
                         if i in (d.get('k') or {}): k2[i] = d['k'][i]
                 continue
+            own = [r for r in rows if (B.get(r[0]) or '').startswith('<h>In privata recitatione')]; rows = [r for r in rows if r not in own]      # matend54.py: for one alone, no bearing of the choir
             cells = []; text = lambda h_: '\n'.join(B.get(r_[0], C.get(r_[0], '')) for r_ in d0h.get(h_, []))
             for r in rows:
                 a = B.get(r[0], C.get(r[0], '')); e = B.get(r[1], C.get(r[1], '')) if len(r) > 1 and r[1] else a
@@ -531,7 +532,9 @@ def main():
                 la, en = '\n'.join(x for x, _ in L), '\n'.join(y for _, y in L); i = hid(la); j = hid('en' + en) if en != la else i; T = new if rite == '1909' else b2
                 T[i], T[j] = la, en; rr.append([i, j]); lines += sum('⟨' in x for x, _ in L)
                 if r and (d.get('k') or {}).get(r[0]): k2[i] = d['k'][r[0]]
-            d['h'][hour] = rr
+            for r in own:
+                for i in r: b2[i] = B[i]
+            d['h'][hour] = rr + own
         if rite == '1954': d['b'], d['k'] = b2, k2
         n += 1; changed += json.dumps(d, ensure_ascii=False, sort_keys=True) != before
         if not check: json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

@@ -352,7 +352,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before. **Done: v642 (1954) and v639 (1909).**
 - [x] 1954 Office: the Obits of the Masters and the announcement of the Anniversaries at the Pretiosa. Done, v642.
 - [ ] js/mrank.js NOT_VACANT: take 1103 out (B. Simon's Homily is the Common's, p. 1752), then compare 3 and 4 November on the Mass page with the Ordo.
-- [ ] About 410 rubrics with the sign ¶ that stand on no day (wip r54/rubrics_not_given.tsv): put in what tells the friar what to do.
+- [x] About 410 rubrics with the sign ¶ that stand on no day (wip r54/rubrics_not_given.tsv): put in what tells the friar what to do. **Done: v676: gone through one by one (749 not on any day): all but a handful only say which text to take, which the site does by itself. Put in: Matins said apart from Lauds by one alone, with its ending (p. 394; tools/office/matend54.py), when the Fidélium is said (p. 387), the Pretiosa after an evening Matins (p. 396).**
 
 ## 7. Chant for both Offices
 - [x] Chant tied to the words for both Offices (tools/chant/match_offices.py): about 1,200 more texts have their Dominican chant (antiphons outside Matins 1,550 of 1,698;
@@ -401,7 +401,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Matins chant last; English last.
 
 ## 8. Mass
-- [ ] 26 Masses with no pre-1955 Dominican source for their orations (tools/orat39/MISSING.md).
+- [x] 26 Masses with no pre-1955 Dominican source for their orations (tools/orat39/MISSING.md). **Done: nothing to find: 22 are Blesseds beatified from 1979 on, Good Friday and Holy Saturday have their prayers on the Holy Week page, and St Pius X (1954), "Salve radix sancta" and "Gaudeamus ... beati Francisci" have no Mass in the Missal of 1939 (tools/orat39/MISSING.md).**
 - [ ] Mass prayers from the 1933 Missal that need page images (verify).
 - [ ] S0915: notate the Sequence's added "Alleluia".
 - [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
@@ -439,7 +439,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Processions page: what is missing (1913): general rules 1, sprinkling 2-5, Easter 37-45, St Dominic 73-76, Assumption 77-81, chants of Our Lady 82-88, Saints of the Order 96-110, other Saints 111-117, time of war 118, Te Deum 119-123, weekly procession for the dead 300-302, monthly processions 304-324, prayers on the Passion 324-327; notes of the All Souls' procession Done, v641.
 - [ ] Chant for every sung text (Joseph, 22 Dec 2026, 17:45): list every sung text of the Office, the Mass and the rites that has no notes; fill it from the Order's books; what no book has stays listed
 - [x] Mass page: links to the processions of St Dominic and the Assumption (js/app.js procOf; the booklets have their own list). Easter: at dawn and at Vespers, so it belongs to the Office page.
-- [ ] 1909: about 25 general rubrics of October to December, and more in the rest of the year, stand on no day (list: tools/b09/lay, rubcov; found by machine text, to be read on the page).
+- [x] 1909: about 25 general rubrics of October to December, and more in the rest of the year, stand on no day (list: tools/b09/lay, rubcov; found by machine text, to be read on the page). **Done: v676: both volumes searched again (tools/b09/lay/rubcov.py, 1,394 lines): what is left only says which text to take; the one that told what to do (Compline of Wednesday in Holy Week, vol. 1 pdf 512) is in.**
 - [ ] 1954 Office of the Dead on the Anniversaries: the notes of the choir from the Cæremoniale nn. 640, 1976-1978, as in the 1909 Office.
 - [x] Booklets of All Souls: all nine stations (Joseph, 23 Dec 2026: "9").
 - [x] TONES CHECK (Joseph, 23 Dec 2026, 15:43): the common tones against the Processionarium 1913 pp. 395-435 — done 23 Dec, v652 (tools/chant/tones/report.md).
