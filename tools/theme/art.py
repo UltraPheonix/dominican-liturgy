@@ -33,7 +33,10 @@ if SRC:
         im = Image.open(f).convert('RGB')
         if crop: x0, y0, x1, y1 = [float(v) / 100 for v in crop.split()]; im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))
         w = im.width if im.width < 900 else 900 if im.width <= im.height * 1.1 else min(im.width, 1200)
-        im.resize((w, round(w * im.height / im.width)), Image.LANCZOS).save('%s/art/pd/w/%s.webp' % (W, k), 'WEBP', quality=50, method=6)
+        big = im.resize((w, round(w * im.height / im.width)), Image.LANCZOS)
+        for q in (50, 42, 36, 30, 26):   # 150 KB at the most where it can be: an engraving's lines weigh three times a painting
+            big.save('%s/art/pd/w/%s.webp' % (W, k), 'WEBP', quality=q, method=6)
+            if os.path.getsize('%s/art/pd/w/%s.webp' % (W, k)) <= 150000: break
         tw = 400 if im.width <= im.height * 1.1 else 560
         im.resize((tw, round(tw * im.height / im.width)), Image.LANCZOS).save('%s/art/pd/thumb/%s.webp' % (W, k), 'WEBP', quality=56, method=6)
 title = {m[0]: m[1] for m in DAYS['masses']}

@@ -214,7 +214,7 @@ body.builder #book, body.builder .b-bar, body.builder #gear{display:none!importa
   .bld-tl{flex:none;flex-wrap:nowrap;gap:6px}
   .bld-tabs .bld-br{display:none}
   .bld-status{flex:none;min-width:0;white-space:nowrap}
-  .bld-frame{margin:0 -14px;border-radius:0}
+  .bld-frame{border-radius:0}
 }
 @media print{ body.builder .bld{display:none} }
 /* the booklets: no ticks; the name shows it in the preview, the button prints it (3 Dec 2026) */

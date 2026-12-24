@@ -59,6 +59,7 @@
     var n = week ? 7 : 1;
     for (var i = 0; i < n; i++) list.appendChild(dayCard(add(start, i)));
     dateIn.value = iso(start);
+    d.getElementById('odPick').textContent = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][start.getDay()] + ' ' + start.getDate() + ' ' + MO[start.getMonth()].slice(0, 3) + (start.getFullYear() !== new Date().getFullYear() ? ' ' + start.getFullYear() : '');
     d.getElementById('odDay').setAttribute('aria-pressed', week ? 'false' : 'true');
     d.getElementById('odWeek').setAttribute('aria-pressed', week ? 'true' : 'false');
     var end = add(start, n - 1);

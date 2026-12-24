@@ -82,12 +82,14 @@ page = '''<!DOCTYPE html>
 <div class="content"><div class="inner">
   <main class="prose">
     <h1>Orationes Sacerdotis</h1>
+    <details class="lib-toc hide-print"><summary>Contents</summary><ol class="pr-toc">%s</ol></details>
+    <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
+    <details class="lib-toc pr-about hide-print"><summary>About these prayers and their English</summary><div>
     <p class="pr-src">The prayers of the priest from the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), pp. 57&ndash;64:
       at the washing of the hands and the vesting, and before and after Mass, with English translations; and the preparation and the thanksgiving of the Order&rsquo;s Breviaries of 1909 (vol. 1, pp. 226*&ndash;232*) and 1924 (pp. 189*&ndash;196*).</p>
     <p class="ai-note">Where a published English translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal and of the Breviary; where the two differ, follow the Latin.
       The rubrics of the vesting are in the <a href="rubrics.html#praeparatio">Rubrics</a>.</p>
-    <details class="lib-toc hide-print"><summary>Contents</summary><ol class="pr-toc">%s</ol></details>
-    <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
+    </div></details>
     %s
   </main>
 </div></div>

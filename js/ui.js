@@ -1015,15 +1015,15 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
 
   // Tap the date at the head of the page: a month calendar opens under it (sets the Options date field, so each page handles it)
   function datePopWire() {
-    var lab = document.getElementById('dayDate') || document.getElementById('dayMeta');
-    var input = document.getElementById('date');
-    if (!lab || !input || !window.OPCal || !lab.closest('.daybar')) return;
+    var lab = document.getElementById('dayDate') || document.getElementById('dayMeta') || document.getElementById('odPick');   // (odPick: the Daily Ordo)
+    var input = document.getElementById('date') || document.getElementById('odDate');
+    if (!lab || !input || !window.OPCal || !lab.closest('.daybar, .od-bar')) return;
     lab.setAttribute('role', 'button'); lab.setAttribute('tabindex', '0'); lab.classList.add('day-pick');
     lab.title = 'Choose a day';
     var pop = document.createElement('div'); pop.className = 'date-pop'; pop.hidden = true; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Choose a day');
     var calBox = document.createElement('div'); pop.appendChild(calBox);
     var todayB = document.createElement('button'); todayB.type = 'button'; todayB.className = 'date-today'; todayB.textContent = 'Today'; pop.appendChild(todayB);
-    lab.closest('.daybar').appendChild(pop);
+    lab.closest('.daybar, .od-bar').appendChild(pop);
     var cal = null;
     function cur() { var v = input.value; if (/^\d{4}-\d\d-\d\d$/.test(v)) { var p = v.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]); } return new Date(); }
     function pick(d) {

@@ -1098,7 +1098,7 @@
           var a = document.createElement('button'); a.type = 'button'; a.className = 'o-next hide-print';
           a.innerHTML = '<small>' + (nd ? 'Tomorrow' : 'Next') + '</small><b>' + nx[2] + '</b><span aria-hidden="true">›</span>';
           a.addEventListener('click', function () { step(1); });
-          main.appendChild(a);
+          main.insertBefore(a, main.querySelector('.o-src'));   // (before the sources: 24 Dec 2026)
         })();
         // the first time on a phone: a quiet word that a swipe turns the page
         try { if (matchMedia('(pointer: coarse)').matches && !localStorage.getItem('swipeTip')) { localStorage.setItem('swipeTip', '1');

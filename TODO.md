@@ -520,6 +520,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] What the visitors open, by device and page (Cloudflare Web Analytics); Today, the Library's row, the jumps, the feedback card: v662.
 - [x] Speed, first part: the paintings (404 KB to 140 KB and less), no picture or font fetched for nothing, the day arrows (0.55 s to 0.15 s on a slowed phone), one measure a drawing: v663.
 - [x] Art matched to the day (Joseph, 23 Dec 2026, 23:55): v665. js/art.js ends on 31 Dec 2030: run tools/theme/days.js and art.py again before then.
-- [ ] The phone view, page by page (Joseph, 23 Dec 2026, 23:57): calendar, Mass's head and settings card v665; next the Office, Rites, Library, Booklets.
+- [ ] The phone view, page by page (Joseph, 23 Dec 2026, 23:57): calendar, Mass's head and settings card v665; end of an Hour, Ordo, Prayers v666; next the Rites, Booklets, Holy Week.
 - [ ] Speed, second part: data/orations.js (195 KB compressed) and data/masses.js (160 KB) by season as data/r33 is; shell.css without its comments (71 to 51 KB); art/pd/thumb/*.jpg away after 31 Dec 2026.
 - [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).

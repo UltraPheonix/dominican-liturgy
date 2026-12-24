@@ -53,7 +53,7 @@
     </header>
     <div class="od-bar hide-print" role="toolbar" aria-label="Days">
       <button type="button" class="od-b" id="odPrev" aria-label="Earlier">‹</button>
-      <input type="date" id="odDate" aria-label="From the day">
+      <button type="button" class="od-b od-pick" id="odPick" aria-label="From the day"></button><input type="date" id="odDate" hidden>
       <button type="button" class="od-b" id="odNext" aria-label="Later">›</button>
       <span class="od-seg" role="group" aria-label="How many days"><button type="button" id="odDay" aria-pressed="false">One day</button><button type="button" id="odWeek" aria-pressed="true">A week</button></span>
       <button type="button" class="od-b od-print" id="odPrint">Print</button>
@@ -64,6 +64,7 @@
 </div>
   <script src="data/masses.js"></script>
   <script src="data/kalendar39.js"></script>
+  <script src="js/cal.js"></script>
   <script src="js/ui.js"></script>
   <script src="js/mrank.js"></script>
   <script src="data/kalendar60.js"></script>
