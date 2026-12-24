@@ -323,6 +323,7 @@
     var prRow = pair('Priest or deacon', priest, 'Not present', 'Presiding');
     var alRow = pair('Prayed', alone, 'In choir', 'Alone');
     var nxRow = pair('Ending of the Hour', d.getElementById('nextHr'), 'Said', 'Left out');
+    var ptRow = pair('Martyrology', d.getElementById('pretL'), 'After Prime', 'After Lauds');   // (with the Pretiosa: Joseph, 10 Dec 2026)
     // the rubrics, basic or full (office.html #oRub; Joseph, 17 Dec 2026), as plain buttons
     var oRub = d.getElementById('oRub'), oRubNote = d.getElementById('oRubNote');
     if (oRub) { oRub.classList.add('seg-two'); oRub.classList.remove('seg-sm'); }
@@ -339,7 +340,7 @@
       el('section', {class: 'grp grp-plain grp-one'}, [el('div', {class: 'gp-card'}, [
         flat('Breviary', [brevSeg]),
         segLang ? flat('Language', [lang4, keepLang]) : null,
-        chantRow, hyRow, psRow, prRow, alRow, nxRow, frRow].filter(Boolean))]),
+        chantRow, hyRow, psRow, prRow, alRow, nxRow, ptRow, frRow].filter(Boolean))]),
       group('', [
         row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
     ].filter(Boolean));

@@ -52,6 +52,7 @@
     state.allHy = localStorage.getItem('officeAllHy') === '1';      // every strophe of the hymn, every verse of the psalms in notes
     state.allPs = localStorage.getItem('officeAllPs') === '1';
     state.next = localStorage.getItem('officeNext') === '1';
+    state.pretL = localStorage.getItem('officePret') === '1';
     state.chant = localStorage.getItem('officeChant') === '1';
     state.rdEn = localStorage.getItem('officeReadEn') === '1';
     state.rite = localStorage.getItem('officeRite') === '1909' && !(document.querySelector('#rite option[value="1909"]') || {}).disabled ? '1909' : '1954';
@@ -252,11 +253,45 @@
     }
     return t;
   }
+  // The Martyrology and the Pretiosa after Lauds (Settings; Joseph, 10 Dec 2026: "offer both places by a setting"). Cæremoniale 1869, n. 292: "Post Benedicamus Laudum ... vel
+  // similiter post Primam, si Laudes ante mediam noctem absolvantur"; n. 291: Fidelium, Pater noster and the rest "dicuntur post Pretiosa". The data have them at Prime. At
+  // Lauds they are set after the Benedicamus, and the ending of Lauds after them, without its Fidelium, which the Pretiosa has; Prime then ends as Terce does. On the days
+  // whose Lauds have no Benedicamus (the three days before Easter, All Souls) they stay at Prime.
+  var BENED = /^(?:⟦[^⟧]*⟧)?<r>℣\.<\/r> Benedicámus Dómino/;
+  function cutEnd(row, day) {       // the last row of an Hour in two: up to the answer to the Benedicamus, and after it
+    var la = blockText(row[0], day).split('\n'), en = blockText(row[1], day).split('\n'), i = -1;
+    la.forEach(function (l, k) { if (BENED.test(l)) i = k; });
+    while (i >= 0 && i < la.length && !/℟\.<\/r>/.test(la[i])) i++;
+    if (i < 0 || i >= la.length || la.length !== en.length) return null;
+    return [[la.slice(0, i + 1), en.slice(0, i + 1)], [la.slice(i + 1), en.slice(i + 1)]];
+  }
+  function mkRow(day, name, la, en) { day.b = day.b || {}; day.b['pt:' + name + ':la'] = la.join('\n'); day.b['pt:' + name + ':en'] = en.join('\n'); return ['pt:' + name + ':la', 'pt:' + name + ':en']; }
+  function pretAt(day, hour, rows) {
+    if (!state.pretL || (hour !== 'Laudes' && hour !== 'Prima') || !day.h.Laudes || !day.h.Prima) return rows;
+    var P = day.h.Prima, L = day.h.Laudes, T = day.h.Tertia || [], k = -1, q = -1;
+    P.forEach(function (r, i) { if (k < 0 && /^<h>Martyrolog/.test(blockText(r[0], day))) k = i; });
+    L.forEach(function (r, i) { if (blockText(r[0], day).split('\n').some(function (l) { return BENED.test(l); })) q = i; });
+    if (k < 1 || q < 0) return rows;
+    if (hour === 'Laudes') {
+      var c = q === L.length - 1 ? cutEnd(L[q], day) : null;
+      if (!c) return L.concat(P.slice(k));      // (Christmas Day, Easter: Lauds end with the Mass)
+      var tl = c[1][0], te = c[1][1], f = -1, hd = [[], []], tail = [[], []]; tl.forEach(function (l, i) { if (f < 0 && /<r>℣\.<\/r> Fidélium ánimæ/.test(l)) f = i; });
+      tl.forEach(function (l, i) {       // its Fidelium (who says it, the Amen, the bow) is that of the Pretiosa; what the book adds to the Benedicamus stays with it
+        if (f >= 0 && (i === f || i === f + 1 || (i === f + 2 && /profunde inclinant/.test(l)) || (i < f && /Fidélium dicit/.test(l)))) return;
+        var to = i < f && !/subditur|non sequ[ai]tur/.test(l) ? hd : tail; to[0].push(l); to[1].push(te[i]);
+      });
+      return L.slice(0, q).concat([mkRow(day, 'l1', c[0][0].concat(hd[0]), c[0][1].concat(hd[1]))], P.slice(k), tail[0].length ? [mkRow(day, 'l2', tail[0], tail[1])] : []);
+    }
+    var last = P[k - 1], pl = blockText(last[0], day).split('\n'), pe = blockText(last[1], day).split('\n'), t = T.length ? cutEnd(T[T.length - 1], day) : null;
+    if (pl.length === pe.length && /Calendas legit/.test(pl[pl.length - 1])) { pl.pop(); pe.pop(); }
+    if (t && pl.length === pe.length) { pl = pl.concat(t[1][0]); pe = pe.concat(t[1][1]); }
+    return P.slice(0, k - 1).concat([mkRow(day, 'p', pl, pe)]);
+  }
   function rowsOf(day, hour) {
-    if (state.rite === '1909') return day.h[hour] || [];   // the 1909 Office is generated complete
+    if (state.rite === '1909') return pretAt(day, hour, day.h[hour] || []);   // the 1909 Office is generated complete
     // the 1954 Office rebuilt entirely from the Breviarium S.O.P. 1924 (tools/office/b24/assemble24.py): complete as it is,
     // its Preces and ending of the Hours included
-    if (day.src === 'b24a') return day.h[hour] || [];
+    if (day.src === 'b24a') return pretAt(day, hour, day.h[hour] || []);
     var fE = state.date ? Math.round((new Date(state.date.getFullYear(), state.date.getMonth(), state.date.getDate()) - easterOf(state.date.getFullYear())) / 864e5) : 99;
     if (hour === 'Completorium' && fE === -1 && common) return HOLYSAT;
     var rows = day.h[hour] || [], p = state.priest && day.p && day.p[hour];
@@ -1173,7 +1208,7 @@
     var al = $('#alone');
     if (al) al.checked = state.alone;
     markRub();
-    [['#nextHr', 'next'], ['#allHy', 'allHy'], ['#allPs', 'allPs']].forEach(function (x) { if ($(x[0])) $(x[0]).checked = state[x[1]]; });
+    [['#nextHr', 'next'], ['#pretL', 'pretL'], ['#allHy', 'allHy'], ['#allPs', 'allPs']].forEach(function (x) { if ($(x[0])) $(x[0]).checked = state[x[1]]; });
     var ch = $('#chant');
     if (ch) ch.checked = state.chant;
   }
@@ -1268,7 +1303,7 @@
       markRub(); draw();
     });
     $('#office').addEventListener('click', openCaer);
-    [['#nextHr', 'next', 'officeNext'], ['#allHy', 'allHy', 'officeAllHy'], ['#allPs', 'allPs', 'officeAllPs']].forEach(function (x) {
+    [['#nextHr', 'next', 'officeNext'], ['#pretL', 'pretL', 'officePret'], ['#allHy', 'allHy', 'officeAllHy'], ['#allPs', 'allPs', 'officeAllPs']].forEach(function (x) {
       var el = $(x[0]);
       if (el) el.addEventListener('change', function () {
         state[x[1]] = this.checked;
