@@ -764,7 +764,7 @@
     // 1960: the second Sunday after Pentecost is within no octave (the calendar has none of Corpus Christi): no Sequence, on it or on
     // its ferias (Missale O.P. 1965, p. 203: "Dominica II post Pentecosten", without one). 1939: "Sequentia Lauda Sion" (M39 p. 262)
     if (key === 'Pent2' && cal60()) parts.se = [];
-    if (isVigil(key) && !/^(Dec24|Jan5a|AscVig)$/.test(key) && !(key === 'Dec24' && d && d.getDay() === 0)) parts.al = [];
+    if (isVigil(key) && !/^(Jan5a|AscVig)$/.test(key) && !(key === 'Dec24' && (!d || d.getDay() === 0))) parts.al = [];   // Dec24: "Si Dominica fuerit. Alleluia" (Graduale O.P. 1950, p. 24, read on the page image; the Missal of 1939 the same)
     if (/Innocent/.test(titleText(key)) && d && d.getDay() !== 0 && !(d.getMonth() === 0 && d.getDate() === 4)) parts.al = [];   // the octave day, 4 Jan.: "cum Gloria et Alleluia" (Ordo 1944)
     var vp = votivePA(key);
     if (vp) {

@@ -538,7 +538,8 @@ def fer_lessons(d, wu):
 # the vigils kept as ferias: "Officium fit de Feria, ut in Psalterio, præter Lectiones quæ dicuntur ut infra, cum Responsoriis tamen de Feria ... Ad Nocturnum vero in Feria
 # iv tres ultimæ Antiphonæ cum suis Psalmis et ad Laudes in qualibet Feria Antiphonæ omnes et Psalmi sumuntur de 2 loco; ad Primam additur quartus Psalmus, ut in Psalterio
 # notatur; dimittuntur prostrationes et Preces feriales in Nona" (S. Joannis Baptistæ, p. 1347, pdf 1423; the Assumption, p. 1509, pdf 1585); (first page, last page, heading, end, title)
-VIG = {'06-23': (1423, 1425, r'^IN VIGILIA S\. JOANNIS', r'^Die 24 Junii', 'In Vigilia S. Joannis Baptistæ'), '08-14': (1585, 1586, r'^Die 14 Augusti IN VIGILIA', r'^In Laudibus Memoria', 'In Vigilia Assumptionis B. M. V.')}
+VIG = {'06-23': (1423, 1425, r'^IN VIGILIA S\. JOANNIS', r'^Die 24 Junii', 'In Vigilia S. Joannis Baptistæ'), '08-14': (1585, 1586, r'^Die 14 Augusti IN VIGILIA', r'^In Laudibus Memoria', 'In Vigilia Assumptionis B. M. V.'),
+       '11-28': (1035, 1036, r'^Die 29 Novembris', r'^In Laudibus Memoria', 'In Vigilia S. Andreæ Apostoli')}          # (24 Dec 2026) anticipated on the Saturday when the 29th is the first Sunday of Advent (2026): p. 961-962, read on the page image
 def vigil(date):
     T = s24(); a, b, st, en, tt = VIG[date[5:]]
     bl = T.seg(a, b, st, en); r = next(x for x in bl if x['t'].startswith('Ad Nocturnum vero in Feria'))
@@ -609,7 +610,7 @@ def feria_day(date, e):
     add(day, H, '<h>Versus ante Laudes</h>\n' + '\n'.join(T.vlines(re.sub(r'^Ante Laudes\.?\s*', '', ' '.join(x['t'] for x in vt)))), [va[0]['pg']] + [x['pg'] for x in vt], note='"%s" (%s)' % (va[0]['t'].rstrip(':'), T.cite([va[0]['pg']], False)))
     T.opening(day, H, e)
     L1 = SEC[(f, 'laud2' if vg else 'laud1')]
-    r1 = vg[1] if vg else A.first(L1, r'^In Feriis per Annum, extra Hebdomadas Septuagesimæ')
+    r1 = vg[1] if vg else A.first(L1, r'^In Feriis per Annum,? extra Hebdomadas Septuagesimæ')          # (Friday, p. 162, pdf 240, without the comma)
     if r1 is None: raise NotHandled('%s: the rubric of Lauds I not found' % f)
     A._used.clear()
     lp = A.section_psalms(L1, 'pa'); ants = T.pa_ants(L1)
