@@ -139,6 +139,13 @@ for f in sorted(glob.glob('data/chant/op/A33-hy-*.gabc')):
     h = gabc_header(f); gid = {'pam': 5653, 'dom6': 9902, 'ant': 5548, 'comp': 5681, 'istd': 6414, 'issd': 6944, 'smd': 6588, 'ave': 10008, 'ecd': 6808}.get(os.path.basename(f)[7:-5])
     if gid and str(gid) not in have and 'o%d' % gid not in have:
         add('o' + os.path.basename(f)[:-5], lyrics(f), 'Hymnus', h.get('mode', ''), 'Antiphonarium O.P. (1933)', str(gid), f, [['_page', 'office.html']], HYEN[os.path.basename(f)[7:-5]], 'One strophe, for its melody: ' + h.get('name', '') + '.')
+# the tunes of the hymns by rank in the Antiphonary of 1862 (tools/office/hymntones09.py): the 1909 Office
+for cid, md, pg, w in (('J1-807-1', '1', 't. I, p. *74', 'on Totum Duplex feasts'), ('J1-807-2', '1', 't. I, p. *74', 'on Duplex feasts'), ('J1-808-1', '8', 't. I, p. *75', 'on Simplex feasts'),
+                       ('J1-790-1', '7', 't. I, p. *57', 'on Totum Duplex feasts'), ('J2-690-1', '1', 't. II, p. *2', 'on feasts of Our Lady'), ('J2-693-1', '1', 't. II, p. *5', 'on feasts of Our Lady'),
+                       ('J2-693-2', '2', 't. II, p. *5', 'the other tone, on Saturdays and lesser days of Our Lady')):
+    f = 'data/chant/op/%s.gabc' % cid
+    en = 'Him whom earth, and sea, and sky worship, adore and proclaim, who ruleth the threefold frame of things, the cloister of Mary beareth.' if cid.startswith('J2-693') else HYEN['ave'] if cid == 'J2-690-1' else HYEN['smd'] if cid == 'J1-790-1' else HYEN['istd']
+    if 'o' + cid not in {x[0] for x in out}: add('o' + cid, lyrics(f), 'Hymnus', md, 'Antiphonarium O.P. (1862), ' + pg, '', f, [['_page', 'office.html']], en, 'One strophe, for its melody: ' + w + '.')
 # the hymn of Matins at Christmas in the Matutinum of 1936 (the 1862 book's own reading of it is tied to the words: J1-199-1)
 add('oM36-hy-nat', lyrics('data/chant/op/M36-hy-nat.gabc'), 'Hymnus', '1', 'Matutinum O.P. (1936), pp. 25-26', '', 'data/chant/op/M36-hy-nat.gabc', [['_page', 'office.html']], 'O Christ, Redeemer of all, only Son of the Father, alone born of the Father ineffably before all beginning.', 'At Matins of Christmas. The Antiphonary of 1862 has a flat at “Solus”.')
 VCEN = ' '.join(l['en'] for l in [q for q in json.load(open('data/rites/habit.json', encoding='utf-8'))['editions']['1930']['parts'] if q['id'] == 'ves'][0]['lines'] if l.get('hy')).replace(' / ', ' ')

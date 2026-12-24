@@ -673,13 +673,13 @@
   // names it ("ht", tools/office/hymntones54.js) and the page's own strophes are set under it; the first alone, or every one
   // where the setting asks it or the book writes the hymn out in full.
   function hymnTune(lines, j, hk) {
-    var t = state.rite === '1954' && toneCtx && curDay && curDay.ht && curDay.ht[toneCtx.hour];
+    var t = toneCtx && curDay && curDay.ht && curDay.ht[toneCtx.hour], own62 = t && /^J/.test(t[0]);   // (1909: tools/office/hymntones09.py; the book of 1862 notes the first strophe alone, and no Amen)
     if (!t || hk.slice(2).indexOf(t[3]) !== 0 || !window.OPPsalm) return null;
     var ws = [], cur = [], ends = [], k = j, flush = function (e) { if (cur.length) { ws.push(cur.join('<br>')); ends.push(e); cur = []; } };
     for (; k < lines.length; k++) {
       var p = plain(lines[k]).trim(), l = lines[k].trim();
       if (!p) { flush(k); continue; }
-      if (/^Amen\.?$/.test(p)) { flush(k); k++; break; }
+      if (/^Amen\.?$/.test(p)) { flush(k); if (!own62) k++; break; }
       if (/^<h>(?!.<\/h>)/.test(l) || /^<r>/.test(l)) break;
       if (/^<n>[\s\S]*<\/n>$/.test(l)) continue;
       if (/<br>/.test(l)) flush(k);
@@ -687,7 +687,7 @@
     }
     flush(k);
     if (!ws.length) return null;
-    var full = state.allHy || t[4] || (chantMap[hk] && chantMap[hk][3]);
+    var full = state.allHy || t[4] || (!own62 && chantMap[hk] && chantMap[hk][3]);
     return {s: j, e: full ? k : ends[0], kind: 'hy', key: hk, file: t[0], mode: t[1], words: full ? ws : ws.slice(0, 1), own: 'dup', noAmen: !full};
   }
   var toneCtx = null, curDay = null;

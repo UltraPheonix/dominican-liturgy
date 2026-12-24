@@ -396,7 +396,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       switches — done 17 Dec 2026, v551. Duet's PRs 51 (numbers), 52, 53 (940 lines) — v551.
 - [ ] Gloria Patri of the prolix responsories (Matutinum 1936 pp. 18-19).
 - [x] 783 Matins melodies read from the Antiphonarium of 1862 by the chant reader (tools/omr/ant62), in both Offices — done 18 Dec 2026, v552.
-- [ ] Melodies that the books have after all (24 Dec 2026; tools/chant/found_1224.json: text, how much of it was found, book and page): transcribe them on the page, the most used first. The hymns by rank of the 1909 Office from the Antiphonary of 1862 (pp. *42-*43, *57-*58, *73-*75, *94-*95).
+- [ ] Melodies that the books have after all (24 Dec 2026; tools/chant/found_1224.json: text, how much of it was found, book and page): transcribe them on the page, the most used first. The hymns by rank of the 1909 Office: done for the sapphic and asclepiad metres and Our Lady (v670); left: 8.8.8.8 (1862, pp. *42-*43, against the Completorium of 1911).
 - [ ] Melodies still missing: 1954: 222 responsories, 162 antiphons at Matins, 34 invitatories, 44 hymns; 1909: 184, 105, 26, 30 (texts that differ from the book, or not in it).
 - [ ] Matins chant last; English last.
 
