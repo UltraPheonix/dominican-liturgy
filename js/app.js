@@ -1797,7 +1797,7 @@
   }
   // the Preface sung from the Missale O.P. (1939), Appendix: solemn tone on days of the I and II class, ferial tone
   // otherwise where the Appendix gives one (Lent, Holy Cross, Paschaltide, the Common); the Requiem Preface is ferial.
-  // The Sacred Heart and St Thomas have no chant there: they are fitted to the solemn tone (tools/pdfomr/adapt_pref.py)
+  // The Sacred Heart and St Thomas are on the leaves bound in after p. 202 (pdf 137 and 139), read note by note on the page, 24 Dec 2026
   var PREF_SLUG = {'Nativitate': 'nativitate', 'Epiphania': 'epiphania', 'Quadragesima': 'quadragesima', 'Sancta Cruce': 'cruce', 'Paschalis': 'paschalis',
     'Ascensione': 'ascensione', 'Spiritu Sancto': 'spiritu-sancto', 'SS. Trinitate': 'trinitate', 'D. N. Iesu Christo': 'christo-rege',
     'B. Maria Virgine': 'bmv', 'S. Ioseph': 'ioseph', 'Apostolis': 'apostolis', 'Dominico': 'dominico', 'Francisco': 'francisco', 'Communis': 'communis',
@@ -1840,7 +1840,7 @@
       }
       return b;
     };
-    return {id: 'op-m39-praef-' + slug + '-' + tone, tone: tone, adapted: name === 'Corde Iesu' || name === 'S. Thoma Aquinate', fix: fix};
+    return {id: 'op-m39-praef-' + slug + '-' + tone, tone: tone, fix: fix};
   }
   function drawPreface(key, d, R) {
     var name = prefaceOf(key, d);
@@ -1858,7 +1858,6 @@
       var cb = el('div', {class: 'chant'});
       box.appendChild(cb);
       loadGabc(PC.id).then(function (t) { var g = splitGabc(t); renderInto(cb, PC.fix(g.body), g.header, null); }, function (e) { showError(cb, e); });
-      if (PC.adapted) box.appendChild(el('p', {class: 'rubric', text: 'No chant is printed in the Missale O.P. for this Preface: its text is fitted to the solemn tone.'}));
     } else if (dialogue && tn) {
       var cb2 = el('div', {class: 'chant'});
       box.appendChild(cb2);

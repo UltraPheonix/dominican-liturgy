@@ -1,3 +1,4 @@
+# NOT USED any more (24 Dec 2026): the Missal prints both Prefaces with their chant (pdf 137, 139).
 """Prefaces that have no chant in the Missale O.P. (1939) Appendix (Sacred Heart, St Thomas Aquinas), fitted to the
 solemn tone as the Appendix's own Prefaces use it:
   - each sentence opens on f and recites on h;

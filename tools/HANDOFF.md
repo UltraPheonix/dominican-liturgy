@@ -59,8 +59,8 @@ data/prefaces.js, 1:1 note-to-syllable pairing per staff; hand fixes in m39pref_
 report m39pref_report.txt). Proof: proofstaff.py TITLE [idx,..] -> /tmp/cp/ps_N.png; /tmp-style checks: every shared formula
 (dialogue, Et ideo, Per quem) cross-checked across all Prefaces, each disagreement looked at on the scan; the remaining ones are
 real print variants (Habemus Ha(g) in Epiphany+Joseph; Paschal ferial vs Requiem endings). St Dominic: 294/297 vs the old
-transcription, the 3 differences verified as the 1939 print. Requiem Preface = ferial tone. Sacred Heart + St Thomas: no chant in
-the Appendix -> tools/pdfomr/adapt_pref.py fits them to the solemn tone (marked "adapted" on site + booklet).
+transcription, the 3 differences verified as the 1939 print. Requiem Preface = ferial tone. Sacred Heart + St Thomas: their
+chant is printed on the leaves bound in after p. 202 (pdf 137, 139), read note by note on 24 Dec 2026 (the fitted ones of adapt_pref.py are gone).
 St Francis Preface (Appendix p. 25-26) added to prefaces.js, S1004. BVM Preface text corrected to the Missal (exsultantibus
 animis laudare; mundo lumen aeternum). app.js prefaceChant(): solemn tone on I/II class, ferial where the Appendix has one
 (Lent, Cross, Paschal, Common); fixes the variable words (BVM feast word on h; Paschal hoc/hac..die/nocte; Spiritu Sancto hodierna
