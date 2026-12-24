@@ -108,6 +108,7 @@ function iamb(c, d, H) {
 // "In Festo Toto Duplici", "In Festo Duplici", "In Festo Semiduplici et infra" (pp. 74*-77*, 89*-92*, 105*), with no exception for octaves
 function sapph(c) { return TD.test(c.cls) ? ['istd', 'p. 74*'] : c.cls === 'D' || c.cls === 'OCTD' ? ['isd', 'p. 76*'] : ['issd', 'p. 77*']; }
 var HY = [
+  [/^olivaebinae/, function () { return ['aur', 'p. 840: a strophe of Aurea luce, sung to its tune']; }],
   [/^(iamlucisorto|nuncsancte|rectorpotens|rerumdeustenax|deustuorummilitum|exsultetcaelumlaudibus|martyrdeiqui|aeternachristimunera|iesuredemptoromniumcorona|iesucoronavirginum|piamateret)/, iamb],
   [/^ogloriosadomina/, function (c, d, H) { return isBVM(c.title || '') ? iamb(c, d, H) : ['bvmb', 'p. 9*']; }],
   [/^(isteconfessordomini|virginisproles|huiusobtentu)/, sapph],
@@ -122,8 +123,22 @@ var HY = [
 // "Hymnus Quem terra, cum 2º tono"). The hymn of Christmas as the Matutinum of 1936 prints it, every strophe to its notes (the Antiphonary of
 // 1862, t. I p. 194, has a flat at 'Solus', which 1936 leaves out). The other hymns of Matins keep the melody tied to their words.
 var MAT = [[/^christeredemptoromniumexpatre/, function () { return ['m36nat', 'Matutinum 1936, p. 25', 1]; }],
-  [/^quemterrapontus/, function (c, d, H) { return isBVM(c.title || '') || c.cls === 'BVM' ? iamb(c, d, H) : ['bvmb', 'p. 9*']; }]].concat(HY);
+  [/^quemterrapontus/, function (c, d, H) { return isBVM(c.title || '') || c.cls === 'BVM' ? iamb(c, d, H) : ['bvmb', 'p. 9*']; }],
+  // the proper hymns of Matins printed without notes: "Hymnus cum tono ut supra", the tune of the first Vespers (Antiphonary of 1862, t. II; the
+  // tunes themselves as in the Antiphonary of 1933, at the feasts)
+  // the newer feasts, whose hymn of Matins no book prints with notes: "Hymni proprii ... idemque tonus, nisi aliter notetur, dicitur ad omnes Horas Festi, si fuerit
+  // ejusdem metri; alioquin ... assumitur alius tonus, videlicet de Octava, vel de Communi" (p. 15): Lourdes, the Sacred Heart, Christ the King; the Holy Family, the Seven Founders
+  [/^(tedicimus|auctorbeate|aeternaimago)/, iamb],
+  [/^(sacraiamsplendent|sicpatresvitam)/, sapph],
+  [/^agnetisortum/, function () { return ['agn', 'Ant. 1862, t. II p. 337: cum tono ut supra']; }],
+  [/^atraenoctis/, function () { return ['ant', 'Ant. 1862, t. II p. 389: cum tono ut supra']; }],
+  [/^antradeserti/, function () { return ['utq', 'Ant. 1862, t. II p. 411: cum tono ut supra']; }],
+  [/^christifidelis/, function () { return ['hyac', 'Ant. 1862, t. II p. 513: cum tono ut supra']; }],
+  [/^limanaregum/, function () { return ['rosl', 'Ant. 1862, t. II p. 543: cum tono ut supra']; }],
+  [/^inmonteolivis/, function () { return ['rosv', 'Ant. 1862, t. II p. 586: cum tono ut supra']; }],
+  [/^nocturnacaeli/, function () { return ['ludb', 'Ant. 1862, t. II p. 623: cum tono ut supra']; }]].concat(HY);
 F.m36nat = ['M36-hy-nat', '1'];
+F.aur = ['5016!k.0.113', '1']; F.utq = ['6764!k.0.87', '2']; F.hyac = ['5363!k.0.78', '1']; F.rosl = ['4943!k.0.84', '8']; F.rosv = ['7032!k.0.79', '6']; F.ludb = ['5168!k.0.76', '6'];      // Ut queant laxis; In hoc Hyacinthi; Telluris omnes; Cælestis aulæ; Dum Ludovici
 F.fer2 = ['C49-telucis-fer', '8'];      // Lucis Creator on the weekdays, p. 166: the melody of Te lucis on the weekdays
 var n = 0, ch = 0, tab = {};
 fs.readdirSync(DIR).filter(function (y) { return /^\d{4}$/.test(y); }).forEach(function (y) {

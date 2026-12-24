@@ -349,7 +349,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] **v607 and v608 (21 Dec) went live without check54 and the two byte-identical rebuilds**: run both on every day they changed (Christmas days done the same night, see NOW.md § 4); rebuild test for the 1909 too. **Done: every day of both Offices from 14 January 2027 to 31 December 2027 has since been built again and put through the whole gate (v624, v627, v629, v633, v636, v639, v645, v646); 21 Dec - 13 Jan the same night.**
 - [x] The Office page says that its English is partly AI (v610, 21 Dec 2026).
 - [ ] Mark each AI line of the English itself (tools/office/b24/en24.json has the kind of every line); look through the published English in Joseph's Drive first (the Office Book for Dominican Sisters, 1941).
-- [ ] 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
+- [x] (settled 24 Dec 2026: Joseph, "Yes") 1909, 5 Jan: Psalm 44 rests on the Antiphonarium of 1862 (p. 233 is missing from the scan): **ASK** Joseph whether that book may count for the 1909.
 - [x] 1 September - 31 December 2027 corrected from the pages, second reader; the Office of the Dead on the four Anniversaries as a section after Compline — done 23 Dec 2026, v636.
 - [x] The deaths of the Masters of the Order at the Pretiosa (Martyrology 1925 pp. 397-406; Breviary pp. 217*-220*): about 65 days, read on the image, with English; announced the day before. **Done: v642 (1954) and v639 (1909).**
 - [x] 1954 Office: the Obits of the Masters and the announcement of the Anniversaries at the Pretiosa. Done, v642.
@@ -457,7 +457,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] MASS CHANTS SET AGAINST THE PAGE: v672 (318 chants) and v673 (the other 683 of the Graduale of 1950): 88 mistakes mended, tools/chant/g50/notes.txt.
 - [ ] Mass chants: liquescent half-notes and bars not yet set against the page; the 27 of the Graduale of 1928 and 5 of 1862 not yet at all.
 - [ ] Washing of the altars (gabc/op-abl-*, 42 pieces) and its responsories in the Office: a second reading of every note and syllable against the Triduum of 1927, pp. 83-111 (signs had been read as notes; some syllables stood one note off).
-- [ ] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group in about 60 places, and the small bars left out; the PDFs are exact (text and rows).
+- [x] Thompson's pieces (data/chant/op/Ta*): two or more syllables on one group, and the small bars left out: v683.
 - [x] gabc/op-hy-sacris-solemniis (the Roman melody) taken out; the Order's own from the Processionarium of 1913 (P13-hy-sacris) stands in the Library and the Office (v682).
 - [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).
 - [x] The notation of 1862 on every page, and the chants of the later books in it by the book's rule (Joseph: "Yes I do", 23 Dec 2026, 20:41): v660, as two settings, Rhythm and Look.

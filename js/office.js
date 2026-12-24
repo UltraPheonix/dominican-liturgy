@@ -624,6 +624,12 @@
         if (j < lines.length) {
           var end = j, hk = 'hy' + K(plain(lines[j])), whole = chantMap[hk] && chantMap[hk][3], ht = hymnTune(lines, j, hk);
           if (ht) { segs.push(ht); i = ht.e - 1; hymnAt = -1; continue; }
+          // a score with every strophe, and "Hymn in notes: first verse" (Joseph, 24 Dec 2026: every hymn in notes has the two choices): its first strophe, the others in letters; with every verse, the strophes that the page has
+          var S1 = whole && window.OPPsalm ? strophes(lines, j) : null, all = state.allHy;
+          if (S1 && S1.ws.length > 1) {
+            segs.push({s: j, e: all ? S1.k : S1.ends[0], kind: 'hy', key: hk, file: chantMap[hk][0], mode: chantMap[hk][1], tp: chantMap[hk][2], words: all ? S1.ws : S1.ws.slice(0, 1), own: 'dup', noAmen: !all, whole: all});
+            i = (all ? S1.k : S1.ends[0]) - 1; hymnAt = -1; continue;
+          }
           if (whole) {
             while (end < lines.length && !/^Amen\.?$/.test(plain(lines[end]).trim()) && !/^<r>℣\.<\/r>/.test(lines[end])) end++;
             if (end < lines.length && /^Amen/.test(plain(lines[end]).trim())) end++;
@@ -715,6 +721,13 @@
   function hymnTune(lines, j, hk) {
     var t = toneCtx && curDay && curDay.ht && curDay.ht[toneCtx.hour], own62 = t && /^J/.test(t[0]);   // (1909: tools/office/hymntones09.py; the book of 1862 notes the first strophe alone, and no Amen)
     if (!t || hk.slice(2).indexOf(t[3]) !== 0 || !window.OPPsalm) return null;
+    var S = strophes(lines, j, own62), ws = S.ws, ends = S.ends, k = S.k;
+    if (!ws.length) return null;
+    var full = state.allHy;
+    return {s: j, e: full ? k : ends[0], kind: 'hy', key: hk, file: t[0], mode: t[1], words: full ? ws : ws.slice(0, 1), own: 'dup', noAmen: !full};
+  }
+  // the strophes of the hymn that begins at line j: their words, the line where each ends, and the line after the hymn (after its Amen, unless the score has none)
+  function strophes(lines, j, own62) {
     var ws = [], cur = [], ends = [], k = j, flush = function (e) { if (cur.length) { ws.push(cur.join('<br>')); ends.push(e); cur = []; } };
     for (; k < lines.length; k++) {
       var p = plain(lines[k]).trim(), l = lines[k].trim();
@@ -726,9 +739,7 @@
       cur.push(l); if (/<br>/.test(l)) flush(k + 1);
     }
     flush(k);
-    if (!ws.length) return null;
-    var full = state.allHy || t[4] || (!own62 && chantMap[hk] && chantMap[hk][3]);
-    return {s: j, e: full ? k : ends[0], kind: 'hy', key: hk, file: t[0], mode: t[1], words: full ? ws : ws.slice(0, 1), own: 'dup', noAmen: !full};
+    return {ws: ws, ends: ends, k: k};
   }
   var toneCtx = null, curDay = null;
   function makeToneCtx(day, hour) {
@@ -819,8 +830,8 @@
   }
   var LABEL = {an: 'Ant.', hy: 'Hymn.', rb: 'R. br.', re: 'R.'};
   function chantDiv(g) {
-    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>' +
-      (/^r[eb]$/.test(g.kind) && chantMap[g.key] && chantMap[g.key][6] ? '<p class="o-note">' + esc(chantMap[g.key][6]) + '</p>' : '');
+    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + (g.whole ? ' data-whole="1"' : '') + ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>' +
+      (chantMap[g.key] && chantMap[g.key][6] && (/^r[eb]$/.test(g.kind) || g.file === chantMap[g.key][0]) ? '<p class="o-note">' + esc(chantMap[g.key][6]) + '</p>' : '');
     if (g.gabc || g.ben) {
       if (g.ben === null) return '';
       if (g.ben && g.ben.id) return '<div class="chant o-chant" data-id="' + g.ben.id + '" data-mode="" data-tp="0" data-kind="ben"></div>';
@@ -840,7 +851,16 @@
       OPChant.score(box.getAttribute('data-id'), getText).then(function (g) {
         var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1', ws = box.getAttribute('data-words');
         if (window.Jandel && Jandel.marked(g) && (ws || kind === 'st')) g = Jandel.clean(g);
-        if (ws && window.OPPsalm) g = OPChant.hymn(g, JSON.parse(ws), box.getAttribute('data-own'), box.getAttribute('data-noamen')) || g;
+        if (ws && window.OPPsalm) {
+          var W = JSON.parse(ws), own = box.getAttribute('data-own'), g0 = g, na = box.getAttribute('data-noamen');
+          g = box.getAttribute('data-whole') && OPChant.same(g0, W) ? g0 : OPChant.hymn(g0, W, own, na);      // (a score with every strophe of the page: as the book has it)
+          if (!g && box.getAttribute('data-whole') && OPChant.same(g0, W, true)) g = g0;      // (as many strophes, a word of them spelled otherwise)
+          if (!g) {                 // a strophe whose syllables do not fit the notes stays in letters, with those after it; never the words of another hymn, and none left out
+            for (var fit = 0; fit < W.length && OPChant.hymn(g0, W.slice(0, fit + 1), own, true); ) fit++;
+            g = fit ? OPChant.hymn(g0, W.slice(0, fit), own, true) : OPChant.first(g0);
+            if (W.length > 1) box.insertAdjacentHTML('afterend', W.slice(fit || 1).map(drawLine).join('') + drawLine('Amen.'));
+          }
+        }
         if (kind === 'st') {
           var sg = window.OPPsalm && OPChant.strophe(g, box.getAttribute('data-st1'), box.getAttribute('data-st'));
           if (sg) OPChant.render(box, sg, {dropCap: false, keepTP: true, mel: true, quiet: true});
@@ -1374,10 +1394,12 @@
             });
             la.lines = L2; en.lines = E2;
           }
+          var keepHy = state.allHy; state.allHy = true;      // ("Hymns should be completely set to music": Joseph, 5 Dec 2026)
           var segs = o.chant ? chantSegs(la.lines, la.head).map(function (g) {
             var m = chantMap && chantMap[g.key];
             return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (g.ben && g.ben.id) || (m && m[0]) || null, words: g.words || null, own: g.own || null, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? (g.tp === undefined ? true : !!g.tp) : !!(m && m[2]), gabc: g.gabc || (g.ben && !g.ben.id && g.ben.gabc) || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
           }).filter(function (g) { return (g.file || g.gabc) && g.kind !== 'st'; }) : [];
+          state.allHy = keepHy;
           var kc = rite === '1954' && day.k && day.k[row[0]];
           return {head: la.head, headEn: en.head, la: la.lines, en: en.lines, segs: segs, cite: kc || ''};
         });

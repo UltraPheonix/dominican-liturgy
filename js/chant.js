@@ -413,12 +413,20 @@
   // own: the vowel left out has a note of its own, as the Completoria of 1911 and 1949 print it ('Cum Pa-tre et San-cto'): 'dup',
   // the (first) note of the syllable it runs into; 'next', the two take their note and the one after (Corpus Christi, 1911 p. 86)
   function strophe(g, first, text, own) {
-    var P = window.OPPsalm, VW = /[aeiouyæœáéíóúýǽ]/i, clef = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0];
+    var P = window.OPPsalm, VW = /[aeiouyæœáéíóúýǽë]/i, clef = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0];
     var lines = function (t) { return String(t).split(/<br>\s*/).map(function (l) { return l.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); }).filter(Boolean); };
     var syl = function (l) { return P.analyse(l).map(function (s) { return {t: s.t, last: s.last, el: false}; }); };
+    // up to n syllables fewer where the verse makes one of two: cui, huic ("In unitáte, cui manet impérium", Antiph. 1933 p. 840: one note; but
+    // "Cui laus est et potéstas" has two), and Hya- in Hyacínthi ("In hoc Hyacínthi júbilo"); how many were joined
+    var join = function (a, n) {
+      for (var i = 0, k = 0; i < a.length - 1 && k < n; i++)
+        if (!a[i].last && (/^cu$/i.test(a[i].t) && /^i\W*$/i.test(a[i + 1].t) && a[i + 1].last || /^hu$/i.test(a[i].t) && /^ic\W*$/i.test(a[i + 1].t) && a[i + 1].last || /^hy$/i.test(a[i].t) && /^a$/i.test(a[i + 1].t)))
+          { a[i].t += a[i + 1].t; a[i].last = a[i + 1].last; a.splice(i + 1, 1); k++; }
+      return k;
+    };
     var elide = function (a, n) {                                   // n vowels to leave out
       for (var i = 0; i < a.length - 1 && n > 0; i++)
-        if (a[i].last && /[aeiouyæœáéíóúýǽ]m?[,.;:]?$/i.test(a[i].t) && /^h?[aeiouyæœáéíóúýǽ]/i.test(a[i + 1].t)) { a[i].el = true; n--; }
+        if (a[i].last && /[aeiouyæœáéíóúýǽë]m?[,.;:]?$/i.test(a[i].t) && /^h?[aeiouyæœáéíóúýǽë]/i.test(a[i + 1].t)) { a[i].el = true; n--; }
       return n === 0;
     };
     // the notes: one group for each sung syllable, with the bar after it
@@ -435,17 +443,19 @@
     var F = lines(first).map(syl), L = lines(text).map(syl), tot = F.reduce(function (a, b) { return a + b.length; }, 0);
     if (N.length > tot && N.length % tot) N = N.slice(0, tot);      // what follows the strophe (a second one, with its own words)
     if (F.length !== L.length) return null;
+    F.forEach(function (x) { if (tot > N.length) tot -= join(x, tot - N.length); });
     // the elisions of the first strophe
     for (var i = 0; i < F.length && tot > N.length; i++) { for (var q = 0; q < 4 && tot > N.length; q++) { var f2 = F[i].filter(function (s) { return s.el; }).length; F[i].forEach(function (s) { s.el = false; }); if (elide(F[i], f2 + 1)) tot--; else { F[i].forEach(function (s) { s.el = false; }); elide(F[i], f2); break; } } }
     if (tot !== N.length) return null;
     var out = clef + ' ', k = 0, held = false;
     for (i = 0; i < L.length; i++) {
       var need = F[i].filter(function (s) { return !s.el; }).length;
+      if (L[i].length > need) join(L[i], L[i].length - need);
       if (L[i].length < need || L[i].length > need && !elide(L[i], L[i].length - need)) return null;
       var pre = '';
       L[i].forEach(function (s) {
         if (s.el && own) { out += s.t + '(' + (own === 'next' ? N[k].n : (/[a-m]/i.exec(N[k].n.replace(/[a-m][xy#]/g, '')) || [''])[0]) + ') '; if (own === 'next') { k++; held = true; } return; }
-        if (s.el) { var v = /^(.*?)([aeiouyæœáéíóúýǽ]m?)$/i.exec(s.t); pre += v ? v[1] + '<i>' + v[2] + '</i> ' : s.t + ' '; return; }
+        if (s.el) { var v = /^(.*?)([aeiouyæœáéíóúýǽë]m?)$/i.exec(s.t); pre += v ? v[1] + '<i>' + v[2] + '</i> ' : s.t + ' '; return; }
         out += pre + s.t + '(' + N[k].n + ')' + (s.last ? ' ' : '') + (N[k].bar && !held ? N[k].bar + ' ' : ''); pre = ''; if (held) held = false; else k++;
       });
     }
@@ -453,8 +463,9 @@
   }
 
   // the whole hymn: the page's strophes, one after another, to the notes of the score's first strophe, and its Amen; null if one does not fit
+  function first(g) { var cut = g.search(/\s(?:<i>)?2\.(?:<\/i>)?(?=[\s(])/); return cut > 0 ? g.slice(0, cut) : g; }      // the first strophe of a score that has them all
   function hymn(g, words, own, noAmen) {
-    var c = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0], cut = g.search(/\s2\. /), one = cut > 0 ? g.slice(0, cut) : g, out = [],
+    var c = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0], one = first(g), out = [],
         am = /A\(([^()]*)\)\s*men\.?\(([^()]*)\)[^A]*$/.exec(g);
     var top = 3 + 2 * (c.replace(/[^1-4]/g, '') - 1) + (/f/.test(c) ? 3 : -1), bs = [top - 7, top].filter(function (n) { return n >= 0 && n < 13; }).map(function (n) { return 'abcdefghijklm'.charAt(n); });   // the letters of B under this clef
     for (var i = 0; i < words.length; i++) {
@@ -466,10 +477,17 @@
 var done = last !== l + 'x', at = new RegExp('[' + l + l.toUpperCase() + ']');
         s = s.replace(/\(([^()]*)\)/g, function (all, n) { if (done || !at.test(n)) return all; done = true; return '(' + (new RegExp(l + '[xy]').test(n) ? n : n.replace(at, l + 'y$&')) + ')'; });
       });
-      out.push((i ? (i + 1) + '. ' : '') + s);
+      if (i) out[i - 1] = out[i - 1].replace(/\s*\(::\)\s*$/, '') + ' ' + (i + 1) + '.(::)';      // the number stands at the double bar, as in the scores
+      out.push(s);
     }
     return c + ' ' + out.join(' ') + (am && !noAmen ? ' A(' + am[1] + ')men.(' + am[2] + ') (::)' : '');
   }
 
-  window.OPChant = {hymn: hymn, strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
+  // whether a score with every strophe has just the strophes of the page (the Hours do not always say them all: Olívæ binæ is said at Lauds)
+  function same(g, words, count) {
+    var c = /\([cf]b?[1-4]\)/.exec(g), F = g.slice(c ? c.index : 0).split(/\s(?:<i>)?(?:[2-9]|1\d)\.(?:<\/i>)?(?=[\s(])/).map(function (x) { return key(x.replace(/\([^()]*\)/g, '').replace(/<sp>'?([ao]e)<\/sp>/g, '$1').replace(/<[^>]*>/g, '')); });
+    if (count) return F.length === words.length;
+    return F.length === words.length && words.every(function (w, i) { return key(String(w).replace(/<[^>]*>/g, ' ')).slice(0, 12) === F[i].slice(0, 12); });
+  }
+  window.OPChant = {hymn: hymn, same: same, first: first, strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
 })();

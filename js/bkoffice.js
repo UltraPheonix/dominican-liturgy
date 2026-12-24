@@ -242,7 +242,7 @@
       }
       if (g && !NOCH && (gabc[g.file] || g.gabc)) {
         var src = g.gabc || (k.A.splitGabc ? k.A.splitGabc(gabc[g.file]).body : gabc[g.file]);
-        if (g.words && window.OPPsalm) src = OPChant.hymn(src, g.words, g.own, g.noAmen) || src;      // Te lucis: the strophes of the day, to the day's tune
+        if (g.words && window.OPPsalm && !(g.whole && OPChant.same(src, g.words))) src = OPChant.hymn(src, g.words, g.own, g.noAmen) || src;      // Te lucis: the strophes of the day, to the day's tune
         if (g.kind === 'an') src = antOnly(src, la.slice(g.s, Math.max(g.e, g.s + 1)).join(' '));
         if (window.OPChant && OPChant.prepare) src = OPChant.prepare(src, g.tp);
         if (g.kind === 'an') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; }

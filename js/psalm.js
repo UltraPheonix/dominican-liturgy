@@ -59,13 +59,15 @@
   // two vowels, one syllable: ae, oe, au; not where the second has the accent (Ra-pha-é-lem, Jo-é-lis, co-ér-ceat), nor in names in
   // -aus, -aum (Ca-phár-na-um, Ni-co-lá-um; so the chants) and Saul (Sa-ul). eu in seu, heu and in Greek words: Eu-ge (so the
   // Order's antiphon), Eu-sé-bi-us, Deu-te-ro-nó-mi-um, pseu-do-; not e-úm-dem, e-ún-tes, De-us. ay in Ray-mún-dus (Triduum 1927 p. 104)
+  // a and e, o and e each their own syllable, written without the two dots: Is-ra-el, Mí-cha-el, Ni-co-lá-e, á-er, Sí-lo-e, in-tro-e-ún-tes (the diphthong is æ, œ in the books)
+  var APART = /^(israel|michael|raphael|misael|ismael|nathanael|maviael|mathusael|azael|asael|jezrael|joel|ioel|noe$|siloe|gelboe|chosroe|aloe|zoe$|chloe|antinoe|poet|aer($|is$|e$|a$|em$|i|e[uoa])|introe|coe(unt|ge|gi|rc|me|mi|xi|xt))|(nicola|cesla|stanisla|ladisla|wencesla)e$/;
   function one(w, i, nth) {
     if (/[áéíóúý]/i.test(w.charAt(i))) return false;
     var v = base(w.charAt(i - 1)) + base(w.charAt(i)), k = w.normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase();
     if (v === 'au') return !(nth > 1 && /au[sm]$/.test(k) && i >= w.replace(/[^A-Za-zÀ-ÿæœǽÆŒǼ]+$/, '').length - 2) && k !== 'saul';
     if (v === 'eu') return /^([hsnc]eu|eu([^aeiouymn]|n[ui])|deute|pseu|seleu|[a-z]*leuth)/.test(k) && /^([hsnc]eu$|eu|deu|pseu|seleu|[a-z]*leuth)/.test(k) && k.indexOf('eu') === w.slice(0, i - 1).replace(/[^A-Za-zÀ-ÿ]/g, '').length;
     if (v === 'ay') return /^raym/.test(k);
-    return v === 'ae' || v === 'oe';
+    return (v === 'ae' || v === 'oe') && !APART.test(k);
   }
   // split a word (letters, possibly with punctuation around) into syllables
   function syllabify(w) {
