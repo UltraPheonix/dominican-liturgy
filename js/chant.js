@@ -464,6 +464,7 @@
 
   // the whole hymn: the page's strophes, one after another, to the notes of the score's first strophe, and its Amen; null if one does not fit
   function first(g) { var cut = g.search(/\s(?:<i>)?2\.(?:<\/i>)?(?=[\s(])/); return cut > 0 ? g.slice(0, cut) : g; }      // the first strophe of a score that has them all
+  function amen(g) { return /A\(([^()]*)\)\s*men\.?\(([^()]*)\)[^A]*$/.test(g); }
   function hymn(g, words, own, noAmen) {
     var c = (/\([cf]b?[1-4]\)/.exec(g) || ['(c4)'])[0], one = first(g), out = [],
         am = /A\(([^()]*)\)\s*men\.?\(([^()]*)\)[^A]*$/.exec(g);
@@ -489,5 +490,5 @@ var done = last !== l + 'x', at = new RegExp('[' + l + l.toUpperCase() + ']');
     if (count) return F.length === words.length;
     return F.length === words.length && words.every(function (w, i) { return key(String(w).replace(/<[^>]*>/g, ' ')).slice(0, 12) === F[i].slice(0, 12); });
   }
-  window.OPChant = {hymn: hymn, same: same, first: first, strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
+  window.OPChant = {hymn: hymn, amen: amen, same: same, first: first, strophe: strophe, score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
 })();

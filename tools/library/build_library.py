@@ -146,6 +146,11 @@ for cid, md, pg, w in (('J1-807-1', '1', 't. I, p. *74', 'on Totum Duplex feasts
     f = 'data/chant/op/%s.gabc' % cid
     en = 'Him whom earth, and sea, and sky worship, adore and proclaim, who ruleth the threefold frame of things, the cloister of Mary beareth.' if cid.startswith('J2-693') else HYEN['ave'] if cid == 'J2-690-1' else HYEN['smd'] if cid == 'J1-790-1' else HYEN['istd']
     if 'o' + cid not in {x[0] for x in out}: add('o' + cid, lyrics(f), 'Hymnus', md, 'Antiphonarium O.P. (1862), ' + pg, '', f, [['_page', 'office.html']], en, 'One strophe, for its melody: ' + w + '.')
+# the other tunes of the hymns, each once with its first strophe, by the rule of the day (hymntones09.py, hymntones54.js) and at Compline (telucis09.py, js/office.js)
+HYT = json.load(open('tools/library/hymn_tunes.json', encoding='utf-8'))
+for cid, (md, src, w, en) in HYT.items():
+    f = 'data/chant/op/%s.gabc' % cid
+    if 'o' + cid not in {x[0] for x in out}: add('o' + cid, lyrics(f), 'Hymnus', md, src, '', f, [['_page', 'office.html']], en, 'One strophe, for its melody: the tune ' + w + '.' if 'telucis' not in cid else 'At Compline ' + w + '.')
 # the hymn of Matins at Christmas in the Matutinum of 1936 (the 1862 book's own reading of it is tied to the words: J1-199-1)
 add('oM36-hy-nat', lyrics('data/chant/op/M36-hy-nat.gabc'), 'Hymnus', '1', 'Matutinum O.P. (1936), pp. 25-26', '', 'data/chant/op/M36-hy-nat.gabc', [['_page', 'office.html']], 'O Christ, Redeemer of all, only Son of the Father, alone born of the Father ineffably before all beginning.', 'At Matins of Christmas. The Antiphonary of 1862 has a flat at “Solus”.')
 VCEN = ' '.join(l['en'] for l in [q for q in json.load(open('data/rites/habit.json', encoding='utf-8'))['editions']['1930']['parts'] if q['id'] == 'ves'][0]['lines'] if l.get('hy')).replace(' / ', ' ')

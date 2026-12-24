@@ -272,7 +272,7 @@
     main.className = 'lib-page lbx';
     document.title = 'Dominican Rite — Chant library';
     // the way back to the library's page (in a list), and the library's language
-    R.back = el('a', {href: '#', class: 'lbx-back lbx-home-a', text: '‹ Chant library'});
+    R.back = el('a', {href: '#', class: 'lbx-back lbx-home-a', text: '‹ Chants'});
     R.back.addEventListener('click', function (e) { e.preventDefault(); R.q.value = ''; R.x.hidden = true; go({q: ''}); });
     main.appendChild(R.top = el('div', {class: 'lbx-crow lbx-top'}, [el('nav', {class: 'lbx-crumbs', 'aria-label': 'Back'}, [R.back]), langSeg()]));
     main.appendChild(el('header', {class: 'lbx-head'}, [R.h1 = el('h1', {text: 'Chant library'}), R.sub = el('p', {class: 'lbx-lede', 'aria-live': 'polite'})]));
@@ -505,7 +505,7 @@
     addRecent(c.id);
     main.innerHTML = '';
     main.className = 'lib-page lbx lbx-one lbx-wait';
-    var back = el('a', {href: '#', class: 'lbx-back', text: '‹ Chant library'});
+    var back = el('a', {href: '#', class: 'lbx-back', text: '‹ Chants'});
     back.addEventListener('click', function (e) { e.preventDefault(); toList(); });
     var typeA = V.typeA = el('a', {href: '#type=' + encodeURIComponent(c.type), class: 'lbx-kinda', title: 'All the chants of this kind', text: nice(c.type)});
     typeA.addEventListener('click', function (e) { e.preventDefault(); PLACE = null; history.pushState(null, '', '#type=' + encodeURIComponent(c.type)); draw(); window.scrollTo(0, 0); });
@@ -534,7 +534,7 @@
     var meta = el('dl', {class: 'lbx-facts'});
     var row = function (k, v) { if (v) meta.appendChild(el('div', null, [el('dt', {text: k}), el('dd', null, [v])])); };
     if (c.author) row('Author', c.author);
-    row('Source', c.src);
+    row('Source', String(c.src || '').replace(/\b(pp?|t)\. /g, '$1.\u00a0'));
     if (c.note) row('Note', c.note);
     if (c.gb) row('GregoBase', el('a', {href: 'https://gregobase.selapa.net/chant.php?id=' + c.gb, target: '_blank', rel: 'noopener', text: 'No. ' + c.gb + ' ›'}));
     var uses = c.uses.filter(function (u) { return u[0] !== '_page'; }), pg = c.uses.filter(function (u) { return u[0] === '_page'; })[0];

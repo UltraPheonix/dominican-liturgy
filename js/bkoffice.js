@@ -242,10 +242,19 @@
       }
       if (g && !NOCH && (gabc[g.file] || g.gabc)) {
         var src = g.gabc || (k.A.splitGabc ? k.A.splitGabc(gabc[g.file]).body : gabc[g.file]);
-        if (g.words && window.OPPsalm && !(g.whole && OPChant.same(src, g.words))) src = OPChant.hymn(src, g.words, g.own, g.noAmen) || src;      // Te lucis: the strophes of the day, to the day's tune
+        if (g.words && window.OPPsalm && !(g.whole && OPChant.same(src, g.words))) {      // the strophes of the day, to the day's tune
+          var hs = OPChant.hymn(src, g.words, g.own, g.noAmen);
+          if (!hs && g.ends && !(g.whole && OPChant.same(src, g.words, true))) {      // a strophe whose syllables do not fit the notes stays in letters, with those after it; never the words of another hymn
+            for (var fit = 0; fit < g.words.length && OPChant.hymn(src, g.words.slice(0, fit + 1), g.own, true); ) fit++;
+            if (!fit) { at[i] = null; continue; }
+            hs = OPChant.hymn(src, g.words.slice(0, fit), g.own, true); g.e = g.ends[fit - 1]; g.amen = false;
+          }
+          src = hs || src;
+        }
         if (g.kind === 'an') src = antOnly(src, la.slice(g.s, Math.max(g.e, g.s + 1)).join(' '));
         if (window.OPChant && OPChant.prepare) src = OPChant.prepare(src, g.tp);
         if (g.kind === 'an') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; }
+        if (g.amen && OPChant.amen && !OPChant.amen(src)) g.e--;      // the score has no Amen: it stays in letters
         if (reused(k, 'c:' + book + ':' + src, la.slice(g.s, Math.max(g.e, g.s + 1)), 350)) { i = g.e; continue; }
         k.gabc(src, {dropCap: g.kind !== 'rb' && g.kind !== 'ben' && g.kind !== 'ln', mel: g.kind !== 'ben' && g.kind !== 'ln'});
         if (g.roman) k.rubric('Roman melody (Antiphonale Romanum, 1912): the Dominican one is not yet transcribed here.', {left: true});
