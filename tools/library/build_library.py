@@ -164,7 +164,7 @@ def first_line(f):
     for t, n in re.findall(r'([^()]*)\(([^)]*)\)', b):
         t = re.sub(r'<[^>]+>', '', t)
         if re.match(r'^[cf]b?\d$', n.strip()): continue
-        if t.strip() and re.search(r'[A-Za-zÀ-ÿ]', t): cur += (' ' if t[:1].isspace() and cur else '') + t.strip()
+        if t.strip() and re.search(r'[A-Za-zÀ-ÿǽœŒǼ]', t): cur += (' ' if t[:1].isspace() and cur else '') + t.strip()
         elif re.match(r'^(;\d?|:|::)$', n.strip()) and len(cur.split()) >= 4: break
     return re.sub(r'^\d+\.\s*', '', cur).strip().rstrip(',;:.')
 # an antiphon and a canticle verse that the Office files call hymns
