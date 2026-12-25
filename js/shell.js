@@ -777,14 +777,12 @@
     function build() {
       var head = d.querySelector('#bld.bv .bv-head'), books = head && head.querySelector('.bv-books');
       if (!head || !books || head.querySelector('.ph-bkg')) return !!(head && head.querySelector('.ph-bkg'));
-      // the day: a calendar leaf beside the feast
-      var line = head.querySelector('.bv-dayline'), leaf = el('div', {class: 'ph-leaf', 'aria-hidden': 'true'}, [
-        el('span', {class: 'ph-leaf-m'}), el('span', {class: 'ph-leaf-n'}), el('span', {class: 'ph-leaf-w'})]);
-      var card = el('div', {class: 'ph-bkday'}, [leaf]);
+      // the day and its Mass, one card: a tap on it opens the list of the Masses (25 Dec 2026: the date stood twice and the title
+      // twice, in three boxes one under the other)
+      var line = head.querySelector('.bv-dayline'), card = el('div', {class: 'ph-bkday'});
       if (line) { line.parentNode.insertBefore(card, line); card.appendChild(line); }
-      // the Mass: a labelled row
       var sel = head.querySelector('.bv-sel');
-      if (sel) { var row = el('label', {class: 'ph-bkmass'}, [el('span', {class: 'ph-bkmass-k', text: 'Mass'})]); sel.parentNode.insertBefore(row, sel); row.appendChild(sel); }
+      if (sel) { var row = el('label', {class: 'ph-bkmass'}, [el('span', {class: 'ph-bkmass-k', text: 'Mass'})]); card.appendChild(row); row.appendChild(sel); }
       // the books
       var grid = el('div', {class: 'ph-bkg', role: 'group', 'aria-label': 'Booklet'});
       [].forEach.call(books.querySelectorAll('.bld-tab'), function (t) {
@@ -804,15 +802,12 @@
           c.classList.toggle('on', t.getAttribute('aria-selected') === 'true'); c.setAttribute('aria-pressed', t.getAttribute('aria-selected') === 'true' ? 'true' : 'false');
           c.disabled = t.disabled;
         });
-        // the leaf: month, day and weekday from the builder's own date line
-        var sp = line && line.querySelector('span'), m = sp && /^(\w+), (\d+) (\w+)/.exec(sp.textContent.trim());
-        function put(e, v) { if (e.textContent !== v) e.textContent = v; }
-        if (m) { put(leaf.children[0], m[3].slice(0, 3)); put(leaf.children[1], m[2]); put(leaf.children[2], m[1].slice(0, 3)); }
+        // the colour of the day
         var dot = line && line.querySelector('.bld-dot'), lc = (dot && dot.style.background) || '#9c1b26';
-        if (leaf.style.getPropertyValue('--lc') !== lc) leaf.style.setProperty('--lc', lc);
+        if (card.style.getPropertyValue('--lc') !== lc) card.style.setProperty('--lc', lc);
       }
       sync();
-      // watch only the builder's own tabs and date line, never the cards and leaf this writes
+      // watch only the builder's own tabs and date line, never the cards this writes
       var mo = new MutationObserver(sync);
       mo.observe(books, {subtree: true, attributes: true, attributeFilter: ['aria-selected', 'disabled']});
       if (line) mo.observe(line, {subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['style']});

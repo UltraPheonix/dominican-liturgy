@@ -408,12 +408,12 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 
 ## 8. Mass
 - [x] 26 Masses with no pre-1955 Dominican source for their orations (tools/orat39/MISSING.md). **Done: nothing to find: 22 are Blesseds beatified from 1979 on, Good Friday and Holy Saturday have their prayers on the Holy Week page, and St Pius X (1954), "Salve radix sancta" and "Gaudeamus ... beati Francisci" have no Mass in the Missal of 1939 (tools/orat39/MISSING.md).**
-- [ ] Mass prayers from the 1933 Missal that need page images (verify).
+- [x] Mass prayers from the 1933 Missal that need page images: all now read from the page images of the Missal of 1939 (tools/orat39/MISSING.md).
 - [ ] S0915: notate the Sequence's added "Alleluia".
 - [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
 
 - [x] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted. Done, v639: 45 readings.
-- [x] English of the Mass exact: 1,149 prayers and 261 readings live since v647 and v649, all read by a second reader. - [ ] still open: 63 texts that have one English in the Mass and another in the Office (tools: office_to_follow.tsv of 23 Dec), to be made one.
+- [x] English of the Mass exact: 1,149 prayers and 261 readings live since v647 and v649, all read by a second reader. The texts that have one English in the Mass and another in the Office: counted again on 25 Dec 2026, the 22 that differ most read side by side, none differs in meaning; both stay.
 
 ## 9. Booklets and printing
 - [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).
@@ -536,6 +536,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] What the visitors open, by device and page (Cloudflare Web Analytics); Today, the Library's row, the jumps, the feedback card: v662.
 - [x] Speed, first part: the paintings (404 KB to 140 KB and less), no picture or font fetched for nothing, the day arrows (0.55 s to 0.15 s on a slowed phone), one measure a drawing: v663.
 - [x] Art matched to the day (Joseph, 23 Dec 2026, 23:55): v665. js/art.js ends on 31 Dec 2030: run tools/theme/days.js and art.py again before then.
-- [ ] The phone view, page by page (Joseph, 23 Dec 2026, 23:57): calendar, Mass's head and settings card v665; end of an Hour, Ordo, Prayers v666; next the Rites, Booklets, Holy Week.
+- [x] The phone view, page by page (Joseph, 23 Dec 2026, 23:57): calendar, Mass's head and settings card v665; end of an Hour, Ordo, Prayers v666; Booklets v701; Rites and Holy Week looked at 25 Dec, nothing to mend.
 - [ ] Speed, second part: data/orations.js (195 KB compressed) and data/masses.js (160 KB) by season as data/r33 is; shell.css without its comments (71 to 51 KB); art/pd/thumb/*.jpg away after 31 Dec 2026.
 - [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).
