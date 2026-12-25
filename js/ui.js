@@ -216,7 +216,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   var TPAGES = [
     {id: 'today', name: 'Today', url: function () { return 'today.html'; }, test: /today\.html$/, steps: [
       [null, 'A quick tour', 'A few short stops: Today, the Mass, the Office, Booklets and the library. Next moves on; Skip tour leaves at any time.', {r: {priest: 'Made for you as a priest: the whole Mass with its rubrics, Practice to prepare, and the priest’s missal to print.', choir: 'Made for you in the choir: the sung propers in order with their chant, and the choir book to print.', pews: 'Made for you in the pews: the Ordinary and the responses to sing, in their notes, and the rest to read in Latin and English.', friar: 'Made for you as a friar: the Mass with the friars’ rubrics, and every Hour of the Office.'}}],
-      ['.ph-now', 'Now, and the Mass', 'The Hour for this time of day comes first, with its button, and the day’s Mass under it. Each opens already set for today.'],
+      ['.ph-now', 'Pray now', 'The Hour for this time of day comes first; then the day’s Mass, the morning or the evening prayers, and the day’s papers: the propers, the Ordo, the booklets.'],
       ['.srch-btn', 'Ask anything', 'Type as you would say it: “next Sunday”, “Vespers tonight”, a feast, a chant or a saint. A tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}]]},
     {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
       ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric, in Latin and English, with its chant. ‹ and › change the day; tap the date for any day.'],
@@ -739,7 +739,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   var rawFetch = window.fetch, warmed = {};
   // the painting that is touched grows into the painting of the next page (Joseph, 25 Dec 2026: "even more beautiful with animations"); without one, the
   // painting of this page turns into that of the next. The other half (pagereveal) stands in each page: tools/theme/covers.py.
-  var PICS = '.ph-wd, .ph-pray, .o-next, .rt-tile, .rt-cvf, .lbx-card, .ph-odp, .td-wd, .ph-book, .td-pic', touched = null;
+  var PICS = '.ph-wd, .pc, .o-next, .rt-tile, .rt-cvf, .lbx-card, .ph-odp, .td-wd, .ph-book, .td-pic', touched = null;
   window.addEventListener('pageswap', function (e) {
     var v = e.viewTransition, t = v && (touched || (window.OPCov && OPCov())), r = t && t.getBoundingClientRect(); if (!t || r.bottom < 0 || r.top > innerHeight) return;
     t.style.viewTransitionName = 'cover'; v.finished.finally(function () { t.style.viewTransitionName = ''; touched = null; });

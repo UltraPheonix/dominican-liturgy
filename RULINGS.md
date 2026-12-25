@@ -241,3 +241,9 @@
 - 22:13 "For the morning and evening prayers change it at midnight and at midday".
 - How 21:53 is carried out: 1909 by § XXXVII (p. lxiij), § XIV n. 4, § XXI n. 10 and the Cæremoniale of 1869, nn. 316-317, 333; 1924 by § XL (no obligation, private recitation "valde commendatur", no day excepted). The leave of n. 317 ("Si qui tamen in supradictis diebus illud dicere ex devotione voluerint, per se submisse illud dicant") stands on the page as a button, only on the days that number names.
 - Endings of the prayers (found in the check of the whole site, no new ruling): "nothing abbreviated" holds outside the Office too. The rule for writing them out is the Breviary's "Modus terminandi Orationes" (1909, p. lxv) and the Missal's tit. XI; what is added is marked [+ ] in the sources.
+
+## 25 Dec 2026, 22:32-22:37 (Joseph): one look
+- 22:32 "I dont like the clear space above the bar at the top and the top of the page, do some real quality control over the entire site, tighten everything up a bit".
+- 22:32 "Do some QC on Holy Week, both the versions, put tenebrae on each day, make sure everything is consistant, do some QC over every section of holy week".
+- 22:34 "QC the UI for everything, I dont like brackets, just keep the text not the brackets, make sure the design language is consistant, especialloy of the rubrics and the text".
+- 22:37 "The today UI looks terrible now with the different types of buttons, please make all the buttons the picture buttons on every device".

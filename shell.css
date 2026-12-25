@@ -1690,12 +1690,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 .ps-frame.wait .ps-wait { opacity: 1; }
 .ps-msg { margin: 18px 0; font-style: italic; color: var(--muted); }
 /* Today: the quick Propers Sheet, a small pill at the end of the day's line */
-.td-ps { display: inline-flex; align-items: center; gap: 4px; margin-left: 10px; padding: 3px 10px 3px 8px; border: 1px solid var(--line); border-radius: 999px;
-  font-family: var(--caps); font-size: 13px; letter-spacing: .08em; color: var(--rubric); text-decoration: none; vertical-align: .08em; transition: border-color .2s, background .2s; }
-.td-ps:hover { border-color: color-mix(in srgb, var(--rubric) 50%, var(--line)); }
-.td-ps:active { transform: scale(.96); }
-.td-ps svg { display: block; }
-@media (max-height: 620px) { .td-ps { padding: 0 8px 0 6px; font-size: 12px; margin-left: 8px; } .td-ps svg { width: 13px; height: 13px; } }
 
 /* ===== App and clean-up (16 Dec 2026) ===== */
 /* the Library row: short names and wrapping on a tablet or computer, so nothing is cut at the edge;
@@ -1729,8 +1723,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .who-pill { align-items: center; }
   nav.jump a { min-height: 44px; display: inline-flex; align-items: center; }
   .td-nn { min-height: 44px; display: flex; align-items: center; }
-  .td-ps { min-height: 36px; position: relative; }
-  .td-ps::after { content: ''; position: absolute; inset: -4px -2px; }
   .rb-g-t { min-height: 44px; display: flex; align-items: center; }
   details.st-tech > summary { min-height: 44px; display: flex; align-items: center; }
   .site-foot a { min-height: 44px; display: inline-flex; align-items: center; }
@@ -1828,7 +1820,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.shell.pg-today .td-title { margin: 0; font-size: 31px; line-height: 1.08; text-align: left; }
   body.shell.pg-today .td-en { margin: 6px 0 0; font-size: 16px; text-align: left; }
   body.shell.pg-today .td-rank { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 6px 8px; margin: 14px 0 0; font-size: 14px; }
-  body.shell.pg-today .td-rank .td-ps { margin-left: auto; }
 
   /* the Hour now, the main button; Next and the Mass as two cards beside each other */
   body.shell.pg-today .td-next, body.shell.pg-today .td-next.has-cont { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; margin: 0; padding: 0;
@@ -1938,7 +1929,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-app .top .nav a { font-family: var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; }
   /* the controls in the app's type */
   body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .tm-chip, body.ph-app .bld-tab, body.ph-app .bv-opt,
-  body.ph-app .td-tile .td-tt, body.ph-app .td-nk, body.ph-app .td-nt, body.ph-app .ph-ht, body.ph-app .td-ps, body.ph-app .td-rank, body.ph-app .lbx-card .n,
+  body.ph-app .td-tile .td-tt, body.ph-app .td-nk, body.ph-app .td-nt, body.ph-app .ph-ht, body.ph-app .td-rank, body.ph-app .lbx-card .n,
   body.ph-app .lbx-yb, body.ph-app .hws-promo-go, body.ph-app .day-d, body.ph-app .hw-dlab, body.ph-app .bv-date-in, body.ph-app .hws-promo-k, body.ph-app .coffee-btn, body.ph-app .ph-foot {
     font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; }
   body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .bld-tab { font-size: 14px; font-weight: 500; }
@@ -1961,8 +1952,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-app.pg-today .td-en { color: rgba(255, 255, 255, .88); }
   body.ph-app.pg-today .td-rank { color: rgba(255, 255, 255, .86); font-size: 13px; }
   body.ph-app.pg-today .td-rank .td-dot { box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }
-  body.ph-app.pg-today .td-rank .td-ps { color: #fff; border: 1px solid rgba(255, 255, 255, .4); background: rgba(255, 255, 255, .16);
-    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-size: 13px; font-weight: 500; }
   body.ph-app.pg-today .td-support .coffee-btn { font-size: 14px; font-weight: 500; }
   /* no web footer on a phone; Today's one line in its place */
   body.ph-app .site-foot { display: none; }
@@ -2235,25 +2224,11 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
     background: var(--paper); box-shadow: 0 -10px 30px rgba(20, 10, 4, .18); }
   html body.ph-app.pg-today .ph-day::before { content: ""; position: absolute; top: 9px; left: 50%; width: 38px; height: 5px; margin-left: -19px; border-radius: 3px; background: var(--line); }
   .ph-now { position: relative; padding: 4px 2px 0; }
-  .ph-now-k { display: flex; align-items: center; gap: 8px; margin: 0; font: 600 12px/1.2 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--rubric); }
   .ph-live { width: 8px; height: 8px; border-radius: 50%; background: var(--rubric); box-shadow: 0 0 0 0 color-mix(in srgb, var(--rubric) 50%, transparent); animation: phLive 2.2s ease-out infinite; }
   @keyframes phLive { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--rubric) 45%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
-  .ph-now-t { margin: 6px 0 0; font: 500 44px/1.02 var(--serif); letter-spacing: -.01em; color: var(--ink); }
-  .ph-now-la { margin: 4px 0 0; font: italic 17px/1.3 var(--serif); color: var(--muted); }
-  html body.ph-app .ph-pray { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 18px 0 0; min-height: 54px; border-radius: 16px;
-    background: #9c1b26; color: #fff; text-decoration: none; font: 600 17px/1 var(--ui); letter-spacing: -.01em; box-shadow: 0 8px 20px rgba(156, 27, 38, .28); }
-  html body.ph-app .ph-pray::after { content: "›"; font-size: 24px; line-height: 1; margin-top: -2px; opacity: .8; }
-  .ph-pray:active { transform: scale(.98); }
-  html body.ph-app .ph-cont { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 10px; margin: 12px 0 0; padding: 12px 14px; border-radius: 14px;
-    background: var(--soft); color: var(--ink); text-decoration: none; font-family: var(--ui); }
-  .ph-cont-k { font: 600 11.5px/1.2 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
-  .ph-cont-t { font: 500 15px/1.25 var(--ui); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .ph-cont-bar { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: var(--line); position: relative; overflow: hidden; }
-  .ph-cont-bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--pct, 0%); background: var(--rubric); }
   /* the day: a timeline */
   .ph-dhead { display: flex; align-items: baseline; justify-content: space-between; margin: 26px 2px 6px; }
   html body.ph-app .ph-dhead .ph-h { margin: 0; }
-  html body.ph-app a.ph-ordo { font: 500 15px/1 var(--ui); color: var(--rubric); text-decoration: none; padding: 10px 0 10px 12px; }
   .ph-tl { list-style: none; margin: 0; padding: 0; }
   .ph-ti { position: relative; display: grid; grid-template-columns: 26px 1fr; }
   .ph-ti::before { content: ""; position: absolute; left: 12px; top: 0; bottom: 0; width: 2px; background: var(--line); }
@@ -2689,12 +2664,8 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today.ph-themed .ph-day { background: hsl(var(--th-h) 20% 9% / .72) !important; -webkit-backdrop-filter: blur(22px) saturate(1.2);
     backdrop-filter: blur(22px) saturate(1.2); box-shadow: 0 -1px 0 rgba(255, 255, 255, .09), 0 -16px 40px rgba(0, 0, 0, .35) !important; }
   html body.ph-themed .ph-day::before { background: rgba(255, 255, 255, .25) !important; }
-  html body.ph-themed .ph-now-k { color: var(--th-acc) !important; }
   html body.ph-themed .ph-live { background: var(--th-acc) !important; }
-  html body.ph-app.pg-today.ph-themed .ph-pray { background: linear-gradient(180deg, hsl(var(--th-h) var(--th-s) 68%), hsl(var(--th-h) var(--th-s) 56%)) !important;
-    color: var(--th-on) !important; box-shadow: 0 10px 28px hsl(var(--th-h) var(--th-s) 40% / .45) !important; }
-  html body.ph-themed .ph-h, html body.ph-themed .ph-dhead a, html body.ph-themed a.ph-ordo { color: var(--ink); }
-  html body.ph-themed a.ph-ordo { color: var(--th-acc) !important; }
+  html body.ph-themed .ph-h, html body.ph-themed .ph-dhead a{ color: var(--ink); }
   html body.ph-app.pg-today.ph-themed .ph-ti.now .ph-tn { background: hsl(var(--th-h) var(--th-s) 60% / .16) !important;
     box-shadow: inset 0 0 0 1px hsl(var(--th-h) var(--th-s) 66% / .5) !important; }
   html body.ph-themed .ph-ti.now .ph-tnm, html body.ph-themed .ph-ti.now .ph-tw { color: var(--th-acc) !important; }
@@ -2724,7 +2695,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 
 /* phone-only pieces kept out of larger screens (built by js/shell.js; each is shown inside the phone's own rules) */
 @media not screen and (max-width: 767px) {
-  .ph-day, .ph-week, .ph-bkmass-k, .ph-cap, .ph-cont, .ph-toc, .ph-toc-scrim, .ph-h, .ph-dhead, a.ph-ordo, .ph-thcap { display: none !important; }
+  .ph-day, .ph-week, .ph-bkmass-k, .ph-cap, .ph-toc, .ph-toc-scrim, .ph-h, .ph-dhead, .ph-thcap { display: none !important; }
   .ph-bkmass { display: contents; }
 }
 
@@ -2775,7 +2746,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, .04) 36%,
     hsl(var(--th-h) 20% 8% / .62) 58%, hsl(var(--th-h) 20% 8% / .9) 80%, hsl(var(--th-h) 20% 8% / .55) 100%) !important; }
   html body.ph-app.pg-today.ph-themed .ph-now { padding-top: 0; }
-  html body.ph-app.pg-today.ph-themed .ph-now-k::before { content: ""; display: block; width: 26px; height: 2px; margin: 0 6px 0 0; border-radius: 1px; background: var(--th-acc); }
   /* the opening */
   @keyframes thSettle { from { opacity: 0; transform: scale(1.16); } to { opacity: 1; transform: scale(1.02); } }
   @keyframes thRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -2785,10 +2755,9 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today.ph-themed #tdEn { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .65s both; }
   html body.ph-app.pg-today.ph-themed .td-rank { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .75s both; }
   html body.ph-app.pg-today.ph-themed .ph-now { animation: thRise .9s cubic-bezier(.2, .8, .2, 1) .9s both; }
-  html body.ph-app.pg-today.ph-themed .ph-pray { animation: thRise .9s cubic-bezier(.2, .8, .2, 1) 1.02s both; }
 }
 @media (prefers-reduced-motion: reduce) { html body.ph-themed .td-date, html body.ph-themed .td-title, html body.ph-themed #tdEn, html body.ph-themed .td-rank,
-  html body.ph-themed .ph-now, html body.ph-themed .ph-pray { animation: none !important; } }
+  html body.ph-themed .ph-now{ animation: none !important; } }
 @media screen and (max-width: 767px) {
   /* no edge where the painting ends: it fades into its own blurred light below */
   html body.ph-app.pg-today.ph-themed .td-day::before { -webkit-mask: linear-gradient(180deg, #000 62%, transparent 100%) !important; mask: linear-gradient(180deg, #000 62%, transparent 100%) !important; }
@@ -3224,17 +3193,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media screen and (max-width: 767px) {
   /* the way to the day's Mass under the Hour on Today (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing"):
      a quiet second button under Pray, the day's Mass named on it */
-  html body.ph-app .ph-mass { display: flex; align-items: center; gap: 10px; margin: 10px 0 0; min-height: 50px; padding: 0 16px; border-radius: 16px;
-    border: 1px solid color-mix(in srgb, currentColor 22%, transparent); background: color-mix(in srgb, var(--paper, #fff) 55%, transparent);
-    color: var(--ink); text-decoration: none; font: 600 16px/1.15 var(--ui); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-  html body.ph-app .ph-mass::after { content: "›"; margin-left: auto; font-size: 22px; line-height: 1; opacity: .6; }
-  html body.ph-app .ph-mass-i { display: inline-flex; color: #9c1b26; flex: none; }
-  html[data-theme=dark] body.ph-app .ph-mass-i { color: #e9868c; }
-  html body.ph-app .ph-mass-l { flex: none; }
-  html body.ph-app .ph-mass-n { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: italic 400 16px/1.2 var(--serif, serif); opacity: .75; }
-  html body.ph-app.ph-themed .ph-mass { border-color: rgba(255, 255, 255, .28); background: rgba(20, 10, 4, .28); color: #fff; }
-  html body.ph-app.ph-themed .ph-mass-i { color: hsl(var(--th-h) var(--th-s) 72%); }
-  .ph-mass:active { transform: scale(.98); }
 }
 @media screen and (max-width: 767px) {
   /* the propers page (index.html?p): Latin and English, no Ordinary; the Kyriale line is not for it */
@@ -3283,19 +3241,6 @@ html body .tour-row .tour-skip[hidden] { display: none; }
 }
 @media screen and (max-width: 767px) {
   /* Pray and The Mass as a matched pair: icon, words, arrow (Joe, 17 Dec: "the pray sext button looks a little weird") */
-  html body.ph-app .ph-pray { justify-content: flex-start; gap: 12px; padding: 0 10px 0 18px; min-height: 56px; border-radius: 18px; font-size: 17.5px; }
-  html body.ph-app .ph-pray-i { display: inline-flex; flex: none; opacity: .9; }
-  html body.ph-app .ph-pray-l { flex: 1; min-width: 0; }
-  html body.ph-app .ph-pray::after { content: "›"; display: grid; place-items: center; flex: none; width: 36px; height: 36px; margin: 0; border-radius: 50%;
-    font-size: 22px; line-height: 1; padding-bottom: 2px; box-sizing: border-box; opacity: 1; background: rgba(255, 255, 255, .18); }
-  html body.ph-app.pg-today.ph-themed .ph-pray { background: linear-gradient(180deg, hsl(var(--th-h) var(--th-s) 74%) 0, hsl(var(--th-h) var(--th-s) 60%) 100%) !important;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), 0 10px 26px hsl(var(--th-h) var(--th-s) 30% / .45) !important; }
-  html body.ph-app.pg-today.ph-themed .ph-pray::after { background: rgba(40, 20, 0, .14); }
-  html body.ph-app .ph-mass { min-height: 56px; border-radius: 18px; padding: 0 10px 0 18px; gap: 12px; }
-  html body.ph-app .ph-mass-i { width: 18px; justify-content: center; }
-  html body.ph-app .ph-mass::after { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; padding-bottom: 2px; box-sizing: border-box;
-    font-size: 22px; opacity: 1; background: rgba(255, 255, 255, .08); }
-  html body.ph-app .ph-mass-n { flex: 1; }
 }
 @media screen and (max-width: 767px) {
   /* booklet bottom bar: summary on one line above a full-width button, so nothing is squeezed into three lines */
@@ -3312,13 +3257,6 @@ html body .tour-row .tour-skip[hidden] { display: none; }
 }
 @media screen and (max-width: 767px) {
   /* Pray: dark glass with a fine gold rule, not a flat gold slab (Joe, 17 Dec: "it looks kinda cartoony") */
-  html body.ph-app.pg-today.ph-themed .ph-pray {
-    background: linear-gradient(180deg, rgba(255, 248, 230, .13), rgba(255, 248, 230, .05)) !important;
-    -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2);
-    color: #fbf6ea !important; font-weight: 600;
-    box-shadow: inset 0 0 0 1px hsl(var(--th-h) var(--th-s) 70% / .7), inset 0 1px 0 rgba(255, 255, 255, .18), 0 12px 30px rgba(0, 0, 0, .35) !important; }
-  html body.ph-app.pg-today.ph-themed .ph-pray-i { color: hsl(var(--th-h) var(--th-s) 74%); opacity: 1; }
-  html body.ph-app.pg-today.ph-themed .ph-pray::after { background: hsl(var(--th-h) var(--th-s) 70%); color: #1d160c; }
 }
 /* Laptop clean-up (Joe, 17 Dec 2026: "i like the general design lanuage but the implemtation is terrible ... make the UI less messy").
    One calm frame on every page: a plain dark rail, plain paper behind the text, the day's painting only in Today's hero,
@@ -3662,25 +3600,15 @@ html.wait body > .content * { visibility: hidden !important; }
 body.shell.pg-today .td-support.td-foot { max-width: 720px; border-top: 0; padding-top: 0; }
 body.shell.pg-today .td-support.td-foot p { display: block; max-width: 62ch; margin: 12px auto 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
 body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important; }
-.td-ps2 { display: none; }
 @media screen and (min-width: 768px) {
-  .td-rank { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .td-rank .td-ps, .td-rank .td-ps2 { display: inline-flex; margin-left: 0; } .td-rank .td-ps:first-of-type { margin-left: 8px; }
+  .td-rank { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   /* the head of the day: the day and its two ways in at the left, the whole day in order at the right (the phone's own list) */
   html.th-day body.shell.pg-today .td-top { display: grid; grid-template-columns: minmax(0, 1fr) 310px; column-gap: 48px; row-gap: 0; align-content: center; align-items: start; min-height: min(52vh, 470px); padding: 0 4px 0 !important; }
   html.th-day body.shell.pg-today .td-top .td-day { grid-column: 1; align-self: end; }
   html.th-day body.shell.pg-today .ph-day { display: contents !important; }
-  html.th-day body.shell.pg-today :is(.ph-now-k, .ph-now-t, .ph-now-la, .ph-dhead, .ph-ves, .ph-mass-n, .ph-cont-bar, .ph-node, .ph-tnm small) { display: none; }
+  html.th-day body.shell.pg-today :is( .ph-dhead, .ph-ves, .ph-node, .ph-tnm small) { display: none; }
   html.th-day body.shell.pg-today .ph-now { grid-column: 1; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-  html.th-day body.shell.pg-today .ph-now a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px 0 18px; border-radius: 14px; box-sizing: border-box; font: 600 16px/1 var(--ui); text-decoration: none;
-    color: #fff; border: 1px solid rgba(255, 255, 255, .3); background: hsl(var(--th-h) 22% 9% / .45); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: background .15s ease, border-color .15s ease; }
-  html.th-day body.shell.pg-today .ph-now a:hover { border-color: rgba(255, 255, 255, .55); }
-  html.th-day body.shell.pg-today .ph-now a.ph-mass { order: -1; color: var(--th-on); border-color: transparent; background: hsl(var(--th-h) var(--th-s) 70%); }
-  html.th-day body.shell.pg-today .ph-now a.ph-mass:hover { background: hsl(var(--th-h) var(--th-s) 76%); }
-  html.th-day body.shell.pg-today .ph-now a > span:first-child { display: inline-flex; }
-  html.th-day body.shell.pg-today .ph-cont { grid-column: 1; display: inline-flex !important; justify-self: start; gap: 8px; margin: 16px 0 0; padding: 4px 0; color: var(--muted); font: 500 14px/1.3 var(--ui); text-decoration: none; }
-  html.th-day body.shell.pg-today .ph-cont:hover { color: var(--ink); }
-  html.th-day body.shell.pg-today .ph-cont-k { color: var(--th-acc); }
-  html.th-day body.shell.pg-today .ph-tl { grid-column: 2; grid-row: 1 / span 4; align-self: center; margin: 0; padding: 8px; list-style: none; border-radius: 20px; background: hsl(var(--th-h) 22% 8% / .78); border: 1px solid hsl(var(--th-h) var(--th-s) 62% / .24);
+  html.th-day body.shell.pg-today .ph-tl { grid-column: 2; grid-row: 2; align-self: start; margin: 22px 0 0; padding: 8px; list-style: none; border-radius: 20px; background: hsl(var(--th-h) 22% 8% / .78); border: 1px solid hsl(var(--th-h) var(--th-s) 62% / .24);
     -webkit-backdrop-filter: blur(18px) saturate(1.1); backdrop-filter: blur(18px) saturate(1.1); }
   html.th-day body.shell.pg-today .ph-tn { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 12px; color: var(--ink); text-decoration: none; transition: background .15s ease; }
   html.th-day body.shell.pg-today .ph-tn:hover { background: rgba(255, 255, 255, .08); }
@@ -3694,8 +3622,6 @@ body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important
   html.th-day body.shell.pg-today .ph-book { height: 190px; } html.th-day body.shell.pg-today .ph-bt { left: 12px; right: 10px; font-size: 17px; }
   html.th-day body.shell.pg-today .ph-week { margin-top: -8px; }
   html.th-day body.shell.pg-today .content::after { background: linear-gradient(90deg, hsl(var(--th-h) 24% 6% / .86) 0%, hsl(var(--th-h) 24% 6% / .5) 50%, hsl(var(--th-h) 24% 6% / .15) 100%), linear-gradient(0deg, hsl(var(--th-h) 22% 7%) 0%, hsl(var(--th-h) 22% 7% / .6) 42%, transparent 78%); }
-  html.th-day body.shell.pg-today .td-rank a.td-ps { font: 500 13px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; min-height: 30px; padding: 0 12px; color: var(--ink) !important; border-color: rgba(255, 255, 255, .22); background: hsl(var(--th-h) 22% 9% / .4); }
-  html.th-day body.shell.pg-today .td-rank a.td-ps:hover { border-color: rgba(255, 255, 255, .5); }
   html.th-day body.shell.pg-today .td-support.td-foot { margin-top: 56px; }
   body.shell.pg-today .td-support.td-foot { max-width: 860px; }
 }
@@ -3956,15 +3882,12 @@ html[data-theme="dark"] body.shell .rt-steps a.on { background: #9c1b26 !importa
   #office .o-ab > summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid var(--rubric); border-width: 0 1.8px 1.8px 0; transform: rotate(45deg); transition: transform .3s; } #office .o-ab[open] > summary::after { margin-top: 3px; transform: rotate(-135deg); }
   #office .o-ab .o-ab-p { margin: 0 0 10px; } #office .o-ab h4 { margin: 14px 0 4px; font: 600 13.5px/1.4 var(--ui); color: var(--ink); } #office .o-ab dl { margin: 0; } #office .o-ab dl > div { display: grid; grid-template-columns: minmax(7em, 13em) 1fr; gap: 2px 16px; padding: 7px 0; border-top: 1px solid var(--line); } #office .o-ab dt { color: var(--ink); } #office .o-ab dd { margin: 0; }
   /* the way into the Hour, on Today: its sky */
-  html body.ph-app.pg-today.ph-themed .ph-pray.ph-psky { position: relative; min-height: 104px; align-items: flex-end; padding: 16px 18px; overflow: hidden; border-radius: 22px; isolation: isolate; background: linear-gradient(180deg, rgba(8, 9, 14, 0) 20%, rgba(8, 9, 14, .55) 100%), var(--sky) center var(--sp, 46%) / cover no-repeat !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  html body.ph-app.pg-today.ph-themed .ph-pray.ph-psky .ph-pray-l { font: 600 19px/1.2 var(--ui); text-shadow: 0 1px 10px rgba(0, 0, 0, .55); } html body.ph-app.pg-today.ph-themed .ph-pray.ph-psky .ph-pray-i { display: none; }
   /* a picture under the hand comes a little nearer, slowly */
   @media (hover: hover) { body.ph-library main.lbx :is(.lbx-card, .lbx-yb) { transition: background-size 1.6s cubic-bezier(.2, .7, .2, 1); } }
 }
 @media screen {   /* the moon on the cards of the night Hours, as it is that night */
   .sk-mini { position: absolute; z-index: -1; left: 58%; top: 34%; width: 62px; height: 62px; margin: -31px 0 0 -31px; pointer-events: none; } .sk-mini > .sk-moon { transform: rotate(var(--turn, 0deg)); }
   .sk-mini::before { content: ""; position: absolute; inset: -90px; border-radius: 50%; opacity: calc(.18 + .82 * var(--lit, 1)); background: radial-gradient(closest-side, rgba(214, 224, 255, .5) 0, rgba(196, 209, 255, .24) 34%, rgba(170, 186, 250, .08) 64%, transparent 100%); }
-  html body.ph-app .ph-pray.ph-psky .sk-mini { width: 40px; height: 40px; margin: -20px 0 0 -20px; top: 40%; } html body.ph-app .ph-pray.ph-psky .sk-mini::before { inset: -56px; }
   .st-tabs { display: inline-flex !important; gap: 2px; padding: 3px; border: 0 !important; border-radius: 11px !important; background: var(--soft); overflow: visible; } .st-tabs .st-tab { min-height: 36px; padding: 0 18px !important; border: 0 !important; border-radius: 9px !important; background: none !important; color: var(--ink) !important; font: 500 14px/1 var(--ui) !important; letter-spacing: 0; box-shadow: none; } .st-tabs .st-tab:is(.on, [aria-pressed="true"]) { background: var(--card, #fff) !important; font-weight: 600 !important; box-shadow: 0 1px 3px rgba(0, 0, 0, .14); }
 }
 @media screen and (max-width: 767px) {
@@ -4067,8 +3990,8 @@ body.pg-today .content:has(> .lightp) { isolation: isolate; } canvas.lightp.ligh
 ::view-transition-old(cover), ::view-transition-new(cover) { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; animation-duration: .42s; animation-timing-function: ease; }
 @media screen and (prefers-reduced-motion: no-preference) {
   /* what is touched gives way a little, and comes back */
-  html:not(.no-anim) :is(.rt-tile, .rt-cvf, .lbx-card, .lbx-yb, .ph-wd, .ph-pray, .ph-book, .o-next, .td-cta a, .ph-odp, .pl-pill, .rt-setbtn) { transition: transform .45s cubic-bezier(.2, .9, .25, 1.15), box-shadow .45s, background-size 1.6s cubic-bezier(.2, .7, .2, 1); }
-  html:not(.no-anim) :is(.rt-tile, .rt-cvf, .lbx-card, .lbx-yb, .ph-wd, .ph-pray, .ph-book, .o-next, .td-cta a, .ph-odp, .pl-pill, .rt-setbtn):active { transform: scale(.968); transition-duration: .09s; }
+  html:not(.no-anim) :is(.rt-tile, .rt-cvf, .lbx-card, .lbx-yb, .ph-wd, .ph-book, .o-next, .td-cta a, .ph-odp, .pl-pill, .rt-setbtn) { transition: transform .45s cubic-bezier(.2, .9, .25, 1.15), box-shadow .45s, background-size 1.6s cubic-bezier(.2, .7, .2, 1); }
+  html:not(.no-anim) :is(.rt-tile, .rt-cvf, .lbx-card, .lbx-yb, .ph-wd, .ph-book, .o-next, .td-cta a, .ph-odp, .pl-pill, .rt-setbtn):active { transform: scale(.968); transition-duration: .09s; }
   /* the pictures come in one after another */
   html:not(.no-anim) .rt-tiles > .rt-gc > .rt-tile, html:not(.no-anim) body.ph-library .lbx-cards > * { animation: lvIn .7s cubic-bezier(.2, .8, .2, 1) both; }
   @keyframes lvIn { from { opacity: 0; translate: 0 18px; } }
@@ -4096,22 +4019,29 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
 .o-soonb { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0 !important; }
 .o-soonb button { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; padding: 10px 16px; min-height: 44px; cursor: pointer; }
 .o-soonb button:first-child { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-@media screen {   /* Today: the morning and the evening prayers, two skies side by side (js/shell.js dailyPair) */
-  .dp { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .dp.am { grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); } .dp.pm { grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); }
-  html body .dp-c { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; min-height: 132px; padding: 14px 15px; border-radius: 22px; text-decoration: none; color: #fff; background: linear-gradient(180deg, rgba(8, 8, 16, 0) 34%, rgba(8, 8, 16, .58) 100%), var(--sky) 50% 62% / cover no-repeat; box-shadow: 0 10px 26px -14px rgba(0, 0, 0, .5); }
-  .dp-c::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16); } .dp-c.on::after { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .34); }
-  .dp-t { display: block; min-width: 0; text-shadow: 0 1px 10px rgba(0, 0, 0, .55); } .dp-t b { display: block; font: 500 21px/1.12 var(--serif); letter-spacing: .003em; } .dp-t small { display: block; margin-top: 5px; font: 400 13px/1.35 var(--ui); color: rgba(255, 255, 255, .9); }
-  .dp-c .sk-mini { left: 66%; top: 32%; width: 34px; height: 34px; margin: -17px 0 0 -17px; } .dp-c .sk-mini::before { inset: -48px; }
-  .dp-c:focus-visible { outline: 3px solid var(--th-acc, var(--rubric)); outline-offset: 3px; }
-  html:not(.no-anim) .dp-c { transition: transform .45s cubic-bezier(.2, .9, .25, 1.15), box-shadow .45s; } html:not(.no-anim) .dp-c:active { transform: scale(.968); transition-duration: .09s; }
-  @media (hover: hover) { html:not(.no-anim) .dp-c:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -16px rgba(0, 0, 0, .6); } }
-  .ph-now .dp { margin: 12px 0 0; } .dp-desk { display: none; }
+@media screen {   /* Today: every button is a picture card of one kind (js/shell.js buttons) */
+  .pc-g { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  html body .pc-g > a.pc { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 4px; box-sizing: border-box; min-width: 0; min-height: 126px; margin: 0; padding: 14px 15px; border: 0; border-radius: 20px; color: #fff; text-align: left; text-decoration: none; background: linear-gradient(180deg, rgba(12, 8, 12, .04) 26%, rgba(12, 8, 12, .72) 100%), var(--pic) var(--pos, 50% 50%) / cover no-repeat; box-shadow: 0 10px 26px -14px rgba(0, 0, 0, .55); }
+  html body .pc-g > a.pc::after { content: ""; position: absolute; inset: 0; width: auto; height: auto; margin: 0; border-radius: inherit; background: none; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .17); }
+  .pc b { max-width: 100%; font: 500 22px/1.1 var(--serif); letter-spacing: .003em; color: #fff; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); } .pc small { max-width: 100%; font: 400 13px/1.35 var(--ui); color: rgba(255, 255, 255, .92); text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+  .pc-1, .pc-c { grid-column: span 6; } .pc-2 { grid-column: span 3; } .pc-3 { grid-column: span 2; } html body .pc-g > a.pc-3 { min-height: 88px; padding: 11px 12px; } .pc-3 b { font-size: 17.5px; } html body .pc-g > a.pc-c { min-height: 76px; } .pc-c b { font-size: 19px; } .pc-2 b { font-size: 20px; letter-spacing: 0; }
+  .pc .sk-mini { left: 74%; top: 34%; width: 38px; height: 38px; margin: -19px 0 0 -19px; } .pc .sk-mini::before { inset: -54px; } .pc-2 .sk-mini { left: 70%; top: 30%; width: 32px; height: 32px; margin: -16px 0 0 -16px; }
+  .pc:focus-visible { outline: 3px solid var(--th-acc, var(--rubric)); outline-offset: 3px; }
+  html:not(.no-anim) .pc { transition: transform .45s cubic-bezier(.2, .9, .25, 1.15), box-shadow .45s; } html:not(.no-anim) .pc:active { transform: scale(.968); transition-duration: .09s; }
+  @media (hover: hover) { html:not(.no-anim) .pc:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -16px rgba(0, 0, 0, .65); } }
 }
-@media screen and (max-width: 767px) { .dp-c:not(.on) .dp-t small { display: none; } html body .dp-mane { background-size: auto, 168%; background-position: 0 0, 12% 98%; } }
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today .td-day, html body.ph-app.pg-today.ph-themed .td-day { min-height: min(60vh, 520px); }
+  html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, rgba(0, 0, 0, .36) 0%, rgba(0, 0, 0, 0) 16%, rgba(0, 0, 0, .06) 28%, hsl(var(--th-h) 20% 8% / .5) 44%, hsl(var(--th-h) 20% 8% / .6) 66%, hsl(var(--th-h) 20% 8% / .34) 84%, hsl(var(--th-h) 20% 8% / 0) 100%) !important; }
+  /* the books of the site: six in a grid, as the buttons above them */
+  html body.ph-app.pg-today .ph-brow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; overflow: visible; } html body.ph-app.pg-today .ph-book { width: auto; height: 128px; border-radius: 20px; } html body.ph-app.pg-today .ph-bt { left: 12px; right: 10px; bottom: 11px; font: 500 17.5px/1.1 var(--serif); }
+}
 @media screen and (min-width: 768px) {
-  body.shell.pg-today .dp-desk { display: block; order: 1; } html.th-day body.shell.pg-today .dp-desk { margin-top: -8px; } html.th-day body.shell.pg-today .dp-desk > .ph-h { display: block !important; }
-  html body .ph-now .dp, html body .ph-now .ph-pray .sk-mini { display: none; }   /* (there the Hour is a plain button: the moon lay on its words) */
-  .dp-desk .dp { gap: 14px; } html body .dp-desk .dp-c { min-height: 178px; padding: 20px 24px; border-radius: 20px; background-image: linear-gradient(180deg, rgba(8, 8, 16, 0) 40%, rgba(8, 8, 16, .55) 100%), var(--skyl); } .dp-desk .dp-t b { font-size: 30px; } .dp-desk .dp-t small { font-size: 14.5px; margin-top: 6px; } .dp-desk .dp-c .sk-mini { left: 74%; top: 34%; width: 52px; height: 52px; margin: -26px 0 0 -26px; } .dp-desk .dp-c .sk-mini::before { inset: -78px; }
+  html.th-day body.shell.pg-today .td-top { min-height: 0; align-content: start; padding: 34px 4px 0 !important; } html.th-day body.shell.pg-today .td-top .td-day { align-self: start; }
+  html.th-day body.shell.pg-today .ph-now { grid-column: 1; display: block; margin-top: 22px; } .pc-g { gap: 12px; } html body .pc-g > a:is(.pc-1, .pc-2) { min-height: 132px; padding: 16px 18px; } html body .pc-g > a.pc-3 { min-height: 84px; padding: 13px 16px; } .pc-1 b, .pc-2 b { font-size: 25px; } .pc-3 b { font-size: 19px; } .pc small { font-size: 13.5px; }
+  .pc .sk-mini { width: 46px; height: 46px; margin: -23px 0 0 -23px; } .pc .sk-mini::before { inset: -70px; }
+  html.th-day body.shell.pg-today .ph-h { margin: 34px 2px 14px; }
+  html.th-day body.shell.pg-today .ph-brow { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
 }
 @media screen {   /* the Little Office on a day it is left out: why, and when it is next said (js/office.js bmvGate) */
   #office .o-gate { max-width: 34em; margin: 8px 0 34px; padding: 24px 24px 22px; border-radius: 20px; background: var(--card, var(--paper)); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); }
@@ -4121,4 +4051,3 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
   #office .o-when { margin: 0 0 20px; font: 400 14.5px/1.5 var(--ui); color: var(--muted); }
 }
 @media print { .o-gate, .o-when { display: none; } }
-

@@ -584,8 +584,8 @@
     d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawHours(); });
     setInterval(drawHours, 60000);
     // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
-    // (24 Dec 2026: in the order in which the visitors open them; seven, as the days of the week above them on a computer)
-    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['booklet.html', 'Booklets', 'aic45507'], ['rubrics.html', 'Rubrics', 'aic81782'], ['psalms.html', 'Psalm tones', 'aic71543'],
+    // (in the order in which the visitors open them; the booklets stand with the day's papers above)
+    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['rubrics.html', 'Rubrics', 'aic81782'], ['psalms.html', 'Psalm tones', 'aic71543'],
       ['prayers.html', 'Prayers of the Priest', 'aic14691'], ['processions.html', 'Processions', 'aic16231'], ['holyweek.html', 'Holy Week', 'aic105719']];
     var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
     var brow = el('div', {class: 'ph-brow'});
@@ -670,17 +670,29 @@
       }, function () { vesMemo[k] = null; });
     }
     var weekEl = el('section', {class: 'ph-week hide-print', 'aria-label': 'This week'});
-    // the Order's morning and evening prayers (Joseph, 25 Dec 2026: "add a button to the main site to pray morning and evening prayers ... Make it look really nice"):
-    // two skies side by side, the dawn and the night, the one whose time it is the wider; the moon of tonight on the second. On a phone under the Mass, on a computer above the week
-    var dpDesk = el('section', {class: 'dp-desk hide-print', 'aria-label': 'Morning and evening prayers'});
-    function dailyPair(n, t) {
-      var am = n.getHours() < 12, A = function (id, sky, nm, sub, on) {
-        return el('a', {class: 'dp-c dp-' + id + (on ? ' on' : ''), href: 'rites.html#' + id, style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + sky + '-s.webp);--skyl:url(' + PD.replace('art/pd/', 'art/sky/') + sky + '.webp)'}, [el('span', {class: 'dp-t'}, [el('b', {text: nm}), el('small', {text: sub})])]);
-      };
-      var w = el('div', {class: 'dp' + (am ? ' am' : ' pm')}, [A('mane', 'Laudes', 'Morning prayers', 'On waking, the Angelus, before study', am), A('vespere', 'Completorium', 'Evening prayers', 'Examination, Te lucis, before sleep', !am)]);
-      var mc = w.lastChild, md = function () { if (window.OPSky && OPSky.mini && !mc.querySelector('.sk-mini')) OPSky.mini(mc, 'Completorium', t); };
-      if (window.OPSky) md(); else { var ms = d.querySelector('script[src="min/sky.js"]') || d.head.appendChild(el('script', {src: 'min/sky.js'})); ms.addEventListener('load', md); }
-      return w;
+    // every button of Today is one kind of picture card (Joseph, 25 Dec 2026, 22:37: "looks terrible now with the different types of buttons, please make all the buttons the picture buttons on every device"):
+    // the Hour now under its sky, the Mass, the morning or the evening prayers (from midnight the morning, from midday the evening: 22:13), then the day's three papers. They stand under the day's name,
+    // on a larger screen beside the list of the day
+    var SKY = PD.replace('art/pd/', 'art/sky/'), SP = {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40};
+    function pc(size, href, pic, pos, name, sub, la) { return el('a', {class: 'pc pc-' + size + ' hide-print', href: href, style: '--pic:url("' + pic + '");--pos:' + pos}, [el('b', {text: name}), sub ? el('small', la ? {text: sub, lang: 'la'} : {text: sub}) : null]); }
+    function moonOn(card, h, t) {
+      var md = function () { if (window.OPSky && OPSky.mini && !card.querySelector('.sk-mini')) OPSky.mini(card, h, t); };
+      if (!/^(Matutinum|Completorium)$/.test(h)) return; if (window.OPSky) { md(); return; }
+      var ms = d.querySelector('script[src="min/sky.js"]') || d.head.appendChild(el('script', {src: 'min/sky.js'})); ms.addEventListener('load', md);
+    }
+    function buttons(o) {
+      var g = el('div', {class: 'pc-g'}), h = HN[o.hn][0], am = o.n.getHours() < 12, big = window.innerWidth > 767 ? '' : '-s';
+      var p = pc(1, 'office.html#' + h + '&d=' + iso(o.t), SKY + h + big + '.webp', '50% ' + SP[h] + '%', 'Pray ' + HN[o.hn][1], LA[o.hn] + ' · ' + HN[o.hn][2]); g.appendChild(p); moonOn(p, h, o.t);
+      if (o.mass) g.appendChild(pc(2, o.mass.href, PD + 'w/cma105928.webp', '50% 63%', o.mass.name, o.mass.la, true));
+      var q = pc(2, 'rites.html#' + (am ? 'mane' : 'vespere'), SKY + (am ? 'Laudes' : 'Completorium') + big + '.webp', '50% 62%', am ? 'Morning prayers' : 'Evening prayers', am ? 'On waking, the Angelus' : 'Examination, Te lucis'); g.appendChild(q); if (!am) moonOn(q, 'Completorium', o.t);
+      if (o.x && !o.x.lack) g.appendChild(pc(3, window.innerWidth > 767 ? 'booklet.html#&d=' + iso(o.t) + '&view=sheet' : 'index.html?p#' + (o.x.key || 'day') + '&d=' + iso(o.t) + '&ordo=low', PD + 'w/met466631.webp', '50% 72%', 'Propers'));
+      g.appendChild(pc(3, 'ordo.html#' + iso(o.t), PD + 'w/aic80906.webp', '50% 34%', 'Daily Ordo'));
+      g.appendChild(pc(3, 'booklet.html#' + (o.x && o.x.key || '') + '&d=' + iso(o.t), PD + 'thumb/aic45507.webp', '50% 22%', 'Booklets'));
+      try {   // where you left off, in the last half day (js/ui.js keeps it)
+        var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null'), m;
+        if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) { m = /office\.html.*#(\w+)/.exec(lp.href); g.appendChild(pc('c', lp.href, m && SP[m[1]] ? SKY + m[1] + big + '.webp' : PD + 'w/' + (window.OPDayPicture ? OPDayPicture(o.t) : 'aic45507') + '.webp', '50% 40%', 'Continue', lp.label)); }
+      } catch (e) {}
+      return g;
     }
     var drawnDay = '';
     function drawDay() {
@@ -690,43 +702,13 @@
       if (k === drawnDay) return; drawnDay = k;
       var mk = P.massNow ? P.massNow(t, n.getHours()) : '', x = mk ? P.dayInfo(t, mk) : info(t), ma = {Tertia: 3, Sexta: 4, Nona: 5}[P.massAfter ? P.massAfter(t) : 'Tertia'], mpast = n.getHours() >= [13, 14, 16][ma - 3];   // (Christmas: the Mass of the hour)
       dayEl.textContent = ''; weekEl.textContent = '';
-      // the Hour now, large, with the way in
-      // sun for the day Hours, moon for the night Hours
-      var prayIcon = function (h) {
-        var i = el('span', {class: 'ph-pray-i', 'aria-hidden': 'true'});
-        i.innerHTML = /Vesp|Compl|Matut/.test(h)
-          ? '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20.2 14.6A8.5 8.5 0 0 1 9.4 3.8a8.5 8.5 0 1 0 10.8 10.8z"/></svg>'
-          : '<svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4l1.6 1.6M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>';
-        return i;
-      };
       var href = function (i, tt) { return 'office.html#' + HN[i][0] + '&d=' + iso(tt || t); };
-      var now = el('div', {class: 'ph-now'}, [
-        el('p', {class: 'ph-now-k'}, [el('span', {class: 'ph-live', 'aria-hidden': 'true'}), 'Now · ' + HN[hn][2]]),
-        el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
-        el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
-        el('a', {class: 'ph-pray ph-psky', style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + HN[hn][0] + '-s.webp);--sp:' + {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[HN[hn][0]] + '%', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
-      if (/^(Matutinum|Completorium)$/.test(HN[hn][0])) {   // the moon as it is tonight (js/sky.js)
-        var mc = now.querySelector('.ph-psky'), md = function () { if (window.OPSky && OPSky.mini && !mc.querySelector('.sk-mini')) OPSky.mini(mc, HN[hn][0], t); };
-        if (window.OPSky) md(); else { var ms = d.querySelector('script[src="min/sky.js"]') || d.head.appendChild(el('script', {src: 'min/sky.js'})); ms.addEventListener('load', md); }
-      }
-      // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
-      var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;   // (Christmas Eve, from Compline on: the Mass at midnight)
-      if (x.key || x.la || x.en) {
-        var mI = el('span', {class: 'ph-mass-i', 'aria-hidden': 'true'}); mI.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/></svg>';
-        now.appendChild(el('a', {class: 'ph-mass hide-print', href: massHref(xe ? plus(t, 1) : t, xm)}, [mI, el('span', {class: 'ph-mass-l', text: xe ? 'Midnight Mass' : 'The Mass'}), el('span', {class: 'ph-mass-n', lang: 'la', text: xm.la || xm.en || ''})]));
-      }
-      dayEl.appendChild(now); now.appendChild(dailyPair(n, t));
-      dpDesk.textContent = ''; dpDesk.appendChild(el('h2', {class: 'ph-h', text: 'Morning and evening prayers'})); dpDesk.appendChild(dailyPair(n, t));
-      // where you left off, in the last half day (js/ui.js keeps it)
-      try {
-        var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null');
-        if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) {
-          var bar = el('span', {class: 'ph-cont-bar', 'aria-hidden': 'true'}); bar.style.setProperty('--pct', (+lp.pct || 0) + '%');
-          dayEl.appendChild(el('a', {class: 'ph-cont', href: lp.href}, [el('span', {class: 'ph-cont-k', text: 'Continue'}), el('span', {class: 'ph-cont-t', text: lp.label}), bar]));
-        }
-      } catch (e) {}
+      // the way to the day's Mass (Christmas Eve, from Compline on: the Mass at midnight)
+      var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;
+      var o = {n: n, t: t, hn: hn, x: x, mass: x.key || x.la || x.en ? {href: massHref(xe ? plus(t, 1) : t, xm), name: xe ? 'Midnight Mass' : 'The Mass', la: xm.la || xm.en || ''} : null};
+      dayEl.appendChild(el('div', {class: 'ph-now'}, [buttons(o)]));
       // the whole day: the Hours in order, and the Mass after the Hour the Missal names (js/app.js massAfter)
-      dayEl.appendChild(el('div', {class: 'ph-dhead'}, [el('h2', {class: 'ph-h', text: 'The day'}), el('a', {class: 'ph-ordo', href: 'ordo.html#' + iso(t), text: 'Daily Ordo'})]));
+      dayEl.appendChild(el('div', {class: 'ph-dhead'}, [el('h2', {class: 'ph-h', text: 'The day'})]));
       var ol = el('ol', {class: 'ph-tl'});
       function item(cls, when, name, sub, link, extra) {
         var a = el('a', {class: 'ph-tn', href: link}, [el('span', {class: 'ph-tw', text: when}), el('span', {class: 'ph-tnm'}, [name, sub ? el('small', {text: sub}) : null]), extra || null]);
@@ -767,7 +749,7 @@
       weekEl.appendChild(wr);
     }
     if (day) { day.parentNode.insertBefore(dayEl, day.nextSibling); }
-    main.insertBefore(weekEl, hrs); main.insertBefore(dpDesk, weekEl);
+    main.insertBefore(weekEl, hrs);
     drawDay();
     // the day's darker light runs from the top of the day to the foot of the page as one layer (Joe, 17 Dec 2026: "There's still a
     // small line on iPhone"): it used to stop where the day section ended, and the week and the books sat on the lighter painting

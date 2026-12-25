@@ -65,17 +65,7 @@
   var rk = d.getElementById('tdRank');
   if (X.color) rk.appendChild(dot(X.color));
   rk.appendChild(d.createTextNode([X.colorLa, X.rank].filter(Boolean).join(' · ') + (X.lack ? ' · propers not on this site yet' : '')));
-  // the quick Propers Sheet (Joseph, 11 Dec 2026): a small button on the day's line, to the sheet of this day (propers.html)
-  if (!X.lack) {
-    var psI = el('span', {'aria-hidden': 'true'}); psI.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M9.5 12h6M9.5 15.5h6"/></svg>';
-    // on a phone the button opens the day's propers to read, in Latin and English (Joe, 17 Dec 2026), not the sheet to print
-    var psPh = window.matchMedia && matchMedia('(max-width: 767px)').matches;
-    rk.appendChild(el('a', {class: 'td-ps hide-print', href: psPh ? 'index.html?p#' + (X.key || 'day') + '&d=' + iso(today) + '&ordo=low' : 'booklet.html#&d=' + iso(today) + '&view=sheet', title: psPh ? 'The propers of this day, in Latin and English' : 'The propers of this day, on a sheet to print'}, [psI, 'Propers']));
-    // the day's other two papers (a phone has the Daily Ordo at the head of its own list of the day, and the booklets among the books)
-    [['ordo.html#' + iso(today), 'Daily Ordo', 'The day in short, to read or print'], ['booklet.html#' + (X.key || '') + '&d=' + iso(today), 'Booklets', 'The booklets for this Mass, to print']].forEach(function (p) {
-      rk.appendChild(el('a', {class: 'td-ps td-ps2 hide-print', href: p[0], title: p[2], text: p[1]}));
-    });
-  }
+  // (the Propers, the Daily Ordo and the Booklets are picture buttons with the rest: js/shell.js buttons(), 25 Dec 2026)
   d.title = (X.la ? X.la + ' — ' : '') + 'Dominican Rite — Today';
   var c60 = P.cal60 && P.cal60();
   var cal = d.getElementById('tdCal');

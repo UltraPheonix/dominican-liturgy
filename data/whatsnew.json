@@ -4,6 +4,11 @@
  "week": "The week of 21 December 2026",
  "items": [
   {
+   "t": "Today, in pictures",
+   "d": "Every button of the Today page is now a picture: the Hour to pray under its own sky, the Mass, the morning or evening prayers, the propers, the Ordo, the booklets, and the place where you left off.",
+   "u": "today.html"
+  },
+  {
    "t": "The Office of 1962",
    "d": "A third Breviary, by the rubrics of 1960, beside 1909 and 1954. It comes a few weeks at a time, each day compared with the book first: 26 December to 9 February (the eve of Lent) is ready. Office page, Settings, Office.",
    "u": "office.html#Laudes&d=2026-12-26&o=1962"
@@ -15,7 +20,7 @@
   },
   {
    "t": "Morning and evening prayers",
-   "d": "Now on the Today page: two skies, the dawn and the night with tonight’s moon, each a touch from its prayers. The Order’s daily prayers, from its own book of 1895: on waking, the Angelus, grace, study, Mass, the examination of conscience, sleep; for Confession and Communion; on the Passion; in time of need (trouble, temptation, enemies, war, plague, famine, a holy death); and those of its Saints. A tap beside a hymn or an antiphon opens its notes.",
+   "d": "Now a button on the Today page: the dawn until midday, then the night with tonight’s moon. The Order’s daily prayers, from its own book of 1895: on waking, the Angelus, grace, study, Mass, the examination of conscience, sleep; for Confession and Communion; on the Passion; in time of need (trouble, temptation, enemies, war, plague, famine, a holy death); and those of its Saints. A tap beside a hymn or an antiphon opens its notes.",
    "u": "rites.html#g-daily"
   },
   {
