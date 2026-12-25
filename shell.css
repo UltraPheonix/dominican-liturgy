@@ -4091,3 +4091,9 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
 @media screen and (max-width: 767px) { .sw-toast { bottom: calc(88px + env(safe-area-inset-bottom)); } }
 /* that the English is partly AI stands at the end of the Hour and under "About this text"; at the head only where the English is what is prayed */
 @media screen { body:not(.en-only) #office > .o-ai { display: none; } }
+/* a day that the 1962 Office does not have yet (js/office.js draw; 25 Dec 2026) */
+.o-soon { max-width: 34rem; margin: 28px auto; padding: 22px 22px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); }
+.o-soon p { margin: 0 0 10px; } .o-soon p:first-child { font-size: 1.12em; }
+.o-soonb { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0 !important; }
+.o-soonb button { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; padding: 10px 16px; min-height: 44px; cursor: pointer; }
+.o-soonb button:first-child { background: var(--ink); border-color: var(--ink); color: var(--paper); }

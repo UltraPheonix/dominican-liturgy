@@ -223,3 +223,8 @@
 - "please verify that options aren't in the prayer, and are only actually in the settings box, etc.": in every rite, blessing and prayer a choice (a case, an "or", a bracket, a folded alternative) is made in the settings; the text shows only what is said and done in the case chosen. A new rite goes through tools/check/rites_options.js.
 - "Make sure everything has chant, if it does not I need you to first look at my drive, second I need you to scour the internet for everything and see if its there."
 - "UI, UI, UI, please make the UI beautiful and functional ... it just looks like we've pasted in stuff from a book": directions are short and plain (tools/rites/dirs.txt), the book's paragraphs are one tap away; design from what the one who uses the page needs next.
+
+## 25 Dec 2026, 16:19-17:57 (Joseph): the Office of 1962
+- 16:19 "please then implement the 1962 office as an option"; 17:44 "How much of the the 1954 can be reused"; 17:46 "Yes, let's get this done"; 17:47 "Find a way to work faster" (told: only the needed pages, tools that fill each day from the book, online in pieces, then two helpers).
+- 17:51 "Do you have chant books for the 1962 stuff as well?", 17:57 "Can you check my drive for one": none found; the melodies of 1933-1949 serve where the words are the same.
+- The 1962 Office follows the Breviary of 1962 and its rubrics of 1960, never those of 1909 or 1924.

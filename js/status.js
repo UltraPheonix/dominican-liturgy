@@ -56,6 +56,11 @@ function items() {
       d: 'The others differ through the 1913 weekdays and transfers and that Ordo’s Polish proper feasts; the Ordo of 1916 settles most.' + dated(K.o09_ordo1913_same_day)},
     {id: 'a6', t: 'Martyrology at Prime', p: pc(g(K, 'o09_martyrology_days_missing.of') - g(K, 'o09_martyrology_days_missing.days'), g(K, 'o09_martyrology_days_missing.of')), s: 'The 1890 Martyrology matched to its days.', d: (g(K, 'o09_martyrology_days_missing.days') == 1 ? 'One day still without it (31 March: a syllable cut off on both scans).' : g(K, 'o09_martyrology_days_missing.days') + ' days still without it.') + ' Blank patches, erasures and a pasted slip in our copy read from the clean Internet Archive copy.' + dated(K.o09_martyrology_days_missing)},
     {id: 'a13', t: 'Chant of the Hours', p: null, st: 'y', s: 'The same chants as the 1954 Office where the 1909 text agrees, and its own from the Antiphonary of 1862: 95 in 100 antiphons and responsories in notes.', d: 'Since 24 December the hymns of the Commons and of Our Lady take the tune of the day’s rank at Vespers and Matins, after the Antiphonary of 1862 (450 hymns on 272 days). Shares the work of the 1954 chant (left: the hymns of the Hours by rank, the pieces newer than 1862 and the proper hymns).'}]],
+  ['o62', 'The Office of 1962', 'A third Breviary, by the rubrics of 1960, from the Breviarium O.P. of 1962. It goes online a few weeks at a time: a day is shown only when it has been compared with the pages of the book.', [
+    {id: 'z1', t: 'Days online', p: pc(g(K, 'o62_days.done'), g(K, 'o62_days.of')), s: g(K, 'o62_days.done') + ' of ' + g(K, 'o62_days.of') + ' days to the end of 2027: ' + g(K, 'o62_days.from') + ' to ' + g(K, 'o62_days.to') + '.',
+      d: 'Every Latin line of these days was compared by program with three machine readings of the book, and the places that differed were looked at on the page (about 60 pages). The psalms are those of the 1954 Office, compared with the pages of 1962 verse by verse.' + dated(K.o62_days)},
+    {id: 'z2', t: 'The rest of the year', p: null, st: 'y', s: 'A draft of every day is built; its lessons, responsories, versicles and memories are being put right from the book, stretch by stretch.', d: 'Order: Septuagesima and Lent, Easter, the time after Pentecost with the saints of each month, Advent.'},
+    {id: 'z3', t: 'Chant', p: null, st: 'y', s: 'Where the words are the same, the melodies of the books of 1933 to 1949 already on the site; no chant book of the Order after 1960 for the whole Office has been found.', d: 'Of the antiphons of the draft, 1,251 of 1,439 have such a melody.'}]],
   ['mass', 'The Mass', 'Missale O.P. of 1933 and 1939.', [
     {id: 'm2', t: 'Mass for every day', p: 100, s: 'Propers, readings, Order of Mass, prefaces and rubrics; the 1939 and 1960 calendars. The Masses of one day, as at Christmas and on All Souls, stand side by side.', d: 'Checked at every update that touches the Mass page: 224 forms of the page loaded, none flagged.'},
     {id: 'c1', t: 'Chant of the Mass', p: 100, s: 'Typeset chant for the propers and the Ordinary, played aloud.', d: ''},
@@ -98,7 +103,7 @@ function renderSimple() {
 }
 
 // ---------------------------------------------------------------- the tech tree (each node may carry a percentage from an item above)
-var Tr = [['mass', 'The Mass'], ['o09', 'Office of 1909'], ['o54', 'Office of 1954'], ['chant', 'Chant'], ['check', 'Checking'], ['site', 'Site & tools']];
+var Tr = [['mass', 'The Mass'], ['o09', 'Office of 1909'], ['o54', 'Office of 1954'], ['o62', 'Office of 1962'], ['chant', 'Chant'], ['check', 'Checking'], ['site', 'Site & tools']];
 var N = [
  ['m1', 'mass', 'g', 'Calendar 1939 and 1960', 'Ranks, provinces, the yearly Ordo for 1960.', []],
  ['m2', 'mass', 'g', 'Propers and readings', 'Missale O.P. 1933/1939; Epistles and Gospels.', ['m1']],
@@ -127,6 +132,10 @@ var N = [
  ['ordo', 'o54', 'y', 'Checked against the Ordo of 1944', 'Day by day.', ['engine']],
  ['post24', 'o54', 'r', 'Feasts added after 1924', 'From the 1933 Antiphonary, 1936 Matutinum, 1939 Missal.', ['days']],
  ['proof', 'o54', 'y', 'Proofreading against the page', 'Every word against two readings of the book, then the page itself: 1909 done but for Prime, 1954 begun.', ['days']],
+ ['z_rub', 'o62', 'g', 'Rubrics of 1960', 'The ranks, the lessons, the blessings, the Te Deum, the memories and the preces by the book’s own rubrics.', []],
+ ['z_draft', 'o62', 'y', 'A draft of every day', 'Built from the older text, then put right from the book.', ['z_rub']],
+ ['z_days', 'o62', 'y', 'Days compared with the book', 'Online so far: 26 December to 13 January.', ['z_draft']],
+ ['z_chant', 'o62', 'y', 'Melodies', 'From the books of 1933 to 1949, where the words are the same.', ['z_days', 'c4']],
  ['c1', 'chant', 'g', 'Mass chant', 'Typeset chant for propers and Ordinary; play aloud. Since 24 December a flat holds to the end of the line, as the Order’s books say, read from the Graduale of 1950; the words, the pause strokes and the small notes of the Mass chants compared with that book, and the chants of the Graduale of 1928 note by note with theirs.', ['m2']],
  ['c2', 'chant', 'g', 'Chant reader', 'Trained on the laptop: 99.86% of notes right; reads the 1862 Antiphonary.', []],
  ['c4', 'chant', 'y', 'Lauds to Compline chant', '96 in 100 antiphons in notes; left: pieces newer than 1862 and some proper hymns.', ['c2', 'a4', 'days']],

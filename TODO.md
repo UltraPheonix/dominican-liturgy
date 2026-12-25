@@ -544,3 +544,10 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).
 - [x] The Little Office of Our Lady (one of the five ideas of 24 Dec 2026; the General rubrics of 1909, § XXXVII, ask for it on 14 days of 2027): v706.
 - [x] The fifteen Gradual Psalms (1924 pp. 139*-140*, 1909 vol. 1 pp. 158*-159*) beside the Little Office; the 1909 Office points to them on the Saturdays of Our Lady's votive Office (Cæremoniale n. 333): v707.
+
+## THE OFFICE OF 1962 (tools/office/o62/README.md)
+- [x] 26 December 2026 to 13 January 2027: v741.
+- [ ] 14 January to Shrove Tuesday; Lent; Passiontide and Holy Week; Easter to Pentecost; after Pentecost with the saints of each month; Advent and Christmas 2027 (S. John falls on a Monday: its nine lessons).
+- [ ] Rules still to be made general in the builder: our Lady on Saturday by season and month (pp. [172]-[181]); the versicles of the Psalter by season (psalt62.json); ℟ ii of the ordinary Office of saints (n. 218); 3 June, 27 July, 20 September are Memoria only; missing memories 16 and 27 January, 12 and 31 May, 30 August.
+- [ ] The names of the memories in English (titles62/hand62.MEMO) for the whole year; canticle of Deuteronomy on Saturdays in Lent and Advent: how far 1962 prints it.
+- [ ] Then: booklets and the offline package with 1962; chant for the hymns and responsories that differ.

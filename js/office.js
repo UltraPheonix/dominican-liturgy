@@ -4,8 +4,9 @@
    1962 Breviary; this file only fetches and displays it. */
 (function () {
   'use strict';
-  // two Offices: the Breviary as in force in 1954 (data/office/) and the Breviary of 1909 (Cormier: the medieval Dominican psalter, data/office1909/)
-  var BASES = {'1954': 'data/office/', '1909': 'data/office1909/', bmv: 'data/officebmv/', bmv09: 'data/officebmv09/', dead: 'data/officedead/', dead09: 'data/officedead09/'}, BASE = BASES['1954'];
+  // three Offices: the Breviary as in force in 1954 (data/office/), the Breviary of 1909 (Cormier: the medieval Dominican psalter, data/office1909/)
+  // and that of 1962, by the rubrics of 1960 (data/office1962/, tools/office/o62; Joseph, 25 Dec 2026: "implement the 1962 office as an option")
+  var BASES = {'1954': 'data/office/', '1909': 'data/office1909/', '1962': 'data/office1962/', bmv: 'data/officebmv/', bmv09: 'data/officebmv09/', dead: 'data/officedead/', dead09: 'data/officedead09/'}, BASE = BASES['1954'];
   // the Little Office of Our Lady (tools/office/bmv/build.py): 'bmv' the Officium parvum of 1924 "pro recitatione privata", 'bmv09' the daily Office of 1909.
   // One file for the whole year: the Hours by season, the season of each date; its psalms are those of the two Psalters
   var PSALT = {'data/officebmv/': 'data/office/', 'data/officebmv09/': 'data/office1909/', 'data/officedead/': 'data/office/', 'data/officedead09/': 'data/office1909/'};
@@ -122,7 +123,7 @@
   var TAGS = {r: '<span class="r">', c: '<span class="r ini">', n: '<span class="r vn">', k: '<span class="k">', h: '<span class="r">'};
   function fmt(line) {
     line = line.replace(/^\u2060/, '').replace(/^<r>℟\.br\.<\/r>/, '<r>℟.</r>');   // (℟.br.: a short responsory, for the chant; written out in full, it is shown as any ℟.)
-    if (window.OPNames) line = OPNames.en(OPNames.la(line));
+    if (window.OPNames && state.rite !== '1962') line = OPNames.en(OPNames.la(line));   // (1962 writes the names as its own calendar has them)
     // a psalm verse shows only its verse number, in the margin (the psalm's number is in its title above)
     line = line.replace(/^<n>\d+:(\d+[a-z]?)<\/n>\s*/, '<n>$1</n>').replace(/^<r>[℣℟]\.<\/r>\s*((?:Glória Patri|Sicut erat|Glory be|As it was)[^\n]* \* )/, '$1');
     var s = esc(line).replace(/&lt;(\/?)([rcnkh])&gt;/g, function (m, close, t) { return close ? '</span>' : TAGS[t]; }).replace(/&lt;br&gt; ?/g, '<br>');   // (<br>: the verses of a strophe, finish24.py)
@@ -324,7 +325,7 @@
     if (state.rite === '1909') return pretAt(day, hour, day.h[hour] || []);   // the 1909 Office is generated complete
     // the 1954 Office rebuilt entirely from the Breviarium S.O.P. 1924 (tools/office/b24/assemble24.py): complete as it is,
     // its Preces and ending of the Hours included
-    if (day.src === 'b24a') return pretAt(day, hour, day.h[hour] || []);
+    if (day.src === 'b24a' || day.src === 'o62') return pretAt(day, hour, day.h[hour] || []);
     var fE = state.date ? Math.round((new Date(state.date.getFullYear(), state.date.getMonth(), state.date.getDate()) - easterOf(state.date.getFullYear())) / 864e5) : 99;
     if (hour === 'Completorium' && fE === -1 && common) return HOLYSAT;
     var rows = day.h[hour] || [], p = state.priest && day.p && day.p[hour];
@@ -1133,7 +1134,7 @@
   function titleOf(day, hour) {
     var t = (hour === 'Vespera' || hour === 'Completorium') && day.tv && day.tv.length ? day.tv : day.t;
     t = (t && t[0]) || '';
-    return window.OPNames ? OPNames.la(t) : t;
+    return window.OPNames && state.rite !== '1962' ? OPNames.la(t) : t;
   }
 
   // while an Hour is on its way, the room of its title and of the page is held (shell.css .o-loading), so that what is
@@ -1150,7 +1151,13 @@
     $('#dayMeta').textContent = shortDate(d);   // the day at once, as office.html writes it before the scripts
     if (range && (key < range.from || key > range.to)) {
       loading(false);
-      main.innerHTML = '<p class="o-msg">The Office is ready for every day from ' + range.from + ' to ' + range.to + '. This date is outside that range for now.</p>';
+      if (state.rite === '1962') {   // the Breviary of 1962 comes a few weeks at a time (tools/office/o62/done62.txt)
+        var f0 = parseIso(range.from), t0 = parseIso(range.to), dm = function (x) { return x.getDate() + ' ' + MO[x.getMonth()]; };
+        main.innerHTML = '<div class="o-soon"><p><b>This day is not in the 1962 Office yet.</b></p><p>It is being taken from the Breviary of 1962 a few weeks at a time, each day compared with the book first. Ready now: ' + dm(f0) + ' ' + f0.getFullYear() + ' to ' + dm(t0) + ' ' + t0.getFullYear() + '.</p>' +
+          '<p class="o-soonb"><button type="button" data-a="go">Open ' + dm(f0) + '</button><button type="button" data-a="54">Pray this day from the 1954 Office</button></p></div>';
+        main.querySelector('[data-a="go"]').onclick = function () { state.date = f0; go(); };
+        main.querySelector('[data-a="54"]').onclick = function () { var q = $('#rite'); if (q) { q.value = '1954'; q.onchange(); } };
+      } else main.innerHTML = '<p class="o-msg">The Office is ready for every day from ' + range.from + ' to ' + range.to + '. This date is outside that range for now.</p>';
       $('#dayTitle').textContent = ''; $('#dayRank').textContent = ''; $('#dayMeta').textContent = shortDate(d);
       return;
     }
@@ -1200,7 +1207,7 @@
         var AIEN = ' <b>English:</b> much of it is an unofficial AI translation, not yet checked by a Dominican; the rest is the Douay-Rheims, the St Dominic Missal of 1959 and Divinum Officium.';
         main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + '<p class="o-ai">The English is partly an unofficial AI translation, not yet checked by a Dominican.</p>' + note +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
-          (day.dead ? deadFoot(AIEN) : isBmv(state.rite) ? bmvFoot(AIEN) : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
+          (day.dead ? deadFoot(AIEN) : isBmv(state.rite) ? bmvFoot(AIEN) : state.rite === '1962' ? '<p class="o-src">' + SRC['1962'] + AIEN + '</p>' : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
         document.title = h[2] + ' — ' + t[0];
         bmvDue(key, hour, day.t[0] || '');
         if (state.rite === 'bmv09') { var bk = document.createElement('a'), gr = hour === 'Graduales'; bk.className = 'o-bmv hide-print'; bk.href = '#' + (gr ? 'Matutinum' : hour) + '&d=' + key; bk.innerHTML = '<span><b>' + (hour === 'Completorium' ? 'Back to Compline of the day' : 'Then ' + (gr ? 'Matins' : h[2]) + ' of the day') + '</b></span><i aria-hidden="true">›</i>'; main.insertBefore(bk, main.querySelector('.o-src')); }
@@ -1459,6 +1466,7 @@
   // found in them. The day is read from the Office chosen (1909 or 1954) and given as it stands there, so that a day still
   // "in præparatione" prints as such and fills in by itself once its Office is published.
   var SRC = {
+    '1962': 'Text from the Breviarium juxta ritum Ordinis Prædicatorum (Rome, 1962), by its rubrics of 1960, prepared with Divinum Officium (Ordo Praedicatorum – 1962, MIT licence) and compared line by line with the pages; the Martyrology from the Martyrologium O.P. of 1925.',
     '1909': 'Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.',
     b24a: 'Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939, the Antiphonarium 1933 and the Breviarium 1962, each marked; the pages missing in our copy from the Breviarium of 1909.',
     b24: 'Rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939; the psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, Ordo Praedicatorum – 1962 (MIT licence), until they are read too. English is Divinum Officium’s, and the Missal’s for the prayer.',
@@ -1466,7 +1474,7 @@
   };
   function hourData(key, hour, o) {
     o = o || {};
-    var rite = o.rite === '1909' ? '1909' : '1954', h = HOURS.concat([DEAD]).filter(function (x) { return x[0] === hour; })[0];
+    var rite = /^(1909|1962)$/.test(o.rite) ? o.rite : '1954', h = HOURS.concat([DEAD]).filter(function (x) { return x[0] === hour; })[0];
     if (!h) return Promise.reject(new Error('no Hour ' + hour));
     if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
     var base = BASE, set = function () { state.date = parseIso(key); state.priest = !!o.priest; state.chant = !!o.chant; state.lang = 'both'; if (o.full != null) state.full = !!o.full; };
@@ -1506,7 +1514,7 @@
           return {head: la.head, headEn: en.head, la: la.lines, en: en.lines, segs: segs, cite: kc || ''};
         });
         return {hour: hour, la: h[1], en: h[2], title: t[0], rank: t[1] || '', rows: rows, rite: rite, range: r[1],
-          src: rite === '1909' ? SRC['1909'] : day.src === 'b24a' ? SRC.b24a : (day.src === 'b24' || (day.vsrc === 'b24' && hour === 'Vespera')) ? SRC.b24 : SRC['1954']};
+          src: rite !== '1954' ? SRC[rite] : day.src === 'b24a' ? SRC.b24a : (day.src === 'b24' || (day.vsrc === 'b24' && hour === 'Vespera')) ? SRC.b24 : SRC['1954']};
       });
   }
   function plainLine(l) { return fmt(l.replace(/ ⟨(\d+)\w*⟩/g, ' (Cær. O.P. n. $1)')).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }

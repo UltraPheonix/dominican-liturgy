@@ -1,0 +1,20 @@
+# The Office of 1962 (data/office1962)
+Joseph, 25 Dec 2026: "implement the 1962 office as an option"; "Yes, let's get this done"; "Find a way to work faster". A third Breviary beside 1909 and 1954: Breviarium juxta ritum O.P., Rome 1962, by its own rubrics (1960). Its text and rubrics come only from that book; nothing from 1909 or 1924 is put into it, except the psalms (the same Vulgate, compared verse by verse) and the English.
+
+**A day goes online only when it has been compared with the pages** (done62.txt). Days not there show a plain message with two buttons (js/office.js draw).
+
+## Files
+- ordo62.py the Ordinary (pp. 549-568), our Lady's blessings, Te Deum in English; calendar62.py the calendar (pp. LXII-LXXVI); memoria62.py; titles62.py titles of lessons and places of Scripture.
+- build62.py -> /tmp/w62/draft (env O62): a draft of 426 days (1 Nov 2026-31 Dec 2027), 40 s. BASE (env BASE62, /tmp/w62/data/office/) = data/office as it was in commit 9d7325d6 (Divinum Officium, Ordo Praedicatorum 1962): `git archive 9d7325d6 data/office | tar x -C /tmp/w62`.
+- hand62.py what was settled on the page: DAYS (slots by day), WORDS and SPELL (words of the older text that 1962 has otherwise), ENF (English that must stand beside its Latin), PLACES62, MEMO, TITLES62. apply62.py puts the slots in place. props62.json slots taken by program, psalt62.json the versicles of the Psalter by season, fit62.json lines with the words and stops of the page, en62.json English already on the site.
+- publish62.py: done62.txt -> data/office1962 (only the finished days, their common texts and psalms, range.json).
+
+## How a stretch is done (read/; books in /mnt/user-data/uploads/overnight/pdfs/breviarium_1962_pars_prior|altera.pdf)
+1. Three machine readings of the pages: /tmp/o62 (two), /tmp/w62/c (read/cols.py). read/book.py joins them.
+2. `slots.py VOLUME RANGE NAME|. DATE`: what the book has for that day beside the draft; take the good ones into props62.json, settle the rest in hand62.py.
+3. Build; `fill_en.py` (English of the site), build.
+4. `fit.py VOLUME RANGES DATE1 DATE2`: every Latin line against the page. Look at every note and every line "nowhere" on the page image; put the answer in hand62.WORDS. Then rm fit62.json, build, fit.py, `take_fit.py show`, build (the order matters: fit62.json is keyed by the lines before it).
+5. `check62.py DATES` must say problems: 0 (order of rows, antiphons before and after, responsories, English beside its Latin, Latin in the English, stray stops); `words62.py DATES`: every word that no other Office nor the Vulgate has is looked at.
+6. Build twice, same md5; add the dates to done62.txt; publish62.py; every Hour opened in the browser with chant (/tmp/qc/r/t62.js: copy in tools/check/open62.js).
+
+Pages: prior: rubrics 9-28, calendar 34-41, Advent 61-83, Christmastide 84-128, to Pentecost 129-317, Ordinary 318-328, Psalter 329-443, saints 29 Nov-31 May 444-580, Commons 614-681, our Lady on Saturday 682-687. Altera: Trinity-Advent 30-192, saints 24 May-Nov 299-514. (Openings of the pdf; the printed page is about 2 x opening - 88 in the proper of the Time.)

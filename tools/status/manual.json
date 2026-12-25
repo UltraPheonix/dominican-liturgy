@@ -116,5 +116,12 @@
   "notfixed": 3,
   "notimpl": 24
  },
- "chant_reader_chants": 1917
+ "chant_reader_chants": 1917,
+ "o62_days": {
+  "done": 19,
+  "of": 371,
+  "from": "26 December 2026",
+  "to": "13 January 2027",
+  "date": "2026-12-25"
+ }
 }

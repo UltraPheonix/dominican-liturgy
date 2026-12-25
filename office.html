@@ -9,7 +9,7 @@
   <meta name="description" content="The Divine Office of the Dominican Rite for any day, in Latin and English, from the Breviarium S.O.P. (1962).">
 <script>/* The day's Office is asked for before the style sheets and the scripts (js/office.js getJSON takes it from OPE): the days there are, the day, its
   common texts, and then the psalms of the Hour that will be shown first. */
-  try{(function(){var E=window.OPE={},L=localStorage,o=(/&o=(\w+)/.exec(location.hash)||[])[1]||L.getItem('officeRite'),z=/^bmv/.test(o||''),b=o==='1909'?'data/office1909/':o==='bmv'?'data/officebmv/':o==='bmv09'?'data/officebmv09/':'data/office/',m=/^#(\w+)(?:&d=(\d{4})-(\d\d-\d\d))?/.exec(location.hash),t=new Date(),n=t.getHours(),
+  try{(function(){var E=window.OPE={},L=localStorage,o=(/&o=(\w+)/.exec(location.hash)||[])[1]||L.getItem('officeRite'),z=/^bmv/.test(o||''),b=o==='1909'?'data/office1909/':o==='1962'?'data/office1962/':o==='bmv'?'data/officebmv/':o==='bmv09'?'data/officebmv09/':'data/office/',m=/^#(\w+)(?:&d=(\d{4})-(\d\d-\d\d))?/.exec(location.hash),t=new Date(),n=t.getHours(),
   p=function(x){return(x<10?'0':'')+x},H=['Matutinum','Laudes','Prima','Tertia','Sexta','Nona','Vespera','Completorium'],h=m&&H.indexOf(m[1])>=0?m[1]:H[n<5?0:n<8?1:n<9?2:n<11?3:n<14?4:n<16?5:n<20?6:7],
   g=function(u){return E[u]=fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})};
   g(b+'range.json').catch(function(){});
@@ -66,6 +66,7 @@
 <select id="rite" class="sh-sel" aria-label="Which Office">
   <option value="1954">1954 — Breviary as in force before 1955</option>
   <option value="1909">1909 — Breviary of Master Cormier, the old Dominican psalter</option>
+  <option value="1962">1962 — by the rubrics of 1960 (in progress)</option>
   <option value="bmv">Little Office of Our Lady — 1924, for private recitation</option>
   <option value="bmv09">Little Office of Our Lady — 1909, the daily Office</option>
   <option value="dead">Office of the Dead — 1924, for any day</option>

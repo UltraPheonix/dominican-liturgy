@@ -275,7 +275,7 @@
       if (!riteSet && r === '1954') { try { r = lo || localStorage.getItem('officeRite') || r; } catch (e) {} }
       if (/^dead/.test(r)) return 'Of the Dead' + (window.innerWidth >= 600 && chant && chant.checked ? ' · Chant' : '');
       if (/^bmv/.test(r)) return 'Little Office' + (window.innerWidth >= 600 && chant && chant.checked ? ' · Chant' : '');      // (of Our Lady: 25 Dec 2026)
-      return (window.innerWidth < 600 ? '' : 'Office ') + (r === '1909' ? r : '1954') + (chant && chant.checked ? ' · Chant' : ''); }   // (on a phone the word was cut short; the page says Office already)
+      return (window.innerWidth < 600 ? '' : 'Office ') + (/^(1909|1962)$/.test(r) ? r : '1954') + (chant && chant.checked ? ' · Chant' : ''); }   // (on a phone the word was cut short; the page says Office already)
     var chip = chipFor(bar, chipText());
     [chant, riteSel].forEach(function (x) { if (x) x.addEventListener('change', function () { chip.querySelector('.tm-l').textContent = chipText(); }); });
     // office.js sets the rite (from the last visit) after this runs: read it again once it has
@@ -287,7 +287,7 @@
     var date = d.getElementById('date'), cal = d.getElementById('cal');
     var oldSecs = Array.prototype.slice.call(sheet.querySelectorAll('.sh-sec'));
     var brevSeg = el('div', {class: 'seg seg-two', id: 'segBrev', role: 'radiogroup', 'aria-label': 'Office'});
-    [['1954', '1954', 'Before the 1955 reform'], ['1909', '1909', 'Master Cormier'], ['bmv', 'Little Office', 'Of Our Lady'], ['dead', 'Of the Dead', 'For any day']].forEach(function (x) {
+    [['1909', '1909', 'Master Cormier'], ['1954', '1954', 'Before the 1955 reform'], ['1962', '1962', 'The rubrics of 1960'], ['bmv', 'Little Office', 'Of Our Lady'], ['dead', 'Of the Dead', 'For any day']].forEach(function (x) {
       brevSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': x[0], text: x[1]}));
     });
     // the Little Office of Our Lady stands in both Breviaries: which text
