@@ -2,7 +2,7 @@
 (tools/proc/gabc) and the look of the page (page.css, page.js). Nothing is inferred.  python3 tools/proc/build_proc.py
 The page is a list in groups; each procession has its own place on it (processions.html#ascensio), and only the one that is open is shown (page.js). Without JavaScript all stand one after another.
 js/booklet.js reads the page too (loadProc): there each section must stay one row of siblings after its h2.pr-ph (rubrics .pr-rub, headings h3.pc-h, pieces .pc-piece, litanies .pc-lit), so only the sections in FOLD are folded."""
-import os, re, html, sys, unicodedata
+import json, os, re, html, sys, unicodedata
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(H)); sys.path.insert(0, H)
 from proc_data import SECTIONS
 from proc_saints import SECTIONS as SAINTS     # pp. 96-123: feasts of the Saints, time of war, Te Deum
@@ -193,7 +193,13 @@ head = shell[:shell.index('<div class="content">')].replace('Prayers of the Prie
 FACES = '\n'.join(re.findall(r'@font-face \{ font-family: \'EB Garamond\';[^}]*\}', open(R + '/rites.html', encoding='utf8').read())); assert FACES
 STYLE = '<script>document.documentElement.classList.add("pc-js");if(location.hash.length>1)document.documentElement.classList.add("pc-one")</script>\n<style>\n' + FACES + '\n' + open(H + '/page.css', encoding='utf8').read().strip() + '\n</style>'
 # js/names.js: the Pope's name in the prayer for the Pope, p. 134 (OPNames.gabc; Joseph, RULINGS.md 3 Dec 2026 09:05: the chant sings the Pope's name). The chant is drawn before js/shell.js runs.
-RENDER = '<script src="js/exsurge.min.js"></script><script src="js/play.js"></script><script src="js/chant.js"></script><script src="js/names.js"></script>\n<script>\n' + open(H + '/page.js', encoding='utf8').read().strip() + '\n</script>'
+def dirs():
+    """the short directions of tools/proc/dirs.txt; each must belong to a rubric of the page"""
+    D = {}
+    for l in open(H + '/dirs.txt', encoding='utf-8'):
+        if ' => ' in l and not l.startswith('#'): a, b = l.rstrip('\n').split(' => ', 1); D[a] = b
+    return D
+RENDER = '<script src="js/exsurge.min.js"></script><script src="js/play.js"></script><script src="js/chant.js"></script><script src="js/names.js"></script>\n<script>\nvar DIR = ' + json.dumps(dirs(), ensure_ascii=False).replace('</', '<\\/') + ';\n' + open(H + '/page.js', encoding='utf8').read().strip() + '\n</script>'
 def once(s, a, b): assert a in s, a; return s.replace(a, b, 1)
 tail = once(tail, '<script src="js/shell.js"></script>', RENDER + '\n<script src="js/shell.js"></script>')
 if 'versiculum.css' not in head: head = once(head, '<link rel="stylesheet" href="style.css">', '<link rel="stylesheet" href="versiculum.css">\n<link rel="stylesheet" href="style.css">')
