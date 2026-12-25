@@ -17,13 +17,14 @@
     var e = D + 6.289 * s(N) - 2.1 * s(M) + 1.274 * s(2 * D - N) + .658 * s(2 * D) + .214 * s(2 * N) + .11 * s(D);
     return ((e % 360) + 360) % 360;
   }
+  var nth = 0;
   function disc(e, dark) {   // dark: the night behind its unlit side
     // the lit part: the bright limb (right while the moon grows, left while it wanes), and the terminator as half an ellipse
-    var k = Math.cos(e * Math.PI / 180), wax = e < 180, rx = Math.max(.01, Math.abs(k) * 51).toFixed(2);
+    nth++; var k = Math.cos(e * Math.PI / 180), wax = e < 180, rx = Math.max(.01, Math.abs(k) * 51).toFixed(2);
     var lit = 'M0 -51A51 51 0 0 ' + (wax ? 1 : 0) + ' 0 51A' + rx + ' 51 0 0 ' + (wax ? (k > 0 ? 0 : 1) : (k > 0 ? 1 : 0)) + ' 0 -51Z';
-    return '<svg class="sk-moon" viewBox="-54 -54 108 108"><defs><filter id="skt" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>' +
-      '<mask id="skm" maskUnits="userSpaceOnUse" x="-54" y="-54" width="108" height="108"><rect x="-54" y="-54" width="108" height="108" fill="#0d0d0d"/><path d="' + lit + '" fill="#fff" filter="url(#skt)"/></mask></defs>' +
-      '<circle r="49.4" fill="' + dark + '" opacity=".93"/><image href="' + BASE + 'moon.webp" x="-50" y="-50" width="100" height="100" mask="url(#skm)"/></svg>';
+    return '<svg class="sk-moon" viewBox="-54 -54 108 108"><defs><filter id="skt' + nth + '" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>' +
+      '<mask id="skm' + nth + '" maskUnits="userSpaceOnUse" x="-54" y="-54" width="108" height="108"><rect x="-54" y="-54" width="108" height="108" fill="#0d0d0d"/><path d="' + lit + '" fill="#fff" filter="url(#skt' + nth + ')"/></mask></defs>' +
+      '<circle r="49.4" fill="' + dark + '" opacity=".93"/><image href="' + BASE + 'moon.webp" x="-50" y="-50" width="100" height="100" mask="url(#skm' + nth + ')"/></svg>';
   }
   // ---- the sky alive (Joseph, 25 Dec 2026: "add some animations to the sky for the office which make it even more beautiful", "I want people to
   // feel relaxed after they use it"): the clouds pass slowly, the light moves on the water, the stars twinkle, now and then one falls. One small
@@ -115,4 +116,11 @@
     orb.classList.add('sk-go'); lay(); clearTimeout(gone); gone = setTimeout(function () { orb.classList.remove('sk-go'); }, 1500);
   };
   window.OPSky.moon = moon;
+  // the same moon in small, on a card that leads to a night Hour (Joseph, 25 Dec 2026: "Can the moon be in the correct phase of each day?")
+  window.OPSky.mini = function (card, h, t) {
+    if (h !== 'Matutinum' && h !== 'Completorium') return;
+    var e = moon(new Date(t.getFullYear(), t.getMonth(), t.getDate(), h === 'Matutinum' ? 2 : 21)), i = d.createElement('i'); i.className = 'sk-mini'; i.setAttribute('aria-hidden', 'true'); i.setAttribute('data-e', Math.round(e));
+    i.innerHTML = disc(e, h === 'Matutinum' ? '#111b3b' : '#231d45'); i.style.setProperty('--lit', ((1 - Math.cos(e * Math.PI / 180)) / 2).toFixed(2)); if (h === 'Completorium') i.style.setProperty('--turn', '-24deg');
+    card.appendChild(i);
+  };
 })();

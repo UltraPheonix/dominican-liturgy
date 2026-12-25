@@ -15,6 +15,7 @@ ADD=()
 for f in "$@"; do if [ -e "$R/$f" ]; then mkdir -p "$WT/$(dirname "$f")"; cp -p "$R/$f" "$WT/$f"; ADD+=("$f"); else git -C $WT rm -q -r --ignore-unmatch -- "$f"; fi; done
 cp "$R/tools/check/mass_sweep.py" $WT/tools/check/mass_sweep.py
 cd $WT
+[ -z "$(python3 tools/theme/covers.py)" ] || { echo "tools/theme/covers.py wrote a page anew (a program had taken its cover away): look at it and push again with that page"; exit 1; }
 node tools/speed/min.js || { echo "tools/speed/min.js failed - not pushed"; exit 1; }   # min/: the scripts and styles as the phones download them, from the sources of this very tree
 # speed (11 Dec 2026): the sweep loads the Mass page in 224 forms; tools/check/mass_deps.txt lists every file of the site those
 # loads asked for (written by the last sweep that passed). When none of the files pushed is among them (nor the sweep itself),

@@ -1198,7 +1198,7 @@
           var nx = hs[(i + 1) % hs.length], nd = i + 1 >= hs.length;
           var a = document.createElement('button'); a.type = 'button'; a.className = 'o-next hide-print';
           a.innerHTML = '<small>' + (nd ? 'Tomorrow' : 'Next') + '</small><b>' + nx[2] + '</b><span aria-hidden="true">›</span>';
-          if (/^(Matutinum|Laudes|Prima|Tertia|Sexta|Nona|Vespera|Completorium)$/.test(nx[0])) { a.classList.add('o-sky'); a.style.setProperty('--sky', 'url("' + new URL('art/sky/' + nx[0] + '-s.webp', document.baseURI).href + '")'); a.style.setProperty('--sp', {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[nx[0]] + '%'); }   // (the next Hour under its own sky: 25 Dec 2026)
+          if (/^(Matutinum|Laudes|Prima|Tertia|Sexta|Nona|Vespera|Completorium)$/.test(nx[0])) { a.classList.add('o-sky'); a.style.setProperty('--sky', 'url("' + new URL('art/sky/' + nx[0] + '-s.webp', document.baseURI).href + '")'); a.style.setProperty('--sp', {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[nx[0]] + '%'); if (window.OPSky && OPSky.mini) { var kd = key.split('-'); OPSky.mini(a, nx[0], new Date(+kd[0], kd[1] - 1, +kd[2] + (nd ? 1 : 0))); } }   // (the next Hour under its own sky, with the moon of that night: 25 Dec 2026)
           a.addEventListener('click', function () { step(1); });
           main.insertBefore(a, main.querySelector('.o-src'));   // (before the sources: 24 Dec 2026)
         })();

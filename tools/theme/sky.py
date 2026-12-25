@@ -166,8 +166,6 @@ if __name__ == '__main__':
         if os.path.exists('%s/%s.webp' % (OUT, n)):
             t = Image.open('%s/%s.webp' % (OUT, n)).convert('RGB')
             if n in ('Matutinum', 'Completorium'):
-                b = Image.open('%s/%s-moon.webp' % (OUT, n)).convert('RGB'); from PIL import ImageChops; t = ImageChops.screen(t, b.point(lambda v: int(v * .8))).convert('RGBA'); q = int(W * .062); mo = Image.open(OUT + '/moon.webp').convert('RGBA').resize((q, q), Image.LANCZOS)
-                yy, xx = np.mgrid[:H, :W]; gl = np.exp(-(np.hypot(xx - SUN[n][0] * W, yy - SUN[n][1] * H) / (W * .040)) ** 1.1) * 150; t = Image.fromarray(np.clip(np.asarray(t.convert('RGB')).astype(float) + gl[..., None] * np.array([.80, .84, 1.0]), 0, 255).astype('uint8')).convert('RGBA')
-                t.alpha_composite(mo, (int(SUN[n][0] * W - q / 2), int(SUN[n][1] * H - q / 2))); t = t.convert('RGB')
+                b = Image.open('%s/%s-moon.webp' % (OUT, n)).convert('RGB'); from PIL import ImageChops; t = ImageChops.screen(t, b.point(lambda v: int(v * .55)))   # (the moon itself is drawn by the page, in the phase of the night: js/sky.js OPSky.mini)
             t.crop((int(W * max(0, min(.42, SUN[n][0] - .29))), int(H * .10), int(W * (max(0, min(.42, SUN[n][0] - .29)) + .58)), int(H * .74))).resize((528, 369), Image.LANCZOS).save('%s/%s-s.webp' % (OUT, n), quality=70, method=6)
     print(COL)

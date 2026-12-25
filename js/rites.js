@@ -519,8 +519,13 @@
     return b;
   }
   function hero(k, up, h1, la, kids) {   // the head of a page: the picture, the way back, the name and the book's own title
-    d.body.classList.add('ph-pic');   // (the site's bar lies over the picture)
+    d.body.classList.add('ph-pic'); d.body.classList.remove('ph-cv');   // (the site's bar lies over the picture)
     return el('header', {class: 'rt-hero'}, [pic(k, 1), up ? el('a', {class: 'rt-up hide-print', href: up[0], html: '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + esc(up[1]) + '</span>'}) : null, el('h1', {text: h1}), la ? el('p', {class: 'rt-hla', lang: /[A-Z]/.test(la) ? 'la' : 'en', text: la}) : null].concat(kids || []));
+  }
+  function cover(k, h1, kids, inp) {   // the first page of the rites and of the blessings: under a painting, the search on it; while one looks for something it makes room for what is found
+    var h = hero(k, null, h1, '', [el('div', {class: 'rt-act rt-actb hide-print'}, kids)]), f = function () { h.classList.toggle('rt-look', !!inp.value.trim()); };
+    d.body.classList.add('ph-cv'); h.classList.add('rt-cov'); if (k === 'met437061') { h.classList.add('rt-tondo'); h.firstChild.style.setProperty('--art', 'url(' + new URL('art/pd/thumb/' + k + '.webp', d.baseURI).href + ')'); }   // (a round panel: on a wide screen it hangs whole at the right)
+    inp.addEventListener('input', f); f(); return h;
   }
   function groups() { return HOME.concat([['Blessings', [['#blessings', 'All the blessings', 'Holy water, rosaries, a house, food: 61 in all'], ['#rules', 'Rules for blessings and relics', 'Who may bless what, and how relics are shown']], 'blessings', 'cma124137']]); }
   function groupOf(id) { return groups().filter(function (g) { return g[1].some(function (x) { return x[0] === '#' + id; }); })[0]; }
@@ -530,7 +535,6 @@
   function home() {   // the first page: a search, what cannot wait, the last ones opened, and a picture for each kind of rite
     box.innerHTML = ''; unprint(); H.classList.remove('rt-reading', 'rt-ing'); d.body.classList.remove('ph-pic'); var G = groups(), R = [];
     G.forEach(function (g) { g[1].forEach(function (x) { R.push(x.concat([g[0]])); }); });
-    box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>Sacraments + Rites</span>'})]));
     var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'Find a rite', 'aria-label': 'Find a rite', autocomplete: 'off', spellcheck: 'false'}); inp.value = findR;
     var red = R.filter(function (x) { return x[0] === 'emergency.html'; })[0], last = seenR.map(function (id) { return R.filter(function (x) { return x[0] === '#' + id; })[0]; }).filter(Boolean).slice(0, 4);
     var w = el('div', {class: 'rt-tiles'}), res = el('ul', {class: 'rt-items rt-res', hidden: ''}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No rite by that name.'});
@@ -545,7 +549,8 @@
       none.hidden = !q.length || !!res.childNodes.length;
     };
     inp.addEventListener('input', sift); if (findR) sift();
-    box.appendChild(el('div', {class: 'rt-main rt-home'}, [el('div', {class: 'rt-actb hide-print'}, [inp]), rec, res, none, w])); d.title = 'Dominican Rite — Other Sacraments + Rites';
+    box.appendChild(cover('met437298', 'Sacraments + Rites', [inp], inp));
+    box.appendChild(el('div', {class: 'rt-main rt-home'}, [rec, res, none, w])); d.title = 'Dominican Rite — Other Sacraments + Rites';
   }
   function groupPage(g, up) {   // the rites, or the blessings, of one kind
     box.innerHTML = ''; unprint(); H.classList.remove('rt-ing'); H.classList.add('rt-reading');
@@ -585,9 +590,8 @@
   function list(t, r, y, keep) {   // the blessings: a search, the last ones opened, and a picture for each kind
     if (bg && GNAME[bg]) { groupPage([GNAME[bg], kind(bg), bg, BLP[bg]], ['#blessings', 'Blessings']); return; }
     box.innerHTML = ''; unprint(); H.classList.remove('rt-reading', 'rt-ing'); d.body.classList.remove('ph-pic'); var P9 = r.editions['1909'].parts;
-    box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>' + t.en + '</span>'})]));
     var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'What do you want to bless?', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
-    box.appendChild(el('div', {class: 'rt-act rt-actb hide-print'}, [inp, printBtn(1)]));
+    box.appendChild(cover('met437061', t.en, [inp, printBtn(1)], inp));
     box.appendChild(useNote());
     var last = seen.map(function (id) { return P9.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean).slice(0, 4), rec = last.length ? el('div', {class: 'rt-seen'}, [el('h2', {text: 'Last opened'}), el('p', {}, last.map(function (p) { return el('a', {href: '#blessings-' + p.id, text: bname(p)}); }))]) : null;
     if (rec) box.appendChild(rec);

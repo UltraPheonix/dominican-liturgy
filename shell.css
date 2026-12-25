@@ -2128,11 +2128,11 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-library main.lbx .lbx-card-all, body.ph-library main.lbx .lbx-card:nth-child(6):last-child { grid-column: 1 / -1; min-height: 150px; }
   body.ph-library main.lbx .lbx-card > .lg { order: 0; } body.ph-library main.lbx .lbx-card > .lbx-cd { order: 1; }
   body.ph-library main.lbx .lbx-card-all .lbx-cd { display: block; font: italic 14px/1.3 var(--serif); color: rgba(255, 255, 255, .85); white-space: normal; }
-  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45517.webp); }
+  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45507.webp); }
   body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic14691.webp); }   /* Mass propers: a bishop at Mass */
   body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.webp); }   /* Ordinary: a leaf of a Gradual */
-  body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/aic45507.webp); }   /* Hymns: a sung leaf to Saint Dominic */
-  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/aic55565.webp); }   /* Office: Saint Dominic at his book */
+  body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/met461011.webp); }   /* Hymns: All Saints, from a choir book */
+  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/cma129798.webp); }   /* Office: a leaf of an antiphonary */
   body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.webp); }   /* Priest & rites: a processional cross */
   body.ph-app main.lbx .lbx-h2 { margin-top: 6px; }
 }
@@ -2650,14 +2650,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 .ph-bcov { display: contents; }
 .ph-bcov-k { display: none; }
 @media screen and (max-width: 767px) {
-  html body.ph-libbook .ph-bcov { --art: none; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; margin: 6px 0 18px; padding: 18px 20px; box-sizing: border-box;
-    border-radius: 22px; color: #fff; overflow: hidden;
-    background: linear-gradient(180deg, rgba(18, 9, 4, .12) 0%, rgba(18, 9, 4, .38) 42%, rgba(18, 9, 4, .9) 100%), var(--art) var(--pos, center 30%) / cover no-repeat, #3a2a20;
-    box-shadow: 0 14px 30px rgba(40, 20, 5, .18); }
-  html body.ph-libbook .ph-bcov-k { display: block; margin: 0 0 6px; font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
-  html body.ph-libbook .ph-bcov h1 { margin: 0 !important; padding: 0 !important; color: #fff !important; font: 500 32px/1.08 var(--serif) !important; letter-spacing: 0 !important;
-    text-transform: none !important; font-variant: normal !important; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); border: 0 !important; }
-  html body.ph-libbook .ph-bcov h1 * { color: inherit !important; }
   /* segmented choices, tabs and their labels in the phone's own type */
   html body.ph-libbook .content .lbx-seg button, html body.ph-libbook .content .seg button, html body.ph-libbook .content .lbx-tab {
     font: 500 14px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
@@ -3048,10 +3040,10 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
    at its foot, so there is no line anywhere, at rest or when the page scrolls under it. */
 @media screen and (max-width: 767px) {
   html.th-day body.ph-app:not(.ph-themed)::before { display: none !important; }
-  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index):not(.ph-holyweek):not(.ph-holyweek-set):not(.ph-pic) .top {
+  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index):not(.ph-holyweek):not(.ph-holyweek-set):not(.ph-pic):not(.ph-cv) .top {
     isolation: isolate; border-bottom: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
     background: linear-gradient(180deg, var(--paper) 0%, var(--paper) 58%, color-mix(in srgb, var(--paper) 72%, transparent) 80%, color-mix(in srgb, var(--paper) 0%, transparent) 100%) !important; }
-  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index):not(.ph-holyweek):not(.ph-holyweek-set):not(.ph-pic) .top::before { content: ""; position: absolute; z-index: -1; inset: 0;
+  html.th-day body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index):not(.ph-holyweek):not(.ph-holyweek-set):not(.ph-pic):not(.ph-cv) .top::before { content: ""; position: absolute; z-index: -1; inset: 0;
     pointer-events: none; background: var(--th-art) var(--th-pos, center 30%) / cover no-repeat; opacity: .3; filter: saturate(1.1);
     -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .6) 45%, transparent 92%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .6) 45%, transparent 92%); }
   html.th-day[data-theme="dark"] body.ph-app:not(.ph-themed):not(.ph-office):not(.ph-index) .top::before { opacity: .42; }
@@ -3113,14 +3105,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media screen and (min-width: 768px) {
   html.th-day body.shell:not(.pg-today)::after { opacity: 0 !important; }
   /* each book of the Library opens on its cover: a wide band of its picture, the title over it */
-  html body.ph-libbook .ph-bcov { --art: none; display: flex; flex-direction: column; justify-content: flex-end; min-height: 190px; margin: 4px 0 22px; padding: 22px 28px; box-sizing: border-box;
-    border-radius: 20px; color: #fff; overflow: hidden;
-    background: linear-gradient(90deg, rgba(18, 9, 4, .88) 0%, rgba(18, 9, 4, .55) 45%, rgba(18, 9, 4, .12) 100%), var(--art) var(--pos, center 30%) / cover no-repeat, #3a2a20;
-    box-shadow: 0 14px 34px rgba(40, 20, 5, .14); }
-  html body.ph-libbook .ph-bcov-k { display: block; margin: 0 0 8px; font: 600 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .78); }
-  html body.ph-libbook .ph-bcov h1 { margin: 0 !important; padding: 0 !important; color: #fff !important; font: 500 40px/1.08 var(--serif) !important; letter-spacing: 0 !important;
-    text-transform: none !important; font-variant: normal !important; text-shadow: 0 2px 14px rgba(0, 0, 0, .35); border: 0 !important; }
-  html body.ph-libbook .ph-bcov h1 * { color: inherit !important; }
   /* choices and switches in plain lettering, as on the phone */
   body.shell .content .seg button, body.shell .content .lbx-seg button, body.shell .content .lbx-tab {
     font-family: var(--ui) !important; font-size: 13px !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
@@ -3884,9 +3868,9 @@ html body.ph-libbook .ph-bcov .pl-pill .who-pill:hover { background: rgba(18, 9,
   body.ph-library main.lbx .lbx-card > * { flex: none; } body.ph-library main.lbx .lbx-card .lg { margin-top: auto; font: 500 25px/1.1 var(--serif); color: #fff; text-shadow: 0 1px 10px rgba(0, 0, 0, .5); }
   body.ph-library main.lbx .lbx-card .lbx-cd { font: 13px/1.35 var(--ui); font-style: normal; color: rgba(255, 255, 255, .86); text-shadow: 0 1px 6px rgba(0, 0, 0, .5); }
   body.ph-library main.lbx .lbx-card .n { font: 600 12px/1.3 var(--ui); letter-spacing: 0; color: rgba(255, 255, 255, .78); }
-  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45517.webp); } body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic14691.webp); }
-  body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.webp); } body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/aic45507.webp); }
-  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/aic55565.webp); } body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.webp); }
+  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45507.webp); } body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic14691.webp); }
+  body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.webp); } body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/met461011.webp); }
+  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/cma129798.webp); } body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.webp); }
 }
 /* less empty room between the end of a page and its last button */
 body.shell .report-btn { margin: 20px auto 26px; }
@@ -3977,6 +3961,12 @@ html[data-theme="dark"] body.shell .rt-steps a.on { background: #9c1b26 !importa
   /* a picture under the hand comes a little nearer, slowly */
   @media (hover: hover) { body.ph-library main.lbx :is(.lbx-card, .lbx-yb) { transition: background-size 1.6s cubic-bezier(.2, .7, .2, 1); } }
 }
+@media screen {   /* the moon on the cards of the night Hours, as it is that night */
+  .sk-mini { position: absolute; z-index: -1; left: 58%; top: 34%; width: 62px; height: 62px; margin: -31px 0 0 -31px; pointer-events: none; } .sk-mini > .sk-moon { transform: rotate(var(--turn, 0deg)); }
+  .sk-mini::before { content: ""; position: absolute; inset: -90px; border-radius: 50%; opacity: calc(.18 + .82 * var(--lit, 1)); background: radial-gradient(closest-side, rgba(214, 224, 255, .5) 0, rgba(196, 209, 255, .24) 34%, rgba(170, 186, 250, .08) 64%, transparent 100%); }
+  html body.ph-app .ph-pray.ph-psky .sk-mini { width: 40px; height: 40px; margin: -20px 0 0 -20px; top: 40%; } html body.ph-app .ph-pray.ph-psky .sk-mini::before { inset: -56px; }
+  .st-tabs { display: inline-flex !important; gap: 2px; padding: 3px; border: 0 !important; border-radius: 11px !important; background: var(--soft); overflow: visible; } .st-tabs .st-tab { min-height: 36px; padding: 0 18px !important; border: 0 !important; border-radius: 9px !important; background: none !important; color: var(--ink) !important; font: 500 14px/1 var(--ui) !important; letter-spacing: 0; box-shadow: none; } .st-tabs .st-tab:is(.on, [aria-pressed="true"]) { background: var(--card, #fff) !important; font-weight: 600 !important; box-shadow: 0 1px 3px rgba(0, 0, 0, .14); }
+}
 @media screen and (max-width: 767px) {
   html body.ph-office .ph-ohero { min-height: max(470px, 60svh); }
   body.pg-office #office .o-next.o-sky { min-height: 210px; margin: 48px -2px 16px; }
@@ -3985,3 +3975,65 @@ html[data-theme="dark"] body.shell .rt-steps a.on { background: #9c1b26 !importa
 @media (prefers-reduced-motion: reduce) { html body.shell #mhead::before, html body.shell #mhead > .mass-head::before, .rt-hero .rt-pic img, .pc-hero .pc-pic img, body.pg-office #office.calm-in > * { animation: none !important; } }
 html.no-anim body.shell #mhead::before, html.no-anim body.shell #mhead > .mass-head::before, html.no-anim :is(.rt-pic, .pc-pic) img, html.no-anim #office.calm-in > * { animation: none !important; }
 @media print { #office .o-ab, #office .o-aif { display: none !important; } }
+/* ==== Every page under a painting (Joseph, 25 Dec 2026: "Also again make the whole website stunning", "The whole thing"): one cover for all, js/shell.js OPCover ==== */
+.ph-bcov .cov-s { display: none; }
+@media screen {
+  .cov { position: relative !important; z-index: 6; isolation: isolate; display: flex !important; flex-direction: column; justify-content: flex-end; box-sizing: border-box; min-height: 372px; margin: 0 0 24px !important; padding: 14px 32px 28px !important; border: 0 !important; border-radius: 22px; background: none !important; box-shadow: none !important; color: #fff; }
+  html:not([data-theme="dark"]):has(> body.ph-cv:not(.th-day)), html:not([data-theme="dark"]) body.ph-cv:not(.th-day) { background: #f7f1ee; }   /* (the paper before the day's colours have come: the same, not another) */
+  .cov.cov-0 { padding-bottom: var(--pw, 28px) !important; }
+  .cov-pic { position: absolute; z-index: -1; inset: 0; overflow: hidden; border-radius: inherit; background: var(--c, #2a1d14); box-shadow: 0 12px 28px rgba(20, 12, 6, .16); } .cov.cov-wait { display: none !important; }
+  :not(.cov) > .cov-pic { display: none; }
+  .cov-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--cw, 50% 30%); animation: calmCover 9s cubic-bezier(.16, .72, .2, 1) both; }
+  .cov-pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18, 10, 6, .42) 0, rgba(18, 10, 6, .05) 36%, rgba(18, 10, 6, .1) 52%, rgba(18, 10, 6, .82) 100%); }
+  html body.shell .cov h1 { display: block !important; margin: 0 !important; padding: 0 !important; border: 0 !important; max-width: 17em; font: 500 52px/1.04 var(--serif) !important; letter-spacing: -.005em !important; text-transform: none !important; font-variant: normal !important; text-align: left; color: #fff !important; text-shadow: 0 2px 16px rgba(0, 0, 0, .45); }
+  body.ph-cv .content > .inner::before { display: none !important; }
+  html body.shell .cov h1 * { color: inherit !important; } html body.shell .cov h1::before, html body.shell .cov h1::after { display: none; }
+  html body.shell .cov :is(.cov-s, .lbx-lede, .od-sub) { display: block; margin: 8px 0 0 !important; font: italic 400 20px/1.3 var(--serif) !important; color: rgba(255, 255, 255, .9) !important; text-shadow: 0 1px 10px rgba(0, 0, 0, .5); }
+  .cov .rb-hrow, .cov .pr-hrow { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; margin: 0 !important; } .cov .pl-pill { margin-top: 6px; } .cov :is(.rb-hrow, .pr-hrow) > .cov-s { flex: 1 0 100%; order: 3; }
+  /* the other books of the Library, on glass */
+  html body.shell .cov > .lib-nav { flex: none; width: max-content; max-width: 100%; margin: 0 0 auto -18px !important; padding: 4px; border: 0; border-radius: 999px; background: rgba(18, 10, 6, .36) !important; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell .cov > .lib-nav a, html[data-theme="dark"] body.shell .cov > .lib-nav a { padding: 0 14px; min-height: 34px; display: inline-flex; align-items: center; border-radius: 999px; font: 500 13.5px/1 var(--ui); color: rgba(255, 255, 255, .92) !important; background: none; }
+  html body.shell .cov > .lib-nav a:hover { background: rgba(255, 255, 255, .16); } html body.shell .cov > .lib-nav a[aria-current="page"], html[data-theme="dark"] body.shell .cov > .lib-nav a[aria-current="page"] { background: rgba(255, 255, 255, .95) !important; color: #1d130d !important; box-shadow: none !important; }
+  html body.shell .cov > .lib-nav:has(+ .lib-sub) { margin-bottom: 0 !important; } html body.shell .cov > .lib-sub { flex: none; display: flex; gap: 22px; margin: 6px 0 auto !important; padding: 0; border: 0; }
+  html body.shell .cov > .lib-sub a { display: inline-flex; align-items: center; min-height: 40px; padding: 0; border: 0; font: 500 14.5px/1 var(--ui); color: rgba(255, 255, 255, .84) !important; box-shadow: none; background: none; text-shadow: 0 1px 8px rgba(0, 0, 0, .7); } html body.shell .cov > .lib-sub a[aria-current] { color: #fff !important; font-weight: 600; box-shadow: inset 0 -2px 0 #fff; }
+  .cov :focus-visible { outline: 2px solid #fff !important; outline-offset: 2px; }
+  /* the chants: the search stands on the cover */
+  html body.ph-library main.lbx.lbx-is-home .lbx-head.cov { padding-bottom: 100px !important; margin-bottom: -76px !important; z-index: 1; }
+  html body.ph-library main.lbx.lbx-is-home .lbx-bar { position: relative; z-index: 7; margin: 0 32px 54px !important; max-width: 640px; }
+  html body.ph-library .lbx-head .cov-pic::after { background: linear-gradient(180deg, rgba(18, 10, 6, .36) 0, rgba(18, 10, 6, .04) 26%, rgba(18, 10, 6, .5) 56%, rgba(18, 10, 6, .86) 100%); }
+  html body.ph-library main.lbx.lbx-is-home .lbx-q, html body.shell .rt-cov .rt-find { min-height: 50px; border: 0; border-radius: 999px; background: rgba(255, 255, 255, .95); color: #1d130d; box-shadow: 0 6px 22px rgba(20, 10, 4, .22); font: 400 17px/1.2 var(--ui); } html body.ph-library main.lbx.lbx-is-home .lbx-qicon { color: #6d5b50; z-index: 1; }
+  html body.shell .rt-cov .rt-find { padding: 6px 24px; } html body.shell .rt-cov .rt-find::placeholder, html body.ph-library main.lbx.lbx-is-home .lbx-q::placeholder { color: #75655b; opacity: 1; }
+  .rt-cov { min-height: 372px !important; margin-bottom: 26px !important; transition: min-height .5s cubic-bezier(.2, .7, .2, 1); } .rt-cov .rt-actb { width: 100%; margin: 20px 0 0 !important; } .rt-cov.rt-look { min-height: 210px !important; } .rt main .rt-hero.rt-cov h1 { font-size: 52px; }
+  .rt .rt-gc:not(.rt-gred) > .rt-tile { min-height: 186px; }
+  /* the Ordo: each day's painting behind its date */
+  html body.shell.ph-ordo .od-head.cov { margin-bottom: 18px !important; } html body.shell.ph-ordo .od-head.cov .od-sub { margin: 8px 0 0 !important; }
+  html body.ph-ordo .od-d { display: grid; grid-template-columns: 118px minmax(0, 1fr); column-gap: 26px; align-items: start; } html body.ph-ordo .ph-odb { display: block; min-width: 0; }
+  html body.ph-ordo .od-d .ph-odd.ph-odp.ph-odp { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; box-sizing: border-box; height: 156px; padding: 12px 13px; border-radius: 16px; overflow: hidden; text-align: left; box-shadow: none; background: linear-gradient(180deg, rgba(18, 10, 6, .04) 34%, rgba(18, 10, 6, .8) 100%), var(--art) var(--pos, 50% 25%) / cover no-repeat, #2a1d14; }
+  html body.ph-ordo .ph-odp > * { color: #fff !important; } html body.ph-ordo .ph-odp > .ph-odd-w, html body.ph-ordo .ph-odp > .ph-odd-m { font: 600 12.5px/1 var(--ui); letter-spacing: 0; text-transform: none; } html body.ph-ordo .ph-odp > .ph-odd-n { margin: 5px 0 3px; font: 500 38px/.9 var(--serif); }
+}
+@media screen and (max-width: 767px) {
+  .cov.cov-0 { padding-bottom: var(--pn, 22px) !important; }
+  .cov-pic img { object-position: var(--cn, 50% 30%); } body.ph-cv:not(.ph-app) .top > * { visibility: hidden; }
+  html body.ph-cv .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 21; } html body.ph-cv .top .ph-ttl { visibility: hidden; }
+  html body.ph-cv .top .srch-btn, html body.ph-cv .top .us-btn { background: rgba(20, 12, 8, .34) !important; color: #fff !important; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell.ph-cv .content, html body.shell.ph-cv .content > .inner, html body.shell.ph-cv .content > .inner > main, html body.shell.ph-cv main.lbx { padding-top: 0 !important; margin-top: 0 !important; }
+  .cov { min-height: 392px; margin: 0 calc(50% - 50vw) 22px !important; padding: calc(env(safe-area-inset-top, 0px) + 70px) 20px 22px !important; border-radius: 0 0 28px 28px; } .cov-pic { box-shadow: 0 14px 30px rgba(20, 12, 6, .2); }
+  html body.shell .cov h1, .rt main .rt-hero.rt-cov h1 { font-size: 42px !important; line-height: 1.04 !important; } html body.shell .cov :is(.cov-s, .lbx-lede, .od-sub) { font-size: 18px !important; }
+  html body.shell .cov > .lib-nav { width: auto; max-width: none; margin: 0 -20px auto !important; padding: 0 20px 6px; gap: 7px; border-radius: 0; background: none !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html body.shell .cov > .lib-nav a, html[data-theme="dark"] body.shell .cov > .lib-nav a { flex: none; min-height: 40px; padding: 0 16px; background: rgba(20, 12, 8, .4); font-size: 14px; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell .cov > .lib-sub { margin: 4px 2px auto !important; }
+  html body.ph-library main.lbx.lbx-is-home .lbx-head.cov { padding-bottom: 92px !important; margin-bottom: -72px !important; } html body.ph-library main.lbx.lbx-is-home .lbx-bar { margin: 0 2px 40px !important; max-width: none; }
+  .cov :is(.rb-hrow, .pr-hrow) > .cov-s { order: 1; } .cov .pl-pill { order: 2; margin-top: 14px; }
+  .rt-cov { min-height: 392px !important; } .rt-cov.rt-look { min-height: 216px !important; } .rt .rt-gc:not(.rt-gred) > .rt-tile { min-height: 190px; }
+  html body.ph-ordo .od-d { grid-template-columns: 82px minmax(0, 1fr); column-gap: 15px; padding: 14px 14px 12px; } html body.ph-ordo .od-d.ph-today { box-shadow: 0 10px 26px rgba(60, 30, 10, .14); } html body.ph-ordo .ph-odd.ph-odp { height: 118px; padding: 10px; } html body.ph-ordo .ph-odp > .ph-odd-n { font-size: 32px; } html body.ph-ordo .ph-odp > .ph-odd-w, html body.ph-ordo .ph-odp > .ph-odd-m { font-size: 11.5px; }
+}
+@media screen and (min-width: 768px) {
+  .rt-tondo > :is(.rt-pic, .cov-pic) { isolation: isolate; } .rt-tondo > :is(.rt-pic, .cov-pic)::before { content: ""; position: absolute; z-index: -1; inset: -60px; background: var(--art) 50% 40% / cover; filter: blur(34px) saturate(1.15) brightness(.62); }
+  .rt-tondo > :is(.rt-pic, .cov-pic)::after { background: linear-gradient(90deg, rgba(18, 10, 6, .5) 0, rgba(18, 10, 6, 0) 62%); } .rt .rt-tondo > :is(.rt-pic, .cov-pic) img { position: absolute; z-index: 1; right: 44px; top: 50%; width: 338px; height: 338px; margin-top: -169px; clip-path: circle(49%); }
+  .rt-tondo .rt-actb { max-width: min(640px, calc(100% - 400px)) !important; }
+  body.shell.ph-status .content .seg { display: inline-flex; gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); overflow: visible; } body.shell.ph-status .content .seg button { min-height: 34px; padding: 0 16px; border: 0 !important; border-radius: 9px; background: none; color: var(--ink); } body.shell.ph-status .content .seg button:is(.on, [aria-pressed="true"], [aria-selected="true"], [aria-checked="true"]) { background: var(--card, #fff) !important; color: var(--ink) !important; font-weight: 600 !important; box-shadow: 0 1px 3px rgba(0, 0, 0, .14); }
+}
+html.no-anim .cov-pic img { animation: none !important; } @media (prefers-reduced-motion: reduce) { .cov-pic img { animation: none !important; } }
+@media print { .cov-pic, .cov-s { display: none !important; } }
+@media screen and (max-width: 379px) { html body.ph-ordo .od-d { grid-template-columns: 66px minmax(0, 1fr); column-gap: 12px; padding: 12px; } html body.ph-ordo .ph-odd.ph-odp { height: 104px !important; padding: 8px !important; } }
+@media screen and (max-width: 345px) { body.ph-app .od .od-go { flex-wrap: wrap !important; } }

@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""covers.py: the painting over each page of the site, written into the page itself, so that it is there from the first moment and nothing jumps
+when the scripts come (Joseph, 25 Dec 2026: "Also again make the whole website stunning", "The whole thing"). One list for all: which painting,
+where it is held in a wide and in a narrow room, the second name of the page, the painting's colour. js/shell.js (OPCover) and js/rites.js read
+it from <body data-cov>. Run after any program that writes a page anew (tools/push_files.sh does); a second run changes nothing.
+The names and makers of the paintings: art/pd/CREDITS.md."""
+import re, os, sys
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+C = {   # page: painting, wide, narrow, second name, colour
+    'psalms.html': ('aic71543', '50% 22%', '50% 30%', 'The psalms, sung', '#4a4a3c'),
+    'prayers.html': ('met437722', '50% 33%', '50% 22%', 'Prayers for the priest', '#5a3218'),
+    'processions.html': ('nga41596', '50% 27%', '22% 30%', 'From the Order’s Processionarium', '#6b5638'),
+    'rubrics.html': ('met459131', '50% 24%', '26% 50%', '', '#6b4c2c'),
+    'breviary-rubrics.html': ('nga33268', '50% 88%', '50% 100%', '', '#6b4a3c'),
+    'caeremoniale.html': ('aic80906', '50% 27%', '55% 40%', '', '#4c4650'),
+    'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
+    'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
+    'library.html': ('aic45517', '50% 17%', '40% 5%', '', '#7d7058'),
+    'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),
+}
+ROOM = {'rites.html': (92, 98), 'library.html': (123, 134), 'rubrics.html': (92, 0), 'breviary-rubrics.html': (92, 0), 'caeremoniale.html': (92, 0), 'prayers.html': (80, 0)}   # what the scripts will put under the name (a search, a choice): its room is kept, on a phone and on a computer
+WAIT = "<script>if(location.hash.length>1){document.body.classList.remove('ph-cv');document.currentScript.previousElementSibling.classList.add('cov-wait')}</script>"
+# the rites and the blessings are one page: the painting by the address
+RITES = "<script>(function(c,h){var b=h==='#blessings',i=c.querySelector('img');if(h.length>1&&!b&&h!=='#all'){document.body.classList.remove('ph-cv');c.classList.add('cov-wait');return}if(b){c.querySelector('h1').textContent='Blessings';c.classList.add('rt-tondo');i.style.cssText='--cw:50% 11%;--cn:50% 25%'}i.src='art/pd/w/'+(b?'met437061':i.getAttribute('data-f'))+'.webp'})(document.currentScript.previousElementSibling,location.hash)</script>"
+def pic(k, w, n, col): return '<div class="cov-pic hide-print" aria-hidden="true" style="--c:%s"><img alt="" decoding="async" data-f="%s" src="art/pd/w/%s.webp" style="--cw:%s;--cn:%s"></div>' % (col, k, k, w, n)
+for f, (k, w, n, s, col) in C.items():
+    p = os.path.join(R, f); t = old = open(p, encoding='utf-8').read()
+    assert os.path.exists(os.path.join(R, 'art/pd/w', k + '.webp')), k
+    t = re.sub(r'<div class="ph-bcov cov[^>]*>.*?</div>(<h1.*?</h1>)(?:<p class="cov-s[^>]*>[^<]*</p>)?</div>(?:<script>(?:if\(location\.hash|\(function\(c,h\)).*?</script>)?', r'\1', t, flags=re.S)   # (what an earlier run wrote)
+    m = re.search(r'<body([^>]*)>', t); a = re.sub(r'\s*data-cov="[^"]*"', '', m[1]); cl = re.search(r'class="([^"]*)"', a); L = cl[1].split() if cl else []
+    L += [x for x in ('shell', 'ph-cv') if x not in L]; a = re.sub(r'class="[^"]*"', 'class="%s"' % ' '.join(L), a) if cl else ' class="%s"' % ' '.join(L) + a
+    t = t[:m.start()] + '<body%s data-cov="%s">' % (a, '|'.join((k, w, n, s, col))) + t[m.end():]
+    i = t.index('<div class="content">'); h = re.search(r'<h1.*?</h1>', t[i:], re.S); x, y = i + h.start(), i + h.end()
+    o = ROOM.get(f); p0 = pic(k, w, n, col); p0 = p0.replace(' src="art/pd/w/%s.webp"' % k, '') if f == 'rites.html' else p0
+    t = t[:x] + ('<div class="ph-bcov cov cov-0" style="--pn:%dpx%s">' % (o[0], ';--pw:%dpx' % o[1] if o[1] else '') if o else '<div class="ph-bcov cov">') + p0 + h[0] + ('<p class="cov-s hide-print">%s</p>' % s if s else '') + '</div>' + (RITES if f == 'rites.html' else WAIT) + t[y:]
+    if t != old: open(p, 'w', encoding='utf-8').write(t); print('cover written:', f)

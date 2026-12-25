@@ -26,7 +26,7 @@
   var cap = function (t) { t = title(t); if (!t || t !== t.toUpperCase()) return t; return t.toLowerCase().replace(/[a-zæœ]+/g, function (w, i) { return i && SMALL[w] ? w : w.charAt(0).toUpperCase() + w.slice(1); }); };
   function dayCard(dt) {
     var o; try { o = P.ordoOf(dt); } catch (e) { o = null; }
-    var box = el('article', {class: 'od-d' + (dt.getDay() === 0 ? ' sun' : '')});
+    var box = el('article', {class: 'od-d' + (dt.getDay() === 0 ? ' sun' : ''), 'data-d': dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2)});
     box.appendChild(el('h2', {class: 'od-dt', text: WD[dt.getDay()] + ' ' + dt.getDate() + ' ' + MO[dt.getMonth()]}));
     if (!o) { box.appendChild(el('p', {text: '—'})); return box; }
     var X = o.info, R = o.day || {}, dot = el('span', {class: 'od-dot', 'aria-hidden': 'true'});

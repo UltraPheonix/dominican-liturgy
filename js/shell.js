@@ -690,6 +690,10 @@
         el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
         el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
         el('a', {class: 'ph-pray ph-psky', style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + HN[hn][0] + '-s.webp);--sp:' + {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[HN[hn][0]] + '%', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
+      if (/^(Matutinum|Completorium)$/.test(HN[hn][0])) {   // the moon as it is tonight (js/sky.js)
+        var mc = now.querySelector('.ph-psky'), md = function () { if (window.OPSky && OPSky.mini && !mc.querySelector('.sk-mini')) OPSky.mini(mc, HN[hn][0], t); };
+        if (window.OPSky) md(); else { var ms = d.createElement('script'); ms.src = 'min/sky.js'; ms.onload = md; d.head.appendChild(ms); }
+      }
       // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
       var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;   // (Christmas Eve, from Compline on: the Mass at midnight)
       if (x.key || x.la || x.en) {
@@ -908,6 +912,8 @@
         var badge = el('div', {class: 'ph-odd', 'aria-hidden': 'true', style: '--lc:' + col}, [
           el('span', {class: 'ph-odd-w', text: m[1].slice(0, 3)}), el('span', {class: 'ph-odd-n', text: m[2]}), el('span', {class: 'ph-odd-m', text: m[3].slice(0, 3)})]);
         a.insertBefore(badge, a.firstChild);
+        var ds = /^(\d{4})-(\d\d)-(\d\d)$/.exec(a.getAttribute('data-d') || ''), f = ds && window.OPDayPicture && OPDayPicture(new Date(+ds[1], ds[2] - 1, +ds[3]));
+        if (f) { badge.classList.add('ph-odp'); badge.style.setProperty('--art', 'url(' + PD + 'thumb/' + f + '.webp)'); if (window.OPPictureIn) OPPictureIn(badge, f, function (p) { badge.style.setProperty('--pos', p); }); }
         var body = el('div', {class: 'ph-odb'}); while (badge.nextSibling) body.appendChild(badge.nextSibling); a.appendChild(body);
         if (+m[2] === now.getDate() && m[1].slice(0, 3) === WD[now.getDay()]) a.classList.add('ph-today');
         // the notes of each line, one chip each, beside the line as written (shown in its place on a phone only)
@@ -919,25 +925,65 @@
         });
       });
     }
-    deco(); new MutationObserver(deco).observe(list, {childList: true});
+    function cover() {
+      var h = d.querySelector('.od-head'), a = list.querySelector('article.od-d[data-d]'), m = a && a.getAttribute('data-d').split('-'); if (!h || !m || !window.OPDayPicture || !window.OPCover) return;
+      OPCover(h, OPDayPicture(new Date(+m[0], m[1] - 1, +m[2]))); var p = h.querySelector('.cov-pic'); if (p._go) p._go();
+    }
+    var all = function () { deco(); cover(); }; setTimeout(all); new MutationObserver(all).observe(list, {childList: true});
   })();
 
-  // ---- the library's books on a phone: each opens on a cover, its picture matched to the book, the title over it
+  // ---- every page opens under a painting (Joseph, 25 Dec 2026: "Also again make the whole website stunning", "The whole thing"): one cover for all,
+  // on the phone from edge to edge under the site's bar, as the Mass and the Office have it; the page's name and its ways to go stand on it.
+  // OPCover(head, picture, place in a wide room, place in a narrow room) lays the painting behind a head and says to the page that it has one.
+  window.OPCover = function (head, f, wide, narrow) {
+    var pic = head.querySelector(':scope > .cov-pic'), im;
+    if (!pic) { pic = el('div', {class: 'cov-pic hide-print', 'aria-hidden': 'true'}, [el('img', {alt: '', decoding: 'async'})]); head.insertBefore(pic, head.firstChild); head.classList.add('cov'); }
+    im = pic.firstChild; if (im.getAttribute('data-f') !== f) { im.setAttribute('data-f', f); im.src = PD + 'w/' + f + '.webp'; }
+    pic._p = [wide, narrow, f];
+    head.classList.remove('cov-wait'); var A = window.OPArt && OPArt.P && OPArt.P[f]; if (!pic.style.getPropertyValue('--c') && A) pic.style.setProperty('--c', 'color-mix(in srgb, ' + A[2] + ' 60%, #1d130d)');
+    if (pic._ro) return;
+    var inner = d.querySelector('.content .inner') || d.querySelector('.content');
+    var go = function () {
+      // (a page that draws itself anew throws its first head away: the row of books goes over to the next one)
+      if (!head.isConnected) { if (pic._ro.disconnect) pic._ro.disconnect(); return; }
+      var nav = d.querySelector('.lib-nav') || OPCover.nav, sub = d.querySelector('.lib-sub') || OPCover.sub; OPCover.nav = nav; OPCover.sub = sub;
+      if (head.classList.contains('cov-0') && (head.querySelector('.pl-pill') || !/rubrics|caerem|prayers|library/.test(path))) head.classList.remove('cov-0');
+      var on = head.classList.contains('cov') && head.offsetHeight > 0, r = pic.getBoundingClientRect(), p = pic._p;
+      d.body.classList.toggle('ph-cv', on);
+      var h1 = head.querySelector('h1'), su = head.querySelector('.cov-s'); if (h1 && su && h1.parentNode !== su.parentNode) h1.parentNode.insertBefore(su, h1.nextSibling);   // (the second name stays with the first)
+      if (on && r.width) im.style.objectPosition = (r.width / r.height > 1.9 ? p[0] : p[1]) || (window.OPPicturePlace ? OPPicturePlace(p[2], pic) : '');
+      // the other books of the Library lie on the cover, and go back to their place when the page has none (an article, a search)
+      if (nav && on && nav.parentNode !== head) { head.insertBefore(nav, pic.nextSibling); if (sub) head.insertBefore(sub, nav.nextSibling); var cur = nav.querySelector('[aria-current="page"]'); if (cur) nav.scrollLeft = cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2; }
+      else if (nav && !on && nav.parentNode === head) { inner.insertBefore(nav, inner.firstChild); if (sub) inner.insertBefore(sub, nav.nextSibling); }
+    };
+    go(); pic._go = go; if (window.ResizeObserver) { pic._ro = new ResizeObserver(go); pic._ro.observe(head); } else pic._ro = 1;
+  };
   (function () {
-    var COV = {'psalms.html': ['aic71543', 'The psalms, sung'], 'prayers.html': ['aic14691', 'For the priest'], 'processions.html': ['aic16231', 'Processionarium O.P.'],
-      'rubrics.html': ['aic81782', 'Missale O.P.'], 'caeremoniale.html': ['aic45507', 'Of the Order, 1869', 'center 4%'], 'breviary-rubrics.html': ['aic55565', 'Breviarium O.P.'],
-      'about.html': ['aic16434', 'Dominican Rite'], 'status.html': ['aic7076', 'Dominican Rite', 'center 34%']};
-    var c = COV[path]; if (!c) return;
+    var c = (d.body.getAttribute('data-cov') || '').split('|'); if (!c[0] || path === 'library.html' || path === 'rites.html') return;   // (the list: tools/theme/covers.py)
     function build() {
-      if (d.querySelector('.ph-bcov h1')) return true;
+      var there = d.querySelector('.ph-bcov h1'), was = d.querySelector('.ph-bcov.cov');
+      if (there && was && !was._on) { was._on = 1; d.body.classList.add('ph-libbook'); OPCover(was, c[0], c[1], c[2]); return true; }
+      if (there) { there = there.closest('.cov'); there = there && there.querySelector('.cov-pic'); if (there && there._go && (d.querySelector('.inner > .lib-nav') || d.querySelector('.cov-0 .pl-pill') || d.querySelector('.cov > .cov-s') && !d.querySelector('.cov > h1'))) there._go(); return true; }   // (the row of books may come after the cover)
       var old = d.querySelector('.ph-bcov'); if (old) old.remove();
       var h = [].filter.call(d.querySelectorAll('.content h1, main h1'), function (x) { return !x.closest('.top'); })[0]; if (!h) return false;
-      var cov = el('div', {class: 'ph-bcov', style: '--art:url(' + PD + 'thumb/' + c[0] + '.webp)' + (c[2] ? ';--pos:' + c[2] : '')}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
-      h.parentNode.insertBefore(cov, h); cov.appendChild(h);
-      d.body.classList.add('ph-libbook');
+      var cov = el('div', {class: 'ph-bcov'}); cov._on = 1; h.parentNode.insertBefore(cov, h); cov.appendChild(h);
+      if (c[3]) cov.appendChild(el('p', {class: 'cov-s hide-print', text: c[3]}));
+      d.body.classList.add('ph-libbook'); OPCover(cov, c[0], c[1], c[2]);
       return true;
     }
     build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+  // the chants open on a leaf of an antiphonary
+  if (path === 'library.html') (function () {
+    var main, seen = 0;
+    function build() {
+      main = d.querySelector('main.lbx'); var h = main && main.querySelector('.lbx-head'), st = d.querySelector('.ph-bcov.cov');
+      if (!h) { if (st && !st._on && !st.classList.contains('cov-wait')) { st._on = 1; var q = (d.body.getAttribute('data-cov') || '').split('|'); OPCover(st, q[0], q[1], q[2]); st.classList.add('cov-0'); } return; }
+      var home = main.classList.contains('lbx-is-home'), had = h.classList.contains('cov');
+      if (home && !h.querySelector('.cov-pic')) { var c = (d.body.getAttribute('data-cov') || '').split('|'); OPCover(h, c[0], c[1], c[2]); }
+      if (home !== had || !seen) { seen = 1; h.classList.toggle('cov', home); var p = h.querySelector('.cov-pic'); if (p && p._go) p._go(); }
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['class']});
   })();
 
   // ---- Today themed by the day's own picture (Joe, 17 Dec 2026: "theme the entire today page with artwork for each day ... make
