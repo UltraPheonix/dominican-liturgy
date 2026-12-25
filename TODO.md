@@ -229,7 +229,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
 - [x] The five days of November 2026 still on the text of 1962 (11-08, 11-10, 11-22, 11-27, 11-28) built from the Breviary of 1924 (v699)
 - [ ] 2026-12-16 (B. Sebastian Maggi on an Ember day) still on the text of 1962; 2026-11-29 Vespers: Memoria Dominica not built (both days are past)
-- [ ] The whole of 1954 built again with the builders of today and compared with the live days, to find days built by an older builder (25 Dec 2026)
+- [x] The whole of 1954 built again with the builders of today and compared with the live days, to find days built by an older builder (25 Dec 2026) (v702: 2027 the same; nine past days of 2026 differ)
+- [ ] For a new year (2028): the corrections made in the day files after the builders (21, 22, 28 Dec 2027 in 1954; all the 1909 corrections since v600) must be carried into the builders first
 - [ ] The 1909 days of November 2026 are from an older builder: 8 Nov should be the Patronage of our Lady (second Sunday of November), with the Memoria of the Vth Sunday after Epiphany; build November and December 2026 again and compare
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
 - [x] Laptop reading of the 1924 Breviary (2,192 pages) — done 13 Dec 2026 (see next line).
@@ -409,8 +410,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ## 8. Mass
 - [x] 26 Masses with no pre-1955 Dominican source for their orations (tools/orat39/MISSING.md). **Done: nothing to find: 22 are Blesseds beatified from 1979 on, Good Friday and Holy Saturday have their prayers on the Holy Week page, and St Pius X (1954), "Salve radix sancta" and "Gaudeamus ... beati Francisci" have no Mass in the Missal of 1939 (tools/orat39/MISSING.md).**
 - [x] Mass prayers from the 1933 Missal that need page images: all now read from the page images of the Missal of 1939 (tools/orat39/MISSING.md).
-- [ ] S0915: notate the Sequence's added "Alleluia".
-- [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
+- [x] S0915: the added "Alleluia" of the Sequence has its notes (gabc/5877, Graduale 1950 p. 574; seen 25 Dec 2026).
+- [x] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones: the tones compared with the printed examples in v652, the intonations are the day's own chant from the Graduale.
 
 - [x] js/mtones.js: the ending of a sung Gospel whose last sentence has a semicolon may be wrong (seen by a second reader, 23 Dec 2026): being counted. Done, v639: 45 readings.
 - [x] English of the Mass exact: 1,149 prayers and 261 readings live since v647 and v649, all read by a second reader. The texts that have one English in the Mass and another in the Office: counted again on 25 Dec 2026, the 22 that differ most read side by side, none differs in meaning; both stay.
@@ -436,7 +437,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Other Sacraments + Rites: the page, Penance and the Anointing of a sick friar (v609, 21 Dec 2026)
 - [x] Emergency page: absolution, baptism, anointing, blessing of the dying, sorrow for sin (v609, 21 Dec 2026)
 - [x] Rites: the baptism form seen on the page images of the Rituale Romanum, 1937 printing (Joseph allowed the download; 21 Dec 2026, v610)
-- [ ] Rites: a second reader for the English and for the sister and plural forms
+- [ ] Rites: a second reader for the English (the 283 forms that change with friar, sister, one or several read through on 25 Dec 2026: all right)
 - [x] Rites: Communion of the sick, commendation of the dying, burial (Processionarium 1913 pp. 162-221, 1930 pp. 158-219; v630, 22 Dec 2026; every Latin line read a second time on the pages of both editions)
 - [x] Rites: "Wear / Have ready / Who may give it" read by a second reader (v631)
 - [ ] Hymns: the site keeps one tone for each hymn whatever the rank; the Antiphonary of 1933 gives tones by rank (e.g. pp. 46*-49*, 107*): Pia mater, Hujus obténtu, Quæ vox, Vírginis proles, Sanctórum méritis

@@ -16,7 +16,8 @@ src = open(R + '/tools/b09/build.py', encoding='utf-8').read(); ns = {'datetime'
 for a, b in (('LUNAW9 = [', 'MPH9 = None'), ('_ORDEN = [', 'MARTEN9 = {}')): exec(src[src.index(a):src.index(b, src.index(a))], ns)
 # misprints of the book corrected, with what the page prints (the entry's own day; read on the page, 22 Dec 2026, wip-qc-1221 reports/revlat)
 NOTE = {'03-22': 'the page prints "Narbóne. in Gállia"', '05-16': 'the page prints "Brendáni. Presbýteri" and "virtútibus. in pace"', '08-20': 'the slip prints "fidei integritate"',
-        '12-04': 'the page prints "civitátis Epíscopi. ex Ordine"'}
+        '12-04': 'the page prints "civitátis Epíscopi. ex Ordine"',
+        '07-22': 'the words "et Summus Pontifex Ioannes ... declaravit" stand on a typed slip of 1959, pasted into the copy used'}
 SUP = dict({k: 'the first entry' for k in ('01-01', '01-05', '01-18', '02-22', '05-03', '08-01', '07-24', '08-23', '09-20', '10-27', '10-31', '11-29', '12-20',
                                               '01-02', '01-03', '01-04', '01-13', '07-01', '07-06', '08-11', '08-17', '09-04', '09-15', '09-25', '11-08', '11-16', '12-15')}, **{'05-01': 'the end of the entry of Saint James',
        '07-10': 'one word of the first entry', '07-29': 'the end of the entry of Saints Simplicius, Faustinus and Beatrice', '11-24': 'the beginning of the entry of Saint Chrysogonus', '12-14': 'the entry of Saint Nicasius', '01-18': 'the first entry and the entry of Saint Prisca'})

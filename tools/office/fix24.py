@@ -109,6 +109,10 @@ JW = {}
 for _w in 'eius Iesu iugum Iesus iam cuius Iesum Ioánnem eiúsdem Ioséphi Iam iugáta Iudǽi Ioann iunctum huius Ioánnis iustítiæ Ier iustificatiónes Iuda iniúriæ iubilǽo iura iucúndum iactans iáculo Iudǽa iugi iunxit iuxta iúgiter huiúsmodi iuventúte abiectiónis Ieremía Iacob Ioannes Iosephi eiúsmodi maióri Ioánni iucunditáte iuvámen Ioséphus iuventúti'.split():
     JW[_w] = re.sub(r'(?<=[aeiouáéíóúæǽ])i(?=[aeiouáéíóúæǽ])|(?<=b)i(?=ec)|(?<=n)i(?=ú)', 'j', re.sub('^i(?=[aeouáéóúæǽ])', 'j', re.sub('^I(?=[aeouáéóúæǽ])', 'J', _w)))
 JRE = re.compile(r'(?<![\wáéíóúǽæœ])(%s)(?![\wáéíóúǽæœ])' % '|'.join(sorted(JW, key=len, reverse=True)))
+# and the other later spellings of those feasts (Génetrix, ínclitus, impǽnitens), as the books of the Order before 1955 print them (25 Dec 2026: the whole of 1954 compared
+# word by word with the readings of 1924; Génitrix p. 1503, 123, præcélsæ Genitrícis p. 1472, ínclyta p. 1471, impœ́nitens p. 1028: pages of the PDF)
+SPELL = {'Génetrix': 'Génitrix', 'Genetrícis': 'Genitrícis', 'Genetríce': 'Genitríce', 'íncliti': 'ínclyti', 'ínclita': 'ínclyta', 'impǽnitens': 'impœ́nitens'}
+SRE = re.compile(r'(?<![\wáéíóúǽæœ])(%s)(?![\wáéíóúǽæœ])' % '|'.join(SPELL))
 def ends(w):
     out = [re.sub(r',?$', '.', l, count=1) if pl(l) in ENDS else l for l in w.split('\n')]          # (count: a comma at the end gave two stops)
     return '\n'.join(out), sorted({ENDS[pl(l)] for l in w.split('\n') if pl(l) in ENDS})
@@ -197,6 +201,8 @@ def main():
                     if z != w: w = z; why.append(y); n[o] = n.get(o, 0) + 1
                 z = JRE.sub(lambda m: JW[m.group(1)], w)
                 if z != w: w = z; why.append('j for the consonant i, as the books of the Order before 1955'); n['i to j'] = n.get('i to j', 0) + 1
+                z = SRE.sub(lambda m: SPELL[m.group(1)], w)
+                if z != w: w = z; why.append('the spelling of the books of the Order before 1955'); n['later spelling'] = n.get('later spelling', 0) + 1
                 z, pg = ends(w)
                 if pg: w = z; why.append(OWN24.get(tuple(pg)) or 'the stop at the end of the line, left out on the page (pdf %s), as in the Breviary of 1909' % ', '.join(pg)); n['final stop'] = n.get('final stop', 0) + 1
                 if w == a: continue
