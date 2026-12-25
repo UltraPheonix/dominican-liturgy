@@ -146,8 +146,8 @@ ALL = [['What is written out', 'Where the book has “etc.” or “ut supra”,
 # book spreads over the Hours go to the tune of the hymn they belong to; those of the Eternal Wisdom at Sext, None, Vespers and Compline stand in no hymn of the chant books: they have the tune that the same poem has at Matins.
 NOTES = json.load(open(os.path.join(D, 'officiola_notes.json'), encoding='utf-8')); CH = {k: dict(v) for k, v in NOTES['scores'].items()}
 fold = lambda t: bare(re.sub(r'\[\+|\]', '', t).replace('ǽ', 'æ')).replace('j', 'i').replace('y', 'i')
-def tie(rid, parts):
-    if os.environ.get('LO_RAW'): return parts   # (for the script that finds the notes)
+def tie(rid, parts, NOTES=NOTES, raw='LO_RAW'):
+    if os.environ.get(raw): return parts   # (for the script that finds the notes)
     for p in parts:
         out, n = [], 0
         for l in p['lines']:

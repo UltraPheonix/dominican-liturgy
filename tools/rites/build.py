@@ -5,8 +5,8 @@
    python3 tools/rites/build.py diff     lists the differences between the two editions of the anointing, line by line"""
 import json, os, re, sys, difflib
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D)); sys.path.insert(0, D)
-import penance, anointing, viaticum, commendation, burial, habit, veil, third, confrat, blessings, caer, receptions, elections, benediction, penitential, officiola, chant, chant_rec, need
-RITES = [penance.RITE, anointing.RITE, viaticum.RITE, commendation.RITE, burial.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, third.THIRD, third.CHILD, third.TERT, confrat.ROSARY, confrat.ANY, confrat.IMELDA, confrat.BENEF, blessings.RITE, benediction.RITE] + penitential.RITES + officiola.RITES + caer.RITES + receptions.RITES + elections.RITES
+import penance, anointing, viaticum, commendation, burial, habit, veil, third, confrat, blessings, caer, receptions, elections, benediction, penitential, officiola, daily, chant, chant_rec, need
+RITES = [penance.RITE, anointing.RITE, viaticum.RITE, commendation.RITE, burial.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, third.THIRD, third.CHILD, third.TERT, confrat.ROSARY, confrat.ANY, confrat.IMELDA, confrat.BENEF, blessings.RITE, benediction.RITE] + penitential.RITES + officiola.RITES + daily.RITES + caer.RITES + receptions.RITES + elections.RITES
 TOK = re.compile(r'\{([^{}]*)\}'); CASE = re.compile(r'\[\[([a-z]+)=([a-z,]+)\|(.*?)\]\]')
 KINDS = {'H', 'H2', 'R', 'V', 'A', 'P', 'O', 'F', 'T', 'S'}
 def check(r):
@@ -99,10 +99,10 @@ if __name__ == '__main__':
     done = [json.loads(json.dumps(r)) for r in RITES]; long, dead = plain.apply(done)
     print('directions still long:', {k: len(v) for k, v in long.items()} or 'none', '| lines of dirs.txt that fit nothing:', dead or 'none')
     if '--long' in sys.argv: [print(k, *x) for k, v in long.items() for x in v]
-    for r in done:                                                # (the notes of a Little Office go with its own file: tools/rites/officiola.py)
-        if r['id'].startswith('lo'): r['chant'] = {k: chant.CH[k] for k in sorted({l['g'].split('.')[0] for e in r['editions'].values() for p in e['parts'] for l in p['lines'] if l.get('g')})}
+    for r in done:                                                # (the notes of a Little Office and of the prayers of the day go with their own files: officiola.py, daily.py)
+        if r['id'].startswith('lo') or r['id'] in daily.T: r['chant'] = {k: chant.CH[k] for k in sorted({l['g'].split('.')[0] for e in r['editions'].values() for p in e['parts'] for l in p['lines'] if l.get('g')})}
         out(r['id'] + '.json', r)
-    for k in officiola.CH: chant.CH.pop(k)
+    for k in list(officiola.CH) + list(daily.CH): chant.CH.pop(k)
     out('psalms.json', psalms()); chant.files()
     import emergency; emergency.main()                             # the twenty questions on emergency.html, from the same text
     print({f: os.path.getsize(os.path.join(W, 'data/rites', f)) for f in sorted(os.listdir(os.path.join(W, 'data/rites')))})
