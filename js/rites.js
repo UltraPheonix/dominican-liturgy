@@ -148,7 +148,7 @@
       if (t === 'N') return nm ? '<span class="rt-n">' + esc(nm) + '</span>' : pl ? (L === 'la' ? 'N. et N.' : 'N. and N.') : 'N.';
       return t.split('|')[i];
     });
-    return out.replace(/\[\+([^\]]*)\]/g, c.full && NEWR.test(c.t.file) ? '[$1]' : '$1').replace(/\*([^*]+)\*/g, '<b class="rb-inc">$1</b>').replace(/⁎/g, '*').replace(/((?:[Bb][eé]ne|[Cc]onse|Cru|F[ií]|Pa|[Pp]uri|[Ss]anct[ií])) ✠ (?=(?:d[ií]c|cr|cis|li|t[re]|f[ií]c))/g, '$1✠').replace(/✠/g, '<span class="rt-x">✠</span>');
+    return out.replace(/\[\+([^\]]*)\]/g, c.full && NEWR.test(c.t.file) ? '[$1]' : '$1').replace(/\*([^*]+)\*/g, '<b class="rb-inc">$1</b>').replace(/⁎/g, '<span class="rt-st">*</span>').replace(/((?:[Bb][eé]ne|[Cc]onse|Cru|F[ií]|Pa|[Pp]uri|[Ss]anct[ií])) ✠ (?=(?:d[ií]c|cr|cis|li|t[re]|f[ií]c))/g, '$1✠').replace(/✠/g, '<span class="rt-x">✠</span>');
   }
   function pg(src) { return src.replace(/ \(pdf [^)]*\)/, ''); }
   function shortPg(src) { return pg(src).replace(/^.*?, (vol\. 1, )?(?=pp?\. )/, ''); }

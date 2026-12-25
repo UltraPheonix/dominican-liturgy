@@ -228,7 +228,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
 - [x] The five days of November 2026 still on the text of 1962 (11-08, 11-10, 11-22, 11-27, 11-28) built from the Breviary of 1924 (v699)
-- [ ] 2026-12-16 (B. Sebastian Maggi on an Ember day) still on the text of 1962; 2026-11-29 Vespers: Memoria Dominica not built (both days are past)
+- [ ] 2026-12-16 (B. Sebastian Maggi on an Ember day) still on the text of 1962 (the day is past; 29 Nov Memoria Dominica done in v732)
 - [x] The whole of 1954 built again with the builders of today and compared with the live days, to find days built by an older builder (25 Dec 2026) (v702: 2027 the same; nine past days of 2026 differ)
 - [ ] For a new year (2028): the corrections made in the day files after the builders (21, 22, 28 Dec 2027 in 1954; all the 1909 corrections since v600) must be carried into the builders first
 - [ ] The 1909 days of November 2026 are from an older builder: 8 Nov should be the Patronage of our Lady (second Sunday of November), with the Memoria of the Vth Sunday after Epiphany; build November and December 2026 again and compare
@@ -476,7 +476,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] SWITCH FOR THE NOTATION OF 1862 (Jandel), asked by a visitor and by Joseph, 23 Dec 2026: done for the 1,378 pieces of 1862 in the Office (v659).
 - [x] The notation of 1862 on every page, and the chants of the later books in it by the book's rule (Joseph: "Yes I do", 23 Dec 2026, 20:41): v660, as two settings, Rhythm and Look.
 - [ ] The last doubtful tails of the 1,378 pieces of 1862 (about 1 in 100).
-- [ ] Words of the scores (tools/chant/word_check.py): "missisunt" with one note for two syllables (Ta3-255), "probérunt" for probavérunt (Ta1-1074): look at the page. English-style syllables in some GregoBase scores ("Vener-unt", "sap-i-en-tiam", 113xx): set the consonant with the vowel after it.
+- [ ] Words of the scores (tools/chant/word_check.py): ("missisunt" stands only in Ta3-255, which no page shows; "probavérunt" in Ta1-1074 set right on 25 Dec 2026 by the Venite of the first tone.) English-style syllables in some GregoBase scores ("Vener-unt", "sap-i-en-tiam", 113xx): set the consonant with the vowel after it.
 - [x] 1909 Office, Pretiosa: "Novem Lectiones." after the Anniversary is a rubric, and the English of "Deus, qui inter Apostolicos Sacerdotes" as in tools/office/obitus54.py (obitus09.py ANNIV and prayer). Done, v644 (July on with the days of July).
 - [x] O sacrum convivium of the Office (op/7187): the flat of the page (Antiphonary 1862 t. II p. 221) stands again at its seven notes: v648.
 - [x] (v692) Rites: the notes of the burial (Subveníte, Antequam náscerer, Clementíssime Dómine, Líbera me and its verses, the Kýrie: 1913 pp. 194-227, 285-292; 1930 pp. 191-225, 283-290)

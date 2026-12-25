@@ -7,8 +7,7 @@
  },
  "o54_built_pieces": {
   "machine": 43216,
-  "eye": 2159,
-  "missing": 1
+  "eye": 2160
  },
  "o54_audit": {
   "rows": 87,
@@ -185,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 731,
- "updated": "2026-12-25T14:11Z"
+ "version": 732,
+ "updated": "2026-12-25T14:27Z"
 }
