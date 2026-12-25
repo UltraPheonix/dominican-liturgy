@@ -957,6 +957,49 @@
       // Masses commemorate (Rubr. IV.2; Ordo 1944, 27 Mar.: "2-a Missa conv. extra Chorum de festo sine mem.")
       if (twoMass && (c.kind === 'feria' || c.kind === 'vigil')) c.privateOnly = true;
     });
+    // What Lauds do not commemorate is not commemorated in any Mass, private ones included, and the order is that of Lauds: "tot
+    // Orationes dicuntur, quot memoriae in Laudibus dictae fuerint, et eodem ordine" (Rubr. X, p. 51); "servetur ordo, ut in Officio
+    // diei et in Rubricis Breviarii statuitur", and the private Masses of VIII.2 have the Offices "in Laudibus commemorata" (p. 51).
+    // From the Rubrics of the Breviary (1924); compared with the Lauds of js/orank.js on every day of 2026-2036, 25 Dec 2026:
+    //  - the last three days of Holy Week: no feast (§ XXIX.5, p. [36]; § XVI.4, p. [26])
+    //  - a feast of three lessons and one "solius Memoriae": "si evenerit in Coena Domini, et deinceps usque ad Dominicam in Albis
+    //    inclusive, aut in diebus Ascensionis, Pentecostes, Trinitatis, et Corporis Christi, usque ad eorum Octavas inclusive.
+    //    Omittitur ejus Memoria etiam in ... Laudibus Totius Duplicis I classis" (§ XV.5, p. [25]; § XIV.2); so the octave of the
+    //    Sacred Heart (Ordo 1944, 18-19 Jun.)
+    //  - a day within a common octave in a Totum Duplex I or II classis (§ XXV.4, p. [29]; Ordo 1944, 29 Apr., 10 and 17 Aug.: "In
+    //    Missa nulla mem.", 27 and 28 Dec.: "m. Nativ." only), nor on All Souls ("nulla fit Memoria", § XXXII.11, p. [43])
+    //  - a feast on the primary feasts of the Lord of the I class (§ XXXII.1 b, p. [41]) and on Monday and Tuesday of Pentecost
+    //    (Ordo 1944, 30 May: "De B. Andrea Franchi hoc anno nihil fit")
+    //  - an octave of Our Lady on another feast of hers: "omissa, nisi agatur de mysteriis Domini diversis, Memoria alterius"
+    //    (§ XXIX.9, p. [37]): 22 Aug.
+    //  - the Sunday from 25 to 28 Dec. ("ipsa die de Dominica nihil fiat", Missal p. 25), on the Circumcision, the Holy Name, the
+    //    Epiphany and its octave day, the Holy Family and the Trinity, which hold its place (§ VII.6, p. [20]; Notanda 9, p. [52])
+    var OL = /B\. ?M\. ?V|B\. ?Mari[aæ]e? V|Beat[aæ]e? Mari/, notOL = /Matris B|Patris B|Sponsi B/,
+      day1 = winFeast && !/^(Adv1|Quad1|Quad5|Pasc1)$/.test(win.key || '');   // (a feast, not a Sunday of the I class: 14 Feb. 2027, St Valentine at Lauds)
+    var heard = commems.filter(function (c) {
+      var pv = RANK_PV[c.rank] || (c.kind === 'memoria' ? 5 : 100), low = (c.kind === 'memoria' && !/Octava S\. Joannis Bapt/.test(c.title || '')) || (c.kind === 'feast' && pv <= 20),   // (the octave day of St John the Baptist is a simple one: 1 Jul., Ordo 1944)
+        inOct = (c.kind === 'octave' && c.okind === 'octave' && !PRIV_OCT.test(c.key || '')) || /^Infra Octavam/.test(c.title || '');
+      if (/^(feast|octave|memoria|bvm)$/.test(c.kind) && fE >= -3 && fE <= -1) return false;
+      if (low && (fE >= -3 && fE <= 7 || fE >= 39 && fE <= 46 || fE >= 49 && fE <= 75)) return false;
+      if (win.allSouls && c.kind !== 'sunday') return false;
+      if (inOct && day1 && (I || II)) return false;
+      if (low && day1 && I && win.key !== 'Nat2') return false;   // (the Holy Name is of the II class in the Breviary of 1924: its Lauds have them)
+      if (c.kind === 'feast' && (fE === 50 || fE === 51 || (day1 && I && /^(Dec25|Epi$|Pasc0|Asc|Pent0|Pent1|CorpusChristi)/.test(win.key || '')))) return false;
+      if (c.kind === 'octave' && day1 && OL.test(c.title || '') && OL.test(win.title || '') && !notOL.test(win.title || '')) return false;
+      if (!bvm && c.key && c.key === win.key && (c.kind === 'feast' || c.kind === 'octave')) return false;
+      if (c.kind === 'sunday' && !c.anticipated && !c.resumedSunday && c.key !== 'Adv4' && ((md >= '1225' && md <= '1228') || md === '0101' || md === '0106' || md === '0113' || /Nominis Jesu|Famili(ae|æ)/.test(win.title || '') || c.key === 'Pent1')) return false;
+      return true;
+    });
+    // § XXXIII.1 (p. [43]): the Sunday; a privileged octave; a solemn octave day; Totum Duplex, Duplex, Semiduplex, Simplex; a simple octave
+    // day; within a solemn, a simple octave; the major feria; Our Lady on Saturday; an octave day, a feast of three lessons; "solius Memoriae"
+    var place = function (c) {
+      if (c.kind === 'sunday' || /Vigilia Epiph/.test(c.title || '')) return 1;
+      if (/^(Dies octava|Octava) ?/.test(c.title || '')) return c.kind === 'memoria' ? (/Joannis Bapt/.test(c.title) ? 8 : /Stephani|Joannis Ap|Innocent/.test(c.title) ? 13 : 15) : c.rank === 'Simplex' ? 8 : c.rank === 'Tres Lectiones' ? 13 : 3;
+      if (c.kind === 'octave') return PRIV_OCT.test(c.key || '') ? 2 : c.key === 'Dedicatio' ? 10 : 9;
+      if (c.kind === 'feast') return {'Totum Duplex': 4, 'Totum Duplex II classis': 4, 'Totum Duplex I classis': 4, 'Duplex': 5, 'Semiduplex': 6, 'Simplex': 7, 'Tres Lectiones': 14}[c.rank] || 16;
+      return {feria: 11, bvm: 12, vigil: 18}[c.kind] || 16;   // the vigil last (Ordo 1944, 9 Aug.: "cum m. Dom., oct. et Vigil."; 31 Oct.: "cum mem. S. Quintini et Vigil."; 7 Dec.: "cum mem. fer., S. Andreae et Vigil.")
+    };
+    heard = heard.map(function (c, i) { return [place(c), i, c]; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; }).map(function (x) { return x[2]; });
     // the Title of the church of the house chosen in Options: one sung Mass of it (Rubr. VII.1, p. 50), the Office unchanged
     var ht = houseTitle(d, t);
     if (ht && ht.key && ht.key !== (masses[0] || {}).key) add(ht.key, 'Title of the church (Rubr. VII.1)', {title: ht.title});
@@ -981,7 +1024,7 @@
     });
     var winKey = masses.length ? masses[0].key : tKey;
     var res = {date: iso(d), temporal: {key: tKey, keys: t.keys, kind: t.kind, season: t.season, pv: t.pv}, office: office,
-      masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: !!twoMass, resumed: o.resume ? o.resume.key : null,
+      masses: masses, win: winKey, commems: heard, commemsAll: commems, notes: notes, twoMasses: !!twoMass, resumed: o.resume ? o.resume.key : null,
       calendar: 1939, houseTitle: ht};
     // which Masses for the dead and which votive Masses the Rubrics allow today (Rubr. gen. V and VI)
     res.requiem = requiemRules39(d, o, office, ht);

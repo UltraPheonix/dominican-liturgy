@@ -3435,8 +3435,8 @@
     }
     // the Mass of a vigil in choir on a day of two conventual Masses in Advent commemorates the feria, then Deus qui caritatis
     // in a Mass of Our Lady, else the prayer of Our Lady (Ordo 1944, 7 Dec.: "de Vigilia ... 2-a Or. fer., 3-a Deus, qui
-    // caritatis"; X.1 a)
-    if (od0 && od0.twoMasses && state.key !== od0.office.key && od0.temporal.season === 'adv' && od0.commems.some(function (c) { return c.kind === 'vigil' && c.key === state.key; })) {
+    // caritatis"; X.1 a). A private Mass of the vigil: "cum m. festi, fer. et S. Andreae" (the same page)
+    if (od0 && od0.twoMasses && !privMass() && state.key !== od0.office.key && od0.temporal.season === 'adv' && od0.commems.some(function (c) { return c.kind === 'vigil' && c.key === state.key; })) {
       var fk = od0.temporal.key;
       return (ORATIONS[fk] && D.masses[fk] ? ['m:' + fk] : []).concat([isMarian(state.key) ? 'd15' : 'bvmAdv']);
     }

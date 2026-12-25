@@ -242,7 +242,7 @@
     // feast (§ XXIX.5, p. [36]; § XVI.4, p. [26]); audit 16 Dec 2026
     if (cel.cls === 'DEF' || (cel.cls === 'FERP' && /^Quad6[hfs]$/.test(cel.key || ''))) return out;
     var noSun = noSunday(cel, d);
-    m.commems.forEach(function (c) {
+    (m.commemsAll || m.commems).forEach(function (c) {   // (all that occurs: js/mrank.js leaves out of commems what Lauds leave out)
       if (c.privateOnly && /^(sunday)$/.test(c.kind) && (c.resumedSunday || c.anticipated)) return;   // DIFF: the Homily is read
       if (c.key === 'Adv4' && c.privateOnly) return;
       if (c.kind === 'sunday' && noSun) return;
@@ -279,10 +279,10 @@
       // Christi, usque ad eorum Octavas inclusive" (§ XV.5, p. [25]; § XIV.2; § XXVI.3, p. [30]); so too in the octave of the Sacred
       // Heart (Ordo 1944: 19 May S. Pudentiana, 9 June SS. Primus and Felicianus, 18-19 June: "hoc anno nihil fit")
       var fe = fromEaster(d);
-      if (x.order >= 13 && x.order <= 17 && (fe >= 39 && fe <= 46 || fe >= 49 && fe <= 75)) return;
+      if (x.order >= 13 && x.order <= 17 && (fe >= -3 && fe <= 7 || fe >= 39 && fe <= 46 || fe >= 49 && fe <= 75)) return;   // ("in Coena Domini, et deinceps usque ad Dominicam in Albis inclusive"; Ordo 1944, 14 Apr.)
       // Monday and Tuesday of Pentecost, I class: nothing of the feasts up to Totum Duplex (§ XVI.4, p. [26]: "Omittitur Festum Simplex et
       // ejus Memoria ... Feria II et III Paschæ et Pentecostes"; p. [37]; Ordo 1944, 30 May: "De B. Andrea Franchi hoc anno nihil fit")
-      if ((fe === 50 || fe === 51) && x.kind === 'feast' && x.order >= 4) return;
+      if ((fe === 1 || fe === 2 || fe === 50 || fe === 51) && x.kind === 'feast' && x.order >= 4) return;   // (and of Easter: Ordo 1944, 10 and 11 Apr., B. Antonius Neyrot, S. Leo: "hoc anno nihil fit")
       // § XXXII.1 b (p. [41]): in a Totum Duplex I classis, the Sunday, a privileged octave, the Vigil of the Epiphany and a major
       // feria are commemorated; Totum Duplex communis to Simplex at Lauds only; in the primary feasts of the Lord of the I class
       // of the universal Church not even those
