@@ -15,7 +15,7 @@ E = html.escape
 H = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(H, '..', 'caer', 'text')
 # the parts on the page, in the book's order (the Mass parts, then Holy Week); files missing are skipped
-ORDER = ['p1c1a1', 'p1c1a2', 'p1c1a3', 'p1c1a4', 'p1c1a5', 'p1c1a6', 'p1c1a7', 'p1c1a8', 'p1c1a9', 'p1c1a10', 'p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c1a2', 'p2c1a3', 'p2c1a4', 'p2c1a5', 'p2c2a1', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a1', 'p3c1a2', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a1', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a3', 'p4c2a7']
+ORDER = ['p1c1a1', 'p1c1a2', 'p1c1a3', 'p1c1a4', 'p1c1a5', 'p1c1a6', 'p1c1a7', 'p1c1a8', 'p1c1a9', 'p1c1a10', 'p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c1a1', 'p2c1a2', 'p2c1a3', 'p2c1a4', 'p2c1a5', 'p2c2a1', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a1', 'p3c1a2', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a1', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a2', 'p4c2a3', 'p4c2a7']
 
 
 def load(name):
@@ -86,6 +86,7 @@ def html_parts(mark, rx, rubtext):
                 lah = re.sub(r'\s*\{(\d+)\}\s*', r' <span class="caer-pg">[p. \1]</span> ', mark(pl, rx)).strip()
                 enh = mark(re.sub(r'\{\d+\}', '', pen), rx).replace(' ¶ ', '<br>')
                 lah = lah.replace(' ¶ ', '<br>')
+                lah, enh = [x.replace('« ', '«\u00a0').replace(' »', '\u00a0»') for x in (lah, enh)]   # no line begins with a closing sign
                 cls = 'rb-pair caer-fn' if '.n' in key else 'rb-pair'
                 out.append('<div class="%s" id="%s"><p class="rb-la" lang="la">%s</p><p class="rb-en" lang="en">%s'
                            '<span class="caer-cite"><a href="#%s">%s</a></span></p></div>' % (cls, pid, lah, enh, pid, E(c)))

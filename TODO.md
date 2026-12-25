@@ -395,7 +395,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       Offices: tools/office/strophe6.py — done 17 Dec 2026, v548.
 - [x] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv). **Done: seen on the site 24 Dec 2026: Ash Wednesday, Monday to Wednesday of Holy Week have them at every Hour (v627, v639).**
 - [x] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor (nn. 859-865, 872-906): done, v713, with nn. 907-931 and 1080-1115.
-- [ ] Cæremoniale, the last gaps: nn. 458-487 (churches, pp. 129-137), 1773-1830 (processions, receptions, pp. 524-551), 1863-1971 (blessings, the sick, burial, pp. 561-598).
+- [ ] Cæremoniale, the last gap (458-487 and 1773-1830 done, v714): nn. 1863-1971 (blessings, the sick, burial, pp. 561-598).
 - [x] Psalm 94 (Veníte) in notes at Matins, all nine tones (Matutinum 1936 pp. 3-17, 21-24; Antiphonarium 1862 t. I pp. 6-8, 15-19), in the tone the
       books print with each invitatory; both Offices; tools/omr/mat36 — done 17 Dec 2026, v549.
 - [x] 22 hymn texts linked to melodies the site already had (the strophe in one paragraph had no key): tools/chant/hylink.py — done 17 Dec 2026, v550.
