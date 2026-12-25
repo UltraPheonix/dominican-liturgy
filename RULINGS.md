@@ -240,3 +240,4 @@
 - 21:56 "please add a button to the main site to pray morning and evening prayers. By the main site, I mean the Today page. Make it look really nice."
 - 22:13 "For the morning and evening prayers change it at midnight and at midday".
 - How 21:53 is carried out: 1909 by § XXXVII (p. lxiij), § XIV n. 4, § XXI n. 10 and the Cæremoniale of 1869, nn. 316-317, 333; 1924 by § XL (no obligation, private recitation "valde commendatur", no day excepted). The leave of n. 317 ("Si qui tamen in supradictis diebus illud dicere ex devotione voluerint, per se submisse illud dicant") stands on the page as a button, only on the days that number names.
+- Endings of the prayers (found in the check of the whole site, no new ruling): "nothing abbreviated" holds outside the Office too. The rule for writing them out is the Breviary's "Modus terminandi Orationes" (1909, p. lxv) and the Missal's tit. XI; what is added is marked [+ ] in the sources.

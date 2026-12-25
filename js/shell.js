@@ -494,7 +494,7 @@
     function hname(h) { var en = h.querySelector('.o-h-en'), la = h.querySelector('.o-h-la'); return (la ? la.textContent : h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim() || (en ? en.textContent : ''); }
     var cur = null;
     function spy() {
-      var hs = heads(), c = hs[0] || null;
+      var hs = heads(), c = null;   // (nothing named before the first heading: in the Office of the Dead it said “Magnificat” over the first psalm)
       for (var i = 0; i < hs.length; i++) { if (hs[i].getBoundingClientRect().top < 160) c = hs[i]; else break; }
       cur = c;
       btn.querySelector('.ph-cap-n').textContent = (nm.textContent ? nm.textContent + (c ? ' · ' : '') : '') + (c ? hname(c) : '');

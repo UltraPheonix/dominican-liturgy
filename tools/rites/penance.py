@@ -147,7 +147,7 @@ GEN = [
 IM = '[+Et ne nos indúcas in tentatiónem.]'
 FORM = [
  dict(id='frep', la='In reconciliatione, et in casu mortis repentinæ, vel alias imminentis.', en='In a reconciliation, and in the case of sudden death, or of death otherwise at hand', src=F3(121), book='Formularium 1913', lines=[
-  L('F', 'Si tenéris áliquo vínculo excommunicatiónis, ' + SUSP + ' et interdícti, a quo possim te absólvere: EGO ABSÓLVO TE. In nómine Patris, etc. Amen.', E['si2'].replace(NOME, 'In the name of the Father, etc. Amen.'), F3(121)),
+  L('F', 'Si tenéris áliquo vínculo excommunicatiónis, ' + SUSP + ' et interdícti, a quo possim te absólvere: EGO ABSÓLVO TE. In nómine Patris[+ ✠, et Fílii, et Spíritus Sancti]. Amen.', E['si2'], F3(121)),
   L('F', 'Item EGO ABSÓLVO TE ab ómnibus peccátis tuis. In nómine Patris ✠, et Fílii, et Spíritus Sancti. Amen.', E['item'], F3(121))]),
  dict(id='leo', la='Formula absolutionis generalis pro Regularibus, juxta decretum SS. D. N. Leonis Papæ XIII sub die VII. Julii M.DCCCLXXXII.', en='The formula of general absolution for Regulars, by the decree of our most holy Lord Pope Leo XIII of 7 July 1882', src=F3(67), book='Formularium 1913', lines=[
   L('R', 'Fratres et Sorores lucrantur Indulgentiam plenariam, si confessi et S. Communione refecti, adhibita sequenti formula a Superioribus Ordinis vel ab aliis Religiosis ab ipsis deputatis. (Sorores ab earum Confessario, vel ab alio Sacerdote, etiam non approbato ad '

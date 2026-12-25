@@ -29,7 +29,7 @@ def main():
     days = re.compile(a[a.index('--days') + 1]) if '--days' in a else None; bad = 0
     for rite in rites:
         base = os.path.join(R, 'data', 'office1909' if rite == '1909' else 'office'); com = {}
-        if rite == '1909': com = json.load(open(base + '/common.json', encoding='utf-8')); com = com.get('b', com)
+        com = json.load(open(base + '/common.json', encoding='utf-8')); com = com.get('b', com)   # (both Offices share their texts there since 25 Dec 2026; for 1954 this check had not seen them)
         F = collections.defaultdict(collections.Counter); W = {}; n = cells = 0
         def note(kind, what, where): F[kind][what[:170]] += 1; W.setdefault((kind, what[:170]), where)
         for f in sorted(glob.glob(base + '/20*/*.json')):

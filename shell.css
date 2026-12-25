@@ -3206,8 +3206,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-app .od-bar > #odPick { border-radius: 0 !important; }
   body.ph-app .od-bar > #odDate + .od-b { border-radius: 0 999px 999px 0 !important; width: 44px !important; font: 400 24px/1 var(--ui) !important; padding: 0 0 2px !important; }
   body.ph-app .od-bar > .od-seg { margin-right: 8px !important; }
-  body.ph-app .od .od-go { gap: 6px !important; }
-  body.ph-app .od .od-go a { padding: 0 12px !important; }
+  body.ph-app .od .od-go { gap: 2.5px !important; }   /* (the points between the links stand in the row too, so each gap counts twice) */
 }
 @media screen and (max-width: 767px) {
   body.ph-app .od .od-go a { padding: 0 9.5px !important; font-size: 13px !important; height: 30px; }
@@ -3216,7 +3215,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 }
 @media screen and (max-width: 767px) {
   body.ph-app .od .od-go { flex-wrap: nowrap !important; }
-  body.ph-app .od .od-go a { flex: 1 1 0 !important; justify-content: center; padding: 0 6px !important; white-space: nowrap; }
+  body.ph-app .od .od-go a { flex: 1 1 0 !important; justify-content: center; padding: 0 5px !important; white-space: nowrap; }
 }
 @media screen and (max-width: 767px) {
   /* a stepper end with no day beyond it keeps its shape; only the arrow fades */

@@ -4,6 +4,7 @@
 import json, os, re
 import officiola as o, blessings
 from officiola import L, COM, D, bare, flat, src
+from ends import ends
 def ref(n): return [x.replace('† ', '').strip() for x in blessings.psalter('1909', n)]
 star = lambda t: t.replace(' * ', ' ⁎ ')
 B1 = 'Breviarium 1909, vol. 1, p. 1 (pdf 87)'
@@ -40,8 +41,7 @@ def psalm(n, p, wrap=False, fold=None, gl=True):
     if gl: out.append(dict(L('T', '[+' + ' / '.join(x[1] for x in COM['gloria']).replace(' / ', ' ') + ']', ' '.join(x[2] for x in COM['gloria']), p, ve=1), **(dict(fold=fold, help=1, keep=1, src='Breviarium 1909, psalter') if fold else {})))
     return out
 def plus(w, arg, p, seen):
-    """the common pieces; the Our Father, Hail Mary and Creed in full the first time in a part, then as the book prints them"""
-    if w in ('ave', 'aves') and 'ave' in seen: return [L('T', arg.split(' / ')[0], 'Hail Mary, etc.', p)]
+    """the common pieces; the Hail Mary always in full, the Our Father and Creed the first time in a part, then as the book prints them"""
     if w == 'pac' and 'pater' in seen: return [L('T', 'Pater noster. Ave María. Credo.', 'Our Father. Hail Mary. I believe in God.', p)]
     if w == 'pa' and 'pater' in seen: return [L('T', 'Pater noster. Ave María.', 'Our Father. Hail Mary.', p)]
     seen |= {'pa': {'pater', 'ave'}, 'pac': {'pater', 'ave'}, 'pater': {'pater'}, 'ave': {'ave'}, 'aves': {'ave'}}.get(w, set())
@@ -104,7 +104,7 @@ ABOUT = dict(
     communio=[['Where it comes from', 'These are the prayers for Holy Communion in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895. The book gives two as prayers of Saint Thomas Aquinas, and one as a prayer of Saint Bonaventure.']],
     sancti=[['Where they come from', 'From the prayers of many kinds in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895, which gives them under the names of these Saints. Other prayers of Saint Thomas from the same book stand elsewhere here: before study, in the Morning prayers; for the forgiveness of sins, at Confession; and before and after Communion.']],
     angustia=[['Where they come from', 'From the “prayers of many kinds” in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895. The book names Saint Augustine for the first two and for the one for the Church. The title over them all is ours.'], ['N.', 'In the prayer in affliction, say your own name where N. stands.']])
-ALL = [['What is written out', 'Where the book has “etc.” or the number of a page, the words stand here in full, from the place it names. The Our Father, the Hail Mary, the Creed%s are in the words of the Breviary of 1909.'],
+ALL = [['What is written out', 'Where the book has “etc.” or the number of a page, the words stand here in full, from the place it names; and the endings of the prayers, which it cuts short, by the rule of the Breviary (1909, p. lxv). The Our Father, the Hail Mary, the Creed%s are in the words of the Breviary of 1909.'],
        ['The accents', 'The book prints none; they follow the Breviary.'],
        ['The notes', 'The book has none: it was made to be said. Where a piece stands with the same words in the Order’s chant books, its melody is given from there. The rest is in words.'],
        ['The English', 'The psalms and the Gospel are from the Douay-Rheims Bible%s. All else is an unofficial translation made with AI, for understanding only.']]
@@ -112,8 +112,8 @@ NOTES = json.load(open(os.path.join(D, 'daily_notes.json'), encoding='utf-8')) i
 ALLP = [['The accents', 'The book prints none; they follow the Breviary.'], ['The English', 'It is an unofficial translation made with AI, for understanding only.']]
 ALLC = [ALLP[0], ['The English', 'The first prayer, those of Saint Thomas and that of Saint Bonaventure are from “A Manual of Prayers for the Use of the Catholic Laity” (New York, 1889), as on the page of the priest’s prayers. The last is an unofficial translation made with AI, for understanding only.']]
 def rite(k):
-    parts = [dict(id=p['id'], la=p['la'], en=p['en'], lines=lines(p['rows'])) for p in T[k]]; parts = o.tie(k, parts, NOTES, 'DAY_RAW')
-    ab = ABOUT[k] + [[a, (b.replace(' and the Gospel are', ' are') if k == 'salutatio' else b).replace('%s', {'What is written out': ' and the two psalms before sleep' if k == 'vespere' else '', 'The English': '; “Adóro te devóte” is in the version of Gerard Manley Hopkins S.J.' if k == 'mane' else ', and the collect of Saint Dominic is from the Saint Dominic Missal (1959)' if k == 'vespere' else ''}.get(a, ''))] for a, b in (ALLC if k == 'communio' else ALLP if k in ('passio', 'confessio', 'sancti', 'angustia') else ALL)]
+    parts = [dict(id=p['id'], la=p['la'], en=p['en'], lines=ends(lines(p['rows']), True)) for p in T[k]]; parts = o.tie(k, parts, NOTES, 'DAY_RAW')
+    ab = ABOUT[k] + [[a, (b.replace(' and the Gospel are', ' are') if k == 'salutatio' else b).replace('%s', {'What is written out': ' and the two psalms before sleep' if k == 'vespere' else '', 'The English': '; “Adóro te devóte” is in the version of Gerard Manley Hopkins, of the Society of Jesus' if k == 'mane' else ', and the collect of Saint Dominic is from the Saint Dominic Missal (1959)' if k == 'vespere' else ''}.get(a, ''))] for a, b in (ALLC if k == 'communio' else ALLP if k in ('passio', 'confessio', 'sancti', 'angustia') else ALL)]
     return dict(id=SAY[k][0], title=dict(la=SAY[k][1], en=SAY[k][2]), sw=[], rows=[], editions={'1895': dict(label='1895', era='old', book=P895, la=SAY[k][1], about=ab, parts=parts)})
 RITES = [rite(k) for k in T]
 if __name__ == '__main__':

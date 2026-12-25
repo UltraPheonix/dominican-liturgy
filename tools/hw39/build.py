@@ -1,5 +1,6 @@
 """Holy Week as printed, transcribed: hw39/<day>.src -> site/data/holyweek_text.js
 Each block keeps the book's words; Latin j is written i (site style)."""
+from ends import ends
 import json, re, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.environ.get('SITE', os.path.join(HERE, '..', '..'))
@@ -138,11 +139,12 @@ for rite, suf in (('1939', ''), ('1959', '_59')):
     if os.path.exists(p):
         secs = parse(p)
         for s in secs: check(s['blocks'])
+        for s in secs: ends(s['blocks'])   # (the endings of the prayers in full: ends.py)
         first = next((x for x in secs if not x.get('src')), secs[0])
         if rite == '1939': first['src'] = 'Missale Ordinis Prædicatorum (1939), pp. ' + PAGES[day]
         else: secs[0]['src'] = 'St Dominic Missal (1959), pp. ' + PAGES59.get(day, '')
         data[rite][day] = secs
 open(os.path.join(SITE, 'data/holyweek_text.js'), 'w', encoding='utf8').write(
-    '// Holy Week transcribed as printed: Missale O.P. (1939) and St Dominic Missal (1959) (Latin j written i). Built by tools/hw39/build.py.\n'
+    '// Holy Week transcribed as printed: Missale O.P. (1939) and St Dominic Missal (1959) (Latin j written i), the endings of the prayers in full (tools/hw39/ends.py). Built by tools/hw39/build.py.\n'
     'window.HW_TEXT = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print({r: {d: sum(len(s['blocks']) for s in v) for d, v in data[r].items()} for r in data})

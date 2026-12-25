@@ -2,6 +2,7 @@
 # St Dominic and St Thomas, from the Officium Beatæ Mariæ Virginis of the Order (Reimprimatur fr. Raphael Pierotti O.P., 1895), pp. 129-218. Read by tools/rites/build.py; the texts are in officiola.txt.
 # What the book gives by "etc." or "ut supra" is written out here from the place it names; the Gloria Patri, which it prints after the first psalm only, stands after every psalm and canticle, as in the Office.
 import json, os, re, unicodedata
+from ends import ends
 D = os.path.dirname(os.path.abspath(__file__)); BOOK = 'Officium B.M.V. O.P. 1895'
 HRS = dict(mat=('Ad Matutinum', 'Matins'), lau=('In Laudibus', 'Lauds'), pri=('Ad Primam', 'Prime'), ter=('Ad Tertiam', 'Terce'), sex=('Ad Sextam', 'Sext'), non=('Ad Nonam', 'None'), ves=('Ad Vesperas', 'Vespers'), com=('Ad Completorium', 'Compline'))
 SAY = dict(sapientia=('losapientia', 'Officiolum de Æterna Sapientia, editum a B. Henrico Susone Ord. Præd.', 'The Little Office of the Eternal Wisdom'), sacramentum=('losacramentum', 'Officiolum de SS. Sacramento', 'The Little Office of the Blessed Sacrament'),
@@ -118,6 +119,7 @@ def office(key):
             else: raise ValueError(k)
         if ind(key, h): i = next(i for i, x in enumerate(out) if x['la'].startswith('Te Deum')) if h == 'mat' else len(out); out[i:i] = ind(key, h)
         parts.append(dict(id=h, la=HRS[h][0], en=HRS[h][1], lines=out))
+    for p in parts: ends(p['lines'], False)
     return parts
 
 
@@ -139,7 +141,7 @@ ABOUT = {
     'dominicus': [['Where it comes from', 'The antiphons, hymns and responsories are mostly those of the Office of Saint Dominic. At Lauds and Vespers it has a memorial of Saint Augustine, whose Rule the Order keeps. After it stands the prayer of Blessed Jordan of Saxony, the second Master of the Order.']],
     'thomas': [['Where it comes from', 'Approved by a decree of the Congregation of Rites, 28 February 1887. The antiphons, hymns and responsories are mostly those of the Office of Saint Thomas.']]}
 ALL = [['When it is said', 'The book names no day for it: it is a private devotion, for any day.'],
-       ['What is written out', 'Where the book has “etc.” or “ut supra”, the words stand here in full, from the place it names. It prints the Glória Patri after the first psalm only; here it follows every psalm and canticle, as in the Office.'],
+       ['What is written out', 'Where the book has “etc.” or “ut supra”, the words stand here in full, from the place it names; and the endings of the prayers, which it cuts short, by the rule of the Breviary (1909, p. lxv). It prints the Glória Patri after the first psalm only; here it follows every psalm and canticle, as in the Office.'],
        ['The accents', 'The book prints none; they follow the Breviary.'],
        ['The notes', 'The book has none: it was made to be said. Where an antiphon, a responsory or a hymn stands with the same words in the Order’s chant books, its melody is given from there, as in the Office of this site (Antiphonaries of 1862 and 1933, Matutinum of 1936; the Te Deum: Processionary of 1913). A hymn spread over the Hours keeps the tune of the hymn it is taken from.%s The rest is in words.'],
        ['The English', 'The psalms and the lessons and chapters from Scripture are from the Douay-Rheims Bible; collects that stand in the Saint Dominic Missal (1959) are given as it has them. All else is an unofficial translation made with AI, for understanding only.']]

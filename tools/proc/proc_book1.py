@@ -131,9 +131,9 @@ RESURRECTIO = {'id': 'resurrectio', 'la': 'In Resurrectione Domini', 'en': 'East
   *T('res_genitrix', 'Ora pro nobis, sancta Dei Génitrix (versus)', 'Versiculus', 'p. 45 (text)', '℣. Ora pro nobis, sancta Dei Génitrix, allelúia. ℟. Ut digni efficiámur promissiónibus Christi, allelúia.',
      '℣. Pray for us, O holy Mother of God, alleluia. ℟. That we may be made worthy of the promises of Christ, alleluia.'),
   R('Et Prior subjungat:', 'And the prior adds:'),
-  *T('res_gratiam', 'Grátiam tuam (oratio)', 'Oratio', 'p. 45 (text, with its colon after infúnde, flexa after cognóvimus, colon after perducámur; the book gives the first words of the conclusion only, "Per eúmdem Dóminum...", sung here as on p. 408)',
-     'Orémus. Gratiam tuam, quæsumus, Dómine, méntibus nostris infúnde: ut qui Angelo nuntiánte Christi Fílii tui Incarnatiónem cognóvimus † per Passiónem ejus et Crucem ad resurrectiónis glóriam perducámur: Per eúmdem Dóminum...' + AM,
-     'Let us pray. Pour forth, we beseech Thee, O Lord, Thy grace into our minds: that we, who by the message of an Angel have known the Incarnation of Christ Thy Son, may by His Passion and Cross be brought to the glory of the resurrection: Through the same our Lord...' + AM,
+  *T('res_gratiam', 'Grátiam tuam (oratio)', 'Oratio', 'p. 45 (text, with its colon after infúnde, flexa after cognóvimus, colon after perducámur; the book gives the first words of the conclusion only, "Per eúmdem Dóminum...", sung and written out here as on p. 408)',
+     'Orémus. Gratiam tuam, quæsumus, Dómine, méntibus nostris infúnde: ut qui Angelo nuntiánte Christi Fílii tui Incarnatiónem cognóvimus † per Passiónem ejus et Crucem ad resurrectiónis glóriam perducámur: Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.' + AM,
+     'Let us pray. Pour forth, we beseech Thee, O Lord, Thy grace into our minds: that we, who by the message of an Angel have known the Incarnation of Christ Thy Son, may by His Passion and Cross be brought to the glory of the resurrection: Through the same our Lord Jesus Christ Thy Son, who liveth and reigneth with Thee in the unity of the Holy Ghost, God, world without end.' + AM,
      'Orémus. Gratiam tuam, quæsumus, Dómine, méntibus nostris infúnde: ut qui Angelo nuntiánte Christi Fílii tui Incarnatiónem cognóvimus † per Passiónem ejus et Crucem ad resurrectiónis glóriam perducámur: Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum † qui tecum vivit et regnat in unitáte Spíritus sancti Deus: per ómnia sæcula sæculórum.' + AM),
   R('Qua Oratione finita et subjuncto Dóminus vobíscum., dicatur ab illis qui dicunt Versiculos:', 'When this prayer is finished and Dominus vobiscum added, there is said by those who say the versicles:'),
   *C('res_benedicamus', '', '', 'Let us bless the Lord, alleluia, alleluia. ℟. Thanks be to God, alleluia, alleluia.', la='Benedicámus Dómino, allelúia, allelúia. ℟. Deo grátias, allelúia, allelúia.'),
@@ -216,8 +216,8 @@ BMV = {'id': 'bmv', 'la': 'In aliquibus aliis Processionibus B. M. V.', 'en': 'O
      '5. Mary, Mother of grace, Mother of mercy, protect us from the enemy, and receive us at the hour of death. 6. Glory be to Thee, O Lord, who wast born of the Virgin, with the Father and the Holy Ghost, for everlasting ages. Amen.'),
   R('Hymnus.', 'Hymn (p. 85; the book prints the words only. The notes are those of this hymn in the Antiphonarium O.P. of 1933, pp. 8*-9*, on the feasts of Our Lady: the same as those of the hymn before it)'),
   *C('bmv_ogloriosa', 'Hymn.', '1', 'O glorious Lady, raised high above the stars, Him who in His providence created thee thou didst nourish at thy sacred breast. 2. What sorrowful Eve took away, thou givest back through thy kindly offspring; that mourners may enter heaven as stars, thou art become the window of heaven. '
-     '3. Thou art the door of the high King, and the shining gate of light: ye nations redeemed, give praise for the life given through the Virgin. Mary, Mother of grace... Glory be to Thee, O Lord...',
-     la='O gloriosa Dómina, Excélsa supra sídera, Qui te creávit próvide Lactásti sacro úbere. 2. Quod Eva tristis ábstulit, Tu reddis almo gérmine; Intrent ut astra flébiles, Cæli fenéstra facta es. 3. Tu Regis alti jánua, Et porta lucis fúlgida: Vitam datam per Vírginem, Gentes redémptæ, pláudite. María, Mater grátiæ... Glória tibi, Dómine...'),
+     '3. Thou art the door of the high King, and the shining gate of light: ye nations redeemed, give praise for the life given through the Virgin. 4. Mary, Mother of grace, Mother of mercy, do thou protect us from the enemy, and receive us at the hour of death. 5. Glory be to Thee, O Lord, who wast born of the Virgin, with the Father and the Holy Spirit, for everlasting ages. Amen.',
+     la='O gloriosa Dómina, Excélsa supra sídera, Qui te creávit próvide Lactásti sacro úbere. 2. Quod Eva tristis ábstulit, Tu reddis almo gérmine; Intrent ut astra flébiles, Cæli fenéstra facta es. 3. Tu Regis alti jánua, Et porta lucis fúlgida: Vitam datam per Vírginem, Gentes redémptæ, pláudite. 4. María, Mater grátiæ, Mater misericórdiæ, Tu nos ab hoste prótege, Et hora mortis súscipe. 5. Glória tibi, Dómine, Qui natus es de Vírgine, Cum Patre et Sancto Spíritu, In sempitérna sǽcula. Amen.'),
   R('Antiphona toni vij.', 'Antiphon, mode 7 (p. 85)'),
   *C('bmv_subtuum', 'Ant.', '7', 'We fly to thy protection, O holy Mother of God: despise not our petitions in our necessities: but deliver us always from all dangers, O blessed Virgin.', 'Ant.'),
   R('Antiphona toni v.', 'Antiphon, mode 5 (p. 86)'),
@@ -270,7 +270,7 @@ def defuncti(sec):
                 out.append(('gabc', k, '', ''))
             elif la.startswith('Orémus. '):
                 st += 1; k = 'ani_or%d' % st
-                TONES[k] = ('Oratio ad Stationem %d' % st, 'Oratio', 'pp. 294-300 (text)', la.replace('Per Christum... ', 'Per Christum Dóminum nostrum. ').replace('per ómnia, etc. ', 'per ómnia sæcula sæculórum. '))
+                TONES[k] = ('Oratio ad Stationem %d' % st, 'Oratio', 'pp. 294-300 (text)', la)
                 out.append(('gabc', k, '', ''))
             elif la.startswith('℣. A porta'): out.append(('gabc', 'ani_aporta', '', ''))
             elif la.startswith('℣. In memória'): TONES['ani_memoria'] = ('In memória ætérna (versus)', 'Versiculus', 'pp. 295-299 (text)', la); out.append(('gabc', 'ani_memoria', '', ''))

@@ -511,7 +511,7 @@ def _(c, r, h, txt):
 @sp('bless_count')
 def _(c, r, h, txt):
     if c.triduum() or c.defunct(): return None
-    n = len(bless_rows(c)); return n == c.e['lessons'], '%d blessings for %d lessons' % (n, c.e['lessons'])
+    n = len(bless_rows(c)) or sum(1 for x in c.R.get('Matutinum', []) if re.match(r'<h>Lectio ', x['raw']) and '<r>Benedictio.</r>' in x['raw']); return n == c.e['lessons'], '%d blessings for %d lessons' % (n, c.e['lessons'])
 @sp('jube')
 def _(c, r, h, txt):
     if c.triduum() or c.defunct(): return None
@@ -797,7 +797,8 @@ def _(c, r, h, txt):
     return not bad, ' | '.join(sorted(set(bad))[:4])
 def check(date, path=None):
     path = path or os.path.join(REPO, 'data/office', date[:4], date[5:] + '.json')
-    day = whole(path); c = Ctx(date, day, engine(date))
+    day = whole(path); day['b'] = {k: re.sub(r'(?m)^⟦\w*⟧<n>[^\n]*⟨\w+⟩</n>\n?', '', v) for k, v in day['b'].items()}   # (without the lines of bearing, tools/office/posture.py, which stand between a heading and its text)
+    c = Ctx(date, day, engine(date))
     res = []
     for r in SPEC:
         if not applies(r, c): continue
