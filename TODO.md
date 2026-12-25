@@ -540,3 +540,5 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] The phone view, page by page (Joseph, 23 Dec 2026, 23:57): calendar, Mass's head and settings card v665; end of an Hour, Ordo, Prayers v666; Booklets v701; Rites and Holy Week looked at 25 Dec, nothing to mend.
 - [ ] Speed, second part: data/orations.js (195 KB compressed) and data/masses.js (160 KB) by season as data/r33 is; shell.css without its comments (71 to 51 KB); art/pd/thumb/*.jpg away after 31 Dec 2026.
 - [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).
+- [x] The Little Office of Our Lady (one of the five ideas of 24 Dec 2026; the General rubrics of 1909, § XXXVII, ask for it on 14 days of 2027): v706.
+- [ ] The fifteen Gradual Psalms (1924 pp. 138*-140*, 1909 vol. 1 pp. 157*-159*; before Matins on the Saturdays of Our Lady's Office) beside the Little Office.

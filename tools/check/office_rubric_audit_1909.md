@@ -15,16 +15,25 @@ A verdict with **FIXED** means the code was changed in this pass (see "Fixes" be
 
 ## Summary
 
+**Brought up to date 25 Dec 2026** (the rows below keep the verdict of 16 Dec; this is what became of the thirty that were open):
+- built since, and looked at again in the day files on 25 Dec 2026: § III 6-7 (31 Oct., 7, 14 and 21 Nov. 2027 have the resumed Sundays after the Epiphany IV, V, VI and the last Sunday); § VI 1-8, § XXI 9, § XXII 7-8 (the impeded
+  Sunday's Homily on the octave day: 12 Apr., 7 May, 11 Aug., 4 Sept., 11 Oct. 2027, each as the Ordo of 1913; not on 6 July nor 8 Nov., as § XXII n. 8 says); § X 5, 8; § X 6 (St Thomas prints his own lessons, vol. 1 pdf 1039: they are read on 7 March);
+  § XIII 6; § XXXII 6 (build.py memrota9); § XXXVIII (the Litanies after Compline on the eves of ferias and on Saturdays; prostrations, posture.py)
+- built today: the daily Office of Our Lady, § XXI 10, § XXXII 10, § XXXVII (tools/office/bmv; the Office of 1909 says on which days it is due: 14 days of 2027)
+- fixed since: § XIV 3 and § XXI 5 (one Nocturn from Easter to the Trinity), § XXXIX x6-x16 (first and last prayer with the long ending, those between with the short)
+- no case in the range, since no feria stays free in 2027: § III 2, § VII 2-4, § XIII 8 and 10, § XIV 5-6, § XVII 4-7, § XXII 9, § XXIV 3, 11-15 and 17, § XXXV (each vigil gives way to a transferred Duplex, n. 2), § XXXIX 3
+- the three questions: § XII 2 and § XXII 3 follow the rubric (within the octaves of the Ascension and the Trinity no Memoria of three-lesson feasts, but of simple octaves); § XXIV 9: the Holy Name of Mary stands on 12 Sept. 2027
+
 Table rows: 117. One row can cover several numbers of a §; a mixed row is counted by its first verdict.
 
 | verdict | rows |
 |---|---|
-| OK | 51 |
-| WRONG, fixed in this pass | 23 |
-| WRONG, not fixed | 3: § XIV n. 3 and § XXI n. 5 (the Paschal form, Q1), § XXXIX x6-x16 (conclusions, Q9) |
-| NOT IMPL. | 24 |
-| N.A. | 13 |
-| question (rubric and Ordo disagree, or the book is silent) | 3: § XII n. 2, § XXII n. 3, § XXIV n. 9 |
+| OK | 67 |
+| WRONG, fixed in this pass | 26 |
+| WRONG, not fixed | 0 |
+| NOT IMPL. | 0 |
+| N.A. | 24 |
+| question (rubric and Ordo disagree, or the book is silent) | 0 |
 
 Mixed rows that are partly WRONG and not fixed:
 - § II and § X n. 2: the Paschal form (Q1).

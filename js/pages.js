@@ -271,24 +271,34 @@
     //  1954 to 1909 as the page comes in, 11 Dec 2026)
     var riteSet = false; if (riteSel) riteSel.addEventListener('change', function () { riteSet = true; });
     function chipText() {
-      var r = riteSel && riteSel.value === '1909' ? '1909' : '1954';
-      if (!riteSet && r === '1954') { try { if (localStorage.getItem('officeRite') === '1909') r = '1909'; } catch (e) {} }
-      return (window.innerWidth < 600 ? '' : 'Office ') + r + (chant && chant.checked ? ' · Chant' : ''); }   // (on a phone the word was cut short; the page says Office already)
+      var r = riteSel ? riteSel.value : '1954', lo = (/&o=(\w+)/.exec(location.hash) || [])[1];
+      if (!riteSet && r === '1954') { try { r = lo || localStorage.getItem('officeRite') || r; } catch (e) {} }
+      if (/^bmv/.test(r)) return 'Little Office' + (window.innerWidth >= 600 && chant && chant.checked ? ' · Chant' : '');      // (of Our Lady: 25 Dec 2026)
+      return (window.innerWidth < 600 ? '' : 'Office ') + (r === '1909' ? r : '1954') + (chant && chant.checked ? ' · Chant' : ''); }   // (on a phone the word was cut short; the page says Office already)
     var chip = chipFor(bar, chipText());
     [chant, riteSel].forEach(function (x) { if (x) x.addEventListener('change', function () { chip.querySelector('.tm-l').textContent = chipText(); }); });
     // office.js sets the rite (from the last visit) after this runs: read it again once it has
     [0, 300, 1200].forEach(function (t) { setTimeout(function () { chip.querySelector('.tm-l').textContent = chipText(); }, t); });
+    window.addEventListener('hashchange', function () { riteSet = false; setTimeout(function () { chip.querySelector('.tm-l').textContent = chipText(); }, 60); });
     shortOnPhone(d.getElementById('dayMeta'));
     // the language switch, put by ui.js above the Hours, goes into Settings
     var segLang = d.querySelector('.seg[data-lang]'), pbar = segLang && segLang.closest('.pagebar');
     var date = d.getElementById('date'), cal = d.getElementById('cal');
     var oldSecs = Array.prototype.slice.call(sheet.querySelectorAll('.sh-sec'));
-    var brevSeg = el('div', {class: 'seg seg-two', id: 'segBrev', role: 'radiogroup', 'aria-label': 'Breviary'});
-    [['1954', '1954', 'Before the 1955 reform'], ['1909', '1909', 'Master Cormier']].forEach(function (x) {
+    var brevSeg = el('div', {class: 'seg seg-two', id: 'segBrev', role: 'radiogroup', 'aria-label': 'Office'});
+    [['1954', '1954', 'Before the 1955 reform'], ['1909', '1909', 'Master Cormier'], ['bmv', 'Little Office', 'Of Our Lady']].forEach(function (x) {
       brevSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': x[0], text: x[1]}));
     });
-    function syncBrev() { var v = riteSel ? riteSel.value : '1954'; brevSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === v ? 'true' : 'false'); }); }
-    brevSeg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || !riteSel) return; var v = b.getAttribute('data-v'); if (riteSel.value !== v) { riteSel.value = v; riteSel.dispatchEvent(new Event('change')); } setTimeout(syncBrev, 30); });
+    // the Little Office of Our Lady stands in both Breviaries: which text
+    var bmvSeg = el('div', {class: 'seg seg-two', id: 'segBmv', role: 'radiogroup', 'aria-label': 'Text of the Little Office'}), bmvRow = null;
+    [['bmv', '1924'], ['bmv09', '1909']].forEach(function (x) { bmvSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': x[0], text: x[1]})); });
+    function syncBrev() {
+      var v = riteSel ? riteSel.value : '1954', lo = /^bmv/.test(v);
+      brevSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === (lo ? 'bmv' : v) ? 'true' : 'false'); });
+      bmvSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === v ? 'true' : 'false'); });
+      if (bmvRow) bmvRow.style.display = lo ? '' : 'none';
+    }
+    [brevSeg, bmvSeg].forEach(function (sg) { sg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || !riteSel) return; var v = b.getAttribute('data-v'); if (riteSel.value !== v) { riteSel.value = v; riteSel.dispatchEvent(new Event('change')); } setTimeout(syncOSent, 30); }); });
     if (riteSel) riteSel.addEventListener('change', syncBrev);
     [0, 300, 1200].forEach(function (t) { setTimeout(syncBrev, t); });
     var keepBrev = el('div', {hidden: ''}); if (riteSel) keepBrev.appendChild(field('rite'));
@@ -334,11 +344,12 @@
       var now = lang === 'tap' && rdBox && rdBox.checked ? 'read' : lang;
       Array.prototype.forEach.call(lang4.children, function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === now ? 'true' : 'false'); });
       [hyRow, psRow].forEach(function (x) { if (x) x.style.display = ch ? '' : 'none'; });
+      [nxRow, ptRow].forEach(function (x) { if (x) x.style.display = riteSel && /^bmv/.test(riteSel.value) ? 'none' : ''; });      // (the Little Office has neither)
       syncBrev();
     }
     var body = el('div', {class: 'tm-body'}, [
       el('section', {class: 'grp grp-plain grp-one'}, [el('div', {class: 'gp-card'}, [
-        flat('Breviary', [brevSeg]),
+        flat('Office', [brevSeg]), bmvRow = flat('Text', [bmvSeg]),
         segLang ? flat('Language', [lang4, keepLang]) : null,
         chantRow, hyRow, psRow, prRow, alRow, nxRow, ptRow, frRow].filter(Boolean))]),
       group('', [
@@ -352,6 +363,7 @@
     if (pbar) pbar.remove();
     var head = sheet.querySelector('.sheet-head');
     head.parentNode.insertBefore(body, head.nextSibling);
+    syncBrev();
     if (riteSel) { riteSel.options[0].text = '1954 — before the reform of 1955'; if (riteSel.options[1]) riteSel.options[1].text = '1909 — Breviary of Master Cormier'; }
     // choosing a day in the calendar closes Settings (ui.js does the same for the date field)
     refresh();

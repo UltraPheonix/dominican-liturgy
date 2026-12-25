@@ -576,5 +576,32 @@
 "new": "A crown of precious stones, alleluia.",
 "src": "the filed words of the two lines were in the order of the English sentence, so that at Sext and None \"Upon his head\" stood twice and the crown was lacking; now each line beside its Latin (Ps 20:4)",
 "rite": "1909"
+},
+{
+"la": "Sicut cinnamómum et bálsamum aromatízans odórem dedi",
+"old": "*",
+"new": "I gave a sweet smell like cinnamon and aromatical balm: I yielded a sweet odour like the best myrrh.",
+"src": "Douay-Rheims, Ecclus. 24, 20; the stray full stop taken out"
+},
+{
+"la": "Eripe me de inimícis meis Deus meus: et ab insurgéntibus",
+"old": "O my God. and defend",
+"new": "O my God; and defend",
+"part": true,
+"src": "Douay-Rheims, Ps. 58, 2"
+},
+{
+"la": "Decem córnua quæ vidísti, decem reges sunt",
+"old": "Lord of lords. and King",
+"new": "Lord of lords, and King",
+"part": true,
+"src": "Douay-Rheims, Apoc. 17, 14"
+},
+{
+"la": "Quóniam Dóminus dominórum est",
+"old": "Lord of lords. and King",
+"new": "Lord of lords, and King",
+"part": true,
+"src": "Douay-Rheims, Apoc. 17, 14"
 }
 ]
