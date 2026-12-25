@@ -48,7 +48,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#F1EADD">
 </head>
-<body class="office-page shell pg-office">
+<body class="office-page shell pg-office ph-app ph-office"><script>/* the first moment: tools/theme/covers.py */(function(){var h=document.documentElement,b=document.body,T={},n=new Date(),m=matchMedia('(max-width: 767px)').matches,t=b.classList.contains('pg-today');try{T=JSON.parse(localStorage.getItem('thDay')||'{}')}catch(e){}if(T.d!==[n.getFullYear(),n.getMonth()+1,n.getDate()].join('-'))T={h:T.h||'20',s:T.s||'34%'};h.style.setProperty('--th-h',T.h);h.style.setProperty('--th-s',T.s);if(T.a){var u=function(q){return'url("'+new URL('art/pd/'+q+'/'+T.a+'.webp',document.baseURI).href+'")'};h.style.setProperty('--th-art',u(m&&!t?'thumb':'w'));h.style.setProperty('--th-pos',T.p);if(b.classList.contains('ph-index')&&!/[#&](d|key)=|#\w/.test(location.hash))h.style.setProperty('--art',u('w'))}h.classList.add('th-day');b.classList.add('th-day');if(t&&m)b.classList.add('ph-themed')})()</script>
 <header class="top hide-print">
   <div class="top-in">
     <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
@@ -68,6 +68,8 @@
   <option value="1909">1909 — Breviary of Master Cormier, the old Dominican psalter</option>
   <option value="bmv">Little Office of Our Lady — 1924, for private recitation</option>
   <option value="bmv09">Little Office of Our Lady — 1909, the daily Office</option>
+  <option value="dead">Office of the Dead — 1924, for any day</option>
+  <option value="dead09">Office of the Dead — 1909, for any day</option>
 </select>
   </section>
   <section class="sh-sec"><h3>Show</h3>
@@ -96,6 +98,9 @@
 <div class="content">
     <div class="inner o-loading">
       <div class="daybar hide-print"><button type="button" class="day-step" id="prevDay" aria-label="Previous day">‹</button><span class="day-d" id="dayMeta"></span><button type="button" class="day-step" id="nextDay" aria-label="Next day">›</button></div>
+      <script>/* the head of the Hour from the first moment, in the colours of its sky (js/shell.js puts its own in its place) */
+      (function(){var m=/^#(\w+)/.exec(location.hash),n=new Date().getHours(),H={Matutinum:['Matins','Ad Matutinum'],Laudes:['Lauds','Ad Laudes'],Prima:['Prime','Ad Primam'],Tertia:['Terce','Ad Tertiam'],Sexta:['Sext','Ad Sextam'],Nona:['None','Ad Nonam'],Vespera:['Vespers','Ad Vesperas'],Completorium:['Compline','Ad Completorium']},
+      h=m&&H[m[1]]?m[1]:Object.keys(H)[n<5?0:n<8?1:n<9?2:n<11?3:n<14?4:n<16?5:n<20?6:7];document.write('<section class="ph-ohero ph-0 hide-print" data-h="'+h+'"><h1 class="ph-on">'+H[h][0]+'</h1><p class="ph-ola" lang="la">'+H[h][1]+'</p></section>')})()</script>
       <div class="day-t"><h2 class="day-title" id="dayTitle"></h2><p class="day-sub" id="dayRank"></p></div>
       <div id="hours" class="hours hide-print" role="tablist" aria-label="Hours"><button type="button" role="tab" data-h="Matutinum" aria-selected="false" class="sbtn">Matins</button><button type="button" role="tab" data-h="Laudes" aria-selected="false" class="sbtn">Lauds</button><button type="button" role="tab" data-h="Prima" aria-selected="false" class="sbtn">Prime</button><button type="button" role="tab" data-h="Tertia" aria-selected="false" class="sbtn">Terce</button><button type="button" role="tab" data-h="Sexta" aria-selected="false" class="sbtn">Sext</button><button type="button" role="tab" data-h="Nona" aria-selected="false" class="sbtn">None</button><button type="button" role="tab" data-h="Vespera" aria-selected="false" class="sbtn">Vespers</button><button type="button" role="tab" data-h="Completorium" aria-selected="false" class="sbtn">Compline</button></div>
       <script>/* The day in the bar before the scripts have run (as js/office.js and js/pages.js write it), and the title and rank

@@ -3,7 +3,7 @@
    quæ non sunt de corpore Officii et Missæ cantandæ fuerint"), set by the site's own engine for that tone (js/mtones.js, orationProc 'hours'), pointed as the books print them: ":" the elevation, ";" the flexa.
    python3 tools/rites/caer.py tones   writes the texts to caer_tones.json and runs this. 22 Dec 2026. */
 'use strict';
-const fs = require('fs'), path = require('path'), SITE = path.resolve(__dirname, '..', '..'), F = path.join(__dirname, 'caer_tones.json');
+const fs = require('fs'), path = require('path'), SITE = path.resolve(__dirname, '..', '..'), F = process.argv[2] || path.join(__dirname, 'caer_tones.json');
 globalThis.window = globalThis; globalThis.self = globalThis;
 require(path.join(SITE, 'js/psalm.js')); require(path.join(SITE, 'js/mtones.js'));
 const T = globalThis.OPMassTones, D = JSON.parse(fs.readFileSync(F, 'utf8'));

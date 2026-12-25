@@ -4037,3 +4037,23 @@ html.no-anim .cov-pic img { animation: none !important; } @media (prefers-reduce
 @media print { .cov-pic, .cov-s { display: none !important; } }
 @media screen and (max-width: 379px) { html body.ph-ordo .od-d { grid-template-columns: 66px minmax(0, 1fr); column-gap: 12px; padding: 12px; } html body.ph-ordo .ph-odd.ph-odp { height: 104px !important; padding: 8px !important; } }
 @media screen and (max-width: 345px) { body.ph-app .od .od-go { flex-wrap: wrap !important; } }
+/* the Office of the Dead for any day: for whom it is said, on the head of the page (js/office.js deadPill) */
+@media screen {
+  .ph-ohero:has(.o-dead) { overflow: visible !important; z-index: 8; } #office .o-dead-w { margin: 0 0 14px; font: inherit; color: inherit; } #office .o-dead-w > summary { font: 600 14.5px/1.4 var(--ui); }
+  .ph-ohero:has(.o-dead .who-list:not([hidden])) { z-index: 70; }
+  .o-dead { margin: 14px 0 0; position: relative; z-index: 7; } .o-dead .who-pill { min-height: 44px; } .o-dead-k { font-weight: 400; opacity: .8; }
+  .ph-ohero .o-dead .who-pill { background: rgba(18, 9, 4, .42); border-color: rgba(255, 255, 255, .24); color: #fff; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  .o-dead .who-list { color: var(--ink); text-shadow: none; min-width: 268px; } .o-dead-a { display: flex; align-items: center; gap: 10px; min-height: 44px; margin: 4px 0 0; padding: 6px 14px; border-top: 1px solid var(--line); font: 14px/1.35 var(--ui); cursor: pointer; } .o-dead-a[hidden] { display: none; } .o-dead-a input { width: 18px; height: 18px; accent-color: #9c1b26; }
+}
+/* the first moment of a page, before its scripts (tools/theme/covers.py): the site's name gives way at once to what the phone's bar will hold; the four chief pages in their own dark */
+@media screen and (max-width: 767px) {
+  body.ph-app .top .top-in:not(:has(.ph-ttl)) > * { visibility: hidden; } body:is(.ph-today, .ph-index, .ph-office, .ph-holyweek, .ph-cv) .top:not(:has(.ph-ttl)) { border-color: transparent !important; }
+  body.ph-office .ph-0 { margin: 0 -18px 0; padding-bottom: 175px !important; } body.ph-office .ph-1 { padding-bottom: 101px !important; } body.ph-office .ph-0 ~ :is(.day-t, #hours) { visibility: hidden; }
+}
+/* while the Mass, Holy Week and the Ordo are held back until they are whole (html.wait), their cover stands already: its room, its colour, and the painting of the day where the last visit today left it */
+@media screen {
+  html.wait body:is(.ph-index, .ph-holyweek, .ph-ordo) > .content > .inner { position: relative; } html.wait body:is(.ph-index, .ph-holyweek, .ph-ordo) > .content > .inner::before { content: "" !important; display: block !important; visibility: visible !important; position: absolute; z-index: 5; left: 0; right: 0; top: 0; height: 372px; margin: 0 !important; border-radius: 22px;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .4), rgba(18, 9, 4, .06) 30%, rgba(18, 9, 4, .86)), var(--art, none) center 25% / cover no-repeat, hsl(var(--th-h, 24) 28% 30%); }
+  html.wait body.ph-index > .content > .inner::before { height: 310px; }
+}
+@media screen and (max-width: 767px) { html.wait body:is(.ph-index, .ph-holyweek, .ph-ordo) > .content > .inner::before { left: calc(50% - 50vw); right: calc(50% - 50vw); height: 430px; border-radius: 0 0 28px 28px; } html.wait body.ph-ordo > .content > .inner::before { height: 392px; } }

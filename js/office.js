@@ -5,10 +5,10 @@
 (function () {
   'use strict';
   // two Offices: the Breviary as in force in 1954 (data/office/) and the Breviary of 1909 (Cormier: the medieval Dominican psalter, data/office1909/)
-  var BASES = {'1954': 'data/office/', '1909': 'data/office1909/', bmv: 'data/officebmv/', bmv09: 'data/officebmv09/'}, BASE = BASES['1954'];
+  var BASES = {'1954': 'data/office/', '1909': 'data/office1909/', bmv: 'data/officebmv/', bmv09: 'data/officebmv09/', dead: 'data/officedead/', dead09: 'data/officedead09/'}, BASE = BASES['1954'];
   // the Little Office of Our Lady (tools/office/bmv/build.py): 'bmv' the Officium parvum of 1924 "pro recitatione privata", 'bmv09' the daily Office of 1909.
   // One file for the whole year: the Hours by season, the season of each date; its psalms are those of the two Psalters
-  var PSALT = {'data/officebmv/': 'data/office/', 'data/officebmv09/': 'data/office1909/'};
+  var PSALT = {'data/officebmv/': 'data/office/', 'data/officebmv09/': 'data/office1909/', 'data/officedead/': 'data/office/', 'data/officedead09/': 'data/office1909/'};
   function isBmv(r) { return r === 'bmv' || r === 'bmv09'; }
   var BMVT = {a: 'Per annum', s: 'A Septuagesima ad Pascha', v: 'Per Adventum', n: 'A Nativitate Domini ad Purificationem', t: 'A Nativitate Domini ad Purificationem', p: 'Tempore Paschali', c: 'Tempore Ascensionis'};
   function bmvDay(J, key) {
@@ -16,7 +16,18 @@
     var h = {}; Object.keys(J.rows).forEach(function (x) { var z = x === 'Vespera' ? c[1] : x === 'Completorium' ? c[2] : c[0]; h[x] = J.rows[x].x || J.rows[x][x === 'Matutinum' ? z + c[3] : z]; });
     var nm = 'Officium ' + (J.due ? 'quotidianum' : 'parvum') + ' B. Mariæ V. ~ '; return {t: [nm + BMVT[c[0]]], tv: [nm + BMVT[c[1]]], src: 'b24a', bmv: 1, h: h, b: J.b};
   }
+  // the Office of the Dead for any day (tools/office/dead/build.py; Joseph, 25 Dec 2026: "Have you added office for the dead"): 'dead' of 1924, 'dead09' of 1909.
+  // Its three Hours in their order; the prayers by the one it is said for (Settings of this page: deadFor, deadAnn), as the book prints them by cases
+  function isDead(r) { return r === 'dead' || r === 'dead09'; }
+  var WHO = [['o', 'The brethren, family and benefactors'], ['m', 'A man'], ['f', 'A woman'], ['s', 'A priest'], ['e', 'A bishop'], ['a', 'An anniversary']];
+  var WHOLA = {o: 'Pro defunctis Fratribus, Sororibus, Familiaribus et Benefactoribus', m: 'Pro uno Defuncto', f: 'Pro uno Defuncto', s: 'Pro uno Defuncto', e: 'Pro uno Defuncto', a: 'In omni Anniversario'};
+  function deadFor() { var w = 'o', p = ''; try { w = localStorage.getItem('deadFor') || 'o'; p = localStorage.getItem('deadAnn') === '1' ? '+' : ''; } catch (e) {} if (!WHOLA[w]) w = 'o'; return {w: w, k: w + (/[mfse]/.test(w) ? p : ''), p: !!p}; }
+  function deadDay(J) {
+    var k = deadFor(), h = {}; Object.keys(J.rows).forEach(function (x) { h[x] = J.rows[x].map(function (r) { return r[0] === '@pray' ? J.pray[k.k][x] : r; }); });
+    var t = 'Officium Defunctorum ~ ' + WHOLA[k.w]; return {t: [t], tv: [t], src: 'b24a', dead: 1, h: h, b: J.b};
+  }
   function askDay(base, key) {
+    if (/dead/.test(base)) return getJSON(base + 'dead.json').then(deadDay);
     return PSALT[base] ? getJSON(base + 'bmv.json').then(function (J) { return bmvDay(J, key); }) : getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json');
   }
   var HOURS = [
@@ -29,7 +40,7 @@
   var DEAD = ['Defunctorum', 'Officium Defunctorum', 'Office of the Dead'], DEAD_ON = {};
   // the fifteen Gradual Psalms, which the books print before the Little Office: beside its Hours, not in their turn
   var GRAD = ['Graduales', 'Psalmi Graduales', 'Gradual Psalms'];
-  function hoursOf(d) { return isBmv(state.rite) ? HOURS.concat([GRAD]) : d && DEAD_ON[state.rite + iso(d)] ? HOURS.concat([DEAD]) : HOURS; }
+  function hoursOf(d) { return isDead(state.rite) ? [HOURS[6], HOURS[0], HOURS[1]] : isBmv(state.rite) ? HOURS.concat([GRAD]) : d && DEAD_ON[state.rite + iso(d)] ? HOURS.concat([DEAD]) : HOURS; }
   function inTurn() { var i = -1, L = hoursOf(state.date).filter(function (h) { return h !== GRAD; }); L.forEach(function (h, k) { if (h[0] === state.hour) i = k; }); return {L: L, i: i}; }
   var $ = function (s) { return document.querySelector(s); };
   var cache = {}, common = null, shards = {}, range = null;
@@ -309,7 +320,7 @@
     return P.slice(0, k - 1).concat([mkRow(day, 'p', pl, pe)]);
   }
   function rowsOf(day, hour) {
-    if (isBmv(state.rite)) return day.h[hour] || [];
+    if (isBmv(state.rite) || isDead(state.rite)) return day.h[hour] || [];
     if (state.rite === '1909') return pretAt(day, hour, day.h[hour] || []);   // the 1909 Office is generated complete
     // the 1954 Office rebuilt entirely from the Breviarium S.O.P. 1924 (tools/office/b24/assemble24.py): complete as it is,
     // its Preces and ending of the Hours included
@@ -1166,6 +1177,8 @@
         var dk = state.rite + key, dn = !!(day.h && day.h.Defunctorum), dw = !!DEAD_ON[dk]; DEAD_ON[dk] = dn; if (dn !== dw || document.querySelectorAll('#hours button').length !== hoursOf(state.date).length) drawHours();
         if (state.hour === 'Defunctorum' && !dn) { state.hour = 'Vespera'; drawHours(); }
         if (state.hour === 'Graduales' && !isBmv(state.rite)) { state.hour = 'Matutinum'; drawHours(); }
+        if (day.dead && !day.h[state.hour]) { state.hour = 'Vespera'; drawHours(); setHash(); }
+        deadPill(!!day.dead);
         var hour = state.hour, h = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0];
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
@@ -1187,7 +1200,7 @@
         var AIEN = ' <b>English:</b> much of it is an unofficial AI translation, not yet checked by a Dominican; the rest is the Douay-Rheims, the St Dominic Missal of 1959 and Divinum Officium.';
         main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + '<p class="o-ai">The English is partly an unofficial AI translation, not yet checked by a Dominican.</p>' + note +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
-          (isBmv(state.rite) ? bmvFoot(AIEN) : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
+          (day.dead ? deadFoot(AIEN) : isBmv(state.rite) ? bmvFoot(AIEN) : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
         document.title = h[2] + ' — ' + t[0];
         bmvDue(key, hour, day.t[0] || '');
         if (state.rite === 'bmv09') { var bk = document.createElement('a'), gr = hour === 'Graduales'; bk.className = 'o-bmv hide-print'; bk.href = '#' + (gr ? 'Matutinum' : hour) + '&d=' + key; bk.innerHTML = '<span><b>' + (hour === 'Completorium' ? 'Back to Compline of the day' : 'Then ' + (gr ? 'Matins' : h[2]) + ' of the day') + '</b></span><i aria-hidden="true">›</i>'; main.insertBefore(bk, main.querySelector('.o-src')); }
@@ -1202,7 +1215,12 @@
           a.addEventListener('click', function () { step(1); });
           main.insertBefore(a, main.querySelector('.o-src'));   // (before the sources: 24 Dec 2026)
         })();
+        // Ash Wednesday and Maundy Thursday: after None the seven Penitential Psalms, in choir (Breviary 1909, pp. 355, 444; 1924, pp. 458, 555)
+        var pen = hour === 'Nona' && /^(1909|1954)$/.test(state.rite) && /^Feria (IV|Quarta) (post )?Ciner|^Feria V\.? in Cena Domini/.exec(day.t[0] || '');
+        if (pen) bmvCard(main, 'rites.html#penitential-' + (/Cena/.test(pen[0]) ? 'cena' : 'cin') + '-' + (state.rite === '1909' ? '1909' : '1924'), 'The seven Penitential Psalms', 'Today they are said in choir after None.', main.querySelector('.o-next'));
         foldSources(main);
+        // the long rubric on when the Office of the Dead is said, folded under its own name
+        if (day.dead && hour === 'Vespera') { var ds = main.querySelector('.o-sec'), dh = ds && ds.querySelector('.o-h'); if (dh && /Defunctorum/.test(dh.textContent)) { var df = document.createElement('details'); df.className = 'o-ab o-dead-w'; df.innerHTML = '<summary>When it is said, and how the choir stands</summary>'; ds.parentNode.insertBefore(df, ds); df.appendChild(ds); dh.remove(); } }
         if (!swipeDir && drawn++) { main.classList.remove('calm-in'); void main.offsetWidth; main.classList.add('calm-in'); }
         // the first time on a phone: a quiet word that a swipe turns the page
         try { if (matchMedia('(pointer: coarse)').matches && !localStorage.getItem('swipeTip')) { localStorage.setItem('swipeTip', '1');
@@ -1235,6 +1253,23 @@
     if (dl) { var h = document.createElement('h4'); h.textContent = dl.querySelector('summary').textContent; f.appendChild(h); f.appendChild(dl.querySelector('dl')); dl.remove(); }
     ai.className = 'o-aif hide-print'; ai.textContent = 'The English is partly an unofficial AI translation, not yet checked by a Dominican.';
     p.classList.add('o-src-paper'); p.parentNode.insertBefore(f, p); p.parentNode.insertBefore(ai, f);
+  }
+  function deadFoot(ai) {
+    return state.rite === 'dead09'
+      ? '<p class="o-src">The Office of the Dead from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909), vol. 1, pp. 174*–193*.' + ai + '</p>'
+      : '<p class="o-src">The Office of the Dead from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), pp. 146*–165*.' + ai + '</p>';
+  }
+  // for whom it is said: one choice on the head of the page (it changes the prayers), with the case of an anniversary on the same day
+  function deadPill(on) {
+    var box = $('#deadFor'); if (!on) { if (box) box.remove(); return; }
+    if (box || !window.OPLang || !OPLang.pill) return;
+    var k = deadFor(), save = function (n, v) { try { localStorage.setItem(n, v); } catch (e) {} cache = {}; draw(); };
+    box = document.createElement('div'); box.id = 'deadFor'; box.className = 'o-dead hide-print';
+    var p = OPLang.pill(WHO, k.w, 'For whom', function (v) { save('deadFor', v); an(v); }); p.querySelector('svg').outerHTML = '<span class="o-dead-k">For</span>';
+    var l = document.createElement('label'); l.className = 'o-dead-a'; l.innerHTML = '<input type="checkbox"><span>An anniversary falls on this day</span>';
+    var c = l.firstChild; c.checked = k.p; c.addEventListener('change', function () { save('deadAnn', c.checked ? '1' : '0'); });
+    function an(v) { l.hidden = !/[mfse]/.test(v); } an(k.w); box.appendChild(p); p.querySelector('.who-list').appendChild(l);
+    var h = document.querySelector('.ph-oday'); if (h) h.parentNode.insertBefore(box, h.nextSibling); else { var o = document.querySelector('#office'); o.parentNode.insertBefore(box, o); }
   }
   function bmvFoot(ai) {
     if (state.hour === 'Graduales') return '<p class="o-src">The Gradual Psalms from the Breviarium juxta ritum S. Ordinis Prædicatorum (' + (state.rite === 'bmv09' ? 'Cormier, 1909), vol. 1, pp. 158*–159*; when they are said: Cæremoniale O.P., 1869, nn. 333–334.' : 'Rome, 1924), pp. 139*–140*.') + ai + '</p>';
@@ -1281,8 +1316,8 @@
     if (rt) {
       rt.value = state.rite;
       rt.onchange = function () {
-        setRite(this.value); linkRite = '';
-        try { localStorage.setItem('officeRite', state.rite); } catch (er) {}
+        setRite(this.value); linkRite = isDead(state.rite) ? state.rite : '';      // (the Office of the Dead is opened when it is wanted; it is no one's Office of every day)
+        if (!linkRite) try { localStorage.setItem('officeRite', state.rite); } catch (er) {}
         setHash();
         getJSON(BASE + 'range.json').then(function (r) { range = r; }).catch(function () {}).then(draw);
       };
@@ -1298,7 +1333,7 @@
   }
 
   function setHash() {
-    var h = '#' + state.hour + '&d=' + iso(state.date) + (isBmv(state.rite) ? '&o=' + state.rite : '');
+    var h = '#' + state.hour + '&d=' + iso(state.date) + (isBmv(state.rite) || isDead(state.rite) ? '&o=' + state.rite : '');
     if (location.hash !== h) history.replaceState(null, '', h);
   }
   function go() { setHash(); draw(); window.scrollTo(0, 0); }

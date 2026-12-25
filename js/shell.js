@@ -89,6 +89,7 @@
           rows.push(['Hour', h[1], h[0] + ' · the Office of today', 'office.html#' + h[0]]);
         });
         rows.push(['Page', 'Little Office of Our Lady', 'Officium parvum B. Mariæ V., every Hour by the season, with its notes', 'office.html#&o=bmv']);
+        rows.push(['Page', 'Office of the Dead', 'Officium Defunctorum: Vespers, Matins and Lauds for any day; for a man, a woman, a priest, a bishop, an anniversary', 'office.html#Vespera&o=dead']);
         rows.push(['Page', 'Emergency absolution', 'in danger of death: absolution, baptism, anointing, the blessing of the dying, sorrow for sin', 'emergency.html']);
         rows.push(['Page', 'Library', 'every chant, the psalm tones, the rubrics, the Cæremoniale', 'library.html'], ['Page', 'Booklets', 'print the choir, priest, people and readings booklets', 'booklet.html'],
           ['Page', 'Daily Ordo', 'the day in short: the Mass, Gloria, Credo, Preface, commemorations; a week to print', 'ordo.html'], ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Other Sacraments + Rites', 'the Dominican rites of Penance and of the Anointing of the sick', 'rites.html'], ['Page', 'Absolution in Confession', 'the Dominican forms: common, shorter, in danger of death, for a Jubilee', 'rites.html#confession'], ['Page', 'General Absolution', 'for friars and sisters: great feasts, Chapters, elections, the plenary indulgence', 'rites.html#general'], ['Page', 'Blessing of the dying', 'the Apostolic Blessing at the hour of death', 'rites.html#dying'], ['Page', 'The Anointing of a Sick Friar', 'Extreme Unction, last rites, the apostolic blessing at the hour of death; for a friar or a sister', 'rites.html#anointing'], ['Page', 'Holy Week set', 'the whole week in one printed booklet: choir, priest, people, readings', 'holyweek-set.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
@@ -450,9 +451,11 @@
     var kick = el('p', {class: 'ph-ok'}), nm = el('h1', {class: 'ph-on'}), la = el('p', {class: 'ph-ola', lang: 'la'});
     var dname = el('p', {class: 'ph-oday'}), chips = el('div', {class: 'ph-ochips', role: 'group', 'aria-label': 'Hours'});
     hero.appendChild(sky); hero.appendChild(kick); hero.appendChild(nm); hero.appendChild(la); hero.appendChild(dname); hero.appendChild(chips);
+    var pre = d.querySelector('.ph-ohero.ph-0'); if (pre) { hero.setAttribute('data-h', pre.getAttribute('data-h')); nm.textContent = pre.querySelector('.ph-on').textContent; la.textContent = pre.querySelector('.ph-ola').textContent; hero.classList.add('ph-1'); pre.remove(); }   // (the head of the first moment: office.html)
     dayT.parentNode.insertBefore(hero, dayT);
     function sync() {
-      var on = row.querySelector('.sbtn.on') || row.querySelector('.sbtn'), h = on ? on.getAttribute('data-h') : '';
+      var on = row.querySelector('.sbtn.on'); if (!on) return;   // (until js/office.js has chosen the Hour: the head opened on Matins, with the moon of the night, and then turned to the Hour of the day)
+      var h = on.getAttribute('data-h'); hero.classList.remove('ph-1');
       hero.setAttribute('data-h', h);
       nm.textContent = on ? on.textContent : '';
       la.textContent = LA[h] || '';
@@ -1071,6 +1074,7 @@
       // the day's picture, named, wherever a page has room for it (the menu, Settings, the side of a computer's page)
       Array.prototype.forEach.call(d.querySelectorAll('.th-name'), function (n) { var w = who(r[1]); n.textContent = w[0] + (w[1] ? ' · ' + w[1] : ''); });
       figs(r);
+      try { localStorage.setItem('thDay', JSON.stringify({d: [n.getFullYear(), n.getMonth() + 1, n.getDate()].join('-'), h: String(h), s: Math.round(sat * 100) + '%', a: r[1], p: OPPicturePlace(r[1])})); } catch (e) {}   // (for the first moment of the next page: tools/theme/covers.py)
       if (!TODAY) { done = r[1] + x.key; return; }
       body.classList.add('ph-themed');
       var cap = d.querySelector('.ph-thcap');

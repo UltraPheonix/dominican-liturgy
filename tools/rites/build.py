@@ -5,8 +5,8 @@
    python3 tools/rites/build.py diff     lists the differences between the two editions of the anointing, line by line"""
 import json, os, re, sys, difflib
 D = os.path.dirname(os.path.abspath(__file__)); W = os.path.dirname(os.path.dirname(D)); sys.path.insert(0, D)
-import penance, anointing, viaticum, commendation, burial, habit, veil, third, confrat, blessings, caer, receptions, elections, benediction, chant, chant_rec, need
-RITES = [penance.RITE, anointing.RITE, viaticum.RITE, commendation.RITE, burial.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, third.THIRD, third.CHILD, third.TERT, confrat.ROSARY, confrat.ANY, confrat.IMELDA, confrat.BENEF, blessings.RITE, benediction.RITE] + caer.RITES + receptions.RITES + elections.RITES
+import penance, anointing, viaticum, commendation, burial, habit, veil, third, confrat, blessings, caer, receptions, elections, benediction, penitential, chant, chant_rec, need
+RITES = [penance.RITE, anointing.RITE, viaticum.RITE, commendation.RITE, burial.RITE, habit.HABIT, habit.PROFESSION, veil.RITE, third.THIRD, third.CHILD, third.TERT, confrat.ROSARY, confrat.ANY, confrat.IMELDA, confrat.BENEF, blessings.RITE, benediction.RITE] + penitential.RITES + caer.RITES + receptions.RITES + elections.RITES
 TOK = re.compile(r'\{([^{}]*)\}'); CASE = re.compile(r'\[\[([a-z]+)=([a-z,]+)\|(.*?)\]\]')
 KINDS = {'H', 'H2', 'R', 'V', 'A', 'P', 'O', 'F', 'T', 'S'}
 def check(r):

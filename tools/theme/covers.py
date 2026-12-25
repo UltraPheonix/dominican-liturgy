@@ -34,3 +34,18 @@ for f, (k, w, n, s, col) in C.items():
     o = ROOM.get(f); p0 = pic(k, w, n, col); p0 = p0.replace(' src="art/pd/w/%s.webp"' % k, '') if f == 'rites.html' else p0
     t = t[:x] + ('<div class="ph-bcov cov cov-0" style="--pn:%dpx%s">' % (o[0], ';--pw:%dpx' % o[1] if o[1] else '') if o else '<div class="ph-bcov cov">') + p0 + h[0] + ('<p class="cov-s hide-print">%s</p>' % s if s else '') + '</div>' + (RITES if f == 'rites.html' else WAIT) + t[y:]
     if t != old: open(p, 'w', encoding='utf-8').write(t); print('cover written:', f)
+
+# The first moment of every page (25 Dec 2026): the paper, the colours and the painting of the day as they were on the last visit today (js/shell.js theme()
+# keeps them: localStorage thDay), and the look of the page itself, before any script has come; until then a page stood in the site's old cream for as long
+# as the line was slow, and then turned.
+FIRST = ("<script>/* the first moment: tools/theme/covers.py */(function(){var h=document.documentElement,b=document.body,T={},n=new Date(),m=matchMedia('(max-width: 767px)').matches,t=b.classList.contains('pg-today');"
+  "try{T=JSON.parse(localStorage.getItem('thDay')||'{}')}catch(e){}if(T.d!==[n.getFullYear(),n.getMonth()+1,n.getDate()].join('-'))T={h:T.h||'20',s:T.s||'34%'};h.style.setProperty('--th-h',T.h);h.style.setProperty('--th-s',T.s);"
+  "if(T.a){var u=function(q){return'url(\"'+new URL('art/pd/'+q+'/'+T.a+'.webp',document.baseURI).href+'\")'};h.style.setProperty('--th-art',u(m&&!t?'thumb':'w'));h.style.setProperty('--th-pos',T.p);if(b.classList.contains('ph-index')&&!/[#&](d|key)=|#\\w/.test(location.hash))h.style.setProperty('--art',u('w'))}"
+  "h.classList.add('th-day');b.classList.add('th-day');if(t&&m)b.classList.add('ph-themed')})()</script>")
+PAGES = ['today', 'index', 'office', 'holyweek', 'rites', 'library', 'rubrics', 'breviary-rubrics', 'caeremoniale', 'psalms', 'prayers', 'processions', 'about', 'status', 'ordo', 'settings', 'emergency']
+for n in PAGES:
+    p = os.path.join(R, n + '.html'); t = old = open(p, encoding='utf-8').read(); m = re.search(r'<body([^>]*)>(?:<script>/\* the first moment.*?</script>)?', t, re.S); a = m[1]
+    cl = re.search(r'class="([^"]*)"', a); L = cl[1].split() if cl else []; L += [x for x in ('shell', 'ph-app', 'ph-' + n) if x not in L]
+    a = re.sub(r'class="[^"]*"', 'class="%s"' % ' '.join(L), a) if cl else ' class="%s"' % ' '.join(L) + a
+    t = t[:m.start()] + '<body%s>%s' % (a, FIRST) + t[m.end():]
+    if t != old: open(p, 'w', encoding='utf-8').write(t); print('first moment written:', n)
