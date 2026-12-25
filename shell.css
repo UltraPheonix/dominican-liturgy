@@ -3002,28 +3002,33 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
     background: linear-gradient(180deg, var(--a) 0%, var(--b) 55%, var(--c) 100%);
     box-shadow: 0 14px 30px rgba(10, 10, 30, .22); transition: background .6s; }
   /* the sky of the Hour, the sun and the moon (js/sky.js; the pictures: tools/theme/sky.py) */
-  .ph-osky { overflow: hidden; pointer-events: none; isolation: isolate; } .ph-ohero > .ph-osky { position: absolute; inset: 0; }
-  .ph-osky::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(8, 10, 18, .52) 0, rgba(8, 10, 18, .3) 34%, rgba(8, 10, 18, 0) 68%), linear-gradient(180deg, rgba(8, 10, 18, .22) 0, rgba(8, 10, 18, 0) 90px); }
-  .sk-pics img { position: absolute; max-width: none; opacity: 1; transition: opacity .8s; } .sk-pics img.sk-in { opacity: 0; }
+  .ph-osky { overflow: hidden; pointer-events: none; isolation: isolate; border-radius: inherit; clip-path: inset(0 round 0 0 28px 28px); } @media (min-width: 768px) { .ph-osky { clip-path: inset(0 round 22px); } } .ph-ohero > .ph-osky { position: absolute; inset: 0; }
+  .ph-osky::after { content: ""; position: absolute; z-index: 2; inset: 0; background: linear-gradient(0deg, rgba(8, 9, 14, .5) 0, rgba(8, 9, 14, .26) 32%, rgba(8, 9, 14, 0) 62%), linear-gradient(180deg, rgba(8, 9, 14, .2) 0, rgba(8, 9, 14, 0) 84px); }
+  .sk-pic { position: absolute; isolation: isolate; opacity: 1; transition: opacity 1s; } .sk-pic.sk-in { opacity: 0; } .sk-pic img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+  .sk-lit { mix-blend-mode: screen; opacity: var(--lit, 1); }
+  .sk-live { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .45s; } .sk-live.on { opacity: 1; transition: opacity 1.4s; }
   .sk-orb { position: absolute; z-index: 1; left: 0; top: 0; width: 0; height: 0; transition: transform 1.4s cubic-bezier(.4, 0, .2, 1); }
-  /* by day the sun is too bright to have an edge: light that falls away from a white heart */
-  .sk-sun { position: absolute; left: -260px; top: -260px; width: 520px; height: 520px; border-radius: 50%; mix-blend-mode: screen; transition: opacity .7s;
-    background: radial-gradient(circle, #fff 0, #fff 4.6%, rgba(255, 254, 244, .94) 5.6%, rgba(255, 249, 226, .62) 8%, rgba(255, 243, 208, .36) 13%, rgba(255, 239, 200, .19) 22%, rgba(255, 236, 196, .08) 38%, transparent 66%); }
-  /* low over the hills it is a golden disc in the haze */
-  .ph-ohero:is([data-h="Laudes"], [data-h="Vespera"]) .sk-sun { background: radial-gradient(circle, #fffbe6 0, #fff3c4 6.6%, #ffe59a 7.8%, rgba(255, 206, 110, .72) 8.7%, rgba(255, 176, 84, .44) 13%, rgba(255, 150, 74, .24) 22%, rgba(255, 128, 70, .1) 38%, transparent 66%); }
-  .sk-m { position: absolute; left: -36px; top: -36px; width: 72px; height: 72px; opacity: 0; transition: opacity .7s; } .sk-moon { position: relative; display: block; width: 100%; height: 100%; }
-  .sk-m::before { content: ""; position: absolute; inset: -130px; border-radius: 50%; opacity: calc(.18 + .82 * var(--lit, 1)); background: radial-gradient(circle, rgba(226, 228, 240, .42) 0, rgba(200, 208, 236, .26) 14%, rgba(168, 180, 224, .12) 32%, transparent 66%); }
+  /* the sun on its way from Hour to Hour; where it comes to rest, the picture's own sun takes over */
+  .sk-sun { position: absolute; left: -200px; top: -200px; width: 400px; height: 400px; border-radius: 50%; opacity: 0; mix-blend-mode: screen; transition: opacity .5s;
+    background: radial-gradient(circle, #fff 0, #fff 3.6%, rgba(255, 251, 236, .9) 4.8%, rgba(255, 243, 212, .5) 8%, rgba(255, 238, 200, .26) 15%, rgba(255, 234, 190, .1) 30%, transparent 62%); } .sk-go .sk-sun { opacity: 1; }
+  .ph-ohero:is([data-h="Laudes"], [data-h="Vespera"]) .sk-sun { background: radial-gradient(circle, #fff3b0 0, #ffe884 6%, #ffd45e 7.2%, rgba(255, 180, 80, .5) 9%, rgba(255, 150, 70, .24) 18%, rgba(255, 128, 64, .1) 32%, transparent 62%); }
+  /* the moon: its light, the pale crown about it and the faint coloured ring of thin cloud, all as strong as it is full */
+  .sk-m { --mz: 104px; position: absolute; left: calc(var(--mz) / -2); top: calc(var(--mz) / -2); width: var(--mz); height: var(--mz); opacity: 0; transition: opacity .8s; } .sk-moon { position: relative; display: block; width: 100%; height: 100%; }
+  .sk-m::before { content: ""; -webkit-mask: linear-gradient(var(--dir, 90deg), rgba(0, 0, 0, var(--dark, 1)) 36%, #000 60%); mask: linear-gradient(var(--dir, 90deg), rgba(0, 0, 0, var(--dark, 1)) 36%, #000 60%); position: absolute; inset: calc(var(--mz) * -1.6); border-radius: 50%; opacity: calc(.10 + .90 * var(--lit, 1)); animation: skBreath 11s ease-in-out infinite alternate;
+    background: radial-gradient(circle closest-side, rgba(255, 252, 242, .60) 0, rgba(250, 248, 240, .54) 23.6%, rgba(226, 232, 250, .30) 27%, rgba(200, 211, 244, .17) 36%, rgba(214, 200, 198, .115) 45%, rgba(228, 184, 158, .085) 50%, rgba(164, 180, 228, .055) 57%, rgba(140, 160, 220, .03) 74%, transparent 100%); }
+  html.no-anim .sk-m::before { animation: none; }
+  @keyframes skBreath { from { transform: scale(.985); } to { transform: scale(1.05); } }
   .ph-ohero:is([data-h="Matutinum"], [data-h="Completorium"]) .sk-sun { opacity: 0; } .ph-ohero:is([data-h="Matutinum"], [data-h="Completorium"]) .sk-m { opacity: 1; }
   .ph-ohero[data-h="Completorium"] .sk-moon { transform: rotate(-24deg); }
   .ph-ohero > * { position: relative; }
-  html body.ph-office .ph-ohero[data-h="Matutinum"]   { --a: #151c32; --b: #2a334c; --c: #121818; }
-  html body.ph-office .ph-ohero[data-h="Laudes"]      { --a: #a1788a; --b: #e69659; --c: #362f1f; }
-  html body.ph-office .ph-ohero[data-h="Prima"]       { --a: #617da5; --b: #ddc39f; --c: #444425; }
-  html body.ph-office .ph-ohero[data-h="Tertia"]      { --a: #618aba; --b: #cdceb2; --c: #4e5c39; }
-  html body.ph-office .ph-ohero[data-h="Sexta"]       { --a: #7897c0; --b: #c0cab7; --c: #52643f; }
-  html body.ph-office .ph-ohero[data-h="Nona"]        { --a: #658cbb; --b: #ceceb2; --c: #525a35; }
-  html body.ph-office .ph-ohero[data-h="Vespera"]     { --a: #c07684; --b: #e57549; --c: #37291b; }
-  html body.ph-office .ph-ohero[data-h="Completorium"]{ --a: #1f2039; --b: #4c3c53; --c: #121818; }
+  html body.ph-office .ph-ohero[data-h="Matutinum"]   { --a: #131832; --b: #1e315a; --c: #030406; }
+  html body.ph-office .ph-ohero[data-h="Laudes"]      { --a: #916570; --b: #d78a50; --c: #1d0f0a; }
+  html body.ph-office .ph-ohero[data-h="Prima"]       { --a: #6683a9; --b: #e1ceb2; --c: #21190f; }
+  html body.ph-office .ph-ohero[data-h="Tertia"]      { --a: #85a6c8; --b: #ddddcc; --c: #212416; }
+  html body.ph-office .ph-ohero[data-h="Sexta"]       { --a: #88a8c9; --b: #d9ddd0; --c: #222819; }
+  html body.ph-office .ph-ohero[data-h="Nona"]        { --a: #6895c2; --b: #deddcb; --c: #242415; }
+  html body.ph-office .ph-ohero[data-h="Vespera"]     { --a: #ad6f71; --b: #d56d3e; --c: #190c09; }
+  html body.ph-office .ph-ohero[data-h="Completorium"]{ --a: #161839; --b: #433661; --c: #040406; }
   .ph-ohero .ph-ok, .ph-ohero .ph-ola, .ph-ohero .ph-oday { text-shadow: 0 1px 8px rgba(0, 0, 0, .3); }
   .ph-ok { margin: 0 0 6px; font: 600 12.5px/1.2 var(--ui); letter-spacing: .09em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
   html body.ph-office .ph-on { margin: 0; font: 500 52px/1 var(--serif); letter-spacing: -.01em; color: #fff; text-shadow: 0 2px 16px rgba(0, 0, 0, .25); }
@@ -3037,7 +3042,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
     font: 600 14px/1 var(--ui); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); cursor: pointer; }
   .ph-oc.on { background: #fff; color: #1a1430; }
 }
-@media (prefers-reduced-motion: reduce) { .sk-orb, .sk-pics img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .sk-orb, .sk-pic { transition: none; } .sk-m::before { animation: none; } }
 /* The top of every other page on a phone (Joe, 17 Dec 2026: "Blur line ... look at the top here, it looks kinda really sloppy"):
    no frosted band with hard edges. The day's painting sits in the bar itself and fades into the paper, and the bar fades
    at its foot, so there is no line anywhere, at rest or when the page scrolls under it. */
@@ -3838,7 +3843,7 @@ body.shell #mhead .mass-tabs + .o-hint { margin-top: 14px; }
   html body.shell.ph-index #mhead + .who .who-pill:hover { background: rgba(18, 9, 4, .66); } html body.shell.ph-index #mhead + .who .who-altar.on { background: #fff; color: #1c1512; }
   /* the Office: the Hour under its own sky, with the day on it; the eight Hours stand under it in the row that stays at hand while reading */
   html body.ph-office :is(.day-t, .o-head, .ph-ochips) { display: none !important; }
-  html body.shell.ph-office .ph-ohero { min-height: 300px; margin-bottom: 0; }
+  html body.shell.ph-office .ph-ohero { min-height: 390px; margin-bottom: 0; }
   html body.shell.ph-office .ph-ohero .ph-ok { display: none; }
   html body.shell.ph-office .ph-ohero .ph-on { font-size: 56px; }
   html body.shell.ph-office .ph-ohero .ph-oday { flex-direction: row; align-items: baseline; gap: 14px; }
@@ -3940,3 +3945,43 @@ html[data-theme="dark"] body.shell .rt-steps a.on { background: #9c1b26 !importa
   body.en-only .o-h:has(> .o-h-en) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; } body.en-only .o-h > .o-h-en { order: -1; margin: 0; font: inherit; letter-spacing: inherit; color: inherit; }
   body.en-only .o-h > .o-h-la { font-family: var(--serif); color: var(--muted); letter-spacing: 0; font-size: 16px; font-style: italic; }
 }
+/* ==== Calm (Joseph, 25 Dec 2026: "can you make the entire site even more stunningly beautiful", "I want people to feel relaxed after they use it").
+   Everything that moves moves slowly and comes to rest; nothing flashes; an Hour begins and ends under the sky. Settings > Animations turns it off. ==== */
+@media screen {
+  /* a cover settles, as when a picture is hung */
+  html body.shell.ph-index #mhead::before, html body.shell.ph-holyweek #mhead > .mass-head::before { content: "" !important; display: block !important; position: absolute; z-index: -2; inset: 0 !important; width: auto !important; height: auto !important; border-radius: 0 !important; pointer-events: none;
+    background: inherit; animation: calmCover 9s cubic-bezier(.16, .72, .2, 1) both; }
+  html body.shell.ph-holyweek #mhead > .mass-head { isolation: isolate; }
+  .rt-hero .rt-pic img, .pc-hero .pc-pic img { animation: calmCover 9s cubic-bezier(.16, .72, .2, 1) both; }
+  @keyframes calmCover { from { transform: scale(1.075); } to { transform: none; } }
+  /* the text of an Hour comes in softly when another is chosen */
+  body.pg-office #office.calm-in > * { animation: calmIn .8s ease-out both; } @keyframes calmIn { from { opacity: 0; } to { opacity: 1; } }
+  /* between the parts of an Hour: a line that fades at both ends, with a small lozenge */
+  body.pg-office #office .o-sec > .o-h { position: relative; border-top: 0; margin-top: 34px; padding-top: 22px; background: linear-gradient(90deg, transparent, var(--line) 16%, var(--line) 84%, transparent) top / 100% 1px no-repeat; }
+  body.pg-office #office .o-sec > .o-h::before { content: ""; position: absolute; left: 50%; top: -4px; width: 7px; height: 7px; margin-left: -4px; background: var(--rubric); opacity: .75; transform: rotate(45deg); box-shadow: 0 0 0 7px var(--paper); }
+  body.pg-office #office .o-head + .o-sec > .o-h:first-child, body.pg-office #office .o-ai + .o-sec > .o-h:first-child { background: none; margin-top: 16px; padding-top: 0; } body.pg-office #office :is(.o-head, .o-ai) + .o-sec > .o-h:first-child::before { display: none; }
+  /* the end of an Hour: the next one, under its own sky */
+  body.pg-office #office .o-next.o-sky { position: relative; display: flex; align-items: flex-end; min-height: 190px; margin: 54px 0 18px; padding: 20px 24px; border: 0; border-radius: 22px; overflow: hidden; color: #fff; background: #2a2430; text-align: left; isolation: isolate; box-shadow: none; }
+  body.pg-office #office .o-next.o-sky::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(8, 9, 14, 0) 30%, rgba(8, 9, 14, .62) 100%), var(--sky) center var(--sp, 44%) / cover no-repeat; transition: transform 2.4s cubic-bezier(.2, .7, .2, 1); }
+  body.pg-office #office .o-next.o-sky small { position: absolute; left: 24px; bottom: 58px; font: 600 13px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; color: rgba(255, 255, 255, .86); text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+  body.pg-office #office .o-next.o-sky b { font: 500 36px/1 var(--serif); color: #fff; text-shadow: 0 2px 14px rgba(0, 0, 0, .45); } body.pg-office #office .o-next.o-sky span { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0 0 4px 2px; box-sizing: border-box; border-radius: 50%; background: rgba(255, 255, 255, .2); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; font: 400 28px/1 var(--ui); }
+  body.pg-office #office .o-next.o-sky:focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; }
+  @media (hover: hover) { body.pg-office #office .o-next.o-sky:hover::before { transform: scale(1.045); } }
+  #office .o-aif { margin: 0 2px 6px; font: 13px/1.45 var(--ui); color: var(--muted); } #office .o-src.o-src-paper { display: none; }
+  #office .o-ab { margin: 0 0 22px; font: 13.5px/1.5 var(--ui); color: var(--muted); } #office .o-ab > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-weight: 600; color: var(--ink); list-style: none; } #office .o-ab > summary::-webkit-details-marker { display: none; }
+  #office .o-ab > summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid var(--rubric); border-width: 0 1.8px 1.8px 0; transform: rotate(45deg); transition: transform .3s; } #office .o-ab[open] > summary::after { margin-top: 3px; transform: rotate(-135deg); }
+  #office .o-ab .o-ab-p { margin: 0 0 10px; } #office .o-ab h4 { margin: 14px 0 4px; font: 600 13.5px/1.4 var(--ui); color: var(--ink); } #office .o-ab dl { margin: 0; } #office .o-ab dl > div { display: grid; grid-template-columns: minmax(7em, 13em) 1fr; gap: 2px 16px; padding: 7px 0; border-top: 1px solid var(--line); } #office .o-ab dt { color: var(--ink); } #office .o-ab dd { margin: 0; }
+  /* the way into the Hour, on Today: its sky */
+  html body.ph-app.pg-today.ph-themed .ph-pray.ph-psky { position: relative; min-height: 104px; align-items: flex-end; padding: 16px 18px; overflow: hidden; border-radius: 22px; isolation: isolate; background: linear-gradient(180deg, rgba(8, 9, 14, 0) 20%, rgba(8, 9, 14, .55) 100%), var(--sky) center var(--sp, 46%) / cover no-repeat !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html body.ph-app.pg-today.ph-themed .ph-pray.ph-psky .ph-pray-l { font: 600 19px/1.2 var(--ui); text-shadow: 0 1px 10px rgba(0, 0, 0, .55); } html body.ph-app.pg-today.ph-themed .ph-pray.ph-psky .ph-pray-i { display: none; }
+  /* a picture under the hand comes a little nearer, slowly */
+  @media (hover: hover) { body.ph-library main.lbx :is(.lbx-card, .lbx-yb) { transition: background-size 1.6s cubic-bezier(.2, .7, .2, 1); } }
+}
+@media screen and (max-width: 767px) {
+  html body.ph-office .ph-ohero { min-height: max(470px, 60svh); }
+  body.pg-office #office .o-next.o-sky { min-height: 210px; margin: 48px -2px 16px; }
+  #office .o-ab dl > div { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html body.shell #mhead::before, html body.shell #mhead > .mass-head::before, .rt-hero .rt-pic img, .pc-hero .pc-pic img, body.pg-office #office.calm-in > * { animation: none !important; } }
+html.no-anim body.shell #mhead::before, html.no-anim body.shell #mhead > .mass-head::before, html.no-anim :is(.rt-pic, .pc-pic) img, html.no-anim #office.calm-in > * { animation: none !important; }
+@media print { #office .o-ab, #office .o-aif { display: none !important; } }

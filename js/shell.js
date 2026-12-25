@@ -689,7 +689,7 @@
         el('p', {class: 'ph-now-k'}, [el('span', {class: 'ph-live', 'aria-hidden': 'true'}), 'Now · ' + HN[hn][2]]),
         el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
         el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
-        el('a', {class: 'ph-pray', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
+        el('a', {class: 'ph-pray ph-psky', style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + HN[hn][0] + '-s.webp);--sp:' + {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[HN[hn][0]] + '%', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
       // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
       var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;   // (Christmas Eve, from Compline on: the Mass at midnight)
       if (x.key || x.la || x.en) {

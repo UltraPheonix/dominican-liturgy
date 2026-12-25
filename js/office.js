@@ -1198,9 +1198,12 @@
           var nx = hs[(i + 1) % hs.length], nd = i + 1 >= hs.length;
           var a = document.createElement('button'); a.type = 'button'; a.className = 'o-next hide-print';
           a.innerHTML = '<small>' + (nd ? 'Tomorrow' : 'Next') + '</small><b>' + nx[2] + '</b><span aria-hidden="true">›</span>';
+          if (/^(Matutinum|Laudes|Prima|Tertia|Sexta|Nona|Vespera|Completorium)$/.test(nx[0])) { a.classList.add('o-sky'); a.style.setProperty('--sky', 'url("' + new URL('art/sky/' + nx[0] + '-s.webp', document.baseURI).href + '")'); a.style.setProperty('--sp', {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[nx[0]] + '%'); }   // (the next Hour under its own sky: 25 Dec 2026)
           a.addEventListener('click', function () { step(1); });
           main.insertBefore(a, main.querySelector('.o-src'));   // (before the sources: 24 Dec 2026)
         })();
+        foldSources(main);
+        if (!swipeDir && drawn++) { main.classList.remove('calm-in'); void main.offsetWidth; main.classList.add('calm-in'); }
         // the first time on a phone: a quiet word that a swipe turns the page
         try { if (matchMedia('(pointer: coarse)').matches && !localStorage.getItem('swipeTip')) { localStorage.setItem('swipeTip', '1');
           var tip = document.createElement('div'); tip.className = 'o-tip hide-print'; tip.textContent = 'Swipe across the text for the next Hour';
@@ -1222,6 +1225,17 @@
   }
 
   // the sources of the Little Office, and what its book says of it
+  // the end of an Hour is quiet: where the text is from, and the pages of the book, stand folded in one line; that the English is partly AI stays in sight
+  // (RULES.md § 2); on paper the source is printed as before (25 Dec 2026, Joseph: "I want people to feel relaxed after they use it")
+  var drawn = 0;
+  function foldSources(main) {
+    var p = main.querySelector('.o-src'), dl = main.querySelector('.o-srcs'); if (!p) return;
+    var f = document.createElement('details'), s = document.createElement('summary'), q = p.cloneNode(true), ai = document.createElement('p');
+    f.className = 'o-ab hide-print'; s.textContent = 'About this text'; f.appendChild(s); q.className = 'o-ab-p'; f.appendChild(q);
+    if (dl) { var h = document.createElement('h4'); h.textContent = dl.querySelector('summary').textContent; f.appendChild(h); f.appendChild(dl.querySelector('dl')); dl.remove(); }
+    ai.className = 'o-aif hide-print'; ai.textContent = 'The English is partly an unofficial AI translation, not yet checked by a Dominican.';
+    p.classList.add('o-src-paper'); p.parentNode.insertBefore(f, p); p.parentNode.insertBefore(ai, f);
+  }
   function bmvFoot(ai) {
     if (state.hour === 'Graduales') return '<p class="o-src">The Gradual Psalms from the Breviarium juxta ritum S. Ordinis Prædicatorum (' + (state.rite === 'bmv09' ? 'Cormier, 1909), vol. 1, pp. 158*–159*; when they are said: Cæremoniale O.P., 1869, nn. 333–334.' : 'Rome, 1924), pp. 139*–140*.') + ai + '</p>';
     return state.rite === 'bmv09'
