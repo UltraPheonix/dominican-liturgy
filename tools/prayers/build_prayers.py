@@ -38,12 +38,13 @@ for pid, la, en, rub, items in PARTS:
         if pub:
             assert len(pub[1]) == len(paras), hla
             paras = [(a, b) for (a, _), b in zip(paras, pub[1])]
-            s.append('<p class="pr-srcline">English: %s.</p>' % E(SOURCES[pub[0]]))
+            src = '<p class="pr-srcline">English: %s.</p>' % E(SOURCES[pub[0]])
         else:
-            s.append('<p class="pr-srcline%s">English: %s</p>' % (('', 'Douay-Rheims.') if re.match(r'Psalmus|Aña Trium', hla) else (' ai', 'AI translation (Claude), not yet checked by a human translator.')))
+            src = ('<p class="pr-srcline%s">English: %s</p>' % (('', 'Douay-Rheims.') if re.match(r'Psalmus|Aña Trium', hla) else (' ai', 'AI translation (Claude), not yet checked by a human translator.')))
         verse = any('\n' in a for a, b in paras)
         for a, b in paras:
             s.append('<div class="pr-pair%s"><p class="pr-la" lang="la">%s</p><p class="pr-en" lang="en">%s</p></div>' % (' pr-verse' if verse else '', txt(a), txt(b)))
+        s.append(src)      # after the prayer, not between the rubric and the words (25 Dec 2026)
         s.append('</section>'); s[0] = s[0].replace('<section class="pr-sec"', '<section class="pr-sec" style="--cp:%dpx;--cd:%dpx"' % est(([r] if r else []) + paras), 1)
         body.append(''.join(s))
     toc.append('<li class="pr-part"><a href="#%s">%s <span class="pr-toc-en">%s</span></a><ol>%s</ol></li>' % (pid, E(la), E(en), ''.join(sub)))
@@ -107,7 +108,7 @@ if os.path.exists(F):
     old = open(F, encoding='utf8').read()
     def cut(t): a = t.index('<p class="pr-src">'); return a, t.index('</p>', a) + 4
     def toc_(t): a = t.index('<ol class="pr-toc">'); return a, t.index('</ol></details>', a)
-    def body_(t): a = t.index('<h2 class="pr-ph"'); return a, t.index('</main>', a)
+    def body_(t): a = t.index('<h2 class="pr-ph"'); e = t.find('    <!-- the end of the prayers -->', a); return a, e if e > 0 else t.index('</main>', a)
     for f in (body_, toc_, cut): (a, b), (c, d) = f(old), f(page); old = old[:a] + page[c:d] + old[b:]
     page = old.replace('The Latin is the text of the Missal; where', 'The Latin is the text of the Missal and of the Breviary; where')
 open(F, 'w', encoding='utf8').write(page)
