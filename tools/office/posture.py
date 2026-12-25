@@ -15,7 +15,7 @@ sunt quando Officium fit de Feria extra tempus Paschale"): they go with the feri
 etiam Preces in Nona, quandocumque in eadem intermittuntur prostrationes", § XLII.3), which both builders give by the book's rules, so an
 Hour whose prayer has Kyrie eleison and Pater noster before it is prostrate; Matins and Prime as Lauds, Compline as Vespers (on the days
 of the O antiphons, when Vespers have none, by the day and the next day: Ordo 1944, 18 Dec. "ad omnes Horas exc. Vesp.")."""
-import datetime, glob, hashlib, json, os, re, sys
+import collections, datetime, glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 plain = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>|⟦\w*⟧', '', s)).strip()
@@ -503,6 +503,55 @@ def dead_(date, hour, cells, rite):
             if q < len(L): M.append(L[q])
         out.append(M)
     return out
+# the Office of the Dead on the four Anniversaries, 1954 (25 Dec 2026; the Office of 1909 has the same directions from its builder, tools/b09/lay/5_dead.py): Cæremoniale nn. 640, 652, 654, 655,
+# 665, 1976-1978 ("in quatuor vero Anniversariis Ordinis tertium et sextum et nonum Responsorium a duobus"). (the line it stands at, before or after it, which time the line comes, the directions)
+N_ = lambda q, la, en, n: ('⟦%s⟧<n>%s ⟨%s⟩</n>' % (q, la, n), '⟦%s⟧<n>%s ⟨%s⟩</n>' % (q, en, n))
+SIDE_ = N_('cf', 'Hora incipit in ea parte chori in qua pendet tabella.', 'The Hour is begun on the side of the choir where the choir table hangs.', '640')
+ANT_ = N_('cf', 'Primam antiphonam inchoat, si Officium cantatur, qui ℟℟. Horarum dicit; primum psalmum Cantor hebdomadæ; ceteras antiphonas Fratres in utroque choro secundum ordinem.',
+          'If the Office is sung, he who says the responsories of the Hours begins the first antiphon; the cantor of the week the first psalm; the friars in each choir the other antiphons, in order.', '1976')
+CANT_ = [N_('c', 'Stant omnes detecto capite, quod deinceps non cooperiunt usque ad finem Horæ.', 'All stand with heads uncovered, and do not cover them again until the end of the Hour.', '655'),
+         N_('cf', 'Canticum inchoant in Duplicibus et supra duo Cantores, alias unus; et dicitur alternatim.', 'On Duplex feasts and above two cantors begin the canticle, otherwise one; and it is said alternately.', '654')]
+PN_ = N_('c', 'Ad Pater noster omnes profunde inclinant, detecto capite; ad Et ne nos surgunt.', 'At the Our Father all bow profoundly, heads uncovered; at Et ne nos they rise.', '665')
+SIT_ = N_('c', 'Ad lectiones sedent.', 'All sit for the lessons.', '1978b')
+PRAY_ = [N_('c', 'Omnes profunde inclinant ad Pater noster; deinde Cantor inchoat psalmum, quem Fratres stantes legunt.', 'All bow profoundly for the Our Father; then the cantor begins the psalm, which the friars say standing.', '1977b')]
+HEB_ = [N_('cf', 'Versiculum, Dóminus vobíscum et Orationes dicit Hebdomadarius, erectus et conversus ad altare, alta voce.', 'The Hebdomadarian, upright and turned to the altar, says the versicle, Dóminus vobíscum and the prayers aloud.', '1977b')]
+DEAD54 = [('Ant. Placébo Dómino', 'before', 1, [SIDE_, ANT_, N_('c', 'Ad antiphonas et psalmos sedent; post ultimum psalmum, ad Réquiem ætérnam, surgunt, et stant chorus contra chorum.',
+                                                           'All sit for the antiphons and psalms; after the last psalm, at Réquiem ætérnam, they rise and stand, choir facing choir.', '1977')]),
+          ('Canticum B. Mariæ V.', 'before', 1, CANT_), ('Finita post Canticum Antiphona', 'after', 1, PRAY_), ('℣. A porta ínferi.', 'before', 1, HEB_),
+          ('Ant. Dírige Dómine Deus meus', 'before', 1, [SIDE_, ANT_, N_('c', 'Ad omnes psalmos et antiphonas sedent; surgunt dum tertia antiphona cujusque Nocturni dicitur.',
+                                                                          'All sit for all the psalms and antiphons; they rise while the third antiphon of each nocturn is said.', '1978')]),
+          ('Pater noster.', 'before', 1, [PN_]), ('Pater noster.', 'before', 2, [PN_]), ('Pater noster.', 'before', 3, [PN_]),
+          ('Lectio j', 'after', 1, [N_('cf', 'Lectiones legunt qui per hebdomadam ad eas notati sunt, nisi Cantor aliter ordinaverit.', 'Those who are named for them that week read the lessons, unless the cantor has ordered otherwise.', '1978c'),
+                                    N_('c', 'Ad lectiones sedent; Lector incipit absque Jube domne et absque titulo, in medio chori.', 'All sit for the lessons; the reader begins without Jube domne and without a title, in the middle of the choir.', '1978b')]),
+          ('Responsorium j', 'after', 1, [N_('cf', 'Tertium, sextum et nonum responsorium duo cantant, cetera unus.', 'Two sing the third, sixth and ninth responsories, one the others.', '1978c')]),
+          ('Lectio iv', 'after', 1, [SIT_]), ('Lectio vij', 'after', 1, [SIT_]),
+          ('Responsorium ix', 'after', 1, [N_('cf', 'Dicto ultimo versu, Cantor reincipit ℟. Líbera.', 'When the last verse has been said, the cantor begins ℟. Líbera again.', '1978d')]),
+          ('℣. Creátor ómnium rerum', 'before', 1, [N_('c', 'Surgunt ad ℣. Creátor, et stant usque ad finem responsorii; ad mentionem pretiosi Sanguinis caput detegunt et inclinant.',
+                                                      'All rise at ℣. Creátor and stand to the end of the responsory; where the precious Blood is named they uncover and bow the head.', '1978d')]),
+          ('Ant. Exsultábunt Dómino ossa', 'before', 1, [SIDE_, ANT_, N_('c', 'Ad psalmos et antiphonas sedent usque ad psalmum Laudáte Dóminum, ad quem stant.',
+                                                                          'All sit for the psalms and antiphons until the psalm Laudáte Dóminum, at which they stand.', '1978')]),
+          ('Psalmus 150', 'after', 1, [N_('c', 'Ad hunc psalmum stant omnes.', 'At this psalm all stand.', '652')]),
+          ('Canticum Zachariæ.', 'before', 1, CANT_), ('Finita post Canticum Antiphona', 'after', 2, PRAY_), ('℣. A porta ínferi.', 'before', 3, HEB_)]
+def dead54(rows, B, b2, K, k2, date):
+    seen = collections.Counter(); done = set(); out = []
+    for r in rows:
+        A, E = B[r[0]].split('\n'), B[r[1] if len(r) > 1 and r[1] else r[0]].split('\n')
+        if len(A) != len(E): raise SystemExit('dead54: %s: the lines do not agree: %s' % (date, A[0]))
+        L = [(x, y) for x, y in zip(A, E) if not re.search(r'⟨[0-9a-z]+⟩</n>$', x)]; M = []
+        for x, y in L:
+            t = plain(x); bef = []; aft = []
+            for i, (w, where, n, notes) in enumerate(DEAD54):
+                hit = t == w if w in ('Pater noster.', 'Lectio j', 'Lectio iv', 'Lectio vij', 'Responsorium j', 'Responsorium ix') else t.startswith(w)
+                if not hit: continue
+                k = seen[w] + 1
+                if k == n: (bef if where == 'before' else aft).extend(notes); done.add(i)
+            for w in {q[0] for q in DEAD54}:
+                if (t == w if w in ('Pater noster.', 'Lectio j', 'Lectio iv', 'Lectio vij', 'Responsorium j', 'Responsorium ix') else t.startswith(w)): seen[w] += 1
+            M += bef + [(x, y)] + aft
+        la, en = '\n'.join(x for x, _ in M), '\n'.join(y for _, y in M); i = hid(la); j = hid('en' + en) if en != la else i; b2[i], b2[j] = la, en; out.append([i, j])
+        if r[0] in K: k2[i] = K[r[0]]
+    if len(done) != len(DEAD54): raise SystemExit('dead54: %s: no place for %s' % (date, [DEAD54[i][:3] for i in range(len(DEAD54)) if i not in done]))
+    return out
 def main():
     rite = '1909' if '1909' in sys.argv else '1954'; base = os.path.join(R, 'data', 'office1909' if rite == '1909' else 'office'); check = '--check' in sys.argv
     cp = base + '/common.json'; C = json.load(open(cp, encoding='utf-8')) if rite == '1909' else {}; new = {'_fin': 1}
@@ -513,6 +562,7 @@ def main():
         d0h = dict(d['h'])
         for hour, rows in d0h.items():
             if hour == 'Defunctorum':          # the Office of the Dead on the Anniversaries: its own rubrics (pp. 146*-164*); the general notes of the choir (n. 661) are against n. 1978 there
+                if rite == '1954': d['h'][hour] = dead54(rows, B, b2, d.get('k') or {}, k2, date); continue
                 for r in rows:
                     for i in r:
                         if i in B: b2[i] = B[i]

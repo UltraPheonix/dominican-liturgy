@@ -130,7 +130,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       (§ XXIV); no feast on the Ascension octave day, the Vigil of Pentecost, in the Corpus Christi octave. Reviewed by Claude:
       rebuild byte-identical; § XV text checked; browser check 0 problems (the helper: 4,336 pages; Claude: 5 days).
 - [x] 1909 audit questions Q1-Q12 (office_rubric_audit_1909.md): settle from the book (Joseph: "settle everything yourself"). **(closed 24 Dec 2026: both Offices are built for every day to 31 Dec 2027 and have been gone through by rubric with a second reader (v624-v646, v675, v676); nothing is "in præparatione".)**
-- [ ] 1909: prayer conclusions by § XXXIX (long ending for the first and last prayer, short for the others).
+- [x] 1909: prayer conclusions by § XXXIX (long ending for the first and last prayer, short for the others). Seen again on 25 Dec 2026 over all of 2027: first and last long, those between short.
 - [x] 1909: 10 Nov 2026 = Tuesday feria with the impeded Sunday's Homily and a Memoria of the Quatuor Coronati (§ VI, § XIII n.6). **(closed 24 Dec 2026: both Offices are built for every day to 31 Dec 2027 and have been gone through by rubric with a second reader (v624-v646, v675, v676); nothing is "in præparatione".)**
 - [x] 1909 NOT IMPL.: moving Simplex/three-lesson feasts; Sundays after Trinity XXII+; Little Office of Our Lady; Litanies and
       prostrations; Ascension/Trinity octave Memoriae; Wednesday St Thomas and monthly St Vincent votive Offices; Nomen B. Mariæ;
@@ -445,7 +445,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Rites: the nuptial blessing: needs a picture of the Missal of 1939, pp. 96*-97*, then a reading (tools/rites/caer_text.txt has the rest). **Done v678: the Missal was here all the time (M39.pdf, HANDOFF.md § Missal PDF); pp. 95*-97*, 48 and the page before the Kalendar read by eye; rites.html#nuptial.**
 - [x] prayers.html on a computer: a link to a place inside the page stops 1,300 to 2,100 px too high. Done, v640.
 - [x] Search: single rites are not found by name. Done, v640.
-- [ ] Rites: everything of the books that is not on the site yet (Joseph, 22 Dec 2026, 17:41-17:51), being written now, by part:
+- [x] Rites: everything of the books that is not on the site yet (Joseph, 22 Dec 2026, 17:41-17:51), by part (all in data/rites since v641):
       (done, v635: Third Order clothing and profession, a child clothed by devotion or vow, Rosary Confraternity and the others, reception to the benefits of the Order: Cæremoniale 1869 pp. 541-550, Formularium 1913);
       receptions of a convent, legates, princes, elections, the Pontiff's visitation (Processionarium 1913 pp. 135-145, 1930 appendix); chapters, daily chapter, mastership of theology, nuptial blessing, blessing of the preacher, visiting the sick, vesting prayers (Cæremoniale Pars III)
 - [x] Rites: the twenty questions to a dying lay person whole, also on emergency.html (1913 pp. 212-214, 1930 pp. 210-213); the exorcisms (Breviary 1909 pp. 222*-226*), the blessing against mice, locusts and worms (Formularium pp. 24-26): live v634
@@ -453,7 +453,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Chant for every sung text (Joseph, 22 Dec 2026, 17:45): list every sung text of the Office, the Mass and the rites that has no notes; fill it from the Order's books; what no book has stays listed
 - [x] Mass page: links to the processions of St Dominic and the Assumption (js/app.js procOf; the booklets have their own list). Easter: at dawn and at Vespers, so it belongs to the Office page.
 - [x] 1909: about 25 general rubrics of October to December, and more in the rest of the year, stand on no day (list: tools/b09/lay, rubcov; found by machine text, to be read on the page). **Done: v676: both volumes searched again (tools/b09/lay/rubcov.py, 1,394 lines): what is left only says which text to take; the one that told what to do (Compline of Wednesday in Holy Week, vol. 1 pdf 512) is in.**
-- [ ] 1954 Office of the Dead on the Anniversaries: the notes of the choir from the Cæremoniale nn. 640, 1976-1978, as in the 1909 Office.
+- [x] 1954 Office of the Dead on the Anniversaries: the notes of the choir from the Cæremoniale nn. 640, 652-655, 665, 1976-1978, as in the 1909 Office (v704, posture.py dead54).
 - [x] Booklets of All Souls: all nine stations (Joseph, 23 Dec 2026: "9").
 - [x] TONES CHECK (Joseph, 23 Dec 2026, 15:43): the common tones against the Processionarium 1913 pp. 395-435 — done 23 Dec, v652 (tools/chant/tones/report.md).
 - [ ] Tones, what is left: chapters of one member only (the book wants two to four, "pro sensu verborum", p. 402); "Dómine, exáudi" (not in the book of 1913); Noctem quiétam and the Kýrie of the Preces for 1909 by the Completorium 1911 pp. 1, 16-17; short responsories (396-398), Amen after hymns (p. 401); the prayers of the Office of the Dead when several are printed; rule 8° (the ending after a quotation in a homily, p. 412).
