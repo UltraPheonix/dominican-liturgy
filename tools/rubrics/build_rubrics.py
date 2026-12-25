@@ -422,7 +422,7 @@ TEMPLATE = '''<!DOCTYPE html>
     .rb main { max-width: 1040px; }
     .rb .rb-src { color: var(--muted); font-style: italic; max-width: 760px; }
     .rb .rb-n { display: inline-block; min-width: 2.2em; color: var(--rubric); font-family: var(--caps); }
-    .rb h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .06em; font-size: 21px; color: var(--rubric); margin: 40px 0 12px; }
+    .rb :where(main) h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .06em; font-size: 21px; color: var(--rubric); margin: 40px 0 12px; }
     .rb .rb-h-en { display: block; font-family: inherit; letter-spacing: 0; color: var(--muted); font-style: italic; font-size: 17px; }
     .rb h3.rb-h3 { font-family: var(--caps); font-weight: 500; letter-spacing: .05em; font-size: 19px; color: var(--rubric); margin: 30px 0 10px; }
     .rb .rb-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 0 0 14px; }
@@ -502,12 +502,29 @@ TEMPLATE = '''<!DOCTYPE html>
 def main():
   for book in ('rub', 'caer'):
     p, N = page(book)
-    open(os.path.join(ROOT, BOOK[book]['file']), 'w', encoding='utf8').write(p)
+    # The frame (head, header, scripts) stays as it stands on the page today, where the site's other work has changed it since
+    # (own fonts, start screens, page transitions, art): only what stands between <main> and </main> is written anew.
+    f = os.path.join(ROOT, BOOK[book]['file'])
+    if os.path.exists(f):
+        o = open(f, encoding='utf8').read(); m0, m1 = '<main class="prose">', '</main>'
+        assert o.count(m0) == o.count(m1) == p.count(m0) == p.count(m1) == 1, f
+        p = o[:o.index(m0)] + p[p.index(m0):p.index(m1)] + o[o.index(m1):]
+    open(f, 'w', encoding='utf8').write(p)
     print(BOOK[book]['file'], len(p), N, 'chapters')
   import json
+  # the Missal's paragraphs in data/rubtext.js (the Mass page, the booklets); the Cæremoniale's by hundreds in data/caer/N.json
+  # (n. 642 in 6.json), for the Office page, which opens one paragraph at a time (js/office.js openCaer)
+  js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
   open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
     '/* The rubrics of the Missale O.P. (1939) in English, by paragraph (ids as in rubrics.html), as HTML with the prayers in bold; built by tools/rubrics/build_rubrics.py.\n'
-    '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + json.dumps(RUBTEXT, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + js({k: v for k, v in RUBTEXT.items() if not k.startswith('caer')}) + ';\n')
+  H = {}
+  for k, v in RUBTEXT.items():
+    m = re.match(r'caer-(\d+)', k)
+    if m: H.setdefault(int(m[1]) // 100, {})[k] = v
+    else: assert not k.startswith('caer'), k
+  os.makedirs(os.path.join(ROOT, 'data', 'caer'), exist_ok=True)
+  for h, d in H.items(): open(os.path.join(ROOT, 'data', 'caer', '%d.json' % h), 'w', encoding='utf8').write(js(d))
 
 # tools/office/rubrics/brevrub_page.py imports this file for the page's frame (TEMPLATE, CSS) without writing these pages
 if __name__ == '__main__':

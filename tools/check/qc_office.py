@@ -9,7 +9,8 @@ R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..
 PREP = 'English in preparation'
 # the rubrics of bearing (tools/office/posture.py) are shown on purpose (Joseph, 17 Dec 2026: "Rubrics should also be included about bowing,
 # kneeling, sitting, heads covered, uncovered, everything, much like the mass"); each must name a paragraph of the Cæremoniale that is on the site
-RT = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'rubtext.js'), encoding='utf-8').read()
+_D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'caer')
+RT = ''.join(open(os.path.join(_D, f), encoding='utf-8').read() for f in os.listdir(_D))   # the paragraphs of the Cæremoniale, by hundreds
 def BEAR(b):
     m = re.search(r' ⟨(\w+)⟩</n>$', b)
     return bool(m) and '"caer-%s":' % m.group(1) in RT

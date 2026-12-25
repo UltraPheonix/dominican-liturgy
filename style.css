@@ -1117,6 +1117,8 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
 .plc-card .wel-locmsg { margin: 4px 0 6px; font-size: 14px; }
 .plc-card .wel-pick { padding: 8px 10px; font-size: 15px; }
 .plc-card .fb-row { margin-top: 10px; }
+.fb-card.plc-card .wel-loc { margin-bottom: 8px; }
+.fb-card.plc-card .wel-locmsg:empty { display: none; }
 
 /* the Office: a line that is all rubric, as a direction on the Mass page (.o-rub) */
 #office .o-l.rubl, #office .o-l.rubl .o-la, #office .o-l.rubl .o-en, #office .o-l.rubl .r.vn { font-style: italic; font-size: 15px; line-height: 1.4; color: var(--rubric); }

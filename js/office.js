@@ -546,7 +546,7 @@
     var sr = $('#oRub'); if (!sr) return;
     Array.prototype.forEach.call(sr.children, function (b) { var on = (b.getAttribute('data-v') === 'full') === !!state.full; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
   }
-  // the number of a rubric of bearing, tapped: the whole paragraph of the Cæremoniale under the line (data/rubtext.js), and the way
+  // the number of a rubric of bearing, tapped: the whole paragraph of the Cæremoniale under the line, and the way
   // to its page, where the Latin stands beside it
   function openCaer(e) {
     var w = e.target.closest ? e.target.closest('.rubl') : null, b = w && w.querySelector('.rx-n'); if (!b) return;
@@ -555,9 +555,9 @@
     if (next && next.classList.contains('rx-full')) { next.parentNode.removeChild(next); b.setAttribute('aria-expanded', 'false'); return; }
     var box = document.createElement('div'), go = '<a class="rx-go" href="caeremoniale.html#caer-' + n + '">In the Cæremoniale, Latin and English ›</a>'; box.className = 'rx-full';
     box.innerHTML = '<p class="rx-wait">Opening the Cæremoniale…</p>'; line.parentNode.insertBefore(box, line.nextSibling); b.setAttribute('aria-expanded', 'true');
-    var show = function () { var x = (window.RUBTEXT || {})['caer-' + n]; box.innerHTML = (x ? '<p class="rx-p"><span class="rx-h">' + x[0] + '</span> ' + x[1] + '</p><p class="rx-ai">AI translation from the Latin of the Cæremoniale; not yet checked by a human translator.</p>' : '') + go; };
-    if (window.RUBTEXT) { show(); return; }
-    var sc = document.createElement('script'); sc.src = 'data/rubtext.js'; sc.onload = sc.onerror = show; document.head.appendChild(sc);
+    var show = function (T) { var x = (T || {})['caer-' + n]; box.innerHTML = (x ? '<p class="rx-p"><span class="rx-h">' + x[0] + '</span> ' + x[1] + '</p><p class="rx-ai">AI translation from the Latin of the Cæremoniale; not yet checked by a human translator.</p>' : '') + go; };
+    // the paragraphs by hundreds (tools/rubrics/build_rubrics.py): n. 642 in data/caer/6.json
+    fetch('data/caer/' + Math.floor(parseInt(n, 10) / 100) + '.json').then(function (r) { return r.json(); }).then(show, function () { show(); });
   }
   function drawLine(l) {
     if (!l.trim()) return '<div class="o-gap"></div>';

@@ -41,6 +41,7 @@ for f in ('rubrics.html', 'caeremoniale.html'):
         out.append([kind, ((n + ' ') if n else '') + la.strip(), (en or '').strip(), rubpage(sid)])
 try:
     T = json.loads(re.search(r'window\.RUBTEXT\s*=\s*(\{.*\})\s*;?\s*$', open(os.path.join(R, 'data/rubtext.js'), encoding='utf8').read(), re.S).group(1))
+    for f in sorted(os.listdir(os.path.join(R, 'data/caer')), key=lambda x: int(x[:-5])): T.update(json.load(open(os.path.join(R, 'data/caer', f), encoding='utf8')))
     for pid, v in T.items():
         head, body = (v[0], v[1]) if isinstance(v, list) and len(v) > 1 else ('', v if isinstance(v, str) else '')
         txt = re.sub(r'<[^>]+>', '', body)[:140]
