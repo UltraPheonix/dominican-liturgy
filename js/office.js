@@ -15,7 +15,7 @@
   function bmvDay(J, key) {
     var c = J.days[key]; if (!c) throw new Error('no day');
     var h = {}; Object.keys(J.rows).forEach(function (x) { var z = x === 'Vespera' ? c[1] : x === 'Completorium' ? c[2] : c[0]; h[x] = J.rows[x].x || J.rows[x][x === 'Matutinum' ? z + c[3] : z]; });
-    var nm = 'Officium ' + (J.due ? 'quotidianum' : 'parvum') + ' B. Mariæ V. ~ '; return {t: [nm + BMVT[c[0]]], tv: [nm + BMVT[c[1]]], src: 'b24a', bmv: 1, h: h, b: J.b};
+    var nm = 'Officium ' + (J.when ? 'quotidianum' : 'parvum') + ' B. Mariæ V. ~ '; return {t: [nm + BMVT[c[0]]], tv: [nm + BMVT[c[1]]], src: 'b24a', bmv: 1, h: h, b: J.b, when: J.when};
   }
   // the Office of the Dead for any day (tools/office/dead/build.py; Joseph, 25 Dec 2026: "Have you added office for the dead"): 'dead' of 1924, 'dead09' of 1909.
   // Its three Hours in their order; the prayers by the one it is said for (Settings of this page: deadFor, deadAnn), as the book prints them by cases
@@ -1203,13 +1203,15 @@
         // the title and rank kept for the next visit to this Hour, which office.html writes before the scripts have run
         try { localStorage.setItem('officeHead', JSON.stringify({k: state.rite + '|' + key + '|' + hour, t: $('#dayTitle').textContent, r: $('#dayRank').textContent})); } catch (er) {}
         var rows = rowsOf(day, hour); srcs = []; enSung = false;
+        var gate = isBmv(state.rite) ? bmvGate(day.when, key, hour) : null; if (gate && gate.shut) rows = [];
         // AI English is marked as such (RULES.md § 2): at the foot of every Hour, and under its head when the English is shown
         var AIEN = ' <b>English:</b> much of it is an unofficial AI translation, not yet checked by a Dominican; the rest is the Douay-Rheims, the St Dominic Missal of 1959 and Divinum Officium.';
-        main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + '<p class="o-ai">The English is partly an unofficial AI translation, not yet checked by a Dominican.</p>' + note +
+        main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + '<p class="o-ai">The English is partly an unofficial AI translation, not yet checked by a Dominican.</p>' + note + (gate ? gate.html : '') +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
-          (day.dead ? deadFoot(AIEN) : isBmv(state.rite) ? bmvFoot(AIEN) : state.rite === '1962' ? '<p class="o-src">' + SRC['1962'] + AIEN + '</p>' : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
+          (day.dead ? deadFoot(AIEN) : isBmv(state.rite) ? (gate && gate.shut ? '<p class="o-src" hidden></p>' : bmvFoot(AIEN)) : state.rite === '1962' ? '<p class="o-src">' + SRC['1962'] + AIEN + '</p>' : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
         document.title = h[2] + ' — ' + t[0];
         bmvDue(key, hour, day.t[0] || '');
+        if (gate && gate.alone) { var ga = main.querySelector('.o-gate-go'); if (ga) ga.addEventListener('click', function () { bmvAlone = key; try { sessionStorage.setItem('bmvAlone', key); } catch (er) {} draw(); window.scrollTo(0, 0); }); }
         if (state.rite === 'bmv09') { var bk = document.createElement('a'), gr = hour === 'Graduales'; bk.className = 'o-bmv hide-print'; bk.href = '#' + (gr ? 'Matutinum' : hour) + '&d=' + key; bk.innerHTML = '<span><b>' + (hour === 'Completorium' ? 'Back to Compline of the day' : 'Then ' + (gr ? 'Matins' : h[2]) + ' of the day') + '</b></span><i aria-hidden="true">›</i>'; main.insertBefore(bk, main.querySelector('.o-src')); }
         if (enSung) { var es = document.createElement('p'); es.className = 'o-note o-ensing hide-print'; es.textContent = 'Sung in English: our own adaptation of the Order’s tones, for practice. The books give the tones for the Latin only; antiphons, hymns and responsories have their melodies in Latin.'; var ai0 = main.querySelector('.o-ai'); if (ai0) ai0.parentNode.insertBefore(es, ai0.nextSibling); }
         // at the foot of the Hour, the next one, so the Office reads on like a book (11 Dec 2026)
@@ -1284,7 +1286,46 @@
       ? '<p class="o-src">The daily Office of Our Lady (Officium quotidianum B. Mariæ V.) from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909), vol. 1, pp. 159*–174*. It is said before each Hour of the day, Compline after Compline (§ XXXVII).' + ai + '</p>'
       : '<p class="o-src">The Little Office of Our Lady (Officium parvum B. Mariæ Virginis) from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), pp. 140*–146*, there “for private recitation”: “the obligation of saying the daily Office of the B. V. M. has been removed, but its private recitation is warmly commended to the Brethren’s devotion” (General rubrics, § XL).' + ai + '</p>';
   }
-  // 1909: the daily Office of Our Lady before each Hour (Compline: after it) on the days the General rubrics name (§ XXXVII; tools/office/bmv/text.py due)
+  // Is the Little Office said now? (Joseph, 25 Dec 2026: "I should only be allowed to pray the little offices when I would be, and when the rubrics allow it, follow every rubric".)
+  // 1909: the table of tools/office/bmv/text.py when(), by § XXXVII of the General rubrics and the Cæremoniale of 1869, nn. 316-317, 333. On a day it is left out the page says why, with the rubric, and when it is
+  // next said; the text opens only where n. 317 gives leave ("Si qui tamen in supradictis diebus illud dicere ex devotione voluerint, per se submisse illud dicant"). 1924: § XL, private, any day.
+  var bmvAlone = ''; try { bmvAlone = sessionStorage.getItem('bmvAlone') || ''; } catch (er) {}
+  var BMVW = {
+    s: ['It is Sunday: the Little Office is left out from Matins to Compline.', '§\u00a0XXXVII, n.\u00a02'],
+    o: ['The day stands within a solemn octave, in which the Little Office is left out.', '§\u00a0XXXVII, n.\u00a02'],
+    u: ['The Office of the day is of Duplex rite or above: the Little Office is left out, from the first Vespers of the feast to its Compline.', '§\u00a0XXXVII, n.\u00a02'],
+    t: ['It is an octave day of three lessons, on which the Little Office is left out.', ''],
+    m: ['The Office of the day is itself of Our Lady, so the Little Office is left out.', '§\u00a0XXXVII, n.\u00a02'],
+    M: ['The Office of the day is itself of Our Lady, so the Little Office is left out.', '§\u00a0XXXVII, n.\u00a02'],
+    n: ['From the Vigil of Christmas to the morrow of the octave of the Epiphany the Little Office is left out.', '§\u00a0XXXVII, n.\u00a02'],
+    p: ['From Vespers of the Wednesday in Holy Week to Low Sunday the Little Office is left out.', '§\u00a0XXXVII, n.\u00a02'],
+    v: ['On the Vigils of Christmas and of the Epiphany the Little Office is not said.', '§\u00a0XXXVII, n.\u00a02; Cæremoniale 1869, n.\u00a0316'],
+    h: ['From Vespers of the Wednesday in Holy Week the Little Office is not said.', '§\u00a0XXXVII, n.\u00a02; Cæremoniale 1869, n.\u00a0316'],
+    g: ['The Office is the Saturday Office of Our Lady: the Little Office is left out, and the Gradual Psalms are said, before Matins.', '§\u00a0XXXVII, n.\u00a02; Cæremoniale 1869, nn.\u00a0316, 333']};
+  function bmvGate(W, key, hour) {
+    if (!W) return {html: '<p class="o-note o-when">Private prayer, for any day: the obligation has ended, “but its private recitation is warmly commended to the Brethren’s devotion” (General rubrics of 1924, §\u00a0XL).</p>'};
+    var eve = /^(Vespera|Completorium)$/.test(hour), c = (W[key] || '').charAt(eve ? 1 : 0), ds = Object.keys(W).sort(), i, wd = function (k) { return shortDate(new Date(+k.slice(0, 4), +k.slice(5, 7) - 1, +k.slice(8))); };
+    var link = function (k, h, t) { return '<a href="#' + h + '&d=' + k + '&o=bmv09">' + t + '</a>'; };
+    if (hour === 'Graduales') {
+      var g = ds.filter(function (k) { return k >= key && W[k].charAt(0) === 'g'; })[0];
+      return {html: '<p class="o-note o-when">' + (g === key ? 'Said today, before Matins: the Office is the Saturday Office of Our Lady (Cæremoniale 1869, n.\u00a0333).' : 'In choir on the Saturdays when the Office is of Our Lady, before Matins (Cæremoniale 1869, n.\u00a0333)' + (g ? '; next on ' + link(g, 'Graduales', wd(g)) : '') + '; also while Viaticum is carried to the sick, and at the burial of a friar (n.\u00a0335).') + '</p>'};
+    }
+    if (c === 'D') return {html: '<p class="o-note o-when">Said today, ' + (hour === 'Completorium' ? 'after Compline, before the Salve Regina' : 'before the same Hour of the day') + ' (General rubrics, §\u00a0XXXVII).</p>'};
+    var w = BMVW[c]; if (!w) return null;
+    var may = 'souptmnp'.indexOf(c) >= 0, on = may && bmvAlone === key, nx = '';
+    for (i = 0; i < ds.length && !nx; i++) {
+      if (ds[i] < key) continue;
+      var a = W[ds[i]].charAt(0) === 'D' && !(ds[i] === key && eve), b = W[ds[i]].charAt(1) === 'D';
+      if (ds[i] === key && (eve ? b : false)) b = false;
+      if (a || b) nx = 'It is next said ' + (ds[i] === key ? 'today' : 'on ' + wd(ds[i])) + ', ' + (a && b ? 'at every Hour' : a ? 'from Matins to None' : 'at Vespers and Compline') + '. ' + link(ds[i], a ? 'Matutinum' : 'Vespera', ds[i] === key ? 'Open Vespers' : 'Open that day');
+    }
+    var ref = w[1] ? 'General rubrics, ' + w[1] + '.' : 'Cæremoniale 1869, n.\u00a0317.';
+    if (on) return {html: '<p class="o-note o-when">Left out today by the rubric; whoever wishes may say it alone and in a low voice (Cæremoniale 1869, n.\u00a0317).</p>'};
+    return {shut: 1, alone: may, html: '<section class="o-gate"><h2>' + (/^[vhM]$|^g$/.test(c) || may ? 'Left out today' : '') + '</h2><p>' + w[0] + '</p><p class="o-gate-r">' + ref + '</p>' + (nx ? '<p>' + nx + '</p>' : '') +
+      (c === 'g' && !eve ? '<p>' + link(key, 'Graduales', 'The Gradual Psalms') + '</p>' : '') +
+      (may ? '<div class="o-gate-a"><p>“If any, however, wish to say it out of devotion on the said days, they are to say it by themselves, in a low voice.” Cæremoniale 1869, n.\u00a0317.</p><button type="button" class="o-gate-go">Say it alone, out of devotion</button></div>' : '') + '</section>'};
+  }
+  // 1909: the daily Office of Our Lady before each Hour (Compline: after it) on the days the General rubrics name (§ XXXVII; tools/office/bmv/text.py when)
   function bmvCard(main, href, t, x, before) {
     var a = document.createElement('a'); a.className = 'o-bmv hide-print'; a.href = href; a.innerHTML = '<span><b>' + t + '</b><small>' + x + '</small></span><i aria-hidden="true">›</i>';
     var hd = main.querySelector('.o-head'); if (before) main.insertBefore(a, before); else if (hd) hd.parentNode.insertBefore(a, hd.nextSibling);
@@ -1293,10 +1334,10 @@
     if (state.rite !== '1909') return;
     // the Saturdays of Our Lady's Office: the Gradual Psalms before Matins (Cæremoniale 1869, n. 333)
     if (hour === 'Matutinum' && /^Officium B\. Mariæ Virginis in Sabbato/.test(title)) bmvCard($('#office'), '#Graduales&d=' + key + '&o=bmv09', 'The Gradual Psalms', 'Today they are said before Matins. Cæremoniale 1869, n.\u00a0333.');
-    getJSON('data/officebmv09/due.json').then(function (J) {
+    getJSON('data/officebmv09/when.json').then(function (J) {
       if (state.rite !== '1909' || iso(state.date) !== key || state.hour !== hour) return;
       var L = {Matutinum: 'M', Laudes: 'L', Prima: 'P', Tertia: 'T', Sexta: 'S', Nona: 'N', Vespera: 'V', Completorium: 'C'}[hour], main = $('#office');
-      if (!L || (J[key] || '').indexOf(L) < 0 || main.querySelector('.o-bmv[href*="#' + hour + '&"]')) return;
+      if (!L || (J[key] || '').charAt(/[VC]/.test(L) ? 1 : 0) !== 'D' || main.querySelector('.o-bmv[href*="#' + hour + '&"]')) return;
       var nm = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0][2];
       bmvCard(main, '#' + hour + '&d=' + key + '&o=bmv09', 'Little Office of Our Lady', (L === 'C' ? 'Today it is said after Compline, before the Salve Regina.' : 'Today it is said before ' + nm + '.') + ' General rubrics, §\u00a0XXXVII.', L === 'C' && main.querySelector('.o-next'));
     }).catch(function () {});

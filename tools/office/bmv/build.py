@@ -10,11 +10,11 @@ data/office1909/psalter); the English of a line that stands in the Offices is ta
 
   In both also the fifteen Gradual Psalms ("Graduales", the same all the year: season x), which the books print just before this Office.
 
-  bmv.json: {"b": {id: text}, "rows": {Hour: {season: [[la, en], ...]}}, "days": {date: "xyz1"}, "due": {date: "MLPTSNVC"}}
+  bmv.json: {"b": {id: text}, "rows": {Hour: {season: [[la, en], ...]}}, "days": {date: "xyz1"}, "when": {date: "xy"}}
   The seasons: a per annum, s from Septuagesima to Easter, v Advent, n Christmas to the Purification, t the same after Septuagesima, p Paschaltide, c the same after the
   Ascension. Of a date the first letter is for Matins to None, the second for Vespers, the third for Compline; then 1 or 0: Te Deum as at the Matins of that day
   ("dicatur semper, quando dicitur in aliis Matut., vel ultimum Responsorium usque ad V. exclusive repetendum erit", 1924 p. 143*; 1909 p. 162*).
-  due (1909): the Hours before which (Compline: after which) the Office is to be said, by § XXXVII of the General rubrics of 1909."""
+  when (1909): whether the Office is said that day, or why it is left out: one letter for Matins to None, one for Vespers and Compline (text.py when()). The page shows the Office only as they allow (js/office.js bmvGate)."""
 import collections, datetime, glob, hashlib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(os.path.join(HERE, '..', '..', '..')); sys.path.insert(0, HERE)
 import text as T
@@ -231,12 +231,12 @@ def main():
         for x in sorted(o['TD']):
             d = datetime.date.fromisoformat(x); days[x] = season(d) + season(d, vesp=True) + season(d, compl=True) + str(o['TD'][x])
         J = {'b': B.b, 'rows': H, 'days': days}
-        if e == '1909': J['due'] = T.due(o09['DAY'], easter, advent1)
+        if e == '1909': J['when'] = T.when(o09['DAY'], easter)
         out = R + '/data/%s/' % base; os.makedirs(out, exist_ok=True)
         # rows by reference: the same row stands in several seasons
         json.dump(J, open(out + 'bmv.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         json.dump({'from': min(days), 'to': max(days)}, open(out + 'range.json', 'w'))
         print(e, 'texts', len(B.b), 'bytes', os.path.getsize(out + 'bmv.json'), dict(B.used), 'lines without English:', len(B.miss))
         for a, c in B.miss.items(): print('   ', a)
-        if e == '1909': json.dump(J['due'], open(out + 'due.json', 'w'), separators=(',', ':')); print('due on', len(J['due']), 'days')
+        if e == '1909': json.dump(J['when'], open(out + 'when.json', 'w'), separators=(',', ':')); print('said on', sum('D' in v for v in J['when'].values()), 'days of', len(J['when']))
 if __name__ == '__main__': main()

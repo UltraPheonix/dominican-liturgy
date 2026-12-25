@@ -4114,4 +4114,12 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
   html body .ph-now .dp, html body .ph-now .ph-pray .sk-mini { display: none; }   /* (there the Hour is a plain button: the moon lay on its words) */
   .dp-desk .dp { gap: 14px; } html body .dp-desk .dp-c { min-height: 178px; padding: 20px 24px; border-radius: 20px; background-image: linear-gradient(180deg, rgba(8, 8, 16, 0) 40%, rgba(8, 8, 16, .55) 100%), var(--skyl); } .dp-desk .dp-t b { font-size: 30px; } .dp-desk .dp-t small { font-size: 14.5px; margin-top: 6px; } .dp-desk .dp-c .sk-mini { left: 74%; top: 34%; width: 52px; height: 52px; margin: -26px 0 0 -26px; } .dp-desk .dp-c .sk-mini::before { inset: -78px; }
 }
+@media screen {   /* the Little Office on a day it is left out: why, and when it is next said (js/office.js bmvGate) */
+  #office .o-gate { max-width: 34em; margin: 8px 0 34px; padding: 24px 24px 22px; border-radius: 20px; background: var(--card, var(--paper)); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink); }
+  #office .o-gate h2 { margin: 0 0 8px; font: 500 27px/1.15 var(--serif); color: var(--ink); text-align: left; } #office .o-gate p { margin: 0 0 12px; font: 400 16px/1.5 var(--ui); } #office .o-gate .o-gate-r { margin-top: -6px; font-size: 14px; color: var(--muted); } #office .o-gate a, #office .o-when a { color: var(--rubric); font-weight: 600; text-underline-offset: 3px; }
+  #office .o-gate-a { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); } #office .o-gate-a p { color: var(--muted); font-size: 15px; }
+  #office .o-gate-go { min-height: 46px; padding: 0 20px; border: 0; border-radius: 23px; background: var(--rubric); color: #fff; font: 600 15.5px/1 var(--ui); cursor: pointer; } #office .o-gate-go:focus-visible { outline: 3px solid var(--rubric); outline-offset: 3px; }
+  #office .o-when { margin: 0 0 20px; font: 400 14.5px/1.5 var(--ui); color: var(--muted); }
+}
+@media print { .o-gate, .o-when { display: none; } }
 

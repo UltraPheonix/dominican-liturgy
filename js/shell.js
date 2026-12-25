@@ -674,7 +674,7 @@
     // two skies side by side, the dawn and the night, the one whose time it is the wider; the moon of tonight on the second. On a phone under the Mass, on a computer above the week
     var dpDesk = el('section', {class: 'dp-desk hide-print', 'aria-label': 'Morning and evening prayers'});
     function dailyPair(n, t) {
-      var am = n.getHours() >= 3 && n.getHours() < 14, A = function (id, sky, nm, sub, on) {
+      var am = n.getHours() < 12, A = function (id, sky, nm, sub, on) {
         return el('a', {class: 'dp-c dp-' + id + (on ? ' on' : ''), href: 'rites.html#' + id, style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + sky + '-s.webp);--skyl:url(' + PD.replace('art/pd/', 'art/sky/') + sky + '.webp)'}, [el('span', {class: 'dp-t'}, [el('b', {text: nm}), el('small', {text: sub})])]);
       };
       var w = el('div', {class: 'dp' + (am ? ' am' : ' pm')}, [A('mane', 'Laudes', 'Morning prayers', 'On waking, the Angelus, before study', am), A('vespere', 'Completorium', 'Evening prayers', 'Examination, Te lucis, before sleep', !am)]);

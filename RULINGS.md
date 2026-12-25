@@ -238,3 +238,5 @@
 ## 25 Dec 2026, 21:53-21:56 (Joseph): the Little Office only when the rubrics allow; Today
 - 21:53 "I should only be allowed to pray the little offices when I would be, and when the rubrics allow it, follow every rubric ... QC the entire site".
 - 21:56 "please add a button to the main site to pray morning and evening prayers. By the main site, I mean the Today page. Make it look really nice."
+- 22:13 "For the morning and evening prayers change it at midnight and at midday".
+- How 21:53 is carried out: 1909 by § XXXVII (p. lxiij), § XIV n. 4, § XXI n. 10 and the Cæremoniale of 1869, nn. 316-317, 333; 1924 by § XL (no obligation, private recitation "valde commendatur", no day excepted). The leave of n. 317 ("Si qui tamen in supradictis diebus illud dicere ex devotione voluerint, per se submisse illud dicant") stands on the page as a button, only on the days that number names.

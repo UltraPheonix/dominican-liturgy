@@ -231,26 +231,41 @@ Y.OWN = [
 # (the doxology of "Quem terra" has no comma after "Spíritu", p. 160*; that of "O gloriosa" has one, p. 163*)
 Y.OWN_M = [('Cum Patre et sancto Spíritu,<br>', 'Cum Patre et sancto Spíritu<br>')]; X.OWN_M = []
 
-def due(DAY, easter, advent1):
-    """the Hours of the daily Office of Our Lady that the rubrics of 1909 ask for on each day (§ XXXVII, pp. lxiij; § XIV n. 4; Cæremoniale 1869, nn. 316-317):
-    on ferias, vigils, votive Offices, feasts of three lessons and Simplex feasts; not from Matins of the Vigil of Christmas to the morrow of the octave of the Epiphany, nor from
-    Vespers of the Wednesday of Holy Week to the Monday after Low Sunday, nor on Sundays from Matins to Compline, nor on a Duplex feast and above from its first Vespers to its
-    Compline, nor in solemn octaves, nor when the Office is of Our Lady; on the Vigil of Pentecost from Matins to None. Letters: M L P T S N V C."""
-    out = {}; one = datetime.timedelta(1); rank = lambda t: t.split('~')[-1].strip()
+def when(DAY, easter):
+    """for each day two letters, for Matins to None and for Vespers and Compline: is the daily Office of Our Lady said? (1909: § XXXVII, p. lxiij; § XIV n. 4; § XXI n. 10. Cæremoniale 1869, nn. 316-317.)
+    D it is said. Left out, but whoever wishes may say it alone (n. 317): s Sunday, o within a solemn octave or on its day, u Duplex and above, t octave day of three lessons, m feast of Our Lady,
+    n from Christmas to the morrow of the octave of the Epiphany, p the octave of Easter. Left out without that word: v the Vigils of Christmas and of the Epiphany, h from Vespers of the Wednesday
+    of Holy Week to Holy Saturday, g Our Lady's Saturday (then the Gradual Psalms, n. 333), M the Simplex octaves of Our Lady when the Office is of her."""
+    one = datetime.timedelta(1); D = datetime.date; out = {}
+    rank = lambda t: t.split('~')[-1].strip()
     high = lambda t: 'Octavam Simplicem' not in t and bool(re.search(r'[Dd]uplex|Solemn|Novem|Octavam', rank(t)) or re.search(r'infra Oct|In Octava|Commemorátio Ómnium', t))
-    mary = lambda t: bool(re.search(r'B\. Mar[ií]æ Virg|B\. M\. V', t))
+    mary = lambda t: bool(re.search(r'B\. Mar[ií]æ Virg|B\. M\. V|Compassio B\. Mari|Mariæ Virginis in Sabbato', t)) and not re.search('Sponsi B|Matris B|Patris B', t)
     def solemn(d):
-        e = easter(d.year); k = (d - e).days; y = d.year; D = datetime.date; r = D(y, 10, 1)
+        k = (d - easter(d.year)).days; y = d.year; r = D(y, 10, 1)
         while r.weekday() != 6: r += one
         spans = [(D(y, 12, 8), 7), (D(y, 6, 29), 7), (D(y, 8, 4), 7), (D(y, 8, 15), 7), (D(y, 8, 28), 7), (D(y, 10, 4), 7), (D(y, 11, 1), 7), (D(y, 4, 30), 7), (D(y, 3, 7), 7), (D(y, 3, 19), 7), (r, 7)]
         return (any(0 <= (d - a).days <= n for a, n in spans) and not -7 <= k < 0) or 39 <= k <= 67
+    def why(t):   # what the Office of that title makes of it, outside octaves
+        if 'Mariæ Virginis in Sabbato' in t: return 'g'
+        if mary(t): return 'm' if high(t) else 'M'
+        if re.search(r'[Dd]uplex|Solemn', rank(t)): return 'u'
+        if re.search(r'In Octava', t): return 'o' if 'Solem' in t else 't'
+        return 'u' if high(t) else ''
     for x in sorted(DAY):
-        d = datetime.date.fromisoformat(x); t = DAY[x][0][0]; tv = DAY[x][1][0] if DAY[x][1] else ''; k = (d - easter(d.year)).days; h = ''
-        if (d.month, d.day) >= (12, 24) or (d.month, d.day) <= (1, 14) or -3 <= k <= 7: continue
-        if k == 48: out[x] = 'MLPTSN'; continue
-        day_ok = d.weekday() != 6 and not high(t) and not solemn(d) and not mary(t)
-        if day_ok: h = 'MLPTSN'
-        low = d.weekday() != 6 and not high(t) and not solemn(d) and k != -4          # the evening: not of a Duplex that ends or begins, nor in Holy Week from the Wednesday
-        if low and (not tv or tv == t or (not high(tv) and not mary(tv))) and not solemn(d + one): h += 'VC'
-        if h: out[x] = h
+        d = D.fromisoformat(x); t = DAY[x][0][0]; tv = DAY[x][1][0] if DAY[x][1] else ''; k = (d - easter(d.year)).days; md = (d.month, d.day); sun = d.weekday() == 6
+        if md in ((12, 24), (1, 5)): a = 'v'
+        elif -3 <= k <= -1: a = 'h'
+        elif md >= (12, 25) or md <= (1, 14): a = 'n'
+        elif sun: a = 's'
+        elif 1 <= k <= 6: a = 'p'
+        elif k == 48: a = 'D'
+        else: a = why(t) or ('o' if solemn(d) else 'D'); a = 'o' if a == 'g' and solemn(d) else a
+        e = tv or t; adv = re.match(r'Dominica', e) and d.weekday() == 5 and (re.search('Adventus', e) or -63 <= k + 1 < 0)
+        if -4 <= k <= -1: b = 'h'
+        elif md >= (12, 24) or md <= (1, 14): b = 'n'
+        elif sun: b = 's'
+        elif 1 <= k <= 6: b = 'p'
+        elif adv: b = 'D'                                             # the solemnity of the octave is interrupted (n. 317); outside octaves it is said anyway
+        else: b = why(e) or ('o' if solemn(d) else 'D')
+        out[x] = a + b
     return out
