@@ -8,6 +8,12 @@ import glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 FIX = [
+ ('qui legit. intélligat', 'qui legit, intélligat', 'a comma worn to a point in this copy, before a small letter (pdf 998; the same words with the comma, pdf 1231, seen 25 Dec 2026)'),
+ ('Dóminum páreret. quæ erat', 'Dóminum páreret, quæ erat', 'a comma worn to a point in this copy, before a small letter (pdf 1267; the same homily with the comma, pdf 312 and 1264, seen 25 Dec 2026)'),
+ ('respónsum est Móysi. cum', 'respónsum est Móysi, cum', 'a comma worn to a point in this copy, before a small letter (pdf 966, seen 25 Dec 2026)'),
+ ('morbis inféctos. ad se', 'morbis inféctos, ad se', 'a comma worn to a point in this copy, before a small letter (pdf 1607, seen 25 Dec 2026)'),
+ ('Cessábunt, inquit. verba', 'Cessábunt, inquit, verba', 'a comma worn to a point in this copy, before a small letter (pdf 1070, seen 25 Dec 2026)'),
+ ('qui est in cælo ?)', 'qui est in cælo?)', 'pdf 977; the space before the sign taken out'),
  ('E rántque duo', 'Erántque duo', 'the initial of the lesson (1 Kings 4:4) had been parted from its word (25 Dec 2026)'),
  ('qui incédiúm persecutiónis', 'qui incéndium persecutiónis', 'a slip of the reader corrected on the page image (pdf 1964, which prints two accents, "incéndiúm"; 25 Dec 2026, from the list of words that no other book of the site knows)'),
  ('præmítteret comparaciónem', 'præmítteret comparatiónem', 'a slip of the reader corrected on the page image (pdf 1617; 25 Dec 2026, from the list of words that no other book of the site knows)'),

@@ -765,7 +765,8 @@
     // its ferias (Missale O.P. 1965, p. 203: "Dominica II post Pentecosten", without one). 1939: "Sequentia Lauda Sion" (M39 p. 262)
     if (key === 'Pent2' && cal60()) parts.se = [];
     if (isVigil(key) && !/^(Jan5a|AscVig)$/.test(key) && !(key === 'Dec24' && (!d || d.getDay() === 0))) parts.al = [];   // Dec24: "Si Dominica fuerit. Alleluia" (Graduale O.P. 1950, p. 24, read on the page image; the Missal of 1939 the same)
-    if (/Innocent/.test(titleText(key)) && d && d.getDay() !== 0 && !(d.getMonth() === 0 && d.getDate() === 4)) parts.al = [];   // the octave day, 4 Jan.: "cum Gloria et Alleluia" (Ordo 1944)
+    // (by its key: the word alone took the Alleluia from Blessed Innocent V, 22 June, too; 25 Dec 2026)
+    if (key === 'S1228' && d && d.getDay() !== 0 && !(d.getMonth() === 0 && d.getDate() === 4)) parts.al = [];   // the octave day, 4 Jan.: "cum Gloria et Alleluia" (Ordo 1944)
     var vp = votivePA(key);
     if (vp) {
       if (vp['in']) parts['in'] = [{id: vp['in']}];
@@ -1663,7 +1664,7 @@
     // vigils, Ember days and feasts of three lessons, Benedicamus VIII (in profestis diebus)
     if (R.dismiss === 'ben') {
       var sec = (D.sections.filter(function (s) { return s.items.indexOf(state.key) >= 0; })[0] || {}).id, tempo = isTemporal(state.key);
-      var bn = num === 'VII' ? null : (tempo && d && d.getDay() === 0) || state.key === 'Dec24' || /Innocent/.test(titleText(state.key)) ? 'Ite II' :
+      var bn = num === 'VII' ? null : (tempo && d && d.getDay() === 0) || state.key === 'Dec24' || state.key === 'S1228' ? 'Ite II' :
         state.key === 'C79s' ? 'Ite V' : (sec === 'votivae' || (!tempo && !isVigil(state.key))) ? 'Ite VI' : null;
       // the 1928 Kyriale prints the Benedicamus of II as its own piece (G28 p. 126*); V has none in the 1928 print, so the
       // Graduale O.P. 1950 p. 143* (GregoBase 7318: Ite V with its Benedicamus to the same melody); VI carries "vel Benedicamus"
