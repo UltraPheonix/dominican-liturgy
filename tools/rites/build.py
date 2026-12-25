@@ -99,7 +99,10 @@ if __name__ == '__main__':
     done = [json.loads(json.dumps(r)) for r in RITES]; long, dead = plain.apply(done)
     print('directions still long:', {k: len(v) for k, v in long.items()} or 'none', '| lines of dirs.txt that fit nothing:', dead or 'none')
     if '--long' in sys.argv: [print(k, *x) for k, v in long.items() for x in v]
-    for r in done: out(r['id'] + '.json', r)
+    for r in done:                                                # (the notes of a Little Office go with its own file: tools/rites/officiola.py)
+        if r['id'].startswith('lo'): r['chant'] = {k: chant.CH[k] for k in sorted({l['g'].split('.')[0] for e in r['editions'].values() for p in e['parts'] for l in p['lines'] if l.get('g')})}
+        out(r['id'] + '.json', r)
+    for k in officiola.CH: chant.CH.pop(k)
     out('psalms.json', psalms()); chant.files()
     import emergency; emergency.main()                             # the twenty questions on emergency.html, from the same text
     print({f: os.path.getsize(os.path.join(W, 'data/rites', f)) for f in sorted(os.listdir(os.path.join(W, 'data/rites')))})

@@ -160,13 +160,13 @@ def tie(rite):
                 if not k: continue
                 n += 1; k, i = (k.split('.') + ['0'])[:2]
                 if k.startswith('bur'): assert k in CH; continue
-                if l.get('g') and not k.startswith(('vel', 'cap', 'rec', 'ben')): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
+                if l.get('g') and not k.startswith(('vel', 'cap', 'rec', 'ben', 'lo')): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
                 a, b = say(CH[k]['v'][int(i)].replace('*(', '(')), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
                 assert a == b, (rite['id'], p['id'], k, i, a, b)
             assert hy in (0, 7) and td in (0, 29), (hy, td)
     return n
 import burial_chant, caer
-CH.update(caer.build_chant()); import penitential; CH.update(penitential.CH)   # the tones and antiphons of the rites of the Cæremoniale
+CH.update(caer.build_chant()); import penitential, officiola; CH.update(penitential.CH); CH.update(officiola.CH)   # the tones and antiphons of the rites of the Cæremoniale
 def files():
     burial_chant.files(W)
     json.dump(CH, open(os.path.join(W, 'data/rites/chant.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

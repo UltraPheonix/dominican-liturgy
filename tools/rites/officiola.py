@@ -1,7 +1,7 @@
 # The Little Offices of the Order (Joseph, 25 Dec 2026: "Have you added office for the dead and other cool rites"): the Eternal Wisdom, the Blessed Sacrament, the Holy Cross, the Holy Ghost, the Angels,
 # St Dominic and St Thomas, from the Officium Beatæ Mariæ Virginis of the Order (Reimprimatur fr. Raphael Pierotti O.P., 1895), pp. 129-218. Read by tools/rites/build.py; the texts are in officiola.txt.
 # What the book gives by "etc." or "ut supra" is written out here from the place it names; the Gloria Patri, which it prints after the first psalm only, stands after every psalm and canticle, as in the Office.
-import os, re, unicodedata
+import json, os, re, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)); BOOK = 'Officium B.M.V. O.P. 1895'
 HRS = dict(mat=('Ad Matutinum', 'Matins'), lau=('In Laudibus', 'Lauds'), pri=('Ad Primam', 'Prime'), ter=('Ad Tertiam', 'Terce'), sex=('Ad Sextam', 'Sext'), non=('Ad Nonam', 'None'), ves=('Ad Vesperas', 'Vespers'), com=('Ad Completorium', 'Compline'))
 SAY = dict(sapientia=('losapientia', 'Officiolum de Æterna Sapientia, editum a B. Henrico Susone Ord. Præd.', 'The Little Office of the Eternal Wisdom'), sacramentum=('losacramentum', 'Officiolum de SS. Sacramento', 'The Little Office of the Blessed Sacrament'),
@@ -140,8 +140,30 @@ ABOUT = {
     'thomas': [['Where it comes from', 'Approved by a decree of the Congregation of Rites, 28 February 1887. The antiphons, hymns and responsories are mostly those of the Office of Saint Thomas.']]}
 ALL = [['What is written out', 'Where the book has “etc.” or “ut supra”, the words stand here in full, from the place it names. It prints the Glória Patri after the first psalm only; here it follows every psalm and canticle, as in the Office.'],
        ['The accents', 'The book prints none; they follow the Breviary.'],
+       ['The notes', 'The book has none: it was made to be said. Where an antiphon, a responsory or a hymn stands with the same words in the Order’s chant books, its melody is given from there, as in the Office of this site (Antiphonaries of 1862 and 1933, Matutinum of 1936; the Te Deum: Processionary of 1913). A hymn spread over the Hours keeps the tune of the hymn it is taken from.%s The rest is in words.'],
        ['The English', 'The psalms and the lessons and chapters from Scripture are from the Douay-Rheims Bible; collects that stand in the Saint Dominic Missal (1959) are given as it has them. All else is an unofficial translation made with AI, for understanding only.']]
-RITES = [dict(id=SAY[k][0], title=dict(la=SAY[k][1], en=SAY[k][2]), sw=[], rows=[], editions={'1895': dict(label='1895', era='old', book='Officium Beatæ Mariæ Virginis for the friars and sisters of the Order, 1895', la=SAY[k][1], about=ABOUT[k] + ALL, parts=office(k))}) for k in SAY]
+# ---- the notes (officiola_notes.json): each antiphon, responsory and hymn that stands with these very words in the Order's chant books, as the Office of the site has it. The strophes of a hymn that the
+# book spreads over the Hours go to the tune of the hymn they belong to; those of the Eternal Wisdom at Sext, None, Vespers and Compline stand in no hymn of the chant books: they have the tune that the same poem has at Matins.
+NOTES = json.load(open(os.path.join(D, 'officiola_notes.json'), encoding='utf-8')); CH = {k: dict(v) for k, v in NOTES['scores'].items()}
+fold = lambda t: bare(re.sub(r'\[\+|\]', '', t).replace('ǽ', 'æ')).replace('j', 'i').replace('y', 'i')
+def tie(rid, parts):
+    if os.environ.get('LO_RAW'): return parts   # (for the script that finds the notes)
+    for p in parts:
+        out, n = [], 0
+        for l in p['lines']:
+            n = n + 1 if l.get('hy') else 0
+            if n > 1: l['hy'] = 2
+            key = '%s|%s|' % (rid, p['id'])
+            if l.get('hy') and '%s|%s' % (rid, p['id']) in NOTES['noamen'] and re.search(r' Amen\.\]?$', l['la']):   # (the tune's Amen is not in the score: it stands in words, for itself)
+                b = l['la'].endswith(']'); l = dict(l, la=re.sub(r' Amen\.\]?$', ']' if b else '', l['la']), en=re.sub(r' Amen\.$', '', l['en'])); out += [l, dict(l, la='[+Amen.]' if b else 'Amen.', en='Amen.', hy=3)]; g = NOTES['lines'].get(key + fold(l['la'])); l.update({'g': g} if g else {}); continue
+            g = NOTES['lines'].get(key + fold(l['la'])) if l.get('hy') or l.get('lab') or l['k'] in 'TV' else None
+            if g: l['g'] = g
+            out.append(l)
+        p['lines'] = out
+    return parts
+
+
+RITES = [dict(id=SAY[k][0], title=dict(la=SAY[k][1], en=SAY[k][2]), sw=[], rows=[], editions={'1895': dict(label='1895', era='old', book='Officium Beatæ Mariæ Virginis for the friars and sisters of the Order, 1895', la=SAY[k][1], about=ABOUT[k] + [[a, b.replace('%s', ' The strophes at Sext, None, Vespers and Compline are in none of those books; they have the tune of the same poem at Matins.' if k == 'sapientia' else '')] for a, b in ALL], parts=tie(SAY[k][0], office(k)))}) for k in SAY]
 if __name__ == '__main__':
     for r in RITES:
         print(r['id'], [(p['id'], len(p['lines'])) for p in r['editions']['1895']['parts']])

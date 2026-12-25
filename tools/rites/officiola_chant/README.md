@@ -1,0 +1,2 @@
+# The notes of the Little Offices (25 Dec 2026)
+gen.py finds the antiphons and responsories that stand letter for letter in data/chant/office.json and the hymn each strophe belongs to; set.js (a server of the site on 127.0.0.1:8791, under the browser lock) sets the strophes with js/chant.js; write.py puts the words of the book under the notes and writes tools/rites/officiola_notes.json. Then python3 tools/rites/build.py, which stops if one letter differs.
