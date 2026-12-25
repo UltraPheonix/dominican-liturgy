@@ -13,7 +13,7 @@
   var BMVT = {a: 'Per annum', s: 'A Septuagesima ad Pascha', v: 'Per Adventum', n: 'A Nativitate Domini ad Purificationem', t: 'A Nativitate Domini ad Purificationem', p: 'Tempore Paschali', c: 'Tempore Ascensionis'};
   function bmvDay(J, key) {
     var c = J.days[key]; if (!c) throw new Error('no day');
-    var h = {}; Object.keys(J.rows).forEach(function (x) { var z = x === 'Vespera' ? c[1] : x === 'Completorium' ? c[2] : c[0]; h[x] = J.rows[x][x === 'Matutinum' ? z + c[3] : z]; });
+    var h = {}; Object.keys(J.rows).forEach(function (x) { var z = x === 'Vespera' ? c[1] : x === 'Completorium' ? c[2] : c[0]; h[x] = J.rows[x].x || J.rows[x][x === 'Matutinum' ? z + c[3] : z]; });
     var nm = 'Officium ' + (J.due ? 'quotidianum' : 'parvum') + ' B. Mariæ V. ~ '; return {t: [nm + BMVT[c[0]]], tv: [nm + BMVT[c[1]]], src: 'b24a', bmv: 1, h: h, b: J.b};
   }
   function askDay(base, key) {
@@ -27,7 +27,10 @@
   // the Office of the Dead on the Anniversaries of the Order (4 Feb., 12 July, 6 Sept., 10 Nov., or the next free day): a section of its own after
   // Compline, only on the days whose text has it (DEAD_ON: set when the day is read)
   var DEAD = ['Defunctorum', 'Officium Defunctorum', 'Office of the Dead'], DEAD_ON = {};
-  function hoursOf(d) { return d && DEAD_ON[state.rite + iso(d)] ? HOURS.concat([DEAD]) : HOURS; }
+  // the fifteen Gradual Psalms, which the books print before the Little Office: beside its Hours, not in their turn
+  var GRAD = ['Graduales', 'Psalmi Graduales', 'Gradual Psalms'];
+  function hoursOf(d) { return isBmv(state.rite) ? HOURS.concat([GRAD]) : d && DEAD_ON[state.rite + iso(d)] ? HOURS.concat([DEAD]) : HOURS; }
+  function inTurn() { var i = -1, L = hoursOf(state.date).filter(function (h) { return h !== GRAD; }); L.forEach(function (h, k) { if (h[0] === state.hour) i = k; }); return {L: L, i: i}; }
   var $ = function (s) { return document.querySelector(s); };
   var cache = {}, common = null, shards = {}, range = null;
   var state = {date: null, hour: null, lang: 'both', priest: false, chant: false, rite: '1954', alone: false, full: false, next: false};
@@ -1162,6 +1165,7 @@
         loading(false);
         var dk = state.rite + key, dn = !!(day.h && day.h.Defunctorum), dw = !!DEAD_ON[dk]; DEAD_ON[dk] = dn; if (dn !== dw || document.querySelectorAll('#hours button').length !== hoursOf(state.date).length) drawHours();
         if (state.hour === 'Defunctorum' && !dn) { state.hour = 'Vespera'; drawHours(); }
+        if (state.hour === 'Graduales' && !isBmv(state.rite)) { state.hour = 'Matutinum'; drawHours(); }
         var hour = state.hour, h = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0];
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
@@ -1185,12 +1189,12 @@
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
           (isBmv(state.rite) ? bmvFoot(AIEN) : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
         document.title = h[2] + ' — ' + t[0];
-        bmvDue(key, hour);
-        if (state.rite === 'bmv09') { var bk = document.createElement('a'); bk.className = 'o-bmv hide-print'; bk.href = '#' + hour + '&d=' + key; bk.innerHTML = '<span><b>' + (hour === 'Completorium' ? 'Back to Compline of the day' : 'Then ' + h[2] + ' of the day') + '</b></span><i aria-hidden="true">›</i>'; main.insertBefore(bk, main.querySelector('.o-src')); }
+        bmvDue(key, hour, day.t[0] || '');
+        if (state.rite === 'bmv09') { var bk = document.createElement('a'), gr = hour === 'Graduales'; bk.className = 'o-bmv hide-print'; bk.href = '#' + (gr ? 'Matutinum' : hour) + '&d=' + key; bk.innerHTML = '<span><b>' + (hour === 'Completorium' ? 'Back to Compline of the day' : 'Then ' + (gr ? 'Matins' : h[2]) + ' of the day') + '</b></span><i aria-hidden="true">›</i>'; main.insertBefore(bk, main.querySelector('.o-src')); }
         if (enSung) { var es = document.createElement('p'); es.className = 'o-note o-ensing hide-print'; es.textContent = 'Sung in English: our own adaptation of the Order’s tones, for practice. The books give the tones for the Latin only; antiphons, hymns and responsories have their melodies in Latin.'; var ai0 = main.querySelector('.o-ai'); if (ai0) ai0.parentNode.insertBefore(es, ai0.nextSibling); }
         // at the foot of the Hour, the next one, so the Office reads on like a book (11 Dec 2026)
         (function () {
-          var hs = hoursOf(state.date), i = 0; hs.forEach(function (x, k) { if (x[0] === state.hour) i = k; });
+          var it = inTurn(), hs = it.L, i = it.i;
           var nx = hs[(i + 1) % hs.length], nd = i + 1 >= hs.length;
           var a = document.createElement('button'); a.type = 'button'; a.className = 'o-next hide-print';
           a.innerHTML = '<small>' + (nd ? 'Tomorrow' : 'Next') + '</small><b>' + nx[2] + '</b><span aria-hidden="true">›</span>';
@@ -1219,21 +1223,26 @@
 
   // the sources of the Little Office, and what its book says of it
   function bmvFoot(ai) {
+    if (state.hour === 'Graduales') return '<p class="o-src">The Gradual Psalms from the Breviarium juxta ritum S. Ordinis Prædicatorum (' + (state.rite === 'bmv09' ? 'Cormier, 1909), vol. 1, pp. 158*–159*; when they are said: Cæremoniale O.P., 1869, nn. 333–334.' : 'Rome, 1924), pp. 139*–140*.') + ai + '</p>';
     return state.rite === 'bmv09'
       ? '<p class="o-src">The daily Office of Our Lady (Officium quotidianum B. Mariæ V.) from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909), vol. 1, pp. 159*–174*. It is said before each Hour of the day, Compline after Compline (§ XXXVII).' + ai + '</p>'
       : '<p class="o-src">The Little Office of Our Lady (Officium parvum B. Mariæ Virginis) from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), pp. 140*–146*, there “for private recitation”: “the obligation of saying the daily Office of the B. V. M. has been removed, but its private recitation is warmly commended to the Brethren’s devotion” (General rubrics, § XL).' + ai + '</p>';
   }
   // 1909: the daily Office of Our Lady before each Hour (Compline: after it) on the days the General rubrics name (§ XXXVII; tools/office/bmv/text.py due)
-  function bmvDue(key, hour) {
+  function bmvCard(main, href, t, x, before) {
+    var a = document.createElement('a'); a.className = 'o-bmv hide-print'; a.href = href; a.innerHTML = '<span><b>' + t + '</b><small>' + x + '</small></span><i aria-hidden="true">›</i>';
+    var hd = main.querySelector('.o-head'); if (before) main.insertBefore(a, before); else if (hd) hd.parentNode.insertBefore(a, hd.nextSibling);
+  }
+  function bmvDue(key, hour, title) {
     if (state.rite !== '1909') return;
+    // the Saturdays of Our Lady's Office: the Gradual Psalms before Matins (Cæremoniale 1869, n. 333)
+    if (hour === 'Matutinum' && /^Officium B\. Mariæ Virginis in Sabbato/.test(title)) bmvCard($('#office'), '#Graduales&d=' + key + '&o=bmv09', 'The Gradual Psalms', 'Today they are said before Matins. Cæremoniale 1869, n.\u00a0333.');
     getJSON('data/officebmv09/due.json').then(function (J) {
       if (state.rite !== '1909' || iso(state.date) !== key || state.hour !== hour) return;
       var L = {Matutinum: 'M', Laudes: 'L', Prima: 'P', Tertia: 'T', Sexta: 'S', Nona: 'N', Vespera: 'V', Completorium: 'C'}[hour], main = $('#office');
-      if (!L || (J[key] || '').indexOf(L) < 0 || main.querySelector('.o-bmv')) return;
-      var nm = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0][2], a = document.createElement('a'); a.className = 'o-bmv hide-print';
-      a.href = '#' + hour + '&d=' + key + '&o=bmv09';
-      a.innerHTML = '<span><b>Little Office of Our Lady</b><small>' + (L === 'C' ? 'Today it is said after Compline, before the Salve Regina.' : 'Today it is said before ' + nm + '.') + ' General rubrics, §\u00a0XXXVII.</small></span><i aria-hidden="true">›</i>';
-      var hd = main.querySelector('.o-head'), en = main.querySelector('.o-next'); if (L === 'C' && en) main.insertBefore(a, en); else if (hd) hd.parentNode.insertBefore(a, hd.nextSibling);
+      if (!L || (J[key] || '').indexOf(L) < 0 || main.querySelector('.o-bmv[href*="#' + hour + '&"]')) return;
+      var nm = hoursOf(state.date).filter(function (x) { return x[0] === hour; })[0][2];
+      bmvCard(main, '#' + hour + '&d=' + key + '&o=bmv09', 'Little Office of Our Lady', (L === 'C' ? 'Today it is said after Compline, before the Salve Regina.' : 'Today it is said before ' + nm + '.') + ' General rubrics, §\u00a0XXXVII.', L === 'C' && main.querySelector('.o-next'));
     }).catch(function () {});
   }
   function drawHours() {
@@ -1284,8 +1293,7 @@
   // scrolls sideways, nor from the screen's edges (Safari's own back and forward), nor while text is being selected.
   var swipeDir = 0;
   function step(dir) {
-    var hs = hoursOf(state.date), i = 0; hs.forEach(function (h, k) { if (h[0] === state.hour) i = k; });
-    var j = i + dir;
+    var it = inTurn(), hs = it.L, j = it.i + dir;
     if (j >= hs.length) { j = 0; state.date = addDays(state.date, 1); } else if (j < 0) { j = HOURS.length - 1; state.date = addDays(state.date, -1); }
     state.hour = (hs[j] || HOURS[j])[0]; swipeDir = dir; go();
   }
@@ -1313,7 +1321,7 @@
     var m = /^#(\w+)(?:&d=(\d{4}-\d\d-\d\d))?/.exec(location.hash), o = (/&o=(\w+)/.exec(location.hash) || [])[1], kept = '1954';
     try { kept = riteOf(localStorage.getItem('officeRite')); } catch (e) {}
     if (o && BASES[o]) { linkRite = o; setRite(o); } else if (linkRite) { linkRite = ''; setRite(kept); }
-    state.hour = m && HOURS.concat([DEAD]).some(function (h) { return h[0] === m[1]; }) ? m[1] : hourNow();
+    state.hour = m && HOURS.concat([DEAD, GRAD]).some(function (h) { return h[0] === m[1]; }) ? m[1] : hourNow();
     state.date = (m && parseIso(m[2])) || new Date((window.OPPlace ? OPPlace.now() : new Date()).setHours(0, 0, 0, 0));
   }
 

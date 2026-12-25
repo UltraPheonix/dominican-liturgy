@@ -139,13 +139,31 @@ Y.C_C = X.C_C; Y.R_C = X.R_C; Y.HY_C = lc(X.HY_C); Y.V_C = X.V_C; Y.A_N = X.A_N
 Y.ORC = 'Concéde miséricors Deus fragilitáti nostræ præsídium: ut qui sanctæ Dei Genitrícis memóriam ágimus, intercessiónis ejus auxílio a nostris iniquitátibus resurgámus. ' + PE9
 Y.C_END = 'Omisso ℣. Ave María, immediate post Benedicámus Dómino sequitur Ant. Salve Regína.'
 # ---------------------------------------------------------------- English: only the lines that stand nowhere in the Offices (AI English)
+# the Gradual Psalms: both books read on the page images 25 Dec 2026 (1924 pdf 2037-2038, 1909 vol. 1 pdf 1464-1465); the words are the same in both
+REQ = 'Réquiem ætérnam dona eis Dómine: * et lux perpétua lúceat eis.'
+GRAD = [
+ ('Hi quinque Psalmi dicantur sub uno Réquiem.', (119, 120, 121, 122, 123), 'A porta ínferi.', 'Erue Dómine ánimas eórum.',
+  'Absólve, quæsumus Dómine, ánimas famulórum famularúmque tuárum ab omni vínculo delictórum: ut in resurrectiónis glória inter Sanctos et eléctos tuos resuscitáti respírent. Per Christum Dóminum nostrum.'),
+ ('Hi alii quinque Psalmi dicantur singuli cum Glória Patri.', (124, 125, 126, 127, 128), 'Memor esto congregatiónis tuæ.', 'Quam possedísti ab inítio.',
+  'Deus, cui próprium est miseréri semper et párcere, súscipe deprecatiónem nostram: ut quos delictórum caténa constríngit miserátio tuæ pietátis cleménter absólvat. Per Christum Dóminum nostrum.'),
+ ('Isti alii quinque Psalmi dicantur singuli cum Glória Patri.', (129, 130, 131, 132, 133), 'Salvos fac servos tuos et ancíllas tuas.', 'Deus meus sperántes in te.',
+  'Præténde Dómine fámulis et famulábus tuis déxteram cæléstis auxílii: ut te toto corde perquírant, et quæ digne póstulant assequántur. Per Christum Dóminum nostrum.')]
+B24.G_WHEN = 'Psalmi Graduales, qui antea dicebantur, quando Sabbato fiebat Officium votivum B. M. V.'                                         # 1924 p. 139*
+B09.G_WHEN = 'Recitandi sunt die Sabbato (a Fratribus stantibus in Dormitorio ante Matutinum diei) quando fit Festum Votivum de B. Maria Virgine hac die assignatum. ⟨333⟩'       # Cæremoniale 1869 n. 333
 HEAD = {'<h>%s</h>' % a: '<h>%s</h>' % b for a, b in {
  'In Nocturno': 'At the Nocturn', 'Memoria de B. Dominico': 'Memoria of Blessed Dominic', 'Memoria de Sanctis Ordinis': 'Memoria of the Saints of the Order', 'Memoria de omnibus Sanctis': 'Memoria of All Saints',
  'Memoria de Pace': 'Memoria for Peace', 'Memoria S. P. Dominici': 'Memoria of our holy Father Dominic', 'Memoria Sanctorum Ordinis Prædicatorum': 'Memoria of the Saints of the Order of Preachers',
- 'Memoria omnium Sanctorum': 'Memoria of All Saints'}.items()}
+ 'Memoria omnium Sanctorum': 'Memoria of All Saints', 'Quinque primi Psalmi': 'The first five Psalms', 'Alii quinque Psalmi': 'The next five Psalms', 'Ultimi quinque Psalmi': 'The last five Psalms'}.items()}
 E1 = "Through %sour Lord Jesus Christ thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end."
 EC = "Through Christ our Lord."
 EN = {
+ '<n>%s</n>' % B24.G_WHEN: '<n>The Gradual Psalms, which were formerly said when the votive Office of the Blessed Virgin Mary was kept on Saturday.</n>',
+ '<n>%s</n>' % B09.G_WHEN: '<n>They are to be recited on Saturday (by the Friars standing in the Dormitory before the Matins of the day) when the Votive Feast of the Blessed Virgin Mary assigned to that day is kept. ⟨333⟩</n>',
+ '<n>%s</n>' % GRAD[0][0]: '<n>Let these five psalms be said under one Requiem.</n>',
+ '<n>%s</n>' % GRAD[1][0]: '<n>Let these other five psalms be said each with Glory be to the Father.</n>',
+ '<n>%s</n>' % GRAD[2][0]: '<n>Let these other five psalms be said each with Glory be to the Father.</n>',
+ GRAD[2][4]: 'Stretch forth, O Lord, to thy servants and handmaids the right hand of heavenly help: that they may seek thee with their whole heart, and obtain what they worthily ask. Through Christ our Lord.',
+ GRAD[0][4]: 'Absolve, we beseech thee, O Lord, the souls of thy servants and handmaids from every bond of their sins: that in the glory of the resurrection, raised up among thy Saints and Elect, they may breathe again. Through Christ our Lord.',
  '<r>Ant.</r> Regem Vírginis Fílium * Veníte adorémus.': '<r>Ant.</r> The King, the Virgin\u2019s Son, * Come, let us adore.',
  '<r>Ant.</r> Regem Vírginis Fílium Veníte adorémus.': '<r>Ant.</r> The King, the Virgin\u2019s Son, come, let us adore.',
  '<r>℟.</r> Benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus.': '<r>℟.</r> Blessed art thou among women, and blessed is the fruit of thy womb, Jesus.',

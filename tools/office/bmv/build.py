@@ -8,6 +8,8 @@ Two books, never mixed:
 The words stand in text.py. The psalms, canticles and hymns are those of the two Offices already on the site (psalms by their reference in data/office/psalter and
 data/office1909/psalter); the English of a line that stands in the Offices is taken from there, the rest is text.py EN (AI English, marked so on the page).
 
+  In both also the fifteen Gradual Psalms ("Graduales", the same all the year: season x), which the books print just before this Office.
+
   bmv.json: {"b": {id: text}, "rows": {Hour: {season: [[la, en], ...]}}, "days": {date: "xyz1"}, "due": {date: "MLPTSNVC"}}
   The seasons: a per annum, s from Septuagesima to Easter, v Advent, n Christmas to the Purification, t the same after Septuagesima, p Paschaltide, c the same after the
   Ascension. Of a date the first letter is for Matins to None, the second for Vespers, the third for Compline; then 1 or 0: Te Deum as at the Matins of that day
@@ -176,6 +178,21 @@ def hours(B, X):
         K += [ora(X.ORC), end(ave_=B.e != '1909')]
         if B.e == '1909': K.append(row('<n>%s</n>' % X.C_END))
         out['Completorium'][z] = K
+    # the fifteen Gradual Psalms (1924 pp. 139*-140*; 1909 vol. 1 pp. 158*-159*): the same in every season
+    G = [row('<n>%s</n>' % X.G_WHEN)]
+    for k, (rub, ps, v, r, t) in enumerate(T.GRAD):
+        for i, p in enumerate(ps):
+            la, en = B.psalm('Psalmus %d' % p)
+            if k == 0:
+                L, E = la.split('\n'), en.split('\n'); assert L[-2].startswith('Glória Patri') and L[-1].startswith('Sicut erat'), L[-2:]
+                L, E = L[:-2], E[:-2]
+                if i == 4: L.append(T.REQ); E.append(B.en(T.REQ))
+                la, en = '\n'.join(L), '\n'.join(E)
+            if i == 0: a = '<h>%s</h>\n<n>%s</n>\n' % (('Quinque primi Psalmi', 'Alii quinque Psalmi', 'Ultimi quinque Psalmi')[k], rub); la, en = a + la, '\n'.join(B.en(x) for x in a.split('\n')) + en
+            G.append(row(la, en))
+        w = '<n>Pater noster, secreto.</n>\n' + vr('Et ne nos indúcas in tentatiónem.', 'Sed líbera nos a malo.') + '\n' + vr(v, r)
+        G.append(row(('<h>Preces</h>\n' + ('Kyrie eléison. Christe eléison. Kyrie eléison.\n' if k else '')) + w)); G.append(ora(t))
+    out['Graduales'] = {'x': G}
     return out
 
 def easter(y):

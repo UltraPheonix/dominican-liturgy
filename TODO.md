@@ -541,4 +541,4 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Speed, second part: data/orations.js (195 KB compressed) and data/masses.js (160 KB) by season as data/r33 is; shell.css without its comments (71 to 51 KB); art/pd/thumb/*.jpg away after 31 Dec 2026.
 - [ ] Look at the figures again a week after v662 (layout shift on the Mass from a computer was 0.6 at P75; closing the feedback card).
 - [x] The Little Office of Our Lady (one of the five ideas of 24 Dec 2026; the General rubrics of 1909, § XXXVII, ask for it on 14 days of 2027): v706.
-- [ ] The fifteen Gradual Psalms (1924 pp. 138*-140*, 1909 vol. 1 pp. 157*-159*; before Matins on the Saturdays of Our Lady's Office) beside the Little Office.
+- [x] The fifteen Gradual Psalms (1924 pp. 139*-140*, 1909 vol. 1 pp. 158*-159*) beside the Little Office; the 1909 Office points to them on the Saturdays of Our Lady's votive Office (Cæremoniale n. 333): v707.
