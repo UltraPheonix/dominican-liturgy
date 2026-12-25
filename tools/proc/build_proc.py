@@ -188,7 +188,7 @@ assert set(LINKS) == used, set(LINKS) - used
 out.append('  ')
 
 # ---- the frame (head, bars, foot) is that of prayers.html; the faces of the words are those of rites.html
-shell = open(R + '/prayers.html', encoding='utf8').read()
+shell = open(R + '/prayers.html', encoding='utf8').read().replace('src="min/', 'src="js/').replace('href="min/', 'href="')      # (tools/speed/min.js names the small copies)
 head = shell[:shell.index('<div class="content">')].replace('Prayers of the Priest', 'Processions').replace('aria-current="page"', ''); tail = shell[shell.index('</main>'):]
 FACES = '\n'.join(re.findall(r'@font-face \{ font-family: \'EB Garamond\';[^}]*\}', open(R + '/rites.html', encoding='utf8').read())); assert FACES
 STYLE = '<script>document.documentElement.classList.add("pc-js");if(location.hash.length>1)document.documentElement.classList.add("pc-one")</script>\n<style>\n' + FACES + '\n' + open(H + '/page.css', encoding='utf8').read().strip() + '\n</style>'

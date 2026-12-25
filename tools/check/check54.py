@@ -9,6 +9,7 @@ that compare with its preces / Te Deum / Memoriae / Compline output (marked 'eng
 Severities: error = the rubric is certain; warn = needs a human look; question = an open ruling (older rules)."""
 import json, re, sys, os, subprocess, datetime, unicodedata
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office')); from whole import day as whole
 SPEC = json.load(open(os.path.join(REPO, 'tools/check/rubric_spec54.json')))['rules']
 O_ANT = {'12-17': 'O Sapi', '12-18': 'O Adon', '12-19': 'O radix', '12-20': 'O Clavis', '12-21': 'O Oriens', '12-22': 'O Rex', '12-23': 'O Emm'}
 COMPL = {0: (4, 90, 133), 1: (6, 7), 2: (11, 12, 15), 3: (33, 60), 4: (69, 70), 5: (76, 85), 6: (87, 102)}   # Psalter, Compline
@@ -796,7 +797,7 @@ def _(c, r, h, txt):
     return not bad, ' | '.join(sorted(set(bad))[:4])
 def check(date, path=None):
     path = path or os.path.join(REPO, 'data/office', date[:4], date[5:] + '.json')
-    day = json.load(open(path)); c = Ctx(date, day, engine(date))
+    day = whole(path); c = Ctx(date, day, engine(date))
     res = []
     for r in SPEC:
         if not applies(r, c): continue

@@ -6,6 +6,7 @@ named below). Prints the pieces of the entry that the day does not say: each is 
 import json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office', 'b24'))
 import sancti24 as S
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office')); from whole import day as whole
 def pl(t): return re.sub(r'[^a-z]', '', S.src24.plain(t).lower().replace('j', 'i').replace('y', 'i').replace('æ', 'ae').replace('œ', 'oe'))
 def day_text(d, eve=None):
     T = []
@@ -39,6 +40,6 @@ if __name__ == '__main__':
     else: L = [(sys.argv[1], sys.argv[2])]
     for date, f in L:
         pf = S.datetime.date.fromisoformat(date) - S.datetime.timedelta(days=1); ev = os.path.join(os.path.dirname(f), pf.isoformat()[5:] + '.json')
-        u = unused(date, json.load(open(f, encoding='utf-8')), json.load(open(ev, encoding='utf-8')) if os.path.exists(ev) else None)
+        u = unused(date, whole(f), json.load(open(ev, encoding='utf-8')) if os.path.exists(ev) else None)
         for x in u or []: print(date[5:], *x); n += 1
     print('entry_used: %d' % n)

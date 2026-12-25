@@ -282,7 +282,7 @@ window.addEventListener('hashchange',fromHash);set(H.getAttribute('data-bred')||
 '''
 
 def page(d):
-    frame = open(os.path.join(REPO, 'rubrics.html'), encoding='utf-8').read()
+    frame = open(os.path.join(REPO, 'rubrics.html'), encoding='utf-8').read().replace('src="min/', 'src="js/').replace('href="min/', 'href="')      # (tools/speed/min.js names the small copies)
     m = re.search(r'^(.*?<style>)(.*?)(\s*</style>\s*</head>\s*)<body[^>]*>(.*?<main class="prose">)(.*)(\s*</main>.*?)(<script src="js/rubrics.js"></script>)(.*)$', frame, re.S)
     head, css, endhead, top, _, foot, rjs, tail = m.groups()
     head = head.replace('<title>Dominican Rite — Rubrics of the Missal</title>', '<title>Dominican Rite — Rubrics of the Breviary</title>')

@@ -6,6 +6,7 @@
 Classes of scan: B = -áti where the second reading has -átis (the reader loses the s); A = no word of the book > a word; C = both are words.
 A difference proves nothing: the page image decides. Corrections go to tools/office/b24/fix/reading.json (applied by slips24.fix)."""
 import collections, difflib, glob, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office')); from whole import day as whole
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', 'office', 'b24'))
 RAW = os.environ.get('B24ALL', '/home/claude/b1924/breviarium_1924'); VIS = os.environ.get('B24VISION', '/home/claude/b1924/vision_breviarium_1924')
 WORD = r"[^\W\d_]+"
@@ -57,7 +58,7 @@ def scan(pages):
 def days(files):
     K = corpus(); seen = set()
     for f in files:
-        d = json.load(open(f, encoding='utf-8'))
+        d = whole(f)
         if 'k' not in d: continue
         for rows in d['h'].values():
             for r in rows:

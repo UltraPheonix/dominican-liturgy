@@ -4,7 +4,8 @@
 The Breviary of 1924 prints its rubrics without accents and its prayers with them, so three long words running without an accent are a rubric. Also
 told: the rank before a prayer, a page number, "ut in j Vesperis", "T. P. Allelúia" in a place that is not a fixed text, a hymn that does not end
 with Amen. Text in <n> (rubric), <r> (red) or <h> (title) is not looked at. Prints what it finds; exit 1 if anything."""
-import collections, json, re, sys
+import collections, json, os, re, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office')); from whole import day as whole
 OK = (r'Post Antiphonam ad Nunc dimittis, si Preces', r'secreto Pater noster\. Deinde subjungatur alte', r'Secreto dicatur: Credo in Deum', r'Abraham génuit Isaac', r'Cetera ut in Hymno',  # Compline, Pretiosa, the Martyrology: texts the Psalter prints without accents
       r'Benedicámus Dómino, ut supra\.', r'Kalendas? \w+ Luna|senectute quievit|patris familias, dein Anachoretæ|mundi contemptu insignis', r'Occidens, Aquilo',
       r'Quando autem Frater solus dicit Completorium', r'Cetera de (Psalterio|Feria)', r'Vírginem et Mártyrem', r'Exiit sanguis et aqua', r'Angelo Ephesi', 'Angelus ergo, et virgo')
@@ -33,7 +34,7 @@ def scan(t):
 def main(fs):
     C = collections.OrderedDict()
     for f in fs:
-        d = json.load(open(f, encoding='utf-8'))
+        d = whole(f)
         for H, rows in d['h'].items():
             for r in rows:
                 for x in scan(d['b'].get(r[0], '')): C.setdefault(x, []).append('%s %s' % (f[-15:-5], H))

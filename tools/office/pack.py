@@ -7,11 +7,14 @@ days ('b'), as in the Office of 1954; common.json keeps what many days share.
 
     python3 tools/office/pack.py 1909 --unpack    all texts back into common.json: the form in which the tools of 1909 write (first step of after.sh 1909)
     python3 tools/office/pack.py 1909             the form of the site (last step of after.sh 1909)
-    python3 tools/office/pack.py 1954             takes out of common.json and the psalter files what no day uses
+    python3 tools/office/pack.py 1954             takes out of common.json and the psalter files what no day uses, and puts into common.json the texts
+                                                  that stand on more than K54 days (25 Dec 2026: every day carried the endings, the Salve and the rubrics
+                                                  of the Hours again, 45 KB a day; now 31). They are listed under "packed" in common.json
+    python3 tools/office/pack.py 1954 --unpack    those texts back into the days: the form in which the tools of 1954 write (first step of after.sh 1954)
 A text is found by its number in the day's own 'b' first, then in common.json (js/office.js blockText): nothing on the page changes.
 --check COMMIT: every row of every day, resolved, against the same rows of COMMIT."""
 import collections, glob, json, os, re, subprocess, sys
-R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); K = 12
+R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); K = 12; K54 = 60
 def dump(p, o): open(p, 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
 ref = lambda x: re.sub(r'^@x:([^:]+):\w+$', r'\1', x) if isinstance(x, str) else x      # (a text said with another ending: js/office.js xform)
 def ids(o):
@@ -28,12 +31,29 @@ def main():
     rite = '1909' if '1909' in sys.argv else '1954'; base = R + '/data/office' + ('1909' if rite == '1909' else ''); cp = base + '/common.json'
     C = json.load(open(cp, encoding='utf-8')); meta = {k: v for k, v in C.items() if not isinstance(v, str)}; T = {k: v for k, v in C.items() if isinstance(v, str)}
     if '--check' in sys.argv: return check(rite, base, sys.argv[sys.argv.index('--check') + 1])
+    if rite == '1954' and '--unpack' in sys.argv:
+        back = [x for x in meta.pop('packed', []) if x in T]; n = 0
+        for f in files(base) if back else []:
+            d = json.load(open(f, encoding='utf-8')); B = d.setdefault('b', {}); add = [x for x in back if x not in B and x in used(d, set(back))]
+            if add: B.update({x: T[x] for x in add}); n += len(add); dump(f, d)
+        dump(cp, {**meta, **{k: v for k, v in T.items() if k not in back}}); print('unpacked 1954: %d texts into the days (%d places)' % (len(back), n)); return
     if rite == '1954':
-        use = set(); psal = set()
+        meta.pop('packed', None); use = set(); psal = set()
         for f in files(base):
             d = json.load(open(f, encoding='utf-8')); B = d.get('b') or {}; u = used(d, set(B) | set(T)); use |= {x for x in u if x not in B}
             for x in u: psal |= set(re.findall(r'^§([\w.]+)', B.get(x) or T[x], re.M))
-        n = len(T); T = {k: v for k, v in T.items() if k in use}; dump(cp, {**meta, **T}); m = k0 = 0
+        n = len(T); T = {k: v for k, v in T.items() if k in use}; m = k0 = 0
+        D = {f: json.load(open(f, encoding='utf-8')) for f in files(base)}; cnt = collections.Counter(); txt = {}
+        for d in D.values():
+            B = d.get('b') or {}
+            for x in used(d, set(B)): cnt[x] += 1; txt.setdefault(x, set()).add(B[x])
+        many = sorted(x for x in cnt if cnt[x] > K54 and len(txt[x]) == 1 and T.get(x, next(iter(txt[x]))) in txt[x]); old = set(T)
+        for f, d in D.items():
+            B = d.get('b') or {}; cut = [x for x in many if x in B]
+            if cut:
+                for x in cut: del B[x]
+                dump(f, d)
+        T.update({x: next(iter(txt[x])) for x in many}); dump(cp, {**meta, 'packed': [x for x in many if x not in old], **T})
         for f in glob.glob(base + '/psalter/[0-9][0-9].json'):
             P = json.load(open(f, encoding='utf-8')); Q = {k: v for k, v in P.items() if k in psal}; k0 += len(P); m += len(Q)
             if len(Q) != len(P): dump(f, Q)

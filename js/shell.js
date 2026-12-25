@@ -430,7 +430,7 @@
       if (t && (!own || w.indexOf(own) >= 0)) f = OPDayPicture(t);
       else f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]);
       var u = 'url("' + PD + 'w/' + (f || 'aic14691') + '.webp")';
-      if (mh.style.getPropertyValue('--art') !== u) { mh.style.setProperty('--art-pos', OPPicturePlace(f)); mh.style.setProperty('--art', u); }
+      if (mh.style.getPropertyValue('--art') !== u) { mh.style.setProperty('--art', u); OPPictureIn(mh, f || 'aic14691', function (p) { mh.style.setProperty('--art-pos', p); }); }
     }
     setTimeout(art, 0);
     new MutationObserver(art).observe(mh, {subtree: true, childList: true, characterData: true});
@@ -543,7 +543,7 @@
       if (!window.OPMassPicture) return;   // (it stands further down in this file)
       var f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]) || OPMassPicture('Quad6');
       var u = 'url("' + PD + 'w/' + f + '.webp")';
-      if (head.style.getPropertyValue('--art') !== u) { head.style.setProperty('--art-pos', OPPicturePlace(f)); head.style.setProperty('--art', u); }
+      if (head.style.getPropertyValue('--art') !== u) { head.style.setProperty('--art', u); OPPictureIn(head, f, function (p) { head.style.setProperty('--art-pos', p); }); }
       // on a phone the set's card comes right under the cover, not above it
       var promo = d.querySelector('.hws-promo');
       if (promo && matchMedia('(max-width: 767px)').matches && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
@@ -599,7 +599,7 @@
       if (!day) return;
       if (!window.OPDayPicture) return;   // (it stands further down in this file)
       var f = OPDayPicture(window.OPPlace ? OPPlace.now() : new Date());
-      day.style.setProperty('--art-pos', OPPicturePlace(f)); day.style.setProperty('--art', 'url("' + PD + 'w/' + f + '.webp")');
+      day.style.setProperty('--art', 'url("' + PD + 'w/' + f + '.webp")'); OPPictureIn(day, f, function (p) { day.style.setProperty('--art-pos', p); });
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
     // the foot stands in today.html itself, once; its Report an error presses the site's own button
@@ -652,10 +652,11 @@
         var tl = dayEl.querySelector('.ph-tl'); if (tl) tl.parentNode.insertBefore(card, tl.nextSibling); else dayEl.appendChild(card);
       };
       if (k in vesMemo) { put(vesMemo[k]); return; }
-      fetch('data/office/' + y + '/' + md + '.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-        var v = null;
+      // (a text many days share stands in common.json: js/office.js blockText)
+      Promise.all(['data/office/' + y + '/' + md + '.json', 'data/office/common.json'].map(function (u) { return fetch(u).then(function (r) { return r.ok ? r.json() : null; }); })).then(function (a) {
+        var j = a[0], co = a[1] || {}, v = null;
         ((j && j.h && j.h.Vespera) || []).some(function (pr) {
-          var L = (j.b[pr[0]] || ''), E = (j.b[pr[1]] || '');
+          var L = (j.b[pr[0]] || co[pr[0]] || ''), E = (j.b[pr[1]] || co[pr[1]] || '');
           if (!/^<h>Canticum: Magnificat/.test(L)) return false;
           var ml = /<r>Ant\.<\/r>\s*([^\n<]+)/.exec(L), me = /<r>Ant\.<\/r>\s*([^\n<]+)/.exec(E);
           if (ml) v = [ml[1].trim(), me ? me[1].trim() : ''];
@@ -979,7 +980,18 @@
       return r ? [r, {key: 't' + k}] : LAST;
     }
     window.OPMassPicture = function (key) { var r = ruleOf(ART.K[key]); return r ? r[1] : ''; };
-    window.OPPicturePlace = function (f) { return who(f)[3] || '50% 25%'; };
+    // where to hold a picture in the room it fills, so that the faces stand in it (a wide room shows a third of a tall picture, or less):
+    // the face comes two fifths down the room, above the words. Without a room, the place written with the picture
+    window.OPPicturePlace = function (f, room) {
+      var p = who(f)[3] || '50% 25%', F = ART.F && ART.F[f], r = room && room.getBoundingClientRect(), b = F && r && r.width ? (r.height / r.width) / (F[1] / 100) : 1;
+      return b < .97 ? p.split(' ')[0] + ' ' + Math.round(100 * Math.max(0, Math.min(1, (F[0] / 100 - (r.height < 200 ? .3 : .4) * b) / (1 - b)))) + '%' : p;
+    };
+    // the same, held as the room changes: put(place) is called now and at every change of size
+    window.OPPictureIn = function (room, f, put) {
+      if (room._artRO) room._artRO.disconnect();
+      var go = function () { put(OPPicturePlace(f, room)); }; go();
+      if (window.ResizeObserver) { room._artRO = new ResizeObserver(go); room._artRO.observe(room); }
+    };
     window.OPDayPicture = function (t) { return pick(new Date(t.getFullYear(), t.getMonth(), t.getDate()))[0][1]; };
     // each day of the week on its own picture
     function week() {

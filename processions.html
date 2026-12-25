@@ -56,7 +56,7 @@ html.pc-one body.pc, html.pc-one body.pc .content { background: var(--paper) !im
 .pc-items a::after { content: ""; position: absolute; right: 19px; top: 50%; width: 8px; height: 8px; margin-top: -5px; border: solid var(--rubric); border-width: 2px 2px 0 0; transform: rotate(45deg); }
 .pc-items b { display: block; font: 600 21px/1.2 var(--serif); } .pc-items span { display: block; margin-top: 5px; font: 400 14.5px/1.42 var(--do); color: var(--muted); }
 /* the head of a procession */
-.pc-hero { position: relative; display: flex; flex-direction: column; justify-content: flex-end; box-sizing: border-box; min-height: 290px; margin: 0 0 14px; padding: 80px 32px 26px; color: #fff; }
+.pc-hero { position: relative; display: flex; flex-direction: column; justify-content: flex-end; box-sizing: border-box; min-height: 340px; margin: 0 0 14px; padding: 80px 32px 26px; color: #fff; }
 .pc-pic { position: absolute; inset: 0; overflow: hidden; border-radius: 18px; background: #1d130d; } .pc-pic img { display: block; width: 100%; height: 100%; object-fit: cover; } .pc-pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18, 10, 6, .34) 0, rgba(18, 10, 6, .06) 34%, rgba(18, 10, 6, .56) 66%, rgba(18, 10, 6, .9) 100%); }
 .pc-hero .pc-pic { box-shadow: 0 12px 28px rgba(20, 12, 6, .2); } .pc-hero > h1, .pc-hero > p, .pc-hero > .pc-act { position: relative; }
 .pc main .pc-hero .pc-title { margin: 0; max-width: 17em; font: 500 46px/1.03 var(--serif); letter-spacing: -.005em; color: #fff; text-align: left; text-shadow: 0 2px 16px rgba(0, 0, 0, .35); }
@@ -1892,10 +1892,13 @@ var DIR = {"When a procession is about to be made, the sacristan sees to": "The 
   var done = el('button', {type: 'button', class: 'pc-done', text: 'Done'}), back = el('div', {class: 'pc-back hide-print'}), rows = el('div', {});
   var act = el('div', {class: 'pc-act hide-print'}, [sb, pb, back, el('aside', {class: 'pc-side hide-print', 'aria-label': 'Settings of this page'}, [el('div', {class: 'pc-sideh'}, [el('h2', {text: 'Settings'}), done]), rows])]);
   // the head: the picture of the day or the saint (art/pd, all in the public domain; js/art.js has the names), the way back, the name and the book's title
-  var ART = {genere: ['met435617', 66], aspersio: ['cma129220', 30], resurrectio: ['cma78982', 40], ascensio: ['met436835', 40], corpus: ['met437527', 42], purificatio: ['met437298', 40], dominici: ['met436054', 12], assumptio: ['aic87479', 30], bmv: ['aic16257', 30], salve: ['aic25774', 34], lauretanae: ['aic80526', 30],
-    'sanctorum-ordinis': ['met435616', 62], sanctorum: ['aic80906', 42], belli: ['aic234781', 30], tedeum: ['cma124076', 40], rogationes: ['cma105928', 52], litaniae: ['aic11784', 40], extraordinariae: ['aic236975', 30], defuncti: ['cma109283', 26], hebdomada: ['cma109283', 26], rosarium: ['met437216', 86], nomen: ['met459063', 40],
-    sacramentum: ['met437527', 42], 'altare-rosarii': ['met232207', 82], 'altare-dominici': ['met436054', 12], passio: ['aic56133', 40], appendix1930: ['cma129220', 30]};
+  var ART = {genere: 'met435617', aspersio: 'cma127746', resurrectio: 'cma78982', ascensio: 'met436835', corpus: 'met437527', purificatio: 'met437298', dominici: 'met436054', assumptio: 'aic87479', bmv: 'aic16257', salve: 'aic25774', lauretanae: 'aic80526',
+    'sanctorum-ordinis': 'met435616', sanctorum: 'met437607', belli: 'aic234781', tedeum: 'cma136507', rogationes: 'met670693', litaniae: 'aic11784', extraordinariae: 'aic236975', defuncti: 'cma109283', hebdomada: 'cma109283', rosarium: 'met437216', nomen: 'met459063',
+    sacramentum: 'met437527', 'altare-rosarii': 'met232207', 'altare-dominici': 'met436054', passio: 'aic56133', appendix1930: 'cma129220'};
   var img = el('img', {alt: '', decoding: 'async'}), hla = el('p', {class: 'pc-hla', lang: 'la'}), hero = el('header', {class: 'pc-hero'}, [el('div', {class: 'pc-pic', 'aria-hidden': 'true'}, [img]), up, h1, hla, act]);
+  // the faces in sight, whatever the size (js/shell.js, which runs after this)
+  var held = ''; function fit(A) { held = A; if (window.OPPictureIn) OPPictureIn(img.parentNode, A, function (p) { img.style.objectPosition = p; }); }
+  window.addEventListener('load', function () { if (held) fit(held); });
   var tip = el('p', {class: 'pc-tip hide-print', text: 'Tap any line, or the notes, to see what it means.'});
   function said() { sb.querySelector('span').textContent = langName(); tip.hidden = lang() !== 'tap'; rubRow.hidden = lang() === 'en'; }
   var lr = OPLang.row(OPLang.names, lang(), 'Language', function (v) { keep(function () { OPLang.set(v); }); said(); });
@@ -1941,7 +1944,7 @@ var DIR = {"When a procession is about to be made, the sacristan sees to": "The 
       if (cur) cur.classList.remove('on'); cur = sec;
       if (sec) {
         sec.classList.add('on'); var h2 = sec.querySelector('.pr-ph'); h1.textContent = sec.getAttribute('data-name');
-        var A = ART[h2.id] || ART.genere; img.src = 'art/pd/w/' + A[0] + '.webp'; img.style.objectPosition = '50% ' + A[1] + '%'; hla.textContent = h2.firstChild.textContent;
+        var A = ART[h2.id] || ART.genere; img.src = 'art/pd/w/' + A + '.webp'; fit(A); hla.textContent = h2.firstChild.textContent;
         sec.insertBefore(hero, h2); sec.insertBefore(tip, h2.nextSibling); parts(sec); notes(sec);
       }
       d.title = 'Dominican Rite — ' + (sec ? h1.textContent : 'Processions'); awake();

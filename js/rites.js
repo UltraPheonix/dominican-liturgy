@@ -67,7 +67,7 @@
     agr: 'field', loc: 'house', meat: 'sheep', thing: 'one', wear: 'm', inf: 'one', kids: 'boys', art: 'pic', img: 'lord', rel: 'relic', whom: 'master', way: 'come', meal: 'dinner', tri: 'no', rosf: 'long', terti: 'one', chant: 'yes', via: 'viat', dyp: 'rel', prot: 'yes',
     cap: 'culp', lec: 'con', obit: 'no', elec: 'prov', pres: 'yes', bke: 'new', gives: 'no', prn: 'lord', pvis: 'no', tan: '1', alle: 'no', vis: 'whole', gos: 'joa', pas: 'no',
     ants: 'salut', benaf: 'five', cib: 'mon', lead: 'priest', act: 'hab', give: 'scap', pub: 'yes', dele: 'no', on: 'yes', tdo: 'many', rdo: 'recv', ere: 'op', alt: 'altar', con: 'name', pers: 'com'};
-  var bl = '';   // the blessing that is open ('' = the list)
+  var bl = '', bg = '';   // the blessing that is open ('' = the list), and the kind of blessings (#blessings-g-water)
   // (Joseph, 22 Dec 2026: "Make a note for the English at the top of the blessings page that it is not to be used for blessings"; "The Latin can be used but especially here the English is not allowed to be used")
   var USE = '<b>Bless in Latin.</b> The English is only to help you understand it, and may not be used to give a blessing.';
   var S = {}; Object.keys(DEF).forEach(function (k) { S[k] = DEF[k]; });
@@ -507,17 +507,20 @@
     ['Receiving a Prelate or a prince', [['#legate', 'A Legate or another Prelate', 'Of the Holy See, or a Bishop'], ['#prelate', 'A Bishop’s visitation', 'His visit to a parish and its cemetery'], ['#prince', 'A secular prince', 'A lord, a King or a Queen']], 'prelates', 'aic80906'],
     ['Confraternities and benefactors', [['#rosary', 'The Rosary', 'Receiving members, and erecting it'], ['#confrat', 'Other Confraternities', 'Holy Name, Blessed Sacrament and others'],
       ['#imelda', 'Blessed Imelda', 'Good First Communion, and its medal'], ['#benefits', 'Benefits of the Order', 'A share in the good works of the friars']], 'confrat', 'met437216']];
-  // the pictures: those of the days (art/pd, all in the public domain; js/art.js has their names), with the part to keep in view
-  var ART = {confession: 'cma153927', general: 'cma153927', tertiaries: 'met436511', excom: 'aic11784', benediction: 'met437527', nuptial: 'met436801', visit: 'met436199', viaticum: 'met436511', anointing: 'met198906', dying: 'aic49000', commendation: 'met435616',
-    burial: 'cma109283', habit: 'met436054', profession: 'aic25774', veil: 'aic25778', third: 'met436511', child: 'met437298', chapter: 'met435617', refectory: 'met437871', prior: 'aic41217', master: 'aic41217', gencap: 'aic41217', magister: 'met435617', convent: 'met435616',
-    legate: 'met458955', prelate: 'aic80906', prince: 'met437212', rosary: 'met437216', confrat: 'met437527', imelda: 'met436511', benefits: 'met232207', rules: 'aic11784', blessings: 'cma105928'};
-  var SPOT = {cma153927: 22, met437527: 42, met436801: 52, met198906: 34, met436199: 55, aic49000: 60, met435616: 62, cma109283: 26, met436054: 12, aic25774: 88, aic25778: 14, met437298: 40, met435617: 66, met437871: 40, aic41217: 48, met458955: 38, aic80906: 42, met437212: 62, met437216: 86, met232207: 82, cma105928: 52, met436511: 58, aic11784: 40};
-  function pic(k, big) { return el('div', {class: 'rt-pic', 'aria-hidden': 'true'}, [el('img', {src: 'art/pd/' + (big ? 'w/' : 'thumb/') + k + '.webp', alt: '', style: 'object-position: 50% ' + (SPOT[k] || 40) + '%', loading: big ? 'eager' : 'lazy', decoding: 'async'})]); }
+  // the pictures: those of the days (art/pd, all in the public domain; js/art.js has their names)
+  var ART = {confession: 'cma153927', general: 'cma153927', tertiaries: 'aic25778', excom: 'aic11784', benediction: 'met437527', nuptial: 'met436801', visit: 'met436199', viaticum: 'met436511', anointing: 'met198906', dying: 'aic49000', commendation: 'met435616',
+    burial: 'cma109283', habit: 'met436054', profession: 'aic25774', veil: 'aic25778', third: 'aic25778', child: 'met437298', chapter: 'met435617', refectory: 'met437871', prior: 'aic41217', master: 'aic41217', gencap: 'aic41217', magister: 'met435617', convent: 'met435616',
+    legate: 'met458955', prelate: 'aic80906', prince: 'met437212', rosary: 'met437216', confrat: 'met437527', imelda: 'met436511', benefits: 'met232207', rules: 'aic11784', blessings: 'cma124137'};
+  function pic(k, big) {
+    var im = el('img', {src: 'art/pd/' + (big ? 'w/' : 'thumb/') + k + '.webp', alt: '', loading: big ? 'eager' : 'lazy', decoding: 'async'}), b = el('div', {class: 'rt-pic', 'aria-hidden': 'true'}, [im]);
+    if (window.OPPictureIn) OPPictureIn(b, k, function (p) { im.style.objectPosition = p; });      // (the faces in sight, whatever the size)
+    return b;
+  }
   function hero(k, up, h1, la, kids) {   // the head of a page: the picture, the way back, the name and the book's own title
     d.body.classList.add('ph-pic');   // (the site's bar lies over the picture)
-    return el('header', {class: 'rt-hero'}, [pic(k, 1), up ? el('a', {class: 'rt-up hide-print', href: up[0], html: '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' + esc(up[1])}) : null, el('h1', {text: h1}), la ? el('p', {class: 'rt-hla', lang: /[A-Z]/.test(la) ? 'la' : 'en', text: la}) : null].concat(kids || []));
+    return el('header', {class: 'rt-hero'}, [pic(k, 1), up ? el('a', {class: 'rt-up hide-print', href: up[0], html: '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + esc(up[1]) + '</span>'}) : null, el('h1', {text: h1}), la ? el('p', {class: 'rt-hla', lang: /[A-Z]/.test(la) ? 'la' : 'en', text: la}) : null].concat(kids || []));
   }
-  function groups() { return HOME.concat([['Blessings', [['#blessings', 'All the blessings', 'Holy water, rosaries, a house, food: 61 in all'], ['#rules', 'Rules for blessings and relics', 'Who may bless what, and how relics are shown']], 'blessings', 'cma105928']]); }
+  function groups() { return HOME.concat([['Blessings', [['#blessings', 'All the blessings', 'Holy water, rosaries, a house, food: 61 in all'], ['#rules', 'Rules for blessings and relics', 'Who may bless what, and how relics are shown']], 'blessings', 'cma124137']]); }
   function groupOf(id) { return groups().filter(function (g) { return g[1].some(function (x) { return x[0] === '#' + id; }); })[0]; }
   function item(h, name, sub, red) { return el('li', {}, [el('a', {href: h, class: red ? 'rt-red' : ''}, [el('b', {text: name}), sub ? el('span', {text: sub}) : null])]); }
   var FLAT = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe'); }, findR = '';
@@ -542,11 +545,24 @@
     inp.addEventListener('input', sift); if (findR) sift();
     box.appendChild(el('div', {class: 'rt-main rt-home'}, [el('div', {class: 'rt-actb hide-print'}, [inp]), rec, res, none, w])); d.title = 'Dominican Rite — Other Sacraments + Rites';
   }
-  function groupPage(g) {   // the rites of one kind
+  function groupPage(g, up) {   // the rites, or the blessings, of one kind
     box.innerHTML = ''; unprint(); H.classList.remove('rt-ing'); H.classList.add('rt-reading');
-    box.appendChild(hero(g[3], ['#all', 'Rites'], g[0]));
+    box.appendChild(hero(g[3], up || ['#all', 'Rites'], g[0])); if (up) box.appendChild(useNote());
     box.appendChild(el('ul', {class: 'rt-items'}, g[1].map(function (x) { return item(x[0], x[1], x[2], x[3]); }))); d.title = 'Dominican Rite — ' + g[0];
   }
+  // the blessings by kind: the picture of each, and what stands in it
+  var BLP = {dev: 'aic82511', water: 'cma127746', home: 'aic16275', table: 'met459063', fam: 'met435848', sick: 'met198906', way: 'met436302', field: 'met670693', flower: 'aic20534', wear: 'aic25778', altar: 'aic14691', order: 'aic25774', exorc: 'met437729', any: 'cma124137'};
+  // each blessing on a picture of its own matter (Joseph, 25 Dec 2026: "make sure the pics line up with the thing, rosary seems weird when it's a Eucharist picture")
+  var BLI = {rosar: 'met437216', crux: 'aic56133', imago: 'aic190405', icon: 'aic82511', candros: 'met232207', candex: 'met437298', orvinc: 'met400383', aqua: 'cma127746', aqvinc: 'met400383', aqpet: 'aic158137',
+    dompasc: 'cma78982', thal: 'met436801', puteus: 'met702752', lapis: 'met458955', terr: 'cma124137', mensa: 'met437871', coll: 'met437871', panis: 'met437821', carn: 'aic65509', agnus: 'cma142476', ova: 'aic31173', fruct: 'met670694', oleum: 'met437821', comest: 'met437821',
+    mulier: 'met437298', infans: 'aic111456', pueri: 'met437736', lintea: 'met436199', blas: 'aic60514', via: 'met437065', exit: 'aic41217', adv: 'cma104116', equi: 'aic67362', pecora: 'cma143784', mures: 'met670695', oliv: 'aic158137', palm: 'aic158137',
+    vestim: 'met436054', velum: 'aic25778', cing: 'met435617', vestbmv: 'aic87479', param: 'cma105928', mappa: 'aic14691', corpor: 'cma129220', tabern: 'met437527', osten: 'met437527', incens: 'met458977', tert: 'aic25778', conc: 'aic105704', prel: 'aic80906', papa: 'met458955'};
+  function blPic(id) { return BLI[id] || BLP[kindOf(id)]; }
+  function kind(g) {
+    var L = DATA.blessings.editions['1909'].parts.filter(function (p) { return p.g === g; }).map(function (p) { return ['#blessings-' + p.id, bname(p)]; });
+    return (g === 'sick' ? [['#anointing', 'Anointing of the sick'], ['#dying', 'Blessing at the hour of death']] : []).concat(L);
+  }
+  function kindOf(id) { var p = DATA.blessings.editions['1909'].parts.filter(function (x) { return x.id === id; })[0]; return p ? p.g : ''; }
   function useNote() { return el('p', {class: 'rt-use', role: 'note', html: USE}); }
   var find = '';
   // the names a person looks for, short; and the groups in the order they are asked for
@@ -559,20 +575,19 @@
   var ORDER = [], GNAME = {};   // (the groups and their order come with the blessings: tools/rites/blessings.py)
   function bname(p) { return NAME58[p.id] || p.en; }
   var seen = []; try { seen = JSON.parse(localStorage.getItem('blSeen') || '[]'); } catch (e) {}
-  function list(t, r, y, keep) {   // the blessings: a search, the last ones opened, and the groups, all on one screen
-    if (!ORDER.length) r.groups.forEach(function (g) { ORDER.push(g[0]); GNAME[g[0]] = g[1]; });
-    box.innerHTML = ''; unprint(); H.classList.remove('rt-reading', 'rt-ing'); d.body.classList.remove('ph-pic'); var P9 = r.editions['1909'].parts, wide = window.innerWidth > 760;
+  function list(t, r, y, keep) {   // the blessings: a search, the last ones opened, and a picture for each kind
+    if (bg && GNAME[bg]) { groupPage([GNAME[bg], kind(bg), bg, BLP[bg]], ['#blessings', 'Blessings']); return; }
+    box.innerHTML = ''; unprint(); H.classList.remove('rt-reading', 'rt-ing'); d.body.classList.remove('ph-pic'); var P9 = r.editions['1909'].parts;
     box.appendChild(el('header', {class: 'rt-head rt-bhead'}, [el('h1', {html: '<span>' + t.en + '</span>'})]));
     var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'What do you want to bless?', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
     box.appendChild(el('div', {class: 'rt-act rt-actb hide-print'}, [inp, printBtn(1)]));
     box.appendChild(useNote());
     var last = seen.map(function (id) { return P9.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean).slice(0, 4), rec = last.length ? el('div', {class: 'rt-seen'}, [el('h2', {text: 'Last opened'}), el('p', {}, last.map(function (p) { return el('a', {href: '#blessings-' + p.id, text: bname(p)}); }))]) : null;
     if (rec) box.appendChild(rec);
-    var w = el('div', {class: 'rt-groups'}), res = el('ul', {class: 'rt-items rt-res', hidden: ''}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No blessing by that name. “Anything without its own blessing” serves for all other things.'});
-    ORDER.forEach(function (g) {
-      var ps = P9.filter(function (p) { return p.g === g; }), li = ps.map(function (p) { return el('li', {}, [el('a', {href: '#blessings-' + p.id, text: bname(p)})]); }); if (g === 'sick') li = [['anointing', 'Anointing of the sick'], ['dying', 'Blessing at the hour of death']].map(function (q) { return el('li', {}, [el('a', {href: '#' + q[0], text: q[1]})]); }).concat(li);
-      var x = el('details', {class: 'rt-g', 'data-g': g}, [el('summary', {html: '<span><b>' + GNAME[g] + '</b><small>' + esc(li.map(function (q) { return q.textContent; }).join(', ')) + '</small></span>'}), el('ul', {}, li)]); if (wide) { x.open = true; x.firstChild.addEventListener('click', function (e) { e.preventDefault(); }); } w.appendChild(x);
-    });
+    var w = el('div', {class: 'rt-tiles'}), res = el('ul', {class: 'rt-items rt-res', hidden: ''}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No blessing by that name. “Anything without its own blessing” serves for all other things.'});
+    ORDER.forEach(function (g) { var L = kind(g), one = L.length === 1;
+      w.appendChild(el('section', {class: 'rt-gc'}, [el('a', {class: 'rt-tile', href: one ? L[0][0] : '#blessings-g-' + g}, [pic(BLP[g]), el('b', {text: GNAME[g]}), el('small', {text: one ? L[0][1] : L.length + (g === 'exorc' ? ' exorcisms' : ' blessings')})]),
+        one ? null : el('ul', {}, L.map(function (x) { return el('li', {}, [el('a', {href: x[0]}, [el('b', {text: x[1]})])]); }))])); });
     var flat = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe'); };
     var sift = function () {
       find = inp.value; var q = flat(find).split(/\s+/).filter(Boolean); res.innerHTML = ''; w.hidden = !!q.length; if (rec) rec.hidden = !!q.length; res.hidden = !q.length;
@@ -634,8 +649,8 @@
     var done = el('button', {type: 'button', class: 'rt-done', text: 'Done'}); done.addEventListener('click', function () { sheetOpen(false); });
     var back = el('div', {class: 'rt-back hide-print'}); back.addEventListener('click', function () { sheetOpen(false); });
     var side = el('aside', {class: 'rt-side hide-print', 'aria-label': 'Settings of this rite'}, [el('div', {class: 'rt-sideh'}, [el('h2', {text: 'Settings'}), done]), set]);
-    var gr = one ? null : groupOf(t.id), up = one ? ['#blessings', 'Blessings'] : gr && gr[1].length > 1 && gr[2] !== 'blessings' ? ['#g-' + gr[2], gr[0]] : gr && gr[2] === 'blessings' ? ['#blessings', 'Blessings'] : ['#all', 'Rites'], la = one ? one.la : laOf(t, S); H.classList.add('rt-ing');
-    box.appendChild(hero(ART[t.id] || 'cma105928', up, h1, FLAT(la || '') === FLAT(h1) ? '' : la, [el('div', {class: 'rt-act hide-print'}, [sb, printBtn(1), back, side])]));
+    var gr = one ? null : groupOf(t.id), up = one ? ['#blessings-g-' + kindOf(bl), GNAME[kindOf(bl)]] : gr && gr[1].length > 1 && gr[2] !== 'blessings' ? ['#g-' + gr[2], gr[0]] : gr && gr[2] === 'blessings' ? ['#blessings', 'Blessings'] : ['#all', 'Rites'], la = one ? one.la : laOf(t, S); H.classList.add('rt-ing');
+    box.appendChild(hero((one && blPic(bl)) || ART[t.id] || 'cma124137', up, h1, FLAT(la || '') === FLAT(h1) ? '' : la, [el('div', {class: 'rt-act hide-print'}, [sb, printBtn(1), back, side])]));
     if (one && c.L !== 'la') box.appendChild(useNote());
     H.classList.toggle('rt-rules', t.id === 'rules'); var tx = build(c), secs = tx.querySelectorAll('.rt-part:not(.rt-aside)'), main = el('div', {class: 'rt-main'}), nd = needs(t, one), many = t.file === 'anointing' && (S.who === 'mm' || S.who === 'ff');
     if (nd) main.appendChild(nd);
@@ -675,7 +690,7 @@
     if (t.id === 'benediction') add('<b>Chant.</b> The chants are those of the Order’s book for Benediction, <i>Cantus pro Benedictionibus SS. Sacramenti in Ordine Fratrum Prædicatorum</i> (ed. M. Barge O.P., 1909), pp. 1–18, read note by note from its pages. The five from the Office of Corpus Christi (O sacrum, O quam suavis, Homo quidam, Respexit, Unus panis) have the notes of other books of the Order that stand on this site. The strophes of the Adoro te after the first are sung to its notes; the Amen is that of the fifth tone in the same book. The versicle and the prayers are set to the tones of the Processionary of 1913 (pp. 395–396, 407–408).');
     if (ORD.test(t.file) && !ELEC.test(t.id) && t.id !== 'benediction') add('<b>Chant.</b> The notes of the responsories and antiphons were read from the pages of these books, with their bars. The versicles and prayers have no notes on their pages: they are set here to the tones for versicles and prayers which the Processionary of 1913 prints on pp. 395–396 and 407–408.');
     if (t.id === 'confession') add(esc(r.intro)); if (E.note && t.id === 'confession') add(esc(E.note)); if (many) add(esc(r.sevnote));
-    var pc = window.OPArt && OPArt.P && OPArt.P[ART[t.id]]; if (pc) add('<b>Picture.</b> ' + esc(pc[0]) + (pc[1] ? ', ' + esc(pc[1]) : '') + '. In the public domain.');
+    var pc = window.OPArt && OPArt.P && OPArt.P[(t.id === 'blessings' && blPic(bl)) || ART[t.id]]; if (pc) add('<b>Picture.</b> ' + esc(pc[0]) + (pc[1] ? ', ' + esc(pc[1]) : '') + '. In the public domain.');
     if (c.notes.length) { add('<b>Notes.</b>'); w.appendChild(el('ol', {}, c.notes.map(function (n) { return el('li', {text: n}); }))); }
     f.appendChild(w);
     if (c.good.length) f.insertBefore(el('details', {class: 'rt-fold rt-good'}, [el('summary', {html: '<span><b>Good to know</b><small>Rules of the book for this rite</small></span>'})].concat(c.good.map(function (h) { return el('p', {html: h}); }))), w);
@@ -765,8 +780,9 @@
     var t = tabOf(id), show = function () {
       setTimeout(function () { box.style.minHeight = ''; }, 0);   // (rites.html holds the room until something stands here)
       if (!id) { cur = ''; bl = ''; open = false; H.classList.remove('rt-open'); if (gp) groupPage(gp); else home(); awake(); var up = function () { window.scrollTo(0, 0); }; up(); requestAnimationFrame(function () { requestAnimationFrame(up); }); return; }   // (again once drawn: the address #rites is also the name of the box, and the browser jumps to it)
-      var b1 = id === 'blessings' && DATA.blessings.editions['1909'].parts.some(function (p) { return p.id === sec; }) ? sec : ''; if (id === 'blessings') sec = '';
-      if (cur !== id || (id === 'blessings' && b1 !== bl)) { cur = id; bl = id === 'blessings' ? b1 : bl; open = false; H.classList.remove('rt-open'); if (bl && id === 'blessings') { seen = [bl].concat(seen.filter(function (x) { return x !== bl; })).slice(0, 6); try { localStorage.setItem('blSeen', JSON.stringify(seen)); } catch (e) {} } if (id !== 'blessings') { seenR = [id].concat(seenR.filter(function (x) { return x !== id; })).slice(0, 6); try { localStorage.setItem('rtSeen', JSON.stringify(seenR)); } catch (e) {} } draw(false); if (!sec) window.scrollTo(0, 0); }
+      var b1 = id === 'blessings' && DATA.blessings.editions['1909'].parts.some(function (p) { return p.id === sec; }) ? sec : ''; var g1 = id === 'blessings' && sec === 'g' ? h.split('-')[2] || '' : ''; if (id === 'blessings') sec = '';
+      if (id === 'blessings' && !ORDER.length) DATA.blessings.groups.forEach(function (g) { ORDER.push(g[0]); GNAME[g[0]] = g[1]; });
+      if (cur !== id || (id === 'blessings' && (b1 !== bl || g1 !== bg))) { cur = id; bg = g1; bl = id === 'blessings' ? b1 : bl; open = false; H.classList.remove('rt-open'); if (bl && id === 'blessings') { seen = [bl].concat(seen.filter(function (x) { return x !== bl; })).slice(0, 6); try { localStorage.setItem('blSeen', JSON.stringify(seen)); } catch (e) {} } if (id !== 'blessings') { seenR = [id].concat(seenR.filter(function (x) { return x !== id; })).slice(0, 6); try { localStorage.setItem('rtSeen', JSON.stringify(seenR)); } catch (e) {} } draw(false); if (!sec) window.scrollTo(0, 0); }
       var q = sec && d.getElementById(id + '-' + sec); if (q) q.scrollIntoView();
     };
     if (!FIRST) FIRST = Promise.all([get('data/rites/need.json').then(function (x) { NEED = x; }).catch(function () {}), get('data/rites/names.json').then(function (x) { FORMS = x; }).catch(function () {}), get('data/rites/chant.json').then(function (x) { SC = x; }).catch(function () {}), get('data/rites/psalms.json').then(function (x) { PS = x; })]);   // (without the names the Latin of a name is typed by hand)

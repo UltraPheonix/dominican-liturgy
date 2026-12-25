@@ -55,8 +55,10 @@ for cal in ('1960', '1939'):
         if cal == '1960' and d.year == 2027: use[r[0]] += 1
     line[cal] = s
 used = {r[0] for r in rules}
+FACE = json.load(open(W + '/tools/theme/faces.json'))      # how far down each picture its faces are, in hundredths of its height (read off a ruler, 25 Dec 2026)
 out = {'P': {k: [v[0], v[1], tone(Image.open('%s/art/pd/thumb/%s.webp' % (W, k)))] + ([v[3]] if v[3] else []) for k, v in P.items() if k in used},
+       'F': {k: [FACE[k], (lambda im: round(100 * im.height / im.width))(Image.open('%s/art/pd/w/%s.webp' % (W, k)))] for k in P if k in used and k in FACE},
        'R': [list(r) for r in rules], 'K': K, 'from': DAYS['from'], 'c1960': line['1960'], 'c1939': line['1939']}
-open(W + '/js/art.js', 'w', encoding='utf-8').write('/* The picture of each day and of each Mass, and why (made by tools/theme/art.py from art_list.txt and art_rules.py; do not edit by hand).\n   P: picture: title, artist, colour, place kept in sight; R: rule: picture, reason; K: Mass: rule; c1960, c1939: two letters a day from "from". */\nwindow.OPArt = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+open(W + '/js/art.js', 'w', encoding='utf-8').write('/* The picture of each day and of each Mass, and why (made by tools/theme/art.py from art_list.txt and art_rules.py; do not edit by hand).\n   P: picture: title, artist, colour, place kept in sight; F: how far down the face is and how high the picture is, in hundredths; R: rule: picture, reason; K: Mass: rule; c1960, c1939: two letters a day from "from". */\nwindow.OPArt = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(P), 'pictures,', len(used), 'used,', len(rules), 'rules; not used:', [k for k in P if k not in used])
 print('2027 (1960):', use.most_common(12), 'different pictures in the year:', len(use))

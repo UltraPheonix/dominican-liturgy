@@ -8,6 +8,7 @@ Writes the list to $OUT (default /tmp/witness54.json) and prints its size; tools
 against the Antiphonary of 1933."""
 # word variants of the built text against four independent witnesses: 1962 Breviary (OCR), 1909 Breviary (OCR + eye-checked), the Vulgate, the site's 1909 Office
 import json,os,re,glob,unicodedata,collections,sys,subprocess,difflib
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'office')); from whole import day as whole
 def na(w): return ''.join(c for c in unicodedata.normalize('NFD',w.lower().replace('æ','ae').replace('œ','oe').replace('ǽ','ae')) if not unicodedata.combining(c)).replace('j','i')
 W=re.compile(r"[^\W\d_]+",re.U)
 def walk(x):
@@ -44,7 +45,7 @@ G=sys.argv[1]
 ds=subprocess.run(['python3','tools/build_all_days.py','tools/office/b24/built_days.txt','dates'],capture_output=True,text=True).stdout.split()
 L=collections.OrderedDict()
 for d in sorted(ds):
-    D=json.load(open('%s/data/office/%s/%s.json'%(G,d[:4],d[5:])))
+    D=whole('%s/data/office/%s/%s.json'%(G,d[:4],d[5:]))
     for h in D['h']:
         for r in D['h'][h]:
             for l in D['b'][r[0]].split('\n'):
