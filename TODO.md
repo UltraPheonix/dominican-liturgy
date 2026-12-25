@@ -434,7 +434,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Caeremoniale O.P. 1869 text on the rubrics page (decided Dec) (verify). **(caeremoniale.html.)**
 - [x] Links to the Order's bookstore and to donate to the Eastern Province; private-devotion notice; not-affiliated
       disclaimer (decided Nov) (verify). **(at the foot of every page.)**
-- [ ] Offline download: waits until the whole site is complete (decided Dec).
+- [x] Offline download: two weeks or everything (v724, 25 Dec; js/offline.js).
 
 - [x] Other Sacraments + Rites: the page, Penance and the Anointing of a sick friar (v609, 21 Dec 2026)
 - [x] Emergency page: absolution, baptism, anointing, blessing of the dying, sorrow for sin (v609, 21 Dec 2026)

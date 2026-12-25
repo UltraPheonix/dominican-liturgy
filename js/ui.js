@@ -53,7 +53,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     apply: function () { apply(get()); },
     // the four choices, named alike everywhere
     names: [['tap', 'Latin'], ['both', 'Latin on top'], ['first', 'English on top'], ['en', 'English']],
-    row: row
+    row: row, pill: pill
   };
   // the choice as a row of buttons, the site's own kind (.seg): opts [[value, name]]
   function row(opts, cur, label, onPick) {
@@ -61,6 +61,25 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     w.set = function (v) { cur = v; bs.forEach(function (b) { var on = b.getAttribute('data-v') === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', on ? 'true' : 'false'); }); };
     bs = opts.map(function (o) { var b = d.createElement('button'); b.type = 'button'; b.setAttribute('role', 'radio'); b.setAttribute('data-v', o[0]); b.textContent = o[1]; b.addEventListener('click', function () { if (o[0] === cur) return; w.set(o[0]); onPick(o[0]); }); w.appendChild(b); return b; });
     w.set(cur); return w;
+  }
+  // the same choice as one pill with the present choice on it; it opens the four (25 Dec 2026: the row of four took a line of every cover)
+  function pill(opts, cur, label, onPick) {
+    var d = document, w = d.createElement('div'), b = d.createElement('button'), l = d.createElement('div'); w.className = 'who-m pl-pill hide-print';
+    b.type = 'button'; b.className = 'who-pill'; b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false');
+    b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><b></b><svg class="pl-v" width="10" height="7" viewBox="0 0 10 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m1 1 4 4 4-4"/></svg>';
+    l.className = 'who-list'; l.setAttribute('role', 'menu'); l.setAttribute('aria-label', label); l.hidden = true;
+    function close() { l.hidden = true; b.setAttribute('aria-expanded', 'false'); }
+    var os = opts.map(function (o) { var x = d.createElement('button'), t = d.createElement('b'); x.type = 'button'; x.setAttribute('role', 'menuitemradio'); x.setAttribute('data-v', o[0]); t.textContent = o[1]; x.appendChild(t);
+      x.addEventListener('click', function () { close(); b.focus(); if (o[0] === cur) return; w.set(o[0]); onPick(o[0]); }); l.appendChild(x); return x; });
+    w.set = function (v) { cur = v; opts.forEach(function (o) { if (o[0] === v) { b.querySelector('b').textContent = o[1]; b.setAttribute('aria-label', label + ': ' + o[1]); } }); os.forEach(function (x) { x.setAttribute('aria-checked', String(x.getAttribute('data-v') === v)); }); };
+    b.addEventListener('click', function () { var o = l.hidden; l.hidden = !o; b.setAttribute('aria-expanded', String(o)); l.style.left = l.style.right = ''; if (o && l.getBoundingClientRect().right > innerWidth - 12) { l.style.left = 'auto'; l.style.right = '0'; } });
+    d.addEventListener('click', function (e) { if (!w.contains(e.target)) close(); });
+    w.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !l.hidden) { close(); b.focus(); }
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; e.preventDefault(); if (l.hidden) b.click();
+      var i = os.indexOf(d.activeElement), n = os.length; os[i < 0 ? 0 : (i + (e.key === 'ArrowDown' ? 1 : n - 1)) % n].focus();
+    });
+    w.appendChild(b); w.appendChild(l); w.set(cur); return w;
   }
   // the EN switch at the top of the column: off = Latin, tap for English; on = Latin and English
   function wire() {
@@ -70,7 +89,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     if (h1 && document.querySelector('.pr-pair') && !document.querySelector('.pr-hrow')) {
       var hr = document.createElement('div'), now = 'both'; try { now = localStorage.getItem(KEY) ? get() : 'both'; } catch (e) {}
       hr.className = 'pr-hrow'; h1.parentNode.insertBefore(hr, h1); hr.appendChild(h1);
-      hr.appendChild(row(window.OPLang.names, now, 'Language', function (v) { window.OPLang.set(v); }));
+      hr.appendChild(pill(window.OPLang.names, now, 'Language', function (v) { window.OPLang.set(v); }));
     }
     Array.prototype.forEach.call(document.querySelectorAll('.en-toggle'), function (t) {
       var mark = function () { var on = get() !== 'tap'; t.classList.toggle('on', on); t.setAttribute('aria-pressed', on); t.title = on ? 'Hide the English (tap a passage to show it)' : 'Show the English with the Latin'; };

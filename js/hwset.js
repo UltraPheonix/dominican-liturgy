@@ -157,7 +157,7 @@
       var a = el('a', {class: 'hws-card', href: url(b.id), 'aria-haspopup': 'dialog'}, [
         el('div', {class: 'hws-card-art'}, [el('img', {src: 'art/' + b.art + '.jpg', alt: '', loading: 'lazy'})]),
         el('div', {class: 'hws-card-t'}, [el('span', {class: 'hws-k', text: b.la}), el('b', {text: b.name}), el('span', {text: b.sub}), el('i', {text: b.for + (b.id === 'read' ? ' (no Hours)' : '')})]),
-        el('span', {class: 'hws-open', text: 'Choose and open'})]);
+        el('span', {class: 'hws-open', text: 'Open'})]);
       a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); win(b); });
       cards.appendChild(a);
     });

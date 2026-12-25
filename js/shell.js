@@ -459,6 +459,7 @@
       var t = d.getElementById('dayTitle'), r = d.getElementById('dayRank');
       dname.textContent = ''; if (t) dname.appendChild(el('span', {class: 'ph-odt', text: t.textContent}));
       if (r && r.textContent) dname.appendChild(el('span', {class: 'ph-odr', text: r.textContent}));
+      if (window.OPSky) OPSky(hero, h, (d.getElementById('date') || {}).value);
       var dd = d.querySelector('.daybar .day-d'); kick.textContent = dd ? dd.textContent.replace(/\s*·\s*Today$/, '') : '';
       chips.textContent = '';
       Array.prototype.forEach.call(row.querySelectorAll('.sbtn'), function (b) {
@@ -544,9 +545,9 @@
       var f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]) || OPMassPicture('Quad6');
       var u = 'url("' + PD + 'w/' + f + '.webp")';
       if (head.style.getPropertyValue('--art') !== u) { head.style.setProperty('--art', u); OPPictureIn(head, f, function (p) { head.style.setProperty('--art-pos', p); }); }
-      // on a phone the set's card comes right under the cover, not above it
+      // the printed week stands in one line right under the cover (25 Dec 2026)
       var promo = d.querySelector('.hws-promo');
-      if (promo && matchMedia('(max-width: 767px)').matches && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
+      if (promo && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
     }
     setTimeout(art, 0);
     new MutationObserver(art).observe(box, {subtree: true, childList: true, characterData: true});

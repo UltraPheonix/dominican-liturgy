@@ -19,10 +19,10 @@
   }
   function get(key) { var v = read(key); d.documentElement.classList.toggle('lang-first', v === 'first'); return v === 'first' ? 'both' : v; }
   function put(key, v) { try { localStorage.setItem(key, v + '@' + site()); } catch (e) {} }
-  // the choice itself: a row of four buttons (js/ui.js OPLang.row)
+  // the choice itself: a row of four buttons (js/ui.js OPLang.row), or one pill
   var all = [];
-  function seg(key, label, onPick) {
-    var w = OPLang.row(OPLang.names.map(function (x) { return [x[0] === 'tap' ? 'la' : x[0], x[1]]; }), read(key), label, function (v) {
+  function seg(key, label, onPick, one) {   // one: as a pill that opens the four (js/ui.js OPLang.pill)
+    var w = OPLang[one ? 'pill' : 'row'](OPLang.names.map(function (x) { return [x[0] === 'tap' ? 'la' : x[0], x[1]]; }), read(key), label, function (v) {
       put(key, v); all.forEach(function (x) { if (x.key === key && x.w !== w) x.w.set(v); }); onPick(get(key));
     });
     w.setAttribute('data-key', key); all.push({key: key, w: w});

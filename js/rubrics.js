@@ -107,8 +107,8 @@
     if (window.OPPageLang && h1 && !d.querySelector('.rb-hrow')) {
       var row = d.createElement('div'); row.className = 'rb-hrow';
       h1.parentNode.insertBefore(row, h1); row.appendChild(h1);
-      row.appendChild(OPPageLang.seg('rbLang', label, setLang));
-      if (bar) bar.appendChild(OPPageLang.seg('rbLang', label, setLang));
+      row.appendChild(OPPageLang.seg('rbLang', label, setLang, true));
+      if (bar) bar.appendChild(OPPageLang.seg('rbLang', label, setLang, true));
       title(OPPageLang.get('rbLang'));
     }
     Array.prototype.forEach.call(d.querySelectorAll('.rb-contents a.rb-row, .rb-contents a.rb-g-t'), function (a) { rows[a.getAttribute('href').slice(1)] = a; });

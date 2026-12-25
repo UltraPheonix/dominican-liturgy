@@ -80,7 +80,7 @@
     if (!byId[S.ps]) S.ps = '109';
     main.innerHTML = '';
     main.appendChild(el('header', {class: 'lbx-head'}, [el('h1', {text: 'Psalm tones'}),
-      el('p', {class: 'lbx-lede'}, ['Any psalm or canticle, set to any of the Dominican psalm tones. ', el('a', {href: '#guide', class: 'pst-jump', text: 'How the psalms are sung ↓'})])]));
+      el('p', {class: 'lbx-lede'}, ['Any psalm or canticle, set to any of the Dominican psalm tones. ', el('a', {href: '#guide', class: 'pst-jump', text: 'How the psalms are sung'})])]));
     main.appendChild(el('div', {class: 'pst-row'}, [el('span', {class: 'lbx-fl', text: 'Text'}),
       seg([['', 'Latin'], ['en', 'English']], S.lang, function (v) { S.lang = v; go(); }, 'pst-lang')]));
     // the psalm

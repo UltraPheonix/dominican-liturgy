@@ -34,27 +34,35 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#F1EADD">
     <style>
-    /* Emergency absolution (Joseph, 21 Dec 2026). Everything stands in the file itself: it shows before any script has run, and without a connection. */
-    .em main { max-width: 720px; }
-    .em main h1 { margin: 0 0 6px; font-size: 32px; line-height: 1.1; font-weight: 600; color: var(--rubric); }
-    .em main h2 { margin: 0 0 8px; font-family: inherit; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: 0; color: var(--rubric); }
-    .em main h3 { margin: 22px 0 8px; font-family: inherit; font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--rubric); }
+    /* Emergency (Joseph, 21 Dec 2026). Everything stands in the file itself: it shows before any script has run, and without a connection.
+       25 Dec 2026: the words of absolution first and largest, each other help one touch away in the row of chips; the books it is taken from stand folded at the foot. */
+    .em main { max-width: 840px; }
+    .em main h1 { margin: 0 0 14px; font: 500 40px/1.05 var(--serif); color: var(--ink); }
+    .em main h2 { margin: 0; font: 500 27px/1.15 var(--serif); letter-spacing: 0; color: var(--ink); }
     .em main p { margin: 0 0 10px; max-width: none; text-align: left; hyphens: manual; }
-    .em main section { scroll-margin-top: 18px; margin: 30px 0 0; padding-top: 22px; border-top: 1px solid var(--line); }
+    .em main section { scroll-margin-top: 76px; margin: 16px 0 0; padding: 20px 22px 14px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); }
+    .em .em-hd { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
+    .em .em-who { flex: none; padding: 6px 11px; border-radius: 999px; background: color-mix(in srgb, var(--rubric) 9%, var(--paper)); color: var(--rubric); font: 600 12.5px/1 var(--ui, sans-serif); }
     .em .em-la { font-size: 24px; line-height: 1.4; font-weight: 600; color: var(--ink); }
     .em .em-en { font-size: 18px; line-height: 1.42; color: var(--ink); }
     .em .em-rub { font-size: 17px; line-height: 1.42; color: var(--rubric); }
-    .em .em-src { font-size: 15.5px; line-height: 1.4; color: var(--muted); }
     .em .em-x { color: var(--rubric); font-weight: 600; }
-    .em main .em-abs { margin: 14px 0 0; padding: 18px 20px 12px; border: 2px solid var(--rubric); border-radius: 14px; background: color-mix(in srgb, var(--rubric) 5%, transparent); }
-    .em .em-abs .em-la { font-size: 31px; line-height: 1.32; } .em .em-abs .em-en { font-size: 19px; }
-    .em-go { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
-    .em-go a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 22px; color: var(--ink); text-decoration: none; font-size: 17px; }
-    .em-go a:hover { border-color: var(--rubric); color: var(--rubric); } .em-go a:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
-    .em .em-q { margin: 0 0 18px; } .em .em-q p { margin: 0 0 4px; } .em-or { color: var(--rubric); } .em .em-q .em-en { font-size: 19px; } .em .em-q .em-la { font-size: 17px; font-weight: 400; color: var(--muted); } .em .em-q b { color: var(--rubric); font-weight: 600; white-space: nowrap; }
-    .em .em-foot { margin-top: 26px; font-size: 15.5px; line-height: 1.45; color: var(--muted); } .em .em-foot + .em-foot { margin-top: 0; } .em .em-foot a { display: inline-block; padding: 8px 0; }
-    @media (max-width: 760px) { .em main h1 { font-size: 27px; } .em .em-la { font-size: 23px; } .em .em-abs .em-la { font-size: 27px; } .em main .em-abs { padding: 14px 15px 8px; } .em main section { scroll-margin-top: 84px; } }
-    @media print { .em-go { display: none; } .em main section { break-inside: avoid; } }
+    .em main .em-abs { margin: 0; padding: 22px 24px 16px; border: 0; background: #9c1b26; color: #fff; }
+    .em .em-abs :is(h2, .em-la, .em-en, .em-x) { color: #fff; } .em .em-abs .em-who { background: rgba(255, 255, 255, .18); color: #fff; }
+    .em .em-abs .em-la { margin-bottom: 14px; font-size: 32px; line-height: 1.3; } .em .em-abs .em-en { font-size: 19px; opacity: .94; }
+    .em .pr-steps { margin: 6px 0 0; } @media (max-width: 767px) { .em .pr-steps { margin: 6px -18px 0; } }
+    .em .em-q { margin: 16px 0 0; padding: 16px 0 0; border-top: 1px solid var(--line); } .em .em-q p { margin: 0 0 6px; } .em-or { color: var(--rubric); }
+    .em .em-q .em-en { font-size: 19px; } .em .em-q .em-la { font-size: 17px; font-weight: 400; color: var(--muted); } .em .em-q b { color: var(--rubric); font-weight: 600; white-space: nowrap; }
+    .em .em-more { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 0; }
+    .em .em-more a { display: flex; align-items: center; min-height: 52px; padding: 0 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); text-decoration: none; font: 600 15px/1.25 var(--ui, sans-serif); }
+    .em .em-more a:hover { border-color: var(--rubric); }
+    .em .em-ab { margin: 22px 0 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .em .em-ab summary { display: flex; align-items: center; justify-content: space-between; min-height: 52px; cursor: pointer; font: 500 18px/1.2 var(--serif); color: var(--ink); list-style: none; } .em .em-ab summary::-webkit-details-marker { display: none; }
+    .em .em-ab summary::after { content: ""; width: 8px; height: 8px; margin: 0 4px 4px 0; border: solid var(--rubric); border-width: 0 2px 2px 0; transform: rotate(45deg); } .em .em-ab[open] summary::after { margin: 4px 4px 0 0; transform: rotate(-135deg); }
+    .em .em-ab p { font-size: 15.5px; line-height: 1.45; color: var(--muted); }
+    .em :is(.em-more a, .em-ab summary, .pr-steps a):focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+    @media (max-width: 767px) { .em main h1 { display: none; } .em main section { scroll-margin-top: 128px; padding: 18px 18px 10px; } .em main .em-abs { padding: 18px 18px 12px; } .em .em-la { font-size: 23px; } .em .em-abs .em-la { font-size: 28px; } .em main h2 { font-size: 25px; } }
+    @media print { .em main section { break-inside: avoid; border: 0; padding: 0; } .em main .em-abs { background: none; box-shadow: none; } .em .em-abs :is(h2, .em-la, .em-en, .em-x, .em-who) { color: #000; } .em .em-more { display: none; } }
   </style>
 
 </head>
@@ -70,42 +78,38 @@
 </header>
 <div class="content"><div class="inner">
   <main id="emergency">
-    <h1>Emergency absolution</h1>
-    <section class="em-abs" aria-labelledby="em1">
-      <h2 id="em1">A priest says</h2>
+    <h1>Emergency</h1>
+    <section class="em-abs" id="absolution" aria-labelledby="em1">
+      <div class="em-hd"><h2 id="em1">Absolution</h2><span class="em-who">A priest</span></div>
       <p class="em-la" lang="la">Ego absólvo te ab ómnibus censúris et peccátis. In nómine Patris <span class="em-x">✠</span>, et Fílii, et Spíritus Sancti. Amen.</p>
       <p class="em-en">I absolve thee from all censures and sins. In the name of the Father <span class="em-x">✠</span>, and of the Son, and of the Holy Ghost. Amen.</p>
-      <p class="em-src">The Order’s shortest form, “in urgent need, in danger of death”. Breviary of 1924, p. 181*; the same words in 1909, vol. 1, p. 212*.</p>
     </section>
 
-    <nav class="em-go" aria-label="On this page"><a href="#baptism">Baptism</a><a href="#anointing">Anointing</a><a href="#blessing">Blessing of the dying</a><a href="#sorrow">Questions to the dying</a></nav>
+    <nav class="pr-steps hide-print" aria-label="On this page"><div><a href="#absolution">Absolution</a><a href="#baptism">Baptism</a><a href="#anointing">Anointing</a><a href="#blessing">Blessing</a><a href="#sorrow">Questions</a></div></nav>
 
     <section id="baptism" aria-labelledby="em5">
-      <h2 id="em5">Baptism</h2>
+      <div class="em-hd"><h2 id="em5">Baptism</h2><span class="em-who">Anyone</span></div>
       <p class="em-rub">For someone not yet baptized. In danger of death anyone may baptize, with water, these words, and the intention of the Church. Pour the water on the head three times, saying meanwhile:</p>
       <p class="em-la" lang="la">Ego te baptízo in nómine Patris, et Fílii, et Spíritus Sancti.</p>
       <p class="em-en">I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost.</p>
-      <p class="em-src">The Roman form; the Order’s books used here print none. Rituale Romanum, typical edition of 1925, title II, chapter 1, nn. 8 and 16; chapter 2, n. 19.</p>
     </section>
 
     <section id="anointing" aria-labelledby="em2">
-      <h2 id="em2">Anointing</h2>
+      <div class="em-hd"><h2 id="em2">Anointing</h2><span class="em-who">A priest</span></div>
       <p class="em-rub">A priest, in urgent and true necessity: one anointing only, on the forehead or on another part of the body.</p>
       <p class="em-la" lang="la">Per istam sanctam unctiónem indúlgeat tibi Dóminus quidquid deliquísti. Amen.</p>
       <p class="em-en">Through this holy anointing may the Lord forgive thee whatever thou hast done amiss. Amen.</p>
-      <p class="em-src">Processionarium 1930, p. 164; 1913, p. 169.</p>
     </section>
 
     <section id="blessing" aria-labelledby="em3">
-      <h2 id="em3">Blessing at the hour of death</h2>
+      <div class="em-hd"><h2 id="em3">Blessing at the hour of death</h2><span class="em-who">A priest</span></div>
       <p class="em-rub">A priest, with the plenary indulgence. In necessity this is enough:</p>
       <p class="em-la" lang="la">Ego, facultáte mihi ab Apostólica Sede tribúta, Indulgéntiam plenáriam et remissiónem ómnium peccatórum tibi concédo, et benedíco te. In nómine Pa <span class="em-x">✠</span> tris, et Fílii, et Spíritus Sancti. Amen.</p>
       <p class="em-en">I, by the faculty given to me by the Apostolic See, grant thee a plenary indulgence and the remission of all sins, and I bless thee. In the name of the Father <span class="em-x">✠</span>, and of the Son, and of the Holy Ghost. Amen.</p>
-      <p class="em-src">Processionarium 1930, p. 169.</p>
     </section>
 
     <section id="sorrow" aria-labelledby="em4">
-      <h2 id="em4">Questions to the dying</h2>
+      <div class="em-hd"><h2 id="em4">Questions to the dying</h2></div>
       <p class="em-rub">For the dying person, slowly and clearly. The book gives these questions to a priest. They are not the absolution: if no priest can come, help the dying person to answer them in his own language.</p>
       <!-- que -->
       <div class="em-q"><p class="em-en">Dost thou believe, dearest Brother <i class="em-or">(for a woman: dearest Sister)</i>, all the articles of the Faith, and the whole of holy Scripture according to the exposition of the holy Doctors and Catholics? <b>I believe.</b></p>
@@ -149,11 +153,17 @@
       <div class="em-q"><p class="em-en">If the Lord God wills to judge thee according to thy sins, say: Lord God, I set the death of my Lord Jesus Christ between me and thy judgment; and though I have deserved eternal death for my sins, yet I set the merit of the same Passion in the place of the merit which I, poor wretch, ought to have, and have not. Likewise: Lord, I set the same Passion and death of my Lord Jesus Christ between me and thy wrath, and into thy hands, O Lord, I commend my spirit. <b>I will say it.</b></p>
         <p class="em-la" lang="la">Si Dóminus Deus volúerit te secúndum tua peccáta judicáre, dicas: Dómine Deus, ego pono mortem Dómini mei Jesu Christi inter me et judícium tuum; et quamvis merúerim ætérnam mortem propter peccáta mea, interpóno tamen méritum Passiónis ejúsdem loco mériti, quod ego miser <i class="em-or">(for a woman: mísera)</i> debérem habére et non hábeo. Item: Dómine, pono eámdem Passiónem et mortem Dómini mei Jesu Christi inter me et iram tuam, et in manus tuas, Dómine, comméndo spíritum meum. <b>Dicam.</b></p></div>
       <!-- /que -->
-      <p class="em-src">The twenty questions the friars put to a dying lay person, in the book’s order. Processionarium 1930, pp. 210–213; 1913, pp. 212–214.</p>
     </section>
 
-    <p class="em-foot">Only a priest can absolve, anoint, and give the blessing of the dying. The Latin is from the Order’s traditional books, except for baptism. The English is an unofficial AI translation, for understanding only. This page also opens without a connection once the site has been visited on this device.</p>
-    <p class="em-foot"><a href="rites.html#confession">Absolution in Confession</a> · <a href="rites.html#anointing">The full Anointing</a></p>
+    <nav class="em-more hide-print" aria-label="The full rites"><a href="rites.html#confession">Absolution in Confession</a><a href="rites.html#anointing">The full Anointing</a></nav>
+    <details class="em-ab"><summary>About this text</summary>
+      <p>Only a priest can absolve, anoint, and give the blessing of the dying. The Latin is from the Order’s traditional books, except for baptism. The English is an unofficial AI translation, for understanding only. This page also opens without a connection once the site has been visited on this device.</p>
+      <p><b>Absolution.</b> The Order’s shortest form, “in urgent need, in danger of death”. Breviary of 1924, p. 181*; the same words in 1909, vol. 1, p. 212*.</p>
+      <p><b>Baptism.</b> The Roman form; the Order’s books used here print none. Rituale Romanum, typical edition of 1925, title II, chapter 1, nn. 8 and 16; chapter 2, n. 19.</p>
+      <p><b>Anointing.</b> Processionarium 1930, p. 164; 1913, p. 169.</p>
+      <p><b>Blessing at the hour of death.</b> Processionarium 1930, p. 169.</p>
+      <p><b>Questions to the dying.</b> The twenty questions the friars put to a dying lay person, in the book’s order. Processionarium 1930, pp. 210–213; 1913, pp. 212–214.</p>
+    </details>
   </main>
 </div></div>
 <script src="min/ui.js"></script>
@@ -162,5 +172,9 @@
   <script src="min/shell.js"></script>
 <script src="min/pages.js"></script>
 <script src="min/settings.js"></script>
+<script>
+(function () { var n = document.querySelector('.pr-steps'), A = [].slice.call(n.querySelectorAll('a')), H = A.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }), at = -1, tick = false;
+  function mark() { tick = false; var i = 0; H.forEach(function (h, k) { if (h && h.getBoundingClientRect().top < innerHeight * .3) i = k; }); if (i === at) return; at = i; A.forEach(function (a, k) { a.classList.toggle('on', k === i); }); var r = n.firstChild, l = A[i]; if (r.scrollTo) r.scrollTo({left: l.offsetLeft - (r.clientWidth - l.offsetWidth) / 2, behavior: 'smooth'}); }
+  addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(mark); } }, {passive: true}); mark(); })();</script>
 </body>
 </html>

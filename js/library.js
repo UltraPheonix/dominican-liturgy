@@ -77,7 +77,7 @@
   function kindOf(c) { return (LANG === 'la' ? laKind(c.type) : nice(c.type)) + (c.author ? ' · ' + c.author : ''); }
   function dayOf(u) { return LANG !== 'la' && u[2] ? u[2] : u[1]; }
   function langSeg() {
-    var w = OPPageLang.seg(LKEY, 'Language of the library', setLang);
+    var w = OPPageLang.seg(LKEY, 'Language of the library', setLang, true);
     w.classList.add('lbx-lang');
     return w;
   }
@@ -310,7 +310,7 @@
     R.home.appendChild(yr);
     R.home.appendChild(R.recent = el('div', {class: 'lbx-recentv'}));
     // the language of the library, at the foot of its page (in a list and on a chant, at the top beside the way back)
-    R.home.appendChild(el('div', {class: 'lbx-langv'}, [el('h2', {class: 'lbx-h2', text: 'Language of the chants'}), langSeg()]));
+    R.home.appendChild(el('div', {class: 'lbx-langv'}, [el('h2', {class: 'lbx-h2', text: 'Language'}), langSeg()]));
     main.appendChild(R.home);
     // a list: one row of filters, the choices of the one opened, the chants
     R.listv = el('div', {class: 'lbx-listv'});

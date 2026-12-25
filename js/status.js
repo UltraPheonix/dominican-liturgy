@@ -67,7 +67,8 @@ function items() {
     {id: 'k4', t: 'Readers help check', p: 0, st: 'p', s: 'Volunteers choose the right reading of doubtful words; last, once all the text and chant are in.', d: ''},
     {id: 'r1', t: 'Other Sacraments + Rites', p: null, st: 'y', s: 'Made new on Christmas Day, in the dress of the Office and the Mass, each rite with its picture and its steps in a row: every choice is in the settings and none in the prayer, the directions are short and plain (a tap says more), and each rite goes in numbered steps. New on Christmas Eve: Benediction of the Blessed Sacrament, with the exposition, eleven chants to choose from before the blessing and those for the Pope, six tunes for the Tantum ergo, the prayer and the blessing in the forms of 1913 and 1930, all with notes from the Order’s own book for Benediction (1909). Penance, the Anointing of a sick friar, the reception of the habit and the profession, each from two editions; the veil of a nun (1913); the 58 blessings, with a tab of their own; and the emergency page for the danger of death. Communion of the sick, the commendation of the dying and burial. What the books set to music has its notes: the burial since 24 December.', d: 'The nuns’ own ceremonial is not found yet. The English is AI and unread by a Dominican.'},
     {id: 'fast', t: 'A light site', p: null, st: 'y', s: 'On 25 December the Office of 1909 was made forty times lighter to open: a phone now loads about 120 KB for the first Hour, not 4.7 MB.', d: 'tools/office/pack.py: the texts of a day lie in the file of that day.'},
-     {id: 's5', t: 'Offline download', p: 0, st: 'p', s: 'The whole site on a device, when everything is complete.', d: ''}]]
+    {id: 'look', t: 'One look for every page', p: null, st: 'y', s: 'On 25 December every page of reading was put on clean paper. Mass, Office and Holy Week open on a cover on a computer too, the Emergency page was made anew, and the Office has a real sky for each Hour, with the moon in its true phase.', d: 'shell.css, the last part; js/sky.js and tools/theme/sky.py; test: tools/check/covers.js (28 days on six sizes of screen: nothing lies on anything else).'},
+    {id: 's5', t: 'Offline download', p: 100, s: 'Settings, App and offline: the next two weeks, or the whole site, kept on the device and brought up to date by itself.', d: 'js/offline.js, sw.js, tools/offline/build_list.py; test: tools/check/offline_test.js (the pages opened with the server stopped).'}]]
   ];
 }
 function stateOf(it) { return it.st || (it.p == null ? 'y' : it.p >= 100 ? 'g' : it.p <= 0 ? 'r' : 'y'); }
@@ -140,7 +141,7 @@ var N = [
  ['s3', 'site', 'g', 'Laptop control centre', 'Progress, temperatures, pause, queue, lock-in; from anywhere with Tailscale.', []],
  ['s4', 'site', 'g', 'Project status', 'This page, its figures updated at every push.', []],
  ['s6', 'site', 'y', 'Rubrics of the Breviary', 'Latin of 1909 and 1924 (machine reading); English (AI, marked) for part.', ['a2', 'b24read']],
- ['s5', 'site', 'r', 'Offline download', 'The whole site on a device; when everything is complete.', ['c5', 'days']]];
+ ['s5', 'site', 'g', 'Offline download', 'Two weeks or the whole site on a device.', []]];
 var L = {g: 'Done', y: 'In progress', r: 'Not started', v: 'Built; to be verified', p: 'Planned for last'};
 var byId = {}; N.forEach(function (x) { byId[x[0]] = x; });
 var root = document.getElementById('tree');

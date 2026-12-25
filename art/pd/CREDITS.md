@@ -283,3 +283,9 @@ For the saints, the blessings, the rites and the processions; all public domain 
 | nga460.webp | The Agony in the Garden | Benvenuto di Giovanni | probably 1491 | [National Gallery of Art](https://www.nga.gov/artworks/460) |
 | met343309.webp | The Death of Saint Hilary (recto); Sketch of an Arm (verso) | Jan van Scorel | early–mid 16th century | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/343309) |
 | nga56148.webp | Saint Anne with the Virgin and the Christ Child | Master of Frankfurt | c. 1511/1515 | [National Gallery of Art](https://www.nga.gov/artworks/56148) |
+
+## The skies of the Office (art/sky, 25 Dec 2026)
+
+- The eight skies (Matutinum … Completorium) are computed by tools/theme/sky.py for this site; no photograph is used.
+- moon.webp: "Full Moon", NASA/Goddard Space Flight Center Scientific Visualization Studio, from the maps of the Lunar Reconnaissance Orbiter
+  ([GSFC_20171208_Archive_e001861](https://images.nasa.gov/details/GSFC_20171208_Archive_e001861)); works of NASA are in the public domain.
