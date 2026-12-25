@@ -120,6 +120,9 @@
     .rt-fold > summary:hover b { color: var(--rubric); } .rt-fold > summary:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; } .rt-fold > summary b { display: block; font: 600 16px/1.3 var(--do); color: var(--ink); } .rt-fold > summary small { display: block; margin-top: 2px; font: 400 14px/1.35 var(--do); color: var(--muted); }
     .rt-fold > .rt-l:nth-child(2) { margin-top: 8px; } .rt-aside { margin-top: 30px; }
     .rt .rt-psalm h4 { margin: 24px 0 10px; font: 600 21px/1.2 var(--serif); letter-spacing: 0; color: var(--rubric); } .rt-psalm h4 small { display: none; } .rt-vs { margin: 0 0 9px; }
+    .rt-cae { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; box-sizing: border-box; padding: 8px 18px; margin: 0 0 12px; border: 1px solid var(--line); border-radius: 14px; text-decoration: none; max-width: 700px; }
+    .rt-cae b { display: block; font: 600 16px/1.3 var(--do); color: var(--ink); } .rt-cae small { display: block; margin-top: 2px; font: 400 14px/1.35 var(--do); color: var(--muted); } .rt-cae:hover b { color: var(--rubric); }
+    .rt-cae::after { content: ""; flex: none; width: 8px; height: 8px; margin: 0 5px 0 0; border: solid var(--rubric); border-width: 0 2px 2px 0; transform: rotate(-45deg); }
     .rt-foot { margin: 60px 0 0; max-width: 700px; } .rt main .rt-foot p, .rt main .rt-foot li { font: 400 15px/1.5 var(--do); color: var(--muted); margin-bottom: 11px; max-width: none; } .rt-foot p b { color: var(--ink); font-weight: 600; } .rt-foot ol { margin-top: 0; margin-bottom: 16px; padding-left: 1.4em; } .rt-foot .rt-fold > p:nth-child(2) { margin-top: 6px; }
     /* one language: one measure */
     html.rtl-la #rites .rt-pair > .rt-en, html.rtl-en #rites .rt-pair > .rt-la, html.rtl-la #rites .rt-t2 .rt-en, html.rtl-en #rites .rt-t2.rt-two .rt-la { display: none; }

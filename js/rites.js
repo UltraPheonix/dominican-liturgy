@@ -133,7 +133,7 @@
       if (t === 'N') return nm ? '<span class="rt-n">' + esc(nm) + '</span>' : pl ? (L === 'la' ? 'N. et N.' : 'N. and N.') : 'N.';
       return t.split('|')[i];
     });
-    return out.replace(/\[\+([^\]]*)\]/g, c.full && NEWR.test(c.t.file) ? '[$1]' : '$1').replace(/\*([^*]+)\*/g, '<b class="rb-inc">$1</b>').replace(/⁎/g, '*').replace(/Pa ✠ t/g, 'Pa✠t').replace(/✠/g, '<span class="rt-x">✠</span>');
+    return out.replace(/\[\+([^\]]*)\]/g, c.full && NEWR.test(c.t.file) ? '[$1]' : '$1').replace(/\*([^*]+)\*/g, '<b class="rb-inc">$1</b>').replace(/⁎/g, '*').replace(/((?:[Bb][eé]ne|[Cc]onse|Cru|F[ií]|Pa|[Pp]uri|[Ss]anct[ií])) ✠ (?=(?:d[ií]c|cr|cis|li|t[re]|f[ií]c))/g, '$1✠').replace(/✠/g, '<span class="rt-x">✠</span>');
   }
   function pg(src) { return src.replace(/ \(pdf [^)]*\)/, ''); }
   function shortPg(src) { return pg(src).replace(/^.*?, (vol\. 1, )?(?=pp?\. )/, ''); }
@@ -573,6 +573,11 @@
     if (keep) window.scrollTo(0, y); spy(); awake();
   }
   var tapped = false; try { tapped = !!localStorage.getItem('rtTap'); } catch (e) {}
+  // where the Cæremoniale of 1869 (caeremoniale.html) says how each rite is carried out: its section, and the numbers
+  var CAEREM = {general: ['a3-s7', 1859], dying: ['', 1862], anointing: ['a5-s3', 1913, 1924], viaticum: ['a5-s2', 1905, 1912], commendation: ['a5-s4', 1925, 1932], visit: ['a5-s1', 1902, 1904], burial: ['a6', 1937, 1971],
+    blessings: ['a4-s7', 1889, 1893], habit: ['a2-s4', 1790, 1797], profession: ['a2-s5', 1798, 1801], veil: ['a2-s6', 1802, 1807], magister: ['a2-s7', 1808, 1811], third: ['a2-s8', 1812, 1816], child: ['a2-s9', 1817, 1819],
+    rosary: ['a2-s10', 1820, 1823], confrat: ['a2-s10', 1820, 1823], benefits: ['a2-s11', 1824, 1830], convent: ['a2-s1', 1773, 1779], legate: ['a2-s2', 1780, 1785], prince: ['a2-s3', 1786, 1789], gencap: ['a3-s1', 1831, 1838],
+    master: ['a3-s4', 1839, 1843], prior: ['a3-s5', 1844, 1846], chapter: ['a3-s6', 1847, 1858], refectory: ['a4-s1', 1863, 1873], nuptial: ['a4-s5', 1886, 1887], rules: ['a4-s7', 1889, 1897], benediction: ['a1-s5', 1739, 1753]};
   function foot(t, r, E, c, many) {
     var f = el('footer', {class: 'rt-foot'}), w = el('details', {class: 'rt-fold rt-about'}), add = function (h) { w.appendChild(el('p', {html: h})); }, own = t.file === 'habit' || t.file === 'profession', cae = !!t.cae, veil = t.file === 'veiling', bles = t.file === 'blessings';
     var pp = bles ? '' : range([].concat.apply([], partsOf(t, S).filter(function (p) { return d.getElementById(t.id + '-' + p.id) || c.ids.indexOf(p.id) >= 0; }).map(function (p) { return p.lines; })));
@@ -598,7 +603,10 @@
     if (ORD.test(t.file) && !ELEC.test(t.id) && t.id !== 'benediction') add('<b>Chant.</b> The notes of the responsories and antiphons were read from the pages of these books, with their bars. The versicles and prayers have no notes on their pages: they are set here to the tones for versicles and prayers which the Processionary of 1913 prints on pp. 395–396 and 407–408.');
     if (t.id === 'confession') add(esc(r.intro)); if (E.note && t.id === 'confession') add(esc(E.note)); if (many) add(esc(r.sevnote));
     if (c.notes.length) { add('<b>Notes.</b>'); w.appendChild(el('ol', {}, c.notes.map(function (n) { return el('li', {text: n}); }))); }
-    f.appendChild(w); return f;
+    f.appendChild(w);
+    var x = CAEREM[t.id];
+    if (x) f.insertBefore(el('a', {class: 'rt-cae hide-print', href: 'caeremoniale.html#caer-' + (x[0] ? 'p4-c2-' + x[0] : x[1]), html: '<span><b>How it is carried out</b><small>Cæremoniale of 1869, ' + (x[2] ? 'nn. ' + x[1] + '–' + x[2] : 'n. ' + x[1]) + '</small></span>'}), w);
+    return f;
   }
 
   // the part being read, marked in the list of parts
