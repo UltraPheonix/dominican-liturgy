@@ -1500,3 +1500,10 @@
   }
   chips(); sync();
 })();
+
+// the light of the season over the painting (js/light.js), brought in when the page is drawn and still
+(function () {
+  if (/office\.html|emergency\.html/.test(location.pathname)) return;
+  function go() { setTimeout(function () { var s = document.createElement('script'); s.src = 'js/light.js'; document.body.appendChild(s); }, 900); }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();

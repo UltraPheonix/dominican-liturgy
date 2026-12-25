@@ -804,6 +804,18 @@
   var FIRST = null, turn = 0, ALL = ['penance', 'anointing', 'viaticum', 'commendation', 'burial', 'habit', 'profession', 'veiling', 'third', 'child', 'tertiaries', 'rosary', 'confrat', 'imelda', 'benefits', 'blessings', 'visit', 'chapter', 'gencap', 'excom', 'nuptial', 'magister', 'refectory', 'rules', 'convent', 'legate', 'prince', 'prelate', 'master', 'prior', 'benediction', 'penitential', 'litany', 'mane', 'vespere', 'salutatio', 'passio', 'confessio', 'communio', 'sancti', 'angustia', 'losapientia', 'losacramentum', 'locrux', 'lospiritus', 'loangeli', 'lodominicus', 'lothomas'];
   function load(F) { return Promise.all(F.map(function (f) { return DATA[f] ? null : get('data/rites/' + f + '.json').then(function (x) { DATA[f] = x; if (x.chant) OWN.push(x.chant); }); })).then(function (r) { if (SC) while (OWN.length) Object.assign(SC, OWN.pop()); return r; }); }
   function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  var was0 = null;   // the address before this one
+  function glide(show) {
+    var a = tapped0, now = location.hash, back = was0; tapped0 = null; was0 = now;
+    var calm = true; try { calm = localStorage.getItem('anim') === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    var c = box.querySelector('.rt-hero'); if (calm || back === null || !d.startViewTransition || !c || d.hidden) { show(); return; }
+    var from = a && a.isConnected ? a : c, r = from.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) { show(); return; }
+    from.style.viewTransitionName = 'cover'; var to = null;
+    var v = d.startViewTransition(function () { show(); window.scrollTo(0, 0); from.style.viewTransitionName = '';
+      to = !a && back ? [].filter.call(box.querySelectorAll('a.rt-tile, a.rt-cvf'), function (x) { return x.getAttribute('href') === back; })[0] : null; if (to) { var q = to.getBoundingClientRect(); if (q.top > innerHeight || q.bottom < 0) to = null; }
+      to = to || box.querySelector('.rt-hero'); if (to) to.style.viewTransitionName = 'cover'; });
+    v.finished.finally(function () { if (to) to.style.viewTransitionName = ''; });
+  }
   function go() {
     var h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
     var id = h.split('-')[0], sec = h.split('-')[1] || '';
@@ -821,12 +833,13 @@
       var q = sec && d.getElementById(id + '-' + sec); if (q) q.scrollIntoView();
     };
     if (!FIRST) FIRST = Promise.all([get('data/rites/need.json').then(function (x) { NEED = x; }).catch(function () {}), get('data/rites/names.json').then(function (x) { FORMS = x; }).catch(function () {}), get('data/rites/chant.json').then(function (x) { SC = x; while (OWN.length) Object.assign(SC, OWN.pop()); }).catch(function () {}), get('data/rites/psalms.json').then(function (x) { PS = x; })]);   // (without the names the Latin of a name is typed by hand)
-    if (!id) { ++turn; FIRST.catch(function () {}); show(); return; }   // the list of the rites needs none of these files
-    var me = ++turn; Promise.all([FIRST, load(id ? [t.file] : [])]).then(function () { if (me === turn) show(); }).catch(function (e) { FIRST = PS ? FIRST : null; fail(e); });
+    if (!id) { ++turn; FIRST.catch(function () {}); glide(show); return; }   // the list of the rites needs none of these files
+    var me = ++turn; Promise.all([FIRST, load(id ? [t.file] : [])]).then(function () { if (me === turn) glide(show); }).catch(function (e) { FIRST = PS ? FIRST : null; fail(e); });
   }
   box.addEventListener('click', function (e) {   // Latin alone: a tap on a line shows its English, as in the Office
     if (!H.classList.contains('rtl-la') || (e.target.closest && e.target.closest('button, a'))) return; var x = e.target.closest && e.target.closest('.rt-pair'); if (!x || String(window.getSelection())) return; x.classList.toggle('on'); if (!tapped) { tapped = true; try { localStorage.setItem('rtTap', '1'); } catch (e2) {} var tip = d.querySelector('.rt-tip'); if (tip) tip.remove(); }
   });
+  var tapped0 = null; box.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a.rt-tile, a.rt-cvf'); tapped0 = a || null; }, true);
   window.addEventListener('hashchange', go);
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) sheetOpen(false); });
   d.addEventListener('click', function (e) {   // a link to the place already in the address changes no hash

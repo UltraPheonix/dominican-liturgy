@@ -737,6 +737,13 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   // speed (5 Dec 2026): the next page is asked for as the finger touches a link (or the mouse rests on it), so that the
   // service worker, which the phone puts to sleep after a while, is awake and the page at hand when the curtain is down
   var rawFetch = window.fetch, warmed = {};
+  // the painting that is touched grows into the painting of the next page (Joseph, 25 Dec 2026: "even more beautiful with animations"); without one, the
+  // painting of this page turns into that of the next. The other half (pagereveal) stands in each page: tools/theme/covers.py.
+  var PICS = '.ph-wd, .ph-pray, .o-next, .rt-tile, .rt-cvf, .lbx-card, .ph-odp, .td-wd, .ph-book, .td-pic', touched = null;
+  window.addEventListener('pageswap', function (e) {
+    var v = e.viewTransition, t = v && (touched || (window.OPCov && OPCov())), r = t && t.getBoundingClientRect(); if (!t || r.bottom < 0 || r.top > innerHeight) return;
+    t.style.viewTransitionName = 'cover'; v.finished.finally(function () { t.style.viewTransitionName = ''; touched = null; });
+  });
   function warm(e) {
     if (!rawFetch || (e.type === 'pointerover' && e.pointerType !== 'mouse')) return;
     var l = ptLink(e.target); if (!l || l.u.pathname === location.pathname || /[?&](embed|print)=1/.test(l.u.search)) return;
@@ -760,6 +767,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     // the page glides over (style.css), and the next page is shown when it is built (its head holds its first paint, from
     // the mark left here). A thin line runs under the top bar if the next page is slow in coming. Elsewhere, the curtain.
     if (!same && VT) {
+      touched = a.matches(PICS) ? a : a.closest(PICS);
       try { sessionStorage.setItem('vt', '1'); } catch (er) {}
       setTimeout(function () { document.documentElement.classList.add('nav-wait'); }, 300);
       return;
@@ -1266,7 +1274,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       // a bar at the top, tap anywhere on it (Joseph, 3 Dec 2026: "Update banner"): a page left open, or the app on the home
       // screen, looks again for a new version whenever it comes back to the screen and every half hour
       var t = document.createElement('button'); t.type = 'button'; t.className = 'sw-toast hide-print'; t.setAttribute('role', 'status');
-      t.innerHTML = '<b>Updated</b> · tap to reload <span aria-hidden="true">↻</span>';
+      t.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v4.5h-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>New version</b><span>Reload</span>';
       t.addEventListener('click', function () { location.reload(); });
       document.body.appendChild(t);
       setTimeout(function () { t.classList.add('on'); }, 30);

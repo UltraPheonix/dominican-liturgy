@@ -41,7 +41,10 @@ for f, (k, w, n, s, col) in C.items():
 FIRST = ("<script>/* the first moment: tools/theme/covers.py */(function(){var h=document.documentElement,b=document.body,T={},n=new Date(),m=matchMedia('(max-width: 767px)').matches,t=b.classList.contains('pg-today');"
   "try{T=JSON.parse(localStorage.getItem('thDay')||'{}')}catch(e){}if(T.d!==[n.getFullYear(),n.getMonth()+1,n.getDate()].join('-'))T={h:T.h||'20',s:T.s||'34%'};h.style.setProperty('--th-h',T.h);h.style.setProperty('--th-s',T.s);"
   "if(T.a){var u=function(q){return'url(\"'+new URL('art/pd/'+q+'/'+T.a+'.webp',document.baseURI).href+'\")'};h.style.setProperty('--th-art',u(m&&!t?'thumb':'w'));h.style.setProperty('--th-pos',T.p);if(b.classList.contains('ph-index')&&!/[#&](d|key)=|#\\w/.test(location.hash))h.style.setProperty('--art',u('w'))}"
-  "h.classList.add('th-day');b.classList.add('th-day');if(t&&m)b.classList.add('ph-themed')})()</script>")
+  "h.classList.add('th-day');b.classList.add('th-day');if(t&&m)b.classList.add('ph-themed');"
+  # the painting that is touched grows into the painting of the next page (the other half: js/ui.js, pageswap; the look: shell.css, "Living light")
+  "window.OPCov=function(){var L=document.querySelectorAll('.cov:not(.cov-wait),.rt-hero,#mhead,.ph-ohero,.td-day'),i,r;for(i=0;i<L.length;i++){r=L[i].getBoundingClientRect();if(r.width>240&&r.height>120&&r.top<innerHeight*.5&&r.bottom>90)return L[i]}};"
+  "addEventListener('pagereveal',function(e){var v=e.viewTransition,c=v&&OPCov();if(c){c.style.viewTransitionName='cover';v.finished.finally(function(){c.style.viewTransitionName=''})}})})()</script>")
 PAGES = ['today', 'index', 'office', 'holyweek', 'rites', 'library', 'rubrics', 'breviary-rubrics', 'caeremoniale', 'psalms', 'prayers', 'processions', 'about', 'status', 'ordo', 'settings', 'emergency']
 for n in PAGES:
     p = os.path.join(R, n + '.html'); t = old = open(p, encoding='utf-8').read(); m = re.search(r'<body([^>]*)>(?:<script>/\* the first moment.*?</script>)?', t, re.S); a = m[1]
