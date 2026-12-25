@@ -4551,5 +4551,301 @@
 "book": "Nocturnale O.P. (Sandhofe 2004)",
 "page": "vet 20",
 "gabc": "(c3) Con(g)fi(h)té(i)bor(h) (::) Dó(g)mi(hi)no(i) ni(j)mis(i) in(hf) o(g)re(f) me(e)o.(e) (::)"
+},
+{
+"id": "Ni2a",
+"inc": "Ecce venit Rex: Occurámus óbviam Salvató",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 2",
+"gabc": "(c4) Ec(cdef)ce(f) (::) ve(defEDC)nit(de) Rex:(d)*(:) Oc(dfe)cu(f)rá(ixfhiHG)mus(hg) ób(gffe)vi(df)am(f) (,) Sal(f)va(f)tó(ghGF)ri(g) nos(gg)tro.(e) (::)",
+"inv": 1
+},
+{
+"id": "Ni2b",
+"inc": "Rex noster advéniet Christus: Quem Joánn",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 2",
+"gabc": "(f3) Rex(f) no(fhf)ster(ghihhfgf) (::) ad(h)vé(fhg)ni(hi)et(if) Chris(i)tus:(hfgf)*(:) Quem(h) Jo(ij)án(i)nes(g) præ(hg)di(hi)cá(ighGF)vit(hfghg) (;) A(e)gnum(fh) es(ghGF)se(hi) ven(kxihijkiji)tú(gihh)rum.(hg) (::)",
+"inv": 1
+},
+{
+"id": "Ni3a",
+"inc": "Surgite vigilémus, veníte adorémus: Quia",
+"op": "an",
+"mode": "1",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 3",
+"gabc": "(f3) Sur(ef)gi(f)te(fghfgffe) (::) vi(f)gi(hg)lé(hfgFEf)mus,(fe) (,) ve(ef)ní(fghf)te(fe) a(f)do(hg)ré(hiHG)mus:(g)*(:) Qui(i)a(ij) ne(kxjkij)scí(hg)tis(hi) ho(hGF)ram(fghfgffe) (;) quan(hg~)do(f) vé(fiih)ni(g)et(f) Dó(ghf)mi(e)nus.(f) (::)",
+"inv": 1
+},
+{
+"id": "Ni3b",
+"inc": "Ecce jam venit plenitúdo témporis, in qu",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 3",
+"gabc": "(f3) Ec(efgh)ce(h) (::) jam(hgh/GFE) ve(fg)nit(f) ple(fhg)ni(hi)tú(i)do(iji) tém(hg)po(fg)ris,(g) (;) in(hg) quo(hi) mi(hg)sit(fg) De(f)us(e) Fí(ghi)li(hg)um(fg) su(g)um(g) (,)(kx) na(fjk)tum(j) de(ih) Vír(ij)gi(iHG)ne,(g) (;) fa(ghi)ctum(hg) sub(fg) le(ff)ge:(e)*(:) Ve(ef)ní(hg)te(hi) ad(ihijIHG)o(fg)ré(g)mus.(g) (::)",
+"inv": 1
+},
+{
+"id": "Ni4a",
+"inc": "Verbum supérnum, pródiens A Patre olim é",
+"op": "hy",
+"mode": "1",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 4",
+"gabc": "(c4) Ver(e)bum(c) su(e)pér(g)num,(h) pró(i)di(h)ens(h) (,) A(g) Pa(h)tre(i) o(j)lim(iHG) éx(h)i(i)ens,(h) (;) Qui(h) na(h)tus(i) or(g)bi(eg) súb(f)ve(e)nis,(d) (,) Cur(e)su(c) de(e)clí(g)vi(h) tém(i)po(h)ris:(h) (::) 2. Il(e)lú(c)mi(e)na(g) nunc(h) péc(i)to(h)ra,(h) (,) Tu(g)óque(h) a(i)mo(j)re(iHG) cón(h)cre(i)ma;(h) (;) Au(h)dít(h)o(i) ut(g) præ(eg)có(f)ni(e)o(d) (,) Sint(e) pul(c)sa(e) tan(g)dem(h) lú(i)bri(h)ca.(h) (::) 3. Ju(e)déx(c)que(e) cum(g) post(h) á(i)de(h)ris(h) (,) Ri(g)má(h)ri(i) fac(j)ta(iHG) péc(h)to(i)ris(h) (;) Red(h)dens(h) vi(i)cem(g) pro(eg) áb(f)di(e)tis,(d) (,) Ju(e)stís(c)que(e) re(g)gnum(h) pro(i) bo(h)nis:(h) (::) 4. Non(e) de(c)mum(e) arc(g)té(h)mur(i) ma(h)lis(h) (,) Pro(g) qua(h)li(i)tá(j)te(iHG) crí(h)mi(i)nis,(h) (;) Sed(h) cum(h) be(i)á(g)tis(eg) cóm(f)po(e)tes(d) (,) Si(e)mus(c) pe(e)rén(g)nes(h) cǽ(i)li(h)bes.(h) (::) 5. Laus,(e) ho(c)nor,(e) vir(g)tus,(h) gló(i)ri(h)a(h) (,) De(g)o(h) Pa(i)tri(j) et(iHG) Fí(h)li(i)o,(h) (;) San(h)cto(h) si(i)mul(g) Pa(eg)rá(f)cli(e)to,(d) (,) In(e) sem(c)pi(e)tér(g)na(h) sǽ(i)cu(h)la.(h) (::) A(hih)men.(gh) (::)"
+},
+{
+"id": "Ni5a",
+"inc": "Veniet ecce Rex excélsus cum potestáte m",
+"op": "an",
+"mode": "1",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 5",
+"gabc": "(c4) Ve(f)ni(c)et(d) (::) ec(ixdhgh/i)ce(h) Rex(ghhg) ex(f)cél(ee)sus(d) (,) cum(d) po(e)te(f)stá(g)te(fe) ma(de)gna(ddc) (,) ad(d) sal(dd)ván(c)das(d) Gen(fg)tes,(ec) al(d)le(ef)lú(d)ja.(d) (::)"
+},
+{
+"id": "Ni5b",
+"inc": "Confortáte manus dissolútas: confortámin",
+"op": "an",
+"mode": "2",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 5",
+"gabc": "(f3) Con(f)for(f)tá(ff)te(e) (::) ma(f)nus(g) dis(h)so(gh)lú(f)tas:(f) (,) con(g)for(f)tá(e)mi(f)ni,(e) dí(h)ci(ij)te:(ji) (;) Ec(h)ce(hg) De(f)us(g) no(ff)ster(e) vé(h)ni(i)et,(h) et(g) sal(e)vá(f)bit(h) nos,(gf) (,) al(e)le(ef)lú(f)ja.(f) (::)"
+},
+{
+"id": "Ni5c",
+"inc": "Gaudéte omnes et lætámini: ecce quia vén",
+"op": "an",
+"mode": "3",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 5",
+"gabc": "(c4) Gau(g)dé(gj)te(h) om(h)nes(g) (::) et(g) læ(hj)tá(ji)mi(hi)ni:(i) (,) ec(i)ce(j) qui(k)a(ki) vé(kl)ni(kj)et(j) Dó(j)mi(ji)nus(hg) ul(h)ti(hi)ó(ij)nis,(i) (;) ad(ij)dú(k)cet(j) re(ji)tri(hg)bu(hi)ti(g)ó(ef)nem:(eed) (,) i(h)pse(h) vé(hi)ni(h)et(h) et(g) sal(f)vá(gh)bit(gf) nos.(e) (::)"
+},
+{
+"id": "Ni6a",
+"inc": "Gaude et lætáre, fília Jerúsalem: ecce R",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 6",
+"gabc": "(c4) Gau(e)de(dc) et(d) læ(fe)tá(de)re,(e) (::) fí(e)li(f)a(gh) Je(e)rú(eg)sa(fe)lem:(e) (,) ec(e)ce(g) Rex(h) tu(hi)us(h) vé(h)ni(g)et(gf~) ti(ghGE)bi:(e) (;) Si(f)on,(d) no(f)li(g) ti(h)mé(e)re,(e) (,) qui(f)a(fED) ci(e)to(f) vé(gh)ni(g)et(gf~) sa(gh)lus(gh) tu(e)a.(e) (::)"
+},
+{
+"id": "Ni6b",
+"inc": "Rex noster advéniet Christus, quem Joánn",
+"op": "an",
+"mode": "5",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 6",
+"gabc": "(c3) Rex(f) no(ff)ster(e) ad(f)vé(ed)ni(ef)et(f) Chris(hi)tus,(h) (::) quem(h) Jo(i)án(j)nes(i) præ(hg)di(hi)cá(ih/ih)vit(f) A(ij)gnum(hg~) es(fe)se(f) ven(ef)tú(d)rum.(d) (::)"
+},
+{
+"id": "Ni6c",
+"inc": "Ecce vénio cito, et merces mea mecum est",
+"op": "an",
+"mode": "6",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 6",
+"gabc": "(c4) Ec(f)ce(fg) vé(gf)ni(g)o(gh) ci(f)to,(f) (::) et(f) mer(g)ces(f) me(ixfhiHG)a(g) me(i)cum(hg) est,(f) di(g)cit(ghg) Dó(f)mi(f)nus:(f) (;) da(g)re(f) u(f)ni(f)cu(f)í(ixfhiHG)que(hg) se(d)cún(dc)dum(g) ó(gf)pe(g)ra(ghg) su(f)a.(f) (::)"
+},
+{
+"id": "Ni7a",
+"inc": "Gabriël Angelus locútus est Maríæ, dicen",
+"op": "an",
+"mode": "7",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 7",
+"gabc": "(c3) Ga(e)bri(e)ël(ei) An(hg~)ge(h)lus(i) (::) lo(i)cú(jk)tus(ji) est(i) Ma(hGF)rí(g)æ,(f) di(e)cens:(e) (;) A(e)ve,(ei) grá(i)ti(h)a(g) ple(hi)na;(i) (,) Dó(i)mi(j)nus(k) te(j)cum:(i) (;) be(i)ne(ij)díc(j)ta(i) tu(h) in(h)ter(h) mu(f)lí(h)e(gFE)res.(e) (::)"
+},
+{
+"id": "Ni7b",
+"inc": "María dixit: Putas qualis est ista salut",
+"op": "an",
+"mode": "8",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 7",
+"gabc": "(c3) Ma(efg)rí(g)a(fgf) di(e)xit:(e) (::) Pu(g)tas(h) qua(i)lis(j) est(i) is(i)ta(h) sa(f)lu(h)tá(g)ti(f)o,(efgfg/FE) (;) qui(e)a(f) con(g)tur(f)bá(g)ta(f) est(e) á(efg)ni(g)ma(fgf) me(e)a,(e) (,) et(EFgfe~) qui(e)a(f) pa(g)ri(f)tú(g)ra(f) sum(e) Re(f)gem,(e) (;) qui(g) claus(h)trum(i) vir(h)gi(i)ni(g)tá(h)tis(g) me(gFE)æ(e) non(efhf) vi(g)o(f)lá(e)bit?(e) (::)"
+},
+{
+"id": "Ni8a",
+"inc": "In advéntu summi Regis mundéntur corda h",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 8",
+"gabc": "(c4) In(c) ad(d)vén(cdef)tu(f) sum(f)mi(fg) Re(fgFDe)gis(e) (::) mun(dh~)dén(h)tur(hg~) cor(hih)da(gf) hó(ghg)mi(fd)num,(e) (;) ut(efgFE) di(de)gne(ddc) am(c)bu(de)lé(fe)mus(d) (,) in(dg~) oc(gf)cúr(gh)sum(gf) il(de)lí(e)us:(e) (;) qui(cdef)a(f) ec(f)ce(fg) vé(gf)ni(dc)et(c) et(d) non(fe~) tar(de)dá(e)bit.(e) (::)"
+},
+{
+"id": "Ni8b",
+"inc": "Præoccupémus fáciem Dómini: et inpsalmis",
+"op": "an",
+"mode": "7",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 8",
+"gabc": "(c3) Præ(e)oc(ehg)cu(h)pé(ihijij)mus(ji) (::) fá(i)ci(i)em(jlJI) Dó(h)mi(iji)ni:(hihhg)*(:) et(hg) in(hi)psal(ihijhhg)mis(fe) (,) ju(f)bi(hg)lé(hiHGF)mus(hfghGF) e(efgFEf)i.(fe) (::)",
+"inv": 1
+},
+{
+"id": "Ni8c",
+"inc": "Non sit vobis vanum mane súrgere ante lu",
+"op": "an",
+"mode": "7",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 8",
+"gabc": "(c3) Non(e) sit(e) vo(ehg)bis(h) va(ih/ji)num(i) (::) ma(i)ne(jkl) súr(k)ge(kj)re(ih) an(ji~)te(jkj) lu(ijkJIj)cem:(ji)*(:) Qui(i)a(g) pro(h)mí(ij)sit(i) Dó(hi)mi(ihghGFE)nus(efhefeed) (;) co(dfhi)ró(hiji)nam(hhg) vi(f)gi(fihhg)lán(e)ti(efe)bus.(e) (::)",
+"inv": 1
+},
+{
+"id": "Ni9a",
+"inc": "Quóniam Deus magnus Dóminus: Et Rex magn",
+"op": "an",
+"mode": "7",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 9",
+"gabc": "(c3) Quó(e)ni(ehg)am(h) (::) De(ihijij)us(ji) ma(i)gnus(ijkJI) Dó(h)mi(iji)nus:(gihhg)*(:) Et(hg) Rex(hi) ma(ihijhhg)gnus(fe) (;) su(f)per(hg) o(hiHGF)mnes(hfghGF) de(efgFEf)os.(fe) (::)",
+"inv": 1
+},
+{
+"id": "Ni9b",
+"inc": "Plorémus coram Dómino Deo nostro, Qui fe",
+"op": "an",
+"mode": "7",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 9",
+"gabc": "(c3) Plo(e)ré(efefdfhfge)mus(e) (::) co(d)ram(dfhi) Dó(hij)mi(hGF)no(fiHGFEed) De(dfhhikJI)o(ighiHGFghGF) no(efgFEf)stro,(fe)*(:) Qui(e) fe(e)cit(fe/fdfhfgffe~) nos.(e) (::)",
+"inv": 1
+},
+{
+"id": "Ni9c",
+"inc": "Populus Dómini, et oves páscuæ ejus, Ven",
+"op": "an",
+"mode": "7",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 9",
+"gabc": "(c3) Po(e)pu(efhgh)lus(hg) Dó(hiHG)mi(hijij)ni,(ji) (::) et(ijkl) o(ljkl)ves(kjkJIji) pás(i)cu(ij)æ(jh) e(ijiih~)jus,(hg)*(:) Ve(g)ní(g)te(fghffEDCdc) (,) ad(e)o(ei)ré(ihhGF)mus(hfghGF) Dó(e)mi(efgFEf)num.(fe) (::)",
+"inv": 1
+},
+{
+"id": "Ni10a",
+"inc": "Summi largítor prǽmii, Spes qui es única",
+"op": "hy",
+"mode": "2",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 10",
+"gabc": "(f3) Sum(e)mi(f) lar(fh)gí(e)tor(fh) prǽ(hg)mi(f)i,(g) (,) Spes(i) qui(i) es(g) ú(hg)ni(f)ca(gf) mun(e)di,(f) (;) Pre(e)ces(f) in(fi)tén(h)de(hg) ser(fg)vó(f)rum(e) (,) Ad(e) te(f) de(g)vó(hg)te(f) cla(gf)mánt(e)ium.(f) (::) 2. Nos(e)tra(f) te(fh) cons(e)ci(fh)én(hg)ti(f)a(g) (,) Gra(i)ve(i) of(g)fen(hg)dís(f)se(gf) mons(e)trat:(f) (;) Quam(e) e(f)mún(fi)des,(h) supl(hg)li(fg)cá(f)mus,(e) (,) Ab(e) óm(f)ni(g)bus(hg) pi(f)á(gf)cu(e)lis.(f) (::) 3. Si(e) ré(f)nu(fh)is,(e) quis(fh) trí(hg)bu(f)et?(g) (,) In(i)dúl(i)ge,(g) qui(hg)a(f) po(gf)tens(e) es:(f) (;) Te(e) cor(f)de(fi) ro(h)gá(hg)re(fg) mun(f)do(e) (,) Fac(e) nos,(f) pre(g)cá(hg)mur,(f) Dó(gf)mi(e)ne.(f) (::) 4. Er(e)go(f) nunc(fh) ac(e)cép(fh)ta(hg) nos(f)trum,(g) (,) Qui(i) sa(i)crás(g)ti(hg) je(f)jú(gf)ni(e)um(f) (;) Quo(e) mýs(f)ti(fi)ce(h) Pas(hg)chá(fg)li(f)a(e) (,) Ca(e)pi(f)á(g)mus(hg) sa(f)cra(gf)mén(e)ta.(f) (::) 5. Sum(e)ma(f) no(fh)bis(e) hoc(fh) cón(hg)fe(f)rat(g) (,) In(i) De(i)i(g)tá(hg)te(f) Trí(gf)ni(e)tas,(f) (;) In(e) qua(f) glo(fi)ri(h)á(hg)tur(fg) u(f)nus(e) (,) Per(e) cunc(f)ta(g) sǽ(hg)cu(f)la(gf) De(e)us.(f) (::) A(fgf)men.(ef) (::)"
+},
+{
+"id": "Ni11a",
+"inc": "Hodie, si vocem Dómini audiéritis, Nolít",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 11",
+"gabc": "(f3) Ho(efhgh)di(h)e,(h) (::) si(h) vo(h)cem(h) Dó(h)mi(h)ni(h) au(hg~)di(fhg)é(hi)ri(ihijij)tis,(ji)*(:) No(gh)lí(i)te(h) ob(hg)du(fe)rá(f)re(hfghiffe) cor(hhg~)da(h) ves(hi)tra.(g) (::)",
+"inv": 1
+},
+{
+"id": "Ni11b",
+"inc": "Ipsi vero non cognovérunt vias meas, qui",
+"op": "an",
+"mode": "4",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 11",
+"gabc": "(c4) Ip(d)si(dfd) ve(f)ro(egffded) (::) non(fe~) co(dfe)gno(f)vé(g)runt(gd) vi(g)as(f) me(ed)as,(ed)*(:) qui(f)bus(gh) ju(g)rá(g)vi(e) in(f) i(g)ra(f) me(ed)a,(fdefe) (;) si(c) in(df)tro(f)í(ef)bunt(f) in(f) ré(fED)qui(fg)em(ixgfghighg) me(egff)am.(fe) (::)",
+"inv": 1
+},
+{
+"id": "Ni12a",
+"inc": "Pange, lingua, gloriósi Prœlium certámin",
+"op": "hy",
+"mode": "1",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 12",
+"gabc": "(c2) Pan(exd)ge,(d) ling(e)ua,(c) glo(f)ri(f)ó(gi)si(i) (,) Prœ(ij)li(i)um(i) cer(h)tá(g)mi(i)nis,(hGF) (;) Et(exf) su(g)per(i) Cru(h)cis(g) trop(f)hǽ(g)um(f) (,) Dic(g) tri(h)úm(f)phum(e) nó(d)bi(g)lem:(gc) (;)(ex) Quá(f)li(f)ter(f) Re(d)démp(f)tor(g) or(g)bis(f) (,) Im(g)mo(h)lá(f)tus(gf) ví(ed)ce(c)rit.(d) (::)(ex) 2. De(d) pa(d)rén(e)tis(c) pro(f)to(f)plá(gi)sti(i) (,) Frau(ij)de(i) Fac(i)tor(h) cón(g)do(i)lens,(hGF) (;)(ex) Quan(f)do(g) po(i)mi(h) no(g)xi(f)á(g)lis(f) (,) Morsu(g) in(h) mor(f)tum(e) cór(d)ru(g)it(gc) (;)(ex) I(f)pse(f) li(f)gnum(d) tunc(f) no(g)tá(g)vit,(f) (,) Dam(g)na(h) ligni(f) ut(gf) sól(ed)ve(c)ret.(d) (::)(ex) 3. Hoc(d) o(d)pus(e) nos(c)træ(f) sa(f)lú(gi)tis(i) (,) Or(ij)do(i) de(i)po(h)pó(g)sce(i)rat;(hGF) (;)(ex) Mul(f)ti(g)fór(i)mis(h) pro(g)di(f)tó(g)ris(f) (,) Ars(g) ut(h) ar(f)tem(e) fál(d)le(g)ret,(gc) (;)(ex) Et(f) me(f)dé(f)lam(d) fer(f)ret(g) in(g)de,(f) (,) Hos(g)tis(h) un(f)de(gf) lǽ(ed)se(c)rat.(d) (::)(ex) 4. Quan(d)do(d) ve(e)nit(c) er(f)go(f) sa(gi)cri(i) (,) Ple(ij)ni(i)tú(i)do(h) tém(g)po(i)ris,(hGF) (;)(ex) Mis(f)sus(g) est(i) ab(h) ar(g)ce(f) Pa(g)tris(f) (,) Na(g)tus,(h) or(f)bis(e) Cón(d)di(g)tor;(gc) (;)(ex) Ac(f) de(f) ven(f)tre(d) vir(f)gi(g)ná(g)li(f) (,) Ca(g)ro(h) fac(f)tus(gf) pró(ed)di(c)it.(d) (::)(ex) 5. Va(d)git(d) in(e)fans(c) in(f)ter(f) ar(gi)cta(i) (,) Cón(ij)di(i)tus(i) præ(h)sé(g)pi(i)a:(hGF) (;)(ex) Mem(f)bra(g) pan(i)nis(h) in(g)vo(f)lú(g)ta(f) (,) Vir(g)go(h) Ma(f)ter(e) ál(d)li(g)gat:(gc) (;) Et(exf) ma(f)nus(f) pe(d)désque(f) et(g) cu(g)ra(f) (,) Stric(g)ta(h) cin(f)git(gf) fá(ed)sci(c)a.(d) (::)(ex) 6. Gló(d)ri(d)a(e) et(c) ho(f)nor(f) De(gi)o(i) (,) us(ij)que(i)quáque(i) al(h)tís(g)si(i)mo(hGF) (;) U(f)na(g) Pa(exi)tri,(h) Fi(g)li(f)ó(g)que;(f) (,) In(g)cly(h)to(f) Pa(e)rá(d)cli(g)to:(g) Cu(c) (;)i(f) la(f)us(f) est(d) et(exf) po(g)té(g)stas(f) (,) Per(g) æ(h)tér(f)na(gf) sǽ(ed)cu(c)la.(d) (::) A(ded)men.(cd) (::)",
+"doubt": [
+"row 16: Cu 26 pt away",
+"row 16: la 16 pt away"
+]
+},
+{
+"id": "Ni14a",
+"inc": "Allelúja, Surréxit Dóminus vere: Veníte ",
+"op": "an",
+"mode": "5",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 14",
+"gabc": "(c3) Al(df)le(h)lú(hhf~)ja,(hihjIHGhf) (::) Sur(f)ré(fg)xit(f) Dó(fg)mi(f)nus(f) ve(hgh)re:(gf)*(:) Ve(fh)ní(e)te(fh) a(h)do(g)ré(hg)mus,(f) (,) al(fhf~)le(edef)lú(feede)ja.(ed) (::)",
+"inv": 1
+},
+{
+"id": "Ni14b",
+"inc": "Auróra lucis rútilat, Cælum láudibus ínt",
+"op": "hy",
+"mode": "1",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 14",
+"gabc": "(c4) Au(d)ró(d)ra(df) lu(d)cis(c) rú(f)ti(g)lat,(h) (::) Cæ(hg)lum(j) láu(jk)di(j)bus(ji) ín(h)to(g)nat,(h) (:) Mun(d)dus(h) ex(hih)súl(g)tans(ge) jú(f)bi(ed)lat,(de) (;) Ge(c)mens(ed) in(g)fér(ghg)nus(fe) ú(d)lu(c)lat:(d) (::) 2. Cum(d) Rex(d) il(df)le(d) for(c)tís(f)si(g)mus,(h) (;) Mor(hg)tis(j) con(jk)frác(j)tis(ji) ví(h)ri(g)bus,(h) (:) Pe(d)de(h) con(hih)cúl(g)cans(ge) tár(f)ta(ed)ra,(de) (;) Sol(c)vit(ed) a(g) pœ(ghg)na(fe) mí(d)se(c)ros.(d) (::) 3. Il(d)le,(d) qui(df) clau(d)sus(c) lá(f)pi(g)de(h) (;) Cus(hg)tó(j)di(jk)tur(j) sub(ji) mí(h)li(g)te,(h) (:) Tri(d)úm(h)phans(hih) pom(g)pa(ge) nó(f)bi(ed)li(de) (;) Vic(c)tor(ed) sur(g)git(ghg) de(fe) fú(d)ne(c)re.(d) (::) 4. So(d)lú(d)tis(df) jam(d) ge(c)mí(f)ti(g)bus(h) (;) Et(hg) in(j)fér(jk)ni(j) do(ji)ló(h)ri(g)bus,(h) (:) Qui(d)a(h) sur(hih)ré(g)xit(ge) Dó(f)mi(ed)nus(de) (;) Res(c)plén(ed)dens(g) cla(ghg)mat(fe) An(d)ge(c)lus.(d) (::) 5. Tri(d)tes(d) e(df)rant(d) A(c)pós(f)to(g)li(h) (;) De(hg) ne(j)ce(jk) su(j)i(ji) Dó(h)mi(g)ni(h) (:) Quem(d) pœ(h)na(hih) mor(g)tis(ge) cru(f)dé(ed)li(de) (;) Ser(c)vi(ed) dam(g)ná(ghg)rant(fe) ím(d)pi(c)i.(d) (::) 6. Quǽ(d)su(d)mus,(df) Auc(d)tor(c) óm(f)ni(g)um,(h) (;) In(hg) hoc(j) Pas(jk)chá(j)li(ji) gáu(h)di(g)o,(h) (:) Ab(d) om(h)ni(hih) mor(g)tis(ge) ím(f)pe(ed)tu(de) (;) Tu(c)um(ed) de(g)fén(ghg)de(fe) pó(d)pu(c)lum.(d) (::) 7. Gló(d)ri(d)a(df) ti(d)bi,(c) Dó(f)mi(g)ne,(h) (;) Qui(hg) sur(j)re(jk)xísti(j) a(ji) mór(h)tu(g)is,(h) (:) Cum(d) Patre(h) et(hih) Sanc(g)to(ge) Spí(f)ri(ed)tu(de) (;) In(c) sem(ed)pit(g)ér(ghg)na(fe) sǽ(d)cu(c)la.(d) (::) A(efe)men.(de) (::)"
+},
+{
+"id": "Ni16a",
+"inc": "Allelúja, quem quæris, múlier? allelúja:",
+"op": "an",
+"mode": "5",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 16",
+"gabc": "(c3) Al(h)le(h)lú(ijiih~)ja,(hi) (::) quem(f) quæ(f)ris,(e) mú(f)li(e)er?(d) al(e)le(ef)lú(d)ja:(d) (;) vi(f)vén(f)tem(e) cum(d) mór(e)tu(e)is,(f) (,) al(h)le(h)lú(hihh)ja,(f) (,) al(f)le(gxegFEf)lú(d)ja.(d) (::)"
+},
+{
+"id": "Ni16b",
+"inc": "Allelúja, noli flere María, allelúja: re",
+"op": "an",
+"mode": "5",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 16",
+"gabc": "(c3) Al(h)le(h)lú(ijiih~)ja,(hi) (::) no(f)li(f) fle(f)re(e) Ma(f)rí(e)a,(d) al(e)le(ef)lú(d)ja:(d) (;) re(f)sur(f)ré(e)xit(d) Dó(e)mi(e)nus,(f) (,) al(h)le(h)lú(hihh)ja,(f) (,) al(f)le(gxegFEf)lú(d)ja.(d) (::)"
+},
+{
+"id": "Ni16c",
+"inc": "Allelúja, lapis revolútus est, allelúja:",
+"op": "an",
+"mode": "5",
+"src": "NOP",
+"book": "Invitatoria in Dominicis O.P. (Sandhofe 2003)",
+"page": "inv 16",
+"gabc": "(c3) Al(h)le(h)lú(ijiih~)ja,(hi) (::) la(f)pis(f) re(f)vo(e)lú(f)tus(e) est,(d) al(e)le(ef)lú(d)ja:(d) (;) ab(f) ó(f)sti(f)o(f) mo(e)nu(d)mén(e)ti,(f) (,) al(h)le(h)lú(hihh)ja,(f) (,) al(f)le(gxegFEf)lú(d)ja.(d) (::)"
 }
 ]

@@ -2,6 +2,7 @@
 """The Nocturnale O.P. of H. P. Sandhofe (typeset PDFs on Joseph's Drive: Adventus, Cantus Communium, Cantus Novi, Cantus Veteres)
 read straight from its chant fonts: no OCR, the notes are the glyphs of "Gregorianik1-5".
   python3 noct.py DIR            DIR holds adv.pdf comm.pdf nov.pdf vet.pdf -> DIR/pieces.json
+  (inv.pdf: his Invitatoria in Dominicis, O.P., 2003, also on Joseph's Drive, read on 25 Dec 2026; the books that are not in DIR are passed over)
 Each glyph is read by its outline: the staff lines lie at y = 0, 185, 370, 554 (gabc d f h j), one step = 92.3.
 The custos at the end of each staff must be the first note of the next one: that checks the reading (count printed)."""
 import pymupdf as fitz, sys, os, io, re, json, collections, logging
@@ -309,7 +310,8 @@ def gabc(p):
     return re.sub(r' +', ' ', out).strip(), doubt
 if __name__ == '__main__':
     D = sys.argv[1]; A = []
-    for b in ('comm', 'adv', 'nov', 'vet'):
+    for b in ('comm', 'adv', 'nov', 'vet', 'inv'):
+        if not os.path.exists('%s/%s.pdf' % (D, b)): continue
         P, chk = pieces('%s/%s.pdf' % (D, b), b); print(b, len(P), 'pieces; custos', chk)
         for p in P:
             try: g, d = gabc(p)
