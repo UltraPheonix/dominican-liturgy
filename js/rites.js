@@ -173,7 +173,8 @@
 
   var MARK = {V: '℣.', A: '℟.'}, CLS = {R: 'rt-rub', V: 'rt-v', A: 'rt-a', P: 'rt-pr', O: 'rt-o', F: 'rt-f', T: 'rt-t', H: 'rt-h', H2: 'rt-h2'};
   // the site's own remarks on a line: a small number in the text; a tap shows the remark under the line, and all of them stand in "About this text"
-  function noteOf(c, l) {
+  function noteOf(c, l) { if (c.redo) return l._n || 0; return (l._n = noteNo(c, l)); }
+  function noteNo(c, l) {
     var f = form(c.t, c.o), t = [l.fix, l.note, f % 2 && c.t.file === 'anointing' ? l.notef : ''].filter(Boolean).join(' '); if (!t) return 0;
     c.notes.push((c.full || c.print || l.k === 'R' ? '' : '“' + l.la.replace(/\[\[.*?\]\]|[\[\]+*⁎]|\{[^}]*\}/g, '').split(' ').slice(0, 4).join(' ').replace(/[,;:.]$/, '') + ' …”: ') + t); return c.full || c.print ? c.notes.length : 0;   // (to use the rite nothing but the words and the rubrics: the notes stand in "About this text")
   }
@@ -196,12 +197,25 @@
   }
   function line(c, l) {
     var n = noteOf(c, l), sg = sung(c, l), b = el('div', {class: 'rt-l ' + CLS[l.k] + (l.ve ? ' rt-vs' : '') + (l.la === 'Amen.' ? ' rt-amen' : '') + (sg ? ' rt-gl' + (SC[l.g.split('.')[0]].plain && /^(Orémus|Amen)\.$/.test(l.la) ? ' rt-gs' : '') : ''), html: sg ? score(c, l, n) : pair(c, l, n)});
+    if (c.tap && l._r && l.g && !c.print) { if (l._f && !c.redo) RUN[l._r] = []; RUN[l._r].push([l, b]); if (l._f && has(c, l)) b.insertBefore(noteBtns(c, l), b.firstChild); }
     if (sg && !c.print) want(b); if (l.s && SC && !c.print && c.L !== 'en') b.appendChild(offer(l.s)); return under(c, n, to(c, l, b));
   }
   // ---- the chant (tools/rites/chant.py). Where the book has something sung, its notes stand in place of the Latin; where it has an antiphon said by the priest, and the Order's books have a melody for it, the notes are folded below
   var SC = null, PRE = {}, LIBS = null, OWN = [];   // OWN: the notes that came with a rite's own file (the Little Offices), put with the others as soon as those are there
-  function all_(c) { return c.all || c.o.hyv === 'all' || !LO.test(c.t.id); }   // (of a hymn of the Little Offices the first strophe has notes, or, as one chooses, every one)
-  function sung(c, l) { return !!(l.g && SC && SC[l.g.split('.')[0]] && !(l.hy === 2 && !all_(c)) && c.L !== 'en' && c.o.chant !== 'no' && (!c.print || PRE[gk(c, l)])); }
+  var NT = {}, RUN = {};   // the daily prayers and the Little Offices: words, and a tap beside a hymn or an antiphon shows its notes (1), and every verse of a hymn (2); RUN: the lines of each piece on the page
+  function has(c, l) { return !!(l.g && SC && SC[l.g.split('.')[0]] && c.L !== 'en'); }
+  function sung(c, l) { return has(c, l) && !(c.print && !PRE[gk(c, l)]) && (c.tap ? (NT[l._r] || 0) >= (l.hy === 2 ? 2 : 1) : c.o.chant !== 'no'); }
+  function pieces(c, p, ls) {   // which lines are one piece of chant: a hymn, an antiphon, a responsory with its verse
+    c.tap = LO.test(c.t.id) && !c.all; if (!c.tap) return; var at = '', n = 0, f = null;
+    ls.forEach(function (l) { var b = l.g ? l.g.split('.')[0] : ''; if (b && (b !== at || l.hy === 1)) { f = l; l._f = 1; l._m = 0; l._r = c.t.id + '.' + p.id + '.' + (++n); } else if (b) { l._f = 0; l._r = f._r; } if (b && l.hy === 2) f._m = 1; at = b; });
+  }
+  function noteBtns(c, l) {
+    var lv = NT[l._r] || 0, one = function (id, name, on, to) {
+      var x = el('button', {type: 'button', class: 'rt-ntb', 'data-n': id, 'aria-pressed': on ? 'true' : 'false', html: (id === 'n' ? '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>' : '') + '<span>' + name + '</span>'});
+      x.addEventListener('click', function (e) { e.stopPropagation(); NT[l._r] = to; var o = RUN[l._r] || []; RUN[l._r] = []; c.redo = 1; o.forEach(function (q) { q[1].replaceWith(line(c, q[0])); }); c.redo = 0; var g = RUN[l._r][0] && RUN[l._r][0][1].querySelector('[data-n="' + id + '"]'); if (g) g.focus({preventScroll: true}); }); return x;
+    };
+    return el('div', {class: 'rt-nt hide-print', lang: 'en'}, [lv && l._m ? one('v', 'Every verse', lv === 2, lv === 2 ? 1 : 2) : null, one('n', 'Notes', lv > 0, lv ? 0 : 1)].filter(Boolean));
+  }
   function gk(c, l) { var q = l.g.split('.'); return SC[q[0]] && /\{/.test(SC[q[0]].v[+(q[1] || 0)]) ? l.g + '@' + form(c.t, c.o) : l.g; }   // (a score with a word that changes with the person: {tó|trí|...})
   function score(c, l, n) {
     return '<div class="rt-pair rt-sung"><div class="rt-la" lang="la"><div class="chant rt-score" data-g="' + gk(c, l) + '">' + (c.print ? PRE[gk(c, l)] : '') + '</div><p class="rt-words">' + txt(c, l.la, 'la') + '</p>' + (n ? '<p class="rt-gn">' + fn(c, n) + '</p>' : '') + '</div><p class="rt-en" lang="en">' + txt(c, l.en, 'en') + fn(c, n) + '</p></div>';
@@ -289,7 +303,7 @@
     return out;
   }
   function section(c, p, extra) {
-    var own = linesOf(c, p); if (!own.length) return null;
+    var own = linesOf(c, p); if (!own.length) return null; pieces(c, p, own);
     c.more = null; var ls = (extra || []).concat(own), glo = ls.filter(function (l) { return l.gloria; })[0], body = el('div', {class: 'rt-body'}), box = null, at = '';
     ls.forEach(function (l) {
       if (l.gloria) return;
@@ -380,6 +394,9 @@
     if (bl === 'prel' && S.whom !== 'prior') add(row('way', 'He is', [['come', 'Coming'], ['go', 'Leaving']]));
     return both;
   }
+  // what the settings of a rite ask at once (of a rite that is not named here: everything); the rest stands under "More options"
+  var moreO = false, MAIN = {confession: 'pen form', general: 'occ grp', tertiaries: 'tdo sex', excom: 'sex auth', penitential: 'pday', litany: 'lmin', benediction: 'tan ants benaf', visit: 'sex num', viaticum: 'sex num via', anointing: 'sex num unct comm death', dying: 'sex num time',
+    commendation: 'dyp sex agon', burial: 'dead sex dig', habit: 'nov lay', profession: 'prof term', third: 'act sex num pub', child: 'on sex', chapter: 'cap obit', refectory: 'meal tri pas', rosary: 'rdo rbl', confrat: 'con', benefits: 'sex num pers', convent: 'cant'};
   function settings(t, r) {
     S.who = S.num === 'more' ? (S.sex === 'f' ? 'ff' : 'mm') : S.sex;   // friar or sister, one or several: which of the four forms of the words
     var b = el('div', {class: 'rt-rows'}), add = function (x) { b.appendChild(x); }, f = S.sex === 'f';
@@ -437,7 +454,7 @@
       add(row('sex', S.num === 'more' ? 'They are' : 'The one received is', S.num === 'more' ? [['m', 'Men, or both'], ['f', 'Women only']] : [['m', 'A man'], ['f', 'A woman']])); add(row('num', 'How many', ONE)); add(row('pers', 'Rank', [['com', 'Of no special rank'], ['subl', 'Of high rank'], ['high', 'A Bishop, Cardinal, King or the like']]));
     } else if (t.id === 'imelda') {
     } else if (PEN.test(t.id)) {
-      if (LO.test(t.id)) { add(row('chant', /^lo/.test(t.id) ? 'Antiphons, responsories and hymns' : 'Antiphons and hymns', [['yes', 'With notes'], ['no', 'Words only']])); if (S.chant !== 'no') add(row('hyv', 'Notes of the hymns', [['first', 'First verse'], ['all', 'Every verse']])); } else if (/^(penitential|litany)$/.test(t.id)) settle(t); if (/^(penitential|litany)$/.test(t.id) && (t.id === 'litany' || S.pday !== 'priv')) add(row('chant', t.id === 'litany' ? 'The Litany' : 'The prayer and the absolution', [['yes', 'With notes'], ['no', 'Words only']]));
+      if (/^(penitential|litany)$/.test(t.id)) settle(t); if (/^(penitential|litany)$/.test(t.id) && (t.id === 'litany' || S.pday !== 'priv')) add(row('chant', t.id === 'litany' ? 'The Litany' : 'The prayer and the absolution', [['yes', 'With notes'], ['no', 'Words only']]));
     } else if (ORD.test(t.id)) {
       if (t.id === 'benediction') { add(row('tan', 'Tantum ergo', [['1', 'Dominican, mode iii'], ['2', 'Dominican, mode vi'], ['3', 'Dominican, mode v'], ['4', 'Mode i'], ['5', 'Mode ii'], ['6', 'Mode iv']])); add(row('alle', 'Easter time, or the Octave of Corpus Christi', NY)); }
       if (t.id === 'legate') add(row('gives', 'The Legate gives the blessing', NY));
@@ -475,15 +492,19 @@
       if (t.id === 'dying' ? S.time === 'whole' : S.death === 'yes') add(names('N', 'Name of the sick person', 'Latin', f ? 'English: Catherine' : 'English: Thomas'));
     }
     settle(t); rowsOf(t).forEach(function (q) { if (fits(S, q[3])) { var x = q[4] === 'many' ? many(q[0], q[1], q[2]) : row(q[0], q[1], q[2]), h = t.id === 'blessings' && b.querySelector('hr'); if (h) b.insertBefore(x, h); else b.appendChild(x); } });
-    if (b.childNodes.length && (t.id !== 'blessings' || !b.querySelector('hr'))) b.appendChild(el('hr'));
     if (ers) add(row(ELEC.test(t.id) ? 'bke' : 'era', t.bk || (ELEC.test(t.id) ? 'Book of' : NEWR.test(t.file) ? 'The book' : t.file === 'penance' || t.file === 'blessings' ? 'Breviary of' : 'Processionarium of'), Object.keys(r.editions).map(function (k) { return [r.editions[k].era, r.editions[k].label]; })));
     add(row('rub', 'Rubrics', [['short', 'Short'], ['full', 'In full']]));
-    var ls = window.OPPageLang && OPPageLang.seg('ritesLang', 'Language of the rite', function (v) { setLang(v); });
-    if (ls) add(el('div', {class: 'rt-row'}, [el('span', {class: 'rt-k', 'aria-hidden': 'true', text: 'Language'}), ls]));
-    // in order: the case, the switches, and after the line how the page shows it (the notes, the book, the rubrics, the language)
-    var hr = b.querySelector('hr'), sws = b.querySelectorAll('.rt-swr'), ch = b.querySelector('[data-c="chant"]');
-    if (hr && sws.length) { var sg = el('div', {class: 'rt-sws'}); Array.prototype.forEach.call(sws, function (x) { sg.appendChild(x); }); b.insertBefore(sg, hr); }
-    if (hr && ch) b.insertBefore(ch.closest('.rt-row'), hr.nextSibling); if (hr && hr === b.firstChild) hr.remove();
+    // in order: the case (who, how many, which form), the language, and folded away what is seldom changed: the rare cases, the notes, the book, the rubrics
+    var ls = !(t.id === 'rules' && S.rub !== 'full') && window.OPPageLang && OPPageLang.seg('ritesLang', 'Language of the rite', function (v) { setLang(v); }), M = MAIN[t.id], rare = [], put = function (w, A) { var sg = el('div', {class: 'rt-sws'}); A.forEach(function (x) { if (x.classList.contains('rt-swr')) sg.appendChild(x); else w.appendChild(x); }); if (sg.firstChild) w.appendChild(sg); }, top = [], chg = [];
+    Array.prototype.slice.call(b.childNodes).forEach(function (x) {
+      b.removeChild(x); if (x.tagName === 'HR') return; var g = x.querySelector('[data-c]'), k = g ? g.getAttribute('data-c') : '';
+      if (/^(rub|era|bke|chant)$/.test(k) && t.id !== 'rules' || (k && (t.id === 'blessings' ? /^(hora|mors)$/.test(k) : M && (' ' + M + ' ').indexOf(' ' + k + ' ') < 0))) { rare.push(x); var on = g.classList.contains('rt-sw') ? (S[k] === 'yes' ? {textContent: x.querySelector('.rt-k').textContent} : null) : g.querySelector('.on'); if (on && (/^(era|bke)$/.test(k) ? S[k] !== 'new' : on !== g.firstChild)) chg.push(k === 'rub' ? 'rubrics in full' : k === 'era' || k === 'bke' ? 'the book of ' + on.textContent.replace(/^.*?(\d{4})$/, '$1') : on.textContent.charAt(0).toLowerCase() + on.textContent.slice(1)); }
+      else top.push(x);
+    });
+    put(b, top); if (top.length) b.appendChild(el('hr'));
+    if (ls) b.appendChild(el('div', {class: 'rt-row'}, [el('span', {class: 'rt-k', 'aria-hidden': 'true', text: 'Language'}), ls]));
+    var say = chg.join(', '), mo = el('details', {class: 'rt-moreo'}, [el('summary', {html: '<span>More options' + (say ? '<small>' + esc(say.charAt(0).toUpperCase() + say.slice(1)) + '</small>' : '') + '</span>'})]); mo.open = moreO; mo.addEventListener('toggle', function () { moreO = mo.open; });
+    var com = rare.filter(function (x) { return x.querySelector('[data-c="chant"],[data-c="era"],[data-c="bke"],[data-c="rub"]'); }); put(mo, rare.filter(function (x) { return com.indexOf(x) < 0; })); com.sort(function (x, y) { return (x.querySelector('[data-c="chant"]') ? 0 : 1) - (y.querySelector('[data-c="chant"]') ? 0 : 1); }); put(mo, com); if (rare.length) b.appendChild(mo);
     return b;
   }
   function printBtn(small) {
@@ -635,15 +656,16 @@
   // what is set now, said on the button that changes it
   var SAY = {hyv: {first: '', all: 'every verse of the hymns'}, pday: {priv: '', cin: 'Ash Wednesday', cena: 'Maundy Thursday'}, lmin: {priest: '', other: 'led by one who is no priest'}, ants: {}, benaf: {five: '', six: 'then Psalm 116', cor: 'then Cor Jesu', parce: 'then Parce Dómine', td: 'then the Te Deum', none: ''}, cib: {mon: '', cib: 'with the ciborium'}, altr: {yes: 'from another altar', no: ''}, spk: {yes: '', no: 'too weak to speak'}, cprel: {yes: 'the Prelate', no: ''}, wayps: {mis: '', gra: 'with the Gradual Psalms'}, exco: {yes: 'and from an excommunication', no: ''},
     mag: {yes: 'Master of the Order', no: ''}, brk: {yes: '', no: ''}, nxt: {yes: 'kept until the next day', no: ''}, clem: {yes: 'with Clementíssime', no: ''}, sepr: {all: '', a: '', b: '', c: '', d: ''}, depr: {yes: '', no: ''}, crea: {yes: '', no: ''}, far: {yes: '', no: ''}, ppm: {no: '', all: '', week: '', ann: ''}, mnow: {yes: 'with Mass at once', no: ''}, cfs: {yes: '', no: ''}, jfac: {pap: '', oth: ''}, elk: {sol: '', cap: 'at a Chapter'}, mdig: {priest: '', bishop: ''}, rbl: {yes: '', no: ''}, mas: {yes: '', no: 'the Order has no Master'}, chin: {'in': '', out: 'outside the choir'}, cas: {lib: '', ini: 'from table', din: 'after dinner', cen: 'after supper', mis: 'from the choir'}, agon: {no: '', yes: 'the agony goes on', stay: 'death does not come yet'}, cant: {salve: 'Salve Regína', ave: 'Ave Regína'},
-    auth: {pap: 'by the Pope’s authority', epi: 'by a Bishop’s authority', sup: 'by a Superior’s authority'}, exf: {whole: '', short: 'the shorter words'}, decl: {no: '', yes: 'declared by a judge'}, sevs: {yes: 'several sentences', no: ''}, tit: {vos: '', nob: '', exc: '', pat: ''}, fav: {com: '', big: 'a greater favour', max: 'the greatest favour'}, lead: {priest: '', other: 'led by a friar who is no priest'}, sts: {one: '', more: ''}, pest: {mus: 'Against mice', loc: 'Against locusts', bru: 'Against grasshoppers', ver: 'Against worms'}, hora: {no: '', yes: ''}, mors: {no: '', yes: 'the signal for a dying friar is heard'}, stm: {no: '', yes: 'the storm goes on'}, tan: {1: ''}, alle: {yes: 'with Alleluia', no: ''}, cap: {culp: 'Chapter of faults', plain: 'Pretiosa alone', serm: 'a sermon to the friars', sols: 'solemn, before outsiders'}, lec: {con: 'Constitutions', gos: 'Gospel'}, obit: {no: ''}, elec: {prov: '', prior: ''}, pres: {yes: 'the Master is present', no: 'the Master is not present'},
+    auth: {pap: 'by the Pope', epi: 'by a Bishop', sup: 'by a Superior'}, exf: {whole: '', short: 'the shorter words'}, decl: {no: '', yes: 'declared by a judge'}, sevs: {yes: 'several sentences', no: ''}, tit: {vos: '', nob: '', exc: '', pat: ''}, fav: {com: '', big: 'a greater favour', max: 'the greatest favour'}, lead: {priest: '', other: 'led by a friar who is no priest'}, sts: {one: '', more: ''}, pest: {mus: 'Against mice', loc: 'Against locusts', bru: 'Against grasshoppers', ver: 'Against worms'}, hora: {no: '', yes: ''}, mors: {no: '', yes: 'the signal for a dying friar is heard'}, stm: {no: '', yes: 'the storm goes on'}, tan: {1: ''}, alle: {yes: 'with Alleluia', no: ''}, cap: {culp: 'Chapter of faults', plain: 'Pretiosa alone', serm: 'a sermon to the friars', sols: 'solemn, before outsiders'}, lec: {con: 'Constitutions', gos: 'Gospel'}, obit: {no: ''}, elec: {prov: '', prior: ''}, pres: {yes: 'the Master is present', no: 'the Master is not present'},
     vis: {whole: '', vin: 'the shorter prayer of St Vincent'}, gos: {joa: 'Gospel of St John', mar: 'Gospel of St Mark'}, meal: {coll: 'Collation'}, pas: {yes: 'in the time of Easter', no: ''},
-    thing: {one: 'one', more: 'several'}, rosf: {long: 'longer form', short: 'shorter form'}, num: {one: 'one', more: 'several'}, unct: {all: 'all six places', one: 'one anointing'}, comm: {yes: 'with Holy Communion', no: ''}, death: {yes: 'with the blessing of the dying', no: ''}, priest: {yes: 'a priest', no: ''},
+    thing: {one: '', more: 'several'}, rosf: {long: 'longer form', short: 'shorter form'}, num: {one: '', more: 'several'}, term: {three: '', age: 'until the age of 21'}, unct: {all: '', one: 'one anointing'}, comm: {yes: 'with Holy Communion', no: ''}, death: {yes: 'with the blessing of the dying', no: ''}, priest: {yes: 'a priest', no: ''},
     pen: {cleric: 'A cleric', lay: 'A layman', woman: 'A woman'}, nov: {one: 'One novice', more: 'Several novices'}, lay: {no: 'for the choir', yes: 'as a lay brother'}, prof: {temp: 'Temporary vows', sol: 'Solemn vows'}, rec: {prior: 'received by the Prior', sub: 'received by the Subprior'}, vir: {yes: 'For a virgin', no: 'For one who is not a virgin'},
     dead: {rel: '', ext: 'One from outside', extf: 'One from outside, as the friars are', chi: 'A child'}, dig: {no: '', priest: 'a priest', bishop: 'a bishop'}, recv: {nave: '', choir: '', noproc: ''}, pra: {a: '', b: '', c: ''}, fill: {no: '', yes: ''}, conf: {yes: '', no: ''}, aft: {d: '', ann: '', anns: ''}, via: {viat: 'as Viaticum', ord: 'not as Viaticum'}, dyp: {rel: '', sec: 'A lay person'}, prot: {yes: '', no: 'without the Protestations'},
     inf: {one: 'One infant', more: 'Several infants'}, terti: {one: 'For one, after absolution', many: 'For several together'}, wear: {m: 'For a man', f: 'For a woman'}, mensa: {yes: 'with “et in mensa”', no: ''}, act: {hab: '', prof: '', both: ''}, give: {scap: 'with the scapular', cinct: 'with the girdle'}, pub: {yes: '', no: 'privately'}, dele: {yes: 'by a delegate', no: ''}, on: {yes: '', no: ''}, tdo: {many: 'Several together', one: 'One, in the confessional', papal: ''}, rdo: {recv: '', erect: ''}, ere: {op: 'by a friar', sac: 'by another priest'}, con: {name: '', sacr: '', mil: '', oth: ''}, pers: {com: '', subl: 'of high rank', high: 'A Bishop, King or the like'}, rel: {relic: 'With a relic', image: 'With an image'}, gives: {yes: 'The Legate gives the blessing', no: ''}, pvis: {yes: 'With the visitation of the parish', no: ''}};
   function now(set) {
-    var a = []; Array.prototype.forEach.call(set.querySelectorAll('.rt-row [data-c]'), function (g) { if (/^(era|bke|rub)$/.test(g.getAttribute('data-c'))) return; var on = g.classList.contains('rt-sw') ? {textContent: g.getAttribute('aria-checked') === 'true' ? 'Yes' : 'No'} : g.querySelector('.on'); if (!on) return; var id = g.getAttribute('data-c'), v = SAY[id] && S[id] in SAY[id] ? SAY[id][S[id]] : /^(Yes|No)$/.test(on.textContent) ? '' : on.textContent; a.push(v); });
-    a = a.filter(Boolean).map(function (x, i) { return i ? x.replace(/^(In|For|With|The|A|An|All|Common|Shorter|Great|Before|Three|Until|Of|Our|Death|No|Supper|Dinner) /, function (m) { return m === 'Our ' ? m : m.toLowerCase(); }) : x.charAt(0).toUpperCase() + x.slice(1); });
+    var a = []; Array.prototype.forEach.call(set.querySelectorAll('.rt-row [data-c]'), function (g) { if (g.closest('.rt-moreo') || /^(era|bke|rub|chant)$/.test(g.getAttribute('data-c'))) return;   // (what is folded away says itself beside "More options")
+      var on = g.classList.contains('rt-sw') ? {textContent: g.getAttribute('aria-checked') === 'true' ? 'Yes' : 'No'} : g.querySelector('.on'); if (!on) return; var id = g.getAttribute('data-c'), v = SAY[id] && S[id] in SAY[id] ? SAY[id][S[id]] : /^(Yes|No)$/.test(on.textContent) ? '' : on.textContent; a.push(v); });
+    a = a.filter(Boolean).map(function (x, i) { return i ? x.replace(/^(In|For|With|Brothers|Sisters|Men|Women|The|A|An|All|Common|Shorter|Great|Before|Three|Until|Of|Our|Death|No|Supper|Dinner) /, function (m) { return m === 'Our ' ? m : m.toLowerCase(); }) : x.charAt(0).toUpperCase() + x.slice(1); });
     return a.slice(0, 4).join(', ');
   }
   function needs(t, p) {
@@ -754,8 +776,8 @@
     dl.appendChild(el('div', {class: 'rt-dbtn'}, [no, go]));
     var shut = function () { if (dl.close) dl.close(); dl.remove(); };
     no.addEventListener('click', shut); dl.addEventListener('cancel', function (e) { e.preventDefault(); shut(); }); dl.addEventListener('click', function (e) { if (e.target === dl) shut(); });
-    go.disabled = true; var ready = function () { go.disabled = false; }; predraw(false).then(ready);
-    dl.addEventListener('change', function (e) { if (e.target.name === 'w' && e.target.value === 'all') { go.disabled = true; predraw(true).then(ready); } });
+    var turn = 0, make = function (all) { var k = ++turn; go.disabled = true; predraw(all).then(function () { if (k === turn) go.disabled = false; }); }; make(false);   // (the button waits for the notes of what is chosen last)
+    dl.addEventListener('change', function (e) { if (e.target.name === 'w') make(e.target.value === 'all'); });
     if (ALL.some(function (f) { return !DATA[f]; })) { var al = dl.querySelector('[value=all]'); al.disabled = true; load(ALL).then(function () { al.disabled = false; }).catch(function () {}); }   // (the pages must be ready in the tap itself)
     go.addEventListener('click', function () { var w = dl.querySelector('[name=w]:checked').value, l = dl.querySelector('[name=l]:checked').value; shut(); print(w === 'one' ? '' : w, l); });
     d.body.appendChild(dl); if (dl.showModal) dl.showModal(); else dl.setAttribute('open', '');

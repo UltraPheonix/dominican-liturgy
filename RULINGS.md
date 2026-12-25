@@ -229,3 +229,8 @@
 - 17:51 "Do you have chant books for the 1962 stuff as well?", 17:57 "Can you check my drive for one": none found; the melodies of 1933-1949 serve where the words are the same.
 - The 1962 Office follows the Breviary of 1962 and its rubrics of 1960, never those of 1909 or 1924.
 - Points where the book of 1962 had to be weighed (no new ruling of Joseph): the Te Deum from Septuagesima to Lent. Page 220 of the pars prior says it is left out until Easter "exceptis festis I et II classis"; the General rubrics (nn. 153 a, 221 c, e) give it to every feast and to our Lady on Saturday. The general numbers are followed. On 25 January there is no memory of S. Peter (p. 891). A memory stands at Lauds only.
+
+## 25 Dec 2026, 21:02-21:13 (Joseph): the Little Office and the options of the rites
+- 21:02 "Can you check the little office of Mary, and make sure it follows the rubrics and everything".
+- 21:07 "Also, there are a lot of options, like in morning prayer, for like chant and stuff that aren't necessary. Please do a quality control over all the rights. Pause the 1962 for just a second." So: a prayer said every day asks for its language only; its notes open by a tap beside the piece; in every other rite the settings show who, how many and which form, and all the rest stands under "More options". Nothing of the books is left out by this.
+- 21:13 "please worry about the little office and stuff, and do some serious QC while my laptop reads stuff" (the laptop read the Breviary of 1962 twice: half pages and columns).

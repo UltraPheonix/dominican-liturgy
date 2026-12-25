@@ -216,6 +216,21 @@ def key(a): return re.sub(r'[^a-z]', '', fold(re.sub(r'<[^>]*>', '', re.sub(r'<r
 def resign(la, en):
     """the English found under another sign (Ant., ℣., ℟.): with the sign of this line"""
     m = re.match(r'(<r>[^<]*</r> )?', la).group(0); return ('<r>Blessing.</r> ' if m == '<r>Benedictio.</r> ' else m) + re.sub(r'^<r>[^<]*</r> ', '', en)
+# The invitatory psalm, the two hymns "Quem terra" and "O gloriosa", "Ave maris stella" and the Te Deum are taken from the Office of 1909 on the site; this book sets some stops
+# and capitals of them otherwise here. Read on the page images of vol. 1 pp. 159*, 160*, 162*, 163*, 171* (pdf 1465, 1466, 1468, 1469, 1477), 25 Dec 2026.
+X.OWN = []; X.DOM_RUB = ''
+Y.DOM_RUB = 'Si in conventu fiat Officium votivum aut Memoria S. P. Dominici, non tamen intermittitur Memoria ejus in Officio quotidiano B. Mariæ V.'          # pp. 164*, 172*
+EN['<n>' + Y.DOM_RUB + '</n>'] = '<n>If a votive Office or a Memoria of our holy Father Dominic is made in the convent, his Memoria is nevertheless not left out in the daily Office of the Blessed Virgin Mary.</n>'
+Y.OWN = [
+ ('Veníte, exsultémus Dómino: jubilémus', 'Veníte, exsultémus Dómino, jubilémus'), ('manus ejus: veníte adorémus, et procidámus ante Deum: plorémus', 'manus ejus. Veníte adorémus, et procidámus ante Deum, plorémus'),
+ ('Hódie, si vocem', 'Hódie si vocem'), ('patres vestri, probavérunt, et vidérunt', 'patres vestri, probavérunt et vidérunt'), ('vias meas: quibus jurávi', 'vias meas, quibus jurávi'),
+ ('Cui luna, sol et ómnia', 'Cui luna, sol, et ómnia'), ('Beata mater múnere<br>', 'Beáta mater múnere,<br>'), ('Beata cæli núntio,<br> Fecúnda sancto Spíritu:', 'Beáta cæli núntio,<br> Fecúnda sancto Spíritu,'),
+ ('Maria, mater grátiæ', 'María mater grátiæ'), ('Maria Mater grátiæ', 'María Mater grátiæ'), ('lumen cæcis:<br> Mala', 'lumen cæcis,<br> Mala'), ('te preces,<br> Qui', 'te preces<br> Qui'),
+ ('tibi cæli, et univérsæ Potestátes.', 'tibi cæli et univérsæ Potestátes,'), ('Séraphim, * incessábili', 'Séraphim * incessábili'), ('Dei sedes, * in glória', 'Dei sedes * in glória'),
+ ('Dignáre, Dómine, die isto', 'Dignáre Dómine die isto'), ('Miserére nostri, Dómine: *', 'Miserére nostri Dómine: *'), ('misericórdia tua, Dómine, super', 'misericórdia tua Dómine super'), ('In te, Dómine, sperávi', 'In te Dómine sperávi')]
+# (the doxology of "Quem terra" has no comma after "Spíritu", p. 160*; that of "O gloriosa" has one, p. 163*)
+Y.OWN_M = [('Cum Patre et sancto Spíritu,<br>', 'Cum Patre et sancto Spíritu<br>')]; X.OWN_M = []
+
 def due(DAY, easter, advent1):
     """the Hours of the daily Office of Our Lady that the rubrics of 1909 ask for on each day (§ XXXVII, pp. lxiij; § XIV n. 4; Cæremoniale 1869, nn. 316-317):
     on ferias, vigils, votive Offices, feasts of three lessons and Simplex feasts; not from Matins of the Vigil of Christmas to the morrow of the octave of the Epiphany, nor from

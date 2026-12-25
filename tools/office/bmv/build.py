@@ -71,6 +71,8 @@ class Book:
         s.miss[a] = s.miss.get(a, 0) + 1; return mk
     def row(s, la, en=None):
         if en is None: en = '\n'.join(s.en(l) for l in la.split('\n'))
+        if la.startswith(('<h>Hymnus', '<h>Invitatorium', '<h>Te Deum')):          # the stops as this book sets them here (text.py, OWN)
+            for a, b in s.X.OWN + (s.X.OWN_M if 'Quem terra' in la else []): la = la.replace(a, b)
         assert la.count('\n') == en.count('\n'), la[:90]
         i, j = hid(la), hid('en' + en); s.b[i], s.b[j] = la, en; return [i, j]
     def psalm(s, name):
@@ -127,7 +129,8 @@ def hours(B, X):
         if ave_: o += '\n' + ave
         return row(o)
     def ora(t, head='<h>Oratio</h>', dv=True, amen=True): return row(head + '\n' + (dvs + '\n' if dv else '') + 'Orémus.\n' + t + '\n<r>℟.</r> Amen.')
-    def mem(head, ant, v, r, t): return row('<h>%s</h>\n<r>Ant.</r> %s\n%s\nOrémus.\n%s\n<r>℟.</r> Amen.' % (head, ant, vr(v, r), t))
+    def mem(head, ant, v, r, t):
+        return row('<h>%s</h>\n%s<r>Ant.</r> %s\n%s\nOrémus.\n%s\n<r>℟.</r> Amen.' % (head, ('⟦f⟧<n>%s</n>\n' % X.DOM_RUB) if 'Dominic' in head and X.DOM_RUB else '', ant, vr(v, r), t))
     cap = lambda x: row('<h>Capitulum</h>\n<r>Eccli. 24</r>\n%s\n<r>℟.</r> Deo grátias.' % x)
     for z in 'asvntpc':
         q = {'s': 'a', 't': 'n', 'c': 'p'}.get(z, z)           # the prayers and the antiphons of the season
@@ -223,7 +226,7 @@ def season(d, vesp=False, compl=False):
 def main():
     o24, o09 = load('office'), load('office1909'); n = {}
     for e, X, base, o, oth in (('1924', T.B24, 'officebmv', o24, o09), ('1909', T.B09, 'officebmv09', o09, o24)):
-        B = Book.__new__(Book); B.e = e; B.o = o; B.other = oth; B.b = {}; B.miss = collections.OrderedDict(); B.used = collections.Counter(); B.tedeum = o['TDT']; B.shard = [k for f in glob.glob(R + '/data/office1909/psalter/*.json') for k in json.load(open(f, encoding='utf-8'))]
+        B = Book.__new__(Book); B.e = e; B.X = X; B.o = o; B.other = oth; B.b = {}; B.miss = collections.OrderedDict(); B.used = collections.Counter(); B.tedeum = o['TDT']; B.shard = [k for f in glob.glob(R + '/data/office1909/psalter/*.json') for k in json.load(open(f, encoding='utf-8'))]
         H = hours(B, X); days = {}
         for x in sorted(o['TD']):
             d = datetime.date.fromisoformat(x); days[x] = season(d) + season(d, vesp=True) + season(d, compl=True) + str(o['TD'][x])
