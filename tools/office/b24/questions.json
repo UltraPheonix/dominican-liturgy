@@ -848,7 +848,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-01-16 the day of the death of B. Gundisalvi Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 01-16: announced on this day (\"Amaránthi in Lusitánia beáti Gundisálvi Confessóris Ordini Prædicatórum: qui plenus spírit\")"
  },
  {
   "date": "2027-01-16",
@@ -891,7 +893,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-01-18",
@@ -995,7 +999,9 @@
   "hour": "Vespera",
   "slot": "Benedicamus Domino",
   "question": "The Saturday before Septuagesima: the Proper of the Time prints at the end of the Saturday's Vespers (p. 431, pdf 509) \"Benedicámus Dómino, allelúia, allelúia. R. Deo grátias, allelúia, allelúia. ¶ Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum\". This year the Vespers are of the feast (the engine: of the day, with the Memoria of the Sunday); built with the usual Benedicámus Dómino, and Compline from then on with \"Laus tibi Dómine\". Should the double Allelúia be added to Benedicámus Dómino at these Vespers?",
-  "page": "Brev. S.O.P. 1924, pp. 430-431 (pdf 508-509)"
+  "page": "Brev. S.O.P. 1924, pp. 430-431 (pdf 508-509)",
+  "status": "settled",
+  "ruling": "§ XXXI n. 3 (pdf 59, page image): the major Sunday has whole Vespers against any feast \"quod non sit Totum Duplex I aut II classis\"; S. Raymund is of the II class, so the I Vespers of Septuagesima, whose close p. 431 (pdf 509) prints, are not said: plain Benedicámus Dómino. The Ordo of 1944, 5 Feb., has the double Allelúia where the Vespers are of the Sunday (22 Dec 2026)."
  },
  {
   "date": "2027-01-24",
@@ -1173,7 +1179,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-02-16 the day of the death of B. Bernardi Scammacca Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 02-16: announced on this day (\"Cátanæ, in Sicília, beáti Bernárdi Confessóris Ordinis Prædicatórum ex patrícia família de\")"
  },
  {
   "date": "2027-02-16",
@@ -1198,7 +1206,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-02-17 the day of the death of B. Reginaldi Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 02-17: announced on this day (\"Lutétiæ Parisiórum beáti Regináldi Confessóris\")"
  },
  {
   "date": "2027-02-17",
@@ -1223,7 +1233,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-02-19 the day of the death of B. Alvari Cordubensis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 02-19: announced on this day (\"Córdubæ, in Hispánia, beáti Alvári Confessóris Ordinis Prædicatórum, convéntus Scalæ cæli \")"
  },
  {
   "date": "2027-02-19",
@@ -1257,7 +1269,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-02-25 the day of the death of B. Constantii a Fabriano Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1126 (pdf 1202), image 22 Dec 2026: \"sancto fine quiévit ... sexto Kaléndas Mártii\" (24 February); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-02-25",
@@ -1282,7 +1296,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-04 the day of the death of S. Casimiri Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 03-04: announced on this day (\"Vilnæ, in Lithuánia, beáti Casimíri Confessóris, e Casimíro Rege progéniti\")"
  },
  {
   "date": "2027-03-04",
@@ -1307,7 +1323,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-06 the day of the death of B. Jordani a Pisis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1134 (pdf 1212), image 22 Dec 2026: \"quartodécimo Kaléndas Septémbris ... placidíssime spíritum Deo réddidit\" (19 August); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-03-06",
@@ -1377,7 +1395,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-10 the day of the death of B. Petri de Jeremia Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 03-10: announced on this day (\"Panórmi, in Sicília, beáti Petri de Jeremía Confessóris Ordinis Prædicatórum\")"
  },
  {
   "date": "2027-03-10",
@@ -1402,7 +1422,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-12 the day of the death of S. Gregorii Magni Papæ, Confessoris et Ecclesiæ Doctoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 03-12: announced on this day (\"Romæ sancti Gregórii Primi, Papæ, Confessóris et Ecclésiæ Doctóris exímii\")"
  },
  {
   "date": "2027-03-12",
@@ -1427,7 +1449,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-17 the day of the death of S. Patricii Episcopi et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 03-17: announced on this day (\"Apud civitátem Dunum, in Hibérnia, natális sancti Patrícii, Epíscopi et Confessóris\")"
  },
  {
   "date": "2027-03-17",
@@ -1452,7 +1476,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-18 the day of the death of S. Cyrilli Episcopi Hierosolymitani Confessoris et Ecclesiæ Doctoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 03-18: announced on this day (\"Hierosólymis sancti Cyrílli Epíscopi, Confessóris et Ecclésiæ Doctóris\")"
  },
  {
   "date": "2027-03-18",
@@ -1486,7 +1512,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-03-20 the day of the death of B. Ambrosii Sansedonii Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 03-20: announced on this day (\"Senis, in Túscia, beáti Ambrósii, Ordinis Prædicatórum, sanctitáte, prædicatióne, et mirácu\")"
  },
  {
   "date": "2027-03-20",
@@ -1841,7 +1869,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-06-13",
@@ -1920,7 +1950,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-09-19",
@@ -1936,7 +1968,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-09-26",
@@ -1952,7 +1986,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-09-26",
@@ -1995,7 +2031,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-06-03",
@@ -2101,7 +2139,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-06-10 the day of the death of B. Joannis Dominici Episcopi et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 06-10: announced on this day (\"Budæ natális beáti Joánnis Domínici Archiepíscopi Ragusíni, et sanctæ Románæ Ecclésiæ Card\")"
  },
  {
   "date": "2027-06-10",
@@ -2180,7 +2220,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-06-22 the day of the death of B. Innocentii V Papæ et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 06-22: announced on this day (\"Romæ beáti Innocéntii Papæ Quinti, ántea Fratris Petri de Tarantásia Ordinis Prædicatórum,\")"
  },
  {
   "date": "2027-06-22",
@@ -2214,7 +2256,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-07 the day of the death of B. Benedicti XI Papæ et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 07-07: announced on this day (\"Perúsiæ Beáti Benedícti Papæ Undécimi, Tarvisíni, ex Ordine Prædicatórum, Confessóris\")"
  },
  {
   "date": "2027-07-07",
@@ -2239,7 +2283,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-17 the day of the death of B. Ceslai Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 07-17: announced on this day (\"Wratisláviæ beáti Ceslái Confessóris Ordinis sancti Patris Domínici, a quo Romæ hábitum Re\")"
  },
  {
   "date": "2027-07-17",
@@ -2300,7 +2346,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-08-23 the day of the death of B. Jacobi a Mevania Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 08-23: announced on this day (\"Mevániæ, in Umbria, natális beáti Jacóbi Confessóris, Ordinis Prædicatórum\")"
  },
  {
   "date": "2027-08-23",
@@ -2325,7 +2373,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-09-10 the day of the death of S. Nicolai a Tolentino Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 09-10: announced on this day (\"Tolentíni, in Picéno, deposítio sancti Nicolái Confessóris, ex Ordine Eremitárum sancti Au\")"
  },
  {
   "date": "2027-09-10",
@@ -2350,7 +2400,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-09-20 the day of the death of B. Francisci de Possadas Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 09-20: announced on this day (\"Córdubæ, in regno Wandalíciæ Hispaniárum, beáti Francísci de Possádas Ordinis Prædicatórum\")"
  },
  {
   "date": "2027-09-20",
@@ -2411,7 +2463,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-11 the day of the death of B. Jacobi ab Ulma Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-11: announced on this day (\"Bonóniæ beáti Jacóbi Alemánni láici Ordinis Prædicatórum\")"
  },
  {
   "date": "2027-10-11",
@@ -2544,7 +2598,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-05-26 the day of the death of S. Philippi Nerii Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 05-26: announced on this day (\"Romæ sancti Philíppi Nérii, Presbýteri et Confessóris\")"
  },
  {
   "date": "2027-05-26",
@@ -2650,7 +2706,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-06-12 the day of the death of B. Stephani Bandelli Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 06-12: announced on this day (\"Salútiis, in Pedemóntio, natális beáti Stéphani Bandélli Confessóris Ordinis nostri, qui v\")"
  },
  {
   "date": "2027-06-12",
@@ -2684,7 +2742,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-06-18 the day of the death of S. Ephræm Syri Diaconi Confessoris et Ecclesiæ Doctoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 06-18: announced on this day (\"Edéssæ, in Mesopotámia, sancti Ephræm, Diáconi Edesséni et Confessóris\")"
  },
  {
   "date": "2027-06-18",
@@ -2799,7 +2859,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-03 the day of the death of S. Leonis II Papæ et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1399 (pdf 1475), image 22 Dec 2026: \"obdormívit in Dómino, sepultúsque est ... quarto Kaléndas Júlii\" (28 June); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-07-03",
@@ -2824,7 +2886,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-05 the day of the death of S. Antonii Mariæ Zaccaria Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 07-05: announced on this day (\"Cremónæ, in Insúbria, sancti Antónii-Maríæ Zaccaría Confessóris, qui Clericórum Regulárium\")"
  },
  {
   "date": "2027-07-05",
@@ -2876,7 +2940,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-12 the day of the death of S. Joannis Gualberti Abbatis? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 07-12: announced on this day (\"In monastério Passimiáno, prope Floréntiam, sancti Joánnis Gualbérti Abbátis, qui fuit Ins\")"
  },
  {
   "date": "2027-07-12",
@@ -2964,7 +3030,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-24 the day of the death of B. Augustini de Bugella Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1447 (pdf 1523), image 22 Dec 2026: \"ad súperos evolávit, undécimo Kaléndas Augústi\" (22 July); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-07-24",
@@ -3016,7 +3084,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-28 the day of the death of B. Antonii ab Ecclesia Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1454 (pdf 1530), image 22 Dec 2026: \"quinto Kaléndas Augústi, illíus translatiónis die\" (28 July is the day of his translation); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-07-28",
@@ -3059,7 +3129,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-30 the day of the death of B. Mannis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 07-30: announced on this day (\"Calarógæ in Hispánia, beáti Mannis sancti Patris Domínici germáni fratris\")"
  },
  {
   "date": "2027-07-30",
@@ -3084,7 +3156,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-07-31 the day of the death of S. Ignatii Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 07-31: announced on this day (\"Romæ natális sancti Ignátii, Presbýteri et Confessóris\")"
  },
  {
   "date": "2027-07-31",
@@ -3109,7 +3183,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-08-03 the day of the death of B. Augustini Lucerini Episcopi et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 08-03: announced on this day (\"Lucériæ beáti Augustíni Epíscopi et Confessóris, Ordinis sancti Patris Domínici, qui humil\")"
  },
  {
   "date": "2027-08-03",
@@ -3170,7 +3246,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-08-07 the day of the death of S. Cajetani Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 08-07: announced on this day (\"Neápoli, in Campánia, sancti Cajetáni Thienǽi Confessóris, Clericórum Regulárium Fundatóri\")"
  },
  {
   "date": "2027-08-07",
@@ -3195,7 +3273,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-08-09 the day of the death of B. Joannis de Salerno Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 08-09: announced on this day (\"Floréntiæ beáti Joánnis de Salérno Confessóris Ordinis nostri\")"
  },
  {
   "date": "2027-08-09",
@@ -3301,7 +3381,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-08-20 the day of the death of S. Bernardi Abbatis et Ecclesiæ Doctoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 08-20: announced on this day (\"In território Lingoniénsi deposítio sancti Bernárdi, primi Clarævallénsis Abbátis, vita, d\")"
  },
  {
   "date": "2027-08-20",
@@ -3335,7 +3417,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-08-25 the day of the death of S. Ludovici Galliæ Regis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 08-25: announced on this day (\"Apud Cartháginem sancti Ludovíci Noni, Regis Francórum et Confessóris, vitæ sanctitáte ac \")"
  },
  {
   "date": "2027-08-25",
@@ -3396,7 +3480,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-09-06 the day of the death of B. Bertrandi a Garriga Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 09-06: announced on this day (\"In óppido Bosquéti, Valentinénsis diœcésis in Gállia meridionáli, beáti Bertrándi de Garrí\")"
  },
  {
   "date": "2027-09-06",
@@ -3502,7 +3588,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-09-18 the day of the death of B. Joannis Massias Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1616 (pdf 1692), image 22 Dec 2026: \"ad immortálem glóriam advolávit, décimo sexto Kaléndas Octóbris\" (16 September); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-09-18",
@@ -3536,7 +3624,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-09-23 the day of the death of B. Marci Mutinensis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1625 (pdf 1701), image 22 Dec 2026: \"mensis Septémbris die vigésima prima\" (21 September); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-09-23",
@@ -3588,7 +3678,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-09-28 the day of the death of B. Laurentii a Ripafracta Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 09-28: announced on this day (\"Pistóri, in Hetrúria, beáti Lauréntii a Ripafrácta Confessóris ut.\")"
  },
  {
   "date": "2027-09-28",
@@ -3649,7 +3741,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-05 the day of the death of B. Raymundi a Capua Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-05: announced on this day (\"Nurimbérgæ, in Germánia, beáti Raymúndi a Cápua\")"
  },
  {
   "date": "2027-10-05",
@@ -3674,7 +3768,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-06 the day of the death of S. Brunonis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-06: announced on this day (\"IIn monastério Turris, diœcésis Squillacénsis, in Calábria, sancti Brunónis Confessóris, q\")"
  },
  {
   "date": "2027-10-06",
@@ -3699,7 +3795,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-07 the day of the death of B. Matthæi Carrerii Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-07: announced on this day (\"Viglévani in Insúbria beáti Matthǽi Carrérii Mantuáni, Confessóris Ordinis Prædicatórum.\")"
  },
  {
   "date": "2027-10-07",
@@ -3821,7 +3919,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-21 the day of the death of B. Petri a Tiferno Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-21: announced on this day (\"Cortónæ beáti Petri Capútii a Tiférno Confessóris Ordinis nostri\")"
  },
  {
   "date": "2027-10-21",
@@ -3855,7 +3955,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-23 the day of the death of B. Bartholomæi de Bregantia Episcopi et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-23: announced on this day (\"Vincéntiæ beáti Bartholomǽi de Bregántia Epíscopi et Confessóris, Ordinis sancti Patris Do\")"
  },
  {
   "date": "2027-10-23",
@@ -3889,7 +3991,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-10-26 the day of the death of B. Damiani a Finario Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 10-26: announced on this day (\"Régii Lépidi beáti Damiáni Furchérii a Finário\")"
  },
  {
   "date": "2027-10-26",
@@ -3977,7 +4081,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-11-05 the day of the death of B. Martini de Porres Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1755 (pdf 1831), image 22 Dec 2026: \"innocéntem ánimam réddidit Creatóri ... tértio Nonas Novémbris\" (3 November); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-11-05",
@@ -4092,7 +4198,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-11-17 the day of the death of S. Gregorii Thaumaturgi Episcopi et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 11-17: announced on this day (\"Neocæsaréæ, in Ponto, natális sancti Gregórii, Epíscopi et Confessóris, doctrína et sancti\")"
  },
  {
   "date": "2027-11-17",
@@ -4162,7 +4270,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-11-26 the day of the death of B. Jacobi de Benefactis Episcopi et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1815 (pdf 1891), image 22 Dec 2026: \"óbiit die décima nona Novémbris\" (19 November); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2027-11-26",
@@ -4187,7 +4297,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-06-20",
@@ -4230,7 +4342,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-07-04",
@@ -4246,7 +4360,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-07-08",
@@ -4280,7 +4396,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-07-18",
@@ -4296,7 +4414,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-07-18",
@@ -4321,7 +4441,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-08-08",
@@ -4337,7 +4459,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-08-08",
@@ -4398,7 +4522,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-08-29",
@@ -4439,7 +4565,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-09-13",
@@ -4491,7 +4619,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-11-07",
@@ -4507,7 +4637,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-11-07",
@@ -4559,7 +4691,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-11-14",
@@ -4593,7 +4727,9 @@
   "hour": "Prima",
   "slot": "Antiphona",
   "question": "Sunday Prime \"per annum\": the book prints the antiphon only begun before the psalms, \"Per Annum et Tempore Paschali: Ant. Allelúia.\" (p. 22, pdf 100), and whole after them, \"Per annum: Ant. Allelúia, confitémini Dómino quóniam in sæculum misericórdia ejus, allelúia, allelúia.\" (p. 30, pdf 108). The ruling of 16 Dec 2026 (antiphons in full before and after, \"the 1924 book prints no intonation point\") is applied: the antiphon is shown whole before and after. The only general rule in the 1924 book is § XIX.1 (p. [27]): \"Item Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus\" (on Totum Duplex feasts), which implies that on other days the antiphon is only begun before; cf. Holy Saturday, p. 590 (pdf 668): \"dicatur ante Psalmum tota sequens Antiphona\", and p. 591 (pdf 669): \"Ant. Véspere ... quæ tota dicitur ante et post canticum Magníficat\". Show \"Ant. Allelúia.\" before the psalms as printed?",
-  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)"
+  "page": "Brev. S.O.P. 1924, pp. 22, 30 (pdf 100, 108); § XIX.1 (p. [27]); pp. 590-591 (pdf 668-669)",
+  "status": "settled",
+  "ruling": "Joseph, 16 Dec 2026: antiphons in full before and after the psalms."
  },
  {
   "date": "2027-11-21",
@@ -5167,7 +5303,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-12-01 the day of the death of B. Joannis a Vercellis Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 12-01: announced on this day (\"Apud Montem Pessulánum, in Gállia Narbonénsi, natális beáti Joánnis Vercellénsis, sexti Ma\")"
  },
  {
   "date": "2027-12-01",
@@ -5255,7 +5393,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-12-11 the day of the death of S. Damasi I Papæ et Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 12-11: announced on this day (\"Romæ sancti Dámasi Primi, Papæ et Confessóris\")"
  },
  {
   "date": "2027-12-11",
@@ -5325,7 +5465,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-12-16 the day of the death of B. Sebastiani Maggi Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 12-16: announced on this day (\"Génuæ beáti Sebastiáni Mággii Confessóris Ordinis nostri\")"
  },
  {
   "date": "2027-12-16",
@@ -5368,7 +5510,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2027-12-20 the day of the death of S. Dominici Sylensis Abbatis? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "The day of his death: the hymn as printed. Martyrologium O.P. 1925, 12-20: announced on this day (\"In Hispánia deposítio sancti Domínici de Sylos Abbátis, ex sancti Benedícti Ordine, mirácu\")"
  },
  {
   "date": "2027-12-20",
@@ -5474,7 +5618,9 @@
   "hour": "Matutinum",
   "slot": "Hymnus",
   "question": "Iste Conféssor: is 2026-11-05 the day of the death of B. Martini de Porres Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
-  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)",
+  "status": "settled",
+  "ruling": "Not the day of his death: the hymn begins as p. 75* gives it for such days. Brev. S.O.P. 1924, his own lesson, p. 1755 (pdf 1831), image 22 Dec 2026: \"innocéntem ánimam réddidit Creatóri ... tértio Nonas Novémbris\" (3 November); the Martyrologium O.P. 1925 names him on this day without \"natális\""
  },
  {
   "date": "2026-11-05",

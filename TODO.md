@@ -91,7 +91,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       the Friday Vespers too unless Friday was Duplex or higher; Q5 Te Deum on the Vigil of Pentecost, as the 1944 Ordo (cite
       the Breviary page once read); Q6 YES, keep the vigils without a Mass (homily/Memoria by § XXXVII.1); Q7 whole I Vespers
       of the Lord's octave days, as the Ordo; Q8 check those Ordo lines by eye first, then the rubrics; Q11 confirmed.
-- [ ] Engine: implement Q2, Q3, Q5, Q6 (js/orank.js, with § and page); Q8 eye-check of the Ordo 1944 lines (18 Jan, 27 Sep, 16 Nov).
+- [x] (done; the audit document brought up to date 25 Dec 2026, v705) Engine: implement Q2, Q3, Q5, Q6 (js/orank.js, with § and page); Q8 eye-check of the Ordo 1944 lines (18 Jan, 27 Sep, 16 Nov).
 
 - [ ] 1924 scan, found by the page index (laptop: results/pageindex_breviarium_1924.json, 16 Dec 2026): printed pages MISSING
       from the scan: pp. 868-869 (after pdf 947), 928-929 (pdf 1005), 936-937 (pdf 1011), 1328-1329 (pdf 1405), 126*-127*

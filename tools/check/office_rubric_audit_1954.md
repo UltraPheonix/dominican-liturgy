@@ -34,7 +34,7 @@ probes on 1944: 0. The engine's own comparison with the Ordo 1944 (tools/office/
 | II.1 | OK | celebration() SUN1/SUN2/SUN; mrank PV; 2026-11-29, 12-06 | |
 | II.2, II.x2 | OK | mrank temporal(); Advent, Lent, Ember Sept., Rogations major; Ash Wed., Holy Mon-Sat privileged; 2026-12-11 Damasus (Simplex) over the feria | |
 | II.3, II.x4 | OK | mrank computeRange: Saturday anticipation 2027-10-30; Vigils of Christmas/Pentecost/Epiphany | open question Q6 (vigils without a Mass) |
-| III | WRONG (fixed) / NOT IMPL. | celebration(); 2027-04-25 | feasts in Paschaltide had `lessons: 9`; now 3. The Alleluia (antiphons, versicles, RR.) is not an engine output (assembler) |
+| III | WRONG (fixed) | celebration(); 2027-04-25 | feasts in Paschaltide had `lessons: 9`; now 3. The Alleluia (antiphons, versicles, RR.) is not an engine output (assembler) **25 Dec 2026:** the Alleluia stands in the day files: every antiphon and versicle of 28 Mar.-22 May 2027 read through; the ones said after the Hours (Salve Regina, Pie Pater and their versicles, 279 Hours) lacked it and have it now (p. 623, "In omni Officio"; aftertp54.py) |
 | IV.1 | OK | preces(); Saturdays | |
 | IV.x1, IV.2 | OK | mrank markResumptions/markAnticipated (Mass audit 3 Dec) | |
 | V | N.A. | assembler (Historia of the month) | |
@@ -52,21 +52,21 @@ probes on 1944: 0. The engine's own comparison with the Ordo 1944 (tools/office/
 | XIV.1 | WRONG (fixed) | day() vm; 23 days, e.g. 2027-01-15 (St Maurus, St Paul hermit at II Vespers) | Memoriae "in primis Vesperis et in Laudibus": the engine also put them in the II Vespers (Ordo 1944, 14 and 28 Jan.: not there) |
 | XIV.2 | WRONG (fixed) | laudsMemoriae TD1/TD2; 2026-11-08/09 St Theodore | omitted in TD I cl.; in TD II cl. at Lauds only (Ordo 1944, 8-9 Nov.) |
 | XV.1 | OK | hasI/hasII; preces | |
-| XV.2 | OK (Te Deum) / NOT IMPL. (Benedicamus Alleluia) | teDeum() | |
+| XV.2 | OK | teDeum() | **25 Dec 2026:** Benedicamus with Alleluia at Lauds 28 Mar.-22 May and Vespers 28 Mar.-21 May 2027 |
 | XV.3 | WRONG (fixed) | addMem; 1944-09-10 (Ordo: no Memoria after a Sunday that commemorated a Duplex) | no Memoria of a following feast of three lessons was ever made; now after a Sunday (without TD/Duplex Memoria), Simplex, Semiduplex, simple octave day |
 | XV.4 | WRONG (fixed) | laudsMemoriae TD2; day() | TD II cl.: only three lessons were Lauds-only; their octave days and the Memoriae too now (Notanda 5; Ordo 1944, 8-9 Nov.) |
 | XV.5 | OK (TD1) / WRONG (fixed) (Triduum) | 2027-03-27 St John Damascene at Lauds of Holy Saturday | |
 | XVI.1, x1 | OK | | |
 | XVI.2 | WRONG (fixed) | 2027-03-24 St Gabriel at the Vespers of Holy Wednesday | "Feria vero quarta, solum in primis Vesperis et Laudibus" |
 | XVI.3 | OK (after the XXXII fixes) | | |
-| XVI.4 | WRONG (fixed) (Triduum) / NOT IMPL. (Easter/Pentecost Mon-Tue: no case in 2026-27) | | |
-| XVII, XVIII.1-3, XIX.1-2, XX.1 | OK / NOT IMPL. (RR. Horarum "cum duplici Alleluia": no engine output; the Ordo prints it) | | |
+| XVI.4 | WRONG (fixed) (Triduum) / N.A. (Easter/Pentecost Mon-Tue: no case in 2026-27) | | **25 Dec 2026:** no case in the range |
+| XVII, XVIII.1-3, XIX.1-2, XX.1 | OK | | **25 Dec 2026:** RR. Horarum with the double Alleluia: all 1,645 of the range checked against the rule (rr_horarum54.py); Compline by allel24.py |
 | XX.2 | OK | mrank queue; 2027-04-06 Annunciation (Holy Thursday) | |
 | XXI.1, 3 | OK | bvmSaturday; 2026-12-05 (Advent: p. 129* "PER ADVENTUM"); 2026-12-19, 2027-02-20 Memoria | |
 | XXI.2 | WRONG (fixed) | hasI(); 2027-11-26 | the Saturday Office of Our Lady had no I Vespers: p. 129* "Feria sexta praecedenti in Vesperis Psalmi feriales ... Capitulum"; Tabella II column "S. Mariae in Sabbato" (Memoria after Semid./Simplex, nothing after Duplex+) |
 | XXII.1-6 | WRONG (fixed) | gradeOf(); 2026-12-07, 2027-01-02/03, 07-01, 08-17, 09-04 | the octave days of St Andrew, St Lawrence, St Augustine (solius Memoriae), St Stephen, St John (three lessons), St John Baptist, the Dedication (simple) were all ranked as solemn octave days (order 3): wrong order, kept at Vespers in TD I cl., blocked the Athanasian Creed and Our Lady's Sunday Memoria (2027-06-27) |
 | XXII.7 | OK | PRIV | |
-| XXII.8 | NOT IMPL. | | no non-Roman octave falls 17-24 Dec., Ash Wed.-Low Sunday, Vigil of Pentecost-Trinity in 2026-27 |
+| XXII.8 | N.A. | | no non-Roman octave falls 17-24 Dec., Ash Wed.-Low Sunday, Vigil of Pentecost-Trinity in 2026-27 **25 Dec 2026:** no case in the range |
 | XXIII.1-2 | WRONG (fixed) | 2027-08-17 octave day of St Lawrence at II Vespers | they end "per Memoriam in Laudibus diei Octavae" |
 | XXIV.1 | WRONG (fixed) | hasII(); 2027-01-04 | "Earum Officium in die Octava durat per totum diem": the octave day of the Innocents had no II Vespers ("of the feria"); Ordo 1944, 4 Jan. "VF. (de die oct.), m. B. V." |
 | XXIV.2 | OK | | |
@@ -74,13 +74,13 @@ probes on 1944: 0. The engine's own comparison with the Ordo 1944 (tools/office/
 | XXV.2 | WRONG (fixed) | vespers() `how`; 2027-11-07 | I Vespers of an octave day "a Capitulo sine Responsorio" (Ordo 1944, 7 Nov.); those of the Lord's octave days left "integral" (Ordo 1944, 12 Jan. "Vesp. (sine R.) seq.": whole Vespers) |
 | XXV.4 | WRONG (fixed) | 2027-07-01 (octave day of St John Baptist in the Precious Blood); 2026-12-27/28, 2027-01-01 | simple octave day in a feast of the I class: Lauds only; "Memoria vero diei infra Octavam omittitur ... Festi I et II classis": also the days within the octaves of three lessons (Ordo 1944, 27-28 Dec. "m. Nat." only, 1 Jan. none) |
 | XXV.3, 5 | N.A. / no case | | |
-| XXVI.1-5 | OK / NOT IMPL. (RR. Alleluia) | 2026-12-12..15 | XXVI.4 (solemn octave in Advent on the Sunday) OK 2026-12-13 |
+| XXVI.1-5 | WRONG (fixed) | 2026-12-12..15 | XXVI.4 (solemn octave in Advent on the Sunday) OK 2026-12-13 **25 Dec 2026:** RR. Horarum checked (rr_horarum54.py); Compline's R. In manus on the Sundays within Corpus Christi (p. 717 "Eodem modo dicatur Completorium per totam Octavam") and the Sacred Heart, 30 May and 6 June 2027, had been left without it |
 | XXVII | WRONG (fixed) | 2027-05-29 | the Trinity octave on the Saturday within Corpus Christi "in Laudibus tantum" (Ordo 1944, 10 Jun.) |
 | XXVIII.1-3 | WRONG (fixed) / OK | laudsMemoriae PRIMARY_LORD; 2027-06-04 | the Sacred Heart is "TD I cl. secundaria" (p. [33]) and Christ the King a feast of the Lord "sub peculiari titulo" (p. [35]): St Francis Caracciolo (Duplex) is now commemorated at Lauds on 4 Jun. 2027 |
 | XXIX.1-2, 4, 7, 8, 10, 11 | OK | mrank (Mass audit 3 Dec; Ordo 1944) | |
 | XXIX.3 | WRONG (fixed) | 30 Dec. (see I.3) | |
 | XXIX.5-6 | WRONG (fixed) | Triduum; three lessons I Vespers+Lauds | |
-| XXIX.9 | WRONG (open) | 2027-08-22 | the Immaculate Heart (TD II) and the octave day of the Assumption, the same Person: § XXIX.9 omits the Memoria; data/kalendar39.js notes "Octava Assumptionis then commemorated" (supplement). Q1 |
+| XXIX.9 | OK | 2027-08-22 | the Immaculate Heart (TD II) and the octave day of the Assumption, the same Person: § XXIX.9 omits the Memoria; data/kalendar39.js notes "Octava Assumptionis then commemorated" (supplement). Q1 **25 Dec 2026:** Joseph, 16 Dec 2026 (Q1): follow § XXIX.9, no Memoria; so it stands on the live day |
 | XXX | OK / N.A. | | |
 | XXXI.1-3, 6-10 | OK (after fixes) | | |
 | XXXI.4 | WRONG (fixed) | nobility(); 2027-11-07 | a minor Sunday keeps its Vespers against the octave day of All Saints (Tabella II; Notanda 8 for the privileged octave days of the Lord) |
@@ -104,7 +104,7 @@ probes on 1944: 0. The engine's own comparison with the Ordo 1944 (tools/office/
 | XXXVII.2 | WRONG (fixed) | 2026-12-07 Vigil of the Immaculate Conception, 2027-10-30 | "Dimittitur Homilia, sed non Missa Vigiliae": no Memoria of a vigil in an Office of nine lessons (Ordo 1944, 7 Dec., 31 Oct.) |
 | XXXIX.1 | WRONG (fixed) | 2027-05-30, 07-04, 11-07 | the Creed was said with a Memoria of a solemn octave (day within it) |
 | XXXIX.2 | N.A. | | |
-| XLI.1-2 | NOT IMPL. | | prostrations: no engine output; they follow the preces of the Hour (XLI.1 = XLII.3), plus "quando facta fuerit Memoria Festi trium Lectionum et supra". Proposed: export `prostr` beside `preces` |
+| XLI.1-2 | OK | | prostrations: no engine output; they follow the preces of the Hour (XLI.1 = XLII.3), plus "quando facta fuerit Memoria Festi trium Lectionum et supra". Proposed: export `prostr` beside `preces` **25 Dec 2026:** the prostrations stand in the day files (posture.py: Caeremoniale nn. 751 ff., § XLI, by the Hours that have Preces) |
 | XLII.1 (+ p. 238) | WRONG (fixed) | preces(); 2026-12-17, 18 | "Et tunc in Vesperis nec Preces dicantur nec prostrationes fiant, etiam si Officium de Feria fuerit" (p. 238; Ordo 1944, 18 Dec.) |
 | XLII.2, 4, 5 | OK | preces() | |
 | XLII.3 | WRONG (fixed) | day(); 2026-11-10 and 10 other days | None without preces on the eve of a feast of nine lessons (outside Lent), not only on a Vigil Office: Ordo 1944, 5 and 19 Dec. "usque ad Nonam exclus." |
@@ -116,9 +116,9 @@ probes on 1944: 0. The engine's own comparison with the Ordo 1944 (tools/office/
 | Notanda 9 | WRONG (fixed) | noSunday(); 2026-12-27, 2027-01-03, 01-10 | no Memoria of the Sunday on 25-28 Dec., the Circumcision, the Holy Name, the Epiphany; the Holy Family holds the Sunday's place (Ordo 1944, 9 Jan. "de qua nihil"); also the Trinity (Ordo 1944, 4 Jun.; not the Rosary, which keeps "m. Dom.", 1 Oct.); the I Vespers of the Circumcision now keep only a preceding TD II cl. (§ XXXII.2 a, § XXIX.10) |
 | pp. 214-215 (Advent ferias) | engine OK (preces); rest N.A. | spec ADV-INVIT, ADV-LAUDS-2LOCO, ADV-PRIME-V, PRIME-4TH-PSALM, RESP-HISTORIA, TEDEUM | |
 
-Counts (87 rows; a row may group paragraphs, and a row with two verdicts counts under both): **OK 37**, **WRONG (fixed) 37**,
-**WRONG (open) 1**, **NOT IMPL. 7** (the Alleluia of Paschaltide, the Benedicamus Alleluia, RR. Horarum "cum duplici Alleluia",
-XVI.4 Easter/Pentecost Mon-Tue, XXII.8, prostrations), **N.A. 15**.
+Counts (87 rows; a row may group paragraphs, and a row with two verdicts counts under both; brought up to date 25 Dec 2026): **OK 38**, **WRONG (fixed) 38**,
+**WRONG (open) 0**, **NOT IMPL. 0** (what the rank engine leaves out - the Alleluia, the Benedicamus, the RR. Horarum, the prostrations - stands in the day files and was checked there),
+**N.A. 17** (two of them have no case in 2026-27: XVI.4 Easter/Pentecost Mon-Tue, XXII.8).
 
 ---------------------------------------------------------------------------------------------------------------------------
 ## 2. Day by day, 2026-11-01 .. 2027-12-31, against the Ordo 1944 (tools/check/office54_days.py -> tools/check/out/office54_days.json)
@@ -171,9 +171,9 @@ tools/check/rubric_spec54.json (20 rules: id, citation, conditions, required/for
 (`python3 tools/check/check54.py DATE ...`, exit 1 on an error). Engine-level rules: tools/check/orank_rules54.js.
 
 ---------------------------------------------------------------------------------------------------------------------------
-## 5. Questions for Joseph (not changed)
+## 5. The questions, and how each was settled (brought up to date 25 Dec 2026; Joseph's answers of 16 Dec 2026, 18:22, stand in TODO.md)
 
-- Q1 (§ XXIX.9, p. [37]; Notanda 7): 22 Aug. 2027 Immaculate Heart with the octave day of the Assumption on a Sunday: the
+- Q1 SETTLED (Joseph 16 Dec 2026: follow § XXIX.9, no Memoria; so the live day stands) (§ XXIX.9, p. [37]; Notanda 7): 22 Aug. 2027 Immaculate Heart with the octave day of the Assumption on a Sunday: the
   Rubricae omit the Memoria of the same Person; data/kalendar39.js says the supplement keeps it. Which page of the supplement?
 - Q2 SETTLED (Joseph 16 Dec 2026): the Saturday Office of Our Lady in Advent commemorates the Advent feria at Lauds and Vespers
   (§ XXXII.4, p. [41]; § XIII.1, p. [24]). js/orank.js laudsMemoriae(): the feria added (order 11) on Our Lady's Saturday in
@@ -188,14 +188,14 @@ tools/check/rubric_spec54.json (20 rules: id, citation, conditions, required/for
   S1228 (not its octave day) unless it falls on a Sunday.
 - Q5 SETTLED (Joseph 16 Dec 2026): the Vigil of Pentecost has the Te Deum: Proper of the Time, Sabbato in Vigilia Pentecostes,
   after the third lesson, p. 677 (pdf 755): "Dicitur Canticum Te Deum." (Ordo 1944, 27 May). js/orank.js teDeum(): true for Pasc6s.
-- Q6 ANSWERED, NOT YET IN THE ENGINE (Joseph 16 Dec 2026: keep these vigils, the vigil's homily or Memoria by § XXXVII.1). Found:
+- Q6 SETTLED FOR THE RANGE (the only vigil without a text is that of St Thomas: 19 Dec. 2026 is past, and 20 Dec. 2027 is St Dominic of Silos, a Duplex, where the Ordo of 1944 has nothing of the vigil; the vigils that have a homily are built, js/orank.js § XXXVII.1) (Joseph 16 Dec 2026: keep these vigils, the vigil's homily or Memoria by § XXXVII.1). Found:
   (a) a vigil of a Saint on a Sunday "anticipatur Sabbato" (§ II.3, p. [18]; § XXXVII.2, p. [46]): in 2026 the Vigil of St Thomas
   (Sunday 20 Dec.) goes to Saturday 19 Dec., the Ember Saturday (live, built); (b) the 1924 Breviary prints no homily and no
   Memoria for the Vigil of St Thomas (Proper of the Saints pp. 1002-1008, pdf 1076-1082; Commune Apostolorum pp. 28*-41*; the
   pages before it): the Kalendarium (p. [16]) only names "Vigilia" on 20 Dec.; (c) the Ordo 1944 page for 20 Dec. (p.
   140, Ember Wednesday with St Dominic of Silos, Duplex) has nothing of a vigil (the vigils' fast is the "†"). Before the engine
   keeps them: which text is read on the Ember Saturday (it has its own Gospel and homily), and from which book?
-- Q7 (§ XXV.2, p. [29]): the I Vespers of the octave days of the Lord (Epiphany, Ascension, Corpus Christi, Sacred Heart): whole
+- Q7 SETTLED (Joseph 16 Dec 2026: whole, as the Ordo) (§ XXV.2, p. [29]): the I Vespers of the octave days of the Lord (Epiphany, Ascension, Corpus Christi, Sacred Heart): whole
   Vespers (Ordo 1944, 12 Jan. "Vesp. (sine R.) seq.") or a capitulo like the others? Left whole.
 - Q8 READ BY EYE on the Ordo 1944 scan (16 Dec 2026): 18 Jan. (p. 11): "Cathedra Romana S. Petri Ap. Tot. Dupl. ... In Vesp. m.
   seq." - the following day is B. Andreas a Piscaria C.O.N., Semid. (19 Jan.), not St Margaret of Hungary: the Totum Duplex keeps
@@ -204,10 +204,10 @@ tools/check/rubric_spec54.json (20 rules: id, citation, conditions, required/for
   Compl. Dom.". 16 Nov. (p. 127): "B. Luciae V. O. N. Semid. (15 Nov.) ... VF. (de festo), m. seq. - In Compl. Preces."; "Compl.
   Dom." is on 17 Nov. ("Vesp. seq. (Ps. Laudate.), m. praec. - Compl. Dom.", the eve of the Dedication of the Basilicas). No
   change: the readings were misplaced in the transcription.
-- Q9 (§ XII.x12, p. [23]): ferial benedictions by the order of the responsories' Nocturn, though the single versicle is always the
+- Q9 SETTLED (Joseph's ruling of 16 Dec 2026 on the benedictions; built so) (§ XII.x12, p. [23]): ferial benedictions by the order of the responsories' Nocturn, though the single versicle is always the
   third Nocturn's: confirm.
-- Q10 (p. 215): write out "Haec dicit..." at lessons ii and iii and add "R. Deo gratias" after each lesson?
-- Q11 (§ XV.4; Ordo 1944, 1 Jan.): the Circumcision now has no Memoria of the days within the octaves of three lessons (§ XXV.4,
+- Q10 DONE (both are written out in the day files) (p. 215): write out "Haec dicit..." at lessons ii and iii and add "R. Deo gratias" after each lesson?
+- Q11 SETTLED (Joseph 16 Dec 2026: confirmed) (§ XV.4; Ordo 1944, 1 Jan.): the Circumcision now has no Memoria of the days within the octaves of three lessons (§ XXV.4,
   as the Ordo); its II Vespers follow the general rules (§ XXXI.11 speaks of the days "infra Octavam"): confirm.
 
 ---------------------------------------------------------------------------------------------------------------------------

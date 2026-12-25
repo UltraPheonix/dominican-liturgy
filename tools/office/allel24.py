@@ -9,6 +9,9 @@ The rule (General rubrics of the Breviarium S.O.P. 1924):
       et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus"; § XXVII (pdf 51), the most solemn ones: "omnia fiant, sicut de Octavis Solemnibus"
   not on the Sundays in them: "¶ R. de Communi Sanctorum ad Horas cum duplici Allelúia dicantur in festis Totis Duplicibus et infra Octavas Solemnes extra
       Septuagesimam et extra Dominicas" (p. 38*, pdf 1938); § XXVI n. 4 (a Sunday's Office in an Advent octave)
+  but on two Sundays with it (25 Dec 2026), whose own RR. of the Hours are those of the feast, with the double Allelúia: within Corpus Christi, "Psalmi, Antiphonæ, Capitula, R. et V. et Oratio
+      ut in Festo" (p. 738, pdf 818) and of Compline "Eodem modo dicatur Completorium per totam Octavam, etiam in Festis Sanctorum" (p. 717, pdf 797; Ordo 1944, 11 Jun. "Compl. oct."); within
+      the Sacred Heart, Ordo 1944, 18 Jun. "Omnia ut in festo SS. Cordis Jesu ... Ad Horas omnia ut in festo", and no "sine Allel." as on the other Sundays
 That In manus tuas is one of them: Antiphonarium S.O.P. 1933, p. 88 (pdf 92): "cantetur a Fratre qui scriptus est ad Responsoria Horarum ... Responsorium In manus tuas,
 addito vel omisso Allelúia, juxta Rubricas"; both forms p. 89 (pdf 93); the words also Brev. 1924, p. 54 (pdf 132).
 Compline is of the Office to which the Vespers of that evening belong. So the Ordo of 1944: 1 Nov. "R. In manus. cum Allel."; 2 Nov. "cum Allel. per tot. oct.";
@@ -25,11 +28,21 @@ EN = ('<h>Short Responsory</h>\n<r>℟.</r> Into thy hands, O Lord, I commend my
 FORM = 'Brev. S.O.P. 1924, p. 54 (pdf 132); Antiphonarium S.O.P. 1933, p. 89, pdf 93: "Idem Responsorium cum Allelúia", read on the page images; '
 OLDFORM = 'Brev. S.O.P. 1924, p. 54 (pdf 132), and Antiphonarium S.O.P. 1933, p. 89 (pdf 93), "Idem Responsorium cum Allelúia", read on the page images; '          # read as p. 89 of the Breviary (PAGE-CITE, gate of 22 Dec 2026)
 WHY = {'td': 'a Totum Duplex: "Responsoria Horarum, etiam extra tempus Paschale, dicuntur cum duplici Alleluia, præterquam a Septuagesima usque ad Pascha" (Rubr. gen. § XIX n. 2 and § XX n. 1, p. [27], pdf 47)',
-       'oct': 'within a solemn octave: "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia; quod etiam servetur in Festis Duplicibus, et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus" (Rubr. gen. § XXVI n. 2, pdf 50)'}
+       'oct': 'within a solemn octave: "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia; quod etiam servetur in Festis Duplicibus, et in Octavis aut Festis Simplicibus, infra Octavas Solemnes occurrentibus" (Rubr. gen. § XXVI n. 2, pdf 50)',
+       'CorpusChristi': 'the Sunday within the octave of Corpus Christi: "Eodem modo dicatur Completorium per totam Octavam, etiam in Festis Sanctorum" (p. 717, pdf 797); "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia" (Rubr. gen. § XXVI n. 2, pdf 50)',
+       'SCJ': 'the Sunday within the octave of the Sacred Heart: "Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia" (Rubr. gen. § XXVI n. 2, pdf 50); Ordo S.O.P. 1944, 18 Jun.: "Omnia ut in festo SS. Cordis Jesu"'}
 AP = '; In manus tuas "addito vel omisso Allelúia, juxta Rubricas" (Antiphonarium S.O.P. 1933, p. 88, pdf 92)'
-OPEN = set()          # 25 May 2027, the eve of S. Philip Neri, a Duplex within the solemn octave of the Trinity, is settled by § XXVI n. 2 itself: "quod etiam servetur in Festis Duplicibus ... infra Octavas Solemnes occurrentibus" (gate54, 22 Dec 2026). The evenings of 30 May and 6 June 2027: Sundays, so without
+OPEN = set()          # 25 May 2027, the eve of S. Philip Neri, a Duplex within the solemn octave of the Trinity, is settled by § XXVI n. 2 itself: "quod etiam servetur in Festis Duplicibus ... infra Octavas Solemnes occurrentibus" (gate54, 22 Dec 2026). 
+OWN = {}
+def own_sundays(D):
+    """the Sundays within the octaves of Corpus Christi and of the Sacred Heart: 'cc' | 'scj' by date"""
+    for x, o in D.items():
+        if o['cls'] == 'SUN' and o['inSolemnOctave']:
+            y = (datetime.date.fromisoformat(x) + datetime.timedelta(1)).isoformat(); q = [m for m in o['vesperae'].get('memoriae', []) if m.get('kind') == 'sequentis' and m.get('key') in ('CorpusChristi', 'SCJ')]
+            if q: OWN[x] = q[0]['key']
 def rule(o):
     """'td' | 'oct' | None for the Office o (a day of tools/office/orank_dump.js)"""
+    if o['date'] in OWN: return OWN[o['date']]
     if o['season'] in ('sept', 'quad', 'pass', 'pasch') or o['cls'] in ('SUN', 'SUN1', 'SUN2'): return None
     if o['cls'] in ('TD', 'TD1', 'TD2'): return 'td'
     if o['inSolemnOctave'] or o['cls'] in ('INOCT', 'OCTD') and o['grade'] in ('solemnis', 'solemnissima'): return 'oct'
@@ -39,7 +52,7 @@ def days(years):
         r = subprocess.run(['node', os.path.join(R, 'tools/office/orank_dump.js'), str(y)], capture_output=True, text=True, check=True, cwd=R); out.update({d['date']: d for d in json.loads(r.stdout)})
     return out
 def main():
-    files = sorted(glob.glob(R + '/data/office/20??/*.json')); ys = sorted({int(f[-15:-11]) for f in files}); D = days(ys + [ys[-1] + 1]); n = []
+    files = sorted(glob.glob(R + '/data/office/20??/*.json')); ys = sorted({int(f[-15:-11]) for f in files}); D = days(ys + [ys[-1] + 1]); own_sundays(D); n = []
     for f in files:
         x = f[-15:-5].replace('/', '-')
         if OLDFORM in open(f, encoding='utf-8').read().replace('\\"', '"'):
