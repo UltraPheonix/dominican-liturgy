@@ -15,7 +15,7 @@ E = html.escape
 H = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(H, '..', 'caer', 'text')
 # the parts on the page, in the book's order (the Mass parts, then Holy Week); files missing are skipped
-ORDER = ['p1c1a1', 'p1c1a2', 'p1c1a3', 'p1c1a4', 'p1c1a5', 'p1c1a6', 'p1c1a7', 'p1c1a8', 'p1c1a9', 'p1c1a10', 'p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c1a1', 'p2c1a2', 'p2c1a3', 'p2c1a4', 'p2c1a5', 'p2c2a1', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a1', 'p3c1a2', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a1', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a2', 'p4c2a3', 'p4c2a7']
+ORDER = ['p1c1a1', 'p1c1a2', 'p1c1a3', 'p1c1a4', 'p1c1a5', 'p1c1a6', 'p1c1a7', 'p1c1a8', 'p1c1a9', 'p1c1a10', 'p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c1a1', 'p2c1a2', 'p2c1a3', 'p2c1a4', 'p2c1a5', 'p2c2a1', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a1', 'p3c1a2', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a1', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a2', 'p4c2a3', 'p4c2a4', 'p4c2a5', 'p4c2a6', 'p4c2a7']
 
 
 def load(name):
@@ -53,6 +53,7 @@ def pages(page, la):
 
 
 def cite(key, page, la):
+    if not key[0].isdigit(): return 'Caer. O.P. 1869, ' + pages(page, la)   # a Part's title, the letter of the Master, the Appendix: no number in the book
     n = re.match(r'\d+', key).group(0)
     fn = re.search(r'\.n(\d+)$', key)
     return 'Caer. O.P. 1869, n. %s%s, %s' % (n, (', note %s' % fn.group(1)) if fn else '', pages(page, la))
@@ -90,7 +91,7 @@ def html_parts(mark, rx, rubtext):
                 cls = 'rb-pair caer-fn' if '.n' in key else 'rb-pair'
                 out.append('<div class="%s" id="%s"><p class="rb-la" lang="la">%s</p><p class="rb-en" lang="en">%s'
                            '<span class="caer-cite"><a href="#%s">%s</a></span></p></div>' % (cls, pid, lah, enh, pid, E(c)))
-                rubtext[pid] = [en or art[2], enh + ' <i>(' + E(c) + ')</i>']
+                if key[0].isdigit(): rubtext[pid] = [en or art[2], enh + ' <i>(' + E(c) + ')</i>']
             body.append('<section class="rb-sec" id="%s">%s%s</section>' % (cid, h, ''.join(out)))
         sub.append('<li><a href="#%s">%s <span class="rb-toc-en">%s</span></a>%s</li>' % (aid, E(art[1]), E(art[2]), ('<ol>' + ''.join(ss) + '</ol>') if ss else ''))
     toc.append('<li class="rb-part"><a href="#caer">Cæremoniale O.P. (1869) <span class="rb-toc-en">The Ceremonial of the Order, 1869</span></a><ol>' + ''.join(sub) + '</ol></li>')
