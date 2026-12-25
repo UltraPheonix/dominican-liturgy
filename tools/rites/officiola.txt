@@ -1,0 +1,883 @@
+# The Little Offices of the Order, the texts (Latin TAB English), read by tools/rites/officiola.py. Written 25 Dec 2026.
+# Latin: Officium Beatae Mariae Virginis ad usum Fratrum et Sororum Ord. Praed. (Reimprimatur fr. Raphael Pierotti O.P., 1895), pp. 129-218, read by eye from the pages;
+#   every line that also stands in the Office of the site was compared with it. The book prints no accents: they follow the Breviary.
+# English: psalms and Scripture Douay-Rheims; collects of St Dominic, St Augustine, St Thomas, the Blessed Sacrament and the Holy Ghost: Saint Dominic Missal 1959; the rest AI.
+#   V versicle  A answer  R rubric  S psalm or canticle  P psalm verse  N antiphon  M antiphon of the canticle  I invitatory  H strophe  C chapter (place :: text)  B blessing
+#   L lesson (heading :: text)  E responsory (English: first part | after the asterisk | verse; || = the whole first part is said again)  O prayer  T text  +x a common piece  =O the prayer named, from the same Office
+#   {n} page of the book   [+ ...] words the book gives by "etc." or not at all
+=== sapientia
+-- mat {129}
+V Salútem mentis et córporis.	Health of mind and of body
+A Donet nobis Jesus Sapiéntia Patris.	May Jesus, the Wisdom of the Father, grant to us.
+R Hic ℣. Salútem. dícitur ante Laudes et omnes Horas.	This versicle, *Health of mind*, is said before Lauds and all the Hours.
++labia
++deus
+I Ætérnæ Sapiéntiæ fontem adorémus: * Et pro glória nóminis ejus jubilémus.	Let us adore the fount of eternal Wisdom: ⁎ And let us rejoice for the glory of his name.
+T Veníte, exsultémus Dómino, jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.	Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.
+R {130} Dícitur tantum hic primus versus.	Only this first verse is said.
+T Ætérnæ Sapiéntiæ [+fontem adorémus: Et pro glória nóminis ejus jubilémus.]	Let us adore the fount of eternal Wisdom: ⁎ And let us rejoice for the glory of his name.
+T Glória Patri, et Fílio, [+et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.]	Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+T Et pro glória nóminis ejus jubilémus.	And let us rejoice for the glory of his name.
+H Jesu dulcis memória, / Dans vera cordi gáudia, / Sed super mel et ómnia / Ejus dulcis præséntia.	Jesu, the very thought of thee with sweetness fills the breast, giving true joys to the heart; but sweeter far than honey and all things is his presence.
+H Nil cánitur suávius, / Nil audítur jucúndius, / Nil cogitátur dúlcius, / Quam Jesus Dei Fílius.	Nothing is sung more sweetly, nothing heard more joyfully, nothing thought more dearly, than Jesus, the Son of God.
+H Jesu spes pœniténtibus, / Quam pius es peténtibus, / Quam bonus te quæréntibus, / Sed quid inveniéntibus?	Jesu, hope of penitents, how kind thou art to those who ask, how good to those who seek thee: but what to those who find!
+H Ætérna Sapiéntia, / Tibi Patríque glória, / Cum Spíritu Paráclito, / In sempitérna sǽcula. Amen.	Eternal Wisdom, / to thee and to the Father be glory, / with the Spirit, the Paraclete, / unto everlasting ages. Amen.
+S Psalmus 65
+P Jubiláte Deo omnis terra, psalmum dícite nómini ejus: * date glóriam laudi ejus.	Shout with joy to God, all the earth, sing ye a psalm to his name; ⁎ give glory to his praise.
+P {131} Dícite Deo: quam terribília sunt ópera tua Dómine! * in multitúdine virtútis tuæ mentiéntur tibi inimíci tui.	Say unto God, How terrible are thy works, O Lord! ⁎ in the multitude of thy strength thy enemies shall lie to thee.
+P Omnis terra adóret te, et psallat tibi: * psalmum dicat nómini tuo.	Let all the earth adore thee, ⁎ and sing to thee: let it sing a psalm to thy name.
++gloria1
+N Sapiéntia ædificávit sibi domum, excídit colúmnas septem: súbdidit sibi gentes, superbórum et sublímium colla própria virtúte calcávit.	Wisdom hath built herself a house, she hath hewn her out seven pillars: she hath subdued the nations to herself, and by her own power hath trodden upon the necks of the proud and the lofty.
+V Ego autem in Dómino gaudébo.	But I will rejoice in the Lord.
+A Et exsultábo in Deo Jesu meo.	And I will joy in God my Jesus.
++pater
+B Jesus Sapiéntia Patris, depéllat cuncta adversántia nobis.	May Jesus, the Wisdom of the Father, drive from us all that is against us.
+L De Libro Sapiéntiæ. Léctio I. Cap. 6. :: Clara est, et quæ nunquam marcéscit sapiéntia, et fácile vidétur ab his qui díligunt eam, et invenítur ab his qui quærunt illam. Præóccupat qui se concupíscunt, ut illis se prior osténdat. Cogitáre ergo de illa, sensus est consummátus.	Wisdom is glorious, and never fadeth away, and is easily seen by them that love her, and is found by them that seek her. She preventeth them that covet her, so that she first sheweth herself unto them. To think therefore upon her, is perfect understanding.
++tu
+E {132} Emítte Dómine sapiéntiam de sede magnitúdinis tuæ, ut mecum sit et mecum labóret, * Ut sciam quid accéptum sit coram te omni témpore. ℣. Da mihi, Dómine, sédium tuárum assistrícem sapiéntiam. * Ut sciam.	Send forth wisdom, O Lord, from the throne of thy majesty, that she may be with me, and may labour with me, | That I may know what is acceptable with thee at all times. | Give me wisdom, O Lord, that sitteth by thy throne.
+B Ætérna Sapiéntia custódiat corda et córpora nostra.	May eternal Wisdom keep our hearts and bodies.
+L De Libro Ecclesiástici. Léctio II. Cap. 1. :: Fons sapiéntiæ est verbum Dei in excélsis, et ingréssus illíus mandáta ætérna. Deus creávit illam in Spíritu Sancto, et effúdit illam super ómnia ópera sua, et prǽbuit illam diligéntibus se.	The word of God on high is the fountain of wisdom, and her ways are everlasting commandments. God created her in the Holy Ghost, and he poured her out upon all his works, and hath given her to them that love him.
+E Da mihi, Dómine, sédium tuárum assistrícem sapiéntiam, et noli me reprobáre a púeris tuis: * Quóniam servus tuus sum ego, et fílius ancíllæ tuæ. ℣. Mitte illam a sede magnitúdinis tuæ, ut mecum sit et mecum labóret. * Quóniam servus.	Give me, O Lord, wisdom that sitteth by thy throne, and cast me not off from among thy children: | For I am thy servant, and the son of thy handmaid. | Send her from the throne of thy majesty, that she may be with me, and may labour with me.
+B Dono sapiéntiæ et intelléctus ímpleat nos Spíritus Sanctus.	May the Holy Ghost fill us with the gift of wisdom and of understanding.
+L {133} Léctio III. Cap. 4. :: Sapiéntia fíliis suis vitam inspírat, et súscipit inquiréntes se, et præíbit in via justítiæ: et qui illam díligit, díligit vitam. Qui tenúerint illam, vitam hereditábunt: et quo introíbit, benedícet Deus: et eos, qui díligunt illam, díligit Deus.	Wisdom inspireth life into her children, and protecteth them that seek after her, and will go before them in the way of justice: and he that loveth her, loveth life. They that hold her fast, shall inherit life: and whithersoever she entereth, God will give a blessing: and God loveth them that love her.
+E Super salútem et omnem pulchritúdinem diléxi sapiéntiam, et propósui pro luce habére illam: * Venérunt autem mihi ómnia bona páriter cum illa. ℣. Dixi sapiéntiæ, soror mea es: et prudéntiam vocávi amícam meam. * Venérunt autem. Glória Patri[+, et Fílio, et Spirítui Sancto]. * Venérunt.	Above health and all beauty I loved wisdom, and chose to have her instead of light: | Now all good things came to me together with her. | I said to wisdom: Thou art my sister: and I called prudence my friend.
++tedeum2
+-- lau {133}
++v0
++deus
+S Psalmus 116
+P {134} Laudáte Dóminum omnes gentes: * laudáte eum omnes pópuli:	O praise the Lord, all ye nations: ⁎ praise him, all ye people.
+P Quóniam confirmáta est super nos misericórdia ejus: * et véritas Dómini manet in ætérnum.	For his mercy is confirmed upon us: ⁎ and the truth of the Lord remaineth for ever.
++gloria
+N Sapiéntia clámitat in platéis: Si quis díligit sapiéntiam, ad me declínet, et eam invéniet, et eam cum invénerit, beátus erit, si tenúerit eam.	Wisdom crieth aloud in the streets: If any man love wisdom, let him turn aside to me, and he shall find her: and when he hath found her, he shall be blessed, if he hold her fast.
+C Sap. 8. :: Sapiéntiam amávi, et exquisívi a juventúte mea: quæsívi sponsam mihi eam assúmere, et amátor factus sum formæ illíus.	Wisdom have I loved, and have sought her out from my youth: I have desired to take her for my spouse, and I became a lover of her beauty.
+H Jesu, Rex admirábilis, / Et triumphátor nóbilis, / Dulcédo ineffábilis, / Totus desiderábilis.	Jesu, King most wonderful, and Conqueror renowned, Sweetness unspeakable, wholly to be desired:
+H Nec lingua potest dícere, / Nec líttera exprímere: / Expértus potest crédere, / Quid sit Jesum dilígere.	No tongue can tell, / nor letter express: / he who has known it can believe / what it is to love Jesus.
+H Amor Jesu contínuus, / Mihi languor assíduus, / Mihi Jesus mellífluus, / Fructus vitæ perpétuus.	The constant love of Jesus / is my unceasing longing; / Jesus, sweet as honey to me, / is the fruit of everlasting life.
++dox
+V Sapiéntia requiéscit in corde ejus.	Wisdom resteth in his heart.
+A Et prudéntia in sermóne oris illíus.	And prudence in the speech of his mouth.
++benedictus3
+M O Sapiéntia, quæ ex ore Altíssimi prodiísti, attíngens a fine usque ad finem fórtiter, suavitérque dispónens ómnia: veni ad docéndum nos viam prudéntiæ.	O Wisdom, that comest out of the mouth of the Most High, that reachest from one end to another, and dost mightily and sweetly order all things; come, to teach us the way of prudence!
+O {135} Deus, qui per coætérnam tibi Sapiéntiam hóminem, cum non esset, condidísti, perditúmque mirabíliter reformásti: præsta quǽsumus, ut eámdem, corda nostra te inspiránte, tota mente amémus, et ad te toto corde currámus. Per eúmdem [+Dóminum nostrum].	O God, who by the Wisdom coeternal with thee didst make man when he was not, and when he was lost didst wonderfully refashion him: grant, we beseech thee, that with thine inspiration in our hearts we may love that same Wisdom with all our mind, and run to thee with all our heart. Through the same our Lord.
+-- pri {135}
++v0
++deus
+H Amor Jesu dulcíssimus, / Et vere suavíssimus, / Plus míllies gratíssimus, / Quam dícere suffícimus.	The love of Jesus is most sweet / and truly most delightful, / a thousand times more pleasing / than we are able to tell.
+H Jesu decus angélicum, / In aure dulce cánticum, / In ore mel miríficum, / In corde nectar cǽlicum.	Jesus, glory of the angels, / in the ear a sweet song, / in the mouth wondrous honey, / in the heart the nectar of heaven.
+H Jesu mi bone, séntiam / Amóris tui cópiam: / Da mihi per præséntiam / Tuam vidére glóriam.	Jesus, my good Lord, let me feel / the abundance of thy love: / grant me, by thy presence, / to see thy glory.
++dox
+S Psalmus 142
+P {136} Audítam fac mihi mane misericórdiam tuam: * quia in te sperávi.	Cause me to hear thy mercy in the morning; ⁎ for in thee have I hoped.
+P Notam fac mihi viam, in qua ámbulem: * quia ad te levávi ánimam meam.	Make the way known to me, wherein I should walk: ⁎ for I have lifted up my soul to thee.
+P Eripe me de inimícis meis Dómine, ad te confúgi: * doce me fácere voluntátem tuam, quia Deus meus es tu.	Deliver me from my enemies, O Lord, to thee have I fled: ⁎ teach me to do thy will, for thou art my God.
++gloria
+N Ego diligéntes me díligo: et qui mane vigiláverint ad me, invénient me.	I love them that love me: and they that in the morning early watch for me, shall find me.
+C Sap. 7. et 8. :: Sapiéntia vincit malítiam: attíngit a fine usque ad finem fórtiter, et dispónit ómnia suáviter.	Wisdom overcometh evil: she reacheth from end to end mightily, and ordereth all things sweetly.
+E Jesu Christe Fili Dei vivi, * Miserére nobis. || ℣. Qui sedes ad déxteram Patris. * Miserére nobis. Glória Patri[+, et Fílio, et Spirítui Sancto]. Jesu Christe.	Jesus Christ, Son of the living God, | Have mercy on us. | Who sittest at the right hand of the Father.
+V {137} Exsúrge ætérna Sapiéntia, ádjuva nos.	Arise, eternal Wisdom, help us.
+A Et líbera nos propter nomen tuum.	And deliver us for thy name’s sake.
+O Corda nostra, quǽsumus Dómine, ætérnæ Sapiéntiæ splendor illústret: quo mundi hujus ténebris carére valeámus, et perveniámus ad pátriam claritátis ætérnæ. Per eúmdem [+Dóminum nostrum].	May the brightness of eternal Wisdom enlighten our hearts, we beseech thee, O Lord: that by it we may be free from the darkness of this world, and come to the homeland of eternal light. Through the same our Lord.
+-- ter {137}
++v0
++deus
+H Tua Jesu diléctio, / Grata mentis reféctio, / Replens sine fastídio, / Dans famem desidério.	Thy love, O Jesus, / is the welcome refreshment of the mind: / it fills without wearying, / and gives a hunger to desire.
+H Qui te gustant, esúriunt: / Qui bibunt, adhuc sítiunt: / {138} Desideráre nésciunt, / Nisi Jesum, quem díligunt.	They who taste thee hunger still; / they who drink thee thirst still: / they know not how to desire / aught but Jesus, whom they love.
+H Desídero te míllies, / Mi Jesu, quando vénies? / Quando lætum me fácies? / Me de te quando sáties?	A thousand times I long for thee: / my Jesus, when wilt thou come? / When wilt thou make me glad? / When wilt thou fill me with thyself?
++dox
+S Psalmus 142
+P Spíritus tuus bonus dedúcet me in terram rectam: * propter nomen tuum Dómine vivificábis me, in æquitáte tua.	Thy good spirit shall lead me into the right land: ⁎ for thy name’s sake, O Lord, thou wilt quicken me in thy justice.
+P Edúces de tribulatióne ánimam meam: * et in misericórdia tua dispérdes omnes inimícos meos.	Thou wilt bring my soul out of trouble: ⁎ and in thy mercy thou wilt destroy all my enemies.
+P Et perdes omnes, qui tríbulant ánimam meam: * quóniam ego servus tuus sum.	And thou wilt cut off all them that afflict my soul: ⁎ for I am thy servant.
++gloria
+N Fili concupíscens sapiéntiam, consérva justítiam, et præbébit eam tibi Dóminus.	Son, that desirest wisdom, keep justice, and the Lord will give her to thee.
+C Sap. 8. :: Sapiéntiam [+amávi, et exquisívi a juventúte mea: quæsívi sponsam mihi eam assúmere, et amátor factus sum formæ illíus.]	Wisdom have I loved, and have sought her out from my youth: I have desired to take her for my spouse, and I became a lover of her beauty.
+E Ego autem * In Dómino gaudébo. || ℣. Et exsultábo in Deo Jesu meo. * In Dómino gaudébo. Glória [+Patri, et Fílio, et Spirítui Sancto]. Ego autem.	But I | Will rejoice in the Lord. | And I will joy in God my Jesus.
+V Sit nomen Dómini benedíctum.	Blessed be the Name of the Lord.
+A {139} Ex hoc nunc, et usque in sǽculum.	From henceforth, now, and for ever.
+=O Deus, qui per coaeternam
+-- sex {139}
++v0
++deus
+H Jesu summa benígnitas, / Mira cordis jucúnditas, / Incomprehénsa bónitas, / Tua me stringat cáritas.	Jesus, highest kindness, / wondrous joy of the heart, / goodness beyond understanding, / may thy love hold me fast.
+H Bonum mihi dilígere / Jesum, nil ultra quǽrere, / Mihi prorsus defícere, / Ut illi queam vívere.	It is good for me to love Jesus, / to seek nothing beyond him, / to fail altogether to myself, / that I may be able to live for him.
+H Jesu mi dilectíssime, / Spes suspirántis ánimæ, / Te quærunt piæ lácrymæ, / Et clamor mentis íntimæ.	O Jesus, my most beloved, / hope of the sighing soul, / loving tears seek thee, / and the cry of the inmost mind.
++dox
+S Psalmus 32
+P Anima nostra sústinet Dóminum: * quóniam adjútor et protéctor noster est.	Our soul waiteth for the Lord: ⁎ for he is our helper and protector.
+P {140} Quia in eo lætábitur cor nostrum: * et in nómine sancto ejus sperávimus.	For in him our heart shall rejoice: ⁎ and in his holy name we have trusted.
+P Fiat misericórdia tua Dómine super nos: * quemádmodum sperávimus in te.	Let thy mercy, O Lord, be upon us, ⁎ as we have hoped in thee.
++gloria
+N Dóminus possédit me in inítio viárum suárum, ántequam quidquam fáceret a princípio.	The Lord possessed me in the beginning of his ways, before he made any thing from the beginning.
+C Sap. 7. :: Candor est enim lucis ætérnæ, et spéculum sine mácula divínæ majestátis, et imágo bonitátis illíus.	For she is the brightness of eternal light, and the unspotted mirror of God’s majesty, and the image of his goodness.
+E Sit nomen Dómini * Benedíctum. || ℣. Ex hoc nunc, et usque in sǽculum. * Benedíctum. Glória Patri[+, et Fílio, et Spirítui Sancto]. Sit nomen.	The name of the Lord | Be blessed. | From henceforth, now, and for ever.
+V A solis ortu usque ad occásum.	From the rising of the sun, to the going down thereof:
+A Laudábile nomen Dómini.	the name of the Lord is worthy of praise
+O Exáudi nos omnípotens et miséricors Deus: et méntibus nostris Sapiéntiæ tuæ lumen osténde, et te super ómnia dilígere concéde. Per eúmdem [+Dóminum nostrum].	Hear us, almighty and merciful God: and show to our minds the light of thy Wisdom, and grant that we may love thee above all things. Through the same our Lord.
+-- non {140}
++v0
++deus
+H {141} Quocúmque loco fúero, / Semper Jesum desídero: / Quam lætus quando invénero, / Quam felix cum tenúero!	In whatever place I be, / I long always for Jesus: / how glad when I shall find him, / how happy when I shall hold him!
+H Tunc ampléxus, tunc óscula, / Quæ vincunt mellis pócula: / Tunc felix Jesu cópula; / Sed in his parva mórula.	Then the embraces, then the kisses / that surpass cups of honey: / then the happy bond with Jesus; / but in these the stay is short.
+H Jam quod quæsívi, vídeo, / Quod concupívi, téneo: / Amóre Jesu lángueo, / Et corde totus árdeo.	Now I see what I have sought, / I hold what I have desired: / I languish with the love of Jesus, / and my whole heart is on fire.
++dox
+S Psalmus 50
+P Cor mundum crea in me Deus: * et spíritum rectum ínnova in viscéribus meis.	Create in me a clean heart, O God, and renew a right spirit within me.
+P Ne projícias me a fácie tua: * et spíritum sanctum tuum ne áuferas a me.	Cast me not away from thy face; ⁎ and take not thy holy spirit from me.
+P Redde mihi lætítiam salutáris tui: * et spíritu principáli confírma me.	Restore unto me the joy of thy salvation, ⁎ and strengthen me with a perfect spirit.
++gloria
+N Nondum erant abýssi, et ego parturiébar: quando præparábat cælos, áderam cum eo cuncta compónens.	The depths were not as yet, and I was already conceived: when he prepared the heavens, I was with him forming all things.
+C {142} Sap. 7. :: Sapiéntia speciósior est sole, et super omnem dispositiónem stellárum, luci comparáta invenítur prior.	Wisdom is more beautiful than the sun, and above all the order of the stars: being compared with the light, she is found before it.
+E A solis ortu * Usque ad occásum. || ℣. Laudábile nomen Dómini. * Usque ad occásum. Glória Patri[+, et Fílio, et Spirítui Sancto]. A solis ortu.	From the rising of the sun | Unto the going down of the same. | The name of the Lord is worthy of praise.
+V Sapiéntia requiéscit in corde ejus.	Wisdom resteth in his heart.
+A Et prudéntia in sermóne oris illíus.	And prudence in the speech of his mouth.
+O Infúnde, quǽsumus Dómine, córdibus nostris lumen sapiéntiæ tuæ: ut te veráciter agnoscámus, et fidéliter diligámus. Per eúmdem [+Dóminum nostrum].	Pour into our hearts, we beseech thee, O Lord, the light of thy wisdom: that we may truly know thee, and faithfully love thee. Through the same our Lord.
+-- ves {142}
++v0
++deus
+S Psalmus 110
+P Redemptiónem misit pópulo suo: * mandávit in ætérnum testaméntum suum.	He hath sent redemption to his people: ⁎ he hath commanded his covenant for ever.
+P Sanctum, et terríbile nomen ejus: * inítium sapiéntiæ timor Dómini.	Holy and terrible is his name: ⁎ the fear of the Lord is the beginning of wisdom.
+P Intelléctus bonus ómnibus faciéntibus eum: * {143} laudátio ejus manet in sǽculum sǽculi.	A good understanding to all that do it: ⁎ his praise continueth for ever and ever.
++gloria
+N Omnis sapiéntia a Dómino Deo est, et cum illo fuit semper, et est ante ævum.	All wisdom is from the Lord God, and hath been always with him, and is before all time.
+C Sap. 8. :: Sapiéntiam [+amávi, et exquisívi a juventúte mea: quæsívi sponsam mihi eam assúmere, et amátor factus sum formæ illíus.]	Wisdom have I loved, and have sought her out from my youth: I have desired to take her for my spouse, and I became a lover of her beauty.
+H Jesu sole serénior, / Et bálsamo suávior, / Omni dulcóre dúlcior, / Præ cunctis amabílior.	Jesus, clearer than the sun / and sweeter than balsam, / sweeter than all sweetness, / more lovable than all things.
+H Tu mentis delectátio, / Amóris consummátio, / Tu mea gloriátio, / Jesu mundi salvátio.	Thou art the delight of the mind, / the fulfilment of love, / thou art my glory, / Jesus, salvation of the world.
+H Jesu auctor cleméntiæ, / Totíus spes lætítiæ, / Dulcóris fons, et grátiæ, / Veræ cordis delíciæ.	Jesus, author of mercy, / hope of all gladness, / fount of sweetness and of grace, / true delight of the heart.
++dox
+V Ego autem in Dómino gaudébo.	But I will rejoice in the Lord.
+A Et exsultábo in Deo Jesu meo.	And I will joy in God my Jesus.
++magnificat
+M O óriens, splendor lucis ætérnæ, et sol justítiæ: veni, et illúmina sedéntes in ténebris, et umbra mortis.	O Day-Spring, brightness of the everlasting Light, Sun of Righteousness; come, to give light to them that sit in darkness, and in the shadow of death!
+=O {144} Deus, qui per coaeternam
+-- com {144}
++v0
++converte
++deus
+S Psalmus 12
+P Illúmina óculos meos ne unquam obdórmiam in morte: * ne quando dicat inimícus meus: Præválui advérsus eum.	Enlighten my eyes that I never sleep in death: ⁎ lest at any time my enemy say: I have prevailed against him.
+P Qui tríbulant me, exsultábunt si motus fúero: * ego autem in misericórdia tua sperávi.	They that trouble me will rejoice when I am moved: ⁎ but I have trusted in thy mercy.
+P Exsultábit cor meum in salutári tuo: cantábo Dómino qui bona tríbuit mihi: * et psallam nómini Dómini altíssimi.	My heart shall rejoice in thy salvation: I will sing to the Lord, who giveth me good things: ⁎ yea, I will sing to the name of the Lord the most High.
++gloria
+N Ego in altíssimis hábito, et thronus meus in colúmna nubis.	I dwell in the highest places, and my throne is in a cloudy pillar.
+C Sap. 8. :: Sobrietátem sapiéntia docet, et justítiam, et veritátem: quibus nihil utílius est in vita homínibus.	Wisdom teacheth temperance, and justice, and truth: than which men can have nothing more profitable in life.
+E {145} In pace in idípsum * Dórmiam, et requiéscam. || ℣. Si dédero somnum óculis meis, et pálpebris meis dormitatiónem. * Dórmiam. Glória Patri[+, et Fílio, et Spirítui Sancto]. In pace.	In peace in the selfsame | I will sleep, and I will rest. | If I shall give sleep to my eyes, or slumber to my eyelids.
+H In pace Jesus ímperat, / Omnem qui sensum súperat: / Hunc mea mens desíderat, / Et illo frui próperat.	Jesus reigns in the peace / that surpasses every sense: / for this my mind longs, / and hastens to enjoy him.
+H Te cæli chorus prǽdicat, / Et tuas laudes réplicat: / Jesus plebem lætíficat, / Et nos Deo pacíficat.	The choir of heaven proclaims thee, / and repeats thy praises: / Jesus makes his people glad, / and brings us to peace with God.
+H Jesus ad Patrem rédiit, / Cæléste regnum súbiit: / Meum cor a me tránsiit, / Post Jesum simul ábiit.	Jesus has returned to the Father, / has entered the kingdom of heaven: / my heart has gone from me, / and followed after Jesus.
++dox
+V In pace factus est locus ejus.	His place is in peace.
+A Et habitátio ejus in Sion.	and his abode in Sion:
++nunc
+M {146} O Rex glorióse inter sanctos tuos, qui semper es laudábilis, et tamen ineffábilis: tu in nobis es Dómine, et nomen sanctum tuum invocátum est super nos: ne derelínquas nos Deus noster, ut in die judícii nos collocáre dignéris inter sanctos et eléctos tuos, Rex benedícte.	O glorious King among thy Saints, who art ever to be praised and yet art ineffable: thou, O Lord, art among us, and thy holy name is called upon us: forsake us not, O our God; that in the day of judgement thou mayest vouchsafe to place us among thy Saints and thine Elect, O blessed King.
+O Fragilitátem nostram, quǽsumus Dómine, propítius réspice, et sapórem nobis ætérnæ Sapiéntiæ benígnus infúnde; ut ejus dulcédine mellíflua prægustáta, ómnia terréna valeámus despícere, et tibi summo bono ardénti desidério júgiter adhærére. Per eúmdem Dóminum nostrum Jesum Christum.	Look mercifully, we beseech thee, O Lord, upon our frailty, and graciously pour into us the savour of eternal Wisdom; that, having tasted her honeyed sweetness, we may be able to despise all earthly things, and with burning desire to cling always to thee, the highest good. Through the same our Lord Jesus Christ.
+=== sacramentum
+-- mat {147}
+V Veníte, comédite panem meum.	Come, eat my bread.
+A Bíbite vinum, quod míscui vobis.	Drink the wine which I have mingled for you.
++labia
++deus
+H Sacris solémniis juncta sint gáudia, / Et ex præcórdiis sonent præcónia: / Recédant vétera, nova sint ómnia, / Corda, voces, et ópera.	To the sacred solemnities let joys be joined, and from our inmost hearts let praises sound: let old things depart, let all things be new, hearts, voices and works.
+H Noctis recólitur cena novíssima, / Qua Christus créditur agnum et ázyma / Dedísse frátribus, juxta legítima / Priscis indúlta pátribus.	The last supper of that night is recalled, at which Christ is believed to have given the lamb and the unleavened bread to the brethren, according to the lawful rites granted to the fathers of old.
+H Te Trina Déitas únaque póscimus: / Sic nos tu vísita, sicut te cólimus: / {148} Per tuas sémitas duc nos, quo téndimus, / Ad lucem, quam inhábitas. Amen.	Thee, O Godhead three and one, we beseech: so do thou visit us, as we worship thee: by thy paths lead us whither we tend, to the light wherein thou dwellest.
+N Ego sum panis vivus, qui de cælo descéndi: qui manducáverit ex hoc pane, vivet in ætérnum.	I am the living bread which came down from heaven: he that eateth of this bread shall live for ever.
+V Pósuit fines tuos pacem.	Who hath placed peace in thy borders.
+A Et ádipe fruménti sátiat te.	And filleth thee with the fat of corn.
+O Deus, qui nobis sub Sacraménto mirábili passiónis tuæ memóriam reliquísti: tríbue, quǽsumus, ita nos córporis et sánguinis tui sacra mystéria venerári, ut redemptiónis tuæ fructum in nobis júgiter sentiámus. Qui vivis.	O God, who under this wonderful sacrament have left us a memorial of Your passion; grant us we beseech You, so to worship the sacred mysteries of Your body and blood that we may ever feel within us the fruit of Your redemption: who live and reign.
+-- pri {148}
++v0
++deus
+H Post agnum týpicum, explétis épulis, / Corpus Domínicum datum discípulis, / {149} Sic totum ómnibus, quod totum síngulis, / Ejus fatémur mánibus.	After the lamb that was a figure, when the meal was ended, we confess that the Body of the Lord was given to the disciples by his hands, so that the whole was given to all, the whole to each.
+H Dedit fragílibus córporis férculum: / Dedit et trístibus sánguinis póculum, / Dicens: Accípite, quod trado vásculum, / Omnes ex eo bíbite.	He gave to the weak the dish of his Body; he gave also to the sorrowful the cup of his Blood, saying: Take the cup which I give; drink ye all of it.
++dox
+N Sapiéntia ædificávit sibi domum: míscuit vinum, et pósuit mensam, allelúja.	Wisdom hath built herself a house: she hath mingled her wine, and set forth her table, alleluia.
+V Pósuit fines tuos pacem.	Who hath placed peace in thy borders.
+A Et ádipe fruménti sátiat te.	And filleth thee with the fat of corn.
+=O Deus, qui nobis
+-- ter {149}
++v0
++deus
+H Sic sacrifícium istud instítuit, / Cujus offícium commítti vóluit / Solis Presbýteris, quibus sic cóngruit, / Ut sumant, et dent céteris.	Thus he instituted this sacrifice, the office of which he willed to be committed to Priests alone, to whom it so belongeth that they should receive, and give to others.
+H {150} Panis angélicus fit panis hóminum, / Dat panis cǽlicus figúris términum: / O res mirábilis: mandúcat Dóminum / Pauper, servus, et húmilis!	The bread of Angels becometh the bread of men; the bread of heaven putteth an end to figures: O wondrous thing! the poor man, the servant and the lowly eateth the Lord.
++dox
+N Angelórum esca nutrivísti pópulum tuum, et panem de cælo præstitísti eis, allelúja.	Thou didst feed thy people with the food of angels, and gavest them bread from heaven, alleluia.
+V Panem cæli dedit eis.	The bread of heaven ⁎ He gave them.
+A Panem Angelórum manducávit homo.	Man ate the bread of Angels.
+=O Deus, qui nobis
+-- sex {150}
++v0
++deus
+H Verbum supérnum pródiens, / Nec Patris linquens déxteram, / Ad opus suum éxiens, / Venit ad vitæ vésperam.	The heavenly Word, going forth, yet not leaving the right hand of the Father, going forth to his work, came to the evening of life.
+H In mortem a discípulo / Suis tradéndus ǽmulis, / Prius in vitæ férculo / Se trádidit discípulis.	About to be delivered to death by a disciple to his enemies, he first gave himself to his disciples as the food of life.
+H {151} Uni trinóque Dómino / Sit sempitérna glória: / Qui vitam sine término / Nobis donet in pátria. Amen.	To the Lord, One and Three, be everlasting glory: and may he give us life without end in our true country.
+N Vincénti dabo manna abscónditum, et nomen novum, allelúja.	To him that overcometh I will give the hidden manna, and a new name, alleluia.
+V Cibávit eos ex ádipe fruménti.	He fed them ⁎ With the fat of wheat.
+A Et de petra melle saturávit eos.	And filled them with honey out of the rock.
+=O Deus, qui nobis
+-- non {151}
++v0
++deus
+H Se nascens dedit sócium, / Convéscens in edúlium, / Se móriens in prétium, / Se regnans dat in prǽmium.	By his birth he gave himself as our companion, at table as our food, dying as our ransom; reigning, he giveth himself as our reward.
+H O salutáris Hóstia, / Quæ cæli pandis óstium, / Bella premunt hostília, / Da robur, fer auxílium.	O saving Victim, who openest the gate of heaven: hostile wars press upon us; give strength, bring help.
+H Uni trinóque Dómino, / [+Sit sempitérna glória: / Qui vitam sine término / Nobis donet in pátria. Amen.]	To the Lord, One and Three, be everlasting glory: and may he give us life without end in our true country.
+N Fructum salutíferum gustándum {152} dedit Dóminus mortis suæ témpore.	The Lord gave the saving fruit to be tasted at the time of his death.
+V Vincénti dabo manna abscónditum.	To him that overcometh I will give the hidden manna.
+A Et nomen novum.	And a new name.
+=O Deus, qui nobis
+-- ves {152}
++v0
++deus
+H Pange lingua gloriósi / Córporis mystérium, / Sanguinísque pretiósi, / Quem in mundi prétium / Fructus ventris generósi, / Rex effúdit géntium.	Sing, my tongue, the mystery of the glorious Body, and of the precious Blood, which the King of the nations, fruit of a noble womb, shed for the price of the world.
+H Nobis datus, nobis natus / Ex intácta Vírgine, / Et in mundo conversátus, / Sparso verbi sémine, / Sui moras incolátus / Miro clausit órdine.	Given to us, born for us of a spotless Virgin, and having dwelt in the world, when the seed of the word was sown, he closed the time of his sojourn in a wondrous order.
+H In suprémæ nocte cenæ / Recúmbens cum frátribus, / Observáta lege plene / {153} Cibis in legálibus, / Cibum turbæ duodénæ / Se dat suis mánibus.	On the night of the Last Supper, reclining with his brethren, the Law being fully kept in the meats it prescribed, he giveth himself with his own hands as food to the band of twelve.
+H Genitóri, Genitóque / Laus et jubilátio, / Salus, honor, virtus quoque / Sit, et benedíctio: / Procedénti ab utróque / Compar sit laudátio. Amen.	To the Begetter and the Begotten be praise and jubilation, salvation, honour, power also, and blessing: to him who proceedeth from both be equal praise.
+N O sacrum convívium, in quo Christus súmitur: recólitur memória passiónis ejus: mens implétur grátia: et futúræ glóriæ nobis pignus datur, allelúja, allelúja.	O sacred banquet, in which Christ is received: the memory of his Passion is renewed: the mind is filled with grace: and a pledge of future glory is given to us! Alleluia, alleluia.
+V Memóriam fecit mirabílium suórum, miséricors et miserátor Dóminus.	The Lord hath made a remembrance of his wonderful works, being merciful and gracious.
+A Escam dedit timéntibus se.	He hath given food to them that fear him.
+=O Deus, qui nobis
+-- com {153}
++v0
++converte
++deus
+H {154} Verbum caro panem verum / Verbo carnem éfficit, / Fitque sanguis Christi merum, / Et si sensus déficit, / Ad firmándum cor sincérum / Sola fides súfficit.	The Word made flesh by his word maketh true bread to be flesh, and the wine becometh the blood of Christ: and if sense faileth, faith alone sufficeth to strengthen the sincere heart.
+R Hic genufléctitur.	Here all kneel.
+H Tantum ergo Sacraméntum / Venerémur cérnui: / Et antíquum documéntum / Novo cedat rítui: / Præstet fides suppleméntum / Sénsuum deféctui.	So great a Sacrament, therefore, let us venerate with bowed heads: and let the old law give way to the new rite: let faith supply what the senses lack.
+H Genitóri, Genitóque / Laus et jubilátio, / Salus, honor, virtus quoque / Sit, et benedíctio: / Procedénti ab utróque / Compar sit laudátio. Amen.	To the Begetter and the Begotten be praise and jubilation, salvation, honour, power also, and blessing: to him who proceedeth from both be equal praise.
+N Cibávit nos Dóminus ex ádipe fruménti: et de petra, melle saturávit nos.	The Lord hath fed us with the finest of the wheat, and with honey out of the Rock hath He satisfied us.
+V Qui mandúcat ex hoc pane.	He that eateth of this bread.
+A Vivet in ætérnum.	Shall live for ever.
+=O Deus, qui nobis
+=== crux
+-- mat {155}
+V Per signum Crucis de inimícis nostris.	By the sign of the Cross, from our enemies
+A Líbera nos Deus noster.	Deliver us, O our God.
++labia
++deus
+H Salve Crux sancta, salve mundi glória, / Vera spes nostra, vera ferens gáudia, / Signum salútis, salus in perículis, / Vitále lignum vitam ferens ómnium.	Hail, holy Cross, hail, glory of the world, our true hope, bringing true joys, sign of salvation, salvation in dangers, life-giving wood bearing the life of all.
+H Sit Deo Patri laus in Cruce Fílii, / Sit coæquális laus Sancto Spirítui: / Cívibus summis gáudium sit Angelis, / Honor sit mundo Crucis exaltátio. Amen.	To God the Father be praise in the Cross of the Son, to the Holy Ghost be equal praise: to the Angels, citizens on high, be joy; to the world be honour, the Exaltation of the Cross.
+E Per tuam Crucem salva nos, Christe Redémptor, qui mortem nostram moriéndo destruxísti, * Et vitam resurgéndo reparásti. Allelúja. ℣. Miserére nostri, Jesu benígne, qui passus es cleménter pro nobis. * Et vitam. Glória [+Patri, et Fílio, et Spirítui Sancto]. * Allelúja.	By thy Cross save us, O Christ our Redeemer, who by dying didst destroy our death, | And by rising again didst restore life. Alleluia. | Have mercy on us, O kind Jesus, who didst mercifully suffer for us.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+O Deus, qui unigéniti Fílii tui pretióso sánguine, vivíficæ Crucis vexíllum sanctificáre voluísti: concéde quǽsumus, eos, qui ejúsdem sanctæ Crucis gaudent honóre, tua quoque ubíque protectióne gaudére. Per eúmdem [+Dóminum nostrum].	O God, who by the precious blood of thine only-begotten Son hast willed to hallow the standard of the life-giving Cross: grant, we beseech thee, that they who rejoice in honouring the same holy Cross may everywhere rejoice also in thy protection. Through the same our Lord.
+-- pri {156}
++v0
++deus
+H Te adorándam, te Crucem vivíficam, / Per te redémpti, dulce decus sǽculi, / Semper laudámus, semper tibi cánimus: / Per lignum servi, per te sumus líberi.	Thee to be adored, thee, the life-giving Cross, we, redeemed through thee, sweet glory of the ages, ever praise, ever sing to thee: through the wood we were slaves, through thee we are free.
++dox
+E {157} Mane autem facto, consílium iniérunt omnes príncipes sacerdótum, et senióres pópuli advérsus Jesum, * Ut eum morti tráderent. ℣. Astitérunt reges terræ, et príncipes convenérunt in unum, advérsus Dóminum, et advérsus Christum ejus. * Ut eum morti tráderent.	And when morning was come, all the chief priests and ancients of the people took counsel against Jesus, | That they might put him to death. | The kings of the earth stood up, and the princes met together, against the Lord, and against his Christ.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+=O Deus, qui unigeniti Filii tui pretioso sanguine
+-- ter {157}
++v0
++deus
+H Crux fidélis inter omnes / Arbor una nóbilis: / Nulla silva talem profert / Fronde, flore, gérmine: / Dulce lignum, dulces clavos, / Dulce pondus sústinet.	Faithful Cross, among all trees the one noble tree: no forest brings forth such in leaf, in flower, in fruit: Sweet wood, sweet nails, a sweet weight it bears.
+H Glória et honor Deo / Usquequáque altíssimo, / {158} Una Patri, Filióque, / Inclyto Paráclito: / Cui laus est et potéstas / Per ætérna sǽcula. Amen.	Glory and honour be to God most high in every place, to the Father and the Son alike, and to the glorious Paraclete: to whom is praise and power, through eternal ages.
+E Erat autem hora tértia, et crucifixérunt eum: et cum eo duos latrónes, * Unum a dextris, et álium a sinístris. ℣. Trádidit in mortem ánimam suam, et cum scelerátis reputátus est. * Unum.	And it was the third hour, and they crucified him: and with him two thieves, | One on the right hand, and the other on the left. | He hath delivered his soul unto death, and was reputed with the wicked.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+=O Deus, qui unigeniti
+-- sex {158}
++v0
++deus
+H Flecte ramos arbor alta, / Tensa laxa víscera, / Et rigor lentéscat ille, / Quem dedit natívitas: / Ut supérni membra Regis / Miti tendas stípite.	Bend thy branches, lofty tree, relax thy tense sinews, And let that stiffness soften which nature gave thee, that thou mayest stretch the limbs of the King of heaven on a gentle trunk.
+H Glória et honor Deo / [+Usquequáque altíssimo, / Una Patri, Filióque, / Inclyto Paráclito: / Cui laus est et potéstas / Per ætérna sǽcula. Amen.]	Glory and honour be to God most high in every place, to the Father and the Son alike, and to the glorious Paraclete: to whom is praise and power, through eternal ages.
+E {159} Erat autem fere hora sexta, et ténebræ factæ sunt super univérsam terram usque in horam nonam, et obscurátus est sol: * Et velum templi scissum est médium. ℣. Et clamans voce magna Jesus, ait: Pater in manus tuas comméndo spíritum meum: Et hæc dicens exspirávit. * Et velum templi.	And it was almost the sixth hour; and there was darkness over all the earth until the ninth hour, and the sun was darkened: | And the veil of the temple was rent in the midst. | And Jesus crying with a loud voice, said: Father, into thy hands I commend my spirit: and saying this, he gave up the ghost.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+=O Deus, qui unigeniti
+-- non {159}
++v0
++deus
+H Vexílla Regis pródeunt, / Fulget Crucis mystérium, / Quo carne carnis Cónditor / Suspénsus est patíbulo.	The banners of the King go forth, the mystery of the Cross shines out, on which the Maker of flesh was hung in the flesh upon the gibbet.
+H Quo vulnerátus ínsuper / Mucróne diro lánceæ, / Ut nos laváret crímine, / Manávit unda et sánguine[+.]	Where, wounded moreover by the cruel point of the lance, that he might wash us from crime, he poured forth water and blood.
+H {160} Te summa Deus Trínitas / Colláudet omnis spíritus: / Quos per Crucis mystérium / Salvas, rege per sǽcula. Amen.	Let every spirit praise thee, O God, highest Trinity: whom thou savest by the mystery of the Cross, do thou rule for ever.
+E Ténebræ factæ sunt, dum crucifixérunt Jesum Judǽi: et circa horam nonam exclamávit Jesus voce magna: Deus meus, Deus meus, ut quid me dereliquísti? * Et inclináto cápite, emísit spíritum. ℣. Cum ergo accepísset acétum, dixit: Consummátum est. * Et inclináto cápite.	There was darkness, when the Jews had crucified Jesus: and about the ninth hour Jesus cried out with a loud voice: My God, my God, why hast thou forsaken me? | And bowing his head, he gave up the ghost. | When therefore he had taken the vinegar, he said: It is consummated.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+=O Deus, qui unigeniti
+-- ves {160}
++v0
++deus
+H Arbor decóra et fúlgida, / Ornáta Regis púrpura, / Elécta digno stípite / Tam sancta membra tángere.	O fair and shining tree, adorned with the purple of the King, chosen on so worthy a trunk to touch such holy limbs.
+H {161} Beáta, cujus bráchiis / Sæcli pepéndit prétium, / Statéra facta córporis, / Prædámque tulit tártari.	Blessed tree, on whose arms hung the ransom of the world: it was made the balance of his body, and bore away the prey of hell.
+R Hic genufléctitur.	Here all kneel.
+H O Crux ave, spes única, / Hoc passiónis témpore, / Auge piis justítiam, / Reísque dona véniam.	Hail, O Cross, our only hope! In this time of the Passion increase justice to the godly, and grant pardon to the guilty.
+H Te summa Deus Trínitas / [+Colláudet omnis spíritus: / Quos per Crucis mystérium / Salvas, rege per sǽcula. Amen.]	Let every spirit praise thee, O God, highest Trinity: whom thou savest by the mystery of the Cross, do thou rule for ever.
+E Sicut ovis ad occisiónem ductus est: et dum male tractarétur, non apéruit os suum: tráditus est ad mortem, * Ut vivificáret pópulum suum. ℣. Vulnerátus est propter iniquitátes nostras: attrítus est propter scélera nostra. * Ut vivificáret.	He was led as a sheep to the slaughter: and while he was evil entreated, he opened not his mouth: he was delivered up to death, | That he might give life to his people. | He was wounded for our iniquities, he was bruised for our sins.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+=O Deus, qui unigeniti
+-- com {161}
++v0
++converte
++deus
+H {162} Originále crimen necans in Cruce, / Nos a privátis Christe munda máculis: / Humanitátem miserátus frágilem, / Per Crucem sanctam lapsis dona véniam.	Thou who didst slay the sin of our origin on the Cross, Cleanse us, O Christ, from our own stains: Having pity on our frail humanity, Through the holy Cross grant pardon to the fallen.
+H Prótege, salva, bénedic, sanctífica / Pópulum cunctum Crucis per signáculum: / Morbos avérte córporis et ánimæ: / Hoc contra signum nullum stet perículum. Amen.	Protect, save, bless and sanctify All the people by the sign of the Cross: Turn away the diseases of body and soul: Against this sign let no danger stand.
+E Caligavérunt óculi mei a fletu meo: quia elongátus est a me, qui consolabátur me: vidéte omnes pópuli, * Si est dolor símilis, sicut dolor meus. ℣. O vos omnes, qui transítis per viam, atténdite, et vidéte. * Si est dolor símilis.	My eyes are darkened by my weeping: for he is far from me that comforted me: see, all ye people, | If there be any sorrow like to my sorrow. | O all ye that pass by the way, attend, and see.
+V Dícite in natiónibus.	Say ye among the nations.
+A Quia Dóminus regnávit a ligno.	That the Lord hath reigned from the tree.
+=O Deus, qui unigeniti
+=== spiritus
+-- mat {163}
+V Spíritus Sancti grátia.	May the grace of the Holy Ghost
+A Illumináre dignétur sensus et corda nostra.	Vouchsafe to enlighten our minds and our hearts.
++labia
++deus
+H Jam Christus astra ascénderat, / Regréssus unde vénerat, / Promíssum Patris múnere / Sanctum datúrus Spíritum.	Now Christ had ascended to the stars, returning whence he had come, to give by the Father’s gift the promised Holy Ghost.
+H Solémnis urgébat dies, / Quo mýstico septémplici / Orbis volútus sépties / Signat beáta témpora.	The solemn day was drawing near, on which the world, having turned seven times in a mystic sevenfold course, marketh the blessed times.
+H Sit laus Patri cum Fílio, / Sancto simul Paráclito, / Nobísque mittat Fílius / Charísma Sancti Spíritus. Amen.	Praise be to the Father with the Son, and with the Holy Paraclete together: and may the Son send us the gift of the Holy Ghost.
+N {164} Veni Sancte Spíritus: reple tuórum corda fidélium, et tui amóris in eis ignem accénde.	Come, Holy Ghost: fill the hearts of thy faithful, and kindle in them the fire of thy love.
+V Emítte spíritum tuum, et creabúntur.	Send forth thy spirit, and they shall be created.
+A Et renovábis fáciem terræ.	And thou shalt renew the face of the earth.
+O Adsit nobis, quǽsumus Dómine, virtus Spíritus Sancti: quæ et corda nostra cleménter expúrget, et ab ómnibus tueátur advérsis. Per Dóminum. in unitáte ejúsdem.	Let there abide with us, O Lord, we beseech You, the strength of the Holy Spirit, which may graciously cleanse our hearts and keep us from all ills: through our Lord... in the unity of the same.
+-- pri {164}
++v0
++deus
+H Ignis vibránte lúmine / Linguæ figúram détulit, / Verbis ut essent próflui, / Et caritáte férvidi.	The fire, with quivering light, took on the form of a tongue, that they might be abundant in words and fervent in charity.
+H Linguis loquúntur ómnium, / Turbæ pavent gentílium, / Musto madére députant, / Quos Spíritus repléverat.	They speak in the tongues of all; the crowds of the Gentiles are afraid: they think them drunk with new wine, whom the Spirit had filled.
++dox
+N {165} Veni Sancte Spíritus: reple tuórum corda fidélium, et tui amóris in eis ignem accénde.	Come, Holy Ghost: fill the hearts of thy faithful, and kindle in them the fire of thy love.
+V Emítte spíritum tuum, et creabúntur.	Send forth thy spirit, and they shall be created.
+A Et renovábis fáciem terræ.	And thou shalt renew the face of the earth.
+=O Adsit nobis
+-- ter {165}
++v0
++deus
+H Dum hora cunctis tértia / Repénte mundus íntonat, / Orántibus Apóstolis / Deum venísse núntiat.	When at the third hour suddenly the world thundereth for all, and announceth to the Apostles at prayer that God hath come.
+H De Patris ergo lúmine / Decórus ignis missus est: / Qui fida Christi péctora / Calóre verbi cómpleat.	From the light of the Father, therefore, a beauteous fire was sent, to fill the faithful hearts of Christ with the warmth of the word.
++dox
++veni
+=O Adsit nobis
+-- sex {166}
++v0
++deus
+H Impléta gaudent víscera / Affláta Sancto Spíritu, / Voces divérsas íntonant, / Fantur Dei magnália.	Their inmost hearts rejoice, filled and breathed upon by the Holy Ghost: they utter diverse tongues, they speak the great works of God.
+H Ex omni gente cógniti, / Græcis, Latínis, Bárbaris, / Cunctísque admirántibus, / Linguis loquúntur ómnium.	Known to every nation, to Greeks, Latins and barbarians, while all men wonder, they speak in the tongues of all.
++dox
++veni
+=O Adsit nobis
+-- non {166}
++v0
++deus
+H Patráta sunt hæc mýstice, / Paschæ perácto témpore, / {167} Sacro diérum número, / Quo lege fit remíssio.	These things were fulfilled in mystery when the time of the Pasch was ended, in the sacred number of days in which by the Law remission is made.
+H Te nunc, Deus piíssime, / Vultu precámur cérnuo, / Illápsa nobis cǽlitus / Largíre dona Spíritus.	Now, O most loving God, we pray thee with bowed face: grant us the gifts of the Spirit sent down from heaven.
++dox
++veni
+=O Adsit nobis
+-- ves {167}
++v0
++deus
+H Veni creátor Spíritus, / Mentes tuórum vísita, / Imple supérna grátia, / Quæ tu creásti, péctora.	Come, Creator Spirit, visit the minds of thine own; fill with grace from on high the hearts which thou hast created.
+H Qui Paráclitus díceris, / Donum Dei Altíssimi, / Fons vivus, ignis, cáritas, / Et spiritális únctio.	Thou who art called the Paraclete, gift of God most high, living fountain, fire, charity, and spiritual anointing.
+H Tu septifórmis múnere, / Dextræ Dei tu dígitus, / {168} Tu rite promíssum Patris, / Sermóne ditans gúttura.	Thou sevenfold in thy gift, thou finger of the right hand of God, thou the solemn promise of the Father, enriching tongues with speech.
++dox
++veni
+=O Adsit nobis
+-- com {168}
++v0
++converte
++deus
+H Accénde lumen sénsibus, / Infúnde amórem córdibus, / Infírma nostri córporis / Virtúte firmans pérpeti.	Kindle a light in our senses, pour love into our hearts, strengthening the weakness of our body with lasting power.
+H Hostem repéllas lóngius, / Pacémque dones prótinus: / Ductóre sic te prǽvio, / Vitémus omne nóxium.	Drive the enemy far away, and grant us peace forthwith: so, with thee as our guide going before, may we shun all that is harmful.
+H Per te sciámus da Patrem, / Noscámus atque Fílium: / Te utriúsque Spíritum / Credámus omni témpore.	Grant that through thee we may know the Father, and know also the Son, and that we may believe at all times in thee, the Spirit of both.
++dox
+{169}
++veni
+=O Adsit nobis
+=== angeli
+-- mat {169}
+V Angelis suis Deus mandávit de te.	God hath given his angels charge over thee.
+A Ut custódiant te in ómnibus viis tuis.	To keep thee in all thy ways.
++labia
++deus
+S Psalmus 5
+P Verba mea áuribus pércipe Dómine, * intéllige clamórem meum.	Give ear, O Lord, to my words ⁎ understand my cry.
+P Inténde voci oratiónis meæ, * Rex meus et Deus meus.	Hearken to the voice of my prayer, O my King and my God.
+P Quóniam ad te orábo: * Dómine mane exáudies vocem meam.	For to thee will I pray: ⁎ O Lord, in the morning thou shalt hear my voice.
++gloria
+N Deduc me in justítia Dei sancte {170} Angele custos meus: dírige in conspéctu ejus viam meam.	Conduct me in the justice of God, holy Angel, my keeper: direct my way in his sight.
+V Apprehénde arma et scutum, Angele Dei.	Take hold of arms and shield, O Angel of God.
+A Et exsúrge in adjutórium mihi.	And rise up to help me.
++pater
+B Benedictiónem ómnium Sanctórum ímpetret nobis cáritas Angelórum.	May the charity of the Angels obtain for us the blessing of all the Saints.
+L Léctio I. :: Dilexísti me, únice amor meus, ántequam dilígerem te, et ad imáginem tuam creásti me: ómnibus creatúris tuis præposuísti me. Quam dignitátem tunc quidem servo, cum nóverim te, propter quod fecísti me. Insuper facis Angelos tuos spíritus propter me: quibus mandásti, ut custódiant me in ómnibus viis meis, ne forte offéndam ad lápidem pedem meum.	Thou hast loved me, my only love, before I loved thee, and hast created me to thine image: thou hast set me over all thy creatures. This dignity I then keep, when I know thee, for whose sake thou hast made me. Moreover thou makest thine Angels spirits for my sake: whom thou hast commanded to keep me in all my ways, lest perchance I dash my foot against a stone.
+E In conspéctu géntium nolíte timére: vos enim in córdibus vestris adoráte, et timéte Dóminum: * Angelus enim ejus vobíscum est. ℣. Cantáte ei cánticum novum, bene psállite ei in vociferatióne. * Angelus enim.	Be not afraid in the sight of the nations: but in your hearts adore and fear the Lord: | For his Angel is with you. | Sing to him a new canticle, sing well unto him with a loud noise.
+B {171} Ad gáudia Paradísi dírigat nos benígnitas Angeli custódis nostri.	May the kindness of our Angel guardian guide us to the joys of Paradise.
+L Léctio II. :: Díligunt nempe concíves suos, per quos suæ ruínæ scissúras restaurári exspéctant. Ideóque magna cura, et vigilánti stúdio adsunt, nobis ómnibus horis et locis succurréntes, et providéntes necessitátibus nostris, sollícite discurréntes inter nos et te Dómine: gémitus nostros, et suspíria referéntes ad te, ut ímpetrent nobis fácilem tuæ benignitátis propitiatiónem: et réferant ad nos desiderátam tuæ grátiæ benedictiónem.	They love indeed their fellow citizens, through whom they look for the breaches of their own ruin to be repaired. And so with great care and watchful zeal they stand by us, helping us at all hours and in all places, and providing for our needs, going busily between us and thee, O Lord: bringing to thee our groans and sighs, that they may obtain for us the ready pardon of thy kindness: and bring back to us the longed-for blessing of thy grace.
+E Audívi vocem Angelórum multórum dicéntium: * Timéte Dóminum, et date claritátem illi, et adoráte eum, qui fecit cælum, et terram, mare, et fontes aquárum. ℣. Vidi Angelum Dei volántem per médium cæli, voce magna clamántem, et dicéntem. * Timéte.	I heard the voice of many Angels, saying: | Fear the Lord, and give him glory, and adore him, that made heaven and earth, the sea, and the fountains of waters. | I saw the Angel of God flying through the midst of heaven, crying with a loud voice, and saying:
+B Ignem divíni amóris éxcitet bonus Angelus in córdibus nostris.	May the good Angel kindle in our hearts the fire of divine love.
+L {172} Léctio III. :: Díligunt enim, quos tu díligis, et custódiunt, quos tu custódis, et déserunt, quos tu déseris: nec díligunt operántes iniquitátem, quóniam tu odísti omnes operántes iniquitátem. Quóties bene ágimus, gaudent Angeli, et tristántur dǽmones: quóties a bono deviámus, diábolum lætificámus, et Angelos tuos suo gáudio defraudámus. Gáudium est enim eis super uno peccatóre pœniténtiam agénte: sed diábolis super uno justo pœniténtiam deserénte.	For they love those whom thou lovest, and keep those whom thou keepest, and forsake those whom thou forsakest: nor do they love them that work iniquity, for thou hatest all the workers of iniquity. As often as we do well, the Angels rejoice, and the demons are saddened: as often as we turn aside from good, we make the devil glad, and rob thine Angels of their joy. For they have joy upon one sinner that doth penance: but the devils upon one just man that forsaketh penance.
+E Osténdit mihi Angelus fontem aquæ vivæ: et dixit mihi, allelúja: * Hic Deum adóra, Allelúja, allelúja. ℣. Postquam audíssem et vidíssem, cécidi, ut adorárem ante pedes Angeli, qui mihi hæc ostendébat, et dixit: * Hic Deum. Glória Patri[+, et Fílio, et Spirítui Sancto]. * Allelúja, allelúja.	The Angel showed me a fountain of living water: and he said to me, alleluia: | Here adore God. Alleluia, alleluia. | After I had heard and seen, I fell down to adore before the feet of the Angel who showed me these things, and he said:
+V Muro inexpugnábili protectiónis tuæ custódi me, Angele Dei.	With the impregnable wall of thy protection keep me, O Angel of God.
+A Et armis tuæ poténtiæ prótege me semper.	And with the arms of thy power protect me always.
+O {173} Exáudi nos Dómine sancte, Pater omnípotens, ætérne Deus, et míttere dignéris sanctum Angelum tuum custódem nostrum de cælis: qui custódiat, fóveat, prótegat, vísitet, et deféndat nos in hoc córporis habitáculo, et a præcéptis tuis in nullo deviáre permíttat. Per Dóminum.	Hear us, O holy Lord, Father almighty, eternal God, and vouchsafe to send thy holy Angel, our guardian, from heaven: that he may keep, cherish, protect, visit, and defend us in this dwelling of the body, and suffer us to turn aside in nothing from thy commandments. Through our Lord.
+-- pri {173}
++v0
++deus
+S Psalmus 53
+P Deus in nómine tuo salvum me fac: * et in virtúte tua júdica me.	Save me, O God, by thy name, ⁎ and judge me in thy strength.
+P Deus exáudi oratiónem meam: * áuribus pércipe verba oris mei.	O God, hear my prayer: give ear to the words of my mouth.
+P Quóniam aliéni insurrexérunt advérsum me, et fortes quæsiérunt ánimam meam: * et non proposuérunt Deum ante conspéctum suum.	For strangers have risen up against me; and the mighty have sought after my soul: ⁎ and they have not set God before their eyes.
++gloria
+N Mitte Dómine Angelum tuum bonum ante nos, in timóre bráchii tui, ut métuant, qui odérunt nos.	Send, O Lord, thy good Angel before us, for the dread of thy arm, that they who hate us may be afraid.
+V {174} Exsúrge Angele, ádjuva nos.	Arise, O Angel, help us.
+A Et líbera nos propter Deum tuum.	And deliver us for the sake of thy God.
+O In hac hora hujus diéi tua nos, Dómine, reple misericórdia: ut servánte et excitánte sancto Angelo tuo benigníssimo custóde nostro, per totum diem exsultémus in tuis láudibus. Per Dóminum.	In this hour of this day fill us, O Lord, with thy mercy: that, as thy holy Angel, our most kind guardian, keeps and wakens us, we may rejoice all the day long in thy praises. Through our Lord.
+-- ter {174}
++v0
++deus
+S Psalmus 118
+P Legem pone mihi Dómine viam justificatiónum tuárum: * et exquíram eam semper.	Set before me for a law the way of thy justifications, O Lord: ⁎ and I will always seek after it.
+P Da mihi intelléctum, et scrutábor legem tuam: * et custódiam illam in toto corde meo.	Give me understanding, and I will search thy law; ⁎ and I will keep it with my whole heart.
+P Deduc me in sémitam mandatórum tuórum: * quia ipsam vólui.	Lead me into the path of thy commandments; ⁎ for this same I have desired.
++gloria
+N Deduc me in sémitam mandatórum Dei, Angele custos meus: avérte óculos meos ne vídeant vanitátem.	Lead me into the path of the commandments of God, O Angel, my keeper: turn away my eyes that they may not behold vanity.
+V {175} In mánibus portábunt te Angeli Dei.	In their hands the Angels of God shall bear thee up.
+A Ne forte offéndas ad lápidem pedem tuum.	Lest thou dash thy foot against a stone.
+=O Exaudi nos
+-- sex {175}
++v0
++deus
+S Psalmus 118
+P Confíge timóre tuo carnes meas: * a judíciis enim tuis tímui.	Pierce thou my flesh with thy fear: ⁎ for I am afraid of thy judgments.
+P Feci judícium et justítiam: * non tradas me calumniántibus me.	I have done judgment and justice: ⁎ give me not up to them that slander me.
+P Súscipe servum tuum in bonum: * non calumniéntur me supérbi.	Uphold thy servant unto good: ⁎ let not the proud calumniate me.
++gloria
+N Súscipe me in bonum, Angele Dei benedícte, ne unquam calumniéntur me tenebrárum Angeli supérbi.	Uphold me unto good, O blessed Angel of God, that the proud Angels of darkness may never calumniate me.
+V Líbera me, custos Angele, a láqueo venántium.	Deliver me, O Angel, my keeper, from the snare of the hunters.
+A Et a verbo áspero.	And from the sharp word.
+=O Exaudi nos
+-- non {175}
++v0
++deus
+S {176} Psalmus 118
+P Aspice in me, et miserére mei, * secúndum judícium diligéntium nomen tuum.	Look thou upon me, and have mercy on me, according to the judgment of them that love thy name.
+P Gressus meos dírige secúndum elóquium tuum: * et non dominétur mei omnis injustítia.	Direct my steps according to thy word: ⁎ and let no iniquity have dominion over me.
+P Rédime me a calúmniis hóminum: * ut custódiam mandáta tua.	Redeem me from the calumnies of men: ⁎ that I may keep thy commandments.
++gloria
+N Gressus meos dírige secúndum divínum elóquium, Angele Dei: ut non dominétur mei omnis injustítia.	Direct my steps according to the divine word, O Angel of God: that no iniquity may have dominion over me.
+V Scápulis tuis obúmbra me, Angele Dei.	Overshadow me with thy shoulders, O Angel of God.
+A Et sub pennis tuis prótege me semper.	And under thy wings protect me always.
+=O Exaudi nos
+-- ves {176}
++v0
++deus
+S Psalmus 137
+P Confitébor tibi Dómine in toto corde meo: * quóniam audísti verba oris mei.	I will praise thee, O Lord, with my whole heart: ⁎ for thou hast heard the words of my mouth.
+P {177} In conspéctu Angelórum psallam tibi: * adorábo ad templum sanctum tuum, et confitébor nómini tuo.	I will sing praise to thee in the sight of the Angels: ⁎ I will worship towards thy holy temple, and I will give glory to thy name.
+P Super misericórdia tua, et veritáte tua: * quóniam magnificásti super omne, nomen sanctum tuum.	For thy mercy, and for thy truth: ⁎ for thou hast magnified thy holy name.
++gloria
+N In quacúmque die invocávero te, exáudi me: multíplica in ánima mea virtútem, ut in conspéctu Angelórum psallam tibi, Dómine Deus meus.	In what day soever I shall call upon thee, hear me: multiply strength in my soul, that in the sight of the Angels I may sing praise to thee, O Lord my God.
+V Eripe me de inimícis meis, Angele custos meus.	Deliver me from my enemies, O Angel, my keeper.
+A Et ab insurgéntibus in me líbera me.	And from them that rise up against me deliver me.
+O Deus, qui miro órdine Angelórum ministéria, hominúmque dispénsas: concéde propítius, ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur: quátenus quos hic habémus, te donánte, custódes, ibi apud te concíves semper aspícere mereámur. Per Dóminum.	O God, who in a wondrous order dost dispose the ministries of Angels and of men: mercifully grant, that by those who always stand before thee and minister to thee in heaven, our life may be defended on earth: so that those whom, by thy gift, we have here for guardians, we may be found worthy to see there with thee for ever as our fellow citizens. Through our Lord.
+-- com {178}
++v0
++converte
++deus
+S Psalmus 90
+P Qui hábitat in adjutório Altíssimi, * in protectióne Dei cæli commorábitur.	He that dwelleth in the aid of the most High shall abide under the protection of the God of heaven.
+P Dicet Dómino: Suscéptor meus es tu, et refúgium meum: * Deus meus sperábo in eum.	He shall say to the Lord: Thou art my protector, and my refuge: ⁎ my God, in him will I trust.
+P Quóniam ipse liberávit me de láqueo venántium, * et a verbo áspero.	For he hath delivered me from the snare of the hunters: ⁎ and from the sharp word.
++gloria
+N Ave Dei Angele sanctíssime, custos córporis, et ánimæ meæ: cui a Deo mandátum est, ut custódias me in ómnibus viis meis; circúmda me, quæso, scuto veritátis fídei, et armis justítiæ cóntege corpus meum, et caput meum gálea salútis, et cinge cíngulo castitátis, et da gládium spíritus semper præ mánibus habére: ne a timóre tímeam noctúrno, ut meridiánum dǽmonem confódiam, et ómnia ejus {179} tela ígnea exstínguam: ut in hora mortis, expúlsis princípibus tenebrárum, portes me tecum in ætérnam lucem, et in perpétuam longitúdinum diérum æternitátem: ubi reveláta fácie tecum semper aspíciam salutáre Dei.	Hail, most holy Angel of God, keeper of my body and my soul: to whom God hath given charge to keep me in all my ways; surround me, I beseech thee, with the shield of the truth of the faith, and cover my body with the armour of justice, and my head with the helmet of salvation, and gird me with the girdle of chastity, and grant me to have always in my hands the sword of the spirit: that I may not be afraid of the terror of the night, that I may pierce the noonday devil, and quench all his fiery darts: that in the hour of death, when the princes of darkness have been driven off, thou mayest carry me with thee into eternal light, and into the everlasting eternity of length of days: where with thee I may always behold, face to face, the salvation of God.
+V Custódi nos Angele ut pupíllam óculi.	Keep us, O Angel, as the apple of the eye.
+A Sub umbra alárum tuárum prótege nos semper.	Under the shadow of thy wings protect us always.
+O Vísita, quǽsumus Dómine, habitatiónem istam; et omnes insídias inimíci ab ea longe repélle: et Angeli tui sancti habitántes in ea nos in pace custódiant; et benedíctio tua sit super nos semper. Per Dóminum.	Visit, we beseech thee, O Lord, this dwelling, and drive far from it all the snares of the enemy: and let thy holy Angels dwelling herein keep us in peace, and let thy blessing be always upon us. Through our Lord.
+=== dominicus
+-- mat {179}
+V Jesu bone, prece Domínici.	Good Jesus, at the prayer of Dominic,
+A Tibi præsta nos gratos éffici.	Grant that we may be made pleasing to thee.
++labia
+{180}
++deus
+I Regem Confessórum Dóminum * Veníte adorémus.	The Lord, the King of Confessors, ⁎ Come, let us adore.
+T Veníte, exsultémus Dómino, jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.	Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.
+R Dícitur tantum hic primus versus.	Only this first verse is said.
+T Regem Confessórum [+Dóminum Veníte adorémus.]	The Lord, the King of Confessors, ⁎ Come, let us adore.
+T Glória Patri, [+et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.]	Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+T Veníte adorémus.	Come, let us adore.
+H Gaude mater Ecclésia, / Lætam agens memóriam: / Quæ novæ prolis gáudia / Mittis ad cæli cúriam.	Rejoice, Mother Church, keeping a glad memorial, who sendest the joys of a new offspring to the court of heaven.
+H Prædicatórum Ordinis / Dux et Pater Domínicus, / Mundi jam fulget términis, / Civis efféctus cǽlicus.	Dominic, Leader and Father of the Order of Preachers, now shineth to the ends of the world, made a citizen of heaven.
+H Trino Deo et símplici / Laus, honor, virtus, glória: / Qui nos prece Domínici / Ducat ad cæli gáudia. Amen.	To God, threefold and single, be praise, honour, might and glory: and may he, at the prayer of Dominic, lead us to the joys of heaven.
+S {181} Psalmus 1
+P Beátus vir, qui non ábiit in consílio impiórum, et in via peccatórum non stetit, * et in cáthedra pestiléntiæ non sedit:	Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners, ⁎ nor sat in the chair of pestilence.
+P Sed in lege Dómini volúntas ejus, * et in lege ejus meditábitur die ac nocte.	But his will is in the law of the Lord, ⁎ and on his law he shall meditate day and night.
+P Et erit tamquam lignum, quod plantátum est secus decúrsus aquárum, * quod fructum suum dabit in témpore suo.	And he shall be like a tree which is planted near the running waters, ⁎ which shall bring forth its fruit, in due season.
++gloria
+N Pernox cum Christo próprium non possidébat léctulum: post lacrymárum flúvium vix humi dans corpúsculum.	Watching all night with Christ, he had no bed of his own: after a flood of tears, he scarcely laid his frail body on the ground.
+V Amávit eum Dóminus, et ornávit eum.	The Lord loved him, and adorned him.
+A Stolam glóriæ índuit eum.	He clothed him with a robe of glory.
+B Oret piis précibus pro nobis beátus Pater Domínicus.	May our blessed Father Dominic plead for us with his loving prayers.
+L Léctio I. :: O pie Pater, beáte Domínice, dux et pater noster ínclyte, noli opus tuum despícere, sed exáudi nos in die, qua invocavérimus te, qui polles pietáte: {182} érue nos ab hóstium visibílium et invisibílium potestáte.	O loving Father, blessed Dominic, our renowned leader and father, despise not thy work, but hear us in the day when we shall call upon thee, thou who art strong in loving-kindness: rescue us from the power of enemies seen and unseen.
++tu
+E Virgo pugil Christi, virtútum forma fuísti: verbo fulsísti, dum transférri meruísti. * Fragrat odor, dulces cantant cæli ágmina laudes. ℣. Regna tuis pande cæli, doctor veneránde. * Fragrat.	O virgin champion of Christ, thou wast the pattern of virtues: thou didst shine by the word, until thou wast found worthy to be taken up. | A fragrance breatheth, the hosts of heaven sing sweet praises. | Open the kingdom of heaven to thine own, O venerable teacher.
+B In ómnibus angústiis et tribulatiónibus subvéniat nobis pius Pater Domínicus.	In all our distress and tribulation may our loving Father Dominic come to our help.
+L Léctio II. :: O piíssime Pater, sancte Domínice, surge, et Salvatóris vestígia ampléctere: placa nos Christo tuis sanctis ac piis suffrágiis, quos offendísse cernis óculos Conditóris: et ímpetra nobis véniam peccatórum, animárum réquiem, et gáudia cælórum.	O most loving Father, holy Dominic, arise, and embrace the footsteps of the Saviour: with thy holy and loving prayers appease Christ toward us, who thou seest have offended the eyes of the Creator: and obtain for us the pardon of our sins, rest for souls, and the joys of heaven.
+E Ascendénti de valle lúbrici mundi, chori plaudunt Angélici: * Jesu bone, prece Domínici, tibi præsta nos gratos éffici. ℣. Per quem multos a morte súscitas, pœnas nobis reláxa débitas. * Jesu bone.	As he ascendeth from the slippery valley of the world, the choirs of angels applaud: | Good Jesus, at the prayer of Dominic, grant that we may be made pleasing to thee. | Through whom thou raisest many from death, remit to us the punishments we owe.
+B Ad societátem cívium {183} supernórum, perdúcat nos beátus Domínicus, dux et pater Prædicatórum.	May blessed Dominic, leader and father of the Preachers, bring us to the company of the citizens of heaven.
+L Léctio III. :: O dulcíssime Pater, sancte Domínice, sit tibi compássio super afflíctos, sit tibi pius afféctus super páuperes cælórum peregrínos, et éxsules: et ne despícias preces nostræ humilitátis; sed líbera nos a perículis cunctis, et tuis sanctis précibus transfer ad regnum securitátis et pacis.	O sweetest Father, holy Dominic, have pity on the afflicted, have a loving heart for the poor, the pilgrims and the exiles of heaven: and despise not the prayers of our lowliness; but deliver us from all dangers, and by thy holy prayers bring us over to the kingdom of safety and of peace.
+E O spem miram, quam dedísti mortis hora te fléntibus, dum post mortem promisísti te profutúrum frátribus: * Imple Pater quod dixísti, nos tuis juvans précibus. ℣. Qui tot signis claruísti in ægrórum corpóribus: nobis opem ferens Christi, ægris medére móribus. * Imple. Glória [+Patri, et Fílio, et Spirítui Sancto]. * Imple.	O wondrous hope, which thou gavest at the hour of thy death to them that wept for thee, when thou didst promise that after death thou wouldst be of help to thy brethren! | Fulfil, O Father, what thou hast said, helping us by thy prayers. | Thou who didst shine with so many signs in the bodies of the sick, bring us the help of Christ, and heal our sick ways.
++tedeum1
+V Ora pro nobis, beáte Pater Domínice.	Pray for us, blessed Father Dominic.
+A Ut digni efficiámur promissiónibus Christi.	That we may be made worthy of the promises of Christ.
+-- lau {184}
++deus
++ps116
+N Pie Pater Domínice, tuórum memor óperum, sta coram summo Júdice pro tuo cœtu páuperum.	O loving Father Dominic, mindful of thy works, stand before the supreme Judge for thy company of poor men.
+C Eccli. 50. :: Quasi stella matutína in médio nébulæ, et quasi luna plena in diébus suis: et quasi sol refúlgens, sic iste effúlsit in templo Dei.	As the morning star in the midst of a cloud, and as the moon at the full in her days, and as the sun when it shineth, so did he shine in the temple of God.
+H {185} Carnis liber ergástulo, / Cæli potítur glória: / Pro paupertátis cíngulo, / Stola dotátur régia.	Freed from the prison of the flesh, he winneth the glory of heaven: for the girdle of poverty he is endowed with a royal robe.
+H Fragrans odor de túmulo, / Cum virtútum frequéntia, / Clamat pro Christi fámulo / Summi Regis magnália.	A fragrant odour from his tomb, with many deeds of power, proclaimeth the mighty works of the most high King for Christ’s servant.
++dox
+V Gloriósus apparuísti in conspéctu Dómini.	Thou hast appeared glorious in the sight of the Lord.
+A Proptérea decórem índuit te Dóminus.	Therefore hath the Lord clothed thee with beauty.
++benedictus3
+M Carnis viror, mentis martýrium, mundum replens linguæ præcónium, pauper Christi, post cursus stádium, vitæ tibi mercántur prǽmium.	The freshness of thy flesh, the martyrdom of thy mind, the preaching of thy tongue that filled the world, O poor man of Christ, after the course of thy race, win for thee the reward of life.
+O Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde, ut ejus intercessióne, temporálibus non destituátur {186} auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.	O God, You were pleased to enlighten Your Church with the merits and teaching of blessed Dominic, Your confessor and our father; grant, at his intercession, that she may not be wanting in temporal help, and may always increase in spiritual growth: through our Lord.
+R Memória de S. Augustíno.	Memorial of Saint Augustine.
+N Salve gemma Confessórum, lingua Christi, vox cælórum, scriba vitæ, lux doctórum, præsul beatíssime: qui te patrem venerántur, te ductóre, consequántur vitam, in qua gloriántur beatórum ánimæ.	Hail, jewel of Confessors, tongue of Christ, voice of the heavens, writer of life, light of the doctors, most blessed bishop: may they who honour thee as father, with thee for their leader attain to that life in which the souls of the blessed glory.
+V Justus germinábit sicut lílium.	The just shall spring as the lily.
+A Et florébit in ætérnum ante Dóminum.	And shall flourish for ever before the Lord.
+O Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum.	Hear our prayers, almighty God, and as You fill us with hope in Your loving kindness, so likewise, through the intercession of blessed Augustine, Your confessor and bishop, mercifully bestow on us the fruit of Your mercy: through our Lord.
+R In fine ómnium Horárum dicátur:	At the end of all the Hours is said:
++imple
+-- pri {186}
++v0
++deus
+H {187} Novus athléta Dómini / Collaudétur Domínicus, / Qui rem confórmat nómini, / Vir factus evangélicus.	Let Dominic, the Lord’s new champion, be praised together, who maketh the deed agree with the name, being made a man of the Gospel.
+H Consérvans sine mácula / Virginitátis lílium, / Ardébat quasi fácula / Pro zelo pereúntium.	Keeping without stain the lily of virginity, he burned like a torch with zeal for them that were perishing.
++dox
+S Psalmus 53
+P Deus in nómine tuo salvum me fac: * et in virtúte tua júdica me.	Save me, O God, by thy name, ⁎ and judge me in thy strength.
+P Deus exáudi oratiónem meam: * áuribus pércipe verba oris mei.	O God, hear my prayer: give ear to the words of my mouth.
+P Quóniam aliéni insurrexérunt advérsum me, et fortes quæsiérunt ánimam meam: * et non proposuérunt Deum ante conspéctum suum.	For strangers have risen up against me; and the mighty have sought after my soul: ⁎ and they have not set God before their eyes.
++gloria
+N Gemma sub terra látuit, despécto jacens lóculo: cujus virtus appáruit multíplici miráculo.	The jewel lay hidden beneath the earth in a lowly place: whose power was made known by manifold miracle.
+C Eccli. 39. :: Justus cor suum tradet ad vigilándum dilúculo ad Deum, qui fecit {188} illum, et in conspéctu Altíssimi deprecábitur.	The righteous will give his heart to resort early to the Lord that made him, and he will pray in the sight of the most High.
+E Jesu Christe Fili Dei vivi, * Prece Domínici. || ℣. Tibi præsta nos gratos éffici. * Prece Domínici. Glória Patri[+, et Fílio, et Spirítui Sancto]. Jesu Christe.	Jesus Christ, Son of the living God, | At the prayer of Dominic. | Grant that we may be made pleasing to thee.
+V Exsúrge Dómine, ádjuva nos.	Arise, O Lord, help us.
+A Et líbera nos propter nomen tuum.	And deliver us for thy name’s sake.
+O Adésto supplicatiónibus nostris, omnípotens Deus: et actus famulórum tuórum in salútis tuæ prosperitáte dispóne: ut inter omnes viæ, et vitæ hujus varietátes, intercedénte beáto Domínico Confessóre tuo, Patre nostro dulcíssimo, tuo semper protegámur auxílio. Per eúmdem.	Be present at our supplications, almighty God: and order the actions of thy servants in the way of thy salvation and prosperity: that amid all the changes of this way and of this life, at the intercession of blessed Dominic, thy Confessor, our sweetest Father, we may always be protected by thy help. Through the same our Lord.
++imple
+-- ter {188}
++v0
++deus
+H Mundum calcans sub pédibus, / Manum misit ad fórtia: / {189} Nudus occúrrens hóstibus, / Christi suffúltus grátia.	Trampling the world under his feet, he put forth his hand to mighty deeds: going unarmed to meet the enemy, upheld by the grace of Christ.
+H Pugnat verbo, miráculis, / Missis per orbem frátribus: / Crebros adjúngens sédulis / Fletus oratiónibus.	He fighteth with the word and with miracles, sending brethren throughout the world: joining frequent tears to his earnest prayers.
++dox
++ps8
+N Corpus sanctum, quod fúerat apothéca charísmatum, univérsam exsúperat fragrántiam arómatum.	The holy body, which had been the storehouse of graces, surpasses all the fragrance of spices.
+C Eccli. 50. :: Quasi stella [+matutína in médio nébulæ, et quasi luna plena in diébus suis: et quasi sol refúlgens, sic iste effúlsit in templo Dei.]	As the morning star in the midst of a cloud, and as the moon at the full in her days, and as the sun when it shineth, so did he shine in the temple of God.
+E Sancte Pater Domínice, * Audi rogántes sérvulos. || ℣. Et impetrátam nobis cǽlitus tu defer indulgéntiam. * Audi rogántes. Glória [+Patri, et Fílio, et Spirítui Sancto]. Sancte Pater.	Holy Father Dominic, | Hear thy servants that beseech thee. | And bring down to us from heaven the pardon thou hast obtained.
+V Pie Pater Domínice, tuórum memor óperum.	O loving Father Dominic, mindful of thy works,
+A Sta coram summo Júdice pro tuo cœtu páuperum.	Stand before the supreme Judge for thy company of poor men.
+=O Deus, qui Ecclesiam
++imple
+-- sex {189}
++v0
++deus
+H {190} Hymnum novæ lætítiæ, / Dulci prodúctum cántico, / Noster deprómat hódie / Chorus sancto Domínico.	Let our choir today pour forth to Saint Dominic a hymn of new gladness, brought forth in sweet song.
+H Vergénte mundi véspere, / Novum sidus exóritur, / Et clausis culpæ cárcere / Præco salútis míttitur.	As the evening of the world draweth on, a new star ariseth, and a herald of salvation is sent to them that are shut in the prison of sin.
++dox
+S Psalmus 14
+P Dómine quis habitábit in tabernáculo tuo? * aut quis requiéscet in monte sancto tuo?	Lord, who shall dwell in thy tabernacle? ⁎ or who shall rest in thy holy hill?
+P Qui ingréditur sine mácula, * et operátur justítiam:	He that walketh without blemish, ⁎ and worketh justice:
+P Qui lóquitur veritátem in corde suo, * qui non egit dolum in lingua sua.	He that speaketh truth in his heart, ⁎ who hath not used deceit in his tongue:
++gloria
+N Scala cælo próminens fratri revelátur, per quam Pater tránsiens sursum ferebátur.	A ladder reaching to heaven is shown to a brother, by which the Father was borne upwards as he passed.
+C Isa. 59. :: Spíritus meus, qui est in te, et verba mea, quæ pósui in ore tuo, non {191} recédent de ore tuo, et de ore séminis tui, dicit Dóminus, ámodo et usque in sempitérnum.	My spirit that is in thee, and my words that I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, saith the Lord, from henceforth and for ever.
+E Pie Pater, sancte Domínice, * Tuórum memor óperum. || ℣. Sta coram summo Júdice pro tuo cœtu páuperum. * Tuórum memor. Glória Patri[+, et Fílio, et Spirítui Sancto]. Pie Pater.	O loving Father, holy Dominic, | Mindful of thy works. | Stand before the supreme Judge for thy company of poor men.
+V Magne Pater, sancte Domínice, mortis hora nos tecum súscipe.	Great Father, holy Dominic, in the hour of death take us with thee.
+A Et hic semper nos pie réspice.	And here look always with kindness upon us.
+O Beáti Domínici Confessóris tui, quǽsumus Dómine, précibus adjuvémur: ut quod possibílitas nostra non óbtinet, ejus nobis intercessióne donétur. Per Dóminum.	Let us be helped, we beseech thee, O Lord, by the prayers of blessed Dominic, thy Confessor: that what our own ability cannot obtain may be granted to us at his intercession. Through our Lord.
++imple
+-- non {191}
++v0
++deus
+H Doctrínam evangélicam / Spargens per orbis cárdinem, / {192} Pestem fugat hæréticam, / Novum prodúcens Ordinem.	Spreading the teaching of the Gospel to the ends of the earth, he putteth to flight the plague of heresy, bringing forth a new Order.
+H Hic est fons ille módicus, / Crescens in flumen máximum, / Qui mundo jam miríficus / Potum largítur óptimum.	This is that little fountain, growing into a mighty river, which, now wondrous, bestoweth the best of drink upon the world.
++dox
++ps23
+N Fulget in choro vírginum Doctor veritátis, sertum honóris géminum gerens cum beátis.	The teacher of truth shines in the choir of virgins, wearing with the blessed a twofold crown of honour.
+C Malach. 2. :: Lex veritátis fuit in ore ejus, et iníquitas non est invénta in lábiis ejus: in pace, et æquitáte ambulávit mecum, et multos avértit ab iniquitáte.	The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace, and in equity, and turned many away from iniquity.
+E Magne Pater, sancte Domínice, * Mortis hora nos tecum súscipe. || ℣. Et hic semper nos pie réspice. * Mortis hora. Glória [+Patri, et Fílio, et Spirítui Sancto]. Magne Pater.	Great Father, holy Dominic, | In the hour of death take us with thee. | And here look always with kindness upon us.
+V Os justi meditábitur sapiéntiam.	The mouth of the just shall meditate wisdom:
+A Et lingua ejus loquétur judícium.	and his tongue shall speak judgment
+O Concéde, quǽsumus omnípotens Deus: ut qui peccatórum nostrórum {193} póndere prémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur. Per eúmdem.	Grant, we beseech You, almighty God, that we who are bowed down by the weight of our sins may be raised up by the patronage of blessed Dominic, Your confessor and our father: through our Lord.
++imple
+-- ves {193}
++v0
++deus
+S Psalmus 111
+P Beátus vir, qui timet Dóminum: * in mandátis ejus volet nimis.	Blessed is the man that feareth the Lord: ⁎ he shall delight exceedingly in his commandments.
+P Potens in terra erit semen ejus: * generátio rectórum benedicétur.	His seed shall be mighty upon earth: the generation of the righteous shall be blessed.
+P Glória, et divítiæ in domo ejus: * et justítia ejus manet in sǽculum sǽculi.	Glory and riches shall be in his house. And his righteousness endureth for ever.
++gloria
+N Transit pauper ad regni sólium, dux ad sceptrum, victor ad prǽmium: mors in vitam, labor in ótium, præsens cedit luctus in gáudium.	The poor man passes to the throne of the kingdom, the leader to the sceptre, the victor to the reward, death into life, labour into rest; present mourning gives way to joy.
+C Eccli. 50. :: Quasi stella [+matutína in médio nébulæ, et quasi luna plena in diébus suis: et quasi sol refúlgens, sic iste effúlsit in templo Dei.]	As the morning star in the midst of a cloud, and as the moon at the full in her days, and as the sun when it shineth, so did he shine in the temple of God.
+H Gaude [+mater Ecclésia, / Lætam agens memóriam: / Quæ novæ prolis gáudia / Mittis ad cæli cúriam.]	Rejoice, Mother Church, keeping a glad memorial, who sendest the joys of a new offspring to the court of heaven.
+H [+Prædicatórum Ordinis / Dux et Pater Domínicus, / Mundi jam fulget términis, / Civis efféctus cǽlicus.]	Dominic, Leader and Father of the Order of Preachers, now shineth to the ends of the world, made a citizen of heaven.
++dox
+V Ora pro nobis, beáte Pater Domínice.	Pray for us, blessed Father Dominic.
+A Ut digni efficiámur promissiónibus Christi.	That we may be made worthy of the promises of Christ.
++magnificat3
+M {194} O lumen Ecclésiæ, doctor veritátis, rosa patiéntiæ, ebur castitátis, aquam sapiéntiæ propinásti gratis: prædicátor grátiæ, nos junge beátis.	O light of the Church, teacher of truth, rose of patience, ivory of chastity, freely thou didst give us to drink the water of wisdom: preacher of grace, unite us with the blessed.
+=O Deus, qui Ecclesiam
+R Ad Memóriam S. Augustíni.	At the Memorial of Saint Augustine.
+N Lætáre mater nostra Jerúsalem, quia Rex tuus dispensatórem strénuum, et civem fidelíssimum de servitúte Babylónis tibi redémit Augustínum.	Rejoice, O Jerusalem our mother, for thy King hath redeemed for thee from the bondage of Babylon Augustine, a strenuous steward and a most faithful citizen.
+V Amávit eum Dóminus, et ornávit eum.	The Lord loved him, and adorned him.
+A Stolam glóriæ índuit eum.	He clothed him with a robe of glory.
+=O Adesto supplicationibus nostris omnipotens Deus: et quibus
++imple
+-- com {194}
++v0
++converte
++deus
+S Psalmus 30
+P In te Dómine sperávi, non confúndar in ætérnum: * in justítia tua líbera me.	In thee, O Lord, have I hoped, let me never be confounded: ⁎ deliver me in thy justice.
+P {195} Inclína ad me aurem tuam, * accélera ut éruas me.	Bow down thy ear to me: ⁎ make haste to deliver me.
+P Esto mihi in Deum protectórem: et in domum refúgii, * ut salvum me fácias.	Be thou unto me a God, a protector, and a house of refuge, ⁎ to save me.
++gloria
+N Agonízans pro Christi nómine, mundum replet divíno sémine, paupertátis degens sub tégmine.	Striving for the name of Christ, he filleth the world with divine seed, living under the shelter of poverty.
+C Eccli. 15. :: In médio Ecclésiæ apéruit os ejus, et implévit eum Dóminus spíritu sapiéntiæ et intelléctus: stolam glóriæ índuit eum.	In the midst of the church he opened his mouth, and the Lord filled him with the spirit of wisdom and understanding, and clothed him with a robe of glory.
+E Intercéde pro nobis, * Beáte Pater Domínice. || ℣. Ut digni efficiámur promissiónibus Christi. * Beáte Pater. Glória [+Patri, et Fílio, et Spirítui Sancto]. Intercéde pro nobis.	Intercede for us, | Blessed Father Dominic. | That we may be made worthy of the promises of Christ.
+H Carnis liber ergástulo, / Cæli potítur glória: / Pro paupertátis cíngulo, / Stola dotátur régia.	Freed from the prison of the flesh, he winneth the glory of heaven: for the girdle of poverty he is endowed with a royal robe.
+H Fragrans odor de túmulo, / Cum virtútum frequéntia, / Clamat pro Christi fámulo / Summi Regis magnália.	A fragrant odour from his tomb, with many deeds of power, proclaimeth the mighty works of the most high King for Christ’s servant.
++dox
+V Custódi nos Dómine, [+ut pupíllam óculi.]	Keep us, O Lord, as the apple of the eye.
+A [+Sub umbra alárum tuárum prótege nos.]	Under the shadow of thy wings protect us.
++nunc {196}
+M O spéculum mundítiæ, carnis carens spurcítia: tuæ coléntes hódie felicitátis gáudia, transfer ad regnum glóriæ post hujus vitæ stádia.	O mirror of purity, free from the uncleanness of the flesh: bring those who today keep the joys of thy happiness over to the kingdom of glory after the race of this life.
+O Miserére, quǽsumus Dómine, nobis fámulis tuis: et quidquid in via, aut in vita ista surrípuit visus, vel audítus malæ rei, aut otiósi sermónis, intercedénte beatíssimo Domínico Confessóre tuo, ac dulcíssimo Patre nostro, totum ineffábili tua misericórdia déleas et abstérgas. Per Dóminum nostrum.	Have mercy, we beseech thee, O Lord, on us thy servants: and whatever on the way, or in this life, the seeing or hearing of an evil thing, or of an idle word, has stolen upon us, do thou, at the intercession of the most blessed Dominic, thy Confessor and our sweetest Father, blot out and wipe away altogether in thine unspeakable mercy. Through our Lord.
++imple
+-- ora {213}
+O Sacérdos Dei sanctíssime, Conféssor alme, et Prædicátor egrégie, beatíssime Pater sancte Domínice, virgo elécte a Dómino, et super omnes in diébus tuis Deo placens, atque dilécte: vita, doctrína, et miráculis glorióse, quem apud Dóminum Deum nostrum, {214} gratiósum advocátum habére gaudémus. Ad te, quem inter sanctos et eléctos Dei devotióne præcípua véneror, de profúndis clamo in hac valle misériæ.	Most holy priest of God, gracious Confessor and excellent Preacher, most blessed Father, holy Dominic, virgin chosen by the Lord, in thy days pleasing to God above all, and beloved: glorious in life, in doctrine and in miracles, we rejoice to have thee for our gracious advocate with the Lord our God. To thee, whom among the saints and elect of God I honour with special devotion, I cry from the depths in this vale of misery.
+O Adésto, quæso piíssime, peccatríci ánimæ meæ, omni virtúte et grátia destitútæ, multísque vitiórum et peccatórum máculis involútæ. Adésto míseræ et infelíci ánimæ meæ, o benedícta et beáta ánima viri Dei, quam tanta benedictióne ditávit grátia divína, ut non solum te ad beátam réquiem, tranquíllam sedem, et cæléstem glóriam sublimárit, sed et álios quoque innumerábiles ad eámdem beatitúdinem tua laudábili vita tráxerit, dulci admonitióne incitárit, suávi doctrína instrúxerit, et fervénti prædicatióne provocárit.	Be with me, I beseech thee, most loving Father: help my sinful soul, bereft of all virtue and grace, and wrapped in the many stains of vice and sin. Help my wretched and unhappy soul, O blessed and happy soul of the man of God, whom the divine grace enriched with so great a blessing that it not only raised thee to blessed rest, to a seat of peace, and to the glory of heaven, but by thy praiseworthy life drew also countless others to the same happiness, urged them on by thy sweet admonition, taught them by thy gentle doctrine, and stirred them by thy burning preaching.
+O Adésto ígitur beáte Domínice, et inclína aurem pietátis tuæ ad vocem supplicatiónis meæ. Ad te confúgiens pauper et mendíca ánima mea tibi se prostérnit, qua húmili mente potest, tibi sese conátur lánguida præsentáre, tibi moribúnda, quantum valet, nítitur supplicáre, flágitans, poténtibus méritis et piis précibus tuis, ut eam dignéris {215} vivificáre atque sanáre, et benedictiónis tuæ dono copióso replére.	Be with me then, blessed Dominic, and incline the ear of thy loving-kindness to the voice of my supplication. Fleeing to thee, my poor and begging soul casts itself down before thee with what lowliness of mind it can; faint as it is, it strives to bring itself before thee; dying, it labours, as far as it is able, to beseech thee, entreating that by thy powerful merits and loving prayers thou wouldst vouchsafe to give it life and healing, and to fill it with the abundant gift of thy blessing.
+O Scio namque, et vere scio, et certus sum, quod potes: confído ex magna caritáte tua, quod voles: et spero ex imménsa misericórdia Salvatóris, quod apud eum quidquid volúeris effícies. Spero útique ex magna tua familiaritáte cum dilectíssimo tuo, et ex míllibus elécto Jesu Christo, quod tibi nihil negábit: sed apud eúmdem (quamvis Dóminum Deum, tamen amícum étiam tuum) quidquid volúeris obtinébis. Quid enim dilécto suo negáre póterit tam diléctus? Quid non dabit illi, qui postpósitis ómnibus, se ipsum et sua ómnia ipsi dare non dubitávit? Sic útique dícimus, sic te laudámus et venerámur.	For I know, and truly know, and am certain, that thou canst: I trust, from thy great charity, that thou wilt: and I hope, from the boundless mercy of the Saviour, that whatever thou shalt will, thou shalt bring about with him. I hope indeed, from thy great friendship with thy most beloved Jesus Christ, chosen out of thousands, that he will deny thee nothing: but with him (though he is the Lord God, yet also thy friend) thou shalt obtain whatever thou wilt. For what can one so loved deny to his beloved? What will he not give to him who, setting all things aside, did not hesitate to give him himself and all that was his? So indeed we say, so we praise and honour thee.
+O Tu ætáte adhuc florénte virginitátem tuam specióso vírginum Sponso dedicásti. Tu candidátus fonte sacro, decorátus Spíritu Sancto, ánimam tuam castíssimo amóre Regi regum devovísti. Tu jamprídem reguláribus armis instrúctus, ascensiónes in corde tuo disposuísti. Tu de virtúte crescens in virtútem, de bono semper in mélius {216} profecísti. Tu corpus tuum, hóstiam vivéntem, sanctam, Deo placéntem exhibuísti. Tu institutióne divína formátus, te ipsum totum Deo sacrásti. Tu viam dénique perfectiónis aggréssus, relíctis ómnibus nudus nudum Christum sequens, thesaurizáre magis in cæléstibus quam in terra elegísti. Tu veheméntius te ipsum ábnegans, crucémque tuam viríliter bájulans, Redemptóris nostri, veri útique ducis, sequi vestígia studuísti. Tu zelo Dei et supérno igne succénsus, propter nímiam caritátem tuam, in veheménti spíritus fervóre, et paupertátis voto, perfectíssimæ, adeóque apostólicæ religióni temetípsum totum impendísti, et ad hoc opus alto jamdúdum consílio próvidens, Ordinem Fratrum Prædicatórum instituísti. Tu per orbem terrárum gloriósis méritis et exémplis tuis sanctam Ecclésiam illuminásti. Tu relícto tandem carnis ergástulo, ad supérnam assúmptus cúriam, cælum gloriósus ascendísti. Tu prima jam decorátus stola, advocátus noster ad Deum accessísti.	Thou, while thy age was still in its flower, didst dedicate thy virginity to the fair Spouse of virgins. Thou, made white in the sacred font, adorned with the Holy Ghost, didst vow thy soul in most chaste love to the King of kings. Thou, long since furnished with the arms of the rule, didst dispose in thy heart to ascend by steps. Thou, growing from virtue to virtue, didst go forward always from good to better. Thou didst present thy body a living sacrifice, holy, pleasing unto God. Thou, formed by divine instruction, didst consecrate thyself wholly to God. Thou at last, entering on the way of perfection, leaving all things, naked following the naked Christ, didst choose to lay up treasure in heaven rather than on earth. Thou, denying thyself more earnestly, and manfully bearing thy cross, didst strive to follow the footsteps of our Redeemer, our true leader. Thou, inflamed with the zeal of God and with fire from above, for thy exceeding charity, in vehement fervour of spirit, didst spend thyself wholly on the vow of poverty and on a most perfect and truly apostolic religious life, and to this work, foreseeing it long before with high counsel, didst found the Order of Friars Preachers. Thou didst enlighten holy Church throughout the world by thy glorious merits and examples. Thou, leaving at last the prison of the flesh, taken up to the court above, didst ascend in glory to heaven. Thou, adorned now with the first robe, hast drawn near to God as our advocate.
+O Tu ergo, quæso, mihi et ómnibus caris {217} meis, imo univérso Clero, et pópulo, nec non devóto femíneo séxui súbveni, qui salútem géneris humáni tanto zelo desiderásti. Tu enim præ cunctis Sanctis post beátam vírginum Regínam, spes mea, et dulce solátium. Tu singuláre mihi refúgium. Inténde ígitur propítius in meum auxílium. Ad te namque unum confúgio. Ad te solum audácter accédo: ad tuos pedes me prostérno. Te patrónum supplex ínvoco, te implóro, tibi me devóte comméndo.	Do thou therefore, I beseech thee, come to the help of me and of all who are dear to me, nay, of the whole clergy and people, and of the devout sex of women, thou who didst long with so great a zeal for the salvation of mankind. For thou above all the Saints, after the blessed Queen of virgins, art my hope and sweet comfort. Thou art my singular refuge. Hasten then graciously to my help. For to thee alone I flee. To thee alone I boldly draw near: at thy feet I cast myself down. On thee I call humbly as my patron, thee I implore, to thee I devoutly commend myself.
+O Tu suscípere et custodíre, tu protégere et adjuváre me, quæso, dignéris propítius, ut tuo interveniénte præsídio, desiderátam Dei grátiam obtinére, misericórdiam inveníre, et præséntis dénique atque futúræ vitæ remédia ad salútem mérear impetráre. Sic, sic Magíster, óbtine: sic quæso fiat Dux ínclyte, et Pater alme, beáte Domínice. Sic mihi precor adsis, et ómnibus te invocántibus: esto nobis vere Domínicus, hoc est, Domínici gregis custos assíduus. Custódi nos semper, et gubérna tibi commíssos: nos eménda, emendátos Deo reconcília: et cum gáudio {218} post hoc exsílium nos repræsénta benedícto Dómino, et dilécto altíssimo Dei Fílio Dómino nostro Jesu Christo Salvatóri nostro, cujus honor, laus, et glória, inenarrábile gáudium, et beatitúdo perpétua, cum gloriósa Vírgine María, et univérsa cívium supernórum cúria, sine fine manet, in sempitérna sæculórum sǽcula. Amen.	Do thou, I beseech thee, graciously vouchsafe to receive and to keep me, to protect and to help me, that by thy guardianship I may be found worthy to obtain the desired grace of God, to find mercy, and to gain at last the remedies for my salvation in the present and in the life to come. So, so, O Master, obtain it: so, I beseech thee, let it be done, O renowned leader and gracious Father, blessed Dominic. So, I pray, be with me, and with all who call upon thee: be to us truly Dominic, that is, the watchful keeper of the Lord’s flock. Keep us always, and govern those entrusted to thee: amend us, and reconcile us, amended, to God: and after this exile bring us with joy before the blessed Lord, the beloved Son of the most high God, our Lord Jesus Christ, our Saviour, whose honour, praise and glory, unspeakable gladness and everlasting happiness, with the glorious Virgin Mary and the whole court of the citizens of heaven, abides without end, for ever and ever. Amen.
+=== thomas
+-- mat {196}
++labia
+{197}
++deus
+I Laudémus Deum nostrum, * in commemoratióne sancti Thomæ.	Let us praise our God, ⁎ in the commemoration of holy Thomas.
+T Veníte, exsultémus Dómino, jubilémus Deo salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.	Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.
+T Laudémus Deum nostrum, in commemoratióne sancti Thomæ.	Let us praise our God, ⁎ in the commemoration of holy Thomas.
+T Glória Patri, et Fílio, et Spirítui Sancto. In commemoratióne sancti Thomæ.	Glory be to the Father, and to the Son, and to the Holy Ghost. In the commemoration of holy Thomas.
+H Exsúltet mentis júbilo / Laudans turba fidélium, / Errórum pulso núbilo / Per novi solis rádium.	Let the throng of the faithful exult with joy of mind, singing praise, the cloud of errors being driven away by the ray of a new sun.
+H Thomas, in mundi véspere, / Fudit thesáuros grátiæ, / Donis plenus ex ǽthere / Morum, et sapiéntiæ.	Thomas, in the evening of the world, poured out the treasures of grace, filled from heaven with the gifts of virtue and of wisdom.
+H Laus Patri sit, ac Génito, / Simúlque sancto Flámini, / Qui, sancti Thomæ mérito, / Nos cæli jungat ágmini. Amen.	Praise be to the Father and to the Son, and together to the Holy Ghost, who by the merit of Saint Thomas join us to the host of heaven.
+S {198} Psalmus 1
+P Beátus vir qui non ábiit in consílio impiórum, et in via peccatórum non stetit, * et in cáthedra pestiléntiæ non sedit:	Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners, ⁎ nor sat in the chair of pestilence.
+P Sed in lege Dómini volúntas ejus, * et in lege ejus meditábitur die ac nocte.	But his will is in the law of the Lord, ⁎ and on his law he shall meditate day and night.
+P Et erit tamquam lignum, quod plantátum est secus decúrsus aquárum, * quod fructum suum dabit in témpore suo:	And he shall be like a tree which is planted near the running waters, ⁎ which shall bring forth its fruit, in due season.
+P Et fólium ejus non défluet, * et ómnia quæcúmque fáciet, prosperabúntur.	And his leaf shall not fall off: ⁎ and all whatsoever he shall do shall prosper.
++gloria
+N Florem pudicítiæ servans illibátum, áttigit exímiæ vitæ cœlibátum.	Keeping the flower of purity unsullied, he attained to the celibacy of a most excellent life.
+V Amávit eum Dóminus, et ornávit eum.	The Lord loved him, and adorned him.
+A Stolam glóriæ índuit eum.	He clothed him with a robe of glory.
+B Oret piis précibus pro nobis Doctor Angélicus.	May the Angelic Doctor plead for us with his loving prayers.
+L Léctio I. :: Beátus Doctor Thomas fuit typus et exémplar omnis virtútis. Omnia córporis membra erant in eo manifésta virtútum exémpla: in óculis ejus apparébat simplícitas, in fácie {199} benígnitas, in áuribus humílitas, in incéssu grávitas, in gestu honéstas, in viscéribus píetas, in intelléctu cláritas, in afféctu bónitas, in mente sánctitas, in corde cháritas. Ad istud ergo perfectíssimum omnis virtútis exémplar mentes nostras frequénter convertámus: quod non solum doctrínæ lucem, sed étiam amórem sanctitátis in nos transfúndat.	The blessed Doctor Thomas was the type and pattern of every virtue. All the members of his body were in him manifest examples of the virtues: in his eyes there appeared simplicity, in his face kindness, in his ears humility, in his walk gravity, in his bearing honour, in his bowels mercy, in his understanding clearness, in his affection goodness, in his mind holiness, in his heart charity. To that most perfect pattern of every virtue, therefore, let us often turn our minds: that it may pour into us not only the light of doctrine, but also the love of holiness.
+E De excélsis fons sapiéntiæ sancto Thomæ infúdit cópiam, tamquam flumen claræ sciéntiæ: qui suscéptam refúdit grátiam, dum fluéntis summæ perítiæ, * Rigat totam sanctam Ecclésiam. ℣. Stylus brevis, grata facúndia; celsa, clara, firma senténtia. * Rigat.	From on high the Fount of wisdom poured into holy Thomas an abundance, like a river of clear knowledge: who poured forth again the grace received, while with the streams of the highest learning | He waters the whole holy Church. | Brief in style, pleasing in eloquence: his judgements lofty, clear and firm.
+B In omni perículo et angústia sit nobis pius Thomas custódia.	In every danger and distress may loving Thomas be our guard.
+L Léctio II. :: Perfécto vacans stúdio, intendébat Deo. Præmittébat divína, ut roborarétur in schola: cum, síngulis diébus, ántequam lectúrus ascénderet cáthedram, vel distraherétur ad ália, missam unam celebráret, áliam audíret vel duas {200} íntegras missas, si non celebráret, audíret: in quibus, et álias in oratióne, cum in illa foret assíduus, lacrymárum effusióne mentis suæ dulcédinem devotionémque Deo, cui nihil est abscónditum, revelábat. Ita scholásticas, et non semel áridas, concertatiónes temperábat contemplatiónis dulcédine; ita nectébat stúdium et oratiónem, quæ falso credunt nonnúlli máxime dissidére et mínime valére conjúngi.	Giving himself to perfect study, he was intent on God. He put divine things first, that he might be strengthened in the school: since every day, before he went up to the chair to lecture, or was drawn away to other things, he celebrated one Mass and heard another, or, if he did not celebrate, heard two whole Masses: in which, and at other times in prayer, since he was assiduous in it, he laid open, by the shedding of tears, the sweetness and devotion of his mind to God, from whom nothing is hidden. So he tempered the disputes of the schools, not seldom dry, with the sweetness of contemplation; so he bound together study and prayer, which some falsely believe to be most at variance and least able to be joined.
+E O ánima sanctíssima, qua contemplánte dúlciter, corpus linquébat ínfima, * Stans sursum mirabíliter. ℣. Nullo prorsus fultus subsídio, levabátur in raptus gáudio. * Stans.	O most holy soul, while it contemplated sweetly, the body left the things below, | Standing wonderfully on high! | Held up by no support at all, he was lifted in the joy of rapture.
+B Ad societátem cívium supernórum perdúcat nos Doctor Angélicus.	May the Angelic Doctor bring us to the company of the citizens of heaven.
+L Léctio III. :: Nullus enarráre suffíceret, quot sanctíssimus Thomas Theologórum præcóniis celebrétur; quantúmque ejus illibátæ doctrínæ a Summis Pontifícibus fúerit acclamátum. Leo autem décimus tértius, libentíssime excípiens {201} postulatiónes et vota ómnium pene sacrórum Antístitum Orbis cathólici, ad tot præcípue philosophórum systématum a veritáte aberrántium luem propulsándam, ad increménta scientiárum, et commúnem géneris humáni utilitátem, eum, ex Sacrórum Rítuum Congregatiónis consúlto, per Apostólicas lítteras cæléstem Patrónum Scholárum ómnium catholicárum declarávit et instítuit.	No one could tell with how many praises of the theologians the most holy Thomas is honoured; and how greatly his unblemished doctrine has been acclaimed by the Sovereign Pontiffs. And Leo the Thirteenth, most willingly receiving the petitions and wishes of almost all the sacred Bishops of the Catholic world, to drive away the plague, above all, of so many systems of philosophers straying from the truth, for the increase of the sciences, and for the common good of the human race, after consulting the Congregation of Sacred Rites, declared and appointed him by Apostolic letters the heavenly Patron of all Catholic schools.
+E Sertum gestans cum torque dúplici, cappa gemmis ornáta cérnitur, ex moníli fulgóris cǽlici lux emíssa mundo diffúnditur. * Augustínus fratri sic lóquitur: ℣. Thomas mihi par est in glória: virgináli præstans mundítia. * Augustínus. Glória [+Patri, et Fílio, et Spirítui Sancto]. * Augustínus.	Wearing a garland with a twofold collar, he is seen in a cope adorned with gems: from his necklace light of heavenly brightness is sent forth and spread over the world: | Augustine speaks thus to his Brother: | Thomas is my equal in glory, excelling in virginal purity.
++tedeum1
+V Ora pro nobis, beáte Thoma.	Pray for us, blessed Thomas.
+A Ut digni efficiámur promissiónibus Christi.	That we may be made worthy of the promises of Christ.
+-- lau {201}
++deus
+S {202} Psalmus 116
+P Laudáte Dóminum, omnes gentes, * laudáte eum, omnes pópuli.	O praise the Lord, all ye nations: ⁎ praise him, all ye people.
+P Quóniam confirmáta est super nos misericórdia ejus, * et véritas Dómini manet in ætérnum.	For his mercy is confirmed upon us: ⁎ and the truth of the Lord remaineth for ever.
++gloria
+N Collaudétur Christus Rex glóriæ, qui per Thomam lumen Ecclésiæ, mundum replet doctrína grátiæ.	Let Christ the King of glory be praised together, who through Thomas, the light of the Church, filleth the world with the teaching of grace.
+C Eccli. 45. :: Elégit eum Dóminus ex omni carne, et dedit illi coram præcépta, et legem vitæ, et disciplínæ, docére Jacob testaméntum suum, et judícia sua Israë̈l.	The Lord chose him out of all flesh, and gave him commandments before his face, and a law of life and instruction, that he might teach Jacob his covenant, and Israel his judgments.
+H De cujus fonte lúminis / Verbi corúscant fáculæ, / Scriptúræ sacræ núminis, / Et veritátis régulæ.	From whose fount of light the torches of the Word shine forth, the rules of holy Scripture from God and of the truth.
+H Fulgens doctrínæ rádiis, / Clarus vitæ mundítia, / Splendens miris prodígiis, / Dat toti mundo gáudia.	Shining with the rays of doctrine, renowned for purity of life, resplendent with wondrous signs, he gives joy to the whole world.
++dox
+V {203} Sapiéntia requiéscit in corde suo.	Wisdom resteth in his heart.
+A Et prudéntia in sermóne oris illíus.	And prudence in the speech of his mouth.
++benedictus3
+M Viror carnis flore mundítiæ, vigor vitæ fructu justítiæ, splendor verbi dono sciéntiæ, te decórant stantem in ácie, te corónant in statu glóriæ.	The freshness of the flesh with the flower of purity, the vigour of life with the fruit of justice, the splendour of the word with the gift of knowledge adorn thee standing in the battle-line, and crown thee in the state of glory.
+O Deus, qui Ecclésiam tuam beáti Thomæ, Confessóris tui atque Doctóris, mira eruditióne claríficas, et sancta operatióne fecúndas: da nobis, quǽsumus, et quæ dócuit, intelléctu conspícere, et quæ egit, imitatióne complére. Per Dóminum.	O God, who made Your Church glorious through the marvelous learning of blessed Thomas, Your confessor and doctor, and rendered it fruitful by his holy deeds; grant us, we beseech You, both clearly to understand the things he taught, and faithfully to imitate what he did: through our Lord.
+-- pri {203}
++deus
+H Thomas insígnis génere, / Claram ducens oríginem, / Subit ætátis téneræ / Prædicatórum Ordinem.	Thomas, noble of birth, drawing his descent from an illustrious line, in his tender years enters the Order of Preachers.
++dox
+S {204} Psalmus 53
+P Deus, in nómine tuo salvum me fac: * et in virtúte tua júdica me.	Save me, O God, by thy name, ⁎ and judge me in thy strength.
+P Deus, exáudi oratiónem meam, * áuribus pércipe verba oris mei.	O God, hear my prayer: give ear to the words of my mouth.
+P Quóniam aliéni insurrexérunt advérsum me, et fortes quæsiérunt ánimam meam: * et non proposuérunt Deum ante conspéctum suum.	For strangers have risen up against me; and the mighty have sought after my soul: ⁎ and they have not set God before their eyes.
+P Ecce enim Deus ádjuvat me: * et Dóminus suscéptor est ánimæ meæ.	For behold God is my helper: ⁎ and the Lord is the protector of my soul.
++gloria
+N Doctor Thomas replétus grátia, præmonstrátus sacris oráculis, mundi, carnis, hostísque vítia fugat, exémplar datum sǽculis.	Thomas the Doctor, filled with grace, foretold by holy oracles, puts to flight the vices of the world, the flesh and the enemy, a pattern given to the ages.
+C Jac. 1. :: Beátus vir qui suffert tentatiónem, quóniam, cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se.	Blessed is the man that endureth temptation; for when he hath been proved, he shall receive a crown of life, ⁎ which God hath promised to them that love him.
+E Jesu Christe, Fili Dei vivi, * Prece Doctóris cǽlici. || ℣. Tibi præsta nos gratos éffici. * Prece Doctóris. Glória [+Patri, et Fílio, et Spirítui Sancto]. Jesu Christe.	Jesus Christ, Son of the living God, | At the prayer of the heavenly Doctor. | Grant that we may be made pleasing to thee.
+V Exsúrge, Dómine, ádjuva nos.	Arise, O Lord, help us.
+A Et líbera nos propter nomen tuum.	And deliver us for thy name’s sake.
+=O {205} Deus, qui Ecclesiam
+-- ter {205}
++deus
+H Typum gessit lucíferi / Splendens in cœtu núbium, / Plus quam doctóres céteri / Purgans dogma Gentílium.	He bore the figure of the morning star, shining among the clouds, purging more than the other doctors the teaching of the Gentiles.
++dox
+S Psalmus 14
+P Dómine, quis habitábit in tabernáculo tuo? * aut quis requiéscet in monte sancto tuo?	Lord, who shall dwell in thy tabernacle? ⁎ or who shall rest in thy holy hill?
+P Qui ingréditur sine mácula, * et operátur justítiam:	He that walketh without blemish, ⁎ and worketh justice:
+P Qui lóquitur veritátem in corde suo, * qui non egit dolum in lingua sua.	He that speaketh truth in his heart, ⁎ who hath not used deceit in his tongue:
++gloria
+N Mentis innocéntia, flosque puritátis, extitérunt prǽvia luci veritátis.	Innocence of mind and the flower of purity went before the light of truth.
+C Eccli. 45. :: Elégit eum Dóminus ex omni carne, et dedit illi coram præcépta, et {206} legem vitæ, et disciplínæ, docére Jacob testaméntum suum, et judícia sua Israë̈l.	The Lord chose him out of all flesh, and gave him commandments before his face, and a law of life and instruction, that he might teach Jacob his covenant, and Israel his judgments.
+E Sancte Thoma, * Audi rogántes sérvulos. || ℣. Et impetrátam nobis cǽlitus tu defer indulgéntiam. * Audi rogántes. Glória Patri[+, et Fílio, et Spirítui Sancto]. Sancte Thoma.	Holy Thomas, | Hear thy servants that beseech thee. | And bring down to us from heaven the pardon thou hast obtained.
+V Pie scholárum Patróne, tuórum memor óperum.	O loving Patron of the schools, mindful of thy works,
+A Sta coram summo Júdice pro tuo cœtu páuperum.	Stand before the supreme Judge for thy company of poor men.
+=O Deus, qui Ecclesiam
+-- sex {206}
++deus
+H Profúnda scrutans flúminum / In lucem pandit ábdita, / Dum supra sensus hóminum, / Obscúra facit cógnita.	Searching the depths of the rivers, he brings hidden things to light, while beyond the reach of man’s senses he makes dark things known.
++dox
+S Psalmus 130
+P Dómine, non est exaltátum cor meum; * neque eláti sunt óculi mei.	O Lord, my heart is not exalted: ⁎ nor are my eyes lofty.
+P {207} Neque ambulávi in magnis, * neque in mirabílibus super me.	Neither have I walked in great matters, ⁎ nor in wonderful things above me.
+P Si non humíliter sentiébam, * sed exaltávi ánimam meam:	If I was not humbly minded, ⁎ but exalted my soul:
+P Sicut ablactátus est super matre sua, * ita retribútio in ánima mea.	As a child that is weaned is towards his mother, ⁎ so reward in my soul.
++gloria
+N O munus Dei grátiæ, vincens quodvis miráculum! pestíferæ supérbiæ nunquam persénsit stímulum.	O gift of the grace of God, surpassing any miracle! He never felt the goad of deadly pride.
+C Eccli. 39. :: Ipse tamquam imbres mittet elóquia sapiéntiæ suæ, et palam fáciet disciplínam doctrínæ ejus: collaudábunt multi sapiéntiam ejus, et usque in sǽculum non delébitur.	He shall pour forth the words of his wisdom as showers, and shall show forth the discipline of his teaching: many shall praise his wisdom, and it shall never be forgotten.
+E Pie Scholárum Patróne, * Tuórum memor óperum. || ℣. Sta coram summo Júdice pro tuo cœtu páuperum. * Tuórum memor. Glória Patri[+, et Fílio, et Spirítui Sancto]. Pie Scholárum.	O loving Patron of the schools, | Mindful of thy works. | Stand before the supreme Judge for thy company of poor men.
+V Magne Pater, sancte Thoma, mortis hora nos tecum súscipe.	Great Father, holy Thomas, in the hour of death take us with thee.
+A Et hic semper nos pie réspice.	And here look always with kindness upon us.
+=O Deus, qui Ecclesiam
+-- non {208}
++deus
+H Fit Paradísi flúvius / Quadripartíte pérvius: / Fit Gedeónis gládius, / Tuba, lagéna, rádius.	He becomes the river of Paradise, flowing out in four streams: he becomes the sword of Gedeon, the trumpet, the pitcher and the ray of light.
++dox
+S Psalmus 126
+P Nisi Dóminus ædificáverit domum, * in vanum laboravérunt qui ædíficant eam.	Unless the Lord build the house, ⁎ they labour in vain that build it.
+P Nisi Dóminus custodíerit civitátem, * frustra vígilat qui custódit eam.	Unless the Lord keep the city, ⁎ he watcheth in vain that keepeth it.
++gloria
+N Felix Doctor, cujus solátio Angelórum servit atténtio: Petrus, Paulus favent obséquio, Dei mater mulcet allóquio.	Happy Doctor, to whose comfort the care of the Angels gives service: Peter and Paul favour him with their help: ⁎ the Mother of God soothes him with her speech.
+C Sap. 7. :: Lætátus sum, quóniam antecedébat me ista sapiéntia, quam sine fictióne dídici, et sine invídia commúnico; et honestátem illíus non abscóndo.	I rejoiced, for this wisdom went before me: which I have learned without guile, and communicate without envy, and her honour I hide not.
+E {209} Magne Pater, sancte Thoma, * Mortis hora nos tecum súscipe. || ℣. Et hic semper nos pie réspice. * Mortis hora. Glória Patri[+, et Fílio, et Spirítui Sancto]. Magne Pater.	Great Father, holy Thomas, | In the hour of death take us with thee. | And here look always with kindness upon us.
+V Sancte Thoma, lumen Ecclésiæ.	Holy Thomas, light of the Church,
+A Intercéde pro nobis ad Dóminum Deum nostrum.	Intercede for us with the Lord our God.
+=O Deus, qui Ecclesiam
+-- ves {209}
++deus
+S Psalmus 111
+P Beátus vir, qui timet Dóminum, * in mandátis ejus volet nimis.	Blessed is the man that feareth the Lord: ⁎ he shall delight exceedingly in his commandments.
+P Potens in terra erit semen ejus, * generátio rectórum benedicétur.	His seed shall be mighty upon earth: the generation of the righteous shall be blessed.
+P Glória et divítiæ in domo ejus, * et justítia ejus manet in sǽculum sǽculi.	Glory and riches shall be in his house. And his righteousness endureth for ever.
++gloria
+N Qui timet Dóminum, in mandátis ejus cupit nimis.	Blessed is the man that feareth the Lord; he shall delight exceedingly in his commandments.
+C Eccli. 45. :: Elégit eum Dóminus [+ex omni carne, et dedit illi coram præcépta, et legem vitæ, et disciplínæ, docére Jacob testaméntum suum, et judícia sua Israë̈l.]	The Lord chose him out of all flesh, and gave him commandments before his face, and a law of life and instruction, that he might teach Jacob his covenant, and Israel his judgments.
+H {210} Lauda, mater Ecclésia, / Thomæ felícem éxitum, / Qui pervénit ad gáudia, / Per Verbi vitæ méritum.	Praise, O mother Church, the happy departure of Thomas, who has come to joy by the merit of the word of life.
+H Fossa Nova tunc súscipit / Thecam thesáuri grátiæ, / Cum Christus Thomam éfficit / Hærédem regni glóriæ.	Fossanova then receives / the shrine of the treasure of grace, / when Christ makes Thomas / an heir of the kingdom of glory.
++dox
+V Ora pro nobis, beáte Thoma.	Pray for us, blessed Thomas.
+A Ut digni efficiámur promissiónibus Christi.	That we may be made worthy of the promises of Christ.
++magnificat3
+M O Thoma, laus et glória Prædicatórum Ordinis, nos transfer ad cæléstia, proféssor sacri Núminis.	O Thomas, praise and glory of the Order of Preachers, carry us over to heavenly things, thou teacher of the sacred Godhead.
+=O Deus, qui Ecclesiam
+-- com {210}
++deus
+S Psalmus 133
+P Ecce nunc benedícite Dóminum, * omnes servi Dómini:	Behold now bless ye the Lord, ⁎ all ye servants of the Lord:
+P {211} Qui statis in domo Dómini, * in átriis domus Dei nostri.	Who stand in the house of the Lord, ⁎ in the courts of the house of our God.
++gloria
+N Liber carnis vínculo, cælum introívit, ubi pleno póculo gustat quod sitívit.	Freed from the bond of the flesh he entered heaven, where with a full cup he tasteth that for which he thirsted.
+C Eccli. 15. :: In médio Ecclésiæ apéruit os ejus; et implévit eum Dóminus spíritu sapiéntiæ et intelléctus; stolam glóriæ índuit eum.	In the midst of the church he opened his mouth, and the Lord filled him with the spirit of wisdom and understanding, and clothed him with a robe of glory.
+H Manens doctrínæ véritas, / Et fúneris intégritas, / Mira fragrans suávitas, / Ægris colláta sánitas:	The truth of his doctrine abiding, and his body kept whole, a wondrous sweet fragrance, and health given to the sick,
+H Monstrat hunc dignum láudibus, / Terræ, ponto, et súperis: / Nos juvet suis précibus, / Deo comméndet méritis.	Shows him worthy of praise to earth, sea and heaven: may he help us by his prayers, and commend us to God by his merits.
++dox
+V Custódi nos, beáte Thoma, ut pupíllam óculi.	Keep us, blessed Thomas, as the apple of the eye.
+A Sub umbra alárum tuárum prótege nos.	Under the shadow of thy wings protect us.
++nunc
+M {212} O spéculum mundítiæ carnis carens spurcítiis, tuæ coléntes hódie felicitátis gáudia, transfer ad regnum glóriæ, post hujus vitæ stádia.	O mirror of purity, free from the uncleanness of the flesh: bring those who today keep the joys of thy happiness over to the kingdom of glory after the race of this life.
+=O Deus, qui Ecclesiam
+-- ora {212}
+O Doctor Angélice sancte Thoma, Theologórum Princeps et Philosophórum norma, præclárum christiáni orbis decus et Ecclésiæ lumen, scholárum ómnium catholicárum cæléstis Patróne, qui sapiéntiam sine fictióne didicísti et sine invídia commúnicas, ipsam Sapiéntiam Fílium Dei deprecáre pro nobis, {213} ut veniénte in nos Spíritu Sapiéntiæ, ea quæ docuísti intelléctu conspiciámus, et quæ egísti imitatióne compleámus; doctrínæ et virtútis, quibus in terris solis instar semper eluxísti, partícipes efficiámur; ac tandem eárum suavíssimis frúctibus perénniter tecum delectémur in cælis, Divínam Sapiéntiam collaudántes per infiníta sǽcula sæculórum. Amen.	Angelic Doctor, holy Thomas, prince of theologians and standard of philosophers, bright ornament of the Christian world and light of the Church, heavenly patron of all Catholic schools, who didst learn wisdom without guile and dost impart it without envy: pray for us to Wisdom itself, the Son of God, that, the Spirit of Wisdom coming upon us, we may see clearly with our understanding the things that thou didst teach, and fulfil by imitation the things that thou didst; that we may be made partakers of the doctrine and virtue in which on earth thou didst always shine like the sun; and that at last with thee we may delight for ever in their sweetest fruits in heaven, praising the Divine Wisdom through endless ages of ages. Amen.
+=== commune
+-- labia {10}
+V Dómine lábia mea apéries.	O Lord, open thou my lips.
+A Et os meum annuntiábit laudem tuam.	And my mouth shall declare thy praise.
+-- deus {21}
+V Deus in adjutórium meum inténde.	O God, come to my assistance.
+A Dómine ad adjuvándum me festína.	O Lord, make haste to help me.
+T Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.	Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+-- gloria {21}
+P Glória Patri, et Fílio, * et Spirítui Sancto.	Glory be to the Father, and to the Son, ⁎ and to the Holy Ghost.
+P Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.	As it was in the beginning, is now, ⁎ and ever shall be, world without end. Amen.
+-- converte {144}
+V Convérte nos Deus salutáris noster.	Convert us, O God our Saviour.
+A Et avérte iram tuam a nobis.	And turn off thy anger from us.
+-- tu {131}
+V Tu autem Dómine, miserére nostri.	But thou, O Lord, have mercy upon us.
+A Deo grátias.	Thanks be to God.
+-- imple {186}
+V Imple Pater quod dixísti.	Fulfil, O Father, what thou hast said.
+A Nos tuis juvans précibus.	Helping us by thy prayers.
+-- tedeum {19}
+P Te Deum laudámus: * te Dóminum confitémur.	We praise thee, O God, ⁎ we acknowledge thee to be the Lord.
+P Te ætérnum Patrem * omnis terra venerátur.	Thee, the everlasting Father, ⁎ all the earth doth worship.
+P Tibi omnes Angeli, * tibi cæli, et univérsæ Potestátes,	To thee all Angels, ⁎ to thee the Heavens, and all the Powers.
+P Tibi Chérubim et Séraphim * incessábili voce proclámant:	To thee Cherubim and Seraphim, ⁎ with unceasing voice do cry:
+P Sanctus, Sanctus, Sanctus * Dóminus Deus Sábaoth.	Holy, Holy, Holy, ⁎ Lord God of Sabaoth.
+P Pleni sunt cæli et terra * majestátis glóriæ tuæ.	The heavens and the earth are full ⁎ of the majesty of thy glory.
+P {20} Tu Rex glóriæ, * Christe.	Thou art the King of Glory, ⁎ O Christ.
+P Tu Patris * sempitérnus es Fílius.	Thou art the everlasting ⁎ Son of the Father.
+P Tu, ad liberándum susceptúrus hóminem, * non horruísti Vírginis úterum.	Thou, when about to take upon thee man, to deliver him, ⁎ didst not abhor the Virgin’s womb.
+P Tu, devícto mortis acúleo, * aperuísti credéntibus regna cælórum.	Thou, having overcome the sting of death, ⁎ didst open to believers the kingdom of heaven.
+P Tu ad déxteram Dei sedes * in glória Patris.	Thou sittest at the right hand of God, ⁎ in the glory of the Father.
+P Judex créderis * esse ventúrus.	Thou art believed ⁎ to be the Judge that is to come.
+P Te ergo quǽsumus, tuis fámulis súbveni: * quos pretióso sánguine redemísti.	Thee therefore we beseech, come to the help of thy servants: ⁎ whom thou hast redeemed with thy precious blood.
+P Ætérna fac cum sanctis tuis * in glória numerári.	Make them to be numbered with thy Saints, ⁎ in glory everlasting.
+P Salvum fac pópulum tuum Dómine: * et bénedic hereditáti tuæ.	O Lord, save thy people, ⁎ and bless thine heritage.
+P Et rege eos, * et extólle illos usque in ætérnum.	And rule them, ⁎ and exalt them for ever.
+P Per síngulos dies * benedícimus te.	Day by day ⁎ we bless thee.
+P Et laudámus nomen tuum in sǽculum, * et in sǽculum sǽculi.	And we praise thy name for ever, ⁎ and for ever and ever.
+P Dignáre Dómine die isto * sine peccáto nos custodíre.	Vouchsafe, O Lord, this day ⁎ to keep us without sin.
+P Miserére nostri Dómine; * miserére nostri.	O Lord, have mercy upon us, ⁎ have mercy upon us.
+P Fiat misericórdia tua Dómine super {21} nos, * quemádmodum sperávimus in te.	Let thy mercy, O Lord, be upon us, ⁎ as we have hoped in thee.
+P In te, Dómine, sperávi: * non confúndar in ætérnum.	In thee, O Lord, have I hoped: ⁎ let me never be confounded.
+-- benedictus3 {30}
+P Benedíctus Dóminus Deus Israë̈l, * quia visitávit, et fecit redemptiónem plebis suæ:	Blessed be the Lord God of Israel; ⁎ because he hath visited and wrought the redemption of his people:
+P Et eréxit cornu salútis nobis: * in domo David púeri sui.	And hath raised up an horn of salvation to us, ⁎ in the house of David his servant:
+P Sicut locútus est per os sanctórum, * qui a sǽculo sunt, prophetárum ejus:	As he spoke by the mouth of his holy Prophets, ⁎ who are from the beginning:
+-- magnificat {55}
+P Magníficat * ánima mea Dóminum:	My soul doth magnify the Lord:
+P Et exsultávit spíritus meus * in Deo salutári meo.	And my spirit hath rejoiced ⁎ in God my Saviour.
+P Quia respéxit humilitátem ancíllæ suæ: * ecce enim ex hoc beátam me dicent omnes generatiónes.	Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed.
+P {56} Quia fecit mihi magna qui potens est: * et sanctum nomen ejus.	Because he that is mighty hath done great things to me, and holy is his name.
+P Et misericórdia ejus a progénie in progénies * timéntibus eum.	And his mercy is from generation unto generations, to them that fear him.
+P Fecit poténtiam in bráchio suo: * dispérsit supérbos mente cordis sui.	He hath shewed might in his arm: he hath scattered the proud in the conceit of their heart.
+P Depósuit poténtes de sede, * et exaltávit húmiles.	He hath put down the mighty from their seat, ⁎ and hath exalted the humble.
+P Esuriéntes implévit bonis: * et dívites dimísit inánes.	He hath filled the hungry with good things; ⁎ and the rich he hath sent empty away.
+P Suscépit Israë̈l púerum suum, * recordátus misericórdiæ suæ.	He hath received Israel his servant, being mindful of his mercy.
+P Sicut locútus est ad patres nostros * Abraham, et sémini ejus in sǽcula.	As he spoke to our fathers, ⁎ to Abraham and to his seed for ever.
+-- nunc {145}
+P Nunc dimíttis servum tuum Dómine, * secúndum verbum tuum in pace:	Now thou dost dismiss thy servant, O Lord, ⁎ according to thy word in peace;
+P {146} Quia vidérunt óculi mei * salutáre tuum,	Because my eyes have seen ⁎ thy salvation,
+P Quod parásti * ante fáciem ómnium populórum.	Which thou hast prepared ⁎ before the face of all peoples:
+P Lumen ad revelatiónem géntium, * et glóriam plebis tuæ Israë̈l.	A light to lighten the Gentiles, and the glory of thy people Israel.
+-- ps116 {134}
+P Laudáte Dóminum omnes gentes: * laudáte eum omnes pópuli:	O praise the Lord, all ye nations: ⁎ praise him, all ye people.
+P Quóniam confirmáta est super nos misericórdia ejus: * et véritas Dómini manet in ætérnum.	For his mercy is confirmed upon us: ⁎ and the truth of the Lord remaineth for ever.
+-- ps8 {12}
+P Dómine Dóminus noster, * quam admirábile est nomen tuum in univérsa terra!	O Lord our Lord, how admirable is thy name in the whole earth!
+P Quóniam eleváta est magnificéntia tua, * super cælos.	For thy magnificence is elevated ⁎ above the heavens.
+P Ex ore infántium et lacténtium perfecísti laudem propter inimícos tuos, * ut déstruas inimícum et ultórem.	Out of the mouth of infants and of sucklings thou hast perfected praise, because of thy enemies, ⁎ that thou mayst destroy the enemy and the avenger.
+-- ps23 {15}
+P Dómini est terra, et plenitúdo ejus: * orbis terrárum, et univérsi, qui hábitant in eo.	The earth is the Lord’s, and the fulness thereof: ⁎ The world, and all they that dwell therein.
+P Quia ipse super mária fundávit eum: * et super flúmina præparávit eum.	For he hath founded it upon the seas; ⁎ and hath prepared it upon the rivers.
+P Quis ascéndet in montem Dómini? * aut quis stabit in loco sancto ejus?	Who shall ascend into the mountain of the Lord: ⁎ or who shall stand in his holy place?
+P Innocens mánibus et mundo corde, qui non accépit in vano ánimam suam, * nec jurávit in dolo próximo suo.	The innocent in hands, and clean of heart, ⁎ who hath not taken his soul in vain, nor sworn deceitfully to his neighbour.
+
