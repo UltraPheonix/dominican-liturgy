@@ -26,6 +26,18 @@ def brev(t, e):
     k = next(i for i, l in enumerate(L) if l.startswith('<r>℟.br.</r>'))
     while L[k - 1] and MARK.sub('', L[k - 1]).startswith('<n>'): k -= 1
     L.insert(k, '<h>Responsorium breve</h>'); E.insert(k, '<h>Short Responsory</h>'); return '\n'.join(L), '\n'.join(E)
+def resp(t, e):
+    """three responsories of Matins as the page has them: a middle responsory has no end after the Gloria (vol. 1 pdf 584, vol. 2 pdf 1058 and 1067); "Gregem tuum" (18 Oct.): the repetition
+    is the choir's, not the end of the verse (vol. 1 pdf 832, vol. 2 pdf 491)"""
+    L, E = t.split('\n'), e.split('\n')
+    if not t.startswith('<h>Responsorium') or len(L) != len(E): return None
+    V, P = '<r>℣.</r> Prótege Dómine pópulum tuum, et Apostolórum tuórum patrocínio confidéntem', 'Perpétua defensióne custódias.'
+    if V + ' ' + P in L:
+        i = L.index(V + ' ' + P); k = next(j for j, l in enumerate(L) if l == '<r>℟.</r> ' + P); en = '<r>℣.</r> ' + GREGEM
+        L[i:i + 1] = [V + '.', '<r>℟.</r> ' + P]; E[i:i + 1] = [en, E[k]]; return '\n'.join(L), '\n'.join(E)
+    if re.match(r'<h>Responsorium ij</h>', t) and re.search(r'℟\.</r> (Fundáta est domus Dómini super|Surgens Jesus Dóminus noster, et stans)', t) and L[-1].startswith('<r>℟.</r> ') and L[-2].startswith('<r>℟.</r> ') and L[-2].endswith(L[-1][10:]):
+        return '\n'.join(L[:-1]), '\n'.join(E[:-1])
+GREGEM = 'Protect, O Lord, thy people, who trust in the patronage of thy Apostles.'      # as on the other days
 # II Vespers of the Dedication of the Basilicas of SS. Peter and Paul, 18 Nov 2027: "Capitulum, Hymnus et V. ut in j. Vesperis" (Anniv. Dedic. Eccl., vol. 1 p. 22*, pdf 1328):
 # the hymn had been lost on 23 Dec 2026; it is taken from the Matins of the same day ("Hymnus Urbs Jerúsalem., ut in j. Vesperis", p. 13*, pdf 1319)
 def dedic(D, g):
@@ -42,6 +54,9 @@ for f in sorted(glob.glob(W + '20??/*.json')):
     for r in D['h'].get('Matutinum', []):
         x = put(g(r[0]), g(r[1]) if len(r) > 1 and r[1] else '') if '<h>Invitatorium' in g(r[0]) else None
         if x: r[0], r[1] = hid(x[0]), hid('en' + x[1]); B[r[0]], B[r[1]] = x; ch = 1; n += 1
+    for r in D['h'].get('Matutinum', []):
+        x = resp(g(r[0]), g(r[1]) if len(r) > 1 and r[1] else '')
+        if x: r[0], r[1] = hid(x[0]), hid('en' + x[1]); B[r[0]], B[r[1]] = x; ch = 1; print('inv09: a responsory', f[-15:-5])
     for h in ('Tertia', 'Sexta', 'Nona'):
         for r in D['h'].get(h, []):
             x = brev(g(r[0]), g(r[1]) if len(r) > 1 and r[1] else '')
