@@ -50669,7 +50669,7 @@
 },
 "r|cap in matth": {
 "batch": "more1.py",
-"en": "Chapter 25 on Matthew.",
+"en": "(Chapter 9 on Matthew)",
 "first": "2027-10-24",
 "kind": "AI",
 "la": "<r>(Cap. 9 in Matth.)</r>",
@@ -191596,6 +191596,33 @@
 "la": "Cum audísset María Angelum, turbáta est in sermóne, et cogitábat qualis esset ista salutátio. Solent vírgines, quæ veræ vírgines sunt, semper pávidæ, et numquam esse secúræ; et ut cáveant timénda, étiam tuta pertiméscere: sciéntes se in vasis fictílibus thesáurum portáre pretiósum, et nimis árduum esse vívere angélice inter hómines, et in terris more cæléstium conversári. Ac proínde quidquid novum, quidquid súbitum fúerit ortum, suspéctas habent insídias, totum contra se æstimant machinátum. Idcírco et María turbáta est in sermóne Angeli, Turbáta est, sed non perturbáta: et cogitábat qualis esset ista salutátio. Quod turbáta est, verecúndiæ fuit virginális: quod non perturbáta, fortitúdinis: quod tácuit, et cogitávit, prudéntiæ singuláris. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation, exact (24 Dec 2026; one reader)"
+},
+"t|aspiciebam ergo in visione noctis et ecce cum nubibus caeli quasi filius hominis veniebat et usque ad antiquum dierum pervenit et in conspectu eius obtulerunt eum et dedit ei potestatem et honorem et regnum et omnes populi tribus et linguae ipsi servient potestas eius potestas aeterna quae non auferetur et regnum eius quod non corrumpetur tu autem domine miserere nostri": {
+"batch": "nov26",
+"en": "I beheld therefore in the vision of the night, and lo, one like the son of man came with the clouds of heaven, and he came even to the Ancient of days: and they presented him before him. And he gave him power, and glory, and a kingdom: and all peoples, tribes and tongues shall serve him: his power is an everlasting power that shall not be taken away: and his kingdom that shall not be destroyed. But thou, O Lord, have mercy upon us.",
+"first": "",
+"kind": "published",
+"la": "Aspiciébam ergo in visióne noctis, et ecce cum núbibus cæli quasi fílius hóminis veniébat, et usque ad Antíquum diérum pervénit: et in conspéctu ejus obtulérunt eum. Et dedit ei potestátem, et honórem, et regnum: et omnes pópuli, tribus, et linguæ ipsi sérvient: potéstas ejus, potéstas ætérna, quæ non auferétur; et regnum ejus, quod non corrumpétur. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "published translation, read by a second reader (22 Dec 2026)"
+},
+"t|horruit spiritus meus ego daniel territus sum in his et visiones capitis mei conturbaverunt me accessi ad unum de assistentibus et veritatem quaerebam ab eo de omnibus his qui dixit mihi interpretationem sermonum et docuit me hae quatuor bestiae magnae quatuor sunt regna quae consurgent de terra tu autem domine miserere nostri": {
+"batch": "nov26",
+"en": "My spirit trembled, I Daniel was affrighted at these things, and the visions of my head troubled me. I went near to one of them that stood by, and asked the truth of him concerning all these things, and he told me the interpretation of the words, and instructed me: These four great beasts are four kingdoms, which shall arise out of the earth. But thou, O Lord, have mercy upon us.",
+"first": "",
+"kind": "published",
+"la": "Hórruit spíritus meus, ego Dániel térritus sum in his, et visiónes cápitis mei conturbavérunt me. Accéssi ad unum de assisténtibus, et veritátem quærébam ab eo de ómnibus his. Qui dixit mihi interpretatiónem sermónum, et dócuit me. Hæ quátuor béstiæ magnæ: quátuor sunt regna, quæ consúrgent de terra. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "published translation, read by a second reader (22 Dec 2026)"
+},
+"t|suscipient autem regnum sancti dei altissimi et obtinebunt regnum usque in saeculum et saeculum saeculorum post hoc volui diligenter discere de bestia quarta quae erat dissimilis valde ab omnibus et terribilis nimis dentes et ungues eius ferrei comedebat et comminuebat et reliqua pedibus suis conculcabat et de cornibus decem quae habebat in capite tu autem domine miserere nostri": {
+"batch": "nov26",
+"en": "But the saints of the most high God shall take the kingdom: and they shall possess the kingdom for ever and ever. After this I would diligently learn concerning the fourth beast, which was very different from all, and exceeding terrible: his teeth and claws were of iron: he devoured and broke in pieces, and the rest he stamped upon with his feet: And concerning the ten horns that he had on his head. But thou, O Lord, have mercy upon us.",
+"first": "",
+"kind": "published",
+"la": "Suscípient autem regnum sancti Dei altíssimi: et obtinébunt regnum usque in sǽculum, et sǽculum sæculórum. Post hoc vólui diligénter díscere de béstia quarta, quæ erat dissímilis valde ab ómnibus, et terríbilis nimis: dentes et ungues ejus férrei: comedébat, et comminuébat, et réliqua pédibus suis conculcábat: et de córnibus decem, quæ habébat in cápite. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "published translation, read by a second reader (22 Dec 2026)"
 }
 },
 "unsure": {

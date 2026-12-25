@@ -8,6 +8,14 @@ import glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 FIX = [
+ ('E rántque duo', 'Erántque duo', 'the initial of the lesson (1 Kings 4:4) had been parted from its word (25 Dec 2026)'),
+ ('qui incédiúm persecutiónis', 'qui incéndium persecutiónis', 'a slip of the reader corrected on the page image (pdf 1964, which prints two accents, "incéndiúm"; 25 Dec 2026, from the list of words that no other book of the site knows)'),
+ ('præmítteret comparaciónem', 'præmítteret comparatiónem', 'a slip of the reader corrected on the page image (pdf 1617; 25 Dec 2026, from the list of words that no other book of the site knows)'),
+ ('mensis Castleu', 'mensis Casleu', 'a slip of the reader corrected on the page image (pdf 924; 25 Dec 2026, from the list of words that no other book of the site knows)'),
+ ('omni pompa adhórrens', 'omni pompa abhórrens', 'misprint of 1924 (pdf 1640, seen: "adhórrens") corrected: the Breviary of 1909 has "abhórrens" (25 Dec 2026)'),
+ ('rédiens Jerosólyman Heraclíus', 'rédiens Jerosólymam Heraclíus', 'misprint of 1924 (pdf 1668, seen: "Jerosólyman") corrected: the Breviary of 1909 has "Jerosólymam" (25 Dec 2026)'),
+ ('beátæ Agatæ, Vírginis', 'beátæ Agathæ, Vírginis', 'misprint of 1924 in the prayer (pdf 1148, 1153, seen: "Agatæ") corrected: its own titles and the Breviary of 1909 have "Agathæ" (25 Dec 2026)'),
+ ('ut cæcum nascerétur? Tu autem', 'ut cæcus nascerétur? Tu autem', 'misprint of the Martyrologium of 1925 (p. 347, seen: "cæcum") corrected: the same Gospel in the Breviary of 1924 (pdf 584) and the Vulgate (John 9:2): "cæcus"'),
  ('Dómino Jesu Christo. Tu autem Dómine miserére nostri. Tu autem Dómine miserére nostri.', 'Dómino Jesu Christo. Tu autem Dómine miserére nostri.', 'the ending had been added twice (p. 390, pdf 468: once at the end of each lesson; 22 Dec 2026)'),
  ('quod décidéit:', 'quod décidit:', 'a slip of the reader corrected on the page image (pdf 822; 22 Dec 2026)'),
  ('nomen ejus Sáuel:', 'nomen ejus Sámuel:', 'a slip of the reader corrected on the page image (pdf 830; 22 Dec 2026)'),
@@ -95,6 +103,12 @@ SPACE = re.compile(r'(?<=[a-zà-ÿæœǽ]) (?=[:;,!?](?:[ \n<]|$))')
 pl = lambda x: re.sub(r'<[^>]+>|⟦\w*⟧', '', x).strip()
 # the accents the reading had lost, each found in the same passage of the page (24 Dec 2026)
 FIX += [tuple(x) for x in json.load(open(os.path.join(R, 'tools/office/b24/fix/accents24.json'), encoding='utf-8'))]
+# j for the consonant i, as every book of the Order before 1955 prints it: the feasts granted after 1924 (22 Jan, 30 Jan, 30 May, 4 June, 26 July, 22 Aug, 2 Sept ...) take their texts from the Breviary of 1962, which writes i
+# (RULES: pre-1955 spelling). Only these words, each seen in its sentence (25 Dec 2026)
+JW = {}
+for _w in 'eius Iesu iugum Iesus iam cuius Iesum Ioánnem eiúsdem Ioséphi Iam iugáta Iudǽi Ioann iunctum huius Ioánnis iustítiæ Ier iustificatiónes Iuda iniúriæ iubilǽo iura iucúndum iactans iáculo Iudǽa iugi iunxit iuxta iúgiter huiúsmodi iuventúte abiectiónis Ieremía Iacob Ioannes Iosephi eiúsmodi maióri Ioánni iucunditáte iuvámen Ioséphus iuventúti'.split():
+    JW[_w] = re.sub(r'(?<=[aeiouáéíóúæǽ])i(?=[aeiouáéíóúæǽ])|(?<=b)i(?=ec)|(?<=n)i(?=ú)', 'j', re.sub('^i(?=[aeouáéóúæǽ])', 'j', re.sub('^I(?=[aeouáéóúæǽ])', 'J', _w)))
+JRE = re.compile(r'(?<![\wáéíóúǽæœ])(%s)(?![\wáéíóúǽæœ])' % '|'.join(sorted(JW, key=len, reverse=True)))
 def ends(w):
     out = [re.sub(r',?$', '.', l, count=1) if pl(l) in ENDS else l for l in w.split('\n')]          # (count: a comma at the end gave two stops)
     return '\n'.join(out), sorted({ENDS[pl(l)] for l in w.split('\n') if pl(l) in ENDS})
@@ -181,6 +195,8 @@ def main():
                     if o.endswith('$'): z = '\n'.join(x if l == o[:-1] else l for l in w.split('\n'))     # ($: a whole line)
                     else: z = w.replace(o, x)
                     if z != w: w = z; why.append(y); n[o] = n.get(o, 0) + 1
+                z = JRE.sub(lambda m: JW[m.group(1)], w)
+                if z != w: w = z; why.append('j for the consonant i, as the books of the Order before 1955'); n['i to j'] = n.get('i to j', 0) + 1
                 z, pg = ends(w)
                 if pg: w = z; why.append(OWN24.get(tuple(pg)) or 'the stop at the end of the line, left out on the page (pdf %s), as in the Breviary of 1909' % ', '.join(pg)); n['final stop'] = n.get('final stop', 0) + 1
                 if w == a: continue

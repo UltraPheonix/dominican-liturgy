@@ -227,6 +227,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Then the 13,469 words on the eye sheets not yet checked (laptop results/eyesheets/*), the same way.
 
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
+- [x] The five days of November 2026 still on the text of 1962 (11-08, 11-10, 11-22, 11-27, 11-28) built from the Breviary of 1924 (v699)
+- [ ] 2026-12-16 (B. Sebastian Maggi on an Ember day) still on the text of 1962; 2026-11-29 Vespers: Memoria Dominica not built (both days are past)
+- [ ] The whole of 1954 built again with the builders of today and compared with the live days, to find days built by an older builder (25 Dec 2026)
+- [ ] The 1909 days of November 2026 are from an older builder: 8 Nov should be the Patronage of our Lady (second Sunday of November), with the Memoria of the Vth Sunday after Epiphany; build November and December 2026 again and compare
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
 - [x] Laptop reading of the 1924 Breviary (2,192 pages) — done 13 Dec 2026 (see next line).
 - [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).

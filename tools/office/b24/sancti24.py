@@ -5003,6 +5003,7 @@ def oct_mem(m, date, hour):
         elif k == 'S1007':      # "Ad Memoriam in utrisque Vesperis et Laudibus Antiphonæ, VV. et Oratio ut in Festo" (p. 1654, pdf 1730)
             V_ = (1722, r'^Ad Magnificat') if eng_key_is_next(date, k) else (1729, r'^Ad Magnificat'); L_ = (1728, r'^Ad Benedictus')
             note = '"Ad Memoriam in utrisque Vesperis et Laudibus Antiphonæ, VV. et Oratio ut in Festo" (p. 1654, pdf 1730)'
+        elif k == 'S1101': note = 'the octave day: "reliqua ut in Festo" (p. 1759, pdf 1835); the Feast has at the Benedictus and the Magnificat the same antiphons, VV. and prayer as the Memoria of its octave (pdf 1819, 1825-1826)'
         else: return None
         title = title.replace('de Octava', 'diei Octavæ')
     pg, rx = L_ if hour == 'laud' else V_
