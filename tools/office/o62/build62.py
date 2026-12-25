@@ -172,13 +172,14 @@ def SHORT(c):   # n. 233: the prayer between two others ends with the shorter cl
 DOM = ('Per Dóminum nostrum Iesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.', 'Through our Lord Jesus Christ, thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.')
 USED = {}
 PM = json.load(open(os.path.join(HERE, 'fit62.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'fit62.json')) else {}
+LP = json.load(open(os.path.join(HERE, 'lap62.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'lap62.json')) else {}   # {the line as it was: as the page has it}: found by the fourth reading (read/lap*.py), each place looked at on the page
 NFC = lambda t: __import__('unicodedata').normalize('NFC', t)
 def POST(l):
     l = A62.hand62.LINES.get(l) or PM.get(l, l)
     for a, b in A62.hand62.WORDS:
         if a in l: l = l.replace(a, b)
     for a, b in A62.hand62.SPELL: l = re.sub(a, b, l)
-    l = NFC(l).replace('\u00ad', ''); return PM.get(l, l)
+    l = NFC(l).replace('\u00ad', ''); l = PM.get(l, l); return LP.get(l, l)
 TDE_ = {nz(a): e for a, e in O.TDE}
 def star_(a, e):
     """the star of the intonation in an antiphon's English: at the like place, after a stop or a word"""
@@ -282,25 +283,39 @@ def hours(D):
     H['Vespera'] = vespers(D)
     H['Completorium'] = compline(D)
     return H
+P94 = [('Veníte, exsultémus Dómino, iubilémus Deo, salutári nostro: præoccupémus fáciem eius in confessióne, et in psalmis iubilémus ei.', 'Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.'),
+    ('Quóniam Deus magnus Dóminus, et Rex magnus super omnes deos: quóniam non repéllet Dóminus plebem suam: quia in manu eius sunt omnes fines terræ, et altitúdines móntium ipse cónspicit.', 'For the Lord is a great God, and a great King above all gods. For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains he beholdeth.'),
+    ('Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus eius: veníte, adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos, quia ipse est Dóminus Deus noster; nos autem pópulus eius et oves páscuæ eius.', 'For the sea is his, and he made it: and his hands formed the dry land. Come let us adore and fall down: and weep before the Lord that made us: For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.'),
+    ('Hódie, si vocem eius audiéritis, nolíte obduráre corda vestra, sicut in exacerbatióne secúndum diem tentatiónis in desérto: ubi tentavérunt me patres vestri, probavérunt et vidérunt ópera mea.', 'Today if you shall hear his voice, harden not your hearts: As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.'),
+    ('Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde; ipsi vero non cognovérunt vias meas: quibus iurávi in ira mea: Si introíbunt in réquiem meam.', 'Forty years long was I near to this generation, and I said: These always err in heart; and they have not known my ways: unto whom I swore in my wrath that they shall not enter into my rest.'),
+    ('Glória Patri et Fílio et Spirítui Sancto. Sicut erat in princípio et nunc et semper, et in sǽcula sæculórum. Amen.', 'Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.')]
+def psalm94(full, half, pas):
+    """the invitatory with Psalm 94 as the Ordinary has it (pp. 549-550), and its changes by the words of the invitatory (pp. 217, 273, 318, 569, 616)"""
+    vs = list(P94); s = nz(full[0]); PRE = ('Præoccupémus fáciem eius in confessióne, et in psalmis iubilémus ei.', 'Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.')
+    if s.startswith(nz('Veníte, exsultémus Dómino iubilémus Deo')): vs[0] = PRE
+    elif s == nz('Veníte, exsultémus Dómino'): vs[0] = ('Iubilémus Deo, salutári nostro: ' + PRE[0][0].lower() + PRE[0][1:], 'Let us joyfully sing to God our saviour. ' + PRE[1])
+    elif s.startswith(nz('Præoccupémus fáciem Dómini')): vs[0] = ('Veníte, exsultémus Dómino, iubilémus Deo, salutári nostro.', 'Come let us praise the Lord with joy, let us joyfully sing to God our saviour.')
+    elif s.startswith(nz('Quóniam Deus magnus Dóminus')): vs[1] = (up_(P94[1][0].split('deos: ')[1]), 'For the Lord' + P94[1][1].split('For the Lord', 2)[2])
+    elif s.startswith(nz('Hódie, si vocem Dómini')): vs[3] = (up_(P94[3][0].split('vestra, ')[1]), 'As in' + P94[3][1].split('As in')[1])
+    if pas: vs = vs[:5]
+    out = [head('Invitatorium', 'Invitatory'), ('<r>Ant.</r> ' + full[0], '<r>Ant.</r> ' + full[1])]; plain = tuple(x.replace(' * ', ' ') for x in full)
+    for q, x in enumerate(vs):
+        if 'áridam' in x[0]: out.append(('<n>In sequenti psalmi versu, ad verba: veníte, adorémus, et procidámus ante Deum, genuflectitur.</n>', '<n>In the next verse of the psalm, at the words: come, let us adore, and fall down before God, all genuflect.</n>'))
+        out.append(('<r>℣.</r> ' + x[0], '<r>℣.</r> ' + x[1]))
+        if pas and q == 4: break
+        out.append(plain if q % 2 == 0 else half)
+    if pas: out.append(('<n>Non dicitur Glória Patri, sed post ultimum versum bis ex integro repetitur invitatorium.</n>', '<n>The Glory be to the Father is not said, but after the last verse the whole invitatory is repeated twice.</n>')); out.append(plain)
+    else: out.append(('<n>Denique repetitur integrum invitatorium.</n>', '<n>Lastly the whole invitatory is repeated.</n>'))
+    out.append(plain); return out
+up_ = lambda t: t[:1].upper() + t[1:]
 def invit(D, r):
-    """the invitatory with Psalm 94 as the Ordinary repeats it (pp. 549-550)"""
-    L = block(*r); L = [x for x in L if not re.match(r'^<h>|^<n>(Gloria omittitur)', x[0])]; A = [x for x in L if re.match(r'^<r>Ant', x[0])]
+    L = block(*r); A = [x for x in L if re.match(r'^<r>Ant', x[0])]
     W = [x for x in A if '*' in x[0]] or A; a = W[0]; w = lambda t: re.sub(r'^<r>Ant\.</r>\s*', '', t)
     p = lambda t: w(t).split(' * ', 1)[1] if ' * ' in w(t) else w(t)
     full, half = (w(a[0]), w(a[1])), (p(a[0]), p(a[1])); half = tuple(h[:1].upper() + h[1:] for h in half)
     if half[1] == full[1]: k = [x for x in A if '*' not in x[0]]; half = (half[0], w(k[0][1]) if k else full[1])
-    V94 = [x for x in L if not re.match(r'^<r>Ant', x[0]) and x[0].strip()]; out = [head('Invitatorium', 'Invitatory'), ('<r>Ant.</r> ' + full[0], '<r>Ant.</r> ' + full[1])]
-    vs = [x for x in V94 if len(nz(x[0])) > 30]
-    if nz(vs[0][0]) == 'ueniteexsultemusdominoiubilemusdeosalutarinostro'.replace('u', 'v', 1): vs[0] = ('Præoccupémus fáciem eius in confessióne, et in psalmis iubilémus ei.', 'Let us come before his face with praise, and rejoice before him with psalms.')
-    plain = tuple(x.replace(' * ', ' ') for x in full)
-    if nz(full[0]).startswith(nz('Præoccupémus fáciem Dómini')):   # præoccupémusfáciemdómini: the first verse stops at "salutári nostro" (p. 217)
-        vs[0] = ('Veníte, exsultémus Dómino, iubilémus Deo, salutári nostro.', 'Come let us praise the Lord with joy, let us joyfully sing to God our saviour.')
-    k = next((q for q, x in enumerate(vs) if 'Glória Patri' in x[0]), None)
-    if k is not None: vs = vs[:k] + [('Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.', 'Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.')]
-    for q, x in enumerate(vs):
-        out.append(('<r>℣.</r> ' + re.sub(r'<n>[^<]*</n>\s*', '', re.sub(r'^<r>℣\.</r>\s*', '', x[0])), '<r>℣.</r> ' + re.sub(r'<n>[^<]*</n>\s*', '', re.sub(r'^<r>℣\.</r>\s*', '', x[1])))); out.append(plain if q % 2 == 0 else half)
-        if 'áridam' in x[0]: out.insert(len(out) - 2, ('<n>In sequenti psalmi versu, ad verba: veníte, adorémus, et procidámus ante Deum, genuflectitur.</n>', '<n>In the next verse of the psalm, at the words: come, let us adore, and fall down before God, all genuflect.</n>'))
-    out.append(('<n>Denique repetitur integrum invitatorium.</n>', '<n>Lastly the whole invitatory is repeated.</n>')); out.append(plain); return out
+    return psalm94(full, half, pastime(D))
+def pastime(D): return -14 <= D.fe <= -4 and (Day.ferial(D.t) or D.wd == 0)
 REF = re.compile(r'^<r>((?:\d )?[A-Z][a-z]+)\.? ?(\d+)[:,.][^<]*</r>$')
 def scripture(L):
     """the verses of a lesson of Scripture as the book prints them: the chapter, then the text without the numbers of the verses"""
@@ -405,7 +420,7 @@ def compline(D):
         out.append([head('Versiculus')] + trim(block(*R_[j])[1:]))
     else:
         out.append(O.CCAP); fest = ty == 'fest'
-        q = 'al' if alleluia2(D, tv) or (pt and D.fe >= 6) else 'pace' if -43 <= D.fe <= -15 and fest or D.fe == -43 else 'pass' if -15 <= D.fe <= -4 and (not fest or 'Dominica' in tv) else ''
+        q = 'al' if alleluia2(D, tv) or (pt and D.fe >= 6) else 'pace' if -43 <= D.fe <= -16 and (fest or 'Dominica' in tv) else 'pass' if -15 <= D.fe <= -4 and (not fest or 'Dominica' in tv) else ''
         out.append(O.manus(q)); hy_ = 'Christe' if -43 <= D.fe <= -4 else 'Iesu' if 6 <= D.fe <= 55 else 'Te'; out.append([head('Hymnus')] + chymn(D, hy_)); out.append([head('Versiculus')] + (O.al2(O.CV) if pt else O.CV))
     A = cant(D, L, bmv); out.append([head('Canticum: Nunc dimittis', 'Canticle: Nunc dimittis')] + A)
     out.append([head('Oratio')] + DV + [OREMUS] + (trim(orat(D, 'Completorium', block(*R_[find(R_, '^<h>Oratio')]))) if 0 <= D.fe <= 2 else [O.VIS, O.PERD, AMEN]) + DV + BENED); out.append([head('Benedictio', 'Blessing')] + O.CEND); out.append(O.salve(pt)); out.append(O.lumen(pt)); return out
@@ -461,9 +476,9 @@ def cant(D, L, bmv):
     if bmv and own and 'Salva nos' not in own[0] and not re.search('Evígila|Média vita|Rex glorióse|Resurréxit|Ascéndens|Paráclitus', own[0]): return [own] + c + [own]
     if bmv: SHOW.setdefault('our Lady without her own antiphon', []).append(str(D.d))
     if D.fe == -1: a = E1('Véspere autem sábbati')
-    if -43 <= D.fe <= -23: a = ('Evígila super nos, ætérne Salvátor, ne nos apprehéndat cállidus tentátor: quia tu factus es nobis sempitérnus adiútor.', 'Watch over us, eternal Saviour, lest the crafty tempter seize us: for thou hast been made for us an everlasting helper.')
-    elif -22 <= D.fe <= -15: return [ant(MED)] + c + [ant(MED)] + MEDV
-    elif -14 <= D.fe <= -4: a = E1('O Rex glorióse inter sanctos tuos, qui semper es laudábilis et tamen ineffábilis: tu in nobis es, Dómine, et nomen sanctum tuum invocátum est super nos: ne derelínquas nos, Deus noster: ut in die iudícii nos collocáre dignéris inter sanctos et eléctos tuos, Rex benedícte.')
+    if -43 <= D.fe <= -30: a = ('Evígila super nos, ætérne Salvátor, ne nos apprehéndat cállidus tentátor: quia tu factus es nobis sempitérnus adiútor.', 'Watch over us, eternal Saviour, lest the crafty tempter seize us: for thou hast been made for us an everlasting helper.')
+    elif -29 <= D.fe <= -16: return [ant(MED)] + c + [ant(MED)] + MEDV
+    elif -15 <= D.fe <= -4: a = E1('O Rex glorióse inter sanctos tuos, qui semper es laudábilis et tamen ineffábilis: tu in nobis es, Dómine, et nomen sanctum tuum invocátum est super nos: ne derelínquas nos, Deus noster: ut in die iudícii nos collocáre dignéris inter sanctos et eléctos tuos, Rex benedícte.')
     elif 6 <= D.fe <= 38: a = E1('Allelúia. Resurréxit Dóminus, allelúia: sicut dixit vobis, allelúia, allelúia.')
     elif 39 <= D.fe <= 48: a = E1('Allelúia. Ascéndens Christus in altum, allelúia, captívam duxit captivitátem, allelúia, allelúia.')
     elif 49 <= D.fe <= 55: a = E1('Allelúia. Spíritus Paráclitus, allelúia, docébit vos ómnia, allelúia, allelúia.')

@@ -4,7 +4,7 @@ import json, os, re
 import ordo62 as O
 from ordo62 import V, R, DV, OREMUS, AMEN, DG
 HERE = os.path.dirname(os.path.abspath(__file__)); P = os.path.join(HERE, 'props62.json'); PROPS = json.load(open(P, encoding='utf-8')) if os.path.exists(P) else {}
-import hand62, sabbato62, en54, communia62
+import hand62, sabbato62, en54, communia62, quad62
 _q = os.path.join(HERE, 'printed62.json'); PRINTED = json.load(open(_q)) if os.path.exists(_q) else {}
 B = None   # the builder (build62), set by it
 HN = {'M': 'Matutinum', 'L': 'Laudes', 'P': 'Prima', 'T': 'Tertia', 'S': 'Sexta', 'N': 'Nona', 'V': 'Vespera', 'C': 'Completorium'}; RO = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix']
@@ -66,8 +66,7 @@ def matins(D, H, S):
     M = H['Matutinum']; first = [L for L in M if hd(L) == 'Incipit']; inv = next((L for L in M if hd(L) == 'Invitatorium'), None); hym = next((L for L in M if hd(L) == 'Hymnus'), None); les = [L for L in M if hd(L).startswith('Lectio ')]; pat = next(L for L in M if L[0][0].startswith('<n>Post versiculum')); end = M[-1]
     psa = [[x for x in L if not re.match(r'^<h>In (I+ )?Nocturno', x[0])] for L in M if any(x[0].startswith('§') for x in L)]; ver = [L for L in M if re.match(r'^<r>℣', L[0][0]) and len(L) < 4]
     if 'M.inv' in S:
-        a, e = S['M.inv']; f, h = (a.replace(' * ', ' '), e.replace(' * ', ' ')), (up(a.split(' * ')[1]) if ' * ' in a else a, up(e.split(' * ')[1]) if ' * ' in e else e); o = un(inv[1][0]); of, oh = o.replace(' * ', ' '), up(o.split(' * ')[1])
-        inv = [('<r>Ant.</r> ' + a, '<r>Ant.</r> ' + e) if i == 1 else f if x[0] == of else h if x[0] == oh else x for i, x in enumerate(inv)]
+        a, e = S['M.inv']; h = lambda t: up(t.split(' * ')[1]) if ' * ' in t else t; inv = B.psalm94((a, e), (h(a), h(e)), B.pastime(D))
     if S.get('M.hym'): hym = [hym[0]] + strophes(S['M.hym'])
     if S.get('M.psa'): psa = psalmody('M', S['M.psa'], [S['M.a%d' % k] for k in range(1, 10)])
     G = groups(psa)
@@ -141,8 +140,11 @@ def general(D, own):
     """what the rubrics give for a whole kind of days; the pieces of the feast stand over it"""
     if D.md in range(101, 114) or D.md > 1224: return {}
     if D.wd == 6 and re.search('(?i)sabbato', D.t) and re.search('Mari', D.t): return sabbato62.saturday(D, hand62)
-    if D.wd == 0: return {}
-    if type(D).ferial(D.t): return sabbato62.lessons(D, own=True)
+    fer = type(D).ferial(D.t); Q = {}
+    if -43 <= D.fe <= -4 and (fer or D.wd == 0): Q.update(quad62.office(D, hand62.PS, fer))
+    if -43 <= D.fe <= -5 and (type(D).ferial(D.tv) or 'Dominica' in D.tv): Q.update(quad62.vespers(D))
+    if D.wd == 0: return Q
+    if fer: Q.update(sabbato62.lessons(D, own=True)); return Q
     if type(D).cls(D.t) != 3: return {}
     S = {} if own and '%04d' % D.md in sabbato62.OWN else sabbato62.lessons(D); c = B.CAL.get(D.md)
     if own and c and not 0 <= D.fe <= 55:
@@ -219,7 +221,7 @@ def apply(D, H):
             c = get('ben') if q == 'L' else get('mag') if q == 'V' else get('nunc') if q == 'C' else None
             if c: i = next(i for i, L in enumerate(rows) if hd(L).startswith('Canticum')); L = rows[i]; k = [j for j, x in enumerate(L) if x[0].startswith('<r>Ant.</r>')]; G = [L[1:]]; ants(G, c); rows[i] = [L[0]] + G[0]
         if get('or') and q != 'P':
-            o = get('or'); i = ix('Oratio') if q != 'M' else len(rows) - 1; L = rows[i]; a = max(j for j, x in enumerate(L) if x[0] == 'Orémus.'); z = next((j for j in range(a, len(L)) if L[j][0] == AMEN[0]), None); rows[i] = L[:a + 1] + [(o[0], o[1]), CONC[o[2]]()] + (L[z:] if z else [AMEN])
+            o = get('or'); i = (ix('Oratio') if ix('Oratio') is not None else ix('Preces')) if q != 'M' else len(rows) - 1; L = rows[i]; a = max(j for j, x in enumerate(L) if x[0] == 'Orémus.'); z = next((j for j in range(a, len(L)) if L[j][0] == AMEN[0]), None); rows[i] = L[:a + 1] + [(o[0], o[1]), CONC[o[2]]()] + (L[z:] if z else [AMEN])
         if q in 'LV' and get('mem') is not None:
             keep = [L for L in rows if not hd(L).startswith('Memoria')]; i = next(i for i, L in enumerate(keep) if hd(L) == 'Conclusio'); M = []
             for n, (nm, en, a, v, o) in enumerate(get('mem')):
@@ -231,6 +233,8 @@ def apply(D, H):
     return H
 MAT = ('María, Mater grátiæ,<br> Mater misericórdiæ,<br> Tu nos ab hoste prótege,<br> Et hora mortis súscipe.', 'Mary, mother of grace, mother of mercy, protect us from the enemy, and receive us at the hour of death.')
 def after(D, H):
+    for (d, h), N in hand62.NOTE.items():
+        if d == str(D.d): H[h].append([('<n>%s</n>' % x, '<n>%s</n>' % y) for x, y in N])
     for h in ('Matutinum', 'Laudes'):   # the hymns of our Lady have this strophe always (pp. [21], [32], [172], [173], 906)
         for L in H[h]:
             if hd(L) == 'Hymnus' and re.match(r'(Quem terra, pontus|O gloriósa Dómina)', L[1][0]) and not any('Mater grátiæ' in x[0] for x in L):

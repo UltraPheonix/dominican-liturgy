@@ -248,7 +248,7 @@ def from_rows(d, B=os.environ.get('O62', '/tmp/w62/draft')):
             elif k.startswith('Versiculus ante'): S['L.v0'] = ' '.join(v)
             elif k == 'Versiculus': S[q + '.v'] = ' '.join(v)
             elif k in ('Canticum: Benedictus', 'Canticum: Magnificat'): S['L.ben' if 'Ben' in k else 'V.mag'] = un(next((x for x in L if x.startswith('<r>Ant.')), ''))
-            elif k == 'Oratio' and q != 'P' and q != 'C': X = [i for i, x in enumerate(L) if x == 'Orémus.']; S[q + '.or'] = un(L[X[-1] + 1]) if X else ''
+            elif k in ('Oratio', 'Preces') and q != 'P' and q != 'C' and 'Orémus.' in L: X = [i for i, x in enumerate(L) if x == 'Orémus.']; S[q + '.or'] = un(L[X[-1] + 1]) if X else ''
             elif k == 'Lectio de Evangelio': i = next(i for i, x in enumerate(L) if 'Tu autem' in x); S['Q.ev'] = un(L[i - 1])
             elif q == 'M' and v and not k and len(L) <= 3: nv += 1; S['M.v%d' % nv] = ' '.join(v)
             elif q in 'MLV' and (not k or k.startswith('In ') or k == 'Psalmi'):
