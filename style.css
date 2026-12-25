@@ -842,6 +842,10 @@ html.trad svg.Exsurge :is(.lyric, .dropCap) { font-family: 'Trad CT', 'Crimson T
 .new-ok:focus:not(:focus-visible) { outline: none; }
 .new-list:focus { outline: none; }
 .new-row { gap: 10px; align-items: center; }
+.new-list b a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--rubric) 55%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.new-list li:focus { outline: none; }
+.new-list .new-all { padding-left: 0; } .new-list .new-all::before { display: none; }
+.new-all button { width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: 12px; background: none; color: var(--ink); font: 500 14px var(--ui, var(--serif)); cursor: pointer; }
 .new-tour { border: 0; background: none; color: var(--rubric); font: italic 16px var(--serif); cursor: pointer; margin-right: auto; padding: 6px 0; }
 /* the tour (js/ui.js OPTour) */
 .tour { position: fixed; inset: 0; z-index: 300; pointer-events: auto; opacity: 0; }

@@ -2667,6 +2667,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 .ph-thcap { display: none; }
 @media screen and (max-width: 767px) {
   html body.ph-app.pg-today.ph-themed {
+    --pop: hsl(var(--th-h) 20% 13%);   /* what floats over the dark page is dark too: "What's new" stood in light letters on white (25 Dec 2026; tools/check/pops.js) */
     --paper: hsl(var(--th-h) 20% 8%); --card: hsl(var(--th-h) 16% 14% / .78); --soft: hsl(var(--th-h) 14% 19% / .8);
     --ink: hsl(var(--th-h) 32% 93%); --muted: hsl(var(--th-h) 14% 72%); --line: rgba(255, 255, 255, .13);
     --rubric: hsl(var(--th-h) var(--th-s) 66%); --th-acc: hsl(var(--th-h) var(--th-s) 62%); --th-on: hsl(var(--th-h) 30% 9%);
