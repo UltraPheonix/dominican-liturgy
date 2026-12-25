@@ -4097,3 +4097,21 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
 .o-soonb { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0 !important; }
 .o-soonb button { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; padding: 10px 16px; min-height: 44px; cursor: pointer; }
 .o-soonb button:first-child { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+@media screen {   /* Today: the morning and the evening prayers, two skies side by side (js/shell.js dailyPair) */
+  .dp { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .dp.am { grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); } .dp.pm { grid-template-columns: minmax(0, 1fr) minmax(0, 1.32fr); }
+  html body .dp-c { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; min-height: 132px; padding: 14px 15px; border-radius: 22px; text-decoration: none; color: #fff; background: linear-gradient(180deg, rgba(8, 8, 16, 0) 34%, rgba(8, 8, 16, .58) 100%), var(--sky) 50% 62% / cover no-repeat; box-shadow: 0 10px 26px -14px rgba(0, 0, 0, .5); }
+  .dp-c::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16); } .dp-c.on::after { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .34); }
+  .dp-t { display: block; min-width: 0; text-shadow: 0 1px 10px rgba(0, 0, 0, .55); } .dp-t b { display: block; font: 500 21px/1.12 var(--serif); letter-spacing: .003em; } .dp-t small { display: block; margin-top: 5px; font: 400 13px/1.35 var(--ui); color: rgba(255, 255, 255, .9); }
+  .dp-c .sk-mini { left: 66%; top: 32%; width: 34px; height: 34px; margin: -17px 0 0 -17px; } .dp-c .sk-mini::before { inset: -48px; }
+  .dp-c:focus-visible { outline: 3px solid var(--th-acc, var(--rubric)); outline-offset: 3px; }
+  html:not(.no-anim) .dp-c { transition: transform .45s cubic-bezier(.2, .9, .25, 1.15), box-shadow .45s; } html:not(.no-anim) .dp-c:active { transform: scale(.968); transition-duration: .09s; }
+  @media (hover: hover) { html:not(.no-anim) .dp-c:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -16px rgba(0, 0, 0, .6); } }
+  .ph-now .dp { margin: 12px 0 0; } .dp-desk { display: none; }
+}
+@media screen and (max-width: 767px) { .dp-c:not(.on) .dp-t small { display: none; } html body .dp-mane { background-size: auto, 168%; background-position: 0 0, 12% 98%; } }
+@media screen and (min-width: 768px) {
+  body.shell.pg-today .dp-desk { display: block; order: 1; } html.th-day body.shell.pg-today .dp-desk { margin-top: -8px; } html.th-day body.shell.pg-today .dp-desk > .ph-h { display: block !important; }
+  html body .ph-now .dp, html body .ph-now .ph-pray .sk-mini { display: none; }   /* (there the Hour is a plain button: the moon lay on its words) */
+  .dp-desk .dp { gap: 14px; } html body .dp-desk .dp-c { min-height: 178px; padding: 20px 24px; border-radius: 20px; background-image: linear-gradient(180deg, rgba(8, 8, 16, 0) 40%, rgba(8, 8, 16, .55) 100%), var(--skyl); } .dp-desk .dp-t b { font-size: 30px; } .dp-desk .dp-t small { font-size: 14.5px; margin-top: 6px; } .dp-desk .dp-c .sk-mini { left: 74%; top: 34%; width: 52px; height: 52px; margin: -26px 0 0 -26px; } .dp-desk .dp-c .sk-mini::before { inset: -78px; }
+}
+

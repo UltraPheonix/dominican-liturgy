@@ -234,3 +234,7 @@
 - 21:02 "Can you check the little office of Mary, and make sure it follows the rubrics and everything".
 - 21:07 "Also, there are a lot of options, like in morning prayer, for like chant and stuff that aren't necessary. Please do a quality control over all the rights. Pause the 1962 for just a second." So: a prayer said every day asks for its language only; its notes open by a tap beside the piece; in every other rite the settings show who, how many and which form, and all the rest stands under "More options". Nothing of the books is left out by this.
 - 21:13 "please worry about the little office and stuff, and do some serious QC while my laptop reads stuff" (the laptop read the Breviary of 1962 twice: half pages and columns).
+
+## 25 Dec 2026, 21:53-21:56 (Joseph): the Little Office only when the rubrics allow; Today
+- 21:53 "I should only be allowed to pray the little offices when I would be, and when the rubrics allow it, follow every rubric ... QC the entire site".
+- 21:56 "please add a button to the main site to pray morning and evening prayers. By the main site, I mean the Today page. Make it look really nice."

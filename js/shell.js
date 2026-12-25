@@ -670,6 +670,18 @@
       }, function () { vesMemo[k] = null; });
     }
     var weekEl = el('section', {class: 'ph-week hide-print', 'aria-label': 'This week'});
+    // the Order's morning and evening prayers (Joseph, 25 Dec 2026: "add a button to the main site to pray morning and evening prayers ... Make it look really nice"):
+    // two skies side by side, the dawn and the night, the one whose time it is the wider; the moon of tonight on the second. On a phone under the Mass, on a computer above the week
+    var dpDesk = el('section', {class: 'dp-desk hide-print', 'aria-label': 'Morning and evening prayers'});
+    function dailyPair(n, t) {
+      var am = n.getHours() >= 3 && n.getHours() < 14, A = function (id, sky, nm, sub, on) {
+        return el('a', {class: 'dp-c dp-' + id + (on ? ' on' : ''), href: 'rites.html#' + id, style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + sky + '-s.webp);--skyl:url(' + PD.replace('art/pd/', 'art/sky/') + sky + '.webp)'}, [el('span', {class: 'dp-t'}, [el('b', {text: nm}), el('small', {text: sub})])]);
+      };
+      var w = el('div', {class: 'dp' + (am ? ' am' : ' pm')}, [A('mane', 'Laudes', 'Morning prayers', 'On waking, the Angelus, before study', am), A('vespere', 'Completorium', 'Evening prayers', 'Examination, Te lucis, before sleep', !am)]);
+      var mc = w.lastChild, md = function () { if (window.OPSky && OPSky.mini && !mc.querySelector('.sk-mini')) OPSky.mini(mc, 'Completorium', t); };
+      if (window.OPSky) md(); else { var ms = d.querySelector('script[src="min/sky.js"]') || d.head.appendChild(el('script', {src: 'min/sky.js'})); ms.addEventListener('load', md); }
+      return w;
+    }
     var drawnDay = '';
     function drawDay() {
       if (!P || !P.dayInfo) return;
@@ -695,7 +707,7 @@
         el('a', {class: 'ph-pray ph-psky', style: '--sky:url(' + PD.replace('art/pd/', 'art/sky/') + HN[hn][0] + '-s.webp);--sp:' + {Matutinum: 30, Laudes: 58, Prima: 40, Tertia: 26, Sexta: 14, Nona: 26, Vespera: 60, Completorium: 40}[HN[hn][0]] + '%', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
       if (/^(Matutinum|Completorium)$/.test(HN[hn][0])) {   // the moon as it is tonight (js/sky.js)
         var mc = now.querySelector('.ph-psky'), md = function () { if (window.OPSky && OPSky.mini && !mc.querySelector('.sk-mini')) OPSky.mini(mc, HN[hn][0], t); };
-        if (window.OPSky) md(); else { var ms = d.createElement('script'); ms.src = 'min/sky.js'; ms.onload = md; d.head.appendChild(ms); }
+        if (window.OPSky) md(); else { var ms = d.querySelector('script[src="min/sky.js"]') || d.head.appendChild(el('script', {src: 'min/sky.js'})); ms.addEventListener('load', md); }
       }
       // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
       var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;   // (Christmas Eve, from Compline on: the Mass at midnight)
@@ -703,7 +715,8 @@
         var mI = el('span', {class: 'ph-mass-i', 'aria-hidden': 'true'}); mI.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/></svg>';
         now.appendChild(el('a', {class: 'ph-mass hide-print', href: massHref(xe ? plus(t, 1) : t, xm)}, [mI, el('span', {class: 'ph-mass-l', text: xe ? 'Midnight Mass' : 'The Mass'}), el('span', {class: 'ph-mass-n', lang: 'la', text: xm.la || xm.en || ''})]));
       }
-      dayEl.appendChild(now);
+      dayEl.appendChild(now); now.appendChild(dailyPair(n, t));
+      dpDesk.textContent = ''; dpDesk.appendChild(el('h2', {class: 'ph-h', text: 'Morning and evening prayers'})); dpDesk.appendChild(dailyPair(n, t));
       // where you left off, in the last half day (js/ui.js keeps it)
       try {
         var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null');
@@ -754,7 +767,7 @@
       weekEl.appendChild(wr);
     }
     if (day) { day.parentNode.insertBefore(dayEl, day.nextSibling); }
-    main.insertBefore(weekEl, hrs);
+    main.insertBefore(weekEl, hrs); main.insertBefore(dpDesk, weekEl);
     drawDay();
     // the day's darker light runs from the top of the day to the foot of the page as one layer (Joe, 17 Dec 2026: "There's still a
     // small line on iPhone"): it used to stop where the day section ended, and the week and the books sat on the lighter painting
