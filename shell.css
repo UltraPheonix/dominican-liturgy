@@ -3920,3 +3920,23 @@ body.shell .report-btn { margin: 20px auto 26px; }
 html[data-theme="dark"] body.shell .pr-steps a.on { background: #9c1b26 !important; color: #fff !important; }
 @media screen and (min-width: 768px) { body.shell .jump::before { margin-right: -55px; } body.shell .jump::after { margin-left: -55px; } html body.ph-libbook .ph-bcov { box-shadow: none; } }
 html[data-theme="dark"] body.shell .rt-steps a.on { background: #9c1b26 !important; color: #fff !important; }
+/* ==== English alone (Joseph, 25 Dec 2026: "In English only mode can you make the English a bit easier to read"): the reader's text and no longer a
+   gloss under the Latin. A stronger book face (EB Garamond, loaded in this mode alone), a larger size where it was small, more air between the
+   lines, the directions large enough to read, and the headings by their English name. Not a word is changed. ==== */
+@font-face { font-family: 'Garamond EN'; font-weight: 400; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-400-normal-u.woff2) format('woff2'); }
+@font-face { font-family: 'Garamond EN'; font-weight: 400; font-style: italic; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-400-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Garamond EN'; font-weight: 600; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-600-normal-u.woff2) format('woff2'); }
+@media screen {
+  body.en-only, html.rtl-en body.rt, html.rbl-en body.rb { --en: 'Garamond EN', 'Cormorant Garamond', 'CG room', Georgia, serif; }
+  body.en-only #office :is(.o-lp, .o-pair) > .o-en, body.en-only :is(#mass, .content) :is(.m-tr, .r-cols > .en-text, .o-line > .en-text, .pf-text .en-text), body.en-only.pr .pr-pair:not(.pr-rub) > .pr-en,
+  html.rtl-en body.rt #rites .rt-pair > .rt-en, html.rbl-en body.rb .rb-pair > .rb-en { font-family: var(--en); font-size: 20px !important; line-height: 1.6; font-weight: 400; hyphens: manual; color: var(--ink); }
+  html.rbl-en body.rb .rb-pair > .rb-en { font-size: 19px !important; } html.rtl-en body.rt #rites .rt-pair > .rt-en { font-size: 21px !important; line-height: 1.55; }
+  body.en-only #office .o-lp.vs > .o-en { line-height: 1.52; }
+  /* the directions */
+  body.en-only #office .o-lp.rubl > .o-la, body.en-only :is(#mass, .content) .r-cols.hw-r > .en-text, body.en-only.pr .pr-pair.pr-rub > .pr-en, body.en-only.pr .pc-dir, html.rtl-en body.rt #rites .rt-rb p { font-family: var(--en); font-size: 17.5px !important; line-height: 1.5; font-weight: 400; font-style: italic; }
+  body.en-only :is(#mass, .content) .r-cols.hw-r > .en-text { color: var(--rubric); }
+  /* the headings by their English name, the Latin after it */
+  body.en-only.pr:not(.pc) :is(h2, h3):has(> .pr-h-en) { display: flex; flex-direction: column; font-family: var(--serif); font-size: 16px; font-style: italic; font-weight: 400; letter-spacing: 0; color: var(--muted); } body.en-only.pr:not(.pc) :is(h2, h3) > .pr-h-en { order: -1; margin: 0 0 2px; font: 500 24px/1.25 var(--serif); font-style: normal; color: var(--rubric); }
+  body.en-only .o-h:has(> .o-h-en) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; } body.en-only .o-h > .o-h-en { order: -1; margin: 0; font: inherit; letter-spacing: inherit; color: inherit; }
+  body.en-only .o-h > .o-h-la { font-family: var(--serif); color: var(--muted); letter-spacing: 0; font-size: 16px; font-style: italic; }
+}
