@@ -22,6 +22,9 @@ IND = {'angele': ('Recitantibus Orat. *Angele Dei* etc. conced. 100 dier. Ind.; 
                  'Pius VI, on 5 April 1786, granted to all the faithful who with at least a contrite heart devoutly say in the morning the *Hail, O Queen* with the versicles *Vouchsafe that I may praise thee* and *Blessed be God in his Saints*, ℟. *Amen*, and in the evening *We fly to thy protection* with the same versicles: 1. an indulgence of 100 days, once a day; 2. seven years and as many quarantines on every Sunday of the year; 3. a plenary one twice a month (on two Sundays which each may choose), to be gained by all who have said these prayers as above, if, truly penitent, having confessed and received Holy Communion, they pray for some time for the intention of His Holiness; 4. a plenary one (on the conditions of no. 3) on each and every feast of the Blessed Virgin Mary, and also on the feast of All Saints; 5. a plenary one at the hour of death for all who, having then confessed and received Holy Communion, or at least with a truly contrite heart, have said these prayers during life.', 'a grant of Pius VI, 1786'),
        'salutatio': ('S. Cong. Indulg. 29 Aprilis 1891 declaravit Fratres Ord. Præd. necnon ejusdem Ord. Tertiarios recitantes *Salutationem SSmi. Nominis Mariæ,* juxta proprium ritum gaudere indulgentiis universis Christifidelibus concessis recitantibus memoratas preces juxta ritum Romanum, nempe: 1º. Indulg. 7 an. et totidem quadrag. lucranda toties quoties ab eisdem alumnis, qui corde saltem contrito præfatam *Salutationem* devote recitaverint; 2º. Plenaria semel in mense, die uniuscujusque arbitrio eligendo, lucranda ab eisdem, qui mense integro memoratam *Salutationem* persolverint, dummodo præfato die vere pœnitentes ac confessi ad S. Synaxim accesserint, piasque preces etc. ad mentem S. Suæ effuderint; 3º. Plenaria in festo SS. Nominis Mariæ ab eisdem pariter lucranda, qui per annum integrum frequenter *Salutationem* præfatam recitaverint, dummodo vere pœnitentes, confessi ac communicati etc.',
                      'The Sacred Congregation of Indulgences, on 29 April 1891, declared that the friars of the Order of Preachers, and also the Tertiaries of the same Order, when they say the Salutation of the most holy Name of Mary in their own rite, enjoy the indulgences granted to all the faithful who say these prayers in the Roman rite, namely: 1. an indulgence of 7 years and as many quarantines, to be gained by them each time that with at least a contrite heart they devoutly say the Salutation; 2. a plenary one once a month, on a day which each may choose, to be gained by those who through the whole month have said the Salutation, if on that day, truly penitent and having confessed, they receive Holy Communion and pray for the intention of His Holiness; 3. a plenary one on the feast of the most holy Name of Mary, to be gained likewise by those who have often said the Salutation through the whole year, if they are truly penitent, have confessed and received Communion.', 'a grant of 1891')}
+for _k, _l, _e, _y in (('conf', 'Leo XIII 19 Aug. 1882 concessit omnib. Sacerdot. recitantibus has orationes ante et post Confess. indulg. 200 dierum.', 'Leo XIII, on 19 August 1882, granted to all priests who say these prayers before and after Confession an indulgence of 200 days.', 'a grant of 1882, for priests'),
+                       ('amb', 'Leo XIII 20 Decemb. 1884 concessit Sacerdot. recitant. ante Missam Indulg. 100 dierum.', 'Leo XIII, on 20 December 1884, granted to priests who say it before Mass an indulgence of 100 days.', 'a grant of 1884, for priests'),
+                       ('bon', 'Leo XIII 20 Dec. 1884 concess. Sacerd. indulg. 100 dierum.', 'Leo XIII, on 20 December 1884, granted to priests an indulgence of 100 days.', 'a grant of 1884, for priests')): IND[_k] = (_l, _e, _y)
 INDS = 'The book notes here an indulgence (%s). Whether it still holds is for present Church law to say.'
 HYM = {}   # the English of the hymns, strophe by strophe, as the Office of 1909 has it
 for l in open(os.path.join(D, 'daily_hymns.txt'), encoding='utf-8'):
@@ -40,8 +43,10 @@ def plus(w, arg, p, seen):
     """the common pieces; the Our Father, Hail Mary and Creed in full the first time in a part, then as the book prints them"""
     if w in ('ave', 'aves') and 'ave' in seen: return [L('T', arg.split(' / ')[0], 'Hail Mary, etc.', p)]
     if w == 'pac' and 'pater' in seen: return [L('T', 'Pater noster. Ave María. Credo.', 'Our Father. Hail Mary. I believe in God.', p)]
-    seen |= {'pac': {'pater', 'ave'}, 'pater': {'pater'}, 'ave': {'ave'}, 'aves': {'ave'}}.get(w, set())
+    if w == 'pa' and 'pater' in seen: return [L('T', 'Pater noster. Ave María.', 'Our Father. Hail Mary.', p)]
+    seen |= {'pa': {'pater', 'ave'}, 'pac': {'pater', 'ave'}, 'pater': {'pater'}, 'ave': {'ave'}, 'aves': {'ave'}}.get(w, set())
     if w == 'pac': return [L('T', *x, p) for x in (PATER, AVE, CREDO)]
+    if w == 'pa': return [L('T', *x, p) for x in (PATER, AVE)]
     if w == 'pater': return [L('T', *PATER, p)]
     if w == 'paters': return [L('T', *PATER, p), L('R', 'secreto.', '*in silence.*', p, sh='The Our Father is said in silence.')][::-1]
     if w in ('ave', 'aves'): return [L('T', *AVE, p)]
@@ -73,6 +78,7 @@ def lines(rows):
     out, seen = [], set()
     for k, a, en, p in rows:
         if k == '+': w, _, arg = a.partition(' '); out += plus(w, arg, p, seen)
+        elif k == '!': out[-1]['note'] = a
         elif k == 'I': x = IND[a.split()[0]]; out.append(L('R', x[0], x[1], p, sh=INDS % x[2]))
         elif k == '2': la, e = a.split(' :: '); out.append(L('H2', flat(la), e, p))
         elif k == 'R': e = en.rstrip(':'); out.append(L('R', '*' + flat(a) + '*', '*' + en.replace('*', '') + '*' if '*' not in en else en, p, sh=en))
@@ -84,20 +90,26 @@ def lines(rows):
     return out
 P895 = 'Officium Beatæ Mariæ Virginis for the friars and sisters of the Order, 1895'
 SAY = dict(mane=('mane', 'Exercitium quotidianum', 'Morning prayers and prayers of the day'), vespere=('vespere', 'Exercitium serotinum', 'Evening prayers'),
-           salutatio=('salutatio', 'Salutatio Nominis beatæ Mariæ, a beato Jordano Ord. Præd. edita', 'The Salutation of the Name of Mary'))
+           salutatio=('salutatio', 'Salutatio Nominis beatæ Mariæ, a beato Jordano Ord. Præd. edita', 'The Salutation of the Name of Mary'),
+           passio=('passio', 'Orationes devotissimæ de Passione Domini', 'Prayers on the Passion'), confessio=('confessio', 'Orationes ad Confessionem', 'Before and after Confession'), communio=('communio', 'Orationes ad Communionem', 'Before and after Holy Communion'))
 ABOUT = dict(
     mane=[['Where it comes from', 'These are the “Exercise of every day” in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895: what to pray on waking, four points to think over, the Angelus, and short prayers for the rest of the day.']],
     vespere=[['Where it comes from', 'This is the “Evening exercise” in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895. Much of it is taken from Compline.']],
     salutatio=[['Where it comes from', 'The book gives it as the work of Blessed Jordan of Saxony, the second Master of the Order. After the hymn “Ave maris stella” come a canticle and four psalms, whose first letters in Latin spell the name MARIA: Magníficat, Ad Dóminum, Retríbue, In converténdo, Ad te levávi. The first letters of the five antiphons spell it too.'],
-               ['The Glória Patri', 'The book prints it after the psalms at the pages it names. After the verses of Psalm 118, which stand here in full, it prints none.']])
+               ['The Glória Patri', 'The book prints it after the psalms at the pages it names. After the verses of Psalm 118, which stand here in full, it prints none.']],
+    passio=[['Where it comes from', 'These are the “most devout prayers on the Passion of the Lord” in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895. Before them the book has the Canticle of the Passion, which the friars sang on Fridays after Compline: it stands with its notes on the page of the Processions.']],
+    confessio=[['Where it comes from', 'These are the prayers for Confession in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895. The book gives the second as a prayer of Saint Thomas Aquinas.']],
+    communio=[['Where it comes from', 'These are the prayers for Holy Communion in the Order’s own book of the Office of Our Lady, printed for its friars and sisters in 1895. The book gives two as prayers of Saint Thomas Aquinas, and one as a prayer of Saint Bonaventure.']])
 ALL = [['What is written out', 'Where the book has “etc.” or the number of a page, the words stand here in full, from the place it names. The Our Father, the Hail Mary, the Creed%s are in the words of the Breviary of 1909.'],
        ['The accents', 'The book prints none; they follow the Breviary.'],
        ['The notes', 'The book has none: it was made to be said. Where a piece stands with the same words in the Order’s chant books, its melody is given from there. The rest is in words.'],
        ['The English', 'The psalms and the Gospel are from the Douay-Rheims Bible%s. All else is an unofficial translation made with AI, for understanding only.']]
 NOTES = json.load(open(os.path.join(D, 'daily_notes.json'), encoding='utf-8')) if os.path.exists(os.path.join(D, 'daily_notes.json')) else dict(scores={}, lines={}, noamen=[]); CH = {k: dict(v) for k, v in NOTES['scores'].items()}   # (made by daily_chant/make.py)
+ALLP = [['The accents', 'The book prints none; they follow the Breviary.'], ['The English', 'It is an unofficial translation made with AI, for understanding only.']]
+ALLC = [ALLP[0], ['The English', 'The first prayer, those of Saint Thomas and that of Saint Bonaventure are from “A Manual of Prayers for the Use of the Catholic Laity” (New York, 1889), as on the page of the priest’s prayers. The last is an unofficial translation made with AI, for understanding only.']]
 def rite(k):
     parts = [dict(id=p['id'], la=p['la'], en=p['en'], lines=lines(p['rows'])) for p in T[k]]; parts = o.tie(k, parts, NOTES, 'DAY_RAW')
-    ab = ABOUT[k] + [[a, (b.replace(' and the Gospel are', ' are') if k == 'salutatio' else b).replace('%s', {'What is written out': ' and the two psalms before sleep' if k == 'vespere' else '', 'The English': '; “Adóro te devóte” is in the version of Gerard Manley Hopkins S.J.' if k == 'mane' else ', and the collect of Saint Dominic is from the Saint Dominic Missal (1959)' if k == 'vespere' else ''}.get(a, ''))] for a, b in ALL]
+    ab = ABOUT[k] + [[a, (b.replace(' and the Gospel are', ' are') if k == 'salutatio' else b).replace('%s', {'What is written out': ' and the two psalms before sleep' if k == 'vespere' else '', 'The English': '; “Adóro te devóte” is in the version of Gerard Manley Hopkins S.J.' if k == 'mane' else ', and the collect of Saint Dominic is from the Saint Dominic Missal (1959)' if k == 'vespere' else ''}.get(a, ''))] for a, b in (ALLC if k == 'communio' else ALLP if k in ('passio', 'confessio') else ALL)]
     return dict(id=SAY[k][0], title=dict(la=SAY[k][1], en=SAY[k][2]), sw=[], rows=[], editions={'1895': dict(label='1895', era='old', book=P895, la=SAY[k][1], about=ab, parts=parts)})
 RITES = [rite(k) for k in T]
 if __name__ == '__main__':
