@@ -36,7 +36,7 @@
   var act = el('div', {class: 'pc-act hide-print'}, [sb, pb, back, el('aside', {class: 'pc-side hide-print', 'aria-label': 'Settings of this page'}, [el('div', {class: 'pc-sideh'}, [el('h2', {text: 'Settings'}), done]), rows])]);
   // the head: the picture of the day or the saint (art/pd, all in the public domain; js/art.js has the names), the way back, the name and the book's title
   var ART = {genere: 'met435617', aspersio: 'cma127746', resurrectio: 'cma78982', ascensio: 'met436835', corpus: 'met437527', purificatio: 'met437298', dominici: 'met436054', assumptio: 'aic87479', bmv: 'aic16257', salve: 'aic25774', lauretanae: 'aic80526',
-    'sanctorum-ordinis': 'met435616', sanctorum: 'met437607', belli: 'aic234781', tedeum: 'cma136507', rogationes: 'met670693', litaniae: 'aic11784', extraordinariae: 'aic236975', defuncti: 'cma109283', hebdomada: 'cma109283', rosarium: 'met437216', nomen: 'met459063',
+    'sanctorum-ordinis': 'nga47219', sanctorum: 'met461011', belli: 'aic234781', tedeum: 'met437607', rogationes: 'met670693', litaniae: 'met437743', extraordinariae: 'aic236975', defuncti: 'cma109283', hebdomada: 'cma109283', rosarium: 'met437216', nomen: 'met459063',
     sacramentum: 'met437527', 'altare-rosarii': 'met232207', 'altare-dominici': 'met436054', passio: 'aic56133', appendix1930: 'cma129220'};
   var img = el('img', {alt: '', decoding: 'async'}), hla = el('p', {class: 'pc-hla', lang: 'la'}), hero = el('header', {class: 'pc-hero'}, [el('div', {class: 'pc-pic', 'aria-hidden': 'true'}, [img]), up, h1, hla, act]);
   // the faces in sight, whatever the size (js/shell.js, which runs after this)

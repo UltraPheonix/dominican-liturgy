@@ -508,9 +508,11 @@
     ['Confraternities and benefactors', [['#rosary', 'The Rosary', 'Receiving members, and erecting it'], ['#confrat', 'Other Confraternities', 'Holy Name, Blessed Sacrament and others'],
       ['#imelda', 'Blessed Imelda', 'Good First Communion, and its medal'], ['#benefits', 'Benefits of the Order', 'A share in the good works of the friars']], 'confrat', 'met437216']];
   // the pictures: those of the days (art/pd, all in the public domain; js/art.js has their names)
-  var ART = {confession: 'cma153927', general: 'cma153927', tertiaries: 'aic25778', excom: 'aic11784', benediction: 'met437527', nuptial: 'met436801', visit: 'met436199', viaticum: 'met436511', anointing: 'met198906', dying: 'aic49000', commendation: 'met435616',
-    burial: 'cma109283', habit: 'met436054', profession: 'aic25774', veil: 'aic25778', third: 'aic25778', child: 'met437298', chapter: 'met435617', refectory: 'met437871', prior: 'aic41217', master: 'aic41217', gencap: 'aic41217', magister: 'met435617', convent: 'met435616',
-    legate: 'met458955', prelate: 'aic80906', prince: 'met437212', rosary: 'met437216', confrat: 'met437527', imelda: 'met436511', benefits: 'met232207', rules: 'aic11784', blessings: 'cma124137'};
+  var ART = {
+    confession: 'cma153927', general: 'aic120172', tertiaries: 'met458974', excom: 'nga45750', benediction: 'met437527', nuptial: 'met436801', visit: 'met436199', viaticum: 'met435728', anointing: 'met198906', dying: 'aic16177',
+    commendation: 'nga41698', burial: 'nga41688', habit: 'met436054', profession: 'aic25774', veil: 'met438021', third: 'cma142384', child: 'nga182', chapter: 'nga33268', refectory: 'met459131', prior: 'aic58052',
+    master: 'met467417', gencap: 'aic41217', magister: 'met471924', convent: 'met435616', legate: 'met458955', prelate: 'aic80906', prince: 'met437212', rosary: 'met437216', confrat: 'met437527', imelda: 'met436511',
+    benefits: 'met471878', rules: 'aic223806', blessings: 'cma124137'};
   function pic(k, big) {
     var im = el('img', {src: 'art/pd/' + (big ? 'w/' : 'thumb/') + k + '.webp', alt: '', loading: big ? 'eager' : 'lazy', decoding: 'async'}), b = el('div', {class: 'rt-pic', 'aria-hidden': 'true'}, [im]);
     if (window.OPPictureIn) OPPictureIn(b, k, function (p) { im.style.objectPosition = p; });      // (the faces in sight, whatever the size)
@@ -551,12 +553,17 @@
     box.appendChild(el('ul', {class: 'rt-items'}, g[1].map(function (x) { return item(x[0], x[1], x[2], x[3]); }))); d.title = 'Dominican Rite — ' + g[0];
   }
   // the blessings by kind: the picture of each, and what stands in it
-  var BLP = {dev: 'aic82511', water: 'cma127746', home: 'aic16275', table: 'met459063', fam: 'met435848', sick: 'met198906', way: 'met436302', field: 'met670693', flower: 'aic20534', wear: 'aic25778', altar: 'aic14691', order: 'aic25774', exorc: 'met437729', any: 'cma124137'};
+  var BLP = {
+    dev: 'aic82511', water: 'cma127746', home: 'aic16275', table: 'met459063', fam: 'met435848', sick: 'met198906', way: 'nga370', field: 'met670693', flower: 'aic20534', wear: 'aic25778', altar: 'aic14691', order: 'aic25774',
+    exorc: 'met437729', any: 'cma124137'};
   // each blessing on a picture of its own matter (Joseph, 25 Dec 2026: "make sure the pics line up with the thing, rosary seems weird when it's a Eucharist picture")
-  var BLI = {rosar: 'met437216', crux: 'aic56133', imago: 'aic190405', icon: 'aic82511', candros: 'met232207', candex: 'met437298', orvinc: 'met400383', aqua: 'cma127746', aqvinc: 'met400383', aqpet: 'aic158137',
-    dompasc: 'cma78982', thal: 'met436801', puteus: 'met702752', lapis: 'met458955', terr: 'cma124137', mensa: 'met437871', coll: 'met437871', panis: 'met437821', carn: 'aic65509', agnus: 'cma142476', ova: 'aic31173', fruct: 'met670694', oleum: 'met437821', comest: 'met437821',
-    mulier: 'met437298', infans: 'aic111456', pueri: 'met437736', lintea: 'met436199', blas: 'aic60514', via: 'met437065', exit: 'aic41217', adv: 'cma104116', equi: 'aic67362', pecora: 'cma143784', mures: 'met670695', oliv: 'aic158137', palm: 'aic158137',
-    vestim: 'met436054', velum: 'aic25778', cing: 'met435617', vestbmv: 'aic87479', param: 'cma105928', mappa: 'aic14691', corpor: 'cma129220', tabern: 'met437527', osten: 'met437527', incens: 'met458977', tert: 'aic25778', conc: 'aic105704', prel: 'aic80906', papa: 'met458955'};
+  var BLI = {
+    rosar: 'met437216', crux: 'aic56133', imago: 'aic190405', icon: 'aic82511', candros: 'met232207', candex: 'nga46127', orvinc: 'met376877', aqua: 'cma127746', aqvinc: 'met400383', aqpet: 'aic100354', dompasc: 'nga41670',
+    thal: 'met436488', puteus: 'nga41697', lapis: 'met458955', terr: 'met670692', mensa: 'nga131415', coll: 'cma112626', panis: 'nga111627', carn: 'aic111041', agnus: 'aic16159', ova: 'cma150115', fruct: 'aic62450',
+    oleum: 'nga46627', comest: 'nga46134', mulier: 'met437298', infans: 'aic111456', pueri: 'met437736', lintea: 'nga41630', blas: 'aic111444', via: 'nga50', exit: 'nga46166', adv: 'nga34956', equi: 'aic67362', pecora: 'nga267',
+    mures: 'met670695', oliv: 'met437998', palm: 'met461036', vestim: 'met436054', velum: 'aic25778', cing: 'met435617', vestbmv: 'aic87479', param: 'met439120', mappa: 'aic14691', corpor: 'met437722', tabern: 'met437527',
+    osten: 'nga3973', incens: 'met458977', tert: 'cma142559', conc: 'nga894', prel: 'nga33268', papa: 'cma105928', locus: 'nga41590', domalio: 'met459059', itin: 'nga32', agri: 'met435809', rosae: 'nga131027', exsat: 'cma140149',
+    extem: 'aic136062', omnis: 'met437649', omnia: 'met436243'};
   function blPic(id) { return BLI[id] || BLP[kindOf(id)]; }
   function kind(g) {
     var L = DATA.blessings.editions['1909'].parts.filter(function (p) { return p.g === g; }).map(function (p) { return ['#blessings-' + p.id, bname(p)]; });

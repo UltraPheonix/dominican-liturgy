@@ -25,7 +25,7 @@ k('EpiDom1', 'met437736', 'The Gospel is the Lord, twelve years old, among the d
 k('S0113 EpiOct', 'cma127746', 'The Gospel is the baptism of the Lord in the Jordan.')
 k('Epi2', 'met436801', 'The Gospel is the marriage feast at Cana.')
 k('Epi3 Epi3r', 'met372541', 'The Gospel is the leper, and the centurion at Capharnaum.')
-k('Epi4 Epi4r', 'aic136062', 'The Gospel is the Lord stilling the storm; here he walks on the water.')
+k('Epi4 Epi4r', 'met670692', 'The Gospel is the Lord stilling the storm.')
 k('Epi5 Epi5r', 'met670695', 'The Gospel is the parable of the weeds among the wheat.')
 k('Epi6 Epi6r', 'met670693', 'The Gospel is the parable of the mustard seed; here, the parable of the sower.')
 # ---- Septuagesima to Passion Week
@@ -43,7 +43,7 @@ k('Quad1h', 'met670698', 'The Gospel is the woman of Canaan.')
 k('Quad1f', 'met633161', 'Ember Friday: the Gospel is the sick man healed at the pool.')
 k('Quad1s Quad2', 'aic27576', 'The Gospel is the Transfiguration.')
 k('Quad2h', 'cma118679', 'The Gospel is Lazarus and the rich man.')
-k('Quad2s', 'cma104116', 'The Gospel is the prodigal son.')
+k('Quad2s', 'nga34956', 'The Gospel is the prodigal son.')
 k('Quad3', 'met670700', 'The Gospel is the Lord casting out a devil.')
 k('Quad3h', 'met436199', 'The Gospel is the Lord healing the sick at Capharnaum.')
 k('Quad3f', 'met702752', 'The Gospel is the woman of Samaria at the well.')
@@ -52,7 +52,7 @@ k('Quad4', 'met437821', 'The Gospel is the miracle of the loaves.')
 k('Quad4m', 'aic48992', 'The Gospel is the Lord driving the sellers from the temple.')
 k('Quad4w', 'met436572', 'The Gospel is the man born blind.')
 k('Quad4h', 'aic273339', 'The Gospel is the widow’s son raised at Naim.')
-k('Quad4f', 'aic49000', 'The Gospel is the raising of Lazarus.')
+k('Quad4f', 'nga1163', 'The Gospel is the raising of Lazarus.')
 k('Quad5', 'aic59897', 'Passion Sunday.')
 k('Quad5h', 'aic65509', 'The Gospel is the sinful woman in the house of Simon.')
 k('Quad5f', 'aic16250', 'The Compassion of Our Lady at the foot of the Cross.')
@@ -137,9 +137,10 @@ k('S0701 C68s C47pass', 'met435760', 'The wounds of the Lord.')
 k('S0702', 'cma128075', 'Our Lady visits Elizabeth.')
 k('S0722', 'cma153927', 'Saint Mary Magdalene.')
 k('S0725', 'cma111479', 'Saint James the Greater, Apostle.')
-k('S0726 S0816', 'met436244', 'Saint Anne, with Our Lady and the Child.')
+k('S0816', 'nga56148', 'Saint Joachim: here, Saint Anne with Our Lady and the Child.')
+k('S0726', 'met436244', 'Saint Anne, with Our Lady and the Child.')
 k('S0729', 'met663122', 'The Lord in the house of Martha and Mary.')
-k('S0804 C64dom', 'aic6993', 'Our holy father Dominic.')
+k('S0804 C64dom', 'met467417', 'Our holy father Dominic, holding up the falling church of the Lateran, as Pope Innocent saw him in a dream.')
 k('S0925', 'met436054', 'Our holy father Dominic.')
 k('S0806', 'aic27576', 'The Transfiguration of the Lord.')
 k('S0809v S0810', 'met436990', 'Saint Lawrence on the gridiron.')
@@ -177,7 +178,8 @@ k('S1207', 'cma144588', 'Saint Ambrose.')
 k('S1208 S1207v S0211', 'cma135659', 'The Immaculate Conception of Our Lady.')
 k('S1213', 'aic35226', 'Saint Lucy.')
 k('S1221', 'met387433', 'Saint Thomas, Apostle: “My Lord and my God.”')
-k('S1229 S1231', 'aic60514', 'A holy bishop.')
+k('S1229', 'aic80905', 'Saint Thomas of Canterbury, killed at the altar.')
+k('S1231', 'aic54933', 'Pope Saint Sylvester, blessing the Emperor Constantine.')
 k('Dedicatio S1109 S1118', 'cma129220', 'The dedication of a church: the Mass at the altar.')
 k('C79s C1bvm PurCordisBMV', 'aic16295', 'Our Lady.')
 k('C64s', 'aic81782', 'Christ, High Priest.')
@@ -187,21 +189,64 @@ k('S1031', 'met437607', 'The holy relics of the saints.')
 k('C104s C76s C85s C89s C93s C110s Litaniis', 'cma129220', 'The Mass at the altar.')
 # ---- Saturdays of Our Lady: another picture of her each month
 SAT = ['aic16295', 'aic80530', 'aic111456', 'aic16257', 'aic80526', 'aic82511', 'aic16303']
-def kind(la):
+# ---- saints named in a picture, by the name in the calendar
+NAMES = [
+    (r'Hilar', 'met343309', 'Saint Hilary, on his deathbed.'),
+    (r'Francis[ck].{0,4} Sales|de Sales', 'met785996', 'Saint Francis de Sales.'),
+    (r'Basil[ií]', 'met439120', 'Saint Basil at the altar.'),
+    (r'Henr[iy]c?|Emperor', 'met471933', 'The Emperor Saint Henry.'),
+    (r'Ignat\\w+ (of )?Loyola|Ignatii(?!, E|\\s+Ep)', 'nga38454', 'Saint Ignatius of Loyola.'),
+    (r'Louis, King|Ludovici Reg|Ludovici, Reg|Louis IX', 'met471218', 'Saint Louis brings the Crown of Thorns to Paris.'),
+    (r'Cosm', 'nga41613', 'Saints Cosmas and Damian heal the sick; painted by a friar of the Order.'),
+    (r'Bruno', 'nga55244', 'Saint Bruno in the desert.'),
+    (r'Birgit', 'nga3808', 'Saint Bridget of Sweden, writing.'),
+    (r'Borrom|Caroli E', 'aic223806', 'Saint Charles Borromeo before the relics.'),
+    (r'Albert the Great|Alberti Magni', 'met471924', 'Saint Albert the Great preaching.'),
+    (r'Blaise|Blasii', 'aic111444', 'Saint Blaise, with Saints Athanasius and Agatha.'),
+    (r'St\\. George|Georgii', 'nga28', 'Saint George and the dragon.'),
+    (r'Tolentin', 'met458975', 'Saint Nicholas of Tolentino in glory.'),
+    (r'Maurit|Mauric|Maurice', 'met439081', 'Saint Maurice, captain of the Theban legion.'),
+    (r'Dionysii|Denis', 'cma164432', 'Saint Denis and his companions, killed at Paris.'),
+    (r'Remig', 'met437771', 'Saint Remigius at table: the barrel of wine that did not run dry.'),
+    (r'Vitus|Viti', 'nga47231', 'Saint Vitus, with Saints Cyprian, Stephen and Cornelius.'),
+    (r'Cornelii|Cornelius', 'nga47231', 'Saints Cornelius and Cyprian, with Saints Vitus and Stephen.'),
+    (r'St\\. Vincent$|Vincentii (et|M)|Vincentii, M', 'met466580', 'The legend of Saint Vincent of Saragossa.'),
+    (r'Januari|Ianuari', 'nga112629', 'The martyrdom of Saint Januarius.'),
+    (r'Clement I$|Clementis|St\\. Clement', 'aic85089', 'Saint Clement, Pope and Martyr, above Saints Sebastian and Roch.'),
+    (r'Antonii Abb|Antonii, Abb|Anthony, Abbot|Anthony the Abbot|Anthony of Egypt', 'nga436', 'Saint Anthony meets Saint Paul the first hermit.'),
+    (r'Pauli .*Erem|Paul the (First )?Hermit', 'nga436', 'Saint Paul the first hermit, met by Saint Anthony.'),
+]
+# several pictures for the kinds that come back often: another one each time (Joseph, 25 Dec 2026: "get more unique photos and paintings for everything")
+POOL = {
+    'conf': [('aic80906', 'Of the holy confessors and doctors.'), ('met461011', 'All the saints, praising God.'), ('met437743', 'All the saints, adoring the Trinity.')],
+    'bish': [('aic60514', 'Of the holy bishops.'), ('nga41596', 'Of the holy bishops: here, one blessing his people.'), ('cma109029', 'Of the holy bishops.')],
+    'virg': [('met437222', 'Of the holy virgins and holy women; here, Saint Ursula and her maidens.'), ('met459582', 'The holy virgins, received at the gate of Paradise.')],
+    'opm': [('met232207', 'Martyrs of the Order; here, Our Lady with the Dominican saints.'), ('met32830', 'Martyrs of the Order; here, the first of them, Saint Peter Martyr.'), ('aic158137', 'Martyrs of the Order; here, the first of them, Saint Peter Martyr.')],
+    'ops': [('aic85270', 'A holy sister of the Order.'), ('met438022', 'A holy sister of the Order; here, Saint Catherine, exchanging her heart with Christ.'), ('met438021', 'A holy sister of the Order; here, Saint Catherine, betrothed to Christ.'), ('met458974', 'A holy sister of the Order; here, Saint Catherine, receiving the stigmata.')],
+    'opc': [('aic25774', 'Of the saints and blessed of the Order; here, with Our Lady and Saint Dominic.'), ('nga33268', 'Of the saints and blessed of the Order; here, six friars before the Nativity.'), ('nga47219', 'Of the saints and blessed of the Order: the tree that grew from Saint Dominic.'), ('nga894', 'Of the saints and blessed of the Order of Preachers.')],
+    'pent': [('aic3852', 'The time after Pentecost: Christ teaching and blessing.'), ('met437649', 'The time after Pentecost: Christ blessing.'), ('met436243', 'The time after Pentecost: Christ, the Saviour of the world.'), ('met437061', 'The time after Pentecost: Christ, the Saviour of the world.'), ('nga46166', 'The time after Pentecost: Christ teaching his disciples.')],
+    'pasc': [('aic31173', 'Eastertide: the risen Lord.'), ('nga41611', 'Eastertide: the risen Lord.'), ('nga41670', 'Eastertide: the Lord rises from the tomb.')],
+    'nat': [('met459007', 'Within the octave of the Nativity.'), ('nga432', 'Within the octave of the Nativity: the shepherds at the manger.'), ('nga33268', 'Within the octave of the Nativity: six friars of the Order before the manger.')],
+    'corp': [('met437527', 'The Blessed Sacrament.'), ('nga3973', 'The Blessed Sacrament.'), ('met437722', 'The Blessed Sacrament: the Lord appears to Saint Gregory at the altar.')],
+    'lent': [('aic11056', 'Lent: the road to Calvary.'), ('aic234781', 'Lent: the road to Calvary.'), ('nga460', 'Lent: the Lord in his agony.')]}
+def pool(k, date, step=1): return POOL[k][(date.toordinal() // step) % len(POOL[k])] if date else POOL[k][0]
+def kind(la, en='', date=None):
     """the kind of saint, from the letters after the name in the calendar (M. martyr, V. virgin, E. bishop, C. confessor, D. doctor)"""
     t = la or ''
+    for rx, pic, why in NAMES:
+        if re.search(rx, t) or re.search(rx, en or ''): return (pic, why)
     op = 'O.P' in t
     if re.search(r'Mariæ Virg|Mariae Virg|B\. ?M\. ?V|Mariæ V\.|Nominis B\. Mariæ', t): return ('aic111456', 'A feast of Our Lady.')
-    if op and re.search(r'\bV\.|Vid\.|Matron|Virg', t): return ('aic85270', 'A holy sister of the Order.')
-    if op or 'S. P. N. Dominici' in t: return ('met232207' if re.search(r'Mm?\.', t) else 'aic25774', 'Of the saints and blessed of the Order; here, with Our Lady and Saint Dominic.')
-    if re.search(r'Virginis|Virginum|Mulieris', t) and 'non Virginis' not in t: return ('met437222', 'Of the holy virgins and holy women; here, Saint Ursula and her maidens.')
+    if op and re.search(r'\bV\.|Vid\.|Matron|Virg', t): return pool('ops', date)
+    if op or 'S. P. N. Dominici' in t: return pool('opm' if re.search(r'Mm?\.|Mart', t) else 'opc', date)
+    if re.search(r'Virginis|Virginum|Mulieris', t) and 'non Virginis' not in t: return pool('virg', date)
     if re.search(r'\bMm\.|Martyr', t) or re.search(r'\bM\.', t) and not re.search(r'\bV\.', t): return ('met436414', 'Of the holy martyrs.')
-    if re.search(r'\bV\.|Virginis|Virginum|Vid\.|Mulieris|Matron', t): return ('met437222', 'Of the holy virgins and holy women; here, Saint Ursula and her maidens.')
-    if re.search(r'\bD\.|Doctor', t): return ('aic80906', 'Of the holy doctors and bishops.')
-    if re.search(r'\bE\.|\bP\.|Pontif|Ep\.', t): return ('aic60514', 'Of the holy bishops.')
+    if re.search(r'\bV\.|Virginis|Virginum|Vid\.|Mulieris|Matron', t): return pool('virg', date)
+    if re.search(r'\bD\.|Doctor', t): return pool('conf', date)
+    if re.search(r'\bE\.|\bP\.|Pontif|Ep\.', t): return pool('bish', date)
     if re.search(r'Abb', t): return ('aic236975', 'Of the holy abbots; here, Saint Jerome in his cell.')
     if re.search(r'Apost', t): return ('aic11784', 'Of the holy Apostles; here, Saints Peter and Paul.')
-    if re.search(r'\bC\.|Conf', t): return ('aic80906', 'Of the holy confessors.')
+    if re.search(r'\bC\.|Conf', t): return pool('conf', date)
     return None
 def pick(key, la, en, date=None):
     """date: a datetime.date, or None for the Mass by itself"""
@@ -210,18 +255,20 @@ def pick(key, la, en, date=None):
         return ('aic45447', 'From 17 December the O antiphons are sung at Vespers.')
     if date and wd and key == 'Adv1': return ('cma126808', 'Advent: the tree of Jesse, in the first letter of “Aspiciens a longe,” the first responsory of the season.')
     if date and wd and key in ('Adv2', 'Adv3'): return ('aic71543', 'Advent: the prophets foretell his coming.')
-    if date and key == 'Dec25_3' and date.day != 25: return ('met459007', 'Within the octave of the Nativity.')
+    if date and key == 'Dec25_3' and date.day != 25: return pool('nat', date)
     if date and wd and key == 'Dec24' and date.day != 24: return ('aic45447', 'The last days of Advent.')
     if key == 'C79s' and date: return (SAT[(date.month + date.year) % len(SAT)], 'Saturday, the day of Our Lady.')
+    if date and wd and key in ('Pasc3', 'Pasc4', 'Pasc5'): return pool('pasc', date)
+    if date and key in ('CorpusChristi', 'C62s') and wd != 4: return pool('corp', date)
     if key in K: return K[key]
     if re.match(r'S\d{4}|G\d', key or '') or re.match(r'C\d', key or ''):
-        q = kind(la)
+        q = kind(la, en, date)
         if q: return q
-    if re.match(r'Quad[1-4]', key or ''): return (('aic11056', 'aic234781')[wd % 2], 'Lent: the road to Calvary.')
+    if re.match(r'Quad[1-4]', key or ''): return pool('lent', date)
     if re.match(r'Quad[56]', key or ''): return ('aic105719', 'Passiontide.')
     if re.match(r'[567]a', key or ''): return ('aic236975', 'The time before Lent.')
     if re.match(r'Adv', key or ''): return ('aic71543', 'Advent: the prophets foretell his coming.')
-    if re.match(r'Nat|Epi|Dec|Jan', key or ''): return ('met459007', 'Christmastide.')
-    if re.match(r'Pasc|Asc', key or ''): return ('aic3852', 'Eastertide: the risen Christ.')
-    if re.match(r'Pent', key or ''): return ('aic3852', 'The time after Pentecost: Christ teaching and blessing.')
+    if re.match(r'Nat|Epi|Dec|Jan', key or ''): return ('met459007', 'Christmastide.') if not date else (pool('nat', date)[0], 'Christmastide.')
+    if re.match(r'Pasc|Asc', key or ''): return pool('pasc', date)
+    if re.match(r'Pent', key or ''): return pool('pent', date)
     return ('aic14691', 'The Mass of the day.')

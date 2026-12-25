@@ -55,6 +55,7 @@ for cal in ('1960', '1939'):
         if cal == '1960' and d.year == 2027: use[r[0]] += 1
     line[cal] = s
 used = {r[0] for r in rules}
+used |= {x for f in ('js/rites.js', 'tools/proc/page.js') for x in re.findall(r"'((?:aic|met|cma|nga)\d+)'", open(W + '/' + f, encoding='utf-8').read()) if x in P}      # (and those the pages of the rites, the blessings and the processions name)
 FACE = json.load(open(W + '/tools/theme/faces.json'))      # how far down each picture its faces are, in hundredths of its height (read off a ruler, 25 Dec 2026)
 out = {'P': {k: [v[0], v[1], tone(Image.open('%s/art/pd/thumb/%s.webp' % (W, k)))] + ([v[3]] if v[3] else []) for k, v in P.items() if k in used},
        'F': {k: [FACE[k], (lambda im: round(100 * im.height / im.width))(Image.open('%s/art/pd/w/%s.webp' % (W, k)))] for k in P if k in used and k in FACE},
