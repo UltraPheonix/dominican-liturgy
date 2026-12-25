@@ -3793,3 +3793,16 @@ body.pg-lib .lib-toc + .pr-about, .lib-toc + script + .pr-about { margin-top: -1
 body.pg-lib .prose .pr-about .ai-note, body.pg-lib .prose .pr-about .pr-src { background: none; border: 0; box-shadow: none; padding: 0; margin: 10px 0 0; }
 /* Holy Week on a phone: a chant's label is its name alone; the tone and the book stay on the computer */
 body.ph-app .hw-cn { display: none; }
+/* the Masses of one day side by side under its title (js/app.js drawMassTabs), as the Hours stand on the Office page */
+.mass-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 2px; }
+.mass-tabs .mtab { appearance: none; border: 1px solid var(--line); background: none; color: var(--muted); font: 500 13px/1 var(--ui); padding: 10px 15px; min-height: 36px; border-radius: 999px; cursor: pointer; }
+.mass-tabs .mtab:hover { color: var(--ink); border-color: var(--ink); }
+.mass-tabs .mtab.on { background: var(--ink); border-color: var(--ink); color: var(--paper); font-weight: 600; cursor: default; }
+.mass-tabs .mtab:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+@media (max-width: 767px) {
+  html body.ph-index #mhead .mass-tabs { flex-wrap: nowrap; gap: 8px; margin: 16px -24px 0; padding: 0 24px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+  html body.ph-index #mhead .mass-tabs::-webkit-scrollbar { display: none; }
+  html body.ph-index #mhead .mass-tabs .mtab { flex: 0 0 auto; min-height: 40px; padding: 8px 17px; border: 0; background: rgba(255, 255, 255, .16); color: #fff; font: 600 14px/1.2 var(--ui); }
+  html body.ph-index #mhead .mass-tabs .mtab.on { background: #fff; color: #1c1512; }
+}
+body.shell #mhead .mass-tabs + .o-hint { margin-top: 14px; }

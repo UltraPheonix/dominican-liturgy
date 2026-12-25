@@ -1293,6 +1293,33 @@
     box.appendChild(document.createTextNode(bits.join(' · ')));
     drawDayAlts(rr);
   }
+  // the Masses of one day side by side under its title, as the Hours stand on the Office page (25 Dec 2026: on a phone the Masses at
+  // midnight and at dawn, and the second and third of All Souls, could be reached only through the Settings). The Masses are those
+  // the rubrics of the day give (massesOf); the rule of each stands in the Settings, and here as the button's title.
+  var MT = {Dec25_1: 'Midnight', Dec25_2: 'Dawn', Dec25_3: 'Day', S1102: 'First', S1102_2: 'Second', S1102_3: 'Third'};
+  function massTab(m, i, d) {
+    if (MT[m.key]) return MT[m.key];
+    if (!i) return 'Of the day';
+    if (/^C114/.test(m.key) || m.anniv) return 'For the dead';
+    if (m.key === 'Litaniis') return 'Rogations';
+    if (/^C79/.test(m.key)) return 'Our Lady';
+    if (/Mass of the feria|: the feria/.test(m.label || '')) return 'Of the feria';
+    if (/the Sunday|preceding Sunday/.test(m.label || '')) return 'Of the Sunday';
+    var v = /^Votive: (.+)$/.exec(m.label || ''); if (v) return v[1];
+    var t = (titlesOf(m.key, d).en || clean(D.masses[m.key].title)).replace(/^\d+ [A-Za-z.]+ — /, '').split(/[,(]/)[0].trim();
+    return t.length > 26 ? t.slice(0, 25).trim() + '…' : t;
+  }
+  function drawMassTabs(mhead) {
+    var rr = state.date ? massesOf(state.date) : null;
+    if (!rr || rr.alts.length < 2 || !rr.alts.some(function (m) { return m.key === state.key; })) return;
+    var names = rr.alts.map(function (m, i) { return [m.key, massTab(m, i, state.date), m.label || '']; });
+    if (/^Dec25/.test(rr.win)) names.sort(function (a, b) { return a[0] < b[0] ? -1 : 1; });
+    mhead.appendChild(el('nav', {class: 'mass-tabs hide-print', 'aria-label': 'The Masses of this day'}, names.map(function (n) {
+      var on = n[0] === state.key, a = {type: 'button', class: 'mtab' + (on ? ' on' : ''), text: n[1], onclick: function () { if (n[0] !== state.key) { showMass(n[0]); markChips(n[0]); var b = document.querySelector('.mtab.on'); if (b) b.focus({preventScroll: true}); } }};
+      if (on) a['aria-current'] = 'true'; if (n[2]) a.title = n[2];
+      return el('button', a);
+    })));
+  }
   // the other Masses of the day, under the date: on the days of two conventual Masses, the Anniversaries, the Mass of an
   // impeded Sunday, and the Masses the Missal sets that this site does not have yet
   function drawDayAlts(rr) {
@@ -2286,6 +2313,7 @@
     ]), main.firstChild);
     var R = rubricsOf(state.key, state.date);
     mhead.appendChild(el('p', {class: 'rubric-line', text: rubricLine(R)}));
+    drawMassTabs(mhead);
     // days with a procession before Mass: a link to the Processions page; the Asperges itself stays on this page
     // (Joseph, 2 Dec 2026). Processionarium O.P.: Purification pp. 66-72; Ascension "finíta Tértia" pp. 46-51; "Feria II in
     // Rogationibus et duabus Feriis proxime subsequentibus" pp. 124-126.
@@ -4677,8 +4705,29 @@
       return [!gos && r.title_en ? T.epistleTitleProcEn(r.title_en) : null, T.readingProcEn(rubOut(r.en), gos)];
     } catch (e) { return null; }
   };
-  window.ProprOP.dayInfo = function (d) {
-    var rr = massesOf(d), k = rr.win;
+  // the three Masses of Christmas by the hour: the first is begun straight after midnight, the second is said at dawn, before Prime,
+  // the third in the day (Cæremoniale O.P. 1869, nn. 598 and 601); the hours as Today gives them (Prime from 8)
+  window.ProprOP.massNow = function (d, h) {
+    if (d.getMonth() !== 11 || d.getDate() !== 25) return '';
+    var k = h < 5 ? 'Dec25_1' : h < 8 ? 'Dec25_2' : 'Dec25_3';
+    return massesOf(d).alts.some(function (m) { return m.key === k; }) ? k : '';
+  };
+  // the Hour after which the conventual Mass is sung (Missale O.P. 1939, Rubr. gen. XVIII): Sundays all the year after Terce; from
+  // Easter to the Exaltation of the Cross after Terce, but on Fridays, the Ember days within the octave of Pentecost and the Vigils
+  // kept with a fast after Sext; from the Exaltation to Ash Wednesday after Sext; from Ash Wednesday to Easter after None. The Vigil of
+  // Pentecost after None (Cæremoniale O.P. 1869, n. 604). The third Mass of Christmas is left to the prelate (n. 601). By the calendar
+  // of 1960: after Terce.
+  window.ProprOP.massAfter = function (d) {
+    if (cal60() || d.getDay() === 0 || (d.getMonth() === 11 && d.getDate() === 25)) return 'Tertia';
+    var n = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate(), VIG = [623, 628, 809, 814], next = addDays(d, 1);
+    if ((n >= -46 && n < 0) || n === 48) return 'Nona';
+    if (n < 0 || md >= 914) return 'Sexta';
+    if (d.getDay() === 5 || n === 52 || n === 55 || VIG.indexOf(md) >= 0) return 'Sexta';
+    if (d.getDay() === 6 && VIG.indexOf((next.getMonth() + 1) * 100 + next.getDate()) >= 0) return 'Sexta';   // a Vigil that falls on a Sunday is kept on the Saturday
+    return 'Tertia';
+  };
+  window.ProprOP.dayInfo = function (d, key) {
+    var rr = massesOf(d), k = key && D.masses[key] ? key : rr.win;
     if (!k) { var lk = rr.lack || {}; return {key: lk.key || '', la: clean(lk.title || lk.key || '').replace(/^\d+ [A-Za-z.]+ — /, ''), en: LACK_EN[lk.key] || dayRankLabel(rr.day), color: '', colorLa: '', rank: dayRankLabel(rr.day), day: rr.day, lack: true}; }
     var t = titlesOf(k, d), c = massColor(k, d);
     return {key: k, la: t.la, en: t.en, color: c, colorLa: COLOR_LA[c], hex: COLORS[c], rank: rankLabelOf(k, rr), day: rr.day, lack: false};
@@ -4878,7 +4927,11 @@
       state.key = h.key;
       onDate(o.d ? fromIso(o.d) : new Date(), true);
       showMass(h.key, h.over);
-    } else onDate(h && h.opts.d ? fromIso(h.opts.d) : new Date());
+    } else {
+      onDate(h && h.opts.d ? fromIso(h.opts.d) : new Date());
+      var nw = window.OPPlace ? OPPlace.now() : new Date(), mk = state.date && iso(state.date) === iso(nw) ? window.ProprOP.massNow(nw, nw.getHours()) : '';
+      if (mk && state.key && mk !== state.key) { showMass(mk); markChips(mk); }   // Christmas: the Mass of this hour
+    }
   }
   // the chant is measured with the page's fonts, so wait for them
   // (Today and the Daily Ordo load this file for its calendar only: no chant is drawn there, so no fonts of the chant are fetched)

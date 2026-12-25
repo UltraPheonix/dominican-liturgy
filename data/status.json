@@ -62,7 +62,7 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 187,
+  "done": 189,
   "open": 86
  },
  "manual": {
@@ -185,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 699,
- "updated": "2026-12-25T00:43Z"
+ "version": 700,
+ "updated": "2026-12-25T02:16Z"
 }

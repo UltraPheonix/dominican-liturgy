@@ -48,7 +48,7 @@
   var drawn = '';
   function draw() {
   now = (window.OPPlace ? OPPlace.now() : new Date()); today = new Date(now.getFullYear(), now.getMonth(), now.getDate()); drawn = stamp(now);
-  var X = info(today);
+  var mk = P.massNow ? P.massNow(today, now.getHours()) : '', X = mk ? P.dayInfo(today, mk) : info(today);   // (Christmas: the Mass of the hour)
   // what an earlier drawing put in (nothing, the first time)
   ['tdRank', 'tdCal'].forEach(function (id) { var e = d.getElementById(id); if (e) e.textContent = ''; });
 
@@ -134,7 +134,7 @@
   // Hour it was first opened at. Now the page is drawn again whenever the day, the Hour or the next Mass has changed:
   // when it is seen again, and every half minute while it is on the screen (not in the middle of the tour, which points
   // at what is drawn; it is drawn after the tour instead).
-  function stamp(n) { var h = n.getHours(); return n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate() + '|' + hourNow(n) + '|' + (h < 13) + '|' + (h >= 20); }
+  function stamp(n) { var h = n.getHours(); return n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate() + '|' + hourNow(n) + '|' + (h < 13) + '|' + (h >= 20) + '|' + (P.massNow ? P.massNow(n, h) : ''); }
   function fresh() {
     if (d.visibilityState === 'hidden' || d.querySelector('.tour')) return;
     if (stamp((window.OPPlace ? OPPlace.now() : new Date())) !== drawn) draw();

@@ -636,7 +636,7 @@
           } else {
             // only the first stanza is notated: the others are sung to it and stay as text. Where the text has no empty line
             // between the stanzas (the Breviary of 1924) the first ends with the letters of the score (m[5], match_offices.py)
-            var need = chantMap[hk] && typeof chantMap[hk][5] === 'number' ? chantMap[hk][5] - 3 : 0, got = '';
+            var need = chantMap[hk] && typeof chantMap[hk][5] === 'number' ? Math.max(0, chantMap[hk][5] - 3) : 0, got = '';
             while (end < lines.length && lines[end].trim() && !(need && got.length >= need)) { got += K(plain(lines[end])); end++; }
           }
           segs.push({s: j, e: end, kind: 'hy', key: hk});
@@ -1052,7 +1052,7 @@
           if (g.kind === 'an') { ps.ant = /^Invitatorium/.test(la.head || '') ? null : g.key; ps.first = true; }
           out += inNotes(g, paired && hasNote(g, en.lines) ? en.lines : la.lines) + chantDiv(g.eng ? {gabc: g.eng, kind: g.kind} : g);
           if (paired) out += '<div class="o-tr">' + (g.eng ? la : en).lines.slice(g.s, g.e).filter(function (x) { return x.trim() && !((g.kind === 'inc' || g.kind === 'or') && /^<n>(?!\d+:\d+)/.test(x)); }).map(fmt).join('<br>') + '</div>';
-          i = g.e - 1;
+          i = Math.max(i, g.e - 1);   // (a piece without a length must never hold the page: 25 Dec 2026)
           continue;
         }
         var l = la.lines[i];

@@ -421,6 +421,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Booklet polish (as found).
 
 ## 10. Site
+- [x] The three Masses of Christmas and of All Souls side by side on the Mass page; the Mass of the hour at Christmas (v700)
+- [x] Whole-year check of both Offices with the notes on, every Hour to 31 Dec 2027 (v700: three Vespers of 1909 mended)
 - [x] Benediction of the Blessed Sacrament as a rite of its own (Joseph, 24 Dec 2026, 22:24): tools/rites/benediction.py, tools/chant/ben09; rites.html#benediction (v698)
 - [x] The signs ℣ and ℟ under the notes on rites.html stood as small letters v and r (the page did not load versiculum.css) (v698)
 - [ ] The rest of the Cantus pro Benedictionibus O.P. 1909 (pp. 19-223: our Lady, the seasons, the Saints, the Commons), if Joseph chooses it: tools/chant/ben09/rd.py reads its staves

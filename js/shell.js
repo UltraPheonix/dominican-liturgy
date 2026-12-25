@@ -628,6 +628,7 @@
     function shortName(t, x) {
       var n = x.en || x.la || '';
       if (t.getDay() !== 0 && /Sunday|Dominica/.test(n) && /feria/i.test(x.rank || '')) return 'Feria';
+      if (/^Dec25/.test(x.key || '')) return 'Christmas';
       return n;
     }
     var dayEl = el('section', {class: 'ph-day hide-print', 'aria-label': 'The day'});
@@ -665,9 +666,9 @@
     function drawDay() {
       if (!P || !P.dayInfo) return;
       var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate()), hn = hourNow(n);
-      var k = iso(t) + '|' + hn + '|' + (n.getHours() < 13);
+      var k = iso(t) + '|' + n.getHours() + '|' + !!(P.cal60 && P.cal60());
       if (k === drawnDay) return; drawnDay = k;
-      var x = info(t), mpast = n.getHours() >= 13;
+      var mk = P.massNow ? P.massNow(t, n.getHours()) : '', x = mk ? P.dayInfo(t, mk) : info(t), ma = {Tertia: 3, Sexta: 4, Nona: 5}[P.massAfter ? P.massAfter(t) : 'Tertia'], mpast = n.getHours() >= [13, 14, 16][ma - 3];   // (Christmas: the Mass of the hour)
       dayEl.textContent = ''; weekEl.textContent = '';
       // the Hour now, large, with the way in
       // sun for the day Hours, moon for the night Hours
@@ -685,9 +686,10 @@
         el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
         el('a', {class: 'ph-pray', href: href(hn)}, [prayIcon(HN[hn][0]), el('span', {class: 'ph-pray-l', text: 'Pray ' + HN[hn][1]})])]);
       // the way to the day's Mass, under the Hour (Joe, 17 Dec 2026: "Getting to the mass on iPhone is really confusing")
+      var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;   // (Christmas Eve, from Compline on: the Mass at midnight)
       if (x.key || x.la || x.en) {
         var mI = el('span', {class: 'ph-mass-i', 'aria-hidden': 'true'}); mI.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/></svg>';
-        now.appendChild(el('a', {class: 'ph-mass hide-print', href: massHref(t, x)}, [mI, el('span', {class: 'ph-mass-l', text: 'The Mass'}), el('span', {class: 'ph-mass-n', lang: 'la', text: x.la || x.en || ''})]));
+        now.appendChild(el('a', {class: 'ph-mass hide-print', href: massHref(xe ? plus(t, 1) : t, xm)}, [mI, el('span', {class: 'ph-mass-l', text: xe ? 'Midnight Mass' : 'The Mass'}), el('span', {class: 'ph-mass-n', lang: 'la', text: xm.la || xm.en || ''})]));
       }
       dayEl.appendChild(now);
       // where you left off, in the last half day (js/ui.js keeps it)
@@ -698,7 +700,7 @@
           dayEl.appendChild(el('a', {class: 'ph-cont', href: lp.href}, [el('span', {class: 'ph-cont-k', text: 'Continue'}), el('span', {class: 'ph-cont-t', text: lp.label}), bar]));
         }
       } catch (e) {}
-      // the whole day: the Hours in order, and the Mass after Terce
+      // the whole day: the Hours in order, and the Mass after the Hour the Missal names (js/app.js massAfter)
       dayEl.appendChild(el('div', {class: 'ph-dhead'}, [el('h2', {class: 'ph-h', text: 'The day'}), el('a', {class: 'ph-ordo', href: 'ordo.html#' + iso(t), text: 'Daily Ordo'})]));
       var ol = el('ol', {class: 'ph-tl'});
       function item(cls, when, name, sub, link, extra) {
@@ -709,7 +711,20 @@
       }
       HN.forEach(function (h, i) {
         item(i < hn ? 'past' : i === hn ? 'now' : 'later', h[2], h[1], LA[i], href(i));
-        if (i === 3) { var mn = shortName(t, x) || x.la || 'The Mass'; item('mass' + (mpast ? ' past' : ''), 'Mass', mn, x.la && x.la !== mn ? x.la : (x.rank || ''), massHref(t, x), dotEl(x.color)); }
+        // Christmas: "Matutinæ persolvuntur ante mediam noctem, ita ut prima Missa in nocte statim post mediam noctem incipiatur";
+        // "Missa autem auroræ in die Nativitatis ante Primam dicatur" (Cæremoniale O.P. 1869, nn. 598, 601)
+        if (mk && (i === 0 || i === 1 || i === 3)) {
+          var cx = P.dayInfo(t, 'Dec25_' + (i === 3 ? 3 : i + 1));
+          item('mass' + (n.getHours() >= [5, 8, 0, 13][i] ? ' past' : ''), 'Mass', cx.en, cx.la, massHref(t, cx), dotEl(cx.color)); return;
+        }
+        if (i === 7 && t.getMonth() === 11 && t.getDate() === 24 && P.massNow) {
+          var nx = plus(t, 1), nk = P.massNow(nx, 0), n1 = nk && P.dayInfo(nx, nk);
+          if (n1) {
+            item('later', 'before 12', 'Matins of Christmas', 'Ad Matutinum', 'office.html#Matutinum&d=' + iso(nx));
+            item('mass', 'Mass', n1.en, n1.la, massHref(nx, n1), dotEl(n1.color));
+          }
+        }
+        if (i === ma) { var mn = shortName(t, x) || x.la || 'The Mass'; item('mass' + (mpast ? ' past' : ''), 'Mass', mn, x.la && x.la !== mn ? x.la : (x.rank || ''), massHref(t, x), dotEl(x.color)); }
       });
       dayEl.appendChild(ol);
       vesAnt(hn >= 7 ? plus(t, 1) : t, hn >= 7);
