@@ -3,7 +3,7 @@
 const {chromium}=require('playwright');(async()=>{const PORT=process.argv[2]||8791,ONLY=process.argv[3]||'';const b=await chromium.launch();const c=await b.newContext({viewport:{width:390,height:800}});const p=await c.newPage();const er=[];p.on('pageerror',e=>{if(!/localStorage/.test(e.message))er.push(e.message)});
 await p.addInitScript(()=>{localStorage.setItem('seenNew','2099-01-01');localStorage.setItem('placeAsked','1');localStorage.setItem('ritesLang','both')});
 const U='http://127.0.0.1:'+PORT+'/rites.html#';await p.goto(U+'blessings');await p.waitForSelector('.rt-g a',{state:'attached'});let ids=await p.evaluate(()=>[...document.querySelectorAll('.rt-g a')].map(a=>a.getAttribute('href').slice(1)));
-await p.goto(U+'rites');await p.waitForSelector('.rt-home a');ids=(await p.evaluate(()=>[...document.querySelectorAll('.rt-home a[href^="#"]')].map(a=>a.getAttribute('href').slice(1)))).filter(x=>x!=='blessings').concat(ids.filter(x=>/^bless/.test(x)));if(ONLY)ids=ids.filter(x=>new RegExp(ONLY).test(x));
+await p.goto(U+'rites');await p.waitForSelector('.rt-home a');ids=(await p.evaluate(()=>[...document.querySelectorAll('.rt-home a[href^="#"]')].map(a=>a.getAttribute('href').slice(1)))).filter(x=>x!=='blessings'&&!/^g-/.test(x)).concat(ids.filter(x=>/^bless/.test(x)));if(ONLY)ids=ids.filter(x=>new RegExp(ONLY).test(x));
 let n=0;const bad={},put=(id,x,s)=>{const k=id+' : '+x;(bad[k]=bad[k]||[]).push(s)};
 for(const id of ids){await p.goto('about:blank');await p.goto(U+id);await p.waitForSelector('.rt-text');await p.waitForTimeout(60);
 const r=await p.evaluate(async()=>{const box=document.getElementById('rites'),out={n:0,bad:[]};
