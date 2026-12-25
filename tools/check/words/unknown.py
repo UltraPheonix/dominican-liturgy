@@ -15,7 +15,7 @@ def latin(base):
     return out
 T={b:latin(b) for b in ('office','office1909')}
 V=collections.Counter()
-for g in glob.glob(W+'bible/la/*.txt')+glob.glob(W+'data/masses.js')+glob.glob(W+'data/rites/*.json')+glob.glob(W+'caeremoniale.html')+glob.glob(W+'rubrics.html')+glob.glob(W+'breviary-rubrics.html')+glob.glob(W+'processions.html')+glob.glob(W+'tools/office/mart25/*.json')+glob.glob(W+'data/holyweek*.js'):
+for g in glob.glob(W+'bible/la/*.txt')+glob.glob(W+'data/masses.js')+glob.glob(W+'data/rites/*.json')+glob.glob(W+'data/caer-ch/*.json')+glob.glob(W+'rubrics.html')+glob.glob(W+'breviary-rubrics.html')+glob.glob(W+'processions.html')+glob.glob(W+'tools/office/mart25/*.json')+glob.glob(W+'data/holyweek*.js'):
     for w in WD.findall(open(g,errors='ignore').read()): V[f(w)]+=1
 for me,other in (('office','office1909'),('office1909','office')):
     O=collections.Counter(f(w) for t in T[other] for w in WD.findall(re.sub(r'<[^>]*>','',t)))

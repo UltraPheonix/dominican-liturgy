@@ -14,7 +14,30 @@
   var d = document, H = d.documentElement, B = d.body;
   if (!B || !B.classList.contains('rb')) return;
   H.classList.add('rbr');
-  var cur = null, rows = {};
+  var cur = null, rows = {}, index = null, want = '';
+
+  // The Cæremoniale's chapters are files of their own (data/caer-ch/, 25 Dec 2026: the page was 3 MB): the page has their
+  // headings, and a chapter's text is fetched when it is opened. The chapter that holds a paragraph which is not on the page yet:
+  function chapterOf(id) {
+    var x = d.getElementById('rbIndex'), m, k, n;
+    if (!x || !/^caer-/.test(id)) return null;
+    if (!index) index = JSON.parse(x.textContent);
+    if (index[1][id.slice(5)]) k = index[1][id.slice(5)];
+    else if ((m = /^caer-(p\d-c\d-a\d+)/.exec(id))) k = m[1];
+    else if ((m = /^caer-(\d+)/.exec(id))) { n = +m[1]; k = Object.keys(index[0]).filter(function (c) { return index[0][c][0] <= n && n <= index[0][c][1]; })[0]; }
+    return k ? d.querySelector('.rb-ch[data-src="' + k + '"]') : null;
+  }
+  function fetchCh(ch, then) {
+    var w = ch.querySelector('.rb-wait');
+    if (!w) { w = d.createElement('p'); w.className = 'rb-wait'; ch.insertBefore(w, ch.querySelector('.rb-pn')); }
+    w.textContent = '';
+    var slow = setTimeout(function () { w.textContent = 'Loading\u2026'; }, 400);
+    fetch('data/caer-ch/' + ch.getAttribute('data-src') + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (t) {
+      clearTimeout(slow);
+      if (ch.hasAttribute('data-in')) return;
+      ch.setAttribute('data-in', ''); w.insertAdjacentHTML('beforebegin', t); w.remove(); then();
+    }).catch(function () { clearTimeout(slow); w.innerHTML = 'This chapter could not be loaded. Check the connection and <a href="#' + ch.getAttribute('data-first') + '">try again</a>.'; });
+  }
 
   function view(v) { H.classList.toggle('rbv-read', v === 'read'); H.classList.toggle('rbv-home', v !== 'read'); }
   function showCh(ch) {
@@ -33,7 +56,14 @@
   }
   // open the chapter that holds #id and bring #id to the top (scroll-margin keeps it clear of the bar)
   function go(id) {
-    var t = id && d.getElementById(id), ch = t && t.closest('.rb-ch');
+    want = id;
+    var t = id && d.getElementById(id), ch = t ? t.closest('.rb-ch') : id && chapterOf(id);
+    if (ch && ch.hasAttribute('data-src') && !ch.hasAttribute('data-in')) {   // its text first; the heading is there already
+      showCh(ch); view('read'); window.scrollTo(0, 0);
+      fetchCh(ch, function () { if (want === id) go(id); });
+      return;
+    }
+    if (!t) ch = null;
     // a paragraph of the other book (an old link, rubrics.html#caer-...): its own page
     var other = B.getAttribute('data-book') === 'rub' ? /^caer/ : /^(tit-|defectus|praeparatio|modus|varia|ministri|communio|generales|prooemium|colores)/;
     if (!t && id && other.test(id)) { location.replace((B.getAttribute('data-book') === 'rub' ? 'caeremoniale.html#' : 'rubrics.html#') + id); return; }

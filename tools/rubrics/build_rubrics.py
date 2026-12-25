@@ -1,6 +1,6 @@
 """Build rubrics.html (Rubricae generales Missarum, Missale O.P. 1939, Latin and English) from rubrics_data.py.
 Usage: python3 tools/rubrics/build_rubrics.py"""
-import html, os, re, sys
+import html, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from rubrics_data import PROLOGUE, TITLES, COLOURS
 ROOT = os.path.join(H, '..', '..')
@@ -283,6 +283,27 @@ def pn(cls, c, arrow, href=None, la=None, en=None):
         arrow, la or ((c['n'] + ' ') if c['n'] else '') + c['la'], en or ((c['n'] + ' ') if c['n'] else '') + c['en'])
     return '<a class="%s" href="%s">%s</a>' % (cls, href or '#' + c['id'], t)
 
+CH = {}
+def caer_index(ids):
+    """[the first and last number of each chapter, the other ids that do not name their chapter], for js/rubrics.js chapterOf()"""
+    N, O = {}, {}
+    for k, L in ids.items():
+        n = [int(m[1]) for x in L for m in [re.match(r'caer-(\d+)', x)] if m]
+        if n: N[k] = [min(n), max(n)]
+        for x in L:
+            if not re.match(r'caer-(\d|p\d-c\d-a\d)', x): O[x[5:]] = k
+    def of(x):   # as in js/rubrics.js
+        if x[5:] in O: return O[x[5:]]
+        m = re.match(r'caer-(p\d-c\d-a\d+)', x)
+        if m and m[1] in ids: return m[1]
+        m = re.match(r'caer-(\d+)', x)
+        return next((k for k, r in N.items() if r[0] <= int(m[1]) <= r[1]), None) if m else O.get(x[5:])
+    for go in (0, 1):   # a number divided between two articles (128, 128b) is named with its own
+        for k, L in ids.items():
+            for x in L:
+                if of(x) != k: assert not go, (x, k, of(x)); O[x[5:]] = k
+    return [N, O]
+
 def build(book):
     B = BOOK[book]; cs = [chapter(book, ch) for ch in split(rub_items if book == 'rub' else caer_items)]
     other = BOOK['caer' if book == 'rub' else 'rub']
@@ -299,7 +320,12 @@ def build(book):
         prev = pn('prev', cs[i - 1], '‹ Previous') if i else (pn('prev', None, '‹ ' + other['short'], other['file'], other['la'], other['en']) if book == 'caer' else '<span class="rb-pn-none"></span>')
         nxt = pn('next', cs[i + 1], 'Next ›') if i + 1 < N else (pn('next', None, other['short'] + ' ›', other['file'], other['la'], other['en']) if book == 'rub' else '<span class="rb-pn-none"></span>')
         nav = '<nav class="rb-pn hide-print" aria-label="Chapters">%s%s<a class="rb-pn-c" href="#contents">All chapters</a></nav>' % (prev, nxt)
-        out.append('<article class="rb-ch" data-first="%s">%s\n    %s%s</article>' % (c['id'], head, '\n    '.join(c['rest']), nav))
+        rest = '\n    '.join(c['rest'])
+        # the Cæremoniale is too long for one page (3 MB): the page has the contents and each chapter's heading, and js/rubrics.js
+        # fetches the chapter that is opened (data/caer-ch/p1-c1-a1.json); caer_index() says which chapter holds which number
+        lazy = '' if book == 'rub' else ' data-src="%s"' % c['id'][5:]
+        if lazy: CH[c['id'][5:]] = rest; rest = ''
+        out.append('<article class="rb-ch" data-first="%s"%s>%s\n    %s%s</article>' % (c['id'], lazy, head, rest, nav))
     home = '''<section class="rb-home" id="contents">
     <h1 id="%s"><span class="rb-h-la">%s</span><span class="rb-t-en">%s</span></h1>
     <p class="rb-lead">%s</p>
@@ -308,8 +334,12 @@ def build(book):
   </section>''' % (B['h1id'], B['la'], B['en'], LEAD[book], contents(book, cs), INTRO[book], SOURCES[book])
     main = home + '\n  <div class="rb-bar hide-print"><a class="rb-back" href="#contents"><svg width="9" height="15" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>All chapters</a></div>\n  ' + '\n  '.join(out)
     # a link to a paragraph of the other book goes to its page
-    mine = set(re.findall(r' id="([^"]+)"', main))
-    main = re.sub(r'href="#([^"]+)"', lambda m: m.group(0) if m.group(1) in mine else 'href="%s#%s"' % (other['file'], m.group(1)), main)
+    ids = {k: re.findall(r' id="([^"]+)"', v) for k, v in CH.items()} if book == 'caer' else {}
+    mine = set(re.findall(r' id="([^"]+)"', main)).union(*ids.values())
+    link = lambda t: re.sub(r'href="#([^"]+)"', lambda m: m.group(0) if m.group(1) in mine else 'href="%s#%s"' % (other['file'], m.group(1)), t)
+    main = link(main)
+    for k in ids: CH[k] = link(CH[k])
+    if ids: main = main.rstrip() + '\n  <script type="application/json" id="rbIndex">' + json.dumps(caer_index(ids), separators=(',', ':')) + '</script>\n'
     return B, main, N
 
 RUBR = r'''if(/^#caer/.test(location.hash))location.replace('caeremoniale.html'+location.hash);'''
@@ -480,7 +510,9 @@ TEMPLATE = '''<!DOCTYPE html>
       .rb .rb-pn .next { order: -1; text-align: left; }
       .rb .rb-pn .rb-pn-none { display: none; }
     }
-    @media print { html.rbr .rb .rb-ch, html.rbr .rb .rb-home { display: block !important; } }
+    /* printed: the chapter that is open; from the contents, the Missal's whole book */
+    @media print { html.rbr.rbv-home .rb .rb-ch:not([data-src]), html.rbr.rbv-home .rb .rb-home { display: block !important; } }
+    .rb .rb-wait { color: var(--muted); font-size: 17px; min-height: 60vh; }
 @CSS@
   </style>
 </head>
@@ -520,13 +552,16 @@ def main():
         p = o[:o.index(m0)] + p[p.index(m0):p.index(m1)] + o[o.index(m1):]
     open(f, 'w', encoding='utf8').write(p)
     print(BOOK[book]['file'], len(p), N, 'chapters')
-  import json
+
   # the Missal's paragraphs in data/rubtext.js (the Mass page, the booklets); the Cæremoniale's by hundreds in data/caer/N.json
   # (n. 642 in 6.json), for the Office page, which opens one paragraph at a time (js/office.js openCaer)
   js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
   open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
     '/* The rubrics of the Missale O.P. (1939) in English, by paragraph (ids as in rubrics.html), as HTML with the prayers in bold; built by tools/rubrics/build_rubrics.py.\n'
     '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + js({k: v for k, v in RUBTEXT.items() if not k.startswith('caer')}) + ';\n')
+  d = os.path.join(ROOT, 'data', 'caer-ch'); os.makedirs(d, exist_ok=True)
+  for k, v in CH.items(): open(os.path.join(d, k + '.json'), 'w', encoding='utf8').write(json.dumps(v, ensure_ascii=False))
+  assert sorted(os.listdir(d)) == sorted(k + '.json' for k in CH), 'a chapter that is no more: ' + d
   H = {}
   for k, v in RUBTEXT.items():
     m = re.match(r'caer-(\d+)', k)

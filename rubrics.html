@@ -88,7 +88,9 @@
       .rb .rb-pn .next { order: -1; text-align: left; }
       .rb .rb-pn .rb-pn-none { display: none; }
     }
-    @media print { html.rbr .rb .rb-ch, html.rbr .rb .rb-home { display: block !important; } }
+    /* printed: the chapter that is open; from the contents, the Missal's whole book */
+    @media print { html.rbr.rbv-home .rb .rb-ch:not([data-src]), html.rbr.rbv-home .rb .rb-home { display: block !important; } }
+    .rb .rb-wait { color: var(--muted); font-size: 17px; min-height: 60vh; }
 
     .rb .caer-pg { color: var(--rubric); font-size: .8em; font-style: normal; white-space: nowrap; }
     .rb .caer-cite { display: block; margin-top: 3px; font-size: .82em; font-style: normal; }

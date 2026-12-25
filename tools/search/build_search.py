@@ -35,6 +35,8 @@ for name in sorted(set(masses['k'])):
 def rubpage(pid): return ('caeremoniale.html#' if pid.startswith('caer') else 'rubrics.html#') + pid
 for f in ('rubrics.html', 'caeremoniale.html'):
     rub = open(os.path.join(R, f), encoding='utf8').read()
+    if f[0] == 'c':   # the Cæremoniale's chapters are files of their own, in the order of the page
+        rub = '\n'.join(json.load(open(os.path.join(R, 'data/caer-ch', k + '.json'), encoding='utf8')) for k in re.findall(r'<article class="rb-ch"[^>]* data-src="([^"]+)"', rub))
     for m in re.finditer(r'<section class="rb-sec"[^>]*? id="([^"]+)"[^>]*><h3 class="rb-h3">(?:<span class="rb-n">([^<]*)</span>\s*)?(?:<span class="rb-h-la">)?([^<]*)(?:</span>)?(?:<span class="rb-h-en">([^<]*)</span>)?', rub):
         sid, n, la, en = m.groups()
         kind = 'Cæremoniale' if sid.startswith('caer') else 'Rubric'
