@@ -5,6 +5,8 @@
 (function () {
   'use strict';
   var d = document, path = (location.pathname.split('/').pop() || 'index.html');
+  // a picture's whole address: the browser reads a bare one from the folder of the style sheet that uses it (min/), not from the page's
+  var PD = new URL('art/pd/', d.baseURI).href;
   function el(tag, attrs, kids) {
     var e = d.createElement(tag);
     Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); });
@@ -427,7 +429,7 @@
       try { own = t && window.ProprOP && ProprOP.dayInfo ? (ProprOP.dayInfo(t) || {}).la : null; } catch (e) {}
       if (t && (!own || w.indexOf(own) >= 0)) f = OPDayPicture(t);
       else f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]);
-      var u = 'url("art/pd/w/' + (f || 'aic14691') + '.webp")';
+      var u = 'url("' + PD + 'w/' + (f || 'aic14691') + '.webp")';
       if (mh.style.getPropertyValue('--art') !== u) { mh.style.setProperty('--art-pos', OPPicturePlace(f)); mh.style.setProperty('--art', u); }
     }
     setTimeout(art, 0);
@@ -540,7 +542,7 @@
       var head = d.querySelector('.mass-head'); if (!head) return;
       if (!window.OPMassPicture) return;   // (it stands further down in this file)
       var f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]) || OPMassPicture('Quad6');
-      var u = 'url("art/pd/w/' + f + '.webp")';
+      var u = 'url("' + PD + 'w/' + f + '.webp")';
       if (head.style.getPropertyValue('--art') !== u) { head.style.setProperty('--art-pos', OPPicturePlace(f)); head.style.setProperty('--art', u); }
       // on a phone the set's card comes right under the cover, not above it
       var promo = d.querySelector('.hws-promo');
@@ -597,7 +599,7 @@
       if (!day) return;
       if (!window.OPDayPicture) return;   // (it stands further down in this file)
       var f = OPDayPicture(window.OPPlace ? OPPlace.now() : new Date());
-      day.style.setProperty('--art-pos', OPPicturePlace(f)); day.style.setProperty('--art', 'url("art/pd/w/' + f + '.webp")');
+      day.style.setProperty('--art-pos', OPPicturePlace(f)); day.style.setProperty('--art', 'url("' + PD + 'w/' + f + '.webp")');
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
     // the foot stands in today.html itself, once; its Report an error presses the site's own button
@@ -841,7 +843,7 @@
       if (!cards || home.querySelector('.ph-lseas')) return;
       var name = season(new Date()), yb = [].filter.call(home.querySelectorAll('.lbx-yb'), function (b) { return b.textContent.trim() === name; })[0];
       if (!yb) return;
-      var hero = el('button', {type: 'button', class: 'ph-lseas', style: '--tile:url(art/pd/thumb/' + ART[name] + '.webp)'}, [
+      var hero = el('button', {type: 'button', class: 'ph-lseas', style: '--tile:url(' + PD + 'thumb/' + ART[name] + '.webp)'}, [
         el('span', {class: 'ph-lseas-k', text: 'In season'}), el('span', {class: 'ph-lseas-t', text: 'Chants for ' + (name === 'After Pentecost' ? 'the time after Pentecost' : name)}),
         el('span', {class: 'ph-lseas-go', text: 'Open'})]);
       hero.addEventListener('click', function () { yb.click(); });
@@ -882,7 +884,7 @@
         l.insertBefore(sp, l.firstChild);
       });
       // the app card leads, with the app's own icon
-      var card = body.querySelector('.app-card'), grp = card && card.closest('.set-grp');
+      var card = body.querySelector('.off-room'), grp = card && card.closest('.set-grp');
       if (grp && window.matchMedia && matchMedia('(max-width: 767px)').matches) {
         body.insertBefore(grp, body.firstChild); grp.classList.add('ph-appgrp');
         var h = card.querySelector('h2');
@@ -928,7 +930,7 @@
       if (d.querySelector('.ph-bcov h1')) return true;
       var old = d.querySelector('.ph-bcov'); if (old) old.remove();
       var h = [].filter.call(d.querySelectorAll('.content h1, main h1'), function (x) { return !x.closest('.top'); })[0]; if (!h) return false;
-      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.webp)' + (c[2] ? ';--pos:' + c[2] : '')}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
+      var cov = el('div', {class: 'ph-bcov', style: '--art:url(' + PD + 'thumb/' + c[0] + '.webp)' + (c[2] ? ';--pos:' + c[2] : '')}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
       h.parentNode.insertBefore(cov, h); cov.appendChild(h);
       d.body.classList.add('ph-libbook');
       return true;
@@ -986,7 +988,7 @@
         a.setAttribute('data-th', '');
         if (!t) return;
         var f = pick(t)[0][1], hs = hsl(who(f)[2]);
-        a.style.setProperty('--wd-art', 'url("art/pd/thumb/' + f + '.webp")');
+        a.style.setProperty('--wd-art', 'url("' + PD + 'thumb/' + f + '.webp")');
         a.style.setProperty('--wd-pos', OPPicturePlace(f));
         a.style.setProperty('--wd-h', String(Math.round(hs[0])));
       });
@@ -999,9 +1001,9 @@
       var hs = hsl(who(r[1])[2]), h = Math.round(hs[0]), s = hs[1];
       var sat = Math.min(.55, Math.max(.32, s * 2.6));
       var root = d.documentElement.style;
-      root.setProperty('--th-art', 'url("art/pd/' + (phone() && !TODAY ? 'thumb/' : 'w/') + r[1] + '.webp")');
+      root.setProperty('--th-art', 'url("' + PD + (phone() && !TODAY ? 'thumb/' : 'w/') + r[1] + '.webp")');
       root.setProperty('--th-pos', OPPicturePlace(r[1]));
-      root.setProperty('--th-thumb', 'url("art/pd/thumb/' + r[1] + '.webp")');
+      root.setProperty('--th-thumb', 'url("' + PD + 'thumb/' + r[1] + '.webp")');
       root.setProperty('--th-h', String(h));
       root.setProperty('--th-s', Math.round(sat * 100) + '%');
       body.classList.add('th-day');

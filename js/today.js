@@ -101,11 +101,6 @@
   // to pages the menu and the Library lead to already; from Today three readers in four went on to the Mass or the Office. The
   // day's own papers, the Propers, the Daily Ordo and the booklets, are on the day's line; the books stand once, under the week.)
   // The Hour now, the Mass and the whole day in order are drawn by js/shell.js (drawDay), on every screen.
-  // ---- the site as an app: on Today, until it is installed and saved (js/ui.js OPOffline)
-  if (false && window.OPOffline && !(OPOffline.standalone() && OPOffline.saved())) {   // (in Settings now: the home page is simple, Joseph 5 Dec 2026)
-    var calP = d.getElementById('tdCal'); calP.parentNode.insertBefore(OPOffline.card(), calP);
-  }
-
   }
   draw();
 

@@ -7,8 +7,8 @@
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(sessionStorage.getItem('vt')){sessionStorage.removeItem('vt');document.write('<link rel="expect" href="#vt-ready" blocking="render">')}if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
   <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="min/style.css">
+  <link rel="stylesheet" href="min/shell.css">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon-180.png">
   <!-- the screen an iPhone or iPad shows while the app opens from the home screen (splash/) -->
@@ -111,15 +111,15 @@
 </div>
     <div id="v-tree" hidden><p class="st-lead">Every planned feature, by track. Tap one to see what it needs first (blue) and what it unlocks (gold); tap a “needs” chip to jump there.</p><div id="ttsum"></div><div class="tt" id="tree"></div><p class="tt-help">Scroll sideways for the other tracks. The working list behind this is <a href="https://github.com/UltraPheonix/dominican-liturgy/blob/main/TODO.md">TODO.md</a>.</p></div>
 
-<script src="js/status.js"></script>
+<script src="min/status.js"></script>
   </main>
   </div></div>
-<script src="js/ui.js"></script>
-<script src="js/ask.js"></script>
-  <script src="js/art.js"></script>
-  <script src="js/shell.js"></script>
-<script src="js/pages.js"></script>
-<script src="js/settings.js"></script>
+<script src="min/ui.js"></script>
+<script src="min/ask.js"></script>
+  <script src="min/art.js"></script>
+  <script src="min/shell.js"></script>
+<script src="min/pages.js"></script>
+<script src="min/settings.js"></script>
 <i id="vt-ready" hidden></i>
 </body>
 </html>

@@ -23,7 +23,7 @@ with sync_playwright() as p:
             def rev(route):
                 r = route.fetch(); t = r.text().replace('> 1e6)', '> Infinity)').replace('if (d) svg', 'if (false) svg')
                 route.fulfill(response=r, body=t)
-            ctx.route('**/js/app.js*', rev); ctx.route('**/js/chant.js*', rev)
+            ctx.route('**/min/app.js*', rev); ctx.route('**/min/chant.js*', rev)
         if mode in ('slowfont', 'all'):
             def slow(route):
                 time.sleep(1.5); route.continue_()

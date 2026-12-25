@@ -15,6 +15,7 @@ ADD=()
 for f in "$@"; do if [ -e "$R/$f" ]; then mkdir -p "$WT/$(dirname "$f")"; cp -p "$R/$f" "$WT/$f"; ADD+=("$f"); else git -C $WT rm -q -r --ignore-unmatch -- "$f"; fi; done
 cp "$R/tools/check/mass_sweep.py" $WT/tools/check/mass_sweep.py
 cd $WT
+node tools/speed/min.js || { echo "tools/speed/min.js failed - not pushed"; exit 1; }   # min/: the scripts and styles as the phones download them, from the sources of this very tree
 # speed (11 Dec 2026): the sweep loads the Mass page in 224 forms; tools/check/mass_deps.txt lists every file of the site those
 # loads asked for (written by the last sweep that passed). When none of the files pushed is among them (nor the sweep itself),
 # the sweep would load exactly what it loaded last time and is skipped: as sure as running it, and some four minutes sooner
@@ -22,7 +23,8 @@ DEPS=tools/check/mass_deps.txt; need=1
 if [ -s "$DEPS" ] && [ -z "$FORCE_SWEEP" ]; then
   need=0; for f in "$@" tools/check/mass_sweep.py; do
     if [ "$f" = tools/check/mass_sweep.py ] && ! git diff --quiet origin/main -- tools/check/mass_sweep.py; then need=1; fi
-    if [ "$f" != tools/check/mass_sweep.py ] && grep -qxF -- "$f" "$DEPS"; then need=1; fi
+    m="$f"; case "$f" in js/*.js) m="min/${f#js/}";; *.css) m="min/$(basename "$f")";; esac      # the pages load the small copies
+    if [ "$f" != tools/check/mass_sweep.py ] && grep -qxF -e "$f" -e "$m" -- "$DEPS"; then need=1; fi
   done
 fi
 if [ $need = 1 ]; then
@@ -36,12 +38,13 @@ else
 fi
 # the shared texts of an Office stay small: whoever opens it loads them first (25 Dec 2026: it had been 18 MB; tools/office/pack.py)
 for c in data/office/common.json data/office1909/common.json; do [ "$(stat -c %s $c)" -lt 1000000 ] || { echo "$c is not packed (tools/office/pack.py) - not pushed"; exit 1; }; done
-git add -A -- "${ADD[@]}" tools/check/mass_sweep.py
+git add -A -- "${ADD[@]}" tools/check/mass_sweep.py min; git add -u -- '*.html'
 [ -f "$DEPS" ] && git add -- "$DEPS"
 for i in 1 2 3 4 5; do
   v=$(git show origin/main:sw.js | grep -o "propria-v[0-9]*" | head -1 | tr -dc 0-9); n=$((v+1))
   sed -i "s/propria-v[0-9]*/propria-v$n/" sw.js; git add sw.js
   if [ -f tools/status/status_data.py ]; then python3 tools/status/status_data.py 2>/dev/null && git add data/status.json || true; fi   # the roadmap's figures (status.html), worked out afresh at every push (Joseph, 16 Dec 2026: "Every push update the percentages")
+  python3 tools/offline/build_list.py >/dev/null && git add data/offline.json data/pk   # what "Use it offline" keeps (js/offline.js)
   python3 tools/offline/hashes.py >/dev/null && git add data/hashes.json   # each file's fingerprint for this version: phones download only what changed (sw.js)
   if [ $i = 1 ]; then git -c user.name=UltraPheonix -c user.email=UltraPheonix@users.noreply.github.com commit -q -F "$MSGF"
   else git -c user.name=UltraPheonix -c user.email=UltraPheonix@users.noreply.github.com commit -q --amend --no-edit; fi
@@ -51,4 +54,4 @@ for i in 1 2 3 4 5; do
 done
 cd $R; git worktree remove --force $WT; git fetch -q origin
 git reset -q --mixed origin/main
-git checkout origin/main -- sw.js tools/check/mass_sweep.py tools/push_files.sh tools/check/mass_deps.txt 2>/dev/null || true
+git checkout origin/main -- sw.js tools/check/mass_sweep.py tools/push_files.sh tools/check/mass_deps.txt min data/pk data/offline.json 2>/dev/null || true

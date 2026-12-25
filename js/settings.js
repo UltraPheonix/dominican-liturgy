@@ -103,7 +103,9 @@
     }))]);
 
   // ---- app and offline
-  var app = group('App and offline', [window.OPOffline ? OPOffline.card() : el('p', {class: 'set-note', text: 'Not available in this browser.'})]);
+  var offl = el('div', {class: 'off-room'});
+  if (window.OPOffline) OPOffline.load().then(function () { offl.appendChild(OPOffline.card()); }).catch(function () { offl.appendChild(el('p', {class: 'set-note', text: 'Not available without a connection.'})); });
+  var app = group('App and offline', [offl]);
 
   // ---- help
   var mail = 'jcampion@friars.providence.edu';
@@ -121,7 +123,7 @@
     act('Clear history', 'The searches, pages and chants you opened lately', function () { ['srchRecent', 'srchPages', 'libRecent'].forEach(function (k) { put(k, ''); }); done('History cleared'); }),
     act('Reset all settings', 'Everything back to how the site first opens', function () {
       if (!window.confirm('Reset every setting on this device to how the site first opens? (Anything downloaded for offline use is kept.)')) return;
-      var keep = {offlineAll: 1, tourDone: 1, seenNew: 1};
+      var keep = {offlineAll: 1, offlineV: 1, offlineDay: 1, offlineKB: 1, tourDone: 1, seenNew: 1};
       try { Object.keys(localStorage).forEach(function (k) { if (!keep[k]) localStorage.removeItem(k); }); } catch (e) {}
       location.reload();
     }, null, 'set-danger')]);

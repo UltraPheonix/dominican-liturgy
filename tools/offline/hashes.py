@@ -11,15 +11,15 @@ version = re.search(r"var VERSION = '([^']+)';", open('sw.js', encoding='utf-8')
 files = {}
 def add(p):
     with open(p, 'rb') as f: files[p.replace(os.sep, '/')] = hashlib.sha1(f.read()).hexdigest()[:12]
-# the same files as tools/offline/build_list.py, and the readings (bible/*.txt), which are kept once opened
+# every file a page may ask for; not the sources of the small copies in min/ (tools/speed/min.js), which no page loads, nor the packs
 for f in sorted(os.listdir('.')):
-    if os.path.isfile(f) and f.endswith(('.html', '.css', '.webmanifest', '.svg', '.png')): add(f)
-for d in ['js', 'data', 'gabc', 'bible', 'fonts', 'art']:
+    if os.path.isfile(f) and f.endswith(('.html', '.webmanifest', '.svg', '.png')): add(f)
+for d in ['min', 'js', 'data', 'gabc', 'bible', 'fonts', 'art']:
     for root, dirs, names in os.walk(d):
         dirs.sort()
         for f in sorted(names):
-            if f.startswith('.') or f.endswith(('.py', '.md')): continue
+            if f.startswith('.') or f.endswith(('.py', '.md')) or root == 'data/pk' or (root == 'js' and os.path.exists('min/' + f)): continue
             add(os.path.join(root, f))
-files.pop('data/hashes.json', None)
+files.pop('data/hashes.json', None); files.pop('data/offline.json', None)
 json.dump({'version': version, 'files': files}, open('data/hashes.json', 'w'), separators=(',', ':'))
 print(len(files), 'files for', version)

@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "description": "esbuild, for tools/speed/min.js (the scripts and styles as the phones download them)",
+  "dependencies": { "esbuild": "0.25.0" }
+}

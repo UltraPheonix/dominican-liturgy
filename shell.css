@@ -1006,6 +1006,7 @@ html[data-theme="dark"] .set-sw:not(:checked) { background: color-mix(in srgb, v
 .set-grp .app-card { border: 0; box-shadow: none; padding: 2px 0 16px; margin: 0; background: none; border-radius: 0; }
 .set-grp .app-card h2 { display: none; }
 .set-grp .app-p { font-size: 15px; line-height: 1.4; }
+.set-grp .off-seg { margin: 2px 0 12px; }
 .set-grp .app-row { gap: 8px; margin-top: 14px; }
 .set-grp .app-btn { min-height: 42px; border-radius: 10px; font-size: 16px; }
 .set-note { color: var(--muted); font-style: italic; font-size: 15px; margin: 2px 0 16px; }
@@ -2544,6 +2545,10 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-settings .ph-appicon { display: block; width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 15px; box-shadow: 0 6px 16px rgba(0, 0, 0, .25); }
   html body.ph-settings .ph-appgrp .app-card h2 { display: block !important; font: 600 20px/1.2 var(--ui); letter-spacing: 0; text-transform: none; color: #fff; margin: 0 0 6px; }
   html body.ph-settings .ph-appgrp .app-p { font: 14px/1.45 var(--ui); color: rgba(255, 255, 255, .85); margin: 0; }
+  html body.ph-settings .ph-appgrp .off-seg { background: rgba(255, 255, 255, .14); margin: 14px 0 12px; }
+  html body.ph-settings .ph-appgrp .off-seg button { color: rgba(255, 255, 255, .9); }
+  html body.ph-settings .ph-appgrp .off-seg button.on, html[data-theme="dark"] body.ph-settings .ph-appgrp .off-seg button.on { background: #fff; color: #2b1512; }
+  html body.ph-settings .ph-appgrp .app-bar { background: rgba(255, 255, 255, .22); } html body.ph-settings .ph-appgrp .app-bar i { background: #fff; }
   html body.ph-settings .ph-appgrp .app-row { flex-direction: column; gap: 8px; margin-top: 16px; }
   html body.ph-settings .ph-appgrp .app-btn { flex: none; min-height: 48px; border-radius: 14px; border: 0; font: 600 15px/1 var(--ui); background: rgba(255, 255, 255, .16); color: #fff; }
   html body.ph-settings .ph-appgrp .app-btn.app-install { background: #fff; color: #9c1b26; }

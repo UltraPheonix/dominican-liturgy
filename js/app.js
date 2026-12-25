@@ -281,6 +281,12 @@
   // drawn, at about this width, is kept on the phone, and its box holds that height from the moment it is made, before its
   // file is even read (the first time a chant is ever shown, the estimate in renderInto, as before)
   var CHH = (function () { try { return JSON.parse(localStorage.getItem('chH') || '{}'); } catch (e) { return {}; } })(), chhT = 0;
+  // the chant is measured with the font its words stand in: the first score waits for it (speed, 25 Dec 2026: the whole page waited for it, and
+  // with no chant on the page it was fetched for nothing)
+  var CF = null;
+  function chantFonts() {
+    return CF || (CF = Promise.all(['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'].map(function (f) { return document.fonts ? document.fonts.load(f) : null; })).catch(function () {}));
+  }
   function chhKey(id, w) { return id + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
   // the width of the Mass's column, measured once for a whole drawing (24 Dec 2026): asked again for every chant while the page was
   // being built, it made the browser lay the page out again each time (two fifths of the time of a new day on a phone)
@@ -540,7 +546,7 @@
     o = o || {};
     if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);   // the Pope's name sung for N. (js/names.js; Joseph, 3 Dec 2026)
     // one layout at a time keeps the page responsive and the order stable
-    renderQueue = renderQueue.then(function () { return exsurge.opReady; }).then(function () {
+    renderQueue = renderQueue.then(function () { return Promise.all([exsurge.opReady, chantFonts()]); }).then(function () {
       return new Promise(function (resolve) {
         try {
           var ctxt = makeContext(o), hd = header || {}, anno = !o.noAnno && PART_ABBR[part];
@@ -4934,9 +4940,5 @@
       if (mk && state.key && mk !== state.key) { showMass(mk); markChips(mk); }   // Christmas: the Mass of this hour
     }
   }
-  // the chant is measured with the page's fonts, so wait for them
-  // (Today and the Daily Ordo load this file for its calendar only: no chant is drawn there, so no fonts of the chant are fetched)
-  if (!BOOKP && !document.getElementById('selMass')) { start(); return; }
-  var fonts = ['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'];
-  Promise.all(fonts.map(function (f) { return document.fonts ? document.fonts.load(f) : null; })).then(start, start);
+  start();
 })();

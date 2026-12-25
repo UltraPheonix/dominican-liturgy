@@ -1,11 +1,11 @@
 /* Offline support: the site's own files are kept, and every chant, reading and page that has been
    opened once stays available without a connection. Bump VERSION when the site changes. */
-var VERSION = 'propria-v723';
+var VERSION = 'propria-v724';
 // "Download the whole site" (js/ui.js OPOffline) keeps every file in a cache of its own that outlives the versions:
 // used only when a file is not in this version's cache and the network cannot be reached
 var FILES = 'propria-files';
-var SHELL = ['./', 'index.html', 'today.html', 'js/today.js', 'js/art.js', 'about.html', 'settings.html', 'js/settings.js', 'rubrics.html', 'caeremoniale.html', 'js/rubrics.js', 'js/pagelang.js', 'processions.html', 'emergency.html', 'rites.html', 'js/rites.js', 'data/rites/penance.json', 'data/rites/anointing.json', 'data/rites/habit.json', 'data/rites/profession.json', 'data/rites/viaticum.json', 'data/rites/commendation.json', 'data/rites/burial.json', 'data/rites/blessings.json', 'data/rites/need.json', 'data/rites/veiling.json', 'data/rites/third.json', 'data/rites/child.json', 'data/rites/tertiaries.json', 'data/rites/rosary.json', 'data/rites/confrat.json', 'data/rites/imelda.json', 'data/rites/benefits.json', 'data/rites/nuptial.json', 'data/rites/visit.json', 'data/rites/excom.json', 'data/rites/chapter.json', 'data/rites/refectory.json', 'data/rites/prior.json', 'data/rites/master.json', 'data/rites/gencap.json', 'data/rites/magister.json', 'data/rites/convent.json', 'data/rites/legate.json', 'data/rites/prelate.json', 'data/rites/prince.json', 'data/rites/rules.json', 'data/rites/names.json', 'data/rites/chant.json', 'data/rites/psalms.json', 'data/rites/benediction.json', 'style.css', 'shell.css', 'js/shell.js', 'js/ask.js', 'library.html', 'js/library.js', 'js/introit.js', 'psalms.html', 'js/psalmtool.js', 'js/chant.js', 'js/pages.js', 'data/search.js', 'versiculum.css', 'js/app.js', 'js/mrank.js', 'js/orank.js', 'data/kalendar39.js', 'js/mrank60.js', 'data/kalendar60.js', 'js/names.js', 'data/bishops.js', 'js/exsurge.min.js', 'js/play.js', 'js/jandel.js', 'play.css', 'js/psalm.js', 'js/tones.js', 'data/pointing.js', 'js/mtones.js', 'js/entone.js', 'js/entones.js', 'data/en_stress.js', 'data/passion_en.js', 'data/chant/office.json',
-  'data/masses.js', 'data/prefaces.js', 'data/ordinary.js', 'data/ordo.js', 'data/friars.js', 'data/orations.js', 'data/addiv.js', 'data/memoriae.js', 'data/r33/adv.js', 'data/r33/c.js', 'data/r33/hw.js', 'data/r33/lent.js', 'data/r33/pasc.js', 'data/r33/pent.js', 'data/r33/s01.js', 'data/r33/s02.js', 'data/r33/s03.js', 'data/r33/s04.js', 'data/r33/s05.js', 'data/r33/s06.js', 'data/r33/s07.js', 'data/r33/s08.js', 'data/r33/s09.js', 'data/r33/s10.js', 'data/r33/s11.js', 'data/r33/s12.js', 'data/r33/x.js', 'data/introit_gp.js', 'data/holyweek.js', 'data/holyweek_text.js', 'data/ashes.js', 'office.html', 'holyweek.html', 'holyweek-set.html', 'hwset.css', 'js/hwset.js', 'js/bkoffice.js', 'js/office.js', 'js/ui.js', 'js/cal.js', 'data/office/common.json', 'data/office/range.json', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'fonts/versiculum.ttf'];
+var SHELL = ['./', 'index.html', 'today.html', 'min/today.js', 'min/art.js', 'about.html', 'settings.html', 'min/settings.js', 'rubrics.html', 'caeremoniale.html', 'min/rubrics.js', 'min/pagelang.js', 'processions.html', 'emergency.html', 'rites.html', 'min/rites.js', 'data/rites/penance.json', 'data/rites/anointing.json', 'data/rites/habit.json', 'data/rites/profession.json', 'data/rites/viaticum.json', 'data/rites/commendation.json', 'data/rites/burial.json', 'data/rites/blessings.json', 'data/rites/need.json', 'data/rites/veiling.json', 'data/rites/third.json', 'data/rites/child.json', 'data/rites/tertiaries.json', 'data/rites/rosary.json', 'data/rites/confrat.json', 'data/rites/imelda.json', 'data/rites/benefits.json', 'data/rites/nuptial.json', 'data/rites/visit.json', 'data/rites/excom.json', 'data/rites/chapter.json', 'data/rites/refectory.json', 'data/rites/prior.json', 'data/rites/master.json', 'data/rites/gencap.json', 'data/rites/magister.json', 'data/rites/convent.json', 'data/rites/legate.json', 'data/rites/prelate.json', 'data/rites/prince.json', 'data/rites/rules.json', 'data/rites/names.json', 'data/rites/chant.json', 'data/rites/psalms.json', 'data/rites/benediction.json', 'min/style.css', 'min/shell.css', 'min/shell.js', 'min/ask.js', 'library.html', 'min/library.js', 'min/introit.js', 'psalms.html', 'min/psalmtool.js', 'min/chant.js', 'min/pages.js', 'data/search.js', 'min/versiculum.css', 'min/app.js', 'min/mrank.js', 'min/orank.js', 'data/kalendar39.js', 'min/mrank60.js', 'data/kalendar60.js', 'min/names.js', 'data/bishops.js', 'js/exsurge.min.js', 'min/play.js', 'min/jandel.js', 'min/play.css', 'min/psalm.js', 'min/tones.js', 'data/pointing.js', 'min/mtones.js', 'min/entone.js', 'min/entones.js', 'data/en_stress.js', 'data/passion_en.js', 'data/chant/office.json',
+  'data/masses.js', 'data/prefaces.js', 'data/ordinary.js', 'data/ordo.js', 'data/friars.js', 'data/orations.js', 'data/addiv.js', 'data/memoriae.js', 'data/r33/adv.js', 'data/r33/c.js', 'data/r33/hw.js', 'data/r33/lent.js', 'data/r33/pasc.js', 'data/r33/pent.js', 'data/r33/s01.js', 'data/r33/s02.js', 'data/r33/s03.js', 'data/r33/s04.js', 'data/r33/s05.js', 'data/r33/s06.js', 'data/r33/s07.js', 'data/r33/s08.js', 'data/r33/s09.js', 'data/r33/s10.js', 'data/r33/s11.js', 'data/r33/s12.js', 'data/r33/x.js', 'data/introit_gp.js', 'data/holyweek.js', 'data/holyweek_text.js', 'data/ashes.js', 'office.html', 'holyweek.html', 'holyweek-set.html', 'min/hwset.css', 'min/hwset.js', 'min/bkoffice.js', 'min/office.js', 'min/ui.js', 'min/cal.js', 'data/office/common.json', 'data/office/range.json', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'fonts/versiculum.ttf'];
 
 // Smaller updates (speed-qol B, 4 Dec 2026). A new version used to download all of SHELL again (about 10 MB, 2.8 MB
 // compressed) and to forget every chant and reading opened before, though a push usually changes one or two files. Now
@@ -79,7 +79,8 @@ function update() {
     // SHELL first (true: must be there), then whatever else was kept: chants, readings, pages opened with a query
     var urls = {}, done = {};
     SHELL.forEach(function (f) { urls[new URL(f, self.location).href] = true; });
-    Object.keys(old).forEach(function (u) { if (!urls[u]) urls[u] = false; });
+    // (with the list at hand, only what the site still has: not a script or a chant that is gone)
+    Object.keys(old).forEach(function (u) { if (!urls[u] && (!hashes || new URL(u).origin !== self.location.origin || hashes[sitePath(new URL(u))])) urls[u] = false; });
     var list = Object.keys(urls), i = 0;
     var one = function (u) {
       var url = new URL(u);
@@ -87,7 +88,8 @@ function update() {
       if (url.origin !== self.location.origin) return vc.put(u, old[u]);
       // one check for a file kept under several queries (a page opened for several days)
       var path = url.origin + url.pathname;
-      if (!done[path]) done[path] = current(url, old[u], hashes && hashes[sitePath(url)]);
+      if (!done[path]) done[path] = (old[u] ? Promise.resolve(old[u]) : saved().then(function (sv) { return sv.any ? kept(url) : undefined; }))
+        .then(function (o) { return current(url, o, hashes && hashes[sitePath(url)]); });
       return done[path].then(function (r) {
         if (r) return vc.put(u, r.clone());
         if (urls[u]) throw new Error('missing ' + u);
@@ -105,6 +107,28 @@ self.addEventListener('activate', function (e) {
     return Promise.all(ks.filter(function (k) { return k !== VERSION && k !== FILES; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
+// ---- what "Use it offline" keeps (js/offline.js), in FILES. "now": all of it is of this very version, so it is as good as this
+// version's own cache and no request is made; otherwise it is asked only when the network cannot be reached
+var SAVED = null;
+function saved() {
+  return SAVED || (SAVED = caches.has(FILES).then(function (h) {
+    return h ? caches.open(FILES).then(function (c) { return c.match('data/__saved.json'); }).then(function (r) { return r ? r.json() : null; }) : null;
+  }).then(function (m) { return {any: !!m, now: !!m && m.done === VERSION}; }).catch(function () { return {}; }));
+}
+self.addEventListener('message', function (e) { if (e.data === 'saved') SAVED = null; });
+// a chant stands in one of 64 packs (tools/offline/build_list.py: the same sum)
+function pack(p) { var h = 0; for (var i = 0; i < p.length; i++) h = (h * 31 + p.charCodeAt(i)) & 0xffff; return ('0' + h % 64).slice(-2); }
+function kept(url, off) {
+  var p = sitePath(url);
+  return caches.open(FILES).then(function (c) {
+    // no connection, and a large picture that is not kept: the small one of it
+    if (off && /^art\/pd\/w\//.test(p)) return c.match(p).then(function (r) { return r || c.match(p.replace('/w/', '/thumb/')); });
+    if (!/^(gabc|data\/chant\/op)\/.*\.gabc$/.test(p)) return c.match(p);
+    return c.match('data/pk/' + pack(p) + '.json').then(function (r) { return r ? r.json() : {}; }).then(function (o) {
+      return o[p] == null ? undefined : new Response(o[p], {headers: {'Content-Type': 'text/plain; charset=utf-8'}});
+    });
+  });
+}
 self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
@@ -117,16 +141,22 @@ self.addEventListener('fetch', function (e) {
   // way: the browser looks for a new sw.js on every page opened, and js/ui.js offers to reload when one has come.
   // the list of what is new (js/ui.js) always from the network: it changes every week
   if (/\/data\/whatsnew\.json$/.test(url.pathname)) return;
-  var nav = req.mode === 'navigate';
-  var kept = function (o) { return caches.open(FILES).then(function (c) { return c.match(req, o); }); };
-  e.respondWith(caches.open(VERSION).then(function (vc) { return vc.match(req, {ignoreSearch: !fonts && !nav}); }).then(function (hit) {
-    if (!hit && nav) return fetch(req).then(function (r) {
-      if (r.ok) { var cp = r.clone(); caches.open(VERSION).then(function (c) { c.put(req, cp); }); }
-      return r;
-    }).catch(function () { return caches.open(VERSION).then(function (vc) { return vc.match(req, {ignoreSearch: true}); }).then(function (h2) { return h2 || kept({ignoreSearch: true}); }).then(function (h3) { return h3 || caches.match('index.html'); }); });
-    return hit || fetch(req).then(function (r) {
-      if (r.ok || r.type === 'opaque') { var cp = r.clone(); caches.open(VERSION).then(function (c) { c.put(req, cp); }); }
-      return r;
-    }).catch(function (err) { return kept({ignoreSearch: !fonts}).then(function (h4) { if (h4) return h4; throw err; }); });
+  var nav = req.mode === 'navigate', here = url.origin === location.origin;
+  var own = function (o) { return caches.open(VERSION).then(function (vc) { return vc.match(req, o); }); };
+  // js/offline.js fetching what it keeps: no second copy here
+  if (req.headers.get('X-Save')) { e.respondWith(own({ignoreSearch: true}).then(function (h) { return h || fetch(req); })); return; }
+  e.respondWith(own({ignoreSearch: !fonts && !nav}).then(function (hit) {
+    if (hit) return hit;
+    return (here ? saved() : Promise.resolve({})).then(function (sv) { return sv.now ? kept(url) : undefined; }).then(function (k) {
+      if (k) return k;
+      return fetch(req).then(function (r) {
+        if (r.ok || (!nav && r.type === 'opaque')) { var cp = r.clone(); caches.open(VERSION).then(function (c) { c.put(req, cp); }); }
+        return r;
+      }).catch(function (err) {
+        // no connection: this version's copy of the page opened with another query, what is kept, the front page
+        return (nav ? own({ignoreSearch: true}) : Promise.resolve()).then(function (h) { return h || (here ? saved().then(function (sv) { return sv.any ? kept(url, true) : undefined; }) : undefined); })
+          .then(function (h) { return h || (nav ? caches.match('index.html') : undefined); }).then(function (h) { if (h) return h; throw err; });
+      });
+    });
   }));
 });

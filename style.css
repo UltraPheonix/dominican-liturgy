@@ -14,6 +14,9 @@
 @font-face { font-family: 'Cormorant SC'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cg/cormorant-sc-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 /* dominicanrite.com — "Cappa": the black cappa over the white tunic.
    A black side column holds the day, the controls and a month calendar; the texts sit on white. */
+/* until Cormorant has come: a letter the device already has, at Cormorant's width, so that nothing moves when it does (25 Dec 2026; it was
+   Crimson Text, 130 KB more on every page) */
+@font-face { font-family: 'CG room'; src: local('Georgia'), local('Noto Serif'), local('Times New Roman'); size-adjust: 87%; }
 @font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Regular.woff2') format('woff2'), url('fonts/CrimsonText-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
 @font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Italic.woff2') format('woff2'), url('fonts/CrimsonText-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; }
 @font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Bold.woff2') format('woff2'), url('fonts/CrimsonText-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
@@ -40,7 +43,7 @@
   --cappa-ink: #f2f2f0;
   --cappa-muted: #a3a3a0;
   --cappa-line: #333333;
-  --serif: 'Cormorant Garamond', 'Crimson Text', Georgia, serif;
+  --serif: 'Cormorant Garamond', 'CG room', Georgia, serif;
   --caps: 'Cormorant SC', 'Cormorant Garamond', Georgia, serif;
   --side: 340px;
 }
@@ -788,12 +791,12 @@ body.pr.pg-lib .lib-toc { border: 0; border-bottom: 1px solid var(--line); borde
 @font-face { font-family: 'Trad EB'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/trad/eb-400.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
 @font-face { font-family: 'Trad CT'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/trad/ct-400.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
 @font-face { font-family: 'Trad EB'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/trad/eb-500.woff2) format('woff2'); unicode-range: U+0055, U+0075, U+00D9-00DC, U+00F9-00FC; }
-html.trad :is([lang="la"]:not(html, body), .o-lp:not(.no-en) > .o-la, .o-h-la, .o-head h1, .o-head .o-sub, p.la, span.la, .mass-head h1, .hw-chant-n) { --serif: 'Trad CG', 'Cormorant Garamond', 'Crimson Text', Georgia, serif; --caps: 'Trad SC', 'Cormorant SC', 'Cormorant Garamond', Georgia, serif; --say: 'Trad EB', 'EB Garamond', 'Cormorant Garamond', Georgia, serif; }
+html.trad :is([lang="la"]:not(html, body), .o-lp:not(.no-en) > .o-la, .o-h-la, .o-head h1, .o-head .o-sub, p.la, span.la, .mass-head h1, .hw-chant-n) { --serif: 'Trad CG', 'Cormorant Garamond', 'CG room', Georgia, serif; --caps: 'Trad SC', 'Cormorant SC', 'Cormorant Garamond', Georgia, serif; --say: 'Trad EB', 'EB Garamond', 'Cormorant Garamond', Georgia, serif; }
 :where(html.trad) :where([lang="la"]:not(html, body), .o-lp:not(.no-en) > .o-la, p.la, span.la) { font-family: var(--serif); }
 html.trad svg.Exsurge :is(.lyric, .dropCap) { font-family: 'Trad CT', 'Crimson Text', serif !important; }
 @font-face { font-family: 'Hw Cross'; src: url('fonts/hw-cross.ttf'); unicode-range: U+2720; }
 .part.hw .hw-pp-chant svg text.lyric { font-family: 'Hw Cross', 'Crimson Text', serif; }
-.part.hw .hw-pp p { font-family: 'Hw Cross', 'Cormorant Garamond', 'Crimson Text', Georgia, serif; }
+.part.hw .hw-pp p { font-family: 'Hw Cross', 'Cormorant Garamond', 'CG room', Georgia, serif; }
 /* "For friars" (data/friars.js): the checkbox among the circumstances of the Mass */
 .rubopts .ro-chk { cursor: pointer; min-height: 32px; }
 .rubopts .ro-chk input { width: 18px; height: 18px; margin: 0; accent-color: var(--rubric); cursor: pointer; }

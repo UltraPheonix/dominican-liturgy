@@ -53,6 +53,18 @@ Claude's own credits are kept low. Joseph says when to pause and when to start a
 - **Do not**: install packages on the laptop by any route (pip was refused); delete files there (no delete permission:
   move instead); `pkill -f` a pattern that also matches the command running it.
 
+## The scripts and styles: change js/ and the *.css at the root, never min/ (25 Dec 2026)
+The pages load min/*.js and min/*.css: the same code without notes and spaces, made by `node tools/speed/min.js` (esbuild; installs itself
+in /tmp/op-esbuild on a new machine). `tools/push_files.sh` makes them afresh from the tree it pushes. To try things out run
+`python3 tools/speed/serve.py 8791`, not `python3 -m http.server`: it makes min/ afresh whenever a source has changed. A new page may name
+js/x.js; min.js turns the name into min/x.js. A picture handed to a style sheet through a custom property (--tile, --art) needs its whole
+address (js/shell.js PD), as the browser reads a bare one from min/.
+
+## Use it offline (js/offline.js, sw.js)
+`tools/offline/build_list.py` (at every push) writes data/offline.json, the list of every file the pages use with size and fingerprint, and
+data/pk/NN.json, the 6,300 chants in 64 packs. Test: `node tools/check/offline_test.js 2w` and `all`: keeps the site, stops the server, opens
+every page and a number of days.
+
 ## Pushing the site
 - Work in /tmp/wt-mart (branch office1909-mart2 tracking origin/main). First `git checkout -q data/hashes.json`, then
   `flock /tmp/push.lock tools/push_files.sh MSGFILE file1 file2 …` (files named one by one, never directories).

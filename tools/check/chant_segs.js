@@ -2,7 +2,7 @@
 const {chromium}=require('playwright');const fs=require('fs');(async()=>{const [,,port,out,rite,modes]=process.argv;const b=await chromium.launch();const c=await b.newContext();
 await c.addInitScript(r=>{localStorage.setItem('officeChant','1');localStorage.setItem('officeRite',r)},rite);const p=await c.newPage();
 const src=fs.readFileSync(process.env.JS||'/tmp/wt-push2/js/office.js','utf8').replace('  var toneCtx = null, curDay = null;',"  var toneCtx = null, curDay = null;\n  window.__T = function (day, date) { var o = {}; state.date = date; curDay = day; Object.keys(day.h).forEach(function (h) { state.hour = h; toneCtx = makeToneCtx(day, h); o[h] = []; day.h[h].forEach(function (r, ri) { try { var la = cell(r[0], day); chantSegs(la.lines, la.head).forEach(function (g) { o[h].push((g.kind || '') + ':' + String(g.key || g.file || '').slice(0, 60) + ':' + (g.file || '')); }); } catch (e) { o[h].push('ERR ' + e.message); } }); }); return o; };");
-await p.route('**/js/office.js*',r=>r.fulfill({body:src,contentType:'text/javascript'}));
+await p.route('**/min/office.js*',r=>r.fulfill({body:src,contentType:'text/javascript'}));
 await p.goto('http://127.0.0.1:'+port+'/office.html#Laudes&d=2027-01-17');await p.waitForTimeout(7000);
 const base=rite==='1909'?'data/office1909/':'data/office/';const R={};
 for(let d=new Date(Date.UTC(2026,10,1));d<=new Date(Date.UTC(2027,11,31));d.setUTCDate(d.getUTCDate()+1)){const s=d.toISOString().slice(0,10);
