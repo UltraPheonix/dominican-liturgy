@@ -160,7 +160,7 @@ def tie(rite):
                 if not k: continue
                 n += 1; k, i = (k.split('.') + ['0'])[:2]
                 if k.startswith('bur'): assert k in CH; continue
-                if l.get('g') and not k.startswith(('vel', 'cap', 'rec')): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
+                if l.get('g') and not k.startswith(('vel', 'cap', 'rec', 'ben')): CH[k]['v'][int(i)] = dress(CH[k]['v'][int(i)], l['la'].replace(' ⁎', ''))
                 a, b = say(CH[k]['v'][int(i)].replace('*(', '(')), norm(l['la'].replace(' / ', ' ').replace('⁎', ''))
                 assert a == b, (rite['id'], p['id'], k, i, a, b)
             assert hy in (0, 7) and td in (0, 29), (hy, td)

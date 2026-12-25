@@ -104,6 +104,7 @@ RITE = {
  'benefits': dict(who='The Prior, or one who holds his place; the Provincial for his Province, the Master for the whole Order', have='The book of the Rule and Constitutions, made ready by the Sacristan'),
  'benefits@pers=high': dict(have=''),
  # (Processionarium 1913, pp. 135-137; 1930, pp. 138-141)
+ 'benediction': dict(wear='The celebrant: a white cope, and the long veil on his shoulders for the blessing. The one who handles the Blessed Sacrament: surplice and stole', have='The monstrance, the corporal, incense, and the long veil'),   # (Processionarium 1913, pp. 320-322; Cæremoniale 1869, n. 1751)
  'convent': dict(who='The Prior sent with the friars, or one he names', have='Holy water and the cross'),
  # (1913, pp. 138-143; 1930, pp. 141-146)
  'legate': dict(wear='The Prior: a stole over the cappa; for greater solemnity a silk cope, and then the ministers wear surplices', who='The Prior; if the Bishop of the city or another is present, he is asked to do it',

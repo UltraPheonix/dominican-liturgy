@@ -76,7 +76,7 @@ PAGE = [(r'^op-(hw|ash|mand|abl|lit|exsultet|vexilla|pange|tantum)|^op13|^op39|^
         (r'^op-g28|^op-g50|^op-m39|^opX|^op-pax|^op-pater|^op59', 'index.html')]
 for f in sorted(glob.glob('gabc/op*.gabc')):
     cid = os.path.basename(f)[:-5]
-    if cid in seen or cid == 'op13-tedeum' or cid.startswith('op30-') or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
+    if cid in seen or cid == 'op13-tedeum' or cid.startswith(('op30-', 'op-b09-')) or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
     h = gabc_header(f); typ = h.get('office-part', '')
     if not typ or (typ in SKIP and not re.match(r'^op-ten-h-l0[1-9]$', cid)): continue      # the Lamentations have a melody of their own
     if re.match(r'^op-ten-h-l0[1-9]$', cid): typ = 'Lamentatio'
@@ -129,6 +129,17 @@ for f, K in (('subvenite', 'subvenite chorus'), ('antequam', 'antequam commissa'
     f = 'op30-' + f; h = gabc_header('gabc/%s.gabc' % f)
     en = ' '.join(('℣. ' if BUR[k].get('lab') == '℣.' else '') + re.sub(r'\{([^|{}]*)\|[^{}]*\}', r'\1', BUR[k]['en']) for k in K.split())
     add(f, h['name'], h['office-part'], h['mode'], h['book'], '', 'gabc/%s.gabc' % f, [['_page', 'rites.html#burial']], re.sub(r'\[\+|\]| ⁎+', '', en).replace('  ', ' '), h['commentary'] + '.')
+# Benediction (tools/rites/benediction.py; Cantus pro Benedictionibus SS. Sacramenti O.P. 1909, tools/chant/ben09): each chant with the English of its place on the rites page
+B09 = {}
+for p in json.load(open('data/rites/benediction.json', encoding='utf-8'))['editions']['1930']['parts']:
+    for l in p['lines']:
+        if l.get('g', '').startswith('ben'): B09.setdefault(l['g'].split('.')[0][3:], []).append(l['en'])
+for f, k, w in [('tantum-%d' % i, 'tan%d' % i, {1: 'The Order’s first tune.', 2: 'The Order’s second tune.', 3: 'The Order’s third tune.', 4: 'From the Variæ Preces of the Benedictines.', 5: 'From the Manuale of the Benedictines.', 6: 'From the Manuale of the Benedictines.'}[i]) for i in range(1, 7)] + [
+        ('osalutaris', 'salut', 'From the hymn Verbum supernum of the Order’s Processionary.'), ('adoro', 'adoro', 'The rhythm of St Thomas Aquinas, with the words “te supplex”.'), ('aveverum', 'ave', ''), ('panis-1', 'panisa', 'From the hymn Sacris solemniis of the Order.'), ('panis-2', 'panisb', 'Another melody, from the Vatican Gradual.'),
+        ('venite', 'venite', 'An antiphon of the old Gallican liturgy, used at Lyons.'), ('pontifice', 'papa', 'For the Pope.'), ('tuespetrus', 'petrus', 'For the Pope.'), ('laudate-5', 'laud5', 'Psalm 116, after the blessing; the other verses are sung in the same way.'), ('laudate-6', 'laud6', 'Psalm 116, after the blessing; the other verses are sung in the same way.'),
+        ('corjesu', 'cor', 'After the blessing.'), ('parce', 'parce', 'After the blessing.')]:
+    f = 'op-b09-' + f; h = gabc_header('gabc/%s.gabc' % f)
+    add(f, h['name'], {'Prosa': 'Hymnus', 'Psalmus': 'Versus', 'Versiculus': 'Versus', 'Invocatio': 'Antiphona'}.get(h['office-part'], h['office-part']), h['mode'], h['book'], '', 'gabc/%s.gabc' % f, [['_page', 'rites.html#benediction']], ' '.join(B09[k]), 'Benediction of the Blessed Sacrament. ' + w)
 for cid, typ in (('6913', 'Antiphona'), ('C49-inmanus-pass', 'Responsorium breve')):
     if 'o' + cid not in seen: add('o' + cid, lyrics('data/chant/op/%s.gabc' % cid), typ, '8' if cid == '6913' else '4', 'GregoBase, Dominican version' if cid == '6913' else 'Dominican books, transcribed here', cid if cid == '6913' else '', 'data/chant/op/%s.gabc' % cid, [['_page', 'office.html']], '')
 # the tones of the Glória Patri in the responsories and the tunes of the hymns by Hour, season and rank (tools/chant/gloria33.py, hymn_tunes33.py), Antiphonary of 1933
@@ -204,7 +215,8 @@ for x in out:
 ENX = json.load(open('tools/library/en_extra.json', encoding='utf-8')) if os.path.exists('tools/library/en_extra.json') else {}
 ensrc = {}
 for x in out:
-    if x[0].startswith('op30-'): ensrc[x[0]] = 'ai'      # (the English of the burial on rites.html)
+    if x[0].startswith('op30-') or (x[0].startswith('op-b09-') and not re.match('op-b09-(tantum|laudate|tuespetrus)', x[0])): ensrc[x[0]] = 'ai'      # (the English of the burial and of Benediction on rites.html)
+    if x[0].startswith('op-b09-tantum'): ensrc[x[0]] = 'dm'
     if not x[8] and x[0] in ENX:
         x[8] = ENX[x[0]][0]
         if ENX[x[0]][1] in ('do', 'ai'): ensrc[x[0]] = ENX[x[0]][1]

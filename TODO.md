@@ -417,6 +417,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Booklet polish (as found).
 
 ## 10. Site
+- [x] Benediction of the Blessed Sacrament as a rite of its own (Joseph, 24 Dec 2026, 22:24): tools/rites/benediction.py, tools/chant/ben09; rites.html#benediction (v698)
+- [x] The signs ℣ and ℟ under the notes on rites.html stood as small letters v and r (the page did not load versiculum.css) (v698)
+- [ ] The rest of the Cantus pro Benedictionibus O.P. 1909 (pp. 19-223: our Lady, the seasons, the Saints, the Commons), if Joseph chooses it: tools/chant/ben09/rd.py reads its staves
+- [ ] The other verses of Psalm 116 after Benediction have no notes (the book prints the first verse only): only from a book that prints them
 - [x] "For friars" setting with friars-only rubrics (decided Dec) (verify). **(the role "Friar" (v641 and before).)**
 - [x] Caeremoniale O.P. 1869 text on the rubrics page (decided Dec) (verify). **(caeremoniale.html.)**
 - [x] Links to the Order's bookstore and to donate to the Eastern Province; private-devotion notice; not-affiliated

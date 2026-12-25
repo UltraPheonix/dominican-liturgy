@@ -93,4 +93,9 @@
     return a[1] === source ? m : between(m);
   };
   X.Gabc.opFlats = {soft: soft, between: between, plain: plain};
+  // a chant whose first syllable is a single letter (A-dóro, O-ro): the letter is the initial, and no hyphen stands before the next syllable
+  var L = X.Lyric && X.Lyric.prototype, init = L && L.generateDropCap;
+  if (init && L.setPreventConnector) L.generateDropCap = function () {
+    var c = init.apply(this, arguments); if (c && !this.text.replace(/\s/g, '')) this.setPreventConnector(true); return c;
+  };
 })();

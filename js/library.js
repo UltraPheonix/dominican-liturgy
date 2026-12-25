@@ -146,7 +146,7 @@
   // the words of every chant, gathered when they are first needed (not while the page is being drawn)
   var indexed = false;
   function ensureIndex() { if (!indexed) { C.forEach(index); indexed = true; } }
-  var PAGE = {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions', 'rites.html': 'The rites', 'rites.html#burial': 'The burial'};
+  var PAGE = {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions', 'rites.html': 'The rites', 'rites.html#burial': 'The burial', 'rites.html#benediction': 'Benediction'};
   function has(words, w) { var s = words._s || (words._s = ' ' + words.join(' ')); return s.indexOf(' ' + w) >= 0; }   // the words, joined once
   function hasNear(words, w) {   // one letter wrong, missing or extra, at the start of a word
     if (w.length < 4) return has(words, w);
@@ -498,6 +498,7 @@
     var src = ENSRC[c.id];
     if (src === 'ai') box.appendChild(el('span', {class: 'tr-src tr-ai', text: 'AI translation, not yet checked by a human translator'}));
     else if (src === 'of') box.appendChild(el('span', {class: 'tr-src', text: 'English as it stands in the Office on this site; unofficial'}));
+    else if (src === 'dm') box.appendChild(el('span', {class: 'tr-src', text: 'English of the Saint Dominic Missal (1959)'}));
     else if (src === 'do') box.appendChild(el('span', {class: 'tr-src', text: 'English from Divinum Officium'}));
     return box;
   }
@@ -541,7 +542,7 @@
     if (uses.length || pg) {
       var ul = el('div', {class: 'lbx-uses'});
       uses.forEach(function (u) { ul.appendChild(el('a', {href: 'index.html#' + u[0], text: u[1]})); });
-      if (pg) ul.appendChild(el('a', {href: pg[1], text: {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions', 'rites.html': 'The rites', 'rites.html#burial': 'The burial'}[pg[1]] || pg[1]}));
+      if (pg) ul.appendChild(el('a', {href: pg[1], text: {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions', 'rites.html': 'The rites', 'rites.html#burial': 'The burial', 'rites.html#benediction': 'Benediction'}[pg[1]] || pg[1]}));
       row('Sung at', ul);
     }
     main.appendChild(meta);

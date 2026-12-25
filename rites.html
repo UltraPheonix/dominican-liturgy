@@ -9,6 +9,7 @@
 <script>/* the page's language (js/pagelang.js has the same rule): the reader's pick here, while Settings > Language is as it was then; otherwise Settings > Language */try{var S={tap:'la',both:'both',first:'first',en:'en'},s=localStorage.getItem('enMode')||'tap';if(!S[s])s='tap';var m=/^(la|both|first|en)@(tap|both|first|en)$/.exec(localStorage.getItem('ritesLang')||'');var v=m&&m[2]===s?m[1]:S[s],c=document.documentElement.classList;if(v==='first'){v='both';c.add('lang-first')}c.add('rtl-'+v)}catch(e){document.documentElement.classList.add('rtl-both')}</script>
   <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="versiculum.css">
   <link rel="stylesheet" href="shell.css">
   <link rel="stylesheet" href="play.css">
   <link rel="manifest" href="manifest.webmanifest">
@@ -159,7 +160,7 @@
     .rt .rt-pair.rt-sung { display: flex; flex-direction: column; gap: 0; max-width: 700px; } .rt-sung .rt-score { margin: 0; min-height: 76px; } .rt .rt-words { display: none; } .rt .rt-sung .rt-gn { margin: 0; font-size: 15px; }
     /* its play button stands beside the English, under the notes */
     .rt .rt-sung > .rt-la { position: relative; } .rt-sung .pl-row { position: absolute; right: 0; top: 100%; margin: 2px 0 0; z-index: 1; } .rt .rt-pair.rt-sung .rt-en { padding-right: 52px; min-height: 40px; } html.rtl-la #rites .rt-l.rt-gl { margin-bottom: 44px; } html.lang-first #rites .rt-sung .pl-row { position: static; } html.lang-first #rites .rt-pair.rt-sung .rt-en { padding-right: 0; min-height: 0; }
-    .rt .rt-l.rt-gl { margin: 0 0 20px; } .rt-gs .pl-row { display: none; } html.rtl-la #rites .rt-l.rt-gl.rt-gs, .rt .rt-l.rt-gl.rt-gs { margin-bottom: 10px; } .rt .rt-pair.rt-sung .rt-en { font-size: 18px; } .rt-nog .rt-score { display: none; } .rt .rt-nog .rt-words { display: block; }
+    .rt .rt-l.rt-gl { margin: 0 0 20px; } .rt .rt-fold > .rt-l.rt-gl { margin-left: 14px; margin-right: 14px; } .rt .rt-fold > .rt-l.rt-gl:nth-child(2) { margin-top: 6px; } .rt-gs .pl-row { display: none; } html.rtl-la #rites .rt-l.rt-gl.rt-gs, .rt .rt-l.rt-gl.rt-gs { margin-bottom: 10px; } .rt .rt-pair.rt-sung .rt-en { font-size: 18px; } .rt-nog .rt-score { display: none; } .rt .rt-nog .rt-words { display: block; }
     .rt .rt-l > .rt-fold.rt-sing { margin: 6px 0 16px; max-width: 700px; } .rt-sing .rt-score { margin: 4px 0 12px; }
     .rt-draw { position: absolute; left: -9999px; top: 0; width: 640px; } .rt-draw .chant { width: 640px; }
     #rtPrint { display: none; }
