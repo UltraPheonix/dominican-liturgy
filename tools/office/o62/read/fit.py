@@ -8,6 +8,7 @@ from rd import fold, i62, N, F
 from rapidfuzz import distance
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..')); B = os.environ.get('O62', '/tmp/w62/draft')
 nf = lambda w: re.sub('[^a-z]', '', fold(i62(w)))
+at = lambda L, i: nf(L[i]) if L and i < len(L) else None
 def tokens(v, rng):
     f = '/tmp/w62/tok_%s_%s.pkl' % (v, rng); deps = '/tmp/w62/c'
     if os.path.exists(f): return pickle.load(open(f, 'rb'))
@@ -133,7 +134,7 @@ class Fit:
             elif t['f'] == wf: v = w if fold(w) == fold(x) and x.lower() != w.lower() and not re.search('[áéíóúýǽ]', x) else x; v = i62(v); v = (v[:1].upper() + v[1:]) if w[:1].isupper() else v
             elif k < 2 and (not t.get('ok', 1) or not good or distance.Levenshtein.normalized_similarity(t['f'], wf) < .8): v = i62(w); (good and len(t['f']) > 3 and not t['red'] and t['f'] != wf and note.append('(FIRST %s?%s)' % (x, w)))   # (a drop capital, or truly another word: to be looked at)
             elif not good or not t.get('ok', 1):
-                v = i62(w); two = t.get('ia') is not None and t.get('ib') is not None and nf(t['A'][t['ia']]) == nf(t['B'][t['ib']]) == t['f']
+                v = i62(w); two = t.get('ia') is not None and t.get('ib') is not None and at(t['A'], t['ia']) == at(t['B'], t['ib']) == t['f']
                 if N.get(wf, 0) < 3: note.append('%s?%s' % (x, w))
                 elif two and len(t['f']) > 3 and not re.search('z|zc|x$', t['f']) and distance.Levenshtein.normalized_similarity(t['f'], wf) < .9: note.append('(TWO %s?%s)' % (x, w))   # (two readings agree on a word that is rare)
             elif 'raw' in t and not any(nf(q) == t['f'] for q in str(t['raw']).split('~')[1:]): v = i62(w); note.append('%s?%s' % (x, w))   # one reading alone does not change our word

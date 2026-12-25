@@ -3,8 +3,8 @@ Our line is the start; the book gives (1) the words that differ, where fit.py ha
 import json, re, sys, os, difflib
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); TK = re.compile(r"[^\W\d_]+|<[^>]*>|⟦\w*⟧|\d+|[^\w\s]"); WD = re.compile(r'^[^\W\d_]+$')
 OK = {(',', ''), ('', ','), (',', ':'), (':', ','), (';', ':'), (':', ';'), (';', ','), (',', ';'), (':', '!'), ('.', '!'), ('?', '!'), ('.', '?'), ('?', ','), ('?', ':'), ('.', ':'), ('', ':')}
-REJ = re.compile(r'^(Ioíadæ|misit|Hódie totum|Israelít\w+|diffúgit)$')   # the reader was wrong: seen on the page
-REJ_DEL = re.compile(r'^(Dóminus|per)$')   # (left out by the reader, but on the page)
+REJ = re.compile(r'^(sólaque|Ioíadæ|misit|Hódie totum|Israelít\w+|diffúgit)$')   # the reader was wrong: seen on the page
+REJ_DEL = re.compile(r'^(Dóminus|per|Pauli|péperit|misericórdiæ|Hevæ)$')   # (left out by the reader, but on the page)
 def toks(t):
     """[(token, blank before it?)]"""
     return [(m[0], m.start() > 0 and t[m.start() - 1] in ' \n') for m in TK.finditer(t)]

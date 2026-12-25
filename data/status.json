@@ -61,7 +61,7 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 205,
+  "done": 206,
   "open": 80
  },
  "manual": {
@@ -184,13 +184,13 @@
   },
   "chant_reader_chants": 1917,
   "o62_days": {
-   "done": 19,
+   "done": 46,
    "of": 371,
    "from": "26 December 2026",
-   "to": "13 January 2027",
+   "to": "9 February 2027",
    "date": "2026-12-25"
   }
  },
- "version": 741,
- "updated": "2026-12-25T19:09Z"
+ "version": 742,
+ "updated": "2026-12-25T20:35Z"
 }

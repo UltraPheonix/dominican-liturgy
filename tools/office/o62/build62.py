@@ -293,6 +293,8 @@ def invit(D, r):
     vs = [x for x in V94 if len(nz(x[0])) > 30]
     if nz(vs[0][0]) == 'ueniteexsultemusdominoiubilemusdeosalutarinostro'.replace('u', 'v', 1): vs[0] = ('Præoccupémus fáciem eius in confessióne, et in psalmis iubilémus ei.', 'Let us come before his face with praise, and rejoice before him with psalms.')
     plain = tuple(x.replace(' * ', ' ') for x in full)
+    if nz(full[0]).startswith(nz('Præoccupémus fáciem Dómini')):   # præoccupémusfáciemdómini: the first verse stops at "salutári nostro" (p. 217)
+        vs[0] = ('Veníte, exsultémus Dómino, iubilémus Deo, salutári nostro.', 'Come let us praise the Lord with joy, let us joyfully sing to God our saviour.')
     k = next((q for q, x in enumerate(vs) if 'Glória Patri' in x[0]), None)
     if k is not None: vs = vs[:k] + [('Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.', 'Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.')]
     for q, x in enumerate(vs):
@@ -575,6 +577,9 @@ LAT = re.compile(r'(?<!\w)[a-zæœ]*[áéíóúǽý][a-zæœáéíóúǽ]*')   #
 def other_en(a, ds):
     e = A62.hand62.EN.get(nz(a)[:40])
     if e: return e
+    if not a.startswith('§') and not re.match(r'^<[rn]>[^<]*</[rn]>$', a):
+        e = A62.en54.of(a) or A62.en54.of(POST(i62(a)))
+        if e: m = re.match(r'^(?:<r>[^<]*</r> ?)?(?:\* )?', a); stat['English by the line'] += 1; return m[0] + (e if ' * ' not in e or ' * ' in a else e.replace(' * ', ' '))
     b = re.sub(r'<r>.*?</r>|<n>.*?</n>', '', a); k = re.sub('[^a-z]', '', fold_(b))
     if k in EN62: m = re.match(r'^(?:<r>[^<]*</r>( \*)? ?|\* )?', a); stat['English of the site'] += 1; return m[0].replace('Benedictio.', 'Blessing.') + EN62[k]
     e = title_en(a)

@@ -63,7 +63,7 @@ def main():
                     if re.search(r'Orémus\.$', l) and L.count('Orémus.') > 1 and k == 'Oratio': say('two Orémus', d, h); break
                 for b in LE:
                     m = not k == 'Martyrologium' and re.search(r'\w*[áéíóúǽý]\w*', re.sub(r'<[^>]*>', '', b))
-                    if m: say('Latin in the English', d, h + ' ' + re.sub('<[^>]*>', '', b)[max(0, m.start() - 25):m.end() + 25])
+                    if m and 'Baquerín de Campos' not in b: say('Latin in the English', d, h + ' ' + re.sub('<[^>]*>', '', b)[max(0, m.start() - 25):m.end() + 25])
                 for a, b in zip(L, LE):
                     if a.strip() and not b.strip() and not a.startswith('§'): say('no English', d, h + ' ' + re.sub('<[^>]*>', '', a)[:60]); break
     for k, v in bad.items(): print('%4d  %s' % (len(v), k)); [print('        ', *x) for x in v[:int(os.environ.get('N', 4))]]

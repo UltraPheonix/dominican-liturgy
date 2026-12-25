@@ -111,7 +111,7 @@ def resp(p):
         if ' * ' in E[0] and not E[1]: E[0], E[1] = E[0].split(' * ', 1)
     g = [w for w in fT(G)]; rep = None
     if g and fq[i1:i1 + len(g)][:2] != g[:2]:   # after the Gloria only the last part
-        j = next((j for j in range(i1 + 1, i2) if fq[j][:4] == g[0][:4]), None); rep = up(' '.join(Q[j:i2])) if j else 'GLORIA? ' + ' '.join(g)
+        j = next((j for j in range(i1 + 1, i2) if g and j < len(fq) and fq[j][:4] == g[0][:4]), None); rep = up(' '.join(Q[j:i2])) if j else 'GLORIA? ' + ' '.join(g)
     if not all(E) or not b: no = no + ['ENGLISH PARTS']
     gl = any(x[0] == '–' and 'gloria' in fT(x[1]) for x in C_); return [S, E, rep, gl], no
 def from_book(P):

@@ -9,11 +9,15 @@ Joseph, 25 Dec 2026: "implement the 1962 office as an option"; "Yes, let's get t
 - hand62.py what was settled on the page: DAYS (slots by day), WORDS and SPELL (words of the older text that 1962 has otherwise), ENF (English that must stand beside its Latin), PLACES62, MEMO, TITLES62. apply62.py puts the slots in place. props62.json slots taken by program, psalt62.json the versicles of the Psalter by season, fit62.json lines with the words and stops of the page, en62.json English already on the site.
 - publish62.py: done62.txt -> data/office1962 (only the finished days, their common texts and psalms, range.json).
 
+- sabbato62.py our Lady on Saturday and which first lessons a day has; feriae62.json the weekday lessons and responsories (read/feriae.py, settled by read/ferfix.py); communia62.py the Commons read from the pages; en54.py the English of a Latin line from the Offices of 1954 and 1909; printed62.json which pieces each saint's day prints itself (read/printed.py).
+
 ## How a stretch is done (read/; books in /mnt/user-data/uploads/overnight/pdfs/breviarium_1962_pars_prior|altera.pdf)
 1. Three machine readings of the pages: /tmp/o62 (two), /tmp/w62/c (read/cols.py). read/book.py joins them.
 2. `slots.py VOLUME RANGE NAME|. DATE`: what the book has for that day beside the draft; take the good ones into props62.json, settle the rest in hand62.py.
 3. Build; `fill_en.py` (English of the site), build.
 4. `fit.py VOLUME RANGES DATE1 DATE2`: every Latin line against the page. Look at every note and every line "nowhere" on the page image; put the answer in hand62.WORDS. Then rm fit62.json, build, fit.py, `take_fit.py show`, build (the order matters: fit62.json is keyed by the lines before it).
+   Then the other way: `coverr.py VOLUME RANGES DATE1 DATE2` shows what the pages print that stands in none of those days. Read it to the end: it found the Gospel of the generations and the blessings of our Lady that every other check had passed.
+   To look: read/see_wcrop.py (a word cut out of the page), see_half.py (whole pages), see_gp.py (a phrase in the pages), see_ctx.py (ours beside the page for each note), see_v.py and see_ls.py (a day of the draft).
 5. `check62.py DATES` must say problems: 0 (order of rows, antiphons before and after, responsories, English beside its Latin, Latin in the English, stray stops); `words62.py DATES`: every word that no other Office nor the Vulgate has is looked at.
 6. Build twice, same md5; add the dates to done62.txt; publish62.py; every Hour opened in the browser with chant (/tmp/qc/r/t62.js: copy in tools/check/open62.js).
 
