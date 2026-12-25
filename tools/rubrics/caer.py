@@ -15,7 +15,7 @@ E = html.escape
 H = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(H, '..', 'caer', 'text')
 # the parts on the page, in the book's order (the Mass parts, then Holy Week); files missing are skipped
-ORDER = ['p1c1a1', 'p1c1a2', 'p1c1a3', 'p1c1a4', 'p1c1a5', 'p1c1a6', 'p1c1a7', 'p1c1a8', 'p1c1a9', 'p1c1a10', 'p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c1a1', 'p2c1a2', 'p2c1a3', 'p2c1a4', 'p2c1a5', 'p2c2a1', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a1', 'p3c1a2', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a1', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a2', 'p4c2a3', 'p4c2a4', 'p4c2a5', 'p4c2a6', 'p4c2a7']
+ORDER = ['p0c0a1', 'p1c1a1', 'p1c1a2', 'p1c1a3', 'p1c1a4', 'p1c1a5', 'p1c1a6', 'p1c1a7', 'p1c1a8', 'p1c1a9', 'p1c1a10', 'p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c1a1', 'p2c1a2', 'p2c1a3', 'p2c1a4', 'p2c1a5', 'p2c2a1', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a1', 'p3c1a2', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a1', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a2', 'p4c2a3', 'p4c2a4', 'p4c2a5', 'p4c2a6', 'p4c2a7', 'p5c0a1', 'p5c0a2', 'p5c0a3']
 
 
 def load(name):
@@ -48,7 +48,7 @@ def anchor(key):
 
 def pages(page, la):
     """the page span of a paragraph: its first page and any {N} breaks inside it"""
-    br = re.findall(r'\{(\d+)\}', la)
+    br = re.findall(r'\{(\d+|[IVXL]+)\}', la)   # Roman: the letter at the head of the book
     return ('p. ' + page) if not br else ('pp. %s-%s' % (page, br[-1]))
 
 
@@ -56,6 +56,7 @@ def cite(key, page, la):
     if not key[0].isdigit(): return 'Caer. O.P. 1869, ' + pages(page, la)   # a Part's title, the letter of the Master, the Appendix: no number in the book
     n = re.match(r'\d+', key).group(0)
     fn = re.search(r'\.n(\d+)$', key)
+    if key.endswith('.a'): return 'Caer. O.P. 1869, Addenda, p. ' + page   # the book's own corrections (pp. 620-621), set under their paragraph
     return 'Caer. O.P. 1869, n. %s%s, %s' % (n, (', note %s' % fn.group(1)) if fn else '', pages(page, la))
 
 
@@ -63,10 +64,10 @@ def html_parts(mark, rx, rubtext):
     """-> (toc items, body html) for the whole Caeremoniale part"""
     toc, body = [], []
     body.append('<h2 class="rb-ph" id="caer">Cæremoniale O.P. (1869)<span class="rb-h-en">The Ceremonial of the Order of Preachers, 1869</span></h2>')
-    body.append('<p class="rb-src">The parts of the <i>Cæremoniale juxta ritum S. Ordinis Prædicatorum</i> (Mechlin: H. Dessain, 1869), '
-                'published by order of the Master of the Order, Fr Alexandre-Vincent Jandel, that concern the order of the Divine Office (the divisions of the Offices, the Office of the Season, the feasts of the Saints, occurrence and transfer, concurrence, the Memoriæ, Vespers and Compline, Matins, Lauds and the Hours, the daily Office of Our Lady, the Preces, Litanies and Disciplines, and the Gradual and Penitential Psalms), the order and bearing to be kept in the Office, the Mass (with the furnishings of the altar, the vestments and their colours, the organ and the bells), and the ceremonies of Ash Wednesday and Lent, Candlemas, Holy Week and Paschaltide, the processions, the Chapters and absolutions, and the Office, Mass and procession for the dead, read on the page images of the book. '
-                'The numbers are the book\'s own; the page of the book is given under each paragraph, and [p. N] in the Latin marks where a new page begins. '
-                'Quotation marks « » enclose the words the book quotes from the Missal or the Ordinarium. The English is an AI translation.</p>')
+    body.append('<p class="rb-src">The whole of the <i>Cæremoniale juxta ritum S. Ordinis Prædicatorum</i> (Mechlin: H. Dessain, 1869), '
+                'published by order of the Master of the Order, Fr Alexandre-Vincent Jandel: his letter, the four Parts (nn. 1-2008), the Appendix and the book\'s own corrections, which stand also under the paragraphs they correct. '
+                'The numbers are the book\'s own (it has no n. 1898); the page of the book is given under each paragraph, and [p. N] in the Latin marks where a new page begins. '
+                'Quotation marks « » enclose the words the book quotes from the Missal, the Ordinarium and its other sources. The English is an AI translation.</p>')
     sub = []
     for name in ORDER:
         if not os.path.exists(os.path.join(TEXT, name + '.txt')): continue
@@ -84,11 +85,11 @@ def html_parts(mark, rx, rubtext):
                 c = cite(key, page, pla)
                 # a word divided over the page break is joined and the marker put after it
                 pl = re.sub(r'(\w+)-\{(\d+)\}(\w+[.,;:)]*)', r'\1\3 {\2}', pla)
-                lah = re.sub(r'\s*\{(\d+)\}\s*', r' <span class="caer-pg">[p. \1]</span> ', mark(pl, rx)).strip()
-                enh = mark(re.sub(r'\{\d+\}', '', pen), rx).replace(' ¶ ', '<br>')
+                lah = re.sub(r'\s*\{(\d+|[IVXL]+)\}\s*', r' <span class="caer-pg">[p. \1]</span> ', mark(pl, rx)).strip()
+                enh = mark(re.sub(r'\{(?:\d+|[IVXL]+)\}', '', pen), rx).replace(' ¶ ', '<br>')
                 lah = lah.replace(' ¶ ', '<br>')
                 lah, enh = [x.replace('« ', '«\u00a0').replace(' »', '\u00a0»') for x in (lah, enh)]   # no line begins with a closing sign
-                cls = 'rb-pair caer-fn' if '.n' in key else 'rb-pair'
+                cls = 'rb-pair caer-fn' if '.n' in key or key.endswith('.a') else 'rb-pair'
                 out.append('<div class="%s" id="%s"><p class="rb-la" lang="la">%s</p><p class="rb-en" lang="en">%s'
                            '<span class="caer-cite"><a href="#%s">%s</a></span></p></div>' % (cls, pid, lah, enh, pid, E(c)))
                 if key[0].isdigit(): rubtext[pid] = [en or art[2], enh + ' <i>(' + E(c) + ')</i>']
@@ -110,6 +111,6 @@ SOURCES = '''<section class="rb-sources" id="sources"><h2>Sources</h2><ul>
       <li><i>Missale juxta ritum Sacri Ordinis Prædicatorum</i> (Rome, 1939): the Rubricae generales, the Ritus servandus and De defectibus, cited
         by title and number (e.g. Rubr. gen. XVI.2) and page (M39 p. 54).</li>
       <li><i>Cæremoniale juxta ritum S. Ordinis Prædicatorum</i>, Rev.mi Patris Fr. Alexandri Vincentii Jandel ejusdem Ordinis Generalis
-        Magistri jussu editum (Mechlin: H. Dessain, 1869), the parts on the Divine Office and the Mass: cited by the book's paragraph number and page,
+        Magistri jussu editum (Mechlin: H. Dessain, 1869): cited by the book's paragraph number and page,
         as <a href="#caer-1273">Caer. O.P. 1869, n. 1273, p. 369</a>.</li>
     </ul></section>'''

@@ -204,6 +204,11 @@ def chapter(book, ch):
     c = dict(id=fid, n=n, la=la, en=en, rest=rest, kla='', ken='')
     if book == 'caer':
         p = re.match(r'caer-p(\d)-c(\d)-a', fid)
+        if p.group(1) in '05':   # the letter at the head of the book, the Appendix and the Addenda at its end: no Part, no Article
+            c.update(group='p%s-c%s' % p.groups()); g = CAPUT[c['group']]
+            if p.group(1) == '5': c.update(kla=g[2], ken=g[3])
+            c['secs'] = []
+            return c
         ma = re.match(r'^.*?Articulus ([IVX]+)\.\s*(.*)$', la, re.S); me = re.match(r'^.*?Article ([IVX]+(?: \(printed [IVX]+\))?)\.\s*(.*)$', en, re.S)
         c.update(n=ma.group(1), la=ma.group(2), en=me.group(2), group='p%s-c%s' % p.groups(),
                  kla='Pars %s · Caput %s · Articulus %s' % (ROMAN[int(p.group(1))], ROMAN[int(p.group(2))], ma.group(1)),
@@ -224,6 +229,7 @@ def row(c):
     return '<li><a class="rb-row" href="#%s">%s%s</a></li>' % (c['id'], title_html(c), CHEV)
 
 CAPUT = {   # the Cæremoniale's parts and chapters, as its own table of contents gives them (tools/caer/toc.md)
+    'p0-c0': ('', '', 'Litteræ approbationis', 'The letter of approbation'),
     'p1-c1': ('Pars I · Caput I', 'Part I, Chapter I', 'De ordine Officii recitandi', 'Of the order of reciting the Office'),
     'p1-c2': ('Pars I · Caput II', 'Part I, Chapter II', 'De ordine Missæ celebrandæ', 'Of the order of the Mass to be celebrated'),
     'p2-c1': ('Pars II · Caput I', 'Part II, Chapter I', 'De rebus requisitis ad cultum divinum', 'Of the things required for divine worship'),
@@ -232,6 +238,7 @@ CAPUT = {   # the Cæremoniale's parts and chapters, as its own table of content
     'p3-c2': ('Pars III · Caput II', 'Part III, Chapter II', 'De Sacerdote', 'Of the priest'),
     'p4-c1': ('Pars IV · Caput I', 'Part IV, Chapter I', 'De Rubricis propriis tam de tempore quam de Sanctis per anni circulum', 'Of the proper rubrics of the season and of the saints through the year'),
     'p4-c2': ('Pars IV · Caput II', 'Part IV, Chapter II', 'De Rubricis propriis aliquarum functionum passim occurrentium', 'Of the proper rubrics of some functions that occur from time to time'),
+    'p5-c0': ('', '', 'Appendix', 'Appendix'),
 }
 def contents(book, cs):
     out, i = [], 0
@@ -244,6 +251,8 @@ def contents(book, cs):
         for key in CAPUT:
             k = CAPUT[key]; rows = [c for c in cs if c['group'] == key]
             if not rows: continue
+            if key == 'p0-c0': out.append('<ol class="rb-list">' + ''.join(row(c) for c in rows) + '</ol>'); continue   # one row at the head
+            if not k[0]: out.append('<div class="rb-g"><h2 class="rb-g-t"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></h2></div>' % (k[2], k[3])); out.append('<ol class="rb-list">' + ''.join(row(c) for c in rows) + '</ol>'); continue
             out.append('<div class="rb-g"><p class="rb-g-k">%s</p><h2 class="rb-g-t"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></h2></div>' % (k2(k[0], k[1]), k[2], k[3]))
             out.append('<ol class="rb-list">' + ''.join(row(c) for c in rows) + '</ol>')
     return '<nav class="rb-contents" aria-label="Contents">' + '\n'.join(out) + '</nav>'
