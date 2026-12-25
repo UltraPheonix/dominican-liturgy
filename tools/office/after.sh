@@ -6,6 +6,7 @@ set -e; cd "$(dirname "$0")/../.."
 [ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/allel24.py && python3 tools/office/martyr54.py && python3 tools/office/pretiosa54.py && python3 tools/office/obitus54.py && python3 tools/office/offices33.py   # the Gospel of the Pretiosa: Martyrologium 1925 pp. 338-395
 python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
 [ "$1" = 1909 ] && python3 tools/b09/acc09.py && python3 tools/b09/en09.py      # acc09: the words of the texts said every day, as the page of 1909 has them
+[ "$1" = 1909 ] && python3 tools/office/inv09.py   # the Invitatory whole before the first verse of Psalm 94 (vol. 1 p. 1)
 python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"
 [ "$1" = 1954 ] && python3 tools/office/aftertp54.py    # the Allelúia of Paschaltide in what is said after the Hours (p. 623)
 [ "$1" = 1954 ] && python3 tools/office/matend54.py      # Matins said apart from Lauds by one alone (p. 394)
