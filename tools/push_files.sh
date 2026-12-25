@@ -34,6 +34,8 @@ if [ $need = 1 ]; then
 else
   echo "sweep: skipped (no file the Mass page loads was changed)"
 fi
+# the shared texts of an Office stay small: whoever opens it loads them first (25 Dec 2026: it had been 18 MB; tools/office/pack.py)
+for c in data/office/common.json data/office1909/common.json; do [ "$(stat -c %s $c)" -lt 1000000 ] || { echo "$c is not packed (tools/office/pack.py) - not pushed"; exit 1; }; done
 git add -A -- "${ADD[@]}" tools/check/mass_sweep.py
 [ -f "$DEPS" ] && git add -- "$DEPS"
 for i in 1 2 3 4 5; do
