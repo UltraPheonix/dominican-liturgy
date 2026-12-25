@@ -1,0 +1,484 @@
+# The directions of the rites as the page shows them (Joseph, 25 Dec 2026: "it just looks like we've pasted in stuff from a book instead of really making this website nice to use").
+# One line for each rubric that is longer than a glance: how its short English begins => what the page says in its place. A tap on it opens the whole short rubric; "Rubrics: in full" gives the book's own.
+# "-" : said already by the direction before it (its text stands in that one's tap).  "!" : no direction for the moment itself: it stands under "Good to know" at the foot of the rite.
+# {a|b|c|d} and [[choice=value|words]] as in the texts. Read by tools/rites/plain.py, which stops when a line fits nothing.
+@anointing
+The bell of the Chapter, or => Ring the Chapter bell with strokes. After a short time ring it again, a little longer.
+Meanwhile the Sacristan sees to => The Sacristan names who carries the holy water, candles, lantern and cross.
+When all have gathered, they go => Go to the sickroom in silence: holy water, candles, lantern, cross, the holy Oil, the priest, then the community, the seniors first.
+On reaching the sick friar => On coming in, the priest says, in a somewhat raised voice:
+At a sign from the priest => {He asks|She asks|They ask|They ask} pardon of all present. The priest answers that all is forgiven.
+If he cannot say it => {He strikes his|She strikes her|They strike their|They strike their} breast and {says|says|say|say}:
+and the community says the => The community says the Confíteor for {him|her|them|them}:
+Then the Prelate, whether or not => The Prelate says, or the priest if he is away:
+The Prelate also asks the community => The Prelate asks pardon too, and says the Confíteor; the community answers *Misereátur* and the priest *Absolutiónem*. Then the community asks his pardon and says the Confíteor, and he says *Misereátur vestri* and *Absolutiónem*.
+If sickness keeps the Prelate => He cannot speak: do only what is done for the others.
+and the psalm Dómine, ne => and the first Penitential Psalm. The community goes on with all seven, standing, each with *Glória Patri.*
+While the psalms are being said => Meanwhile the priest dips his right thumb in the holy Oil[[unct=all| and anoints each place with a cross, dividing the words between the two sides]].
+After each anointing a friar => After each place a friar wipes it with fresh cotton wool, to be burned afterwards.
+In urgent and true necessity => One anointing is enough, on the forehead or another part:
+A friar wipes the place => The priest cleans his thumb with salt and bread, and washes his hands. The water goes into the sacrarium.
+The priest says the Our Father => The priest says it aloud, without singing; the community silently.
+There is no time for => Give the Blessing at once:
+The sick friar is sprinkled with => Sprinkle holy water. Leave the cross where it can be seen from the bed. All go out.
+While the following prayers => During these prayers another priest goes with two candle-bearers and a small bell, and brings Holy Communion.
+He washes his fingers in => He washes and dries his fingers, and gives {him|her|them|them} the water to drink. Then:
+If the sick friar dies => !
+If not, the priest moves => Move {him|her|them|them} to an act of contrition. Tell {him|her|them|them} briefly what this Blessing is, and to accept the sickness, and even death, in satisfaction for {his|her|their|their} sins.
+Then he comforts him => -
+If the sick friar wishes => Hear {his confession|her confession|their confessions|their confessions}, and absolve {him|her|them|them}.
+He sprinkles the sick friar, his => He sprinkles {him|her|them|them}, the bed and the room:
+@viaticum
+In a Communion of the sick => One server is enough: he carries the light and the bell, says the Confíteor and answers. Holy water and the vessel for the ablution are ready in the room.
+When a sick friar is to => Ring the Chapter bell with strokes. After a short time ring it again, a little longer.
+Meanwhile the Sacristan sees => The Sacristan makes ready the ministers, the candles and the canopy.
+When the friars have gathered => The priest, in surplice and stole, goes to the church with the community, candles before them.
+He goes up to the altar => At the altar he kneels, takes the Body of Christ, and puts it in the covered pyx.
+Having first put a long => With the long veil on his shoulders and his head uncovered, he carries the pyx under the canopy to the sickroom.
+First the candle-bearers; then => The order: candles; lantern and bell, holy water, wine and water; the community, the juniors first; the priest last.
+Around the Sacrament some => [[via=viat|On the way they say the Gradual Psalms by turns:]][[via=ord|Lighted candles go beside the Blessed Sacrament.]]
+On the way to the sick => On the way he says by turns with the server:
+Each of these psalms ends => End each psalm with *Glória Patri*. Say them on the way back too.
+When the priest has come => On coming in, the priest says, in a somewhat raised voice:
+Then he sets down the pyx => He sets the pyx on the corporal, between two candles and before the crucifix, and genuflects. Turned to the bed, he says:
+When this prayer is ended => {He asks|She asks|They ask|They ask} pardon of all present. The priest answers that all is forgiven. Then[[via=viat| {he says|she says|they say|they say}]][[via=ord| the server says]]:
+Or, if he cannot say it => {He strikes his|She strikes her|They strike their|They strike their} breast and {says|says|say|say}:
+and the community says the => [[via=viat|The community]][[via=ord|The server]] says the Confíteor for {him|her|them|them}:
+Afterwards the Prelate, whether => The Prelate says, or the priest if he is away:
+If the Prelate is to receive => The Prelate asks pardon too, and says the Confíteor; the community answers *Misereátur* and the priest *Absolutiónem*. Then the community asks his pardon and says the Confíteor, and he says *Misereátur vestri* and *Absolutiónem*.
+If the Prelate is hindered => He cannot speak: do only what is done for the others.
+When these things are done => He holds up the Eucharist before {him|her|them|them}[[via=viat| and asks]][[via=ord|]]:
+When he has answered Credo => He gives him the Eucharist:
+Afterwards he washes his fingers => He washes and dries his fingers, and gives {him|her|them|them} the water to drink.
+Afterwards they go back => All go back in the same order. The candles are put out and the bell is silent, unless the Blessed Sacrament is carried back.
+@visit
+They come to the bed => Greet {him|her|them|them} gently, and comfort {him|her|them|them} with holy words. Exhort {him|her|them|them} to confess.
+Then, if they wish to => To pray over {him|her|them|them}, the eldest friar, who must be a priest, says (as short as he likes):
+If there are several sick => !
+As he says these words => He signs himself on the forehead, the mouth and the breast, and then {the sick man|the sick woman|the sick|the sick}; so too at the next Gospels.
+After the last prayer => He puts both hands on the head of {the sick man|the sick woman|each of the sick|each of the sick}, and says the prayer of St Vincent:
+All this can be shortened => !
+When friars visit a sick => !
+They greet him gently => !
+The elder of the friars => !
+When the priest wishes to => !
+@commendation
+When a friar is very near => Strike the board with quick strokes in the cloister.
+At once all the friars => All run to the dying {friar|sister|man|woman}, saying the Creed aloud, over and over, until they reach {him|her|him|her}:
+If it is night => At night, light candles on the way. Watchmen stay in the church, the dormitory and the cloister.
+The Sacristan brings the Prelate => The Sacristan brings the stole and the book, and sends for the cross and holy water.
+If the friars are sitting => At table, all go out at once, without *Tu autem*. The refectorian stays.
+But if they are near the end => At a sign from the Prelate:
+And when this verse => Then quickly:
+they go out at once without => They go out at once, without the psalm, saying the Creed.
+But if they are in the oratory => From Mass or the Office, only those go to whom the Prelate makes a sign. The others finish, and follow.
+Lay people often call => !
+If they see that he is near => When {he|she|he|she} is near to death and still {himself|herself|himself|herself}, exhort {him|her|him|her} to give {himself|herself|himself|herself} up wholly to the will of God.
+When they see that he is ready => The priest asks {him|her|him|her}, slowly and clearly:
+Those who come first => Whoever comes first begins the Litany. A priest with a stole reads it, and the others answer:
+When the Litany is ended => [[prot=yes|The priest may read the Protestations, and the prayers after them:]]
+The sick friar may also => While {he|she|he|she} is still {himself|herself|himself|herself} {he|she|he|she} may say:
+Afterwards, if he is still => While {he|she|he|she} still lives, add these prayers, with a Hail Mary after each:
+Here the Passions of our => Read {him|her|him|her} the Passions of our Lord, all or some.
+When clear signs show => At the signs of death, stop reading, and begin the Commendation of the soul below.
+As soon as the sick friar => When {he|she|he|she} has died, a priest with a stole says the Commendation below, “When the soul has departed”.
+When the priest sees by => At the signs of death the priest stops the Passions and says:
+If the soul is still in anguish => The agony goes on. Say these psalms, without *Glória Patri*:
+But if, when all these => {He|She|He|She} has not died yet. Go, and leave the cross and the holy water there.
+The Prior sees to some => Some stay and say the Psalter, without *Glória Patri*.
+When these see by a sure => When death is near, strike the board again, and say the Commendation again.
+As soon as the soul => End the psalm that was being said with *Réquiem.*
+and the Commendation is made => The priest, in a [[era=new|black ]]stole, begins, without singing; the others go on:
+The whole Office of => -
+Then the priest begins the antiphon Suscípiat => The priest begins, and the others go on with the psalm:
+Meanwhile the Prelate sees => Meanwhile the body is washed, if need be, and wrapped.
+A friar is to be buried => {He|She|He|She} is buried in the whole habit: tunic, belt, scapular, cappa and capuce, the hands laid in the form of a cross.
+There is also to be a bier => {He|She|He|She} has a bier of {his|her|his|her} own, plain and decent, with a cross on the cover.
+While the body is being wrapped => The community stands apart and goes on with the Office.
+The Sacristan sees to the thurible => The Sacristan makes ready the thurible and candles; the Cantor names who carries them, with the holy water and the cross.
+Then the priest begins the antiphon Chorus => The priest begins, and the community goes on with Psalms 114 to 118:
+Psalms 114, 115, 116 and => -
+And here the Office => Here the Commendation ends. Then say any Hour that is due, and go on with the Psalter.
+@burial
+When the body has been shrouded => When the body lies on the bier, break off the psalms with ℣. *Réquiem ætérnam.*
+The priest takes up the stole => The priest, in a stole, sprinkles and incenses the body, and reads:
+When this prayer has been said, the Cantor => The Cantor begins, the bell rings, and the body is carried to the church: holy water, thurible, candles, cross, the community with the juniors first, the priest, the body:
+This repeat, => !
+When they come into the church => Set the body down in the choir, facing the altar. The cross stands at the head with the candles, holy water and thurible at the feet; the priest behind the cross.
+When the responsory is finished, the priest says in => Then the priest, in a raised voice:
+When this prayer is finished, two => Put two lighted candles beside the cross, with the holy water and the thurible.
+If the friars had broken off => They go back to the meal they had left. No bell, no second blessing: the reader goes on where he stopped.
+The Prior sees to it => The body is never left alone: some read the Psalter beside it.
+If they had not broken => They sit in the choir and go on with the Psalter.
+They break off the Psalter => They stop for each Hour, and sing it with care.
+If he dies at such an hour => Bury {him|her|him|her} the same day if Mass can be said {for him|for her|for him|for her}; if not, the next day.
+When he is kept until => In the night they watch in two halves: first the right side of the choir, saying the Psalter and then Matins; then the others, who sing Matins, and watch in their turn.
+None of the friars is sent => Until the burial no friar is sent out without great need.
+If it can suitably be done => Mass is said {for him|for her|for him|for her} before the burial; if that cannot be, as soon as possible.
+The Vigils of the Dead => The whole Office of the Dead is said {for him|for her|for him|for her} on that day, or as soon as possible.
+All that is written above => !
+Whatever of all this is done => !
+The day of the death of a Master => Write the day in the Martyrology. It is read every year: *Obitus venerábilis Fratris* N. N. *Magístri Ordinis.*
+When one from outside is to => At the signal the friars come to the choir. Some juniors bring the holy water, the cross and the thurible.
+When everything is ready, and => They go out in cappas to meet the body: holy water and thurible, cross, the priest in a stole.
+If Mass is to be celebrated for him => The priest and ministers vest for the Mass now.
+If Mass is celebrated for him => The Mass is said now.
+As the procession goes out => At the door of the church the priest sprinkles and incenses the body.
+If some venerable procession => !
+The Cantor begins the responsory, and => The Cantor begins, and the body is carried [[recv=nave|to the middle of the church]][[recv=choir|to the choir]]:
+If he is to be received without => A priest in a stole goes out with holy water and thurible. When the responsory begins he sprinkles and incenses the body, and it is brought in:
+When it is set down in => All stay until the responsory is finished, and the priest says:
+When the cross has been set => Cross at the head, candles lighted. The procession goes back to the choir.
+Care is to be taken that => !
+Where it is the custom, this same => !
+When the dead friar is to be carried => A signal calls the friars to the choir. The priests take stoles and books.
+When the stoles and books => The priest stands at the head, behind the cross, with the deacon on his right and the subdeacon on his left. Holy water and thurible are at the feet.
+The four friars whom the Cantor => The four who carry the body, in albs, stand beside the bier.
+Then, without Dóminus vobíscum => The priest, in a moderate voice, without *Dóminus vobíscum* or *Orémus*:
+When the community has answered Amen => The cantors begin. The priest sprinkles the body, then incenses it; so too at the next responsory:
+When the prayer is finished, this => The next responsory. The priest sprinkles and incenses the body:
+While the prayer is being said => The bell rings, and all go to the grave: holy water, thurible, candles and cross, the community with the juniors first, the deacon, the priest, the body.
+The Cantor begins the psalm, as => The Cantor begins:
+When they have come to the grave, the priest => The priest and ministers stand at the head of the grave.
+The priest who carries out => The priest reads the prayers and psalms, and the ministers answer him.
+The other friars, who have => Those without books say the Penitential Psalms two by two, and the Gradual Psalms if there is time.
+When this prayer has been said, the priest sprinkles => The priest sprinkles the body and the grave, and incenses both. The body is let down, the feet towards the east or the south:
+When the prayer is finished, the priest, beginning => The priest throws earth on the body, and those appointed fill the grave:
+When it is fitting, the priest adds => [[fill=no|While the grave is filled he adds:]][[fill=yes|The grave is filled already. The priest says:]]
+If the body has been covered => When the grave is filled:
+When this prayer is finished, the Cantor begins this => The Cantor begins, in a raised voice:
+The antiphon Clementíssime is not => The priest says *Pater noster*, and all go on in silence:
+The antiphon may be sung => It is sung only for those to whom the Order is more bound. The Cantor begins:
+When this prayer is finished, the Cantor begins the psalm => The Cantor begins, and all go back to the choir in the same order:
+If the psalm Miserére is finished => They are not in the choir yet. Add:
+When they have come to the choir => In the choir the priest stands before the steps of the presbytery, the ministers beside him.
+When the psalm Miserére (or => All prostrate, and say in silence:
+If some Hour is to be => !
+Where the things noted above => !
+Then the Cantor begins the responsory => The Cantor begins. The priest sprinkles and incenses the body:
+Where it is the custom, this verse => Where it is the custom:
+Then he says one of the following => The priest says:
+The Cantor begins the psalm, and so => The Cantor begins, and they go to the grave:
+When the psalm and the antiphon are finished => The cantors begin, and the community goes on:
+In some convents another form => !
+When the body of the child has => The Hebdomadarian, in a moderate voice, without *Dóminus vobíscum* or *Orémus*:
+When this has been said, one friar => One friar begins the antiphon, and the Cantor the psalm. The Hebdomadarian sprinkles and incenses the body:
+If it seems good to the => !
+When the antiphon has been sung after => The cantors begin, and the community goes on:
+When this prayer is finished, the Hebdomadarian => The Hebdomadarian begins the antiphon, and the Cantor the psalm. They go to the grave:
+When the psalm is finished, and the => The cantors begin, and the community goes on:
+When Amen has been said, the => The Cantor begins *De profúndis*, and all go back to the sacristy.
+These exequies are held over => After the conventual Mass. The grave is covered with a cloth, a candle at the head and one at the feet. Cross, holy water and a black cope are ready at the high altar.
+When Mass is finished, the Cantor => The Cantor begins. All go to the grave, the cross first, the Hebdomadarian last in the cope:
+When they have come to the grave, the subdeacon => The cross stands at the head of the grave, the Hebdomadarian behind it.
+When the responsory is finished, the Cantor => The Cantor begins:
+Afterwards, if it is the => Where it is the custom:
+When the repeat is finished, if => The cantors:
+Otherwise, when the repeat => The Cantor begins, and the community goes on:
+When this has been said, the Hebdomadarian => The Hebdomadarian sprinkles and incenses the grave, and says *Pater noster* aloud; all go on in silence:
+When Amen has been answered, the priest and => The priest and ministers go to the sacristy. The community goes back to the choir, and the Cantor begins:
+If they are very far => The way back is long, so the Cantor begins this psalm in place of *De profúndis*:
+The two verses that follow => Two more verses:
+At the procession during the week => At once:
+In the burial of those from => At burials and anniversaries, where it is the custom:
+When the repeat of the responsory => The cantors begin, and the community goes on:
+If there is some Anniversary => On an Anniversary of the Order, in place of the last prayer:
+When any friar dies, this => For eight days after dinner, over the grave or in the choir:
+@habit
+For a lay brother everything => All may be done in the Chapter, without chant or procession.
+The Master of Novices leads the novice to the middle => The Master of Novices leads {the novice|the novice|the novices|the novices} in. {He lies|He lies|They lie|They lie} face down, arms out in a cross. The Prior asks:
+The Prior tells him => The Prior has {him|him|them|them} rise, and tells {him|him|them|them} of the austerities of the Order, in these or other words:
+The Master of Novices leads the novice to the Prior => Before the Prior {he kneels|he kneels|they kneel|they kneel}. The Prior takes off the secular clothes and puts on the habit.
+As the clothing begins => All kneel, and the Cantor begins:
+When he has been clothed => All go in procession to the church, the juniors first. {The novice prostrates himself|The novice prostrates himself|The novices prostrate themselves|The novices prostrate themselves} at the altar step.
+The Master of Novices raises => The Prior sprinkles {the novice|the novice|each novice|each novice} with holy water and gives the kiss of peace, and all the friars after him. Meanwhile:
+After the Te Deum the Master => The Prior gives {him|him|them|them} into the care of the Master of Novices, and may give a new name:
+Everything may be done in the => !
+@profession
+The solemn profession is made => !
+The year of probation is => The Master of Novices leads the novice into the Chapter, and he prostrates himself. The Prior asks:
+The Prior tells him to rise => The Prior has him rise, and tells him of the austerities of the Order, in these or other words:
+He kneels before the Prior => He kneels, his hands between the hands of the Prior, on the book of the Constitutions, and says clearly:
+He promises obedience to => !
+The Prelate rises. The new => The Prelate rises, and blesses the new scapular, which lies on the head of the newly professed:
+Their clothing and profession => !
+The nuns make profession => !
+@veiling
+The veil is given after => The veil is given after the Mass (of the Holy Ghost, if it is allowed that day). The second prayer:
+After the Mass the chantress => The chantress begins, and the priest after her, three times: from the sanctuary steps, in the middle of the church, and at the grille. The convent sings it through:
+Meanwhile the convent goes => The convent goes out in procession. The sister comes to the altar with two others, carrying candles, and kneels. The choir says over her:
+When the psalm is ended the => The chantress gives the antiphon to the priest, and he begins it:
+The chantresses begin this => The chantresses begin. The sister lies prostrate before the altar, and the two others kneel beside her:
+Meanwhile the priest and his => The priest goes back to the altar, and the sister to the choir, the candle-bearers before her.
+When the antiphon is ended the => The candle-bearers, before the altar of our Lady:
+@penance
+If the confessor is certain => First, when he has the faculty for it. He names the cause where the text says *talem causam*:
+The words et in mensa => !
+Friars and sisters gain => !
+It may be received, even => !
+Christmas, the Circumcision, => !
+This older formula of the => !
+@benediction
+The deacon, or another priest => [[cib=mon|The Host is put in the monstrance and set on the throne.]][[cib=cib|The ciborium is taken out of the tabernacle. It is not set on the throne.]]
+If the Blessed Sacrament is => A priest or deacon, in surplice and stole, brings the Blessed Sacrament from the other altar with candles, and takes it back so afterwards.
+The celebrant, kneeling, incenses the => The celebrant, kneeling, incenses the Blessed Sacrament three times.
+With the ciborium: it is => To bless the people, he covers the ciborium wholly with the ends of the veil.
+Meanwhile the choir may sing => The choir may sing.
+The choir sings the Tantum => The choir sings. The celebrant, kneeling, incenses the Blessed Sacrament again:
+The priest takes the long veil, goes => He takes the monstrance with the long veil, turns to the people, and makes the sign of the cross with it once, in silence.
+The priest takes the long veil and => With the long veil he takes the monstrance from the deacon, turns to the people, and makes the sign of the cross with it, in silence.
+The back of the monstrance => To make the cross: raise it to the eyes, lower it below the breast, up to the upper breast, to the left shoulder, then to the right.
+While he gives the blessing => -
+The celebrant kneels on the lowest => The Blessed Sacrament is put back in the tabernacle.
+All leave the altar, => All go back to the sacristy, the celebrant last.
+@chapter
+The Chapter is held after => !
+When Matins are finished => !
+The friars enter the Chapter => The friars enter the Chapter and sit. The Reader announces the moon and the Calendar.
+At the end of the Lesson the => All answer *Deo grátias* and stand, heads uncovered. The Hebdomadary, facing the choir:
+The choir stands upright => Three times, the two sides facing each other:
+All bow to the knees, and => All bow to the knees; and deeply at the *Pater noster*, which is silent:
+Then this prayer, said as => Without *Dóminus vobíscum* or *Orémus*:
+The Hebdomadary gives the blessing. => The Hebdomadary blesses him. [[lec=gos|All stand for the Gospel, heads uncovered.]][[lec=con|All sit, heads covered.]]
+Friars who are outside the choir => In place of the Gospel of the day:
+Outside the choir or the Chapter => In place of the Constitutions of the day:
+He who read the Lesson at once => The Reader goes on, in the same tone:
+Before the Psalm Laudáte => He who holds the Chapter bows, and all bow the head:
+When no outsiders are to be => The Prelate says what he wishes, and then:
+After the sermon the Prelate => The Prelate adds what he wishes, and begins the Psalm *Laudáte.*
+The benefits are recited. => The benefits are read out. All sit, and the Prelate commends his intentions. Then all rise:
+The Cantor or the Succentor => The Cantor begins, and the two choirs say it in turn:
+All sit. The Prelate => All sit. The Prelate may say a few words of correction.
+Those who know themselves => Whoever knows himself guilty prostrates, rises, confesses his fault, receives a penance, and rises.
+By the Breviaries, when this => !
+In a solemn Chapter, with => The Prelate begins, and the community goes on. All that follows is said before the sermon:
+If it was in choir, and => Then, as at the end of the Hours:
+When the death of a Master => For the Master’s soul, at once after *Fidélium ánimæ*:
+@refectory
+Before dinner the Sacristan => The bell is rung with a few strokes. When the food is ready, the cymbal is struck.
+The friars come in silence => The friars wash their hands in silence, and sit outside the refectory in their order.
+The Prelate goes in and gives => At the Prelate’s signal they go in two by two, the younger first, bow to the cross, and go to their places.
+While they go in the Prelate => The Prelate rings while they go in. Then the friar appointed says from the middle:
+At supper all is as at => !
+On a fast day, before the => !
+In the time when the friars => The Cantor begins, and all go on together:
+The Hebdomadary, his face => [[meal=supper|The Hebdomadary]][[meal=dinner,fast|The same priest]] blesses the table. All bow to the knees:
+The friars take their places => They take their places at table, and the Reader begins.
+After the meal a signal => Salt and bread are taken away, and heads uncovered. At the Prelate’s signal the Reader ends:
+The Prelate, standing in his => The Prelate rings until most stand before the tables. Then any venias are made.
+Then the one who gave the => The priest who blessed the table, facing the cross:
+The same Cantor or Succentor begins this verse => The Cantor begins, and all go on together:
+The same Cantor or Succentor begins this Psalm => The Cantor begins, [[meal=dinner,fast|and they go in procession to the choir, the younger first]][[meal=supper|and the two sides say it in turn]]:
+All together say the Kyrie => All: *Kyrie eléison* and a silent *Pater noster.* Then the priest, facing the altar:
+In many convents this antiphon => In Easter time, in many convents, all together:
+The Prelate says Fidélium. => A silent *Pater noster*, bowing deeply or prostrate. At the signal they go.
+In the time of fasting, when => At the bell and the cymbal the friars come to the refectory, and sit at the Prelate’s signal.
+At the signal of the Prelate => The Reader begins at the signal. At the second signal he says:
+@excom
+The priest must first have => The priest must first have the power to absolve. The penitent swears to obey what the Church will command him.
+When he has sworn, he is => He promises not to do it again, and to make good the harm as far as he can.
+The penitent, his shoulders => The penitent kneels, his shoulders bared. At each verse the priest strikes him once with a discipline, saying:
+He strikes him until the => He strikes him until the last *Amen*. This is not necessary.
+At once after Amen the => The priest sits, his head covered:
+In the Sacrament of Penance: => !
+No one who is excommunicated => !
+In reconciliation, and in => !
+In a Jubilee, or at the => !
+At the point of death, => !
+The blessing for those at => !
+Its order: Pax huic => !
+It is for a priest to => !
+The Order’s book of 1913 => !
+This is the form of absolution => !
+The penitent kneels before => The penitent kneels. The priest, sitting, strikes him lightly on the shoulder with a rod or cords, saying:
+If the Superior has => These words alone are enough:
+If he is bound by several => For several sentences, add:
+@nuptial
+The solemn blessing is given => After the *Pater noster* the priest stands at the Epistle corner, facing the bride and groom, who kneel:
+The priest goes back to => He goes on with the Mass, and gives them Communion after he has received the Blood.
+After Benedicámus Dómino => Before the last blessing, turned to the bride and groom:
+The priest admonishes them => He exhorts them gravely: to be faithful, to be chaste in times of prayer and fasting, to love one another, and to persevere in the fear of God.
+He sprinkles them with holy => He sprinkles them with holy water, says *Pláceat*, blesses the people, and reads the last Gospel.
+On a Sunday or another feast => !
+The solemn blessing is not => !
+The Mass for bridegroom => !
+The blessing is never given => !
+The older rule, in the => !
+@magister
+The friars are called => The friars are called together. The Promoter sits, the ring and the black biretta ready. The candidate kneels, and he asks:
+The new Master is given => The new Master receives his letters patent, and a testimony that he has made the profession of faith.
+@gencap
+In a year when the General => Every day from the Monday after Low Sunday until the Friday before Pentecost, except on a Totum Duplex, after None:
+All the friars are written => The friars are listed by rank and age of profession. The way and the Station are settled beforehand.
+It is settled where the Mass => The church for the Mass, the hymns and the bands of singers are settled too. All are shaven.
+Directors look over the => Directors keep order in silence. Two crosses with four acolytes go at the beginning and in the middle; twelve friars in sacred vestments at the end.
+The procession is announced => The Provincial explains the procession in the Chapter, and exhorts all to walk becomingly.
+If the Mass was celebrated => After a Mass elsewhere, all come back in procession to our church.
+On Whit Monday, or on => On Whit Monday, or Whitsunday itself, the friars come into the Chapter:
+The friars sit in their => All sit, and the word of God is preached.
+After the sermon, because => The deaths since the last Chapter are read out, and all are absolved together:
+At the end of the Chapter => The Chapter ends with a common Confession and Absolution, and a Blessing.
+On great Solemnities, in => !
+The Provincial, the Master => !
+For the Sisters the same => !
+@master
+When the election is at hand => Private prayers are asked of the whole Order. On the day, every convent has the Mass of the Holy Ghost.
+After the Mass, where => The electors are shut in. The other friars give themselves to Masses and prayer.
+The electors, shut in, => The electors kneel and say the hymn without chant, the first Provincial one verse, the others the next:
+When the election has been => The Chapter is called, and the first Provincial tells how the election went. The Cantor begins the *Te Deum*, and all go to the choir:
+When the new Master is not => !
+The two Priors Provincial => The first two Provincials lead the Master to the altar step. He stays there prostrate until the prayer is ended.
+When the Master is in his seat the bell => The bell calls all to the Chapter again. The Master, in his seat, commends himself to their prayers.
+After the Mass, in the => The electors are shut in. They kneel and say the hymn without chant, the first Provincial one verse, the others the next:
+Then they hold the election. => They hold the election. The Chapter is called, and the first Provincial tells how it went. The Cantor begins, and all go to the choir:
+The two Provincials who hold => The first two Provincials lead the Master to the altar step. He stays there prostrate until the prayer is ended.
+If the Master is not present => !
+When the Master is in his seat, the signal => The bell calls all to the Chapter again. The Master, in his seat, commends himself to their prayers.
+@prior
+Without the Kyrie eléison => The Vicar of the Provincial (or the Conventual Prior, if he himself is elected) says:
+After the Mass of the Holy Ghost => After the Mass of the Holy Ghost they kneel and say, without chant, the first one verse, the others the next:
+After the hymn Kýrie => *Kýrie eléison*, and a silent *Pater noster.* Then the first:
+After the election of a Conventual => The friars are called to the Chapter, and hear how the election went. The psalm is read:
+After the psalm there is no => The Vicar of the Provincial (or the Conventual Prior, if he himself is elected) says:
+When the election is at hand => [[elec=prov|Private prayers are asked of the whole Province. ]]The Mass of the Holy Ghost is sung, and he is invoked in the Chapter.
+For a Conventual Prior the same => !
+Before the election they kneel => They kneel and say the hymn without chant, the first one verse, the others the next:
+After the election the friars => The friars are called to the Chapter, and hear how the election went. [[elec=prov|The Cantor begins the psalm:]][[elec=prior|The psalm is read:]]
+@convent
+When friars are sent to => They come in the morning in procession, the holy water and the cross first, with psalms or litanies.
+Before the door of the => In the street before the church they stand in two sides, facing each other. The cross stands before the door.
+Two friars named by => Two friars, standing in the middle, begin:
+The same two friars begin => The same two begin, and all go into the outer church:
+Then the antiphon of => The antiphon of the Saint of the church is begun, with its versicle and prayer, and all go into the choir. Then:
+If the church is of our => !
+In the street Salve Regína => !
+If the Bishop or the => !
+The same is done in any => !
+@legate
+The Cæremoniale has the => !
+As the Legate draws near => They go out in procession to the outer door: holy water and thurible, cross, the deacon with the Gospels, the Prior in a stole over his cappa, then the community, the elders first.
+At the door the Prior => The Prior offers him the sprinkler, then the incense, incenses him, and gives him the Gospels to kiss.
+The cantor begins the => The cantor begins, and all go on:
+As the responsory begins => They move into the choir, the younger first. The Prior leads the Legate to his place to pray.
+Towards the end of the chant => [[gives=no|The Legate stays in prayer. When the chant ends, the Prior says:]][[gives=yes|The Prior invites the Legate to give the blessing. He rises and gives it, and the Prior’s versicles and prayer are left out.]]
+Then he is led to the Chapter => He is led to the Chapter, if he wishes to speak to the friars; or Mass or an Hour is said.
+A Bishop, a Metropolitan => !
+@prince
+If the Bishop of the city, => !
+An exalted secular person => He is received at the door as a Legate is, with sprinkler, incense and the Gospels, and led into the choir. The responsory:
+For greater solemnity or => !
+If any of these persons has => !
+@prelate
+A Prelate who is to be => He is received at the door as a Legate is, with sprinkler, incense and the Gospels, and led into the choir. The responsory:
+The Prelate first adores => He adores the Blessed Sacrament and kneels before the high altar. The Superior, on the Epistle side, facing him:
+He is vested in amice => Vested in violet or black stole and cope, with the simple mitre, he begins, facing the people:
+With the ministers or his => He says with his ministers:
+The mitre is taken off, => Without the mitre. He sprinkles and incenses before him three times:
+All go out to the cemetery => All go to the cemetery: holy water, thurible, candles, cross, clergy, and the Pontiff in the mitre, who says *Si iniquitátes* and *De profúndis* again:
+In the middle of the => In the middle of the cemetery the choir sings:
+The mitre is taken off. The => Without the mitre. He sprinkles and incenses as in the church:
+The Pontiff makes the sign => He makes the sign of the cross over the cemetery on every side. All go back to the church, and the choir sings:
+He puts off the violet => In white stole and cope he visits the church: the tabernacle, the font, the holy oils, the relics, the altars, the sacristy. Then he blesses the new ornaments.
+When the visitation is over => In his ordinary dress, at the Epistle corner of the altar:
+@third
+If he wishes, he adds => He may add an exhortation. Then, turned to the altar:
+(The Cæremoniale prints => !
+For a solemn reception => !
+The priest, who has faculty => In the cappa and a stole, the priest goes to the altar with the server. Two candles are lighted[[act=hab,both|, and the habit lies at the Epistle side]].
+If he wishes, the priest gives => He may give an exhortation.
+A lighted candle is given => A lighted candle is given. The priest says the hymn with the server, kneeling at the first strophe:
+Some are clothed and others => -
+The priest gives him the kiss => The priest gives the kiss of peace, turns to the altar, and says with the server by turns:
+The priest sprinkles him with holy water in the => With holy water, in the form of a cross:
+The priest sprinkles him with holy water, => He sprinkles [[act=hab,prof|{him|her|them|them}]][[act=both|them]] with holy water:
+He gives the novice a new => He may give a new name, and an exhortation. Then, turned to the altar:
+The profession is written => The profession is written in the book, and a document of it given to the newly professed.
+This shorter form may be => !
+Where it is the custom, a => The priest says the hymn with those present. All kneel at the first strophe:
+The novice kneels before the => The novice kneels before the priest, with the book of the Rule and a lighted candle, and says:
+One who makes profession => !
+If he wishes, he gives the => He may give a new name, and an exhortation. Then, turned to the altar:
+@child
+(The Cæremoniale prints => !
+He may then say the prayer => He may add the prayers of our Lady and of St Dominic:
+The boy has worn the habit => The priest, in a stole, receives the child from the parents and takes off the habit, saying:
+The priest, wearing a stole, comes => The priest, in a stole, receives the child from the parents and takes off the habit, saying:
+@tertiaries
+The Tertiaries of the Order => !
+This formula must be used => !
+This blessing with its => !
+Besides the general => !
+It was given in public => !
+The priest, with no servers => Without servers, in the cappa and a white stole, the priest kneels before the altar:
+@rosary
+The other things required => After the sermon, in a stole, turned to the altar of the Rosary:
+This may be done when => They come to the altar with a rosary and a candle, and kneel. The priest, in a white stole, turned to them:
+He holds out to each => Each kisses the end of his stole or scapular. Then he turns to the altar:
+The priest is delegated by => !
+If place and time allow => At the altar of the new Confraternity he intones:
+While the choir finishes => While the choir sings, he goes to the pulpit, and preaches on the Rosary.
+After the sermon an => Antiphons of our Lady and of St Dominic may follow, each with its versicle and prayer.
+The priest goes back to => In a white stole, from the footpace, facing the people, he declares aloud:
+Names may be inscribed => !
+Those to be received, each => They come to the altar with a rosary and a candle, and kneel. The priest, in a white stole, turned to them:
+If another has already => He signs each page of the register, or inscribes some of the names himself.
+One copy, signed by those => A signed copy is kept in the archives with the letters of faculty.
+To be kept with special => !
+@confrat
+(The Cæremoniale prints => !
+Those to be received kneel, each => They kneel, each with a lighted candle. The priest, in surplice[[era=new| or cappa]] and stole, before the altar:
+@imelda
+He sprinkles the medal => He sprinkles the medal, gives it to be kissed, and puts it into the hands of the new member:
+@benefits
+When the person who asks => Friars keep the guest company while the community gathers.
+For a Bishop, a King, a => The Prior rises and goes to meet the guest, and all stand. He gives up his own seat, or seats the guest beside him.
+If it is not a person => A friar leads the guest to the Prelate, who gives a seat beside him.
+The person puts forward the => The guest makes the request, or the Prior makes it for him.
+When the petition has been => The Prior tells the community what the friars owe to the guest, and commends the request.
+The Prior and the friars rise. => All rise. The guest lays both hands on the open book of the Rule, [[pers=com|kneeling]][[pers=subl|standing]]. The Prior begins, and the community answers by turns:
+An Emperor, a King, a => Without psalm or book. The Prior promises some prayers, and says:
+After the Glória Patri these => Then:
+The Prior may then, as => He may add words of thanks, and commend the Order to the guest’s prayers.
+When the person is not => !
+For several, or for women => !
+One who holds the Prior’s => !
+Letters about this are => Only for a great cause. After a greeting:
+When a greater favour => Before the date:
+For a greater favour => Add:
+@blessings
+If no Hour of the Office => Then:
+This is for a cross set => !
+The priest touches the vessel => He touches the vessel with [[rel=relic|the relic]][[rel=image|the image]] of St Vincent, and makes the four crosses with it:
+The parish priest, or a => In surplice and white stole. A server carries water from the blessing of the font. On coming in:
+At the beginning or in => Early in the meal: all go out at once, without *Tu autem*, saying the Creed until they reach the dying friar. Afterwards the meal goes on where it stopped.
+Near the end of the meal => Near the end: *Tu autem*, the verse and *Agimus tibi grátias*, without the psalm. Then all go out, saying the Creed.
+The mother kneels at the => She kneels at the door of the church with a lighted candle. The priest, in surplice and white stole, sprinkles her:
+The children gather in the => The children come to the church with their parents. The priest first says a few simple words.
+The psalm is begun from => From the second verse of the psalm:
+When Mass is over the => In the stole, without chasuble or maniple, he holds two lighted candles, joined as a cross, under the chin of each one:
+They also pray on the way => For benefactors they add *Ad te levávi* and *De profúndis*, with their prayers.
+On entering any church => In any church on the way, kneeling, after the *Our Father* and *Hail Mary*:
+The friars who are leaving => Those who leave lie prostrate. The Prelate or another priest says the psalm with the others by turns:
+All say Kyrie eléison => All: *Kyrie eléison* and a silent *Our Father.* Then the priest:
+The friars who have arrived => Those who come lie prostrate. The Prelate or another priest says the psalm with the others by turns:
+A blessed image of Saint => Put a blessed image of St Vincent up in sight of the field. Say an *Our Father*, *Hail Mary* and *Glory be* every day, and give the first fruits to the poor.
+This blessing cannot be => !
+This blessing is given by => !
+The pall is blessed => !
+The preacher goes to his => !
+When the Master comes => The bell calls the friars to the church, and they receive him in order in the lower choir.
+For a Provincial all is as => The bell calls the friars to the church, and they receive him in order in the lower choir.
+For a Prior taken from => The bell calls the friars to the church, and they receive him in order in the lower choir.
+The Master and the friars => He and those with him lie prostrate in the choir. The highest priest of the house says the psalm with the community by turns:
+When the Master leaves => The bell calls the friars to the lower choir. He and those who go with him lie prostrate. The highest priest of the house says the psalm by turns with the community:
+The Master gives the friars => He gives the kiss of peace. The bell calls all to the Chapter, where he speaks to them.
+He goes with the friars => In the cemetery, with the friars by turns, then a silent *Our Father*:
+The one who is over the => He is led to the sick, and then to his room.
+The people are told => !
+When the people have come => The letters of the indulgence are read out, and a short sermon follows. Then the priest, in surplice and stole, kneels before the altar:
+By the grant of Leo XIII => !
+Secular priests need => !
+The Creed is said => All say the Creed, *Kyrie eléison* and the *Our Father*:
+If the storm has not => The storm goes on. Say the Litany:
+The prayer of the Saint in => !
+Other devout prayers can => !

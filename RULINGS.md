@@ -218,3 +218,8 @@
 - Two texts, never mixed. 1924: Breviary pp. 140*-146* ("pro recitatione privata"). 1909: vol. 1 pp. 159*-174*, the daily Office of Our Lady.
 - When it is due in choir in 1909: General rubrics § XXXVII (said before each Hour of the day, at Compline after it). The page of the 1909 Office says so on those days; it is never added to the Hours by itself.
 - Which two 1909 feasts give way in 2027 (20 July and 3 Aug., or 22 and 27 Sept.) is still Joseph's to say; it changes the days on which this Office is due.
+
+## 25 Dec 2026, 06:58-07:02 (Joseph)
+- "please verify that options aren't in the prayer, and are only actually in the settings box, etc.": in every rite, blessing and prayer a choice (a case, an "or", a bracket, a folded alternative) is made in the settings; the text shows only what is said and done in the case chosen. A new rite goes through tools/check/rites_options.js.
+- "Make sure everything has chant, if it does not I need you to first look at my drive, second I need you to scour the internet for everything and see if its there."
+- "UI, UI, UI, please make the UI beautiful and functional ... it just looks like we've pasted in stuff from a book": directions are short and plain (tools/rites/dirs.txt), the book's paragraphs are one tap away; design from what the one who uses the page needs next.

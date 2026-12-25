@@ -95,7 +95,11 @@ if __name__ == '__main__':
     assert not chant_rec.NEED, 'run python3 tools/rites/chant_rec.py first: ' + str(chant_rec.NEED[:3])
     for r in RITES:
         n = chant.tie(r); print(r['id'], 'lines with chant:', n) if n else None
-        out(r['id'] + '.json', r)
+    import plain                                                  # the choices into the settings, and the short directions (tools/rites/plain.py)
+    done = [json.loads(json.dumps(r)) for r in RITES]; long, dead = plain.apply(done)
+    print('directions still long:', {k: len(v) for k, v in long.items()} or 'none', '| lines of dirs.txt that fit nothing:', dead or 'none')
+    if '--long' in sys.argv: [print(k, *x) for k, v in long.items() for x in v]
+    for r in done: out(r['id'] + '.json', r)
     out('psalms.json', psalms()); chant.files()
     import emergency; emergency.main()                             # the twenty questions on emergency.html, from the same text
     print({f: os.path.getsize(os.path.join(W, 'data/rites', f)) for f in sorted(os.listdir(os.path.join(W, 'data/rites')))})

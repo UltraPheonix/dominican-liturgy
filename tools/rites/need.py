@@ -42,10 +42,10 @@ EXEQ = ' At the later exequies, a black cope'
 CLERGY = 'the priest and the deacon: alb, stole and maniple; the subdeacon: alb and maniple; the candle-bearers: surplices; '
 RITE = {
  # (Processionarium 1913, pp. 166-171; 1930, pp. 161-167)
- 'anointing': dict(wear='Surplice and violet stole; the two candle-bearers: surplices', who=P,
+ 'anointing': dict(note='If death comes before the end: stop at once, and begin the Commendation of the soul (Subveníte).', wear='Surplice and violet stole; the two candle-bearers: surplices', who=P,
                    have='The holy Oil, six balls of cotton wool or linen in a vessel, holy water, a cross without its staff, two candles, a lantern; for washing the fingers: salt, bread, water and a towel'),
  'anointing@num=more': dict(have='The holy Oil, six balls of cotton wool or linen for each, in a vessel, holy water, a cross without its staff, two candles, a lantern; for washing the fingers: salt, bread, water and a towel'),
- 'anointing@comm=yes': dict(note='For Holy Communion: another priest to bring it, two candle-bearers, a small bell, a vessel for washing the fingers, and a purificator.'),
+ 'anointing@comm=yes': dict(note='If death comes before the end: stop at once, and begin the Commendation of the soul (Subveníte). For Holy Communion: another priest to bring it, two candle-bearers, a small bell, a vessel for washing the fingers, and a purificator.'),
  'anointing@death=yes': dict(who=P + '. For the blessing at the hour of death he needs the faculty from the Apostolic See'),
  # (the stole: Cæremoniale 1869, n. 543; the holy water: only in the book of 1930, and only in the whole rite)
  'dying': dict(wear='A stole', who='A priest who has the faculty for it from the Apostolic See'),
