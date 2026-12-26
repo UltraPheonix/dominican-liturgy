@@ -24,7 +24,7 @@ def est(paras):
         p += (lines(a, 42) + lines(b, 48)) * 28 + 18
         dk += max(lines(a, 50), lines(b, 57)) * 26 + 14
     return int(round(p, -1)), int(round(dk, -1))
-toc, body = [], []
+toc, body, HAVE = [], [], {}     # HAVE: which prayers each published English is of (named once, at the foot; 26 Dec 2026)
 for pid, la, en, rub, items in PARTS:
     sub = []
     body.append('<h2 class="pr-ph" id="%s">%s<span class="pr-h-en">%s</span></h2>' % (pid, E(la), E(en)))
@@ -38,9 +38,10 @@ for pid, la, en, rub, items in PARTS:
         if pub:
             assert len(pub[1]) == len(paras), hla
             paras = [(a, b) for (a, _), b in zip(paras, pub[1])]
-            src = '<p class="pr-srcline">English: %s.</p>' % E(SOURCES[pub[0]])
+            src = ''; HAVE.setdefault(SOURCES[pub[0]], []).append((iid, hen))
         else:
-            src = ('<p class="pr-srcline%s">English: %s</p>' % (('', 'Douay-Rheims.') if re.match(r'Psalmus|Aña Trium', hla) else (' ai', 'AI translation (Claude), not yet checked by a human translator.')))
+            dr = re.match(r'Psalmus|Aña Trium', hla); src = '' if dr else '<p class="pr-srcline ai">AI translation</p>'
+            if dr: HAVE.setdefault('The Douay-Rheims Bible', []).append((iid, hen))
         verse = any('\n' in a for a, b in paras)
         for a, b in paras:
             s.append('<div class="pr-pair%s"><p class="pr-la" lang="la">%s</p><p class="pr-en" lang="en">%s</p></div>' % (' pr-verse' if verse else '', txt(a), txt(b)))
@@ -88,7 +89,7 @@ page = '''<!DOCTYPE html>
     <details class="lib-toc pr-about hide-print"><summary>About these prayers and their English</summary><div>
     <p class="pr-src">The prayers of the priest from the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), pp. 57&ndash;64:
       at the washing of the hands and the vesting, and before and after Mass, with English translations; and the preparation and the thanksgiving of the Order&rsquo;s Breviaries of 1909 (vol. 1, pp. 226*&ndash;232*) and 1924 (pp. 189*&ndash;196*).</p>
-    <p class="ai-note">Where a published English translation exists it is given, with its source; a few words, which a version made for the laity leaves out, are ours. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal and of the Breviary; where the two differ, follow the Latin.
+    <!--have--><p class="ai-note">Where a published English translation exists it is given; a few words, which a version made for the laity leaves out, are ours. The rest is marked <b>AI translation</b> (made with Claude) and is not yet checked by a human translator. The Latin is the text of the Missal and of the Breviary; where the two differ, follow the Latin.
       The rubrics of the vesting are in the <a href="rubrics.html#praeparatio">Rubrics</a>.</p>
     </div></details>
     %s
@@ -111,5 +112,8 @@ if os.path.exists(F):
     def body_(t): a = t.index('<h2 class="pr-ph"'); e = t.find('    <!-- the end of the prayers -->', a); return a, e if e > 0 else t.index('</main>', a)
     for f in (body_, toc_, cut): (a, b), (c, d) = f(old), f(page); old = old[:a] + page[c:d] + old[b:]
     page = old.replace('The Latin is the text of the Missal; where', 'The Latin is the text of the Missal and of the Breviary; where')
+have = '<p class="pr-src">The published English:</p><ul class="pr-have">%s</ul>' % ''.join('<li>%s: %s.</li>' % (E(k), ', '.join('<a href="#%s">%s</a>' % (i, E(n)) for i, n in v)) for k, v in HAVE.items())
+page = re.sub(r'<!--have-->[\s\S]*?(?=<p class="ai-note")', '', page) if '<!--have-->' in page else re.sub(r'<p class="pr-src">The published English:[\s\S]*?</ul>\s*(?=<p class="ai-note")', '', page)
+page = page.replace('<p class="ai-note">', have + '\n    <p class="ai-note">', 1)
 page = re.sub(r'(<(script|style)[\s\S]*?</\2>)|\[([^\[\]<>]{1,140})\](?![^<]*>)', lambda m: m[1] or m[3], page)   # no square brackets on the page (25 Dec 2026)
 open(F, 'w', encoding='utf8').write(page)

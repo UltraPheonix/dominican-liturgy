@@ -680,8 +680,8 @@
     function buttons(o) {
       var g = el('div', {class: 'pc-g'}), h = HN[o.hn][0], am = o.n.getHours() < 12, big = window.innerWidth > 767 ? '' : '-s';
       var p = pc(1, 'office.html#' + h + '&d=' + iso(o.t), SKY + h + big + '.webp', '50% ' + SP[h] + '%', 'Pray ' + HN[o.hn][1], LA[o.hn] + ' · ' + HN[o.hn][2]); g.appendChild(p); moonOn(p, h, o.t);
-      if (o.mass) g.appendChild(pc(2, o.mass.href, PD + 'w/cma105928.webp', '50% 63%', o.mass.name, o.mass.la, true));
-      var q = pc(2, 'rites.html#' + (am ? 'mane' : 'vespere'), SKY + (am ? 'Laudes' : 'Completorium') + big + '.webp', '50% 62%', am ? 'Morning prayers' : 'Evening prayers', am ? 'On waking, the Angelus' : 'Examination, Te lucis'); g.appendChild(q); if (!am) moonOn(q, 'Completorium', o.t);
+      if (o.mass) g.appendChild(pc(2, o.mass.href, PD + 'w/cma105928.webp', big ? '50% 63%' : '50% 52%', o.mass.name, big && o.x && o.mass.la === (o.x.la || o.x.en) ? '' : o.mass.la, true));
+      var q = pc(2, 'rites.html#' + (am ? 'mane' : 'vespere'), PD + 'w/' + (am ? 'cma122338' : 'nga460') + '.webp', am ? (big ? '50% 42%' : '50% 28%') : '60% 24%', am ? 'Morning prayers' : 'Evening prayers', big ? (am ? 'The Angelus' : 'Examination') : (am ? 'On waking, the Angelus' : 'Examination, Te lucis')); g.appendChild(q);   // (their own pictures, those of the Rites: the Annunciation, our Lord at prayer by night; the skies are the Office's. 26 Dec, 05:14)
       if (o.x && !o.x.lack) g.appendChild(pc(3, window.innerWidth > 767 ? 'booklet.html#&d=' + iso(o.t) + '&view=sheet' : 'index.html?p#' + (o.x.key || 'day') + '&d=' + iso(o.t) + '&ordo=low', PD + 'w/met466631.webp', '50% 72%', 'Propers'));
       g.appendChild(pc(3, 'ordo.html#' + iso(o.t), PD + 'w/aic80906.webp', '50% 34%', 'Daily Ordo'));
       g.appendChild(pc(3, 'booklet.html#' + (o.x && o.x.key || '') + '&d=' + iso(o.t), PD + 'thumb/aic45507.webp', '50% 22%', 'Booklets'));
@@ -1085,7 +1085,7 @@
       var tools = d.querySelector('body.shell .top-tools'), f = d.querySelector('.th-rail');
       if (tools && !f) {
         f = el('figure', {class: 'th-rail hide-print'}, [el('span', {class: 'th-railpic', 'aria-hidden': 'true'}),
-          el('figcaption', {}, [el('span', {class: 'th-k', text: 'Today’s picture'}), el('b'), el('span', {class: 'th-by'})])]);
+          el('figcaption', {}, [el('b'), el('span', {class: 'th-by'})])]);   // (the picture says itself what it is)
         tools.insertBefore(f, tools.firstChild);
       }
       if (f) { f.querySelector('b').textContent = w[0]; f.querySelector('.th-by').textContent = w[1]; f.title = r[2]; }

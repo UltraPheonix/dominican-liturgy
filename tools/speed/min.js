@@ -19,7 +19,7 @@ const out = {}, target = ['es2018', 'safari13'];
 const names = s => s.replace(/(["'`])js\/([\w-]+\.js)\1/g, (m, q, f) => JS.includes(f) ? q + 'min/' + f + q : m);
 for (const f of JS) out['min/' + f] = E.transformSync(names(rd('js/' + f)), {loader: 'js', minify: true, target, legalComments: 'none', charset: 'utf8'}).code;
 // the pictures and fonts a style sheet names stand beside the source, one folder up from min/
-for (const f of CSS) out['min/' + f] = E.transformSync(rd(f).replace(/url\(\s*(["']?)(?!data:|https?:|#|\/)/g, 'url($1../'), {loader: 'css', minify: true, target: ['safari13', 'chrome80'], legalComments: 'none', charset: 'utf8'}).code;
+for (const f of CSS) out['min/' + f] = E.transformSync(rd(f).replace(/url\(\s*(["']?)(?!["']|data:|https?:|#|\/)/g, 'url($1../'), {loader: 'css', minify: true, target: ['safari13', 'chrome80'], legalComments: 'none', charset: 'utf8'}).code;
 let old = 0;
 const put = (f, t) => { if (has(f) && rd(f) === t) return; old++; if (check) console.log('out of date: ' + f); else { fs.mkdirSync(path.dirname(path.join(R, f)), {recursive: true}); fs.writeFileSync(path.join(R, f), t); } };
 for (const f in out) put(f, out[f]);

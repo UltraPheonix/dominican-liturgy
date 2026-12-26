@@ -4,6 +4,11 @@
  "week": "The week of 21 December 2026",
  "items": [
   {
+   "t": "Easier to read",
+   "d": "Larger letters and shorter lines on a computer, larger places to touch on a phone, and fewer sizes of letters everywhere. On Today the morning and the evening prayers have a picture of their own.",
+   "u": "today.html"
+  },
+  {
    "t": "Clearer rites and blessings",
    "d": "In the middle of a rite there is now only what is done or said at that moment, in a few red words. What to bring stands at the top; the rules, the pages of the books and the notes are in one closed list at the foot, Rules and sources.",
    "u": "rites.html#blessings"

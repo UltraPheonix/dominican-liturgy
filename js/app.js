@@ -1944,7 +1944,7 @@
       m = Object.assign({}, m, {prophecies: 0});
       parts = Object.assign({}, parts, {'in': (D.masses.C76s.parts || {})['in'] || [], tr: (parts.tr || []).slice(-1)});
     }
-    var HT = window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key];
+    hwNoPages(); var HT = window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key];
     var HW0 = state.hwr !== '1939' && window.HOLYWEEK && HOLYWEEK[state.key], skip = (HW0 && HW0.skipChants) || [];   // 1959 data: only in the 1959 form
     var HW = state.hwr !== '1939' && window.HOLYWEEK && HOLYWEEK[state.key];
     var rs = seasonalReadings(state.key, state.date) || (HW && HW.readings) || m33Readings(state.key, m.readings) || [], pre = rs.filter(function (r) { return r.type !== 'Gospel'; }), gos = rs.filter(function (r) { return r.type === 'Gospel'; });
@@ -3242,6 +3242,13 @@
     out.push(')');
     return out;
   }
+  // the Missal points to its own pages ("Secunda et tertia Oratio, pag. 63", "the absolution (p. 54)"): on the page the thing itself stands there, so the number is left out (26 Dec 2026)
+  function hwNoPages() {
+    if (!window.HW_TEXT || HW_TEXT.pg) return;
+    var f = function (t) { return t.replace(/ \((?:pag|p)\. (?:54|165|185)\)/g, '').replace(/,\* pag\. 185/g, ',*').replace(' (Triduum O.P. 1927, pp. 276-281)', '').replace('The rest is done as on p. 188 and the following pages.', 'The rest is done as below.').replace(/, (?:pag|p)\. (?:54|63|65|139|185)(?=[:.,\s]|$)/g, ''); };
+    (function w(o) { for (var k in o) { if (typeof o[k] === 'string') { if (/\bp(?:p|ag)?\. \d/.test(o[k])) o[k] = f(o[k]); } else if (o[k] && typeof o[k] === 'object') w(o[k]); } })(HW_TEXT);
+    Object.defineProperty(HW_TEXT, 'pg', {value: 1});
+  }
   function hwClean(t) { return t.replace(/\s*\((?:Cantus Gregoriani|Triduum ante|as in the|tone of the|the same melody as|ibid|The prayer for the Jews)[^)]*\)\.?/g, function (m) { hwCite(m.replace(/^\s*\(|\)\.?$/g, '')); return /^\s*\((?:Cantus|Triduum)[^)]*\.\)$/.test(m) ? '' : ''; }).replace(/\s+([:;,.])/g, '$1'); }
   function rubLine(l) {
     var tag = l.fr ? 'Friars' : (l['if'] || '').split(',').filter(function (c) { return COND_LABEL[c]; }).map(function (c) { return COND_LABEL[c]; })[0];
@@ -3863,7 +3870,7 @@
   }
   // a chant's label: its name in red; the tone and the book after it, small and grey (not on a phone)
   function hwLabel(n) {
-    var m = /^(.*?)((?: · in the [^(]*?| in tono [^(]*?)?(?:\s*\((?:Processionarium|Proc\.|Missale|Graduale)[^)]*\))?)$/.exec(n);
+    var m = /^(.*?)((?: · in the [^(]*?| in tono [^(]*?)?(?:\s*\((?:Processionarium|Proc\.|Missale|Graduale|Triduum)[^)]*\)(?:, adapted)?)?)$/.exec(n);
     return el('p', {class: 'hw-chant-n'}, [el('span', {text: m ? m[1] : n}), m && m[2] ? el('span', {class: 'hw-cn', text: ' ' + m[2].replace(/^\s*·?\s*/, '')}) : null]);
   }
   // draw a Holy Week chant again (js/hwnames.js, when the name typed beside it changes)
@@ -3881,7 +3888,7 @@
     // the Passion's Eli / Eloi in the book's two printed forms (Proc. p. 438; Joseph, Q12: offer both)
     if (b.alt) {
       var lab = ['Vel: the second printed form (Proc. p. 438)', 'The first printed form (Proc. p. 438)'];
-      var btn = el('button', {type: 'button', class: 'hw-vel hide-print', text: lab[0]});
+      var btn = el('button', {type: 'button', class: 'hw-vel hide-print', text: lab[0].replace(/ \(Proc\. p\. \d+\)$/, '')});
       btn.addEventListener('click', function () {
         var toVel = wrap.getAttribute('data-id') === c.id;
         wrap.setAttribute('data-id', toVel ? b.alt : c.id);

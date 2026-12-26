@@ -568,7 +568,7 @@
   }
   function hero(k, up, h1, la, kids) {   // the head of a page: the picture, the way back, the name and the book's own title
     d.body.classList.add('ph-pic'); d.body.classList.remove('ph-cv');   // (the site's bar lies over the picture)
-    return el('header', {class: 'rt-hero'}, [pic(k, 1), up ? el('a', {class: 'rt-up hide-print', href: up[0], html: '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + esc(up[1]) + '</span>'}) : null, el('h1', {text: h1}), la ? el('p', {class: 'rt-hla', lang: /[A-Z]/.test(la) ? 'la' : 'en', text: la}) : null].concat(kids || []));
+    return el('header', {class: 'rt-hero'}, [pic(k, 1), up ? el('a', {class: 'rt-up hide-print', href: up[0], html: '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + esc(up[1].replace(' and the dying', '')) + '</span>'}) : null, el('h1', {text: h1}), la ? el('p', {class: 'rt-hla', lang: /[A-Z]/.test(la) ? 'la' : 'en', text: la}) : null].concat(kids || []));
   }
   function cover(k, h1, kids, inp) {   // the first page of the rites and of the blessings: under a painting, the search on it; while one looks for something it makes room for what is found
     var h = hero(k, null, h1, '', [el('div', {class: 'rt-act rt-actb hide-print'}, kids)]), f = function () { h.classList.toggle('rt-look', !!inp.value.trim()); };
@@ -583,7 +583,7 @@
   function home() {   // the first page: a search, what cannot wait, the last ones opened, and a picture for each kind of rite
     box.innerHTML = ''; unprint(); H.classList.remove('rt-reading', 'rt-ing'); d.body.classList.remove('ph-pic'); var G = groups(), R = [];
     G.forEach(function (g) { g[1].forEach(function (x) { R.push(x.concat([g[0]])); }); });
-    var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'Find a rite', 'aria-label': 'Find a rite', autocomplete: 'off', spellcheck: 'false'}); inp.value = findR;
+    var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'Find a rite', 'aria-label': 'Find a rite', autocomplete: 'off', spellcheck: 'false'}); inp.value = findR;   // (the glass: a background in rites.html)
     var red = R.filter(function (x) { return x[0] === 'emergency.html'; })[0], last = seenR.map(function (id) { return R.filter(function (x) { return x[0] === '#' + id; })[0]; }).filter(Boolean).slice(0, 4);
     var w = el('div', {class: 'rt-tiles'}), res = el('ul', {class: 'rt-items rt-res', hidden: ''}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No rite by that name.'});
     if (red) w.appendChild(el('section', {class: 'rt-gc rt-gred'}, [el('a', {class: 'rt-tile rt-tred', href: red[0]}, [el('b', {text: red[1]}), el('small', {text: red[2]})])]));
@@ -638,7 +638,7 @@
   function list(t, r, y, keep) {   // the blessings: a search, the last ones opened, and a picture for each kind
     if (bg && GNAME[bg]) { groupPage([GNAME[bg], kind(bg), bg, BLP[bg]], ['#blessings', 'Blessings']); return; }
     box.innerHTML = ''; unprint(); H.classList.remove('rt-reading', 'rt-ing'); d.body.classList.remove('ph-pic'); var P9 = r.editions['1909'].parts;
-    var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'What do you want to bless?', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
+    var inp = el('input', {type: 'search', class: 'rt-find', placeholder: 'Find a blessing', 'aria-label': 'Find a blessing', autocomplete: 'off', spellcheck: 'false'}); inp.value = find;
     box.appendChild(cover('met437061', t.en, [inp, printBtn(1)], inp));
     box.appendChild(useNote());
     var last = seen.map(function (id) { return P9.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean).slice(0, 4), rec = last.length ? el('div', {class: 'rt-seen'}, [el('h2', {text: 'Last opened'}), el('p', {}, last.map(function (p) { return el('a', {href: '#blessings-' + p.id, text: bname(p)}); }))]) : null;
