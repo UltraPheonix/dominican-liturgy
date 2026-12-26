@@ -2211,11 +2211,11 @@
   }
   // a strip of links to the parts of the Mass, kept in view while scrolling; the part on screen is marked
   var JUMP = {hw: 1, in: 1, ky: 1, gl: 1, oratio: 1, reading: 1, gr: 1, al: 1, tr: 1, se: 1, cr: 1, of: 1, pf: 1, sa: 1, ag: 1, co: 1, it: 1, as: 1};
-  var jumpObs = null;
+  var jumpRO = null;
   var jumpSc = null;   // (Tenebræ: the parts are heads, not boxes: the last one passed is the one being read)
   function buildJump(main, list) {   // (list: [element, name] given by the caller: Tenebræ)
     var nav = $('#jump'); if (!nav) return;
-    nav.innerHTML = ''; if (jumpObs) jumpObs.disconnect(); if (jumpSc) { window.removeEventListener('scroll', jumpSc); jumpSc = null; }
+    nav.innerHTML = ''; if (jumpSc) { window.removeEventListener('scroll', jumpSc); jumpSc = null; }
     var secs = [], hwLast = null, lec = '';
     var add = function (sec, t) {
       secs.push(sec);
@@ -2256,7 +2256,6 @@
     nav.__edges = edges; edges();
     var th = barH();
     document.documentElement.style.setProperty('--toph', th + 'px');
-    if (!('IntersectionObserver' in window)) return;
     var mark = function (a) {
       if (!a || a.classList.contains('on')) return;
       Array.prototype.forEach.call(nav.querySelectorAll('a.on'), function (x) { x.classList.remove('on'); });
@@ -2264,18 +2263,11 @@
       var r = a.getBoundingClientRect(), nr = nav.getBoundingClientRect();
       if (r.left < nr.left || r.right > nr.right) nav.scrollTo({left: a.offsetLeft - 16, behavior: 'smooth'});
     };
-    if (list) {
-      var due = 0; jumpSc = function () { if (due) return; due = requestAnimationFrame(function () { due = 0; var at = secs[0]; secs.forEach(function (s) { if (s.getBoundingClientRect().top < th + 170) at = s; }); if (at) mark(nav.querySelector('a[data-for="' + at.id + '"]')); }); };
-      window.addEventListener('scroll', jumpSc, {passive: true}); jumpSc(); return;
-    }
-    jumpObs = new IntersectionObserver(function (ents) {
-      // (the highest part in the band, when several come into it at once: 16 Dec 2026)
-      ents.filter(function (e) { return e.isIntersecting; }).sort(function (a, b) { return b.boundingClientRect.top - a.boundingClientRect.top; }).forEach(function (e) {
-        var a = nav.querySelector('a[data-for="' + (e.target.getAttribute('data-jump') || e.target.id) + '"]');
-        mark(a);
-      });
-    }, {rootMargin: '-' + (th + 60) + 'px 0px -65% 0px'});
-    secs.forEach(function (s2) { jumpObs.observe(s2); });
+    // the last part whose head has passed is the one being read: by its place, so that a fold that opens or closes above or below does not mislead it (26 Dec 2026)
+    var due = 0; jumpSc = function () { if (due) return; due = requestAnimationFrame(function () { due = 0; var at = secs[0]; secs.forEach(function (s) { if (s.getBoundingClientRect().top < th + 170) at = s; });
+      if (at) mark(nav.querySelector('a[data-for="' + (at.getAttribute('data-jump') || at.id) + '"]')); }); };
+    window.addEventListener('scroll', jumpSc, {passive: true}); if (list) { jumpSc(); return; }
+    if (jumpRO) jumpRO.disconnect(); if (window.ResizeObserver) { jumpRO = new ResizeObserver(function () { if (window.scrollY >= 40) jumpSc(); }); jumpRO.observe($('#mass')); }   // (the notes are drawn as one reads: the page grows without a scroll)
     // at the top of the page, before any part reaches the band, the first part is the one being read (16 Dec 2026)
     if (window.scrollY < 40 && !nav.querySelector('a.on') && nav.querySelector('a')) nav.querySelector('a').classList.add('on');
   }
@@ -4005,7 +3997,7 @@
         var ref = function (s) { var m = (s || '').match(/\{([^}]*)\}\s*$/); return m ? m[1] : ''; };
         into.appendChild(el('div', {class: 'r-cols o-line hw-t hw-pp hw-pp-title'}, [
           el('p', {class: 'la', lang: 'la'}, hwInline(b.la, false)),
-          el('p', {class: 'hw-pp-ref', text: [ref(b.la), ref(b.en)].filter(Boolean).join(' · ')})]));
+          el('p', {class: 'hw-pp-ref', text: ref(b.en) || ref(b.la)})]));
         return;
       }
       if (b.t === 'I' && /^Si /.test(b.la)) { R = true; cls = 'hw-r'; }   // (a case: a rubric)

@@ -256,3 +256,9 @@
 - 00:59 "Work on making the UI perfect for a bit, do some internet research on good website design, and go from therrb".
 - 05:14 "Also the icon for morning and evening prayer needs to change to not be the same as the office ones": the skies belong to the Hours of the Office only; the morning and evening prayers have a painting.
 - How 00:59 is carried out: lines of 50 to 80 letters (Baymard Institute; Butterick), few sizes in clear steps (Nielsen Norman Group), contrast 4.5 to 1 and a visible focus (WCAG 2.2), 44 px to touch and nothing that is only decoration (Apple). A new page is measured with tools/check/design_audit.js.
+
+## 26 Dec 2026 (Joseph): Holy Week and the Passions
+- 07:54 "Can you do some more QC on Holy Week"; 08:02 "Do a major QC on the English and Latin passions, and both holy weeks and their chants, but especially the passions".
+- What was checked for the Latin Passions: every word and accent under the notes against the Missal of 1939, every stop, every change of voice against the red letters of the Missal (on the page), every ending of every phrase against tools/passion/TONES.md. One accent was wrong ("Dixitque", Matt. 26, 50).
+- The printed English of the Passions carries the voices (C, cross, S) as the Latin does. St Matthew stands in the English of the St Dominic Missal of 1959, St Mark, St Luke and St John in the Douay-Rheims.
+- The sung English (tools/passion/en_import.py): the clefs in the middle of a line are read (they were lost, and the cries of the crowd stood on wrong notes); St John has no title ("sine ullo prorsus titulo", Missal 1939, p. 168). Slips in Joseph's own Matthew are listed in SLIPS there; his file is untouched.

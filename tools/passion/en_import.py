@@ -10,7 +10,7 @@ SRC = {'mt': ('tools/passion/en_src/matthew_joseph.gabc.txt', 'Joseph Campione, 
        # Joseph's Luke (en_src/luke_joseph.gabc.txt) is notated only at the start; Smith's complete Luke until it is finished (Joseph, 3 Dec)
        'lc': ('tools/passion/en_src/luke_smith.gabc', 'Fr Innocent Smith, O.P., GradualeOP, after the Dominican Passion tones'),
        'jo': ('tools/passion/en_src/john_smith.gabc', 'Fr Innocent Smith, O.P., GradualeOP (2019), after the Dominican Passion tones')}
-LABEL = {'N': 'n.', 'S': 's.', 'C': 'c.', 'J': None, 'Cr': 's.'}   # Cr (Smith: the crowd) = s., as the Latin       # J (Jesus) and the cross: ✠, as in the Latin
+LABEL = {'N': 'c.', 'S': 's.', 'C': 'c.', 'J': None, 'Cr': 's.'}   # Cr (Smith: the crowd) = s., as the Latin       # J (Jesus) and the cross: ✠, as in the Latin
 MAX = 3000
 
 def norm(body):
@@ -24,6 +24,13 @@ def norm(body):
     b = re.sub(r'(\S*?)<alt>([^<]*)</alt>', lambda m: '\n@@RUB ' + m.group(2).strip() + '\n' + m.group(1), b)   # before its word
     b = re.sub(r'</?(?:b|c|i|v)>', '', b)                     # emphasis and colour tags of the Word export
     b = b.replace('``', '“').replace("''", '”').replace('{', '').replace('}', '')
+    # Smith's line breaks that carry a bar and the next clef: "(z0::c2)" = double bar, then the crowd's clef; "(z0:c4)" = the clef of the Lamentation
+    # ending. Without this the cries "Crucify him" and the ending stood in the clef c3, on wrong pitches (found 26 Dec 2026)
+    b = re.sub(r'%%.*', '', b); b = re.sub(r'\(z0::([cf]\d)\)', r'(::) (\1)', b); b = re.sub(r'\(z0:([cf]\d)\)', r'(\1)', b); b = re.sub(r'\((?://|Z-?|z)\)', '', b)
+    b = b.replace('this((f)', 'this(f)')                      # (Mt 26:8: the doubled bracket had swallowed the word)
+    b = b.replace('fvEWDCe', 'fvEDCe')                        # (a letter too many in the Word export, Mt 26:39 "pass")
+    b = re.sub(r'(?<=[ (“])`(?=[A-Z])', '‘', b)
+    b = re.sub(r'(?<=[a-z.,!?;:])"', '”', b)                    # (straight closing marks)
     b = re.sub(r'\(([,;])\d\)', r'(\1)', b)                   # Dominican numbered bars -> the plain bar exsurge draws
     b = re.sub(r'\((::?)[zZ]\)', r'(\1)', b)
     b = re.sub(r'\([zZ]\)', '', b)
@@ -55,19 +62,35 @@ def chunks(text):
     if cur.strip(): parts.append(cur.strip())
     return parts
 
+# Slips of the pen in Joseph's Matthew, each put to the form the same ending has everywhere else in it (the source file stays as he gave it; told to him 26 Dec 2026)
+SLIPS = [
+  ('“E(i)ven(i) though(i)', '(c2) “E(i)ven(i) though(i)'), ('“It(i) is(i) not(i) law(i)ful', '(c2) “It(i) is(i) not(i) law(i)ful'),   # the crowd's clef was missing: the words stood a sixth too low
+  ('af(h)ter(gxg)noon.(fe)', 'af(gxg)ter(f)noon.(ed)'), ('rock.(gxhvGFE)', 'rock.(gxgvFED)'), ('tomb.(gxhvGFE)', 'tomb.(gxgvFED)'), ('head.(gxgFDE)', 'head.(gxgvFED)'),
+  ('to(e) them:(ed)', 'to(e) them:(ef)'), ('a(i) ri(k)ot(h)', 'a(i) ri(j)ot(h)'), ('ness(g)es?(ih)', 'ness(g)es?(ji)'), ('a(f)gainst(g) you?”(ih)', 'a(f)gainst(g) you?”(ji)'),
+  ('per(e)efumed(e)', 'per(e)fumed(e)')]
 data, written = {}, 0
 for k, (path, credit) in SRC.items():
     raw = open(path, encoding='utf-8').read()
     body = raw.split('%%', 1)[1]
+    if k == 'mt':
+        for a, b in SLIPS:
+            assert body.count(a) == 1, (body.count(a), a); body = body.replace(a, b)
+    if k == 'jo':       # Good Friday: "sine ullo prorsus titulo" (Missale O.P. 1939, p. 168)
+        body, z = re.subn(r'<i>N:</i>\s*\{?The\}?\(h\) Pas\(h\)sion.*?John\.\([^)]*\)\s*\(::?z?\)\s*', '<i>N:</i> ', body, count=1, flags=re.S); assert z == 1
     if k in ('jo', 'lc'): body = re.split(r'The\(f\) Gos\s*pel\(f\)', body)[0]
-    blocks, clef, n = [], '(c3)', 0
+    blocks, clef, n, held = [], '(c3)', 0, ''
     for kind, t in split_lines(norm(body)):
         if kind == 'R': blocks.append({'t': 'R', 'en': t}); continue
         for c in chunks(t):
+            if re.fullmatch(r'\s*\(([cf]b?[1-4])\)\s*', c): clef = c.strip(); continue      # a clef alone: of what follows
+            if not re.search(r'\([a-m]', c): held = c.strip() + ' '; continue                          # a letter of the voice alone, before a rubric: it goes to the words after it
+            c = held + c; held = ''
             m = list(re.finditer(r'\((c[1-4]|cb[1-4]|f[1-4])\)', c))
             if not c.lstrip().startswith('(c') and not c.lstrip().startswith('(f'): c = clef + ' ' + c
             m = list(re.finditer(r'\((c[1-4]|cb[1-4]|f[1-4])\)', c))
             if m: clef = '(' + m[-1].group(1) + ')'
+            c = re.sub(r'\s*\([cf]b?[1-4]\)\s*$', '', c)                                            # the clef of the next piece is written there
+            if k == 'lc' and n == 1 and '<sc>' not in c: c = c.replace(') ', ') <sc>c.</sc> ', 1)           # Luke's first words after the title: the Chronista's, as in the other two
             gid = 'op-passio-en-%s-%02d' % (k, n); n += 1
             hdr = 'name:The Passion according to %s, %02d (English, beta);\ncommentary:%s;\ninitial-style:0;\n%%%%\n' % (
                 {'mt': 'Matthew', 'lc': 'Luke', 'jo': 'John'}[k], n - 1, credit)

@@ -4165,3 +4165,9 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
   html body:not(.en-only):not(.en-first) .part.hw .r-cols.hw-r > .en-text { font-size: var(--fs-rub) !important; line-height: 1.36 !important; }
   html:not(.rbl-en):not(.lang-first) body.rb .rb-pair > .rb-la { font-size: var(--fs-la); line-height: var(--lh-la); font-weight: var(--fw-la); }
 }
+@media screen {   /* a fold's title: the Latin, the English beside it or under it when they are long; the arrow always at the right */
+  .part.hw details.hw-fold > summary { flex-wrap: wrap !important; column-gap: 12px !important; row-gap: 0 !important; padding-right: 34px !important; position: relative; }
+  .part.hw details.hw-fold > summary .la { width: auto; max-width: 100%; margin: 0; } .part.hw details.hw-fold > summary .en-text { width: auto; max-width: 100%; margin: 0; }
+  .part.hw details.hw-fold > summary::after { position: absolute; right: 8px; top: 50%; margin: -7px 0 0 !important; } .part.hw details.hw-fold[open] > summary::after { margin: -2px 0 0 !important; }
+  .part.hw .hw-pp { display: block !important; max-width: none !important; } .part.hw .hw-pp > .en-text { width: auto !important; max-width: var(--col-en); }
+}

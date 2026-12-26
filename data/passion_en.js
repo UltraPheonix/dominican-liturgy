@@ -518,12 +518,12 @@ window.PASSION_EN = {
 "id": "op-passio-en-lc-103"
 },
 {
-"t": "G",
-"id": "op-passio-en-lc-104"
-},
-{
 "t": "R",
 "en": "Here all kneel and pause for a short time."
+},
+{
+"t": "G",
+"id": "op-passio-en-lc-104"
 },
 {
 "t": "G",
@@ -536,22 +536,6 @@ window.PASSION_EN = {
 {
 "t": "G",
 "id": "op-passio-en-lc-107"
-},
-{
-"t": "G",
-"id": "op-passio-en-lc-108"
-},
-{
-"t": "G",
-"id": "op-passio-en-lc-109"
-},
-{
-"t": "G",
-"id": "op-passio-en-lc-110"
-},
-{
-"t": "G",
-"id": "op-passio-en-lc-111"
 }
 ]
 },
@@ -987,36 +971,16 @@ window.PASSION_EN = {
 "id": "op-passio-en-jo-106"
 },
 {
+"t": "R",
+"en": "Here all kneel and pause for a short time."
+},
+{
 "t": "G",
 "id": "op-passio-en-jo-107"
 },
 {
 "t": "G",
 "id": "op-passio-en-jo-108"
-},
-{
-"t": "R",
-"en": "Here all kneel and pause for a short time."
-},
-{
-"t": "G",
-"id": "op-passio-en-jo-109"
-},
-{
-"t": "G",
-"id": "op-passio-en-jo-110"
-},
-{
-"t": "G",
-"id": "op-passio-en-jo-111"
-},
-{
-"t": "G",
-"id": "op-passio-en-jo-112"
-},
-{
-"t": "G",
-"id": "op-passio-en-jo-113"
 }
 ]
 }

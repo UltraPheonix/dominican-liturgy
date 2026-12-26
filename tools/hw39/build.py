@@ -100,6 +100,7 @@ def parse(path, lang_i=True):
                     if j: target().append({'t': 'R', 'la': 'Hic pausatur aliquantulum, et genuflectitur.',
                                            'en': 'Here a short pause is made, and all genuflect.'})
                     if not pa.strip(): continue
+                    if j and not pe.startswith('{'): pe = '{C} ' + pe      # after the pause the Chronista goes on
                     cid = (gid + '-b') if (j and gid) else gid
                     if has(cid):
                         g = {'t': 'G', 'id': cid, 'pp': 1}
