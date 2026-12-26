@@ -4154,3 +4154,14 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
 @media screen and (min-width: 1000px) {   /* the Mass in the list of the day: its whole name, on two lines if need be */
   html.th-day body.shell.pg-today .ph-ti.mass .ph-tnm { white-space: normal; line-height: 1.2; padding: 5px 18px 5px 0; }
 }
+@media screen {   /* no single word left alone on the last line; the number of a verse in figures one can read */
+  #office :is(.o-la, .o-en, .o-l), .part :is(.la, .en-text, .m-tr, .hint, .o-rub), .rt #rites :is(.rt-pair p, .rt-rb p), .pr-pair p, body.em p, .prose p { text-wrap: pretty; }
+  html body.rb :is(.rb-pair > *, .rb-pair p, .rb-p), html body.caer :is(.rb-pair > *, .rb-pair p) { text-align: left !important; hyphens: manual; -webkit-hyphens: manual; }   /* (two narrow columns: no gaps between the words) */
+  .r.vn { font-variant-numeric: lining-nums; }
+  /* the same three sizes everywhere, over the older sizes of each page (measured 26 Dec: the Office's English was 17, the Rites' 20, their directions 17) */
+  html body:not(.en-only):not(.en-first) #office .o-lp > .o-en { font-size: var(--fs-en) !important; line-height: var(--lh-en) !important; }
+  html.rtl-both body.rt #rites .rt-l:not(.rt-f) .rt-pair > .rt-en { font-size: var(--fs-en); line-height: var(--lh-en); }
+  html:not(.rt-rules):not(.rtl-en) body.rt #rites .rt-rb > p { font: italic 500 var(--fs-rub)/1.36 var(--serif); }
+  html body:not(.en-only):not(.en-first) .part.hw .r-cols.hw-r > .en-text { font-size: var(--fs-rub) !important; line-height: 1.36 !important; }
+  html:not(.rbl-en):not(.lang-first) body.rb .rb-pair > .rb-la { font-size: var(--fs-la); line-height: var(--lh-la); font-weight: var(--fw-la); }
+}
