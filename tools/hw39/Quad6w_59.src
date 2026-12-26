@@ -1,0 +1,5 @@
+# The restored Holy Week: as in the Missal of 1939, but no second and third prayers and the shorter Passion.
+FROM: Quad6w
+DROP: Secunda et tertia
+DROP: ^INC: lent_
+SUB: P: lucas => P: lucas59

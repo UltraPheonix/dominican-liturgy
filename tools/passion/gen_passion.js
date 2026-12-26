@@ -26,8 +26,8 @@
 const fs = require('fs'), path = require('path');
 const T = require('./tones.js');
 const ROOT = path.resolve(__dirname, '..', '..');
-const CODE = {passio: 'mt', marcus: 'mc', lucas: 'lc', joannes: 'jo'};
-const TITLE = {passio: 'Matthæum', marcus: 'Marcum', lucas: 'Lucam', joannes: 'Joánnem'};
+const CODE = {passio: 'mt', marcus: 'mc', lucas: 'lc', joannes: 'jo', passio59: 'mt59', marcus59: 'mc59', lucas59: 'lc59'};   // ...59: the shorter Passions of the restored Holy Week (tools/hw39/mk59.py)
+const TITLE = {passio: 'Matthæum', marcus: 'Marcum', lucas: 'Lucam', joannes: 'Joánnem', passio59: 'Matthæum', marcus59: 'Marcum', lucas59: 'Lucam'};
 const SPLIT = 16, RESPLIT = 32, MINPART = 6;
 
 const name = process.argv[2], write = process.argv.includes('--write'), showSpans = process.argv.includes('--spans');
@@ -221,12 +221,12 @@ out.forEach((list, k) => {
   if (!list.length) return;
   const id = vids[k];
   const adapted = list.some(m => m.r.adapted);
-  const g = T.score(list, {name: 'Passio secundum ' + TITLE[name] + ', ' + id.replace(/^op-passio-[a-z]+-/, ''), 'initial-style': '0',
+  const g = T.score(list, {name: 'Passio secundum ' + TITLE[name] + ', ' + id.replace(/^op-passio-[a-z]+(59)?-/, ''), 'initial-style': '0',
     commentary: adapted ? 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440; the ending in the Lamentation tone of p. 440 ADAPTED to these words (tools/passion/gen_passion.js)'
       : 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440 (tools/passion/gen_passion.js)'});
   if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '.gabc'), g);
   if (list.some(m => m.alt)) {
-    const gv = T.score(list.map(m => m.alt ? Object.assign({}, m, {r: m.alt}) : m), {name: 'Passio secundum ' + TITLE[name] + ', ' + id.replace(/^op-passio-[a-z]+-/, '') + ' (Vel)', 'initial-style': '0',
+    const gv = T.score(list.map(m => m.alt ? Object.assign({}, m, {r: m.alt}) : m), {name: 'Passio secundum ' + TITLE[name] + ', ' + id.replace(/^op-passio-[a-z]+(59)?-/, '') + ' (Vel)', 'initial-style': '0',
       commentary: 'the same paragraph with the second printed form ("Vel", Processionarium O.P. 1913, p. 438) of Eli / Deus meus (Joseph, Q12)'});
     if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '-vel.gabc'), gv);
     console.log('  Vel form: ' + id + '-vel');

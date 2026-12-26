@@ -3958,7 +3958,10 @@
           // the Passion sung in English (BETA): tools/passion/en_import.py, data/passion_en.js
           var P = PASSION_EN[pen], ib = el('div', {class: 'hw-fold-body hw-pass-en'});
           ib.appendChild(enNote('The Passion sung in English, beta, for practice: the rite sings it in Latin. Setting: ' + P.src + '.'));
-          P.blocks.forEach(function (x) {
+          // the restored Holy Week reads a shorter Passion: from Gethsemani (Matt. 26, 36 to 27, 60; Luke 22, 39)
+          var PB = P.blocks, cut59 = state.hwr === '1959' && {mt: ['mt-07', 'mt-20'], lc: ['lc-25', '']}[pen];
+          if (cut59) { var at59 = function (z) { return PB.map(function (x) { return (x.id || '').slice(-5); }).indexOf(z); }; PB = PB.slice(at59(cut59[0]), cut59[1] ? at59(cut59[1]) + 1 : undefined); }
+          PB.forEach(function (x) {
             if (x.t === 'G') { var ch = hwChant({t: 'G', id: x.id}); if (ch) { ch.classList.add('hw-pp-chant'); ib.appendChild(ch); } }
             else ib.appendChild(el('p', {class: 'hw-en-rub'}, [el('span', {class: 'r-rub', text: x.en})]));
           });

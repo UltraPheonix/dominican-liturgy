@@ -25,6 +25,20 @@ def readsrc(path):
     for raw in open(path, encoding='utf8').read().split('\n'):
         if raw.startswith('INC: '):
             out += readsrc(os.path.join(HERE, raw[5:].strip() + '.src'))
+        elif raw.startswith('FROM: '):            # the restored Holy Week, where it is that of 1939: "FROM: <day>", then "DROP: <regex>" (a line and its English) and "SUB: a => b"
+            out += open(os.path.join(HERE, raw[6:].strip() + '.src'), encoding='utf8').read().split('\n')
+        elif raw.startswith('DROP: '):
+            q, n, i = re.compile(raw[6:]), 0, 0
+            while i < len(out):
+                if q.search(out[i]):
+                    n += 1; del out[i]
+                    while i < len(out) and out[i].startswith(' = '): del out[i]
+                else: i += 1
+            if not n: raise SystemExit('nothing to drop: ' + raw)
+        elif raw.startswith('SUB: '):
+            a, b = raw[5:].split(' => '); k = [i for i, x in enumerate(out) if a in x]
+            if len(k) != 1: raise SystemExit('%d places: %s' % (len(k), raw))
+            out[k[0]] = out[k[0]].replace(a, b)
         else:
             out.append(raw)
     return out
@@ -70,7 +84,8 @@ def parse(path, lang_i=True):
             la = open(os.path.join(HERE, body + '_parts.txt'), encoding='utf8').read().strip().split('\n\n')
             en = open(os.path.join(HERE, body + '_en.txt'), encoding='utf8').read().strip().split('\n\n')
             assert len(la) == len(en), (body, len(la), len(en))
-            code = {'passio': 'mt', 'marcus': 'mc', 'lucas': 'lc', 'joannes': 'jo'}.get(body)
+            code = {'passio': 'mt', 'marcus': 'mc', 'lucas': 'lc', 'joannes': 'jo'}.get(body.replace('59', ''))
+            off = {'passio59': 6, 'marcus59': 6, 'lucas59': 7}.get(body, 0)      # (the shorter Passions of the restored Holy Week: mk59.py)
             has = lambda i: bool(i) and os.path.exists(os.path.join(SITE, 'gabc', i + '.gabc'))
             # Each Passion block carries "pp": the page shows the chant, the English under it, and the Missal's Latin
             # only on request (js/app.js hwBlocks). The title, sung (op-passio-<code>-00, Proc. pp. 435-436), goes
@@ -88,7 +103,8 @@ def parse(path, lang_i=True):
                 if k == 0 or a.startswith('ALTERA'): a = '^' + a
                 # the paragraph sung in the Dominican Passion tones (tools/passion/gen_passion.js), above its text;
                 # the rubric "Hic pausatur ..." in red between the two chants it divides (NN and NN-b)
-                gid = 'op-passio-%s-%02d' % (code, k + 1) if code else None
+                gid = 'op-passio-%s-%02d' % (code, k + 1 + off) if code else None
+                g59 = 'op-passio-%s59-%02d' % (code, k + 1) if off else None
                 pla = RUB.split(a)
                 if len(pla) == 2:
                     b = re.sub(r'\s*\{Here a short pause is made, and all genuflect\.\}', '', b)
@@ -97,11 +113,12 @@ def parse(path, lang_i=True):
                 else:
                     pla, pen = [a], [b]
                 for j, (pa, pe) in enumerate(zip(pla, pen)):
-                    if j: target().append({'t': 'R', 'la': 'Hic pausatur aliquantulum, et genuflectitur.',
+                    if j: target().append({'t': 'R', 'la': 'Hic genuflectitur et pausatur aliquantulum.' if off or '_59' in path else 'Hic pausatur aliquantulum, et genuflectitur.',
                                            'en': 'Here a short pause is made, and all genuflect.'})
                     if not pa.strip(): continue
                     if j and not pe.startswith('{'): pe = '{C} ' + pe      # after the pause the Chronista goes on
                     cid = (gid + '-b') if (j and gid) else gid
+                    if g59 and has(g59 + ('-b' if j else '')): cid = g59 + ('-b' if j else '')
                     if has(cid):
                         g = {'t': 'G', 'id': cid, 'pp': 1}
                         # the paragraph with the book's second printed form of Eli / Eloi ("Vel", Proc. p. 438; Q12)
@@ -133,7 +150,8 @@ def check(blocks, where=''):
                 raise SystemExit('unbalanced markup: ' + v[:80])
 
 PAGES = {'Quad6': '137–146', 'Quad6m': '146–148', 'Quad6t': '148–154', 'Quad6w': '154–160', 'Quad6h': '160–166', 'Quad6f': '166–179', 'Quad6s': '179–191'}
-PAGES59 = {}
+PAGES59 = {'Quad6m': '304–307', 'Quad6t': '307–317', 'Quad6w': '317–331'}
+PAGES65 = {'Quad6': '103–108', 'Quad6m': '110–111', 'Quad6t': '111–114', 'Quad6w': '114–118', 'Quad6h': '119–124', 'Quad6f': '125–138', 'Quad6s': '139–165'}
 LOG = []
 _m = open(os.path.join(SITE, 'data/masses.js'), encoding='utf8').read(); _m = json.loads(_m[_m.index('{'):_m.rindex('}') + 1])
 PARTS = {k: {p: [str(x['id'] if isinstance(x, dict) else x) for x in v] for p, v in (_m['masses'][k].get('parts') or {}).items()} for k in PAGES}
@@ -149,7 +167,7 @@ for rite, suf in (('1939', ''), ('1959', '_59')):
         for s in secs: mark(s['blocks'], os.path.join(SITE, 'gabc'), PARTS.get(day), LOG)   # (nothing twice on the page: sung.py)
         first = next((x for x in secs if not x.get('src')), secs[0])
         if rite == '1939': first['src'] = 'Missale Ordinis Prædicatorum (1939), pp. ' + PAGES[day]
-        else: secs[0]['src'] = 'St Dominic Missal (1959), pp. ' + PAGES59.get(day, '')
+        else: first['src'] = 'St Dominic Missal (1959), pp. ' + PAGES59[day] + '; Missale O.P. (1965), pp. ' + PAGES65[day]
         data[rite][day] = secs
 HOURS = re.compile(r'^Ad (Matutinum|Laudes|Horas|Completorium)')
 T = data['1939']['Quad6h']; k = [i for i, s in enumerate(T) if not HOURS.match(s['la'])]

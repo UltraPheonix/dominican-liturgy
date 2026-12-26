@@ -67,7 +67,7 @@ SLIPS = [
   ('“E(i)ven(i) though(i)', '(c2) “E(i)ven(i) though(i)'), ('“It(i) is(i) not(i) law(i)ful', '(c2) “It(i) is(i) not(i) law(i)ful'),   # the crowd's clef was missing: the words stood a sixth too low
   ('af(h)ter(gxg)noon.(fe)', 'af(gxg)ter(f)noon.(ed)'), ('rock.(gxhvGFE)', 'rock.(gxgvFED)'), ('tomb.(gxhvGFE)', 'tomb.(gxgvFED)'), ('head.(gxgFDE)', 'head.(gxgvFED)'),
   ('to(e) them:(ed)', 'to(e) them:(ef)'), ('a(i) ri(k)ot(h)', 'a(i) ri(j)ot(h)'), ('ness(g)es?(ih)', 'ness(g)es?(ji)'), ('a(f)gainst(g) you?”(ih)', 'a(f)gainst(g) you?”(ji)'),
-  ('per(e)efumed(e)', 'per(e)fumed(e)')]
+  ('boke(h) it', 'broke(h) it'), ('per(e)efumed(e)', 'per(e)fumed(e)')]
 data, written = {}, 0
 for k, (path, credit) in SRC.items():
     raw = open(path, encoding='utf-8').read()
