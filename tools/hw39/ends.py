@@ -3,11 +3,11 @@
 # and so "Qui vivis." among them takes its short form too (Breviary 1909, p. lxv, for the prayers said outside the Office).
 import re
 S = ': per ómnia sǽcula sæculórum.'; U = 'in unitáte %sSpíritus Sancti Deus' + S
-DOM = ' nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat '
+DOM = ' nostrum Jesum Christum Fílium tuum; qui tecum vivit et regnat '
 UE = 'in the unity of the %sHoly Spirit, God, forever and ever.'; DE = 'our Lord Jesus Christ, Your Son, who lives and reigns with You '; SE = 'the same Jesus Christ our Lord, Your Son, who lives and reigns with You '
 END = r'(?=\)?(?: ?\{℟\.\} Amen\.)?$)'
 R = [  # Latin, its full form, English, its full form
-    (r'Per Dóminum\.\.\. eiúsdem\.', 'Per Dóminum' + DOM + U % 'eiúsdem ', r'([Tt])hrough our Lord\.\.\. of the same\.', r'\1hrough ' + DE + UE % 'same '),
+    (r'Per Dóminum\.\.\. ejúsdem\.', 'Per Dóminum' + DOM + U % 'ejúsdem ', r'([Tt])hrough our Lord\.\.\. of the same\.', r'\1hrough ' + DE + UE % 'same '),
     (r'Per Dóminum\.\.\. in unitáte Spíritus\.', 'Per Dóminum' + DOM + U % '', r'([Tt])hrough our Lord\.\.\. in the unity of the Spirit\.', r'\1hrough ' + DE + UE % ''),
     (r'Per Dóminum(?: nostrum)?\.', 'Per Dóminum' + DOM + U % '', r'([Tt])hrough our Lord\.', r'\1hrough ' + DE + UE % ''),
     (r'Per eúmdem(?: Dóminum(?: nostrum)?)?\.', 'Per eúmdem Dóminum' + DOM.replace(';', ',') + U % '', r'([Tt])hrough the same(?: Lord)?\.', r'\1hrough ' + SE + UE % ''),

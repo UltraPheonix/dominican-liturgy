@@ -1,12 +1,14 @@
 """Holy Week as printed, transcribed: hw39/<day>.src -> site/data/holyweek_text.js
-Each block keeps the book's words; Latin j is written i (site style)."""
+Each block keeps the book's words and its spelling (j). The Hours of Maundy Thursday from the Triduum O.P. 1927 stand in a file of
+their own, data/holyweek_ten.js: the page shows Tenebræ from the Office itself (js/app.js drawTen); the printed books take these."""
+from sung import mark
 from ends import ends
 import json, re, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.environ.get('SITE', os.path.join(HERE, '..', '..'))
 
-def latin_i(s):
-    return s.replace('j', 'i').replace('J', 'I')
+def latin_i(s):          # (the Missal's j stays, as in the Office and under the notes: 26 Dec 2026)
+    return s
 
 def curly(s):
     s = re.sub(r'"([^"]*)"', '\u201c\\1\u201d', s)
@@ -131,6 +133,9 @@ def check(blocks, where=''):
 
 PAGES = {'Quad6': '137–146', 'Quad6m': '146–148', 'Quad6t': '148–154', 'Quad6w': '154–160', 'Quad6h': '160–166', 'Quad6f': '166–179', 'Quad6s': '179–191'}
 PAGES59 = {}
+LOG = []
+_m = open(os.path.join(SITE, 'data/masses.js'), encoding='utf8').read(); _m = json.loads(_m[_m.index('{'):_m.rindex('}') + 1])
+PARTS = {k: {p: [str(x['id'] if isinstance(x, dict) else x) for x in v] for p, v in (_m['masses'][k].get('parts') or {}).items()} for k in PAGES}
 data = {'1939': {}}
 data['1959'] = {}
 for rite, suf in (('1939', ''), ('1959', '_59')):
@@ -140,11 +145,23 @@ for rite, suf in (('1939', ''), ('1959', '_59')):
         secs = parse(p)
         for s in secs: check(s['blocks'])
         for s in secs: ends(s['blocks'])   # (the endings of the prayers in full: ends.py)
+        for s in secs: mark(s['blocks'], os.path.join(SITE, 'gabc'), PARTS.get(day), LOG)   # (nothing twice on the page: sung.py)
         first = next((x for x in secs if not x.get('src')), secs[0])
         if rite == '1939': first['src'] = 'Missale Ordinis Prædicatorum (1939), pp. ' + PAGES[day]
         else: secs[0]['src'] = 'St Dominic Missal (1959), pp. ' + PAGES59.get(day, '')
         data[rite][day] = secs
+HOURS = re.compile(r'^Ad (Matutinum|Laudes|Horas|Completorium)')
+T = data['1939']['Quad6h']; k = [i for i, s in enumerate(T) if not HOURS.match(s['la'])]
+pre, mid, post = T[:k[0]], T[k[0]:k[-1] + 1], T[k[-1] + 1:]
+assert all(not HOURS.match(s['la']) for s in mid) and pre and post
+data['1939']['Quad6h'] = mid
+js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(SITE, 'data/holyweek_text.js'), 'w', encoding='utf8').write(
-    '// Holy Week transcribed as printed: Missale O.P. (1939) and St Dominic Missal (1959) (Latin j written i), the endings of the prayers in full (tools/hw39/ends.py). Built by tools/hw39/build.py.\n'
-    'window.HW_TEXT = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    '// Holy Week transcribed as printed: Missale O.P. (1939), the endings of the prayers in full (tools/hw39/ends.py). Built by tools/hw39/build.py.\n'
+    'window.HW_TEXT = ' + js(data) + ';\n')
+open(os.path.join(SITE, 'data/holyweek_ten.js'), 'w', encoding='utf8').write(
+    '// Maundy Thursday: Matins, Lauds, the little Hours and Compline as the Ecclesiasticum Officium O.P. Triduo ante Pascha (1927) prints them,\n'
+    '// for the printed books (js/booklet.js, js/hwset.js); after data/holyweek_text.js. Built by tools/hw39/build.py.\n'
+    'HW_TEXT["1939"].Quad6h = ' + js(pre) + '.concat(HW_TEXT["1939"].Quad6h, ' + js(post) + ');\n')
 print({r: {d: sum(len(s['blocks']) for s in v) for d, v in data[r].items()} for r in data})
+for g, r in LOG: print('  score', g, 'spells otherwise', r)

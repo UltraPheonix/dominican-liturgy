@@ -23,3 +23,8 @@ Joseph, 25 Dec 2026: "implement the 1962 office as an option"; "Yes, let's get t
 6. Build twice, same md5; add the dates to done62.txt; publish62.py; every Hour opened in the browser with chant (/tmp/qc/r/t62.js: copy in tools/check/open62.js).
 
 Pages: prior: rubrics 9-28, calendar 34-41, Advent 61-83, Christmastide 84-128, to Pentecost 129-317, Ordinary 318-328, Psalter 329-443, saints 29 Nov-31 May 444-580, Commons 614-681, our Lady on Saturday 682-687. Altera: Trinity-Advent 30-192, saints 24 May-Nov 299-514. (Openings of the pdf; the printed page is about 2 x opening - 88 in the proper of the Time.)
+
+## The Triduum (triduum62.py)
+Matins and Lauds of Maundy Thursday, Good Friday and Holy Saturday, for the Holy Week page (form of 1959): data/office1962/tri/03-25..27.json, from pp. 351-371, 374-393, 395-410 of the pars prior.
+The words stand in triduum62_words.py, stops in triduum62_stops.json. Compared word by word with two machine readings of the pages. A misprint of the book: Ps. 87, 4 on Good Friday (p. 383) has
+"appropinquábit"; the Breviaries of 1909 and 1924 have "appropinquávit", which stands here.

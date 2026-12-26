@@ -271,6 +271,10 @@ def main():
         w = sorted({x[1] for x in PSW if x[0] == P})
         miss = [v for v in w if v not in have.get(P, set())]
         if miss: gaps[P] = miss
+    # Psalm 148 has two verses numbered 14, and the second fell out until 26 Dec 2026 (pdf 91, 94: "Hymnus ómnibus sanctis ejus")
+    for r in out.values():
+        if r['psalm'] == 148 and r['to'] == 14 and not r['verses'][-1].startswith('Hymnus'):
+            r['verses'].append('Hymnus ómnibus sanctis ejus: * fíliis Israël, pópulo appropinquánti sibi.'); r['en'].append('A hymn to all his saints: * to the children of Israel, a people approaching him.'); r['nums'].append(14)
     json.dump(out, open(os.path.join(HERE, 'psalms24.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     json.dump(X, open(os.path.join(HERE, 'xcheck_psalter.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     nprob = sum(1 for r in out.values() if r['problems'])

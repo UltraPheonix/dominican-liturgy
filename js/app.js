@@ -178,7 +178,7 @@
   function loadScript(src) {
     if (LOADED[src]) return Promise.resolve();
     if (!LOADING[src]) LOADING[src] = new Promise(function (ok) {
-      var s = document.createElement('script'); s.src = src;
+      var s = document.createElement('script'); s.src = src; if (/holyweek/.test(src)) s.async = false;   // (one after the other)
       s.onload = s.onerror = function () { LOADED[src] = 1; ok(); };
       document.head.appendChild(s);
     });
@@ -221,7 +221,7 @@
       ks.forEach(function (k) { if (k) { var f = 'data/r33/' + r33Shard(k) + '.js'; if (!LOADED[f] && out.indexOf(f) < 0) out.push(f); } });
     }
     if (key === '5aw' && !window.ASHES) out.push('data/ashes.js');
-    if (/^Quad6/.test(key || '') && (!window.HW_TEXT || !window.HOLYWEEK) && (BOOKP || HWP)) out.push('data/holyweek.js', 'data/holyweek_text.js');
+    if (/^Quad6/.test(key || '') && (!window.HW_TEXT || !window.HOLYWEEK) && (BOOKP || HWP)) { out.push('data/holyweek.js', 'data/holyweek_text.js'); if (BOOKP) out.push('data/holyweek_ten.js'); }
     return out.filter(function (f) { return !LOADED[f]; });
   }
   function ensureData(key, d) { var n = needFor(key, d); return n.length ? Promise.all(n.map(loadScript)) : Promise.resolve(); }
@@ -232,7 +232,7 @@
     bits.forEach(function (b) {
       var kv = b.split('=');
       if (PARTS.indexOf(kv[0]) >= 0) out.over[kv[0]] = kv[1] ? kv[1].split(',').map(function (x) { return /^\d+$/.test(x) ? Number(x) : x; }) : [];
-      else if (['d', 'season', 'ord', 'credo', 'asp', 'ordo', 'hw', 'conv', 'comm', 'prel', 'sac', 'serv', 'rub', 'o2', 'o3', 'vot', 'short', 'cal', 'prov', 'pr', 'dioc', 'conv', 'kyp', 'fr'].indexOf(kv[0]) >= 0) out.opts[kv[0]] = kv[1] || '';
+      else if (['d', 'season', 'ord', 'credo', 'asp', 'ordo', 'hw', 'conv', 'comm', 'prel', 'sac', 'serv', 'rub', 'o2', 'o3', 'vot', 'short', 'cal', 'prov', 'pr', 'dioc', 'conv', 'kyp', 'fr', 'v'].indexOf(kv[0]) >= 0) out.opts[kv[0]] = kv[1] || '';
     });
     return out;
   }
@@ -263,6 +263,7 @@
     if (state.vot && vpaOf(state.key)) bits.push('vot=' + state.vot);
     if (state.short === '1' && EMBSAT.test(state.key)) bits.push('short=1');
     if (HWP || state.hwr !== '1939') bits.push('hw=' + state.hwr);
+    if (HWP && state.view) bits.push('v=' + state.view);
     history.replaceState(null, '', '#' + bits.concat(calBits()).join('&'));
   }
   // the calendar and the place in the address (also showLacking): cal=1939 when not the default; the place, in both calendars
@@ -2173,14 +2174,58 @@
     }
     if (l && window.OPLang) { var lv = OPLang.get(); Array.prototype.forEach.call(l.children, function (b) { var on = b.getAttribute('data-v') === lv; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); }); }
   }
+  // Holy Week: on the three last days the Office of Tenebræ (Matins and Lauds) stands beside the rite of the day, one of the two at a
+  // time (Joseph, 25 Dec 2026: "put tenebrae on each day", "tenebrae only for the triduum"). It is drawn by the Office itself
+  // (js/office.js into): its texts, rubrics, chants and settings; the Breviary of 1924 beside the Missal of 1939, that of 1962 beside
+  // the rite of 1959. The Triduum's Office is the same every year: its days of 2027 are used.
+  var TRID = {Quad6h: ['2027-03-25', 'Missa in Cena Domini', 'Mass of the Lord’s Supper'], Quad6f: ['2027-03-26', 'Passio Domini', 'The Passion of the Lord'], Quad6s: ['2027-03-27', 'Vigilia Paschalis', 'The Easter Vigil']};
+  function drawSvc() {
+    var box = $('#hwSvc'), T = TRID[state.key]; if (!box) return;
+    box.hidden = !T; box.innerHTML = '';
+    if (!T) { state.view = ''; document.body.classList.remove('hw-ten'); return; }
+    document.body.classList.toggle('hw-ten', state.view === 'ten');
+    [['', T[1], T[2]], ['ten', 'Tenebræ', 'Matins and Lauds']].reverse().forEach(function (x) {
+      var on = (state.view || '') === x[0];
+      box.appendChild(el('button', {type: 'button', class: on ? 'on' : '', 'aria-pressed': on, onclick: function () {
+        if ((state.view || '') === x[0]) return;
+        state.view = x[0]; drawMass(); writeHash();
+        var y = box.getBoundingClientRect().top + window.scrollY - barH() - 14; if (window.scrollY > y) window.scrollTo(0, y);
+      }}, [el('b', {text: x[1]}), el('small', {text: x[2]})]));
+    });
+  }
+  function drawTen(main) {
+    var key = TRID[state.key][0], r59 = state.hwr === '1959', nav = $('#jump'), want = state.key + state.hwr;
+    if (nav) { nav.innerHTML = ''; nav.hidden = true; }
+    main.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
+    var lib = window.OfficeOP ? Promise.resolve() : ['data/kalendar39.js', 'js/mrank.js', 'js/orank.js', 'js/office.js'].reduce(function (p, u) { return p.then(function () { return /kalendar39|mrank/.test(u) && document.querySelector('script[src*="' + u.replace(/^.*\//, '') + '"]') ? 0 : loadScript(u); }); }, Promise.resolve());
+    lib.then(function () {
+      var box = el('div', {id: 'office', class: 'hw-office'});
+      return OfficeOP.into(box, key, ['Matutinum', 'Laudes'], {rite: r59 ? '1962' : '1954', day: r59 ? 'data/office1962/tri/' + key.slice(5) + '.json' : ''}).then(function () {
+        if (state.view !== 'ten' || want !== state.key + state.hwr) return;
+        main.innerHTML = ''; main.appendChild(box);
+        box.appendChild(el('p', {class: 'hw-more hide-print'}, ['Prime, Terce, Sext, None, Vespers and Compline of this day: ', el('a', {href: 'office.html#Prima&d=' + key, text: 'in the Office ›'})]));
+        box.appendChild(el('p', {class: 'source hide-print', text: r59 ? 'Breviarium juxta ritum Ordinis Prædicatorum (1962)' : 'Breviarium juxta ritum S. Ordinis Prædicatorum (1924); Ecclesiasticum Officium O.P. Triduo ante Pascha (1927)'}));
+        buildJump(main, Array.prototype.map.call(box.querySelectorAll('.o-in-h h2, .o-h'), function (h) { var la = (h.querySelector('.o-h-la') || h).textContent.trim(), s = {'In I Nocturno': 'Nocturn I', 'In II Nocturno': 'Nocturn II', 'In III Nocturno': 'Nocturn III', 'Ad Laudes': 'Lauds', 'Canticum: Benedictus': 'Benedictus', 'Oratio': 'Prayer'}[la]; return s ? [h, s] : null; }).filter(Boolean));
+      });
+    }).catch(function (e) { console.warn(e); main.innerHTML = ''; main.appendChild(el('p', {class: 'o-msg', text: 'Tenebræ could not be loaded. If you are offline, open it once while online to keep it.'})); });
+  }
   // a strip of links to the parts of the Mass, kept in view while scrolling; the part on screen is marked
   var JUMP = {hw: 1, in: 1, ky: 1, gl: 1, oratio: 1, reading: 1, gr: 1, al: 1, tr: 1, se: 1, cr: 1, of: 1, pf: 1, sa: 1, ag: 1, co: 1, it: 1, as: 1};
   var jumpObs = null;
-  function buildJump(main) {
+  function buildJump(main, list) {   // (list: [element, name] given by the caller: Tenebræ)
     var nav = $('#jump'); if (!nav) return;
     nav.innerHTML = ''; if (jumpObs) jumpObs.disconnect();
     var secs = [], hwLast = null;
-    Array.prototype.forEach.call(main.children, function (sec, n) {
+    var add = function (sec, t) {
+      secs.push(sec);
+      nav.appendChild(el('a', {href: '#' + sec.id, 'data-for': sec.id, text: t, onclick: function (e) {
+        e.preventDefault();
+        var top = sec.getBoundingClientRect().top + window.scrollY - (nav.getBoundingClientRect().height + barH()) - 6;
+        window.scrollTo({top: top, behavior: 'smooth'});
+      }}));
+    };
+    if (list) list.forEach(function (x, n) { x[0].id = x[0].id || 'pt-' + n; add(x[0], x[1]); });
+    else Array.prototype.forEach.call(main.children, function (sec, n) {
       var p = sec.getAttribute && sec.getAttribute('data-part');
       // Holy Week: a section continued after an Ordinary part (no head of its own) marks its own section's link,
       // not the Kyrie or Credo before it (Holy Week QC, 2 Dec 2026)
@@ -2197,12 +2242,7 @@
       if (canon) t = 'Canon';
       sec.id = sec.id || 'p-' + n;
       if (p === 'hw') hwLast = sec.id;
-      secs.push(sec);
-      nav.appendChild(el('a', {href: '#' + sec.id, 'data-for': sec.id, text: t, onclick: function (e) {
-        e.preventDefault();
-        var top = sec.getBoundingClientRect().top + window.scrollY - (nav.getBoundingClientRect().height + barH()) - 6;
-        window.scrollTo({top: top, behavior: 'smooth'});
-      }}));
+      add(sec, t);
     });
     nav.hidden = secs.length < 3;
     // the strip fades at an edge where there are more parts to scroll to, instead of cutting a name in half (style.css .jump.fl/.fr)
@@ -2295,6 +2335,7 @@
       return;
     }
     var m = D.masses[state.key], main = $('#mass'), mhead = $('#mhead') || main;
+    if (HWP) drawSvc();
     main.innerHTML = ''; if (mhead !== main) mhead.innerHTML = '';
     markBar(); ordIdUsed = false; seasonOrations(); syncKyp();
     var mbar = $('#massbar'), hwStub = !HWP && /^Quad6[mtwhfs]?$/.test(state.key);
@@ -2318,6 +2359,7 @@
       el('div', {class: 'ch-title', text: clean(m.title).replace(/^\d+ [A-Za-z.]+ — /, '')}),
       el('div', {class: 'ch-sub', text: WEEKDAYS[d0.getDay()] + ', ' + d0.getDate() + ' ' + MONTHS[d0.getMonth()] + ' ' + d0.getFullYear() + ' · Graduale juxta ritum Ordinis Praedicatorum'})
     ]), main.firstChild);
+    if (HWP && state.view === 'ten' && TRID[state.key]) { drawTen(main); return; }
     var R = rubricsOf(state.key, state.date);
     mhead.appendChild(el('p', {class: 'rubric-line', text: rubricLine(R)}));
     drawMassTabs(mhead);
@@ -3802,7 +3844,7 @@
   function hwChant(b) {
     var c = b.t === 'G' ? {id: b.id} : (state.parts[b.p] || [])[b.i];
     if (!c || !c.id) return null;
-    var wrap = el('div', {class: 'hw-chant', 'data-id': c.id, 'data-p': b.p || ''}, [b.n ? hwLabel(b.n) : null, el('div', {class: 'chant'})]);
+    var wrap = el('div', {class: 'hw-chant', 'data-id': c.id, 'data-p': b.p || ''}, [b.n && !b.q ? hwLabel(b.n) : null, el('div', {class: 'chant'})]);
     // the Passion's Eli / Eloi in the book's two printed forms (Proc. p. 438; Joseph, Q12: offer both)
     if (b.alt) {
       var lab = ['Vel: the second printed form (Proc. p. 438)', 'The first printed form (Proc. p. 438)'];
@@ -3863,6 +3905,7 @@
       into.appendChild(rubLine({r: f.r, cite: f.cite, fr: f.id}));
     });
   }
+  function hwHas(id) { return Object.keys(state.parts || {}).some(function (p) { return (state.parts[p] || []).some(function (c) { return String(c.id) === String(id); }); }); }
   function hwBlock1(b, into) {
     (function () {
       if (b.t === 'C' || b.t === 'G') { var ch = hwChant(b); if (ch) { if (b.pp) ch.classList.add('hw-pp-chant'); into.appendChild(ch); } return; }
@@ -3895,6 +3938,14 @@
         into.appendChild(el('details', {class: 'hw-fold'}, [el('summary', null, [el('span', {class: 'la', text: b.la}), el('span', {class: 'en-text', text: b.en})]), inner]));
         return;
       }
+      // a line whose words stand under the notes beside it (tools/hw39/sung.py): only its title is printed, and its English
+      if (b.t === 'R' && b.q) return;   // (the page of the Missal where the prayers under it stand)
+      if (b.t === 'T' && b.s && (!b.cid || hwHas(b.cid))) {
+        var tm = /^\{([^}]*[a-zæ]{2}[^}]*)\}/.exec(b.la), ln = el('div', {class: 'r-cols o-line hw-t hw-s'}, [
+          tm ? el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'r', text: tm[1]})]) : null,
+          el('p', {class: 'en-text', lang: 'en'}, hwInline(b.en || '', false))]);
+        into.appendChild(ln); return;
+      }
       var R = b.t === 'R', cls = {H: 'hw-h', I: 'hw-i', L: 'hw-l', R: 'hw-r', T: 'hw-t'}[b.t];
       if (b.t === 'L') {
         var lab = function (s) { var p = s.split(' | '); return [p[0], p[1] ? el('span', {class: 'hw-ref', text: ' ' + p[1]}) : null]; };
@@ -3917,7 +3968,8 @@
     var box = el('section', {class: 'part ordo hw' + (sec.cont ? ' hw-cont' : ''), 'data-part': 'hw'});
     if (!sec.cont) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: sec.la}), el('span', {class: 'incipit', text: sec.en})]));
     if (!sec.cont && sec.src) box.appendChild(el('p', {class: 'meta hw-src', text: sec.src}));
-    hwBlocks(sec.blocks, box);
+    // the title the book prints over a section says what its head, or the head of the page, says already
+    hwBlocks(sec.blocks[0] && sec.blocks[0].t === 'H' ? sec.blocks.slice(1) : sec.blocks, box);
     return box;
   }
   function findKyriale(name) { var r = null; D.kyriale.forEach(function (id) { if (D.chants[id].i === name) r = id; }); return r; }
@@ -4905,6 +4957,7 @@
         Array.prototype.forEach.call(document.querySelectorAll('#hwDays button'), function (b) { var on = b.getAttribute('data-k') === state.key; b.classList.toggle('on', on); b.setAttribute('aria-current', on ? 'page' : 'false'); });
         Array.prototype.forEach.call(document.querySelectorAll('#hwRite button'), function (b) { var on = b.getAttribute('data-r') === state.hwr; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
       };
+      state.view = hh.opts.v === 'ten' ? 'ten' : '';
       var openDay = function (k) { if (KEYS.indexOf(k) < 0) k = 'Quad6'; state.key = k; onDate(dayOf(k), true); showMass(k); mark(); window.scrollTo(0, 0); };
       $('#hwDays').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) openDay(b.getAttribute('data-k')); });
       $('#hwRite').addEventListener('click', function (e) {

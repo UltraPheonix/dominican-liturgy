@@ -1558,8 +1558,36 @@
           src: rite !== '1954' ? SRC[rite] : day.src === 'b24a' ? SRC.b24a : (day.src === 'b24' || (day.vsrc === 'b24' && hour === 'Vespera')) ? SRC.b24 : SRC['1954']};
       });
   }
+  // Hours of the Office drawn inside another page, as this page draws them (Holy Week: Tenebræ of the Triduum, js/app.js)
+  function into(box, key, hours, o) {
+    o = o || {};
+    var rite = /^(1909|1962)$/.test(o.rite) ? o.rite : '1954';
+    if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
+    var base = BASE;
+    return Promise.all([o.day ? getJSON(o.day) : getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(base + 'common.json'),
+      chantMap ? null : getJSON('data/chant/office.json').then(function (m) { chantMap = m; }), chantLibs()])
+      .then(function (r) {
+        if (r[1]) common = r[1];
+        var need = []; hours.forEach(function (h) { neededShards(r[0], h).forEach(function (s) { if (!shards[s] && need.indexOf(s) < 0) need.push(s); }); });
+        return Promise.all(need.map(function (s) { return getJSON(base + 'psalter/' + s + '.json').then(function (j) { shards[s] = j; }); })).then(function () { return r[0]; });
+      })
+      .then(function (day) {
+        state.date = parseIso(key); state.chant = true; state.priest = false; state.full = false; srcs = []; enSung = false;
+        state.lang = window.OPLang && OPLang.get() === 'en' ? 'en' : 'both';
+        return (state.lang === 'en' ? enLoad() : Promise.resolve()).then(function () {
+          box.innerHTML = hours.map(function (hour) {
+            state.hour = hour; toneCtx = makeToneCtx(day, hour);
+            var ps = {}, h = HOURS.filter(function (x) { return x[0] === hour; })[0];
+            return '<section class="o-in" data-hour="' + hour + '"><header class="o-in-h"><h2>' + esc(h[1]) + '</h2><p>' + esc(h[2]) + '</p></header>' + rowsOf(day, hour).map(function (row) { return drawRow(row, day, ps); }).join('') + '</section>';
+          }).join('');
+          drawChants(box); drawPsalms(box);
+          box.addEventListener('click', openCaer);
+          return day;
+        });
+      });
+  }
   function plainLine(l) { return fmt(l.replace(/ ⟨(\d+)\w*⟩/g, ' (Cær. O.P. n. $1)')).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
 
-  window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell, rubEn: rubEn, hour: hourData, HOURS: HOURS, plain: plainLine};
+  window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell, rubEn: rubEn, hour: hourData, into: into, HOURS: HOURS, plain: plainLine};
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

@@ -548,9 +548,6 @@
       var f = OPMassPicture(decodeURIComponent(location.hash.slice(1)).split('&')[0]) || OPMassPicture('Quad6');
       var u = 'url("' + PD + 'w/' + f + '.webp")';
       if (head.style.getPropertyValue('--art') !== u) { head.style.setProperty('--art', u); OPPictureIn(head, f, function (p) { head.style.setProperty('--art-pos', p); }); }
-      // the printed week stands in one line right under the cover (25 Dec 2026)
-      var promo = d.querySelector('.hws-promo');
-      if (promo && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
     }
     setTimeout(art, 0);
     new MutationObserver(art).observe(box, {subtree: true, childList: true, characterData: true});

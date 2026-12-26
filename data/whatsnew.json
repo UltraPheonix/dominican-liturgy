@@ -4,6 +4,16 @@
  "week": "The week of 21 December 2026",
  "items": [
   {
+   "t": "Clearer rites and blessings",
+   "d": "In the middle of a rite there is now only what is done or said at that moment, in a few red words. What to bring stands at the top; the rules, the pages of the books and the notes are in one closed list at the foot, Rules and sources.",
+   "u": "rites.html#blessings"
+  },
+  {
+   "t": "Tenebræ on the Holy Week page",
+   "d": "On Maundy Thursday, Good Friday and Holy Saturday, choose Tenebræ or the rite of the day: the nine lessons, the responsories and Lauds with their chant, in the form of 1939 or of 1959.",
+   "u": "holyweek.html#Quad6h&v=ten"
+  },
+  {
    "t": "Today, in pictures",
    "d": "Every button of the Today page is now a picture: the Hour to pray under its own sky, the Mass, the morning or evening prayers, the propers, the Ordo, the booklets, and the place where you left off.",
    "u": "today.html"

@@ -184,7 +184,7 @@
       prev.disabled = i <= 0; next.disabled = i >= btns.length - 1;
       btns.forEach(function (x) { x.setAttribute('aria-checked', x === b ? 'true' : 'false'); });
       var r = rite && rite.querySelector('button.on span'), r59 = r && /1959|1955|Restored|Reform/i.test(r.textContent);
-      chip.querySelector('.tm-l').textContent = [hwLabel ? hwLabel() : '', r59 ? r.textContent : ''].filter(Boolean).join(' · ') || (r ? r.textContent : 'Traditional');
+      chip.querySelector('.tm-l').textContent = [hwLabel ? hwLabel() : '', r59 ? '1959' : ''].filter(Boolean).join(' · ') || (r ? r.textContent : 'Traditional');
     }
     function open(o) { pop.hidden = !o; lab.setAttribute('aria-expanded', o ? 'true' : 'false'); }
     lab.addEventListener('click', function () { open(pop.hidden); });

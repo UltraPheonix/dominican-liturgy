@@ -98,6 +98,7 @@ if __name__ == '__main__':
     import plain                                                  # the choices into the settings, and the short directions (tools/rites/plain.py)
     done = [json.loads(json.dumps(r)) for r in RITES]; long, dead = plain.apply(done)
     print('directions still long:', {k: len(v) for k, v in long.items()} or 'none', '| lines of dirs.txt that fit nothing:', dead or 'none')
+    import cues; cues.run(done)                                    # only what is done or said at the moment stands in the middle (tools/rites/cues.py)
     if '--long' in sys.argv: [print(k, *x) for k, v in long.items() for x in v]
     for r in done:                                                # (the notes of a Little Office and of the prayers of the day go with their own files: officiola.py, daily.py)
         if r['id'].startswith('lo') or r['id'] in daily.T: r['chant'] = {k: chant.CH[k] for k in sorted({l['g'].split('.')[0] for e in r['editions'].values() for p in e['parts'] for l in p['lines'] if l.get('g')})}
