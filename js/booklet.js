@@ -374,7 +374,7 @@
         if (l.read && !TX['r:' + l.read]) jobs.push(Promise.all([A.readingText('la', l.read), A.readingText('en', l.read)]).then(function (v) { TX['r:' + l.read] = v; }, function () {}));
       });
       // Holy Week: the choir's chants inside the rites (blocks C), given to the priest as text
-      if (it.t === 'hwtext') (function walk(bl) { (bl || []).forEach(function (b) {
+      if (it.t === 'hwtext') (function walk(bl) { (bl || []).forEach(function (b) { if (b.t === 'P7') return;
         if (b.t === 'F') walk(b.blocks);
         var c = b.t === 'C' && (S.parts[b.p] || [])[b.i];
         if (c && c.id) jobs.push(A.chantLatin(c.id).then(function (t) { TX['c:' + c.id] = t; }, function () {}));

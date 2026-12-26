@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:1300,height:1000}});await c.addInitScript(()=>{for(const [a,v] of [['seenNew','2026-12-21'],['placeAsked','1'],['tourDone','1'],['welDone','1']])localStorage.setItem(a,v);sessionStorage.setItem('fbAsked','1')});
+const p=await c.newPage();await p.goto('http://127.0.0.1:8791/booklet.html?b=read&rdl=en#Quad6t&hw=1939',{waitUntil:'load'});await p.waitForTimeout(20000);
+const P=p.locator('.b-page');for(const i of [2,3,16])await P.nth(i).screenshot({path:'/tmp/qc/hw/bk'+i+'.png'});await b.close()})();

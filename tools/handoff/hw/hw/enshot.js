@@ -1,0 +1,9 @@
+// the sung English Passion on the page: node enshot.js W rite key out.png [text to go to] [H]
+const {chromium}=require('playwright');(async()=>{const [,,W,re,k,out,at,H]=process.argv;const b=await chromium.launch();const c=await b.newContext({viewport:{width:+W,height:+(H||1500)}});
+await c.addInitScript(r=>{for(const [a,v] of [['seenNew','2026-12-21'],['placeAsked','1'],['tourDone','1'],['welDone','1'],['rtTip','1'],['swipeTip','1'],['hwRite',r],['readEn','1']])localStorage.setItem(a,v);sessionStorage.setItem('fbAsked','1')},re);
+const p=await c.newPage();const er=[];p.on('pageerror',e=>er.push(String(e)));p.on('response',r=>{if(r.status()>=400)er.push(r.url())});await p.goto('http://127.0.0.1:8791/holyweek.html#'+k,{waitUntil:'load'});await p.waitForTimeout(3500);
+await p.evaluate(()=>{const d=[...document.querySelectorAll('#mass details.hw-fold')].find(x=>/ássio|Passion/.test(x.querySelector('summary').textContent));d.open=true;d.id='PP';d.scrollIntoView()});await p.waitForTimeout(1500);
+for(let i=0;i<220;i++){const e=await p.evaluate(()=>{const d=document.getElementById('PP'),r=d.getBoundingClientRect();scrollBy(0,900);return r.bottom<0});await p.waitForTimeout(90);if(e)break}
+const n=await p.evaluate(()=>{const d=document.getElementById('PP');return {scores:d.querySelectorAll('svg').length,h:Math.round(d.getBoundingClientRect().height),empty:[...d.querySelectorAll('.chant')].filter(x=>!x.querySelector('svg')).length,wide:document.documentElement.scrollWidth-innerWidth}});
+await p.evaluate(t=>{const d=document.getElementById('PP');const g=[...d.querySelectorAll('svg')];if(t==='END'){g[g.length-1].scrollIntoView({block:'end'});return}if(/^\d+$/.test(t||'')){g[+t].scrollIntoView();scrollBy(0,-70);return}d.scrollIntoView()},at||'');await p.waitForTimeout(1500);
+await p.screenshot({path:out});console.log(W,re,k,JSON.stringify(n),er.slice(0,3).join('|')||0);await b.close()})();

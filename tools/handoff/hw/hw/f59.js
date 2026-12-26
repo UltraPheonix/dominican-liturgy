@@ -1,0 +1,9 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();
+{const c=await b.newContext({viewport:{width:390,height:1400}});await c.addInitScript(()=>{for(const [a,v] of [['seenNew','2026-12-21'],['placeAsked','1'],['tourDone','1'],['welDone','1'],['rtTip','1'],['swipeTip','1'],['hwRite','1959'],['readEn','1']])localStorage.setItem(a,v);sessionStorage.setItem('fbAsked','1')});
+const p=await c.newPage();p.on('pageerror',e=>console.log('ERR',String(e)));await p.goto('http://127.0.0.1:8791/holyweek.html#Quad6f',{waitUntil:'load'});await p.waitForTimeout(6000);
+console.log(await p.evaluate(()=>{const m=document.querySelector('#mass');const t=m.innerText;const i=t.search(/Pássio|PASSIO|Passion/i);return [t.length,/sung in English/.test(t),[...m.querySelectorAll('.part-head h2, summary')].map(x=>x.textContent.slice(0,60))]}));await c.close()}
+for(const [kind,k] of [['read','Quad6t'],['read','Quad6'],['read','Quad6f']]){const c=await b.newContext({viewport:{width:1300,height:1000}});const er=[];await c.addInitScript(()=>{for(const [a,v] of [['seenNew','2026-12-21'],['placeAsked','1'],['tourDone','1'],['welDone','1']])localStorage.setItem(a,v);sessionStorage.setItem('fbAsked','1')});
+const p=await c.newPage();p.on('pageerror',e=>er.push(String(e).slice(0,150)));await p.goto('http://127.0.0.1:8791/booklet.html?b='+kind+'&rdl=en#'+k+'&hw=1939',{waitUntil:'load'});await p.waitForTimeout(25000);
+console.log(kind,k,await p.evaluate(()=>[document.body.innerText.replace(/\s+/g,' ').slice(0,130),document.querySelectorAll('.b-chant svg').length,[...document.querySelectorAll('.b-chant')].filter(x=>!x.querySelector('svg')).length,/In English, for practice/.test(document.body.innerText)]),er);
+if(k==='Quad6t'){const P=p.locator('.b-page, .page');console.log(await P.count());await P.nth(Math.min(2,await P.count()-1)).screenshot({path:'/tmp/qc/hw/bk.png'})}await c.close()}
+await b.close()})();

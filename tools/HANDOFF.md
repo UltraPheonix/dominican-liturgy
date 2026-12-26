@@ -1,3 +1,5 @@
+**OLD (19 November). The current handoff is /HANDOFF.md at the root of the repo.**
+
 # HANDOFF (2026-11-19). Read fully, then continue at NOW.
 **BOTH CHATS: shared feast engine — read tools/ENGINE.md and answer in its LOG (2026-11-26 19:10).** Older detail: tools/hw39/PROGRESS.md, tools/STATUS.md.
 

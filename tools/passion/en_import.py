@@ -27,6 +27,7 @@ def norm(body):
     b = re.sub(r'\[oll:(?:[^\[\]]|0\{0)*\]', '', b)               # (the lines Smith draws over a group of notes)
     b = re.sub(r'<b>\s*<c>\s*<v>\\grecross</v>\s*</c>\s*</b>', '✠', b)
     b = re.sub(r'<v>\\grecross</v>', '✠', b)
+    b = b.replace('<sc>AM</sc>', 'AM')
     b = re.sub(r'<b>\s*<c>\s*([A-Z])\s*:\s*</c>\s*</b>', lambda m: '<sc>%s</sc>' % LABEL.get(m.group(1), m.group(1).lower() + '.') if LABEL.get(m.group(1), 1) else '✠', b)
     b = re.sub(r'<i>\s*([A-Z][a-z]?)\s*:\s*</i>', lambda m: '<sc>%s</sc>' % LABEL.get(m.group(1), m.group(1).lower() + '.') if LABEL.get(m.group(1), 1) else '✠', b)
     # rubrics: [<i><c>Here he pauses…</c></i>] and <alt>Here all kneel…</alt> become their own lines
@@ -123,6 +124,38 @@ def body_of(k):
         b = one(b[:i], 'no(h) one(ixi) had(h) yet(g) been(f) bur(g)ied.(f) (:)', 'no(h) one(h) had(h) yet(ixhig) been(fe) bur(gghFED/fg)ied.(gf) (::)')
     return b
 
+LINE = {'c2': 0, 'c3': 2, 'c4': 4}      # c2 to c3: the same pitch stands two letters higher
+def shift(t, n):
+    """the notes of t written n letters higher or lower"""
+    def one_group(m):
+        g = m.group(1)
+        if re.fullmatch(r'[,;:]+\d?|[cf]b?[1-4]', g): return m.group(0)
+        out = re.sub(r'[a-mA-M]', lambda q: chr(ord(q.group(0)) + n), g)
+        assert all('a' <= c.lower() <= 'm' for c in re.sub(r'[^a-zA-Z]', '', re.sub(r'(?<=[a-z])[xyv]|v(?=[A-Z])', '', out))), (m.group(0), n, t[:200])
+        return '(' + out + ')'
+    return re.sub(r'\(([^)]*)\)', one_group, t)
+def clefs(t):
+    """one way of writing for all four (Joseph, 26 Dec 2026: "the clef doesn't change properly on some, please standardize them with clef changes"; "Matthew looks
+    good"): the narrator and Christ in c3, the others and the crowd in c2 (Processionarium 1913, pp. 435-440, and Joseph's Matthew). Fr Smith writes the
+    crowd in c3, above the staff. The words of Christ that the book prints in c2 because they rise higher (Eloi, "Vel"; Consummatum est; Pater, in manus: pp.
+    438-439) stand in c2 here too. The pitches are the same; the ending in the tone of the Lamentations keeps c4."""
+    clef, out, at, voice = None, [], None, 'c'
+    for b in re.split(r'(\([cf]b?[1-4]\))|((?:<sc>.\.</sc>|✠))', t):
+        if not b: continue
+        if re.fullmatch(r'\([cf]b?[1-4]\)', b): clef = b[1:-1]; continue
+        m = re.match(r'<sc>(.)\.</sc>|✠', b)
+        if m: voice = m.group(1) or 'x'; out.append([voice, b, clef, '']); continue
+        if not out: out.append([voice, '', clef, ''])
+        # a clef that changes within one voice (the ending, c4) begins a new stretch
+        if out[-1][3] and out[-1][2] != clef: out.append([voice, '', clef, b])
+        else: out[-1][2] = clef; out[-1][3] += b
+    res = ''
+    for v, lab, cl, body in out:
+        notes = ''.join(re.findall(r'\(([^)]*)\)', body))
+        want = cl if cl == 'c4' else 'c2' if v == 's' or (v == 'x' and re.search(r'[lm]', re.sub(r'[,;:\d]', '', notes) if cl == 'c3' else '')) or (v == 'x' and cl == 'c2') else 'c3'
+        if cl != want: body = shift(body, LINE[want] - LINE[cl])
+        res += ('(%s) ' % want if want != at else '') + lab + body; at = want
+    return res
 def pieces(k, body):
     """[('G', gabc with its clef) | ('R', words)]"""
     out, clef, held = [], '(c3)', ''
@@ -146,6 +179,7 @@ def pieces(k, body):
                     at = x
                 c += x
             assert re.search(r'[A-Za-z]\([a-m]', re.sub(r'<sc>.\.</sc>', '', c)), c                            # (never a staff without words)
+            if k != 'mt': c = clefs(c)
             out.append(('G', re.sub(r'\s+', ' ', c).strip()))
     return out
 

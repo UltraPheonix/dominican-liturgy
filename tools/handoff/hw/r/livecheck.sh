@@ -1,0 +1,3 @@
+# compare live files with a commit: livecheck.sh COMMIT file...
+c=$1; shift; cd /tmp/wt-push2
+for f in "$@"; do a=$(git show $c:$f | md5sum | cut -c1-12); for t in 1 2 3; do b=$(curl -s "https://dominicanrite.com/$f?x=$RANDOM" | md5sum | cut -c1-12); [ $a = $b ] && break; sleep 5; done; [ $a = $b ] && echo "same $f" || echo "DIFF $f"; done

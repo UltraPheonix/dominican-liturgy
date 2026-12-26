@@ -30,7 +30,7 @@ if [ -s "$DEPS" ] && [ -z "$FORCE_SWEEP" ]; then
 fi
 if [ $need = 1 ]; then
   ( python3 -m http.server 8769 >/dev/null 2>&1 & echo $! > /tmp/pushwt.pid ); sleep 1
-  r=$(PORT=8769 SWEEP_DEPS=$WT/$DEPS timeout 1500 flock /tmp/browser.lock python3 tools/check/mass_sweep.py 2>&1 | tail -1)   # under the browser lock (helpers share the machine)
+  r=$(PORT=8769 SWEEP_DEPS=$WT/$DEPS env $(command -v timeout >/dev/null && echo timeout 1500) $(command -v flock >/dev/null && echo flock /tmp/browser.lock) python3 tools/check/mass_sweep.py 2>&1 | tail -1)   # under the browser lock (helpers share the machine)
   kill $(cat /tmp/pushwt.pid) 2>/dev/null || true
   echo "sweep: $r"
   case "$r" in *"flagged 0"*) ;; *) echo "SWEEP FAILED - not pushed"; exit 1;; esac
@@ -38,12 +38,12 @@ else
   echo "sweep: skipped (no file the Mass page loads was changed)"
 fi
 # the shared texts of an Office stay small: whoever opens it loads them first (25 Dec 2026: it had been 18 MB; tools/office/pack.py)
-for c in data/office/common.json data/office1909/common.json; do [ "$(stat -c %s $c)" -lt 1000000 ] || { echo "$c is not packed (tools/office/pack.py) - not pushed"; exit 1; }; done
+for c in data/office/common.json data/office1909/common.json; do [ "$(wc -c < $c)" -lt 1000000 ] || { echo "$c is not packed (tools/office/pack.py) - not pushed"; exit 1; }; done
 git add -A -- "${ADD[@]}" tools/check/mass_sweep.py min; git add -u -- '*.html'
 [ -f "$DEPS" ] && git add -- "$DEPS"
 for i in 1 2 3 4 5; do
   v=$(git show origin/main:sw.js | grep -o "propria-v[0-9]*" | head -1 | tr -dc 0-9); n=$((v+1))
-  sed -i "s/propria-v[0-9]*/propria-v$n/" sw.js; git add sw.js
+  perl -pi -e "s/propria-v[0-9]+/propria-v$n/g" sw.js; git add sw.js   # (perl: the same on a Mac)
   if [ -f tools/status/status_data.py ]; then python3 tools/status/status_data.py 2>/dev/null && git add data/status.json || true; fi   # the roadmap's figures (status.html), worked out afresh at every push (Joseph, 16 Dec 2026: "Every push update the percentages")
   python3 tools/offline/build_list.py >/dev/null && git add data/offline.json data/pk   # what "Use it offline" keeps (js/offline.js)
   python3 tools/offline/hashes.py >/dev/null && git add data/hashes.json   # each file's fingerprint for this version: phones download only what changed (sw.js)

@@ -552,6 +552,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Rules still to be made general in the builder: our Lady on Saturday in Paschaltide; the Commons of Apostles, holy women and Paschaltide; the versicles of the Psalter by season (psalt62.json); 3 June, 27 July, 20 September are Memoria only; missing memories 12 and 31 May, 30 August.
 - [ ] The names of the memories in English (titles62/hand62.MEMO) for the whole year; canticle of Deuteronomy on Saturdays in Lent and Advent: how far 1962 prints it.
 - [ ] Then: booklets and the offline package with 1962; chant for the hymns and responsories that differ.
+- [ ] The English Passions of Mark, Luke and John with the endings of Matthew (HANDOFF.md § 2; tools/passion/en_point.py is ready to be read through and joined).
 - [ ] Holy Week, both forms (Joseph, 26 Dec 2026, 07:54 and 08:02): the Passions are done (v754). Next: 1939, the Latin printed under the notes a second time; Good Friday and Holy Saturday read against the Missal; then 1959, where Monday to Thursday and Palm Sunday show only the chants of the Mass: prayers, lessons and the shorter Passions from the St Dominic Missal of 1959.
 - [x] All four Passions sung in English, in both forms of Holy Week (v757, 26 Dec 2026). (Good Friday of the restored form gets St John when that day is written whole.)
 - [ ] The printed English of the Passions: St Mark, St Luke and St John in the version of 1959 as St Matthew, or all four in the Douay-Rheims (for Joseph).

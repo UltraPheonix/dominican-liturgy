@@ -1057,6 +1057,8 @@
     return isVigil(key) || isEmber(key) && !/^Pent0/.test(key) || key === 'Litaniis' || /^(5a[whfs]|Quad[1-4][mtwhfs]|Quad5[mtwhs]|Quad5fe|Quad6[mtw])$/.test(key);
   }
   function rubricsOf(key, d) {
+    // the restored Thursday of the Lord's Supper: "Credo non dicitur", "Loco Ite, missa est hodie dicitur Benedicámus Dómino" (Missale O.P. 1965, pp. 122-123)
+    if (key === 'Quad6h' && state.hwr === '1959') return {gloria: true, credo: false, dismiss: 'ben'};
     if (isRequiem(key)) return {gloria: false, credo: false, dismiss: 'req', requiem: true};
     if (cal60() && d) { var r60 = rubrics60(key, d); if (r60) return r60; }
     if (d && window.OPMissalRank && votivePA(key)) {
@@ -1670,9 +1672,11 @@
     // Sundays, the Vigil of Christmas and the Holy Innocents is the tone of Totis Duplicibus (Ite II); Saturdays of Our Lady
     // in Septuagesima, that of Ite V; semidoubles and simples in Septuagesima and votive Masses, that of Ite VI; ferias,
     // vigils, Ember days and feasts of three lessons, Benedicamus VIII (in profestis diebus)
+    // (the restored Thursday of the Lord's Supper: the Missal of 1965 says Benedicamus, p. 123, without its notes; the tone "in Dominicis a
+    // Septuagesima usque ad Cenam Domini" is taken)
     if (R.dismiss === 'ben') {
       var sec = (D.sections.filter(function (s) { return s.items.indexOf(state.key) >= 0; })[0] || {}).id, tempo = isTemporal(state.key);
-      var bn = num === 'VII' ? null : (tempo && d && d.getDay() === 0) || state.key === 'Dec24' || state.key === 'S1228' ? 'Ite II' :
+      var bn = num === 'VII' ? null : (tempo && d && d.getDay() === 0) || state.key === 'Dec24' || state.key === 'S1228' || state.key === 'Quad6h' ? 'Ite II' :
         state.key === 'C79s' ? 'Ite V' : (sec === 'votivae' || (!tempo && !isVigil(state.key))) ? 'Ite VI' : null;
       // the 1928 Kyriale prints the Benedicamus of II as its own piece (G28 p. 126*); V has none in the 1928 print, so the
       // Graduale O.P. 1950 p. 143* (GregoBase 7318: Ite V with its Benedicamus to the same melody); VI carries "vel Benedicamus"
@@ -2026,7 +2030,7 @@
         else if (x === 'pref') q.push({t: 'pref'});
         else if (x === 'canon') { od('canon'); od('pater'); ord('ag'); od('communion'); }
         else if (x === 'dismiss') { if (O === 'low' || pewsView()) od('dismiss'); else q.push({t: 'ord', k: 'it'}); }
-        else if (x === 'endNoGospel') od('endNoGospel');
+        else if (x === 'endNoGospel' || x === 'endHolyThursday') od(x);
         else if (x === 'canonNoAg') { od('canon'); od('pater'); od('communion'); }
         // Holy Saturday: the Canon and Pater (with Pax Domini), then the Missal's rubric "sed Agnus Dei non dicatur, nec pax
         // detur" (pp. 189-190), then (X: communion) the priest's communion
@@ -2648,7 +2652,7 @@
   // the proper Communicantes, Hanc igitur and Qui pridie of the 1939 form (Thursday p. 163, Saturday p. 189), from HW_TEXT's
   // "Infra Canonem": {canon: {incipit: [la, en, cut]}, hide: [the blocks they come from]}
   function hwCanon39() {
-    var HT = state.hwr === '1939' && window.HW_TEXT && HW_TEXT['1939'] && HW_TEXT['1939'][state.key];
+    var HT = window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key];
     if (!HT) return null;
     var canon = {}, hide = [], KEY = {COMMUNICANTES: 'Communicántes', HANC: 'Hanc ígitur', QUI: 'Qui prídie'};
     HT.forEach(function (sec) {
@@ -2812,7 +2816,7 @@
     ]
   };
   // a Mass with no last Gospel (Holy Week, HW.noLastGospel): the Placeat and the blessing as above
-  ORDO_CUES.endNoGospel = ORDO_CUES.end;
+  ORDO_CUES.endNoGospel = ORDO_CUES.endHolyThursday = ORDO_CUES.end;
   function cueLines(lines, cues) {
     var out = [];
     lines.forEach(function (l) {
@@ -2858,16 +2862,20 @@
   function drawOrdo(k, R, it) {
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
-    else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
+    else if (k === 'endNoGospel' || k === 'endHolyThursday') {
+      sec = O.end; var el0 = secLines(O.end), eg = el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || '') || /^Dóminus vobíscum/.test(l.la || ''); }); lines = el0.slice(0, eg);
+      // "dicit more solito Pláceat tibi, sancta Trínitas, sed omittit benedictionem" (Missale O.P. 1965, p. 123)
+      if (k === 'endHolyThursday') lines = lines.filter(function (l) { return !/^(Benedíctio Dei|Amen\.)/.test(l.la || '') && !/bless|bow their heads|Gospel corner|last Gospel/.test(l.r || ''); });
+    }
     else { sec = O[k]; if (!sec) return null; lines = it && it.basic ? sec.lines : it && it.full && sec.adv ? sec.adv : secLines(sec); }   // it.basic / it.full: the booklet's Rubrics setting   // it.full: the booklet's plain Canon, with its rubrics
     // the Full directions (sec.adv) are in use: noted here, before the changes below make a new list (commRep, a proper Canon)
-    var advOn = k === 'endNoGospel' ? fullRub() && !!O.end.adv : !!(sec && sec.adv && lines === sec.adv);
+    var advOn = k === 'endNoGospel' || k === 'endHolyThursday' ? fullRub() && !!O.end.adv : !!(sec && sec.adv && lines === sec.adv);
     if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
     // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars (commRep)
     if (k === 'communion' && window.ORDO) lines = commRep(lines);
     if (R.requiem && k === 'communion') lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || '') && !/^He kisses the lip of the chalice/.test(l.r || ''); });
     // Maundy Thursday "Dicatur Agnus Dei, sed pax non detur" (p. 163); Holy Saturday "nec pax detur" (p. 190)
-    if (k === 'communion' && state.hwr === '1939' && /^Quad6[hs]$/.test(state.key)) lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || '') && !/^He kisses the lip of the chalice|\bthe Pax\b/.test(l.r || ''); });
+    if (k === 'communion' && (state.hwr === '1939' ? /^Quad6[hs]$/ : /^Quad6h$/).test(state.key)) lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || '') && !/^He kisses the lip of the chalice|\bthe Pax\b/.test(l.r || ''); });
     // Holy Saturday: no Offertory (p. 188)
     if (it && it.noOff) lines = lines.filter(function (l) { return !/(reads|says) the Offertory/.test(l.r || ''); }).map(function (l) {
       return l.r ? {r: l.r.replace(/^Then he says Oremus, and the Offertory\.$/, 'Then he says Oremus; the Offertory is not said.').replace(/^The Offertory said, raising/, 'Raising'), m: l.m, 'if': l['if'], ref: l.ref} : l;
@@ -2877,7 +2885,7 @@
     if (k === 'dismiss' && HWk && HWk.alleluiaDismiss) lines = lines.map(function (l) { return {w: l.w, la: l.la.replace(/\.$/, ', allelúia, allelúia.'), en: l.en.replace(/\.$/, ', alleluia, alleluia.')}; });
     // at a private Mass of Palm Sunday the Gospel of the blessing is the last Gospel
     var HW = HWk;
-    if (k === 'canon' && state.hwr === '1939') { var c39 = hwCanon39(); if (c39) HW = {canon: c39.canon}; }
+    if (k === 'canon') { var c39 = hwCanon39(); if (c39) HW = {canon: c39.canon}; }
     if (k === 'canon' && !(HW && HW.canon)) { var pc = properCanon(state.key, state.date); if (pc) HW = {canon: pc}; }
     if (k === 'canon' && HW && HW.canon) {
       lines = lines.map(function (l) {
@@ -3952,6 +3960,7 @@
   function hwBlock1(b, into) {
     (function () {
       if (b.t === 'C' || b.t === 'G') { var ch = hwChant(b); if (ch) { if (b.pp) ch.classList.add('hw-pp-chant'); into.appendChild(ch); } return; }
+      if (b.t === 'P7') { if (!BOOKP) into.appendChild(psalms7(b.n.map(function (n) { return {type: 'Psalmus', read: 'Psalmi ' + n}; }))); return; }
       if (b.t === 'F') {
         var inner = el('div', {class: 'hw-fold-body'});
         hwBlocks(b.blocks, inner);

@@ -29,8 +29,9 @@ def readsrc(path):
         # has been taken last, "DROP: <regex>" (a line and its English), "SUB: a => b", "BEFORE: <regex>" ... "END" (lines put in before that one)
         elif raw.startswith('FROM: '):
             q = [x.strip() for x in raw[6:].split(' @ ')]; L = open(os.path.join(HERE, q[0] + '.src'), encoding='utf8').read().split('\n'); base = len(out)
-            a = next(k for k, x in enumerate(L) if re.search(q[1], x)) if len(q) > 1 else 0
-            b = next(k for k, x in enumerate(L) if k > a and re.search(q[2], x)) if len(q) > 2 else len(L)
+            a = next((k for k, x in enumerate(L) if re.search(q[1], x)), None) if len(q) > 1 else 0
+            b = next((k for k, x in enumerate(L) if a is not None and k > a and re.search(q[2], x)), None) if len(q) > 2 else len(L)
+            if a is None or b is None: raise SystemExit('not found: ' + raw)
             out += L[a:b]
         elif raw.startswith('DROP: '):
             q, n, i = re.compile(raw[6:]), 0, base
@@ -91,6 +92,8 @@ def parse(path, lang_i=True):
             c, _, lab = body.partition('|'); p, i = c.split(); b = {'t': 'C', 'p': p, 'i': int(i)}
             if lab.strip(): b['n'] = lab.strip()
             target().append(b); continue
+        if tag == 'P7':            # the psalms named, each in a fold of its own, on the page (js/app.js psalms7; data/rites/psalms.json)
+            target().append({'t': 'P7', 'n': [int(x) for x in body.split()]}); continue
         if tag == 'P':
             la = open(os.path.join(HERE, body + '_parts.txt'), encoding='utf8').read().strip().split('\n\n')
             en = open(os.path.join(HERE, body + '_en.txt'), encoding='utf8').read().strip().split('\n\n')
@@ -150,6 +153,22 @@ def parse(path, lang_i=True):
         raise SystemExit('bad line: ' + raw)
     return out
 
+# chants that the book gives without a line of text of their own (the antiphons of the washing of the feet and of the altars): their English under the notes (chant_en.json:
+# the Office's own, the Douay-Rheims where the words are Scripture)
+CHEN = json.load(open(os.path.join(HERE, 'chant_en.json'), encoding='utf8'))
+def words(i):
+    b = open(os.path.join(SITE, 'gabc', i + '.gabc'), encoding='utf8').read().partition('%%')[2]
+    b = re.sub(r"<sp>'?(ae|oe)</sp>", lambda m: {'ae': 'ǽ' if "'" in m[0] else 'æ', 'oe': 'œ'}[m[1]], b)
+    b = re.sub(r'\([^)]*\)', '', b).replace('<sp>V/</sp>.', '{℣.}').replace('<sp>R/</sp>.', '{℟.}')
+    return re.sub(r'\s+', ' ', re.sub(r'<v>.*?</v>|<[^>]+>', '', b)).strip()
+def english(B):
+    i = 0
+    while i < len(B):
+        b = B[i]
+        if b.get('blocks'): english(b['blocks'])
+        elif b['t'] == 'G' and b['id'] in CHEN and not any(x['t'] == 'T' and words(b['id'])[:18].lower() == x['la'].replace('^', '')[:18].lower() for x in B[max(0, i - 2):i + 3]):
+            B.insert(i + 1, {'t': 'T', 'la': words(b['id']), 'en': CHEN[b['id']]}); i += 1
+        i += 1
 def check(blocks, where=''):
     for b in blocks:
         if b.get('blocks'): check(b['blocks'], where); continue
@@ -161,7 +180,7 @@ def check(blocks, where=''):
                 raise SystemExit('unbalanced markup: ' + v[:80])
 
 PAGES = {'Quad6': '137–146', 'Quad6m': '146–148', 'Quad6t': '148–154', 'Quad6w': '154–160', 'Quad6h': '160–166', 'Quad6f': '166–179', 'Quad6s': '179–191'}
-PAGES59 = {'Quad6': '280–303', 'Quad6m': '304–307', 'Quad6t': '307–317', 'Quad6w': '317–331'}
+PAGES59 = {'Quad6': '280–303', 'Quad6h': '332–350', 'Quad6m': '304–307', 'Quad6t': '307–317', 'Quad6w': '317–331'}
 PAGES65 = {'Quad6': '103–108', 'Quad6m': '110–111', 'Quad6t': '111–114', 'Quad6w': '114–118', 'Quad6h': '119–124', 'Quad6f': '125–138', 'Quad6s': '139–165'}
 LOG = []
 _m = open(os.path.join(SITE, 'data/masses.js'), encoding='utf8').read(); _m = json.loads(_m[_m.index('{'):_m.rindex('}') + 1])
@@ -174,6 +193,7 @@ for rite, suf in (('1939', ''), ('1959', '_59')):
     if os.path.exists(p):
         secs = parse(p)
         for s in secs: check(s['blocks'])
+        for s in secs: english(s['blocks'])
         for s in secs: ends(s['blocks'])   # (the endings of the prayers in full: ends.py)
         for s in secs: mark(s['blocks'], os.path.join(SITE, 'gabc'), PARTS.get(day), LOG)   # (nothing twice on the page: sung.py)
         first = next((x for x in secs if not x.get('src')), secs[0])

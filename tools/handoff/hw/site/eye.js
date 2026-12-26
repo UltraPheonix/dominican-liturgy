@@ -1,0 +1,5 @@
+// node eye.js WIDTH theme name=url...  : the first two screens of each page
+const {chromium}=require('playwright');(async()=>{const [,,w,th,...U]=process.argv;const W=+w,b=await chromium.launch();const c=await b.newContext({viewport:{width:W,height:W<700?844:900},isMobile:W<700,hasTouch:W<700,colorScheme:th});
+await c.addInitScript(th=>{for(const [a,v] of [['seenNew','2026-12-21'],['placeAsked','1'],['rtTip','1'],['tourDone','1'],['welDone','1'],['swipeTip','1'],['theme',th]])try{localStorage.setItem(a,v)}catch(e){};try{sessionStorage.setItem('fbAsked','1')}catch(e){}},th);
+for(const x of U){const i=x.indexOf('='),n=x.slice(0,i),u=x.slice(i+1),p=await c.newPage(),er=[];p.on('pageerror',e=>er.push(String(e).slice(0,160)));await p.goto('http://127.0.0.1:8791/'+u,{waitUntil:'load'});await p.waitForTimeout(3500);await p.screenshot({path:'/tmp/qc/r/ey_'+n+'_1.png'});await p.evaluate(()=>window.scrollBy(0,innerHeight*.82));await p.waitForTimeout(900);await p.screenshot({path:'/tmp/qc/r/ey_'+n+'_2.png'});
+const o=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(er.length||o>0)console.log(n,'overflow',o,er);await p.close()}await b.close()})();
