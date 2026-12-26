@@ -94,7 +94,7 @@ def body_of(k):
     if k == 'mt':
         for x, y in SLIPS: b = one(b, x, y)
     if k == 'jo':       # Good Friday: "sine ullo prorsus titulo" (Missale O.P. 1939, p. 168)
-        b, z = re.subn(r'<i>N:</i>\s*\{?The\}?\(h\) Pas\(h\)sion.*?John\.\([^)]*\)\s*\(::?z?\)\s*', '<i>N:</i> ', b, count=1, flags=re.S); assert z == 1
+        b, z = re.subn(r'<i>N:</i>\s*\{?The\}?\(h\) Pas\(h\)sion.*?John\.\([^)]*\)\s*\(::?z?\)\s*(?:\(Z-?\)\s*)?(?:<i>N:</i>\s*)?', '<i>N:</i> ', b, count=1, flags=re.S); assert z == 1
     if k in ('jo', 'lc', 'mc'): b = re.split(r'The\(f\) Gos\s*pel\(f\)', b)[0]
     if k == 'mc':
         b = one(b, '<i>N:</i> {The}(h) Pas(h)sion(h)', '{The}(h) Pas(h)sion(h)')                       # (the title: no voice, as in Matthew)
@@ -130,7 +130,7 @@ def pieces(k, body):
         if kind == 'R': out.append(('R', t)); continue
         for c in chunks(t):
             if re.fullmatch(r'\s*\(([cf]b?[1-4])\)\s*', c): clef = c.strip(); continue      # a clef alone: of what follows
-            if not re.search(r'\([a-m]', c): held = c.strip() + ' '; continue                          # a letter of the voice alone, before a rubric: it goes to the words after it
+            if not re.search(r'\([a-m]', re.sub(r'\([cf]b?[1-4]\)', '', c)): held = c.strip() + ' '; continue                          # a letter of the voice alone, before a rubric: it goes to the words after it
             c = held + c; held = ''; c = re.sub(r'^\s*\([,;:]+\)\s*', '', c)                          # (a bar after a rubric, before any word)
             if not c.lstrip().startswith('(c') and not c.lstrip().startswith('(f'): c = clef + ' ' + c
             m = list(re.finditer(r'\((c[1-4]|cb[1-4]|f[1-4])\)', c))
@@ -145,6 +145,7 @@ def pieces(k, body):
                     if x == at: continue
                     at = x
                 c += x
+            assert re.search(r'[A-Za-z]\([a-m]', re.sub(r'<sc>.\.</sc>', '', c)), c                            # (never a staff without words)
             out.append(('G', re.sub(r'\s+', ' ', c).strip()))
     return out
 

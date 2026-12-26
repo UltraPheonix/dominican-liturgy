@@ -495,20 +495,16 @@ window.PASSION_EN = {
 "id": "op-passio-en-jo-12"
 },
 {
-"t": "G",
-"id": "op-passio-en-jo-13"
-},
-{
 "t": "R",
 "en": "Here all kneel and pause for a short time."
 },
 {
 "t": "G",
-"id": "op-passio-en-jo-14"
+"id": "op-passio-en-jo-13"
 },
 {
 "t": "G",
-"id": "op-passio-en-jo-15"
+"id": "op-passio-en-jo-14"
 }
 ]
 }
