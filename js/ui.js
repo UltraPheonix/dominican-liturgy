@@ -102,6 +102,8 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   // English on tap: the smallest passage that has a translation opens or closes
   var PAIR = '.o-lp, .o-pair, .r-cols, .m-pair, .o-sec, .o-resp, .en-set .pr-pair';
   document.addEventListener('click', function (e) {
+    var rub = e.target.closest('.hw-r, .pr-rub');   // a rubric stands in English; a tap shows the Latin of the book under it
+    if (rub) { if (!e.target.closest('a, button') && !String(window.getSelection())) rub.classList.toggle('show-la'); return; }
     if (!document.body.classList.contains('en-tap')) return;
     if (e.target.closest('a, button, summary, select, input, label, textarea, .no-tap')) return;
     var s = window.getSelection && String(window.getSelection());

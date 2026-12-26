@@ -2212,10 +2212,11 @@
   // a strip of links to the parts of the Mass, kept in view while scrolling; the part on screen is marked
   var JUMP = {hw: 1, in: 1, ky: 1, gl: 1, oratio: 1, reading: 1, gr: 1, al: 1, tr: 1, se: 1, cr: 1, of: 1, pf: 1, sa: 1, ag: 1, co: 1, it: 1, as: 1};
   var jumpObs = null;
+  var jumpSc = null;   // (Tenebræ: the parts are heads, not boxes: the last one passed is the one being read)
   function buildJump(main, list) {   // (list: [element, name] given by the caller: Tenebræ)
     var nav = $('#jump'); if (!nav) return;
-    nav.innerHTML = ''; if (jumpObs) jumpObs.disconnect();
-    var secs = [], hwLast = null;
+    nav.innerHTML = ''; if (jumpObs) jumpObs.disconnect(); if (jumpSc) { window.removeEventListener('scroll', jumpSc); jumpSc = null; }
+    var secs = [], hwLast = null, lec = '';
     var add = function (sec, t) {
       secs.push(sec);
       nav.appendChild(el('a', {href: '#' + sec.id, 'data-for': sec.id, text: t, onclick: function (e) {
@@ -2238,6 +2239,10 @@
       t = (t || '').trim();
       if (!t && p === 'oratio') t = {or: 'Oratio', se: 'Secreta', pc: 'Postcommunio', sp: 'Super populum'}[sec.getAttribute('data-k')] || '';
       if (!t) return;
+      if (HWP && state.hwr === '1959' && secs.length) {   // (the lessons, tracts and prayers of the Vigil and of Good Friday are one part; a note between two parts is none)
+        if (/^(Oratio|Tractus)$/.test(t) && /^Quad6[fs]$/.test(state.key)) { if (lec) { sec.setAttribute('data-jump', lec); secs.push(sec); return; } sec.id = sec.id || 'p-' + n; lec = sec.id; add(sec, 'Lectiones'); return; }
+        if (/^(Ad Gl[oó]ria|Ad Communionem|Post Evangelium)/.test(t) && hwLast) { sec.setAttribute('data-jump', nav.lastChild.getAttribute('data-for')); secs.push(sec); return; }
+      }
       if (p === 'pf') t = 'Praefatio';
       if (canon) t = 'Canon';
       sec.id = sec.id || 'p-' + n;
@@ -2252,15 +2257,22 @@
     var th = barH();
     document.documentElement.style.setProperty('--toph', th + 'px');
     if (!('IntersectionObserver' in window)) return;
+    var mark = function (a) {
+      if (!a || a.classList.contains('on')) return;
+      Array.prototype.forEach.call(nav.querySelectorAll('a.on'), function (x) { x.classList.remove('on'); });
+      a.classList.add('on');
+      var r = a.getBoundingClientRect(), nr = nav.getBoundingClientRect();
+      if (r.left < nr.left || r.right > nr.right) nav.scrollTo({left: a.offsetLeft - 16, behavior: 'smooth'});
+    };
+    if (list) {
+      var due = 0; jumpSc = function () { if (due) return; due = requestAnimationFrame(function () { due = 0; var at = secs[0]; secs.forEach(function (s) { if (s.getBoundingClientRect().top < th + 170) at = s; }); if (at) mark(nav.querySelector('a[data-for="' + at.id + '"]')); }); };
+      window.addEventListener('scroll', jumpSc, {passive: true}); jumpSc(); return;
+    }
     jumpObs = new IntersectionObserver(function (ents) {
       // (the highest part in the band, when several come into it at once: 16 Dec 2026)
       ents.filter(function (e) { return e.isIntersecting; }).sort(function (a, b) { return b.boundingClientRect.top - a.boundingClientRect.top; }).forEach(function (e) {
         var a = nav.querySelector('a[data-for="' + (e.target.getAttribute('data-jump') || e.target.id) + '"]');
-        if (!a) return;
-        Array.prototype.forEach.call(nav.querySelectorAll('a.on'), function (x) { x.classList.remove('on'); });
-        a.classList.add('on');
-        var r = a.getBoundingClientRect(), nr = nav.getBoundingClientRect();
-        if (r.left < nr.left || r.right > nr.right) nav.scrollTo({left: a.offsetLeft - 16, behavior: 'smooth'});
+        mark(a);
       });
     }, {rootMargin: '-' + (th + 60) + 'px 0px -65% 0px'});
     secs.forEach(function (s2) { jumpObs.observe(s2); });
@@ -2360,6 +2372,7 @@
       el('div', {class: 'ch-sub', text: WEEKDAYS[d0.getDay()] + ', ' + d0.getDate() + ' ' + MONTHS[d0.getMonth()] + ' ' + d0.getFullYear() + ' · Graduale juxta ritum Ordinis Praedicatorum'})
     ]), main.firstChild);
     if (HWP && state.view === 'ten' && TRID[state.key]) { drawTen(main); return; }
+    hwCites = [];
     var R = rubricsOf(state.key, state.date);
     mhead.appendChild(el('p', {class: 'rubric-line', text: rubricLine(R)}));
     drawMassTabs(mhead);
@@ -2402,7 +2415,7 @@
       else if (it.t === 'pref') { var pf = drawPreface(state.key, state.date, R); if (pf) main.appendChild(pf); }
       else if (it.t === 'ord') { if (ord[it.k]) main.appendChild(drawOrdinary(it.k, ord[it.k])); }
       else if (it.t === 'oratio') { main.appendChild(drawOratio(it)); if (it.k === 'or' && (it.inter ? it.noExtras : it.extra ? it.last : !it.more && !it.moved) && moreAllowed(D.masses[state.key])) main.appendChild(moreControls()); }
-      else if (it.t === 'hw') { var hws = drawSection(it.s, R); if (hws) main.appendChild(hws); }
+      else if (it.t === 'hw') { var hws = drawSection(it.s, R); if (hws) { hws.setAttribute('data-part', 'hw'); main.appendChild(hws); } }   // (among the chips, as in the form of 1939)
       else if (it.t === 'hwtext') main.appendChild(drawHwText(it.s, it.n));
       else if (it.t === 'pending') main.appendChild(el('section', {class: 'part pending', 'data-part': it.p}, [
         el('h3', {class: 'pend-h'}, [PART_NAME[it.p], ' ', el('i', {text: it.x.inc})]),
@@ -2433,6 +2446,7 @@
     // the page is the Missal's (not the Graduale's) where the Mass's note says so: "Missale O.P. (1939), pp. 44*-46*: ..." (the
     // votive Masses C44cor, C61ang, C63pp etc., and the Masses read from the Missal page by page); the Graduale's otherwise
     var mPage = m.conf === 'missal' && m.page && ['p. ', 'pp. '].some(function (p) { return (m.note || '').indexOf('Missale O.P. (1939), ' + p + m.page) === 0; });
+    if (HWP && hwCites && hwCites.length) main.appendChild(el('details', {class: 'hw-fold hw-cites hide-print'}, [el('summary', null, [el('span', {class: 'la', text: 'Sources'})]), el('ul', null, hwCites.map(function (t) { return el('li', {text: t}); }))]));
     main.appendChild(el('p', {class: 'source hide-print'}, [
       // a Mass of the 1960 Missal only (St Pius X, M65 pp. 522-523): its texts from M65, chants from G50 where it has them
       (m.conf === 'm65' ? 'Missale O.P. (1965), pp. ' + m.page + ' · Mass as the Missal prints it; chants from the Graduale O.P. (1950) where it has the same text, otherwise the Missal\'s text without notes. Readings and prayers: Missale O.P. (1965)' :
@@ -3010,21 +3024,23 @@
     if (mode !== 'l' && !pewsView() && /^(collect|offerDial|post|postEnd|gospel)$/.test(k || '')) lines = singLines(lines);   // in the pews: as text (toned)
     lines = pewsResp(k, lines, R);   // ... with the people's answers in notes
     if (R.requiem) lines = lines.filter(function (l) { return !/^(Benedíctio Dei omnipoténtis|Amen\.$)/.test(l.la || '') || k !== 'end'; });
+    if (HWP && !BOOKP) hwSec = sec.en || sec.la;
     if (sec.linesOnly) return {la: sec.la, en: sec.en, lines: lines};   // the booklets (js/booklet.js) lay the lines out themselves
     var box = el('section', {class: 'part ordo' + (sec.strip ? ' rubstrip' : ''), 'data-part': 'ordo'});
     if (!sec.strip) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: sec.la}), el('span', {class: 'incipit', text: sec.en})]));
     lines.forEach(function (l, i) {
       if (l.r) { box.appendChild(rubLine(l)); return; }
       if (l.rg) { box.appendChild(respLine(l.rg, l.la, l.en, l.fix)); return; }
+      if (l.read && l.type === 'Psalmus' && HWP) { if (!box.querySelector('.hw-ps7')) box.appendChild(psalms7(lines)); return; }
       if (l.read) { box.appendChild(drawReading(l.r33 ? Object.assign({}, l.r33, {said: true, title: '', title_en: ''}) : {type: l.type || 'Gospel', ref: l.read})); return; }
       if (l.g || l.gabc) {
-        if (l.n) box.appendChild(el('p', {class: 'hw-chant-n', text: l.n}));
+        if (l.n) box.appendChild(el('p', {class: 'hw-chant-n', text: HWP && !BOOKP ? hwClean(l.n) : l.n}));
         box.appendChild(l.gabc ? gabcBox(l.gabc) : chantBox(l.g, l.nd ? {noDrop: true} : undefined));
         if (l.en) box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en', text: l.en}));
         return;
       }   // a chant of the 1959 Holy Week (gabc/op59-*)
       var near = function (j) { return lines[j] && lines[j].w === 'S'; };
-      var mark = l.w === 'C' || /^(℟|℣|Ant\.)/.test(l.la) ? '' : l.w === 'S' ? '℟. ' : (l.w === 'D' || near(i + 1) || near(i - 1)) && l.la.length < 140 ? '℣. ' : '';
+      var mark = l.nm || l.w === 'C' || /^(℟|℣|Ant\.)/.test(l.la) ? '' : l.w === 'S' ? '℟. ' : (l.w === 'D' || near(i + 1) || near(i - 1)) && l.la.length < 140 ? '℣. ' : '';
       box.appendChild(el('div', {class: 'r-cols o-line'}, [
         el('p', {class: 'la', lang: 'la'}, [mark ? el('span', {class: 'o-mark', text: mark}) : null, l.la]),
         el('p', {class: 'en-text', lang: 'en'}, [mark ? el('span', {class: 'o-mark', text: mark}) : null, l.en])]));
@@ -3034,6 +3050,18 @@
   // the Collect, Secret or Postcommunion of the day
   function flectamusDay(key, d) {
     return isTemporal(key) && /^(5a[whfs]|Quad[1-6][mtwhfs])$/.test(key) && !/^Quad6[hfs]$/.test(key) && !(d && d.getDay() === 0);
+  }
+  // the seven Penitential Psalms, verse by verse as the Rites have them (the Processionary of 1930), each folded under its name
+  function psalms7(lines) {
+    var w = el('div', {class: 'hw-ps7'}), want = lines.filter(function (l) { return l.type === 'Psalmus'; }).map(function (l) { return +l.read.replace(/^Psalmi (\d+).*/, '$1'); });
+    fetch('data/rites/psalms.json').then(function (r) { return r.json(); }).then(function (J) {
+      J['1930'].filter(function (q) { return want.indexOf(q.n) >= 0; }).forEach(function (q) {
+        w.appendChild(el('details', {class: 'hw-fold'}, [el('summary', null, [el('span', {class: 'la', text: 'Psalmus ' + q.n}), el('span', {class: 'en-text', text: q.v[0][1].split(/[*,:]/).slice(0, 2).join(',').trim()})])].concat(q.v.map(function (v) {
+          return el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: v[1]}), el('p', {class: 'en-text', lang: 'en', text: v[2]})]);
+        }))));
+      });
+    });
+    return w;
   }
   function chantBox(id, o) {
     var cb = el('div', {class: 'chant'});
@@ -3214,9 +3242,14 @@
     out.push(')');
     return out;
   }
+  function hwClean(t) { return t.replace(/\s*\((?:Cantus Gregoriani|Triduum ante|as in the|tone of the|the same melody as|ibid|The prayer for the Jews)[^)]*\)\.?/g, function (m) { hwCite(m.replace(/^\s*\(|\)\.?$/g, '')); return /^\s*\((?:Cantus|Triduum)[^)]*\.\)$/.test(m) ? '' : ''; }).replace(/\s+([:;,.])/g, '$1'); }
   function rubLine(l) {
     var tag = l.fr ? 'Friars' : (l['if'] || '').split(',').filter(function (c) { return COND_LABEL[c]; }).map(function (c) { return COND_LABEL[c]; })[0];
     var lead = tag ? el('span', {class: 'o-cond', text: tag}) : null;
+    if (HWP && !BOOKP) {   // Holy Week, the form of 1959: the rubric in English, the Latin of the book at a tap (js/ui.js), the pages in the list of sources at the foot
+      var h = hwClean(l.r), i59 = h.indexOf(' — '), lat = i59 > 0 ? h.slice(0, i59) : ''; h = i59 > 0 ? h.slice(i59 + 3) : h;
+      return el('div', {class: 'r-cols o-line hw-r o-rub'}, [lat ? el('p', {class: 'la', lang: 'la', text: lat}) : null, el('p', {class: 'en-text', lang: 'en', text: h})]);
+    }
     var body = l.cite ? [l.r].concat(citeNodes(l.cite)) : [l.r];
     if (!l.ref || !fullRub()) return el('p', {class: 'o-rub' + (tag ? ' cond' : '')}, [lead].concat(body));
     var full = el('div', {class: 'rx-full'});
@@ -3860,8 +3893,15 @@
     setTimeout(function () { hwWatch(); }, 0);
     return wrap;
   }
+  function hwTitle(b) { var m = /^\{([^}]*[a-zæ]{2}[^}]*)\}/.exec(b.la); return m ? m[1] : ''; }
   function hwBlocks(blocks, into) {
-    blocks.forEach(function (b, i) {
+    var skip = 0; blocks.forEach(function (b, i) {
+      if (skip) { skip--; return; }
+      if (b.t === 'T' && b.s > 1 && (!b.cid || hwHas(b.cid))) {   // its title, the chants that give its words, and then its English, as for every chant of the Mass
+        var tm = hwTitle(b); if (tm) into.appendChild(el('div', {class: 'r-cols o-line hw-t hw-s hw-l'}, [el('p', {class: 'la', lang: 'la', text: tm})]));
+        var run = blocks.slice(i + 1, i + b.s); hwBlocks(run, into); skip = run.length;
+        into.appendChild(el('div', {class: 'r-cols o-line hw-t hw-s'}, [el('p', {class: 'en-text', lang: 'en'}, hwInline((b.en || '').replace(tm ? /^\{[^}]*\}\s*/ : /^$/, ''), false))])); return;
+      }
       var en = b.t === 'G' && readEn() && hwReadEn(b, blocks[i - 1], blocks[i + 1]);
       if (en) into.appendChild(en); else hwBlock1(b, into);
       if (friarsOn()) friarsHw(b, into);
@@ -3939,10 +3979,12 @@
         return;
       }
       // a line whose words stand under the notes beside it (tools/hw39/sung.py): only its title is printed, and its English
+      if (!BOOKP && b.t === 'I' && HWCITE.test(b.la)) { hwCite(b.en || b.la); return; }
+      if (!BOOKP && b.t === 'T' && /^Credo\.?$/.test(b.la)) return;   // (the Creed itself follows, with its notes)
       if (b.t === 'R' && b.q) return;   // (the page of the Missal where the prayers under it stand)
       if (b.t === 'T' && b.s && (!b.cid || hwHas(b.cid))) {
-        var tm = /^\{([^}]*[a-zæ]{2}[^}]*)\}/.exec(b.la), ln = el('div', {class: 'r-cols o-line hw-t hw-s'}, [
-          tm ? el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'r', text: tm[1]})]) : null,
+        var tm = hwTitle(b), ln = el('div', {class: 'r-cols o-line hw-t hw-s'}, [
+          tm ? el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'r', text: tm})]) : null,
           el('p', {class: 'en-text', lang: 'en'}, hwInline(b.en || '', false))]);
         into.appendChild(ln); return;
       }
@@ -3959,15 +4001,19 @@
           el('p', {class: 'hw-pp-ref', text: [ref(b.la), ref(b.en)].filter(Boolean).join(' · ')})]));
         return;
       }
+      if (b.t === 'I' && /^Si /.test(b.la)) { R = true; cls = 'hw-r'; }   // (a case: a rubric)
+      var cut = function (t) { return !BOOKP && R ? t.replace(/\s*\((?:Cærem|Caerem)[^)]*\)\s*$/, function (m) { hwCite(m.replace(/^\s*\(|\)\s*$/g, '')); return ''; }) : t; };
       into.appendChild(el('div', {class: 'r-cols o-line ' + cls + (b.pp ? ' hw-pp' : '')}, [
-        el('p', {class: 'la', lang: 'la'}, hwInline(b.la, R)),
-        el('p', {class: 'en-text', lang: 'en'}, hwInline(b.en || '', R))]));
+        el('p', {class: 'la', lang: 'la'}, hwInline(cut(b.la), R)),
+        el('p', {class: 'en-text', lang: 'en'}, hwInline(cut(b.en || ''), R))]));
     })();
   }
+  var hwCites = null, hwSec = '', HWCITE = /^(?:Ex Officio Triduo|Ex Processionario|Missale O\.P\.|The Missal prints)/;
+  function hwCite(t) { t = hwSec + ': ' + t; if (hwCites && hwCites.indexOf(t) < 0) hwCites.push(t); }
   function drawHwText(sec, n) {
     var box = el('section', {class: 'part ordo hw' + (sec.cont ? ' hw-cont' : ''), 'data-part': 'hw'});
     if (!sec.cont) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: sec.la}), el('span', {class: 'incipit', text: sec.en})]));
-    if (!sec.cont && sec.src) box.appendChild(el('p', {class: 'meta hw-src', text: sec.src}));
+    hwSec = sec.en || sec.la; if (!sec.cont && sec.src) { if (BOOKP) box.appendChild(el('p', {class: 'meta hw-src', text: sec.src})); else hwCite(sec.src); }
     // the title the book prints over a section says what its head, or the head of the page, says already
     hwBlocks(sec.blocks[0] && sec.blocks[0].t === 'H' ? sec.blocks.slice(1) : sec.blocks, box);
     return box;
@@ -4205,7 +4251,7 @@
   function drawReading(r, pro) {
     var la = el('p', {class: 'la'}), en = el('p', {class: 'en-text'});
     var box = el('section', {class: 'reading', 'data-part': 'reading'}, [
-      el('h3', null, [READ_LA[r.type], el('span', {class: 'ref', text: r.ref}), r.roman ? el('span', {class: 'badge warn', title: 'Reference from the Roman Missal (jgabc); not read from the Dominican Missal', text: 'Roman ref.'}) : null]),
+      el('h3', null, r.type === 'Psalmus' && /^Psalmi /.test(r.ref) ? [r.ref.replace(/^Psalmi (\d+).*$/, 'Psalmus $1')] : [READ_LA[r.type], el('span', {class: 'ref', text: r.ref}), r.roman ? el('span', {class: 'badge warn', title: 'Reference from the Roman Missal (jgabc); not read from the Dominican Missal', text: 'Roman ref.'}) : null]),
       el('div', {class: 'r-cols'}, [la, en])]);
     var psTitle = function (t) { return r.type === 'Psalmus' ? t.replace(/^(Ipsi David[^.]*|Canticum graduum|Psalmus David[^.]*|A Psalm for David[^.]*|A gradual canticle|A psalm of David[^.]*)\.\s*/i, '') : t; };
     if (r.la && isSung() && !pewsView() && window.OPMassTones && /^(Lesson|Epistle|Gospel)$/.test(r.type) && !r.passion && !r.said) {   // said: a last Gospel, read, not sung
@@ -4249,7 +4295,7 @@
     rs.forEach(function (r) {
       var la = el('p', {class: 'la'}), en = el('p', {class: 'en-text'});
       box.appendChild(el('div', {class: 'reading'}, [
-        el('h3', null, [READ_LA[r.type], el('span', {class: 'ref', text: r.ref}), r.roman ? el('span', {class: 'badge warn', title: 'Reference from the Roman Missal (jgabc); not read from the Dominican Missal', text: 'Roman ref.'}) : null]),
+        el('h3', null, r.type === 'Psalmus' && /^Psalmi /.test(r.ref) ? [r.ref.replace(/^Psalmi (\d+).*$/, 'Psalmus $1')] : [READ_LA[r.type], el('span', {class: 'ref', text: r.ref}), r.roman ? el('span', {class: 'badge warn', title: 'Reference from the Roman Missal (jgabc); not read from the Dominican Missal', text: 'Roman ref.'}) : null]),
         el('div', {class: 'r-cols'}, [la, en])]));
       readingText('la', r.ref).then(function (t) { la.textContent = t; }, function () { la.textContent = ''; });
       readingText('en', r.ref).then(function (t) { en.textContent = t; }, function () { en.textContent = ''; });

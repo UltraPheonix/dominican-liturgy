@@ -287,7 +287,7 @@ p.jd-note.jd-why { text-align: left; font-size: 13.5px !important; margin: 0 0 8
 .part.hw details.hw-fold[open] > summary { margin-bottom: 6px; }
 .part.hw details.hw-fold > summary { list-style: none; }
 .part.hw details.hw-fold > summary::-webkit-details-marker { display: none; }
-.part.hw details.hw-fold > summary::after { content: 'Tap to read ▾'; margin-left: auto; font-family: var(--caps); font-style: normal; font-size: 13px; letter-spacing: .08em; color: var(--muted); }
+details.hw-fold > summary::after { content: ''; flex: none; width: 8px; height: 8px; margin: 0 5px 4px auto; border: solid var(--rubric); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .15s; }
 .part.hw details.hw-fold[open] > summary::after { content: 'Close ▴'; }
 
 /* Holy Week as printed */

@@ -101,7 +101,7 @@
   function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
   function parseIso(s) { var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
   function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function esc(s) { return String(s).replace(/\[([^\[\]]{2,})\]/g, '$1').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function getJSON(url) {
     if (!cache[url]) {
       var early = window.OPE && OPE[url]; if (early) delete OPE[url];      // asked for at the head of office.html
@@ -1133,7 +1133,7 @@
 
   function titleOf(day, hour) {
     var t = (hour === 'Vespera' || hour === 'Completorium') && day.tv && day.tv.length ? day.tv : day.t;
-    t = (t && t[0]) || '';
+    t = ((t && t[0]) || '').replace(/\[([^\[\]]+)\]/g, '$1');
     return window.OPNames && state.rite !== '1962' ? OPNames.la(t) : t;
   }
 

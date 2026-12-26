@@ -540,6 +540,13 @@ TEMPLATE = '''<!DOCTYPE html>
 </body>
 </html>
 '''
+_NOTE = re.compile(r'\s*\[(?:No closing quotation mark is printed\.|The book does not close this quotation\.|[Tt]he book (?:opens|prints)[^\[\]]*|N\. 1338 of the book[^\[\]]*)\]')
+def nobr(x):
+    """no square brackets on the page (Joseph, 25 Dec 2026: "just keep the text not the brackets"); a remark on how the book prints a mark is not given at all"""
+    if isinstance(x, dict): return {k: nobr(v) for k, v in x.items()}
+    if isinstance(x, (list, tuple)): return [nobr(v) for v in x]
+    if not isinstance(x, str): return x
+    return re.sub(r'(<(script|style)[\s\S]*?</\2>)|\[(?=[^\W\d_])([^\[\]<>{}"]{1,140})\](?![^<]*>)', lambda m: m[1] or m[3], _NOTE.sub('', x))
 def main():
   for book in ('rub', 'caer'):
     p, N = page(book)
@@ -550,7 +557,7 @@ def main():
         o = open(f, encoding='utf8').read(); m0, m1 = '<main class="prose">', '</main>'
         assert o.count(m0) == o.count(m1) == p.count(m0) == p.count(m1) == 1, f
         p = o[:o.index(m0)] + p[p.index(m0):p.index(m1)] + o[o.index(m1):]
-    open(f, 'w', encoding='utf8').write(p)
+    open(f, 'w', encoding='utf8').write(nobr(p))
     print(BOOK[book]['file'], len(p), N, 'chapters')
 
   # the Missal's paragraphs in data/rubtext.js (the Mass page, the booklets); the Cæremoniale's by hundreds in data/caer/N.json
@@ -558,9 +565,9 @@ def main():
   js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
   open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
     '/* The rubrics of the Missale O.P. (1939) in English, by paragraph (ids as in rubrics.html), as HTML with the prayers in bold; built by tools/rubrics/build_rubrics.py.\n'
-    '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + js({k: v for k, v in RUBTEXT.items() if not k.startswith('caer')}) + ';\n')
+    '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + js(nobr({k: v for k, v in RUBTEXT.items() if not k.startswith('caer')})) + ';\n')
   d = os.path.join(ROOT, 'data', 'caer-ch'); os.makedirs(d, exist_ok=True)
-  for k, v in CH.items(): open(os.path.join(d, k + '.json'), 'w', encoding='utf8').write(json.dumps(v, ensure_ascii=False))
+  for k, v in CH.items(): open(os.path.join(d, k + '.json'), 'w', encoding='utf8').write(json.dumps(nobr(v), ensure_ascii=False))
   assert sorted(os.listdir(d)) == sorted(k + '.json' for k in CH), 'a chapter that is no more: ' + d
   H = {}
   for k, v in RUBTEXT.items():
@@ -568,7 +575,7 @@ def main():
     if m: H.setdefault(int(m[1]) // 100, {})[k] = v
     else: assert not k.startswith('caer'), k
   os.makedirs(os.path.join(ROOT, 'data', 'caer'), exist_ok=True)
-  for h, d in H.items(): open(os.path.join(ROOT, 'data', 'caer', '%d.json' % h), 'w', encoding='utf8').write(js(d))
+  for h, d in H.items(): open(os.path.join(ROOT, 'data', 'caer', '%d.json' % h), 'w', encoding='utf8').write(js(nobr(d)))
 
 # tools/office/rubrics/brevrub_page.py imports this file for the page's frame (TEMPLATE, CSS) without writing these pages
 if __name__ == '__main__':

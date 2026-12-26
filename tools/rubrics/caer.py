@@ -66,7 +66,7 @@ def html_parts(mark, rx, rubtext):
     body.append('<h2 class="rb-ph" id="caer">Cæremoniale O.P. (1869)<span class="rb-h-en">The Ceremonial of the Order of Preachers, 1869</span></h2>')
     body.append('<p class="rb-src">The whole of the <i>Cæremoniale juxta ritum S. Ordinis Prædicatorum</i> (Mechlin: H. Dessain, 1869), '
                 'published by order of the Master of the Order, Fr Alexandre-Vincent Jandel: his letter, the four Parts (nn. 1-2008), the Appendix and the book\'s own corrections, which stand also under the paragraphs they correct. '
-                'The numbers are the book\'s own (it has no n. 1898); the page of the book is given under each paragraph, and [p. N] in the Latin marks where a new page begins. '
+                'The numbers are the book\'s own (it has no n. 1898); the page of the book is given under each paragraph, and p. N, small and red, in the Latin marks where a new page begins. '
                 'Quotation marks « » enclose the words the book quotes from the Missal, the Ordinarium and its other sources. The English is an AI translation.</p>')
     sub = []
     for name in ORDER:
@@ -85,7 +85,7 @@ def html_parts(mark, rx, rubtext):
                 c = cite(key, page, pla)
                 # a word divided over the page break is joined and the marker put after it
                 pl = re.sub(r'(\w+)-\{(\d+)\}(\w+[.,;:)]*)', r'\1\3 {\2}', pla)
-                lah = re.sub(r'\s*\{(\d+|[IVXL]+)\}\s*', r' <span class="caer-pg">[p. \1]</span> ', mark(pl, rx)).strip()
+                lah = re.sub(r'\s*\{(\d+|[IVXL]+)\}\s*', r' <span class="caer-pg">p. \1</span> ', mark(pl, rx)).strip()
                 enh = mark(re.sub(r'\{(?:\d+|[IVXL]+)\}', '', pen), rx).replace(' ¶ ', '<br>')
                 lah = lah.replace(' ¶ ', '<br>')
                 lah, enh = [x.replace('« ', '«\u00a0').replace(' »', '\u00a0»') for x in (lah, enh)]   # no line begins with a closing sign

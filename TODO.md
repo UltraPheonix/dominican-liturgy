@@ -552,3 +552,4 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Rules still to be made general in the builder: our Lady on Saturday in Paschaltide; the Commons of Apostles, holy women and Paschaltide; the versicles of the Psalter by season (psalt62.json); 3 June, 27 July, 20 September are Memoria only; missing memories 12 and 31 May, 30 August.
 - [ ] The names of the memories in English (titles62/hand62.MEMO) for the whole year; canticle of Deuteronomy on Saturdays in Lent and Advent: how far 1962 prints it.
 - [ ] Then: booklets and the offline package with 1962; chant for the hymns and responsories that differ.
+- [ ] Holy Week in the form of 1959: the Exsultet and the prayers of the Vigil have no notes there (the form of 1939 has them; the words differ in places): the Order's book of 1959 (Cantus Gregoriani ... Hebdomadæ Sanctæ) is the source.

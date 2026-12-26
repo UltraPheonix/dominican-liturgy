@@ -88,7 +88,7 @@ page = '''<!DOCTYPE html>
     <details class="lib-toc pr-about hide-print"><summary>About these prayers and their English</summary><div>
     <p class="pr-src">The prayers of the priest from the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), pp. 57&ndash;64:
       at the washing of the hands and the vesting, and before and after Mass, with English translations; and the preparation and the thanksgiving of the Order&rsquo;s Breviaries of 1909 (vol. 1, pp. 226*&ndash;232*) and 1924 (pp. 189*&ndash;196*).</p>
-    <p class="ai-note">Where a published English translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal and of the Breviary; where the two differ, follow the Latin.
+    <p class="ai-note">Where a published English translation exists it is given, with its source; a few words, which a version made for the laity leaves out, are ours. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal and of the Breviary; where the two differ, follow the Latin.
       The rubrics of the vesting are in the <a href="rubrics.html#praeparatio">Rubrics</a>.</p>
     </div></details>
     %s
@@ -111,4 +111,5 @@ if os.path.exists(F):
     def body_(t): a = t.index('<h2 class="pr-ph"'); e = t.find('    <!-- the end of the prayers -->', a); return a, e if e > 0 else t.index('</main>', a)
     for f in (body_, toc_, cut): (a, b), (c, d) = f(old), f(page); old = old[:a] + page[c:d] + old[b:]
     page = old.replace('The Latin is the text of the Missal; where', 'The Latin is the text of the Missal and of the Breviary; where')
+page = re.sub(r'(<(script|style)[\s\S]*?</\2>)|\[([^\[\]<>]{1,140})\](?![^<]*>)', lambda m: m[1] or m[3], page)   # no square brackets on the page (25 Dec 2026)
 open(F, 'w', encoding='utf8').write(page)

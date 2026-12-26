@@ -171,6 +171,9 @@ def xref(h, ed):
         return '<a class="br-x" href="#%s-%s%s">%s</a>' % (ed, sec, ('-' + n) if n else '', m.group(0).replace(' ', '\u00a0', 1))
     return re.sub(r'§ ?([IVXL]+)\b(?:\.?,? ?(?:num|n)\. ?(\d+))?', f, h)
 
+def nobr(page):
+    """no square brackets on the page (Joseph, 25 Dec 2026: "just keep the text not the brackets"): the words and the letters that stood in them stay"""
+    return re.sub(r'(<(script|style)[\s\S]*?</\2>)|\[([^\[\]<>]{1,140})\](?![^<]*>)', lambda m: m[1] or m[3], page)
 def la_html(t):
     t = t.replace(' :', '\u00a0:')   # the book sets a space before a colon: keep the colon on its word's line
     t = re.sub(r'(\w+)-\{([^}]+)\}(\w+[.,;:)]*)', r'\1\3 {\2}', t)
@@ -327,7 +330,7 @@ def main():
     p, n = page(d)
     allids = re.findall(r' id="([^"]+)"', p)
     assert len(allids) == len(set(allids)), [x for x in allids if allids.count(x) > 1][:5]
-    open(OUT, 'w', encoding='utf-8').write(p)
+    open(OUT, 'w', encoding='utf-8').write(nobr(p))
     for ed in ('1909', '1924'):
         s = d[ed]['sections']
         print(ed, len(s), 'sections,', sum(len(x['paras']) for x in s), 'paragraphs,', sum(1 for x in s if x.get('checked') == 'image'), 'checked')

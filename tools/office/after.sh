@@ -10,6 +10,7 @@ python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"
 [ "$1" = 1909 ] && python3 tools/office/inv09.py   # the Invitatory whole before the first verse of Psalm 94 (vol. 1 p. 1)
 python3 tools/office/en_fix.py "$1"; python3 tools/office/posture.py "$1"
 [ "$1" = 1954 ] && python3 tools/office/aftertp54.py    # the Allelúia of Paschaltide in what is said after the Hours (p. 623)
+[ "$1" = 1954 ] && python3 tools/office/kyries54.py      # Tenebræ: the Kyries after the Benedictus as lines to sing (Triduum)
 [ "$1" = 1954 ] && python3 tools/office/matend54.py      # Matins said apart from Lauds by one alone (p. 394)
 python3 tools/office/unhide.py "$1"      # psalm verses that stood hidden as rubrics
 python3 tools/office/typo.py "$1"      # one typography (no space before : ;, æ and œ), last of all

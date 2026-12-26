@@ -89,5 +89,5 @@ except Exception as e:
 for t, u in (('Office', 'office.html'), ('Holy Week', 'holyweek.html'), ('Booklets', 'booklet.html'), ('Sacraments + Rites', 'rites.html'), ('Blessings', 'rites.html#blessings'), ('Emergency: absolution, anointing, baptism', 'emergency.html'), ('About this site', 'about.html')):
     out.append(['Page', t, '', u])
 open(os.path.join(R, 'data/search.js'), 'w', encoding='utf8').write(
-    '/* Search index for the search box; built by tools/search/build_search.py. */\nwindow.SEARCH = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    '/* Search index for the search box; built by tools/search/build_search.py. */\nwindow.SEARCH = ' + json.dumps([[re.sub(r'\[([^\[\]]{1,140})\]', r'\1', x) if isinstance(x, str) else x for x in o] for o in out], ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(out), 'entries')

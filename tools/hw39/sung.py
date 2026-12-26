@@ -1,7 +1,7 @@
 """Holy Week on the page (Joseph, 25 Dec 2026: "Clean up all of Holy Week"): nothing is said twice.
 mark(blocks, gabc_dir): words that stand under the notes are not printed again beside them, and a chant is not named by the
 words it begins with, or by the name printed just above it. Only marks are set (js/app.js reads them); no text is taken out:
-  s=1  a line whose Latin is all in the score before or after it (its English stays)
+  s=1  a line whose Latin is all in the score before it (its English stays); s=2, 3 ... in the one, two ... scores that follow it: the page puts the English under them
   q=1  a chant whose label says what the line above it, or its own first words, say already"""
 import difflib, os, re, unicodedata
 def fold(t):
@@ -68,6 +68,11 @@ def mark(B, d, parts=None, log=None):
         if ok and '✠' in b['la'] and not any(re.search('✠|<v>.gr', body(d, g)) for g in got): ok = False
         if ok:
             b['s'] = 1; n += 1
+            nx = []                    # the chants that follow at once and give these words: the English then stands under the last of them (s = 1 + how many)
+            for k in range(i + 1, len(B)):
+                if B[k]['t'] not in 'GC': break
+                nx.append(at(B[k]))
+            if got and all(g in nx for g in got): b['s'] = 2 + max(nx.index(g) for g in got)
             cs = [g for g, t in got.items() if t == 'C']
             if cs: b['cid'] = cs[0]
     for i, b in enumerate(B):
