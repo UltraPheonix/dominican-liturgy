@@ -109,7 +109,7 @@ var N = [
  ['m1', 'mass', 'g', 'Calendar 1939 and 1960', 'Ranks, provinces, the yearly Ordo for 1960.', []],
  ['m2', 'mass', 'g', 'Propers and readings', 'Missale O.P. 1933/1939; Epistles and Gospels.', ['m1']],
  ['m3', 'mass', 'g', 'Order of Mass and prefaces', 'Low, Sung and Solemn; priest, choir, pews, friar.', ['m2']],
- ['m4', 'mass', 'g', 'Holy Week', 'The solemn conventual rite, Palm Sunday to Easter. On 24 December the chants printed in the Order’s Triduum book of 1927 were read a second time against its pages, from the Lamentations to the Exsultet. Since 26 December Tenebræ stand beside the rite of the day on the three days, in the form of 1939 and in that of 1959.', ['m3']],
+ ['m4', 'mass', 'g', 'Holy Week', 'The solemn conventual rite, Palm Sunday to Easter. On 24 December the chants printed in the Order’s Triduum book of 1927 were read a second time against its pages, from the Lamentations to the Exsultet. Since 26 December Tenebræ stand beside the rite of the day on the three days, in the form of 1939 and in that of 1959. The four Passions have been checked against the Missal, and all four can be sung in Latin or in English. Still to do in the form of 1959: Maundy Thursday, Good Friday and Holy Saturday whole.', ['m3']],
  ['m5', 'mass', 'y', 'Missing prayers', 'Masses with no pre-1955 Dominican source yet.', ['m2']],
  ['m6', 'mass', 'v', 'Priest booklet tones', 'Ite / Benedicamus, Gloria and Credo intonations, oration and lesson tones.', ['m3']],
  ['m7', 'mass', 'v', 'Friars’ rubrics and Cæremoniale', 'The “For friars” setting; the Cæremoniale of 1869.', ['m3']],

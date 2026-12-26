@@ -3895,16 +3895,18 @@
     return wrap;
   }
   function hwTitle(b) { var m = /^\{([^}]*[a-zæ]{2}[^}]*)\}/.exec(b.la); return m ? m[1] : ''; }
-  function hwBlocks(blocks, into) {
+  // all, at: the list these blocks were cut from and where (a reading in English looks at the title before it and at the text after it)
+  function hwBlocks(blocks, into, all, at) {
+    all = all || blocks; at = at || 0;
     var skip = 0; blocks.forEach(function (b, i) {
       if (skip) { skip--; return; }
       if (b.t === 'T' && b.s > 1 && (!b.cid || hwHas(b.cid))) {   // its title, the chants that give its words, and then its English, as for every chant of the Mass
         var tm = hwTitle(b); if (tm) into.appendChild(el('div', {class: 'r-cols o-line hw-t hw-s hw-l'}, [el('p', {class: 'la', lang: 'la', text: tm})]));
-        var run = blocks.slice(i + 1, i + b.s); hwBlocks(run, into); skip = run.length;
+        var run = blocks.slice(i + 1, i + b.s); hwBlocks(run, into, all, at + i + 1); skip = run.length;
         into.appendChild(el('div', {class: 'r-cols o-line hw-t hw-s'}, [el('p', {class: 'en-text', lang: 'en'}, hwInline((b.en || '').replace(tm ? /^\{[^}]*\}\s*/ : /^$/, ''), false))])); return;
       }
-      var en = b.t === 'G' && readEn() && hwReadEn(b, blocks[i - 1], blocks[i + 1]);
-      if (en) into.appendChild(en); else hwBlock1(b, into);
+      var en = b.t === 'G' && readEn() && hwReadEn(b, all[at + i - 1], all[at + i + 1]);
+      if (en) { into.appendChild(en); all[at + i + 1].sungEn = true; } else if (b.sungEn && readEn()) return; else hwBlock1(b, into);   // (its words stand under its notes)
       if (friarsOn()) friarsHw(b, into);
     });
   }
@@ -3960,9 +3962,7 @@
           // the Passion sung in English (BETA): tools/passion/en_import.py, data/passion_en.js
           var P = PASSION_EN[pen], ib = el('div', {class: 'hw-fold-body hw-pass-en'});
           ib.appendChild(enNote('The Passion sung in English, beta, for practice: the rite sings it in Latin. Setting: ' + P.src + '.'));
-          // the restored Holy Week reads a shorter Passion: from Gethsemani (Matt. 26, 36 to 27, 60; Luke 22, 39)
-          var PB = P.blocks, cut59 = state.hwr === '1959' && {mt: ['mt-07', 'mt-20'], lc: ['lc-25', '']}[pen];
-          if (cut59) { var at59 = function (z) { return PB.map(function (x) { return (x.id || '').slice(-5); }).indexOf(z); }; PB = PB.slice(at59(cut59[0]), cut59[1] ? at59(cut59[1]) + 1 : undefined); }
+          var PB = P.blocks;
           PB.forEach(function (x) {
             if (x.t === 'G') { var ch = hwChant({t: 'G', id: x.id}); if (ch) { ch.classList.add('hw-pp-chant'); ib.appendChild(ch); } }
             else ib.appendChild(el('p', {class: 'hw-en-rub'}, [el('span', {class: 'r-rub', text: x.en})]));
@@ -3977,7 +3977,9 @@
             var on = inner.classList.toggle('hw-la-on');
             laBtn.textContent = on ? 'Hide the Latin text of the Missal' : 'Show the Latin text of the Missal';
           });
-          inner.insertBefore(laBtn, inner.firstChild);
+          var pbs = el('div', {class: 'hw-pbs hide-print'}, [laBtn]);
+          if (pen) { var enBtn = el('button', {type: 'button', class: 'hw-la-btn', text: 'Sing in English'}); enBtn.addEventListener('click', function () { setReadEn(true); }); pbs.insertBefore(enBtn, laBtn); }
+          inner.insertBefore(pbs, inner.firstChild);
         }
         into.appendChild(el('details', {class: 'hw-fold'}, [el('summary', null, [el('span', {class: 'la', text: b.la}), el('span', {class: 'en-text', text: b.en})]), inner]));
         return;
@@ -4238,12 +4240,31 @@
       return [!gos && r.title_en ? T.epistleTitleProcEn(r.title_en) : null, T.readingProcEn(rubOut(r.en), gos)];
     } catch (e) { console.warn('English tone', e); return null; }
   }
-  // the Passions with an English setting (data/passion_en.js; Mark: Joseph's GABC to come)
-  function passEn(b) { var m = /(?:according to |\()(Matthew|Luke|John)\b/.exec(b.en || ''); return m ? {Matthew: 'mt', Luke: 'lc', John: 'jo'}[m[1]] : null; }
+  // the Passions in English (data/passion_en.js); the restored Holy Week reads a shorter one (from Gethsemani to the burial)
+  function passEn(b) {
+    var m = /(?:according to |\()(Matthew|Mark|Luke|John)\b/.exec(b.en || ''), p = m ? {Matthew: 'mt', Mark: 'mc', Luke: 'lc', John: 'jo'}[m[1]] : null;
+    return p && p !== 'jo' && state.hwr === '1959' ? p + '59' : p;
+  }
   // "Readings in English" is one setting for the whole site (Joseph, 3 Dec 19:15): Settings > Display, on the Mass and Holy Week
   function setReadEn(on) {
     try { localStorage.setItem('readEn', on ? '1' : '0'); } catch (e) {}
-    var y = window.scrollY, go = function () { if (document.getElementById('mass')) { drawMass(); window.scrollTo(0, y); } };
+    // the Passion being read stays open, and at its beginning: Latin and English are not cut into the same lines
+    var y = window.scrollY, folds = function () { return [].slice.call(document.querySelectorAll('#mass details.hw-fold')); }, nm = function (d) { var q = d.querySelector('summary .la'); return q ? q.textContent : ''; };
+    var was = folds().filter(function (d) { return d.open; }).map(nm), pas = folds().filter(function (d) { return d.open && d.querySelector('.hw-pbs, .hw-pass-en > .en-beta'); })[0], at = pas && pas.getBoundingClientRect().top, pn = pas && nm(pas);
+    var go = function () {
+      if (!document.getElementById('mass')) return;
+      drawMass(); folds().forEach(function (d) { if (was.indexOf(nm(d)) >= 0) d.open = true; });
+      var q = pn && folds().filter(function (d) { return nm(d) === pn; })[0];
+      if (!q) { window.scrollTo(0, y); return; }
+      // the scores above are drawn as they come into view and push it down: held there until the page is still, or the reader moves
+      var held = true, off = function () { held = false; }, t0 = Date.now(), E = ['wheel', 'touchstart', 'keydown', 'mousedown'];
+      E.forEach(function (n) { window.addEventListener(n, off, {passive: true, once: true}); });
+      (function hold() {
+        if (!held || !q.isConnected || Date.now() - t0 > 4000) { E.forEach(function (n) { window.removeEventListener(n, off); }); return; }
+        var d = q.getBoundingClientRect().top - Math.max(90, Math.min(at, 300)); if (Math.abs(d) > 1) window.scrollBy(0, d);
+        requestAnimationFrame(hold);
+      })();
+    };
     if (on) enLoad().then(go, go); else go();
   }
   function enNote(text) {
@@ -4806,7 +4827,7 @@
   window.ProprOP.readEn = readEn;
   // the booklets sing the readings in English too when the setting is on (Joseph, 3 Dec 2026: "The English readings option
   // should be under chants and apply to the booklets as well"): the scripts loaded first, then the tone with no redraw
-  window.ProprOP.enLoad = enLoad;
+  window.ProprOP.enLoad = enLoad; window.ProprOP.passEn = passEn;
   window.ProprOP.enToneOf = function (r, pro) {
     var T = window.OPMassTones; if (!window.OPEnglish || !T || !T.readingProcEn || !r || !r.en) return null;
     try { var gos = r.type === 'Gospel';

@@ -553,5 +553,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] The names of the memories in English (titles62/hand62.MEMO) for the whole year; canticle of Deuteronomy on Saturdays in Lent and Advent: how far 1962 prints it.
 - [ ] Then: booklets and the offline package with 1962; chant for the hymns and responsories that differ.
 - [ ] Holy Week, both forms (Joseph, 26 Dec 2026, 07:54 and 08:02): the Passions are done (v754). Next: 1939, the Latin printed under the notes a second time; Good Friday and Holy Saturday read against the Missal; then 1959, where Monday to Thursday and Palm Sunday show only the chants of the Mass: prayers, lessons and the shorter Passions from the St Dominic Missal of 1959.
-- [ ] The Passions in English: St Mark, St Luke and St John in the version of 1959 as St Matthew, or all four in the Douay-Rheims (for Joseph).
+- [x] All four Passions sung in English, in both forms of Holy Week (v757, 26 Dec 2026). (Good Friday of the restored form gets St John when that day is written whole.)
+- [ ] The printed English of the Passions: St Mark, St Luke and St John in the version of 1959 as St Matthew, or all four in the Douay-Rheims (for Joseph).
 - [ ] Holy Week in the form of 1959: the Exsultet and the prayers of the Vigil have no notes there (the form of 1939 has them; the words differ in places): the Order's book of 1959 (Cantus Gregoriani ... Hebdomadæ Sanctæ) is the source.

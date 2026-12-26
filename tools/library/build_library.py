@@ -97,7 +97,7 @@ for k, la, en_name in [('mt', 'Passio secundum Matthæum', 'Palm Sunday'), ('mc'
     first = sorted(glob.glob('gabc/op-passio-%s-0*.gabc' % k))
     first = [f for f in first if re.search(r'\([^)]*[a-m][^)]*\)', open(f, encoding='utf-8').read().split('%%')[-1].replace('(c3)', '').replace('(c4)', ''))]
     if first: add('op-passio-%s' % k, la, 'Passio', '', 'Processionarium O.P. (1913), pp. 435-440: the Dominican Passion tones', '', first[0], [['_page', 'holyweek.html']], en_name)
-for k, nm in [('mt', 'The Passion according to Matthew (English, beta)'), ('lc', 'The Passion according to Luke (English, beta)'), ('jo', 'The Passion according to John (English, beta)')]:
+for k, nm in [('mt', 'The Passion according to Matthew (English, beta)'), ('mc', 'The Passion according to Mark (English, beta)'), ('lc', 'The Passion according to Luke (English, beta)'), ('jo', 'The Passion according to John (English, beta)')]:
     first = sorted(glob.glob('gabc/op-passio-en-%s-0*.gabc' % k))
     first = [f for f in first if re.search(r'\([^)]*[a-m][^)]*\)', re.sub(r'\([cf]b?\d\)', '', open(f, encoding='utf-8').read().split('%%')[-1]))]
     if first: add('op-passio-en-%s' % k, nm, 'Passio', '', gabc_header(first[0]).get('commentary', '')[:110], '', first[0], [['_page', 'holyweek.html']], '')

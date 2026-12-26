@@ -242,7 +242,7 @@
             chips(HOURS_ALL.map(function (h) { return [h, HOUR_NAMES[h][1]]; }), function (h) { return st.hrs.indexOf(h) >= 0; }, function (h) { toggle(st.hrs, h); st.hrs = hoursList(st.hrs); }),
             quick([['All', function () { st.hrs = HOURS_ALL.slice(); }], ['Lauds, Vespers, Compline', function () { st.hrs = HOURS_MAIN.slice(); }], ['None', function () { st.hrs = []; }]])]) : null,
           office && st.hrs.length ? sec('Psalms', st.psl === 'en' ? 'Douay-Rheims, on the Dominican tones' : null, [seg('psl', [['la', 'Latin'], ['en', 'English']])]) : null,
-          sec('Readings', st.rdl === 'en' ? (B.id === 'read' || B.id === 'priest' ? 'sung on the Dominican tone; the Passion stays in Latin' : 'the Passion stays in Latin') : null, [seg('rdl', [['la', 'Latin'], ['en', 'English']])]),
+          sec('Readings', st.rdl === 'en' ? (B.id === 'read' ? 'sung on the Dominican tone, the Passion too' : B.id === 'priest' ? 'sung on the Dominican tone; the Passion stays in Latin' : 'the Passion stays in Latin') : null, [seg('rdl', [['la', 'Latin'], ['en', 'English']])]),
           office && st.hrs.length ? sec('Psalms in notes', 'in the tone of their antiphon', [seg('psn', [['first', 'First verse'], ['all', 'Every verse']])]) : null,
           B.id === 'cong' ? sec('English', null, [seg('tr', [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']])]) : null,
           sec('Rubrics', st.rub === 'full' ? 'every direction, in full' : 'the first line of each direction', [seg('rub', [['basic', 'Basic'], ['full', 'Complete']])]),

@@ -609,7 +609,7 @@
   var READ_G = /lesson tone|tone of the Lessons|Epistle tone|Gospel tone|Prophecies|Passio|^Lamentatio/i;
   // A reading of the Holy Week rites sung in English (the set's choice, rdl=en): its English text, the T block that
   // follows its chant, set to the same Dominican tone on the English stresses (js/mtones.js readingProcEn, lessonProcEn,
-  // as on the Mass page). The Passion stays in Latin, as it does there. Returns false where it cannot be done.
+  // as on the Mass page). Returns false where it cannot be done.
   var enNoted = false;
   function hwEnClean(t) { return hwPlain(String(t || '').replace(/\{[^}]*\}/g, ' ').replace(/\^/g, '')).replace(/\s+/g, ' ').trim(); }
   // the Gospel's announcement sung before a Holy Week Gospel whose chant has none (Palm Sunday's at the blessing; and every
@@ -640,7 +640,7 @@
       else g2 = T.lessonProcEn ? T.lessonProcEn(txt, {title: ''}) : T.readingProcEn(txt, false);
     } catch (e) { return false; }
     if (!g2) return false;
-    if (!enNoted) { enNoted = true; rubric('In English on the Dominican tone, for practice: the rite sings the readings in Latin; the Passion stays in Latin.', {left: true}); }
+    if (!enNoted) { enNoted = true; rubric('In English on the Dominican tone, for practice: the rite sings the readings in Latin' + (BOOK === 'read' ? '.' : '; the Passion stays in Latin.'), {left: true}); }
     if (g1) gabcInline(g1, o || {});
     gabcInline(g2, o || {});
     return true;
@@ -672,7 +672,17 @@
             // a group (a psalm, the Litany) is headed only when it holds something read: no empty headings (Joseph, 5 Dec 2026:
             // "the readers booklets for holy week look terrible": every psalm of Tenebrae was headed over nothing)
             var hasRd = function (x) { return x.t === 'G' ? !!((x.n && READ_G.test(x.n)) || /^op-passio/.test(x.id)) : x.t === 'F' && (x.blocks || []).some(hasRd); };
-            if (b.t === 'F') { if (hasRd(b)) heading(hwPlain(b.la), hwPlain(b.en || '')); blocks(b.blocks || [], true); return; }
+            if (b.t === 'F') {
+              if (hasRd(b)) heading(hwPlain(b.la), hwPlain(b.en || ''));
+              // the Passion in English, where the readings are (Joseph, 26 Dec 2026: "make all the English passions chanted"): data/passion_en.js
+              var PE = readEnOn() && window.PASSION_EN && A.passEn && (b.blocks || []).some(function (x) { return /^op-passio/.test(x.id || ''); }) && PASSION_EN[A.passEn(b)];
+              if (PE) {
+                rubric('In English, for practice: the rite sings the Passion in Latin. Setting: ' + PE.src + '.', {left: true});
+                PE.blocks.forEach(function (x) { if (x.t === 'G') chant(x.id, {noDrop: true}); else rubric(x.en, {left: true}); });
+                n++; return;
+              }
+              blocks(b.blocks || [], true); return;
+            }
             var rd = b.t === 'G' && ((b.n && READ_G.test(b.n)) || /^op-passio/.test(b.id));
             if (!rd) return;
             if (!inF) {
