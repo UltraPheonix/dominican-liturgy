@@ -30,8 +30,15 @@ def near(c, S):                   # the words of a line in a score, but for a le
     if len(c) - m > max(3, .02 * len(c)): return None
     return [(c[max(0, i1 - 6):i2 + 6], sm.b[max(0, j1 - 6):j2 + 6]) for op, i1, i2, j1, j2 in sm.get_opcodes() if op != 'equal' and not (op == 'insert' and (i1 == 0 or i1 == len(c)))]
 def body(d, i): return open(os.path.join(d, i + '.gabc'), encoding='utf-8').read()
+def heads(B, d):                 # "Oratio" printed between the chant that begins with Orémus and the words of the prayer: the title goes above the chant
+    for i in range(1, len(B) - 1):
+        if B[i]['t'] != 'L' or not re.match(r'(Orat|Postc|Secret)', B[i]['la']) or B[i + 1]['t'] != 'T': continue
+        j = i - 1
+        while j >= 0 and B[j]['t'] == 'T' and len(fold(B[j]['la'])) < 40: j -= 1
+        c = ''.join(fold(x) for x in chunks(B[i + 1]['la']))
+        if j >= 0 and j < i and B[j]['t'] == 'G' and near(c, sung(d, B[j]['id'])) is not None: B.insert(j, B.pop(i))
 def mark(B, d, parts=None, log=None):
-    n = 0
+    n = 0; heads(B, d)
     at = lambda b: b.get('id') if b['t'] == 'G' else (((parts or {}).get(b['p']) or [])[b['i']:b['i'] + 1] or [None])[0] if b['t'] == 'C' else None
     for i, b in enumerate(B):
         if b.get('blocks'): n += mark(b['blocks'], d, parts, log)
@@ -40,11 +47,11 @@ def mark(B, d, parts=None, log=None):
         # the scores that stand next to this line, with nothing but other lines between
         ids = []
         for st in (1, -1):
-            j = i + st
-            while 0 <= j < len(B) and B[j]['t'] in 'TGC':
+            j, met = i + st, False
+            while 0 <= j < len(B) and B[j]['t'] in ('TGC' if st == 1 or met else 'TGCRL'):      # (back over a rubric or a title: the prayer that the chant above went on with)
                 g = at(B[j])
-                if g: ids.append((g, B[j]['t']))
-                elif ids and B[j]['t'] == 'T': break
+                if g: ids.append((g, B[j]['t'])); met = True
+                elif met and B[j]['t'] == 'T': break
                 j += st
         if not ids: continue
         c = chunks(b['la']); got = {}
@@ -65,7 +72,7 @@ def mark(B, d, parts=None, log=None):
             for g, t, r in hit:
                 got[g] = t
                 if r and log is not None: log.append((g, r))
-        if ok and '✠' in b['la'] and not any(re.search('✠|<v>.gr', body(d, g)) for g in got): ok = False
+        if ok and '✠' in b['la'] and not b['la'].startswith('{✠ S}') and not any(re.search('✠|<v>.gr', body(d, g)) for g in got): ok = False
         if ok:
             b['s'] = 1; n += 1
             nx = []                    # the chants that follow at once and give these words: the English then stands under the last of them (s = 1 + how many)

@@ -21,14 +21,19 @@ def speakers(s):
     return s
 
 def readsrc(path):
-    out = []
+    out, base, hold = [], 0, None
     for raw in open(path, encoding='utf8').read().split('\n'):
         if raw.startswith('INC: '):
             out += readsrc(os.path.join(HERE, raw[5:].strip() + '.src'))
-        elif raw.startswith('FROM: '):            # the restored Holy Week, where it is that of 1939: "FROM: <day>", then "DROP: <regex>" (a line and its English) and "SUB: a => b"
-            out += open(os.path.join(HERE, raw[6:].strip() + '.src'), encoding='utf8').read().split('\n')
+        # the restored Holy Week, where it is that of 1939: "FROM: <file>" or "FROM: <file> @ <from this line> @ <to this line, not taken>", then, on what
+        # has been taken last, "DROP: <regex>" (a line and its English), "SUB: a => b", "BEFORE: <regex>" ... "END" (lines put in before that one)
+        elif raw.startswith('FROM: '):
+            q = [x.strip() for x in raw[6:].split(' @ ')]; L = open(os.path.join(HERE, q[0] + '.src'), encoding='utf8').read().split('\n'); base = len(out)
+            a = next(k for k, x in enumerate(L) if re.search(q[1], x)) if len(q) > 1 else 0
+            b = next(k for k, x in enumerate(L) if k > a and re.search(q[2], x)) if len(q) > 2 else len(L)
+            out += L[a:b]
         elif raw.startswith('DROP: '):
-            q, n, i = re.compile(raw[6:]), 0, 0
+            q, n, i = re.compile(raw[6:]), 0, base
             while i < len(out):
                 if q.search(out[i]):
                     n += 1; del out[i]
@@ -36,9 +41,15 @@ def readsrc(path):
                 else: i += 1
             if not n: raise SystemExit('nothing to drop: ' + raw)
         elif raw.startswith('SUB: '):
-            a, b = raw[5:].split(' => '); k = [i for i, x in enumerate(out) if a in x]
+            a, b = raw[5:].split(' => '); k = [i for i, x in enumerate(out) if i >= base and a in x]
             if len(k) != 1: raise SystemExit('%d places: %s' % (len(k), raw))
             out[k[0]] = out[k[0]].replace(a, b)
+        elif raw.startswith('BEFORE: '):
+            k = [i for i, x in enumerate(out) if i >= base and re.search(raw[8:], x)]
+            if len(k) != 1: raise SystemExit('%d places: %s' % (len(k), raw))
+            hold = (k[0], len(out))
+        elif raw == 'END' and hold:
+            new = out[hold[1]:]; del out[hold[1]:]; out[hold[0]:hold[0]] = new; hold = None
         else:
             out.append(raw)
     return out
@@ -150,7 +161,7 @@ def check(blocks, where=''):
                 raise SystemExit('unbalanced markup: ' + v[:80])
 
 PAGES = {'Quad6': '137–146', 'Quad6m': '146–148', 'Quad6t': '148–154', 'Quad6w': '154–160', 'Quad6h': '160–166', 'Quad6f': '166–179', 'Quad6s': '179–191'}
-PAGES59 = {'Quad6m': '304–307', 'Quad6t': '307–317', 'Quad6w': '317–331'}
+PAGES59 = {'Quad6': '280–303', 'Quad6m': '304–307', 'Quad6t': '307–317', 'Quad6w': '317–331'}
 PAGES65 = {'Quad6': '103–108', 'Quad6m': '110–111', 'Quad6t': '111–114', 'Quad6w': '114–118', 'Quad6h': '119–124', 'Quad6f': '125–138', 'Quad6s': '139–165'}
 LOG = []
 _m = open(os.path.join(SITE, 'data/masses.js'), encoding='utf8').read(); _m = json.loads(_m[_m.index('{'):_m.rindex('}') + 1])

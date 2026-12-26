@@ -1630,7 +1630,8 @@
     var asp = state.asp;
     // (also on Passion and Palm Sunday, with 'Et secundum' for the Gloria Patri: Missale O.P. 1939, p. 33)
     // not at a Low Mass: the Asperges is "ante Missam majorem", the sung principal Mass (Joseph, 5 Dec 2026: "the low mass has the asperges")
-    if (!asp && d && d.getDay() === 0 && !R.requiem && state.ordo !== 'low') { var f = diffDays(d, easter(d.getFullYear())); asp = (f >= 0 && f <= 49) ? 'vidi' : 'asperges'; }
+    if (!asp && d && d.getDay() === 0 && !R.requiem && state.ordo !== 'low' && !(state.hwr === '1959' && state.key === 'Quad6')) {   // (the restored Palm Sunday: "omissa aspersione aquæ benedictæ", Missale O.P. 1965, p. 103)
+      var f = diffDays(d, easter(d.getFullYear())); asp = (f >= 0 && f <= 49) ? 'vidi' : 'asperges'; }
     if (asp && asp !== 'none') o.as = asp === 'vidi' ? D.front[1] : D.front[0];
     if (state.ord === 'none') { if (R.credo && state.credo && state.credo !== 'none') o.cr = find('Credo ' + state.credo); return o; }
     if (R.requiem) { o.ky = find('Kyrie (Requiem)'); o.sa = find('Sanctus (Requiem)') || find('Sanctus VIII'); o.ag = find('Agnus (Requiem)') || find('Agnus VIII'); o.it = find('Requiescant'); o.req = true; return o; }
@@ -2016,6 +2017,7 @@
       // Order of Mass go where the book's markers (X) say
       var X = function (x) {
         if (x === 'start') { if (O === 'low') od('chalice'); od('foot'); }
+        else if (x === 'startProc') { if (O === 'low') { od('chalice'); od('foot'); } }   // the restored Palm Sunday after the procession: "omissa confessione"
         else if (/^(ky|gl|cr|sa|ag)$/.test(x)) { if (!(x === 'ag' && m.noAgnus)) ord(x); }
         else if (x === 'gradualEnd') { if (O && O !== 'low') od('chalice'); }
         else if (x === 'offer') od('offerDial');
