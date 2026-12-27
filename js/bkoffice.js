@@ -30,7 +30,7 @@
       // the notes of every chant, read before the pages are built
       var files = {};
       var hymns = {};
-      names.forEach(function (h) { (got[h].rows || []).forEach(function (r) { r.segs.forEach(function (g) { if (g.file) files[g.file] = 1; if (g.kind === 'hy' && g.file && !g.whole && !g.gabc) hymns[g.file] = 1; });
+      names.forEach(function (h) { (got[h].rows || []).forEach(function (r) { r.segs.forEach(function (g) { if (g.file) files[g.file] = 1; if (g.full) files[g.full] = 1; if (g.kind === 'hy' && g.file && !g.whole && !g.gabc) hymns[g.file] = 1; });
         if (PANGE.test(r.la.join('\n'))) hymns['pange-passio'] = 1; }); });
       var gabc = {};
       var get = function (url, key) {
@@ -154,7 +154,7 @@
     var P = window.OPPsalm, mode = parseInt(g.mode, 10);
     if (P && /^p/i.test(g.mode || '')) return P.toneOf('PER', '');   // the antiphon in the tonus peregrinus: its own tone
     if (!P || !(mode >= 1 && mode <= 8)) return null;
-    return P.toneOf(mode, g.diff || P.chooseDiff(mode, gabc[g.file] || g.gabc || ''));
+    return P.toneOf(mode, g.diff || P.chooseDiff(mode, gabc[g.full] || gabc[g.file] || g.gabc || ''));
   }
   // every verse in notes where the reader chose it in the set's settings (holyweek-set.html: psn=all)
   var ALLN = /[?&]psn=all\b/.test(location.search);

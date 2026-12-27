@@ -250,7 +250,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       evening, Assumption Compline and others corrected, each on its page; Duet's English (PR 25-31) taken in — done 17 Dec 2026, v539.
 - [x] The last 13 days (27 Apr, 3-11 June, 27 July, 2-3 Sept 2027), by Joseph's answers of 17 Dec, 17:40 (RULINGS.md) — done 17 Dec 2026, v541.
 - [x] **Quality control run of both Offices (Joseph 17 Dec, 17:18: "like the mass in terms of quality and consistency")**: responsories, Glória Patri, conclusions of
-      prayers, Preces, Confíteor, Pretiosa written out in full; antiphons in full before and after; hymns in strophes; rubrics only where they apply, the rest under
+      prayers, Preces, Confíteor, Pretiosa written out in full; antiphons in full before and after (from 27 Dec 2026 begun before the psalm and whole after, RULINGS.md); hymns in strophes; rubrics only where they apply, the rest under
       "Full rubrics"; options (priest or deacon / not, choir / alone, another Hour follows) the same in every Hour of both Offices; Latin and English line for line; Glória
       Patri set like the psalm verses; citations folded at the end of the Hour; 85 misprints and lost stars of the Psalter, 17 psalm parts without their English, ~1,090 verses
       of the 1909 psalms set from the 1909 book; English of 190 headings. tools/office/b24/finish24.py, hymn24.py, tools/b09/finish09.py, psalter09.py; check:
@@ -284,7 +284,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] 2026-12-20 .. 12-24 (helper); engine gives two Memoriae with the same "O Clavis" at I Vespers of St Thomas (20 Dec): rule it.
       Rulings 16 Dec (Claude, from the book): ferial responsories by § IX n. 1 (p. [21]: Mon/Thu the first three of the Sunday,
       Tue/Fri the middle three, Wed/Sat the last three; not on Ember days); ferial benedictions by the same order of the Nocturns
-      (as the 1909 Breviary prints for a one-Nocturn Office, vol. 1 p. 1102); antiphons in full before and after (the 1924 book marks no
+      (as the 1909 Breviary prints for a one-Nocturn Office, vol. 1 p. 1102); antiphons in full before and after (from 27 Dec 2026 begun before the psalm and whole after, RULINGS.md) (the 1924 book marks no
       intonation point); "℟. Deo grátias" after a chapter only where printed (Compline); from 17 Dec no Preces at Vespers (p. 238;
       js/orank.js to be corrected). Open: 12-19 I Vespers commemoration; Ember-day Lauds antiphons (check p. 239). **(closed 24 Dec 2026: both Offices are built for every day to 31 Dec 2027 and have been gone through by rubric with a second reader (v624-v646, v675, v676); nothing is "in præparatione".)**
 - [x] Rubric audit of the 1954 engine (js/orank.js on mrank.js) against every paragraph of the 1924 Rubricae generales, Tabella II
@@ -558,3 +558,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] All four Passions sung in English, in both forms of Holy Week (v757, 26 Dec 2026). (Good Friday of the restored form gets St John when that day is written whole.)
 - [ ] The printed English of the Passions: St Mark, St Luke and St John in the version of 1959 as St Matthew, or all four in the Douay-Rheims (for Joseph).
 - [ ] Holy Week in the form of 1959: the Exsultet and the prayers of the Vigil have no notes there (the form of 1939 has them; the words differ in places): the Order's book of 1959 (Cantus Gregoriani ... Hebdomadæ Sanctæ) is the source.
+
+## THE ANTIPHONS BEGUN BEFORE THE PSALMS (Joseph, 27 Dec 2026)
+- [x] Begun before the psalm, whole after, whole twice on a Totum Duplex at the Magnificat and Benedictus: words, notes, booklets, Tenebræ: v760.
+- [ ] The 168 antiphons whose chant in our books marks no beginning (mostly ferial Matins, from the Nocturnale): read the double bar in the Antiphonary of 1862 (`tools/office/inton.py --list`).

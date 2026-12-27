@@ -761,8 +761,11 @@
     }
     dk(); window.addEventListener('resize', dk); window.addEventListener('load', dk);
     if (window.ResizeObserver) { var dkRo = new ResizeObserver(dk); dkRo.observe(dkHost); }
+    // (also when the page comes back by the browser's Back, or the app is opened again: js/today.js did so already, and for up to a minute the day above was
+    // the new one and the buttons still the old, 27 Dec 2026)
     d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawDay(); });
-    setInterval(drawDay, 60000);
+    window.addEventListener('pageshow', drawDay); window.addEventListener('focus', drawDay);
+    setInterval(drawDay, 30000);
   })();
 
   // ---- Booklets on a phone (Joe, 17 Dec 2026: "redesign, not reskin"): the day as a calendar leaf, the Mass as a
