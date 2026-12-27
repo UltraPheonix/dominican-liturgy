@@ -530,7 +530,7 @@
   // the ground of it, once, at the foot of the Hour
   function begunSrc() {
     var n9 = /^1909|09$/.test(state.rite);
-    srcs.push(['The antiphons', 'Before a psalm the antiphon is only begun, as far as the first double bar of its chant, and after it said whole (Cæremoniale O.P. 1869, n. 895, p. 261). Whole before as well: at the Magnificat and the Benedictus of a Totum Duplex (Breviary of ' + (n9 ? '1909, § XVI n. 1' : '1924, § XIX n. 1, p. [27]') + '; Cæremoniale n. 198, p. 52). An antiphon whose chant marks no beginning in the books we have is printed whole.']);
+    srcs.push(['The antiphons', 'Before a psalm the antiphon is only begun, as far as the first double bar of its chant, and after it said whole (Cæremoniale O.P. 1869, n. 895, p. 261). Whole before as well: at the Magnificat and the Benedictus of a Totum Duplex (Breviary of ' + (n9 ? '1909, § XVI n. 1' : '1924, § XIX n. 1, p. [27]') + '; Cæremoniale n. 198, p. 52). Where the psalm begins with the words just sung, the cantor goes on from there (n. 895), and the notes of its first verse start at that word. An antiphon whose chant marks no beginning in the books we have is printed whole.']);
   }
 
   // Joseph, 17 Dec 2026: "All rubrics should be in english", as on the Mass page: a line that is all rubric stands in English in the
@@ -1013,7 +1013,8 @@
         if (!tone) return;
         groups[k].forEach(function (el) {
           var cant = el.getAttribute('data-cant') === '1', first = el.getAttribute('data-first') === '1';
-          var pv = OPPsalm.pointVerse(el.getAttribute('data-t'), tone, {inton: first || cant, solemn: cant, en: el.getAttribute('data-en') === '1' && !!window.OPEnglish});
+          var pv = OPPsalm.pointVerse(el.getAttribute('data-t'), tone, {inton: first || cant, solemn: cant, en: el.getAttribute('data-en') === '1' && !!window.OPEnglish}), go = el.getAttribute('data-go');
+          if (go) pv = OPPsalm.goesOn(pv, go);
           var num = el.getAttribute('data-num') || '';
           if (first || state.allPs) {
             // the first verse is sung from the notes, its translation beneath, as with the antiphon
@@ -1064,11 +1065,13 @@
   // a psalm or canticle verse (or its doxology)
   // ("℣. Glória Patri" without the star is the verse of a responsory: it has its own tones, never the psalm's)
   function isVerse(l) { return /^<n>\d+:\d+[a-z]?<\/n>/.test(l) || l.charAt(0) === '\u2060' || GP.test(l); }
+  function goesAt(l) { return (/^<n>The psalm goes on from the antiphon, at “([^”]+)”/.exec(l) || ['', ''])[1]; }      // begin()'s line
   function verseAttrs(l, ps, la) {
     var t = plain(l.replace(/^<n>[^<]*<\/n>\s*/, '').replace(/^<r>[℣℟]\.<\/r>\s*/, '')).trim();
     var num = (/^(<n>[^<]*<\/n>|<r>[℣℟]\.<\/r>)\s*/.exec(l) || ['', ''])[1];
     var a = ' data-ps="' + esc(ps.ant) + '" data-t="' + esc(t) + '" data-num="' + esc(num) + '"';
-    if (ps.first) { a += ' data-first="1"'; ps.first = false; }
+    if (ps.first) { a += ' data-first="1"' + (ps.go && la !== true ? ' data-go="' + esc(ps.go) + '"' : ''); ps.first = false; }
+    ps.go = '';
     if (ps.cant) a += ' data-cant="1"';
     if (la === true) a += ' data-en="1"';                    // the verse in English (js/entones.js)
     return a;
@@ -1173,13 +1176,14 @@
       for (var i = 0; i < la.lines.length; i++) {
         var g = at[i];
         if (g) {
-          if (g.kind === 'an') { ps.ant = /^Invitatorium/.test(la.head || '') ? null : g.key; ps.first = true; }
+          if (g.kind === 'an') { ps.ant = /^Invitatorium/.test(la.head || '') ? null : g.key; ps.first = true; ps.go = ''; }
           out += inNotes(g, paired && hasNote(g, en.lines) ? en.lines : la.lines) + chantDiv(g.eng ? {gabc: g.eng, kind: g.kind} : g);
           if (paired) out += '<div class="o-tr">' + (g.eng ? la : en).lines.slice(g.s, g.e).filter(function (x) { return x.trim() && !((g.kind === 'inc' || g.kind === 'or') && /^<n>(?!\d+:\d+)/.test(x)); }).map(fmt).join('<br>') + '</div>';
           i = Math.max(i, g.e - 1);   // (a piece without a length must never hold the page: 25 Dec 2026)
           continue;
         }
         var l = la.lines[i];
+        ps.go = goesAt(l) || ps.go;
         if (/^<r>Ant\.<\/r>|^<r>℟\.(?:br\.)?<\/r>.* \* /.test(l)) ps.ant = null;      // an antiphon without its chant: its psalm stays read
         var e2 = paired ? en.lines[i] : '', swl = sw && sw[i] && hasEn(l, e2);
         var va = ps.ant && isVerse(l) ? (!swl ? verseAttrs(l, ps, la) : enS ? verseAttrs(e2, ps, true) : '') : '';
