@@ -15,7 +15,7 @@ import re, json, os
 OP = 'after the Dominican Passion tones'; FIT = '; begun and ended here as in the Missal'
 SM = 'Fr Innocent Smith, O.P., GradualeOP'
 SRC = {'mt': ('matthew_joseph.gabc.txt', 'Joseph Campione, after the Dominican Passion tones (Processionarium O.P. 1913, pp. 435-440)'),
-       'mc': ('mark_smith.gabc', SM + ', ' + OP + FIT),
+       'mc': ('mark_smith.gabc', SM + ', ' + OP + FIT + ', and three lines given to the singers of the Missal'),
        'lc': ('luke_smith.gabc', SM + ' (22, 1-13: Joseph Campione), ' + OP + FIT),
        'jo': ('john_smith.gabc', SM + ' (2019), ' + OP)}
 NAME = {'mt': 'Matthew', 'mc': 'Mark', 'lc': 'Luke', 'jo': 'John'}
@@ -105,6 +105,14 @@ def body_of(k):
         b = one(b, 'in(e) the(e) tem(d)ple(e) ar(e)e(e)a,(e)', 'in(e) the(e) tem(e)ple(e) ar(e)e(e)a,(e)')   # (a stray note: d begins a mediation, and none follows; Joseph's Matthew has the same words on e)
         b, z = re.subn(r'(Mark\.\([^)]*\) \(:\))\s*\(Z\)\s*', r'\1 ', b, count=1); assert z == 1             # (the title and the first words in one score, as in Matthew)
         b = one(b, 'treach-(h)er(h)y', 'treach(h)er(h)y'); b = one(b, 'pass(h)er-(h)by', 'pass(h)er(h)-by')
+        # the voices as the Missal has them (Missale O.P. 1939; Joseph, 27 Dec 2026, 23:16: "Follow the Missal"). Fr Smith gives 14, 69 and 14, 71 to S and 15, 18 to the narrator.
+        # His own shapes for each voice: a word quoted by the narrator as in 14, 72 ("... had said to him; Before the cock crows ..."); "Hail, King of the Jews!" as in his John 19, 3
+        b = one(b, 'say(h) to(h) the(i) by(h)stand(d)ers,(d) (::)\n\n<i>S:</i> {``This}(k) man(l) is(j) one(kj) of(i) them."(h) (::) \n\n<i>N:</i> {Once}(h)',
+                   'say(h) to(g) the(f) by(h)stand(h)ers,(h) (;) ``This(h) man(he) is(f) one(gxgf) of(e) them."(d) (:) Once(h)')
+        b = one(b, 'curse(h) and(h) to(i) swear,(hd) (::)\n\n<i>S:</i> {``I}(k) do(k) not(k) know(k) this(k) man(k) a(k)bout(l) whom(j) you(k) are(j) talk(i)ing."(h) (::) \n\n<i>N:</i> {And}(h)',
+                   'curse(h) and(g) to(f) swear,(h) (;) ``I(h) do(h) not(h) know(h) this(h) man(h) a(h)bout(h) whom(h) you(he) are(f) talk(gxgvFE)ing."(d) (:) And(h)')
+        b = one(b, 'sa(h)lu(h)te(h) him(h) with,(h) ``Hail,(h) (,3) King(h) of(g) the(f) Jews!"(h) (;) {and}(h)',
+                   'sa(i)lute(h) him(d) with,(d) (::)\n\n<i>S:</i> {``Hail,}(klj) King(k) of(j) the(i) Jews!"(h) (::)\n\n<i>N:</i> {and}(h)')
         # Mark 15, 28, not in the modern text
         b = one(b, 'and(h) one(hef) on(gxgf) his(e) left.(d) (:)', 'and(h) one(hef) on(gxgf) his(e) left.(d) (:) And(h) the(h) scrip(h)ture(h) was(g) ful(f)filled,(h) (;) which(h) saith:(h) (,) And(h) with(h) the(h) wick(h)ed(h) he(h) was(he) re(f)put(gxgvFE)ed.(d) (:)')
         # the Missal ends at 15, 46: the notes of the last words of all go to its last words

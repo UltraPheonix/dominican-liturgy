@@ -24,7 +24,7 @@ Joseph, 27 Dec 22:49: "they don't all need Matthew's endings, keep their distinc
   crowd c2; the ending c4. The flat of Christ stands at the clef, never before a note. `narrator_flat()` writes the B flat of the narrator's endings where Fr Smith left it out.
 - After a change: `python3 tools/passion/en_import.py && python3 tools/chant/flats_cadence.py --write`, twice, with the same result; compare every pitch and flat with the version
   before; `python3 /tmp/qc/hw/scan.py`; `python3 /tmp/qc/hw/turns.py mc marcus`; `node tools/check/passions.js 390,1300 1` ("empty" must be 0); look at every page of the PDF.
-- Not decided, left as the settings have them (§ 4, 4 and 6).
+- Not decided, left as the settings have them: § 4, no. 6.
 
 ## 3. TASK TWO: finish Holy Week ("Can you finish Holy Week please, the entire thing", 26 Dec 10:07)
 **A. Good Friday, restored form (1959).** Write /tmp/qc/hw/src59/Quad6f.in in the manner of Quad6h.in, make tools/hw39/Quad6f_59.src from it
@@ -66,7 +66,7 @@ Remember what he asked for himself: moving skies, "absolutely stunning", "I want
 1. Restored Matthew: the last verses (27, 57-60) are set in the tone of the Lamentations by the rule of the Processionarium 1913, p. 440; no book prints them so.
 2. Restored Thursday: Benedicamus Domino is said (Missal 1965, p. 123), no book gives its notes; the tone of the Sundays before Easter is used.
 3. Printed English of the Passions: Matthew in the St Dominic Missal of 1959, the others in the Douay-Rheims: one version for all?
-4. In Mark, Fr Smith gives three lines to another voice than the Missal (14, 69; 14, 71; 15, 18 "Hail, King of the Jews").
+4. (Answered 27 Dec: the three lines of Mark, 14, 69; 14, 71; 15, 18, follow the Missal.)
 5. Older: Roman melodies for 53 texts without notes (none used)?; the Sunday after the octave of Epiphany 2027 on 20 or 14 January; an iPhone app in Swift;
    the clean-up of the repo; does the moving sky run smoothly; go on with the Lent of the 1962 Office (PAUSED: only on his yes; the work files are on his Mac,
    ~/Desktop/overnight/qc1221/w62_work.zip, and tools/office/o62/README.md).
