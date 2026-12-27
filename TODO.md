@@ -229,6 +229,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
 - [x] The five days of November 2026 still on the text of 1962 (11-08, 11-10, 11-22, 11-27, 11-28) built from the Breviary of 1924 (v699)
 - [ ] 2026-12-16 (B. Sebastian Maggi on an Ember day) still on the text of 1962 (the day is past; 29 Nov Memoria Dominica done in v732)
+- [ ] 1909, 2 Dec 2026, Lauds: the Memoriæ of S. Catherine (octave day) and S. Bibiana have the same antiphon; § XXXII n. 6 gives several Memoriæ of one Common different ones, but only where the day's own Office is of that Common (the day is past)
+- [ ] 117 antiphons have a chant with no double bar in it and 51 have no chant here: printed whole before the psalm until a Dominican book shows where they begin (python3 tools/office/inton.py --list)
 - [x] The whole of 1954 built again with the builders of today and compared with the live days, to find days built by an older builder (25 Dec 2026) (v702: 2027 the same; nine past days of 2026 differ)
 - [ ] For a new year (2028): the corrections made in the day files after the builders (21, 22, 28 Dec 2027 in 1954; all the 1909 corrections since v600) must be carried into the builders first
 - [ ] The 1909 days of November 2026 are from an older builder: 8 Nov should be the Patronage of our Lady (second Sunday of November), with the Memoria of the Vth Sunday after Epiphany; build November and December 2026 again and compare
@@ -561,4 +563,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 
 ## THE ANTIPHONS BEGUN BEFORE THE PSALMS (Joseph, 27 Dec 2026)
 - [x] Begun before the psalm, whole after, whole twice on a Totum Duplex at the Magnificat and Benedictus: words, notes, booklets, Tenebræ: v760.
+- [x] Every rubric on antiphons checked against every Hour; the psalm goes on from its antiphon in the notes too; four Hours of 2026 put right: v761.
+- [ ] With the chant on, a hymn loses its first strophe (since 26 Dec): branch hymn-first-verse, waits for Joseph's go.
 - [ ] The 168 antiphons whose chant in our books marks no beginning (mostly ferial Matins, from the Nocturnale): read the double bar in the Antiphonary of 1862 (`tools/office/inton.py --list`).
