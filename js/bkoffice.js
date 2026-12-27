@@ -172,6 +172,7 @@
     // the English Sicut erat as the psalm-tone page divides it (js/psalmtool.js GLORIA_EN), its mediation after "ever shall be"
     if (eng && /^As it was in the beginning/.test(t)) t = 'As it was in the beginning, is now, and ever shall be, * world without end. Amen.';
     var pv = P.pointVerse(eng ? t : k.J ? k.J(t) : t, T, {inton: first || cant, solemn: cant, en: eng});
+    if (first && ps.go && !eng) pv = P.goesOn(pv, ps.go);
     var en = paired && enLine != null ? split(enLine).t : '';
     if (eng) paired = false;
     if (first || ALLN) {
@@ -253,7 +254,7 @@
         }
         if (g.kind === 'an') src = antOnly(src, la.slice(g.s, Math.max(g.e, g.s + 1)).join(' '));
         if (window.OPChant && OPChant.prepare) src = OPChant.prepare(src, g.tp);
-        if (g.kind === 'an') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; }
+        if (g.kind === 'an') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; ps.go = ''; }
         if (g.amen && OPChant.amen && !OPChant.amen(src)) g.e--;      // the score has no Amen: it stays in letters
         if (reused(k, 'c:' + book + ':' + src, la.slice(g.s, Math.max(g.e, g.s + 1)), 350)) { i = g.e; continue; }
         k.gabc(src, {dropCap: g.kind !== 'rb' && g.kind !== 'ben' && g.kind !== 'ln', mel: g.kind !== 'ben' && g.kind !== 'ln'});
@@ -265,13 +266,14 @@
         i = g.e; continue;
       }
       var l = la[i], kind = kindOf(l);
+      ps.go = (/^<n>The psalm goes on from the antiphon, at “([^”]+)”/.exec(l) || ['', ps.go || ''])[1];      // js/office.js begin(): Cæremoniale 1869, n. 895
       if (kind === 'gap') { i++; continue; }
       if (kind === 'label' && /^(Psalmus|Canticum)/.test(plain(l))) {
         var pj = i + 1;
         while (pj < la.length && (kindOf(la[pj]) === 'gap' || isVerse(la[pj]))) pj++;
         var vs = la.slice(i + 1, pj).filter(function (x) { return x.trim(); });
         if (vs.length >= 5) {
-          var key = 'p:' + book + (PSEN ? 'E' : '') + ':' + (ps.tone ? ps.tone.name + (ps.tone.diff || '') + (ps.first ? 'f' : '') + (ps.cant ? 's' : '') : '') + (ALLN ? 'n' : '') + ':' + la.slice(i, pj).join('\n');
+          var key = 'p:' + book + (PSEN ? 'E' : '') + ':' + (ps.tone ? ps.tone.name + (ps.tone.diff || '') + (ps.first ? 'f' + (ps.go || '') : '') + (ps.cant ? 's' : '') : '') + (ALLN ? 'n' : '') + ':' + la.slice(i, pj).join('\n');
           if (reused(k, key, PSEN && enOk ? en.slice(i + 1, pj).filter(function (x) { return x.trim(); }) : vs, 0)) { k.U(k.el('p', {class: 'b-hl c', text: PSEN && enOk && kindOf(en[i]) === 'label' ? plain(en[i]) : plain(l)}), {keep: true}); ps.first = false; i = pj; continue; }
         }
       }

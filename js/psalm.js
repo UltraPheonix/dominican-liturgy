@@ -275,6 +275,16 @@
     });
     return g.trim() + ' (::)';
   }
+  // where the psalm begins with the words of the antiphon just sung, "Cantor ipsum Psalmum prosequatur hoc modo: Dominus Deus meus" (Cæremoniale 1869,
+  // n. 895, p. 261): the verse from the word `at` on. The words before it are left out and every other syllable keeps its note; nothing is added.
+  function goesOn(pv, at) {
+    var L = function (x) { return base2(x).replace(/j/g, 'i').replace(/æ/g, 'ae').replace(/œ/g, 'oe'); }, want = L(at || '');
+    for (var i = 0; want && i < pv.length && !pv[i].mark; i++) {
+      if (!pv[i].first || L(pv.slice(i).map(function (s) { return s.mark ? '' : s.t; }).join('')).indexOf(want) !== 0) continue;
+      var out = pv.slice(i); out.solClef = pv.solClef; return out;
+    }
+    return pv;
+  }
   // pointed text: accents bold, preparatory syllables italic
   function verseHtml(pv, esc) {
     var h = '';
@@ -334,7 +344,7 @@
     return null;
   }
 
-  window.OPPsalm = {TONES: TONES, toneOf: toneOf, analyse: analyse, syllabify: syllabify, fit: fit, parseCadence: parseCadence,
+  window.OPPsalm = {TONES: TONES, goesOn: goesOn, toneOf: toneOf, analyse: analyse, syllabify: syllabify, fit: fit, parseCadence: parseCadence,
                     pointVerse: pointVerse, analyseEn: analyseEn, verseGabc: verseGabc, verseHtml: verseHtml, chooseDiff: chooseDiff, noteNames: noteNames};
   if (typeof module !== 'undefined') module.exports = window.OPPsalm;
 })();
