@@ -17,36 +17,14 @@ name), starts the test site at http://127.0.0.1:8791 and says what is missing on
 - 1939 form of Holy Week (the default): all days there. 1959 (restored) form: whole from Palm Sunday to Maundy Thursday. Good Friday and Holy Saturday there
   still show the OLD, incomplete data (data/holyweek.js): no Passion on Good Friday.
 
-## 2. TASK ONE, half done: the English Passions "like Matthew"
-Joseph, 26 Dec 10:10-10:16: "Something's not right with them, the clef doesn't change properly on some, please standardize them with clef changes"; "The passion
-of mark looks especially weird"; "Matthew looks good"; "There's a lot of problems with the English passion, can you do an error check and make them like
-Matthew. Each one should have their distinctive features."
-- Done, published: the clefs (`clefs()` in tools/passion/en_import.py): narrator and Christ in c3, the others and the crowd in c2. Every pitch was compared
-  with the version before: the same. The browser check was run on the phone width (390) in both forms: no empty staff; the
-  computer width (1300) was checked before the change of clefs, not after it.
-- **Half done, NOT yet used by the site:** `tools/passion/en_point.py`. Matthew is Joseph's own setting. Mark, Luke 22,14 ff. and John are Fr Innocent Smith's: he
-  spreads the notes of an ending over the syllables before the accent (the long melisma before Christ falls on "to" in "said to them"). The book and Matthew put
-  them on the accent. en_point.py has the rules of the three voices and the stresses of the words (en_src/stress.json for words the dictionary lacks).
-  Tried on Matthew's bare words it gives back 229 of his 275 endings; the 41 others are places where Joseph chose another accent, most of them equally good.
-  Tried on the others: 170 endings of Mark, 142 of Luke, 132 of John would change. Lists: `python3 tools/passion/en_point.py` -> /tmp/en_point_<mt|mc|lc|jo>.txt.
-- **Next steps**
-  1. Read the 41 "NEW" of Matthew and teach the rules what is a habit of his, not a whim. Seen already: Galilean, Nazorean end i h g f; "He has BLASphemed" is
-     h g i (only ";" inside a question has the flexion to g, and "!" is no question; "to release to you," has the flexion g g); "is written of him" d e f g f f;
-     "three times" and "as you will" take fEDCe on the first of the two; "in this way?", "to seize me?" are sung as statements; TREasury, believe in him: h g i i i;
-     "Eli", "My God", "lamma sabachthani", "why have you forsaken me", "Let him be crucified", "which means" are formulas: never touch them.
-     **Matthew himself is never changed.**
-  2. Read ALL the changes in Mark, Luke and John. The accent must fall where one would stress the word aloud. Known to be wrong: "She has done what she could"
-     (accent put on "what"); short sentences ("Take it;", "I am;", "Follow him.") are kept as Fr Smith has them and need an eye. Where words are the same as in
-     Matthew, take his notes.
-  3. "Each one should have their distinctive features": the narrator, Christ and the others each with their own beginning, middle, question and ending. The table
-     is at the head of en_point.py. Check with a count of the endings of each voice in each Passion (/tmp/qc/hw/sh.py VOICE mt mc lc jo): the shapes must be Matthew's.
-  4. Join it: in en_import.py, in the loop `for k in SRC:`, after `L = pieces(k, body_of(k))`, `if k != 'mt': L = en_point.like_matthew(L)` (before the shorter
-     Passions mt59/mc59/lc59 are cut from it). Left alone by the rules: the ending in the tone of the Lamentations (c4), Christ's words in c2 (Eloi, "It is
-     finished", "Father, into your hands"), the loud cries and the death. Luke 22,1-13 is Joseph's own.
-  5. `python3 tools/passion/en_import.py && python3 tools/chant/flats_cadence.py --write`; then `python3 /tmp/qc/hw/scan.py` (words, quotes, bars: only two harmless
-     lines remain), `python3 /tmp/qc/hw/turns.py mc marcus` (voices), `node tools/check/passions.js 390,1300 1` ("empty" must be 0).
-  6. Look at every page of the PDF (`node /tmp/qc/hw/four.js`) and read all four through. Then publish and send Joseph the new PDF and a short note.
-  7. The credit line must stay honest: "Fr Innocent Smith, O.P., GradualeOP; the endings set as in the Processionarium of 1913".
+## 2. The English Passions (new ruling 27 Dec: the old plan "like Matthew" is DROPPED)
+Joseph, 27 Dec 22:49: "they don't all need Matthew's endings, keep their distinctive stuff, but fix clefs" (RULINGS.md, 27 Dec). So:
+- **Never join tools/passion/en_point.py.** Mark, Luke 22,14 ff. and John keep Fr Innocent Smith's endings; Matthew and Luke 22,1-13 are Joseph's own.
+- Clefs, in all four (`clefs()` in tools/passion/en_import.py): narrator c3; Christ cb3 (cb2 for Eloi, "It is finished", "Father, into your hands"); the others and the
+  crowd c2; the ending c4. The flat of Christ stands at the clef, never before a note. `narrator_flat()` writes the B flat of the narrator's endings where Fr Smith left it out.
+- After a change: `python3 tools/passion/en_import.py && python3 tools/chant/flats_cadence.py --write`, twice, with the same result; compare every pitch and flat with the version
+  before; `python3 /tmp/qc/hw/scan.py`; `python3 /tmp/qc/hw/turns.py mc marcus`; `node tools/check/passions.js 390,1300 1` ("empty" must be 0); look at every page of the PDF.
+- Not decided, left as the settings have them (§ 4, 4 and 6).
 
 ## 3. TASK TWO: finish Holy Week ("Can you finish Holy Week please, the entire thing", 26 Dec 10:07)
 **A. Good Friday, restored form (1959).** Write /tmp/qc/hw/src59/Quad6f.in in the manner of Quad6h.in, make tools/hw39/Quad6f_59.src from it
@@ -92,6 +70,8 @@ Remember what he asked for himself: moving skies, "absolutely stunning", "I want
 5. Older: Roman melodies for 53 texts without notes (none used)?; the Sunday after the octave of Epiphany 2027 on 20 or 14 January; an iPhone app in Swift;
    the clean-up of the repo; does the moving sky run smoothly; go on with the Lent of the 1962 Office (PAUSED: only on his yes; the work files are on his Mac,
    ~/Desktop/overnight/qc1221/w62_work.zip, and tools/office/o62/README.md).
+6. The loud cries and the death ("cried out in a loud voice", "breathed his last"): B natural in the English settings (Fr Smith writes the natural himself at Mark 15, 34), B flat in
+   our Latin (ruling of 2 Dec, Q8). The last cadence of all, in the tone of the Lamentations: B flat in the English (so Fr Smith and Joseph himself), natural in the Latin (Q6).
 
 ## 5. How Joseph wants the work done
 - Absolute accuracy. "Following the rubrics is the most important thing, the rubrics that are followed need to be from the correct text and year." Dominican
