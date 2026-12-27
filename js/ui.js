@@ -505,24 +505,17 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   // the name the pages already read (role, enMode, textSize, calendar), so it is the same choice as the Mass's "I am" and
   // the site's Settings, where it can be changed again (Settings, Help: "Starting choices" opens this once more).
   // where you are (Joseph, 11 Dec 2026): the country and time zone chosen on first opening (by the phone's location or from
-  // a list), kept on the phone. It gives the paper of the booklets (Letter in the Americas that use it, else A4), the time
-  // by which Today and the Office find the Hour that is due (the place's own, even when away from it), and later the feasts
-  // proper to the country. js/places.js has the countries and their time zones.
+  // a list), kept on the phone. It gives the paper of the booklets (Letter in the Americas that use it, else A4), and later the
+  // feasts proper to the country; the Hour that is due goes by the phone's own clock (27 Dec 2026). js/places.js has the countries and their time zones.
   var OPPlace = window.OPPlace = {
     get: function () { try { return JSON.parse(localStorage.getItem('place') || 'null'); } catch (e) { return null; } },
     set: function (o) { try { localStorage.setItem('place', JSON.stringify(o)); } catch (e) {} },
     deviceTz: function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } },
     letter: function () { var p = this.get(); return !!(p && p.letter); },
-    // the date and time now where you are, as a Date whose own fields read that place's clock
-    now: function () {
-      var d = new Date(), p = this.get(), tz = p && p.tz;
-      if (!tz || tz === this.deviceTz()) return d;
-      try {
-        var f = {}; new Intl.DateTimeFormat('en-US', {timeZone: tz, year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', hourCycle: 'h23'})
-          .formatToParts(d).forEach(function (x) { f[x.type] = +x.value; });
-        return new Date(f.year, f.month - 1, f.day, f.hour % 24, f.minute, f.second);
-      } catch (e) { return d; }
-    },
+    // the date and time now: the phone's own clock, which follows the traveller by itself (27 Dec 2026, Joseph: "The evening and morning prayer
+    // changer isn't working"). Until then it was the clock of the country saved here: with Italy saved, in Lisbon, the evening prayers came at
+    // eleven; with the United States saved, at five in the afternoon. The country is for the paper of the booklets and the feasts of the place
+    now: function () { return new Date(); },
     data: function (cb) {   // js/places.js, read once
       if (window.OPPlaceData) return cb(window.OPPlaceData);
       var sc = document.createElement('script'); sc.src = 'js/places.js'; sc.onload = function () { cb(window.OPPlaceData); }; sc.onerror = function () { cb(null); }; document.head.appendChild(sc);
@@ -596,7 +589,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
           '<button type="button" class="wel-go">Continue</button></section>' +
         // 4: where you are
         '<section class="wel-p"><p class="wel-k">Step 4 of 4</p><h2 class="wel-h">Where are you?</h2>' +
-          '<p class="wel-t">For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this device.</p>' +
+          '<p class="wel-t">For your booklets’ paper, and your country’s own feasts. It stays on this device.</p>' +
           '<button type="button" class="wel-loc">' + ico('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>') + '<b>Use my location</b></button>' +
           '<p class="wel-locmsg" aria-live="polite"></p>' +
           '<h3 class="wel-q">Or choose your country</h3><select class="wel-pick" aria-label="Country"><option value="">Loading the countries…</option></select>' +
@@ -969,7 +962,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     var c = document.createElement('aside');
     c.id = 'plcCard'; c.className = 'fb-card plc-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'plcTitle');
     c.innerHTML = '<button type="button" class="fb-x" aria-label="Close">×</button><h2 id="plcTitle">Where are you?</h2>' +
-      '<p>For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this device.</p>' +
+      '<p>For your booklets’ paper, and your country’s own feasts. It stays on this device.</p>' +
       '<button type="button" class="wel-loc"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><b>Use my location</b></button>' +
       '<p class="wel-locmsg" aria-live="polite"></p><select class="wel-pick" aria-label="Or choose your country"><option value="">Loading the countries…</option></select>' +
       '<div class="fb-row"><button type="button" class="fb-yes plc-ok">Done</button><button type="button" class="fb-no">Not now</button></div>';

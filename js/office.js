@@ -446,6 +446,89 @@
     return {head: head, lines: lines};
   }
 
+  // ---- the antiphon before its psalm is only begun (Joseph, 27 Dec 2026: "Do whatever the rubrics say please, even if it contradicts me, make sure
+  // the chant is in line with it"; before, whole both times). "De principio autem Antiphonæ ... inchoari tantum debet usque ad duas primas virgulas
+  // simul junctas" (Cæremoniale 1869, n. 895): to the first double bar of its chant, which data/chant/inton.json has for each antiphon (tools/office/inton.py,
+  // read from the scores); one without a mark in our books stays whole. After the psalm it is always whole. Whole before as well: at the Magnificat and the
+  // Benedictus of a Totum Duplex ("Antiphona integra dicitur ante et post Cantica Magnificat et Benedictus", 1909 § XVI n. 1, 1924 § XIX n. 1; "cæteris vero
+  // diebus semel tantum post ipsum", Cær. n. 198), and at Vespers of Holy Saturday ("ante Psalmum tota sequens Antiphona", 1924 pp. 590-591).
+  // The Office of 1962 has other rubrics and stays as its book has it.
+  var INTON = null, KEYOF = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').replace(/[^a-z]/g, ''); };   // (js/chant.js key)
+  function getInton() { return INTON ? Promise.resolve() : getJSON('data/chant/inton.json').then(function (m) { INTON = m; }).catch(function () {}); }
+  function getCommon(base) { return Promise.all([getJSON(base + 'common.json'), getInton()]).then(function (r) { return r[0]; }); }
+  function fnv(k) { var h = 0x811c9dc5; for (var i = 0; i < k.length; i++) h = Math.imul(h ^ k.charCodeAt(i), 0x01000193) >>> 0; return h.toString(36); }
+  function sinceEaster() { var d = state.date; return d ? Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - easterOf(d.getFullYear())) / 864e5) : 99; }
+  // Totum Duplex: by the title of the Office of the Hour; the two days after Easter and Pentecost (1909 § XI n. 2, 1924 p. [32]); in the Breviary of 1924 the
+  // octave days of the Epiphany and Corpus Christi and the solemn ones (p. [34], "Tota Duplicia communia"), which in 1909 are kept as the simple octaves (§§ XXI-XXIII)
+  function totumDuplex(day, hour) {
+    if (isBmv(state.rite) || isDead(state.rite)) return false;
+    var t = titleOf(day, hour), f = sinceEaster();
+    return /Totum Duplex/i.test(t) || [0, 1, 2, 49, 50, 51].indexOf(f) >= 0 || (state.rite === '1954' && (/Dies Octava \(solemn/.test(t) || (/Dies Octava/.test(t) && /Epiphania/.test(t))));
+  }
+  var ENSTOP = /^(?:the|a|an|of|and|or|to|in|on|at|by|for|from|with|my|thy|his|her|our|your|their|its|that|which|who|whom|is|are|was|were|be|shall|will|hath|has|have|had|i|thou|he|she|it|we|ye|they|as|but|not|o|unto|upon|into|this|these|when|so|am|art|hast|let|all)$/i;
+  function begunEn(l, part) {      // the English of what is begun: as much of it, to the end of a phrase or at least not at a little word
+    var m = /^(<r>[^<]*<\/r>\s*)([\s\S]*)$/.exec(l); if (!m || /[<⟦]/.test(m[2])) return l;
+    var w = m[2].replace(/ \*(?= )/g, '').split(' '), tot = KEYOF(m[2]).length, n = 0, got = 0;
+    do { got += KEYOF(w[n++]).length; } while (n < w.length && got < part * tot - 1);
+    if (!/[,;:.!?]$/.test(w[n - 1] || '')) { if (/[,;:]$/.test(w[n] || '')) n++; while (n < w.length && ENSTOP.test(w[n - 1].replace(/[^A-Za-z]/g, ''))) n++; }
+    return n >= w.length - 1 ? l : m[1] + w.slice(0, n).join(' ').replace(/[\s,;:.]+$/, '') + '…';
+  }
+  // the Office of the Dead of 1909 has its antiphons after the psalms alone, though they are begun before them ("Primam antiphonam inchoat, si Officium cantatur, qui
+  // ℟℟. Horarum dicit ... ceteras antiphonas Fratres in utroque choro", Cær. n. 1976): the antiphon that closes a psalm is set before it, for begin() to shorten
+  function leads(rows, day) {
+    if (!/^(1909|dead09)$/.test(state.rite) || !rows.some(function (r) { return /<r>Ant\.<\/r>/.test(blockText(r[0], day)); })) return rows;
+    var was = '', T = rows.map(function (r) { return r[0] === '@pray' ? '' : blockText(r[0], day) || ''; }), isP = function (t) { return /(?:^|\n)<r>(?:Psalmus|Canticum)\b/.test(t); }, isA = function (t) { return /(?:^|\n)<r>Ant\.<\/r>/.test(t); };
+    return rows.map(function (r, i) {
+      var p = isP(T[i]), a = isA(T[i]), j = i, req = false, out = r;
+      if (p && !a && was !== 'P') {
+        do { req = req || /Réquiem ætérnam dona eis Dómine/.test(T[j]); j++; } while (j < rows.length && !isP(T[j]) && !isA(T[j]));
+        if (req && j < rows.length && isA(T[j]) && !isP(T[j])) { out = r.slice(); out.lead = rows[j]; }
+      }
+      if (a) was = 'A'; else if (p) was = 'P';
+      return out;
+    });
+  }
+  function begin(la, en, day, hour, lead) {      // la.beg: line -> {key, n}: the antiphon and the letters of its score that are sung (chantSegs)
+    if (!INTON || state.rite === '1962' || !la.lines.length || /^Invitatorium/.test(la.head || '')) return la;
+    var eq = la.lines.length === en.lines.length, L = la.lines, E = en.lines, put = [];
+    la.lines = L = L.slice(); en.lines = E = E.slice();
+    if (lead) {
+      var is = function (x) { return /^<r>Ant\.<\/r>/.test(x); }, at = L.findIndex(function (x) { return /^<r>(?:Psalmus|Canticum)\b/.test(x); }), a1 = cell(lead[0], day).lines.filter(is)[0], a2 = cell(lead[1], day).lines.filter(is)[0];
+      if (at >= 0 && a1) { L.splice(at, 0, a1); if (eq) E.splice(at, 0, a2 || ''); }
+    }
+    L.forEach(function (l, i) {
+      var m = /^(<r>Ant\.<\/r>\s*)([^<⟦]+)$/.exec(l), q = i + 1; if (!m) return;
+      while (q < L.length && (!L[q].trim() || /^<n>(?!\d+:\d+)/.test(L[q]))) q++;
+      if (!/^<r>(?:Psalmus|Canticum)\b/.test(L[q] || '')) return;
+      var to = (la.head || '') + ' ' + plain(L[q]), big = /Magnificat|Mariæ V|Benedictus|Zachariæ/.test(to);
+      if ((big && !lead && !/Réquiem ætérnam dona eis/.test(L.slice(q).join(' ')) && totumDuplex(day, hour)) || (hour === 'Vespera' && sinceEaster() === -1 && /^(1909|1954)$/.test(state.rite))) return;
+      var k = KEYOF(m[2]), x = INTON[fnv(k)]; if (!x) return;
+      var n = x[0] || x, w = m[2].trim().split(/\s+/), got = 0, c = 0; while (c < w.length && got < n) got += KEYOF(w[c++]).length;
+      if (got !== n) return;
+      L[i] = m[1] + w.slice(0, c).filter(function (y) { return y !== '*'; }).join(' ').replace(/[\s,;:.]+$/, '') + '.';
+      (la.beg = la.beg || {})[i] = {key: k, n: x[1] || x};
+      if (E.length && (eq || /^<r>Ant\.<\/r>/.test(E[i] || ''))) E[i] = begunEn(E[i], n / k.length);
+      // "Cantor ipsum Psalmum prosequatur hoc modo: Dominus Deus meus: et sic semper fiat ubicumque Antiphona et suus Psalmus unum habent initium in
+      // plena dictione dyssillaba et supra" (n. 895): where the psalm begins with the words just sung, the cantor goes on from there
+      var v = q + 1; while (v < L.length && !isVerse(L[v])) v++;
+      if (!eq || v >= L.length || (state.alone && !state.full)) return;
+      var vs = plain(L[v].replace(/^<n>[^<]*<\/n>\s*/, '')).replace(/^\u2060?\s*(?:\([A-Z][a-z]+\)\s*)?/, '').split(/\s+/), a = w.slice(0, c).filter(KEYOF), b = vs.filter(KEYOF);
+      if (b.length > a.length && a.every(function (y, z) { return KEYOF(y) === KEYOF(b[z]); }) && a.some(function (y) { return (KEYOF(y).replace(/qu/g, 'q').match(/ae|oe|au|[aeiouy]/g) || []).length > 1; }))
+        put.push([v, b.slice(a.length, a.length + 3).join(' ').replace(/[,;:.]+$/, '')]);
+    });
+    put.reverse().forEach(function (p) {
+      var r = '<n>The psalm goes on from the antiphon, at “' + p[1] + '”.' + (state.full ? ' ⟨895⟩' : '') + '</n>';
+      L.splice(p[0], 0, r); E.splice(p[0], 0, r);
+      if (la.beg) { var o = {}; Object.keys(la.beg).forEach(function (i) { o[+i >= p[0] ? +i + 1 : i] = la.beg[i]; }); la.beg = o; }
+    });
+    return la;
+  }
+  // the ground of it, once, at the foot of the Hour
+  function begunSrc() {
+    var n9 = /^1909|09$/.test(state.rite);
+    srcs.push(['The antiphons', 'Before a psalm the antiphon is only begun, as far as the first double bar of its chant, and after it said whole (Cæremoniale O.P. 1869, n. 895, p. 261). Whole before as well: at the Magnificat and the Benedictus of a Totum Duplex (Breviary of ' + (n9 ? '1909, § XVI n. 1' : '1924, § XIX n. 1, p. [27]') + '; Cæremoniale n. 198, p. 52). An antiphon whose chant marks no beginning in the books we have is printed whole.']);
+  }
+
   // Joseph, 17 Dec 2026: "All rubrics should be in english", as on the Mass page: a line that is all rubric stands in English in the
   // Latin column too, once, with no second line under it; a rubric that has no English yet stays in Latin
   function rubEn(la, en) {
@@ -630,13 +713,13 @@
     return {'1': '1', '2': '2', '3': '3', '4': '4a', '5': '5', '6': '6a', '7': '7'}[inv[1]] || null;
   }
   // the chantable pieces of a Latin cell: antiphons, the hymn, the short responsory (as build/gb/build_chant.py)
-  function chantSegs(lines, head) {
+  function chantSegs(lines, head, beg) {
     var segs = [], bans = [], K = window.OPChant ? OPChant.key : null;
     if (!K || !chantMap) return segs;
     var hymnAt = -1;
     for (var i = 0; i < lines.length; i++) {
       var l = lines[i];
-      if (/^<r>Ant\.<\/r>/.test(l)) segs.push({s: i, e: i + 1, kind: 'an', key: K(plain(l).slice(4))});
+      if (/^<r>Ant\.<\/r>/.test(l)) segs.push(beg && beg[i] ? {s: i, e: i + 1, kind: 'an', key: beg[i].key, cut: beg[i].n} : {s: i, e: i + 1, kind: 'an', key: K(plain(l).slice(4))});
       else if (/^<[rh]>Hymnus<\/[rh]>$/.test(l.trim())) hymnAt = i + 1;
       else if (/^<r>℟\.<\/r>/.test(l) && /^\* /.test(lines[i + 1] || '')) {
         var e3 = i + 1;
@@ -741,6 +824,8 @@
         g.file = '5793-' + (f < 39 ? 'res' : f < 49 ? 'asc' : 'pent'); g.mode = '4';
       }
     });
+    // an antiphon only begun: its score up to the first double bar (js/chant.js part)
+    segs.forEach(function (g) { var m = chantMap[g.key]; if (!g.cut) return; if (!g.file) { g.file = m[0]; g.mode = m[1]; g.tp = m[2]; } g.file += '!k.0.' + g.cut; });
     if (window.OPTones && toneCtx) {
       OPTones.segments(lines, head, toneCtx).forEach(function (t) {
         if (!segs.some(function (g) { return t.s < g.e && g.s < t.e; }) && !bans.some(function (b) { return t.s < b[1] && b[0] < t.e; })) segs.push(t);
@@ -999,7 +1084,7 @@
   function sources() {
     if (!srcs.length) return '';
     return '<details class="o-srcs hide-print"><summary>Pages of the book, and what was corrected</summary><dl>' + srcs.map(function (x) {
-      return '<div><dt>' + esc(plain(x[0]).slice(0, 60)) + '</dt><dd>' + rubLinks(esc(x[1].replace(/ — machine reading, not yet checked against the book/g, '')), '1924') + '</dd></div>';
+      return '<div><dt>' + esc(plain(x[0]).slice(0, 60)) + '</dt><dd>' + rubLinks(esc(x[1].replace(/ — machine reading, not yet checked against the book/g, '')), /^1909|bmv09|dead09/.test(state.rite) ? '1909' : '1924') + '</dd></div>';
     }).join('') + '</dl></details>';
   }
   var enSung = false;
@@ -1031,7 +1116,8 @@
   function drawRow(row, day, ps) {
     ps = ps || {};
     curDay = day;
-    var en = cell(row[1], day), la = rubEn(cell(row[0], day), en), lang = state.lang, html = '';
+    var en = cell(row[1], day), la = begin(rubEn(cell(row[0], day), en), en, day, state.hour, row.lead), lang = state.lang, html = '';
+    if (la.beg && !srcs.some(function (x) { return x[0] === 'The antiphons'; })) begunSrc();
     var same = en.lines.join('\n') === la.lines.join('\n');
     if (!la.lines.length && /⟦/.test(blockText(row[0], day))) return '';   // every line of it is for another way of praying
     if (la.head || en.head) {
@@ -1043,7 +1129,7 @@
     // (a lesson or chapter tone) gives way to the English
     var sw = readEnOn() && lang === 'both' && !same && la.lines.length === en.lines.length ? enMarks(la.head, la.lines) : null;
     var enS = state.chant && window.OPEnTones && window.OPEnglish && chantMap && la.lines.length === en.lines.length && !same;   // sung in English
-    var segs = state.chant && (lang !== 'en' || enS) ? chantSegs(la.lines, la.head) : [];
+    var segs = state.chant && (lang !== 'en' || enS) ? chantSegs(la.lines, la.head, la.beg) : [];
     if (sw) segs = segs.filter(function (g) {
       for (var q = g.s, any = false; q < g.e; q++) if (sw[q] && hasEn(la.lines[q], en.lines[q])) any = true;
       if (any && enS && g.gabc && (g.eng = enTone(g, la.lines, en.lines))) { enSung = true; return true; }
@@ -1164,7 +1250,7 @@
     // while it comes: soft lines in the shape of the text, not "…" (11 Dec 2026)
     main.innerHTML = '<div class="o-skel" aria-label="Loading"><i class="h"></i><i></i><i></i><i class="s"></i><i class="h"></i><i></i><i></i><i></i><i class="s"></i></div>';
     loading(true);
-    Promise.all([askDay(BASE, key), common ? null : PSALT[BASE] ? {} : getJSON(BASE + 'common.json'),
+    Promise.all([askDay(BASE, key), common ? null : PSALT[BASE] ? getInton().then(function () { return {}; }) : getCommon(BASE),
       state.chant ? chantLibs() : null,
       state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null,
       state.chant && (state.lang === 'en' || readEnOn()) ? enLoad() : null])
@@ -1202,13 +1288,13 @@
         $('#dayMeta').textContent = shortDate(d);
         // the title and rank kept for the next visit to this Hour, which office.html writes before the scripts have run
         try { localStorage.setItem('officeHead', JSON.stringify({k: state.rite + '|' + key + '|' + hour, t: $('#dayTitle').textContent, r: $('#dayRank').textContent})); } catch (er) {}
-        var rows = rowsOf(day, hour); srcs = []; enSung = false;
+        var rows = leads(rowsOf(day, hour), day); srcs = []; enSung = false;
         var gate = isBmv(state.rite) ? bmvGate(day.when, key, hour) : null; if (gate && gate.shut) rows = [];
         // AI English is marked as such (RULES.md § 2): at the foot of every Hour, and under its head when the English is shown
         var AIEN = ' <b>English:</b> much of it is an unofficial AI translation, not yet checked by a Dominican; the rest is the Douay-Rheims, the St Dominic Missal of 1959 and Divinum Officium.';
         main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + '<p class="o-ai">The English is partly an unofficial AI translation, not yet checked by a Dominican.</p>' + note + (gate ? gate.html : '') +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
-          (day.dead ? deadFoot(AIEN) : isBmv(state.rite) ? (gate && gate.shut ? '<p class="o-src" hidden></p>' : bmvFoot(AIEN)) : state.rite === '1962' ? '<p class="o-src">' + SRC['1962'] + AIEN + '</p>' : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
+          (day.dead ? deadFoot(AIEN) + sources() : isBmv(state.rite) ? (gate && gate.shut ? '<p class="o-src" hidden></p>' : bmvFoot(AIEN) + sources()) : state.rite === '1962' ? '<p class="o-src">' + SRC['1962'] + AIEN + '</p>' : state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909).' + AIEN + '</p>' + sources() : day.src === 'b24a' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Rome, 1924), read by machine and compared with the books of 1909 and 1962; the feasts added later from the Missal of 1939, the Antiphonary of 1933 and the Breviary of 1962. A line without English is still being translated.' + AIEN + '</p>' + sources() : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. ' + AIEN + '</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. Where a Dominican text has no English yet, the Latin stands alone.' + AIEN + '</p>');
         document.title = h[2] + ' — ' + t[0];
         bmvDue(key, hour, day.t[0] || '');
         if (gate && gate.alone) { var ga = main.querySelector('.o-gate-go'); if (ga) ga.addEventListener('click', function () { bmvAlone = key; try { sessionStorage.setItem('bmvAlone', key); } catch (er) {} draw(); window.scrollTo(0, 0); }); }
@@ -1520,7 +1606,7 @@
     if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
     var base = BASE, set = function () { state.date = parseIso(key); state.priest = !!o.priest; state.chant = !!o.chant; state.lang = 'both'; if (o.full != null) state.full = !!o.full; };
     return Promise.all([getJSON(base + 'range.json').catch(function () { return null; }), getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json'),
-      common ? null : getJSON(base + 'common.json'), o.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
+      common ? null : getCommon(base), o.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
       .then(function (r) {
         var day = r[1];
         if (r[2]) common = r[2];
@@ -1534,8 +1620,8 @@
         set(); curDay = day;
         toneCtx = o.chant ? makeToneCtx(day, hour) : null;   // (the tunes chosen by day at Compline; the recited tones only where js/tones.js is loaded)
         var t = titleOf(day, hour).split(' ~ ');
-        var rows = rowsOf(day, hour).map(function (row) {
-          var en = cell(row[1], day), la = rubEn(cell(row[0], day), en);
+        var rows = leads(rowsOf(day, hour), day).map(function (row) {
+          var en = cell(row[1], day), la = begin(rubEn(cell(row[0], day), en), en, day, hour, row.lead);
           // in print the strophes of a hymn are given verse by verse
           if (la.lines.length === en.lines.length && la.lines.some(function (x) { return /<br>/.test(x); })) {
             var L2 = [], E2 = [];
@@ -1546,9 +1632,9 @@
             la.lines = L2; en.lines = E2;
           }
           var keepHy = state.allHy; state.allHy = true;      // ("Hymns should be completely set to music": Joseph, 5 Dec 2026)
-          var segs = o.chant ? chantSegs(la.lines, la.head).map(function (g) {
+          var segs = o.chant ? chantSegs(la.lines, la.head, la.beg).map(function (g) {
             var m = chantMap && chantMap[g.key];
-            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (g.ben && g.ben.id) || (m && m[0]) || null, words: g.words || null, own: g.own || null, ends: g.ends || null, amen: !!g.amen, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? (g.tp === undefined ? true : !!g.tp) : !!(m && m[2]), gabc: g.gabc || (g.ben && !g.ben.id && g.ben.gabc) || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
+            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (g.ben && g.ben.id) || (m && m[0]) || null, full: g.kind === 'an' && /!k\.0\./.test(g.file || '') ? g.file.replace(/!.*$/, '') : null, words: g.words || null, own: g.own || null, ends: g.ends || null, amen: !!g.amen, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? (g.tp === undefined ? true : !!g.tp) : !!(m && m[2]), gabc: g.gabc || (g.ben && !g.ben.id && g.ben.gabc) || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
           }).filter(function (g) { return (g.file || g.gabc) && g.kind !== 'st'; }) : [];
           state.allHy = keepHy;
           var kc = rite === '1954' && day.k && day.k[row[0]];
@@ -1564,7 +1650,7 @@
     var rite = /^(1909|1962)$/.test(o.rite) ? o.rite : '1954';
     if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
     var base = BASE;
-    return Promise.all([o.day ? getJSON(o.day) : getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(base + 'common.json'),
+    return Promise.all([o.day ? getJSON(o.day) : getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getCommon(base),
       chantMap ? null : getJSON('data/chant/office.json').then(function (m) { chantMap = m; }), chantLibs()])
       .then(function (r) {
         if (r[1]) common = r[1];
@@ -1578,7 +1664,7 @@
           box.innerHTML = hours.map(function (hour) {
             state.hour = hour; toneCtx = makeToneCtx(day, hour);
             var ps = {}, h = HOURS.filter(function (x) { return x[0] === hour; })[0];
-            return '<section class="o-in" data-hour="' + hour + '"><header class="o-in-h"><h2>' + esc(h[1]) + '</h2><p>' + esc(h[2]) + '</p></header>' + rowsOf(day, hour).map(function (row) { return drawRow(row, day, ps); }).join('') + '</section>';
+            return '<section class="o-in" data-hour="' + hour + '"><header class="o-in-h"><h2>' + esc(h[1]) + '</h2><p>' + esc(h[2]) + '</p></header>' + leads(rowsOf(day, hour), day).map(function (row) { return drawRow(row, day, ps); }).join('') + '</section>';
           }).join('');
           drawChants(box); drawPsalms(box);
           box.addEventListener('click', openCaer);
