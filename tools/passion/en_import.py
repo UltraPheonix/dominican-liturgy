@@ -15,7 +15,7 @@ import re, json, os
 OP = 'after the Dominican Passion tones'; FIT = '; begun and ended here as in the Missal'
 SM = 'Fr Innocent Smith, O.P., GradualeOP'
 SRC = {'mt': ('matthew_joseph.gabc.txt', 'Joseph Campione, after the Dominican Passion tones (Processionarium O.P. 1913, pp. 435-440)'),
-       'mc': ('mark_smith.gabc', SM + ', ' + OP + FIT),
+       'mc': ('mark_smith.gabc', SM + ', ' + OP + FIT + ', and three lines given to the singers of the Missal'),
        'lc': ('luke_smith.gabc', SM + ' (22, 1-13: Joseph Campione), ' + OP + FIT),
        'jo': ('john_smith.gabc', SM + ' (2019), ' + OP)}
 NAME = {'mt': 'Matthew', 'mc': 'Mark', 'lc': 'Luke', 'jo': 'John'}
@@ -85,6 +85,7 @@ SLIPS = [
   ('“E(i)ven(i) though(i)', '(c2) “E(i)ven(i) though(i)'), ('“It(i) is(i) not(i) law(i)ful', '(c2) “It(i) is(i) not(i) law(i)ful'),   # the crowd's clef was missing: the words stood a sixth too low
   ('af(h)ter(gxg)noon.(fe)', 'af(gxg)ter(f)noon.(ed)'), ('rock.(gxhvGFE)', 'rock.(gxgvFED)'), ('tomb.(gxhvGFE)', 'tomb.(gxgvFED)'), ('head.(gxgFDE)', 'head.(gxgvFED)'),
   ('to(e) them:(ed)', 'to(e) them:(ef)'), ('a(i) ri(k)ot(h)', 'a(i) ri(j)ot(h)'), ('ness(g)es?(ih)', 'ness(g)es?(ji)'), ('a(f)gainst(g) you?”(ih)', 'a(f)gainst(g) you?”(ji)'),
+  ('o(f)pi(g)nion?”(ih)', 'o(f)pi(g)nion?”(ji)'), ('save(ih) him.”(gxgf)', 'save(ih) him.”(gf)'),   # (27 Dec: a question of the others ends j i, as his other 21; a flat of the clef c3 had stayed before a note of c2)
   ('to(e) man(d)y(d) (:)', 'to(e) man(d)y.(d) (:)'), ('lin(gxgf)en(ed) (;)', 'lin(gxgf)en.(ed) (;)'),   # (full stops)
   ('boke(h) it', 'broke(h) it'), ('per(e)efumed(e)', 'per(e)fumed(e)')]
 def one(body, a, b):
@@ -104,6 +105,14 @@ def body_of(k):
         b = one(b, 'in(e) the(e) tem(d)ple(e) ar(e)e(e)a,(e)', 'in(e) the(e) tem(e)ple(e) ar(e)e(e)a,(e)')   # (a stray note: d begins a mediation, and none follows; Joseph's Matthew has the same words on e)
         b, z = re.subn(r'(Mark\.\([^)]*\) \(:\))\s*\(Z\)\s*', r'\1 ', b, count=1); assert z == 1             # (the title and the first words in one score, as in Matthew)
         b = one(b, 'treach-(h)er(h)y', 'treach(h)er(h)y'); b = one(b, 'pass(h)er-(h)by', 'pass(h)er(h)-by')
+        # the voices as the Missal has them (Missale O.P. 1939; Joseph, 27 Dec 2026, 23:16: "Follow the Missal"). Fr Smith gives 14, 69 and 14, 71 to S and 15, 18 to the narrator.
+        # His own shapes for each voice: a word quoted by the narrator as in 14, 72 ("... had said to him; Before the cock crows ..."); "Hail, King of the Jews!" as in his John 19, 3
+        b = one(b, 'say(h) to(h) the(i) by(h)stand(d)ers,(d) (::)\n\n<i>S:</i> {``This}(k) man(l) is(j) one(kj) of(i) them."(h) (::) \n\n<i>N:</i> {Once}(h)',
+                   'say(h) to(g) the(f) by(h)stand(h)ers,(h) (;) ``This(h) man(he) is(f) one(gxgf) of(e) them."(d) (:) Once(h)')
+        b = one(b, 'curse(h) and(h) to(i) swear,(hd) (::)\n\n<i>S:</i> {``I}(k) do(k) not(k) know(k) this(k) man(k) a(k)bout(l) whom(j) you(k) are(j) talk(i)ing."(h) (::) \n\n<i>N:</i> {And}(h)',
+                   'curse(h) and(g) to(f) swear,(h) (;) ``I(h) do(h) not(h) know(h) this(h) man(h) a(h)bout(h) whom(h) you(he) are(f) talk(gxgvFE)ing."(d) (:) And(h)')
+        b = one(b, 'sa(h)lu(h)te(h) him(h) with,(h) ``Hail,(h) (,3) King(h) of(g) the(f) Jews!"(h) (;) {and}(h)',
+                   'sa(i)lute(h) him(d) with,(d) (::)\n\n<i>S:</i> {``Hail,}(klj) King(k) of(j) the(i) Jews!"(h) (::)\n\n<i>N:</i> {and}(h)')
         # Mark 15, 28, not in the modern text
         b = one(b, 'and(h) one(hef) on(gxgf) his(e) left.(d) (:)', 'and(h) one(hef) on(gxgf) his(e) left.(d) (:) And(h) the(h) scrip(h)ture(h) was(g) ful(f)filled,(h) (;) which(h) saith:(h) (,) And(h) with(h) the(h) wick(h)ed(h) he(h) was(he) re(f)put(gxgvFE)ed.(d) (:)')
         # the Missal ends at 15, 46: the notes of the last words of all go to its last words
@@ -135,10 +144,11 @@ def shift(t, n):
         return '(' + out + ')'
     return re.sub(r'\(([^)]*)\)', one_group, t)
 def clefs(t):
-    """one way of writing for all four (Joseph, 26 Dec 2026: "the clef doesn't change properly on some, please standardize them with clef changes"; "Matthew looks
-    good"): the narrator and Christ in c3, the others and the crowd in c2 (Processionarium 1913, pp. 435-440, and Joseph's Matthew). Fr Smith writes the
-    crowd in c3, above the staff. The words of Christ that the book prints in c2 because they rise higher (Eloi, "Vel"; Consummatum est; Pater, in manus: pp.
-    438-439) stand in c2 here too. The pitches are the same; the ending in the tone of the Lamentations keeps c4."""
+    """one way of writing for all four, that of the Processionarium 1913, pp. 435-440, and of the Latin Passions on the page (Joseph, 26 Dec 2026: "the clef doesn't
+    change properly on some, please standardize them with clef changes"; 27 Dec: "keep their distinctive stuff, but fix clefs"): the narrator in c3; Christ in c3
+    with the flat at the clef (cb3; p. 437), so that the clef changes when He begins and when He ends, and no flat stands before the notes; the others and the
+    crowd in c2. Fr Smith writes the crowd in c3, above the staff. The words of Christ that the book prints in c2 because they rise higher (Eloi, "Vel";
+    Consummatum est; Pater, in manus: pp. 438-439) stand in c2 with its flat (cb2). The ending in the tone of the Lamentations keeps c4. No pitch changes."""
     clef, out, at, voice = None, [], None, 'c'
     for b in re.split(r'(\([cf]b?[1-4]\))|((?:<sc>.\.</sc>|✠))', t):
         if not b: continue
@@ -147,15 +157,34 @@ def clefs(t):
         if m: voice = m.group(1) or 'x'; out.append([voice, b, clef, '']); continue
         if not out: out.append([voice, '', clef, ''])
         # a clef that changes within one voice (the ending, c4) begins a new stretch
-        if out[-1][3] and out[-1][2] != clef: out.append([voice, '', clef, b])
+        if re.search(r'\([a-m]', out[-1][3]) and out[-1][2] != clef: out.append([voice, '', clef, b])
         else: out[-1][2] = clef; out[-1][3] += b
     res = ''
     for v, lab, cl, body in out:
-        notes = ''.join(re.findall(r'\(([^)]*)\)', body))
-        want = cl if cl == 'c4' else 'c2' if v == 's' or (v == 'x' and re.search(r'[lm]', re.sub(r'[,;:\d]', '', notes) if cl == 'c3' else '')) or (v == 'x' and cl == 'c2') else 'c3'
+        notes = re.sub(r'[,;:\d]', '', ''.join(re.findall(r'\(([^)]*)\)', body)))
+        want = cl if cl == 'c4' else 'c2' if v == 's' or (v == 'x' and (cl == 'c2' or re.search(r'[lm]', notes))) else 'c3'
         if cl != want: body = shift(body, LINE[want] - LINE[cl])
+        if v == 'x':                                                                                 # the flat stands at the clef, not before the notes
+            assert want in ('c2', 'c3'), body[:80]
+            B = {'c3': 'g', 'c2': 'e'}[want]; assert B + 'y' not in body, body[:200]
+            body = re.sub(r'\([^)]*\)', lambda m: m.group(0).replace(B + 'x', ''), body); want = 'cb' + want[1]
         res += ('(%s) ' % want if want != at else '') + lab + body; at = want
     return res
+def narrator_flat(t):
+    """the narrator's ending and the ending before the words of Christ have B flat (Processionarium 1913, p. 436; Joseph, 27 Nov 2026: "flat in every final and in the
+    cadence before Christ; natural in the mediation"). Fr Smith leaves the sign out in 17 of them, each a few words after another flat: in his score it still holds, to
+    the end of the line (Processionarium, p. 329); here, where the lines fall otherwise, the note stood natural. The sign is written. Not touched: the mediation
+    (g f h), a loud cry and the death (with k), whose B's stand as in the settings."""
+    out, voice, clef = [], 'c', 'c3'
+    for b in re.split(r'(<sc>.\.</sc>|✠|\([cf]b?[1-4]\)|\([;:]+\))', t):
+        m = re.fullmatch(r'<sc>(.)\.</sc>|✠', b)
+        if m: voice = m.group(1) or 'x'
+        elif re.fullmatch(r'\([cf]b?[1-4]\)', b): clef = b[1:-1]
+        elif voice == 'c' and clef == 'c3' and not re.search(r'\([^)]*(?:k|gx)', b):
+            q = re.search(r'\(h?g(?!\)[^()]*\(f\)[^()]*\(h\))', b)
+            if q: b = b[:q.start() + 1] + 'gx' + b[q.start() + 1:]
+        out.append(b)
+    return ''.join(out)
 def pieces(k, body):
     """[('G', gabc with its clef) | ('R', words)]"""
     out, clef, held = [], '(c3)', ''
@@ -179,7 +208,8 @@ def pieces(k, body):
                     at = x
                 c += x
             assert re.search(r'[A-Za-z]\([a-m]', re.sub(r'<sc>.\.</sc>', '', c)), c                            # (never a staff without words)
-            if k != 'mt': c = clefs(c)
+            c = clefs(c)
+            if k != 'mt': c = narrator_flat(c)
             out.append(('G', re.sub(r'\s+', ' ', c).strip()))
     return out
 
