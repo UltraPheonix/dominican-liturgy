@@ -555,7 +555,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] The names of the memories in English (titles62/hand62.MEMO) for the whole year; canticle of Deuteronomy on Saturdays in Lent and Advent: how far 1962 prints it.
 - [ ] Then: booklets and the offline package with 1962; chant for the hymns and responsories that differ.
 - [x] ~~The English Passions of Mark, Luke and John with the endings of Matthew~~: dropped by Joseph, 27 Dec 2026 ("keep their distinctive stuff, but fix clefs").
-- [ ] The clefs of the four English Passions: Christ under His own clef with the flat (done on the branch passion-clefs, 27 Dec 2026; goes live on Joseph's word).
+- [x] The clefs of the four English Passions: Christ under His own clef with the flat; three lines of Mark to the singers of the Missal: v762, 27 Dec 2026.
 - [ ] Holy Week, both forms (Joseph, 26 Dec 2026, 07:54 and 08:02): the Passions are done (v754). Next: 1939, the Latin printed under the notes a second time; Good Friday and Holy Saturday read against the Missal; then 1959, where Monday to Thursday and Palm Sunday show only the chants of the Mass: prayers, lessons and the shorter Passions from the St Dominic Missal of 1959.
 - [x] All four Passions sung in English, in both forms of Holy Week (v757, 26 Dec 2026). (Good Friday of the restored form gets St John when that day is written whole.)
 - [ ] The printed English of the Passions: St Mark, St Luke and St John in the version of 1959 as St Matthew, or all four in the Douay-Rheims (for Joseph).

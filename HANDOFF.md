@@ -10,7 +10,7 @@ Then run `bash tools/handoff/setup.sh`. It puts the working tools back into /tmp
 name), starts the test site at http://127.0.0.1:8791 and says what is missing on this machine.
 
 ## 1. Where the site stands
-- Published: **v759** (see `git log origin/main`). Order of work Joseph was given in the prompt: § 3a (design review), § 2 (Passions), § 3 (Holy Week). The working tree was clean after it, except data/hashes.json and data/status.json, which always show as
+- Published: **v762** (27 Dec; v760 to v762 in NOW.md; see `git log origin/main`). Order of work Joseph was given in the prompt: § 3a (design review), § 2 (Passions), § 3 (Holy Week). The working tree was clean after it, except data/hashes.json and data/status.json, which always show as
   changed: leave them.
 - Passions: all four in Latin, checked against the Missal of 1939 word by word; all four in English with notes, in both forms of Holy Week. PDF of the four
   in English: made by `node /tmp/qc/hw/four.js` (-> /tmp/qc/hw/four.pdf; the page needs the test site).
