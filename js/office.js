@@ -102,6 +102,10 @@
   function parseIso(s) { var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
   function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
   function esc(s) { return String(s).replace(/\[([^\[\]]{2,})\]/g, '$1').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  // a value that a script reads back from the page (the strophes of a hymn, a tone in GABC): kept whole. esc() takes away the square brackets that the text is
+  // not to show, and a list of strophes without its brackets could not be read: the strophes in notes were then not drawn at all (26 to 27 Dec 2026)
+  function att(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function bare(s) { return String(s).replace(/\[([^\[\]]{2,})\]/g, '$1'); }
   function getJSON(url) {
     if (!cache[url]) {
       var early = window.OPE && OPE[url]; if (early) delete OPE[url];      // asked for at the head of office.html
@@ -949,12 +953,12 @@
   }
   var LABEL = {an: 'Ant.', hy: 'Hymn.', rb: 'R. br.', re: 'R.'};
   function chantDiv(g) {
-    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + (g.whole ? ' data-whole="1"' : '') + (g.amen ? ' data-amen="1"' : '') + ' data-own="' + g.own + '" data-words="' + esc(JSON.stringify(g.words)).replace(/"/g, '&quot;') + '"' : '') + '></div>' +
+    if (g.file) return '<div class="chant o-chant" data-id="' + esc(g.file) + '" data-mode="' + esc(g.mode || '') + '" data-tp="' + (g.tp === undefined ? 1 : g.tp) + '" data-kind="' + (g.kind || 'hy') + '"' + (g.words ? (g.noAmen ? ' data-noamen="1"' : '') + (g.whole ? ' data-whole="1"' : '') + (g.amen ? ' data-amen="1"' : '') + ' data-own="' + g.own + '" data-words="' + att(JSON.stringify(g.words.map(bare))) + '"' : '') + '></div>' +
       (chantMap[g.key] && chantMap[g.key][6] && (/^r[eb]$/.test(g.kind) || g.file === chantMap[g.key][0]) ? '<p class="o-note">' + esc(chantMap[g.key][6]) + '</p>' : '');
     if (g.gabc || g.ben) {
       if (g.ben === null) return '';
       if (g.ben && g.ben.id) return '<div class="chant o-chant" data-id="' + g.ben.id + '" data-mode="" data-tp="0" data-kind="ben"></div>';
-      return '<div class="chant o-chant" data-g="' + esc((g.ben && g.ben.gabc) || g.gabc) + '" data-kind="' + g.kind + '"></div>';
+      return '<div class="chant o-chant" data-g="' + att((g.ben && g.ben.gabc) || g.gabc) + '" data-kind="' + g.kind + '"></div>';
     }
     var m = chantMap[g.key];
     if (g.kind === 'st') return '<div class="chant o-chant" data-id="' + esc(m[0]) + '" data-mode="" data-tp="0" data-kind="st" data-st="' + esc(g.st) + '" data-st1="' + esc(g.st1) + '"></div>';
