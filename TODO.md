@@ -564,5 +564,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 ## THE ANTIPHONS BEGUN BEFORE THE PSALMS (Joseph, 27 Dec 2026)
 - [x] Begun before the psalm, whole after, whole twice on a Totum Duplex at the Magnificat and Benedictus: words, notes, booklets, Tenebræ: v760.
 - [x] Every rubric on antiphons checked against every Hour; the psalm goes on from its antiphon in the notes too; four Hours of 2026 put right: v761.
-- [ ] With the chant on, a hymn loses its first strophe (since 26 Dec): branch hymn-first-verse, waits for Joseph's go.
+- [x] With the chant on, a hymn lost its first strophe (26 to 27 Dec): v763.
+- [ ] Every verse in notes, Compline of 14 March 2027 (Passion Sunday), Christe qui lux es: the score (6927) ends with "Præsta Pater" where the Breviary of the day has "Sit laus Patri".
 - [ ] The 168 antiphons whose chant in our books marks no beginning (mostly ferial Matins, from the Nocturnale): read the double bar in the Antiphonary of 1862 (`tools/office/inton.py --list`).
