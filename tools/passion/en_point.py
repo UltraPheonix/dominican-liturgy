@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""en_point.py: the endings of the three voices on English words as Joseph's Matthew has them (26 Dec 2026, 10:16: "There's a lot of problems with
+"""NOT USED, and not to be joined: Joseph, 27 Dec 2026, "they don't all need Matthew's endings, keep their distinctive stuff".
+en_point.py: the endings of the three voices on English words as Joseph's Matthew has them (26 Dec 2026, 10:16: "There's a lot of problems with
 the English passion, can you do an error check and make them like Matthew. Each one should have their distinctive features").
 Fr Innocent Smith's Mark, Luke and John use the same tones, but spread the notes of an ending over the syllables before the accent (the melisma before
 Christ on "to", in "said to them"; f g f / e d c / e d for Christ's final). The book (Processionarium O.P. 1913, pp. 435-440; tools/passion/TONES.md)

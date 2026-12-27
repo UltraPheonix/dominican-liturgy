@@ -164,7 +164,7 @@ window.PASSION_EN = {
 ]
 },
 "mc": {
-"src": "Fr Innocent Smith, O.P., GradualeOP, after the Dominican Passion tones; begun and ended here as in the Missal",
+"src": "Fr Innocent Smith, O.P., GradualeOP, after the Dominican Passion tones; begun and ended here as in the Missal, and three lines given to the singers of the Missal",
 "blocks": [
 {
 "t": "G",
@@ -245,7 +245,7 @@ window.PASSION_EN = {
 ]
 },
 "mc59": {
-"src": "Fr Innocent Smith, O.P., GradualeOP, after the Dominican Passion tones; begun and ended here as in the Missal",
+"src": "Fr Innocent Smith, O.P., GradualeOP, after the Dominican Passion tones; begun and ended here as in the Missal, and three lines given to the singers of the Missal",
 "blocks": [
 {
 "t": "G",
