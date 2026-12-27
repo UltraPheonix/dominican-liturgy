@@ -514,7 +514,7 @@
       if (!eq || v >= L.length || (state.alone && !state.full)) return;
       var vs = plain(L[v].replace(/^<n>[^<]*<\/n>\s*/, '')).replace(/^\u2060?\s*(?:\([A-Z][a-z]+\)\s*)?/, '').split(/\s+/), a = w.slice(0, c).filter(KEYOF), b = vs.filter(KEYOF);
       if (b.length > a.length && a.every(function (y, z) { return KEYOF(y) === KEYOF(b[z]); }) && a.some(function (y) { return (KEYOF(y).replace(/qu/g, 'q').match(/ae|oe|au|[aeiouy]/g) || []).length > 1; }))
-        put.push([v, b.slice(a.length, a.length + 3).join(' ').replace(/[,;:.]+$/, '')]);
+        put.push([q, b.slice(a.length, a.length + 3).join(' ').replace(/[,;:.]+$/, '')]);
     });
     put.reverse().forEach(function (p) {
       var r = '<n>The psalm goes on from the antiphon, at “' + p[1] + '”.' + (state.full ? ' ⟨895⟩' : '') + '</n>';
