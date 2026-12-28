@@ -110,7 +110,7 @@ html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !importa
   .ty-tools button { border: 0; background: none; padding: 0; height: 48px; color: var(--ink); font: 500 19px/1 var(--serif); cursor: pointer; } .ty-tools .ty-em { color: var(--rubric); }
 
   /* the end: the next Hour's sky, as wide as the page, the way the Hour began */
-  body.pg-office #office .o-next.o-sky { box-sizing: border-box !important; width: 100vw !important; max-width: none !important; min-height: 330px !important; margin: 64px 0 20px -24px !important; padding: 26px !important; border-radius: 0 !important; box-shadow: none !important; }
+  body.pg-office #office .o-next.o-sky { box-sizing: border-box !important; width: var(--cw, 100vw) !important; max-width: none !important; min-height: 330px !important; margin: 64px 0 20px -24px !important; padding: 26px !important; border-radius: 0 !important; box-shadow: none !important; }
   body.pg-office #office .o-next.o-sky b { font-size: 52px !important; } body.pg-office #office .o-next.o-sky small { left: 28px !important; bottom: 84px !important; font: 500 19px/1 var(--serif) !important; } body.pg-office #office .o-next.o-sky span { display: none !important; }
 }
 
