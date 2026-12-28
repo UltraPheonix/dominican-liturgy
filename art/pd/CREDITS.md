@@ -292,14 +292,14 @@ Each is a part of a painting named above, cut to the arch of the page (shelves.h
 | File | Part of |
 |---|---|
 | lib/dominic.webp | met436054, Saint Dominic, Carlo Crivelli |
-| lib/chants.webp | met436198, Saint Cecilia, Abraham van Diepenbeeck |
+| lib/chants.webp | aic45507 (art/leaf_dominic.jpg), Saint Dominic in a Historiated Initial "G" (the antiphon Gaude felix parens Hyspania), Neri da Rimini |
 | lib/booklets.webp | aic25778, Saint Catherine of Siena, Lo Spagna |
-| lib/meditations.webp | met435617, Saint Thomas Aquinas Aided by Saints Peter and Paul, Bartolomeo degli Erri |
-| lib/rubrics.webp | cma144588, Saint Ambrose, Francisco de Goya |
-| lib/tones.webp | aic71543, a Prophet, Silvestro dei Gherarducci |
-| lib/processions.webp | nga41596, Episodes from the Life of a Bishop Saint, Master of Saint Giles and Assistant |
-| lib/prayers.webp | met437722, The Mass of Saint Gregory, Spanish Painter |
-| lib/holyweek.webp | met435760, The Man of Sorrows, Aelbert Bouts |
+| lib/meditations.webp | aic55565, Saint Dominic Reading, Bartholomaeus Spranger |
+| lib/rubrics.webp | met471924, Sermon of Saint Albertus Magnus, Friedrich Walther |
+| lib/tones.webp | met467417, Saint Dominic Saving the Church of Saint John Lateran in an Initial A, from a Gradual, Italian |
+| lib/processions.webp | aic16231, Processional Cross with Saint Mary Magdalene, Lorenzo Monaco |
+| lib/prayers.webp | met436511, The Miraculous Communion of Saint Catherine of Siena, Giovanni di Paolo |
+| lib/holyweek.webp | met458974, Saint Catherine of Siena Receiving the Stigmata, Giovanni di Paolo |
 
 ## The skies of the Office (art/sky, 25 Dec 2026)
 
