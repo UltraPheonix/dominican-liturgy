@@ -275,7 +275,7 @@
     R.back = el('a', {href: '#', class: 'lbx-back lbx-home-a', text: '‹ Chants'});
     R.back.addEventListener('click', function (e) { e.preventDefault(); R.q.value = ''; R.x.hidden = true; go({q: ''}); });
     main.appendChild(R.top = el('div', {class: 'lbx-crow lbx-top'}, [el('nav', {class: 'lbx-crumbs', 'aria-label': 'Back'}, [R.back]), langSeg()]));
-    main.appendChild(el('header', {class: 'lbx-head'}, [R.h1 = el('h1', {text: 'Chant library'}), R.sub = el('p', {class: 'lbx-lede', 'aria-live': 'polite'})]));
+    main.appendChild(el('header', {class: 'lbx-head'}, [R.h1 = el('h1', {text: 'Chant library'}), R.sub = el('p', {class: 'lbx-lede', 'aria-live': 'polite'}), langSeg()]));   // (the language on the painting, as on the rubrics and the prayers: 28 Dec 2026; in a list, beside the way back)
     var q = R.q = el('input', {type: 'search', class: 'lbx-q', placeholder: 'Search chants, days, saints', value: S.q || '', 'aria-label': 'Search the chants', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'search'});
     var x = R.x = el('button', {type: 'button', class: 'lbx-x', 'aria-label': 'Clear the search', hidden: S.q ? null : ''}, [el('span', {'aria-hidden': 'true', html: '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'})]);
     var t0 = null;
@@ -309,8 +309,6 @@
     yr.appendChild(yl);
     R.home.appendChild(yr);
     R.home.appendChild(R.recent = el('div', {class: 'lbx-recentv'}));
-    // the language of the library, at the foot of its page (in a list and on a chant, at the top beside the way back)
-    R.home.appendChild(el('div', {class: 'lbx-langv'}, [el('h2', {class: 'lbx-h2', text: 'Language'}), langSeg()]));
     main.appendChild(R.home);
     // a list: one row of filters, the choices of the one opened, the chants
     R.listv = el('div', {class: 'lbx-listv'});

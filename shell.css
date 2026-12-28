@@ -3428,15 +3428,6 @@ body.shell #sheet .gp-card .sh-roles button { font-family: -apple-system, BlinkM
 body.shell #sheet #segCal small, body.shell #sheet .gp-card .sh-roles small { display: none !important; }
 body.shell #sheet #segCal button { min-height: 0 !important; }
 /* the language of the Office, one choice of four lines (Joseph, 17 Dec 2026) */
-body.shell #sheet .lang4 { display: grid; gap: 0; margin: 2px 0 0; }
-body.shell #sheet .lang4 button { font-family: var(--ui) !important; display: grid; grid-template-columns: 1fr 22px; column-gap: 12px; align-items: center; text-align: left; width: 100%; min-height: 52px; padding: 8px 2px; border: 0 !important; border-radius: 0; background: none !important; box-shadow: none; color: var(--ink) !important; cursor: pointer; }
-body.shell #sheet .lang4 button + button { border-top: 1px solid var(--line) !important; }
-body.shell #sheet .lang4 .l4-t { grid-column: 1; font-size: 17px; line-height: 1.3; }
-body.shell #sheet .lang4 .l4-n { grid-column: 1; font-size: 13px; line-height: 1.35; color: var(--muted); }
-body.shell #sheet .lang4 button::after { content: ''; grid-column: 2; grid-row: 1 / span 2; width: 20px; height: 20px; box-sizing: border-box; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--ink) 35%, transparent); }
-body.shell #sheet .lang4 button[aria-checked="true"]::after { border: 6px solid var(--rubric); }
-body.shell #sheet .lang4 button[aria-checked="true"] .l4-t { font-weight: 600; }
-body.shell #sheet .lang4 button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
 
 /* Emergency absolution (Joseph, 21 Dec 2026: "a button in the sidebar"): beside Search on every page, in the sidebar on a computer, at the top on a phone */
 body.shell .top-tools > a.em-cross { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 0 10px; border-radius: 10px; color: inherit; text-decoration: none; font-family: var(--ui); font-size: 13px; }
@@ -4276,8 +4267,8 @@ html body.shell .rt-cov > .rt-tabs { position: absolute !important; z-index: 2; 
 /* ===== Today: what to do now, first (28 Dec 2026, Joseph: the page "immediately answers 'What should I do right now?'"; of the painting on a phone, "Make it shorter").
    On a phone the painting takes the room that is left over the Hour of now, and no more than that; on a computer it opens the page as before. ===== */
 html body.pg-today .td-rank { font-variant-numeric: tabular-nums; }
-.td-calb { appearance: none; border: 0; background: none; margin: 0; padding: 12px 6px 12px 0; margin: -12px 0; min-height: 44px; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .45); text-underline-offset: 4px; }
-.td-calb:hover { text-decoration-color: currentColor; } .td-calb:focus-visible { outline: 2px solid #fff; outline-offset: -6px; border-radius: 8px; }
+.cal-b { appearance: none; border: 0; background: none; margin: 0; padding: 12px 6px 12px 0; margin: -12px 0; min-height: 44px; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .45); text-underline-offset: 4px; }
+.cal-b:hover { text-decoration-color: currentColor; } .cal-b:focus-visible { outline: 2px solid #fff; outline-offset: -6px; border-radius: 8px; }
 html body.pg-today .td-day > .td-cr { display: none; }
 .set-row.set-here { background: color-mix(in srgb, var(--rubric) 9%, transparent); border-radius: 12px; box-shadow: 0 0 0 8px color-mix(in srgb, var(--rubric) 9%, transparent); } .set-row { transition: background .4s, box-shadow .4s; }
 @media screen {
@@ -4338,3 +4329,30 @@ body.srch-open .td-stick { visibility: hidden; }
 body.pg-today .site-foot { order: 99; }
 @media screen and (min-width: 768px) { html.th-day body.shell.pg-today .td-day > .td-rank { font: 500 14px/1.4 var(--ui); } html.th-day body.shell.pg-today .pc-g > .pc-h { margin: 16px 2px 2px !important; font-size: 24px; } }
 @media screen and (max-width: 767px) { html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .62) 104px, hsl(var(--th-h) 20% 8% / .7) calc(100% - 128px), hsl(var(--th-h) 20% 8% / 0) 100%) !important; } }
+
+/* ===== One set of settings (28 Dec 2026, Joseph's audit, phase 2). The look is as it was; what is new is what it holds ===== */
+#mhead .ph-kick .cal-b, .od-sub .cal-b { color: inherit; font: inherit; } #mhead .ph-kick .cal-b::before { content: none; }
+#mhead .ph-kick .ph-kt::after { content: " ·"; }
+.pl-pill .who-list button small { font: 400 13px/1.3 var(--ui); font-style: normal; margin-top: 2px; }
+/* four choices in a narrow row: each a quarter of it, its words on two lines (as in the settings of the Mass); never past the edge */
+@media (max-width: 700px) { html body .set-seg:has(> :nth-child(4):last-child) { grid-auto-columns: minmax(0, 1fr); } html body.shell .set-seg:has(> :nth-child(4):last-child) button { white-space: normal; padding: 7px 4px; line-height: 1.2; min-height: 44px; } }
+/* an open list lies over the row of parts under the painting */
+.cov:has(.who-pill[aria-expanded="true"]) { z-index: 30 !important; }
+@media (max-width: 600px) { .od-sub .td-sep { display: none; } .od-sub .cal-b { display: block; margin: -6px 0 -14px; } }
+/* the window of Settings had kept its old red small capitals when every other title became plain (28 Dec, "One look"): the letters of the Settings page */
+html body .us-panel .us-head h2 { font: 500 28px/1.1 var(--serif); letter-spacing: 0; color: var(--ink); } html body .us-panel .us-head small { font: 400 14px/1.35 var(--ui); font-style: normal; }
+html body .us-panel .set-grp > h2 { font: 500 23px/1.15 var(--serif); letter-spacing: 0; color: var(--ink); padding: 16px 0 4px; }
+html body .us-panel .set-n { font: 500 16px/1.3 var(--ui); } html body .us-panel .set-l small { font: 400 13.5px/1.4 var(--ui); }
+html body .us-panel :is(.set-seg button, .set-val) { font: 500 14px/1.2 var(--ui) !important; font-variant: normal !important; letter-spacing: 0 !important; text-transform: none !important; }
+@media (min-width: 701px) { html body.shell .us-panel .set-seg:has(> :nth-child(4):last-child) button { padding: 7px 4px; font-size: 13px !important; } }
+html[data-theme="dark"] .us-panel .set-seg button.on, html.th-day body.pg-today .us-panel .set-seg button.on { background: color-mix(in srgb, var(--ink) 26%, var(--card)) !important; }
+/* the language of the chants, on the painting */
+main.lbx .lbx-head .lbx-lang { margin-top: 12px; width: max-content; } main.lbx:has(> .lbx-top:not([hidden])) .lbx-head .lbx-lang { display: none; }
+@media screen and (min-width: 768px) { main.lbx .lbx-head .lbx-lang { position: absolute; right: 32px; bottom: 26px; margin: 0; z-index: 4; } }
+/* the four forms of the Mass in the booklets' options, whole on a narrow phone */
+@media (max-width: 480px) { html body .bld-seg:not(.bld-seg-grid):has(> :nth-child(4):last-child) { grid-auto-columns: auto; } html body.shell .bld-seg:not(.bld-seg-grid):has(> :nth-child(4):last-child) button { padding: 0 5px !important; font-size: 14px !important; } }
+main.lbx .lbx-head .pl-pill .who-pill { background: rgba(18, 9, 4, .5); border-color: rgba(255, 255, 255, .24); color: #fff; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); text-shadow: none; }
+main.lbx .lbx-head .pl-pill .who-list, main.lbx .lbx-head .pl-pill .who-list button { color: var(--ink); text-shadow: none; }
+.sh-62 { margin: 8px 2px 0; font: 400 13.5px/1.4 var(--ui); color: var(--muted); } .sh-62[hidden] { display: none; }
+.daybar .day-cal { display: none; } @media screen and (min-width: 768px) { .daybar .day-cal { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 0; height: 32px; margin: 0; padding: 0 4px 0 8px; font: 500 14px/1 var(--ui); color: rgba(255, 255, 255, .9); white-space: nowrap; } }
+@media screen and (min-width: 768px) and (max-width: 999px) { .daybar .day-cal { height: 40px; } }

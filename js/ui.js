@@ -5,11 +5,45 @@
             bottom. It should be latin only, latin on top, english on top, english"); the pages see it as 'both' turned round: body.en-both.en-first
    'en'   : English only where there is a translation */
 try { if (localStorage.getItem('superTrad') === '1') document.documentElement.classList.add('trad'); } catch (e) {}   // "Super trad mode" (the end of the About page): v for u in the Latin
+// ---- what the site remembers on this device, in one list (28 Dec 2026, Joseph: "One Coherent Settings Schema"): each choice, what it may be, and what stands
+// when nothing was chosen. The pages ask here, so a word that is not in the list never reaches them, and a change is told to the page at once.
+window.OPPref = (function () {
+  var S = {
+    enMode: [['tap', 'both', 'first', 'en'], 'tap'], readEn: [['0', '1'], '0'], officeReadEn: [['0', '1'], '0'], rubLang: [['', 'la'], ''],
+    calendar: [['1939', '1960'], '1960'], role: [['', 'priest', 'choir', 'pews', 'friar'], ''], practiceOn: [['', '1'], ''], tools: [['', '1'], ''],
+    textSize: [['', 'l', 'xl'], ''], anim: [['', 'off'], ''], chantRhythm: [['', '1862'], ''], chantLook: [['', 'old'], ''], playBtns: [['0', '1'], '1']};
+  function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function get(k) { var v = raw(k), x = S[k]; return x ? (v !== null && x[0].indexOf(v) >= 0 ? v : x[1]) : v || ''; }
+  function set(k, v) {
+    try { if (v === '' || v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('oppref', {detail: {key: k, value: get(k)}}));
+  }
+  // what older visits left: practice mode was kept under the name that also holds the customs of a province (js/app.js, practice), so the one wiped out the other
+  if (raw('practice') === '1') { set('practice', ''); set('practiceOn', '1'); }
+  // a page brought back by Back is drawn again when the calendar, the language or the size was changed on another page in the meantime
+  var DRAWN = ['enMode', 'calendar', 'textSize', 'chantRhythm', 'chantLook', 'readEn'], sign = function () { return DRAWN.map(get).join('|'); }, was = sign();
+  document.addEventListener('oppref', function () { was = sign(); });
+  window.addEventListener('pageshow', function (e) { if (e.persisted && sign() !== was) location.reload(); });
+  // the calendar in force, in the line of the day: a touch opens it in Settings (Today, the Mass, the Ordo)
+  function calChip(cls) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cal-b hide-print' + (cls ? ' ' + cls : '');
+    b.set = function (v) { var t = (v === '1939' ? '1939' : '1960') + ' calendar'; if (b.textContent !== t) { b.textContent = t; b.setAttribute('aria-label', t + '. Change the calendar'); } }; b.set(get('calendar'));
+    b.addEventListener('click', function (e) { e.stopPropagation(); if (window.OPSettings) OPSettings.open('calendar'); });
+    return b;
+  }
+  return {get: get, set: set, kept: function (k) { return raw(k) !== null; }, calChip: calChip};
+})();
 (function () {
   var KEY = 'enMode';
   // the propers page (index.html?p) opens in Latin and English; a choice made there lasts the visit and leaves the site's setting alone
   var PROP = /[?&]p\b/.test(location.search) && /(^|\/)(index\.html)?$/.test(location.pathname);
+  // The prayers, the processions and the meditations keep a language of their own, as the chants, the rubrics and the rites do (js/pagelang.js): a choice there is
+  // for that page, and the site's own (Settings, the Mass, the Office, Holy Week) is left alone. They open in both languages until the site's was chosen.
+  var OWN = (/(prayers|processions|meditation)\.html$/.exec(location.pathname) || [])[1]; OWN = OWN && 'lang-' + OWN;
+  function site() { return window.OPPref.get(KEY); }
+  function own() { var m = null; try { m = /^(tap|both|first|en)@(tap|both|first|en)$/.exec(localStorage.getItem(OWN) || ''); } catch (e) {} return m && m[2] === site() ? m[1] : OPPref.kept(KEY) ? site() : 'both'; }
   function get() {
+    if (OWN) return own();
     try {
       if (PROP) { var pv = sessionStorage.getItem('enModeP'); if (/^(tap|both|first|en)$/.test(pv || '')) return pv; var sv = localStorage.getItem(KEY); return sv === 'en' || sv === 'first' ? sv : 'both'; }
       var v = localStorage.getItem(KEY);
@@ -23,7 +57,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     b.classList.add(m === 'both' || m === 'first' ? 'en-both' : m === 'en' ? 'en-only' : 'en-tap');
     b.classList.toggle('en-first', m === 'first');
     // (the pages of prayers showed both languages to everyone; Latin alone there only for a reader who chose it)
-    var set = ''; try { set = localStorage.getItem(KEY) || ''; } catch (e) {} b.classList.toggle('en-set', !!set || PROP);
+    var set = ''; try { set = localStorage.getItem(KEY) || ''; } catch (e) {} b.classList.toggle('en-set', !!set || PROP || !!OWN);
     turn(m === 'first');
   }
   // English on top: a translation that stands under a chant (or under a proper read aloud) goes over it. Two texts side by side in one box are turned by the
@@ -46,13 +80,15 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   window.OPLang = {
     get: get,
     set: function (m) {
-      try { if (PROP) sessionStorage.setItem('enModeP', m); else localStorage.setItem(KEY, m); } catch (e) {}
+      try { if (PROP) sessionStorage.setItem('enModeP', m); else if (OWN) localStorage.setItem(OWN, m + '@' + site()); else OPPref.set(KEY, m); } catch (e) {}
       apply(m);
       document.dispatchEvent(new CustomEvent('oplang', {detail: m}));
     },
     apply: function () { apply(get()); },
     // the four choices, named alike everywhere
-    names: [['tap', 'Latin'], ['both', 'Latin on top'], ['first', 'English on top'], ['en', 'English']],
+    names: [['tap', 'Latin only'], ['both', 'Latin on top'], ['first', 'English on top'], ['en', 'English only']],
+    hints: {tap: 'tap a line for its English', both: 'the English under it or beside it', first: 'the Latin under it or beside it', en: 'where there is a translation'},
+    site: site,
     row: row, pill: pill
   };
   // the choice as a row of buttons, the site's own kind (.seg): opts [[value, name]]
@@ -70,6 +106,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     l.className = 'who-list'; l.setAttribute('role', 'menu'); l.setAttribute('aria-label', label); l.hidden = true;
     function close() { l.hidden = true; b.setAttribute('aria-expanded', 'false'); }
     var os = opts.map(function (o) { var x = d.createElement('button'), t = d.createElement('b'); x.type = 'button'; x.setAttribute('role', 'menuitemradio'); x.setAttribute('data-v', o[0]); t.textContent = o[1]; x.appendChild(t);
+      if (o[2]) { var h = d.createElement('small'); h.textContent = o[2]; x.appendChild(h); }
       x.addEventListener('click', function () { close(); b.focus(); if (o[0] === cur) return; w.set(o[0]); onPick(o[0]); }); l.appendChild(x); return x; });
     w.set = function (v) { cur = v; opts.forEach(function (o) { if (o[0] === v) { b.querySelector('b').textContent = o[1]; b.setAttribute('aria-label', label + ': ' + o[1]); } }); os.forEach(function (x) { x.setAttribute('aria-checked', String(x.getAttribute('data-v') === v)); }); };
     b.addEventListener('click', function () { var o = l.hidden; l.hidden = !o; b.setAttribute('aria-expanded', String(o)); l.style.left = l.style.right = ''; if (o && l.getBoundingClientRect().right > innerWidth - 12) { l.style.left = 'auto'; l.style.right = '0'; } });
@@ -87,9 +124,9 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     // the Prayers and the Processions had no choice of the language: the site's own, beside the title
     var h1 = document.querySelector('body.pr main h1');
     if (h1 && document.querySelector('.pr-pair') && !document.querySelector('.pr-hrow')) {
-      var hr = document.createElement('div'), now = 'both'; try { now = localStorage.getItem(KEY) ? get() : 'both'; } catch (e) {}
+      var hr = document.createElement('div'), now = get();
       hr.className = 'pr-hrow'; h1.parentNode.insertBefore(hr, h1); hr.appendChild(h1);
-      hr.appendChild(pill(window.OPLang.names, now, 'Language', function (v) { window.OPLang.set(v); }));
+      hr.appendChild(pill(window.OPLang.names.map(function (x) { return OPPref.kept(KEY) && x[0] === site() ? x.concat('as the whole site') : x; }), now, 'Language', function (v) { window.OPLang.set(v); }));
     }
     Array.prototype.forEach.call(document.querySelectorAll('.en-toggle'), function (t) {
       var mark = function () { var on = get() !== 'tap'; t.classList.toggle('on', on); t.setAttribute('aria-pressed', on); t.title = on ? 'Hide the English (tap a passage to show it)' : 'Show the English with the Latin'; };
@@ -613,7 +650,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       var mark = function (g, v) { Array.prototype.forEach.call(g.querySelectorAll('[data-v]'), function (b) { var on = b.getAttribute('data-v') === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); }); };
       var langG = root.querySelector('.wel-lang'), sizeG = root.querySelector('.wel-size'), roleG = root.querySelector('.wel-roles'), calG = root.querySelector('.wel-cal'), sample = root.querySelector('.wel-sample');
       var showLang = function (v) { sample.setAttribute('data-l', v); sample.classList.remove('shown'); };
-      mark(roleG, get('role')); mark(langG, get('enMode') || 'tap'); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
+      mark(roleG, get('role')); mark(langG, OPPref.get('enMode')); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
       showLang(get('enMode') || 'tap'); sample.setAttribute('data-s', get('textSize'));
       // the panel, and the card's height to it (both glide: style.css)
       var show = function (n, instant) {
@@ -987,10 +1024,36 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   if (document.readyState !== 'loading') feedback(); else document.addEventListener('DOMContentLoaded', feedback);
 
+  // ---- the keyboard, for every window and every row of choices at once (28 Dec 2026, Joseph: "Full focus trap, Escape to close, proper ARIA, keyboard navigation"):
+  // Tab stays inside the window that is open; in a row of choices the arrows go from one to the next, and Tab passes the row in one step
+  (function () {
+    var tab = 0, seen = function (e) { var r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1 && getComputedStyle(e).visibility !== 'hidden'; };
+    function room() { var w = Array.prototype.filter.call(document.querySelectorAll('[role="dialog"][aria-modal="true"]'), function (e) { return !e.hidden && seen(e) && e.tagName !== 'DIALOG'; }); return w[w.length - 1]; }
+    function stops(w) { return Array.prototype.filter.call(w.querySelectorAll('a[href], button, input, select, textarea, summary, [tabindex]'), function (e) { return !e.disabled && e.tabIndex >= 0 && seen(e); }); }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Tab') {
+        tab = Date.now(); var w = room(); if (!w) return; var L = stops(w); if (!L.length) return;
+        var a = document.activeElement, i = L.indexOf(a), out = !w.contains(a);
+        if (out || (e.shiftKey ? i <= 0 && a !== L[1] : i === L.length - 1)) { e.preventDefault(); L[e.shiftKey ? L.length - 1 : 0].focus(); }
+        return;
+      }
+      var r = e.target.closest && e.target.closest('[role="radio"]'), g = r && r.closest('[role="radiogroup"]'), k = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[e.key];
+      if (!g || !k || e.ctrlKey || e.metaKey || e.altKey) return;
+      var R = Array.prototype.filter.call(g.querySelectorAll('[role="radio"]'), function (x) { return !x.disabled && seen(x); }), n = R[(R.indexOf(r) + k + R.length) % R.length]; if (!n || n === r) return;
+      e.preventDefault(); n.tabIndex = 0; n.focus(); n.click(); one(g);
+    });
+    function one(g) { var R = g.querySelectorAll('[role="radio"]'), on = g.querySelector('[role="radio"][aria-checked="true"]'); if (on) Array.prototype.forEach.call(R, function (x) { x.tabIndex = x === on ? 0 : -1; }); return on; }
+    document.addEventListener('focusin', function (e) {
+      var r = e.target.closest && e.target.closest('[role="radio"]'), g = r && r.closest('[role="radiogroup"]'); if (!g || Date.now() - tab > 80 || (e.relatedTarget && g.contains(e.relatedTarget))) return;
+      var on = one(g); if (on && on !== r) on.focus();
+    });
+  })();
+
   // the Options sheet (gear in the top bar)
   function sheetWire() {
     var g = document.getElementById('gear'), sh = document.getElementById('sheet'), bk = document.getElementById('sheetBack'), x = document.getElementById('sheetX');
     if (!g || !sh) return;
+    var ed = document.getElementById('chkEdit'), es = ed && !OPPref.get('tools') && ed.closest('.sh-sec'); if (es) es.hidden = true;   // (Settings, Contributor tools)
     if (!sh.querySelector('.side-foot')) {
       var f = document.createElement('p'); f.className = 'side-foot';
       f.innerHTML = 'For private devotion and reference, not an authoritative liturgical text. A private project, not affiliated with the Order of Preachers. <a href="about.html">About</a>';

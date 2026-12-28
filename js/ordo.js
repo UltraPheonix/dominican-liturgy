@@ -65,9 +65,9 @@
     var end = add(start, n - 1);
     d.getElementById('odSub').textContent = (week ? start.getDate() + ' ' + MO[start.getMonth()] + (start.getFullYear() !== end.getFullYear() ? ' ' + start.getFullYear() : '') + ' – ' + end.getDate() + ' ' + MO[end.getMonth()] + ' ' + end.getFullYear() : WD[start.getDay()] + ' ' + start.getDate() + ' ' + MO[start.getMonth()] + ' ' + start.getFullYear());
     var c60 = P.cal60 && P.cal60();
+    var sb = d.getElementById('odSub'), cc = OPPref.calChip(); cc.set(c60 ? '1960' : '1939'); sb.appendChild(el('span', {class: 'td-sep hide-print', text: ' · '})); sb.appendChild(cc);
     var f = d.getElementById('odFoot'); f.innerHTML = '';
-    f.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar, as the Mass page keeps it. '));
-    f.appendChild(el('a', {class: 'hide-print', href: 'index.html#&d=' + iso(start), text: 'Change it in the Mass’s Settings'}));
+    f.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar.'));
     try { history.replaceState(null, '', '#' + iso(start) + (week ? '' : '&day')); } catch (e) {}
   }
   d.getElementById('odPrev').addEventListener('click', function () { start = add(start, week ? -7 : -1); draw(); });

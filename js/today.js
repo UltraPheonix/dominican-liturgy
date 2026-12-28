@@ -66,8 +66,7 @@
   if (X.color) rk.appendChild(dot(X.color));
   rk.appendChild(d.createTextNode([X.colorLa, X.rank].filter(Boolean).join(' · ') + (X.lack ? ' · propers not on this site yet' : '')));
   // the calendar the day is taken from, a touch away from where it is changed (28 Dec 2026, Joseph: "link it directly to the toggle")
-  var c60 = P.cal60 && P.cal60(), cb = el('button', {type: 'button', class: 'td-calb hide-print', 'aria-label': (c60 ? '1960' : '1939') + ' calendar: change it', text: (c60 ? '1960' : '1939') + ' calendar'});
-  cb.addEventListener('click', function () { if (window.OPSettings) OPSettings.open('calendar'); });
+  var cb = OPPref.calChip('td-calb');
   rk.appendChild(el('span', {class: 'td-sep', text: ' · '})); rk.appendChild(cb);
   d.title = (X.la ? X.la + ' — ' : '') + 'Dominican Rite — Today';
 

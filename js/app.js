@@ -4879,6 +4879,7 @@
     return out;
   };
   window.ProprOP.partsOf = function (k, d) { var o = state.date, se = state.season; state.date = d; state.season = 'auto'; try { return massParts(k); } finally { state.date = o; state.season = se; } };   // (for tools/check: the chants of a Mass on a date)
+  window.ProprOP.calMode = function () { return CAL.mode === '1960' ? '1960' : '1939'; };   // the calendar this page goes by
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)
   function calFromHash() {

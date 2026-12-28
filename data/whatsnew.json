@@ -19,6 +19,11 @@
    "u": "emergency.html"
   },
   {
+   "t": "The same settings everywhere",
+   "d": "Language has the same four choices on every page: Latin only, Latin on top, English on top, English only. A choice in Settings, the Mass, the Office or Holy Week holds for the whole site; the books of the Library and the rites can keep their own. In the Office, the psalms and readings in English have a switch of their own. The calendar is named under the day on Today, the Mass and the Ordo: tap it to change it. “Edit the chants” is now under Settings, Contributor tools.",
+   "u": "settings.html"
+  },
+  {
    "t": "Every section opens on its painting",
    "d": "The Mass, Holy Week, the rites, the blessings, the processions and the books of the Library now open on a tall painting with the name large, as Today and the Office do; on a computer it runs from edge to edge. A book opens on the picture you tap in the Library (the Daily Ordo and Holy Week on the painting of their day), and the prayers are in the letter of the Office. Settings and buttons are where they were. No text or chant has changed.",
    "u": "rites.html"
