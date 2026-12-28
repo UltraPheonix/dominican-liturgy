@@ -44,7 +44,9 @@ def link(href, name, short, on, cls=''):
     return '<a href="%s"%s%s%s>%%s<span class="nl"%s>%s</span></a>' % (href, cls, a, ' aria-current="page"' if on else '', s, name)
 def menu(p):
     L = []
-    for h, n, s, pages, ic in NAV: L.append(link(h, n, s, p in pages.split()) % (SVG % ic))
+    for h, n, s, pages, ic in NAV:
+        on = p in pages.split(); x = link(h, n, s, on) % (SVG % ic)
+        L.append(x.replace('</a>', '<i class="nav-mark" aria-hidden="true"></i></a>') if on else x)   # the bar on the lit entry, which glides from page to page
     return '<nav class="nav" aria-label="Main">' + ''.join(L) + '</nav>'
 def head(p, main):
     skip = '<a class="skip hide-print" href="#%s">Skip to the text</a>\n' % main
