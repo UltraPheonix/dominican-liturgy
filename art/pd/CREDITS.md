@@ -299,7 +299,7 @@ Each is a part of a painting named above, cut to the arch of the page (shelves.h
 | lib/tones.webp | met467417, Saint Dominic Saving the Church of Saint John Lateran in an Initial A, from a Gradual, Italian |
 | lib/processions.webp | aic16231, Processional Cross with Saint Mary Magdalene, Lorenzo Monaco |
 | lib/prayers.webp | met436511, The Miraculous Communion of Saint Catherine of Siena, Giovanni di Paolo |
-| lib/holyweek.webp | met458974, Saint Catherine of Siena Receiving the Stigmata, Giovanni di Paolo |
+| lib/holyweek.webp | aic234781, Christ Carrying the Cross, Sebastiano del Piombo |
 
 ## The skies of the Office (art/sky, 25 Dec 2026)
 
