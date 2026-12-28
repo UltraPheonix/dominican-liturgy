@@ -4332,7 +4332,7 @@ body.pg-today .site-foot { order: 99; }
 
 /* ===== One set of settings (28 Dec 2026, Joseph's audit, phase 2). The look is as it was; what is new is what it holds ===== */
 #mhead .ph-kick .cal-b, .od-sub .cal-b { color: inherit; font: inherit; } #mhead .ph-kick .cal-b::before { content: none; }
-#mhead .ph-kick .ph-kt::after { content: " ·"; }
+html body.ph-index #mhead .ph-kick .ph-kt::after { content: " ·"; } html body.ph-index #mhead .ph-kick .cal-b { margin-left: -4px; padding-left: 0; padding-right: 0; }
 .pl-pill .who-list button small { font: 400 13px/1.3 var(--ui); font-style: normal; margin-top: 2px; }
 /* four choices in a narrow row: each a quarter of it, its words on two lines (as in the settings of the Mass); never past the edge */
 @media (max-width: 700px) { html body .set-seg:has(> :nth-child(4):last-child) { grid-auto-columns: minmax(0, 1fr); } html body.shell .set-seg:has(> :nth-child(4):last-child) button { white-space: normal; padding: 7px 4px; line-height: 1.2; min-height: 44px; } }
