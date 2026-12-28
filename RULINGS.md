@@ -312,3 +312,7 @@
 - 13:45 "Make sure the pictures line up to what is being displayed, but you can fix that after push": the painting of each book must fit what the book holds.
 - 13:42 "I just have a small fix for the Today page. Can you move the first box down a little bit so you really get a good look at the painting when you open it and you have to scroll down to access anything?" So the first screen of Today is the painting and the name of the day, on every device, and no button stands on it but those of the site's own bars. The boxes themselves, their order and their look are as they were.
 - 13:58, on that page: "Can you make the space between the text and the first box on the new Redesign Today page a little bit shorter?"
+
+## 28 Dec 2026 (Joseph): one look for every page
+- 14:14 "Do a UI check on the entire website to make sure everything fits the design language, make sure it is all perfect". Shown before and after in pictures and a short film; 14:59 "Install it and go live" (esbuild on the machine that publishes, and the twelve fixes).
+- How it is carried out (shell.css, the last part): the pages he approved on 27-28 Dec (Today, the Library, the Office) are the measure. A heading is plain letters in ink; red is for rubrics and signs only, on every page. No small capitals. One kind of window, round, with one red button. On a phone one way back in place of a row of names. Nothing stands over the words of the Mass or of Holy Week while one reads on, and nothing opens over them.

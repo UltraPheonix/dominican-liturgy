@@ -38,6 +38,8 @@
         nav.appendChild(a);
       });
     };
+    // on a phone one way back, as the Rites and the Processions have it: the front page of the Library holds all its books (28 Dec 2026)
+    if (!isOf(OURS)) { var up = el('a', {href: 'shelves.html', class: 'ln-up'}); up.innerHTML = '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Library'; sub.appendChild(up); sub.classList.add('ln-one'); }
     names(sub, isOf(OURS) ? OURS : [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics'],
       ['processions.html', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['meditation.html', 'Meditations'], ['holyweek.html', 'Holy Week']], isOf(RUBS) ? 'rubrics.html' : path);
     if (isOf(RUBS)) { var sub2 = el('nav', {class: 'lib-sub hide-print', 'aria-label': 'The books of rubrics'}); names(sub2, RUBS, path); inner.insertBefore(sub2, inner.firstChild); }
@@ -409,12 +411,14 @@
     }
     name();
     new MutationObserver(name).observe(jump, {subtree: true, childList: true, attributes: true, attributeFilter: ['class']});
-    var tick = 0;
+    var tick = 0, last = 0;
     window.addEventListener('scroll', function () {
       if (tick) return; tick = requestAnimationFrame(function () {
         tick = 0; var h = d.documentElement, m = h.scrollHeight - innerHeight;
         bar.style.setProperty('--p', (m > 0 ? Math.min(1, Math.max(0, h.scrollTop / m)) : 0).toFixed(3));
-        cap.classList.toggle('up', h.scrollTop > 240);
+        // nothing stands over the prayer while one reads on; a little back and it is there (as on the Office)
+        var y = h.scrollTop; if (y <= 240) cap.classList.remove('up'); else if (y < last - 5) cap.classList.add('up'); else if (y > last + 5) cap.classList.remove('up');
+        if (Math.abs(y - last) > 5) last = y;
       });
     }, {passive: true});
   })();
@@ -876,31 +880,33 @@
   // ---- Settings on a phone, as a phone's own Settings: the app card first, then grouped rows, each with its icon
   if (path === 'settings.html') (function () {
     var I = {
-      'Language': ['#2f6fd6', '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>'],
-      'Readings in English': ['#d9822b', '<path d="M2 5c3-1 6-1 10 1 4-2 7-2 10-1v14c-3-1-6-1-10 1-4-2-7-2-10-1z"/><path d="M12 6v14"/>'],
-      'Rubrics in the booklets': ['#c0392b', '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'],
-      'Calendar': ['#9c1b26', '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
-      'Text size': ['#4a5bd4', '<path d="M4 18 9 6l5 12M5.8 14h6.4"/><path d="M15 18l3-7 3 7M15.8 16h4.4"/>'],
-      'Night': ['#3d3a8c', '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'],
-      'Animations': ['#8e44ad', '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>'],
-      'Rhythm': ['#b5452c', '<path d="M4 8h5v5H4zM9 10v9"/><path d="M14 8h5v5h-5z"/>'],
-      'Look': ['#3f7d8c', '<path d="M3 6h18M3 11h18M3 16h18M3 21h18"/><path d="M8 8.5h4v5H8z" fill="currentColor"/>'],
-      'Play buttons': ['#2e9b57', '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>'],
-      'Take the tour': ['#1f9aa8', '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>'],
-      'Starting choices': ['#7a7a80', '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>'],
-      'What’s new': ['#e0a400', '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'],
-      'Send feedback': ['#2e9b57', '<path d="M4 5h16v11H9l-5 4z"/>'],
-      'Report an error': ['#d9822b', '<path d="M5 21V4h12l-2 4 2 4H5"/>'],
-      'Clear history': ['#7a7a80', '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
-      'Reset all settings': ['#c0392b', '<path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.6"/><path d="M4 4v4.6h4.6"/>']};
+      'Language': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>',
+      'Readings in English': '<path d="M2 5c3-1 6-1 10 1 4-2 7-2 10-1v14c-3-1-6-1-10 1-4-2-7-2-10-1z"/><path d="M12 6v14"/>',
+      'Rubrics in the booklets': '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>',
+      'Calendar': '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+      'Text size': '<path d="M4 18 9 6l5 12M5.8 14h6.4"/><path d="M15 18l3-7 3 7M15.8 16h4.4"/>',
+      'Night': '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
+      'Animations': '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
+      'Rhythm': '<path d="M4 8h5v5H4zM9 10v9"/><path d="M14 8h5v5h-5z"/>',
+      'Look': '<path d="M3 6h18M3 11h18M3 16h18M3 21h18"/><path d="M8 8.5h4v5H8z" fill="currentColor"/>',
+      'Play buttons': '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>',
+      'Take the tour': '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+      'Starting choices': '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
+      'What’s new': '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+      'About this site': '<path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
+      'Project status': '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+      'Send feedback': '<path d="M4 5h16v11H9l-5 4z"/>',
+      'Report an error': '<path d="M5 21V4h12l-2 4 2 4H5"/>',
+      'Clear history': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+      'Reset all settings': '<path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.6"/><path d="M4 4v4.6h4.6"/>'};
     function build() {
       var body = d.getElementById('setBody'); if (!body || body.getAttribute('data-ph')) return;
       if (!body.querySelector('.set-n')) return;
       body.setAttribute('data-ph', '1');
       [].forEach.call(body.querySelectorAll('.set-n'), function (n) {
         var k = n.textContent.trim(), ic = I[k], l = n.closest('.set-l'); if (!ic || !l) return;
-        var sp = el('span', {class: 'ph-si', 'aria-hidden': 'true', style: 'background:' + ic[0]});
-        sp.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ic[1] + '</svg>';
+        var sp = el('span', {class: 'ph-si', 'aria-hidden': 'true'});
+        sp.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ic + '</svg>';
         l.insertBefore(sp, l.firstChild);
       });
       // the app card leads, with the app's own icon

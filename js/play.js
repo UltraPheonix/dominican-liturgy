@@ -522,10 +522,36 @@
         if (prev && prev.classList.contains('hw-chant-n') && !prev.querySelector('.pl-btn')) { prev.classList.add('pl-has'); prev.appendChild(b); b.classList.add('pl-push'); }   // a Holy Week chant: on the line of its name
         else if (prev && prev.classList.contains('lbx-sub') && !prev.querySelector('.pl-btn')) { prev.classList.add('pl-has'); prev.appendChild(b); }
         else if (tone && !tone.parentNode.querySelector('.pl-btn')) { b.classList.add('pl-inline'); box.__plTone = tone.parentNode; tone.parentNode.insertBefore(b, tone.nextSibling); }
-        else { var row = el('div', {class: 'pl-row hide-print'}, [b]); box.parentNode.insertBefore(row, box); }
+        else { var row = el('div', {class: 'pl-row hide-print'}, [b]); box.parentNode.insertBefore(row, box); tuck(row, box); }
       }
       if (cur && cur.box === box) paint();
     });
+  }
+  // a chant with no heading: its button takes no empty line of its own (28 Dec 2026). It stands at the right of the last line of the words
+  // before the chant, when that line ends early enough; else, for a short chant, at the right of its last staff; else on its line, as before
+  var ROOM = 54, tro = window.ResizeObserver ? new ResizeObserver(function (L) { L.forEach(function (x) { if (x.target.__plRow) place(x.target.__plRow, x.target); }); }) : null;
+  function tuck(row, box) { if (d.body.classList.contains('pg-office') || !tro) return; box.__plRow = row; place(row, box); tro.observe(box); }
+  function place(row, box) {
+    if (!row.isConnected || !box.offsetHeight) return;
+    var b = row.firstChild; row.classList.remove('pl-in'); b.style.top = '';
+    var B = box.getBoundingClientRect(), z = B.width / box.offsetWidth || 1, after = row.getBoundingClientRect().top >= B.bottom - 6, p = row.previousElementSibling, up = row;   // (in the Rites the line of the button stands under the chant)
+    var put = function (y) { row.classList.add('pl-in'); b.style.top = Math.round((y() - row.getBoundingClientRect().top) / z) + 'px'; };
+    for (var i = 0; !p && i < 3; i++) { up = up.parentElement; if (!up || up.matches('.part, main')) break; p = up.previousElementSibling; }   // (the chant may stand in a frame of its own)
+    if (p && p.offsetHeight && p.textContent.trim() && !p.querySelector('svg, button, img')) {
+      var ends = function () {   // the lines of the words themselves (an element's own box is as wide as the page)
+        var w = d.createTreeWalker(p, 4), g = d.createRange(), L = [], t; while ((t = w.nextNode())) if (t.data.trim()) { g.selectNodeContents(t); [].forEach.call(g.getClientRects(), function (q) { if (q.width > 1 && q.height > 4) L.push(q); }); }
+        return L.sort(function (x, y) { return x.bottom - y.bottom; });
+      }, L = ends(), e = L[L.length - 1];
+      if (e && Math.abs((after ? B.top : row.getBoundingClientRect().top) - e.bottom) < 48 * z) {
+        var right = Math.max.apply(null, L.filter(function (q) { return Math.abs(q.bottom - e.bottom) < 8; }).map(function (q) { return q.right; }));
+        if (B.right - right > ROOM * z) { put(function () { var q = ends().pop(); return q.top + q.height / 2 - 18 * z; }); return; }
+      }
+    }
+    var S = box.querySelectorAll('svg'), last = S[S.length - 1]; if (!last || (S.length > 3 && !after)) return;
+    try {
+      var bb = last.getBBox(), m = last.getScreenCTM();
+      if (B.right - (bb.x + bb.width) * m.a - m.e > ROOM * z) put(function () { return last.getBoundingClientRect().top; });
+    } catch (x) {}
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', soon); else soon();
   addEventListener('pagehide', function () { if (cur) pause(); });
