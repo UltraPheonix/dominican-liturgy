@@ -5,7 +5,7 @@ const D = ['2026-12-25', '2026-12-26', '2026-12-29', '2027-01-06', '2027-01-07',
 const V = [];
 D.forEach(d => { V.push(['index.html#&d=' + d]); V.push(['office.html#Laudes&d=' + d]); });
 ['Quad6', 'Quad6h', 'Quad6f', 'Quad6s', 'Pasc0'].forEach(k => V.push(['holyweek.html#' + k]));
-['emergency.html', 'rubrics.html', 'breviary-rubrics.html', 'caeremoniale.html', 'prayers.html', 'psalms.html', 'processions.html', 'library.html', 'ordo.html', 'settings.html', 'about.html', 'status.html', 'holyweek-set.html', 'rites.html', 'today.html'].forEach(u => V.push([u]));
+['emergency.html', 'rubrics.html', 'breviary-rubrics.html', 'caeremoniale.html', 'prayers.html', 'meditation.html', 'psalms.html', 'processions.html', 'library.html', 'ordo.html', 'settings.html', 'about.html', 'status.html', 'holyweek-set.html', 'rites.html', 'today.html'].forEach(u => V.push([u]));
 (async () => {
   const b = await chromium.launch(); let n = 0, bad = 0;
   for (const [W, H] of [[360, 740], [390, 844], [768, 1024], [1000, 700], [1300, 850], [1680, 1000]]) {

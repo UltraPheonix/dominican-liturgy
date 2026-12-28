@@ -16,9 +16,10 @@ C = {   # page: painting, wide, narrow, second name, colour
     'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
     'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
     'library.html': ('aic45517', '50% 17%', '40% 5%', '', '#7d7058'),
+    'meditation.html': ('met435617', '50% 68%', '66% 68%', 'A meditation for each day', '#6b3430'),
     'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),
 }
-ROOM = {'rites.html': (92, 98), 'library.html': (123, 134), 'rubrics.html': (92, 0), 'breviary-rubrics.html': (92, 0), 'caeremoniale.html': (92, 0), 'prayers.html': (80, 0)}   # what the scripts will put under the name (a search, a choice): its room is kept, on a phone and on a computer
+ROOM = {'rites.html': (92, 98), 'library.html': (123, 134), 'rubrics.html': (92, 0), 'breviary-rubrics.html': (92, 0), 'caeremoniale.html': (92, 0), 'prayers.html': (80, 0), 'meditation.html': (80, 0)}   # what the scripts will put under the name (a search, a choice): its room is kept, on a phone and on a computer
 WAIT = "<script>if(location.hash.length>1){document.body.classList.remove('ph-cv');document.currentScript.previousElementSibling.classList.add('cov-wait')}</script>"
 # the rites and the blessings are one page: the painting by the address
 RITES = "<script>(function(c,h){var b=h==='#blessings',i=c.querySelector('img');if(h.length>1&&!b&&h!=='#all'){document.body.classList.remove('ph-cv');c.classList.add('cov-wait');return}if(b){c.querySelector('h1').textContent='Blessings';c.classList.add('rt-tondo');i.style.cssText='--cw:50% 11%;--cn:50% 25%'}i.src='art/pd/w/'+(b?'met437061':i.getAttribute('data-f'))+'.webp'})(document.currentScript.previousElementSibling,location.hash)</script>"
@@ -45,7 +46,7 @@ FIRST = ("<script>/* the first moment: tools/theme/covers.py */(function(){var h
   # the painting that is touched grows into the painting of the next page (the other half: js/ui.js, pageswap; the look: shell.css, "Living light")
   "window.OPCov=function(){var L=document.querySelectorAll('.cov:not(.cov-wait),.rt-hero,#mhead,.ph-ohero,.td-day'),i,r;for(i=0;i<L.length;i++){r=L[i].getBoundingClientRect();if(r.width>240&&r.height>120&&r.top<innerHeight*.5&&r.bottom>90)return L[i]}};"
   "addEventListener('pagereveal',function(e){var v=e.viewTransition,c=v&&OPCov();if(c){c.style.viewTransitionName='cover';v.finished.finally(function(){c.style.viewTransitionName=''})}})})()</script>")
-PAGES = ['today', 'index', 'office', 'holyweek', 'rites', 'library', 'rubrics', 'breviary-rubrics', 'caeremoniale', 'psalms', 'prayers', 'processions', 'about', 'status', 'ordo', 'settings', 'emergency']
+PAGES = ['today', 'index', 'office', 'holyweek', 'rites', 'library', 'rubrics', 'breviary-rubrics', 'caeremoniale', 'psalms', 'prayers', 'meditation', 'processions', 'about', 'status', 'ordo', 'settings', 'emergency']
 for n in PAGES:
     p = os.path.join(R, n + '.html'); t = old = open(p, encoding='utf-8').read(); m = re.search(r'<body([^>]*)>(?:<script>/\* the first moment.*?</script>)?', t, re.S); a = m[1]
     cl = re.search(r'class="([^"]*)"', a); L = cl[1].split() if cl else []; L += [x for x in ('shell', 'ph-app', 'ph-' + n) if x not in L]

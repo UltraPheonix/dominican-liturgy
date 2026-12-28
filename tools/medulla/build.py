@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The meditations of Mézard's Medulla S. Thomæ Aquinatis: src/<key>.txt -> the site's data and the PDF.
 
-  python3 tools/medulla/build.py data                 -> data/medulla/<key>.json (one meditation each) and data/medulla/index.json
+  python3 tools/medulla/build.py data                 -> data/medulla/<fname(key)>.json (one meditation each) and data/medulla/index.json
   <venv with weasyprint>/python tools/medulla/build.py pdf OUT.pdf [KEY ...]     (all, in the order of the book, or the keys given)
 
 One source file is one meditation. KEY is MMDD (e.g. 1228), or e-063 ... e+070 (days from Easter), or v2-1127 / v2-1128 (the last two days of
@@ -79,15 +79,26 @@ def keys():
     return sorted((f[:-4] for f in os.listdir(SRC) if f.endswith('.txt')), key=order)
 
 
+def fname(k):
+    """The day's file on the site: no + in an address (js/meditation.js, file())."""
+    return k.replace('e-', 'b').replace('e+', 'a')
+
+
 def data():
     out = os.path.join(ROOT, 'data', 'medulla')
     os.makedirs(out, exist_ok=True)
-    idx = {}
+    idx, wrote = {}, {'index.json'}
     for k in keys():
         m = read(k)
-        json.dump(m, open(os.path.join(out, k + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-        idx[k] = [m['la'], m['en']]
-    json.dump(idx, open(os.path.join(out, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        m['d'] = dayname(k)
+        json.dump(m, open(os.path.join(out, fname(k) + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        wrote.add(fname(k) + '.json')
+        idx[k] = [m['la'], m['en'], m['d'][1], part(k)]
+    # (keys such as 1127 look like numbers, and a browser would put those first: JSON keeps the order only with a letter)
+    json.dump([[k] + v for k, v in idx.items()], open(os.path.join(out, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    for f in os.listdir(out):
+        if f not in wrote:
+            os.unlink(os.path.join(out, f))
     print(len(idx), 'meditations ->', os.path.relpath(out, ROOT))
 
 
@@ -225,8 +236,8 @@ body{margin:0}
 .fm table.yr{font-size:9.6pt;margin:3mm 0}.fm .yr th{font-weight:400;font-style:italic;text-align:left;padding:0 2mm 1.4mm 0;color:#6b5d50}.fm .yr td{padding:1mm 2mm 1mm 0;border-top:.35pt solid #d8c9b6;hyphens:none}
 .toc{columns:2;column-gap:8mm;font-size:8.6pt;line-height:1.32}
 .toc h3{margin:3.2mm 0 1mm;font-size:10pt}.toc h3:first-child{margin-top:0}
-.toc p{margin:0 0 .5mm;padding-left:3mm;text-indent:-3mm;break-inside:avoid}
-.toc a{color:inherit;text-decoration:none}.toc a::after{content:leader('.') target-counter(attr(href),page);color:#8b7c6d}
+.toc p{position:relative;margin:0 0 .5mm;padding:0 7mm 0 3mm;text-indent:-3mm;break-inside:avoid}
+.toc a{color:inherit;text-decoration:none}.toc a::after{content:target-counter(attr(href),page);position:absolute;right:0;bottom:0;text-indent:0;color:#8b7c6d}
 .toc i{color:#6b5d50}
 sup.ai{font:600 6.5pt SC;letter-spacing:.06em;color:#8b7c6d;margin-left:.6mm}
 .day header{text-align:center;margin:0 0 6.5mm}
@@ -267,8 +278,8 @@ def front(ks):
     for y in range(2027, 2032):
         e = easter(y); s = e - 63 * d1; h = e + 71 * d1; x = datetime.date(y, 6, 30)
         left = [s + n * d1 for n in range((x - h).days + 1)]
-        rows += '<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td><td>%s to 30 June: read %s to %s</td></tr>' % (
-            y, fd(s), fd(e), fd(e + 68 * d1), fd(h), fd(left[0]), fd(left[-1])) if left else ''
+        rows += '<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+            y, fd(s), fd(e), fd(e + 68 * d1), '%s to 30 June: read %s to %s' % (fd(h), fd(left[0]), fd(left[-1])) if left else 'None are read')
     ocr = sum(1 for k in ks if read(k).get('read') == 'ocr')
     a = ['<section class="fm"><h1>How the book goes through the year</h1>',
          '<p>From 27 November to the eve of Septuagesima the days go by the calendar. From Septuagesima Sunday to the Sunday after the Sacred Heart they go by Easter. '
@@ -277,13 +288,13 @@ def front(ks):
          '<table class="yr"><tr><th style="width:9%%">Year</th><th style="width:19%%">Septuagesima</th><th style="width:14%%">Easter</th><th style="width:18%%">Sacred Heart</th><th>The days left out</th></tr>%s</table>' % rows,
          '<p>Volume 1 and volume 2 both have 27 and 28 November: take volume 1 once Advent has begun, and volume 2 before it. The feasts have a meditation of their own beside the day’s.</p>',
          '<h1 style="margin-top:9mm">The texts</h1>',
-         '<p><b>The Latin</b> is Fr Mézard’s, from the first edition, Paris, Lethielleux, 1906 and 1907. %s of the %d meditations have been read on the printed page. '
+         '<p><b>The Latin</b> is Fr Mézard’s, from the first edition, Paris, Lethielleux, 1906 and 1907. Of the %d meditations %d have been read on the printed page. '
          'The others come from the Internet Archive’s machine reading of the same copy, put right and compared with St Thomas’s own text and the Vulgate; they still have to be read on the page. '
-         'Numbers of chapters and verses that the book misprints have been put right. The division into paragraphs follows the sense.</p>' % (len(ks) - ocr, len(ks)),
-         '<p><b>The English</b> of the <i>Summa Theologiæ</i> and the <i>Summa contra Gentiles</i> is that of the Fathers of the English Dominican Province, 1911 to 1929, '
+         'Numbers of chapters and verses that the book misprints have been put right. The division into paragraphs follows the sense.</p>' % (len(ks), len(ks) - ocr),
+         '<p><b>The English</b> of the <i>Summa Theologiæ</i> (second edition, 1920) and the <i>Summa contra Gentiles</i> (1923 to 1929) is that of the Fathers of the English Dominican Province, '
          'cut and joined where Fr Mézard cuts and joins St Thomas. The rest, chiefly the commentaries on Scripture and the sermons, is an AI translation, and the foot of each day says so; '
          'where a day has both, the AI’s paragraphs are marked AI. Scripture is in the Douay version.</p>',
-         '<p>The digital text of the <i>Contra Gentiles</i> in English is by Andrew McAlorum, Way of Saints, used under the licence CC BY 4.0.</p></section>',
+         '<p>The digital text of the <i>Contra Gentiles</i> in English is Andrew McAlorum’s (doi.org/10.5281/zenodo.24762095), used under the licence CC BY 4.0 and cut as said above.</p></section>',
          '<section class="fm"><h1>Contents</h1><div class="toc">']
     was = ''
     for k in ks:

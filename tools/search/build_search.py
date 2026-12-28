@@ -63,6 +63,8 @@ def processions():   # each procession, with its name in English, and what is fo
 out += processions()
 for m in re.finditer(r'<h2 class="pr-ph" id="([^"]+)">([^<]*)', open(os.path.join(R, 'prayers.html'), encoding='utf8').read()):
     out.append(['Prayers', m.group(2).strip(), '', 'prayers.html#' + m.group(1)])
+for k, la, en, dn, pt in json.load(open(os.path.join(R, 'data/medulla/index.json'), encoding='utf8')):   # the meditations of the Medulla (tools/medulla/build.py)
+    out.append(['Meditation', en.replace("'", '’'), la + ' · ' + dn, 'meditation.html#k=' + k])
 # the rites and the blessings, by the names of their own page (js/rites.js HOME and NAME58), with the Latin titles of the books
 try:
     J = open(os.path.join(R, 'js/rites.js'), encoding='utf8').read()

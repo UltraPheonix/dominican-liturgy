@@ -13,7 +13,7 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['booklet.html', 'breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
+  var LIB = ['booklet.html', 'breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'meditation.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
     ['library.html', 'Library', 'library.html']];
   function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
@@ -39,7 +39,7 @@
       });
     };
     names(sub, isOf(OURS) ? OURS : [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics'],
-      ['processions.html', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['holyweek.html', 'Holy Week']], isOf(RUBS) ? 'rubrics.html' : path);
+      ['processions.html', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['meditation.html', 'Meditations'], ['holyweek.html', 'Holy Week']], isOf(RUBS) ? 'rubrics.html' : path);
     if (isOf(RUBS)) { var sub2 = el('nav', {class: 'lib-sub hide-print', 'aria-label': 'The books of rubrics'}); names(sub2, RUBS, path); inner.insertBefore(sub2, inner.firstChild); }
     inner.insertBefore(sub, inner.firstChild);
     if (path === 'booklet.html' && window === window.top) {   // (not in the preview, which is this page again in a frame) the Booklets, a tab of the Library since 22 Dec 2026: the row stands over the maker of the booklets, which js/booklet.js puts in after the page is read
@@ -324,7 +324,7 @@
     var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
     var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
       'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'rites.html': 'Rites', 'emergency.html': 'Emergency', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
-    var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|processions)\.html$/.test(path) ? 'Library' : '') ||
+    var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|meditation|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
     var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
     if (path === 'today.html') {
@@ -685,6 +685,7 @@
       if (o.x && !o.x.lack) g.appendChild(pc(3, window.innerWidth > 767 ? 'booklet.html#&d=' + iso(o.t) + '&view=sheet' : 'index.html?p#' + (o.x.key || 'day') + '&d=' + iso(o.t) + '&ordo=low', PD + 'w/met466631.webp', '50% 72%', 'Propers'));
       g.appendChild(pc(3, 'ordo.html#' + iso(o.t), PD + 'w/aic80906.webp', '50% 34%', 'Daily Ordo'));
       g.appendChild(pc(3, 'booklet.html#' + (o.x && o.x.key || '') + '&d=' + iso(o.t), PD + 'thumb/aic45507.webp', '50% 22%', 'Booklets'));
+      g.appendChild(pc('c', 'meditation.html', PD + 'w/met435617.webp', big ? '50% 66%' : '50% 67%', 'The day’s meditation', 'From Saint Thomas Aquinas'));   // (Joseph, 28 Dec 2026: "I should wake up to it in English and in Latin")
       try {   // where you left off, in the last half day (js/ui.js keeps it)
         var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null'), m;
         if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) { m = /office\.html.*#(\w+)/.exec(lp.href); g.appendChild(pc('c', lp.href, m && SP[m[1]] ? SKY + m[1] + big + '.webp' : PD + 'w/' + (window.OPDayPicture ? OPDayPicture(o.t) : 'aic45507') + '.webp', '50% 40%', 'Continue', lp.label)); }
@@ -945,7 +946,7 @@
       // (a page that draws itself anew throws its first head away: the row of books goes over to the next one)
       if (!head.isConnected) { if (pic._ro.disconnect) pic._ro.disconnect(); return; }
       var nav = d.querySelector('.lib-nav') || OPCover.nav, sub = d.querySelector('.lib-sub') || OPCover.sub; OPCover.nav = nav; OPCover.sub = sub;
-      if (head.classList.contains('cov-0') && (head.querySelector('.pl-pill') || !/rubrics|caerem|prayers|library/.test(path))) head.classList.remove('cov-0');
+      if (head.classList.contains('cov-0') && (head.querySelector('.pl-pill') || !/rubrics|caerem|prayers|meditation|library/.test(path))) head.classList.remove('cov-0');
       var on = head.classList.contains('cov') && head.offsetHeight > 0, r = pic.getBoundingClientRect(), p = pic._p;
       d.body.classList.toggle('ph-cv', on);
       var h1 = head.querySelector('h1'), su = head.querySelector('.cov-s'); if (h1 && su && h1.parentNode !== su.parentNode) h1.parentNode.insertBefore(su, h1.nextSibling);   // (the second name stays with the first)
