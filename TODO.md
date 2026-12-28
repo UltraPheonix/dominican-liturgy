@@ -583,7 +583,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] Today itself stays as it was, by his word. Four other layouts were shown and refused the same day: plain rows, a grid, a sideways row, and a list with small pictures.
 - [x] The front page as an altarpiece, one figure in a plain gold arch for each book: v769.
 - [x] A painting for each book that fits what it holds (Joseph, 28 Dec 13:45): v771; Dominican art, v773 (a processional cross for the processions).
-- [ ] The Library's pictures of Holy Week and of the chants again (Joseph, 28 Dec 14:13: "Fix Holy Week after, also the chant one looks a little funny"); show him before it goes live.
+- [x] The Library's pictures of Holy Week and of the chants again (Joseph, 28 Dec 14:13: "Fix Holy Week after, also the chant one looks a little funny"): v774.
 - [ ] Try it on an iPhone.
 
 ## TODAY OPENS ON THE PAINTING (Joseph, 28 Dec 2026, 13:42)
