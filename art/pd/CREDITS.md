@@ -72,6 +72,7 @@ Downloaded with Joseph's leave from the open collections of three museums, which
 | met702752.webp | Christ and the Woman of Samaria | Benedetto Luti | 1715–20 | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/702752) |
 | cma97146.webp | Christ and the Woman Taken in Adultery | Sebastiano Ricci | mid-1700s | [Cleveland Museum of Art](https://openaccess-api.clevelandart.org/api/artworks/97146) |
 | met437821.webp | The Miracle of the Loaves and Fishes | Jacopo Tintoretto (Jacopo Robusti) | ca. 1545–50 | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/437821) |
+| met435617all.webp, met435617lib.webp | Two details of the next | Bartolomeo degli Erri |  | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/435617) |
 | met435617.webp | Saint Thomas Aquinas Aided by Saints Peter and Paul | Bartolomeo degli Erri |  | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/435617) |
 | aic273339.webp | Christ Raises the Dead Son of the Widow of Nain | Jacob Matham | 1593/94 | [Art Institute of Chicago](https://www.artic.edu/artworks/273339) |
 | aic49000.webp | The Raising of Lazarus: The Larger Plate | Rembrandt van Rijn | c. 1632 | [Art Institute of Chicago](https://www.artic.edu/artworks/49000) |

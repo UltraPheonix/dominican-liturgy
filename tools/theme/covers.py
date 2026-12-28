@@ -15,6 +15,7 @@ C = {   # page: painting, wide, narrow, second name, colour
     'caeremoniale.html': ('aic80906', '50% 27%', '55% 40%', '', '#4c4650'),
     'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
     'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
+    'shelves.html': ('met435617all', '100% 60%', '50% 93%', '', '#5a2a22'),   # the front page of the Library: Saint Thomas among his books
     'library.html': ('aic45517', '50% 17%', '40% 5%', '', '#7d7058'),
     'meditation.html': ('met435617', '50% 75%', '66% 97%', 'A meditation for each day', '#6b3430'),
     'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),
@@ -46,7 +47,7 @@ FIRST = ("<script>/* the first moment: tools/theme/covers.py */(function(){var h
   # the painting that is touched grows into the painting of the next page (the other half: js/ui.js, pageswap; the look: shell.css, "Living light")
   "window.OPCov=function(){var L=document.querySelectorAll('.cov:not(.cov-wait),.rt-hero,#mhead,.ph-ohero,.td-day'),i,r;for(i=0;i<L.length;i++){r=L[i].getBoundingClientRect();if(r.width>240&&r.height>120&&r.top<innerHeight*.5&&r.bottom>90)return L[i]}};"
   "addEventListener('pagereveal',function(e){var v=e.viewTransition,c=v&&OPCov();if(c){c.style.viewTransitionName='cover';v.finished.finally(function(){c.style.viewTransitionName=''})}})})()</script>")
-PAGES = ['today', 'index', 'office', 'holyweek', 'rites', 'library', 'rubrics', 'breviary-rubrics', 'caeremoniale', 'psalms', 'prayers', 'meditation', 'processions', 'about', 'status', 'ordo', 'settings', 'emergency']
+PAGES = ['today', 'index', 'office', 'holyweek', 'rites', 'shelves', 'library', 'rubrics', 'breviary-rubrics', 'caeremoniale', 'psalms', 'prayers', 'meditation', 'processions', 'about', 'status', 'ordo', 'settings', 'emergency']
 for n in PAGES:
     p = os.path.join(R, n + '.html'); t = old = open(p, encoding='utf-8').read(); m = re.search(r'<body([^>]*)>(?:<script>/\* the first moment.*?</script>)?', t, re.S); a = m[1]
     cl = re.search(r'class="([^"]*)"', a); L = cl[1].split() if cl else []; L += [x for x in ('shell', 'ph-app', 'ph-' + n) if x not in L]

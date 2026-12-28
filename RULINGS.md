@@ -304,3 +304,7 @@
 - 28 Dec 03:17, after seven other designs: "Nvm I want you to base your design on the current one". 08:08 "make it much cleaner and less cluttered", 08:14 "The office page too". 09:05 "Can you work on the text a little bit". 10:12 "Put the Office live".
 - How it is carried out (office-look.css, js/office-look.js): the sky carries the Hour, the saint and one button, and stays the great feature of the page; while one prays nothing stands on the screen but the prayer; what the page could do before it still does, from one sheet. Red is for rubrics and signs only, so the pointing of the psalms is bold and slanting in ink. The numbers of the verses are not shown. A long rubric shows its first clause; a touch opens it whole; on paper it is always whole.
 - Nothing opens over a prayer: What's new, the place and the feedback card wait for another page.
+
+## 28 Dec 2026 (Joseph): the front page of the Library, and Today
+- 08:08 on the first draft: "make it much cleaner and less cluttered": shelves.html is one painting and one list. 10:54 "Just put the new library live, keep today how it was just add the meditation button".
+- So Today keeps its picture buttons, its week and its row of books. Four other layouts were refused the same day ("I hate that layout"; "They both just look sloppy on mobile").

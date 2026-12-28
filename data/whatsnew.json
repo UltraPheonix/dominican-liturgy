@@ -4,6 +4,11 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "A front page for the Library",
+   "d": "The Library now opens on one list of all its books: chants, booklets, meditations, rubrics, psalm tones, processions, prayers of the priest, Holy Week and the Daily Ordo. On Today, the meditation of the day has a button of its own, with its title.",
+   "u": "shelves.html"
+  },
+  {
    "t": "A meditation for each day",
    "d": "A passage from Saint Thomas Aquinas for every day of the Church’s year, in Latin and in English, from the Medulla of Father Mézard of the Order (1906 and 1907). Today’s is on Today and in the Library, under Meditations; the arrows go to other days, and a tap on the date chooses one. The English of the Dominican Fathers stands wherever they translated the passage; the rest is an AI translation and says so.",
    "u": "meditation.html"

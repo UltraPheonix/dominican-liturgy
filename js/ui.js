@@ -227,8 +227,8 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       ['.hours, .ty-menu', 'Pray the Office', 'Every Hour from Matins to Compline, with its chant and the psalm tones. It opens at the Hour for this time of day.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
       ['.bld-books, .ph-bkg, .bld-date', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
-    {id: 'lib', name: 'The library', url: function () { return 'library.html'; }, test: /library\.html$/, steps: [
-      ['.lib-nav', 'Everything to look up', 'The chants, the booklets, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers, a meditation for each day and Holy Week.'],
+    {id: 'lib', name: 'The library', url: function () { return 'shelves.html'; }, test: /shelves\.html$/, steps: [
+      ['.lh-l', 'Everything to look up', 'The chants, the booklets, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers, a meditation for each day and Holy Week.'],
       ['.srch-btn', 'Search from any page', 'The magnifying glass at the top searches the whole site, in English or Latin.'],
       [null, 'That’s the tour', 'Take it again any time from Settings. May it serve your prayer.']]}];
   function tState() { try { return JSON.parse(sessionStorage.getItem('tour') || 'null'); } catch (e) { return null; } }
@@ -719,7 +719,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'meditation.html': 'The day’s meditation', 'rites.html': 'Sacraments + Rites', 'emergency.html': 'Emergency absolution', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
+    'shelves.html': 'The Library', 'library.html': 'The chants', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'meditation.html': 'The day’s meditation', 'rites.html': 'Sacraments + Rites', 'emergency.html': 'Emergency absolution', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   var VT = 'CSSViewTransitionRule' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
@@ -1086,7 +1086,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
     ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html#rites', 'Sacraments + Rites', {test: function (p) { return /(rites|emergency)\.html$/.test(p) && !blessings(); }}, 'nav-rt', 'Rites'],
     ['rites.html#blessings', 'Blessings', {test: function (p) { return /rites\.html$/.test(p) && blessings(); }}, 'nav-bk nav-bl'],   // (Joseph, 22 Dec 2026: "push the blessings page out there, maybe move booklets to library and make it a separate tab")
-    ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|meditation|processions|about|status|booklet)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
+    ['shelves.html', 'Library', /(shelves|library|psalms|rubrics|caeremoniale|prayers|meditation|processions|about|status|booklet)\.html$/]];   // the Library opens on its shelves (Joseph, 28 Dec 2026: "a beautifully designed library landing page to show everything we have"; before, on its chants)
   function blessings() { return /^#blessings/.test(location.hash); }
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {

@@ -13,16 +13,16 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['booklet.html', 'breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'meditation.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
+  var LIB = ['shelves.html', 'booklet.html', 'breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'meditation.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
-    ['library.html', 'Library', 'library.html']];
+    ['library.html', 'Library', 'shelves.html']];
   function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
 
   // ---- the menu
   // the menu itself is drawn by js/ui.js (its NAV list)
   if (d.querySelector('.top .nav')) d.body.classList.add('shell');
   // the Library's own pages, under the menu
-  if (LIB.indexOf(path) >= 0) {
+  if (LIB.indexOf(path) >= 0 && path !== 'shelves.html') {   // (the front page of the Library is the list of its books: it has no row of them)
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
     // (24 Dec 2026, Joseph: "It feels very bloated": the row ran to eleven names, four of them on a phone's screen. The three books of
@@ -324,7 +324,7 @@
     var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
     var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
       'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'rites.html': 'Rites', 'emergency.html': 'Emergency', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
-    var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|meditation|processions)\.html$/.test(path) ? 'Library' : '') ||
+    var name = NAMES[path] || (/^(shelves|library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|meditation|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
     var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
     if (path === 'today.html') {
@@ -682,15 +682,30 @@
       var p = pc(1, 'office.html#' + h + '&d=' + iso(o.t), SKY + h + big + '.webp', '50% ' + SP[h] + '%', 'Pray ' + HN[o.hn][1], LA[o.hn] + ' · ' + HN[o.hn][2]); g.appendChild(p); moonOn(p, h, o.t);
       if (o.mass) g.appendChild(pc(2, o.mass.href, PD + 'w/cma105928.webp', big ? '50% 63%' : '50% 52%', o.mass.name, big && o.x && o.mass.la === (o.x.la || o.x.en) ? '' : o.mass.la, true));
       var q = pc(2, 'rites.html#' + (am ? 'mane' : 'vespere'), PD + 'w/' + (am ? 'cma122338' : 'nga460') + '.webp', am ? (big ? '50% 42%' : '50% 28%') : '60% 24%', am ? 'Morning prayers' : 'Evening prayers', big ? (am ? 'The Angelus' : 'Examination') : (am ? 'On waking, the Angelus' : 'Examination, Te lucis')); g.appendChild(q);   // (their own pictures, those of the Rites: the Annunciation, our Lord at prayer by night; the skies are the Office's. 26 Dec, 05:14)
+      g.appendChild(medit());
       if (o.x && !o.x.lack) g.appendChild(pc(3, window.innerWidth > 767 ? 'booklet.html#&d=' + iso(o.t) + '&view=sheet' : 'index.html?p#' + (o.x.key || 'day') + '&d=' + iso(o.t) + '&ordo=low', PD + 'w/met466631.webp', '50% 72%', 'Propers'));
       g.appendChild(pc(3, 'ordo.html#' + iso(o.t), PD + 'w/aic80906.webp', '50% 34%', 'Daily Ordo'));
       g.appendChild(pc(3, 'booklet.html#' + (o.x && o.x.key || '') + '&d=' + iso(o.t), PD + 'thumb/aic45507.webp', '50% 22%', 'Booklets'));
-      g.appendChild(pc('c', 'meditation.html', PD + 'w/met435617.webp', big ? '50% 66%' : '50% 67%', 'The day’s meditation', 'From Saint Thomas Aquinas'));   // (Joseph, 28 Dec 2026: "I should wake up to it in English and in Latin")
       try {   // where you left off, in the last half day (js/ui.js keeps it)
         var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null'), m;
         if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) { m = /office\.html.*#(\w+)/.exec(lp.href); g.appendChild(pc('c', lp.href, m && SP[m[1]] ? SKY + m[1] + big + '.webp' : PD + 'w/' + (window.OPDayPicture ? OPDayPicture(o.t) : 'aic45507') + '.webp', '50% 40%', 'Continue', lp.label)); }
       } catch (e) {}
       return g;
+    }
+    // the day's meditation: its own title on Saint Thomas at his desk (Joseph, 28 Dec 2026: "I should wake up to it in English and in Latin"; "design a meditations
+    // button for the homepage"). The day is the one meditation.html opens at, by the same rule and the same clock (js/meditation.js OPMeditation)
+    var medMemo = {};
+    function medit() {
+      var b = el('b', {text: 'Meditation of the day'}), a = el('a', {class: 'pc pc-m hide-print', href: 'meditation.html', style: '--pic:url("' + PD + 'w/met435617lib.webp")'}, [
+        el('span', {class: 'pc-mk', text: 'Meditation of the day'}), b]);
+      a.classList.add('pc-m0');   // (until the title is there, the button's own name stands in its place)
+      var put = function (t) { b.textContent = t; a.classList.remove('pc-m0'); a.classList.toggle('pc-ml', t.length > 52); };
+      var ask = function () {
+        var c = new Date(), k = OPMeditation.keyFor(new Date(c.getFullYear(), c.getMonth(), c.getDate(), 12)); if (medMemo[k]) { put(medMemo[k]); return; }
+        fetch('data/medulla/' + OPMeditation.file(k) + '.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (M) { if (M && M.en) put(medMemo[k] = M.en.replace(/'/g, '’')); }, function () {});
+      };
+      if (window.OPMeditation) ask(); else { var s = d.querySelector('script[src="min/meditation.js"]') || d.head.appendChild(el('script', {src: 'min/meditation.js'})); s.addEventListener('load', ask); }
+      return a;
     }
     var drawnDay = '';
     function drawDay() {
@@ -946,7 +961,7 @@
       // (a page that draws itself anew throws its first head away: the row of books goes over to the next one)
       if (!head.isConnected) { if (pic._ro.disconnect) pic._ro.disconnect(); return; }
       var nav = d.querySelector('.lib-nav') || OPCover.nav, sub = d.querySelector('.lib-sub') || OPCover.sub; OPCover.nav = nav; OPCover.sub = sub;
-      if (head.classList.contains('cov-0') && (head.querySelector('.pl-pill') || !/rubrics|caerem|prayers|meditation|library/.test(path))) head.classList.remove('cov-0');
+      if (head.classList.contains('cov-0') && (head.querySelector('.pl-pill') || !/rubrics|caerem|prayers|meditation|library|shelves/.test(path))) head.classList.remove('cov-0');
       var on = head.classList.contains('cov') && head.offsetHeight > 0, r = pic.getBoundingClientRect(), p = pic._p;
       d.body.classList.toggle('ph-cv', on);
       var h1 = head.querySelector('h1'), su = head.querySelector('.cov-s'); if (h1 && su && h1.parentNode !== su.parentNode) h1.parentNode.insertBefore(su, h1.nextSibling);   // (the second name stays with the first)
