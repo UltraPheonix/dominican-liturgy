@@ -9,6 +9,11 @@
 @font-face { font-family: 'Office EB'; font-weight: 600; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-600-normal-u.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F; }
 
 @media screen {
+  /* the larger letters, and the priest's and the people's Mass, are a zoom of the page (shell.css): the painting keeps its size on the screen */
+  html.ts-l body.one { --one-z: 1.08; } html.ts-xl body.one { --one-z: 1.17; }
+  /* a pale drawing, a pale leaf: the name stands on a darker foot */
+  body.one:is(.ph-meditation, .ph-library) .cov .cov-pic::after { background: linear-gradient(180deg, rgba(18, 10, 6, .42) 0, rgba(18, 10, 6, .1) 30%, rgba(18, 10, 6, .5) 58%, rgba(18, 10, 6, .88) 100%) !important; }
+  body.one.ph-meditation .cov .cov-pic img { width: 108%; max-width: none; height: 104%; margin: 0 0 0 -4%; }   /* (the drawing without the pale edge of its sheet) */
   /* ---- the words: the letter of the Office on every page. Red says what to do, black what to pray */
   body.one { --ty-t: 'Office EB', 'Cormorant Garamond', Georgia, serif; --fs-la: 20px; --lh-la: 1.5; --fw-la: 400; --fs-en: 17px; --lh-en: 1.45; --fs-rub: 16.6px; }
   html.trad body.one { --ty-t: 'Trad EB', 'Office EB', 'Cormorant Garamond', Georgia, serif; }
@@ -19,16 +24,18 @@
 }
 @media screen and (max-width: 767px) {
   /* ---- the opening: a page of prayer as tall as the sky of the Office; a door, or a book one looks things up in, a little lower */
+  html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.one.shell:has(#mass) { --one-z: 1.1; }
   html body.one.shell { --one-t: 470px; --one-p: 560px; }
   @supports (height: 1svh) { html body.one.shell { --one-t: min(58svh, 500px); --one-p: min(70svh, 610px); } }
   html body.one.shell:is(.ph-prayers, .ph-meditation) .cov, html body.one.shell :is(.rt-hero:not(.rt-cov), .pc-hero), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-c: var(--one-p); }
   html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { display: flex !important; flex-direction: column; justify-content: flex-end; padding-top: calc(env(safe-area-inset-top, 0px) + 122px) !important; }
-  html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { box-sizing: border-box !important; height: var(--one-c, var(--one-t)) !important; min-height: 0 !important; }
+  html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { box-sizing: border-box !important; height: calc(var(--one-c, var(--one-t)) / var(--one-z, 1)) !important; min-height: 0 !important; }
   html body.one.shell :is(#mhead .mass-head h1, .rt-hero h1, .pc-hero .pc-title, .cov h1, .hws-intro h1) { font: 500 var(--one-h, 56px)/1 var(--serif) !important; letter-spacing: -.005em !important; margin-left: -2px !important; max-width: none !important; text-align: left !important; text-wrap: balance; }
   html body.one.shell :is(#mhead .mass-head .en, .rt-hero .rt-hla, .pc-hero .pc-hla, .cov .cov-s, .cov .lbx-lede, .cov .od-sub) { font: 500 21px/1.25 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; margin: 10px 0 0 !important; text-align: left !important; }
-  html body.one.shell .hws-intro { height: auto !important; min-height: var(--one-p) !important; display: flex !important; flex-direction: column; justify-content: flex-end; }
+  html body.one.shell .hws-intro { height: auto !important; min-height: calc(var(--one-p) / var(--one-z, 1)) !important; display: flex !important; flex-direction: column; justify-content: flex-end; }
   html body.one.shell .hws-intro .bld-lead { font: 400 17px/1.4 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; }
-  /* the Booklets, under the painting they have in the Library */
+  /* the Booklets, under the painting they have in the Library; a low one, so that the choice of the booklet is on the first screen */
+  html body.one.shell.ph-booklet .cov { --one-c: 206px; margin-bottom: 14px !important; }
   html body.one.shell.ph-booklet .top .ln-up.ln-bar { background: rgba(20, 12, 8, .34); color: #fff; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
 }
 /* until the Mass, Holy Week and the Ordo are whole, their painting has its room */
@@ -37,8 +44,8 @@
 @media screen and (min-width: 768px) {
   html body.one { --one-w: 100vw; --one-t: 372px; --one-p: min(58vh, 600px); }
   html body.one.shell:is(.ph-prayers, .ph-meditation) .cov, html body.one.shell :is(.rt-hero:not(.rt-cov), .pc-hero), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-c: var(--one-p); }
-  html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-g: calc((var(--one-w) - 100%) / 2);
-    box-sizing: border-box !important; width: var(--one-w) !important; max-width: none !important; height: var(--one-c, var(--one-t)) !important; min-height: 0 !important; margin-left: calc(var(--one-g) * -1) !important; margin-right: calc(var(--one-g) * -1) !important; padding-left: var(--one-g) !important; padding-right: var(--one-g) !important; padding-bottom: 34px !important; border-radius: 0 !important; box-shadow: none !important; }
+  html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-g: calc((var(--one-w) / var(--one-z, 1) - 100%) / 2);
+    box-sizing: border-box !important; width: calc(var(--one-w) / var(--one-z, 1)) !important; max-width: none !important; height: calc(var(--one-c, var(--one-t)) / var(--one-z, 1)) !important; min-height: 0 !important; margin-left: calc(var(--one-g) * -1) !important; margin-right: calc(var(--one-g) * -1) !important; padding-left: var(--one-g) !important; padding-right: var(--one-g) !important; padding-bottom: 34px !important; border-radius: 0 !important; box-shadow: none !important; }
   body.one :is(.rt-hero .rt-pic, .pc-hero .pc-pic, .cov .cov-pic) { border-radius: 0 !important; box-shadow: none !important; }
   html body.one.shell :is(#mhead .mass-head h1, .rt-hero h1, .pc-hero .pc-title, .cov h1, .hws-intro h1) { font: 500 var(--one-h, 72px)/1 var(--serif) !important; letter-spacing: -.005em !important; margin-left: -3px !important; max-width: none !important; text-align: left !important; text-wrap: balance; }
   html body.one.shell :is(#mhead .mass-head .en, .rt-hero .rt-hla, .pc-hero .pc-hla, .cov .cov-s, .cov .lbx-lede, .cov .od-sub) { font: 500 24px/1.25 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; margin: 10px 0 0 !important; text-align: left !important; }

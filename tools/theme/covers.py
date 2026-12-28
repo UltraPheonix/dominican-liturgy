@@ -7,7 +7,7 @@ The names and makers of the paintings: art/pd/CREDITS.md."""
 import re, os, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 C = {   # page: painting, wide, narrow, second name, colour
-    'psalms.html': ('met467417', '50% 30%', '40% 40%', 'The psalms, sung', '#5a3b46'),
+    'psalms.html': ('met467417', '50% 43%', '40% 40%', 'The psalms, sung', '#5a3b46'),
     'prayers.html': ('met436511', '50% 48%', '50% 60%', 'Prayers for the priest', '#4c4238'),
     'processions.html': ('aic16231', '50% 30%', '50% 22%', 'From the Order’s Processionarium', '#3a2a14'),
     'rubrics.html': ('met471924', '50% 14%', '50% 8%', '', '#4a3626'),
@@ -16,7 +16,7 @@ C = {   # page: painting, wide, narrow, second name, colour
     'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
     'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
     'library.html': ('aic45507', '50% 12%', '40% 0%', '', '#8d8468'),
-    'meditation.html': ('aic55565', '50% 36%', '50% 40%', 'A meditation for each day', '#7a5a38'),
+    'meditation.html': ('aic55565', '50% 26%', '50% 40%', 'A meditation for each day', '#7a5a38'),
     'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),
 }
 ROOM = {'rites.html': (92, 98), 'library.html': (123, 134), 'rubrics.html': (92, 0), 'breviary-rubrics.html': (92, 0), 'caeremoniale.html': (92, 0), 'prayers.html': (80, 0), 'meditation.html': (80, 0)}   # what the scripts will put under the name (a search, a choice): its room is kept, on a phone and on a computer
