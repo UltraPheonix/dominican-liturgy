@@ -61,8 +61,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 213,
-  "open": 90
+  "done": 214,
+  "open": 91
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -191,6 +191,6 @@
    "date": "2026-12-25"
   }
  },
- "version": 765,
- "updated": "2026-12-28T05:26Z"
+ "version": 766,
+ "updated": "2026-12-28T10:26Z"
 }

@@ -224,7 +224,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric, in Latin and English, with its chant. ‹ and › change the day; tap the date for any day.'],
       ['.who, .tm-chip', 'Your part', 'Choose Priest, Choir, In the pews or Friar, and the page shows what that person needs. Low, Sung or Solemn, the language and the rest are here too.', {r: {priest: 'You chose Priest: the whole Mass with its rubrics.', choir: 'You chose Choir: the sung propers, in order.', pews: 'You chose In the pews: the Ordinary and the responses to sing, and the rest to read.', friar: 'You chose Friar: the Mass with the friars’ rubrics.'}}]]},
     {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
-      ['.hours, .ph-ochips', 'Pray the Office', 'Every Hour from Matins to Compline, with its chant and the psalm tones. It opens at the Hour for this time of day.']]},
+      ['.hours, .ty-menu', 'Pray the Office', 'Every Hour from Matins to Compline, with its chant and the psalm tones. It opens at the Hour for this time of day.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
       ['.bld-books, .ph-bkg, .bld-date', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
     {id: 'lib', name: 'The library', url: function () { return 'library.html'; }, test: /library\.html$/, steps: [
@@ -911,6 +911,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   function feedback() {
     if (/emergency\.html$/.test(location.pathname)) return;   // nothing ever stands over the words for an emergency (Joseph, 21 Dec 2026)
     if (tState()) return;   // a tour under way
+    if (/office\.html$/.test(location.pathname)) return;   // nothing opens over a prayer (Joseph, 28 Dec 2026): what is new, the place and the feedback wait for another page
     // the first visit of all: the welcome, then the tour (the list of what is new is then not needed until the next one)
     var first = false; try { first = !localStorage.getItem('tourDone') && !localStorage.getItem('seenNew') && !localStorage.getItem('welDone'); } catch (e) {}
     // (on Today, where the site opens: a link to a Mass opened from outside is not taken away; not under automation)
@@ -1100,7 +1101,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   };
   // the computer's side menu folds to a strip of icons (Joseph, 3 Dec 2026); remembered on the device
   var RKEY = 'railCollapsed';
-  function railClosed() { try { return localStorage.getItem(RKEY) === '1'; } catch (e) { return false; } }
+  function railClosed() { try { var v = localStorage.getItem(RKEY); return v === '1' || (v === null && /office\.html$/.test(location.pathname)); } catch (e) { return false; } }   // (the Office starts with it folded: Joseph, 28 Dec 2026)
   document.documentElement.classList.toggle('rail-closed', railClosed());
   function wire() {
     var nav = document.querySelector('.top .nav'), path = location.pathname;
