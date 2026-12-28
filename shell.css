@@ -4408,3 +4408,16 @@ body.shell.ph-app .sheet #massFind { background: var(--field, color-mix(in srgb,
 #massPick .mp-hits .mp-b { grid-template-columns: 52px 1fr; }
 #massPick .mp-d { grid-row: 1 / span 2; color: var(--muted); font: 400 15px/1.4 var(--ui); font-variant-numeric: tabular-nums; } #massPick .mp-b small { grid-column: 2; color: var(--muted); font: 400 14px/1.35 var(--ui); }
 #massPick .mp-b:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); } #massPick .mp-b[aria-current="true"] { background: color-mix(in srgb, var(--gold, #c9a45c) 20%, transparent); }
+/* the psalms, pointed: the number of the verse hangs in a column wide enough for 4b–5; the letter of a half verse small beside it */
+.pst-verses.pointed .pst-pt { padding-left: 2.5em; text-indent: -2.5em; } .pst-verses.pointed .gp .pst-pt { padding-left: 2.5em; text-indent: 0; }
+.pst-pt .pst-n { font: 400 .82em/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; width: 2.8em; }
+.pst-pt .pst-n i { font: italic 400 .86em/1 var(--serif); font-variant: normal; margin-left: .06em; }
+/* before a page of the Library is drawn: the shape of what is coming (rows of choices, then staves), not the word "Loading" */
+.skel { display: grid; gap: 12px; margin: 22px 0; max-width: 860px; } .skel i, .skel b { display: block; border-radius: 10px; background: linear-gradient(100deg, color-mix(in srgb, var(--ink) 6%, transparent) 40%, color-mix(in srgb, var(--ink) 11%, transparent) 50%, color-mix(in srgb, var(--ink) 6%, transparent) 60%) 0 0 / 220% 100%; animation: skelRun 1.6s linear infinite; }
+.skel i { height: 44px; } .skel i:nth-child(4) { width: 62%; } .skel b { height: 74px; border-radius: 6px; } .skel b:first-of-type { margin-top: 18px; } .skel-l b { height: 64px; border-radius: 10px; }
+@keyframes skelRun { from { background-position: 120% 0; } to { background-position: -100% 0; } }
+html.no-anim .skel :is(i, b) { animation: none; } @media (prefers-reduced-motion: reduce) { .skel :is(i, b) { animation: none; } } @media print { .skel { display: none; } }
+/* Report an error: what goes with the email, seen before it is sent */
+.report-dlg .report-h { margin: 14px 0 6px; font: 500 15px/1.3 var(--ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+.report-ctx { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 14px; margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; font: 400 15px/1.4 var(--ui); } .report-ctx dt { color: var(--muted); } .report-ctx dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+.report-dlg h2:focus { outline: none; }

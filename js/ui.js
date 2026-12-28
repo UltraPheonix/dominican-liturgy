@@ -169,6 +169,20 @@ window.OPPref = (function () {
   // Report an error: the window is made here once for every page; it opens from the footer (tools/shell/build_shell.py), and from a small button of its own
   // only on a page without that footer (Emergency Rites)
   var MAIL = 'jcampion@friars.providence.edu';
+  // what a mistake cannot be looked for without: the page as it stands, the calendar, the book of the Office or the form of the Mass, the language (28 Dec 2026).
+  // Shown before it is sent, and nothing else of the device or its reader
+  function context(t) {
+    var P = window.OPPref, f = location.pathname.split('/').pop() || 'index.html', q = location.hash + location.search, C = [['Page', t], ['Address', location.href]];
+    C.push(['Calendar', P.get('calendar') === '1939' ? '1939' : '1960']);
+    if (f === 'office.html') {
+      var m = /[?&#]rite=(\w+)/.exec(q), sel = document.getElementById('rite'), v = (sel && sel.value) || (m && m[1]) || localStorage.getItem('officeRite') || '1954';
+      C.push(['Office', {'1909': 'Breviary of 1909', '1954': 'Breviary of 1954', '1962': 'Breviary of 1962', bmv: 'Little Office of Our Lady, 1924', bmv09: 'Little Office of Our Lady, 1909', dead: 'Office of the Dead, 1924', dead09: 'Office of the Dead, 1909'}[v] || v]);
+    }
+    var fm = /[?&#]ordo=(\w+)/.exec(q), F = {low: 'Low Mass', sung: 'Sung Mass', solemn: 'Solemn Mass', conv: 'Conventual Mass'};
+    if (f === 'index.html' && fm && F[fm[1]]) C.push(['Form', F[fm[1]]]);
+    var l = window.OPPageLang ? OPPageLang.get() : OPLang.get(); C.push(['Language', (OPLang.names.filter(function (x) { return x[0] === (l === 'la' ? 'tap' : l); })[0] || ['', l])[1]]);
+    return C;
+  }
   function report() {
     if (document.getElementById('reportBtn')) return;
     var b = document.createElement('button');
@@ -181,18 +195,20 @@ window.OPPref = (function () {
     }, {passive: true});
     var d = document.createElement('dialog');
     d.className = 'report-dlg'; d.setAttribute('aria-labelledby', 'reportTitle');
-    d.innerHTML = '<h2 id="reportTitle">Report an error</h2>' +
+    d.innerHTML = '<h2 id="reportTitle" tabindex="-1" autofocus>Report an error</h2>' +
       '<p>If you find a mistake in the text, the chant, the rubrics or the calendar, or something that does not work, please write to</p>' +
       '<p class="report-mail"><a id="reportMail"></a></p>' +
-      '<p class="report-small">Please say which page and day, and what is wrong. A link to this page is added to the email for you.</p>' +
+      '<h3 class="report-h" id="reportWith">This goes with your email</h3><dl class="report-ctx" id="reportCtx" aria-labelledby="reportWith"></dl>' +
       '<div class="report-row"><a class="report-go" id="reportGo">Write an email</a><button type="button" id="reportCopy">Copy address</button><button type="button" id="reportClose">Close</button></div>';
     b.hidden = !!document.querySelector('.site-foot [data-do="report"]');
     document.body.appendChild(b); document.body.appendChild(d);
     var mail = d.querySelector('#reportMail'); mail.textContent = MAIL; mail.href = 'mailto:' + MAIL;
     b.addEventListener('click', function () {
-      var t = (document.querySelector('h1') || {}).textContent || document.title;
+      var h = document.querySelector('h1'), t = h ? h.children.length > 1 ? Array.prototype.map.call(h.children, function (x) { return x.textContent.trim(); }).filter(Boolean).join(' · ') : h.textContent : document.title;
+      var C = context(t.trim()), dl = d.querySelector('#reportCtx'); dl.innerHTML = '';
+      C.forEach(function (x) { var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = x[0]; dd.textContent = x[1]; dl.appendChild(dt); dl.appendChild(dd); });
       d.querySelector('#reportGo').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Error on dominicanrite.com: ' + t.trim()) +
-        '&body=' + encodeURIComponent('Page: ' + location.href + '\n\nWhat is wrong:\n\n');
+        '&body=' + encodeURIComponent('What is wrong:\n\n\n\n---\n' + C.map(function (x) { return x[0] + ': ' + x[1]; }).join('\n') + '\n');
       if (d.showModal) d.showModal(); else d.setAttribute('open', '');
     });
     d.querySelector('#reportClose').addEventListener('click', function () { d.close ? d.close() : d.removeAttribute('open'); });
