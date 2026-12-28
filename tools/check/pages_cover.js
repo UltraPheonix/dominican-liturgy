@@ -2,7 +2,7 @@
 // the painting is there and loaded, what stands on it stands inside it and not on one another, nothing pushes the page sideways, and the cover
 // begins at the top on a phone. A fault planted on purpose must be found (the last line).
 const {chromium} = require('playwright');
-const PORT = process.argv[2] || 8791, U = ['rites.html', 'rites.html#blessings', 'library.html', 'rubrics.html', 'breviary-rubrics.html', 'caeremoniale.html', 'psalms.html', 'prayers.html', 'processions.html', 'about.html', 'status.html', 'ordo.html'];
+const PORT = process.argv[2] || 8791, U = ['rites.html', 'rites.html#blessings', 'library.html', 'rubrics.html', 'breviary-rubrics.html', 'caeremoniale.html', 'psalms.html', 'prayers.html', 'meditation.html', 'processions.html', 'about.html', 'status.html', 'ordo.html'];
 const S = [[320, 640], [360, 740], [390, 844], [430, 932], [600, 960], [768, 1024], [1024, 768], [1300, 850], [1720, 1000]];
 const look = () => {
   const bad = [], c = document.querySelector('.cov, .rt-cov'); if (!c) return ['no cover'];

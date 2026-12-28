@@ -567,3 +567,9 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] With the chant on, a hymn lost its first strophe (26 to 27 Dec): v763.
 - [ ] Every verse in notes, Compline of 14 March 2027 (Passion Sunday), Christe qui lux es: the score (6927) ends with "Præsta Pater" where the Breviary of the day has "Sit laus Patri".
 - [ ] The 168 antiphons whose chant in our books marks no beginning (mostly ferial Matins, from the Nocturnale): read the double bar in the Antiphonary of 1862 (`tools/office/inton.py --list`).
+
+## A MEDITATION FOR EACH DAY: the Medulla of Fr Mézard (Joseph, 28 Dec 2026)
+- [x] Both volumes written out, English beside the Latin, the book's calendar rule, meditation.html, the card on Today, the search: v764.
+- [ ] Read the Latin on the pages: 372 of 379 are still the Archive's machine reading, compared with St Thomas's text and the Vulgate (`grep -l "^read ocr" tools/medulla/src/*`). The page pictures: archive.org, medullasthomaeaq0001pdme and medullasthomaeaq0002pdme.
+- [ ] Better human English where it may be used: McEniry's Meditations for every day (1938) and the Adrian Dominican Sisters' book (1949): no renewal of copyright found, but only loan copies online. A letter to the Sisters.
+- [ ] For Joseph: 27 and 28 November stand in both volumes (now: volume 2 before Advent begins, volume 1 after); whether a feast's own meditation should take the place of the day's (now: a link beside it).
