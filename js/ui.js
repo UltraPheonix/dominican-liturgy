@@ -11,7 +11,7 @@ window.OPPref = (function () {
   var S = {
     enMode: [['tap', 'both', 'first', 'en'], 'tap'], readEn: [['0', '1'], '0'], officeReadEn: [['0', '1'], '0'], rubLang: [['', 'la'], ''],
     calendar: [['1939', '1960'], '1960'], role: [['', 'priest', 'choir', 'pews', 'friar'], ''], practiceOn: [['', '1'], ''], tools: [['', '1'], ''],
-    textSize: [['', 'l', 'xl'], ''], anim: [['', 'off'], ''], chantRhythm: [['', '1862'], ''], chantLook: [['', 'old'], ''], playBtns: [['0', '1'], '1']};
+    textSize: [['', 'l', 'xl'], ''], anim: [['', 'off'], ''], chantRhythm: [['', '1862'], ''], chantLook: [['', 'old'], ''], chantSize: [['', 'l', 'xl'], ''], playBtns: [['0', '1'], '1']};
   function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function get(k) { var v = raw(k), x = S[k]; return x ? (v !== null && x[0].indexOf(v) >= 0 ? v : x[1]) : v || ''; }
   function set(k, v) {
@@ -21,7 +21,7 @@ window.OPPref = (function () {
   // what older visits left: practice mode was kept under the name that also holds the customs of a province (js/app.js, practice), so the one wiped out the other
   if (raw('practice') === '1') { set('practice', ''); set('practiceOn', '1'); }
   // a page brought back by Back is drawn again when the calendar, the language or the size was changed on another page in the meantime
-  var DRAWN = ['enMode', 'calendar', 'textSize', 'chantRhythm', 'chantLook', 'readEn'], sign = function () { return DRAWN.map(get).join('|'); }, was = sign();
+  var DRAWN = ['enMode', 'calendar', 'textSize', 'chantRhythm', 'chantLook', 'chantSize', 'readEn'], sign = function () { return DRAWN.map(get).join('|'); }, was = sign();
   document.addEventListener('oppref', function () { was = sign(); });
   window.addEventListener('pageshow', function (e) { if (e.persisted && sign() !== was) location.reload(); });
   // the calendar in force, in the line of the day: a touch opens it in Settings (Today, the Mass, the Ordo)
@@ -31,7 +31,10 @@ window.OPPref = (function () {
     b.addEventListener('click', function (e) { e.stopPropagation(); if (window.OPSettings) OPSettings.open('calendar'); });
     return b;
   }
-  return {get: get, set: set, kept: function (k) { return raw(k) !== null; }, calChip: calChip};
+  // how much larger the notes are drawn than the printed size (Settings, Size of the notes); in practice mode at least a quarter larger. A staff is laid out for a
+  // narrower column and shown over the whole of it, so it breaks its lines earlier and never goes past the edge
+  function notes() { var k = {l: 1.25, xl: 1.5}[get('chantSize')] || 1; return document.body && document.body.classList.contains('practice') ? Math.max(k, 1.25) : k; }
+  return {get: get, set: set, notes: notes, kept: function (k) { return raw(k) !== null; }, calChip: calChip};
 })();
 (function () {
   var KEY = 'enMode';

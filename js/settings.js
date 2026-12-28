@@ -98,6 +98,7 @@
   var sung = group('Chant', [
     row('Rhythm', 'Solesmes: equal notes. Jandel: long and short notes, as in the books of 1862', choice('chantRhythm', [['', 'Solesmes'], ['1862', 'Jandel']], get('chantRhythm') === '1862' ? '1862' : '', null, 'Rhythm of the chant')),
     row('Look', 'The notes drawn as in the later books, or as in the books of 1862', choice('chantLook', [['', 'New'], ['old', 'Old']], get('chantLook') === 'old' ? 'old' : '', null, 'Look of the chant')),
+    row('Size of the notes', 'Larger notes break into more lines, so nothing runs past the edge', choice('chantSize', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']], get('chantSize'), null, 'Size of the notes')),
     row('Play buttons', 'A Play button by each chant, to hear it on an organ or flute in the key you choose', toggle('playBtns', get('playBtns') !== '0', function (on) {
       put('playBtns', on ? '1' : '0'); if (window.OPPlay && OPPlay.buttons) OPPlay.buttons(on);
     }))]);
@@ -140,7 +141,7 @@
   // take over the button in the bottom left, and it should always be there. Settings here should affect the whole website.
   // ... Settings for the mass and stuff should be in the button in the top right")
   var panel = null, dirty = {};
-  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook|tools)$/;
+  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook|chantSize|tools)$/;
   function openPanel(at) {
     if (!panel) {
       var back = el('div', {class: 'us-back hide-print'});

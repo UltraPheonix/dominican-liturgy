@@ -4,6 +4,7 @@
   'use strict';
   var ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
 
+  function noteK() { return window.OPPref ? OPPref.notes() : 1; }   // (the size of the notes chosen in Settings, js/ui.js)
   function makeContext() {
     var ctxt = new exsurge.ChantContext(exsurge.TextMeasuringStrategy.Canvas);
     ctxt.condenseLineAmount = 1;
@@ -170,7 +171,8 @@
         try {
           var ctxt = makeContext();
           // opts.width: a fixed width, for printing (the printed page is about 670 px wide whatever the screen)
-          var width = opts.width || Math.min(container.clientWidth || 600, 720);
+          var width = opts.width || Math.min(container.clientWidth || 600, 720) / noteK();
+          container.__last = [gabc, opts];
           var score = makeScore(ctxt, gabc, opts);
           ctxt.width = width;
           score.performLayoutAsync(ctxt, function () {
@@ -202,7 +204,7 @@
   // the same, at once and in one piece: only for printing, when the page must be complete before the print is made
   function drawSync(container, gabc, opts) {
     try {
-      var ctxt = makeContext(), width = Math.min(container.clientWidth || 600, 720);
+      var ctxt = makeContext(), width = opts.width || Math.min(container.clientWidth || 600, 720) / noteK(); if (!opts.width) container.__last = [gabc, opts];
       var score = makeScore(ctxt, gabc, opts);
       ctxt.width = width;
       score.performLayout(ctxt);
@@ -241,7 +243,7 @@
     var b = String(gabc || ''), k = b.indexOf('%%');
     if (k >= 0) b = b.slice(k + 2);
     var txt = b.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (b.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
-    var w = Math.min(cw, 720);
+    var k = noteK(), w = Math.min(cw, 720) / k;
     return Math.round(Math.min(4000, (Math.max(1, Math.ceil((txt + nts) * 5.5 / Math.max(200, w))) * 88 - 20) * (cw / w)));
   }
   function colWidth(c) { return c.clientWidth || (c.parentNode && c.parentNode.clientWidth) || Math.min(720, window.innerWidth - 32); }
@@ -331,6 +333,15 @@
         drawSync(c, j.g, j.o);
         j.done();
       });
+      // a chant laid out for a phone (or with large notes) is laid out again for the width of the paper, and goes back afterwards
+      Array.prototype.forEach.call(document.querySelectorAll('#office .chant'), function (c) {
+        var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[1].width || L.length < 2 || !c.getClientRects().length) return;
+        var w = +((L[0].getAttribute('viewBox') || '').split(/[\s,]+/)[2]); if (!w || w > 560) return;
+        var o = {}; Object.keys(a[1]).forEach(function (k) { o[k] = a[1][k]; }); o.width = 670; drawSync(c, a[0], o); c.__paper = true;
+      });
+    });
+    window.addEventListener('afterprint', function () {
+      Array.prototype.forEach.call(document.querySelectorAll('#office .chant'), function (c) { if (!c.__paper) return; c.__paper = false; drawSync(c, c.__last[0], c.__last[1]); });
     });
     // a column that changes width (the phone turned, the page's side menu laid out after the chant was asked for): the
     // waiting boxes take the height foreseen for the new width

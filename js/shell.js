@@ -310,7 +310,7 @@
     var name = NAMES[path] || (/^(shelves|library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|meditation|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
     if (path === 'emergency.html') return;   // (its head says so itself)
-    var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
+    var t = el('div', path === 'settings.html' ? {class: 'ph-ttl', role: 'heading', 'aria-level': '1'} : {class: 'ph-ttl', 'aria-hidden': 'true'});   // (the Settings page has no other title on a phone)
     if (path === 'today.html') {
       var n = new Date(), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
         MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];

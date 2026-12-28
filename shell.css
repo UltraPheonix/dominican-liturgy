@@ -4356,3 +4356,36 @@ main.lbx .lbx-head .pl-pill .who-list, main.lbx .lbx-head .pl-pill .who-list but
 .sh-62 { margin: 8px 2px 0; font: 400 13.5px/1.4 var(--ui); color: var(--muted); } .sh-62[hidden] { display: none; }
 .daybar .day-cal { display: none; } @media screen and (min-width: 768px) { .daybar .day-cal { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 0; height: 32px; margin: 0; padding: 0 4px 0 8px; font: 500 14px/1 var(--ui); color: rgba(255, 255, 255, .9); white-space: nowrap; } }
 @media screen and (min-width: 768px) and (max-width: 999px) { .daybar .day-cal { height: 40px; } }
+
+/* ===== Reading (28 Dec 2026, Joseph's audit, phase 3) ===== */
+/* contrast, measured by program on every page by day and by night: these were under 4.5 to 1 */
+.o-tone { opacity: 1; }
+html body main.lbx .lbx-mode { color: color-mix(in srgb, var(--ink) 72%, var(--paper)); opacity: 1; }
+html body.shell.pg-today .ph-ti.past .ph-tn, html.th-day body.shell.pg-today .ph-ti.past .ph-tn { opacity: .92; }
+html body.shell.pg-today .ph-ti.mass .ph-tw { color: #e9cf8f !important; opacity: 1; }
+html[data-theme="dark"] .set-danger .set-n { color: #ef8d82 !important; }
+html[data-theme="dark"] body .bv-go { background-color: #a52a36 !important; }
+/* a line of a note is never longer than some seventy-five letters */
+main :is(.pr-src, .rb-src, .ai-note) { max-width: 74ch; }
+/* places to touch: what is seen stays as it was, what is touched is at least 40 px high */
+@media (max-width: 999px), (pointer: coarse) {
+  .o-rubl { position: relative; } .o-rubl::after { content: ""; position: absolute; inset: -13px -6px; }
+  main.lbx .lbx-back { display: inline-block; padding: 12px 10px 12px 0; margin: -12px 0; }
+  html body.shell main.lbx .lbx-fb { min-height: 44px !important; }
+  #office .o-lp.o-l { position: relative; } #office .o-lp.o-l::after { content: ""; position: absolute; inset: -9px 0; }
+  .od-go a { min-height: 40px; display: inline-flex; align-items: center; }
+  #mass details > summary { padding-top: 8px; padding-bottom: 8px; margin-top: -8px; margin-bottom: -8px; }
+}
+@media (max-width: 340px) { .rt-gc, .rt-tile, .rt-pic { min-width: 0; max-width: 100%; } .em-bare main { overflow-wrap: anywhere; } }
+/* on paper: the English in a grey that a printer can hold, a title with what follows it, no line of music cut in two, the paintings left out */
+@media print {
+  .tone-en, .en-text, .o-en, .o-tr, .m-tr, .pr-en, .r-cols .en { color: #3a3632 !important; }
+  :is(.part-head, .o-sec > h2, .o-h, #mass h2, #office h2, #rites h2, #rites h3, .o-rub) { break-after: avoid; page-break-after: avoid; }
+  .chant .line, .o-lp, .r-cols, .pr-pair { break-inside: avoid; page-break-inside: avoid; }
+  .cov .cov-pic, .rt-pic, .cov > img { display: none !important; } .cov, .cov * { color: #1d130d !important; text-shadow: none !important; } .cov { min-height: 0 !important; background: none !important; box-shadow: none !important; }
+  #rites .rt-tile { background: none !important; color: #1d130d !important; min-height: 0 !important; box-shadow: none !important; } #rites .rt-tile * { color: #1d130d !important; text-shadow: none !important; }
+  .td-stick, .ty-em, .cal-b { display: none !important; }
+}
+/* the four books of Holy Week: the English name, its Latin under it, what is in it, for whom, and how long it is */
+html body.shell .hws-card-t .hws-k { font: italic 400 17px/1.25 var(--serif) !important; color: var(--muted); letter-spacing: 0; text-transform: none; margin: -2px 0 6px; } html body.shell .hws-card-t b { line-height: 1.15; }
+html body.shell .hws-card-t .hws-long { font-variant-numeric: tabular-nums; margin-top: 0; }

@@ -61,6 +61,8 @@
     {id: 'cong', art: 'pd/aic105719', name: 'People’s Booklet', la: 'Hebdomada Sancta', sub: 'Latin and English, the people’s chants in their notes', for: 'For the people in the pews'},
     {id: 'read', art: 'pd/aic11056', name: 'Readings', la: 'Lectiones', sub: 'The lessons, Epistles, Gospels and Passions in their tones', for: 'For the deacon, subdeacon and readers'}
   ];
+  // how long each book is with everything in it, and how long a computer lays it out (measured on 28 Dec 2026 with the choices the page opens with)
+  var LONG = {choir: 'About 525 pages; three minutes to lay out', priest: 'PRIEST', cong: 'About 740 pages; two minutes to lay out', read: 'About 100 pages; half a minute to lay out'};
   var HOURS_ALL = ['Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium'];
   var HOURS_MAIN = ['Laudes', 'Vespera', 'Completorium'];
 
@@ -156,7 +158,7 @@
     BOOKS.forEach(function (b) {
       var a = el('a', {class: 'hws-card', href: url(b.id), 'aria-haspopup': 'dialog'}, [
         el('div', {class: 'hws-card-art'}, [el('img', {src: 'art/' + b.art + '.jpg', alt: '', loading: 'lazy'})]),
-        el('div', {class: 'hws-card-t'}, [el('span', {class: 'hws-k', text: b.la}), el('b', {text: b.name}), el('span', {text: b.sub}), el('i', {text: b.for + (b.id === 'read' ? ' (no Hours)' : '')})]),
+        el('div', {class: 'hws-card-t'}, [el('b', {text: b.name}), el('span', {class: 'hws-k', lang: 'la', text: b.la}), el('span', {text: b.sub}), el('i', {text: b.for + (b.id === 'read' ? ' (no Hours)' : '')}), el('i', {class: 'hws-long', text: LONG[b.id]})]),
         el('span', {class: 'hws-open', text: 'Open'})]);
       a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); win(b); });
       cards.appendChild(a);
@@ -168,7 +170,7 @@
         el('h1', {text: 'The Holy Week set'}),
         el('p', {class: 'bld-lead', text: 'One book for the whole week, from Palm Sunday to Compline of Easter Sunday: the Office, the rites and the Mass of each day, in four versions, with prints and drawings of the masters. Choose a book, then choose exactly what goes into it.'})]),
       cards,
-      el('p', {class: 'hws-fine', text: 'Each set is laid out in your browser, a day at a time; the longer versions take a few minutes. When it is ready, print it or save it as a PDF.'})]));
+      el('p', {class: 'hws-fine', text: 'Each book is laid out in your browser, a day at a time; a phone needs longer than a computer. Fewer days or Hours make a shorter book. When it is ready, print it or save it as a PDF.'})]));
     var open = BOOKS.filter(function (b) { return b.id === q.get('edit'); })[0];
     if (open) win(open);
 

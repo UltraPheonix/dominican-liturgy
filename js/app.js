@@ -288,7 +288,8 @@
   function chantFonts() {
     return CF || (CF = Promise.all(['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'].map(function (f) { return document.fonts ? document.fonts.load(f) : null; })).catch(function () {}));
   }
-  function chhKey(id, w) { return id + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
+  function noteK() { return !BOOKP && window.OPPref ? OPPref.notes() : 1; }   // (the size of the notes chosen in Settings)
+  function chhKey(id, w) { var k = noteK(); return id + (k !== 1 ? '*' + k : '') + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
   // the width of the Mass's column, measured once for a whole drawing (24 Dec 2026): asked again for every chant while the page was
   // being built, it made the browser lay the page out again each time (two fifths of the time of a new day on a phone)
   var MW = 0;
@@ -515,8 +516,8 @@
         container.dataset.ln = txt + ',' + nts + ',' + cw;
         container.classList.add('chant-wait');
         // (a column wider than 720 px shows the staves drawn at 720 a little larger: as many lines, each taller)
-        var big = Math.max(1, cw / 720);
-        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 5 + nts * 6.5) / Math.max(280, cw / big) - .15)) * (cw < 500 ? 82 : 86) * big) + 'px';
+        var big = Math.max(1, cw / 720) * noteK();
+        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 5 + nts * 6.5) / Math.max(noteK() > 1 ? 180 : 280, cw / big) - .15)) * (cw < 500 ? 82 : 86) * big) + 'px';
       }
       if (lazyPend.indexOf(container) < 0) lazyPend.push(container);
       if (!lazyIO) lazyIO = new IntersectionObserver(function (es) {
@@ -541,14 +542,41 @@
     });
   }
   function flushLazy() { return Promise.all(lazyPend.slice().map(flushOne)); }
-  window.addEventListener('beforeprint', function () { flushLazy(); });
+  // printing with the browser's own command (28 Dec 2026: on paper every chant below the screen was an empty space): the print is made as soon as this returns,
+  // so what is still waiting is drawn here at once, without the queue; a chant hidden on the screen is left, for it does not print either
+  window.addEventListener('beforeprint', function () {
+    if (!drew) { flushLazy(); return; }
+    var hw = document.querySelectorAll('.hw-chant:not([data-done])');
+    Array.prototype.forEach.call(hw, function (w) {
+      if (!w.__gabc || !w.getClientRects().length) return; w.setAttribute('data-done', '1'); if (hwIO) hwIO.unobserve(w);
+      var box = w.querySelector('.chant'), id = w.getAttribute('data-id'), t = window.OPGabcFilter ? window.OPGabcFilter(id, w.__gabc) : w.__gabc; if (typeof t !== 'string') t = w.__gabc;
+      var g = splitGabc(t); box.innerHTML = ''; renderNow(box, g.body, g.header, w.getAttribute('data-p') || undefined, {}, true); hwSung(w, g.body);
+    });
+    lazyPend.slice().forEach(function (c) {
+      var a = c.__pend; if (!a || !c.isConnected || !c.getClientRects().length) return;
+      if (lazyIO) lazyIO.unobserve(c); lazyPend.splice(lazyPend.indexOf(c), 1); c.__pend = null;
+      renderNow(c, a[0], a[1], a[2], a[3], true); c.style.minHeight = ''; c.classList.remove('chant-wait');
+    });
+    // a chant laid out for a phone (or with large notes) is laid out again for the width of the paper, and goes back afterwards
+    Array.prototype.forEach.call(document.querySelectorAll('#mass .chant'), function (c) {
+      var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[3].width || L.length < 2 || !c.getClientRects().length) return;
+      var w = +((L[0].getAttribute('viewBox') || '').split(/[\s,]+/)[2]); if (!w || w > 560) return;
+      var o = {}; Object.keys(a[3]).forEach(function (k) { o[k] = a[3][k]; }); o.width = 670; renderNow(c, a[0], a[1], a[2], o, true); c.__last = a; c.__paper = true;
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('#mass .chant'), function (c) { if (!c.__paper) return; c.__paper = false; var a = c.__last; renderInto(c, a[0], a[1], a[2], a[3]); });
+  });
   var MELODY = /^(Introitus|Graduale|Responsorium|Alleluia|Offertorium|Communio|Hymnus|Tractus|Sequentia|Antiphona|Improperia|Kyri|Gloria|Credo|Sanctus|Agnus|Ite|Benedicamus|Ordinarium|Canticum)/;
-  function renderNow(container, body, header, part, o) {
+  var drew = false;   // the engine and its letters are there: a first chant has been drawn
+  function renderNow(container, body, header, part, o, sync) {
     o = o || {};
     if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);   // the Pope's name sung for N. (js/names.js; Joseph, 3 Dec 2026)
     // one layout at a time keeps the page responsive and the order stable
-    renderQueue = renderQueue.then(function () { return Promise.all([exsurge.opReady, chantFonts()]); }).then(function () {
-      return new Promise(function (resolve) {
+    if (sync) { paint(function () {}); return Promise.resolve(); }
+    renderQueue = renderQueue.then(function () { return Promise.all([exsurge.opReady, chantFonts()]); }).then(function () { return new Promise(paint); });
+    return renderQueue;
+    function paint(resolve) {
         try {
           var ctxt = makeContext(o), hd = header || {}, anno = !o.noAnno && PART_ABBR[part];
           // for the notation chosen in Settings (js/jandel.js): a melody has long and short notes of its own, a common tone has not
@@ -562,9 +590,10 @@
             score.annotation = mode ? new exsurge.Annotations(ctxt, '%' + PART_ABBR[part] + '%', '%' + mode + '%')
                                     : new exsurge.Annotations(ctxt, '%' + PART_ABBR[part] + '%');
           }
-          var width = o.width || Math.min(container.clientWidth || 600, 720);
+          var width = o.width || Math.min(container.clientWidth || 600, 720) / noteK();
+          container.__last = [body, header, part, o];
           ctxt.width = width;
-          score.performLayoutAsync(ctxt, function () {
+          var lay = function () {
             try {
               score.layoutChantLines(ctxt, width);
               // one drawing per staff line, so that a long chant can run across pages
@@ -628,13 +657,13 @@
               // which left an empty staff running on after the chant; Joseph, 5 Dec 2026: "it needs a lot of polish")
               if (!BOOKP) trimStaff(lines[lines.length - 1], container, lines.length);
               if (window.Jandel && !BOOKP) Jandel.after(container, score);
+              drew = true;
             } catch (e) { showError(container, e); }
             resolve();
-          });
+          };
+          if (sync) { score.performLayout(ctxt); lay(); } else score.performLayoutAsync(ctxt, lay);
         } catch (e) { showError(container, e); resolve(); }
-      });
-    });
-    return renderQueue;
+    }
   }
   function trimStaff(svg, box, n) {
     try {
@@ -3130,7 +3159,7 @@
       var pc = respPiece(fix ? fix(body) : body, txt); if (!pc) return asText();
       var nl = pc.replace(/<[^>]+>|\([^)]*\)/g, '').length, nn = (pc.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
       var cw = Math.min((massW() || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
-      var wd = Math.min(cw, 70 + nl * 13 + nn * (window.exsurge && exsurge.opReady ? 15 : 9)); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
+      var wd = Math.min(cw, (70 + nl * 13 + nn * (window.exsurge && exsurge.opReady ? 15 : 9)) * noteK()); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
       // once drawn, the staff stops at the final bar (exsurge draws its lines across the whole width)
       var mo = new MutationObserver(function () {
         var svg = cb.querySelector('svg'); if (!svg) return; mo.disconnect();
@@ -3148,7 +3177,7 @@
         });
       });
       mo.observe(cb, {childList: true, subtree: true});
-      renderInto(cb, pc, {}, null, {noDrop: true, width: wd});
+      renderInto(cb, pc, {}, null, {noDrop: true, width: wd / noteK()});
     };
     if (typeof src === 'string') loadGabc(src).then(function (t) { go(splitGabc(t).body); }, asText); else go(src && src.gabc);
     return w;
@@ -3882,7 +3911,19 @@
     if (!('IntersectionObserver' in window)) { Array.prototype.forEach.call(ws, hwGo); return; }
     if (!hwIO) hwIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { hwIO.unobserve(e.target); hwGo(e.target); } }); }, {rootMargin: '600px 0px'});
     Array.prototype.forEach.call(ws, function (w) { hwIO.observe(w); });
+    // the notes of the chants further down are fetched when the page has nothing else to do, so that they are at hand if the page is printed
+    clearTimeout(hwAhead); hwAhead = setTimeout(function () {
+      if (navigator.connection && navigator.connection.saveData) return;
+      var L = Array.prototype.filter.call(ws, function (w) { return !w.getAttribute('data-done') && w.isConnected && w.getClientRects().length; });
+      (function next() { var w = L.shift(); if (!w) return; if (w.getAttribute('data-done')) return next(); loadGabc(w.getAttribute('data-id')).then(function (t) { w.__gabc = t; }, function () {}).then(function () { (window.requestIdleCallback || setTimeout)(next); }); })();
+    }, 3500);
   }
+  var hwAhead = 0;
+  document.addEventListener('keydown', function (e) {   // Cmd or Ctrl + P before they are all here: fetched first, then printed
+    if (!(e.metaKey || e.ctrlKey) || e.shiftKey || e.altKey || String(e.key).toLowerCase() !== 'p') return;
+    var L = Array.prototype.filter.call(document.querySelectorAll('.hw-chant:not([data-done])'), function (w) { return !w.__gabc && w.getClientRects().length; }); if (!L.length) return;
+    e.preventDefault(); Promise.all(L.map(function (w) { return loadGabc(w.getAttribute('data-id')).then(function (t) { w.__gabc = t; }, function () {}); })).then(function () { window.print(); });
+  });
   function hwChant(b) {
     var c = b.t === 'G' ? {id: b.id} : (state.parts[b.p] || [])[b.i];
     if (!c || !c.id) return null;
