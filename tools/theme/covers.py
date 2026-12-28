@@ -15,7 +15,6 @@ C = {   # page: painting, wide, narrow, second name, colour
     'caeremoniale.html': ('aic80906', '50% 27%', '55% 40%', '', '#4c4650'),
     'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
     'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
-    'shelves.html': ('met435617all', '100% 60%', '50% 93%', '', '#5a2a22'),   # the front page of the Library: Saint Thomas among his books
     'library.html': ('aic45517', '50% 17%', '40% 5%', '', '#7d7058'),
     'meditation.html': ('met435617', '50% 75%', '66% 97%', 'A meditation for each day', '#6b3430'),
     'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),

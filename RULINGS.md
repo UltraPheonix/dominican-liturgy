@@ -308,3 +308,5 @@
 ## 28 Dec 2026 (Joseph): the front page of the Library, and Today
 - 08:08 on the first draft: "make it much cleaner and less cluttered": shelves.html is one painting and one list. 10:54 "Just put the new library live, keep today how it was just add the meditation button".
 - So Today keeps its picture buttons, its week and its row of books. Four other layouts were refused the same day ("I hate that layout"; "They both just look sloppy on mobile").
+- The Library again: 11:38 "Add pictures to each thing"; 12:03 "Make it unique"; 12:28 of two looks, "I like the altarpiece more"; 12:30 "It looks really sloppy and like a png image" (a drawn gold frame); 13:37 "Still looks terrible, please make it look cleaner"; 13:39 "I like the idea, the implementation is mad"; 13:45 "Put it live". So: an altarpiece made of nothing but paintings, one thin gold arch and names. No drawn frames, no web of lines, no ornaments, no small descriptions.
+- 13:45 "Make sure the pictures line up to what is being displayed, but you can fix that after push": the painting of each book must fit what the book holds.

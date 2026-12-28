@@ -285,6 +285,22 @@ For the saints, the blessings, the rites and the processions; all public domain 
 | met343309.webp | The Death of Saint Hilary (recto); Sketch of an Arm (verso) | Jan van Scorel | early–mid 16th century | [Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/343309) |
 | nga56148.webp | Saint Anne with the Virgin and the Christ Child | Master of Frankfurt | c. 1511/1515 | [National Gallery of Art](https://www.nga.gov/artworks/56148) |
 
+## The front page of the Library (art/pd/lib, 28 Dec 2026)
+
+Each is a part of a painting named above, cut to the arch of the page (shelves.html, tools/library/build_home.py):
+
+| File | Part of |
+|---|---|
+| lib/dominic.webp | met436054, Saint Dominic, Carlo Crivelli |
+| lib/chants.webp | aic71543, a Prophet, Silvestro dei Gherarducci |
+| lib/booklets.webp | met437065, Saint Paul, Lippo Memmi |
+| lib/meditations.webp | met437064, Saint Clare, Lippo Memmi |
+| lib/rubrics.webp | met458955, Saint Peter, Lippo Memmi |
+| lib/tones.webp | met437913, A Saint (Mark?) Reading, Bartolomeo Vivarini |
+| lib/processions.webp | cma142476, John the Baptist, Robert Campin |
+| lib/prayers.webp | met459258, Saint Nicholas of Bari, Pietro di Giovanni d'Ambrogio |
+| lib/holyweek.webp | met435760, The Man of Sorrows, Aelbert Bouts |
+
 ## The skies of the Office (art/sky, 25 Dec 2026)
 
 - The eight skies (Matutinum … Completorium) are computed by tools/theme/sky.py for this site; no photograph is used.
