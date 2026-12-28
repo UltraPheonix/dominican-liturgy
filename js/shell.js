@@ -870,6 +870,8 @@
       'Animations': '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
       'Rhythm': '<path d="M4 8h5v5H4zM9 10v9"/><path d="M14 8h5v5h-5z"/>',
       'Look': '<path d="M3 6h18M3 11h18M3 16h18M3 21h18"/><path d="M8 8.5h4v5H8z" fill="currentColor"/>',
+      'Size of the notes': '<path d="M2 17.5h4v-4H2zM6 13.5V8"/><path d="M12 19h7v-7h-7zM19 12V3.5"/>',
+      'Contributor tools': '<path d="M14.5 5.5l4 4L8 20H4v-4z"/><path d="M12.5 7.5l4 4"/>',
       'Play buttons': '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>',
       'Take the tour': '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
       'Starting choices': '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
