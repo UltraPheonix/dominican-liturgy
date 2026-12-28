@@ -26,7 +26,7 @@
   /* ---- the opening: a page of prayer as tall as the sky of the Office; a door, or a book one looks things up in, a little lower */
   html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.one.shell:has(#mass) { --one-z: 1.1; }
   html body.one.shell { --one-t: 470px; --one-p: 560px; }
-  @supports (height: 1svh) { html body.one.shell { --one-t: min(58svh, 500px); --one-p: min(70svh, 610px); } }
+  @supports (height: 1svh) { html body.one.shell { --one-t: clamp(392px, 58svh, 500px); --one-p: clamp(440px, 70svh, 610px); } }
   html body.one.shell:is(.ph-prayers, .ph-meditation) .cov, html body.one.shell :is(.rt-hero:not(.rt-cov), .pc-hero), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-c: var(--one-p); }
   html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { display: flex !important; flex-direction: column; justify-content: flex-end; padding-top: calc(env(safe-area-inset-top, 0px) + 122px) !important; }
   html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { box-sizing: border-box !important; height: calc(var(--one-c, var(--one-t)) / var(--one-z, 1)) !important; min-height: 0 !important; }
@@ -39,10 +39,10 @@
   html body.one.shell.ph-booklet .top .ln-up.ln-bar { background: rgba(20, 12, 8, .34); color: #fff; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
 }
 /* until the Mass, Holy Week and the Ordo are whole, their painting has its room */
-@media screen and (max-width: 767px) { html.wait body.one:is(.ph-index, .ph-holyweek) > .content > .inner::before { height: min(70svh, 610px); } html.wait body.one.ph-ordo > .content > .inner::before { height: min(58svh, 500px); } }
+@media screen and (max-width: 767px) { html.wait body.one:is(.ph-index, .ph-holyweek) > .content > .inner::before { height: clamp(440px, 70svh, 610px); } html.wait body.one.ph-ordo > .content > .inner::before { height: clamp(392px, 58svh, 500px); } }
 /* ---- on a computer and a tablet: the painting from edge to edge, as the sky of the Office has it, with the name over the column of the words (--one-w: the width beside the menu) */
 @media screen and (min-width: 768px) {
-  html body.one { --one-w: 100vw; --one-t: 372px; --one-p: min(58vh, 600px); }
+  html body.one { --one-w: 100vw; --one-t: 372px; --one-p: clamp(372px, 58vh, 600px); }
   html body.one.shell:is(.ph-prayers, .ph-meditation) .cov, html body.one.shell :is(.rt-hero:not(.rt-cov), .pc-hero), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-c: var(--one-p); }
   html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-g: calc((var(--one-w) / var(--one-z, 1) - 100%) / 2);
     box-sizing: border-box !important; width: calc(var(--one-w) / var(--one-z, 1)) !important; max-width: none !important; height: calc(var(--one-c, var(--one-t)) / var(--one-z, 1)) !important; min-height: 0 !important; margin-left: calc(var(--one-g) * -1) !important; margin-right: calc(var(--one-g) * -1) !important; padding-left: var(--one-g) !important; padding-right: var(--one-g) !important; padding-bottom: 34px !important; border-radius: 0 !important; box-shadow: none !important; }
@@ -55,3 +55,4 @@
   html body.one.shell .hws-intro .bld-lead { max-width: 640px; font: 400 18px/1.45 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; }
 }
 @media screen and (min-width: 1000px) { html body.one { --one-w: calc(100vw - 196px); } html.rail-closed body.one { --one-w: calc(100vw - 56px); } }
+@media screen and (min-width: 768px) and (max-width: 999px) { html body.one.shell:is(.ph-index, .ph-holyweek) .daybar { margin-bottom: -68px !important; } }   /* (the row of the day is taller on a tablet, for the finger) */

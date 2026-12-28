@@ -4,6 +4,11 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "Every section opens on its painting",
+   "d": "The Mass, Holy Week, the rites, the blessings, the processions and the books of the Library now open on a tall painting with the name large, as Today and the Office do; on a computer it runs from edge to edge. A book opens on the picture you tap in the Library (the Daily Ordo and Holy Week on the painting of their day), and the prayers are in the letter of the Office. Settings and buttons are where they were. No text or chant has changed.",
+   "u": "rites.html"
+  },
+  {
    "t": "Every Office set alike",
    "d": "The Offices of 1909 and 1962, the Little Office of Our Lady and the Office of the Dead are now set the same way: a sky for every Hour, the source of each lesson in red, and the English set as the Latin is. On a phone, the Booklets, the Daily Ordo and the Holy Week set have the button back to the Library too. No text or chant has changed.",
    "u": "office.html"
