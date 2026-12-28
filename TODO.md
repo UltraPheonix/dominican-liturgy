@@ -584,3 +584,8 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] The front page as an altarpiece, one figure in a plain gold arch for each book: v769.
 - [ ] A painting for each book that fits what it holds (Joseph, 28 Dec 13:45); show him before it goes live.
 - [ ] Try it on an iPhone.
+
+## TODAY OPENS ON THE PAINTING (Joseph, 28 Dec 2026, 13:42)
+- [x] The first screen is the day's painting with the name of the day, the boxes under it: v770.
+- [ ] Try it on an iPhone, in Safari and from the home screen: the name of the day clear of the bar, the first box just out of sight.
+- [ ] On a phone with the text size at Large or Extra large, Today is wider than the screen and the first letters of the day's name are cut (older than v770: .td-day is 100vw wide inside a column that is enlarged).

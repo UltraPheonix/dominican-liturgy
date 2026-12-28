@@ -4177,3 +4177,35 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
   .part.hw details.hw-fold > summary::after { position: absolute; right: 8px; top: 50%; margin: -7px 0 0 !important; } .part.hw details.hw-fold[open] > summary::after { margin: -2px 0 0 !important; }
   .part.hw .hw-pp { display: block !important; max-width: none !important; } .part.hw .hw-pp > .en-text { width: auto !important; max-width: var(--col-en); }
 }
+/* Today opens on the painting (Joseph, 28 Dec 2026: "move the first box down a little bit so you really get a good look at the painting when you open it and you have to
+   scroll down to access anything"): the first screen is the day's picture with the day's name low on it, and the boxes start under it, in their old order.
+   --fsc is the height of that screen (an iPhone's with its bars; a larger text size enlarges the column, so it is divided by it);
+   --th-r is the picture's own height by its width (js/shell.js theme): on a phone a wide picture is not cut to a tall strip of itself */
+html body.pg-today .td-day { --fsc: 100vh; --tz: 1; } html.ts-l body.pg-today .td-day { --tz: 1.08; } html.ts-xl body.pg-today .td-day { --tz: 1.17; }
+@supports (height: 1svh) { html body.pg-today .td-day { --fsc: 100svh; } }
+html body.pg-today .td-day > .td-date { grid-row: 2; } html body.pg-today .td-day > .td-title { grid-row: 3; } html body.pg-today .td-day > .td-en { grid-row: 4; } html body.pg-today .td-day > .td-rank { grid-row: 5; }   /* (the free room is the row above the date) */
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today .td-day, html body.ph-app.pg-today.ph-themed .td-day { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr repeat(4, auto); justify-content: stretch;
+    min-height: calc(var(--fsc) / var(--tz) + 96px); padding-bottom: calc(182px + env(safe-area-inset-bottom, 0px)) !important; }   /* (96 px of it lie under the boxes, 64 under the bar) */
+  html body.ph-app.pg-today.ph-themed .td-day::before { bottom: auto !important; height: clamp(calc(var(--fsc) / var(--tz) * .62), calc(var(--th-r, 1.35) * 110vw), calc(var(--fsc) / var(--tz))) !important;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .3), rgba(0, 0, 0, 0) 110px), var(--th-art) var(--th-pos, center 22%) / cover no-repeat !important;
+    -webkit-mask: linear-gradient(180deg, #000 0, #000 74%, rgba(0, 0, 0, .75) 82%, rgba(0, 0, 0, .3) 91%, transparent 98%) !important; mask: linear-gradient(180deg, #000 0, #000 74%, rgba(0, 0, 0, .75) 82%, rgba(0, 0, 0, .3) 91%, transparent 98%) !important; }
+  /* the darker light stands behind the words alone, however many lines they take */
+  html body.ph-app.pg-today.ph-themed .td-day::after { grid-column: 1; grid-row: 2 / 6; top: -110px !important; right: -24px !important; bottom: -150px !important; left: -24px !important;
+    background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .5) 110px, hsl(var(--th-h) 20% 8% / .6) calc(100% - 150px), hsl(var(--th-h) 20% 8% / 0) 100%) !important; }
+}
+@media screen and (min-width: 768px) {
+  html.th-day body.shell.pg-today .td-top { padding-top: 0 !important; }
+  html.th-day body.shell.pg-today .td-top .td-day { position: relative; z-index: 0; grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr repeat(4, auto); box-sizing: border-box;
+    min-height: calc(var(--fsc) / var(--tz) - 14px); padding-bottom: 40px; }
+  html.th-day body.shell.pg-today .td-top .td-day::before { content: ""; position: absolute; z-index: -1; grid-column: 1; grid-row: 2 / 6; top: -170px; right: 0; bottom: -90px; left: -240px; pointer-events: none;
+    background: radial-gradient(closest-side, hsl(var(--th-h) 24% 6% / .8) 0, hsl(var(--th-h) 24% 6% / .74) 45%, hsl(var(--th-h) 24% 6% / .4) 72%, hsl(var(--th-h) 24% 6% / 0) 100%); }
+  /* the painting stands still and whole behind the page; the dark that carries the boxes comes up with them */
+  html.th-day body.shell.pg-today .content::before { opacity: 1; -webkit-mask: none; mask: none; }
+  html.th-day body.shell.pg-today .content::after { position: absolute; right: 0; bottom: 0; left: 0; height: auto;
+    background: linear-gradient(90deg, hsl(var(--th-h) 24% 6% / .94) 0%, hsl(var(--th-h) 24% 6% / .88) 55%, hsl(var(--th-h) 24% 6% / .8) 100%);
+    -webkit-mask: linear-gradient(180deg, transparent calc(100vh - 360px), rgba(0, 0, 0, .5) calc(100vh - 170px), rgba(0, 0, 0, .8) 100vh, #000 calc(100vh + 160px)); mask: linear-gradient(180deg, transparent calc(100vh - 360px), rgba(0, 0, 0, .5) calc(100vh - 170px), rgba(0, 0, 0, .8) 100vh, #000 calc(100vh + 160px)); }
+}
+@media screen and (min-width: 768px) and (max-width: 999px) {   /* a tablet: the bar above it, and the name clear of the bar below */
+  html.th-day body.shell.pg-today .td-top .td-day { min-height: calc(var(--fsc) / var(--tz) - 89px); padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px)); }
+}

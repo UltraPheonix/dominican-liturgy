@@ -1076,6 +1076,7 @@
       var root = d.documentElement.style;
       root.setProperty('--th-art', 'url("' + PD + (phone() && !TODAY ? 'thumb/' : 'w/') + r[1] + '.webp")');
       root.setProperty('--th-pos', OPPicturePlace(r[1]));
+      var ra = ART.F && ART.F[r[1]] ? ART.F[r[1]][1] / 100 : 1.35; root.setProperty('--th-r', String(ra));   // (its height by its width: how much of the first screen it takes on a phone, shell.css)
       root.setProperty('--th-thumb', 'url("' + PD + 'thumb/' + r[1] + '.webp")');
       root.setProperty('--th-h', String(h));
       root.setProperty('--th-s', Math.round(sat * 100) + '%');
@@ -1085,7 +1086,7 @@
       // the day's picture, named, wherever a page has room for it (the menu, Settings, the side of a computer's page)
       Array.prototype.forEach.call(d.querySelectorAll('.th-name'), function (n) { var w = who(r[1]); n.textContent = w[0] + (w[1] ? ' · ' + w[1] : ''); });
       figs(r);
-      try { localStorage.setItem('thDay', JSON.stringify({d: [n.getFullYear(), n.getMonth() + 1, n.getDate()].join('-'), h: String(h), s: Math.round(sat * 100) + '%', a: r[1], p: OPPicturePlace(r[1])})); } catch (e) {}   // (for the first moment of the next page: tools/theme/covers.py)
+      try { localStorage.setItem('thDay', JSON.stringify({d: [n.getFullYear(), n.getMonth() + 1, n.getDate()].join('-'), h: String(h), s: Math.round(sat * 100) + '%', a: r[1], p: OPPicturePlace(r[1]), r: ra})); } catch (e) {}   // (for the first moment of the next page: tools/theme/covers.py)
       if (!TODAY) { done = r[1] + x.key; return; }
       body.classList.add('ph-themed');
       var cap = d.querySelector('.ph-thcap');
