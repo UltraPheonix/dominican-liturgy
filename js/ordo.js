@@ -27,7 +27,9 @@
   function dayCard(dt) {
     var o; try { o = P.ordoOf(dt); } catch (e) { o = null; }
     var box = el('article', {class: 'od-d' + (dt.getDay() === 0 ? ' sun' : ''), 'data-d': dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2)});
+    var now = new Date(), here = dt.toDateString() === now.toDateString();   // (the present day: named, framed in gold, and told to a screen reader)
     box.appendChild(el('h2', {class: 'od-dt', text: WD[dt.getDay()] + ' ' + dt.getDate() + ' ' + MO[dt.getMonth()]}));
+    if (here) { box.classList.add('od-here'); box.setAttribute('aria-current', 'date'); box.appendChild(el('p', {class: 'od-now', text: 'Today'})); }
     if (!o) { box.appendChild(el('p', {text: '—'})); return box; }
     var X = o.info, R = o.day || {}, dot = el('span', {class: 'od-dot', 'aria-hidden': 'true'});
     dot.style.background = HEX[X.color] || 'transparent'; if (X.color === 'white') dot.classList.add('white');

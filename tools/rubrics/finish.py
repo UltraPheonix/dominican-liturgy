@@ -39,6 +39,8 @@ write(f, SP(t))
 f = 'data/rubtext.js'; t = open(P(f), encoding='utf8').read(); i = t.index('window.RUBTEXT'); s = t[i:]
 s = re.sub(r'"((?:[^"\\]|\\.)*)"(:?)', lambda m: m[0] if m[2] else '"' + lig_html(m[1]) + '"', s)   # (the keys are addresses)
 write(f, t[:i] + s)
+f = 'data/search.js'; t = open(P(f), encoding='utf8').read()   # the same titles in the search box
+write(f, re.sub(r'\["Rubric",.*?,"rubrics\.html#[^"]*"\]', lambda m: re.sub(r'("Rubric",")((?:[^"\\]|\\.)*)(")', lambda k: k[1] + lig(k[2]) + k[3], m[0], count=1), t))
 
 # 3
 f = 'breviary-rubrics.html'; t = open(P(f), encoding='utf8').read()

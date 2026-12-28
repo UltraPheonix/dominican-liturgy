@@ -4424,3 +4424,10 @@ html.no-anim .skel :is(i, b) { animation: none; } @media (prefers-reduced-motion
 /* the rubrics: a remark on a damaged title, and a section that the book numbers without a title, by its first words */
 .rb .rb-dmg { margin: 8px 0 0; font: 400 15px/1.45 var(--ui); color: var(--muted); max-width: 60ch; } .rb .rb-open { font-style: italic; }
 .rb .rb-in li a:has(> .rb-n) { display: grid; grid-template-columns: 2.3em minmax(0, 1fr); align-items: baseline; } .rb .rb-in li a > .rb-n + :is(.rb-h-la, .rb-h-en) ~ .rb-h-en { grid-column: 2; } .rb .rb-in li a:has(> .rb-n) > :is(.rb-h-la, .rb-h-en) { grid-column: 2; }
+/* the Daily Ordo: the present day stands out from the week */
+.od-now { display: inline-block; margin: 0 0 6px; padding: 3px 11px 4px; border-radius: 999px; background: #a52a36; color: #fff; font: 600 13px/1.3 var(--ui); justify-self: start; }
+html body.ph-ordo .od-d.od-here { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--gold, #c9a45c) 80%, transparent), 0 12px 30px rgba(20, 10, 4, .22); border-radius: 18px; }
+@media screen and (min-width: 768px) { .od-here .od-dt { display: inline-block; } .od-here .od-now { margin: 0 0 6px 10px; padding: 2px 9px 3px; vertical-align: baseline; } html body.ph-ordo .od-d.od-here { padding: 20px 12px 18px; margin: 4px -12px 18px; border-top-color: transparent; } html body.ph-ordo .od-d.od-here + .od-d { border-top-color: transparent; } }
+@media screen and (min-width: 1000px) { html body.ph-ordo .od-d.od-here { padding: 22px 24px 20px; margin: 4px -24px 22px; border-top-color: transparent; } html body.ph-ordo .od-d.od-here + .od-d { border-top-color: transparent; } }
+@media print { .od-now { display: none; } }
+html[data-theme="dark"] body.ph-ordo .od-go a { background: color-mix(in srgb, var(--ink) 9%, transparent) !important; } @media screen and (min-width: 768px) { html body.ph-ordo .od-go a, html[data-theme="dark"] body.ph-ordo .od-go a { background: none !important; } }

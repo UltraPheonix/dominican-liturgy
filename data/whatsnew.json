@@ -29,6 +29,16 @@
    "u": "settings.html"
   },
   {
+   "t": "Find any Mass by its name or its day",
+   "d": "In the settings of the Mass, “Or choose a Mass” is now a search: write a saint in Latin or English, a Sunday or a day such as 4 August. Without a search, the seasons, the twelve months of saints, the Commons and the votive Masses open one by one.",
+   "u": "index.html?m"
+  },
+  {
+   "t": "Psalm tones, verse by verse",
+   "d": "Every verse has its own number, once: 4–5 where two verses share a line, 4a and 4b where one is sung in two. Psalm 94 has its sixth verse again.",
+   "u": "psalms.html"
+  },
+  {
    "t": "Every section opens on its painting",
    "d": "The Mass, Holy Week, the rites, the blessings, the processions and the books of the Library now open on a tall painting with the name large, as Today and the Office do; on a computer it runs from edge to edge. A book opens on the picture you tap in the Library (the Daily Ordo and Holy Week on the painting of their day), and the prayers are in the letter of the Office. Settings and buttons are where they were. No text or chant has changed.",
    "u": "rites.html"
