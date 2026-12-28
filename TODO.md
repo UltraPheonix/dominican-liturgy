@@ -594,6 +594,8 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 ## ONE LOOK FOR EVERY PAGE (Joseph, 28 Dec 2026, 14:14: "make sure everything fits the design language")
 - [x] Every section seen on a phone, a tablet and a computer, by day and by night; 12 things that did not fit put right: v775.
 - [x] The same look at the Offices of 1909 and 1962, the Little Office and the Office of the Dead (24 Hours on 11 days): v776.
-- [ ] The same look at every single rite, blessing and procession (seen so far: samples).
+- [x] The same look at every single rite, blessing and procession: all 154 seen on a phone, v778.
+- [x] One experience: every section opens on a tall painting and is read in the letter of the Office: v778.
+- [ ] The Meditations on a computer: the wide crop of the drawing is hard to make out; another Dominican picture, wide, would do better (Joseph went live with it, 28 Dec).
 - [ ] Ask Joseph: Matins of 1909 on Maundy Thursday, Good Friday and Holy Saturday print "At the Our Father all bow profoundly" twice in a row, at each Nocturn.
 - [ ] Try the whole of it on an iPhone.
