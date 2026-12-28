@@ -4405,7 +4405,7 @@ body.shell.ph-app .sheet #massFind { background: var(--field, color-mix(in srgb,
 #massPick .mp-g > summary small { margin-left: auto; color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
 #massPick .mp-g > summary::after { content: "›"; color: var(--muted); font-size: 20px; line-height: 1; transition: transform .15s; } #massPick .mp-g[open] > summary::after { transform: rotate(90deg); }
 #massPick .mp-b { display: grid; grid-template-columns: 30px 1fr; column-gap: 8px; width: 100%; min-height: 44px; align-content: center; padding: 7px 8px; border: 0; border-radius: 8px; background: none; color: var(--ink); text-align: left; cursor: pointer; font: 400 17px/1.25 var(--serif); }
-#massPick .mp-hits .mp-b { grid-template-columns: 52px 1fr; }
+#massPick .mp-hits .mp-b { grid-template-columns: 58px 1fr; } #massPick .mp-d { white-space: nowrap; }
 #massPick .mp-d { grid-row: 1 / span 2; color: var(--muted); font: 400 15px/1.4 var(--ui); font-variant-numeric: tabular-nums; } #massPick .mp-b small { grid-column: 2; color: var(--muted); font: 400 14px/1.35 var(--ui); }
 #massPick .mp-b:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); } #massPick .mp-b[aria-current="true"] { background: color-mix(in srgb, var(--gold, #c9a45c) 20%, transparent); }
 /* the psalms, pointed: the number of the verse hangs in a column wide enough for 4b–5; the letter of a half verse small beside it */
