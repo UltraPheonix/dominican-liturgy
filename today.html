@@ -65,7 +65,8 @@
 <script>/* The room of each block, as js/today.js measured it on the last visit today at this width and text size (tdHold),
    held before the scripts below have run, so the page does not move when the day is filled in (js/today.js clears it). */
 try{(function(){var s=JSON.parse(localStorage.getItem('tdHold')||'null'),n=new Date(),k=n.getFullYear()+'-'+(n.getMonth()+1)+'-'+n.getDate()+'|'+innerWidth+'|'+(localStorage.getItem('textSize')||'');
-if(s&&s.k===k&&s.h){for(var id in s.h){var e=document.getElementById(id);if(e)e.style.minHeight=s.h[id]+'px'}if(s.w)document.getElementById('tdDay').style.minWidth=s.w+'px'}})()}catch(e){}</script>
+if(s&&s.k===k&&s.h){for(var id in s.h){var e=document.getElementById(id);if(e)e.style.minHeight=s.h[id]+'px'}if(s.w)document.getElementById('tdDay').style.minWidth=s.w+'px'}
+var t=JSON.parse(localStorage.getItem('thDay')||'null');if(t&&t.r)document.documentElement.style.setProperty('--th-r',t.r)})()}catch(e){}</script>
 
   <script src="data/masses.js"></script>
   <script src="data/kalendar39.js"></script>

@@ -4,6 +4,11 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "Today opens on the painting",
+   "d": "The day’s painting now fills the first screen of Today, with the name of the day low on it. Scroll down for the Hour, the Mass, the meditation and everything else, in the same order as before.",
+   "u": "today.html"
+  },
+  {
    "t": "A front page for the Library",
    "d": "The Library now opens on an altarpiece, with an arch for each of its books: chants, booklets, meditations, rubrics, psalm tones, processions, prayers of the priest, Holy Week and the Daily Ordo. On Today, the meditation of the day has a button of its own, with its title.",
    "u": "shelves.html"
