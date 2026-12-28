@@ -7,7 +7,7 @@
    - meditation.html: today's. #d=2027-02-10: that day's. #k=e-058: one of the book, whatever the day. */
 (function () {
   'use strict';
-  var d = document, box = d.getElementById('md'); if (!box) return;
+  var d = document, box = d.getElementById('md');
   var MLA = 'Januarii Februarii Martii Aprilis Maii Junii Julii Augusti Septembris Octobris Novembris Decembris'.split(' '),
     MEN = 'January February March April May June July August September October November December'.split(' '),
     WEN = 'Sunday Monday Tuesday Wednesday Thursday Friday Saturday'.split(' ');
@@ -37,7 +37,8 @@
     return k;
   }
   function file(k) { return k.replace('e-', 'b').replace('e+', 'a'); }        // (no + in the address of a file)
-  window.OPMeditation = {keyFor: keyFor, feastFor: feastFor};
+  window.OPMeditation = {keyFor: keyFor, feastFor: feastFor, file: file};
+  if (!box) return;   // (Today asks only which one is the day's: js/shell.js medit)
 
   // the book's italic, its numbers in red, and the French spaces before a stop, as thin ones that never break
   function put(p, s) {

@@ -19,7 +19,7 @@ const level = process.argv[2] || '2w', port = 8797, base = 'http://127.0.0.1:' +
   srv.kill('SIGKILL'); await new Promise(r => setTimeout(r, 600));
   p.on('requestfailed', r => { if (r.url().startsWith(base)) bad.push(r.url().slice(base.length)); });      // (what is new is asked of the network alone)
   p.on('response', r => { if (r.status() >= 400) bad.push(r.status() + ' ' + r.url().slice(base.length)); });
-  const day = n => { const x = new Date(); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); }, U = ['', 'today.html', 'index.html', 'office.html', 'rites.html', 'rites.html#anointing', 'rites.html#blessings', 'processions.html', 'prayers.html', 'meditation.html', 'holyweek.html', 'library.html', 'psalms.html', 'rubrics.html', 'caeremoniale.html', 'breviary-rubrics.html', 'ordo.html', 'propers.html', 'about.html', 'emergency.html', 'settings.html', 'status.html'];
+  const day = n => { const x = new Date(); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); }, U = ['', 'today.html', 'index.html', 'office.html', 'rites.html', 'rites.html#anointing', 'rites.html#blessings', 'processions.html', 'prayers.html', 'meditation.html', 'holyweek.html', 'shelves.html', 'library.html', 'psalms.html', 'rubrics.html', 'caeremoniale.html', 'breviary-rubrics.html', 'ordo.html', 'propers.html', 'about.html', 'emergency.html', 'settings.html', 'status.html'];
   const N = level === 'all' ? [2, 9, 40, 100, 170, 260, 330] : [1, 3, 6, 10, 14];
   for (const n of N) { U.push('index.html#d=' + day(n)); for (const h of ['Matutinum', 'Vespera']) U.push('office.html?r=1954#' + h + '&d=' + day(n), 'office.html?r=1909#' + h + '&d=' + day(n)); }
   if (level === 'all') U.push('booklet.html', 'holyweek-set.html');
