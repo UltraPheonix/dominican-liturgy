@@ -7,16 +7,16 @@ The names and makers of the paintings: art/pd/CREDITS.md."""
 import re, os, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 C = {   # page: painting, wide, narrow, second name, colour
-    'psalms.html': ('aic71543', '50% 22%', '50% 30%', 'The psalms, sung', '#4a4a3c'),
-    'prayers.html': ('met437722', '50% 33%', '50% 22%', 'Prayers for the priest', '#5a3218'),
-    'processions.html': ('nga41596', '50% 27%', '22% 30%', 'From the Order’s Processionarium', '#6b5638'),
-    'rubrics.html': ('met459131', '50% 24%', '26% 50%', '', '#6b4c2c'),
+    'psalms.html': ('met467417', '50% 30%', '40% 40%', 'The psalms, sung', '#5a3b46'),
+    'prayers.html': ('met436511', '50% 48%', '50% 60%', 'Prayers for the priest', '#4c4238'),
+    'processions.html': ('aic16231', '50% 30%', '50% 22%', 'From the Order’s Processionarium', '#3a2a14'),
+    'rubrics.html': ('met471924', '50% 14%', '50% 8%', '', '#4a3626'),
     'breviary-rubrics.html': ('nga33268', '50% 88%', '50% 100%', '', '#6b4a3c'),
     'caeremoniale.html': ('aic80906', '50% 27%', '55% 40%', '', '#4c4650'),
     'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
     'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
-    'library.html': ('aic45517', '50% 17%', '40% 5%', '', '#7d7058'),
-    'meditation.html': ('met435617', '50% 75%', '66% 97%', 'A meditation for each day', '#6b3430'),
+    'library.html': ('aic45507', '50% 12%', '40% 0%', '', '#8d8468'),
+    'meditation.html': ('aic55565', '50% 36%', '50% 40%', 'A meditation for each day', '#7a5a38'),
     'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),
 }
 ROOM = {'rites.html': (92, 98), 'library.html': (123, 134), 'rubrics.html': (92, 0), 'breviary-rubrics.html': (92, 0), 'caeremoniale.html': (92, 0), 'prayers.html': (80, 0), 'meditation.html': (80, 0)}   # what the scripts will put under the name (a search, a choice): its room is kept, on a phone and on a computer
@@ -53,3 +53,15 @@ for n in PAGES:
     a = re.sub(r'class="[^"]*"', 'class="%s"' % ' '.join(L), a) if cl else ' class="%s"' % ' '.join(L) + a
     t = t[:m.start()] + '<body%s>%s' % (a, FIRST) + t[m.end():]
     if t != old: open(p, 'w', encoding='utf-8').write(t); print('first moment written:', n)
+
+# One experience (28 Dec 2026): the same opening, the same button and sheet, on every page but the three that have their own (Today, the Office, the Library's front page): one.css, js/one.js
+OWN = ('today', 'office', 'shelves')
+ALONE = "<script>/* not in a frame */if(window!==top||/[?&](embed|print|autoprint|b)=/.test(location.search))document.body.classList.remove('one')</script>"   # (the booklets lay these pages out in frames)
+for n in [x for x in PAGES if x not in OWN] + ['booklet', 'holyweek-set']:
+    p = os.path.join(R, n + '.html'); t = old = open(p, encoding='utf-8').read(); m = re.search(r'<body([^>]*)>', t); a = m[1]; cl = re.search(r'class="([^"]*)"', a); L = cl[1].split() if cl else []
+    if 'one' not in L: L.append('one')
+    a = re.sub(r'class="[^"]*"', 'class="%s"' % ' '.join(L), a) if cl else ' class="%s"' % ' '.join(L) + a; t = t[:m.start()] + '<body%s>' % a + t[m.end():]
+    if '/* not in a frame */' not in t: t = re.sub(r'(<body[^>]*>(?:<script>/\* the first moment.*?</script>)?)', lambda q: q[1] + ALONE, t, count=1, flags=re.S)
+    if 'min/one.css' not in t: t = t.replace('</head>', '  <link rel="stylesheet" href="min/one.css">\n</head>', 1)
+    if 'min/one.js' not in t: t = t[:t.rindex('</body>')] + '<script src="min/one.js"></script>\n' + t[t.rindex('</body>'):]
+    if t != old: open(p, 'w', encoding='utf-8').write(t); print('one experience written:', n)

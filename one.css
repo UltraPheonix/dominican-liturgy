@@ -1,6 +1,6 @@
-/* One experience (Joseph, 28 Dec 2026: "I want everything to be one experience"): every page that is prayed from opens, moves and reads as the Office does.
-   The painting carries the name, a line under it and one button; the page carries the prayer; everything else waits in one sheet. js/one.js builds the button,
-   the sheet and the line at the foot out of the page's own buttons. No word, rubric or note is changed. On paper nothing of this holds. */
+/* One experience (Joseph, 28 Dec 2026: "I want everything to be one experience"): every page opens as the Office does, under a tall painting with its name large at
+   the foot, and is read in the Office's letter. What one sets and chooses with (the settings, the rows of parts, the days, the languages) stays as it was ("I like
+   the current design language when it comes to settings and selection and stuff"). js/one.js measures the names. No word, rubric or note is changed; on paper nothing of this holds. */
 @font-face { font-family: 'Office EB'; font-weight: 400; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1EFF; }
 @font-face { font-family: 'Office EB'; font-weight: 400; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-400-normal-u.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F; }
 @font-face { font-family: 'Office EB'; font-weight: 400; font-style: italic; font-display: swap; src: url(fonts/ebg/eb-garamond-latin-ext-400-italic.woff2) format('woff2'); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1EFF; }
@@ -12,76 +12,39 @@
   /* ---- the words: the letter of the Office on every page. Red says what to do, black what to pray */
   body.one { --ty-t: 'Office EB', 'Cormorant Garamond', Georgia, serif; --fs-la: 20px; --lh-la: 1.5; --fw-la: 400; --fs-en: 17px; --lh-en: 1.45; --fs-rub: 16.6px; }
   html.trad body.one { --ty-t: 'Trad EB', 'Office EB', 'Cormorant Garamond', Georgia, serif; }
-  body.one #rites :is(.rt-pair p, .rt-rb > p, .rt-prep), body.one #mass :is(.la p, .la, .en-text, .m-tr, .tone-en, .o-rub, .said-rub, .hint.rubric) { font-family: var(--ty-t) !important; }
+  body.one #rites :is(.rt-pair p, .rt-rb > p, .rt-prep), body.one main :is(.pr-pair > *, .pr-pair p, .rb-pair p, .md-te, .rb-lead, .em-la, .em-en, .em-rub, .em-la p, .em-en p, .pst-guide > p), body.one main.prose > :is(p, ul, ol, div) :is(p, li), body.one main.prose > p, body.one #mass :is(.la p, .la, .en-text, .m-tr, .tone-en, .o-rub, .said-rub, .hint.rubric) { font-family: var(--ty-t) !important; }
   body.one #rites .rt-rb > p, body.one #mass :is(.o-rub, .said-rub, .hint.rubric, .hw-r > *) { font: italic 400 var(--fs-rub)/1.4 var(--ty-t) !important; }
   html body.one :is(.part-head > h2, #rites .rt-t2 .rt-tt, #rites .rt-t2.rt-two > .rt-la, #mass .reading > h3) { font: 500 32px/1.1 var(--serif) !important; }
   html body.one .part-head .incipit { font: italic 500 18px/1.1 var(--serif); color: var(--muted); }
-
-  .one-menu { position: absolute; z-index: 9; top: calc(8px + env(safe-area-inset-top, 0px)); right: 14px; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: #fff; display: grid; place-items: center; cursor: pointer; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .45)); }
-  .one-menu:focus-visible { outline: 2px solid #fff; outline-offset: -4px; border-radius: 12px; }
-  .one-date { display: none; }
 }
-@media (min-width: 768px) { .one-menu, .one-line, .one-sheet, .one-scrim { display: none !important; } }
-
 @media screen and (max-width: 767px) {
-  /* ---- the opening: the painting as tall as the sky of the Office, the name at its foot */
-  body.one .top .top-tools, body.one .top .ph-ttl, body.one .daybar, body.one .ph-cap, body.one #mhead :is(.ph-kick, .rubric-line), body.one .rt-jump { display: none !important; }
-  html body.one.shell:is(.ph-index, .ph-rites) :is(#mhead, .rt-hero:not(.rt-cov)) { box-sizing: border-box !important; height: 560px !important; min-height: 0 !important; margin-bottom: 0 !important; padding: 0 22px 30px 24px !important; border-radius: 0 !important; box-shadow: none !important; display: flex; flex-direction: column; justify-content: flex-end; }
-  @supports (height: 1svh) { html body.one.shell:is(.ph-index, .ph-rites) :is(#mhead, .rt-hero:not(.rt-cov)) { height: min(70svh, 610px) !important; } }
-  body.one :is(.rt-hero, .rt-hero .rt-pic, #mhead, #mhead::before) { border-radius: 0 !important; clip-path: none !important; }
-  html body.one.shell #mhead .mass-head { padding: 0 !important; margin: 0 !important; }
-  html body.one.shell :is(#mhead .mass-head h1, .rt-hero:not(.rt-cov) h1) { font: 500 var(--one-h, 56px)/1 var(--serif) !important; margin: 0 0 0 -2px !important; max-width: none !important; text-wrap: balance; }
-  html body.one.shell :is(#mhead .mass-head .en, .rt-hero .rt-hla) { font: 500 21px/1.25 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .9) !important; margin: 10px 0 0 !important; }
-  .one-date { display: block; margin: 0 0 6px; font: 500 19px/1.2 var(--serif); color: rgba(255, 255, 255, .9); text-shadow: 0 1px 8px rgba(0, 0, 0, .4); } .one-date[hidden] { display: none; }
-  /* for whom or what a rite is said stays on the painting, as on the Office of the Dead; the rest of its settings waits in the sheet */
-  body.one .rt-hero .rt-act { margin: 16px 0 0 !important; } body.one .rt-act .rt-print { display: none !important; } body.one.one-plain .rt-act .rt-setbtn { display: none !important; }
-  body.one .rt-act .rt-setbtn { width: auto !important; flex: 0 1 auto !important; }
-  body.one .rt-main { padding-top: 26px; }
-
-  /* while one prays there is only the page: the tabs stand at its head and at its end */
-  html body.one .top .nav { background: var(--paper) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; transition: transform .28s cubic-bezier(.3, .1, .2, 1) !important; }
-  html body.one.one-read .top .nav { transform: translateY(105%) !important; } html.hdr-off body.one:not(.one-read) .top .nav { transform: none !important; }
-
-  /* the line at the foot: gone while one reads on, back when one scrolls back a little */
-  .one-line { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; height: calc(54px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; padding: 0 12px env(safe-area-inset-bottom, 0px) 24px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); background: var(--paper); transform: translateY(110%); transition: transform .28s cubic-bezier(.3, .1, .2, 1); }
-  body.one-read.one-back .one-line { transform: none; }
-  .one-line .one-name { flex: 1; min-width: 0; height: 54px; border: 0; background: none; padding: 0; display: flex; align-items: center; gap: 14px; color: var(--ink); font: 500 20px/1.2 var(--serif); text-align: left; cursor: pointer; } .one-line .one-name span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .one-line .one-play { flex: none; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: var(--rubric); display: grid; place-items: center; cursor: pointer; } .one-play[hidden] { display: none; }
-
-  /* ---- the sheet: one for every page */
-  .one-scrim { position: fixed; inset: 0; z-index: 90; background: rgba(10, 5, 2, .38); opacity: 0; transition: opacity .25s; } .one-scrim.open { opacity: 1; }
-  .one-sheet { position: fixed; z-index: 91; left: 0; right: 0; bottom: 0; box-sizing: border-box; max-height: 88vh; max-height: 88svh; overflow-y: auto; overscroll-behavior: contain; padding: 14px 26px 0; border-radius: 22px 22px 0 0; background: var(--paper); color: var(--ink); transform: translateY(102%); transition: transform .3s cubic-bezier(.2, .8, .2, 1); } .one-sheet.open { transform: none; }
-  .one-top { position: sticky; top: -14px; z-index: 2; display: flex; align-items: center; justify-content: space-between; min-height: 48px; background: var(--paper); font: 500 21px/1.2 var(--serif); }
-  .one-day { display: flex; align-items: center; margin-left: -14px; } .one-day button { border: 0; background: none; color: var(--ink); height: 44px; min-width: 40px; padding: 0; font: 500 21px/1 var(--serif); cursor: pointer; } .one-day button:nth-child(2) { padding: 0 4px; }
-  .one-x { flex: none; width: 44px; height: 44px; margin-right: -12px; border: 0; background: none; color: var(--muted); font: 400 26px/1 var(--ui); cursor: pointer; }
-  .one-sub { margin: 0 0 12px; font: 500 17px/1.35 var(--serif); color: var(--muted); }
-  .one-parts { list-style: none; margin: 0; padding: 8px 0 0; border-top: 1px solid var(--line); } .one-parts button { display: block; width: 100%; min-height: 44px; padding: 6px 0; border: 0; background: none; text-align: left; color: var(--ink); font: 500 21px/1.2 var(--serif); cursor: pointer; } .one-parts .on { color: var(--rubric); }
-  .one-tools { position: sticky; bottom: 0; display: flex; justify-content: space-between; margin: 12px -26px 0; padding: 4px 26px calc(6px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-top: 1px solid var(--line); }
-  .one-tools button { border: 0; background: none; padding: 0; height: 48px; color: var(--ink); font: 500 19px/1 var(--serif); cursor: pointer; } .one-tools .one-em { color: var(--rubric); }
-  html body.one :is(.us-x, .rt-done, .sheet-x):focus-visible { outline: 1.5px solid var(--muted) !important; outline-offset: -4px; border-radius: 14px !important; } .one-x:focus-visible, .one-tools button:focus-visible, .one-parts button:focus-visible { outline: 1.5px solid var(--muted); outline-offset: -4px; border-radius: 14px; box-shadow: none; }
-  html body.one.shell #mhead::after, html body.one .rt-hero, html body.one .rt-hero .rt-pic { box-shadow: none !important; }
-  body.one :is(main#mass, #rites .rt-main) { margin-left: 6px !important; } body.one main#mass > .part:first-child .part-head { margin-top: 34px !important; }
-
-  /* ---- settings: one panel for the site, the Mass and every rite, on the same sheet of paper */
-  html body.one.shell :is(#sheet, .us-panel, .rt-side) { position: fixed !important; top: auto !important; left: 0 !important; right: 0 !important; bottom: 0 !important; width: auto !important; max-width: none !important; height: auto !important; max-height: 88vh !important; max-height: 88svh !important; box-sizing: border-box; padding: 0 26px calc(22px + env(safe-area-inset-bottom, 0px)) !important; border: 0 !important; border-radius: 22px 22px 0 0 !important; background: var(--paper) !important; }
-  html body.one.shell .us-body .set-grp { padding: 0 !important; --gp: 0px !important; } html body.one.shell .us-panel .us-body { padding: 0 0 12px !important; } body.one .us-grip { display: none !important; }
-  html body.one.shell :is(#sheet .sheet-head, .us-head, .rt-sideh) { position: sticky; top: 0; z-index: 3; display: flex !important; align-items: center; justify-content: space-between !important; min-height: 62px; height: auto !important; margin: 0 !important; padding: 0 !important; border: 0 !important; background: var(--paper) !important; } html body.one.shell .us-head { padding: 0 26px !important; }
-  html body.one.shell :is(#sheet .sheet-head > span, .us-head h2, .rt-sideh h2) { flex: none; position: static !important; margin: 0 !important; font: 500 28px/1.1 var(--serif) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; } body.one .us-head small { display: none !important; }
-  html body.one.shell :is(#sheet .sheet-x, .us-x, .rt-done) { position: static !important; display: grid !important; place-items: center; width: 44px !important; height: 44px !important; min-height: 0 !important; margin: 0 -12px 0 0 !important; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; color: var(--muted) !important; font: 400 26px/1 var(--ui) !important; }
-  html body.one.shell #rites .rt-side .rt-done { font-size: 0 !important; } html body.one.shell .rt-done::before { content: "\00d7"; font: 400 26px/1 var(--ui); }
-  html body.one.shell :is(#sheet .tm-body, #sheet .grp, #sheet .gp-card, .us-body .set-grp) { margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; }
-  html body.one.shell #sheet .grp > h3 { display: none !important; }
-  html body.one.shell .us-body .set-grp > h2 { margin: 26px 0 4px !important; padding: 0 !important; border: 0 !important; font: 500 24px/1.15 var(--serif) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--ink) !important; } html body.one.shell .us-body .set-grp:first-child > h2 { margin-top: 6px !important; }
-  html body.one.shell :is(#sheet .row-flat, .rt-side .rt-row, .us-body .set-row) { margin: 0 !important; padding: 10px 0 12px !important; border: 0 !important; border-radius: 0 !important; background: none !important; }
-  html body.one.shell :is(#sheet .row-flat > .rl, .rt-side .rt-k, .us-body .set-n, .rt-side .rt-moreo > summary > span) { font: 500 18px/1.3 var(--serif) !important; letter-spacing: 0 !important; color: var(--ink) !important; }
-  html body.one.shell :is(.us-body .set-row small, #sheet .row-sw small, #sheet .sh-hint) { font: 400 15.5px/1.35 var(--ty-t) !important; font-style: normal !important; color: var(--muted) !important; }
-  html body.one.shell :is(#sheet .seg, #sheet .sh-roles, #sheet .sh-seg, .rt-side .seg, .us-body .set-seg) { display: flex !important; flex-wrap: nowrap; gap: 0 !important; margin: 8px 0 0 !important; padding: 3px !important; border: 0 !important; border-radius: 14px !important; background: color-mix(in srgb, var(--ink) 6%, var(--paper)) !important; box-shadow: none !important; }
-  html body.one.shell :is(#sheet .seg, #sheet .sh-roles, #sheet .sh-seg, .rt-side .seg, .us-body .set-seg) > button { flex: 1 1 auto !important; display: grid !important; place-items: center; align-content: center; text-align: center; min-width: 0; height: auto !important; min-height: 42px !important; margin: 0 !important; padding: 0 6px !important; border: 0 !important; border-radius: 11px !important; background: none !important; box-shadow: none !important; font: 500 17px/1.12 var(--serif) !important; letter-spacing: 0 !important; font-variant: normal !important; text-transform: none !important; color: var(--ink) !important; white-space: normal; }
-  html body.one.shell :is(#sheet .seg, #sheet .sh-roles, #sheet .sh-seg, .rt-side .seg, .us-body .set-seg) > button:is(.on, [aria-checked="true"], [aria-pressed="true"]) { background: var(--paper) !important; box-shadow: 0 1px 4px rgba(60, 40, 20, .16) !important; color: var(--rubric) !important; }
-  html body.one.shell #sheet details.row { margin: 0 !important; border: 0 !important; border-top: 1px solid var(--line) !important; border-radius: 0 !important; background: none !important; } html body.one.shell #sheet details.row > summary { min-height: 52px; padding: 0 !important; }
-  html body.one.shell #sheet details.row > summary .rl { font: 500 19px/1.2 var(--serif) !important; } html body.one.shell #sheet details.row > summary .rv { font: 400 17px/1.2 var(--serif) !important; } html body.one.shell #sheet details.row .rb { padding: 0 0 16px !important; } html body.one.shell #sheet .grp + .grp { margin-top: 10px !important; }
-  html body.one.shell #sheet .sh-seg > button :is(b, small) { font: inherit !important; color: inherit !important; } html body.one.shell .us-panel .us-body :is(.set-grp, .set-card) { padding: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
-  html body.one.shell .rt-side hr { display: none; } html body.one.shell .side-foot { padding: 0 !important; font: 400 15.5px/1.4 var(--ty-t) !important; }
-  body.one .pl-mode .mode { display: none; } body.one .pl-btn { opacity: 0 !important; pointer-events: none !important; }
+  /* ---- the opening: a page of prayer as tall as the sky of the Office; a door, or a book one looks things up in, a little lower */
+  html body.one.shell { --one-t: 470px; --one-p: 560px; }
+  @supports (height: 1svh) { html body.one.shell { --one-t: min(58svh, 500px); --one-p: min(70svh, 610px); } }
+  html body.one.shell:is(.ph-prayers, .ph-meditation) .cov, html body.one.shell :is(.rt-hero:not(.rt-cov), .pc-hero), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-c: var(--one-p); }
+  html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { display: flex !important; flex-direction: column; justify-content: flex-end; padding-top: calc(env(safe-area-inset-top, 0px) + 122px) !important; }
+  html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { box-sizing: border-box !important; height: var(--one-c, var(--one-t)) !important; min-height: 0 !important; }
+  html body.one.shell :is(#mhead .mass-head h1, .rt-hero h1, .pc-hero .pc-title, .cov h1, .hws-intro h1) { font: 500 var(--one-h, 56px)/1 var(--serif) !important; letter-spacing: -.005em !important; margin-left: -2px !important; max-width: none !important; text-align: left !important; text-wrap: balance; }
+  html body.one.shell :is(#mhead .mass-head .en, .rt-hero .rt-hla, .pc-hero .pc-hla, .cov .cov-s, .cov .lbx-lede, .cov .od-sub) { font: 500 21px/1.25 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; margin: 10px 0 0 !important; text-align: left !important; }
+  html body.one.shell .hws-intro { height: auto !important; min-height: var(--one-p) !important; display: flex !important; flex-direction: column; justify-content: flex-end; }
+  html body.one.shell .hws-intro .bld-lead { font: 400 17px/1.4 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; }
+  /* the Booklets, under the painting they have in the Library */
+  html body.one.shell.ph-booklet .top .ln-up.ln-bar { background: rgba(20, 12, 8, .34); color: #fff; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
 }
-@media (prefers-reduced-motion: reduce) { .one-line, .one-sheet, .one-scrim { transition: none !important; } }
+/* until the Mass, Holy Week and the Ordo are whole, their painting has its room */
+@media screen and (max-width: 767px) { html.wait body.one:is(.ph-index, .ph-holyweek) > .content > .inner::before { height: min(70svh, 610px); } html.wait body.one.ph-ordo > .content > .inner::before { height: min(58svh, 500px); } }
+/* ---- on a computer and a tablet: the painting from edge to edge, as the sky of the Office has it, with the name over the column of the words (--one-w: the width beside the menu) */
+@media screen and (min-width: 768px) {
+  html body.one { --one-w: 100vw; --one-t: 372px; --one-p: min(58vh, 600px); }
+  html body.one.shell:is(.ph-prayers, .ph-meditation) .cov, html body.one.shell :is(.rt-hero:not(.rt-cov), .pc-hero), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-c: var(--one-p); }
+  html body.one.shell :is(.rt-hero, .pc-hero, .cov, .hws-intro), html body.one.shell.ph-index #mhead, html body.one.shell.ph-holyweek #mhead > .mass-head { --one-g: calc((var(--one-w) - 100%) / 2);
+    box-sizing: border-box !important; width: var(--one-w) !important; max-width: none !important; height: var(--one-c, var(--one-t)) !important; min-height: 0 !important; margin-left: calc(var(--one-g) * -1) !important; margin-right: calc(var(--one-g) * -1) !important; padding-left: var(--one-g) !important; padding-right: var(--one-g) !important; padding-bottom: 34px !important; border-radius: 0 !important; box-shadow: none !important; }
+  body.one :is(.rt-hero .rt-pic, .pc-hero .pc-pic, .cov .cov-pic) { border-radius: 0 !important; box-shadow: none !important; }
+  html body.one.shell :is(#mhead .mass-head h1, .rt-hero h1, .pc-hero .pc-title, .cov h1, .hws-intro h1) { font: 500 var(--one-h, 72px)/1 var(--serif) !important; letter-spacing: -.005em !important; margin-left: -3px !important; max-width: none !important; text-align: left !important; text-wrap: balance; }
+  html body.one.shell :is(#mhead .mass-head .en, .rt-hero .rt-hla, .pc-hero .pc-hla, .cov .cov-s, .cov .lbx-lede, .cov .od-sub) { font: 500 24px/1.25 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; margin: 10px 0 0 !important; text-align: left !important; }
+  html body.one.shell.ph-index #mhead { padding-bottom: 84px !important; }   /* (the row of choices stands on the painting's foot) */
+  .one .cov :is(.rb-hrow, .pr-hrow) { flex-wrap: wrap; align-items: flex-end; } .one .cov :is(.rb-hrow, .pr-hrow) > h1 { flex: 1 1 0; min-width: 0; }
+  html body.one.ph-library main.lbx.lbx-is-home .lbx-head.cov { padding-bottom: 104px !important; margin-bottom: -80px !important; } html body.one.ph-library main.lbx.lbx-is-home .lbx-bar { margin: 0 0 56px !important; }
+  html body.one.shell .hws-intro .bld-lead { max-width: 640px; font: 400 18px/1.45 var(--serif) !important; font-style: normal !important; color: rgba(255, 255, 255, .92) !important; }
+}
+@media screen and (min-width: 1000px) { html body.one { --one-w: calc(100vw - 196px); } html.rail-closed body.one { --one-w: calc(100vw - 56px); } }
