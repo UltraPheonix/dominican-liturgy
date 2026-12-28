@@ -573,3 +573,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Read the Latin on the pages: 372 of 379 are still the Archive's machine reading, compared with St Thomas's text and the Vulgate (`grep -l "^read ocr" tools/medulla/src/*`). The page pictures: archive.org, medullasthomaeaq0001pdme and medullasthomaeaq0002pdme.
 - [ ] Better human English where it may be used: McEniry's Meditations for every day (1938) and the Adrian Dominican Sisters' book (1949): no renewal of copyright found, but only loan copies online. A letter to the Sisters.
 - [ ] For Joseph: 27 and 28 November stand in both volumes (now: volume 2 before Advent begins, volume 1 after); whether a feast's own meditation should take the place of the day's (now: a link beside it).
+
+## THE PAGE OF THE OFFICE (Joseph, 27-28 Dec 2026)
+- [x] Much cleaner, the sky kept, the text in a stronger letter: v766 (office-look.css, js/office-look.js).
+- [ ] Try it on an iPhone: the height of the sky, the line at the foot, the sheet, the play button.
