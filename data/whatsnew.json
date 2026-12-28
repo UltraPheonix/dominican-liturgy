@@ -4,6 +4,11 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "Every Office set alike",
+   "d": "The Offices of 1909 and 1962, the Little Office of Our Lady and the Office of the Dead are now set the same way: a sky for every Hour, the source of each lesson in red, and the English set as the Latin is. On a phone, the Booklets, the Daily Ordo and the Holy Week set have the button back to the Library too. No text or chant has changed.",
+   "u": "office.html"
+  },
+  {
    "t": "One look for every page",
    "d": "Every page now has the same plain titles, with red kept for the rubrics, and the same buttons and windows. On a phone, one button leads back to the Library, larger letters no longer cut anything off, and nothing stands over the words of the Mass or Holy Week while you read; scroll back a little for the contents. No text or chant has changed.",
    "u": "today.html"

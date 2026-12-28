@@ -21,6 +21,14 @@
   // ---- the menu
   // the menu itself is drawn by js/ui.js (its NAV list)
   if (d.querySelector('.top .nav')) d.body.classList.add('shell');
+  function wayBack() { var up = el('a', {href: 'shelves.html', class: 'ln-up'}); up.innerHTML = '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Library'; return up; }
+  // the sections that have no row of the Library's books have the way back too, on a phone: the Booklets (at the head of the page, with its name under it), the Daily Ordo and the
+  // Holy Week set (on their paintings) (28 Dec 2026, Joseph: "Finish those three")
+  if (/^(booklet|ordo|holyweek-set)\.html$/.test(path) && window === window.top) {
+    var bar = d.querySelector('.top .top-in'), wb = wayBack(); wb.classList.add('ln-bar', 'hide-print'); if (bar) bar.insertBefore(wb, bar.firstChild);
+    if (path === 'booklet.html') { var bh = el('h1', {class: 'bk-h1 hide-print', text: 'Booklets'}), hb = function () { var b = d.getElementById('bld'); if (!b) return false; b.parentNode.insertBefore(bh, b); return true; };
+      if (!hb()) { var oh = new MutationObserver(function () { if (hb()) oh.disconnect(); }); oh.observe(d.body, {childList: true, subtree: true}); } }
+  }
   // the Library's own pages, under the menu
   if (LIB.indexOf(path) >= 0 && path !== 'shelves.html') {   // (the front page of the Library is the list of its books: it has no row of them)
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
@@ -39,7 +47,7 @@
       });
     };
     // on a phone one way back, as the Rites and the Processions have it: the front page of the Library holds all its books (28 Dec 2026)
-    if (!isOf(OURS)) { var up = el('a', {href: 'shelves.html', class: 'ln-up'}); up.innerHTML = '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Library'; sub.appendChild(up); sub.classList.add('ln-one'); }
+    if (!isOf(OURS)) { sub.appendChild(wayBack()); sub.classList.add('ln-one'); }
     names(sub, isOf(OURS) ? OURS : [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics'],
       ['processions.html', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['meditation.html', 'Meditations'], ['holyweek.html', 'Holy Week']], isOf(RUBS) ? 'rubrics.html' : path);
     if (isOf(RUBS)) { var sub2 = el('nav', {class: 'lib-sub hide-print', 'aria-label': 'The books of rubrics'}); names(sub2, RUBS, path); inner.insertBefore(sub2, inner.firstChild); }
@@ -460,13 +468,14 @@
     function sync() {
       var on = row.querySelector('.sbtn.on'); if (!on) return;   // (until js/office.js has chosen the Hour: the head opened on Matins, with the moon of the night, and then turned to the Hour of the day)
       var h = on.getAttribute('data-h'); hero.classList.remove('ph-1');
-      hero.setAttribute('data-h', h);
+      var hs = {Graduales: 'Matutinum', Defunctorum: 'Completorium'}[h] || h;   // the Gradual Psalms are said before Matins, the Office of the Dead of an anniversary after Compline: the sky of that Hour
+      hero.setAttribute('data-h', hs);
       nm.textContent = on ? on.textContent : '';
       la.textContent = LA[h] || '';
       var t = d.getElementById('dayTitle'), r = d.getElementById('dayRank');
       dname.textContent = ''; if (t) dname.appendChild(el('span', {class: 'ph-odt', text: t.textContent}));
       if (r && r.textContent) dname.appendChild(el('span', {class: 'ph-odr', text: r.textContent}));
-      if (window.OPSky) OPSky(hero, h, (d.getElementById('date') || {}).value);
+      if (window.OPSky) OPSky(hero, hs, (d.getElementById('date') || {}).value);
       var dd = d.querySelector('.daybar .day-d'); kick.textContent = dd ? dd.textContent.replace(/\s*·\s*Today$/, '') : '';
       chips.textContent = '';
       Array.prototype.forEach.call(row.querySelectorAll('.sbtn'), function (b) {

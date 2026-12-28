@@ -1323,7 +1323,7 @@
         if (pen) bmvCard(main, 'rites.html#penitential-' + (/Cena/.test(pen[0]) ? 'cena' : 'cin') + '-' + (state.rite === '1909' ? '1909' : '1924'), 'The seven Penitential Psalms', 'Today they are said in choir after None.', main.querySelector('.o-next'));
         foldSources(main);
         // the long rubric on when the Office of the Dead is said, folded under its own name
-        if (day.dead && hour === 'Vespera') { var ds = main.querySelector('.o-sec'), dh = ds && ds.querySelector('.o-h'); if (dh && /Defunctorum/.test(dh.textContent)) { var df = document.createElement('details'); df.className = 'o-ab o-dead-w'; df.innerHTML = '<summary>When it is said, and how the choir stands</summary>'; ds.parentNode.insertBefore(df, ds); df.appendChild(ds); dh.remove(); } }
+        if ((day.dead && hour === 'Vespera') || hour === 'Defunctorum') { var ds = main.querySelector('.o-sec'), dh = ds && ds.querySelector('.o-h'); if (dh && /Defunctorum/.test(dh.textContent)) { var df = document.createElement('details'); df.className = 'o-ab o-dead-w'; df.innerHTML = '<summary>When it is said, and how the choir stands</summary>'; ds.parentNode.insertBefore(df, ds); df.appendChild(ds); dh.remove(); } }
         if (!swipeDir && drawn++) { main.classList.remove('calm-in'); void main.offsetWidth; main.classList.add('calm-in'); }
         // the first time on a phone: a quiet word that a swipe turns the page
         try { if (matchMedia('(pointer: coarse)').matches && !localStorage.getItem('swipeTip')) { localStorage.setItem('swipeTip', '1');

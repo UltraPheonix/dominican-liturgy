@@ -726,7 +726,7 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .app-p { margin: 0; color: var(--muted); font-size: 17px; line-height: 1.4; }
 .app-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 .app-btn { flex: 1 1 180px; padding: 9px 14px; border: 1px solid var(--ink); background: none; color: var(--ink); font: 17px var(--serif); border-radius: 8px; cursor: pointer; }
-.app-btn.app-install { background: var(--ink); color: var(--paper); }
+.app-btn.app-install { background: var(--rubric-solid, #9c1b26); border-color: transparent; color: #fff; }
 .app-btn:disabled { opacity: .6; cursor: default; }
 .app-bar { height: 6px; background: var(--soft); border-radius: 3px; margin-top: 12px; overflow: hidden; }
 .app-bar i { display: block; height: 100%; width: 0; background: var(--rubric); transition: width .2s; }
@@ -1009,6 +1009,7 @@ html[data-theme="dark"] .set-sw:not(:checked) { background: color-mix(in srgb, v
 .set-grp .off-seg { margin: 2px 0 12px; }
 .set-grp .app-row { gap: 8px; margin-top: 14px; }
 .set-grp .app-btn { min-height: 42px; border-radius: 10px; font-size: 17px; }
+.set-grp .app-btn.app-install { flex: 0 0 auto; min-height: 42px; padding: 0 22px; border-radius: 999px; font: 600 15px/1 var(--ui); }
 .set-note { color: var(--muted); font-style: italic; font-size: 15px; margin: 2px 0 16px; }
 .set-foot { color: var(--muted); font-style: italic; font-size: 15px; line-height: 1.4; text-align: center; margin: 2px 12px 0; }
 .set-saved { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translate(-50%, 10px); opacity: 0; background: var(--ink); color: var(--paper); border-radius: 999px;
@@ -4298,4 +4299,12 @@ html body.pg-today .td-day > .td-date { grid-row: 2; } html body.pg-today .td-da
   html body.shell .top .nav .nav-ic { display: block; width: 22px; height: 22px; opacity: 1; }
   html.th-day body.shell.pg-today .td-top .td-day { --tbar: calc(62px - min(6px, env(safe-area-inset-bottom, 0px)) + env(safe-area-inset-bottom, 0px) * .47); }   /* (the name of the day clear of it, as before) */
   html body.shell .hws-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* the way back to the Library on the three sections that have no row of its books (js/shell.js wayBack): in the bar, on a painting as the others have it, on the paper of the Booklets in its ink (28 Dec 2026) */
+.bk-h1 { display: none; }
+@media screen and (max-width: 767px) {
+  html body.shell .top .ln-up.ln-bar { display: inline-flex !important; align-items: center; gap: 9px; flex: none; position: relative; z-index: 2; pointer-events: auto; min-height: 40px; box-sizing: border-box; margin: 0 auto 0 -2px; padding: 0 16px 0 13px; border-radius: 999px; text-decoration: none; background: rgba(20, 12, 8, .34); color: #fff; font: 600 15px/1 var(--ui); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell .top:has(.ln-bar) .ph-ttl { display: none !important; }
+  html body.shell.ph-booklet .top .ln-up.ln-bar { background: color-mix(in srgb, var(--ink) 7%, transparent); color: var(--ink); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html body.shell.ph-booklet .bk-h1 { display: block; margin: 2px 18px 12px; font: 500 34px/1.05 var(--serif); letter-spacing: 0; color: var(--ink); text-align: left; }
 }
