@@ -582,7 +582,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] shelves.html (tools/library/build_home.py): one painting, one list of the nine books; the menu's Library opens there; Today's button for the meditation shows the day's title: v768. A first draft with books on shelves and all their contents was dropped: "make it much cleaner and less cluttered". Do not grow it again.
 - [x] Today itself stays as it was, by his word. Four other layouts were shown and refused the same day: plain rows, a grid, a sideways row, and a list with small pictures.
 - [x] The front page as an altarpiece, one figure in a plain gold arch for each book: v769.
-- [ ] A painting for each book that fits what it holds (Joseph, 28 Dec 13:45); show him before it goes live.
+- [x] A painting for each book that fits what it holds (Joseph, 28 Dec 13:45): v771. No painting of a procession is in art/pd yet: a bishop with his clergy stands for it.
 - [ ] Try it on an iPhone.
 
 ## TODAY OPENS ON THE PAINTING (Joseph, 28 Dec 2026, 13:42)
