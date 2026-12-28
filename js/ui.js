@@ -126,7 +126,8 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     if (mate && (resp ? mate.classList.contains('o-line') : mate.classList.contains('o-resp'))) mate.classList.toggle('show-en', on);
   });
 
-  // Report an error: a small button always at the foot of the screen
+  // Report an error: the window is made here once for every page; it opens from the footer (tools/shell/build_shell.py), and from a small button of its own
+  // only on a page without that footer (Emergency Rites)
   var MAIL = 'jcampion@friars.providence.edu';
   function report() {
     if (document.getElementById('reportBtn')) return;
@@ -145,6 +146,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       '<p class="report-mail"><a id="reportMail"></a></p>' +
       '<p class="report-small">Please say which page and day, and what is wrong. A link to this page is added to the email for you.</p>' +
       '<div class="report-row"><a class="report-go" id="reportGo">Write an email</a><button type="button" id="reportCopy">Copy address</button><button type="button" id="reportClose">Close</button></div>';
+    b.hidden = !!document.querySelector('.site-foot [data-do="report"]');
     document.body.appendChild(b); document.body.appendChild(d);
     var mail = d.querySelector('#reportMail'); mail.textContent = MAIL; mail.href = 'mailto:' + MAIL;
     b.addEventListener('click', function () {
@@ -232,7 +234,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
       ['.hours, .ty-menu', 'Pray the Office', 'Every Hour from Matins to Compline, with its chant and the psalm tones. It opens at the Hour for this time of day.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
-      ['.bld-books, .ph-bkg, .bld-date', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
+      ['.bv-books, .ph-bkg', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
     {id: 'lib', name: 'The library', url: function () { return 'shelves.html'; }, test: /shelves\.html$/, steps: [
       ['.lh-l', 'Everything to look up', 'The chants, the booklets, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers, a meditation for each day and Holy Week.'],
       ['.srch-btn', 'Search from any page', 'The magnifying glass at the top searches the whole site, in English or Latin.'],
@@ -1122,7 +1124,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     // past the menu, for the keyboard: to the text itself, and the address stays as it is (the Office and the Mass read theirs)
     var skip = document.querySelector('.skip');
     if (skip) skip.addEventListener('click', function (e) {
-      e.preventDefault(); var m = document.querySelector('main, #hws'); if (!m) return;
+      e.preventDefault(); var m = document.getElementById(skip.getAttribute('href').slice(1)); if (!m) return;
       if (!m.hasAttribute('tabindex')) m.setAttribute('tabindex', '-1'); m.focus({preventScroll: true}); m.scrollIntoView({block: 'start'});
     });
     // the language switch, under the title of the page

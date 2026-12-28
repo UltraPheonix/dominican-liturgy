@@ -110,6 +110,8 @@ body.pg-office .ph-ohero { box-sizing: border-box !important; min-height: 0 !imp
 html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !important; font: 500 19px/1.2 var(--serif) !important; color: rgba(255, 255, 255, .9) !important; margin: 0 0 4px !important; }   /* the day, when it is not today */
 .ty-menu { position: absolute; z-index: 7; top: calc(8px + env(safe-area-inset-top, 0px)); right: 14px; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: #fff; display: grid; place-items: center; cursor: pointer; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .45)); }
 .ty-menu:focus-visible { outline: 2px solid #fff; outline-offset: -4px; border-radius: 12px; }
+.ty-em { position: absolute; z-index: 7; top: calc(10px + env(safe-area-inset-top, 0px)); right: 62px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .35)); }
+.ty-em span { display: none; } .ty-em:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 
 @media (max-width: 767px) {
   body.pg-office main#office { margin-left: 6px; margin-right: 0; }
@@ -150,7 +152,7 @@ html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !importa
 }
 
 @media (min-width: 768px) {
-  body.pg-office { --ty-fs: 21.5px; } .ty-menu { display: none; }
+  body.pg-office { --ty-fs: 21.5px; } .ty-menu, .ty-em { display: none; }
   /* one column for the words; the sky from edge to edge (--cw: the width beside the menu, js/office-look.js) */
   body.pg-office main#office, body.pg-office #hours { width: var(--ty-w) !important; max-width: 100% !important; margin-left: auto !important; margin-right: auto !important; } body.pg-office #hours { margin-top: 0 !important; margin-bottom: 0 !important; }
   body.pg-office #hours::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: calc((100% - var(--cw, 100%)) / 2); width: var(--cw, 100%); background: var(--paper); }   /* (its paper is as wide as the sky it passes over) */
@@ -171,3 +173,5 @@ html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !importa
 @media (min-width: 768px) and (hover: none) { body.pg-office #office .pl-btn { opacity: .8 !important; } }
 @media (prefers-reduced-motion: reduce) { body.pg-office .ph-cap, body.pg-office #hours { transition: none !important; } }
 }
+/* on a tablet a light line stood between the head of the page and the sky: the bar of the day was 68px high where the sky is drawn up by 60 */
+@media screen and (min-width: 768px) and (max-width: 999px) { html body.shell.ph-office .daybar { padding: 10px 16px; height: 60px; } }

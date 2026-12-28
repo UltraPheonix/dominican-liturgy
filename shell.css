@@ -1114,49 +1114,8 @@ html.no-anim .lib-toc::details-content, html.no-anim .sheet details.row::details
 html.no-anim details.o-rub.rx::details-content { transition: none !important; }
 @media print { .lib-toc::details-content, details.o-rub.rx::details-content, details.hw-fold::details-content { transition: none !important; } }
 .lib-toc.fold-now::details-content { transition: none !important; }
-/* speed-qol E: the page drawn in its final shape from the first paint, so nothing jumps once the scripts have run.
-   js/shell.js marks the body .shell, js/ui.js draws the menu's links and the ☰, and js/shell.js adds the search and the
-   Library's row of pages, all at the end of the page: until then the browser had painted the old bar across the top,
-   and the whole page moved (down by the bar, across by the rail) when they came. These rules give the page, until those
-   scripts have run, the shell's own shape (the rules above: "a side rail on a computer", "the iPhone, tidied"), and keep
-   the menu's links and tools out of sight until they are drawn, so they appear in their place and nothing else moves.
-   Today and the Office carry .shell in their HTML, so only the not-yet-drawn parts apply to them. */
-/* 1. the menu's links and tools: hidden until js/ui.js (the ☰ row) and js/shell.js (.shell) have drawn them */
-body:not(.shell) .top .nav, body:not(.shell) .top .top-tools { visibility: hidden; }
-@media (min-width: 1000px) {
-  /* the rail, as body.shell gives it */
-  body:not(.shell) { padding-left: 196px; }
-  body:not(.shell) .top { position: fixed; top: 0; left: 0; bottom: 0; width: 196px; overflow-y: auto; border-bottom: 0; border-right: 1px solid var(--bar-line); }
-  body:not(.shell) .top-in { flex-direction: column; align-items: stretch; gap: 14px; padding: 20px 14px; max-width: none; min-height: 100%; box-sizing: border-box; }
-  body:not(.shell) .brand { padding: 0 6px 6px; }
-  body:not(.shell) .content > .inner { max-width: 1060px; }
-  html.rail-closed body:not(.shell) { padding-left: 56px; }
-  html.rail-closed body:not(.shell) .top { width: 56px; overflow-x: hidden; }
-  html.rail-closed body:not(.shell) .top-in { padding: 12px 6px; align-items: center; gap: 10px; }
-  html.rail-closed body:not(.shell) .brand { padding: 0; }
-  html.rail-closed body:not(.shell) .brand .t1 { display: none; }
-  /* the room of the ☰ above the name (.rail-head: the button, 36px, and a gap of 8px), until js/ui.js puts it there */
-  .top-in > .brand { margin-top: 44px; }
-}
-@media (max-width: 999px) {
-  /* the links become the tab bar at the foot of the screen: out of the bar at the top from the start */
-  body:not(.shell) .top .nav { display: none; }
-  body:not(.shell) { padding-bottom: 64px; }
-  body:not(.shell) .top-in { min-height: 46px; }
-  body:not(.shell) .brand { font-size: 17px; }
-}
-@media (max-width: 600px) {
-  body:not(.shell) .top-in { gap: 10px; padding: 0 12px; }
-  body:not(.shell) .brand .t1 { font-size: 17px; }
-  body:not(.shell) .content { padding: 12px 18px 90px; }
-}
-/* 2. the Library's row of pages (js/shell.js puts it above the page's own text): its room held on the Library's pages,
-      the same height and margins as the row itself (.lib-nav above), so the text does not drop when it comes
-      (it goes before the page's own text, so the room is held only while that text is still the first thing there) */
-.content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { content: ''; display: block; height: 40px; margin: 0 0 22px; }
-@media (max-width: 600px) {
-  .content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { height: 76px; margin: -4px 0 16px; }   /* two rows on a phone (11 Dec 2026) */
-}
+/* speed-qol E: the page drawn in its final shape from the first paint, so nothing jumps once the scripts have run. The menu, the Library's row and the shell's
+   own class stand in the page itself since 28 Dec 2026 (tools/shell/build_shell.py), so no room has to be held for them any more. */
 /*    and the Library's own look for its long pages (body.pg-lib, put on by js/pages.js once the page has been read), from
       the start: these are the rules above for body.pg-lib .prose, for the time before it */
 body:not(.pg-lib) .prose .rb-src, body:not(.pg-lib) .prose .pr-src { font-style: normal; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 46rem; margin: 0 0 16px; }

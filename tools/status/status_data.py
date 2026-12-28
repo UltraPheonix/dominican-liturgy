@@ -68,6 +68,9 @@ if 'ok' in a9 and 'fixed' in a9: M['o09_audit'] = a9
 # ---- the Mass: Masses still without their prayers (tools/orat39/MISSING.md heading "(26)")
 m = re.search(r'without orations \((\d+)\)', text('tools/orat39/MISSING.md'))
 if m: M['mass_missing_prayers'] = int(m.group(1))
+# ---- the blessings, counted in their book (28 Dec 2026: the page said 58 here and 61 there, both written by hand)
+b = load('data/rites/blessings.json', {})
+if b: M['blessings'] = len({p['id'] for e in b['editions'].values() for p in e['parts']})
 # ---- the master list
 t = text('TODO.md')
 M['todo'] = {'done': len(re.findall(r'^\s*- \[x\]', t, re.M)), 'open': len(re.findall(r'^\s*- \[ \]', t, re.M))}

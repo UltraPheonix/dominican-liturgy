@@ -60,6 +60,7 @@
   "question": 0
  },
  "mass_missing_prayers": 26,
+ "blessings": 61,
  "todo": {
   "done": 225,
   "open": 96
@@ -192,5 +193,5 @@
   }
  },
  "version": 778,
- "updated": "2026-12-28T20:15Z"
+ "updated": "2026-12-28T22:26Z"
 }

@@ -305,6 +305,7 @@ body:not(.en-tap) .tap-hint { display: none; }
 .part.hw .hw-l .hw-ref { font-family: var(--serif, inherit); letter-spacing: 0; text-transform: none; font-variant: normal; font-size: .9em; }
 
 /* report an error */
+.report-btn[hidden] { display: none !important; }
 .report-btn { position: static; display: block; margin: 28px auto 40px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 16px;
   background: var(--paper); color: var(--muted); font: italic 15px/1.2 inherit; font-family: inherit; box-shadow: 0 1px 4px rgba(0,0,0,.08); cursor: pointer; }
 .report-btn:hover { color: var(--rubric); border-color: var(--rubric); }

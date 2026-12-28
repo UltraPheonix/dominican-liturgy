@@ -98,6 +98,7 @@ def build(p):
     m = re.search(r'<main\b([^>]*)>', t); i = m and re.search(r'\bid="([^"]+)"', m[1]); main = i[1] if i else 'text'
     if m and not i: t = t[:m.start()] + '<main id="text"' + m[1] + '>' + t[m.end():]
     if not m: main = 'hws'   # (the Holy Week set, which js/hwset.js fills)
+    if p == 'booklet': main = 'bld'   # (its maker; the booklet itself is drawn elsewhere)
     if '<!-- shell:top -->' not in t:   # the page's own old menu goes; a control in it that the page's script needs is kept beside it
         h = re.search(r'<header class="top.*?</header>', t, re.S); keep = re.findall(r'<button[^>]*class="(?:gear|en-toggle)".*?</button>', h[0], re.S)
         keep = ''.join(re.sub(r'\s*(?:hidden|style="display:none")(?=[\s>])', '', k) for k in keep)
@@ -106,6 +107,8 @@ def build(p):
     t = put(t, 'books', row(p), lambda x: re.search(r'<div class="content">\s*(?:<div class="inner">|<main class="inner[^>]*>)', x).end())
     if p == 'today': t = re.sub(r'<footer class="td-support.*?</footer>', '<!-- shell:foot --><!-- /shell:foot -->', t, flags=re.S)
     t = put(t, 'foot', foot(p), lambda x: Find(x).end)
+    m = re.search(r'<body([^>]*)>', t); c = re.search(r'class="([^"]*)"', m[1])   # the page has the shell's shape from its first moment
+    if 'shell' not in (c[1].split() if c else []): a = m[1].replace(c[0], 'class="shell %s"' % c[1]) if c else ' class="shell"' + m[1]; t = t[:m.start()] + '<body' + a + '>' + t[m.end():]
     if p == 'rites':   # how many blessings there are: counted in the book itself, never written by hand
         n = len({q['id'] for e in json.load(open(os.path.join(R, 'data/rites/blessings.json'), encoding='utf-8'))['editions'].values() for q in e['parts']})
         t = re.sub(r'(<main id="rites")(?: data-bless="\d+")?', r'\1 data-bless="%d"' % n, t)

@@ -4,6 +4,21 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "One menu on every page",
+   "d": "Every page now has the same six entries: Today, Mass, Office, Holy Week, Rites & Blessings, and Library. Emergency Rites, Search and Settings stand beside them on every page. The Library has one row for all its books, with the Daily Ordo and About in it. Every old address still works.",
+   "u": "shelves.html"
+  },
+  {
+   "t": "Today shows first what to pray now",
+   "d": "On a phone the painting is shorter, so the prayer for this time of day is on the first screen, with the next one named under it. Further down, a small bar keeps the day and that prayer in reach. Tap “1960 calendar” under the name of the day to change the calendar.",
+   "u": "today.html"
+  },
+  {
+   "t": "Emergency Rites, and nothing else",
+   "d": "The page for the danger of death now has only its name, a way back, and a sign that says when your phone has kept the page for use without a connection. The red cross is at the head of every page, the Office included.",
+   "u": "emergency.html"
+  },
+  {
    "t": "Every section opens on its painting",
    "d": "The Mass, Holy Week, the rites, the blessings, the processions and the books of the Library now open on a tall painting with the name large, as Today and the Office do; on a computer it runs from edge to edge. A book opens on the picture you tap in the Library (the Daily Ordo and Holy Week on the painting of their day), and the prayers are in the letter of the Office. Settings and buttons are where they were. No text or chant has changed.",
    "u": "rites.html"
@@ -16,11 +31,6 @@
   {
    "t": "One look for every page",
    "d": "Every page now has the same plain titles, with red kept for the rubrics, and the same buttons and windows. On a phone, one button leads back to the Library, larger letters no longer cut anything off, and nothing stands over the words of the Mass or Holy Week while you read; scroll back a little for the contents. No text or chant has changed.",
-   "u": "today.html"
-  },
-  {
-   "t": "Today opens on the painting",
-   "d": "The day’s painting now fills the first screen of Today, with the name of the day low on it. Scroll down for the Hour, the Mass, the meditation and everything else, in the same order as before.",
    "u": "today.html"
   },
   {
