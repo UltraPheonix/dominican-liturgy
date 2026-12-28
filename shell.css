@@ -4391,3 +4391,20 @@ main :is(.pr-src, .rb-src, .ai-note) { max-width: 74ch; }
 /* the four books of Holy Week: the English name, its Latin under it, what is in it, for whom, and how long it is */
 html body.shell .hws-card-t .hws-k { font: italic 400 17px/1.25 var(--serif) !important; color: var(--muted); letter-spacing: 0; text-transform: none; margin: -2px 0 6px; } html body.shell .hws-card-t b { line-height: 1.15; }
 html body.shell .hws-card-t .hws-long { font-variant-numeric: tabular-nums; margin-top: 0; }
+
+/* ===== Single pages (28 Dec 2026, phase 4 of the audit) ===== */
+/* the list of Masses: a field to search over groups that open, in the letters and boxes of the sheet it stands in */
+body.shell .sheet #massFind { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; font: inherit; font-size: 17px; width: 100%; min-height: 44px; box-sizing: border-box; color-scheme: light; }
+html[data-theme="dark"] body.shell .sheet #massFind { color-scheme: dark; } body.shell .sheet #massFind::placeholder { color: var(--muted); opacity: 1; }
+body.shell.ph-app .sheet #massFind { background: var(--field, color-mix(in srgb, var(--ink) 8%, transparent)); border-color: transparent; border-radius: 10px; }
+#massPick .mp-say { margin: 8px 0 0; font-size: 15px; line-height: 1.4; color: var(--muted); } #massPick .mp-say:empty { display: none; }
+#massPick ul { list-style: none; margin: 0; padding: 0 0 8px; } #massPick li { margin: 0; padding: 0; }
+#massPick .mp-h { margin: 16px 0 2px; font: 500 15px/1.3 var(--ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+#massPick .mp-g { border-top: 1px solid var(--line); } #massPick .mp-h + .mp-g { border-top: 0; }
+#massPick .mp-g > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; list-style: none; cursor: pointer; color: var(--ink); font-size: 17px; } #massPick .mp-g > summary::-webkit-details-marker { display: none; }
+#massPick .mp-g > summary small { margin-left: auto; color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
+#massPick .mp-g > summary::after { content: "›"; color: var(--muted); font-size: 20px; line-height: 1; transition: transform .15s; } #massPick .mp-g[open] > summary::after { transform: rotate(90deg); }
+#massPick .mp-b { display: grid; grid-template-columns: 30px 1fr; column-gap: 8px; width: 100%; min-height: 44px; align-content: center; padding: 7px 8px; border: 0; border-radius: 8px; background: none; color: var(--ink); text-align: left; cursor: pointer; font: 400 17px/1.25 var(--serif); }
+#massPick .mp-hits .mp-b { grid-template-columns: 52px 1fr; }
+#massPick .mp-d { grid-row: 1 / span 2; color: var(--muted); font: 400 15px/1.4 var(--ui); font-variant-numeric: tabular-nums; } #massPick .mp-b small { grid-column: 2; color: var(--muted); font: 400 14px/1.35 var(--ui); }
+#massPick .mp-b:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); } #massPick .mp-b[aria-current="true"] { background: color-mix(in srgb, var(--gold, #c9a45c) 20%, transparent); }

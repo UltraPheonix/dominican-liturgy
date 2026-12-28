@@ -586,7 +586,7 @@ window.OPPref = (function () {
       var opt = function (cc, sel) { return '<option value="' + cc + '"' + (sel && cc === guess ? ' selected' : '') + '>' + D.names[cc].replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</option>'; };
       var all = Object.keys(D.names).sort(function (x, y) { return D.names[x].localeCompare(D.names[y]); });
       pick.innerHTML = '<option value="">Choose a country…</option><optgroup label="Often chosen">' + top.filter(function (c) { return D.names[c]; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>' +
-        '<optgroup label="All countries">' + all.map(function (c) { return opt(c, top.indexOf(c) < 0); }).join('') + '</optgroup>';
+        '<optgroup label="All other countries">' + all.filter(function (c) { return top.indexOf(c) < 0; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>';   // (each country once: 28 Dec 2026)
       pick.value = guess;
     },
     from: function (D, cc, tz, how, pos) {   // the record kept for a country
@@ -641,12 +641,12 @@ window.OPPref = (function () {
           '<button type="button" class="wel-loc">' + ico('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>') + '<b>Use my location</b></button>' +
           '<p class="wel-locmsg" aria-live="polite"></p>' +
           '<h3 class="wel-q">Or choose your country</h3><select class="wel-pick" aria-label="Country"><option value="">Loading the countries…</option></select>' +
-          '<button type="button" class="wel-go">Continue</button></section>' +
+          '<button type="button" class="wel-go">Continue</button><button type="button" class="wel-link wel-noplace">Skip this step</button></section>' +
         // 5: all set
         '<section class="wel-p wel-end"><div class="wel-seal" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>' +
           '<h2 class="wel-h">You’re all set</h2><div class="wel-sum"></div>' +
-          '<p class="wel-t">A two-minute tour shows you round, and lets you try things as you go. You can change any of these in Settings, the gear at the top of every page.</p>' +
-          '<button type="button" class="wel-go wel-tour">Take the tour</button><button type="button" class="wel-link wel-explore">Start exploring</button></section>' +
+          '<p class="wel-t">You can change any of these in Settings, on every page.</p>' +
+          '<button type="button" class="wel-go wel-explore">Start exploring</button><button type="button" class="wel-link wel-tour">Take the two-minute tour</button></section>' +
         '</div></div></div>';
       document.body.appendChild(root);
       var card = root.querySelector('.wel-card'), view = root.querySelector('.wel-view'), track = root.querySelector('.wel-track'), panels = root.querySelectorAll('.wel-p'), p = 0, busy = false;
@@ -664,7 +664,7 @@ window.OPPref = (function () {
         fit();
         Array.prototype.forEach.call(root.querySelectorAll('.wel-dots i'), function (d0, k) { d0.classList.toggle('on', k === p); d0.classList.toggle('past', k < p); });
         root.querySelector('.wel-back').classList.toggle('on', p > 0 && p < 4);
-        root.querySelector('.wel-skip').classList.toggle('on', p < 4);
+        root.querySelector('.wel-skip').classList.toggle('on', p < 3);
         if (!instant) setTimeout(function () { card.focus({preventScroll: true}); }, 420);
       };
       // the card as tall as the panel shown, now and whenever that panel grows (larger text, the English shown)
@@ -725,8 +725,10 @@ window.OPPref = (function () {
       };
       root.querySelector('.wel-tour').addEventListener('click', function () { finish(true); });
       root.querySelector('.wel-explore').addEventListener('click', function () { finish(false); });
-      root.querySelector('.wel-skip').addEventListener('click', function () { show(3); });
-      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 3) show(3); else finish(false); } };
+      // Skip goes to the end from any step (it stopped at the place, and did nothing there); the place alone can be passed over too, and nothing is kept of it
+      root.querySelector('.wel-skip').addEventListener('click', function () { show(4); });
+      root.querySelector('.wel-noplace').addEventListener('click', function () { show(4); });
+      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 4) show(4); else finish(false); } };
       document.addEventListener('keydown', key);
       window.addEventListener('resize', function () { if (root.isConnected) view.style.height = panels[p].offsetHeight + 'px'; });
       show(0, true);

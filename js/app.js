@@ -705,14 +705,87 @@
   }
 
   // ---------------------------------------------------------------- selectors
-  function fillMassSelect() {
-    var sel = $('#selMass');
-    sel.innerHTML = '';
+  // "Or choose a Mass" (28 Dec 2026, from Joseph's audit: "a searchable, grouped selector"; it was one list of 486): a field to search, by a
+  // name in Latin or English or a date, over groups that open: the seasons, the saints month by month in the order of their days, the
+  // Commons, the votive Masses. #selMass is a hidden field with the key of the Mass shown; a choice tells the page by "change", as the old list did.
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var MON_LA = {ian: 0, jan: 0, feb: 1, mart: 2, apr: 3, maii: 4, iun: 5, iul: 6, aug: 7, sept: 8, oct: 9, nov: 10, dec: 11};
+  // the saints whose title stands in Latin alone are found by their English names too (only for the search; nothing of it is shown)
+  var FIND_EN = 'alberti albert|alfonsi alphonsus|alvari alvarez|andreæ andrew|annæ anne|antonii anthony|antonini antoninus|archangeli archangel|augustini augustine|bartholomæi bartholomew|basilii basil|bedæ bede|benvenutæ benvenuta|bernardi bernard|catharinæ catherine|catherinæ catherine|christopheri christopher|claræ clare|columbæ columba|cosmæ cosmas|cæciliæ cecilia|damasceni damascene|damiani damian|dominici dominic|francescæ frances|francisci francis|gabrielis gabriel|gregorii gregory|gundisalvi gonsalvo|henrici henry|iacobi james|ignatii ignatius|ioachim joachim|ioannis john|ioannæ joan jane|iordani jordan|isidori isidore|laurentii lawrence|leonis leo|luciæ lucy|lucæ luke|magdalenæ magdalen|marci mark|margaritæ margaret|mariæ mary|matthæi matthew|nicolai nicholas|octava octave|pauli paul|petri peter|philippi philip|pii pius|reginæ queen|rosæ rose|sebastiani sebastian|simonis simon|stephani stephen|stephanæ stephana|susonis suso|translatio translation|vincentii vincent|ægidii giles|æmiliæ emily|cathedra chair|conversio conversion|evangelistæ evangelist|apostoli apostle'.split('|')
+    .reduce(function (o, x) { var i = x.indexOf(' '); o[x.slice(0, i)] = x.slice(i + 1); return o; }, {});
+  function massGroups() {
+    var T = [['Advent', 'Adv1'], ['Christmas and Epiphany', 'Dec24'], ['Septuagesima and Lent', '7a'], ['Passiontide and Holy Week', 'Quad5'], ['Easter to Pentecost', 'Pasc0'], ['After Pentecost', 'Pent1']];
+    var G = T.map(function (t) { return {t: t[0], k: []}; }), at = 0, com = {t: 'Commons', k: []}, dead = {t: 'For the dead', k: []}, vot = {t: 'Votive Masses', k: []}, inc = {t: 'Other Masses of the Graduale', k: []};
+    var M = MONTHS.map(function (m) { return {t: m, k: []}; });
     D.sections.forEach(function (s) {
-      var og = el('optgroup', {label: s.title + ' — ' + s.en});
-      s.items.forEach(function (k) { og.appendChild(el('option', {value: k, text: clean(D.masses[k].title)})); });
-      sel.appendChild(og);
+      s.items.forEach(function (k) {
+        var t = clean(D.masses[k].title), d = /^(\d+) ([A-Za-z]+)\.? — /.exec(t), m = d ? MON_LA[d[2].toLowerCase()] : null;
+        if (s.id === 'tempore') {
+          for (var q = 0; q < T.length; q++) if (T[q][1] === k) at = q;
+          if (k === 'Dedicatio') com.k.push(k); else if (k === 'AscVig') { var e = G[4].k, x = e.indexOf('Asc'); e.splice(x < 0 ? e.length : x, 0, k); } else G[at].k.push(k);
+        } else if (d && m != null) M[m].k.push([+d[1], k]);
+        else (s.id === 'commune' ? com : s.id === 'votivae' ? (/^C114/.test(k) ? dead : vot) : inc).k.push(k);
+      });
     });
+    M.forEach(function (g) { g.k = g.k.map(function (x, i) { return [x[0], i, x[1]]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; }); });
+    return [{h: 'The seasons', g: G}, {h: 'The saints', g: M}, {h: 'Commons and votive Masses', g: [com, vot, dead, inc]}].map(function (x) { x.g = x.g.filter(function (g) { return g.k.length; }); return x; });
+  }
+  function findKey(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[æœ]|ae|oe/g, 'e').replace(/j/g, 'i').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function fillMassSelect() {
+    var inp = $('#selMass'), box = $('#massPick'); if (!inp || !box) return;
+    var find = $('#massFind'), all = [], say = el('p', {class: 'mp-say', role: 'status'}), hits = el('ul', {class: 'mp-hits', hidden: 'hidden'}), groups = el('div', {class: 'mp-groups'});
+    function row(k, day) {
+      var m = D.masses[k], la = clean(m.title), d = /^(\d+) ([A-Za-z]+)\.? — /.exec(la), name = la.replace(/^\d+ [A-Za-z]+\.? — /, ''), en = m.name_en || clean(m.en || '').replace(/^[A-Z][a-z]{2} \d+ — /, '');
+      var when = d ? d[1] + ' ' + MONTHS[MON_LA[d[2].toLowerCase()]].slice(0, 3) : '';
+      var b = el('button', {type: 'button', class: 'mp-b', 'data-k': k}, [el('span', {class: 'mp-d', text: day ? (d ? d[1] : '') : when}), el('span', {class: 'mp-n', lang: 'la', text: name}), en && findKey(en) !== findKey(name) ? el('small', {lang: 'en', text: en}) : null].filter(Boolean));
+      if (k === inp.value) b.setAttribute('aria-current', 'true');
+      return el('li', {}, [b]);
+    }
+    function build() {
+      groups.innerHTML = ''; all = [];
+      massGroups().forEach(function (x) {
+        groups.appendChild(el('h4', {class: 'mp-h', text: x.h}));
+        x.g.forEach(function (g) {
+          var det = el('details', {class: 'mp-g'}, [el('summary', {}, [el('span', {text: g.t}), el('small', {text: String(g.k.length)})])]);
+          det.addEventListener('toggle', function () { if (det.open && !det.querySelector('ul')) det.appendChild(el('ul', {}, g.k.map(function (k) { return row(k, true); }))); });
+          groups.appendChild(det);
+          g.k.forEach(function (k) {
+            var m = D.masses[k], t = clean(m.title), d = /^(\d+) ([A-Za-z]+)\.? — /.exec(t);
+            all.push([k, ' ' + findKey(t + ' ' + (m.name_en ? '' : t.toLowerCase().split(/[^a-zæœ]+/).map(function (w) { return FIND_EN[w] || ''; }).join(' ')) + ' ' + (m.name_en || '') + ' ' + clean(m.en || '') + ' ' + g.t + (d ? ' ' + d[1] + ' ' + MONTHS[MON_LA[d[2].toLowerCase()]] : '') + (/\bO\. ?P\b/.test(t) ? ' op dominican' : '') + (/— Ss?\. /i.test(t) ? ' saint st' : /— BB?\. /.test(t) ? ' blessed bl' : '') + (/^Dec2[45]/.test(k) ? ' ' + k.slice(3, 5) + ' december' : k === 'Epi' ? ' 6 january' : k === 'Jan1' ? ' 1 january' : k === 'Jan5a' ? ' 5 january' : '') + (/^C114|^S1102/.test(k) ? ' requiem dead' : '')) + ' ']);
+          });
+        });
+      });
+    }
+    function look() {
+      var q = findKey(find.value).split(' ').filter(Boolean);
+      groups.hidden = !!q.length; hits.hidden = !q.length; hits.innerHTML = ''; say.textContent = '';
+      if (!q.length) return;
+      // (a number is a whole number, 4 or 4th; a word may be the beginning of one, and those that have it whole come first)
+      function has(a, w) { return /^\d+$/.test(w) ? new RegExp(' ' + w + '(st|nd|rd|th)? ').test(a[1]) : a[1].indexOf(' ' + w) >= 0; }
+      var r = all.filter(function (a) { return q.every(function (w) { return has(a, w); }); }), w0 = r.filter(function (a) { return q.every(function (w) { return a[1].indexOf(' ' + w + ' ') >= 0; }); });
+      r = w0.concat(r.filter(function (a) { return w0.indexOf(a) < 0; }));
+      r.slice(0, 60).forEach(function (a) { hits.appendChild(row(a[0])); });
+      say.textContent = r.length ? (r.length > 60 ? 'The first 60 of ' + r.length : r.length === 1 ? '1 Mass' : r.length + ' Masses') : 'No Mass with these words. Try a name in Latin or English, or a day such as 4 August.';
+    }
+    [groups, hits].forEach(function (x) {
+      x.addEventListener('click', function (e) {
+        var b = e.target.closest('.mp-b'); if (!b) return;
+        inp.value = b.getAttribute('data-k'); inp.dispatchEvent(new Event('change', {bubbles: true})); mark();
+      });
+    });
+    function mark() { Array.prototype.forEach.call(box.querySelectorAll('.mp-b'), function (b) { if (b.getAttribute('data-k') === inp.value) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }); }
+    find.addEventListener('input', look);
+    find.addEventListener('keydown', function (e) {   // Enter takes the first found; the arrow goes down into the list
+      var f = hits.querySelector('.mp-b'); if (!f) return;
+      if (e.key === 'Enter') { e.preventDefault(); f.click(); } else if (e.key === 'ArrowDown') { e.preventDefault(); f.focus(); }
+    });
+    box.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' || !e.target.classList.contains('mp-b')) return;
+      var L = Array.prototype.slice.call(e.target.closest('ul').querySelectorAll('.mp-b')), i = L.indexOf(e.target) + (e.key === 'ArrowDown' ? 1 : -1); e.preventDefault();
+      if (i < 0) { if (!hits.hidden) find.focus(); } else if (L[i]) L[i].focus();
+    });
+    build(); box.appendChild(say); box.appendChild(hits); box.appendChild(groups);
+    fillMassSelect.mark = mark;
   }
   function chantOptions(part, current) {
     var sel = el('select', {class: 'chant-select', 'aria-label': PART_EN[part] + ' chant'});
@@ -1545,7 +1618,7 @@
     PARTS.forEach(function (p) {
       state.parts[p] = (over && over[p]) ? over[p].map(function (id) { return {id: id, chosen: true}; }) : def[p];
     });
-    $('#selMass').value = key;
+    $('#selMass').value = key; if (fillMassSelect.mark) fillMassSelect.mark();
     drawRing(); drawPills(); drawMass(); writeHash();
     document.title = (dateTitle(key, state.date) || [clean(m.title)])[0] + ' — Propria Missae O.P.';
   }
