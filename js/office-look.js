@@ -102,5 +102,6 @@
   addEventListener('scroll', scrolled, {passive: true}); scrolled();
 
   // the width beside a computer's menu, for the sky
-  var c = d.querySelector('.content'); if (c) { var wide = function () { R.style.setProperty('--cw', c.clientWidth + 'px'); }; wide(); if (window.ResizeObserver) new ResizeObserver(wide).observe(c); }
+  var c = d.querySelector('.content'); if (c) { var wide = function () { R.style.setProperty('--cw', c.clientWidth / (R.classList.contains('ts-xl') ? 1.17 : R.classList.contains('ts-l') ? 1.08 : 1) + 'px'); }; wide(); new MutationObserver(wide).observe(R, {attributes: true, attributeFilter: ['class']});   // (the larger letters zoom the page: a width in it is so much less)
+    if (window.ResizeObserver) new ResizeObserver(wide).observe(c); }
 })();

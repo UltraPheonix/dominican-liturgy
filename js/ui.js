@@ -911,7 +911,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   function feedback() {
     if (/emergency\.html$/.test(location.pathname)) return;   // nothing ever stands over the words for an emergency (Joseph, 21 Dec 2026)
     if (tState()) return;   // a tour under way
-    if (/office\.html$/.test(location.pathname)) return;   // nothing opens over a prayer (Joseph, 28 Dec 2026): what is new, the place and the feedback wait for another page
+    if (/(office|index|holyweek)\.html$/.test(location.pathname)) return;   // nothing opens over a prayer (Joseph, 28 Dec 2026): what is new, the place and the feedback wait for another page
     // the first visit of all: the welcome, then the tour (the list of what is new is then not needed until the next one)
     var first = false; try { first = !localStorage.getItem('tourDone') && !localStorage.getItem('seenNew') && !localStorage.getItem('welDone'); } catch (e) {}
     // (on Today, where the site opens: a link to a Mass opened from outside is not taken away; not under automation)
@@ -1086,7 +1086,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
     ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html#rites', 'Sacraments + Rites', {test: function (p) { return /(rites|emergency)\.html$/.test(p) && !blessings(); }}, 'nav-rt', 'Rites'],
     ['rites.html#blessings', 'Blessings', {test: function (p) { return /rites\.html$/.test(p) && blessings(); }}, 'nav-bk nav-bl'],   // (Joseph, 22 Dec 2026: "push the blessings page out there, maybe move booklets to library and make it a separate tab")
-    ['shelves.html', 'Library', /(shelves|library|psalms|rubrics|caeremoniale|prayers|meditation|processions|about|status|booklet)\.html$/]];   // the Library opens on its shelves (Joseph, 28 Dec 2026: "a beautifully designed library landing page to show everything we have"; before, on its chants)
+    ['shelves.html', 'Library', /(shelves|library|psalms|rubrics|caeremoniale|prayers|meditation|processions|about|status|booklet|propers|ordo|holyweek-set)\.html$/]];   // the Library opens on its shelves (Joseph, 28 Dec 2026: "a beautifully designed library landing page to show everything we have"; before, on its chants)
   function blessings() { return /^#blessings/.test(location.hash); }
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {

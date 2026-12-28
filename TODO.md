@@ -589,4 +589,9 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 ## TODAY OPENS ON THE PAINTING (Joseph, 28 Dec 2026, 13:42)
 - [x] The first screen is the day's painting with the name of the day, the boxes under it: v770.
 - [ ] Try it on an iPhone, in Safari and from the home screen: the name of the day clear of the bar, the first box just out of sight.
-- [ ] On a phone with the text size at Large or Extra large, Today is wider than the screen and the first letters of the day's name are cut (older than v770: .td-day is 100vw wide inside a column that is enlarged).
+- [x] On a phone with the text size at Large or Extra large, Today was wider than the screen and the first letters of the day's name were cut: v775 (--vw in shell.css).
+
+## ONE LOOK FOR EVERY PAGE (Joseph, 28 Dec 2026, 14:14: "make sure everything fits the design language")
+- [x] Every section seen on a phone, a tablet and a computer, by day and by night; 12 things that did not fit put right: v775.
+- [ ] The same look at the Offices of 1909 and 1962, the Little Office and the Office of the Dead, and at every single rite, blessing and procession (seen so far: samples).
+- [ ] Try the whole of it on an iPhone.
