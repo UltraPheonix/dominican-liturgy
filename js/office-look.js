@@ -41,12 +41,41 @@
     s.setAttribute('data-ts', '1'); if (!/^\s*[*\u2020]/.test(s.textContent)) return;
     var p = s.previousSibling; if (p && p.nodeType === 1) p = p.lastChild; if (p && p.nodeType === 3 && / $/.test(p.data)) p.data = p.data.replace(/ $/, '\u00a0');
   }
+  // ---- the lines that the page's own marks do not tell apart, so that every Office (1909, 1954, 1962, the Little Office, the Dead) has them alike (28 Dec 2026).
+  // Classes only, and the star of a responsory in red as elsewhere; no word is changed.
+  //   ty-v: a verse with its star outside a psalm (Te Deum, Réquiem ætérnam); ty-go: what is repeated of a responsory, from the star; ty-src: where a lesson is taken from (1962 prints it
+  //   without a mark); ty-psn: a psalm that follows another under one antiphon; ty-nox: the first antiphon under a name, which needs no cross to part it from what is before
+  var SRC = /^(De (libro|Epístola|Act)|De \S+ Prophéta|Secúndum |Léctio |(Ex )?Homilía |Sermo |Ex |Incipit |Séquitur in )/;
+  var seen0 = null, seenN = 0;
+  function marks() {
+    var all = m.querySelectorAll('.o-h, .o-l, .o-lp, .o-chant'), last = '', sec = ''; if (!all.length || (all[0] === seen0 && all.length === seenN)) return; seen0 = all[0]; seenN = all.length;   // (once for each Hour drawn)
+    Array.prototype.forEach.call(all, function (e) {
+      if (e.classList.contains('o-h')) { last = 'h'; sec = e.textContent.trim(); return; }
+      if (e.classList.contains('o-chant')) { last = 'chant'; return; }
+      if (e.parentElement.closest('.o-lp')) return; var c = e.classList, la = e.querySelector('.o-la') || e, t = la.textContent.trim(); if (!t) return;
+      if (c.contains('rubl')) { if (last !== 'h') last = 'r'; return; }
+      if (c.contains('pst')) { c.toggle('ty-psn', !/^(h|ant|r|chant)$/.test(last)); last = 'pst'; return; }
+      if (c.contains('ant')) { c.toggle('ty-nox', last === 'h'); last = 'ant'; return; }
+      if (c.contains('vs')) { last = 'vs'; return; }
+      if (c.contains('vr')) { last = /Amen\.?$/.test(t) ? 'amen' : 'vr'; return; }
+      if (c.contains('rub')) { last = 'rub'; return; }
+      if (/^\* /.test(t)) { c.add('ty-go'); [la].concat([].slice.call(e.querySelectorAll('.o-en'))).forEach(function (x) { var n = x.firstChild; if (n && n.nodeType === 3 && /^\s*\* /.test(n.data)) { n.data = n.data.replace(/^\s*\*/, ''); var r = d.createElement('span'); r.className = 'r'; r.textContent = '*'; x.insertBefore(r, n); } }); }
+      else if (c.contains('ty-go')) { /* (seen before) */ }
+      else if (last === 'amen' && /^Lectio/.test(sec) && t.length < 91 && SRC.test(t)) c.add('ty-src');
+      else if (!c.contains('ty-src') && [].some.call(la.children, function (r) { return r.className === 'r' && r.textContent === '*'; }) && la.firstChild.nodeType === 3) c.add('ty-v');
+      last = c.contains('ty-v') ? 'vs' : '';
+    });
+  }
   // two languages side by side keep their own columns
   function cols() { var p = m.querySelector('.o-lp.vs:not(.no-en), .o-lp.vr:not(.no-en)'); B.classList.toggle('ty-cols', !!p && getComputedStyle(p).display === 'grid'); }
-  function work() { cols(); each('.o-l.rubl:not([data-ty])', fold); each('.o-lp.vs > :not(.rubl) > .r:not(.vn):not([data-ts])', star); }
-  new MutationObserver(work).observe(m, {childList: true, subtree: true}); work(); addEventListener('resize', cols);
+  var busy = false;
+  function work() { if (busy) return; busy = true; cols(); marks(); each('.o-l.rubl:not([data-ty])', fold); each('.o-l:not(.rubl):not(.o-lp) > .r:not(.vn):not([data-ts]), .o-lp:not(.rubl) > :is(.o-la, .o-en) > .r:not(.vn):not([data-ts]), .o-tr > .r:not(.vn):not([data-ts])', star); ob.takeRecords(); busy = false; }
+  var ob = new MutationObserver(work); ob.observe(m, {childList: true, subtree: true}); work(); addEventListener('resize', cols);
   // (measured again once the letters have come, as a fallback letter has other widths)
   if (d.fonts && d.fonts.status !== 'loaded') d.fonts.ready.then(function () { each('.o-l.rubl[data-ty]:not(.ty-open)', function (r) { unfold(r); fold(r); }); });
+
+  // on paper the long rubric of the Office of the Dead is not folded
+  addEventListener('beforeprint', function () { each('.o-dead-w', function (e) { e.open = true; }); });
 
   // ---- the sky: one button, and on a phone the name of the Hour too, open the sheet of contents (js/shell.js)
   var hero = d.querySelector('.ph-ohero'), cap = d.querySelector('.ph-cap'), toc = cap && cap.querySelector('.ph-cap-b'), sh = d.querySelector('.ph-toc'), dm = d.getElementById('dayMeta');
