@@ -581,3 +581,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 ## THE FRONT PAGE OF THE LIBRARY (Joseph, 28 Dec 2026: "a beautifully designed library landing page to show everything we have in the library"; "design a meditations button for the homepage")
 - [x] shelves.html (tools/library/build_home.py): one painting, one list of the nine books; the menu's Library opens there; Today's button for the meditation shows the day's title: v768. A first draft with books on shelves and all their contents was dropped: "make it much cleaner and less cluttered". Do not grow it again.
 - [x] Today itself stays as it was, by his word. Four other layouts were shown and refused the same day: plain rows, a grid, a sideways row, and a list with small pictures.
+- [x] The front page as an altarpiece, one figure in a plain gold arch for each book: v769.
+- [ ] A painting for each book that fits what it holds (Joseph, 28 Dec 13:45); show him before it goes live.
+- [ ] Try it on an iPhone.
