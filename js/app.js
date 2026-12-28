@@ -544,8 +544,11 @@
   function flushLazy() { return Promise.all(lazyPend.slice().map(flushOne)); }
   // printing with the browser's own command (28 Dec 2026: on paper every chant below the screen was an empty space): the print is made as soon as this returns,
   // so what is still waiting is drawn here at once, without the queue; a chant hidden on the screen is left, for it does not print either
+  // (the staves of the screen are kept aside and put back after the print, and the line one was reading stays where it was)
+  var aside = null;
   window.addEventListener('beforeprint', function () {
     if (!drew) { flushLazy(); return; }
+    if (!aside) { var el = document.elementFromPoint(innerWidth / 2, innerHeight / 2); aside = {el: el, y: el ? el.getBoundingClientRect().top : 0, l: []}; }
     var hw = document.querySelectorAll('.hw-chant:not([data-done])');
     Array.prototype.forEach.call(hw, function (w) {
       if (!w.__gabc || !w.getClientRects().length) return; w.setAttribute('data-done', '1'); if (hwIO) hwIO.unobserve(w);
@@ -559,13 +562,18 @@
     });
     // a chant laid out for a phone (or with large notes) is laid out again for the width of the paper, and goes back afterwards
     Array.prototype.forEach.call(document.querySelectorAll('#mass .chant'), function (c) {
-      var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[3].width || L.length < 2 || !c.getClientRects().length) return;
+      var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[3].width || !L.length || !c.getClientRects().length) return;
       var w = +((L[0].getAttribute('viewBox') || '').split(/[\s,]+/)[2]); if (!w || w > 560) return;
-      var o = {}; Object.keys(a[3]).forEach(function (k) { o[k] = a[3][k]; }); o.width = 670; renderNow(c, a[0], a[1], a[2], o, true); c.__last = a; c.__paper = true;
+      var o = {}; Object.keys(a[3]).forEach(function (k) { o[k] = a[3][k]; }); o.width = 670;
+      var was = document.createDocumentFragment(); while (c.firstChild) was.appendChild(c.firstChild); aside.l.push([c, was, c.style.width, c.className]); c.style.width = '';
+      renderNow(c, a[0], a[1], a[2], o, true); c.__last = a;
+      if (c.style.width) { var v = c.querySelector('.line svg'); if (v) c.style.width = (v.getAttribute('viewBox') || '').split(/[\s,]+/)[2] + 'px'; }   // (a short one stands at the size of the rest)
     });
   });
   window.addEventListener('afterprint', function () {
-    Array.prototype.forEach.call(document.querySelectorAll('#mass .chant'), function (c) { if (!c.__paper) return; c.__paper = false; var a = c.__last; renderInto(c, a[0], a[1], a[2], a[3]); });
+    var A = aside; aside = null; if (!A) return;
+    A.l.forEach(function (x) { x[0].innerHTML = ''; x[0].appendChild(x[1]); x[0].style.width = x[2]; x[0].className = x[3]; });
+    if (A.el && A.el.isConnected) { var d = A.el.getBoundingClientRect().top - A.y; if (Math.abs(d) > 1) window.scrollBy(0, d); }
   });
   var MELODY = /^(Introitus|Graduale|Responsorium|Alleluia|Offertorium|Communio|Hymnus|Tractus|Sequentia|Antiphona|Improperia|Kyri|Gloria|Credo|Sanctus|Agnus|Ite|Benedicamus|Ordinarium|Canticum)/;
   var drew = false;   // the engine and its letters are there: a first chant has been drawn

@@ -4385,6 +4385,8 @@ main :is(.pr-src, .rb-src, .ai-note) { max-width: 74ch; }
   .cov .cov-pic, .rt-pic, .cov > img { display: none !important; } .cov, .cov * { color: #1d130d !important; text-shadow: none !important; } .cov { min-height: 0 !important; background: none !important; box-shadow: none !important; }
   #rites .rt-tile { background: none !important; color: #1d130d !important; min-height: 0 !important; box-shadow: none !important; } #rites .rt-tile * { color: #1d130d !important; text-shadow: none !important; }
   .td-stick, .ty-em, .cal-b { display: none !important; }
+  /* the numbers of the psalm verses are left out on paper as on the screen (they had stayed there, some twice and some not at all) */
+  #office .vs .r.vn { display: none !important; }
 }
 /* the four books of Holy Week: the English name, its Latin under it, what is in it, for whom, and how long it is */
 html body.shell .hws-card-t .hws-k { font: italic 400 17px/1.25 var(--serif) !important; color: var(--muted); letter-spacing: 0; text-transform: none; margin: -2px 0 6px; } html body.shell .hws-card-t b { line-height: 1.15; }

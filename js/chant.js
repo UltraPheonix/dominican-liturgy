@@ -325,8 +325,10 @@
   if (LAZY) {
     // printing with the browser's own command: the print is made as soon as this returns, so what is still waiting is
     // drawn here at once (a box hidden on the screen is left: it does not print either)
+    var aside = null;   // (the staves of the screen, kept while the paper has its own; and the line one was reading)
     window.addEventListener('beforeprint', function () {
       if (fresh.length) settle();
+      if (!aside) { var el = document.elementFromPoint(innerWidth / 2, innerHeight / 2); aside = {el: el, y: el ? el.getBoundingClientRect().top : 0, l: []}; }
       pend.slice().forEach(function (c) {
         if (!c.isConnected || !c.getClientRects().length) return;
         var j = take(c);
@@ -335,13 +337,16 @@
       });
       // a chant laid out for a phone (or with large notes) is laid out again for the width of the paper, and goes back afterwards
       Array.prototype.forEach.call(document.querySelectorAll('#office .chant'), function (c) {
-        var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[1].width || L.length < 2 || !c.getClientRects().length) return;
+        var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[1].width || !L.length || !c.getClientRects().length) return;
         var w = +((L[0].getAttribute('viewBox') || '').split(/[\s,]+/)[2]); if (!w || w > 560) return;
-        var o = {}; Object.keys(a[1]).forEach(function (k) { o[k] = a[1][k]; }); o.width = 670; drawSync(c, a[0], o); c.__paper = true;
+        var o = {}; Object.keys(a[1]).forEach(function (k) { o[k] = a[1][k]; }); o.width = 670;
+        var was = document.createDocumentFragment(); while (c.firstChild) was.appendChild(c.firstChild); aside.l.push([c, was]); drawSync(c, a[0], o);
       });
     });
     window.addEventListener('afterprint', function () {
-      Array.prototype.forEach.call(document.querySelectorAll('#office .chant'), function (c) { if (!c.__paper) return; c.__paper = false; drawSync(c, c.__last[0], c.__last[1]); });
+      var A = aside; aside = null; if (!A) return;
+      A.l.forEach(function (x) { x[0].innerHTML = ''; x[0].appendChild(x[1]); });
+      if (A.el && A.el.isConnected) { var d = A.el.getBoundingClientRect().top - A.y; if (Math.abs(d) > 1) window.scrollBy(0, d); }
     });
     // a column that changes width (the phone turned, the page's side menu laid out after the chant was asked for): the
     // waiting boxes take the height foreseen for the new width

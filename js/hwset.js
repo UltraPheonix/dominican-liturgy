@@ -62,7 +62,7 @@
     {id: 'read', art: 'pd/aic11056', name: 'Readings', la: 'Lectiones', sub: 'The lessons, Epistles, Gospels and Passions in their tones', for: 'For the deacon, subdeacon and readers'}
   ];
   // how long each book is with everything in it, and how long a computer lays it out (measured on 28 Dec 2026 with the choices the page opens with)
-  var LONG = {choir: 'About 525 pages; three minutes to lay out', priest: 'PRIEST', cong: 'About 740 pages; two minutes to lay out', read: 'About 100 pages; half a minute to lay out'};
+  var LONG = {choir: 'About 525 pages; three minutes to lay out', priest: 'About 630 pages; four to five minutes to lay out', cong: 'About 740 pages; two minutes to lay out', read: 'About 100 pages; half a minute to lay out'};
   var HOURS_ALL = ['Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium'];
   var HOURS_MAIN = ['Laudes', 'Vespera', 'Completorium'];
 

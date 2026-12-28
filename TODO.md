@@ -603,6 +603,6 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 ## THE AUDIT OF THE INTERFACE (Joseph, 28 Dec 2026, 22:05; his words in RULINGS.md)
 - [x] Phase 1, one shell: menu, Library row, head and footer written into every page by tools/shell/build_shell.py from one list; What's new and Report an error opened from one footer; blessings counted from the data (61); Today's order; Emergency's own head; skip link.
 - [x] Phase 2, one set of settings: one Language (the same four words) everywhere, the calendar named and changed from the line of the day on Today, the Mass and the Ordo, the 1962 Office says which days it has, the chant editor behind Settings > Contributor tools, every window and row of choices by keyboard; practice mode and the customs of a province no longer kept under one name.
-- [ ] Phase 3, reading: chant on phones, touch, contrast, print, the booklets' waiting.
+- [x] Phase 3, reading: every chant on paper (28 Dec: a printed Mass had 4 of its 34 chants), Settings > Chant > Size of the notes, places to touch, contrast, titles kept with their text on paper, how long a booklet takes and how many pages it has.
 - [ ] Phase 4, single pages: the welcome's list of countries, the numbers of the psalm verses, a Mass list one can search, the rubrics' ligatures and titles (list to Joseph first), the psalm tones' first moment, what an error report carries.
 - [ ] Phase 5: the table before and after, and an iPhone.
