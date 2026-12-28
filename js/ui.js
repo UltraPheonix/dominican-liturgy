@@ -179,7 +179,13 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       newShown = true; showNew(W);
     }).catch(function () {});
   }
-  function showNew(W) {
+  // shown again at a tap (the foot of the page, Settings): the same list, the same date kept (localStorage seenNew)
+  window.OPNew = {show: function () {
+    if (document.querySelector('.new-dlg')) return;
+    fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (W) { if (W && W.items && W.items.length) showNew(W, true); else throw 0; })
+      .catch(function () { location.href = 'about.html'; });
+  }};
+  function showNew(W, now) {
     var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d, x.u]; }), FEW = 5;   // (the first five; the rest at a tap)
     var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
     dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list" tabindex="0" aria-label="What is new"></ul>' +
@@ -195,7 +201,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     dl.addEventListener('click', function (e) { if (e.target === dl) done(); });
     document.body.appendChild(dl);
     setTimeout(function () { if (document.querySelector('.tour, .wel') || tState()) { dl.remove(); return; }   // a tour began meanwhile
-      if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
+      if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, now ? 0 : 700);
   }
   // ---- the tour (Joseph, 4 Dec 2026: "a website tour animation on first open with a button somewhere to play again"): a soft
   // light moves from one part of the page to the next, each with a line on what it is for; Settings and Today play it again
@@ -719,7 +725,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'shelves.html': 'The Library', 'library.html': 'The chants', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'meditation.html': 'The day’s meditation', 'rites.html': 'Sacraments + Rites', 'emergency.html': 'Emergency absolution', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
+    'shelves.html': 'The Library', 'library.html': 'The chants', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'meditation.html': 'The day’s meditation', 'rites.html': 'Rites and Blessings', 'emergency.html': 'Emergency Rites', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   var VT = 'CSSViewTransitionRule' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
@@ -1078,60 +1084,17 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
 
 /* One header and one language switch on every page (Mass, Office, Holy Week, Rubrics, Prayers, About) */
 (function () {
-  // the menu (Joseph, 3 Dec 2026, design "A+E 1"): the Library holds the rubrics, the Caeremoniale, the Processionarium,
-  // the prayers and the page about the site
-  // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
-  // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Blessings gives way
-  // Other Sacraments + Rites in the main menu (Joseph, 21 Dec 2026: "its own page in the main menu"): on a phone the sixth tab, "Rites"
-  var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
-    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html#rites', 'Sacraments + Rites', {test: function (p) { return /(rites|emergency)\.html$/.test(p) && !blessings(); }}, 'nav-rt', 'Rites'],
-    ['rites.html#blessings', 'Blessings', {test: function (p) { return /rites\.html$/.test(p) && blessings(); }}, 'nav-bk nav-bl'],   // (Joseph, 22 Dec 2026: "push the blessings page out there, maybe move booklets to library and make it a separate tab")
-    ['shelves.html', 'Library', /(shelves|library|psalms|rubrics|caeremoniale|prayers|meditation|processions|about|status|booklet|propers|ordo|holyweek-set)\.html$/]];   // the Library opens on its shelves (Joseph, 28 Dec 2026: "a beautifully designed library landing page to show everything we have"; before, on its chants)
-  function blessings() { return /^#blessings/.test(location.hash); }
-  // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
-  var ICON = {
-    Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',
-    Mass: '<path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/>',
-    Office: '<path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
-    'Holy Week': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 21V8M12 8c0-3 2-5 5-5-0 3-2 5-5 5zM12 12c0-3-2-5-5-5 0 3 2 5 5 5zM12 16c0-3 2-5 5-5 0 3-2 5-5 5z"/>',
-    'Sacraments + Rites': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v4.2C7.600 8.300 6 10.700 6 13.500V19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5.500c0-2.800-1.600-5.200-4-6.300V3M12 11.500v5.500M9.500 14h5"/>',
-    Blessings: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.800C9.400 6.600 5.800 10.200 5.800 14.600a6.200 6.200 0 0 0 12.400 0C18.200 10.200 14.600 6.600 12 2.800z"/><path fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" d="M12 10.500v7M9.300 13.200h5.400"/>',
-    Booklets: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/>',
-    Library: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>'
-  };
+  // The menu, the Library's row and the foot stand in the pages themselves, written there from one list by tools/shell/build_shell.py (28 Dec 2026,
+  // Joseph: "one shared navigation component/partial used identically on every page"). Here they only learn to work.
   // the computer's side menu folds to a strip of icons (Joseph, 3 Dec 2026); remembered on the device
   var RKEY = 'railCollapsed';
   function railClosed() { try { var v = localStorage.getItem(RKEY); return v === '1' || (v === null && /office\.html$/.test(location.pathname)); } catch (e) { return false; } }   // (the Office starts with it folded: Joseph, 28 Dec 2026)
   document.documentElement.classList.toggle('rail-closed', railClosed());
   function wire() {
-    var nav = document.querySelector('.top .nav'), path = location.pathname;
-    if (nav) {
-      nav.innerHTML = '';
-      NAV.forEach(function (n) {
-        var a = document.createElement('a'); a.href = n[0]; if (n[3]) a.className = n[3];
-        a.innerHTML = '<svg class="nav-ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">' + (ICON[n[1]] || '') + '</svg>';
-        var l = document.createElement('span'); l.className = 'nav-l'; l.textContent = n[1]; a.appendChild(l);
-        if (n[4]) { l.classList.add('nav-lg'); var sh = document.createElement('span'); sh.className = 'nav-l nav-sm'; sh.textContent = n[4]; a.appendChild(sh); }   // a short name for the phone's tab bar
-        a.title = n[1];
-        nav.appendChild(a);
-      });
-      var mark = function () { NAV.forEach(function (n, i) {   // the page one is on (again when the Rites page goes over to the Blessings, which are the same page)
-        var a = nav.children[i], on = n[2].test(path), mk = a.querySelector('.nav-mark'); if (!!mk === on) return;
-        if (on) { a.setAttribute('aria-current', 'page'); mk = document.createElement('i'); mk.className = 'nav-mark'; mk.setAttribute('aria-hidden', 'true'); a.appendChild(mk); } else { a.removeAttribute('aria-current'); mk.remove(); }
-      }); };
-      mark(); window.addEventListener('hashchange', mark);
-    }
-    var brand = document.querySelector('.top .brand');   // the cross and the name lead home, to Today
-    if (brand) { brand.href = 'today.html'; brand.setAttribute('aria-label', 'Dominican Rite, Today'); }
-    var top = document.querySelector('.top');
-    if (top && brand && !document.getElementById('railBtn')) {
-      if (!top.id) top.id = 'siteMenu';
-      var head = document.createElement('div'); head.className = 'rail-head';
-      var rb = document.createElement('button'); rb.type = 'button'; rb.id = 'railBtn'; rb.className = 'rail-btn'; rb.setAttribute('aria-controls', top.id);
-      rb.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    var top = document.querySelector('.top'), rb = document.getElementById('railBtn');
+    if (rb) {
       var railMark = function () { var c = document.documentElement.classList.contains('rail-closed'); rb.setAttribute('aria-expanded', c ? 'false' : 'true'); rb.title = c ? 'Show the menu' : 'Fold the menu'; rb.setAttribute('aria-label', rb.title); };
       railMark();
-      brand.parentNode.insertBefore(head, brand); head.appendChild(rb); head.appendChild(brand);
       rb.addEventListener('click', function () {
         var main = document.getElementById('mass'), w0 = main ? main.clientWidth : 0;
         var c = !document.documentElement.classList.contains('rail-closed');
@@ -1149,10 +1112,21 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
         setTimeout(function () { if (main && main.children.length && Math.abs(main.clientWidth - w0) > 30 && window.ProprOP && ProprOP.redraw) ProprOP.redraw(); }, 260);
       });
     }
-    var inn = document.querySelector('.top .top-in');
-    if (inn && !inn.querySelector('.top-tools')) { var t = document.createElement('div'); t.className = 'top-tools'; inn.appendChild(t); }
+    // the rites and the blessings are one page: the half that is shown is lit in its row, and the row is there on the two front pages only
+    var two = document.querySelector('.rt-tabs');
+    if (two) {
+      var half = function () { var h = location.hash, bl = /^#blessings$/.test(h), on = bl || !h || h === '#rites'; two.hidden = !on;
+        [0, 1].forEach(function (i) { if ((i === 1) === bl) two.children[i].setAttribute('aria-current', 'page'); else two.children[i].removeAttribute('aria-current'); }); };
+      half(); window.addEventListener('hashchange', half);
+    }
+    // past the menu, for the keyboard: to the text itself, and the address stays as it is (the Office and the Mass read theirs)
+    var skip = document.querySelector('.skip');
+    if (skip) skip.addEventListener('click', function (e) {
+      e.preventDefault(); var m = document.querySelector('main, #hws'); if (!m) return;
+      if (!m.hasAttribute('tabindex')) m.setAttribute('tabindex', '-1'); m.focus({preventScroll: true}); m.scrollIntoView({block: 'start'});
+    });
     // the language switch, under the title of the page
-    var old = document.querySelector('.top .en-toggle');
+    var old = document.querySelector('.pg-own .en-toggle');
     var seg = document.querySelector('.seg[data-lang]');
     if (old && !seg) {
       seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('data-lang', ''); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Language');
@@ -1175,18 +1149,23 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   if (document.readyState !== 'loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 
-  // a quiet line at the foot of every page (About, the disclaimer: not an authoritative liturgical text, not affiliated with the Order)
-  function siteFoot() {
-    if (document.querySelector('.site-foot') || /booklet\.html$/.test(location.pathname)) return;
-    var f = document.createElement('footer'); f.className = 'site-foot hide-print';
-    f.innerHTML = '<div class="support-links"><a class="support-btn" href="https://dominicanfriars.org/donate" target="_blank" rel="noopener">Support the Dominican Friars</a>' +
-      '<a class="support-btn alt" href="http://www.lulu.com/spotlight/athompsonatdsptdotcom" target="_blank" rel="noopener">Buy the Order\u2019s books</a></div>' +
-      'For private devotion and as a resource, not an authoritative liturgical text: if celebrating the Dominican rite, please consult the liturgical books. ' +
-      'A private project, not affiliated with the Order of Preachers. ' +
-      '<a href="about.html#disclaimer">About</a> · <a href="about.html#support">Books &amp; support the Order</a>';
-    (document.querySelector('.content') || document.body).appendChild(f);
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', siteFoot); else siteFoot();
+  // the Emergency Rites: Back goes where one came from, and the head says whether the page is kept for use without a connection (it is kept with the site
+  // itself, sw.js SHELL, on the first visit to any page; looked at in the phone's own store, never supposed)
+  (function () {
+    var e = document.getElementById('emOff'), b = document.querySelector('.em-back'); if (!e || !b) return;
+    b.addEventListener('click', function (x) { var r = ''; try { r = new URL(document.referrer).origin; } catch (y) {} if (r === location.origin && history.length > 1) { x.preventDefault(); history.back(); } });
+    var say = function (ok, t) { e.textContent = t; e.classList.toggle('ok', ok); }, n = 0;
+    var look = function () {
+      if (!('caches' in window)) return say(false, 'Needs a connection');
+      caches.match(new URL('emergency.html', location.href).href, {ignoreSearch: true}).then(function (r) { if (r) return say(true, 'Offline ready'); say(false, 'Not saved yet'); if (n++ < 20) setTimeout(look, 3000); }, function () { say(false, 'Needs a connection'); });
+    };
+    look();
+  })();
+  // the foot of every page (tools/shell/build_shell.py): its two buttons
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.site-foot [data-do]'); if (!b) return;
+    if (b.getAttribute('data-do') === 'new') { if (window.OPNew) OPNew.show(); } else { var r = document.getElementById('reportBtn'); if (r) r.click(); }
+  });
 
   // A page that its scripts build (Today, the Mass, Holy Week, the Ordo) is shown when it is built, not while it is being built
   // (24 Dec 2026, from the visitors' figures: the page jumped under the reader on half the visits from a computer). The head

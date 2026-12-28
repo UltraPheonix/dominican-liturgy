@@ -59,8 +59,6 @@ button { cursor: pointer; }
 .content { min-width: 0; padding: 26px 24px 90px; }
 .content > .inner { max-width: 760px; margin: 0 auto; }
 
-
-
 /* controls in the column */
 .ctl { display: flex; flex-direction: column; gap: 10px; }
 .ctl-row { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -206,7 +204,6 @@ p.jd-note.jd-why { text-align: left; font-size: 13px !important; margin: 0 0 8px
 .prose h1 { font-weight: 500; font-size: 40px; line-height: 1.1; margin: 0 0 18px; }
 .prose h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .1em; font-size: 20px; color: var(--rubric); margin: 32px 0 8px; }
 .prose p, .prose li { max-width: 680px; }
-
 
 /* ---------------------------------------------------------------- print */
 @media print {
@@ -674,7 +671,6 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hw-days button.on {
 body.pr.pg-lib .lib-toc { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none; margin: 0 0 8px; } body.pr.pg-lib .lib-toc > summary { padding: 11px 2px; } body.pr .pr-all + .pr-ph { margin-top: 18px; padding-top: 0; border-top: 0; } body.pr .pr-about { margin-top: 48px !important; border-top: 1px solid var(--line) !important; }
 @media (max-width: 767px) { .pr-steps { margin: 0 -18px 12px; border-radius: 0; } .pr-steps > div { padding: 9px 18px; } }
 
-
 /* source of a chant's English */
 .tr-src { display: block; font-style: normal; font-size: 13px; color: var(--muted); margin-top: 3px; }
 .tr-src.tr-ai::before { content: 'ⓘ '; }
@@ -721,15 +717,9 @@ body.pr.pg-lib .lib-toc { border: 0; border-bottom: 1px solid var(--line); borde
 .massbar[hidden] { display: none; }
 
 /* the quiet disclaimer at the foot of each page */
-.site-foot { max-width: 46rem; margin: 2.5rem auto 1.5rem; padding: 0 1rem; font-size: .82rem; line-height: 1.45; color: var(--muted); text-align: center; font-style: italic; }
-.site-foot a { color: inherit; }
-.site-foot a:not(.support-btn) { display: inline-block; padding: 4px 2px; margin: -4px -2px; }   /* a 24px tap area that doesn't move the text (Joseph, 5 Dec 2026: "it should be accessible") */
+
+   /* a 24px tap area that doesn't move the text (Joseph, 5 Dec 2026: "it should be accessible") */
 .about-note { border-left: 3px solid var(--rubric); padding: .2rem 0 .2rem 1rem; margin: 1.2rem 0; }
-.site-foot .support-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 1rem; font-style: normal; }
-.site-foot .support-btn { display: inline-block; padding: 9px 18px; border: 1px solid var(--rubric); border-radius: 999px; background: var(--rubric); color: #fff;
-  font-family: var(--caps); font-size: .95rem; letter-spacing: .06em; text-decoration: none; }
-.site-foot .support-btn.alt { background: none; color: var(--rubric); }
-.site-foot .support-btn:hover { filter: brightness(1.1); }
 
 /* the 1960 calendar: the Ordo of the year, notes, and the switches where the Ordos and the rubrics disagree */
 .sh-hint { font-size: 13px; color: var(--muted); margin: 6px 0 8px; line-height: 1.35; }

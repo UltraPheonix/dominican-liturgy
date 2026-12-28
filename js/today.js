@@ -50,7 +50,7 @@
   now = (window.OPPlace ? OPPlace.now() : new Date()); today = new Date(now.getFullYear(), now.getMonth(), now.getDate()); drawn = stamp(now);
   var mk = P.massNow ? P.massNow(today, now.getHours()) : '', X = mk ? P.dayInfo(today, mk) : info(today);   // (Christmas: the Mass of the hour)
   // what an earlier drawing put in (nothing, the first time)
-  ['tdRank', 'tdCal'].forEach(function (id) { var e = d.getElementById(id); if (e) e.textContent = ''; });
+  ['tdRank'].forEach(function (id) { var e = d.getElementById(id); if (e) e.textContent = ''; });
 
   // ---- the day
   d.getElementById('tdDate').innerHTML = '';
@@ -65,27 +65,11 @@
   var rk = d.getElementById('tdRank');
   if (X.color) rk.appendChild(dot(X.color));
   rk.appendChild(d.createTextNode([X.colorLa, X.rank].filter(Boolean).join(' · ') + (X.lack ? ' · propers not on this site yet' : '')));
-  // (the Propers, the Daily Ordo and the Booklets are picture buttons with the rest: js/shell.js buttons(), 25 Dec 2026)
+  // the calendar the day is taken from, a touch away from where it is changed (28 Dec 2026, Joseph: "link it directly to the toggle")
+  var c60 = P.cal60 && P.cal60(), cb = el('button', {type: 'button', class: 'td-calb hide-print', 'aria-label': (c60 ? '1960' : '1939') + ' calendar: change it', text: (c60 ? '1960' : '1939') + ' calendar'});
+  cb.addEventListener('click', function () { if (window.OPSettings) OPSettings.open('calendar'); });
+  rk.appendChild(el('span', {class: 'td-sep', text: ' · '})); rk.appendChild(cb);
   d.title = (X.la ? X.la + ' — ' : '') + 'Dominican Rite — Today';
-  var c60 = P.cal60 && P.cal60();
-  var cal = d.getElementById('tdCal');
-  cal.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar. '));
-  cal.appendChild(el('a', {href: massHref(today), text: 'Change it in the Mass’s Settings'}));
-  if (window.OPTour) { var t1 = el('span', {class: 'td-tour1'}); t1.appendChild(d.createTextNode(' · ')); t1.appendChild(OPTour.button()); cal.appendChild(t1); }   // the tour again
-  // on a phone Today fits one screen (Joseph, 11 Dec 2026: "on the today screen you didn't have to scroll at all"): the foot of
-  // the page (the support buttons, the note, Report an error) is folded into one quiet line here; the full foot is on every other page
-  var tl = el('p', {class: 'td-links hide-print'});
-  tl.appendChild(el('a', {href: 'https://dominicanfriars.org/donate', target: '_blank', rel: 'noopener', text: 'Support the Friars'}));
-  tl.appendChild(d.createTextNode(' · '));
-  tl.appendChild(el('a', {href: 'about.html#disclaimer', text: 'About'}));
-  tl.appendChild(d.createTextNode(' · '));
-  var rep = el('a', {href: '#', text: 'Report an error'});
-  rep.addEventListener('click', function (e) { e.preventDefault(); var b = d.querySelector('.report-btn'); if (b) b.click(); });
-  tl.appendChild(rep);
-  if (window.OPTour) { tl.appendChild(d.createTextNode(' · ')); tl.appendChild(OPTour.button()); }   // (on a phone the tour is named here, not in the line above)
-  // (Joseph, 12 Dec 2026, decluttering: the calendar line and the links are not on Today; the foot of every other page has
-  // the links, Settings the calendar)
-  cal.hidden = true;
 
   // (24 Dec 2026, Joseph: "It feels very bloated ... using the data": the tiles and the desk of fifteen links that stood here led
   // to pages the menu and the Library lead to already; from Today three readers in four went on to the Mass or the Office. The

@@ -13,46 +13,19 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['shelves.html', 'booklet.html', 'breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'meditation.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
-  var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
-    ['library.html', 'Library', 'shelves.html']];
-  function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
 
   // ---- the menu
-  // the menu itself is drawn by js/ui.js (its NAV list)
-  if (d.querySelector('.top .nav')) d.body.classList.add('shell');
-  function wayBack() { var up = el('a', {href: 'shelves.html', class: 'ln-up'}); up.innerHTML = '<svg width="8" height="13" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Library'; return up; }
-  // the sections that have no row of the Library's books have the way back too, on a phone: the Booklets (at the head of the page, with its name under it), the Daily Ordo and the
-  // Holy Week set (on their paintings) (28 Dec 2026, Joseph: "Finish those three")
-  if (/^(booklet|ordo|holyweek-set)\.html$/.test(path) && window === window.top) {
-    var bar = d.querySelector('.top .top-in'), wb = wayBack(); wb.classList.add('ln-bar', 'hide-print'); if (bar) bar.insertBefore(wb, bar.firstChild);
-    if (path === 'booklet.html') { var bh = el('h1', {class: 'bk-h1 hide-print', text: 'Booklets'}), hb = function () { var b = d.getElementById('bld'); if (!b) return false; b.parentNode.insertBefore(bh, b); return true; };
-      if (!hb()) { var oh = new MutationObserver(function () { if (hb()) oh.disconnect(); }); oh.observe(d.body, {childList: true, subtree: true}); } }
+  if (d.querySelector('.top')) d.body.classList.add('shell');
+  // the Booklets on a phone, a page to work in: the way back stands in the bar at the top, with the page's name under it (28 Dec 2026, Joseph: "Finish those three")
+  if (path === 'booklet.html' && window === window.top) {
+    var bar = d.querySelector('.top .top-in'), wb = d.querySelector('.lib-nav .ln-up'); if (bar && wb) { wb = wb.cloneNode(true); wb.classList.add('ln-bar', 'hide-print'); bar.insertBefore(wb, bar.firstChild); }
+    var bh = el('h1', {class: 'bk-h1 hide-print', text: 'Booklets'}), hb = function () { var b = d.getElementById('bld'); if (!b) return false; b.parentNode.insertBefore(bh, b); return true; };
+    if (!hb()) { var oh = new MutationObserver(function () { if (hb()) oh.disconnect(); }); oh.observe(d.body, {childList: true, subtree: true}); }
   }
-  // the Library's own pages, under the menu
-  if (LIB.indexOf(path) >= 0 && path !== 'shelves.html') {   // (the front page of the Library is the list of its books: it has no row of them)
-    var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
-    var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
-    // (24 Dec 2026, Joseph: "It feels very bloated": the row ran to eleven names, four of them on a phone's screen. The three books of
-    // rubrics are one name, with their own small row under it; About and Status, which are not books, are a pair of their own,
-    // opened from the foot of a page and from Settings, Help.)
-    var RUBS = [['rubrics.html', 'Of the Missal', 'Missal'], ['breviary-rubrics.html', 'Of the Breviary', 'Breviary'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale']];
-    var OURS = [['about.html', 'About &amp; sources', 'About'], ['status.html', 'Project status', 'Status']];
-    var isOf = function (L) { return L.some(function (t) { return t[0] === path; }); };
-    var names = function (nav, L, on) {
-      L.forEach(function (t) {
-        var a = el('a', {href: t[0]}); a.innerHTML = t[2] ? '<span class="lf">' + t[1] + '</span><span class="ls">' + t[2] + '</span>' : t[1];
-        if (t[0] === on) a.setAttribute('aria-current', 'page');
-        nav.appendChild(a);
-      });
-    };
-    // on a phone one way back, as the Rites and the Processions have it: the front page of the Library holds all its books (28 Dec 2026)
-    if (!isOf(OURS)) { sub.appendChild(wayBack()); sub.classList.add('ln-one'); }
-    names(sub, isOf(OURS) ? OURS : [['library.html', 'Chants'], ['booklet.html', 'Booklets'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics'],
-      ['processions.html', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['meditation.html', 'Meditations'], ['holyweek.html', 'Holy Week']], isOf(RUBS) ? 'rubrics.html' : path);
-    if (isOf(RUBS)) { var sub2 = el('nav', {class: 'lib-sub hide-print', 'aria-label': 'The books of rubrics'}); names(sub2, RUBS, path); inner.insertBefore(sub2, inner.firstChild); }
-    inner.insertBefore(sub, inner.firstChild);
-    if (path === 'booklet.html' && window === window.top) {   // (not in the preview, which is this page again in a frame) the Booklets, a tab of the Library since 22 Dec 2026: the row stands over the maker of the booklets, which js/booklet.js puts in after the page is read
+  // the Library's row (tools/shell/build_shell.py writes it into each of its pages)
+  var sub = d.querySelector('.lib-nav');
+  if (sub) {
+    if (path === 'booklet.html' && window === window.top) {   // (not in the preview, which is this page again in a frame) the row stands over the maker of the booklets, which js/booklet.js puts in after the page is read
       var over = function () { var b = d.getElementById('bld'); if (!b) return false; sub.classList.add('bk-nav'); b.parentNode.insertBefore(sub, b); return true; };
       if (!over()) { var ob = new MutationObserver(function () { if (over()) ob.disconnect(); }); ob.observe(d.body, {childList: true, subtree: true}); }
     }
@@ -61,19 +34,19 @@
     // a fade at the side of the row that has more (a phone)
     var edges = function () { sub.classList.toggle('fl', sub.scrollLeft > 4); sub.classList.toggle('fr', sub.scrollLeft + sub.clientWidth < sub.scrollWidth - 4); };
     sub.addEventListener('scroll', edges, {passive: true}); window.addEventListener('resize', edges); edges();
+    // the rites and the Holy Week set draw their painting themselves: the row goes to lie on it, as on the other pages (OPCover below)
+    if (/^(rites|holyweek-set)\.html$/.test(path)) {
+      var host = d.querySelector('.content .inner'), lay = function () {
+        var c = d.querySelector('#rites .rt-cov, .hws-intro'); if (c && sub.parentNode !== c) c.insertBefore(sub, c.querySelector('.cov-pic') ? c.querySelector('.cov-pic').nextSibling : c.firstChild);
+        else if (!c && !sub.isConnected && host) host.insertBefore(sub, host.firstChild);
+      };
+      lay(); new MutationObserver(lay).observe(host, {childList: true, subtree: true});
+    }
   }
 
   // ---- search
   var tools = d.querySelector('.top .top-tools');
-  var sbtn = el('button', {type: 'button', class: 'srch-btn', 'aria-label': 'Search', title: 'Search (Ctrl K)'});
-  sbtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="srch-l">Search</span><kbd>⌘K</kbd>';
-  if (tools) tools.insertBefore(sbtn, tools.firstChild);
-  // Emergency absolution: a button in the sidebar of every page; on a phone, which has no sidebar, the red cross beside Search (Joseph, 21 Dec 2026)
-  if (tools && path !== 'emergency.html') {
-    var emx = el('a', {class: 'em-cross', href: 'emergency.html', 'aria-label': 'Emergency absolution', title: 'Emergency absolution'});
-    emx.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#B3261E"/><path fill="#fff" d="M10.300 5.500h3.400v4.800h4.800v3.400h-4.800v4.800h-3.400v-4.800H5.500v-3.400h4.800z"/></svg><span>Emergency</span>';
-    tools.insertBefore(emx, tools.firstChild);
-  }
+  var sbtn = d.querySelector('.top .srch-btn') || el('button', {type: 'button'});   // (the page of the emergencies has none: Ctrl K still opens the search)
   var dlg = el('div', {class: 'srch hide-print', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Search', hidden: ''});
   var inp = el('input', {type: 'text', enterkeyhint: 'search', placeholder: window.innerWidth < 500 ? 'Ask: “Vespers tonight”…' : 'Ask: “booklets for Sunday”, “Vespers tonight”…', 'aria-label': 'Search the site', autocomplete: 'off', spellcheck: 'false'});
   var res = el('div', {class: 'srch-res', role: 'listbox'});
@@ -100,7 +73,7 @@
         });
         rows.push(['Page', 'Little Office of Our Lady', 'Officium parvum B. Mariæ V., every Hour by the season, with its notes', 'office.html#&o=bmv']);
         rows.push(['Page', 'Office of the Dead', 'Officium Defunctorum: Vespers, Matins and Lauds for any day; for a man, a woman, a priest, a bishop, an anniversary', 'office.html#Vespera&o=dead']);
-        rows.push(['Page', 'Emergency absolution', 'in danger of death: absolution, baptism, anointing, the blessing of the dying, sorrow for sin', 'emergency.html']);
+        rows.push(['Page', 'Emergency Rites', 'in danger of death: absolution, baptism, anointing, the blessing of the dying, sorrow for sin', 'emergency.html']);
         rows.push(['Page', 'Library', 'every chant, the psalm tones, the rubrics, the Cæremoniale', 'library.html'], ['Page', 'Booklets', 'print the choir, priest, people and readings booklets', 'booklet.html'],
           ['Page', 'Daily Ordo', 'the day in short: the Mass, Gloria, Credo, Preface, commemorations; a week to print', 'ordo.html'], ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Other Sacraments + Rites', 'the Dominican rites of Penance and of the Anointing of the sick', 'rites.html'], ['Page', 'Absolution in Confession', 'the Dominican forms: common, shorter, in danger of death, for a Jubilee', 'rites.html#confession'], ['Page', 'General Absolution', 'for friars and sisters: great feasts, Chapters, elections, the plenary indulgence', 'rites.html#general'], ['Page', 'Blessing of the dying', 'the Apostolic Blessing at the hour of death', 'rites.html#dying'], ['Page', 'The Anointing of a Sick Friar', 'Extreme Unction, last rites, the apostolic blessing at the hour of death; for a friar or a sister', 'rites.html#anointing'], ['Page', 'Holy Week set', 'the whole week in one printed booklet: choir, priest, people, readings', 'holyweek-set.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
         for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'in any of the psalm tones', 'psalms.html#ps=' + pn]);
@@ -333,9 +306,10 @@
   (function () {
     var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
     var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
-      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'rites.html': 'Rites', 'emergency.html': 'Emergency', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
+      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'rites.html': 'Rites', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
     var name = NAMES[path] || (/^(shelves|library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|meditation|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
+    if (path === 'emergency.html') return;   // (its head says so itself)
     var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
     if (path === 'today.html') {
       var n = new Date(), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
@@ -343,8 +317,7 @@
       t.appendChild(el('span', {class: 'ph-ttl-k', text: WD[n.getDay()] + ' ' + n.getDate() + ' ' + MO[n.getMonth()]}));
     }
     var tt = el('span', {class: 'ph-ttl-t', text: name}); t.appendChild(tt);
-    if (path === 'rites.html') { var nm = function () { tt.textContent = /^#blessings/.test(location.hash) ? 'Blessings' : 'Rites'; }; nm(); window.addEventListener('hashchange', nm); }   // (the Blessings have a tab of their own)
-    var br = inn.querySelector('.brand'); inn.insertBefore(t, br ? br.nextSibling : inn.firstChild);
+    inn.insertBefore(t, inn.querySelector('.nav'));
     d.body.classList.add('ph-app', 'ph-' + ((path || 'index.html').replace(/\.html$/, '') || 'index'));   /* ph-index, ph-office ...: each page's own phone styles */
   })();
 
@@ -571,42 +544,23 @@
   // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
   if (path === 'today.html') (function () {
     var main = d.getElementById('today'); if (!main) return;
-    var HN = [['Matutinum', 'Matins', 'until 5'], ['Laudes', 'Lauds', '5 – 8'], ['Prima', 'Prime', '8 – 9'], ['Tertia', 'Terce', '9 – 11'],
-      ['Sexta', 'Sext', '11 – 2'], ['Nona', 'None', '2 – 4'], ['Vespera', 'Vespers', '4 – 8'], ['Completorium', 'Compline', 'from 8 pm']];
+    var HN = [['Matutinum', 'Matins', 'until 5 am'], ['Laudes', 'Lauds', '5 – 8 am'], ['Prima', 'Prime', '8 – 9 am'], ['Tertia', 'Terce', '9 – 11 am'],
+      ['Sexta', 'Sext', '11 am – 2 pm'], ['Nona', 'None', '2 – 4 pm'], ['Vespera', 'Vespers', '4 – 8 pm'], ['Completorium', 'Compline', 'from 8 pm']];
     function hourNow(n) { var h = n.getHours(); return h < 5 ? 0 : h < 8 ? 1 : h < 9 ? 2 : h < 11 ? 3 : h < 14 ? 4 : h < 16 ? 5 : h < 20 ? 6 : 7; }
     function iso(t) { return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2); }
-    var hrs = el('section', {class: 'ph-hours hide-print', 'aria-label': 'The Hours of the day'}, [el('h2', {class: 'ph-h', text: 'The Hours'})]);
-    var row = el('div', {class: 'ph-hrow'});
-    hrs.appendChild(row);
-    var shown = '';
-    function drawHours() {
-      var n = new Date(), k = iso(n) + '|' + hourNow(n);
-      if (k === shown) return; shown = k;
-      row.textContent = '';
-      HN.forEach(function (h, i) {
-        var a = el('a', {class: 'ph-hr' + (i === hourNow(n) ? ' on' : ''), href: 'office.html#' + h[0] + '&d=' + iso(n)}, [
-          el('span', {class: 'ph-hn', text: h[1]}), el('span', {class: 'ph-ht', text: h[2]})]);
-        if (i === hourNow(n)) a.setAttribute('aria-current', 'time');
-        row.appendChild(a);
-      });
-      requestAnimationFrame(function () { var on = row.querySelector('.on'); if (on) row.scrollLeft = Math.max(0, on.offsetLeft - row.offsetLeft - 18); });
-    }
-    d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawHours(); });
-    setInterval(drawHours, 60000);
     // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
     // (in the order in which the visitors open them; the booklets stand with the day's papers above)
     var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['rubrics.html', 'Rubrics', 'aic81782'], ['psalms.html', 'Psalm tones', 'aic71543'],
       ['prayers.html', 'Prayers of the Priest', 'aic14691'], ['processions.html', 'Processions', 'aic16231'], ['holyweek.html', 'Holy Week', 'aic105719']];
-    var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
+    var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'From the Library'})]);
     var brow = el('div', {class: 'ph-brow'});
     BOOKS.forEach(function (b) {
       var img = el('img', {src: 'art/pd/thumb/' + b[2] + '.webp', alt: '', loading: 'lazy', decoding: 'async'});
       brow.appendChild(el('a', {class: 'ph-book', href: b[0]}, [img, el('span', {class: 'ph-bt', text: b[1]})]));
     });
     ex.appendChild(brow);
-    var sup = main.querySelector('.td-support');
-    main.insertBefore(hrs, sup); main.insertBefore(ex, sup);
-    drawHours();
+    var sup = main.querySelector('.site-foot');
+    main.insertBefore(ex, sup);
     // the day's own picture behind the day's card, as on every page (public-domain works, art/pd/CREDITS.md)
     var title = d.getElementById('tdTitle'), en = d.getElementById('tdEn');
     function art() {
@@ -616,8 +570,6 @@
       day.style.setProperty('--art', 'url("' + PD + 'w/' + f + '.webp")'); OPPictureIn(day, f, function (p) { day.style.setProperty('--art-pos', p); });
     }
     if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
-    // the foot stands in today.html itself, once; its Report an error presses the site's own button
-    var rep = d.getElementById('tdRep'); if (rep) rep.addEventListener('click', function () { var b = d.getElementById('reportBtn'); if (b) b.click(); });
     // the colour of the day, for the day's card (from the dot that js/today.js draws on the rank line)
     var day = d.getElementById('tdDay'), rank = d.getElementById('tdRank');
     function lit() {
@@ -636,7 +588,7 @@
     var P = window.ProprOP;
     var LA = ['Ad Matutinum', 'Ad Laudes', 'Ad Primam', 'Ad Tertiam', 'Ad Sextam', 'Ad Nonam', 'Ad Vesperas', 'Ad Completorium'];
     var HEX = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#3a3a3a'};
-    var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MOS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     var memo = {};
     function info(t) { var k = iso(t); if (!memo[k]) { try { memo[k] = P.dayInfo(t); } catch (e) { memo[k] = {}; } } return memo[k]; }
     function plus(t, n) { return new Date(t.getFullYear(), t.getMonth(), t.getDate() + n); }
@@ -691,17 +643,23 @@
       var ms = d.querySelector('script[src="min/sky.js"]') || d.head.appendChild(el('script', {src: 'min/sky.js'})); ms.addEventListener('load', md);
     }
     function buttons(o) {
-      var g = el('div', {class: 'pc-g'}), h = HN[o.hn][0], am = o.n.getHours() < 12, big = window.innerWidth > 767 ? '' : '-s';
-      var p = pc(1, 'office.html#' + h + '&d=' + iso(o.t), SKY + h + big + '.webp', '50% ' + SP[h] + '%', 'Pray ' + HN[o.hn][1], LA[o.hn] + ' · ' + HN[o.hn][2]); g.appendChild(p); moonOn(p, h, o.t);
+      // (28 Dec 2026, Joseph: the page "immediately answers 'What should I do right now?'": the Hour of now alone and large; then what belongs to today; then what is there to read and print)
+      var g = el('div', {class: 'pc-g'}), h = HN[o.hn][0], am = o.n.getHours() < 12, big = window.innerWidth > 767 ? '' : '-s', after = HN[(o.hn + 1) % 8];
+      var p = pc(1, 'office.html#' + h + '&d=' + iso(o.t), SKY + h + big + '.webp', '50% ' + SP[h] + '%', 'Pray ' + HN[o.hn][1], LA[o.hn] + ' · ' + HN[o.hn][2]);
+      p.insertBefore(el('span', {class: 'pc-k', text: 'Now'}), p.firstChild); p.appendChild(el('span', {class: 'pc-go', text: 'Open', 'aria-hidden': 'true'})); p.appendChild(el('span', {class: 'pc-nx', text: 'Then ' + after[1] + ', ' + after[2]}));
+      g.appendChild(p); moonOn(p, h, o.t);
+      var head = function (t) { g.appendChild(el('h2', {class: 'ph-h pc-h', text: t})); };
+      head('Today');
       if (o.mass) g.appendChild(pc(2, o.mass.href, PD + 'w/cma105928.webp', big ? '50% 63%' : '50% 52%', o.mass.name, big && o.x && o.mass.la === (o.x.la || o.x.en) ? '' : o.mass.la, true));
       var q = pc(2, 'rites.html#' + (am ? 'mane' : 'vespere'), PD + 'w/' + (am ? 'cma122338' : 'nga460') + '.webp', am ? (big ? '50% 42%' : '50% 28%') : '60% 24%', am ? 'Morning prayers' : 'Evening prayers', big ? (am ? 'The Angelus' : 'Examination') : (am ? 'On waking, the Angelus' : 'Examination, Te lucis')); g.appendChild(q);   // (their own pictures, those of the Rites: the Annunciation, our Lord at prayer by night; the skies are the Office's. 26 Dec, 05:14)
+      head('To read and print');
       g.appendChild(medit());
       if (o.x && !o.x.lack) g.appendChild(pc(3, window.innerWidth > 767 ? 'booklet.html#&d=' + iso(o.t) + '&view=sheet' : 'index.html?p#' + (o.x.key || 'day') + '&d=' + iso(o.t) + '&ordo=low', PD + 'w/met466631.webp', '50% 72%', 'Propers'));
       g.appendChild(pc(3, 'ordo.html#' + iso(o.t), PD + 'w/aic80906.webp', '50% 34%', 'Daily Ordo'));
       g.appendChild(pc(3, 'booklet.html#' + (o.x && o.x.key || '') + '&d=' + iso(o.t), PD + 'thumb/aic45507.webp', '50% 22%', 'Booklets'));
       try {   // where you left off, in the last half day (js/ui.js keeps it)
         var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null'), m;
-        if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) { m = /office\.html.*#(\w+)/.exec(lp.href); g.appendChild(pc('c', lp.href, m && SP[m[1]] ? SKY + m[1] + big + '.webp' : PD + 'w/' + (window.OPDayPicture ? OPDayPicture(o.t) : 'aic45507') + '.webp', '50% 40%', 'Continue', lp.label)); }
+        if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) { m = /office\.html.*#(\w+)/.exec(lp.href); g.insertBefore(pc('c', lp.href, m && SP[m[1]] ? SKY + m[1] + big + '.webp' : PD + 'w/' + (window.OPDayPicture ? OPDayPicture(o.t) : 'aic45507') + '.webp', '50% 40%', 'Continue', lp.label), p.nextSibling); }
       } catch (e) {}
       return g;
     }
@@ -732,14 +690,14 @@
       // the way to the day's Mass (Christmas Eve, from Compline on: the Mass at midnight)
       var xe = t.getMonth() === 11 && t.getDate() === 24 && n.getHours() >= 20 && P.massNow ? P.massNow(plus(t, 1), 0) : '', xm = xe ? P.dayInfo(plus(t, 1), xe) : x;
       var o = {n: n, t: t, hn: hn, x: x, mass: x.key || x.la || x.en ? {href: massHref(xe ? plus(t, 1) : t, xm), name: xe ? 'Midnight Mass' : 'The Mass', la: xm.la || xm.en || ''} : null};
-      dayEl.appendChild(el('div', {class: 'ph-now'}, [buttons(o)]));
+      dayEl.appendChild(el('div', {class: 'ph-now'}, [buttons(o)])); drawStick(o);
       // the whole day: the Hours in order, and the Mass after the Hour the Missal names (js/app.js massAfter)
       dayEl.appendChild(el('div', {class: 'ph-dhead'}, [el('h2', {class: 'ph-h', text: 'The day'})]));
       var ol = el('ol', {class: 'ph-tl'});
       function item(cls, when, name, sub, link, extra) {
         var a = el('a', {class: 'ph-tn', href: link}, [el('span', {class: 'ph-tw', text: when}), el('span', {class: 'ph-tnm'}, [name, sub ? el('small', {text: sub}) : null]), extra || null]);
         var li = el('li', {class: 'ph-ti ' + cls}, [el('span', {class: 'ph-node', 'aria-hidden': 'true'}), a]);
-        if (/\bnow\b/.test(cls)) a.setAttribute('aria-current', 'time');
+        if (/\bnow\b/.test(cls)) { a.setAttribute('aria-current', 'time'); a.appendChild(el('span', {class: 'ph-nowc', text: 'Now'})); }
         ol.appendChild(li);
       }
       HN.forEach(function (h, i) {
@@ -774,8 +732,19 @@
       }
       weekEl.appendChild(wr);
     }
+    // the day and what to do now, still in sight once its painting is scrolled away (28 Dec 2026, Joseph: "a subtle persistent/sticky context indicator")
+    var stick = el('div', {class: 'td-stick hide-print', role: 'region', 'aria-label': 'Today'}), stickIn = el('div', {class: 'td-si'}); stick.appendChild(stickIn); stick.inert = true; d.body.appendChild(stick);
+    function drawStick(o) {
+      stickIn.textContent = ''; var x = o.x || {};
+      stickIn.appendChild(dotEl(x.color));
+      stickIn.appendChild(el('a', {class: 'td-sd', href: '#today', title: 'To the top'}, [el('b', {text: shortName(o.t, x) || x.la || ''}), el('small', {text: WD[o.t.getDay()] + ' ' + o.t.getDate() + ' ' + MOS[o.t.getMonth()]})]));
+      stickIn.firstChild.nextSibling.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({top: 0, behavior: d.documentElement.classList.contains('no-anim') ? 'auto' : 'smooth'}); });
+      stickIn.appendChild(el('a', {class: 'td-sg', href: 'office.html#' + HN[o.hn][0] + '&d=' + iso(o.t), text: 'Pray ' + HN[o.hn][1]}));
+    }
+    var sTick = 0, sLook = function () { sTick = 0; var r = d.getElementById('tdRank'), on = !!r && r.getBoundingClientRect().bottom < (window.innerWidth > 767 && window.innerWidth < 1000 ? 48 : 0); if (stick.classList.contains('on') !== on) { stick.classList.toggle('on', on); stick.inert = !on; } };
+    window.addEventListener('scroll', function () { if (!sTick) sTick = requestAnimationFrame(sLook); }, {passive: true}); window.addEventListener('resize', sLook);
     if (day) { day.parentNode.insertBefore(dayEl, day.nextSibling); }
-    main.insertBefore(weekEl, hrs);
+    main.insertBefore(weekEl, ex);
     drawDay();
     // the day's darker light runs from the top of the day to the foot of the page as one layer (Joe, 17 Dec 2026: "There's still a
     // small line on iPhone"): it used to stop where the day section ended, and the week and the books sat on the lighter painting
@@ -1033,7 +1002,7 @@
     function phone() { return !!(PH && PH.matches); }
     function off() {
       body.classList.remove('th-day'); d.documentElement.classList.remove('th-day'); done = ''; curH = 0;
-      Array.prototype.forEach.call(d.querySelectorAll('.th-rail, .th-set'), function (f) { f.parentNode.removeChild(f); });
+      Array.prototype.forEach.call(d.querySelectorAll('.th-set'), function (f) { f.parentNode.removeChild(f); });
       var m = d.querySelector('meta[name="theme-color"]'); if (m && meta0 !== null) m.setAttribute('content', meta0);
     }
     // the pictures, their names and colours, which day and which Mass has which, and why: js/art.js (tools/theme/art.py)
@@ -1114,16 +1083,9 @@
       var w = who(r[1]);
       cap.querySelector('b').textContent = w[0]; cap.querySelector('.ph-thby').textContent = w[1]; cap.querySelector('.ph-thwhy').textContent = r[2];
     }
-    // the day's picture, named: at the foot of the computer's rail, and at the head of Settings with why it is the day's
+    // the day's picture, named, at the head of Settings with why it is the day's (in the menu until 28 Dec 2026, Joseph: "it belongs inside page heroes only")
     function figs(r) {
       var w = who(r[1]);
-      var tools = d.querySelector('body.shell .top-tools'), f = d.querySelector('.th-rail');
-      if (tools && !f) {
-        f = el('figure', {class: 'th-rail hide-print'}, [el('span', {class: 'th-railpic', 'aria-hidden': 'true'}),
-          el('figcaption', {}, [el('b'), el('span', {class: 'th-by'})])]);   // (the picture says itself what it is)
-        tools.insertBefore(f, tools.firstChild);
-      }
-      if (f) { f.querySelector('b').textContent = w[0]; f.querySelector('.th-by').textContent = w[1]; f.title = r[2]; }
       var page = path === 'settings.html' && d.getElementById('settings'), g = d.querySelector('.th-set');
       if (page && !g) {
         g = el('figure', {class: 'th-set hide-print'}, [el('span', {class: 'th-setpic', 'aria-hidden': 'true'}),
