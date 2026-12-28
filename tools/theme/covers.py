@@ -16,7 +16,7 @@ C = {   # page: painting, wide, narrow, second name, colour
     'about.html': ('met435616', '50% 58%', '86% 60%', '', '#6e463d'),
     'status.html': ('met435809', '50% 45%', '78% 60%', '', '#5c4626'),
     'library.html': ('aic45517', '50% 17%', '40% 5%', '', '#7d7058'),
-    'meditation.html': ('met435617', '50% 68%', '66% 68%', 'A meditation for each day', '#6b3430'),
+    'meditation.html': ('met435617', '50% 75%', '66% 97%', 'A meditation for each day', '#6b3430'),
     'rites.html': ('met437298', '62% 24%', '62% 40%', '', '#5c4426'),
 }
 ROOM = {'rites.html': (92, 98), 'library.html': (123, 134), 'rubrics.html': (92, 0), 'breviary-rubrics.html': (92, 0), 'caeremoniale.html': (92, 0), 'prayers.html': (80, 0), 'meditation.html': (80, 0)}   # what the scripts will put under the name (a search, a choice): its room is kept, on a phone and on a computer
