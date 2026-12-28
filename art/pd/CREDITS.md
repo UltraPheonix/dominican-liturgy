@@ -292,13 +292,13 @@ Each is a part of a painting named above, cut to the arch of the page (shelves.h
 | File | Part of |
 |---|---|
 | lib/dominic.webp | met436054, Saint Dominic, Carlo Crivelli |
-| lib/chants.webp | aic71543, a Prophet, Silvestro dei Gherarducci |
-| lib/booklets.webp | met437065, Saint Paul, Lippo Memmi |
-| lib/meditations.webp | met437064, Saint Clare, Lippo Memmi |
-| lib/rubrics.webp | met458955, Saint Peter, Lippo Memmi |
-| lib/tones.webp | met437913, A Saint (Mark?) Reading, Bartolomeo Vivarini |
-| lib/processions.webp | cma142476, John the Baptist, Robert Campin |
-| lib/prayers.webp | met459258, Saint Nicholas of Bari, Pietro di Giovanni d'Ambrogio |
+| lib/chants.webp | met436198, Saint Cecilia, Abraham van Diepenbeeck |
+| lib/booklets.webp | aic25778, Saint Catherine of Siena, Lo Spagna |
+| lib/meditations.webp | met435617, Saint Thomas Aquinas Aided by Saints Peter and Paul, Bartolomeo degli Erri |
+| lib/rubrics.webp | cma144588, Saint Ambrose, Francisco de Goya |
+| lib/tones.webp | aic71543, a Prophet, Silvestro dei Gherarducci |
+| lib/processions.webp | nga41596, Episodes from the Life of a Bishop Saint, Master of Saint Giles and Assistant |
+| lib/prayers.webp | met437722, The Mass of Saint Gregory, Spanish Painter |
 | lib/holyweek.webp | met435760, The Man of Sorrows, Aelbert Bouts |
 
 ## The skies of the Office (art/sky, 25 Dec 2026)
