@@ -4,33 +4,38 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "Tidied on every page",
+   "d": "One margin, one size for each kind of button and list, and lines that line up. The list of books on About is whole again. No text or chant has changed.",
+   "u": "about.html"
+  },
+  {
    "t": "One menu on every page",
-   "d": "Every page now has the same six entries: Today, Mass, Office, Holy Week, Rites & Blessings, and Library. Emergency Rites, Search and Settings stand beside them on every page. The Library has one row for all its books, with the Daily Ordo and About in it. Every old address still works.",
+   "d": "The same six entries everywhere, with Emergency Rites, Search and Settings beside them. Every old address still works.",
    "u": "shelves.html"
   },
   {
    "t": "Today shows first what to pray now",
-   "d": "On a phone the painting is shorter, so the prayer for this time of day is on the first screen, with the next one named under it. Further down, a small bar keeps the day and that prayer in reach. Tap “1960 calendar” under the name of the day to change the calendar.",
+   "d": "The prayer for this time of day is on the first screen, and a small bar keeps it in reach further down.",
    "u": "today.html"
   },
   {
    "t": "Emergency Rites, and nothing else",
-   "d": "The page for the danger of death now has only its name, a way back, and a sign that says when your phone has kept the page for use without a connection. The red cross is at the head of every page, the Office included.",
+   "d": "The page for the danger of death has only its rites and a way back. It says when your phone has kept it for use without a connection.",
    "u": "emergency.html"
   },
   {
    "t": "The same settings everywhere",
-   "d": "Language has the same four choices on every page: Latin only, Latin on top, English on top, English only. A choice in Settings, the Mass, the Office or Holy Week holds for the whole site; the books of the Library and the rites can keep their own. In the Office, the psalms and readings in English have a switch of their own. The calendar is named under the day on Today, the Mass and the Ordo: tap it to change it. “Edit the chants” is now under Settings, Contributor tools.",
+   "d": "The same four choices of language on every page, saved once for the whole site. Tap “1960 calendar” under the name of the day to change the calendar.",
    "u": "settings.html"
   },
   {
    "t": "Larger notes, and the whole chant on paper",
-   "d": "Settings, Chant, “Size of the notes” makes the staves larger, for a stand or for tired eyes. When you print a Mass or Holy Week from your browser, every chant is now on the paper; most of them were missing. The Holy Week books say how many pages they have and how long they take before you begin.",
+   "d": "Settings, Chant, “Size of the notes” makes the staves larger. A printed Mass or Holy Week now has every chant on the paper.",
    "u": "settings.html"
   },
   {
    "t": "Find any Mass by its name or its day",
-   "d": "In the settings of the Mass, “Or choose a Mass” is now a search: write a saint in Latin or English, a Sunday or a day such as 4 August. Without a search, the seasons, the twelve months of saints, the Commons and the votive Masses open one by one.",
+   "d": "In the settings of the Mass, write a saint, a Sunday or a day such as 4 August, or open the list month by month.",
    "u": "index.html?m"
   },
   {
@@ -40,22 +45,22 @@
   },
   {
    "t": "Every section opens on its painting",
-   "d": "The Mass, Holy Week, the rites, the blessings, the processions and the books of the Library now open on a tall painting with the name large, as Today and the Office do; on a computer it runs from edge to edge. A book opens on the picture you tap in the Library (the Daily Ordo and Holy Week on the painting of their day), and the prayers are in the letter of the Office. Settings and buttons are where they were. No text or chant has changed.",
+   "d": "The Mass, Holy Week, the rites, the processions and the books of the Library open on a tall painting with the name large.",
    "u": "rites.html"
   },
   {
    "t": "Every Office set alike",
-   "d": "The Offices of 1909 and 1962, the Little Office of Our Lady and the Office of the Dead are now set the same way: a sky for every Hour, the source of each lesson in red, and the English set as the Latin is. On a phone, the Booklets, the Daily Ordo and the Holy Week set have the button back to the Library too. No text or chant has changed.",
+   "d": "The Offices of 1909 and 1962, the Little Office of Our Lady and the Office of the Dead are set the same way, with a sky for every Hour. No text or chant has changed.",
    "u": "office.html"
   },
   {
    "t": "One look for every page",
-   "d": "Every page now has the same plain titles, with red kept for the rubrics, and the same buttons and windows. On a phone, one button leads back to the Library, larger letters no longer cut anything off, and nothing stands over the words of the Mass or Holy Week while you read; scroll back a little for the contents. No text or chant has changed.",
+   "d": "The same plain titles and buttons on every page, with red kept for the rubrics. On a phone, one button leads back to the Library.",
    "u": "today.html"
   },
   {
    "t": "A front page for the Library",
-   "d": "The Library now opens on an altarpiece, with an arch for each of its books: chants, booklets, meditations, rubrics, psalm tones, processions, prayers of the priest, Holy Week and the Daily Ordo. On Today, the meditation of the day has a button of its own, with its title.",
+   "d": "The Library opens on an altarpiece, with an arch for each of its books.",
    "u": "shelves.html"
   },
   {

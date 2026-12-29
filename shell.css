@@ -1677,7 +1677,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .rb-g-t { min-height: 44px; display: flex; align-items: center; }
   details.st-tech > summary { min-height: 44px; display: flex; align-items: center; }
   
-  .about-books a, main li > a:only-child { min-height: 44px; display: inline-flex; align-items: center; }
+  main :is(ul, ol):not([class]) > li:has(> a:only-child) { padding-block: 7px; }   /* (the links themselves stay in the line: a flex box set a book's author, title and year as three columns) */
   .fb-x { width: 44px; height: 44px; }
   .pl-btn { position: relative; }
   .pl-btn::before { content: ''; position: absolute; inset: -6px; border-radius: 50%; }
@@ -4431,3 +4431,133 @@ html body.ph-ordo .od-d.od-here { box-shadow: 0 0 0 1.5px color-mix(in srgb, var
 @media screen and (min-width: 1000px) { html body.ph-ordo .od-d.od-here { padding: 22px 24px 20px; margin: 4px -24px 22px; border-top-color: transparent; } html body.ph-ordo .od-d.od-here + .od-d { border-top-color: transparent; } }
 @media print { .od-now { display: none; } }
 html[data-theme="dark"] body.ph-ordo .od-go a { background: color-mix(in srgb, var(--ink) 9%, transparent) !important; } @media screen and (min-width: 768px) { html body.ph-ordo .od-go a, html[data-theme="dark"] body.ph-ordo .od-go a { background: none !important; } }
+
+/* ==== The finish (29 December 2026; Joseph: "Some things look sloppy can you tighten everything up") ====
+   One margin of 18px on a phone, one line and one size for the buttons at the head, one way for a list, a card and a row. */
+@media screen and (max-width: 767px) {
+  /* the head: three round buttons of one size, evenly apart, level with the button on the left */
+  html body.shell.shell .top .top-tools.top-tools { gap: 8px; margin-right: 2px; }
+  html body.shell.shell.shell .top .top-tools.top-tools > :is(.em-cross, .srch-btn, .us-btn) { position: relative; flex: none; width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; border-radius: 50%; background-clip: border-box !important; }
+  html body.shell.shell .top .top-tools > :is(.em-cross, .srch-btn, .us-btn)::before { content: ""; position: absolute; inset: -4px; }
+  html body.shell.shell .top .top-tools > .em-cross { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+  html body.shell.shell:is(.pg-today, .ph-index, .ph-holyweek, .ph-holyweek-set, .ph-cv) .top .top-tools > .em-cross { background: rgba(20, 12, 8, .34); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav:is(.ln-one, .rt-tabs) { position: absolute !important; top: calc(18px + env(safe-area-inset-top, 0px)) !important; left: 18px !important; right: auto !important; padding: 0 !important; margin: 0 !important; gap: 6px; }
+  html body.shell.shell .rt .rt-up, html body.shell.shell .rt-up { left: 18px; }
+  html body.shell.shell .top .ln-up.ln-bar { margin-left: 0; }
+
+  /* the tab bar: solid, so that the page does not read through its names; one mark for the page you are on */
+  html body.shell.shell.shell .top .nav.nav { background: var(--paper) !important; -webkit-backdrop-filter: none; backdrop-filter: none; padding-left: 6px; padding-right: 6px; box-sizing: border-box; }
+  html body.shell.shell.shell.ph-themed .top .nav.nav { background: hsl(var(--th-h) 20% 8%) !important; }
+  html body.shell.shell .top .nav .nav-ic { width: 54px; }
+  html body.shell.shell.shell .top .nav.nav a[aria-current="page"] .nav-ic { background: color-mix(in srgb, currentColor 15%, transparent) !important; }
+
+  /* the painting's words begin where the page's words begin: 18px from the edge, on every page */
+  html body.shell.shell.shell :is(.cov, .rt-hero, .pc-hero, .hws-intro) { padding-left: 18px !important; padding-right: 18px !important; }
+  html body.shell.shell.shell.ph-index #mhead, html body.shell.shell.shell.ph-holyweek #mhead > .mass-head { padding: calc(env(safe-area-inset-top, 0px) + 138px) 18px 24px !important; height: auto !important; min-height: calc(var(--one-p, 560px) / var(--one-z, 1)) !important; }   /* (a long name makes the painting taller, and no longer runs up under the day) */
+  html body.shell.shell :is(.daybar, .hw-daybar) { left: 18px !important; right: 18px !important; }
+  html body.shell.shell .daybar :is(.day-d, .hw-dlab) { letter-spacing: 0 !important; }
+  html body.shell.shell.pg-today .td-top .td-day.td-day { padding-left: 18px !important; padding-right: 18px !important; } html body.shell.shell.pg-today.ph-themed .td-day::after { left: -18px !important; right: -18px !important; }
+  html body.shell.shell.pg-today .ph-now { padding-left: 0; padding-right: 0; } html body.shell.shell.shell.pg-today :is(.ph-h, .ph-dhead) { margin-left: 0 !important; margin-right: 0 !important; }
+
+  /* the rows that lead on: one size of name, one arrow, straight lines */
+  html body.shell.shell :is(.rt-items, .pc-items) b { font: 600 21px/1.2 var(--serif); }
+  html body.shell.shell.shell :is(.rt-items, .pc-items) a { padding: 13px 34px 14px 0; border-radius: 0; }
+  html body.shell.shell.shell .rb-row .rb-tt { font-size: 19px; line-height: 1.24; } html body.shell.shell.shell .rb-row .rb-tt .rb-h-en { font-size: 16px; }
+
+  html body.shell.shell .rt-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+html body.shell.shell.shell .rb-row { border-radius: 0; }
+/* the arrow of a row: the same quiet one everywhere (it was red on one page and grey on the next) */
+html body.shell.shell :is(.rt-items, .pc-items) a::after { width: 8px; height: 8px; border-width: 1.6px 1.6px 0 0; border-color: var(--muted); } @media screen and (max-width: 767px) { html body.shell.shell :is(.rt-items, .pc-items) a::after { right: 6px; } }
+/* an opened rite, blessing or procession: the painting begins at the top, with its own way back on it */
+html body.shell.shell .rt-tabs:has(~ main .rt-hero:not(.rt-cov)) { display: none !important; }
+/* a button's word stands in the middle of the button */
+html body.shell.shell .content .lbx-seg .lbx-tab, html body.shell.shell .content .seg button { align-items: center; }
+html body.shell.shell.ph-psalms .content :is(.pst-num, .pst-sel) { box-sizing: border-box; height: 44px; border: 0 !important; background-color: color-mix(in srgb, var(--ink) 6%, transparent) !important; box-shadow: none !important; border-radius: 12px !important; font: 500 15px/1.2 var(--ui) !important; font-variant-numeric: lining-nums; }
+html body.shell.shell.ph-psalms .content .pst-num { width: 72px; padding: 0 12px; text-align: left; } html body.shell.shell.ph-psalms .content .pst-sel { padding-left: 12px; padding-right: 26px; font-weight: 400 !important; }
+/* figures beside a month stand level */
+html body.shell.shell.ph-ordo .ph-odd-n { font-variant-numeric: lining-nums; }
+/* the name of the day, then its English, then its rank: on the Mass as on Today */
+html body.shell.shell #mhead > .mass-head { display: flex; flex-direction: column; } html body.shell.shell #mhead > .mass-head > .ph-kick { order: 3; margin: 14px 0 0 !important; }
+/* the large first letter is two lines tall, and only two lines make room for it */
+.ph-ves .ph-ves-i { line-height: .78; margin-top: 5px; }
+/* the heading of a part: its mode and its Play button on the middle of the line, not hanging under it */
+html body.shell.shell .part-head > .pl-mode { align-self: center; align-items: center; }
+/* a Play button on a line of its own takes less of the page */
+html body.shell.shell .pl-row:not(.pl-in):not(.rt-sung .pl-row) { margin: -4px 0 -8px; }
+/* the arrow that leads nowhere is dimmed, not gone */
+html body.shell.shell :is(.daybar, .hw-daybar) .day-step:disabled { opacity: 1 !important; color: rgba(255, 255, 255, .42) !important; }
+/* the choice of language: the tick stands clear of the words */
+html body.shell.shell .pl-pill .who-list button { padding-left: 40px; } html body.shell.shell .pl-pill .who-list button[aria-checked="true"]::before { left: 15px; top: 10px; }
+/* "Open": one button on every picture */
+html body.shell.shell .ph-lseas-go, html body.shell.shell .hws-open, html body.shell.shell.shell .hws-card .hws-open { display: inline-flex !important; align-items: center; min-height: 40px !important; box-sizing: border-box; padding: 0 18px !important; border: 0 !important; border-radius: 999px; font: 600 15px/1 var(--ui) !important; letter-spacing: 0 !important; }
+html body.shell.shell .ph-lseas-go { background: #fff; color: #1d130d; }
+/* words over a page of a manuscript, or over a crowded picture */
+html body.shell.shell.shell.ph-library .cov .cov-pic::after { background: linear-gradient(180deg, rgba(18, 10, 6, .5) 0, rgba(18, 10, 6, .34) 22%, rgba(18, 10, 6, .66) 46%, rgba(18, 10, 6, .9) 100%) !important; }
+html body.shell.shell .cov:has(> .lib-sub) .cov-pic::after { background: linear-gradient(180deg, rgba(18, 10, 6, .66) 0, rgba(18, 10, 6, .5) 24%, rgba(18, 10, 6, .1) 46%, rgba(18, 10, 6, .2) 56%, rgba(18, 10, 6, .84) 100%); }
+/* Emergency Rites: one line at its head */
+.em-off { white-space: nowrap; }
+/* the choices for a book of Holy Week, in the letters of the Booklets and of Settings */
+html body.shell.shell .hws-dlg .hws-k { font: 600 13px/1.3 var(--ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+html body.shell.shell .hws-dlg .hws-dlg-h p { font: 400 14px/1.4 var(--ui); }
+html body.shell.shell .hws-dlg .bld-sec h3 { font: 600 14px/1.3 var(--ui); letter-spacing: 0; text-transform: none; color: var(--ink); } html body.shell.shell .hws-dlg .bld-sec h3 small { font: 400 14px/1.3 var(--ui); }
+html body.shell.shell .hws-dlg .hws-chips button { font: 500 15px/1 var(--ui); min-height: 40px; } html body.shell.shell .hws-dlg .hws-chips button[aria-pressed="true"] { font-weight: 600; }
+html body.shell.shell .hws-dlg .hws-quick button { font: 500 14px/1.3 var(--ui); min-height: 40px; text-decoration: none; }
+html body.shell.shell .hws-dlg .bld-seg button { font: 500 15px/1.15 var(--ui) !important; letter-spacing: 0 !important; text-transform: none; }
+html body.shell.shell .hws-dlg .hws-dlg-sum { font: 400 14px/1.4 var(--ui); } html body.shell.shell .hws-dlg .hws-go { font: 600 16px/1 var(--ui); letter-spacing: 0; min-height: 48px; border-radius: 999px; }
+html body.shell.shell .hws-dlg .hws-x { font-family: var(--ui); display: inline-grid; place-items: center; padding: 0; border: 0; background: color-mix(in srgb, var(--ink) 8%, transparent); }
+@media screen and (max-width: 767px) {
+  /* a row that stays at the top while the page moves under it: the words fade before they reach it */
+  html body.shell.shell :is(.pr-steps, .pc-jump, .rt-jump)::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; pointer-events: none; background: linear-gradient(180deg, var(--paper), transparent); }
+  html body.em-bare .top .top-in { gap: 10px !important; } html body.em-bare .em-t { font-size: 20px !important; }
+  html body.shell.shell .od-sub .cal-b { font: 500 14px/1.3 var(--ui); }
+  html body.shell.shell.ph-status .st-card { padding-left: 11px; padding-right: 8px; } html body.shell.shell.ph-status .st-card b { font-size: 22px; white-space: nowrap; letter-spacing: -.01em; }
+}
+/* ---- a tablet and a computer */
+@media screen and (min-width: 1000px) {
+  /* the menu: Search and Settings alike, their words under the words of the pages */
+  html:not(.rail-closed) body.shell.shell .top .top-tools > :is(.srch-btn, .us-btn) { height: 38px; justify-content: flex-start; gap: 11px; padding: 0 12px 0 13px; border: 1px solid rgba(255, 255, 255, .13); background: rgba(255, 255, 255, .05); font-size: 14px; }
+  html:not(.rail-closed) body.shell.shell .top .top-tools > .em-cross { gap: 11px; padding: 0 12px 0 11px; font-size: 14px; }
+  html:not(.rail-closed) body.shell.shell .top .nav a { padding-left: 11px; padding-right: 8px; gap: 10px; }
+  /* one place for the row of the Library, on every one of its pages */
+  html body.shell.shell.ph-booklet .lib-nav.bk-nav { box-sizing: border-box; padding: 4px !important; border-radius: 999px; background: rgba(18, 10, 6, .5); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); box-shadow: none; }
+  html body.shell.shell.ph-booklet .lib-nav.bk-nav a { padding: 10px 13px; border-radius: 999px; color: rgba(255, 255, 255, .9) !important; } html body.shell.shell.ph-booklet .lib-nav.bk-nav a[aria-current="page"] { background: rgba(255, 255, 255, .95) !important; color: #1d130d !important; box-shadow: none; }
+  html body.shell.shell.shell.ph-library .lbx-head.cov > .who-m { right: 132px; }
+}
+@media screen and (min-width: 768px) {
+  html body.shell.shell.pg-today .td-day > .td-cr { max-width: 460px; text-wrap: balance; }
+  .site-foot { max-width: 900px; }
+  html body.shell.shell.ph-ordo .od-go a { background: none !important; }
+  html body.shell.shell.ph-ordo .od-bar { margin-bottom: 22px; }
+  html body.shell.shell.ph-holyweek #mhead > .rubric-line { margin-top: 16px !important; }
+  html body.shell.shell.ph-status .st-goal { max-width: none; } html body.shell.shell.ph-status #v-simple :is(.st-list, .st-list > li) { max-width: none; }
+}
+/* "Your feedback", and the foot of the Booklets, in the letters of the rest */
+html body.shell.shell .fb-card { border: 0; border-radius: 20px; } html body.shell.shell .fb-card p { font: 400 15px/1.45 var(--ui); color: var(--muted); }
+html body.shell.shell .fb-card .fb-row :is(a, button) { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border: 0; border-radius: 999px; font: 600 15px/1 var(--ui); letter-spacing: 0; text-decoration: none; background: color-mix(in srgb, var(--ink) 8%, transparent); color: var(--ink); } html body.shell.shell .fb-card .fb-row .fb-yes { background: #9c1b26; color: #fff; }
+html body.shell.shell .bv-foot .bv-line, html body.shell.shell .bv-foot .bv-status { font: 500 14px/1.4 var(--ui); } html body.shell.shell .rb a.rb-g-t { padding-right: 2px; }
+@media screen and (min-width: 1000px) { html body.shell.shell .top .srch-btn kbd { border-color: rgba(255, 255, 255, .22); } html.rail-closed body.shell.shell .top .top-tools > :is(.srch-btn, .us-btn) { border: 1px solid rgba(255, 255, 255, .13); } }
+@media screen and (max-width: 767px) {
+  html body.shell.shell .st-key { gap: 6px 14px; font: 500 13px/1.4 var(--ui); }
+  html body.shell.shell.ph-psalms .pst-opts label { font: 500 15px/1.3 var(--ui); }
+}
+/* the days of Holy Week, in the letters of the other lists that open */
+html body.shell.shell .hw-pop .hw-days button small { font: 500 16px/1.25 var(--ui); letter-spacing: 0; } html body.shell.shell .hw-pop .hw-days button span { font: 400 13px/1.35 var(--ui); margin-top: 1px; } html body.shell.shell .hw-pop .hw-days button::after { font: 400 13px/1.3 var(--ui); }
+/* the tech tree in the dark: its boxes were grey, with grey words on them */
+html[data-theme="dark"] body.shell .tt-node { background: var(--card); } html[data-theme="dark"] body.shell .tt-node :is(.tt-note, .tt-state, .tt-needs, .tt-pct) { opacity: 1; color: var(--muted); }
+html body.shell.shell .tt-lane h3 { font: 600 15px/1.3 var(--ui); letter-spacing: 0; font-variant: normal; }
+@media screen and (max-width: 767px) {
+  html body.shell.shell #ttsum { font: 500 13px/1.7 var(--ui); }
+  html body.shell.shell.ph-index #mhead .ph-kick::before { flex: none; box-shadow: none; }
+  html body.shell.shell.ph-app #bld.bv:has(.bv-wait:not([hidden])) .bv-line > .bv-sum { display: none !important; }   /* ("A4 · Loose pag…" was cut while the pages were laid out) */
+  html body.shell.shell.shell.ph-shelves .top .nav.nav a[aria-current="page"], html body.shell.shell.shell.ph-shelves .top .nav.nav a[aria-current="page"] svg { color: #dc8770 !important; }
+}
+/* the Processions keep the column of the other pages of the Library, so that the row at the top no longer jumps to the side */
+@media screen and (min-width: 768px) { html body.shell.shell.ph-processions .pc-home { max-width: 840px; margin-left: auto; margin-right: auto; } html body.shell.shell.ph-processions .pc-items { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); } }
+@media screen and (min-width: 768px) { html body.shell.shell .hws-intro > .lib-nav.ln-one { margin-top: -14px !important; } }
+@media screen and (min-width: 768px) and (max-width: 860px) { html body.shell.shell.shell .hws-card .hws-open { display: none !important; } html body.shell.shell .hws-card .hws-card-t { padding-bottom: 14px !important; } }   /* (there the whole card is the button) */
+@media screen and (min-width: 768px) and (max-width: 999px) { html body.shell.shell.ph-library .lbx-head.cov ~ .lbx-bar, html body.shell.shell.ph-library .lbx-bar { max-width: calc(100% - 156px); } }
+.new-dlg #newTitle:focus { outline: none; }   /* (the window opens on its name; the ring stood round "Got it" before anyone had chosen it) */
+/* Safari on an iPhone enlarges the page at a box whose letters are under 16px, and leaves it so */
+@media screen and (max-width: 767px) { html body.shell.shell.ph-psalms .content :is(.pst-num, .pst-sel), html body.shell.shell #mhead select, html body.shell.shell .content select { font-size: 16px !important; } }
+

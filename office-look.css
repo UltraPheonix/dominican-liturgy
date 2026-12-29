@@ -108,9 +108,9 @@ body.pg-office #office .pl-row .pl-btn { position: absolute !important; left: -3
 body.pg-office .ph-ohero :is(.ph-ola, .ph-odr) { display: none !important; } body.pg-office .ph-ohero .ph-osky { clip-path: none !important; border-radius: 0 !important; }
 body.pg-office .ph-ohero { box-sizing: border-box !important; min-height: 0 !important; border-radius: 0 !important; } body.pg-office .ph-ohero .ph-on { line-height: 1 !important; } body.pg-office .ph-ohero .ph-oday { border-top: 0 !important; padding-top: 0 !important; }
 html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !important; font: 500 19px/1.2 var(--serif) !important; color: rgba(255, 255, 255, .9) !important; margin: 0 0 4px !important; }   /* the day, when it is not today */
-.ty-menu { position: absolute; z-index: 7; top: calc(8px + env(safe-area-inset-top, 0px)); right: 14px; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: #fff; display: grid; place-items: center; cursor: pointer; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .45)); }
+.ty-menu { position: absolute; z-index: 7; top: calc(14px + env(safe-area-inset-top, 0px)); right: 14px; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: #fff; display: grid; place-items: center; cursor: pointer; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .45)); }
 .ty-menu:focus-visible { outline: 2px solid #fff; outline-offset: -4px; border-radius: 12px; }
-.ty-em { position: absolute; z-index: 7; top: calc(10px + env(safe-area-inset-top, 0px)); right: 62px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .35)); }
+.ty-em { position: absolute; z-index: 7; top: calc(16px + env(safe-area-inset-top, 0px)); right: 62px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; filter: drop-shadow(0 1px 5px rgba(0, 0, 0, .35)); }
 .ty-em span { display: none; } .ty-em:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 
 @media (max-width: 767px) {
@@ -144,7 +144,7 @@ html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !importa
   body.pg-office .ph-toc-l { background: none !important; border-radius: 0 !important; margin: 0 !important; } body.pg-office .ph-toc-l li + li { border: 0 !important; }
   body.pg-office .ph-toc-a { min-height: 44px !important; padding: 0 !important; background: none !important; font: 500 21px/1.2 var(--serif) !important; }
   .ty-tools { position: sticky; bottom: calc(-8px - env(safe-area-inset-bottom, 0px)); display: flex; justify-content: space-between; margin: 12px -26px 0; padding: 4px 26px calc(6px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-top: 1px solid var(--line); }
-  .ty-tools button { border: 0; background: none; padding: 0; height: 48px; color: var(--ink); font: 500 19px/1 var(--serif); cursor: pointer; } .ty-tools .ty-em { color: var(--rubric); }
+  .ty-tools button { border: 0; background: none; padding: 0; height: 48px; color: var(--ink); font: 500 19px/1 var(--serif); cursor: pointer; } .ty-tools .ty-em { position: static; display: inline-block; width: auto; border-radius: 8px; filter: none; color: var(--rubric); }   /* (it took the place of the cross on the painting, and lay over "Settings") */
 
   /* the end: the next Hour's sky, as wide as the page, the way the Hour began */
   body.pg-office #office .o-next.o-sky { box-sizing: border-box !important; width: var(--cw, 100vw) !important; max-width: none !important; min-height: 330px !important; margin: 64px 0 20px -24px !important; padding: 26px !important; border-radius: 0 !important; box-shadow: none !important; }

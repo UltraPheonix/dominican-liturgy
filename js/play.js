@@ -544,7 +544,7 @@
       }, L = ends(), e = L[L.length - 1];
       if (e && Math.abs((after ? B.top : row.getBoundingClientRect().top) - e.bottom) < 48 * z) {
         var right = Math.max.apply(null, L.filter(function (q) { return Math.abs(q.bottom - e.bottom) < 8; }).map(function (q) { return q.right; }));
-        if (B.right - right > ROOM * z) { put(function () { var q = ends().pop(); return q.top + q.height / 2 - 18 * z; }); return; }
+        if (B.right - right > ROOM * z) { put(function () { var l = ends(), q = l.pop(), up = l.filter(function (r) { return r.bottom < q.bottom - 8; }).pop(), y = q.top + q.height / 2 - 18 * z; return up && up.right > B.right - ROOM * z ? Math.max(y, up.bottom + 1) : y; }); return; }   // (clear of the line above, when that one runs to the edge)
       }
     }
     var S = box.querySelectorAll('svg'), last = S[S.length - 1]; if (!last || (S.length > 3 && !after)) return;

@@ -246,8 +246,8 @@ window.OPPref = (function () {
   function showNew(W, now) {
     var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d, x.u]; }), FEW = 5;   // (the first five; the rest at a tap)
     var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
-    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list" tabindex="0" aria-label="What is new"></ul>' +
-      '<div class="new-row"><button type="button" class="new-tour">Take the tour</button><button type="button" class="new-ok" autofocus>Got it</button></div>';
+    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle" tabindex="-1" autofocus></h2><ul class="new-list" tabindex="0" aria-label="What is new"></ul>' +
+      '<div class="new-row"><button type="button" class="new-tour">Take the tour</button><button type="button" class="new-ok">Got it</button></div>';
     dl.querySelector('.new-k').textContent = W.week || 'New on dominicanrite.com'; dl.querySelector('h2').textContent = W.title || 'What’s new';
     var ul = dl.querySelector('.new-list');
     NEW.forEach(function (x, i) { var li = document.createElement('li'); if (i >= FEW) li.hidden = true; var b = document.createElement('b'); if (x[2]) { var a = document.createElement('a'); a.href = x[2]; a.textContent = x[0]; a.addEventListener('click', function () { try { localStorage.setItem('seenNew', NEW_ID); } catch (e) {} }); b.appendChild(a); } else b.textContent = x[0]; var sp = document.createElement('span'); sp.textContent = x[1]; li.appendChild(b); li.appendChild(sp); ul.appendChild(li); });
