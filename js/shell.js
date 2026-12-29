@@ -310,7 +310,7 @@
     var name = NAMES[path] || (/^(shelves|library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|meditation|processions)\.html$/.test(path) ? 'Library' : '') ||
       (cur ? cur.textContent.trim() : 'Dominican Rite');
     if (path === 'emergency.html') return;   // (its head says so itself)
-    var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
+    var t = el('div', path === 'settings.html' ? {class: 'ph-ttl', role: 'heading', 'aria-level': '1'} : {class: 'ph-ttl', 'aria-hidden': 'true'});   // (the Settings page has no other title on a phone)
     if (path === 'today.html') {
       var n = new Date(), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
         MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -323,14 +323,17 @@
 
   // ---- the Mass on a phone: the feast as a card in the day's colour, its rank over the title (the line the date bar holds on a computer)
   if (path === 'index.html' || path === '') (function () {
-    var pills = d.getElementById('pills'), mh = d.getElementById('mhead'); if (!pills || !mh) return;
+    var pills = d.getElementById('pills'), mh = d.getElementById('mhead'), bc = null; if (!pills || !mh) return;
     function sync() {
       var dot = pills.querySelector('.dot'), c = dot ? getComputedStyle(dot).backgroundColor : '';
       if (/^rgba?\(2[3-5]\d, 2[3-5]\d, 2[3-5]\d/.test(c)) c = '#b8933a';   /* white vestments: gold, so the card's edge shows */
       if (c && !/rgba\(0, 0, 0, 0\)/.test(c)) mh.style.setProperty('--lit', c);
       var h = mh.querySelector('.mass-head'); if (!h) return;
       var k = h.querySelector('.ph-kick'); if (!k) { k = el('p', {class: 'ph-kick hide-print'}); h.insertBefore(k, h.firstChild); }
-      var t = pills.textContent.trim().replace(/\s*·\s*per annum$/i, ''); if (k.textContent !== t) k.textContent = t;
+      if (!bc) { bc = OPPref.calChip('day-cal'); pills.parentNode.insertBefore(bc, pills.nextSibling); } bc.set(window.ProprOP && ProprOP.calMode ? ProprOP.calMode() : OPPref.get('calendar'));   // (on a computer the line stands in the bar of the day)
+      var t = pills.textContent.trim().replace(/\s*·\s*per annum$/i, ''); var s0 = k.firstChild && k.firstChild.nodeType === 1 && k.firstChild.className === 'ph-kt' ? k.firstChild : null;
+      if (!s0) { k.textContent = ''; s0 = el('span', {class: 'ph-kt'}); k.appendChild(s0); k.appendChild(OPPref.calChip()); }
+      if (s0.textContent !== t) s0.textContent = t; k.lastChild.set(window.ProprOP && ProprOP.calMode ? ProprOP.calMode() : OPPref.get('calendar'));
     }
     sync();
     new MutationObserver(sync).observe(pills, {childList: true, subtree: true, characterData: true, attributes: true});
@@ -867,6 +870,8 @@
       'Animations': '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
       'Rhythm': '<path d="M4 8h5v5H4zM9 10v9"/><path d="M14 8h5v5h-5z"/>',
       'Look': '<path d="M3 6h18M3 11h18M3 16h18M3 21h18"/><path d="M8 8.5h4v5H8z" fill="currentColor"/>',
+      'Size of the notes': '<path d="M2 17.5h4v-4H2zM6 13.5V8"/><path d="M12 19h7v-7h-7zM19 12V3.5"/>',
+      'Contributor tools': '<path d="M14.5 5.5l4 4L8 20H4v-4z"/><path d="M12.5 7.5l4 4"/>',
       'Play buttons': '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>',
       'Take the tour': '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
       'Starting choices': '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
@@ -1158,7 +1163,7 @@
   var pm = d.querySelector('#massbar .pmenu'); if (pm) pm.classList.add('pm-sheet');
   // the page's own checkbox in a switch row, as Holy Week has it (its listeners stay on it); its old label is left hidden
   var edit = d.getElementById('chkEdit'), editOld = edit && edit.closest('label');
-  if (edit) { edit = sw('Edit the chants', 'The GABC of each chant, to correct it', edit); if (editOld) editOld.hidden = true; }
+  if (edit) { edit = OPPref.get('tools') ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null; if (editOld) editOld.hidden = true; }   // (Settings, Contributor tools)
   var foot = sheet.querySelector('.side-foot');
   var rubRow = segRub && segRub.closest('.ro'); if (rubRow) rubRow.remove();
   var frRow = chkFr && chkFr.closest('label'); if (frRow) frRow.hidden = true;   // set by "I am: Friar"
@@ -1343,7 +1348,7 @@
   // the priest, the choir, in the pews, a friar, or to study the whole; the language; the large type of practice mode
   var who = el('div', {class: 'who hide-print', role: 'toolbar', 'aria-label': 'Who you are and how the Mass is shown'});
   var WHO = [['priest', 'Priest', 'every prayer and rubric'], ['choir', 'Choir', 'what the choir sings'], ['pews', 'In the pews', 'sing the Ordinary, read the rest'], ['friar', 'Friar', 'with the friars’ rubrics'], ['study', 'Study', 'everything, every rubric open']];
-  var LANGS = [['tap', 'Latin only', 'tap a line for its English'], ['both', 'Latin on top', 'the English under it or beside it'], ['first', 'English on top', 'the Latin under it or beside it'], ['en', 'English only', 'where there is a translation']];
+  var LANGS = OPLang.names.map(function (x) { return [x[0], x[1], OPLang.hints[x[0]]]; });
   // a pill that opens a short list (the manner of the Settings chip beside the date)
   function menuPill(label, items, onPick) {
     var wrap = el('div', {class: 'who-m'});
@@ -1406,14 +1411,14 @@
   exitP.addEventListener('click', function () { practice(false); });
   d.body.appendChild(exitP);
   function practice(on) {
-    d.body.classList.toggle('practice', on); store('practice', on ? '1' : ''); wakeOn(on); whoSync();
+    d.body.classList.toggle('practice', on); OPPref.set('practiceOn', on ? '1' : ''); wakeOn(on); whoSync();
     // the font is larger: the chants are drawn again to the new width of the column
     if (window.ProprOP && ProprOP.redraw) { var y = window.scrollY; setTimeout(function () { ProprOP.redraw(); window.scrollTo(0, y); }, 30); }
   }
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.body.classList.contains('practice') && !d.querySelector('dialog[open]') && (d.getElementById('sheet') || {}).hidden !== false) practice(false); });
   altarB.addEventListener('click', function () { practice(!d.body.classList.contains('practice')); });
   d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible' && d.body.classList.contains('practice')) wakeOn(true); });
-  if (load('practice') === '1') practice(true);
+  if (OPPref.get('practiceOn')) practice(true);
   if (segLang) new MutationObserver(function () { setTimeout(whoSync, 0); }).observe(segLang, {attributes: true, subtree: true, attributeFilter: ['aria-checked']});
   sheet.addEventListener('change', function () { setTimeout(whoSync, 150); });
   setTimeout(whoSync, 300);

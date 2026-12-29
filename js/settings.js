@@ -12,9 +12,9 @@
     (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  function get(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function get(k) { return OPPref.get(k); }   // (js/ui.js: the one list of what is kept, and of what stands when nothing was chosen)
   var changed = null;
-  function put(k, v) { try { if (v === '' || v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} if (changed) changed(k); }
+  function put(k, v) { OPPref.set(k, v); if (changed) changed(k); }
   var saved = el('div', {class: 'set-saved', role: 'status', 'aria-live': 'polite'});
   var savedT = null;
   function done(msg) { saved.textContent = msg || 'Saved'; saved.classList.add('on'); clearTimeout(savedT); savedT = setTimeout(function () { saved.classList.remove('on'); }, 1400); }
@@ -67,7 +67,8 @@
 
   // ---- reading
   var reading = group('Reading', [
-    row('Language', 'Latin alone (tap a line for its English), English alone, or both with the one you want on top', choice('enMode', OPLang.names, get('enMode') || 'tap', function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} }, 'Language')),
+    row('Language', 'Latin alone (tap a line for its English), English alone, or both with the one you want on top', choice('enMode', OPLang.names, get('enMode'), function (v) { put('enMode', v); document.dispatchEvent(new CustomEvent('oplang', {detail: v})); OPLang.apply(); }, 'Language')),
+    row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar'), null, 'Calendar')),
     // Readings in English here too, for the whole site (Joseph, 5 Dec 2026, 10:42: "put the readings in English in the universal
     // settings for the website"); the same key as the switch in the Mass page's own Settings (js/app.js ProprOP.setReadEn)
     row('Readings in English', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones; in the booklets too', toggle('readEn', get('readEn') === '1', function (on) {
@@ -76,8 +77,7 @@
     })),
     // the booklets' rubrics in English unless Latin is chosen (Joseph, 5 Dec 2026: "Rubrics should be in english and there should be a
     // setting to turn them into latin"; js/booklet.js, js/bkoffice.js rubLa)
-    row('Rubrics in the booklets', 'The directions in the printed booklets, in English or in the Latin of the books', choice('rubLang', [['', 'English'], ['la', 'Latin']], get('rubLang') === 'la' ? 'la' : '', function (v) { put('rubLang', v); if (changed) changed('rubLang'); }, 'Rubrics in the booklets')),
-    row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar') === '1939' ? '1939' : '1960', null, 'Calendar'))]);
+    row('Rubrics in the booklets', 'The directions in the printed booklets, in English or in the Latin of the books', choice('rubLang', [['', 'English'], ['la', 'Latin']], get('rubLang') === 'la' ? 'la' : '', function (v) { put('rubLang', v); if (changed) changed('rubLang'); }, 'Rubrics in the booklets'))]);
 
   // ---- appearance
   var mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
@@ -98,6 +98,7 @@
   var sung = group('Chant', [
     row('Rhythm', 'Solesmes: equal notes. Jandel: long and short notes, as in the books of 1862', choice('chantRhythm', [['', 'Solesmes'], ['1862', 'Jandel']], get('chantRhythm') === '1862' ? '1862' : '', null, 'Rhythm of the chant')),
     row('Look', 'The notes drawn as in the later books, or as in the books of 1862', choice('chantLook', [['', 'New'], ['old', 'Old']], get('chantLook') === 'old' ? 'old' : '', null, 'Look of the chant')),
+    row('Size of the notes', 'Larger notes break into more lines, so nothing runs past the edge', choice('chantSize', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']], get('chantSize'), null, 'Size of the notes')),
     row('Play buttons', 'A Play button by each chant, to hear it on an organ or flute in the key you choose', toggle('playBtns', get('playBtns') !== '0', function (on) {
       put('playBtns', on ? '1' : '0'); if (window.OPPlay && OPPlay.buttons) OPPlay.buttons(on);
     }))]);
@@ -116,10 +117,12 @@
     act('About this site', 'The books it comes from, who made it, and how to support it', null, 'about.html'),
     act('Project status', 'What is finished and what is still being checked', null, 'status.html'),
     act('Send feedback', 'What you like, what you would change or add', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Feedback on dominicanrite.com')),
-    act('Report an error', 'In a text, a chant, a rubric or the calendar', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Error on dominicanrite.com'))].filter(Boolean));
+    act('Report an error', 'In a text, a chant, a rubric or the calendar', function () { if (panel && panel.classList.contains('on')) closePanel(); setTimeout(function () { var b = d.getElementById('reportBtn'); if (b) b.click(); }, 330); })].filter(Boolean));
 
   // ---- this device
   var dev = group('This device', [
+    // the chant editor is for those who correct the chants, and stands in no reader's way (28 Dec 2026, Joseph: behind "an opt-in Contributor / Advanced tools toggle")
+    row('Contributor tools', 'Adds “Edit the chants” to the settings of the Mass, Holy Week and the booklets', toggle('tools', get('tools') === '1', function (on) { put('tools', on ? '1' : ''); })),
     act('Clear history', 'The searches, pages and chants you opened lately', function () { ['srchRecent', 'srchPages', 'libRecent'].forEach(function (k) { put(k, ''); }); done('History cleared'); }),
     act('Reset all settings', 'Everything back to how the site first opens', function () {
       if (!window.confirm('Reset every setting on this device to how the site first opens? (Anything downloaded for offline use is kept.)')) return;
@@ -138,7 +141,7 @@
   // take over the button in the bottom left, and it should always be there. Settings here should affect the whole website.
   // ... Settings for the mass and stuff should be in the button in the top right")
   var panel = null, dirty = {};
-  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook)$/;
+  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook|chantSize|tools)$/;
   function openPanel(at) {
     if (!panel) {
       var back = el('div', {class: 'us-back hide-print'});
@@ -178,6 +181,7 @@
         });
       })();
     }
+    else { var ub = panel.querySelector('.us-body'); ub.textContent = ''; build(ub, function (k) { if (REDRAW.test(k)) dirty[k] = 1; }); }   // (drawn anew each time: a choice may have been made on the page meanwhile)
     dirty = {};
     // speed-qol G: the backdrop's style is read once while it shows, so its fade-in runs (otherwise it was shown and marked .on in
     // the same frame and simply appeared); a close still under way is called off, or it would hide the panel just opened

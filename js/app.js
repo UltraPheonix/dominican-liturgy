@@ -288,7 +288,8 @@
   function chantFonts() {
     return CF || (CF = Promise.all(['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'].map(function (f) { return document.fonts ? document.fonts.load(f) : null; })).catch(function () {}));
   }
-  function chhKey(id, w) { return id + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
+  function noteK() { return !BOOKP && window.OPPref ? OPPref.notes() : 1; }   // (the size of the notes chosen in Settings)
+  function chhKey(id, w) { var k = noteK(); return id + (k !== 1 ? '*' + k : '') + (window.exsurge && exsurge.opReady ? '~' : '') + '@' + Math.round((w || window.innerWidth) / 40); }
   // the width of the Mass's column, measured once for a whole drawing (24 Dec 2026): asked again for every chant while the page was
   // being built, it made the browser lay the page out again each time (two fifths of the time of a new day on a phone)
   var MW = 0;
@@ -515,8 +516,8 @@
         container.dataset.ln = txt + ',' + nts + ',' + cw;
         container.classList.add('chant-wait');
         // (a column wider than 720 px shows the staves drawn at 720 a little larger: as many lines, each taller)
-        var big = Math.max(1, cw / 720);
-        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 5 + nts * 6.5) / Math.max(280, cw / big) - .15)) * (cw < 500 ? 82 : 86) * big) + 'px';
+        var big = Math.max(1, cw / 720) * noteK();
+        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 5 + nts * 6.5) / Math.max(noteK() > 1 ? 180 : 280, cw / big) - .15)) * (cw < 500 ? 82 : 86) * big) + 'px';
       }
       if (lazyPend.indexOf(container) < 0) lazyPend.push(container);
       if (!lazyIO) lazyIO = new IntersectionObserver(function (es) {
@@ -541,14 +542,49 @@
     });
   }
   function flushLazy() { return Promise.all(lazyPend.slice().map(flushOne)); }
-  window.addEventListener('beforeprint', function () { flushLazy(); });
+  // printing with the browser's own command (28 Dec 2026: on paper every chant below the screen was an empty space): the print is made as soon as this returns,
+  // so what is still waiting is drawn here at once, without the queue; a chant hidden on the screen is left, for it does not print either
+  // (the staves of the screen are kept aside and put back after the print, and the line one was reading stays where it was)
+  var aside = null;
+  window.addEventListener('beforeprint', function () {
+    if (!drew) { flushLazy(); return; }
+    if (!aside) { var el = document.elementFromPoint(innerWidth / 2, innerHeight / 2); aside = {el: el, y: el ? el.getBoundingClientRect().top : 0, l: []}; }
+    var hw = document.querySelectorAll('.hw-chant:not([data-done])');
+    Array.prototype.forEach.call(hw, function (w) {
+      if (!w.__gabc || !w.getClientRects().length) return; w.setAttribute('data-done', '1'); if (hwIO) hwIO.unobserve(w);
+      var box = w.querySelector('.chant'), id = w.getAttribute('data-id'), t = window.OPGabcFilter ? window.OPGabcFilter(id, w.__gabc) : w.__gabc; if (typeof t !== 'string') t = w.__gabc;
+      var g = splitGabc(t); box.innerHTML = ''; renderNow(box, g.body, g.header, w.getAttribute('data-p') || undefined, {}, true); hwSung(w, g.body);
+    });
+    lazyPend.slice().forEach(function (c) {
+      var a = c.__pend; if (!a || !c.isConnected || !c.getClientRects().length) return;
+      if (lazyIO) lazyIO.unobserve(c); lazyPend.splice(lazyPend.indexOf(c), 1); c.__pend = null;
+      renderNow(c, a[0], a[1], a[2], a[3], true); c.style.minHeight = ''; c.classList.remove('chant-wait');
+    });
+    // a chant laid out for a phone (or with large notes) is laid out again for the width of the paper, and goes back afterwards
+    Array.prototype.forEach.call(document.querySelectorAll('#mass .chant'), function (c) {
+      var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[3].width || !L.length || !c.getClientRects().length) return;
+      var w = +((L[0].getAttribute('viewBox') || '').split(/[\s,]+/)[2]); if (!w || w > 560) return;
+      var o = {}; Object.keys(a[3]).forEach(function (k) { o[k] = a[3][k]; }); o.width = 670;
+      var was = document.createDocumentFragment(); while (c.firstChild) was.appendChild(c.firstChild); aside.l.push([c, was, c.style.width, c.className]); c.style.width = '';
+      renderNow(c, a[0], a[1], a[2], o, true); c.__last = a;
+      if (c.style.width) { var v = c.querySelector('.line svg'); if (v) c.style.width = (v.getAttribute('viewBox') || '').split(/[\s,]+/)[2] + 'px'; }   // (a short one stands at the size of the rest)
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    var A = aside; aside = null; if (!A) return;
+    A.l.forEach(function (x) { x[0].innerHTML = ''; x[0].appendChild(x[1]); x[0].style.width = x[2]; x[0].className = x[3]; });
+    if (A.el && A.el.isConnected) { var d = A.el.getBoundingClientRect().top - A.y; if (Math.abs(d) > 1) window.scrollBy(0, d); }
+  });
   var MELODY = /^(Introitus|Graduale|Responsorium|Alleluia|Offertorium|Communio|Hymnus|Tractus|Sequentia|Antiphona|Improperia|Kyri|Gloria|Credo|Sanctus|Agnus|Ite|Benedicamus|Ordinarium|Canticum)/;
-  function renderNow(container, body, header, part, o) {
+  var drew = false;   // the engine and its letters are there: a first chant has been drawn
+  function renderNow(container, body, header, part, o, sync) {
     o = o || {};
     if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);   // the Pope's name sung for N. (js/names.js; Joseph, 3 Dec 2026)
     // one layout at a time keeps the page responsive and the order stable
-    renderQueue = renderQueue.then(function () { return Promise.all([exsurge.opReady, chantFonts()]); }).then(function () {
-      return new Promise(function (resolve) {
+    if (sync) { paint(function () {}); return Promise.resolve(); }
+    renderQueue = renderQueue.then(function () { return Promise.all([exsurge.opReady, chantFonts()]); }).then(function () { return new Promise(paint); });
+    return renderQueue;
+    function paint(resolve) {
         try {
           var ctxt = makeContext(o), hd = header || {}, anno = !o.noAnno && PART_ABBR[part];
           // for the notation chosen in Settings (js/jandel.js): a melody has long and short notes of its own, a common tone has not
@@ -562,9 +598,10 @@
             score.annotation = mode ? new exsurge.Annotations(ctxt, '%' + PART_ABBR[part] + '%', '%' + mode + '%')
                                     : new exsurge.Annotations(ctxt, '%' + PART_ABBR[part] + '%');
           }
-          var width = o.width || Math.min(container.clientWidth || 600, 720);
+          var width = o.width || Math.min(container.clientWidth || 600, 720) / noteK();
+          container.__last = [body, header, part, o];
           ctxt.width = width;
-          score.performLayoutAsync(ctxt, function () {
+          var lay = function () {
             try {
               score.layoutChantLines(ctxt, width);
               // one drawing per staff line, so that a long chant can run across pages
@@ -628,13 +665,13 @@
               // which left an empty staff running on after the chant; Joseph, 5 Dec 2026: "it needs a lot of polish")
               if (!BOOKP) trimStaff(lines[lines.length - 1], container, lines.length);
               if (window.Jandel && !BOOKP) Jandel.after(container, score);
+              drew = true;
             } catch (e) { showError(container, e); }
             resolve();
-          });
+          };
+          if (sync) { score.performLayout(ctxt); lay(); } else score.performLayoutAsync(ctxt, lay);
         } catch (e) { showError(container, e); resolve(); }
-      });
-    });
-    return renderQueue;
+    }
   }
   function trimStaff(svg, box, n) {
     try {
@@ -668,14 +705,87 @@
   }
 
   // ---------------------------------------------------------------- selectors
-  function fillMassSelect() {
-    var sel = $('#selMass');
-    sel.innerHTML = '';
+  // "Or choose a Mass" (28 Dec 2026, from Joseph's audit: "a searchable, grouped selector"; it was one list of 486): a field to search, by a
+  // name in Latin or English or a date, over groups that open: the seasons, the saints month by month in the order of their days, the
+  // Commons, the votive Masses. #selMass is a hidden field with the key of the Mass shown; a choice tells the page by "change", as the old list did.
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var MON_LA = {ian: 0, jan: 0, feb: 1, mart: 2, apr: 3, maii: 4, iun: 5, iul: 6, aug: 7, sept: 8, oct: 9, nov: 10, dec: 11};
+  // the saints whose title stands in Latin alone are found by their English names too (only for the search; nothing of it is shown)
+  var FIND_EN = 'alberti albert|alfonsi alphonsus|alvari alvarez|andreæ andrew|annæ anne|antonii anthony|antonini antoninus|archangeli archangel|augustini augustine|bartholomæi bartholomew|basilii basil|bedæ bede|benvenutæ benvenuta|bernardi bernard|catharinæ catherine|catherinæ catherine|christopheri christopher|claræ clare|columbæ columba|cosmæ cosmas|cæciliæ cecilia|damasceni damascene|damiani damian|dominici dominic|francescæ frances|francisci francis|gabrielis gabriel|gregorii gregory|gundisalvi gonsalvo|henrici henry|iacobi james|ignatii ignatius|ioachim joachim|ioannis john|ioannæ joan jane|iordani jordan|isidori isidore|laurentii lawrence|leonis leo|luciæ lucy|lucæ luke|magdalenæ magdalen|marci mark|margaritæ margaret|mariæ mary|matthæi matthew|nicolai nicholas|octava octave|pauli paul|petri peter|philippi philip|pii pius|reginæ queen|rosæ rose|sebastiani sebastian|simonis simon|stephani stephen|stephanæ stephana|susonis suso|translatio translation|vincentii vincent|ægidii giles|æmiliæ emily|cathedra chair|conversio conversion|evangelistæ evangelist|apostoli apostle'.split('|')
+    .reduce(function (o, x) { var i = x.indexOf(' '); o[x.slice(0, i)] = x.slice(i + 1); return o; }, {});
+  function massGroups() {
+    var T = [['Advent', 'Adv1'], ['Christmas and Epiphany', 'Dec24'], ['Septuagesima and Lent', '7a'], ['Passiontide and Holy Week', 'Quad5'], ['Easter to Pentecost', 'Pasc0'], ['After Pentecost', 'Pent1']];
+    var G = T.map(function (t) { return {t: t[0], k: []}; }), at = 0, com = {t: 'Commons', k: []}, dead = {t: 'For the dead', k: []}, vot = {t: 'Votive Masses', k: []}, inc = {t: 'Other Masses of the Graduale', k: []};
+    var M = MONTHS.map(function (m) { return {t: m, k: []}; });
     D.sections.forEach(function (s) {
-      var og = el('optgroup', {label: s.title + ' — ' + s.en});
-      s.items.forEach(function (k) { og.appendChild(el('option', {value: k, text: clean(D.masses[k].title)})); });
-      sel.appendChild(og);
+      s.items.forEach(function (k) {
+        var t = clean(D.masses[k].title), d = /^(\d+) ([A-Za-z]+)\.? — /.exec(t), m = d ? MON_LA[d[2].toLowerCase()] : null;
+        if (s.id === 'tempore') {
+          for (var q = 0; q < T.length; q++) if (T[q][1] === k) at = q;
+          if (k === 'Dedicatio') com.k.push(k); else if (k === 'AscVig') { var e = G[4].k, x = e.indexOf('Asc'); e.splice(x < 0 ? e.length : x, 0, k); } else G[at].k.push(k);
+        } else if (d && m != null) M[m].k.push([+d[1], k]);
+        else (s.id === 'commune' ? com : s.id === 'votivae' ? (/^C114/.test(k) ? dead : vot) : inc).k.push(k);
+      });
     });
+    M.forEach(function (g) { g.k = g.k.map(function (x, i) { return [x[0], i, x[1]]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).map(function (x) { return x[2]; }); });
+    return [{h: 'The seasons', g: G}, {h: 'The saints', g: M}, {h: 'Commons and votive Masses', g: [com, vot, dead, inc]}].map(function (x) { x.g = x.g.filter(function (g) { return g.k.length; }); return x; });
+  }
+  function findKey(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[æœ]|ae|oe/g, 'e').replace(/j/g, 'i').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function fillMassSelect() {
+    var inp = $('#selMass'), box = $('#massPick'); if (!inp || !box) return;
+    var find = $('#massFind'), all = [], say = el('p', {class: 'mp-say', role: 'status'}), hits = el('ul', {class: 'mp-hits', hidden: 'hidden'}), groups = el('div', {class: 'mp-groups'});
+    function row(k, day) {
+      var m = D.masses[k], la = clean(m.title), d = /^(\d+) ([A-Za-z]+)\.? — /.exec(la), name = la.replace(/^\d+ [A-Za-z]+\.? — /, ''), en = m.name_en || clean(m.en || '').replace(/^[A-Z][a-z]{2} \d+ — /, '');
+      var when = d ? d[1] + ' ' + MONTHS[MON_LA[d[2].toLowerCase()]].slice(0, 3) : '';
+      var b = el('button', {type: 'button', class: 'mp-b', 'data-k': k}, [el('span', {class: 'mp-d', text: day ? (d ? d[1] : '') : when}), el('span', {class: 'mp-n', lang: 'la', text: name}), en && findKey(en) !== findKey(name) ? el('small', {lang: 'en', text: en}) : null].filter(Boolean));
+      if (k === inp.value) b.setAttribute('aria-current', 'true');
+      return el('li', {}, [b]);
+    }
+    function build() {
+      groups.innerHTML = ''; all = [];
+      massGroups().forEach(function (x) {
+        groups.appendChild(el('h4', {class: 'mp-h', text: x.h}));
+        x.g.forEach(function (g) {
+          var det = el('details', {class: 'mp-g'}, [el('summary', {}, [el('span', {text: g.t}), el('small', {text: String(g.k.length)})])]);
+          det.addEventListener('toggle', function () { if (det.open && !det.querySelector('ul')) det.appendChild(el('ul', {}, g.k.map(function (k) { return row(k, true); }))); });
+          groups.appendChild(det);
+          g.k.forEach(function (k) {
+            var m = D.masses[k], t = clean(m.title), d = /^(\d+) ([A-Za-z]+)\.? — /.exec(t);
+            all.push([k, ' ' + findKey(t + ' ' + (m.name_en ? '' : t.toLowerCase().split(/[^a-zæœ]+/).map(function (w) { return FIND_EN[w] || ''; }).join(' ')) + ' ' + (m.name_en || '') + ' ' + clean(m.en || '') + ' ' + g.t + (d ? ' ' + d[1] + ' ' + MONTHS[MON_LA[d[2].toLowerCase()]] : '') + (/\bO\. ?P\b/.test(t) ? ' op dominican' : '') + (/— Ss?\. /i.test(t) ? ' saint st' : /— BB?\. /.test(t) ? ' blessed bl' : '') + (/^Dec2[45]/.test(k) ? ' ' + k.slice(3, 5) + ' december' : k === 'Epi' ? ' 6 january' : k === 'Jan1' ? ' 1 january' : k === 'Jan5a' ? ' 5 january' : '') + (/^C114|^S1102/.test(k) ? ' requiem dead' : '')) + ' ']);
+          });
+        });
+      });
+    }
+    function look() {
+      var q = findKey(find.value).split(' ').filter(Boolean);
+      groups.hidden = !!q.length; hits.hidden = !q.length; hits.innerHTML = ''; say.textContent = '';
+      if (!q.length) return;
+      // (a number is a whole number, 4 or 4th; a word may be the beginning of one, and those that have it whole come first)
+      function has(a, w) { return /^\d+$/.test(w) ? new RegExp(' ' + w + '(st|nd|rd|th)? ').test(a[1]) : a[1].indexOf(' ' + w) >= 0; }
+      var r = all.filter(function (a) { return q.every(function (w) { return has(a, w); }); }), w0 = r.filter(function (a) { return q.every(function (w) { return a[1].indexOf(' ' + w + ' ') >= 0; }); });
+      r = w0.concat(r.filter(function (a) { return w0.indexOf(a) < 0; }));
+      r.slice(0, 60).forEach(function (a) { hits.appendChild(row(a[0])); });
+      say.textContent = r.length ? (r.length > 60 ? 'The first 60 of ' + r.length : r.length === 1 ? '1 Mass' : r.length + ' Masses') : 'No Mass with these words. Try a name in Latin or English, or a day such as 4 August.';
+    }
+    [groups, hits].forEach(function (x) {
+      x.addEventListener('click', function (e) {
+        var b = e.target.closest('.mp-b'); if (!b) return;
+        inp.value = b.getAttribute('data-k'); inp.dispatchEvent(new Event('change', {bubbles: true})); mark();
+      });
+    });
+    function mark() { Array.prototype.forEach.call(box.querySelectorAll('.mp-b'), function (b) { if (b.getAttribute('data-k') === inp.value) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); }); }
+    find.addEventListener('input', look);
+    find.addEventListener('keydown', function (e) {   // Enter takes the first found; the arrow goes down into the list
+      var f = hits.querySelector('.mp-b'); if (!f) return;
+      if (e.key === 'Enter') { e.preventDefault(); f.click(); } else if (e.key === 'ArrowDown') { e.preventDefault(); f.focus(); }
+    });
+    box.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' || !e.target.classList.contains('mp-b')) return;
+      var L = Array.prototype.slice.call(e.target.closest('ul').querySelectorAll('.mp-b')), i = L.indexOf(e.target) + (e.key === 'ArrowDown' ? 1 : -1); e.preventDefault();
+      if (i < 0) { if (!hits.hidden) find.focus(); } else if (L[i]) L[i].focus();
+    });
+    build(); box.appendChild(say); box.appendChild(hits); box.appendChild(groups);
+    fillMassSelect.mark = mark;
   }
   function chantOptions(part, current) {
     var sel = el('select', {class: 'chant-select', 'aria-label': PART_EN[part] + ' chant'});
@@ -1508,7 +1618,7 @@
     PARTS.forEach(function (p) {
       state.parts[p] = (over && over[p]) ? over[p].map(function (id) { return {id: id, chosen: true}; }) : def[p];
     });
-    $('#selMass').value = key;
+    $('#selMass').value = key; if (fillMassSelect.mark) fillMassSelect.mark();
     drawRing(); drawPills(); drawMass(); writeHash();
     document.title = (dateTitle(key, state.date) || [clean(m.title)])[0] + ' — Propria Missae O.P.';
   }
@@ -3130,7 +3240,7 @@
       var pc = respPiece(fix ? fix(body) : body, txt); if (!pc) return asText();
       var nl = pc.replace(/<[^>]+>|\([^)]*\)/g, '').length, nn = (pc.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
       var cw = Math.min((massW() || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
-      var wd = Math.min(cw, 70 + nl * 13 + nn * (window.exsurge && exsurge.opReady ? 15 : 9)); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
+      var wd = Math.min(cw, (70 + nl * 13 + nn * (window.exsurge && exsurge.opReady ? 15 : 9)) * noteK()); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
       // once drawn, the staff stops at the final bar (exsurge draws its lines across the whole width)
       var mo = new MutationObserver(function () {
         var svg = cb.querySelector('svg'); if (!svg) return; mo.disconnect();
@@ -3148,7 +3258,7 @@
         });
       });
       mo.observe(cb, {childList: true, subtree: true});
-      renderInto(cb, pc, {}, null, {noDrop: true, width: wd});
+      renderInto(cb, pc, {}, null, {noDrop: true, width: wd / noteK()});
     };
     if (typeof src === 'string') loadGabc(src).then(function (t) { go(splitGabc(t).body); }, asText); else go(src && src.gabc);
     return w;
@@ -3882,7 +3992,19 @@
     if (!('IntersectionObserver' in window)) { Array.prototype.forEach.call(ws, hwGo); return; }
     if (!hwIO) hwIO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { hwIO.unobserve(e.target); hwGo(e.target); } }); }, {rootMargin: '600px 0px'});
     Array.prototype.forEach.call(ws, function (w) { hwIO.observe(w); });
+    // the notes of the chants further down are fetched when the page has nothing else to do, so that they are at hand if the page is printed
+    clearTimeout(hwAhead); hwAhead = setTimeout(function () {
+      if (navigator.connection && navigator.connection.saveData) return;
+      var L = Array.prototype.filter.call(ws, function (w) { return !w.getAttribute('data-done') && w.isConnected && w.getClientRects().length; });
+      (function next() { var w = L.shift(); if (!w) return; if (w.getAttribute('data-done')) return next(); loadGabc(w.getAttribute('data-id')).then(function (t) { w.__gabc = t; }, function () {}).then(function () { (window.requestIdleCallback || setTimeout)(next); }); })();
+    }, 3500);
   }
+  var hwAhead = 0;
+  document.addEventListener('keydown', function (e) {   // Cmd or Ctrl + P before they are all here: fetched first, then printed
+    if (!(e.metaKey || e.ctrlKey) || e.shiftKey || e.altKey || String(e.key).toLowerCase() !== 'p') return;
+    var L = Array.prototype.filter.call(document.querySelectorAll('.hw-chant:not([data-done])'), function (w) { return !w.__gabc && w.getClientRects().length; }); if (!L.length) return;
+    e.preventDefault(); Promise.all(L.map(function (w) { return loadGabc(w.getAttribute('data-id')).then(function (t) { w.__gabc = t; }, function () {}); })).then(function () { window.print(); });
+  });
   function hwChant(b) {
     var c = b.t === 'G' ? {id: b.id} : (state.parts[b.p] || [])[b.i];
     if (!c || !c.id) return null;
@@ -4879,6 +5001,7 @@
     return out;
   };
   window.ProprOP.partsOf = function (k, d) { var o = state.date, se = state.season; state.date = d; state.season = 'auto'; try { return massParts(k); } finally { state.date = o; state.season = se; } };   // (for tools/check: the chants of a Mass on a date)
+  window.ProprOP.calMode = function () { return CAL.mode === '1960' ? '1960' : '1939'; };   // the calendar this page goes by
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)
   function calFromHash() {

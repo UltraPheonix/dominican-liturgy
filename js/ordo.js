@@ -27,7 +27,9 @@
   function dayCard(dt) {
     var o; try { o = P.ordoOf(dt); } catch (e) { o = null; }
     var box = el('article', {class: 'od-d' + (dt.getDay() === 0 ? ' sun' : ''), 'data-d': dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2)});
+    var now = new Date(), here = dt.toDateString() === now.toDateString();   // (the present day: named, framed in gold, and told to a screen reader)
     box.appendChild(el('h2', {class: 'od-dt', text: WD[dt.getDay()] + ' ' + dt.getDate() + ' ' + MO[dt.getMonth()]}));
+    if (here) { box.classList.add('od-here'); box.setAttribute('aria-current', 'date'); box.appendChild(el('p', {class: 'od-now', text: 'Today'})); }
     if (!o) { box.appendChild(el('p', {text: '—'})); return box; }
     var X = o.info, R = o.day || {}, dot = el('span', {class: 'od-dot', 'aria-hidden': 'true'});
     dot.style.background = HEX[X.color] || 'transparent'; if (X.color === 'white') dot.classList.add('white');
@@ -65,9 +67,9 @@
     var end = add(start, n - 1);
     d.getElementById('odSub').textContent = (week ? start.getDate() + ' ' + MO[start.getMonth()] + (start.getFullYear() !== end.getFullYear() ? ' ' + start.getFullYear() : '') + ' – ' + end.getDate() + ' ' + MO[end.getMonth()] + ' ' + end.getFullYear() : WD[start.getDay()] + ' ' + start.getDate() + ' ' + MO[start.getMonth()] + ' ' + start.getFullYear());
     var c60 = P.cal60 && P.cal60();
+    var sb = d.getElementById('odSub'), cc = OPPref.calChip(); cc.set(c60 ? '1960' : '1939'); sb.appendChild(el('span', {class: 'td-sep hide-print', text: ' · '})); sb.appendChild(cc);
     var f = d.getElementById('odFoot'); f.innerHTML = '';
-    f.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar, as the Mass page keeps it. '));
-    f.appendChild(el('a', {class: 'hide-print', href: 'index.html#&d=' + iso(start), text: 'Change it in the Mass’s Settings'}));
+    f.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar.'));
     try { history.replaceState(null, '', '#' + iso(start) + (week ? '' : '&day')); } catch (e) {}
   }
   d.getElementById('odPrev').addEventListener('click', function () { start = add(start, week ? -7 : -1); draw(); });

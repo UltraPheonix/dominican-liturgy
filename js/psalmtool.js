@@ -122,12 +122,22 @@
   function go() { writeH(); var y = window.scrollY; draw(); window.scrollTo(0, y); }
 
   // ---------------------------------------------------------------- the psalm, set to the tone
+  // the numbers of the verses, each once (28 Dec 2026): a line that holds two verses of the Bible says so, 4–5 (the source marks the second in
+  // brackets, or leaves its number out); a verse sung as two lines is 4a and 4b. The canticles are taken from longer chapters, so there a number
+  // left out is a verse left out. Psalms 128:4 then 6 and 22:4 twice are what was seen before
+  function numbers(x) {
+    var psalm = +x[0] <= 150, R = x[3].map(function (v) { var m = /^(\d+):(\d+)([a-z]?)$/.exec(v[0]), b = String(v[1]).match(/\((\d+)[a-z]?\)/g); return m ? {c: m[1], n: +m[2], to: b ? +b[b.length - 1].replace(/\D/g, '') : +m[2]} : null; });
+    R.forEach(function (r, i) { var q = R[i + 1]; if (r && q && q.c === r.c && psalm && q.n > r.to + 1) r.to = q.n - 1; });
+    var parts = {}; R.forEach(function (r) { if (r) for (var k = r.n; k <= r.to; k++) parts[r.c + ':' + k] = (parts[r.c + ':' + k] || 0) + 1; });
+    var seen = {}, one = function (c, k) { var id = c + ':' + k; if (parts[id] < 2) return String(k); seen[id] = (seen[id] || 0) + 1; return k + 'abcdefgh'.charAt(seen[id] - 1); };
+    return R.map(function (r) { if (!r) return ''; var f = one(r.c, r.n); for (var k = r.n + 1; k < r.to; k++) one(r.c, k); return r.to > r.n ? f + '–' + one(r.c, r.to) : f; });
+  }
   function drawPsalm() {
     var out = d.getElementById('pst-out'), x = byId[S.ps], T = tone();
     if (!T) return;
     var gospel = !!GOSPEL[S.ps], solemn = gospel && S.sol === '1';
     var a = Math.max(1, +S.a || 1), b = Math.min(x[3].length, +S.b || x[3].length);
-    var verses = x[3].slice(a - 1, b).map(function (v) { return {n: v[0], t: v[1]}; });
+    var num = numbers(x), verses = x[3].map(function (v, i) { return {n: num[i], t: String(v[1]).replace(/\(\d+[a-z]?\)\s*/g, '')}; }).slice(a - 1, b);
     if (S.gp === '1') (S.lang === 'en' ? GLORIA_EN : GLORIA).forEach(function (g) { verses.push({n: '', t: g, gp: true}); });
     var tname = 'Tonus ' + (TNAME[S.t] || S.t) + (T.diff ? ' ' + (T.diff === 'a2' ? 'a²' : T.diff) : '') + (solemn ? ', solemn' : '');
     out.innerHTML = '';
@@ -144,7 +154,7 @@
         var box = el('div', {class: 'chant pst-chant', 'data-g': P.verseGabc(pv, T), style: 'min-height:' + (v.t.length > 110 ? 150 : 82) + 'px'});
         row.appendChild(box);
         paint(box);   // js/chant.js draws it when it comes near the screen, or when the phone is idle
-      } else row.appendChild(el('p', {class: 'pst-pt', html: (v.n ? '<span class="pst-n">' + esc(v.n.replace(/^\d+:/, '').replace(/[a-z]$/, '')) + '</span> ' : '') + P.verseHtml(pv, esc)}));
+      } else row.appendChild(el('p', {class: 'pst-pt', html: (v.n ? '<span class="pst-n">' + esc(v.n).replace(/([a-h])/g, '<i>$1</i>') + '</span> ' : '') + P.verseHtml(pv, esc)}));
       list.appendChild(row);
     });
     if (S.lang === 'en') out.appendChild(el('p', {class: 'pst-key', text: 'English: the Douay-Rheims psalter set to the Dominican tones by the English stresses, as the Latin is by its accents. An adaptation for practice: the Dominican books give the tones for Latin only.'}));
