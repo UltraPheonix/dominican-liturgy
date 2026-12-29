@@ -34,7 +34,7 @@ if 'href="#defectus-i"' not in m:
     m = m.replace('15 sections</span></summary><ol><li><a href="#defectus-ii">', '16 sections</span></summary><ol><li><a href="#defectus-i">%s</a></li><li><a href="#defectus-ii">' % I, 1); assert 'href="#defectus-i"' in m
     k = m.index('id="defectus-i">') + len('id="defectus-i">'); m = m[:k] + '<h3 class="rb-h3">%s</h3>' % I + m[k:]
 t = t[:a].replace('data-title-la="Dominican Rite — Rubricae Missalis"', 'data-title-la="Dominican Rite — Rubricæ Missalis"') + m + t[b:]
-SP = lambda t: re.sub(r'</span>(<span class="rb-(?:h|t|toc|k)-en)', r'</span> \1', t)
+SP = lambda t: re.sub(r'</span>(<span class="rb-(?:h|t|toc|k)-(?:en|la))', r'</span> \1', t)
 write(f, SP(t))
 f = 'data/rubtext.js'; t = open(P(f), encoding='utf8').read(); i = t.index('window.RUBTEXT'); s = t[i:]
 s = re.sub(r'"((?:[^"\\]|\\.)*)"(:?)', lambda m: m[0] if m[2] else '"' + lig_html(m[1]) + '"', s)   # (the keys are addresses)
