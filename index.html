@@ -60,7 +60,7 @@
 <div class="sh-row"><input type="date" id="date" aria-label="Date"><button type="button" class="sh-btn" id="btnToday">Today</button></div>
 <div id="dateResults" class="alts"></div>
 <div class="field" id="votField" hidden><label for="selVot">Votive Mass (allowed today)</label><select id="selVot"></select></div>
-<div class="field"><label for="selMass">Or choose a Mass</label><select id="selMass"></select></div>
+<div class="field" id="massPick"><label for="massFind">Or choose a Mass</label><input type="hidden" id="selMass"><input type="search" id="massFind" placeholder="A saint, a Sunday or a day" autocomplete="off" spellcheck="false"></div>
   </section>
   <section class="sh-sec"><h3>Calendar</h3>
 <div class="sh-seg" id="segCal" role="radiogroup" aria-label="Calendar"><button type="button" role="radio" data-v=""><b>1939</b><small>Missal of 1939</small></button><button type="button" role="radio" data-v="1960"><b>1960</b><small>Reformed calendar</small></button></div>

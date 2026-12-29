@@ -41,6 +41,11 @@ def build(D, lang):
                     sp = [m.start() for m in re.finditer(r'\s', t)]
                     cut = min(sp, key=lambda c: abs(c - mid)) if sp else len(t)
                 v[1] = (t[:cut].rstrip() + ' * ' + t[cut:].lstrip()).strip()
+        # Psalm 94, verse 6: left out by the source's file for this psalm; as the Breviary has it at Matins of the Epiphany (data/office1909/psalter/09.json)
+        if n == '94' and not any(v[0] == '94:6' for v in vv):
+            k6 = next(i for i, v in enumerate(vv) if v[0] == '94:7')
+            vv.insert(k6, ['94:6', 'Veníte adorémus, et procidámus: et plorémus ante Dóminum, qui fecit nos. * Quia ipse est Dóminus Deus noster:' if lang == 'la' else
+                           'Come let us adore and fall down: and weep before the Lord that made us. * For he is the Lord our God:'])
         out.append([n, title, ref, vv])
     return out
 out = build(DO + '/Latin/Psalterium/Psalmorum', 'la')
