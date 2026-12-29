@@ -175,3 +175,15 @@ html body.pg-office.ph-office.ty-away .ph-ohero .ph-ok { display: block !importa
 }
 /* on a tablet a light line stood between the head of the page and the sky: the bar of the day was 68px high where the sky is drawn up by 60 */
 @media screen and (min-width: 768px) and (max-width: 999px) { html body.shell.ph-office .daybar { padding: 10px 16px; height: 60px; } }
+
+/* ==== The finish (29 December 2026; Joseph: "compline is still really messy"): one measure between a chant, its English and what follows; the English in line under its Latin */
+body.pg-office #office .ty-ln { display: block; }
+body.pg-office #office .ty-hg { padding-left: 1.3em; text-indent: -1.3em; } body.pg-office #office .ty-hg > .r:first-child { display: inline-block; width: 1.08em; margin: 0; text-indent: 0; }
+body.pg-office:not(.en-tap):not(.ty-cols) #office .o-chant:has(+ .o-tr) { margin-bottom: 5px !important; } body.pg-office:not(.en-tap) #office .o-tr { margin: 0 0 18px !important; }
+body.pg-office #office :is(.o-lp, .o-l):not(.rubl):not(.rub):not(.pst) + .o-chant, body.pg-office #office .o-chant + .o-chant { margin-top: 16px !important; }
+body.pg-office #office .o-chant:has(+ .pst) { margin-bottom: 8px !important; }
+/* the name of a part in Latin on one line; its English beside it, or whole under it */
+@media screen and (max-width: 767px) { body.pg-office.en-both #office .o-h:has(> .o-h-en) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 14px; } body.pg-office.en-both #office .o-h > .o-h-en { margin-left: 0 !important; padding-left: 0 !important; } }
+/* the name of the part at the foot of the screen uses the room it has ("Compline · Responsoriu..." was cut with a third of the line empty) */
+body.pg-office .ph-cap .ph-cap-b { min-width: 0; } body.pg-office .ph-cap .ph-cap-n { flex: 1; max-width: none !important; min-width: 0; text-align: left; }
+

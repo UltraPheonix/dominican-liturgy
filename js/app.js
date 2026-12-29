@@ -604,6 +604,12 @@
           var lay = function () {
             try {
               score.layoutChantLines(ctxt, width);
+              // a last staff with only a note or two on it: the chant is drawn a little smaller, by a tenth at most, when that takes them onto the staff before (js/chant.js lay, 29 Dec 2026)
+              if (!o.width && !BOOKP && !sync) try {
+                var LL = score.lines, nl = LL.length, last = LL[nl - 1], few = 0;
+                if (nl > 1) { for (var fi = last.notationsStartIndex; fi < last.notationsStartIndex + last.numNotationsOnLine; fi++) if (score.notations[fi] && score.notations[fi].notes && score.notations[fi].notes.length) few++;
+                  if (few < 4) { var kk = 1.025, ok = false; for (; kk < 1.11 && !ok; kk += .025) { ctxt.width = width * kk; score.layoutChantLines(ctxt, width * kk); ok = score.lines.length < nl; } if (!ok) { ctxt.width = width; score.layoutChantLines(ctxt, width); } } }
+              } catch (e) {}
               // one drawing per staff line, so that a long chant can run across pages
               var lines = score.createSvgNodeForEachLine(ctxt);
               if (lines && !lines.length && lines.nodeType) lines = [lines];
@@ -645,13 +651,15 @@
                 Array.prototype.slice.call(svg.querySelectorAll('text')).forEach(function (t) { if (Math.abs(parseFloat(t.getAttribute('y')) || 0) > 1e6) t.parentNode.removeChild(t); });
               });
               var boxes = Array.prototype.map.call(lines, function (svg) { try { return svg.getBBox(); } catch (e) { return null; } });
+              // the box of the large first letter reaches lower than the letter and the words beside it: so much less room under the first staff (js/chant.js under)
+              var low = 0; try { if (!BOOKP && lines[0]) low = under(lines[0]); } catch (e) {}
               Array.prototype.forEach.call(lines, function (svg, li) {
                 // fit the frame to what the line actually draws (exsurge places later lines above their frame)
                 try {
                   var b = boxes[li]; if (!b) throw 0;
                   var vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
                   // a stray element can report an absurd size: never let the frame grow beyond twice the line
-                  var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 : vb[3] + 6;
+                  var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 - (li ? 0 : low) : vb[3] + 6;
                   // (the later lines of a long chant drift ever higher above their frame, so b.y itself is not bounded)
                   if (isFinite(b.y) && b.height > 0 && b.height < vb[3] * 2) svg.setAttribute('viewBox', [vb[0], (b.y - 3).toFixed(2), vb[2], hh.toFixed(2)].join(' '));
                   else {   // not measurable: at least undo exsurge's drift, so that the line sits in its frame as the first one does
@@ -672,6 +680,12 @@
           if (sync) { score.performLayout(ctxt); lay(); } else score.performLayoutAsync(ctxt, lay);
         } catch (e) { showError(container, e); resolve(); }
     }
+  }
+  function under(svg) {
+    var c = svg.querySelector('.dropCap'), t = svg.querySelectorAll('.lyric'); if (!c || !t.length) return 0;
+    var k = svg.getBoundingClientRect().width / parseFloat((svg.getAttribute('viewBox') || '').split(/\s+/)[2]), lo = -1e9; if (!(k > 0)) return 0;
+    for (var i = 0; i < t.length; i++) if (t[i].textContent.trim()) lo = Math.max(lo, t[i].getBoundingClientRect().bottom);
+    var d = (c.getBoundingClientRect().bottom - lo) / k; return d > 0 && d < 60 ? d : 0;
   }
   function trimStaff(svg, box, n) {
     try {

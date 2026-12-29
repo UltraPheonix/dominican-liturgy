@@ -30,7 +30,7 @@
 
   // the optional Paschal Alleluia ("T. P.") is left out outside Paschaltide
   function stripTP(gabc) {
-    var m = /<i>\s*T\.\s*P\.\s*<\/i>/.exec(gabc);
+    var m = /<i>\s*T\.\s*P\.\s*<\/i>|T\.\s*P\.(?=\s*Al\()/.exec(gabc);      // (some sources write it without the slant: O lumen)
     if (!m) return gabc;
     var j = gabc.indexOf('(::)', m.index);
     var k = j < 0 ? -1 : (/\w\(/.test(gabc.slice(m.index + m[0].length, j)) ? j : gabc.indexOf('(::)', j + 4));
@@ -39,8 +39,15 @@
     return a + e + gabc.slice(k + 4);
   }
 
-  function prepare(gabc, keepTP) {
+  // after an antiphon some books print the first words of its psalm or canticle ("Ps. Venite.", "Cant. Nunc dimittis servum tuum, Domine."): the page has
+  // the psalm itself, so the antiphon ends at its own last bar (29 Dec 2026: at Compline the canticle seemed to begin again after its last antiphon)
+  function stripCue(gabc) {
+    var m = /\s*(?:\([^()]*::[^()]*\))?\s*(?:<i>\s*(?:Ps|Cant)\.\s*<\/i>|(?:Ps|Cant)\.)\s*(?:\((?:::)?\))?\s*(?=[A-Z])/.exec(gabc);
+    return m && m.index > gabc.length * .3 && gabc.length - m.index < 260 ? gabc.slice(0, m.index) + ' (::)' : gabc;
+  }
+  function prepare(gabc, keepTP, whole) {
     if (!keepTP) gabc = stripTP(gabc);
+    if (!whole) gabc = stripCue(gabc);
     // the Roman books print the psalm ending (E u o u a e) after the antiphon: the psalm tone is shown with the psalm itself
     gabc = gabc.replace(/\s*E\([^)]*\)\s*u\([^)]*\)\s*o\([^)]*\)\s*u\([^)]*\)\s*a\([^)]*\)\s*e\.?\([^)]*\)(\s*\([:;,]*\))?/g, '');
     return gabc.replace(/([A-Za-zÀ-ÿǽǼ])-\(/g, '$1(').replace(/(?:\(::\)\s*){2,}/g, '(::) ')      // (the hyphens are drawn where they are needed)
@@ -78,6 +85,13 @@
   function lineY(svg) {
     var g = svg.querySelector('.chantLine'), m = g && /translate\([^,]*,\s*([-\d.e]+)/.exec(g.getAttribute('transform') || '');
     return m ? parseFloat(m[1]) : 0;
+  }
+  // the box of the large first letter reaches lower than the letter and the words beside it, and left more room under the first staff than under the others: how much
+  function under(svg) {
+    var c = svg.querySelector('.dropCap'), t = svg.querySelectorAll('.lyric'); if (!c || !t.length) return 0;
+    var k = svg.getBoundingClientRect().width / parseFloat((svg.getAttribute('viewBox') || '').split(/\s+/)[2]), low = -1e9; if (!(k > 0)) return 0;
+    for (var i = 0; i < t.length; i++) if (t[i].textContent.trim()) low = Math.max(low, t[i].getBoundingClientRect().bottom);
+    var d = (c.getBoundingClientRect().bottom - low) / k; return d > 0 && d < 60 ? d : 0;
   }
   // fit each drawn line to its frame and inline the glyph references (printing ignores <use>)
   function finish(container, lines) {
@@ -131,7 +145,7 @@
         });
       } catch (e) {}
       // (the height of the drawing does not depend on where the staff lines stop, so it is measured in the same pass)
-      try { f.box = svg.getBBox(); } catch (e) {}
+      try { f.box = svg.getBBox(); f.low = under(svg); } catch (e) {}
       return f;
     });
     Array.prototype.forEach.call(lines, function (svg, i) {
@@ -143,7 +157,7 @@
       try {
         var b = fits[i].box, vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
         if (!b) throw 0;
-        var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 : vb[3] + 6;
+        var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 - (fits[i].low || 0) : vb[3] + 6;
         if (isFinite(b.y) && b.height > 0 && Math.abs(b.y) < vb[3] * 2) svg.setAttribute('viewBox', [vb[0], (b.y - 3).toFixed(2), vb[2], hh.toFixed(2)].join(' '));
         else {   // not measurable: at least undo exsurge's drift (each later line is drawn 1.5 staff spaces higher in its frame)
           var d = lineY(svg) - lineY(lines[0]);
@@ -177,7 +191,7 @@
           ctxt.width = width;
           score.performLayoutAsync(ctxt, function () {
             try {
-              score.layoutChantLines(ctxt, width);
+              lay(score, ctxt, width, opts);
               place(container, score.createSvgNodeForEachLine(ctxt));
               if (window.Jandel) Jandel.after(container, score);
             } catch (e) { showError(container, e); unwait(container); }
@@ -188,10 +202,24 @@
     });
     return queue;
   }
+  // a last staff with only a note or two on it ("as." of Deo gratias): the chant is drawn a little smaller, by a tenth at most, when that takes them onto the staff before (29 Dec 2026)
+  function lay(score, ctxt, width, opts) {
+    score.layoutChantLines(ctxt, width);
+    if (opts && opts.width) return width;      // (a printed page keeps its own measure)
+    try {
+      var L = score.lines, n = L.length; if (n < 2) return width;
+      var last = L[n - 1], few = 0, N = score.notations;
+      for (var i = last.notationsStartIndex; i < last.notationsStartIndex + last.numNotationsOnLine; i++) if (N[i] && N[i].notes && N[i].notes.length) few++;
+      if (few > 3) return width;
+      for (var k = 1.025; k < 1.11; k += .025) { ctxt.width = width * k; score.layoutChantLines(ctxt, width * k); if (score.lines.length < n) return width * k; }
+      ctxt.width = width; score.layoutChantLines(ctxt, width);
+    } catch (e) {}
+    return width;
+  }
   // opts.mel: a melody, not a common tone (the notation of 1862 gives it long and short notes; js/jandel.js)
   function makeScore(ctxt, gabc, opts) {
     ctxt.op = {mel: !!opts.mel, quiet: !!opts.quiet, en: !!opts.en, label: opts.label, mode: opts.mode};
-    var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
+    var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP, opts.whole));
     var dropCap = opts.dropCap !== false;
     var score = new exsurge.ChantScore(ctxt, mappings, dropCap);
     if (dropCap && opts.label) {
