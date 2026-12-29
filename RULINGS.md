@@ -330,3 +330,4 @@
 - What stands from before: the look of the settings and choices (18:46), the free scrolling and the sky of the Office, the people's responses in notes in the pews, the collects in Latin, Emergency one tap away everywhere.
 - Words of the books (psalm verse numbers, ligatures, section numbers, damaged titles, names of saints) are changed only after he has seen the list with the source and the page.
 - The language, from his audit ("Global Defaults + Page Overrides", "one canonical 4-option setting everywhere"): the four words are Latin only, Latin on top, English on top, English only. In the Office the fifth line of 17 Dec ("Latin, with psalms and readings in English") is a switch under them, shown with Latin only; the collects stay in Latin.
+- 29 Dec, 07:59, asked whether all four phases go live or the word changes are held back: "Push them all". He named no letters for the window of Settings: it has the plain ones.
