@@ -4363,7 +4363,7 @@ main.lbx .lbx-head .pl-pill .who-list, main.lbx .lbx-head .pl-pill .who-list but
 html body main.lbx .lbx-mode { color: color-mix(in srgb, var(--ink) 72%, var(--paper)); opacity: 1; }
 html body.shell.pg-today .ph-ti.past .ph-tn, html.th-day body.shell.pg-today .ph-ti.past .ph-tn { opacity: .92; }
 html body.shell.pg-today .ph-ti.mass .ph-tw { color: #e9cf8f !important; opacity: 1; }
-html[data-theme="dark"] .set-danger .set-n { color: #ef8d82 !important; }
+html[data-theme="dark"] body.shell.ph-settings .set-danger .set-n, html[data-theme="dark"] .set-danger .set-n { color: #ef8d82 !important; }
 html[data-theme="dark"] body .bv-go { background-color: #a52a36 !important; }
 /* a line of a note is never longer than some seventy-five letters */
 main :is(.pr-src, .rb-src, .ai-note) { max-width: 74ch; }
