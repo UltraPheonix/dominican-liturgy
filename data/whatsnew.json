@@ -4,6 +4,11 @@
  "week": "The week of 28 December 2026",
  "items": [
   {
+   "t": "The Gospel of the day at Prime",
+   "d": "In the Office of 1909, one who prays alone now reads the day’s own Gospel after the Martyrology, and twenty days that had a wrong one or none are put right. On three feasts of Our Lady, Compline has their own antiphons.",
+   "u": "office.html#Prima"
+  },
+  {
    "t": "One menu on every page",
    "d": "Every page now has the same six entries: Today, Mass, Office, Holy Week, Rites & Blessings, and Library. Emergency Rites, Search and Settings stand beside them on every page. The Library has one row for all its books, with the Daily Ordo and About in it. Every old address still works.",
    "u": "shelves.html"

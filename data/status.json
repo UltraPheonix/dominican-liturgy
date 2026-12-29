@@ -47,9 +47,9 @@
  },
  "o09_parts": {
   "rows": 52609,
-  "placeholder": 18,
+  "placeholder": 16,
   "days": 426,
-  "days_with_placeholder": 8
+  "days_with_placeholder": 7
  },
  "o09_audit": {
   "ok": 67,
@@ -62,8 +62,8 @@
  "mass_missing_prayers": 26,
  "blessings": 61,
  "todo": {
-  "done": 231,
-  "open": 98
+  "done": 232,
+  "open": 101
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -192,6 +192,6 @@
    "date": "2026-12-25"
   }
  },
- "version": 779,
- "updated": "2026-12-29T08:00Z"
+ "version": 780,
+ "updated": "2026-12-29T20:39Z"
 }

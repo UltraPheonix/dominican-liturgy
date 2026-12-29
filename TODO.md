@@ -611,7 +611,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Try v779 on an iPhone, on a printer and with a screen reader read aloud.
 
 ## THE GOSPEL AT PRIME (Joseph, 29 Dec 2026, 15:29)
-- [ ] Every day of the three Offices checked and mended on branch prime-gospels (tools/office/evang26.py); goes live on Joseph's go.
+- [x] (v780, 29 Dec) Every day of the three Offices checked and mended (tools/office/evang26.py).
 - [ ] Ask Joseph: 1954, 26 Aug and 12 Oct 2027, ferias whose Matins has the Sunday's homily: the Rule (Breviary p. 395) or the Sunday's Gospel (Martyrologium 1925 p. 360). The Rule stands for now.
 - [ ] 1909 Matins of 11 and 12 Dec 2026 still lack lessons i and ij ("in praeparatione"); lessons i to iij of 4, 20 and 24 Nov 2026 are of the Common where 2027 has the Scripture of the day.
 - [ ] 1954, 16 Dec 2026: the other Hours of that day are still in the form of 1962.
