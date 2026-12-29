@@ -608,5 +608,11 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] (live v779, "Push them all", 29 Dec) Words of the books in phase 4 (tools/rubrics/finish.py, tools/names/titles.py): ligatures of the Missal's rubrics, "sero" in 1924 § XXXVIII, article VII of the Cæremoniale, titles of the Masses. STILL to check when the pages are at hand: ae or æ on pp. 21-60* of the Missal of 1939; the title of § XXXVIII on p. [46].
 - [ ] tools/office/rubrics/brevrub_page.py no longer runs on the page as it stands (its search for </style></head> fails since before v778); its last changes to the page were made by hand.
 - [x] Phase 5: the table before and after (29 Dec, 20 in the folder refactor).
-- [ ] The finish of 29 Dec (branch tighten): waits for Joseph's go. Left alone: the crop of the Meditations on a computer; the English of the hymns at Compline, running on as prose but for its last verse.
+- [x] (live v781, 29 Dec) The finish. Left alone: the crop of the Meditations on a computer; the English of the hymns at Compline, running on as prose but for its last verse.
 - [ ] Try v779 on an iPhone, on a printer and with a screen reader read aloud.
+
+## THE GOSPEL AT PRIME (Joseph, 29 Dec 2026, 15:29)
+- [x] (v780, 29 Dec) Every day of the three Offices checked and mended (tools/office/evang26.py).
+- [ ] Ask Joseph: 1954, 26 Aug and 12 Oct 2027, ferias whose Matins has the Sunday's homily: the Rule (Breviary p. 395) or the Sunday's Gospel (Martyrologium 1925 p. 360). The Rule stands for now.
+- [ ] 1909 Matins of 11 and 12 Dec 2026 still lack lessons i and ij ("in praeparatione"); lessons i to iij of 4, 20 and 24 Nov 2026 are of the Common where 2027 has the Scripture of the day.
+- [ ] 1954, 16 Dec 2026: the other Hours of that day are still in the form of 1962.
