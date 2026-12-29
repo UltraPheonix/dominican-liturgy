@@ -20,4 +20,5 @@ python3 tools/office/eve_titles.py "$1"      # which Office Vespers and Compline
 [ "$1" = 1909 ] && python3 tools/office/telucis09.py   # the tune of Te lucis, by the Completorium of 1911 (needs tv)
 python3 tools/chant/pointing/pointing.py   # where the voice bends in the prayers (data/pointing.js); it lists prayers without a pointing
 python3 tools/office/antfix26.py   # four Hours of 2026 whose antiphons went against the rubrics (27 Dec 2026)
+python3 tools/office/evang26.py "$1"   # the Gospel of the Pretiosa in 1909, sixteen Homilies, three Complines of our Lady; 16 Dec 2026 in 1954 (29 Dec 2026)
 python3 tools/office/pack.py "$1"      # the texts where the page finds them fastest: last of all
