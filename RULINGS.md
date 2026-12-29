@@ -331,3 +331,4 @@
 - Words of the books (psalm verse numbers, ligatures, section numbers, damaged titles, names of saints) are changed only after he has seen the list with the source and the page.
 - The language, from his audit ("Global Defaults + Page Overrides", "one canonical 4-option setting everywhere"): the four words are Latin only, Latin on top, English on top, English only. In the Office the fifth line of 17 Dec ("Latin, with psalms and readings in English") is a switch under them, shown with Latin only; the collects stay in Latin.
 - 29 Dec, 07:59, asked whether all four phases go live or the word changes are held back: "Push them all". He named no letters for the window of Settings: it has the plain ones.
+- 29 Dec, 15:10, from his iPhone: "Some things look sloppy can you tighten everything up"; 15:33 "The compline nunc Dimittis Antiphon is wrong, compline is still really messy". Pictures before and after, nothing live before his go.
