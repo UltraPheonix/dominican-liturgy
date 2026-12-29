@@ -588,7 +588,7 @@
     var w = el('div', {class: 'rt-tiles'}), res = el('ul', {class: 'rt-items rt-res', hidden: ''}), none = el('p', {class: 'rt-hint', hidden: '', text: 'No rite by that name.'});
     if (red) w.appendChild(el('section', {class: 'rt-gc rt-gred'}, [el('a', {class: 'rt-tile rt-tred', href: red[0]}, [el('b', {text: red[1]}), el('small', {text: red[2]})])]));
     G.forEach(function (g) { var L = g[1].filter(function (x) { return x[0] !== 'emergency.html'; }), one = L.length === 1, n = L.length;
-      w.appendChild(el('section', {class: 'rt-gc'}, [el('a', {class: 'rt-tile', href: one || g[2] === 'blessings' ? L[0][0] : '#g-' + g[2]}, [pic(g[3]), el('b', {text: one ? L[0][1] : g[0]}), el('small', {text: one ? L[0][2] : g[2] === 'blessings' ? '61 blessings' : g[2] === 'daily' ? 'Morning, evening, Confession, Communion' : n + ' rites'})]),
+      w.appendChild(el('section', {class: 'rt-gc'}, [el('a', {class: 'rt-tile', href: one || g[2] === 'blessings' ? L[0][0] : '#g-' + g[2]}, [pic(g[3]), el('b', {text: one ? L[0][1] : g[0]}), el('small', {text: one ? L[0][2] : g[2] === 'blessings' ? (d.getElementById('rites').getAttribute('data-bless') || '') + ' blessings' : g[2] === 'daily' ? 'Morning, evening, Confession, Communion' : n + ' rites'})]),
         one ? null : el('ul', {}, L.map(function (x) { return el('li', {}, [el('a', {href: x[0]}, [el('b', {text: x[1]}), el('small', {text: x[2]})])]); }))])); });
     var rec = last.length ? el('div', {class: 'rt-seen'}, [el('h2', {text: 'Last opened'}), el('p', {}, last.map(function (x) { return el('a', {href: x[0], text: x[1]}); }))]) : null;
     var sift = function () {

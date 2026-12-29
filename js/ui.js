@@ -5,11 +5,48 @@
             bottom. It should be latin only, latin on top, english on top, english"); the pages see it as 'both' turned round: body.en-both.en-first
    'en'   : English only where there is a translation */
 try { if (localStorage.getItem('superTrad') === '1') document.documentElement.classList.add('trad'); } catch (e) {}   // "Super trad mode" (the end of the About page): v for u in the Latin
+// ---- what the site remembers on this device, in one list (28 Dec 2026, Joseph: "One Coherent Settings Schema"): each choice, what it may be, and what stands
+// when nothing was chosen. The pages ask here, so a word that is not in the list never reaches them, and a change is told to the page at once.
+window.OPPref = (function () {
+  var S = {
+    enMode: [['tap', 'both', 'first', 'en'], 'tap'], readEn: [['0', '1'], '0'], officeReadEn: [['0', '1'], '0'], rubLang: [['', 'la'], ''],
+    calendar: [['1939', '1960'], '1960'], role: [['', 'priest', 'choir', 'pews', 'friar'], ''], practiceOn: [['', '1'], ''], tools: [['', '1'], ''],
+    textSize: [['', 'l', 'xl'], ''], anim: [['', 'off'], ''], chantRhythm: [['', '1862'], ''], chantLook: [['', 'old'], ''], chantSize: [['', 'l', 'xl'], ''], playBtns: [['0', '1'], '1']};
+  function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function get(k) { var v = raw(k), x = S[k]; return x ? (v !== null && x[0].indexOf(v) >= 0 ? v : x[1]) : v || ''; }
+  function set(k, v) {
+    try { if (v === '' || v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('oppref', {detail: {key: k, value: get(k)}}));
+  }
+  // what older visits left: practice mode was kept under the name that also holds the customs of a province (js/app.js, practice), so the one wiped out the other
+  if (raw('practice') === '1') { set('practice', ''); set('practiceOn', '1'); }
+  // a page brought back by Back is drawn again when the calendar, the language or the size was changed on another page in the meantime
+  var DRAWN = ['enMode', 'calendar', 'textSize', 'chantRhythm', 'chantLook', 'chantSize', 'readEn'], sign = function () { return DRAWN.map(get).join('|'); }, was = sign();
+  document.addEventListener('oppref', function () { was = sign(); });
+  window.addEventListener('pageshow', function (e) { if (e.persisted && sign() !== was) location.reload(); });
+  // the calendar in force, in the line of the day: a touch opens it in Settings (Today, the Mass, the Ordo)
+  function calChip(cls) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cal-b hide-print' + (cls ? ' ' + cls : '');
+    b.set = function (v) { var t = (v === '1939' ? '1939' : '1960') + ' calendar'; if (b.textContent !== t) { b.textContent = t; b.setAttribute('aria-label', t + '. Change the calendar'); } }; b.set(get('calendar'));
+    b.addEventListener('click', function (e) { e.stopPropagation(); if (window.OPSettings) OPSettings.open('calendar'); });
+    return b;
+  }
+  // how much larger the notes are drawn than the printed size (Settings, Size of the notes); in practice mode at least a quarter larger. A staff is laid out for a
+  // narrower column and shown over the whole of it, so it breaks its lines earlier and never goes past the edge
+  function notes() { var k = {l: 1.25, xl: 1.5}[get('chantSize')] || 1; return document.body && document.body.classList.contains('practice') ? Math.max(k, 1.25) : k; }
+  return {get: get, set: set, notes: notes, kept: function (k) { return raw(k) !== null; }, calChip: calChip};
+})();
 (function () {
   var KEY = 'enMode';
   // the propers page (index.html?p) opens in Latin and English; a choice made there lasts the visit and leaves the site's setting alone
   var PROP = /[?&]p\b/.test(location.search) && /(^|\/)(index\.html)?$/.test(location.pathname);
+  // The prayers, the processions and the meditations keep a language of their own, as the chants, the rubrics and the rites do (js/pagelang.js): a choice there is
+  // for that page, and the site's own (Settings, the Mass, the Office, Holy Week) is left alone. They open in both languages until the site's was chosen.
+  var OWN = (/(prayers|processions|meditation)\.html$/.exec(location.pathname) || [])[1]; OWN = OWN && 'lang-' + OWN;
+  function site() { return window.OPPref.get(KEY); }
+  function own() { var m = null; try { m = /^(tap|both|first|en)@(tap|both|first|en)$/.exec(localStorage.getItem(OWN) || ''); } catch (e) {} return m && m[2] === site() ? m[1] : OPPref.kept(KEY) ? site() : 'both'; }
   function get() {
+    if (OWN) return own();
     try {
       if (PROP) { var pv = sessionStorage.getItem('enModeP'); if (/^(tap|both|first|en)$/.test(pv || '')) return pv; var sv = localStorage.getItem(KEY); return sv === 'en' || sv === 'first' ? sv : 'both'; }
       var v = localStorage.getItem(KEY);
@@ -23,7 +60,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     b.classList.add(m === 'both' || m === 'first' ? 'en-both' : m === 'en' ? 'en-only' : 'en-tap');
     b.classList.toggle('en-first', m === 'first');
     // (the pages of prayers showed both languages to everyone; Latin alone there only for a reader who chose it)
-    var set = ''; try { set = localStorage.getItem(KEY) || ''; } catch (e) {} b.classList.toggle('en-set', !!set || PROP);
+    var set = ''; try { set = localStorage.getItem(KEY) || ''; } catch (e) {} b.classList.toggle('en-set', !!set || PROP || !!OWN);
     turn(m === 'first');
   }
   // English on top: a translation that stands under a chant (or under a proper read aloud) goes over it. Two texts side by side in one box are turned by the
@@ -46,13 +83,15 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   window.OPLang = {
     get: get,
     set: function (m) {
-      try { if (PROP) sessionStorage.setItem('enModeP', m); else localStorage.setItem(KEY, m); } catch (e) {}
+      try { if (PROP) sessionStorage.setItem('enModeP', m); else if (OWN) localStorage.setItem(OWN, m + '@' + site()); else OPPref.set(KEY, m); } catch (e) {}
       apply(m);
       document.dispatchEvent(new CustomEvent('oplang', {detail: m}));
     },
     apply: function () { apply(get()); },
     // the four choices, named alike everywhere
-    names: [['tap', 'Latin'], ['both', 'Latin on top'], ['first', 'English on top'], ['en', 'English']],
+    names: [['tap', 'Latin only'], ['both', 'Latin on top'], ['first', 'English on top'], ['en', 'English only']],
+    hints: {tap: 'tap a line for its English', both: 'the English under it or beside it', first: 'the Latin under it or beside it', en: 'where there is a translation'},
+    site: site,
     row: row, pill: pill
   };
   // the choice as a row of buttons, the site's own kind (.seg): opts [[value, name]]
@@ -70,6 +109,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     l.className = 'who-list'; l.setAttribute('role', 'menu'); l.setAttribute('aria-label', label); l.hidden = true;
     function close() { l.hidden = true; b.setAttribute('aria-expanded', 'false'); }
     var os = opts.map(function (o) { var x = d.createElement('button'), t = d.createElement('b'); x.type = 'button'; x.setAttribute('role', 'menuitemradio'); x.setAttribute('data-v', o[0]); t.textContent = o[1]; x.appendChild(t);
+      if (o[2]) { var h = d.createElement('small'); h.textContent = o[2]; x.appendChild(h); }
       x.addEventListener('click', function () { close(); b.focus(); if (o[0] === cur) return; w.set(o[0]); onPick(o[0]); }); l.appendChild(x); return x; });
     w.set = function (v) { cur = v; opts.forEach(function (o) { if (o[0] === v) { b.querySelector('b').textContent = o[1]; b.setAttribute('aria-label', label + ': ' + o[1]); } }); os.forEach(function (x) { x.setAttribute('aria-checked', String(x.getAttribute('data-v') === v)); }); };
     b.addEventListener('click', function () { var o = l.hidden; l.hidden = !o; b.setAttribute('aria-expanded', String(o)); l.style.left = l.style.right = ''; if (o && l.getBoundingClientRect().right > innerWidth - 12) { l.style.left = 'auto'; l.style.right = '0'; } });
@@ -87,9 +127,9 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     // the Prayers and the Processions had no choice of the language: the site's own, beside the title
     var h1 = document.querySelector('body.pr main h1');
     if (h1 && document.querySelector('.pr-pair') && !document.querySelector('.pr-hrow')) {
-      var hr = document.createElement('div'), now = 'both'; try { now = localStorage.getItem(KEY) ? get() : 'both'; } catch (e) {}
+      var hr = document.createElement('div'), now = get();
       hr.className = 'pr-hrow'; h1.parentNode.insertBefore(hr, h1); hr.appendChild(h1);
-      hr.appendChild(pill(window.OPLang.names, now, 'Language', function (v) { window.OPLang.set(v); }));
+      hr.appendChild(pill(window.OPLang.names.map(function (x) { return OPPref.kept(KEY) && x[0] === site() ? x.concat('as the whole site') : x; }), now, 'Language', function (v) { window.OPLang.set(v); }));
     }
     Array.prototype.forEach.call(document.querySelectorAll('.en-toggle'), function (t) {
       var mark = function () { var on = get() !== 'tap'; t.classList.toggle('on', on); t.setAttribute('aria-pressed', on); t.title = on ? 'Hide the English (tap a passage to show it)' : 'Show the English with the Latin'; };
@@ -126,8 +166,23 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     if (mate && (resp ? mate.classList.contains('o-line') : mate.classList.contains('o-resp'))) mate.classList.toggle('show-en', on);
   });
 
-  // Report an error: a small button always at the foot of the screen
+  // Report an error: the window is made here once for every page; it opens from the footer (tools/shell/build_shell.py), and from a small button of its own
+  // only on a page without that footer (Emergency Rites)
   var MAIL = 'jcampion@friars.providence.edu';
+  // what a mistake cannot be looked for without: the page as it stands, the calendar, the book of the Office or the form of the Mass, the language (28 Dec 2026).
+  // Shown before it is sent, and nothing else of the device or its reader
+  function context(t) {
+    var P = window.OPPref, f = location.pathname.split('/').pop() || 'index.html', q = location.hash + location.search, C = [['Page', t], ['Address', location.href]];
+    C.push(['Calendar', P.get('calendar') === '1939' ? '1939' : '1960']);
+    if (f === 'office.html') {
+      var m = /[?&#]rite=(\w+)/.exec(q), sel = document.getElementById('rite'), v = (sel && sel.value) || (m && m[1]) || localStorage.getItem('officeRite') || '1954';
+      C.push(['Office', {'1909': 'Breviary of 1909', '1954': 'Breviary of 1954', '1962': 'Breviary of 1962', bmv: 'Little Office of Our Lady, 1924', bmv09: 'Little Office of Our Lady, 1909', dead: 'Office of the Dead, 1924', dead09: 'Office of the Dead, 1909'}[v] || v]);
+    }
+    var fm = /[?&#]ordo=(\w+)/.exec(q), F = {low: 'Low Mass', sung: 'Sung Mass', solemn: 'Solemn Mass', conv: 'Conventual Mass'};
+    if (f === 'index.html' && fm && F[fm[1]]) C.push(['Form', F[fm[1]]]);
+    var l = window.OPPageLang ? OPPageLang.get() : OPLang.get(); C.push(['Language', (OPLang.names.filter(function (x) { return x[0] === (l === 'la' ? 'tap' : l); })[0] || ['', l])[1]]);
+    return C;
+  }
   function report() {
     if (document.getElementById('reportBtn')) return;
     var b = document.createElement('button');
@@ -140,17 +195,20 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     }, {passive: true});
     var d = document.createElement('dialog');
     d.className = 'report-dlg'; d.setAttribute('aria-labelledby', 'reportTitle');
-    d.innerHTML = '<h2 id="reportTitle">Report an error</h2>' +
+    d.innerHTML = '<h2 id="reportTitle" tabindex="-1" autofocus>Report an error</h2>' +
       '<p>If you find a mistake in the text, the chant, the rubrics or the calendar, or something that does not work, please write to</p>' +
       '<p class="report-mail"><a id="reportMail"></a></p>' +
-      '<p class="report-small">Please say which page and day, and what is wrong. A link to this page is added to the email for you.</p>' +
+      '<h3 class="report-h" id="reportWith">This goes with your email</h3><dl class="report-ctx" id="reportCtx" aria-labelledby="reportWith"></dl>' +
       '<div class="report-row"><a class="report-go" id="reportGo">Write an email</a><button type="button" id="reportCopy">Copy address</button><button type="button" id="reportClose">Close</button></div>';
+    b.hidden = !!document.querySelector('.site-foot [data-do="report"]');
     document.body.appendChild(b); document.body.appendChild(d);
     var mail = d.querySelector('#reportMail'); mail.textContent = MAIL; mail.href = 'mailto:' + MAIL;
     b.addEventListener('click', function () {
-      var t = (document.querySelector('h1') || {}).textContent || document.title;
+      var h = document.querySelector('h1'), t = h ? h.children.length > 1 ? Array.prototype.map.call(h.children, function (x) { return x.textContent.trim(); }).filter(Boolean).join(' · ') : h.textContent : document.title;
+      var C = context(t.trim()), dl = d.querySelector('#reportCtx'); dl.innerHTML = '';
+      C.forEach(function (x) { var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = x[0]; dd.textContent = x[1]; dl.appendChild(dt); dl.appendChild(dd); });
       d.querySelector('#reportGo').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Error on dominicanrite.com: ' + t.trim()) +
-        '&body=' + encodeURIComponent('Page: ' + location.href + '\n\nWhat is wrong:\n\n');
+        '&body=' + encodeURIComponent('What is wrong:\n\n\n\n---\n' + C.map(function (x) { return x[0] + ': ' + x[1]; }).join('\n') + '\n');
       if (d.showModal) d.showModal(); else d.setAttribute('open', '');
     });
     d.querySelector('#reportClose').addEventListener('click', function () { d.close ? d.close() : d.removeAttribute('open'); });
@@ -179,7 +237,13 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       newShown = true; showNew(W);
     }).catch(function () {});
   }
-  function showNew(W) {
+  // shown again at a tap (the foot of the page, Settings): the same list, the same date kept (localStorage seenNew)
+  window.OPNew = {show: function () {
+    if (document.querySelector('.new-dlg')) return;
+    fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (W) { if (W && W.items && W.items.length) showNew(W, true); else throw 0; })
+      .catch(function () { location.href = 'about.html'; });
+  }};
+  function showNew(W, now) {
     var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d, x.u]; }), FEW = 5;   // (the first five; the rest at a tap)
     var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
     dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list" tabindex="0" aria-label="What is new"></ul>' +
@@ -195,7 +259,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     dl.addEventListener('click', function (e) { if (e.target === dl) done(); });
     document.body.appendChild(dl);
     setTimeout(function () { if (document.querySelector('.tour, .wel') || tState()) { dl.remove(); return; }   // a tour began meanwhile
-      if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
+      if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, now ? 0 : 700);
   }
   // ---- the tour (Joseph, 4 Dec 2026: "a website tour animation on first open with a button somewhere to play again"): a soft
   // light moves from one part of the page to the next, each with a line on what it is for; Settings and Today play it again
@@ -226,7 +290,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
     {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
       ['.hours, .ty-menu', 'Pray the Office', 'Every Hour from Matins to Compline, with its chant and the psalm tones. It opens at the Hour for this time of day.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
-      ['.bld-books, .ph-bkg, .bld-date', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
+      ['.bv-books, .ph-bkg', 'Booklets to print', 'Pick a day, then the choir book, the priest’s missal, the people’s booklet or the chanted readings. You see the pages before you print.']]},
     {id: 'lib', name: 'The library', url: function () { return 'shelves.html'; }, test: /shelves\.html$/, steps: [
       ['.lh-l', 'Everything to look up', 'The chants, the booklets, the psalm tones, the rubrics, the Cæremoniale, the Processionarium, the priest’s prayers, a meditation for each day and Holy Week.'],
       ['.srch-btn', 'Search from any page', 'The magnifying glass at the top searches the whole site, in English or Latin.'],
@@ -538,7 +602,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       var opt = function (cc, sel) { return '<option value="' + cc + '"' + (sel && cc === guess ? ' selected' : '') + '>' + D.names[cc].replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</option>'; };
       var all = Object.keys(D.names).sort(function (x, y) { return D.names[x].localeCompare(D.names[y]); });
       pick.innerHTML = '<option value="">Choose a country…</option><optgroup label="Often chosen">' + top.filter(function (c) { return D.names[c]; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>' +
-        '<optgroup label="All countries">' + all.map(function (c) { return opt(c, top.indexOf(c) < 0); }).join('') + '</optgroup>';
+        '<optgroup label="All other countries">' + all.filter(function (c) { return top.indexOf(c) < 0; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>';   // (each country once: 28 Dec 2026)
       pick.value = guess;
     },
     from: function (D, cc, tz, how, pos) {   // the record kept for a country
@@ -593,19 +657,19 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
           '<button type="button" class="wel-loc">' + ico('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>') + '<b>Use my location</b></button>' +
           '<p class="wel-locmsg" aria-live="polite"></p>' +
           '<h3 class="wel-q">Or choose your country</h3><select class="wel-pick" aria-label="Country"><option value="">Loading the countries…</option></select>' +
-          '<button type="button" class="wel-go">Continue</button></section>' +
+          '<button type="button" class="wel-go">Continue</button><button type="button" class="wel-link wel-noplace">Skip this step</button></section>' +
         // 5: all set
         '<section class="wel-p wel-end"><div class="wel-seal" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>' +
           '<h2 class="wel-h">You’re all set</h2><div class="wel-sum"></div>' +
-          '<p class="wel-t">A two-minute tour shows you round, and lets you try things as you go. You can change any of these in Settings, the gear at the top of every page.</p>' +
-          '<button type="button" class="wel-go wel-tour">Take the tour</button><button type="button" class="wel-link wel-explore">Start exploring</button></section>' +
+          '<p class="wel-t">You can change any of these in Settings, on every page.</p>' +
+          '<button type="button" class="wel-go wel-explore">Start exploring</button><button type="button" class="wel-link wel-tour">Take the two-minute tour</button></section>' +
         '</div></div></div>';
       document.body.appendChild(root);
       var card = root.querySelector('.wel-card'), view = root.querySelector('.wel-view'), track = root.querySelector('.wel-track'), panels = root.querySelectorAll('.wel-p'), p = 0, busy = false;
       var mark = function (g, v) { Array.prototype.forEach.call(g.querySelectorAll('[data-v]'), function (b) { var on = b.getAttribute('data-v') === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); }); };
       var langG = root.querySelector('.wel-lang'), sizeG = root.querySelector('.wel-size'), roleG = root.querySelector('.wel-roles'), calG = root.querySelector('.wel-cal'), sample = root.querySelector('.wel-sample');
       var showLang = function (v) { sample.setAttribute('data-l', v); sample.classList.remove('shown'); };
-      mark(roleG, get('role')); mark(langG, get('enMode') || 'tap'); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
+      mark(roleG, get('role')); mark(langG, OPPref.get('enMode')); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
       showLang(get('enMode') || 'tap'); sample.setAttribute('data-s', get('textSize'));
       // the panel, and the card's height to it (both glide: style.css)
       var show = function (n, instant) {
@@ -616,7 +680,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
         fit();
         Array.prototype.forEach.call(root.querySelectorAll('.wel-dots i'), function (d0, k) { d0.classList.toggle('on', k === p); d0.classList.toggle('past', k < p); });
         root.querySelector('.wel-back').classList.toggle('on', p > 0 && p < 4);
-        root.querySelector('.wel-skip').classList.toggle('on', p < 4);
+        root.querySelector('.wel-skip').classList.toggle('on', p < 3);
         if (!instant) setTimeout(function () { card.focus({preventScroll: true}); }, 420);
       };
       // the card as tall as the panel shown, now and whenever that panel grows (larger text, the English shown)
@@ -677,8 +741,10 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
       };
       root.querySelector('.wel-tour').addEventListener('click', function () { finish(true); });
       root.querySelector('.wel-explore').addEventListener('click', function () { finish(false); });
-      root.querySelector('.wel-skip').addEventListener('click', function () { show(3); });
-      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 3) show(3); else finish(false); } };
+      // Skip goes to the end from any step (it stopped at the place, and did nothing there); the place alone can be passed over too, and nothing is kept of it
+      root.querySelector('.wel-skip').addEventListener('click', function () { show(4); });
+      root.querySelector('.wel-noplace').addEventListener('click', function () { show(4); });
+      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 4) show(4); else finish(false); } };
       document.addEventListener('keydown', key);
       window.addEventListener('resize', function () { if (root.isConnected) view.style.height = panels[p].offsetHeight + 'px'; });
       show(0, true);
@@ -719,7 +785,7 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'shelves.html': 'The Library', 'library.html': 'The chants', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'meditation.html': 'The day’s meditation', 'rites.html': 'Sacraments + Rites', 'emergency.html': 'Emergency absolution', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
+    'shelves.html': 'The Library', 'library.html': 'The chants', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'meditation.html': 'The day’s meditation', 'rites.html': 'Rites and Blessings', 'emergency.html': 'Emergency Rites', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   var VT = 'CSSViewTransitionRule' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
@@ -979,10 +1045,36 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   if (document.readyState !== 'loading') feedback(); else document.addEventListener('DOMContentLoaded', feedback);
 
+  // ---- the keyboard, for every window and every row of choices at once (28 Dec 2026, Joseph: "Full focus trap, Escape to close, proper ARIA, keyboard navigation"):
+  // Tab stays inside the window that is open; in a row of choices the arrows go from one to the next, and Tab passes the row in one step
+  (function () {
+    var tab = 0, seen = function (e) { var r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1 && getComputedStyle(e).visibility !== 'hidden'; };
+    function room() { var w = Array.prototype.filter.call(document.querySelectorAll('[role="dialog"][aria-modal="true"]'), function (e) { return !e.hidden && seen(e) && e.tagName !== 'DIALOG'; }); return w[w.length - 1]; }
+    function stops(w) { return Array.prototype.filter.call(w.querySelectorAll('a[href], button, input, select, textarea, summary, [tabindex]'), function (e) { return !e.disabled && e.tabIndex >= 0 && seen(e); }); }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Tab') {
+        tab = Date.now(); var w = room(); if (!w) return; var L = stops(w); if (!L.length) return;
+        var a = document.activeElement, i = L.indexOf(a), out = !w.contains(a);
+        if (out || (e.shiftKey ? i <= 0 && a !== L[1] : i === L.length - 1)) { e.preventDefault(); L[e.shiftKey ? L.length - 1 : 0].focus(); }
+        return;
+      }
+      var r = e.target.closest && e.target.closest('[role="radio"]'), g = r && r.closest('[role="radiogroup"]'), k = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[e.key];
+      if (!g || !k || e.ctrlKey || e.metaKey || e.altKey) return;
+      var R = Array.prototype.filter.call(g.querySelectorAll('[role="radio"]'), function (x) { return !x.disabled && seen(x); }), n = R[(R.indexOf(r) + k + R.length) % R.length]; if (!n || n === r) return;
+      e.preventDefault(); n.tabIndex = 0; n.focus(); n.click(); one(g);
+    });
+    function one(g) { var R = g.querySelectorAll('[role="radio"]'), on = g.querySelector('[role="radio"][aria-checked="true"]'); if (on) Array.prototype.forEach.call(R, function (x) { x.tabIndex = x === on ? 0 : -1; }); return on; }
+    document.addEventListener('focusin', function (e) {
+      var r = e.target.closest && e.target.closest('[role="radio"]'), g = r && r.closest('[role="radiogroup"]'); if (!g || Date.now() - tab > 80 || (e.relatedTarget && g.contains(e.relatedTarget))) return;
+      var on = one(g); if (on && on !== r) on.focus();
+    });
+  })();
+
   // the Options sheet (gear in the top bar)
   function sheetWire() {
     var g = document.getElementById('gear'), sh = document.getElementById('sheet'), bk = document.getElementById('sheetBack'), x = document.getElementById('sheetX');
     if (!g || !sh) return;
+    var ed = document.getElementById('chkEdit'), es = ed && !OPPref.get('tools') && ed.closest('.sh-sec'); if (es) es.hidden = true;   // (Settings, Contributor tools)
     if (!sh.querySelector('.side-foot')) {
       var f = document.createElement('p'); f.className = 'side-foot';
       f.innerHTML = 'For private devotion and reference, not an authoritative liturgical text. A private project, not affiliated with the Order of Preachers. <a href="about.html">About</a>';
@@ -1078,60 +1170,17 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
 
 /* One header and one language switch on every page (Mass, Office, Holy Week, Rubrics, Prayers, About) */
 (function () {
-  // the menu (Joseph, 3 Dec 2026, design "A+E 1"): the Library holds the rubrics, the Caeremoniale, the Processionarium,
-  // the prayers and the page about the site
-  // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
-  // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Blessings gives way
-  // Other Sacraments + Rites in the main menu (Joseph, 21 Dec 2026: "its own page in the main menu"): on a phone the sixth tab, "Rites"
-  var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html?m', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
-    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['rites.html#rites', 'Sacraments + Rites', {test: function (p) { return /(rites|emergency)\.html$/.test(p) && !blessings(); }}, 'nav-rt', 'Rites'],
-    ['rites.html#blessings', 'Blessings', {test: function (p) { return /rites\.html$/.test(p) && blessings(); }}, 'nav-bk nav-bl'],   // (Joseph, 22 Dec 2026: "push the blessings page out there, maybe move booklets to library and make it a separate tab")
-    ['shelves.html', 'Library', /(shelves|library|psalms|rubrics|caeremoniale|prayers|meditation|processions|about|status|booklet|propers|ordo|holyweek-set)\.html$/]];   // the Library opens on its shelves (Joseph, 28 Dec 2026: "a beautifully designed library landing page to show everything we have"; before, on its chants)
-  function blessings() { return /^#blessings/.test(location.hash); }
-  // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
-  var ICON = {
-    Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',
-    Mass: '<path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/>',
-    Office: '<path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
-    'Holy Week': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 21V8M12 8c0-3 2-5 5-5-0 3-2 5-5 5zM12 12c0-3-2-5-5-5 0 3 2 5 5 5zM12 16c0-3 2-5 5-5 0 3-2 5-5 5z"/>',
-    'Sacraments + Rites': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v4.2C7.600 8.300 6 10.700 6 13.500V19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5.500c0-2.800-1.600-5.200-4-6.300V3M12 11.500v5.500M9.500 14h5"/>',
-    Blessings: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.800C9.400 6.600 5.800 10.200 5.800 14.600a6.200 6.200 0 0 0 12.400 0C18.200 10.200 14.600 6.600 12 2.800z"/><path fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" d="M12 10.500v7M9.300 13.200h5.400"/>',
-    Booklets: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/>',
-    Library: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>'
-  };
+  // The menu, the Library's row and the foot stand in the pages themselves, written there from one list by tools/shell/build_shell.py (28 Dec 2026,
+  // Joseph: "one shared navigation component/partial used identically on every page"). Here they only learn to work.
   // the computer's side menu folds to a strip of icons (Joseph, 3 Dec 2026); remembered on the device
   var RKEY = 'railCollapsed';
   function railClosed() { try { var v = localStorage.getItem(RKEY); return v === '1' || (v === null && /office\.html$/.test(location.pathname)); } catch (e) { return false; } }   // (the Office starts with it folded: Joseph, 28 Dec 2026)
   document.documentElement.classList.toggle('rail-closed', railClosed());
   function wire() {
-    var nav = document.querySelector('.top .nav'), path = location.pathname;
-    if (nav) {
-      nav.innerHTML = '';
-      NAV.forEach(function (n) {
-        var a = document.createElement('a'); a.href = n[0]; if (n[3]) a.className = n[3];
-        a.innerHTML = '<svg class="nav-ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">' + (ICON[n[1]] || '') + '</svg>';
-        var l = document.createElement('span'); l.className = 'nav-l'; l.textContent = n[1]; a.appendChild(l);
-        if (n[4]) { l.classList.add('nav-lg'); var sh = document.createElement('span'); sh.className = 'nav-l nav-sm'; sh.textContent = n[4]; a.appendChild(sh); }   // a short name for the phone's tab bar
-        a.title = n[1];
-        nav.appendChild(a);
-      });
-      var mark = function () { NAV.forEach(function (n, i) {   // the page one is on (again when the Rites page goes over to the Blessings, which are the same page)
-        var a = nav.children[i], on = n[2].test(path), mk = a.querySelector('.nav-mark'); if (!!mk === on) return;
-        if (on) { a.setAttribute('aria-current', 'page'); mk = document.createElement('i'); mk.className = 'nav-mark'; mk.setAttribute('aria-hidden', 'true'); a.appendChild(mk); } else { a.removeAttribute('aria-current'); mk.remove(); }
-      }); };
-      mark(); window.addEventListener('hashchange', mark);
-    }
-    var brand = document.querySelector('.top .brand');   // the cross and the name lead home, to Today
-    if (brand) { brand.href = 'today.html'; brand.setAttribute('aria-label', 'Dominican Rite, Today'); }
-    var top = document.querySelector('.top');
-    if (top && brand && !document.getElementById('railBtn')) {
-      if (!top.id) top.id = 'siteMenu';
-      var head = document.createElement('div'); head.className = 'rail-head';
-      var rb = document.createElement('button'); rb.type = 'button'; rb.id = 'railBtn'; rb.className = 'rail-btn'; rb.setAttribute('aria-controls', top.id);
-      rb.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    var top = document.querySelector('.top'), rb = document.getElementById('railBtn');
+    if (rb) {
       var railMark = function () { var c = document.documentElement.classList.contains('rail-closed'); rb.setAttribute('aria-expanded', c ? 'false' : 'true'); rb.title = c ? 'Show the menu' : 'Fold the menu'; rb.setAttribute('aria-label', rb.title); };
       railMark();
-      brand.parentNode.insertBefore(head, brand); head.appendChild(rb); head.appendChild(brand);
       rb.addEventListener('click', function () {
         var main = document.getElementById('mass'), w0 = main ? main.clientWidth : 0;
         var c = !document.documentElement.classList.contains('rail-closed');
@@ -1149,10 +1198,21 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
         setTimeout(function () { if (main && main.children.length && Math.abs(main.clientWidth - w0) > 30 && window.ProprOP && ProprOP.redraw) ProprOP.redraw(); }, 260);
       });
     }
-    var inn = document.querySelector('.top .top-in');
-    if (inn && !inn.querySelector('.top-tools')) { var t = document.createElement('div'); t.className = 'top-tools'; inn.appendChild(t); }
+    // the rites and the blessings are one page: the half that is shown is lit in its row, and the row is there on the two front pages only
+    var two = document.querySelector('.rt-tabs');
+    if (two) {
+      var half = function () { var h = location.hash, bl = /^#blessings$/.test(h), on = bl || !h || h === '#rites'; two.hidden = !on;
+        [0, 1].forEach(function (i) { if ((i === 1) === bl) two.children[i].setAttribute('aria-current', 'page'); else two.children[i].removeAttribute('aria-current'); }); };
+      half(); window.addEventListener('hashchange', half);
+    }
+    // past the menu, for the keyboard: to the text itself, and the address stays as it is (the Office and the Mass read theirs)
+    var skip = document.querySelector('.skip');
+    if (skip) skip.addEventListener('click', function (e) {
+      e.preventDefault(); var m = document.getElementById(skip.getAttribute('href').slice(1)); if (!m) return;
+      if (!m.hasAttribute('tabindex')) m.setAttribute('tabindex', '-1'); m.focus({preventScroll: true}); m.scrollIntoView({block: 'start'});
+    });
     // the language switch, under the title of the page
-    var old = document.querySelector('.top .en-toggle');
+    var old = document.querySelector('.pg-own .en-toggle');
     var seg = document.querySelector('.seg[data-lang]');
     if (old && !seg) {
       seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('data-lang', ''); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Language');
@@ -1175,18 +1235,23 @@ try { if (localStorage.getItem('superTrad') === '1') document.documentElement.cl
   }
   if (document.readyState !== 'loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 
-  // a quiet line at the foot of every page (About, the disclaimer: not an authoritative liturgical text, not affiliated with the Order)
-  function siteFoot() {
-    if (document.querySelector('.site-foot') || /booklet\.html$/.test(location.pathname)) return;
-    var f = document.createElement('footer'); f.className = 'site-foot hide-print';
-    f.innerHTML = '<div class="support-links"><a class="support-btn" href="https://dominicanfriars.org/donate" target="_blank" rel="noopener">Support the Dominican Friars</a>' +
-      '<a class="support-btn alt" href="http://www.lulu.com/spotlight/athompsonatdsptdotcom" target="_blank" rel="noopener">Buy the Order\u2019s books</a></div>' +
-      'For private devotion and as a resource, not an authoritative liturgical text: if celebrating the Dominican rite, please consult the liturgical books. ' +
-      'A private project, not affiliated with the Order of Preachers. ' +
-      '<a href="about.html#disclaimer">About</a> · <a href="about.html#support">Books &amp; support the Order</a>';
-    (document.querySelector('.content') || document.body).appendChild(f);
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', siteFoot); else siteFoot();
+  // the Emergency Rites: Back goes where one came from, and the head says whether the page is kept for use without a connection (it is kept with the site
+  // itself, sw.js SHELL, on the first visit to any page; looked at in the phone's own store, never supposed)
+  (function () {
+    var e = document.getElementById('emOff'), b = document.querySelector('.em-back'); if (!e || !b) return;
+    b.addEventListener('click', function (x) { var r = ''; try { r = new URL(document.referrer).origin; } catch (y) {} if (r === location.origin && history.length > 1) { x.preventDefault(); history.back(); } });
+    var say = function (ok, t) { e.textContent = t; e.classList.toggle('ok', ok); }, n = 0;
+    var look = function () {
+      if (!('caches' in window)) return say(false, 'Needs a connection');
+      caches.match(new URL('emergency.html', location.href).href, {ignoreSearch: true}).then(function (r) { if (r) return say(true, 'Offline ready'); say(false, 'Not saved yet'); if (n++ < 20) setTimeout(look, 3000); }, function () { say(false, 'Needs a connection'); });
+    };
+    look();
+  })();
+  // the foot of every page (tools/shell/build_shell.py): its two buttons
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.site-foot [data-do]'); if (!b) return;
+    if (b.getAttribute('data-do') === 'new') { if (window.OPNew) OPNew.show(); } else { var r = document.getElementById('reportBtn'); if (r) r.click(); }
+  });
 
   // A page that its scripts build (Today, the Mass, Holy Week, the Ordo) is shown when it is built, not while it is being built
   // (24 Dec 2026, from the visitors' figures: the page jumped under the reader on half the visits from a computer). The head

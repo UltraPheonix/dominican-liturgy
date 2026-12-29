@@ -245,7 +245,7 @@
       group('More', [
         row('Chants', function () { return [selText('selOrd').replace(/\s*\(.*\)$/, ''), load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); }, [field('selOrd'), d.getElementById('kypField'), readEnSw()]),
         pm ? row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})]) : null,
-        edit ? row('Display', function () { return ''; }, [sw('Edit the chants', 'The GABC of each chant, to correct it', edit)]) : null].filter(Boolean))
+        edit && OPPref.get('tools') ? row('Display', function () { return ''; }, [sw('Edit the chants', 'The GABC of each chant, to correct it', edit)]) : null].filter(Boolean))
     ].filter(Boolean));
     ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncHwSent, 120); }); });
     if (chip) chip.addEventListener('click', function () { setTimeout(syncHwSent, 60); });
@@ -315,23 +315,9 @@
         if (segLang) { segLang.hidden = false; segLang.removeAttribute('hidden'); }
     var rdNote = d.getElementById('rdEnNote');
     if (rdNote) { rdNote.hidden = true; }
-    // one choice for the language (Joseph, 17 Dec 2026: the Latin and English views "get confusing quick, with Latin and English and
-    // English psalms options"): four plain lines instead of two switches that worked on each other. The page's own language
-    // buttons and the checkbox "Readings and psalms in English" stay behind them.
-    var rdBox = d.getElementById('rdEn'), lang4 = el('div', {class: 'lang4', role: 'radiogroup', 'aria-label': 'Language'});
-    [['tap', 'Latin only', 'Tap a line to see its English'], ['read', 'Latin, with psalms and readings in English', 'Antiphons, hymns and prayers stay in Latin'],
-     ['both', 'Latin on top', 'The English under each line'], ['first', 'English on top', 'The Latin under each line'], ['en', 'English only', 'Everything in English']].forEach(function (x) {
-      var b = el('button', {type: 'button', role: 'radio', 'data-v': x[0], 'aria-checked': 'false'}), t = el('span', {class: 'l4-t'}), n = el('span', {class: 'l4-n'});
-      t.textContent = x[1]; n.textContent = x[2]; b.appendChild(t); b.appendChild(n); lang4.appendChild(b);
-      b.addEventListener('click', function () {
-        var want = x[0] === 'read';
-        if (rdBox && rdBox.checked !== want && (want || x[0] === 'tap')) { rdBox.checked = want; rdBox.dispatchEvent(new Event('change')); }
-        var sb = segLang && segLang.querySelector('[data-v="' + (want ? 'tap' : x[0]) + '"]');
-        if (sb) sb.click(); else if (window.OPLang) OPLang.set(want ? 'tap' : x[0]);
-        setTimeout(syncOSent, 30);
-      });
-    });
-    var keepLang = el('div', {hidden: ''}); if (segLang) keepLang.appendChild(segLang); if (rdBox) keepLang.appendChild(rdBox.closest('label') || rdBox);
+    // the language: the same four words as everywhere (28 Dec 2026, Joseph: "one canonical 4-option setting everywhere"), and, with Latin only, a switch of its own for
+    // the psalms and the readings in English (17 Dec: that it be shown only then; "collects stay in Latin")
+    var rdBox = d.getElementById('rdEn'), rdRow = sw('Psalms and readings in English', 'Antiphons, hymns and prayers stay in Latin', rdBox);
     var chantRow = pair('Chant', chant, 'Off', 'On');
     var hyRow = pair('Hymn in notes', d.getElementById('allHy'), 'First verse', 'Every verse');
     var psRow = pair('Psalms in notes', d.getElementById('allPs'), 'First verse', 'Every verse');
@@ -346,16 +332,21 @@
     var frRow = oRub ? flat('Rubrics', [oRub]) : null;
     function syncOSent() {
       var r09 = riteSel && riteSel.value === '1909', lang = segVal(segLang, 'tap'), ch = !!(chant && chant.checked);
-      var now = lang === 'tap' && rdBox && rdBox.checked ? 'read' : lang;
-      Array.prototype.forEach.call(lang4.children, function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === now ? 'true' : 'false'); });
+      if (rdRow) rdRow.style.display = lang === 'tap' ? '' : 'none';
       [hyRow, psRow].forEach(function (x) { if (x) x.style.display = ch ? '' : 'none'; });
       [nxRow, ptRow].forEach(function (x) { if (x) x.style.display = riteSel && /^bmv/.test(riteSel.value) ? 'none' : ''; });      // (the Little Office has neither)
       syncBrev();
     }
+    // how far the Office of 1962 goes for now, said where it is chosen (28 Dec 2026, Joseph: "expose it cleanly with a coverage badge"); the dates are those of its own data
+    var has62 = null, MOS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    fetch('data/office1962/range.json').then(function (r) { return r.json(); }).then(function (r) {
+      var f = function (x, y) { var p = x.split('-').map(Number); return p[2] + ' ' + MOS[p[1] - 1] + (y ? ' ' + p[0] : ''); };
+      has62.textContent = '1962 has the days from ' + f(r.from, r.from.slice(0, 4) !== r.to.slice(0, 4)) + ' to ' + f(r.to, true) + ' so far.'; has62.hidden = false;
+    }).catch(function () {});
     var body = el('div', {class: 'tm-body'}, [
       el('section', {class: 'grp grp-plain grp-one'}, [el('div', {class: 'gp-card'}, [
-        flat('Office', [brevSeg]), bmvRow = flat('Text', [bmvSeg]), deadRow = flat('Text', [deadSeg]),
-        segLang ? flat('Language', [lang4, keepLang]) : null,
+        flat('Office', [brevSeg, has62 = el('p', {class: 'sh-62', hidden: ''})]), bmvRow = flat('Text', [bmvSeg]), deadRow = flat('Text', [deadSeg]),
+        segLang ? flat('Language', [segLang]) : null, rdRow,
         chantRow, hyRow, psRow, prRow, alRow, nxRow, ptRow, frRow].filter(Boolean))]),
       group('', [
         row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])

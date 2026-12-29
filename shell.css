@@ -245,8 +245,8 @@ body.pg-office .o-head + .o-sec > .o-h:first-child { border-top: 0; margin-top: 
 .lib-nav::-webkit-scrollbar { display: none; }
 .lib-nav a { flex: none; border: 0; border-radius: 0; padding: 9px 10px; color: var(--muted); white-space: nowrap; font-size: 15px; }
 .lib-nav a:hover { color: var(--rubric); }
-.lib-nav .ls { display: none; }
-@media (max-width: 1400px) { .lib-nav .lf { display: none; } .lib-nav .ls { display: inline; } }
+
+@media (max-width: 1400px) { }
 .lib-nav a[aria-current="page"] { background: none; color: var(--rubric); border: 0; box-shadow: inset 0 -2px 0 var(--rubric); }
 body.pg-lib .prose .rb-src, body.pg-lib .prose .pr-src { font-style: normal; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 46rem; margin: 0 0 16px; }
 body.pg-lib .prose .ai-note, body.pg-lib .prose .about-note { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 0 0 18px; max-width: 46rem; box-sizing: border-box; }
@@ -368,14 +368,13 @@ body.shell .sheet .grp-sent .sh-hint { font-size: 15px; }
    centred, the question box, suggestions, four tiles, the week. Cards on the cream page (--card, --shadow: style.css). */
 /* the menu: Today first; on a phone five tabs, Holy Week only on its own page (then Booklets gives way) */
 @media (max-width: 999px) {
-  body.shell .top .nav a.nav-hw:not([aria-current]) { display: none; }
-  body.shell .top .nav:has(a.nav-hw[aria-current]) a.nav-bk { display: none; }
+  
   /* six tabs since the Rites came in (21 Dec 2026): each still 60 px wide on the smallest phone; the pill behind the icon a little narrower */
   body.shell .top .nav { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   body.shell .top .nav .nav-ic { max-width: 100%; }
-  .top .nav .nav-lg { display: none; }
+  
 }
-@media (min-width: 1000px) { .top .nav .nav-sm { display: none; } }
+@media (min-width: 1000px) { }
 body.pg-today .content { padding-top: 44px; }
 body.pg-today .content > .inner.td { max-width: 1000px; display: flex; flex-direction: column; gap: 22px; }
 .td-day { text-align: center; max-width: 820px; }
@@ -412,15 +411,10 @@ body.pg-today .content > .inner.td { max-width: 1000px; display: flex; flex-dire
 .td-dd { font-size: 15px; opacity: .78; }
 .td-dcard .td-dot { width: 8px; height: 8px; }
 .td-dn { font-family: var(--serif); font-size: 17px; line-height: 1.2; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.td-cal { font-size: 15px; color: var(--muted); margin: 0; text-align: center; }
-.td-cal a { color: var(--muted); }
+
 /* support note at the foot of Today (16 Dec 2026, Joseph): quiet, under a hairline, a small Support pill (Buy Me a Coffee link) centred under it, in the footer pill style */
 .td-about { order: 98; margin: 2px 0 0; text-align: center; font-size: 15px; } .td-about a { display: inline-block; padding: 11px 12px; color: var(--ink); text-decoration: underline; text-decoration-color: var(--rubric); text-underline-offset: 3px; }   /* (Joseph, 22 Dec 2026: "Can you put a link to about on the today page") */
-.td-support { order: 99; margin: 6px auto 0; max-width: 560px; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; }
-.td-support p { margin: 0 0 12px; font-size: 15px; line-height: 1.5; font-style: italic; color: var(--muted); }
-.td-support .coffee-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border: 1px solid var(--rubric); border-radius: 999px;
-  background: none; color: var(--rubric); font-family: var(--caps); font-size: .95rem; letter-spacing: .06em; text-decoration: none; }
-.td-support .coffee-btn:hover { background: var(--rubric); color: #fff; }
+
 /* a phone: the day, the box, the tiles two by two, the suggestions, the week as a list (design H5 phone, H1 for the week) */
 @media (max-width: 760px) {
   body.pg-today .content { padding-top: 22px; }
@@ -857,7 +851,7 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 @media print { .who { display: none !important; } }
 /* practice mode: only the Mass (Joseph, 4 Dec 2026): no bars, no menus, no strips; a small button to leave */
 body.practice .top, body.practice .daybar, body.practice .day-alts, body.practice .who, body.practice .jump, body.practice .massbar,
-body.practice .rubopts, body.practice .report-btn, body.practice .site-foot, body.practice .tm-chip, body.practice #mhead .rubric-line,
+body.practice .rubopts, body.practice .report-btn, body.practice .tm-chip, body.practice #mhead .rubric-line,
 body.practice .sw-toast, body.practice .off-mark, body.practice .sheet, body.practice .sheet-back { display: none !important; }
 body.shell.practice, html.rail-closed body.shell.practice { padding: 0 !important; }
 body.shell.practice #mass { padding-right: 0; }
@@ -931,7 +925,7 @@ body.pg-today .td-day, body.pg-today .td-ask { align-self: center; }
 .td-next .td-nm { grid-column: span 2; }
 .td .app-card { max-width: none; margin: 0; }
 .td-week { box-sizing: border-box; }
-.td-cal { align-self: center; }
+
 @media (max-width: 700px) {
   .td-tiles, .td-next { grid-template-columns: 1fr 1fr; gap: 10px; }
   .td-next .td-nm { grid-column: 1 / -1; }
@@ -1120,49 +1114,8 @@ html.no-anim .lib-toc::details-content, html.no-anim .sheet details.row::details
 html.no-anim details.o-rub.rx::details-content { transition: none !important; }
 @media print { .lib-toc::details-content, details.o-rub.rx::details-content, details.hw-fold::details-content { transition: none !important; } }
 .lib-toc.fold-now::details-content { transition: none !important; }
-/* speed-qol E: the page drawn in its final shape from the first paint, so nothing jumps once the scripts have run.
-   js/shell.js marks the body .shell, js/ui.js draws the menu's links and the ☰, and js/shell.js adds the search and the
-   Library's row of pages, all at the end of the page: until then the browser had painted the old bar across the top,
-   and the whole page moved (down by the bar, across by the rail) when they came. These rules give the page, until those
-   scripts have run, the shell's own shape (the rules above: "a side rail on a computer", "the iPhone, tidied"), and keep
-   the menu's links and tools out of sight until they are drawn, so they appear in their place and nothing else moves.
-   Today and the Office carry .shell in their HTML, so only the not-yet-drawn parts apply to them. */
-/* 1. the menu's links and tools: hidden until js/ui.js (the ☰ row) and js/shell.js (.shell) have drawn them */
-.top-in > .brand ~ .nav, body:not(.shell) .top .nav, body:not(.shell) .top .top-tools { visibility: hidden; }
-@media (min-width: 1000px) {
-  /* the rail, as body.shell gives it */
-  body:not(.shell) { padding-left: 196px; }
-  body:not(.shell) .top { position: fixed; top: 0; left: 0; bottom: 0; width: 196px; overflow-y: auto; border-bottom: 0; border-right: 1px solid var(--bar-line); }
-  body:not(.shell) .top-in { flex-direction: column; align-items: stretch; gap: 14px; padding: 20px 14px; max-width: none; min-height: 100%; box-sizing: border-box; }
-  body:not(.shell) .brand { padding: 0 6px 6px; }
-  body:not(.shell) .content > .inner { max-width: 1060px; }
-  html.rail-closed body:not(.shell) { padding-left: 56px; }
-  html.rail-closed body:not(.shell) .top { width: 56px; overflow-x: hidden; }
-  html.rail-closed body:not(.shell) .top-in { padding: 12px 6px; align-items: center; gap: 10px; }
-  html.rail-closed body:not(.shell) .brand { padding: 0; }
-  html.rail-closed body:not(.shell) .brand .t1 { display: none; }
-  /* the room of the ☰ above the name (.rail-head: the button, 36px, and a gap of 8px), until js/ui.js puts it there */
-  .top-in > .brand { margin-top: 44px; }
-}
-@media (max-width: 999px) {
-  /* the links become the tab bar at the foot of the screen: out of the bar at the top from the start */
-  body:not(.shell) .top .nav { display: none; }
-  body:not(.shell) { padding-bottom: 64px; }
-  body:not(.shell) .top-in { min-height: 46px; }
-  body:not(.shell) .brand { font-size: 17px; }
-}
-@media (max-width: 600px) {
-  body:not(.shell) .top-in { gap: 10px; padding: 0 12px; }
-  body:not(.shell) .brand .t1 { font-size: 17px; }
-  body:not(.shell) .content { padding: 12px 18px 90px; }
-}
-/* 2. the Library's row of pages (js/shell.js puts it above the page's own text): its room held on the Library's pages,
-      the same height and margins as the row itself (.lib-nav above), so the text does not drop when it comes
-      (it goes before the page's own text, so the room is held only while that text is still the first thing there) */
-.content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { content: ''; display: block; height: 40px; margin: 0 0 22px; }
-@media (max-width: 600px) {
-  .content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { height: 76px; margin: -4px 0 16px; }   /* two rows on a phone (11 Dec 2026) */
-}
+/* speed-qol E: the page drawn in its final shape from the first paint, so nothing jumps once the scripts have run. The menu, the Library's row and the shell's
+   own class stand in the page itself since 28 Dec 2026 (tools/shell/build_shell.py), so no room has to be held for them any more. */
 /*    and the Library's own look for its long pages (body.pg-lib, put on by js/pages.js once the page has been read), from
       the start: these are the rules above for body.pg-lib .prose, for the time before it */
 body:not(.pg-lib) .prose .rb-src, body:not(.pg-lib) .prose .pr-src { font-style: normal; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 46rem; margin: 0 0 16px; }
@@ -1234,7 +1187,7 @@ body:not(.pg-lib) .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; 
     background: var(--rubric-solid) !important; color: var(--on-red) !important; border-color: var(--rubric-solid) !important; }
   html[data-theme="dark"] .sh-roles button[aria-checked="true"], html[data-theme="dark"] body.shell .sheet .sh-roles button[aria-checked="true"],
   html[data-theme="dark"] .sheet .seg button[aria-checked="true"], html[data-theme="dark"] body.shell .sheet #segCal button[aria-checked="true"],
-  html[data-theme="dark"] body.shell .sheet .seg-cal button[aria-checked="true"], html[data-theme="dark"] .site-foot .support-btn:not(.alt),
+  html[data-theme="dark"] body.shell .sheet .seg-cal button[aria-checked="true"],
   html[data-theme="dark"] .sw-toast, html[data-theme="dark"] .set-danger:hover, html[data-theme="dark"] .sheet .sh-seg button.on {
     background: var(--rubric-solid); border-color: var(--rubric-solid); color: var(--on-red); }
   html[data-theme="dark"] .sw-toast { box-shadow: 0 8px 28px rgba(0, 0, 0, .5); }
@@ -1403,7 +1356,7 @@ body.pg-today .td-top .td-day { align-self: center; text-align: left; max-width:
 @media (max-width: 760px) {
   .td-top { display: contents; }
   body.pg-today .td-top .td-day { text-align: center; }
-  .td-day { order: 0; } .td-tiles { order: 1; } .td-next { order: 2; } .td-box { order: 3; } .td-pills { order: 4; } .td-week { order: 5; } .td .app-card { order: 6; } .td-cal { order: 7; }
+  .td-day { order: 0; } .td-tiles { order: 1; } .td-next { order: 2; } .td-box { order: 3; } .td-pills { order: 4; } .td-week { order: 5; } .td .app-card { order: 6; }
   .td-tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
   .td-tile { min-height: 108px; padding: 15px 15px 14px; }
   .td-tile .td-ic { width: 26px; height: 26px; }
@@ -1463,9 +1416,9 @@ body.pg-office .hours .sbtn.on { color: var(--rubric); box-shadow: inset 0 -2px 
 /* ---- thumb-sized taps on a phone (11 Dec 2026): small links get a bigger tap area without moving the text
    (padding on an inline link widens what can be tapped, not the line); the calendar's buttons are larger */
 @media (max-width: 600px), (pointer: coarse) {
-  .site-foot a:not(.support-btn) { padding: 10px 6px; margin: -10px -6px; }
+  
   .report-btn { min-height: 40px; padding: 8px 16px; }
-  .od-go a, .td-cal a, .td-cal .tour-again, .pst-jump, .pst-src a, .rb-src a, .ai-note a, .prose li > a, .prose p > a { padding: 9px 0; }
+  .od-go a, .pst-jump, .pst-src a, .rb-src a, .ai-note a, .prose li > a, .prose p > a { padding: 9px 0; }
   .od-go a { padding: 9px 4px; margin: 0 -4px; }
   .cal-head { margin-bottom: 4px; }
   .cal-nav { width: 44px; height: 44px; font-size: 28px; }
@@ -1500,17 +1453,15 @@ body.pg-office #office > *, #mass > .part { animation: oIn .26s cubic-bezier(.2,
 /* ---- Today on a phone: one screen, no scrolling (Joseph, 11 Dec 2026). The foot of the page and Report an error are folded
    into one quiet line (.td-links, js/today.js); on a short screen (a phone browser with its bars, a small phone) the four
    buttons go in one row, with their names only */
-.td-links { display: none; }
+
 @media (max-width: 600px) {
-  body.pg-today .site-foot, body.pg-today .report-btn { display: none !important; }
+  body.pg-today .report-btn { display: none !important; }
   body.pg-today .content { padding-top: 14px; padding-bottom: 8px; }   /* (the body already keeps room for the tab bar) */
   body.pg-today .content > .inner.td { gap: 10px; }
   body.pg-today .td-tile { min-height: 92px; padding: 12px 14px 12px; }
   body.pg-today .td-tile .td-tt { font-size: 20px; padding-top: 6px; }
   body.pg-today .td-box { margin-top: 0; }
-  .td-cal { order: 7; font-size: 13px; }
-  .td-links { display: block; order: 8; margin: 0; text-align: center; font-size: 13px; color: var(--muted); }
-  .td-links a { color: var(--muted); padding: 9px 0; }
+  
 }
 @media (max-width: 600px) and (max-height: 760px) {
   body.pg-today .content { padding-top: 8px; }
@@ -1522,8 +1473,7 @@ body.pg-office #office > *, #mass > .part { animation: oIn .26s cubic-bezier(.2,
   body.pg-today .td-tile .td-tt { font-size: 15px; padding-top: 6px; line-height: 1.1; }
 }
 @media (max-width: 600px) {
-  body.pg-today .td-cal .td-tour1 { display: none; }
-  .td-links .tour-again { font-size: inherit; color: var(--muted); padding: 9px 0; }
+  
 }
 @media (max-width: 600px) and (max-height: 620px) {
   body.pg-today .td-day .day-title, body.pg-today .td-day h1, body.pg-today #tdTitle { font-size: 24px; line-height: 1.15; }
@@ -1718,7 +1668,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .daybar .day-d, .hw-dlab, .daybar .tm-chip { position: relative; }   /* the date and the chip keep their size; the touch area reaches 44 */
   .daybar .day-d::after, .hw-dlab::after, .daybar .tm-chip::after { content: ''; position: absolute; inset: -8px -2px; }
   .who-pill, .bv-chip, .bv-opt, .bld-tab, .bv-books .bld-tab, .seg button, .lbx-yb, .hours .sbtn, .st-tab,
-  .hw-la-btn, .hw-vel, .fb-yes, .fb-no, .report-btn, .support-btn, .coffee-btn, .wel-loc { min-height: 44px; }
+  .hw-la-btn, .hw-vel, .fb-yes, .fb-no, .report-btn, .coffee-btn, .wel-loc { min-height: 44px; }
   .bv-opt, .bv-books .bld-tab ~ .bv-opt { width: 44px; height: 44px; }
   .bv-sel, .wel-pick, .bv-dayw { min-height: 44px; }
   .who-pill { align-items: center; }
@@ -1726,7 +1676,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .td-nn { min-height: 44px; display: flex; align-items: center; }
   .rb-g-t { min-height: 44px; display: flex; align-items: center; }
   details.st-tech > summary { min-height: 44px; display: flex; align-items: center; }
-  .site-foot a { min-height: 44px; display: inline-flex; align-items: center; }
+  
   .about-books a, main li > a:only-child { min-height: 44px; display: inline-flex; align-items: center; }
   .fb-x { width: 44px; height: 44px; }
   .pl-btn { position: relative; }
@@ -1745,7 +1695,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .seg.pl-lang button::after, .seg.seg-sm button::after { content: ''; position: absolute; inset: -7px 0; }
   .br-seg button { min-height: 44px; }
   details.br-toc > summary { min-height: 44px; display: flex; align-items: center; }
-  .site-foot a { min-width: 44px; justify-content: center; }
+  
 }
 @media (max-width: 767px) {
 .td-ts { text-wrap: balance; }
@@ -1852,8 +1802,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.shell.pg-today .td-tile .td-ic svg { width: 25px; height: 25px; }
   body.shell.pg-today .td-tile .td-tt { padding: 0; font-size: 13px; line-height: 1.2; }
   body.shell.pg-today .td-tile .td-ts { display: none; }
-  body.shell.pg-today .td-support { margin-top: 8px; padding-top: 0; border-top: 0; }
-  body.shell.pg-today .td-support p { display: none; }
 
   /* -- the parts of the Mass and the Hours: pills, the one you are at filled */
   body.shell .jump { padding: 7px 14px; }
@@ -1885,22 +1833,17 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   main.lbx .lbx-card::after { content: "›"; grid-column: 3; grid-row: 1 / 3; font-size: 24px; line-height: 1; color: var(--muted); }
 }
 /* Today's Hours row and book covers (js/shell.js): a phone's alone */
-.ph-hours, .ph-books { display: none; }
+.ph-books { display: none; }
 @media (max-width: 767px) {
-  body.shell.pg-today .ph-hours, body.shell.pg-today .ph-books { display: block; width: 100%; min-width: 0; }
-  body.shell.pg-today .ph-hours { order: 4; } body.shell.pg-today .ph-books { order: 5; }
+  body.shell.pg-today .ph-books { display: block; width: 100%; min-width: 0; }
+   body.shell.pg-today .ph-books { order: 5; }
   .ph-h { margin: 8px 0 10px; font-family: var(--caps); font-weight: 400; font-size: 13px; letter-spacing: .01em; text-transform: none; color: var(--muted); }
-  .ph-hrow, .ph-brow { display: flex; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 10px; scroll-snap-type: x proximity; scroll-padding: 0 18px;
+  .ph-brow { display: flex; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 10px; scroll-snap-type: x proximity; scroll-padding: 0 18px;
     scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .ph-hrow::-webkit-scrollbar, .ph-brow::-webkit-scrollbar { display: none; }
-  .ph-hr { flex: none; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 86px; min-height: 64px; box-sizing: border-box;
-    padding: 10px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: var(--shadow); color: var(--ink); text-decoration: none;
-    transition: transform .15s ease; }
-  .ph-hr:active, .ph-book:active { transform: scale(.96); }
-  .ph-hn { font-size: 17px; }
-  .ph-ht { font-size: 13px; color: var(--muted); white-space: nowrap; }
-  .ph-hr.on { border-color: var(--rubric); background: color-mix(in srgb, var(--rubric) 9%, var(--card)); }
-  .ph-hr.on .ph-hn { color: var(--rubric); }
+  .ph-brow::-webkit-scrollbar { display: none; }
+  
+  .ph-book:active { transform: scale(.96); }
+  
   .ph-book { flex: none; scroll-snap-align: start; position: relative; display: block; width: 136px; height: 184px; border-radius: 18px; overflow: hidden;
     background: var(--soft); box-shadow: 0 6px 18px rgba(40, 25, 10, .16); text-decoration: none; transition: transform .15s ease; }
   .ph-book img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -1930,14 +1873,14 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-app .top .nav a { font-family: var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; }
   /* the controls in the app's type */
   body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .tm-chip, body.ph-app .bld-tab, body.ph-app .bv-opt,
-  body.ph-app .td-tile .td-tt, body.ph-app .td-nk, body.ph-app .td-nt, body.ph-app .ph-ht, body.ph-app .td-rank, body.ph-app .lbx-card .n,
+  body.ph-app .td-tile .td-tt, body.ph-app .td-nk, body.ph-app .td-nt, body.ph-app .td-rank, body.ph-app .lbx-card .n,
   body.ph-app .lbx-yb, body.ph-app .hws-promo-go, body.ph-app .day-d, body.ph-app .hw-dlab, body.ph-app .bv-date-in, body.ph-app .hws-promo-k, body.ph-app .coffee-btn, body.ph-app .ph-foot {
     font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; }
   body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .bld-tab { font-size: 15px; font-weight: 500; }
   body.ph-app .tm-chip { font-size: 13px; font-weight: 500; }
   body.ph-app .td-nk { font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; }
   body.ph-app .td-tile .td-tt { font-size: 13px; font-weight: 500; }
-  body.ph-app .ph-ht, body.ph-app .td-nt { font-size: 13px; font-style: normal; }
+  body.ph-app .td-nt { font-size: 13px; font-style: normal; }
   /* section heads, as an app's */
   body.ph-app main.lbx .lbx-h2 { margin: 6px 0 12px; font-family: inherit; font-size: 24px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
   body.ph-app .ph-h { margin: 16px 0 10px; font-family: inherit; font-size: 24px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
@@ -1953,9 +1896,9 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.ph-app.pg-today .td-en { color: rgba(255, 255, 255, .88); }
   body.ph-app.pg-today .td-rank { color: rgba(255, 255, 255, .86); font-size: 13px; }
   body.ph-app.pg-today .td-rank .td-dot { box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }
-  body.ph-app.pg-today .td-support .coffee-btn { font-size: 15px; font-weight: 500; }
+  
   /* no web footer on a phone; Today's one line in its place */
-  body.ph-app .site-foot { display: none; }
+  
   body.ph-app.pg-today .ph-foot { display: block; order: 100; margin: 0 8px 8px; text-align: center; font-size: 13px; line-height: 1.5; color: var(--muted); }
   body.ph-app.pg-today .ph-foot a { color: var(--muted); }
 }
@@ -2201,7 +2144,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   /* ==== Today, redesigned (Joe, 16 Dec 2026: "I'm asking you to redesign"): the picture of the day fills the top of the screen,
      edge to edge, under a clear bar; a sheet rises over it with the Hour to pray now, then the whole day as one timeline, the week,
      and the books. The Now and Next cards, the four tiles and the row of Hours give way to it (larger screens keep them). */
-  html body.ph-app.pg-today .td-next, html body.ph-app.pg-today .td-tiles, html body.ph-app.pg-today .ph-hours { display: none !important; }
+  html body.ph-app.pg-today .td-next, html body.ph-app.pg-today .td-tiles { display: none !important; }
   html body.ph-app.pg-today .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
   html body.ph-app.pg-today .top .ph-ttl { visibility: hidden; }
   html body.ph-app.pg-today .top .srch-btn, html body.ph-app.pg-today .top .us-btn { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
@@ -2682,8 +2625,8 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today.ph-themed .ph-wd { background: var(--card) !important; box-shadow: inset 0 0 0 1px var(--line) !important; color: var(--ink); }
   html body.ph-app.pg-today.ph-themed .ph-wd.on { background: var(--th-acc) !important; color: var(--th-on) !important; }
   html body.ph-themed .ph-wd.on .ph-wdn { color: hsl(var(--th-h) 30% 9% / .7) !important; }
-  html body.ph-themed .ph-week, html body.ph-themed .ph-books, html body.ph-themed .td-support, html body.ph-themed .ph-foot { background: transparent !important; }
-  html body.ph-themed .td-support .td-sup, html body.ph-themed .td-support a, html body.ph-themed .td-support button { color: var(--th-acc) !important; border-color: hsl(var(--th-h) var(--th-s) 66% / .55) !important; background: transparent !important; }
+  html body.ph-themed .ph-week, html body.ph-themed .ph-books, html body.ph-themed .ph-foot { background: transparent !important; }
+  
   html body.ph-themed .ph-foot, html body.ph-themed .ph-foot a { color: var(--muted) !important; }
   /* the tab bar as dark glass, the day's colour on the page you're on */
   html body.ph-app.pg-today.ph-themed .top .nav { --bar-ink: hsl(var(--th-h) 32% 93%); background: hsl(var(--th-h) 20% 8% / .95) !important; -webkit-backdrop-filter: blur(20px) saturate(1.3); backdrop-filter: blur(20px) saturate(1.3);
@@ -2804,7 +2747,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html.th-day body:not(.ph-themed)::before { opacity: .42; }
   html.th-day[data-theme="dark"] body:not(.ph-themed)::before { opacity: .55; }
   /* Today's picture, named (js/shell.js) */
-  .th-rail { display: none; }
+  
   .th-k { display: block; font: 600 11px/1.2 var(--ui, var(--serif)); letter-spacing: .01em; text-transform: none; color: var(--th-acc); }
   .th-set { display: grid; grid-template-columns: 92px 1fr; gap: 16px; align-items: center; margin: 18px 0 22px; padding: 14px; border-radius: 18px;
     background: var(--card); box-shadow: 0 0 0 1px var(--line), 0 10px 30px hsl(var(--th-h) 30% 20% / .08); }
@@ -2827,14 +2770,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html.th-day body.shell .nav a[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, .09); box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 66%); }
   html.th-day body.shell .nav a:hover { background: rgba(255, 255, 255, .06); }
   html.th-day body.shell .srch-btn, html.th-day body.shell .top-tools > button { background: rgba(255, 255, 255, .06); }
-  html.th-day body.shell .th-rail { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; margin: 0 0 6px; padding: 8px;
-    border-radius: 12px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
-  html.th-day.rail-closed body.shell .th-rail { display: none; }
-  .th-railpic { width: 40px; height: 52px; border-radius: 6px; background: var(--th-thumb) var(--th-pos, center 30%) / cover no-repeat; }
-  .th-rail figcaption { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-  .th-rail .th-k { color: hsl(var(--th-h) var(--th-s) 70%); font-size: 11px; }
-  .th-rail b { font: 600 15px/1.15 var(--serif); color: var(--bar-ink); }
-  .th-rail .th-by { font: italic 13px/1.25 var(--ui, var(--serif)); color: var(--bar-muted); }
+  
 }
 /* Settings on a phone: the install card on the day's picture, not on red */
 @media screen and (max-width: 767px) {
@@ -3089,7 +3025,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   /* every bar of controls in the same plain lettering: the day bar, the chips, the Mass's parts, the Hours, the builder, Settings */
   body.shell .daybar, body.shell .daybar *, body.shell .tm-chip, body.shell .who-pill, body.shell .jump a, body.shell .hours .sbtn,
   body.shell .set-seg button, body.shell .bld-seg button, body.shell .bv-done, body.shell .bld-pall, body.shell .bv-dayw, body.shell .bv-dayw *,
-  body.shell .hw-dlab, body.shell .support-btn {
+  body.shell .hw-dlab {
     font-family: var(--ui) !important; font-variant: normal !important; text-transform: none !important; letter-spacing: 0 !important; }
   body.shell .daybar { font-size: 13px; }
   body.shell .tm-chip, body.shell .who-pill { font-size: 13px !important; font-weight: 500; border-radius: 999px; }
@@ -3108,9 +3044,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 /* the computer (the side rail, 1000px and wider): research first, then chant practice, then the booklets (Joseph, 17 Dec 2026:
    "Research then booklets ... research and chant practice should come above booklets") */
 @media screen and (min-width: 1000px) {
-  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="shelves"] { order: 2; }
-  body.shell .nav a[href^="index"] { order: 4; margin-top: 12px; } body.shell .nav a[href^="office"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
-  body.shell .nav a[href^="rites"] { order: 7; } body.shell .nav a.nav-bl { order: 8; } body.shell .nav a.nav-rt .nav-lg { font-size: .94em; letter-spacing: -.01em; white-space: nowrap; }
+  
   body.pg-today .td-tiles { display: none; }
 }
 /* a tablet (768 to 999px, the tab bar at the foot): a middle ground, prayer and research, one way into the booklets (Joseph, 17 Dec
@@ -3118,9 +3052,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
    booklets"): the tabs run Today, Mass, Office, Library, Booklets; Today keeps its four tiles over the day's study and practice */
 @media screen and (min-width: 768px) and (max-width: 999px) {
   html.th-day body.shell .top::before { display: none; }
-  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="index"] { order: 2; } body.shell .nav a[href^="office"] { order: 3; }
-  body.shell .nav a[href^="shelves"] { order: 4; } body.shell .nav a[href^="holyweek"] { order: 6; }
-  body.shell .nav a[href^="rites"] { order: 3; }
+  
   body.pg-today .td-desk .td-dbks, body.pg-today .td-desk .td-dbh { display: none; }
   body.pg-today .td-desk { margin-top: 0; }
   body.pg-today .td-dpr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -3265,8 +3197,7 @@ html body .tour-row .tour-skip[hidden] { display: none; }
   html body.shell .top::before { background: linear-gradient(180deg, #1f1b15 0%, #17140f 100%) !important; opacity: 1 !important; }
   html body.shell .top::after { display: none !important; }
   html body.shell .top { box-shadow: inset -1px 0 0 rgba(255, 255, 255, .06); }
-  html body.shell .th-rail { background: rgba(255, 255, 255, .04) !important; border: 1px solid rgba(255, 255, 255, .08) !important; }
-  html body.shell .th-rail figcaption b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 13px; line-height: 1.25; }
+  
   /* plain paper behind every page; the painting stays in Today's hero only */
   html body.shell::before, html body.shell::after { display: none !important; }
   /* one centred reading column for the text pages */
@@ -3357,8 +3288,8 @@ html body .tour-row .tour-skip[hidden] { display: none; }
   html.th-day body.shell.pg-today main.inner.td { display: flex; flex-direction: column; }
   html.th-day body.shell.pg-today .td-top { order: 0; } html.th-day body.shell.pg-today .td-desk { order: 1; }
   html.th-day body.shell.pg-today .ph-week { order: 2; } html.th-day body.shell.pg-today .ph-books { order: 3; }
-  html.th-day body.shell.pg-today .td-ask { order: 4; } html.th-day body.shell.pg-today .td-support { order: 5; }
-  html.th-day body.shell.pg-today .ph-foot, html.th-day body.shell.pg-today .td-cal { order: 6; }
+  html.th-day body.shell.pg-today .td-ask { order: 4; }
+  html.th-day body.shell.pg-today .ph-foot { order: 6; }
   html.th-day body.shell.pg-today .ph-week, html.th-day body.shell.pg-today .ph-books { display: block !important; margin: 0; }
   html.th-day body.shell.pg-today .ph-week > .ph-h, html.th-day body.shell.pg-today .ph-books > .ph-h { display: block !important; }
   html.th-day body.shell.pg-today .ph-h { position: relative; margin: 44px 2px 16px; padding-top: 16px; font: 500 32px/1.1 var(--serif); color: var(--ink); }
@@ -3390,7 +3321,7 @@ html body .tour-row .tour-skip[hidden] { display: none; }
   html.th-day body.shell.pg-today .td-ask { margin-top: 48px; }
   html.th-day body.shell.pg-today .td-box { background: rgba(255, 255, 255, .06) !important; border-color: rgba(255, 255, 255, .12) !important; color: var(--ink);
     -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-  html.th-day body.shell.pg-today .td-support { border-color: var(--line) !important; }
+  
 }
 @media screen and (min-width: 1000px) and (max-width: 1239px) {
   html.th-day body.shell.pg-today .ph-wrow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -3410,8 +3341,6 @@ html body .tour-row .tour-skip[hidden] { display: none; }
     box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 62%) !important; }
   html.th-day body.shell .top .nav .nav-mark { background: hsl(var(--th-h) var(--th-s) 62%) !important; opacity: 0 !important; }
   html.th-day body.shell .top .nav a[aria-current="page"] svg { color: hsl(var(--th-h) var(--th-s) 66%) !important; }
-  html.th-day body.shell .th-rail { border-color: hsl(var(--th-h) var(--th-s) 62% / .22) !important; }
-  html.th-day body.shell .th-rail figcaption small, html.th-day body.shell .th-rail figcaption > :first-child { color: hsl(var(--th-h) var(--th-s) 66%); }
 
   /* the reading pages (the painted band at the top went on 25 Dec 2026: the painting stands in the page's cover, see the end of this file) */
   html.th-day body.shell:not(.pg-today):not(.builder) .content { position: relative; isolation: isolate; }
@@ -3499,15 +3428,6 @@ body.shell #sheet .gp-card .sh-roles button { font-family: -apple-system, BlinkM
 body.shell #sheet #segCal small, body.shell #sheet .gp-card .sh-roles small { display: none !important; }
 body.shell #sheet #segCal button { min-height: 0 !important; }
 /* the language of the Office, one choice of four lines (Joseph, 17 Dec 2026) */
-body.shell #sheet .lang4 { display: grid; gap: 0; margin: 2px 0 0; }
-body.shell #sheet .lang4 button { font-family: var(--ui) !important; display: grid; grid-template-columns: 1fr 22px; column-gap: 12px; align-items: center; text-align: left; width: 100%; min-height: 52px; padding: 8px 2px; border: 0 !important; border-radius: 0; background: none !important; box-shadow: none; color: var(--ink) !important; cursor: pointer; }
-body.shell #sheet .lang4 button + button { border-top: 1px solid var(--line) !important; }
-body.shell #sheet .lang4 .l4-t { grid-column: 1; font-size: 17px; line-height: 1.3; }
-body.shell #sheet .lang4 .l4-n { grid-column: 1; font-size: 13px; line-height: 1.35; color: var(--muted); }
-body.shell #sheet .lang4 button::after { content: ''; grid-column: 2; grid-row: 1 / span 2; width: 20px; height: 20px; box-sizing: border-box; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--ink) 35%, transparent); }
-body.shell #sheet .lang4 button[aria-checked="true"]::after { border: 6px solid var(--rubric); }
-body.shell #sheet .lang4 button[aria-checked="true"] .l4-t { font-weight: 600; }
-body.shell #sheet .lang4 button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
 
 /* Emergency absolution (Joseph, 21 Dec 2026: "a button in the sidebar"): beside Search on every page, in the sidebar on a computer, at the top on a phone */
 body.shell .top-tools > a.em-cross { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 0 10px; border-radius: 10px; color: inherit; text-decoration: none; font-family: var(--ui); font-size: 13px; }
@@ -3577,7 +3497,6 @@ dialog.new-dlg { background: var(--pop, var(--paper)); } html[data-theme="dark"]
 #mhead .o-hint:has(> select) { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; } #mhead .o-hint > select { flex: 0 1 auto; min-width: 0; max-width: 100%; box-sizing: border-box; min-height: 34px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: 500 13px/1.2 var(--ui); text-overflow: ellipsis; }
 @media (max-width: 767px) { body.ph-index #mhead .o-hint:has(> select) { color: rgba(255, 255, 255, .8); } body.ph-index #mhead .o-hint > select { border-color: rgba(255, 255, 255, .3); background: rgba(0, 0, 0, .3); color: #fff; } }
 
-
 /* the Booklets as a tab of the Library (22 Dec 2026): its row of tabs over the maker of the booklets */
 body.builder .bk-nav { box-sizing: border-box; }
 @media screen and (min-width: 1000px) { body.shell.builder .bk-nav { margin: 16px 26px 0; } }
@@ -3591,13 +3510,8 @@ html.wait body > .content, html.wait body > .report-btn { visibility: hidden !im
 html.wait body > .content * { visibility: hidden !important; }
 
 /* ---- Today, by the visitors' figures (24 Dec 2026): the day and the way to pray it; the week; the books; one foot */
-.td-foot { text-align: center; }
-.td-foot .td-fl { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 8px; margin: 14px 0 0; }
-.td-foot .td-fl a, .td-foot .td-fl button { appearance: none; border: 0; background: none; box-shadow: none; margin: 0; padding: 9px 8px; color: var(--muted); font: 500 15px/1.3 var(--ui, var(--serif)); text-decoration: none; cursor: pointer; }
-.td-foot .td-fl a:hover, .td-foot .td-fl button:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-body.shell.pg-today .td-support.td-foot { max-width: 720px; border-top: 0; padding-top: 0; }
-body.shell.pg-today .td-support.td-foot p { display: block; max-width: 62ch; margin: 12px auto 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
-body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important; }
+
+body.pg-today > .report-btn { display: none !important; }
 @media screen and (min-width: 768px) {
   .td-rank { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   /* the head of the day: the day and its two ways in at the left, the whole day in order at the right (the phone's own list) */
@@ -3620,8 +3534,7 @@ body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important
   html.th-day body.shell.pg-today .ph-book { height: 190px; } html.th-day body.shell.pg-today .ph-bt { left: 12px; right: 10px; font-size: 17px; }
   html.th-day body.shell.pg-today .ph-week { margin-top: -8px; }
   html.th-day body.shell.pg-today .content::after { background: linear-gradient(90deg, hsl(var(--th-h) 24% 6% / .86) 0%, hsl(var(--th-h) 24% 6% / .5) 50%, hsl(var(--th-h) 24% 6% / .15) 100%), linear-gradient(0deg, hsl(var(--th-h) 22% 7%) 0%, hsl(var(--th-h) 22% 7% / .6) 42%, transparent 78%); }
-  html.th-day body.shell.pg-today .td-support.td-foot { margin-top: 56px; }
-  body.shell.pg-today .td-support.td-foot { max-width: 860px; }
+  
 }
 @media screen and (min-width: 768px) and (max-width: 999px) {
   html.th-day body.shell.pg-today .content::before, html.th-day body.shell.pg-today .content::after { left: 0; }
@@ -3630,10 +3543,7 @@ body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important
 }
 @media screen and (min-width: 1000px) and (max-width: 1239px) { html.th-day body.shell.pg-today .ph-wrow { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; } html.th-day body.shell.pg-today .ph-wd { padding: 11px; } html.th-day body.shell.pg-today .ph-brow { gap: 8px; } html.th-day body.shell.pg-today .ph-bt { font-size: 15px; } }
 @media (max-width: 767px) {
-  html body.ph-app.pg-today .td-foot { margin: 26px 0 10px !important; }
-  html body.ph-app.pg-today .td-foot .td-fl { gap: 0 4px; }
-  html body.ph-app.pg-today .td-foot .td-fl a, html body.ph-app.pg-today .td-foot .td-fl button { min-height: 44px; display: inline-flex; align-items: center; color: var(--muted) !important; border: 0 !important; background: none !important; font-size: 13px; }
-  html body.ph-app.pg-today .td-foot p { font-size: 13px; margin-top: 6px; }
+  
 }
 
 /* the Library: one row of seven names; the three books of rubrics in a small row of their own (24 Dec 2026) */
@@ -3641,10 +3551,10 @@ body.pg-today .site-foot, body.pg-today > .report-btn { display: none !important
 .lib-sub a { padding: 6px 0; color: var(--muted); font: 500 15px/1.2 var(--ui, var(--serif)); text-decoration: none; border-bottom: 2px solid transparent; }
 .lib-sub a:hover { color: var(--ink); }
 .lib-sub a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--rubric); }
-.lib-sub .ls { display: none; }
+
 @media (max-width: 767px) {
   .lib-sub { gap: 20px; margin: -6px 0 14px; padding: 0 2px; } .lib-sub a { min-height: 40px; display: inline-flex; align-items: center; box-sizing: border-box; font-size: 15px; }
-  .lib-sub .lf { display: none; } .lib-sub .ls { display: inline; }
+  
 }
 /* a day with one Mass has nothing to choose: its empty row on the Booklets page of a phone goes (24 Dec 2026) */
 @media (max-width: 767px) { html body.ph-booklet .ph-bkmass:has(> .bv-sel[hidden]) { display: none !important; } }
@@ -3912,10 +3822,10 @@ html.no-anim body.shell #mhead::before, html.no-anim body.shell #mhead > .mass-h
   html body.shell .cov :is(.cov-s, .lbx-lede, .od-sub) { display: block; margin: 8px 0 0 !important; font: italic 400 20px/1.3 var(--serif) !important; color: rgba(255, 255, 255, .9) !important; text-shadow: 0 1px 10px rgba(0, 0, 0, .5); }
   .cov .rb-hrow, .cov .pr-hrow { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; margin: 0 !important; } .cov .pl-pill { margin-top: 6px; } .cov :is(.rb-hrow, .pr-hrow) > .cov-s { flex: 1 0 100%; order: 3; }
   /* the other books of the Library, on glass */
-  html body.shell .cov > .lib-nav { flex: none; width: max-content; max-width: 100%; margin: 0 0 auto -18px !important; padding: 4px; border: 0; border-radius: 999px; background: rgba(18, 10, 6, .36) !important; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
-  html body.shell .cov > .lib-nav a, html[data-theme="dark"] body.shell .cov > .lib-nav a { padding: 0 14px; min-height: 34px; display: inline-flex; align-items: center; border-radius: 999px; font: 500 13px/1 var(--ui); color: rgba(255, 255, 255, .92) !important; background: none; }
-  html body.shell .cov > .lib-nav a:hover { background: rgba(255, 255, 255, .16); } html body.shell .cov > .lib-nav a[aria-current="page"], html[data-theme="dark"] body.shell .cov > .lib-nav a[aria-current="page"] { background: rgba(255, 255, 255, .95) !important; color: #1d130d !important; box-shadow: none !important; }
-  html body.shell .cov > .lib-nav:has(+ .lib-sub) { margin-bottom: 0 !important; } html body.shell .cov > .lib-sub { flex: none; display: flex; gap: 22px; margin: 6px 0 auto !important; padding: 0; border: 0; }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav { flex: none; width: max-content; max-width: 100%; margin: 0 0 auto -18px !important; padding: 4px; border: 0; border-radius: 999px; background: rgba(18, 10, 6, .36) !important; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a, html[data-theme="dark"] body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a { padding: 0 14px; min-height: 34px; display: inline-flex; align-items: center; border-radius: 999px; font: 500 13px/1 var(--ui); color: rgba(255, 255, 255, .92) !important; background: none; }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a:hover { background: rgba(255, 255, 255, .16); } html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a[aria-current="page"], html[data-theme="dark"] body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a[aria-current="page"] { background: rgba(255, 255, 255, .95) !important; color: #1d130d !important; box-shadow: none !important; }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav:has(+ .lib-sub) { margin-bottom: 0 !important; } html body.shell .cov > .lib-sub { flex: none; display: flex; gap: 22px; margin: 6px 0 auto !important; padding: 0; border: 0; }
   html body.shell .cov > .lib-sub a { display: inline-flex; align-items: center; min-height: 40px; padding: 0; border: 0; font: 500 15px/1 var(--ui); color: rgba(255, 255, 255, .84) !important; box-shadow: none; background: none; text-shadow: 0 1px 8px rgba(0, 0, 0, .7); } html body.shell .cov > .lib-sub a[aria-current] { color: #fff !important; font-weight: 600; box-shadow: inset 0 -2px 0 #fff; }
   .cov :focus-visible { outline: 2px solid #fff !important; outline-offset: 2px; }
   /* the chants: the search stands on the cover */
@@ -3940,8 +3850,8 @@ html.no-anim body.shell #mhead::before, html.no-anim body.shell #mhead > .mass-h
   html body.shell.ph-cv .content, html body.shell.ph-cv .content > .inner, html body.shell.ph-cv .content > .inner > main, html body.shell.ph-cv main.lbx { padding-top: 0 !important; margin-top: 0 !important; }
   .cov { min-height: 392px; margin: 0 calc(50% - var(--vw, 100vw) / 2) 22px !important; padding: calc(env(safe-area-inset-top, 0px) + 70px) 20px 22px !important; border-radius: 0 0 28px 28px; } .cov-pic { box-shadow: 0 14px 30px rgba(20, 12, 6, .2); }
   html body.shell .cov h1, .rt main .rt-hero.rt-cov h1 { font-size: 40px !important; line-height: 1.04 !important; } html body.shell .cov :is(.cov-s, .lbx-lede, .od-sub) { font-size: 17px !important; }
-  html body.shell .cov > .lib-nav { width: auto; max-width: none; margin: 0 -20px auto !important; padding: 0 20px 6px; gap: 7px; border-radius: 0; background: none !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  html body.shell .cov > .lib-nav a, html[data-theme="dark"] body.shell .cov > .lib-nav a { flex: none; min-height: 40px; padding: 0 16px; background: rgba(20, 12, 8, .4); font-size: 15px; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav { width: auto; max-width: none; margin: 0 -20px auto !important; padding: 0 20px 6px; gap: 7px; border-radius: 0; background: none !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a, html[data-theme="dark"] body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav a { flex: none; min-height: 40px; padding: 0 16px; background: rgba(20, 12, 8, .4); font-size: 15px; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
   html body.shell .cov > .lib-sub { margin: 4px 2px auto !important; }
   html body.ph-library main.lbx.lbx-is-home .lbx-head.cov { padding-bottom: 92px !important; margin-bottom: -72px !important; } html body.ph-library main.lbx.lbx-is-home .lbx-bar { margin: 0 2px 40px !important; max-width: none; }
   .cov :is(.rb-hrow, .pr-hrow) > .cov-s { order: 1; } .cov .pl-pill { order: 2; margin-top: 14px; }
@@ -4124,7 +4034,7 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
   .rt-jump .rt-steps, .pr-steps > div { padding-top: 5px !important; padding-bottom: 7px !important; } html body.shell :is(#jump, #hours, .hours) { padding-top: 5px !important; padding-bottom: 7px !important; }
 }
 @media screen and (max-width: 767px) {   /* the tabs of the Library beside the icons, on their line */
-  html body.shell .cov > .lib-nav { margin: -49px 142px auto -20px !important; padding: 0 26px 6px 20px !important; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav { margin: -49px 142px auto -20px !important; padding: 0 26px 6px 20px !important; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); }
 }
 
 /* ---- to read with ease (Joseph, 26 Dec 2026: "Work on making the UI perfect for a bit, do some internet research on good website design, and go from there").
@@ -4137,7 +4047,7 @@ html[data-theme="dark"] .sw-toast { background: rgba(48, 34, 28, .9); color: #ff
   body.pr .pr-pair > .pr-en, body.pr .pr-rub > p, body.em :is(.em-rub, .em-ab p, .em-en), .pr :is(.ai-note, .pr-src), body.rb :is(.ai-note, .rb-src, .rb-sources li), #office .o-ab-p { max-width: var(--col-en); }
   .rt #rites .rt-rb > p, .rt .rt-about :is(p, li), .rt-fold > :is(p, ul), body .pst-guide p, .st-goal, .st-tech > div, .prose > p, body.pg-about main :is(p, li) { max-width: 600px; }
   body .part.hw .r-cols.hw-s, body .part.hw .r-cols.hw-r { display: block !important; }
-  .site-foot.site-foot { max-width: 440px; margin-left: auto; margin-right: auto; text-wrap: balance; }
+  
 }
 @media screen {
   :is(a, button, summary, input, select, textarea, [role="button"], [tabindex="0"]):focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
@@ -4256,15 +4166,15 @@ html body.pg-today .td-day > .td-date { grid-row: 2; } html body.pg-today .td-da
   body.shell .content { overflow-x: clip; }
 
   /* the side menu: the longest name stays inside its frame */
-  body.shell .nav a.nav-rt .nav-lg { font-size: 13px; letter-spacing: -.015em; }
+  
 }
 .ln-up { display: none !important; }
 @media screen and (max-width: 767px) {
   /* 6. One way back to the Library, clear of the red cross, as "‹ Penance" on the Rites */
   html body.shell .lib-nav.ln-one > a:not(.ln-up) { display: none !important; }
   html body.shell .inner > .lib-nav.ln-one, html body.shell .inner > .lib-nav.ln-one + .lib-sub, html body.shell .lib-nav.ln-one.bk-nav { display: none !important; }
-  html body.shell .cov > .lib-nav.ln-one { -webkit-mask-image: none !important; mask-image: none !important; overflow: visible; padding-left: 16px !important; }
-  html body.shell .cov > .lib-nav.ln-one > .ln-up { display: inline-flex !important; align-items: center; gap: 9px; min-height: 40px; box-sizing: border-box; padding: 0 16px 0 13px !important; border-radius: 999px; background: rgba(20, 12, 8, .34) !important; color: #fff !important; font: 600 15px/1 var(--ui) !important; box-shadow: none; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav.ln-one { -webkit-mask-image: none !important; mask-image: none !important; overflow: visible; padding-left: 16px !important; }
+  html body.shell :is(.cov, .hws-intro, .rt-cov) > .lib-nav.ln-one > .ln-up { display: inline-flex !important; align-items: center; gap: 9px; min-height: 40px; box-sizing: border-box; padding: 0 16px 0 13px !important; border-radius: 999px; background: rgba(20, 12, 8, .34) !important; color: #fff !important; font: 600 15px/1 var(--ui) !important; box-shadow: none; -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
   /* the site's own bar lies over the painting, unseen but for its buttons: a touch beside them goes to what stands on the painting (till now it took the touch, and "‹ Penance" did nothing) */
   html body.shell:is(.ph-cv, .ph-pic) :is(.top, .top-in, .ph-ttl) { pointer-events: none; } html body.shell:is(.ph-cv, .ph-pic) .top-in > :is(.top-tools, .nav) { pointer-events: auto; }
   /* the row of parts holds to the top of the screen on a page whose bar lies on its painting */
@@ -4308,3 +4218,216 @@ html body.pg-today .td-day > .td-date { grid-row: 2; } html body.pg-today .td-da
   html body.shell.ph-booklet .top .ln-up.ln-bar { background: color-mix(in srgb, var(--ink) 7%, transparent); color: var(--ink); -webkit-backdrop-filter: none; backdrop-filter: none; }
   html body.shell.ph-booklet .bk-h1 { display: block; margin: 2px 18px 12px; font: 500 34px/1.05 var(--serif); letter-spacing: 0; color: var(--ink); text-align: left; }
 }
+
+/* ===== One shell (28 Dec 2026, Joseph: "one shared navigation component/partial used identically on every page"). The menu, the Library's row and the foot are
+   written into every page by tools/shell/build_shell.py; this is their look where it differs from what stands above. ===== */
+.pg-own { display: none !important; }
+/* past the menu, for the keyboard: seen only when it has the focus */
+.skip { position: fixed; left: 12px; top: 12px; z-index: 400; padding: 12px 18px; border-radius: 10px; background: #9c1b26; color: #fff !important; font: 600 15px/1.2 var(--ui, var(--serif)); text-decoration: none; transform: translateY(-160%); }
+.skip:focus { transform: none; outline: 3px solid #fff; outline-offset: -5px; }
+/* a name is written once. Where the room is narrow its short form is drawn from data-s; the link's own name stays the full one (aria-label) */
+.nl { white-space: nowrap; }
+@media screen and (max-width: 999px) { .nav .nl[data-s] { font-size: 0; } .nav .nl[data-s]::after { content: attr(data-s); font-size: 13px; } }
+@media screen and (max-width: 767px) { .nav .nl[data-s]::after { font-size: 11px; } }
+@media screen and (max-width: 1400px) { .lib-nav:not(.rt-tabs) .nl[data-s] { font-size: 0; } .lib-nav:not(.rt-tabs) .nl[data-s]::after { content: attr(data-s); font-size: 13px; } }
+@media screen and (max-width: 767px) { :is(.lib-sub, .rt-tabs) .nl[data-s] { font-size: 0; } :is(.lib-sub, .rt-tabs) .nl[data-s]::after { content: attr(data-s); font-size: 15px; } }
+@media screen and (min-width: 1000px) { html.rail-closed body.shell .nav .nl, html.rail-closed body.shell .us-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+@media screen and (max-width: 999px) { body.shell .top .rail-head { display: contents; } body.shell .top #railBtn { display: none; } body.shell .top .top-tools { margin-left: auto !important; } }
+/* the way to the emergencies, by its whole name on a computer */
+@media screen and (min-width: 1000px) { html:not(.rail-closed) body.shell .top-tools > a.em-cross { justify-content: flex-start; padding: 0 12px; white-space: nowrap; font-weight: 600; } }
+
+/* the foot: one quiet line of ways, and the note; the same on every page and every device */
+.site-foot { max-width: 760px; margin: 56px auto 24px; padding: 0 16px; text-align: center; color: var(--muted); }
+.site-foot nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; }
+.site-foot nav :is(a, button) { appearance: none; border: 0; background: none; box-shadow: none; margin: 0; padding: 0 9px; min-height: 44px; display: inline-flex; align-items: center; color: inherit; font: 500 14px/1.3 var(--ui, var(--serif)); letter-spacing: 0; text-decoration: none; cursor: pointer; }
+.site-foot nav :is(a, button):hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.site-foot p { max-width: 62ch; margin: 8px auto 0; font: 400 13px/1.5 var(--ui, var(--serif)); font-style: normal; text-wrap: balance; }
+@media print { .site-foot, .skip { display: none !important; } }
+@media screen and (max-width: 767px) { .site-foot { margin: 34px auto 12px; padding: 0; } .site-foot nav { gap: 0 2px; } }
+body.practice .site-foot { display: none; }
+html body.ph-themed .site-foot nav :is(a, button) { background: none !important; }
+
+/* the Emergency Rites: nothing but the way back, the name, and whether the page is kept for use without a connection */
+body.em-bare { padding-left: 0 !important; padding-bottom: 0 !important; }
+html body.em-bare .top { position: sticky !important; top: 0; left: 0; right: 0; bottom: auto; width: auto !important; height: auto !important; z-index: 50; padding: env(safe-area-inset-top) 0 0; background: var(--paper) !important; border: 0; border-bottom: 1px solid var(--line); overflow: visible; box-shadow: none; }
+html body.em-bare .top::before, html body.em-bare .top::after { display: none !important; }
+html body.em-bare .top .top-in > * { visibility: visible !important; }
+html body.em-bare .top .top-in { display: grid !important; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; max-width: 760px; min-height: 60px; margin: 0 auto; padding: 0 18px; box-sizing: border-box; background: none; }
+.em-back { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0 10px 0 0; justify-self: start; color: var(--rubric); font: 500 17px/1 var(--ui, var(--serif)); text-decoration: none; }
+html body.em-bare .em-t { display: inline-flex; align-items: center; gap: 10px; margin: 0; color: var(--ink); font: 600 24px/1.1 var(--serif); letter-spacing: 0; white-space: nowrap; }
+.em-off { justify-self: end; display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font: 500 13px/1.2 var(--ui, var(--serif)); text-align: right; }
+.em-off::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #b98a2e; flex: none; } .em-off.ok::before { background: #3f8f5a; } .em-off:empty { visibility: hidden; }
+@media screen and (max-width: 420px) { html body.em-bare .top .top-in { padding: 0 14px; gap: 6px; } .em-back { font-size: 16px; } html body.em-bare .em-t { font-size: 21px; gap: 8px; } .em-off { font-size: 12px; } }
+@media screen and (max-width: 360px) { .em-t svg { display: none; } }
+@media screen and (max-width: 767px) { html body.shell .hws-intro > .lib-nav { position: absolute; top: calc(21px + env(safe-area-inset-top)); left: 0; margin: 0 !important; } }
+/* the two halves of the rites, on their painting, as the Library's row */
+html body.shell .rt-cov > .rt-tabs { position: absolute !important; z-index: 2; top: 18px; left: 14px; margin: 0 !important; }
+@media screen and (max-width: 767px) { html body.shell .rt-cov > .rt-tabs { top: calc(24px + env(safe-area-inset-top)); left: 16px; padding: 0 !important; gap: 6px; -webkit-mask-image: none !important; mask-image: none !important; } html body.shell .rt-cov > .rt-tabs a { min-height: 40px !important; padding: 0 13px !important; font-size: 14px !important; } }
+
+/* ===== Today: what to do now, first (28 Dec 2026, Joseph: the page "immediately answers 'What should I do right now?'"; of the painting on a phone, "Make it shorter").
+   On a phone the painting takes the room that is left over the Hour of now, and no more than that; on a computer it opens the page as before. ===== */
+html body.pg-today .td-rank { font-variant-numeric: tabular-nums; }
+.cal-b { appearance: none; border: 0; background: none; margin: 0; padding: 12px 6px 12px 0; margin: -12px 0; min-height: 44px; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .45); text-underline-offset: 4px; }
+.cal-b:hover { text-decoration-color: currentColor; } .cal-b:focus-visible { outline: 2px solid #fff; outline-offset: -6px; border-radius: 8px; }
+html body.pg-today .td-day > .td-cr { display: none; }
+.set-row.set-here { background: color-mix(in srgb, var(--rubric) 9%, transparent); border-radius: 12px; box-shadow: 0 0 0 8px color-mix(in srgb, var(--rubric) 9%, transparent); } .set-row { transition: background .4s, box-shadow .4s; }
+@media screen {
+  .pc-g > .pc-h { grid-column: 1 / -1; margin: 14px 2px 0 !important; }
+  html body .pc-g > a.pc-1 { min-height: 156px; padding: 16px 16px 15px 18px; background: linear-gradient(90deg, rgba(8, 6, 14, .62) 0%, rgba(8, 6, 14, .18) 62%, rgba(8, 6, 14, 0) 100%), linear-gradient(180deg, rgba(12, 8, 12, 0) 30%, rgba(12, 8, 12, .6) 100%), var(--pic) var(--pos, 50% 50%) / cover no-repeat; box-shadow: 0 0 0 1.5px var(--th-acc, #e5c77c), 0 18px 40px -14px rgba(0, 0, 0, .7) !important; }
+  html body .pc-g > a.pc-1 b { font-size: 34px; line-height: 1.02; } html body .pc-g > a.pc-1 small { font-size: 14px; }
+  .pc-k { position: absolute; left: 18px; top: 16px; padding: 6px 11px; border-radius: 999px; background: var(--th-acc, #e5c77c); color: #1d130d; font: 700 12px/1 var(--ui); letter-spacing: .02em; }
+  .pc-go { position: absolute; right: 16px; bottom: 16px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #fff; color: #1d130d; font: 600 16px/1 var(--ui); }
+  .pc-nx { max-width: calc(100% - 100px); font: 400 13px/1.35 var(--ui); color: rgba(255, 255, 255, .84); font-variant-numeric: tabular-nums; }
+  /* what is there to read and print stands back a little */
+  html body .pc-g > a.pc-m { min-height: 112px; } html body .pc-g > a.pc-m b { font-size: 20px; }
+  html body .pc-g > a.pc-c { min-height: 64px; } .pc-c b { font-size: 18px; }
+}
+/* the day in order: every Hour a line one can touch, its time in full, the one of now lit and named */
+.ph-nowc { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today .td-day, html body.ph-app.pg-today.ph-themed .td-day { min-height: calc(min(var(--fsc) * .56, var(--fsc) - var(--tbar) - 200px) / var(--tz) + 96px); }
+  html body.ph-app.pg-today.ph-themed .td-day::before { height: calc(min(var(--fsc) * .56, var(--fsc) - var(--tbar) - 200px) / var(--tz) + 40px) !important; }
+  html body.ph-app .ph-tn { grid-template-columns: 104px 1fr auto; min-height: 60px; }
+  .ph-tw { font-size: 14px; white-space: nowrap; } .ph-ti.mass .ph-tw { font-size: 14px; } .ph-tnm small { font-size: 14px; }
+  .ph-ti.past .ph-tn { opacity: .74; }
+  html body.ph-app.pg-today.ph-themed .ph-ti.now .ph-tn { background: var(--th-acc) !important; box-shadow: none !important; }
+  html body.ph-themed .ph-ti.now :is(.ph-tw, .ph-tnm, .ph-tnm small) { color: #1d130d !important; font-weight: 600; }
+  .ph-ti.now .ph-nowc { display: inline-flex; padding: 6px 11px; border-radius: 999px; background: #1d130d; color: #fff; font: 700 12px/1 var(--ui); }
+  html body.ph-app.pg-today .ph-book { height: 104px; } html body.ph-app.pg-today .ph-books { opacity: .92; }
+}
+@media screen and (min-width: 768px) {
+  html body .pc-g > a.pc-1 { min-height: 176px; padding: 20px 22px; } html body .pc-g > a.pc-1 b { font-size: 40px; } .pc-k { left: 22px; top: 20px; } .pc-go { right: 22px; bottom: 22px; }
+  html body .pc-g > a.pc-m { min-height: 112px; }
+  html.th-day body.shell.pg-today .ph-tn { grid-template-columns: 96px minmax(0, 1fr) auto; min-height: 44px; }
+  html.th-day body.shell.pg-today .ph-tl { padding: 10px; }
+  html.th-day body.shell.pg-today .ph-ti.past .ph-tn { opacity: .76; }
+  html.th-day body.shell.pg-today .ph-ti.now .ph-tn { background: hsl(var(--th-h) var(--th-s) 74%); } html.th-day body.shell.pg-today .ph-ti.now :is(.ph-tw, .ph-tnm) { color: #1d130d; }
+  html.th-day body.shell.pg-today .ph-ti.now .ph-nowc { display: inline-flex; padding: 5px 9px; border-radius: 999px; background: #1d130d; color: #fff; font: 700 11px/1 var(--ui); }
+  html.th-day body.shell.pg-today .ph-brow { opacity: .92; }
+}
+/* a tablet: the painting leaves room for the whole of the box of now */
+@media screen and (min-width: 768px) and (max-width: 999px) {
+  html.th-day body.shell.pg-today .td-top .td-day { min-height: calc((var(--fsc) - var(--tbar)) / var(--tz) - 87px - 214px); }
+}
+/* on a computer, whose menu named the painting till now, its name stands on it */
+@media screen and (min-width: 1000px) {
+  html body.pg-today .td-day > .td-cr { display: block; position: absolute; right: 0; bottom: 22px; margin: 0; max-width: 300px; padding: 8px 14px; border-radius: 999px; background: hsl(var(--th-h) 24% 6% / .62); color: rgba(255, 255, 255, .86); font: 400 13px/1.3 var(--ui); text-align: right; } .td-cr:empty { display: none !important; }
+}
+/* the day and what to do now, once the painting is scrolled away */
+.td-stick { position: fixed; z-index: 44; top: 0; left: 0; right: 0; padding-top: env(safe-area-inset-top); visibility: hidden; opacity: 0; transform: translateY(-100%); transition: transform .28s cubic-bezier(.2, .8, .2, 1), opacity .2s, visibility 0s .28s; background: hsl(var(--th-h) 22% 9% / .94); -webkit-backdrop-filter: blur(18px) saturate(1.3); backdrop-filter: blur(18px) saturate(1.3); border-bottom: 1px solid hsl(var(--th-h) var(--th-s) 62% / .24); color: #fff; }
+.td-stick.on { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+.td-si { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 12px 0 18px; }
+.td-si .ph-dot { flex: none; width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .7); }
+.td-sd { flex: 1; min-width: 0; min-height: 44px; display: flex; flex-direction: column; justify-content: center; color: #fff; text-decoration: none; } .td-sd b { font: 600 17px/1.15 var(--serif); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .td-sd small { font: 400 13px/1.3 var(--ui); color: rgba(255, 255, 255, .8); }
+.td-sg { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--th-acc, #e5c77c); color: #1d130d; font: 600 15px/1 var(--ui); text-decoration: none; white-space: nowrap; }
+.td-stick a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media screen and (min-width: 768px) and (max-width: 999px) { .td-stick { top: var(--toph, 47px); padding-top: 0; } }
+@media screen and (min-width: 1000px) { .td-stick { left: 196px; } html.rail-closed .td-stick { left: 56px; } .td-si { max-width: 1040px; margin: 0 auto; padding: 0 28px; } }
+html.no-anim .td-stick { transition: none; } @media (prefers-reduced-motion: reduce) { .td-stick { transition: none; } } @media print { .td-stick { display: none; } }
+body.srch-open .td-stick { visibility: hidden; }
+.pc-g > .pc-h { display: block !important; }
+body.pg-today .site-foot { order: 99; }
+@media screen and (min-width: 768px) { html.th-day body.shell.pg-today .td-day > .td-rank { font: 500 14px/1.4 var(--ui); } html.th-day body.shell.pg-today .pc-g > .pc-h { margin: 16px 2px 2px !important; font-size: 24px; } }
+@media screen and (max-width: 767px) { html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .62) 104px, hsl(var(--th-h) 20% 8% / .7) calc(100% - 128px), hsl(var(--th-h) 20% 8% / 0) 100%) !important; } }
+
+/* ===== One set of settings (28 Dec 2026, Joseph's audit, phase 2). The look is as it was; what is new is what it holds ===== */
+#mhead .ph-kick .cal-b, .od-sub .cal-b { color: inherit; font: inherit; } #mhead .ph-kick .cal-b::before { content: none; }
+html body.ph-index #mhead .ph-kick .ph-kt::after { content: " ·"; } html body.ph-index #mhead .ph-kick .cal-b { margin-left: -4px; padding-left: 0; padding-right: 0; }
+.pl-pill .who-list button small { font: 400 13px/1.3 var(--ui); font-style: normal; margin-top: 2px; }
+/* four choices in a narrow row: each a quarter of it, its words on two lines (as in the settings of the Mass); never past the edge */
+@media (max-width: 700px) { html body .set-seg:has(> :nth-child(4):last-child) { grid-auto-columns: minmax(0, 1fr); } html body.shell .set-seg:has(> :nth-child(4):last-child) button { white-space: normal; padding: 7px 4px; line-height: 1.2; min-height: 44px; } }
+/* an open list lies over the row of parts under the painting */
+.cov:has(.who-pill[aria-expanded="true"]) { z-index: 30 !important; }
+@media (max-width: 600px) { .od-sub .td-sep { display: none; } .od-sub .cal-b { display: block; margin: -6px 0 -14px; } }
+/* the window of Settings had kept its old red small capitals when every other title became plain (28 Dec, "One look"): the letters of the Settings page */
+html body .us-panel .us-head h2 { font: 500 28px/1.1 var(--serif); letter-spacing: 0; color: var(--ink); } html body .us-panel .us-head small { font: 400 14px/1.35 var(--ui); font-style: normal; }
+html body .us-panel .set-grp > h2 { font: 500 23px/1.15 var(--serif); letter-spacing: 0; color: var(--ink); padding: 16px 0 4px; }
+html body .us-panel .set-n { font: 500 16px/1.3 var(--ui); } html body .us-panel .set-l small { font: 400 13.5px/1.4 var(--ui); }
+html body .us-panel :is(.set-seg button, .set-val) { font: 500 14px/1.2 var(--ui) !important; font-variant: normal !important; letter-spacing: 0 !important; text-transform: none !important; }
+@media (min-width: 701px) { html body.shell .us-panel .set-seg:has(> :nth-child(4):last-child) button { padding: 7px 4px; font-size: 13px !important; } }
+html[data-theme="dark"] .us-panel .set-seg button.on, html.th-day body.pg-today .us-panel .set-seg button.on { background: color-mix(in srgb, var(--ink) 26%, var(--card)) !important; }
+/* the language of the chants, on the painting */
+main.lbx .lbx-head .lbx-lang { margin-top: 12px; width: max-content; } main.lbx:has(> .lbx-top:not([hidden])) .lbx-head .lbx-lang { display: none; }
+@media screen and (min-width: 768px) { main.lbx .lbx-head .lbx-lang { position: absolute; right: 32px; bottom: 26px; margin: 0; z-index: 4; } }
+/* the four forms of the Mass in the booklets' options, whole on a narrow phone */
+@media (max-width: 480px) { html body .bld-seg:not(.bld-seg-grid):has(> :nth-child(4):last-child) { grid-auto-columns: auto; } html body.shell .bld-seg:not(.bld-seg-grid):has(> :nth-child(4):last-child) button { padding: 0 5px !important; font-size: 14px !important; } }
+main.lbx .lbx-head .pl-pill .who-pill { background: rgba(18, 9, 4, .5); border-color: rgba(255, 255, 255, .24); color: #fff; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); text-shadow: none; }
+main.lbx .lbx-head .pl-pill .who-list, main.lbx .lbx-head .pl-pill .who-list button { color: var(--ink); text-shadow: none; }
+.sh-62 { margin: 8px 2px 0; font: 400 13.5px/1.4 var(--ui); color: var(--muted); } .sh-62[hidden] { display: none; }
+.daybar .day-cal { display: none; } @media screen and (min-width: 768px) { .daybar .day-cal { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 0; height: 32px; margin: 0; padding: 0 4px 0 8px; font: 500 14px/1 var(--ui); color: rgba(255, 255, 255, .9); white-space: nowrap; } }
+@media screen and (min-width: 768px) and (max-width: 999px) { .daybar .day-cal { height: 40px; } }
+
+/* ===== Reading (28 Dec 2026, Joseph's audit, phase 3) ===== */
+/* contrast, measured by program on every page by day and by night: these were under 4.5 to 1 */
+.o-tone { opacity: 1; }
+html body main.lbx .lbx-mode { color: color-mix(in srgb, var(--ink) 72%, var(--paper)); opacity: 1; }
+html body.shell.pg-today .ph-ti.past .ph-tn, html.th-day body.shell.pg-today .ph-ti.past .ph-tn { opacity: .92; }
+html body.shell.pg-today .ph-ti.mass .ph-tw { color: #e9cf8f !important; opacity: 1; }
+html[data-theme="dark"] body.shell.ph-settings .set-danger .set-n, html[data-theme="dark"] .set-danger .set-n { color: #ef8d82 !important; }
+html[data-theme="dark"] body .bv-go { background-color: #a52a36 !important; }
+/* a line of a note is never longer than some seventy-five letters */
+main :is(.pr-src, .rb-src, .ai-note) { max-width: 74ch; }
+/* places to touch: what is seen stays as it was, what is touched is at least 40 px high */
+@media (max-width: 999px), (pointer: coarse) {
+  .o-rubl { position: relative; } .o-rubl::after { content: ""; position: absolute; inset: -13px -6px; }
+  main.lbx .lbx-back { display: inline-block; padding: 12px 10px 12px 0; margin: -12px 0; }
+  html body.shell main.lbx .lbx-fb { min-height: 44px !important; }
+  #office .o-lp.o-l { position: relative; } #office .o-lp.o-l::after { content: ""; position: absolute; inset: -9px 0; }
+  .od-go a { min-height: 40px; display: inline-flex; align-items: center; }
+  #mass details > summary { padding-top: 8px; padding-bottom: 8px; margin-top: -8px; margin-bottom: -8px; }
+}
+@media (max-width: 340px) { .rt-gc, .rt-tile, .rt-pic { min-width: 0; max-width: 100%; } .em-bare main { overflow-wrap: anywhere; } }
+/* on paper: the English in a grey that a printer can hold, a title with what follows it, no line of music cut in two, the paintings left out */
+@media print {
+  .tone-en, .en-text, .o-en, .o-tr, .m-tr, .pr-en, .r-cols .en { color: #3a3632 !important; }
+  :is(.part-head, .o-sec > h2, .o-h, #mass h2, #office h2, #rites h2, #rites h3, .o-rub) { break-after: avoid; page-break-after: avoid; }
+  .chant .line, .o-lp, .r-cols, .pr-pair { break-inside: avoid; page-break-inside: avoid; }
+  .cov .cov-pic, .rt-pic, .cov > img { display: none !important; } .cov, .cov * { color: #1d130d !important; text-shadow: none !important; } .cov { min-height: 0 !important; background: none !important; box-shadow: none !important; }
+  #rites .rt-tile { background: none !important; color: #1d130d !important; min-height: 0 !important; box-shadow: none !important; } #rites .rt-tile * { color: #1d130d !important; text-shadow: none !important; }
+  .td-stick, .ty-em, .cal-b { display: none !important; }
+  /* the numbers of the psalm verses are left out on paper as on the screen (they had stayed there, some twice and some not at all) */
+  #office .vs .r.vn { display: none !important; }
+}
+/* the four books of Holy Week: the English name, its Latin under it, what is in it, for whom, and how long it is */
+html body.shell .hws-card-t .hws-k { font: italic 400 17px/1.25 var(--serif) !important; color: var(--muted); letter-spacing: 0; text-transform: none; margin: -2px 0 6px; } html body.shell .hws-card-t b { line-height: 1.15; }
+html body.shell .hws-card-t .hws-long { font-variant-numeric: tabular-nums; margin-top: 0; }
+
+/* ===== Single pages (28 Dec 2026, phase 4 of the audit) ===== */
+/* the list of Masses: a field to search over groups that open, in the letters and boxes of the sheet it stands in */
+body.shell .sheet #massFind { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; font: inherit; font-size: 17px; width: 100%; min-height: 44px; box-sizing: border-box; color-scheme: light; }
+html[data-theme="dark"] body.shell .sheet #massFind { color-scheme: dark; } body.shell .sheet #massFind::placeholder { color: var(--muted); opacity: 1; }
+body.shell.ph-app .sheet #massFind { background: var(--field, color-mix(in srgb, var(--ink) 8%, transparent)); border-color: transparent; border-radius: 10px; }
+#massPick .mp-say { margin: 8px 0 0; font-size: 15px; line-height: 1.4; color: var(--muted); } #massPick .mp-say:empty { display: none; }
+#massPick ul { list-style: none; margin: 0; padding: 0 0 8px; } #massPick li { margin: 0; padding: 0; }
+#massPick .mp-h { margin: 16px 0 2px; font: 500 15px/1.3 var(--ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+#massPick .mp-g { border-top: 1px solid var(--line); } #massPick .mp-h + .mp-g { border-top: 0; }
+#massPick .mp-g > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; list-style: none; cursor: pointer; color: var(--ink); font-size: 17px; } #massPick .mp-g > summary::-webkit-details-marker { display: none; }
+#massPick .mp-g > summary small { margin-left: auto; color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
+#massPick .mp-g > summary::after { content: "›"; color: var(--muted); font-size: 20px; line-height: 1; transition: transform .15s; } #massPick .mp-g[open] > summary::after { transform: rotate(90deg); }
+#massPick .mp-b { display: grid; grid-template-columns: 30px 1fr; column-gap: 8px; width: 100%; min-height: 44px; align-content: center; padding: 7px 8px; border: 0; border-radius: 8px; background: none; color: var(--ink); text-align: left; cursor: pointer; font: 400 17px/1.25 var(--serif); }
+#massPick .mp-hits .mp-b { grid-template-columns: 58px 1fr; } #massPick .mp-d { white-space: nowrap; }
+#massPick .mp-d { grid-row: 1 / span 2; color: var(--muted); font: 400 15px/1.4 var(--ui); font-variant-numeric: tabular-nums; } #massPick .mp-b small { grid-column: 2; color: var(--muted); font: 400 14px/1.35 var(--ui); }
+#massPick .mp-b:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); } #massPick .mp-b[aria-current="true"] { background: color-mix(in srgb, var(--gold, #c9a45c) 20%, transparent); }
+/* the psalms, pointed: the number of the verse hangs in a column wide enough for 4b–5; the letter of a half verse small beside it */
+.pst-verses.pointed .pst-pt { padding-left: 2.5em; text-indent: -2.5em; } .pst-verses.pointed .gp .pst-pt { padding-left: 2.5em; text-indent: 0; }
+.pst-pt .pst-n { font: 400 .82em/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; width: 2.8em; }
+.pst-pt .pst-n i { font: italic 400 .86em/1 var(--serif); font-variant: normal; margin-left: .06em; }
+/* before a page of the Library is drawn: the shape of what is coming (rows of choices, then staves), not the word "Loading" */
+.skel { display: grid; gap: 12px; margin: 22px 0; max-width: 860px; } .skel i, .skel b { display: block; border-radius: 10px; background: linear-gradient(100deg, color-mix(in srgb, var(--ink) 6%, transparent) 40%, color-mix(in srgb, var(--ink) 11%, transparent) 50%, color-mix(in srgb, var(--ink) 6%, transparent) 60%) 0 0 / 220% 100%; animation: skelRun 1.6s linear infinite; }
+.skel i { height: 44px; } .skel i:nth-child(4) { width: 62%; } .skel b { height: 74px; border-radius: 6px; } .skel b:first-of-type { margin-top: 18px; } .skel-l b { height: 64px; border-radius: 10px; }
+@keyframes skelRun { from { background-position: 120% 0; } to { background-position: -100% 0; } }
+html.no-anim .skel :is(i, b) { animation: none; } @media (prefers-reduced-motion: reduce) { .skel :is(i, b) { animation: none; } } @media print { .skel { display: none; } }
+/* Report an error: what goes with the email, seen before it is sent */
+.report-dlg .report-h { margin: 14px 0 6px; font: 500 15px/1.3 var(--ui); letter-spacing: 0; text-transform: none; color: var(--muted); }
+.report-ctx { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 14px; margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; font: 400 15px/1.4 var(--ui); } .report-ctx dt { color: var(--muted); } .report-ctx dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+.report-dlg h2:focus { outline: none; }
+/* the rubrics: a remark on a damaged title, and a section that the book numbers without a title, by its first words */
+.rb .rb-dmg { margin: 8px 0 0; font: 400 15px/1.45 var(--ui); color: var(--muted); max-width: 60ch; } .rb .rb-open { font-style: italic; }
+.rb .rb-in li a:has(> .rb-n) { display: grid; grid-template-columns: 2.3em minmax(0, 1fr); align-items: baseline; } .rb .rb-in li a > .rb-n + :is(.rb-h-la, .rb-h-en) ~ .rb-h-en { grid-column: 2; } .rb .rb-in li a:has(> .rb-n) > :is(.rb-h-la, .rb-h-en) { grid-column: 2; }
+/* the Daily Ordo: the present day stands out from the week */
+.od-now { display: inline-block; margin: 0 0 6px; padding: 3px 11px 4px; border-radius: 999px; background: #a52a36; color: #fff; font: 600 13px/1.3 var(--ui); justify-self: start; }
+html body.ph-ordo .od-d.od-here { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--gold, #c9a45c) 80%, transparent), 0 12px 30px rgba(20, 10, 4, .22); border-radius: 18px; }
+@media screen and (min-width: 768px) { .od-here .od-dt { display: inline-block; } .od-here .od-now { margin: 0 0 6px 10px; padding: 2px 9px 3px; vertical-align: baseline; } html body.ph-ordo .od-d.od-here { padding: 20px 12px 18px; margin: 4px -12px 18px; border-top-color: transparent; } html body.ph-ordo .od-d.od-here + .od-d { border-top-color: transparent; } }
+@media screen and (min-width: 1000px) { html body.ph-ordo .od-d.od-here { padding: 22px 24px 20px; margin: 4px -24px 22px; border-top-color: transparent; } html body.ph-ordo .od-d.od-here + .od-d { border-top-color: transparent; } }
+@media print { .od-now { display: none; } }
+html[data-theme="dark"] body.ph-ordo .od-go a { background: color-mix(in srgb, var(--ink) 9%, transparent) !important; } @media screen and (min-width: 768px) { html body.ph-ordo .od-go a, html[data-theme="dark"] body.ph-ordo .od-go a { background: none !important; } }

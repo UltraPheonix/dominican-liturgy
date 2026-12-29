@@ -82,6 +82,8 @@
   if (hero && toc) {
     var mb = mk('ty-menu hide-print', 'The Hours, the day and the settings', '<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9h20M3 17h20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>');
     hero.appendChild(mb); mb.addEventListener('click', function () { toc.click(); });
+    // Emergency Rites one tap away, as at the head of every other section (Joseph, 28 Dec 2026): the red cross beside the button, on a phone and a tablet
+    var ec = d.querySelector('.top-tools > .em-cross'); if (ec) { ec = ec.cloneNode(true); ec.className = 'ty-em hide-print'; hero.appendChild(ec); }
     hero.addEventListener('click', function (e) { if (phone() && e.target.closest('.ph-on, .ph-oday')) toc.click(); });
   }
   // the day stands on the sky only when it is not today

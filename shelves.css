@@ -14,8 +14,6 @@
   .lh-l a:is(:active, :focus-visible) .pa { border-color: #ffe3a0; } .lh-l a:is(:active, :focus-visible) b { color: var(--leaf); } .lh-l a:focus-visible { outline: 2px solid var(--leaf); outline-offset: 6px; border-radius: 4px; }
   @media (hover: hover) { .lh-l a:hover .pa { border-color: #ffe3a0; } .lh-l a:hover b { color: var(--leaf); } }
   /* the foot */
-  html body.shell.ph-shelves .site-foot, html body.shell.ph-shelves .site-foot a:not(.support-btn) { color: var(--muted) !important; border-color: transparent !important; background: none !important; }
-  html body.shell.ph-shelves :is(.site-foot .support-btn, .report-btn) { background: rgba(255, 255, 255, .07) !important; color: var(--ink) !important; border: 1px solid var(--line) !important; box-shadow: none !important; }
 }
 @media screen and (max-width: 767px) {
   html body.shell.ph-shelves .content > .inner { padding: 0 20px !important; max-width: none !important; margin-bottom: 0 !important; } html body.shell.ph-shelves .lh { padding-top: env(safe-area-inset-top, 0px); } html body.shell.ph-shelves .lh h1 { padding-top: 20px; font-size: 34px !important; text-align: left; }
@@ -37,3 +35,4 @@
   .lh-l b { font-size: min(20px, 1.36vw); } .lh-l li:first-child b { font-size: 26px; line-height: min(23px, 1.564vw); }
 }
 @media print { .lh-l img { display: none; } }
+html body.shell.ph-shelves .report-btn { background: rgba(255, 255, 255, .07) !important; color: var(--ink) !important; border: 1px solid var(--line) !important; box-shadow: none !important; }

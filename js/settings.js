@@ -12,16 +12,16 @@
     (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  function get(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function get(k) { return OPPref.get(k); }   // (js/ui.js: the one list of what is kept, and of what stands when nothing was chosen)
   var changed = null;
-  function put(k, v) { try { if (v === '' || v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} if (changed) changed(k); }
+  function put(k, v) { OPPref.set(k, v); if (changed) changed(k); }
   var saved = el('div', {class: 'set-saved', role: 'status', 'aria-live': 'polite'});
   var savedT = null;
   function done(msg) { saved.textContent = msg || 'Saved'; saved.classList.add('on'); clearTimeout(savedT); savedT = setTimeout(function () { saved.classList.remove('on'); }, 1400); }
 
   // a row of choices
   function choice(key, opts, cur, onSet, label) {
-    var g = el('div', {class: 'set-seg', role: 'radiogroup', 'aria-label': label || null});
+    var g = el('div', {class: 'set-seg', role: 'radiogroup', 'aria-label': label || null, 'data-key': key || null});
     opts.forEach(function (o) {
       var b = el('button', {type: 'button', role: 'radio', 'aria-checked': String(cur === o[0]), class: cur === o[0] ? 'on' : null, text: o[1]});
       b.addEventListener('click', function () {
@@ -67,7 +67,8 @@
 
   // ---- reading
   var reading = group('Reading', [
-    row('Language', 'Latin alone (tap a line for its English), English alone, or both with the one you want on top', choice('enMode', OPLang.names, get('enMode') || 'tap', function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} }, 'Language')),
+    row('Language', 'Latin alone (tap a line for its English), English alone, or both with the one you want on top', choice('enMode', OPLang.names, get('enMode'), function (v) { put('enMode', v); document.dispatchEvent(new CustomEvent('oplang', {detail: v})); OPLang.apply(); }, 'Language')),
+    row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar'), null, 'Calendar')),
     // Readings in English here too, for the whole site (Joseph, 5 Dec 2026, 10:42: "put the readings in English in the universal
     // settings for the website"); the same key as the switch in the Mass page's own Settings (js/app.js ProprOP.setReadEn)
     row('Readings in English', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones; in the booklets too', toggle('readEn', get('readEn') === '1', function (on) {
@@ -76,8 +77,7 @@
     })),
     // the booklets' rubrics in English unless Latin is chosen (Joseph, 5 Dec 2026: "Rubrics should be in english and there should be a
     // setting to turn them into latin"; js/booklet.js, js/bkoffice.js rubLa)
-    row('Rubrics in the booklets', 'The directions in the printed booklets, in English or in the Latin of the books', choice('rubLang', [['', 'English'], ['la', 'Latin']], get('rubLang') === 'la' ? 'la' : '', function (v) { put('rubLang', v); if (changed) changed('rubLang'); }, 'Rubrics in the booklets')),
-    row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar') === '1939' ? '1939' : '1960', null, 'Calendar'))]);
+    row('Rubrics in the booklets', 'The directions in the printed booklets, in English or in the Latin of the books', choice('rubLang', [['', 'English'], ['la', 'Latin']], get('rubLang') === 'la' ? 'la' : '', function (v) { put('rubLang', v); if (changed) changed('rubLang'); }, 'Rubrics in the booklets'))]);
 
   // ---- appearance
   var mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
@@ -98,6 +98,7 @@
   var sung = group('Chant', [
     row('Rhythm', 'Solesmes: equal notes. Jandel: long and short notes, as in the books of 1862', choice('chantRhythm', [['', 'Solesmes'], ['1862', 'Jandel']], get('chantRhythm') === '1862' ? '1862' : '', null, 'Rhythm of the chant')),
     row('Look', 'The notes drawn as in the later books, or as in the books of 1862', choice('chantLook', [['', 'New'], ['old', 'Old']], get('chantLook') === 'old' ? 'old' : '', null, 'Look of the chant')),
+    row('Size of the notes', 'Larger notes break into more lines, so nothing runs past the edge', choice('chantSize', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']], get('chantSize'), null, 'Size of the notes')),
     row('Play buttons', 'A Play button by each chant, to hear it on an organ or flute in the key you choose', toggle('playBtns', get('playBtns') !== '0', function (on) {
       put('playBtns', on ? '1' : '0'); if (window.OPPlay && OPPlay.buttons) OPPlay.buttons(on);
     }))]);
@@ -112,14 +113,16 @@
   var help = group('Help', [
     window.OPTour ? act('Take the tour', 'A short walk through the whole site', function () { if (panel && panel.classList.contains('on') && closePanel('tour')) return; setTimeout(OPTour.start, 300); }) : null,
     window.OPWelcome ? act('Starting choices', 'Who you are, the language, text size and calendar, as on your first visit', function () { if (panel && panel.classList.contains('on') && closePanel()) return; setTimeout(function () { OPWelcome.open(false); }, 320); }) : null,
-    act('What’s new', 'This week’s new features', function () { put('seenNew', ''); try { sessionStorage.removeItem('fbAsked'); } catch (e) {} location.reload(); }),
+    act('What’s new', 'This week’s new features', function () { if (panel && panel.classList.contains('on') && closePanel()) return; if (window.OPNew) setTimeout(OPNew.show, 330); }),
     act('About this site', 'The books it comes from, who made it, and how to support it', null, 'about.html'),
     act('Project status', 'What is finished and what is still being checked', null, 'status.html'),
     act('Send feedback', 'What you like, what you would change or add', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Feedback on dominicanrite.com')),
-    act('Report an error', 'In a text, a chant, a rubric or the calendar', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Error on dominicanrite.com'))].filter(Boolean));
+    act('Report an error', 'In a text, a chant, a rubric or the calendar', function () { if (panel && panel.classList.contains('on')) closePanel(); setTimeout(function () { var b = d.getElementById('reportBtn'); if (b) b.click(); }, 330); })].filter(Boolean));
 
   // ---- this device
   var dev = group('This device', [
+    // the chant editor is for those who correct the chants, and stands in no reader's way (28 Dec 2026, Joseph: behind "an opt-in Contributor / Advanced tools toggle")
+    row('Contributor tools', 'Adds “Edit the chants” to the settings of the Mass, Holy Week and the booklets', toggle('tools', get('tools') === '1', function (on) { put('tools', on ? '1' : ''); })),
     act('Clear history', 'The searches, pages and chants you opened lately', function () { ['srchRecent', 'srchPages', 'libRecent'].forEach(function (k) { put(k, ''); }); done('History cleared'); }),
     act('Reset all settings', 'Everything back to how the site first opens', function () {
       if (!window.confirm('Reset every setting on this device to how the site first opens? (Anything downloaded for offline use is kept.)')) return;
@@ -137,10 +140,9 @@
   // each page's own settings, which are in the button at the top right (Joseph, 4 Dec 2026: "The universal settings should
   // take over the button in the bottom left, and it should always be there. Settings here should affect the whole website.
   // ... Settings for the mass and stuff should be in the button in the top right")
-  var GEAR = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4L10.6 6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
   var panel = null, dirty = {};
-  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook)$/;
-  function openPanel() {
+  var REDRAW = /^(calendar|enMode|textSize|chantRhythm|chantLook|chantSize|tools)$/;
+  function openPanel(at) {
     if (!panel) {
       var back = el('div', {class: 'us-back hide-print'});
       var inner = el('div', {class: 'us-body'});
@@ -179,11 +181,15 @@
         });
       })();
     }
+    else { var ub = panel.querySelector('.us-body'); ub.textContent = ''; build(ub, function (k) { if (REDRAW.test(k)) dirty[k] = 1; }); }   // (drawn anew each time: a choice may have been made on the page meanwhile)
     dirty = {};
     // speed-qol G: the backdrop's style is read once while it shows, so its fade-in runs (otherwise it was shown and marked .on in
     // the same frame and simply appeared); a close still under way is called off, or it would hide the panel just opened
     clearTimeout(panel.hideT); panel.back.hidden = false; panel.hidden = false; void panel.back.offsetWidth;
-    requestAnimationFrame(function () { panel.classList.add('on'); panel.back.classList.add('on'); var f = panel.querySelector('.us-x'); if (f) f.focus(); });
+    requestAnimationFrame(function () { panel.classList.add('on'); panel.back.classList.add('on'); var f = panel.querySelector('.us-x'); if (f) f.focus();
+      // opened at one row (the calendar, from the line of the day): the row is brought into sight and its choice has the focus
+      var g = typeof at === 'string' && panel.querySelector('[data-key="' + at + '"]'); if (g) { var rw = g.closest('.set-row'); rw.scrollIntoView({block: 'center'}); rw.classList.add('set-here'); setTimeout(function () { rw.classList.remove('set-here'); }, 2600); var c = g.querySelector('.on') || g; c.focus({preventScroll: true}); }
+    });
     if (btn) btn.setAttribute('aria-expanded', 'true');
   }
   // closePanel('tour'): closed for the tour, which then starts (after the page is drawn again, if it must be)
@@ -201,18 +207,9 @@
   try { var yy = sessionStorage.getItem('usY'); if (yy) { sessionStorage.removeItem('usY'); window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, +yy); }, 400); }); } } catch (e) {}
   var btn = null;
   function wire() {
-    var tools = d.querySelector('.top .top-tools'), inn = d.querySelector('.top .top-in');
-    if (!tools && inn) { tools = el('div', {class: 'top-tools'}); inn.appendChild(tools); }
-    if (tools && !d.getElementById('usBtn')) {
-      btn = el('button', {type: 'button', class: 'us-btn', id: 'usBtn', 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'Settings for the whole site'});
-      btn.innerHTML = GEAR + '<span>Settings</span>';
-      btn.addEventListener('click', openPanel);
-      tools.appendChild(btn);
-    }
-    // the page's own gear in the menu gives way: its settings are in the chip at the top right
-    ['gear', 'gearSet'].forEach(function (id) { var g = d.getElementById(id); if (g) { g.hidden = true; g.style.display = 'none'; } });
+    if (!btn) { btn = d.getElementById('usBtn'); if (btn) btn.addEventListener('click', openPanel); }   // (in the menu of every page: tools/shell/build_shell.py)
     var root = d.getElementById('setBody'); if (root && !root.firstChild) build(root);
   }
-  window.OPSettings = {open: function () { wire(); openPanel(); }, close: closePanel, build: build};
+  window.OPSettings = {open: function (at) { wire(); openPanel(at); }, close: closePanel, build: build};
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', function () { setTimeout(wire, 0); }); else setTimeout(wire, 0);
 })();
