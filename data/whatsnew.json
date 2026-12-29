@@ -1,5 +1,5 @@
 {
- "id": "2026-12-28",
+ "id": "2026-12-29",
  "title": "What’s new",
  "week": "The week of 28 December 2026",
  "items": [
@@ -22,6 +22,21 @@
    "t": "The same settings everywhere",
    "d": "Language has the same four choices on every page: Latin only, Latin on top, English on top, English only. A choice in Settings, the Mass, the Office or Holy Week holds for the whole site; the books of the Library and the rites can keep their own. In the Office, the psalms and readings in English have a switch of their own. The calendar is named under the day on Today, the Mass and the Ordo: tap it to change it. “Edit the chants” is now under Settings, Contributor tools.",
    "u": "settings.html"
+  },
+  {
+   "t": "Larger notes, and the whole chant on paper",
+   "d": "Settings, Chant, “Size of the notes” makes the staves larger, for a stand or for tired eyes. When you print a Mass or Holy Week from your browser, every chant is now on the paper; most of them were missing. The Holy Week books say how many pages they have and how long they take before you begin.",
+   "u": "settings.html"
+  },
+  {
+   "t": "Find any Mass by its name or its day",
+   "d": "In the settings of the Mass, “Or choose a Mass” is now a search: write a saint in Latin or English, a Sunday or a day such as 4 August. Without a search, the seasons, the twelve months of saints, the Commons and the votive Masses open one by one.",
+   "u": "index.html?m"
+  },
+  {
+   "t": "Psalm tones, verse by verse",
+   "d": "Every verse has its own number, once: 4–5 where two verses share a line, 4a and 4b where one is sung in two. Psalm 94 has its sixth verse again.",
+   "u": "psalms.html"
   },
   {
    "t": "Every section opens on its painting",

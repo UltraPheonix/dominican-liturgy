@@ -4,6 +4,7 @@
   'use strict';
   var ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
 
+  function noteK() { return window.OPPref ? OPPref.notes() : 1; }   // (the size of the notes chosen in Settings, js/ui.js)
   function makeContext() {
     var ctxt = new exsurge.ChantContext(exsurge.TextMeasuringStrategy.Canvas);
     ctxt.condenseLineAmount = 1;
@@ -170,7 +171,8 @@
         try {
           var ctxt = makeContext();
           // opts.width: a fixed width, for printing (the printed page is about 670 px wide whatever the screen)
-          var width = opts.width || Math.min(container.clientWidth || 600, 720);
+          var width = opts.width || Math.min(container.clientWidth || 600, 720) / noteK();
+          container.__last = [gabc, opts];
           var score = makeScore(ctxt, gabc, opts);
           ctxt.width = width;
           score.performLayoutAsync(ctxt, function () {
@@ -202,7 +204,7 @@
   // the same, at once and in one piece: only for printing, when the page must be complete before the print is made
   function drawSync(container, gabc, opts) {
     try {
-      var ctxt = makeContext(), width = Math.min(container.clientWidth || 600, 720);
+      var ctxt = makeContext(), width = opts.width || Math.min(container.clientWidth || 600, 720) / noteK(); if (!opts.width) container.__last = [gabc, opts];
       var score = makeScore(ctxt, gabc, opts);
       ctxt.width = width;
       score.performLayout(ctxt);
@@ -241,7 +243,7 @@
     var b = String(gabc || ''), k = b.indexOf('%%');
     if (k >= 0) b = b.slice(k + 2);
     var txt = b.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (b.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
-    var w = Math.min(cw, 720);
+    var k = noteK(), w = Math.min(cw, 720) / k;
     return Math.round(Math.min(4000, (Math.max(1, Math.ceil((txt + nts) * 5.5 / Math.max(200, w))) * 88 - 20) * (cw / w)));
   }
   function colWidth(c) { return c.clientWidth || (c.parentNode && c.parentNode.clientWidth) || Math.min(720, window.innerWidth - 32); }
@@ -323,14 +325,28 @@
   if (LAZY) {
     // printing with the browser's own command: the print is made as soon as this returns, so what is still waiting is
     // drawn here at once (a box hidden on the screen is left: it does not print either)
+    var aside = null;   // (the staves of the screen, kept while the paper has its own; and the line one was reading)
     window.addEventListener('beforeprint', function () {
       if (fresh.length) settle();
+      if (!aside) { var el = document.elementFromPoint(innerWidth / 2, innerHeight / 2); aside = {el: el, y: el ? el.getBoundingClientRect().top : 0, l: []}; }
       pend.slice().forEach(function (c) {
         if (!c.isConnected || !c.getClientRects().length) return;
         var j = take(c);
         drawSync(c, j.g, j.o);
         j.done();
       });
+      // a chant laid out for a phone (or with large notes) is laid out again for the width of the paper, and goes back afterwards
+      Array.prototype.forEach.call(document.querySelectorAll('#office .chant'), function (c) {
+        var L = c.querySelectorAll('.line svg'), a = c.__last; if (!a || a[1].width || !L.length || !c.getClientRects().length) return;
+        var w = +((L[0].getAttribute('viewBox') || '').split(/[\s,]+/)[2]); if (!w || w > 560) return;
+        var o = {}; Object.keys(a[1]).forEach(function (k) { o[k] = a[1][k]; }); o.width = 670;
+        var was = document.createDocumentFragment(); while (c.firstChild) was.appendChild(c.firstChild); aside.l.push([c, was]); drawSync(c, a[0], o);
+      });
+    });
+    window.addEventListener('afterprint', function () {
+      var A = aside; aside = null; if (!A) return;
+      A.l.forEach(function (x) { x[0].innerHTML = ''; x[0].appendChild(x[1]); });
+      if (A.el && A.el.isConnected) { var d = A.el.getBoundingClientRect().top - A.y; if (Math.abs(d) > 1) window.scrollBy(0, d); }
     });
     // a column that changes width (the phone turned, the page's side menu laid out after the chant was asked for): the
     // waiting boxes take the height foreseen for the new width

@@ -16,6 +16,8 @@
   // the Propers Sheet has one page of its own, propers.html (Joseph, 12 Dec 2026: "unify the propers sheet and the booklet
   // view … the quick propers sheet actually works"): listed here with the booklets, it opens there, at this day and Mass
   var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
+  // how long each booklet is, said while it is laid out (measured on three days, 28 Dec 2026: 8 to 12, 34 to 40, 24 to 26, 4, 3 or 4, 8 to 12 pages; each takes a second or two)
+  var ABOUT = {choir: 10, priest: 35, cong: 25, read: 4, sheet: 4, office: 10};
   var TRS = [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']];
   var PAPERS = [['a4', 'A4'], ['letter', 'Letter']];
   // Joseph, 9 Dec 2026: the propers without the Ordinary, and the booklet printed to be folded, stapled or spiral-bound
@@ -445,7 +447,7 @@
       shown = url; ready = false; frame.hidden = false; shownAt = Date.now();
       PDF = null; pdfFor = ''; ui.go.disabled = true; ui.go.textContent = 'Print';
       wait.hidden = false; wait.firstChild.textContent = 'Laying out the pages…';
-      statusEl.textContent = 'Laying out…';
+      statusEl.textContent = 'Laying out…' + (ABOUT[P.view] ? ' about ' + ABOUT[P.view] + ' pages' : '');
       // a preview out of sight (below the choices on a phone) is laid out in a frame of no height, shown at its height when
       // ready: Safari slows to one a second the timers of a frame that is out of sight, and a booklet's chant is drawn a
       // timer at a time, so that its pages took minutes; a frame of no size is not slowed (the box keeps its place meanwhile)

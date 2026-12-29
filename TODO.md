@@ -603,6 +603,9 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 ## THE AUDIT OF THE INTERFACE (Joseph, 28 Dec 2026, 22:05; his words in RULINGS.md)
 - [x] Phase 1, one shell: menu, Library row, head and footer written into every page by tools/shell/build_shell.py from one list; What's new and Report an error opened from one footer; blessings counted from the data (61); Today's order; Emergency's own head; skip link.
 - [x] Phase 2, one set of settings: one Language (the same four words) everywhere, the calendar named and changed from the line of the day on Today, the Mass and the Ordo, the 1962 Office says which days it has, the chant editor behind Settings > Contributor tools, every window and row of choices by keyboard; practice mode and the customs of a province no longer kept under one name.
-- [ ] Phase 3, reading: chant on phones, touch, contrast, print, the booklets' waiting.
-- [ ] Phase 4, single pages: the welcome's list of countries, the numbers of the psalm verses, a Mass list one can search, the rubrics' ligatures and titles (list to Joseph first), the psalm tones' first moment, what an error report carries.
-- [ ] Phase 5: the table before and after, and an iPhone.
+- [x] Phase 3, reading: every chant on paper (28 Dec: a printed Mass had 4 of its 34 chants), Settings > Chant > Size of the notes, places to touch, contrast, titles kept with their text on paper, how long a booklet takes and how many pages it has.
+- [x] Phase 4, single pages: the welcome (each country once, every step skipped), a Mass list one can search, the psalm tones' verse numbers and verse 6 of Psalm 94, the first moment of the psalm tones and the chants, what an error report carries, the present day in the Ordo.
+- [x] (live v779, "Push them all", 29 Dec) Words of the books in phase 4 (tools/rubrics/finish.py, tools/names/titles.py): ligatures of the Missal's rubrics, "sero" in 1924 § XXXVIII, article VII of the Cæremoniale, titles of the Masses. STILL to check when the pages are at hand: ae or æ on pp. 21-60* of the Missal of 1939; the title of § XXXVIII on p. [46].
+- [ ] tools/office/rubrics/brevrub_page.py no longer runs on the page as it stands (its search for </style></head> fails since before v778); its last changes to the page were made by hand.
+- [x] Phase 5: the table before and after (29 Dec, 20 in the folder refactor).
+- [ ] Try v779 on an iPhone, on a printer and with a screen reader read aloud.

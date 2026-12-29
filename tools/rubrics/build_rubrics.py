@@ -526,7 +526,7 @@ TEMPLATE = '''<!DOCTYPE html>
   </div>
 </header>
 <div class="content"><div class="inner">
-  <main class="prose">
+  <main id="text" class="prose">
   @MAIN@
   </main>
 </div></div>
@@ -554,7 +554,7 @@ def main():
     # (own fonts, start screens, page transitions, art): only what stands between <main> and </main> is written anew.
     f = os.path.join(ROOT, BOOK[book]['file'])
     if os.path.exists(f):
-        o = open(f, encoding='utf8').read(); m0, m1 = '<main class="prose">', '</main>'
+        o = open(f, encoding='utf8').read(); m0, m1 = '<main id="text" class="prose">', '</main>'
         assert o.count(m0) == o.count(m1) == p.count(m0) == p.count(m1) == 1, f
         p = o[:o.index(m0)] + p[p.index(m0):p.index(m1)] + o[o.index(m1):]
     open(f, 'w', encoding='utf8').write(nobr(p))

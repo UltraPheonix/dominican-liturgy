@@ -11,7 +11,7 @@ window.OPPref = (function () {
   var S = {
     enMode: [['tap', 'both', 'first', 'en'], 'tap'], readEn: [['0', '1'], '0'], officeReadEn: [['0', '1'], '0'], rubLang: [['', 'la'], ''],
     calendar: [['1939', '1960'], '1960'], role: [['', 'priest', 'choir', 'pews', 'friar'], ''], practiceOn: [['', '1'], ''], tools: [['', '1'], ''],
-    textSize: [['', 'l', 'xl'], ''], anim: [['', 'off'], ''], chantRhythm: [['', '1862'], ''], chantLook: [['', 'old'], ''], playBtns: [['0', '1'], '1']};
+    textSize: [['', 'l', 'xl'], ''], anim: [['', 'off'], ''], chantRhythm: [['', '1862'], ''], chantLook: [['', 'old'], ''], chantSize: [['', 'l', 'xl'], ''], playBtns: [['0', '1'], '1']};
   function raw(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function get(k) { var v = raw(k), x = S[k]; return x ? (v !== null && x[0].indexOf(v) >= 0 ? v : x[1]) : v || ''; }
   function set(k, v) {
@@ -21,7 +21,7 @@ window.OPPref = (function () {
   // what older visits left: practice mode was kept under the name that also holds the customs of a province (js/app.js, practice), so the one wiped out the other
   if (raw('practice') === '1') { set('practice', ''); set('practiceOn', '1'); }
   // a page brought back by Back is drawn again when the calendar, the language or the size was changed on another page in the meantime
-  var DRAWN = ['enMode', 'calendar', 'textSize', 'chantRhythm', 'chantLook', 'readEn'], sign = function () { return DRAWN.map(get).join('|'); }, was = sign();
+  var DRAWN = ['enMode', 'calendar', 'textSize', 'chantRhythm', 'chantLook', 'chantSize', 'readEn'], sign = function () { return DRAWN.map(get).join('|'); }, was = sign();
   document.addEventListener('oppref', function () { was = sign(); });
   window.addEventListener('pageshow', function (e) { if (e.persisted && sign() !== was) location.reload(); });
   // the calendar in force, in the line of the day: a touch opens it in Settings (Today, the Mass, the Ordo)
@@ -31,7 +31,10 @@ window.OPPref = (function () {
     b.addEventListener('click', function (e) { e.stopPropagation(); if (window.OPSettings) OPSettings.open('calendar'); });
     return b;
   }
-  return {get: get, set: set, kept: function (k) { return raw(k) !== null; }, calChip: calChip};
+  // how much larger the notes are drawn than the printed size (Settings, Size of the notes); in practice mode at least a quarter larger. A staff is laid out for a
+  // narrower column and shown over the whole of it, so it breaks its lines earlier and never goes past the edge
+  function notes() { var k = {l: 1.25, xl: 1.5}[get('chantSize')] || 1; return document.body && document.body.classList.contains('practice') ? Math.max(k, 1.25) : k; }
+  return {get: get, set: set, notes: notes, kept: function (k) { return raw(k) !== null; }, calChip: calChip};
 })();
 (function () {
   var KEY = 'enMode';
@@ -166,6 +169,20 @@ window.OPPref = (function () {
   // Report an error: the window is made here once for every page; it opens from the footer (tools/shell/build_shell.py), and from a small button of its own
   // only on a page without that footer (Emergency Rites)
   var MAIL = 'jcampion@friars.providence.edu';
+  // what a mistake cannot be looked for without: the page as it stands, the calendar, the book of the Office or the form of the Mass, the language (28 Dec 2026).
+  // Shown before it is sent, and nothing else of the device or its reader
+  function context(t) {
+    var P = window.OPPref, f = location.pathname.split('/').pop() || 'index.html', q = location.hash + location.search, C = [['Page', t], ['Address', location.href]];
+    C.push(['Calendar', P.get('calendar') === '1939' ? '1939' : '1960']);
+    if (f === 'office.html') {
+      var m = /[?&#]rite=(\w+)/.exec(q), sel = document.getElementById('rite'), v = (sel && sel.value) || (m && m[1]) || localStorage.getItem('officeRite') || '1954';
+      C.push(['Office', {'1909': 'Breviary of 1909', '1954': 'Breviary of 1954', '1962': 'Breviary of 1962', bmv: 'Little Office of Our Lady, 1924', bmv09: 'Little Office of Our Lady, 1909', dead: 'Office of the Dead, 1924', dead09: 'Office of the Dead, 1909'}[v] || v]);
+    }
+    var fm = /[?&#]ordo=(\w+)/.exec(q), F = {low: 'Low Mass', sung: 'Sung Mass', solemn: 'Solemn Mass', conv: 'Conventual Mass'};
+    if (f === 'index.html' && fm && F[fm[1]]) C.push(['Form', F[fm[1]]]);
+    var l = window.OPPageLang ? OPPageLang.get() : OPLang.get(); C.push(['Language', (OPLang.names.filter(function (x) { return x[0] === (l === 'la' ? 'tap' : l); })[0] || ['', l])[1]]);
+    return C;
+  }
   function report() {
     if (document.getElementById('reportBtn')) return;
     var b = document.createElement('button');
@@ -178,18 +195,20 @@ window.OPPref = (function () {
     }, {passive: true});
     var d = document.createElement('dialog');
     d.className = 'report-dlg'; d.setAttribute('aria-labelledby', 'reportTitle');
-    d.innerHTML = '<h2 id="reportTitle">Report an error</h2>' +
+    d.innerHTML = '<h2 id="reportTitle" tabindex="-1" autofocus>Report an error</h2>' +
       '<p>If you find a mistake in the text, the chant, the rubrics or the calendar, or something that does not work, please write to</p>' +
       '<p class="report-mail"><a id="reportMail"></a></p>' +
-      '<p class="report-small">Please say which page and day, and what is wrong. A link to this page is added to the email for you.</p>' +
+      '<h3 class="report-h" id="reportWith">This goes with your email</h3><dl class="report-ctx" id="reportCtx" aria-labelledby="reportWith"></dl>' +
       '<div class="report-row"><a class="report-go" id="reportGo">Write an email</a><button type="button" id="reportCopy">Copy address</button><button type="button" id="reportClose">Close</button></div>';
     b.hidden = !!document.querySelector('.site-foot [data-do="report"]');
     document.body.appendChild(b); document.body.appendChild(d);
     var mail = d.querySelector('#reportMail'); mail.textContent = MAIL; mail.href = 'mailto:' + MAIL;
     b.addEventListener('click', function () {
-      var t = (document.querySelector('h1') || {}).textContent || document.title;
+      var h = document.querySelector('h1'), t = h ? h.children.length > 1 ? Array.prototype.map.call(h.children, function (x) { return x.textContent.trim(); }).filter(Boolean).join(' · ') : h.textContent : document.title;
+      var C = context(t.trim()), dl = d.querySelector('#reportCtx'); dl.innerHTML = '';
+      C.forEach(function (x) { var dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = x[0]; dd.textContent = x[1]; dl.appendChild(dt); dl.appendChild(dd); });
       d.querySelector('#reportGo').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Error on dominicanrite.com: ' + t.trim()) +
-        '&body=' + encodeURIComponent('Page: ' + location.href + '\n\nWhat is wrong:\n\n');
+        '&body=' + encodeURIComponent('What is wrong:\n\n\n\n---\n' + C.map(function (x) { return x[0] + ': ' + x[1]; }).join('\n') + '\n');
       if (d.showModal) d.showModal(); else d.setAttribute('open', '');
     });
     d.querySelector('#reportClose').addEventListener('click', function () { d.close ? d.close() : d.removeAttribute('open'); });
@@ -583,7 +602,7 @@ window.OPPref = (function () {
       var opt = function (cc, sel) { return '<option value="' + cc + '"' + (sel && cc === guess ? ' selected' : '') + '>' + D.names[cc].replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</option>'; };
       var all = Object.keys(D.names).sort(function (x, y) { return D.names[x].localeCompare(D.names[y]); });
       pick.innerHTML = '<option value="">Choose a country…</option><optgroup label="Often chosen">' + top.filter(function (c) { return D.names[c]; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>' +
-        '<optgroup label="All countries">' + all.map(function (c) { return opt(c, top.indexOf(c) < 0); }).join('') + '</optgroup>';
+        '<optgroup label="All other countries">' + all.filter(function (c) { return top.indexOf(c) < 0; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>';   // (each country once: 28 Dec 2026)
       pick.value = guess;
     },
     from: function (D, cc, tz, how, pos) {   // the record kept for a country
@@ -638,12 +657,12 @@ window.OPPref = (function () {
           '<button type="button" class="wel-loc">' + ico('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>') + '<b>Use my location</b></button>' +
           '<p class="wel-locmsg" aria-live="polite"></p>' +
           '<h3 class="wel-q">Or choose your country</h3><select class="wel-pick" aria-label="Country"><option value="">Loading the countries…</option></select>' +
-          '<button type="button" class="wel-go">Continue</button></section>' +
+          '<button type="button" class="wel-go">Continue</button><button type="button" class="wel-link wel-noplace">Skip this step</button></section>' +
         // 5: all set
         '<section class="wel-p wel-end"><div class="wel-seal" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>' +
           '<h2 class="wel-h">You’re all set</h2><div class="wel-sum"></div>' +
-          '<p class="wel-t">A two-minute tour shows you round, and lets you try things as you go. You can change any of these in Settings, the gear at the top of every page.</p>' +
-          '<button type="button" class="wel-go wel-tour">Take the tour</button><button type="button" class="wel-link wel-explore">Start exploring</button></section>' +
+          '<p class="wel-t">You can change any of these in Settings, on every page.</p>' +
+          '<button type="button" class="wel-go wel-explore">Start exploring</button><button type="button" class="wel-link wel-tour">Take the two-minute tour</button></section>' +
         '</div></div></div>';
       document.body.appendChild(root);
       var card = root.querySelector('.wel-card'), view = root.querySelector('.wel-view'), track = root.querySelector('.wel-track'), panels = root.querySelectorAll('.wel-p'), p = 0, busy = false;
@@ -661,7 +680,7 @@ window.OPPref = (function () {
         fit();
         Array.prototype.forEach.call(root.querySelectorAll('.wel-dots i'), function (d0, k) { d0.classList.toggle('on', k === p); d0.classList.toggle('past', k < p); });
         root.querySelector('.wel-back').classList.toggle('on', p > 0 && p < 4);
-        root.querySelector('.wel-skip').classList.toggle('on', p < 4);
+        root.querySelector('.wel-skip').classList.toggle('on', p < 3);
         if (!instant) setTimeout(function () { card.focus({preventScroll: true}); }, 420);
       };
       // the card as tall as the panel shown, now and whenever that panel grows (larger text, the English shown)
@@ -722,8 +741,10 @@ window.OPPref = (function () {
       };
       root.querySelector('.wel-tour').addEventListener('click', function () { finish(true); });
       root.querySelector('.wel-explore').addEventListener('click', function () { finish(false); });
-      root.querySelector('.wel-skip').addEventListener('click', function () { show(3); });
-      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 3) show(3); else finish(false); } };
+      // Skip goes to the end from any step (it stopped at the place, and did nothing there); the place alone can be passed over too, and nothing is kept of it
+      root.querySelector('.wel-skip').addEventListener('click', function () { show(4); });
+      root.querySelector('.wel-noplace').addEventListener('click', function () { show(4); });
+      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 4) show(4); else finish(false); } };
       document.addEventListener('keydown', key);
       window.addEventListener('resize', function () { if (root.isConnected) view.style.height = panels[p].offsetHeight + 'px'; });
       show(0, true);
