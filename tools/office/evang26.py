@@ -12,6 +12,9 @@ of prime are still not working"; "The compline nunc Dimittis Antiphon is wrong")
 3. 1909, GOSPEL: days whose Matins were right and only the Pretiosa was not.
 4. 1909, COMPL: the antiphons of Compline of three feasts of our Lady ("ad utrumque Completorium").
 5. 1954, 16 Dec 2026: Prime and Compline were still in the form of the Breviary of 1962.
+6. 30 Dec 2026, the check Joseph asked for: the label "Benedictio" (and on 16 Dec 2026 "Hymnus") stood in Latin over an English text (rule: never Latin in the English); it is "Blessing", "Hymn", as on
+   every other day.  1909, the Lesson of the Prologue for one alone (vol. 1 p. 26, pdf 112): "Quóniam" with its accent on four days that had it without, as on the
+   other eleven (the page prints the word in capitals, QUONIAM, which bear no accent; "Quóniam confirmáta" stands lower on the same page).
 Every text is taken from another day of the same Office that has the same Homily, Gospel or antiphon; no text is written here.   python3 tools/office/evang26.py [1909|1954]"""
 import hashlib, json, os, re, sys
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data')
@@ -37,7 +40,7 @@ GOSPEL = {'2026-11-08': ('2027-11-14', 'the Patronage of our Lady: as in the Fea
           '2026-12-11': ('2026-12-15', 'in the Octave of the Immaculate Conception: the Gospel of the feast, Luke 1 (vol. 1 p. 300, pdf 386; pdf 796)'),
           '2026-12-12': ('2026-12-15', 'the same'),
           '2027-04-29': ('2027-12-09', 'S. Peter Martyr: Luke 9, printed under "Ad Pretiosa" (vol. 1 p. 1117, pdf 1203); had the Gospel of S. Peter\'s Chair')}
-COMPL = {'2026-11-20': ('2027-11-20', 'the Presentation: "ad utrumque Completorium ... Virgo María", "Corde et ánimo" (vol. 2 p. 962, pdf 1074)'),
+COMPL = {'2026-11-20': ('2027-11-20', 'the Presentation: "ad utrumque Completorium ... Virgo María", "Corde et ánimo" (vol. 2 p. 992, pdf 1074)'),
          '2026-11-21': ('2027-11-21', 'the same'),
          '2026-12-17': ('2027-12-17', 'the Expectation: "ad utrumque Completorium ... Ecce Virgo concípiet", "Ecce ancílla Dómini" (vol. 1 p. 735, pdf 821)'),
          '2026-12-18': ('2027-12-18', 'the same'),
@@ -87,6 +90,23 @@ def prologue(t):
 def gospel(t):
     """the three lines of the Gospel in a cell already plain: heading, words, answer"""
     L = t.split('\n'); i = next(k for k, l in enumerate(L) if re.match(r'<r>(?:Secúndum|According to) ', l)); return L[i:i + 3]
+LABEL = [('<r>Benedictio.</r>', '<r>Blessing.</r>'), ('<r>Hymnus</r>', '<r>Hymn</r>')]
+def labels(O, en):
+    """rule 6: the label over an English text in English; en: how the number of an English text is made in this Office"""
+    say = []
+    for k in O.names:
+        d = O.get(k); hit = []
+        for h, rows in d['h'].items():
+            for r in rows or []:
+                if len(r) < 2 or not isinstance(r[1], str) or r[1].startswith('@'): continue
+                t = new = O.T(d, r[1]) if r[1] in d.get('b', {}) or r[1] in O.C else ''
+                for a, b in LABEL: new = new.replace(a, b)
+                if new == t: continue
+                x = en(new); old = r[1]; r[1] = x; hit.append(h)
+                if O.C.get(x) != new: d.setdefault('b', {})[x] = new
+                if old in d.get('k', {}): d['k'][x] = d['k'][old]
+        if hit: say.append((k, sorted(set(hit))))
+    return say
 def nineteen09():
     O = Office('office1909'); O.was = {k: {x for h in O.get(k)['h'].values() for r in h or [] for x in r} for k in O.names}
     LES = r'^<h>Lectio</h>'; n = c = 0; say = []
@@ -119,11 +139,20 @@ def nineteen09():
         for rx in (r'^<h>Psalmi</h>', r'^<r>Psalmus 133</r>', r'^<h>Canticum: Nunc dimittis</h>'):
             done |= O.copy(d, 'Completorium', O.row(d, 'Completorium', rx), e, O.row(e, 'Completorium', rx))
         if done: say.append((k, why))
+    QU = 'uoniam ex præcépto Régulæ jubémur habére cor unum et ánimam unam in Dómino: justum est'
+    for k in O.names:
+        d = O.get(k)
+        for i, r in enumerate(d['h'].get('Prima') or []):
+            la, en = (O.T(d, x) for x in r)
+            if QU in la and O.put(d, 'Prima', i, la.replace(QU, QU.replace('uoniam', 'uóniam')), en): say.append((k, 'the Prologue: Quóniam (vol. 1 p. 26, pdf 112)'))
+    say += [(k, 'the label in English: ' + ', '.join(h)) for k, h in labels(O, O.h)]
     print('1909: the day\'s own Gospel for all on %d days; the Prologue of the Constitutions for one alone on %d' % (n, c)); [print('  ', *x) for x in say]; print('   files written:', O.save())
 def nineteen54():
     """16 Dec 2026, B. Sebastian Maggi, Semiduplex, on the Ember Wednesday: Prime and Compline as on his feast in 2027, with the psalms of Wednesday (23 Dec 2026, a Semiduplex); the Gospel of the Feria,
     whose Homily Matins reads ("in Festis ... quæ incidunt in Ferias propriam Homiliam habentes, legendum est Evangelium Feriæ currentis", Martyrologium 1925 p. 360, pdf 197 L), as on the Ember Wednesday of 2027"""
-    O = Office('office'); k = '2026-12-16'; d, y, w, q = O.get(k), O.get('2027-12-16'), O.get('2026-12-23'), O.get('2027-12-15')
+    O = Office('office'); O.was = {k: {x for h in O.get(k)['h'].values() for r in h or [] for x in r if isinstance(x, str)} for k in O.names}
+    for k, h in labels(O, lambda t: O.h('en' + t)): print('   ', k, 'the label in English:', ', '.join(h))
+    print('   files written:', O.save()); O = Office('office'); k = '2026-12-16'; d, y, w, q = O.get(k), O.get('2027-12-16'), O.get('2026-12-23'), O.get('2027-12-15')
     if not any('Regula vel Evangelium' in O.T(d, r[0]) for r in d['h']['Prima']): print('1954: 16 Dec 2026 as it should be'); return
     O.was = {k: {x for h in d['h'].values() for r in h for x in r}}
     def rows(e, h, a, b): return [(e, r) for r in e['h'][h][a:b]]
