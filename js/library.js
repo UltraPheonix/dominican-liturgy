@@ -459,7 +459,7 @@
 
   // ---------------------------------------------------------------- one chant
   var lastBody = '';
-  function chantOpts(c, w) { return {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true, width: w, mel: !/^(Toni Communes|Praefatio|Versus|Passio|Litaniae|Pater noster|Pax Domini|Praeconium)/.test(c.type)}; }
+  function chantOpts(c, w) { return {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true, whole: true, width: w, mel: !/^(Toni Communes|Praefatio|Versus|Passio|Litaniae|Pater noster|Pax Domini|Praeconium)/.test(c.type)}; }
   // Print / PDF: the score drawn again at the width of the printed page (about 670 px), so that it is neither stretched
   // from a phone's narrow lines nor shrunk; drawn again for the screen afterwards
   function printScore(c, score) {

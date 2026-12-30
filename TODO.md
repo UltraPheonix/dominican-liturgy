@@ -608,6 +608,7 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [x] (live v779, "Push them all", 29 Dec) Words of the books in phase 4 (tools/rubrics/finish.py, tools/names/titles.py): ligatures of the Missal's rubrics, "sero" in 1924 § XXXVIII, article VII of the Cæremoniale, titles of the Masses. STILL to check when the pages are at hand: ae or æ on pp. 21-60* of the Missal of 1939; the title of § XXXVIII on p. [46].
 - [ ] tools/office/rubrics/brevrub_page.py no longer runs on the page as it stands (its search for </style></head> fails since before v778); its last changes to the page were made by hand.
 - [x] Phase 5: the table before and after (29 Dec, 20 in the folder refactor).
+- [x] (live v781, 30 Dec) The finish. Left alone: the crop of the Meditations on a computer; the English of the hymns at Compline, running on as prose but for its last verse.
 - [ ] Try v779 on an iPhone, on a printer and with a screen reader read aloud.
 
 ## THE GOSPEL AT PRIME (Joseph, 29 Dec 2026, 15:29)

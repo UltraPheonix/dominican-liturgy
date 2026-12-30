@@ -62,7 +62,7 @@
  "mass_missing_prayers": 26,
  "blessings": 61,
  "todo": {
-  "done": 232,
+  "done": 233,
   "open": 101
  },
  "manual": {
@@ -192,6 +192,6 @@
    "date": "2026-12-25"
   }
  },
- "version": 780,
- "updated": "2026-12-29T20:39Z"
+ "version": 781,
+ "updated": "2026-12-30T12:02Z"
 }

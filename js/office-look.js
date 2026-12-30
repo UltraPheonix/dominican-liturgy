@@ -66,10 +66,17 @@
       last = c.contains('ty-v') ? 'vs' : '';
     });
   }
+  // the English under a chant: each versicle and response on a line of its own that hangs from its sign, as the Latin's do (29 Dec 2026; no word is changed)
+  function lines(e) {
+    e.setAttribute('data-ln', '1'); var S = [[]], sign = /^\s*[\u2123\u211f]/;
+    [].slice.call(e.childNodes).forEach(function (n) { if (n.nodeName === 'BR') { S.push([]); n.remove(); } else S[S.length - 1].push(n); });
+    if (S.length < 2 && !sign.test(e.textContent)) return;
+    S.forEach(function (L) { if (!L.length) return; var s = d.createElement('span'); s.className = 'ty-ln'; L.forEach(function (n) { s.appendChild(n); }); while (s.firstChild && s.firstChild.nodeType === 3 && !s.firstChild.data.trim()) s.firstChild.remove(); var f = s.firstElementChild; if (f && f === s.firstChild && f.classList.contains('r') && sign.test(f.textContent)) s.classList.add('ty-hg'); e.appendChild(s); });
+  }
   // two languages side by side keep their own columns
   function cols() { var p = m.querySelector('.o-lp.vs:not(.no-en), .o-lp.vr:not(.no-en)'); B.classList.toggle('ty-cols', !!p && getComputedStyle(p).display === 'grid'); }
   var busy = false;
-  function work() { if (busy) return; busy = true; cols(); marks(); each('.o-l.rubl:not([data-ty])', fold); each('.o-l:not(.rubl):not(.o-lp) > .r:not(.vn):not([data-ts]), .o-lp:not(.rubl) > :is(.o-la, .o-en) > .r:not(.vn):not([data-ts]), .o-tr > .r:not(.vn):not([data-ts])', star); ob.takeRecords(); busy = false; }
+  function work() { if (busy) return; busy = true; cols(); marks(); each('.o-tr:not([data-ln])', lines); each('.o-l.rubl:not([data-ty])', fold); each('.o-l:not(.rubl):not(.o-lp) > .r:not(.vn):not([data-ts]), .o-lp:not(.rubl) > :is(.o-la, .o-en) > .r:not(.vn):not([data-ts]), .o-tr > .r:not(.vn):not([data-ts])', star); ob.takeRecords(); busy = false; }
   var ob = new MutationObserver(work); ob.observe(m, {childList: true, subtree: true}); work(); addEventListener('resize', cols);
   // (measured again once the letters have come, as a fallback letter has other widths)
   if (d.fonts && d.fonts.status !== 'loaded') d.fonts.ready.then(function () { each('.o-l.rubl[data-ty]:not(.ty-open)', function (r) { unfold(r); fold(r); }); });
